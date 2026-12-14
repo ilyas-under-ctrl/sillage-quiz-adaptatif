@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Électrolyse : quantité de gaz dégagé à l'électrode à partir du dépôt métallique",
+ "astuces": [
+  {
+   "nom": "Conservation de la charge électrique",
+   "description": "Dans une électrolyse, la quantité d'électrons échangée à la cathode est égale à celle échangée à l'anode.",
+   "role": "cle",
+   "etape": "passage de la quantité de nickel déposé à la quantité d'électrons, puis à l'anode"
+  },
+  {
+   "nom": "Quantité de matière à partir de la masse",
+   "description": "Calculer le nombre de moles d'une espèce en divisant sa masse par sa masse molaire.",
+   "role": "routine",
+   "etape": "calcul de n_Ni à partir de m_Ni et M_Ni"
+  },
+  {
+   "nom": "Rapport stœchiométrique des demi-équations",
+   "description": "Utiliser le nombre d'électrons figurant dans une demi-équation électronique pour relier la quantité de produit formé à celle d'électrons échangés.",
+   "role": "cle",
+   "etape": "relation n_O2 = n_e/4 d'après la demi-équation de l'eau"
+  },
+  {
+   "nom": "Volume molaire des gaz",
+   "description": "Convertir une quantité de gaz en volume à l'aide du volume molaire dans les conditions de l'énoncé.",
+   "role": "routine",
+   "etape": "calcul de V_O2 = n_O2 × V_M"
+  }
+ ],
+ "prerequis": [
+  "Électrolyse",
+  "Demi-équations électroniques",
+  "Stœchiométrie et quantité de matière",
+  "Volume molaire des gaz",
+  "Loi de Faraday"
+ ],
+ "piege": "Supposer n_O2 = n_Ni au lieu de n_O2 = n_Ni/2 (le dioxygène nécessite 4 électrons, le nickel 2), ce qui double le volume obtenu et conduit à 760 mL.",
+ "_jetons_sortie": 640
+}

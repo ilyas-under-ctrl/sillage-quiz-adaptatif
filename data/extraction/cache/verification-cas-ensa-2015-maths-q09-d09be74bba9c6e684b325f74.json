@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = symbols('x', positive=True)\nreponse = simplify(integrate((log(x)/x)**2, (x, 1, E)))\nopts = [-5/E, 2+5/E, 5/E, 2-5/E]\noption = 0\nfor i in range(4):\n    if simplify(opts[i]-reponse) == 0:\n        option = i\n",
+ "remarque": "L'intégrale vaut 2 - 5/e, ce qui correspond à l'option 3."
+}

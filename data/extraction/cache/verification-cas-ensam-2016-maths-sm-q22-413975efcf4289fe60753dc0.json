@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nnP=Matrix([1,1,1])\nnQ=Matrix([1,-1,1])\nn=nP.cross(nQ)\nA=Matrix([1,1,1])\nB=Matrix([Rational(-1,2),Rational(3,2),0])\nR2=(A-B).dot(A-B)\nd=(B-A).dot(n)\nn2=n.dot(n)\nC=B-d/n2*n\nr2=R2-d**2/n2\nok0 = (C==Matrix([Rational(-1,4),Rational(3,2),Rational(1,4)])) and r2==Rational(55,8)\ngrand = (d==0)\nvide = r2<0\nif ok0:\n    option=0\nelif grand:\n    option=1\nelif vide:\n    option=2\nelse:\n    option=3\nreponse=option\n",
+ "remarque": "Le plan H a pour équation x-z=0 ; le cercle d'intersection a pour centre (-1/4,3/2,-1/4) et pour rayon² 27/8, donc aucune des trois premières options ne convient."
+}

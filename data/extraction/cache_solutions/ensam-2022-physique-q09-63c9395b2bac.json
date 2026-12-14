@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Expression de l'énergie magnétique.** L'énergie emmagasinée dans une bobine d'inductance $L$ parcourue par un courant $i$ est :\n$$E_m=\\frac{1}{2}L\\,i^2$$\n\n**Étape 2 – Condition à $t=0$.** L'énoncé indique qu'à l'instant choisi comme origine des dates, $i(t=0)=0\\ \\mathrm A$.\n\n**Étape 3 – Application numérique.**\n$$E_m(0)=\\frac{1}{2}\\times 1\\ \\mathrm H\\times 0^2=0\\ \\mu\\mathrm J$$\n\n**Étape 4 – Interprétation.** L'énergie totale $E_t(0)=31{,}25\\ \\mu\\mathrm J$ est donc entièrement électrique, stockée dans le condensateur : $E_e(0)=E_t(0)=31{,}25\\ \\mu\\mathrm J$.\n\nPiège classique : prendre $E_m(0)=31{,}25\\ \\mu\\mathrm J$ en lisant directement la courbe. Or celle-ci donne l'énergie **totale**, pas l'énergie magnétique.",
+ "option": null,
+ "reponse": "E_m(0)=0\\ \\mu\\mathrm{J}",
+ "valeur_numerique": 0,
+ "confiance": 0.95,
+ "_jetons_sortie": 546
+}

@@ -1,0 +1,4 @@
+{
+ "programme": "reponse = Integer(pow(23, 2019, 10))\noptions = [3, 9, 1, 7]\noption = options.index(reponse)",
+ "remarque": "Le chiffre des unités vaut 7 car 3^2019 ≡ 3^3 ≡ 7 (mod 10), ce qui correspond à l'option d'indice 3."
+}

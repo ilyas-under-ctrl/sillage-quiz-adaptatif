@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Expression de la période propre.** Pour un circuit LC idéal (sans résistance), l'équation différentielle vérifiée par la charge $q$ du condensateur est :\n$$\\frac{d^2q}{dt^2} + \\frac{1}{LC}\\,q = 0$$\nLa pulsation propre vaut $\\omega_0 = \\dfrac{1}{\\sqrt{LC}}$. La période propre est donc :\n$$T_0 = \\frac{2\\pi}{\\omega_0} = 2\\pi\\sqrt{LC}$$\n\n**Étape 2 — Influence de $C$.** À inductance $L$ fixée, $T_0$ est proportionnelle à $\\sqrt{C}$. La fonction $C \\mapsto \\sqrt{C}$ est strictement croissante sur $]0,+\\infty[$. Donc si $C$ augmente, $T_0$ augmente.\n\nExemple : si $C$ est multiplié par 4, $T_0$ est multipliée par $\\sqrt{4} = 2$.\n\n**Conclusion.** L'affirmation est vraie : réponse **A**.\n\n**Piège à éviter :** c'est la fréquence propre $N_0 = \\dfrac{1}{2\\pi\\sqrt{LC}}$ qui diminue quand $C$ augmente, et non la période.",
+ "option": 0,
+ "reponse": "T_0 = 2\\pi\\sqrt{LC} \\text{ augmente avec } C \\text{ : Vrai}",
+ "valeur_numerique": null,
+ "confiance": 0.98,
+ "_jetons_sortie": 575
+}

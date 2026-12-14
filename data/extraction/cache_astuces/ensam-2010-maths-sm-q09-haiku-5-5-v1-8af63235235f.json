@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Traduction d'un intervalle en inégalité avec valeur absolue",
+ "astuces": [
+  {
+   "nom": "Centre et rayon d'un intervalle",
+   "description": "Un intervalle fermé [a,b] s'écrit comme les points situés à distance au plus r de son centre c=(a+b)/2, où r=(b-a)/2.",
+   "role": "cle",
+   "etape": "Calcul du centre et du rayon de chacun des deux intervalles"
+  },
+  {
+   "nom": "Équivalence valeur absolue et double inégalité",
+   "description": "|u|≤r équivaut à −r≤u≤r, ce qui permet de vérifier l'équivalence en résolvant la double inégalité.",
+   "role": "routine",
+   "etape": "Vérification que chaque écriture avec valeur absolue redonne l'intervalle de départ"
+  },
+  {
+   "nom": "Mise à l'échelle pour supprimer les fractions",
+   "description": "Multiplier une inégalité par une constant positive permet d'éliminer les dénominateurs sans changer l'ensemble des solutions.",
+   "role": "routine",
+   "etape": "Passage de |x−9/2|≤5/2 à |2x−9|≤5"
+  }
+ ],
+ "prerequis": [
+  "Valeur absolue",
+  "Inégalités et intervalles",
+  "Résolution de double inégalité",
+  "Milieu d'un segment"
+ ],
+ "piege": "Oublier que l'inégalité doit être large (≤) pour un intervalle fermé, ou confondre le centre avec une borne de l'intervalle.",
+ "_jetons_sortie": 515
+}

@@ -1,0 +1,32 @@
+{
+ "type_exercice": "Principe d'inertie, solide soumis à des forces qui se compensent",
+ "astuces": [
+  {
+   "nom": "Deuxième loi de Newton",
+   "description": "La somme des forces appliquées à un point matériel est égale au produit de sa masse par son vecteur accélération, dans un référentiel galiléen.",
+   "role": "cle",
+   "etape": "Étape 1 : écriture de la loi utilisée"
+  },
+  {
+   "nom": "Accélération nulle implique vitesse constante",
+   "description": "Si le vecteur accélération est nul, la primitive du vecteur vitesse est constante : norme, direction et sens restent inchangés.",
+   "role": "cle",
+   "etape": "Étape 2 : passage de la somme nulle des forces à la vitesse constante"
+  },
+  {
+   "nom": "Analyse des accélérations non nulles",
+   "description": "Un changement de norme, de direction ou un mouvement circulaire correspond à une accélération non nulle, donc à une force résultante non nulle.",
+   "role": "routine",
+   "etape": "Étape 4 : élimination des propositions A, B et C"
+  }
+ ],
+ "prerequis": [
+  "Deuxième loi de Newton",
+  "Principe d'inertie",
+  "Référentiel galiléen",
+  "Vecteur accélération",
+  "Mouvement circulaire uniforme"
+ ],
+ "piege": "Confondre mouvement circulaire uniforme (vitesse de norme constante mais direction variable, donc accélération centripète non nulle) avec un mouvement sans force ; un mouvement uniforme n'est pas forcément rectiligne.",
+ "_jetons_sortie": 523
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Sens de l'énoncé.** La proposition affirme que tout entier naturel $x$ est multiple de tout entier naturel $y$. En effet, il faudrait trouver $z\\in\\mathbb{N}$ tel que $x=yz$.\n\n**Étape 2 — Méthode.** Pour montrer qu'une proposition du type « $\\forall x,\\forall y,\\exists z$ » est fausse, il suffit d'exhiber un contre-exemple. Cela revient à prouver sa négation : $\\exists x\\in\\mathbb{N},\\ \\exists y\\in\\mathbb{N},\\ \\forall z\\in\\mathbb{N},\\ x\\neq yz$.\n\n**Étape 3 — Contre-exemple.** On prend $x=1$ et $y=2$.\n- Pour $z=0$ : $yz=0\\neq 1$.\n- Pour $z\\geq 1$ : $yz=2z\\geq 2>1$.\n\nDonc $2z=1$ n'a aucune solution dans $\\mathbb{N}$, puisque $1$ est impair.\n\n**Étape 4 — Autre contre-exemple.** On peut aussi prendre $x=1$ et $y=0$ : on aurait $0\\cdot z=0\\neq 1$ pour tout $z$.\n\n**Étape 5 — Conclusion.** La proposition est fausse.\n\n**Piège classique :** confondre avec $\\forall x,\\ \\exists y,\\ \\exists z,\\ x=yz$, qui est vraie (prendre $y=1$, $z=x$). Ici, en revanche, $y$ est imposé avant le choix de $z$.\n\n**Réponse : B**",
+ "option": 1,
+ "reponse": "\\text{Faux}",
+ "valeur_numerique": null,
+ "confiance": 0.98,
+ "_jetons_sortie": 709
+}

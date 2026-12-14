@@ -1,0 +1,8 @@
+{
+ "solution": "**1. Nombre initial de noyaux.** On utilise $N_0 = \\dfrac{m_0}{M}\\,N_A$ avec $M \\approx 90\\ \\mathrm{g\\,mol^{-1}}$ :\n$$N_0 = \\frac{1}{90}\\times 6{,}02\\times10^{23} \\approx 6{,}7\\times10^{21}\\ \\text{noyaux}$$\n\n**2. Constante radioactive.** On utilise $\\lambda = \\dfrac{\\ln 2}{t_{1/2}}$, avec la demi-vie convertie en secondes :\n$$t_{1/2} = 28\\times 365{,}25\\times 86400 \\approx 8{,}84\\times10^{8}\\ \\mathrm{s}$$\n$$\\lambda = \\frac{0{,}7}{8{,}84\\times10^{8}} \\approx 7{,}9\\times10^{-10}\\ \\mathrm{s^{-1}}$$\n\n**3. Activité initiale.** On utilise $a_0 = \\lambda N_0$ :\n$$a_0 \\approx 7{,}9\\times10^{-10}\\times 6{,}7\\times10^{21} \\approx 5{,}3\\times10^{12}\\ \\mathrm{Bq}$$\nOr $1\\ \\mathrm{GBq} = 10^{9}\\ \\mathrm{Bq}$, donc $a_0 \\approx 5{,}3\\times10^{3}\\ \\mathrm{GBq}$.\n\n**4. Choix de l'option.** Le résultat se situe entre les options C et A, et la lecture de « plus proche » est ambiguë :\n- en ordre de grandeur (échelle logarithmique), $5{,}3 > \\sqrt{10}\\approx 3{,}16$, donc on arrondit à $10^{4}\\ \\mathrm{GBq}$ (option A) ;\n- en écart linéaire, $5300$ est à peine plus proche de $1000$ (écart $4300$) que de $10\\,000$ (écart $4700$), ce qui désignerait l'option C.\n\nOn retient l'ordre de grandeur, convention habituelle de ce type de question : **réponse A**.\n\n**5. Options écartées.** B ($10^{6}\\ \\mathrm{GBq}$) et D ($10^{5}\\ \\mathrm{GBq}$) sont trop grandes. Elles correspondent typiquement à une erreur de conversion des années en secondes.",
+ "option": 0,
+ "reponse": "a_0 \\approx 5{,}3\\times10^{12}\\ \\mathrm{Bq} \\approx 10^{4}\\ \\mathrm{GBq}",
+ "valeur_numerique": 5300000000000.0,
+ "confiance": 0.55,
+ "_jetons_sortie": 1777
+}

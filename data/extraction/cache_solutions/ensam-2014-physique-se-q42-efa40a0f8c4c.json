@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : modèle.** Pour un circuit RLC série en décharge du condensateur (ou soumis à un échelon de tension), on a :\n$$L\\frac{d^2q}{dt^2}+R\\frac{dq}{dt}+\\frac{q}{C}=\\text{cte}.$$\nLe régime est apériodique si $R>2\\sqrt{L/C}$.\n\n**Étape 2 : comportement de la charge.** Dans ce régime, la charge $q$ (donc la tension $u_C$) tend vers sa valeur finale sans osciller. Elle varie de façon monotone.\n\n**Étape 3 : condition initiale sur le courant.** La bobine impose la continuité du courant. Comme $i(0^+)=i(0^-)=0$, le courant part de zéro.\n\n**Étape 4 : valeur finale du courant.** En régime permanent, le condensateur bloque le courant continu, donc $i(\\infty)=0$.\n\n**Étape 5 : allure du courant.** Le courant part de 0 et revient vers 0 sans s'annuler entre-temps, puisque $q$ est monotone. Sa valeur absolue passe donc par un maximum, puis il converge vers sa valeur finale nulle. C'est la proposition A.\n\n**Options écartées :**\n- B décrit la charge ou la tension $u_C$, pas le courant. C'est le piège classique.\n- C correspond au régime pseudo-périodique.\n- D est impossible dans un circuit passif où $R>0$.\n\n**Réponse : A**",
+ "option": 0,
+ "reponse": "\\text{A : le courant passe par un maximum puis converge vers sa valeur finale}",
+ "valeur_numerique": null,
+ "confiance": 0.72,
+ "_jetons_sortie": 773
+}

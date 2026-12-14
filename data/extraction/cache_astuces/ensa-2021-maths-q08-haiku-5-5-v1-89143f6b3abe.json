@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Limite en un point, forme indéterminée 0/0 (taux d'accroissement)",
+ "astuces": [
+  {
+   "nom": "Reconnaître un taux d'accroissement",
+   "description": "Si le numérateur s'annule au point considéré, on le réécrit comme f(x) − f(a) pour identifier un taux d'accroissement dont la limite est f'(a).",
+   "role": "cle",
+   "etape": "Étape 2 : écrire f(x)/(x−π/6) comme taux d'accroissement de f en π/6"
+  },
+  {
+   "nom": "Calcul de dérivée usuelle",
+   "description": "Dériver les fonctions sinus et cosinus et évaluer la dérivée en un point remarquable.",
+   "role": "routine",
+   "etape": "Étape 3 : calcul de f'(x) puis de f'(π/6)"
+  },
+  {
+   "nom": "Factorisation en sinus d'une différence",
+   "description": "Écrire a sin x + b cos x comme R sin(x − φ) à l'aide de la formule de sin(a − b) pour se ramener à la limite de sin h / h.",
+   "role": "routine",
+   "etape": "Étape 4 : vérification par factorisation et limite notable"
+  },
+  {
+   "nom": "Limite notable sin h / h",
+   "description": "Utiliser que sin h / h tend vers 1 quand h tend vers 0.",
+   "role": "routine",
+   "etape": "Étape 4 : passage à la limite en h = x − π/6"
+  }
+ ],
+ "prerequis": [
+  "Dérivabilité et nombre dérivé",
+  "Taux d'accroissement",
+  "Dérivées des fonctions trigonométriques",
+  "Formules trigonométriques (sin(a−b))",
+  "Limite notable sin x / x",
+  "Valeurs remarquables de sin et cos"
+ ],
+ "piege": "Confondre la valeur du numérateur en π/6 (qui est 0) avec la valeur de la limite, ou conclure à +∞ en oubliant que le numérateur et le dénominateur tendent tous deux vers 0.",
+ "_jetons_sortie": 676
+}

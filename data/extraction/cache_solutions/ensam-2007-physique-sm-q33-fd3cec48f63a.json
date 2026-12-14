@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Vitesse en M (énergie mécanique).** Sur l'arc AB, il n'y a pas de frottement et la réaction est perpendiculaire à la vitesse, donc elle ne travaille pas. L'énergie mécanique se conserve. A est au niveau de O, et M est situé à la profondeur $r\\cos\\theta$ sous O. Le mobile part de A sans vitesse, donc :\n$$\\tfrac12 m v_M^2 = m g r\\cos\\theta \\;\\Rightarrow\\; v_M^2 = 2 g r\\cos\\theta$$\n\n**Étape 2 – Deuxième loi de Newton en projection sur la normale.** On projette sur l'axe dirigé de M vers le centre O. Le poids y donne la composante $-mg\\cos\\theta$ et la réaction la composante $+R$. L'accélération normale vaut $\\frac{v_M^2}{r}$ :\n$$R - mg\\cos\\theta = m\\frac{v_M^2}{r}$$\n\n**Étape 3 – Expression de R.** En remplaçant $v_M^2$ :\n$$R = mg\\cos\\theta + 2mg\\cos\\theta = 3mg\\cos\\theta$$\nOn remarque que $R$ ne dépend pas de $r$.\n\n**Étape 4 – Application numérique.**\n$$R = 3\\times 0{,}6\\ \\mathrm{kg}\\times 10\\ \\mathrm{m/s^2}\\times\\cos 20^\\circ = 18\\times 0{,}940 \\approx 16{,}9\\ \\mathrm{N}$$\n\n**Pièges à éviter.**\n- Oublier le terme centripète donne $R = mg\\cos\\theta \\approx 5{,}6\\ \\mathrm{N}$, valeur qui ne figure pas parmi les propositions.\n- $6\\ \\mathrm{N}$ correspond au poids $mg$, ce qui n'est pas l'action du support.\n\n**Réponse : A**",
+ "option": 0,
+ "reponse": "R = 3mg\\cos\\theta \\approx 16{,}9\\ \\mathrm{N}",
+ "valeur_numerique": 16.9,
+ "confiance": 0.93,
+ "_jetons_sortie": 907
+}

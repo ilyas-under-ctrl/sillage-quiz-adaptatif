@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Reste de 2023 modulo 6 pris égal à 2 au lieu de 1",
+   "categorie": "calcul",
+   "retour": "Tu as obtenu l'argument $\\frac{2\\pi}{3}$, ce qui suppose un reste $2$ dans la division de $2023$ par $6$. Refais cette division : $6\\times 337$ vaut combien, et que reste-t-il ?",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Argument $\\pi/6$ : confusion cos/sin, ou angle de base faux",
+   "categorie": "notion",
+   "retour": "Tu as pris $\\frac{\\pi}{6}$ comme argument, en inversant cosinus et sinus. Ici $\\cos\\theta=\\frac12$ et $\\sin\\theta=\\frac{\\sqrt3}{2}$ : retrouve l'angle, puis réduis modulo $2\\pi$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Argument $5\\pi/6$ : angle de base faux ou reste mal calculé",
+   "categorie": "calcul",
+   "retour": "Ton argument $\\frac{5\\pi}{6}$ ne vient pas d'une réduction correcte de $\\frac{2023\\pi}{3}$ modulo $2\\pi$. Vérifie l'angle de départ puis le reste de $2023$ par $6$, pas à pas.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 506
+}

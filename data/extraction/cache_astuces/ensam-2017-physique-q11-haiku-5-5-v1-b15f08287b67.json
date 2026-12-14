@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Rotation d'un solide autour d'un axe fixe, freinage par couple constant",
+ "astuces": [
+  {
+   "nom": "Théorème du moment cinétique",
+   "description": "Pour un solide en rotation autour d'un axe fixe, le produit du moment d'inertie par l'accélération angulaire égale la somme des moments des forces par rapport à cet axe.",
+   "role": "cle",
+   "etape": "Écrire J_Δ θ'' = M_c pour la poulie"
+  },
+  {
+   "nom": "Moments nuls des forces d'axe",
+   "description": "Les forces dont la ligne d'action coupe l'axe de rotation, comme le poids ou la réaction de l'axe, ont un moment nul et n'interviennent pas dans l'équation de rotation.",
+   "role": "routine",
+   "etape": "Éliminer poids et réaction de l'axe de la relation"
+  },
+  {
+   "nom": "Mouvement à accélération angulaire constante",
+   "description": "Lorsque le moment des forces est constant, l'accélération angulaire est constante et la vitesse angulaire est une fonction affine du temps, obtenue par intégration avec la condition initiale.",
+   "role": "routine",
+   "etape": "Intégrer ω(t) avec ω(t_0)=ω_0"
+  },
+  {
+   "nom": "Condition d'arrêt",
+   "description": "La durée d'un mouvement de rotation jusqu'à l'arrêt se déduit en annulant la vitesse angulaire à l'instant d'arrêt recherché.",
+   "role": "routine",
+   "etape": "Poser ω(t_1)=0 pour obtenir Δt"
+  },
+  {
+   "nom": "Vérification du signe",
+   "description": "Une durée étant positive, le signe du résultat doit être contrôlé par rapport au signe du moment de freinage pour valider l'expression finale.",
+   "role": "routine",
+   "etape": "Vérifier que Δt>0 car M_c<0"
+  }
+ ],
+ "prerequis": [
+  "Moment d'inertie",
+  "Théorème du moment cinétique",
+  "Dynamique de rotation",
+  "Mouvement à accélération constante",
+  "Moment d'une force par rapport à un axe"
+ ],
+ "piege": "Oublier le signe moins de la formule : le moment de freinage étant négatif, il faut écrire Δt = −2mr²ω₀/M_c pour obtenir une durée positive.",
+ "_jetons_sortie": 787
+}

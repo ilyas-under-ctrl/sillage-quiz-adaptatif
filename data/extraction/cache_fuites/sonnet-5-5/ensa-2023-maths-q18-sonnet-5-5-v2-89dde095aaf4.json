@@ -1,0 +1,21 @@
+{
+ "options": {
+  "1": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  },
+  "2": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "le numérateur devient $|-3+10-4|=3$ au lieu de $|-3+10-4-5|$",
+   "note": "Gives the numerator pieces: correct numerator is |-3+10-4-5|=2; with d_A = 8/√6 and d_B = 2/√42, product follows by one immediate evaluation."
+  },
+  "3": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  }
+ },
+ "_jetons_sortie": 197
+}

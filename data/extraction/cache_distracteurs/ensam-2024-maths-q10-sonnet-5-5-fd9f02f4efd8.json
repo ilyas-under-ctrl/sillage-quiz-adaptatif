@@ -1,0 +1,29 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Compter les deux racines ±√ sans tenir compte de l'intervalle",
+   "categorie": "hypothese",
+   "retour": "L'équation $x^2=c$ a bien deux racines dans $\\mathbb{R}$, mais la question demande les solutions dans $[0,1]$. Vérifie le signe de chacune avant de les compter.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Oublier que f est surjective sur [0,1], donc α est atteint",
+   "categorie": "hypothese",
+   "retour": "Relis l'énoncé : « de $[0,1]$ sur $[0,1]$ » et la continuité assurent que tout $\\alpha\\in[0,1]$ a un antécédent par $f$. Utilise le théorème de la bijection.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Prendre les deux racines ±√ et conclure « au moins deux »",
+   "categorie": "raisonnement",
+   "retour": "Tu comptes la racine négative alors qu'elle sort de $[0,1]$. De plus, $f$ étant injective, $f(x^2)=\\alpha$ force $x^2$ à une valeur unique : combien de $x$ de $[0,1]$ la donnent ?",
+   "plausible": true
+  },
+  "4": {
+   "erreur": "Réponse de remplissage, aucune erreur typique n'y mène",
+   "categorie": "autre",
+   "retour": "Reprends pas à pas : $f$ est bijective de $[0,1]$ sur $[0,1]$, résous $f(t)=\\alpha$, puis $x^2=t$ avec $x\\in[0,1]$, et compte les solutions.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 581
+}

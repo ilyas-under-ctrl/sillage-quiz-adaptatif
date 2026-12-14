@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Bobine en RL série, détermination de l'inductance par la pente à l'origine (graphe di/dt = f(i))",
+ "astuces": [
+  {
+   "nom": "Loi d'additivité des tensions",
+   "description": "Écrire la loi des mailles pour un circuit série comportant une bobine et des résistances, en exprimant la tension aux bornes de la bobine par L·di/dt plus la chute ohmique.",
+   "role": "routine",
+   "etape": "Écriture de E = L·di/dt + (R_eq + r)·i"
+  },
+  {
+   "nom": "Lecture d'équation affine sur graphe",
+   "description": "Isoler la dérivée pour obtenir une relation affine di/dt = a + b·i, puis identifier ordonnée à l'origine et pente à partir du graphique.",
+   "role": "cle",
+   "etape": "Passage à di/dt = E/L − ((R_eq+r)/L)·i et lecture de l'ordonnée à l'origine"
+  },
+  {
+   "nom": "Identification de l'ordonnée à l'origine",
+   "description": "Lorsque la dérivée du courant est tracée en fonction du courant, l'ordonnée à l'origine (i = 0) correspond au rapport de la tension appliquée sur l'inductance.",
+   "role": "cle",
+   "etape": "Calcul L = E / 6,25"
+  },
+  {
+   "nom": "Courant en régime permanent",
+   "description": "En régime permanent la dérivée du courant s'annule, ce qui donne le courant limite égal à la tension divisée par la résistance totale du circuit.",
+   "role": "routine",
+   "etape": "Interprétation de l'abscisse à l'origine 0,125 A comme I₀ = E/(R_eq + r)"
+  }
+ ],
+ "prerequis": [
+  "Bobine et auto-induction",
+  "Circuit RL en régime transitoire",
+  "Loi des mailles",
+  "Régime permanent",
+  "Lecture graphique d'une fonction affine"
+ ],
+ "piege": "Ne pas confondre l'ordonnée à l'origine (qui donne E/L) avec l'abscisse à l'origine (qui donne le courant permanent E/(R_eq+r)) et oublier de convertir correctement la lecture du graphe.",
+ "_jetons_sortie": 737
+}

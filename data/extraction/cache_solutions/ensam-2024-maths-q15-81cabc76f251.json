@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Parité de la fonction.** Posons $f(x)=(x^3-5x)^{13}$. Elle est continue sur $\\mathbb{R}$ et l'intervalle $[-7,7]$ est symétrique par rapport à $0$.\n\n**Étape 2 — Calcul de $f(-x)$.** On a $(-x)^3-5(-x)=-(x^3-5x)$. Comme $13$ est impair :\n$$f(-x)=\\big(-(x^3-5x)\\big)^{13}=-(x^3-5x)^{13}=-f(x).$$\nDonc $f$ est impaire.\n\n**Étape 3 — Propriété utilisée.** Pour une fonction continue et impaire sur $[-a,a]$, on a $\\int_{-a}^{a}f(x)\\,dx=0$.\nEn effet, le changement de variable $x=-t$ donne $\\int_{-a}^{0}f=-\\int_0^a f$.\n\n**Étape 4 — Conclusion.** $I=0$.\n\n**Remarque.** Il est inutile de développer la puissance $13$. Les autres valeurs proposées (A, B, D, E) sont non nulles, ce qui est impossible pour une fonction impaire sur un intervalle symétrique.\n\n**Réponse : C**",
+ "option": 2,
+ "reponse": "I=0",
+ "valeur_numerique": 0,
+ "confiance": 0.99,
+ "_jetons_sortie": 512
+}

@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Image directe et image réciproque d'une fonction définie par morceaux (minimum)",
+ "astuces": [
+  {
+   "nom": "Réécriture par cas d'une fonction min",
+   "description": "Un min(a,b) se réécrit par morceaux en comparant a et b pour déterminer sur quel domaine chaque expression est active.",
+   "role": "cle",
+   "etape": "Étape 1 : écrire f(x) = x² si |x| ≤ √3, f(x) = 3 sinon"
+  },
+  {
+   "nom": "Image d'un intervalle par fonction continue",
+   "description": "Sur un intervalle fermé, l'image d'une fonction continue est un intervalle dont les bornes sont atteintes ; on les obtient par étude de la fonction (monotonie, extrema).",
+   "role": "routine",
+   "etape": "Étape 2 et 3 : image de [-√3, √3] et de [-1, 1] par x ↦ x²"
+  },
+  {
+   "nom": "Image réciproque d'un intervalle",
+   "description": "L'image réciproque d'un ensemble E est l'ensemble des antécédents, à déterminer en vérifiant quelles valeurs de f tombent dans E, en tenant compte de l'ensemble image global.",
+   "role": "cle",
+   "etape": "Étape 4 : constater que f(ℝ) = [0,3] ⊂ [-1,4], donc tout réel convient"
+  },
+  {
+   "nom": "Vérification par l'ensemble image global",
+   "description": "Avant de résoudre une équation d'image réciproque, examiner l'image globale de la fonction : si elle est incluse dans l'intervalle cible, la réponse est immédiate.",
+   "role": "routine",
+   "etape": "Étape 4 : conclusion f⁻¹([-1,4]) = ℝ"
+  }
+ ],
+ "prerequis": [
+  "Fonctions définies par morceaux",
+  "Fonction min",
+  "Fonction carré et ses variations",
+  "Image directe et image réciproque d'un ensemble",
+  "Théorème des valeurs intermédiaires",
+  "Intervalles de ℝ"
+ ],
+ "piege": "Résoudre x² ≤ 4 pour obtenir f⁻¹([-1,4]) = [-2,2] en oubliant que f est plafonnée à 3, donc vaut 3 pour |x| > 2.",
+ "_jetons_sortie": 772
+}

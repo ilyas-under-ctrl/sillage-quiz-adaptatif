@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nA=Matrix([0,0,0])\nB=Matrix([1,0,0])\nD=Matrix([0,1,0])\nE=Matrix([0,0,1])\nF=B+E\nv=D-F\nreponse=tuple(v)\noptions=[(1,1,1),(-1,1,1),(-1,1,-1),(1,1,0)]\noption=options.index(reponse)",
+ "remarque": "Avec F=(1,0,1) et D=(0,1,0), FD=(-1,1,-1), soit l'option 2."
+}

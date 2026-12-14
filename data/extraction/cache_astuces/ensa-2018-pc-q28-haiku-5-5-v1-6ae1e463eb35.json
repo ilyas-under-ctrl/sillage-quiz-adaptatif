@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Ondes lumineuses : nature, propagation et grandeurs invariantes",
+ "astuces": [
+  {
+   "nom": "Ondes mécaniques et électromagnétiques",
+   "description": "Distinguer les ondes mécaniques, qui exigent un milieu matériel, des ondes électromagnétiques, qui se propagent aussi dans le vide.",
+   "role": "routine",
+   "etape": "Étape 1 : rejet de la proposition A (son dans le vide)"
+  },
+  {
+   "nom": "Diffraction et interférences comme preuve ondulatoire",
+   "description": "Reconnaître que la diffraction et les interférences sont des phénomènes propres aux ondes et prouvent leur nature ondulatoire.",
+   "role": "routine",
+   "etape": "Étape 2 : rejet de la proposition B"
+  },
+  {
+   "nom": "Fréquence invariante lors d'un changement de milieu",
+   "description": "La fréquence d'une onde est imposée par la source et reste identique quel que soit le milieu traversé.",
+   "role": "cle",
+   "etape": "Étape 3 : rejet de la proposition C"
+  },
+  {
+   "nom": "Célérité et indice de réfraction",
+   "description": "Dans un milieu d'indice n, la célérité de la lumière vaut c/n, ce qui relie la vitesse de propagation à l'indice du milieu.",
+   "role": "routine",
+   "etape": "Étape 4 : expression de v = c/n dans le milieu"
+  },
+  {
+   "nom": "Relation longueur d'onde, célérité et fréquence",
+   "description": "La longueur d'onde est le quotient de la célérité par la fréquence, λ = v/ν ; à fréquence fixée, elle varie donc avec la célérité, donc avec le milieu.",
+   "role": "cle",
+   "etape": "Étape 4 : calcul λ = c/(nν) = λ₀/n"
+  }
+ ],
+ "prerequis": [
+  "Ondes mécaniques et électromagnétiques",
+  "Diffraction et interférences",
+  "Célérité de la lumière et indice de réfraction",
+  "Relation λ = v/ν",
+  "Fréquence d'une onde imposée par la source"
+ ],
+ "piege": "Confondre fréquence (invariante lors du changement de milieu) et longueur d'onde (qui dépend du milieu).",
+ "_jetons_sortie": 761
+}

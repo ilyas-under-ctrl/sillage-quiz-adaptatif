@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Mélange de deux solutions d'acide fort, concentration finale en H3O+",
+ "astuces": [
+  {
+   "nom": "Conversion pH en concentration",
+   "description": "Pour un acide fort, la concentration en ions H3O+ se déduit du pH par la relation [H3O+] = 10^(-pH).",
+   "role": "routine",
+   "etape": "Étape 1 : calcul de [H3O+] dans chacune des deux solutions"
+  },
+  {
+   "nom": "Calcul de quantité de matière",
+   "description": "La quantité de matière d'un soluté vaut la concentration multipliée par le volume, en prenant garde aux unités (mL vers L).",
+   "role": "routine",
+   "etape": "Étape 1 : calcul de n1 et n2"
+  },
+  {
+   "nom": "Conservation de la quantité de matière lors d'un mélange",
+   "description": "Lors du mélange de solutions sans réaction chimique entre elles, les quantités de matière des espèces s'additionnent, alors que les pH ne se moyennent pas.",
+   "role": "cle",
+   "etape": "Étape 2 : addition de n1 et n2"
+  },
+  {
+   "nom": "Concentration après dilution",
+   "description": "La concentration finale est la quantité de matière totale divisée par le volume total du mélange.",
+   "role": "routine",
+   "etape": "Étapes 3 et 4 : volume total puis concentration finale"
+  }
+ ],
+ "prerequis": [
+  "pH et concentration en ions H3O+",
+  "acide fort et dissociation totale",
+  "quantité de matière, concentration molaire et volume",
+  "dilution et mélange de solutions"
+ ],
+ "piege": "Moyenner les pH (3 et 4) au lieu d'additionner les quantités de matière d'ions H3O+ est l'erreur classique.",
+ "_jetons_sortie": 587
+}

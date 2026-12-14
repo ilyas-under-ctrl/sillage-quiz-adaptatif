@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Configuration du circuit.** Pour $0<t<\\alpha T$, $K_1$ est fermé et $K_2$ ouvert. $K_1$ relie directement la borne de sortie de la bobine à la masse. La bobine se trouve donc seule aux bornes du générateur. La branche $C\\parallel R$ est isolée par $K_2$ ouvert.\n\n**Étape 2 – Loi des mailles.** La bobine est idéale ($r=0$), d'où :\n$$E = u_L = L_0\\,\\frac{di_L}{dt}.$$\n\n**Étape 3 – Intégration.** On obtient $\\dfrac{di_L}{dt}=\\dfrac{E}{L_0}$, constante. Le courant croît donc linéairement :\n$$i_L(t)=\\frac{E}{L_0}\\,t + I_m,$$\ncompte tenu de la condition initiale $i_L(0)=I_m$.\n\n**Étape 4 – Valeur à $t=\\alpha T$.**\n$$I_M=i_L(\\alpha T)=I_m+\\frac{E\\,\\alpha T}{L_0}.$$\n\n**Remarque.** C'est la phase d'accumulation d'énergie magnétique du hacheur élévateur (boost). L'ondulation du courant vaut $\\Delta I = I_M-I_m=\\dfrac{\\alpha E T}{L_0}$.",
+ "option": null,
+ "reponse": "I_M = I_m + \\frac{\\alpha E T}{L_0}",
+ "valeur_numerique": null,
+ "confiance": 0.9,
+ "_jetons_sortie": 680
+}

@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Droite perpendiculaire à un plan passant par le centre d'une sphère",
+ "astuces": [
+  {
+   "nom": "Complétion du carré",
+   "description": "Réécrire une équation de sphère sous forme canonique (x-a)^2+(y-b)^2+(z-c)^2=R^2 en complétant les carrés pour lire le centre et le rayon.",
+   "role": "cle",
+   "etape": "Étape 1 : détermination du centre Ω(3;0;-5) et du rayon R=6"
+  },
+  {
+   "nom": "Vecteur normal lu sur l'équation de plan",
+   "description": "Les coefficients de x, y, z dans l'équation cartésienne d'un plan forment un vecteur normal au plan, qui sert de vecteur directeur à toute droite perpendiculaire à ce plan.",
+   "role": "cle",
+   "etape": "Étape 2 : direction de la droite donnée par n(2;-1;-2)"
+  },
+  {
+   "nom": "Représentation paramétrique d'une droite",
+   "description": "Une droite définie par un point et un vecteur directeur s'écrit en prenant ce point plus t fois le vecteur directeur, coordonnée par coordonnée.",
+   "role": "routine",
+   "etape": "Étape 3 : écriture du système paramétrique à partir de Ω et de n"
+  },
+  {
+   "nom": "Vérification par substitution du point",
+   "description": "Pour éliminer une proposition, on teste en t=0 si le point obtenu coïncide avec le point attendu, ce qui révèle les erreurs de signe.",
+   "role": "routine",
+   "etape": "Étape 4 : élimination de C et D par le point en t=0"
+  }
+ ],
+ "prerequis": [
+  "Équation cartésienne d'une sphère",
+  "Forme canonique d'un trinôme",
+  "Vecteur normal à un plan",
+  "Représentation paramétrique d'une droite",
+  "Colinéarité de vecteurs"
+ ],
+ "piege": "Confondre les signes lors de la complétion du carré (par exemple z^2+10z donne (z+5)^2-25, donc le centre a pour coordonnée z=-5 et non +5) ou prendre le vecteur normal avec le mauvais signe pour une coordonnée.",
+ "_jetons_sortie": 739
+}

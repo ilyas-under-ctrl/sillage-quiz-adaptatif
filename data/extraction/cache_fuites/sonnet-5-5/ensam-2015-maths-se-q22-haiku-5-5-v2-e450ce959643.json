@@ -1,0 +1,20 @@
+{
+ "options": {
+  "1": {
+   "fuite": true,
+   "type": "option",
+   "extrait": "Une fonction strictement croissante ne peut prendre la valeur $0$ qu'une seule fois."
+  },
+  "2": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  },
+  "3": {
+   "fuite": true,
+   "type": "option",
+   "extrait": "Une des trois réponses proposées est correcte."
+  }
+ },
+ "_jetons_sortie": 137
+}

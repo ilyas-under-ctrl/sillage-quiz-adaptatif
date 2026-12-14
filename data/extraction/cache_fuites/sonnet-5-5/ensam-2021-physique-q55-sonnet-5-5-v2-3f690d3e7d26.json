@@ -1,0 +1,28 @@
+{
+ "options": {
+  "0": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "il faut $\\dot z(0)<0$ : revois le signe de $\\sin\\varphi$.",
+   "note": "Avec z(0)=0 and dz(0)<0, the student concludes sin(phi)>0, phi=pi/2 immediately."
+  },
+  "2": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  },
+  "3": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "$3\\pi/2$ équivaut à $-\\pi/2$ à $2\\pi$ près et donne $\\dot z(0)>0$ (descente).",
+   "note": "Tells that A and D are both descending, which eliminates them; leaving B (C excluded by z(0)=0 easily)."
+  },
+  "4": {
+   "fuite": true,
+   "type": "option",
+   "extrait": "Une des propositions respecte à la fois $z(0)=0$ et $\\dot z(0)<0$",
+   "note": "Says one of the propositions works, eliminating E."
+  }
+ },
+ "_jetons_sortie": 354
+}

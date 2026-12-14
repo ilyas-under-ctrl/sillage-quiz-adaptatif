@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Décroissance radioactive, nombre de noyaux après n demi-vies",
+ "astuces": [
+  {
+   "nom": "Constante de désintégration via demi-vie",
+   "description": "Exprimer la constante de désintégration à partir du temps de demi-vie en utilisant la condition N(t_1/2) = N_0/2.",
+   "role": "cle",
+   "etape": "Étape 1 : détermination de λ = ln 2 / t_1/2"
+  },
+  {
+   "nom": "Substitution dans la loi exponentielle",
+   "description": "Remplacer la variable temporelle par la valeur considérée dans la loi de décroissance exponentielle et simplifier le produit des facteurs dans l'exposant.",
+   "role": "routine",
+   "etape": "Étape 2 : remplacement de t par n t_1/2"
+  },
+  {
+   "nom": "Simplification exponentielle-logarithme",
+   "description": "Utiliser l'identité e^{ln a} = a pour transformer une exponentielle de la forme e^{-k ln a} en puissance a^{-k}.",
+   "role": "cle",
+   "etape": "Étape 3 : passage de e^{-n ln 2} à 2^{-n}"
+  }
+ ],
+ "prerequis": [
+  "Loi de décroissance radioactive",
+  "Temps de demi-vie",
+  "Fonction exponentielle et logarithme népérien",
+  "Propriétés des puissances"
+ ],
+ "piege": "Confondre diviser par 2 n fois (2^n) avec diviser par 2n, ou oublier le facteur ln 2 dans la constante de désintégration.",
+ "_jetons_sortie": 519
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**1. Loi de décroissance**\nPour chaque nucléide, l'activité vérifie $A(t)=A_0\\,e^{-\\lambda t}=A_0\\,2^{-t/t_{1/2}}$. L'activité totale est la somme des activités de l'iode et du césium.\n\n**2. Durée**\n$t=10\\times30=300$ jours.\n\n**3. Iode 131** ($t_{1/2}=8$ j)\n$t/t_{1/2}=300/8=37{,}5$ demi-vies.\n$A_I=200\\times2^{-37{,}5}\\approx1\\times10^{-9}\\ \\mathrm{kBq}$, ce qui est négligeable.\n\n**4. Césium 137** ($t_{1/2}=30$ ans)\nOn convertit la durée en années, avec 1 an = 365 j : $t=300/365\\approx0{,}822$ an.\nOn en déduit $t/t_{1/2}\\approx0{,}0274$.\n$A_{Cs}=50\\times2^{-0{,}0274}=50\\,e^{-0{,}0190}\\approx49{,}06\\ \\mathrm{kBq}$.\n\n**5. Activité totale**\n$A=A_I+A_{Cs}\\approx49{,}1\\ \\mathrm{kBq}\\approx49\\ \\mathrm{kBq}$.\n\n**Remarque** : en 10 mois, l'iode a pratiquement disparu. Le césium, de très longue demi-vie, a à peine décru : l'activité tombe d'environ 250 kBq à environ 49 kBq.",
+ "option": null,
+ "reponse": "A\\approx 49\\ \\mathrm{kBq}",
+ "valeur_numerique": 49,
+ "confiance": 0.85,
+ "_jetons_sortie": 921
+}

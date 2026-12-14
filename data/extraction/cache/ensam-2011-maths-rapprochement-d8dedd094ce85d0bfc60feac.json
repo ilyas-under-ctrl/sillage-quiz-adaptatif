@@ -1,0 +1,594 @@
+{
+ "rapprochements": [
+  {
+   "id": "ensam-2011-maths-sm-q01",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 1,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Faux. L'application $\\exp:\\mathbb{R}\\to\\mathbb{R}$, $x\\mapsto e^x$ est injective. Elle n'est pas surjective : $0$ n'a pas d'antécédent. Elle n'est donc pas bijective.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2011-maths-sm-q02",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 1,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Faux. Pour $x=2$, $\\ln(x-1)=0$ et le quotient n'est pas défini. L'ensemble de définition est $]1,2[\\cup]2,+\\infty[$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2011-maths-sm-q03",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 1,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Faux. Contre-exemple : $A=B=\\mathbb{R}$, $C=\\mathbb{R}^+$. On obtient $(A\\cup B)\\cap C=\\mathbb{R}^+$, alors que $A\\cup(B\\cap C)=\\mathbb{R}$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2011-maths-sm-q04",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 0,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Vrai. L'hypothèse $x^2<0$ n'est jamais satisfaite dans $\\mathbb{R}$, donc l'implication est toujours vraie.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2011-maths-sm-q05",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 1,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Faux. $\\sqrt2$ et $-\\sqrt2$ sont irrationnels, mais leur somme $0$ est rationnelle.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2011-maths-sm-q06",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$\\exists c\\in\\mathbb{R},\\ \\forall x\\in[0,5],\\ f(x)=c$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Une fonction constante prend une même valeur $c$ en tout point : $\\exists c\\in\\mathbb{R},\\ \\forall x\\in[0,5],\\ f(x)=c$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2011-maths-sm-q07",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$\\exists (x,y)\\in E^2,\\ x\\neq y\\ \\text{et}\\ g(x)=g(y)$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "On nie l'injectivité. Il existe deux éléments distincts de $E$ ayant la même image : $\\exists (a,b)\\in E^2,\\ a\\neq b\\ \\text{et}\\ g(a)=g(b)$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2011-maths-sm-q08",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$\\forall n\\in\\mathbb{N},\\ \\exists x\\in\\mathbb{R},\\ h(x)=n$",
+   "reponse_numerique": null,
+   "reponse_corrige": "$\\forall x\\in\\mathbb{R},\\ h(x)\\in\\mathbb{N}$",
+   "explication": "« Atteindre toutes les valeurs de $\\mathbb{N}$ » veut dire que tout entier naturel a un antécédent par $h$ : $\\forall n\\in\\mathbb{N},\\ \\exists x\\in\\mathbb{R},\\ h(x)=n$.",
+   "notes": "désaccord corrigé : le corrigé écrit $\\forall x\\in\\mathbb{R},\\ h(x)\\in\\mathbb{N}$. Cela traduit « $h$ est à valeurs dans $\\mathbb{N}$ », qui est une autre proposition. La bonne traduction est $\\mathbb{N}\\subset h(\\mathbb{R})$."
+  },
+  {
+   "id": "ensam-2011-maths-sm-q09",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$\\forall x\\in\\mathbb{R},\\ \\exists y\\in\\mathbb{R},\\ y^2=x$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Pour tout réel $b$, il existe un réel $a$ tel que $a^2=b$ : $\\forall b\\in\\mathbb{R},\\ \\exists a\\in\\mathbb{R},\\ b=a^2$. Cette proposition est d'ailleurs fausse.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2011-maths-sm-q10",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$\\forall (a,b,c)\\in\\mathbb{R}^3,\\ (ab\\geq 0\\ \\text{ou}\\ ac\\geq 0\\ \\text{ou}\\ bc\\geq 0)$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Deux réels $u$ et $v$ sont de même signe lorsque $uv\\geq0$. La proposition s'écrit donc $\\forall (a,b,c)\\in\\mathbb{R}^3,\\ ab\\geq0$ ou $bc\\geq0$ ou $ac\\geq0$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2011-maths-sm-q11",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$\\{a(x^2-1),\\ a\\in\\mathbb{R}\\}$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Si $P\\neq0$ est de degré $n$, l'égalité des degrés donne $2n=n+2$, donc $n=2$. On vérifie que $x^2-1$ convient : $x^4-1=(x^2+1)(x^2-1)$. Les solutions sont les $a(x^2-1)$ avec $a\\in\\mathbb{R}$ (le polynôme nul correspond à $a=0$).",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2011-maths-sm-q12",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$S=\\{(-2+12k,\\ 2-11k),\\ k\\in\\mathbb{Z}\\}$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "On divise par $18$ : $11x+12y=2$. Le couple $(-2,2)$ est une solution particulière. Comme $11$ et $12$ sont premiers entre eux, le théorème de Gauss donne $x=-2+12k$ et $y=2-11k$, avec $k\\in\\mathbb{Z}$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2011-maths-sm-q13",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$\\mathrm{card}(E)+\\mathrm{card}(F)+\\mathrm{card}(G)-\\mathrm{card}(E\\cap F)-\\mathrm{card}(E\\cap G)-\\mathrm{card}(F\\cap G)+\\mathrm{card}(E\\cap F\\cap G)$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "C'est la formule du crible de Poincaré pour trois ensembles.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2011-maths-sm-q14",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$A=]-4,-2]\\cup[2,4[$",
+   "reponse_numerique": null,
+   "reponse_corrige": "$A=[2,4]\\cup[-4,-2]$",
+   "explication": "$2\\leq|x|<4$ équivaut à $2\\leq x<4$ ou $-4<x\\leq-2$. Donc $A=]-4,-2]\\cup[2,4[$.",
+   "notes": "désaccord corrigé : le corrigé ferme les bornes $4$ et $-4$. Or l'inégalité $|x|<4$ est stricte, donc ces bornes sont exclues."
+  },
+  {
+   "id": "ensam-2011-maths-sm-q15",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$6/(1-5/7)=21$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "$1-\\frac57=\\frac27$, puis $6\\div\\frac27=21$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2011-maths-sm-q16",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$B=512-512\\sqrt3\\,i$",
+   "reponse_numerique": null,
+   "reponse_corrige": "$B=[\\sqrt2,\\frac{7\\pi}{12}]^{24}=[2^{12},14\\pi]=2^{12}=4096$",
+   "explication": "$\\frac{1+i\\sqrt3}{1-i}=\\frac{2e^{i\\pi/3}}{\\sqrt2e^{-i\\pi/4}}=\\sqrt2e^{i7\\pi/12}$. On élève à la puissance $20$ : $B=2^{10}e^{i35\\pi/3}=1024e^{-i\\pi/3}=512-512\\sqrt3\\,i$.",
+   "notes": "désaccord corrigé : le corrigé élève à la puissance $24$ au lieu de $20$ et trouve $4096$. Avec l'exposant $20$ du sujet, le module vaut $2^{10}$ et l'argument $-\\pi/3$."
+  },
+  {
+   "id": "ensam-2011-maths-sm-q17",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$\\alpha=\\dfrac{2}{15}\\left(1-\\left(\\dfrac25\\right)^n\\right)+\\dfrac{27}{10}\\left(1-\\left(\\dfrac35\\right)^n\\right)$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "On sépare en deux sommes géométriques. $\\frac15\\sum(\\frac25)^k=\\frac2{15}(1-(\\frac25)^n)$ et $\\frac95\\sum(\\frac35)^k=\\frac{27}{10}(1-(\\frac35)^n)$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2011-maths-sm-q18",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$\\beta=n^2+8n$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "$\\beta=2\\cdot\\frac{n(n+1)}2+7n=n^2+8n=n(n+8)$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2011-maths-sm-q19",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$d=\\dfrac{\\sqrt{10}}{2}$",
+   "reponse_numerique": 1.5811388,
+   "reponse_corrige": null,
+   "explication": "La droite $(BC)$ a pour équation $x-3y+5=0$. On applique la formule de la distance : $d=\\frac{|2-12+5|}{\\sqrt{10}}=\\frac5{\\sqrt{10}}=\\frac{\\sqrt{10}}2$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2011-maths-sm-q20",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$2$",
+   "reponse_numerique": 2,
+   "reponse_corrige": null,
+   "explication": "Par récurrence, $u_n=2^{1/2+1/4+\\dots+1/2^n}=2^{1-1/2^n}$. L'exposant tend vers $1$, donc $u_n\\to2$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2011-maths-sm-q21",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$S=\\left\\{0,\\ \\pi,\\ \\dfrac{4\\pi}{3},\\ \\dfrac{5\\pi}{3}\\right\\}$",
+   "reponse_numerique": null,
+   "reponse_corrige": "$S=\\{\\frac{7\\pi}{12}+2k\\pi,\\ k\\in\\mathbb{Z}\\}\\cup\\{\\frac{\\pi}{12}+2k\\pi,\\ k\\in\\mathbb{Z}\\}$",
+   "explication": "On factorise : $\\sin x(\\sin x+\\frac{\\sqrt3}2)=0$. Donc $\\sin x=0$, soit $x\\in\\{0,\\pi\\}$, ou $\\sin x=-\\frac{\\sqrt3}2$, soit $x\\in\\{\\frac{4\\pi}3,\\frac{5\\pi}3\\}$, dans $[0,2\\pi[$.",
+   "notes": "désaccord corrigé : les valeurs du corrigé ne vérifient pas l'équation, puisque $\\sin\\frac{\\pi}{12}>0$. De plus, il ne restreint pas les solutions à $[0,2\\pi[$."
+  },
+  {
+   "id": "ensam-2011-maths-sm-q22",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$S=[-3,-2[\\cup[3,4[$",
+   "reponse_numerique": null,
+   "reponse_corrige": "$S=]-4,-3]\\cup[3,4[$",
+   "explication": "$|E(x)|=3$ équivaut à $E(x)=3$, soit $x\\in[3,4[$, ou à $E(x)=-3$, soit $x\\in[-3,-2[$.",
+   "notes": "désaccord corrigé : pour $x\\in]-4,-3[$, on a $E(x)=-4$. C'est $E(x)=-3$ qui donne $x\\in[-3,-2[$."
+  },
+  {
+   "id": "ensam-2011-maths-sm-q23",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "case réponse vide dans le corrigé"
+  },
+  {
+   "id": "ensam-2011-maths-sm-q24",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "case réponse vide dans le corrigé"
+  },
+  {
+   "id": "ensam-2011-maths-sm-q25",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "case réponse vide dans le corrigé"
+  },
+  {
+   "id": "ensam-2011-maths-sm-q26",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$I_n=\\dfrac{e^2}{2}-\\dfrac{n}{2}I_{n-1}$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "On intègre par parties : $I_n=\\left[\\frac{x^ne^{2x}}2\\right]_0^1-\\frac n2\\int_0^1x^{n-1}e^{2x}dx=\\frac{e^2}2-\\frac n2I_{n-1}$.",
+   "notes": "Le corrigé écrit la relation équivalente au rang suivant : $I_{n+1}=\\frac{e^2}{2}-\\frac{n+1}{2}I_n$."
+  },
+  {
+   "id": "ensam-2011-maths-sm-q27",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$F(x)=\\dfrac{e^{x^2}-1}{2}$ si $x\\in[0,2]$ ; $F(x)=\\dfrac{e^4-1}{2}+\\ln\\dfrac{1+x^2}{5}$ si $x\\in]2,3]$",
+   "reponse_numerique": null,
+   "reponse_corrige": "$F(x)=\\frac{e^{x^2}-1}{2}+\\ln\\frac{1+x^2}{5}$",
+   "explication": "Les valeurs ponctuelles en $0$ et en $2$ ne changent pas l'intégrale. Sur $[0,2]$ : $F(x)=\\left[\\frac{e^{t^2}}2\\right]_0^x=\\frac{e^{x^2}-1}2$. Sur $]2,3]$ : $F(x)=F(2)+[\\ln(1+t^2)]_2^x=\\frac{e^4-1}2+\\ln\\frac{1+x^2}5$.",
+   "notes": "désaccord corrigé : le corrigé donne une formule unique. Elle est fausse sur $[0,2]$, où le terme logarithmique ne doit pas figurer, et sur $]2,3]$, où il faut $e^4$ et non $e^{x^2}$."
+  },
+  {
+   "id": "ensam-2011-maths-sm-q28",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$\\dfrac{t^2\\sin t^2+\\cos t^2}{2}+C$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "On pose $u=t^2$ : $\\int t^3\\cos t^2dt=\\frac12\\int u\\cos u\\,du$. Une intégration par parties donne $\\frac12(u\\sin u+\\cos u)+C=\\frac12t^2\\sin t^2+\\frac12\\cos t^2+C$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2011-maths-sm-q29",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$f(x)=\\ln(2|x|)$ si $0<|x|<\\dfrac12$ ; $f(x)=4x^2-1$ si $|x|\\geq\\dfrac12$ ($f$ non définie en $0$)",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Si $f(x)<0$, alors $e^{f(x)}=2|x|<1$, d'où $f(x)=\\ln(2|x|)$ pour $0<|x|<\\frac12$. Si $f(x)\\geq0$, alors $\\sqrt{f(x)+1}=2|x|\\geq1$, d'où $f(x)=4x^2-1$ pour $|x|\\geq\\frac12$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2011-maths-sm-q30",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$\\beta\\in[0,2]$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "La fonction $h(x)=x^2+\\sqrt x$ est continue et strictement croissante sur $[0,1]$, avec $h(0)=0$ et $h(1)=2$. L'équation $h(x)=\\beta$ a donc une unique racine dans $[0,1]$ si et seulement si $\\beta\\in[0,2]$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2011-maths-se-q01",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "question absente du corrigé (filière SM)"
+  },
+  {
+   "id": "ensam-2011-maths-se-q02",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 1,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Faux. Pour $x=2$, $\\ln(x-1)=0$ et le quotient n'est pas défini.",
+   "notes": "corrigé de la filière SM, question identique"
+  },
+  {
+   "id": "ensam-2011-maths-se-q03",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 1,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Faux. Contre-exemple : $A=B=\\mathbb{R}$, $C=\\mathbb{R}^+$. On obtient $(A\\cup B)\\cap C=\\mathbb{R}^+$, alors que $A\\cup(B\\cap C)=\\mathbb{R}$.",
+   "notes": "corrigé de la filière SM, question identique"
+  },
+  {
+   "id": "ensam-2011-maths-se-q04",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 0,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Vrai. L'hypothèse $x^2<0$ n'est jamais satisfaite dans $\\mathbb{R}$, donc l'implication est toujours vraie.",
+   "notes": "corrigé de la filière SM, question identique"
+  },
+  {
+   "id": "ensam-2011-maths-se-q05",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 1,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Faux. $\\sqrt2$ et $-\\sqrt2$ sont irrationnels, mais leur somme $0$ est rationnelle.",
+   "notes": "corrigé de la filière SM, question identique"
+  },
+  {
+   "id": "ensam-2011-maths-se-q06",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$\\exists c\\in\\mathbb{R},\\ \\forall x\\in[0,5],\\ f(x)=c$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Une fonction constante prend une même valeur $c$ en tout point : $\\exists c\\in\\mathbb{R},\\ \\forall x\\in[0,5],\\ f(x)=c$.",
+   "notes": "corrigé de la filière SM, question identique"
+  },
+  {
+   "id": "ensam-2011-maths-se-q07",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "question absente du corrigé (filière SM)"
+  },
+  {
+   "id": "ensam-2011-maths-se-q08",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$\\exists (x,y)\\in E^2,\\ x\\neq y\\ \\text{et}\\ g(x)=g(y)$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "On nie l'injectivité. Il existe deux éléments distincts de $E$ ayant la même image par $g$.",
+   "notes": "corrigé de la filière SM, question identique"
+  },
+  {
+   "id": "ensam-2011-maths-se-q09",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$\\forall n\\in\\mathbb{N},\\ \\exists x\\in\\mathbb{R},\\ h(x)=n$",
+   "reponse_numerique": null,
+   "reponse_corrige": "$\\forall x\\in\\mathbb{R},\\ h(x)\\in\\mathbb{N}$",
+   "explication": "Tout entier naturel doit avoir un antécédent par $h$ : $\\forall n\\in\\mathbb{N},\\ \\exists x\\in\\mathbb{R},\\ h(x)=n$.",
+   "notes": "désaccord corrigé : le corrigé (filière SM) traduit « $h$ est à valeurs dans $\\mathbb{N}$ », qui est une autre proposition que « $h$ atteint toutes les valeurs de $\\mathbb{N}$ »."
+  },
+  {
+   "id": "ensam-2011-maths-se-q10",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$\\forall x\\in\\mathbb{R},\\ \\exists y\\in\\mathbb{R},\\ y^2=x$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Pour tout réel $b$, il existe un réel $a$ tel que $a^2=b$ : $\\forall b\\in\\mathbb{R},\\ \\exists a\\in\\mathbb{R},\\ b=a^2$.",
+   "notes": "corrigé de la filière SM, question identique"
+  },
+  {
+   "id": "ensam-2011-maths-se-q11",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "question absente du corrigé (filière SM)"
+  },
+  {
+   "id": "ensam-2011-maths-se-q12",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "question absente du corrigé (filière SM)"
+  },
+  {
+   "id": "ensam-2011-maths-se-q13",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$\\mathrm{card}(E)+\\mathrm{card}(F)+\\mathrm{card}(G)-\\mathrm{card}(E\\cap F)-\\mathrm{card}(E\\cap G)-\\mathrm{card}(F\\cap G)+\\mathrm{card}(E\\cap F\\cap G)$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "C'est la formule du crible de Poincaré pour trois ensembles.",
+   "notes": "corrigé de la filière SM, question identique"
+  },
+  {
+   "id": "ensam-2011-maths-se-q14",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$A=]-4,-2]\\cup[2,4[$",
+   "reponse_numerique": null,
+   "reponse_corrige": "$A=[2,4]\\cup[-4,-2]$",
+   "explication": "$2\\leq|x|<4$ équivaut à $2\\leq x<4$ ou $-4<x\\leq-2$.",
+   "notes": "désaccord corrigé : le corrigé (filière SM) ferme les bornes $\\pm4$, alors que l'inégalité $|x|<4$ est stricte."
+  },
+  {
+   "id": "ensam-2011-maths-se-q16",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$\\dfrac{6}{1-\\frac{5}{7}}=21$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "$1-\\frac57=\\frac27$, puis $6\\div\\frac27=21$.",
+   "notes": "corrigé de la filière SM, question identique"
+  },
+  {
+   "id": "ensam-2011-maths-se-q17",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$B=512-512\\sqrt{3}\\,i$",
+   "reponse_numerique": null,
+   "reponse_corrige": "$B=[\\sqrt2,\\frac{7\\pi}{12}]^{24}=[2^{12},14\\pi]=2^{12}=4096$",
+   "explication": "$\\frac{1+i\\sqrt3}{1-i}=\\sqrt2e^{i7\\pi/12}$. Donc $B=2^{10}e^{i35\\pi/3}=1024e^{-i\\pi/3}=512-512\\sqrt3\\,i$.",
+   "notes": "désaccord corrigé : le corrigé (filière SM) élève à la puissance $24$ au lieu de $20$."
+  },
+  {
+   "id": "ensam-2011-maths-se-q18",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$\\alpha=\\dfrac{2}{15}\\left(1-\\left(\\dfrac25\\right)^n\\right)+\\dfrac{27}{10}\\left(1-\\left(\\dfrac35\\right)^n\\right)$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "On sépare en deux sommes géométriques de raisons $\\frac25$ et $\\frac35$. On obtient $\\frac2{15}(1-(\\frac25)^n)+\\frac{27}{10}(1-(\\frac35)^n)$.",
+   "notes": "corrigé de la filière SM, question identique"
+  },
+  {
+   "id": "ensam-2011-maths-se-q19",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$\\beta=n^2+8n$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "$\\beta=n(n+1)+7n=n(n+8)$.",
+   "notes": "corrigé de la filière SM, question identique"
+  },
+  {
+   "id": "ensam-2011-maths-se-q20",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "question absente du corrigé (filière SM)"
+  },
+  {
+   "id": "ensam-2011-maths-se-q21",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$\\beta\\in[0,2]$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "La fonction $h(x)=x^2+\\sqrt x$ est continue et strictement croissante sur $[0,1]$, de $h(0)=0$ à $h(1)=2$. L'équation a donc une unique racine si et seulement si $\\beta\\in[0,2]$.",
+   "notes": "corrigé de la filière SM, question identique"
+  },
+  {
+   "id": "ensam-2011-maths-se-q22",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$f(x)=\\begin{cases}\\ln(2|x|) & \\text{si } 0<|x|<\\frac12\\\\ 4x^2-1 & \\text{si } |x|\\ge\\frac12\\end{cases}$ (aucune valeur possible en $x=0$)",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Si $f(x)<0$, alors $e^{f(x)}=2|x|<1$, donc $f(x)=\\ln(2|x|)$. Si $f(x)\\geq0$, alors $\\sqrt{f(x)+1}=2|x|\\geq1$, donc $f(x)=4x^2-1$.",
+   "notes": "corrigé de la filière SM, question identique"
+  },
+  {
+   "id": "ensam-2011-maths-se-q23",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$\\dfrac12\\left(t^2\\sin t^2+\\cos t^2\\right)+C$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "On pose $u=t^2$, puis on intègre par parties : $\\frac12\\int u\\cos u\\,du=\\frac12(u\\sin u+\\cos u)+C$.",
+   "notes": "corrigé de la filière SM, question identique"
+  },
+  {
+   "id": "ensam-2011-maths-se-q24",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$F(x)=\\dfrac{e^{x^2}-1}{2}$ si $x\\in[0,2]$ ; $F(x)=\\dfrac{e^4-1}{2}+\\ln\\left(\\dfrac{1+x^2}{5}\\right)$ si $x\\in]2,3]$",
+   "reponse_numerique": null,
+   "reponse_corrige": "$F(x)=\\frac{e^{x^2}-1}{2}+\\ln\\frac{1+x^2}{5}$",
+   "explication": "Sur $[0,2]$ : $F(x)=\\frac{e^{x^2}-1}2$. Sur $]2,3]$ : $F(x)=F(2)+\\ln\\frac{1+x^2}5=\\frac{e^4-1}2+\\ln\\frac{1+x^2}5$.",
+   "notes": "désaccord corrigé : la formule unique du corrigé (filière SM) est fausse sur chacun des deux intervalles."
+  },
+  {
+   "id": "ensam-2011-maths-se-q25",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$I_n=\\dfrac{e^2}{2}-\\dfrac n2 I_{n-1}$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "On intègre par parties : $I_n=\\frac{e^2}2-\\frac n2I_{n-1}$.",
+   "notes": "corrigé de la filière SM, sous la forme équivalente $I_{n+1}=\\frac{e^2}2-\\frac{n+1}2I_n$"
+  },
+  {
+   "id": "ensam-2011-maths-se-q26",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "case réponse vide dans le corrigé SM"
+  },
+  {
+   "id": "ensam-2011-maths-se-q27",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "case réponse vide dans le corrigé SM"
+  },
+  {
+   "id": "ensam-2011-maths-se-q28",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "case réponse vide dans le corrigé SM"
+  },
+  {
+   "id": "ensam-2011-maths-se-q29",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$S=[-3,-2[\\cup[3,4[$",
+   "reponse_numerique": null,
+   "reponse_corrige": "$S=]-4,-3]\\cup[3,4[$",
+   "explication": "$E(x)=3$ donne $x\\in[3,4[$, et $E(x)=-3$ donne $x\\in[-3,-2[$.",
+   "notes": "désaccord corrigé : dans le corrigé (filière SM), l'intervalle négatif est faux, car $E(x)=-4$ sur $]-4,-3[$."
+  },
+  {
+   "id": "ensam-2011-maths-se-q30",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$S=\\left\\{0,\\ \\pi,\\ \\dfrac{4\\pi}{3},\\ \\dfrac{5\\pi}{3}\\right\\}$",
+   "reponse_numerique": null,
+   "reponse_corrige": "$S=\\{\\frac{7\\pi}{12}+2k\\pi,\\ k\\in\\mathbb{Z}\\}\\cup\\{\\frac{\\pi}{12}+2k\\pi,\\ k\\in\\mathbb{Z}\\}$",
+   "explication": "On factorise : $\\sin x(\\sin x+\\frac{\\sqrt3}2)=0$. Donc $\\sin x=0$ ou $\\sin x=-\\frac{\\sqrt3}2$, ce qui donne $\\{0,\\pi,\\frac{4\\pi}3,\\frac{5\\pi}3\\}$ dans $[0,2\\pi[$.",
+   "notes": "désaccord corrigé : les valeurs du corrigé (filière SM) ne vérifient pas l'équation."
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Limite à l'infini, forme indéterminée ∞−∞ avec racines emboîtées",
+ "astuces": [
+  {
+   "nom": "Expression conjuguée",
+   "description": "Pour lever une forme indéterminée de type différence de deux racines, multiplier et diviser par la somme des deux racines (quantité conjuguée) afin de transformer la différence en un quotient.",
+   "role": "cle",
+   "etape": "Étape 1 : multiplication par l'expression conjuguée, le numérateur se réduit à x+√(x+√x)−x"
+  },
+  {
+   "nom": "Mise en facteur de la puissance dominante",
+   "description": "Pour étudier une racine d'une expression tendant vers l'infini, factoriser le terme dominant sous la racine (ici √x) afin de faire apparaître un terme de la forme 1 + petite quantité tendant vers 0.",
+   "role": "cle",
+   "etape": "Étapes 2 et 3 : écriture de √(x+√x) puis de √(x+√(x+√x)) sous la forme √x·√(1+…)"
+  },
+  {
+   "nom": "Simplification par le terme dominant",
+   "description": "Après factorisation, simplifier numérateur et dénominateur par le facteur commun tendant vers l'infini pour obtenir une expression dont la limite est directe.",
+   "role": "routine",
+   "etape": "Étape 4 : division du numérateur et du dénominateur par √x"
+  },
+  {
+   "nom": "Passage à la limite par substitution",
+   "description": "Remplacer les quantités tendant vers 0 (comme 1/√x) par leur limite dans une expression continue pour obtenir la valeur de la limite.",
+   "role": "routine",
+   "etape": "Étape 5 : calcul de la limite du quotient, numérateur vers 1 et dénominateur vers 2"
+  }
+ ],
+ "prerequis": [
+  "Limites à l'infini",
+  "Formes indéterminées",
+  "Expression conjuguée",
+  "Racine carrée et factorisation",
+  "Continuité de la fonction racine carrée",
+  "Limite d'une fonction en l'infini de type 1/x"
+ ],
+ "piege": "Conclure hâtivement que la limite est +∞ en voyant deux termes tendant vers l'infini, alors qu'il s'agit d'une forme ∞−∞ qui doit être levée par l'expression conjuguée.",
+ "_jetons_sortie": 781
+}

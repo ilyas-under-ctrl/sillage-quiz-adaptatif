@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Taux d'accroissement en 0.** Comme $f(0)=0$, pour $x\\neq 0$ :\n$$\\frac{f(x)-f(0)}{x-0}=\\frac{e^{x^2}-\\cos x}{x^2}.$$\n\n**Étape 2 — Développements limités à l'ordre 2 en 0.**\n$$e^{x^2}=1+x^2+o(x^2), \\qquad \\cos x=1-\\frac{x^2}{2}+o(x^2).$$\n\n**Étape 3 — Différence.**\n$$e^{x^2}-\\cos x=\\frac{3}{2}x^2+o(x^2).$$\n\n**Étape 4 — Passage à la limite.**\n$$\\frac{e^{x^2}-\\cos x}{x^2}=\\frac{3}{2}+o(1)\\xrightarrow[x\\to0]{}\\frac{3}{2}.$$\nLe taux d'accroissement a une limite finie, donc $f$ est dérivable en 0 et $f'(0)=\\dfrac{3}{2}$.\n\n**Étape 5 — Tangente.** La tangente à $C_f$ en $O$ a pour équation $y=\\dfrac{3}{2}x$.\n\n**Variante sans développement limité :** on écrit\n$$\\frac{e^{x^2}-1}{x^2}+\\frac{1-\\cos x}{x^2}\\to 1+\\frac{1}{2}=\\frac{3}{2}.$$\nCela utilise deux limites usuelles.\n\n**Piège à éviter :** oublier le signe moins devant $\\cos x$. On obtiendrait $1-\\dfrac{1}{2}=\\dfrac{1}{2}$, ce qui est faux.",
+ "option": null,
+ "reponse": "f'(0)=\\frac{3}{2}",
+ "valeur_numerique": 1.5,
+ "confiance": 0.97,
+ "_jetons_sortie": 810
+}

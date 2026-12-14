@@ -1,0 +1,8 @@
+{
+ "solution": "1. Le choc engendre deux ondes sonores qui parcourent la même distance $d$ : l'une dans la fonte, l'autre dans l'eau. L'onde la plus rapide, celle de la fonte, arrive la première.\n\n2. Pour un mouvement à célérité constante, la durée de parcours vaut $t = \\dfrac{d}{v}$. On a donc $t_{fonte} = \\dfrac{d}{v_{fonte}}$ et $t_{eau} = \\dfrac{d}{v_{eau}}$.\n\n3. L'intervalle mesuré entre les deux signaux s'écrit :\n$$\\Delta t = t_{eau} - t_{fonte} = d\\left(\\frac{1}{v_{eau}} - \\frac{1}{v_{fonte}}\\right) = d\\,\\frac{v_{fonte} - v_{eau}}{v_{eau}\\,v_{fonte}}$$\n\n4. On isole $d$ :\n$$d = \\frac{\\Delta t\\, v_{eau}\\, v_{fonte}}{v_{fonte} - v_{eau}}$$\n\n5. Application numérique :\n$$d = \\frac{0{,}70\\ \\mathrm{s} \\times 1500\\ \\mathrm{m\\cdot s^{-1}} \\times 5000\\ \\mathrm{m\\cdot s^{-1}}}{3500\\ \\mathrm{m\\cdot s^{-1}}} = 1500\\ \\mathrm{m}$$\n\n6. Les autres options correspondent à des erreurs. Avec $d = v_{eau}\\,\\Delta t$, on obtient environ $1050\\ \\mathrm{m}$, ce qui ne correspond à aucune option. Le résultat de $750\\ \\mathrm{m}$ (B) ne tient pas compte correctement des deux trajets.\n\nRéponse : C",
+ "option": 2,
+ "reponse": "d = 1500\\ \\mathrm{m}",
+ "valeur_numerique": 1500,
+ "confiance": 0.97,
+ "_jetons_sortie": 814
+}

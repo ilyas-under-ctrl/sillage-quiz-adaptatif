@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : traduire le problème.** Un point de la courbe est sur l'axe des abscisses si et seulement si son abscisse $x$ vérifie $f(x)=0$. La fonction $f$ est définie sur $\\mathbb{R}$.\n\n**Étape 2 : éliminer l'exponentielle.** Pour tout réel $x$, $e^{-x}>0$, donc :\n$$f(x)=0 \\iff \\cos x+\\sin x=0.$$\n\n**Étape 3 : transformer la somme.** On utilise $\\cos x+\\sin x=\\sqrt{2}\\cos\\left(x-\\frac{\\pi}{4}\\right)$, ce qui découle de la formule $\\cos(a-b)=\\cos a\\cos b+\\sin a\\sin b$ avec $\\cos\\frac{\\pi}{4}=\\sin\\frac{\\pi}{4}=\\frac{\\sqrt2}{2}$.\n\n**Étape 4 : résoudre.** On a $\\cos\\left(x-\\frac{\\pi}{4}\\right)=0$ si et seulement si $x-\\frac{\\pi}{4}=\\frac{\\pi}{2}+k\\pi$, c'est-à-dire $x=\\frac{3\\pi}{4}+k\\pi$ avec $k\\in\\mathbb{Z}$. Comme $\\frac{3\\pi}{4}=-\\frac{\\pi}{4}+\\pi$, c'est le même ensemble que $x=-\\frac{\\pi}{4}+k\\pi$.\n\n**Étape 5 : vérification.** Pour $x=-\\frac{\\pi}{4}$ : $\\cos x=\\frac{\\sqrt2}{2}$ et $\\sin x=-\\frac{\\sqrt2}{2}$, donc la somme est nulle.\n\n**Conclusion.** Les points d'intersection ont pour ordonnée $0$ :\n$$E=\\left\\{\\left(-\\frac{\\pi}{4}+k\\pi,\\ 0\\right),\\ k\\in\\mathbb{Z}\\right\\}.$$",
+ "option": null,
+ "reponse": "E=\\left\\{\\left(-\\frac{\\pi}{4}+k\\pi,\\,0\\right),\\ k\\in\\mathbb{Z}\\right\\}",
+ "valeur_numerique": null,
+ "confiance": 0.93,
+ "_jetons_sortie": 1051
+}

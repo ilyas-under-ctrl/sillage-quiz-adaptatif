@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Factoriser le dénominateur.** Pour $x>a>0$, on a $x^2-a^2=(x-a)(x+a)$, donc\n$$\\sqrt{x^2-a^2}=\\sqrt{x-a}\\,\\sqrt{x+a}.$$\n\n**Étape 2 — Séparer la fraction en deux termes.**\n$$\\frac{\\sqrt{x}-\\sqrt{a}-\\sqrt{x-a}}{\\sqrt{x-a}\\sqrt{x+a}}=\\frac{\\sqrt{x}-\\sqrt{a}}{\\sqrt{x-a}\\sqrt{x+a}}-\\frac{1}{\\sqrt{x+a}}.$$\n\n**Étape 3 — Lever l'indétermination du premier terme par la quantité conjuguée.** On a $\\sqrt{x}-\\sqrt{a}=\\dfrac{x-a}{\\sqrt{x}+\\sqrt{a}}$. Comme $x-a=\\sqrt{x-a}\\cdot\\sqrt{x-a}$ pour $x>a$, il vient\n$$\\frac{\\sqrt{x}-\\sqrt{a}}{\\sqrt{x-a}\\sqrt{x+a}}=\\frac{\\sqrt{x-a}}{(\\sqrt{x}+\\sqrt{a})\\sqrt{x+a}}.$$\nQuand $x\\to a^+$, le numérateur tend vers $0$ et le dénominateur vers $2\\sqrt{a}\\cdot\\sqrt{2a}\\neq 0$. Ce terme tend donc vers $0$.\n\n**Étape 4 — Limite du second terme.** Par continuité de la racine carrée,\n$$\\frac{1}{\\sqrt{x+a}}\\to\\frac{1}{\\sqrt{2a}}.$$\n\n**Étape 5 — Conclusion.**\n$$\\lim_{x\\to a^+}\\frac{\\sqrt{x}-\\sqrt{a}-\\sqrt{x-a}}{\\sqrt{x^2-a^2}}=0-\\frac{1}{\\sqrt{2a}}=-\\frac{1}{\\sqrt{2a}}.$$\n\nRemarque : l'erreur classique serait d'oublier le facteur $\\sqrt{x+a}$, qui tend vers $\\sqrt{2a}$ et non vers $\\sqrt{a}$. C'est ce qui mène aux options B, C et D.\n\nRéponse : **A**",
+ "option": 0,
+ "reponse": "-\\dfrac{1}{\\sqrt{2a}}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 1085
+}

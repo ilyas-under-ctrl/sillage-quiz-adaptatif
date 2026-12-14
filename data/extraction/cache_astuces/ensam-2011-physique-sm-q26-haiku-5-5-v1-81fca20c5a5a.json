@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Constante de temps d'un circuit RC en charge, détermination d'une résistance",
+ "astuces": [
+  {
+   "nom": "Constante de temps RC",
+   "description": "La constante de temps d'un dipôle RC série vaut le produit de la résistance par la capacité, τ = RC, et s'exprime en secondes.",
+   "role": "cle",
+   "etape": "Étape 1 : identifier le circuit de charge (position 1) et écrire τ = R₁C"
+  },
+  {
+   "nom": "Isolement d'une grandeur par homogénéité",
+   "description": "Pour isoler une grandeur dans une relation linéaire, on divise les deux membres par le coefficient approprié, puis on vérifie l'homogénéité des unités.",
+   "role": "routine",
+   "etape": "Étape 2 : exprimer R₁ = τ/C"
+  },
+  {
+   "nom": "Conversion d'unités en SI",
+   "description": "Convertir les préfixes (ms, µF) en unités du système international avant tout calcul numérique.",
+   "role": "routine",
+   "etape": "Étape 3 : passer de ms et µF à s et F"
+  },
+  {
+   "nom": "Vérification d'homogénéité",
+   "description": "Contrôler qu'une expression de résistance, de capacité ou de temps est dimensionnellement cohérente, par exemple Ω·F = s.",
+   "role": "routine",
+   "etape": "Étape 4 : vérifier que RC est bien un temps"
+  }
+ ],
+ "prerequis": [
+  "Circuit RC série",
+  "Constante de temps",
+  "Charge d'un condensateur",
+  "Analyse dimensionnelle",
+  "Notation scientifique"
+ ],
+ "piege": "Ne pas confondre les deux circuits : seule R₁ intervient en charge (position 1), R₂ n'apparaît qu'en décharge dans la bobine.",
+ "_jetons_sortie": 603
+}

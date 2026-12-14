@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Diffraction de Fraunhofer par une fente, largeur de la frange centrale",
+ "astuces": [
+  {
+   "nom": "Angle de première extinction",
+   "description": "La première frange sombre d'une fente de largeur donnée se situe à un demi-angle égal au rapport de la longueur d'onde à la largeur de la fente, en approximation des petits angles.",
+   "role": "cle",
+   "etape": "Étape 1 : détermination de l'écart angulaire θ ≈ λ/l"
+  },
+  {
+   "nom": "Relation géométrique écran-fente",
+   "description": "Dans le triangle rectangle formé par la fente, le centre de la figure et une frange sombre, la tangente de l'angle vaut la demi-largeur de la tache sur l'écran divisée par la distance à l'écran.",
+   "role": "routine",
+   "etape": "Étape 2 : écriture de tan θ = (L/2)/D"
+  },
+  {
+   "nom": "Approximation des petits angles",
+   "description": "Pour un angle petit exprimé en radians, la tangente est assimilée à l'angle lui-même, ce qui permet de linéariser la relation géométrique.",
+   "role": "routine",
+   "etape": "Étape 3 : passage de tan θ à θ"
+  },
+  {
+   "nom": "Vérification d'homogénéité",
+   "description": "Contrôler que l'expression finale est homogène à une longueur et qu'elle varie dans le bon sens avec les grandeurs physiques (la tache s'élargit quand la fente se rétrécit).",
+   "role": "routine",
+   "etape": "Étape 5 : élimination des propositions mal construites"
+  }
+ ],
+ "prerequis": [
+  "diffraction de Fraunhofer",
+  "fente de Fresnel",
+  "conditions d'extinction",
+  "approximation des petits angles",
+  "trigonométrie dans le triangle rectangle",
+  "homogénéité des expressions"
+ ],
+ "piege": "Confondre la demi-largeur angulaire θ ≈ λ/l avec la largeur totale de la tache, qui vaut 2θ D : oublier le facteur 2 conduit à une mauvaise réponse.",
+ "_jetons_sortie": 702
+}

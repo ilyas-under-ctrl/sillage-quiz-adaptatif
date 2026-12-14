@@ -1,0 +1,46 @@
+{
+ "type_exercice": "Oscillateur mécanique à roulement sans glissement (disque attaché à un ressort), équation différentielle par conservation de l'énergie",
+ "astuces": [
+  {
+   "nom": "Roulement sans glissement",
+   "description": "En roulement sans glissement, la vitesse du point de contact est nulle, ce qui relie la vitesse du centre à la vitesse angulaire par v = Rω.",
+   "role": "cle",
+   "etape": "Étape 1 : écrire \\dot x = R\\dot\\theta à partir de v_I = 0"
+  },
+  {
+   "nom": "Conservation de l'énergie mécanique",
+   "description": "Lorsque les forces de contact ne travaillent pas (point d'application à vitesse nulle) et que seules des forces conservatives agissent, l'énergie mécanique totale reste constante.",
+   "role": "cle",
+   "etape": "Étape 1 : justifier que E = Ec + Ep se conserve malgré le frottement"
+  },
+  {
+   "nom": "Énergie cinétique d'un solide en rotation",
+   "description": "L'énergie cinétique d'un solide combine la translation du centre de masse (½mv²) et la rotation autour de son axe (½Jω²).",
+   "role": "routine",
+   "etape": "Étape 2 : sommer ½m\\dot x² et ½J\\dot\\theta² avec J = ½mR²"
+  },
+  {
+   "nom": "Dérivation de l'intégrale première",
+   "description": "On obtient l'équation du mouvement en dérivant par rapport au temps la conservation de l'énergie, puis en simplifiant par la vitesse non nulle.",
+   "role": "routine",
+   "etape": "Étape 3 : dériver E par rapport au temps et simplifier par \\dot x"
+  },
+  {
+   "nom": "Vérification par le théorème du centre de masse",
+   "description": "Appliquer le principe fondamental de la dynamique en translation et en rotation pour retrouver l'équation du mouvement et contrôler le résultat.",
+   "role": "routine",
+   "etape": "Étape 4 : écrire les TMC/TRC et éliminer la force de frottement"
+  }
+ ],
+ "prerequis": [
+  "Énergie cinétique de rotation",
+  "Moment d'inertie",
+  "Roulement sans glissement",
+  "Énergie potentielle élastique",
+  "Conservation de l'énergie mécanique",
+  "Équation différentielle de l'oscillateur harmonique",
+  "Principe fondamental de la dynamique"
+ ],
+ "piege": "Oublier l'énergie cinétique de rotation du disque, ce qui conduit à la réponse A au lieu de B.",
+ "_jetons_sortie": 863
+}

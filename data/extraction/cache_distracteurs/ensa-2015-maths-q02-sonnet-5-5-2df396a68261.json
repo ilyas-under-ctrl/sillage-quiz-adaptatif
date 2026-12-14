@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Formule de $\\sum k^2$ mal retenue : facteur $(2n+1)/2$ remplacé par $2/... $, terme cassé",
+   "categorie": "formule",
+   "retour": "Ton expression a un degré 2 alors que la somme de $n^2$ termes dont beaucoup valent plus de 1 croît en $n^3$. Reviens à $\\sum_{k=1}^n (n-k+1)^2$ et utilise la bonne formule de $\\sum m^2$.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Formule inventée de degré 2, aucune erreur typique n'y mène",
+   "categorie": "formule",
+   "retour": "Teste ta formule avec $n=2$ : les minimums valent $1,1,1,2$ et ta valeur ne convient pas (non entière). Refais le calcul pas à pas avec $\\sum_{k=1}^n (n-k+1)^2$.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Somme des termes $\\min(i,j)$ sous-estimée, formule de degré 2 sans fondement",
+   "categorie": "formule",
+   "retour": "Vérifie avec $n=2$ : la somme des quatre minimums vaut $5$, pas ce que donne ta formule. Compte plutôt le nombre de couples $(i,j)$ avec $\\min(i,j)\\ge k$ pour chaque $k$ et refais le calcul pas à pas.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 515
+}

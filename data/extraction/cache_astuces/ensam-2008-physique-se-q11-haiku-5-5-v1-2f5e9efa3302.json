@@ -1,0 +1,46 @@
+{
+ "type_exercice": "Circuit RC série, charge d'un condensateur (QCM sur les propriétés et l'équation différentielle)",
+ "astuces": [
+  {
+   "nom": "Loi d'additivité des tensions",
+   "description": "Dans une maille série, la somme des tensions aux bornes des dipôles est égale à la tension imposée par le générateur.",
+   "role": "cle",
+   "etape": "Étape 2 : écrire u_R + u_C = E pour établir l'équation de la charge"
+  },
+  {
+   "nom": "Relation charge-tension du condensateur",
+   "description": "La tension aux bornes d'un condensateur est égale à la charge de ses armatures divisée par sa capacité, u = q/C.",
+   "role": "routine",
+   "etape": "Étape 1 : vérifier la dépendance de u_C vis-à-vis de |q|, puis étape 2 pour remplacer u_C"
+  },
+  {
+   "nom": "Relation courant-charge",
+   "description": "L'intensité du courant est la dérivée temporelle de la charge, i = dq/dt, et la loi d'Ohm donne u_R = Ri.",
+   "role": "routine",
+   "etape": "Étape 2 : exprimer u_R en fonction de dq/dt"
+  },
+  {
+   "nom": "Analyse d'homogénéité dimensionnelle",
+   "description": "Vérifier que chaque terme d'une équation physique a la même unité, ce qui permet de rejeter une expression incorrecte sans calcul complet.",
+   "role": "cle",
+   "etape": "Étape 2 : constater que le second membre CE et non E est seul homogène à q"
+  },
+  {
+   "nom": "Caractéristique géométrique de la capacité",
+   "description": "La capacité d'un condensateur plan dépend de la surface des armatures, de l'écartement et de la permittivité du diélectrique, et reste strictement positive.",
+   "role": "routine",
+   "etape": "Étape 4 : justifier que la capacité ne peut pas être négative"
+  }
+ ],
+ "prerequis": [
+  "Condensateur : relation q = Cu",
+  "Loi d'Ohm",
+  "Intensité comme dérivée de la charge",
+  "Loi des mailles (additivité des tensions)",
+  "Équation différentielle du premier ordre",
+  "Analyse dimensionnelle",
+  "Structure d'un condensateur (armatures et diélectrique)"
+ ],
+ "piege": "Oublier le facteur C dans le second membre : l'équation correcte est RC dq/dt + q = CE, et non RC dq/dt + q = E.",
+ "_jetons_sortie": 828
+}

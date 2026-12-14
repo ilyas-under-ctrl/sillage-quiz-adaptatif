@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : PGCD.** On calcule le PGCD par l'algorithme d'Euclide : $216 = 1\\times 198 + 18$ et $198 = 11\\times 18$. Donc $\\text{pgcd}(198,216)=18$.\n\n**Étape 2 : existence des solutions.** Comme $18 \\mid 36$, l'équation admet des solutions entières (théorème de Bézout). On divise par $18$ :\n$$11x+12y=2,$$\navec $\\text{pgcd}(11,12)=1$.\n\n**Étape 3 : solution particulière.** Le couple $(-2,\\,2)$ convient, car $11\\times(-2)+12\\times 2=-22+24=2$.\n\n**Étape 4 : différence avec la solution particulière.** Si $(x,y)$ est solution, on soustrait l'égalité de l'étape 3 :\n$$11(x+2)=-12(y-2)=12(2-y).$$\nAinsi $12$ divise $11(x+2)$. Comme $11$ et $12$ sont premiers entre eux, le lemme de Gauss donne $12 \\mid x+2$. On pose $x+2=12k$ avec $k\\in\\mathbb{Z}$.\n\n**Étape 5 : expression de $y$.** En reportant : $11\\times 12k=12(2-y)$, donc $2-y=11k$, d'où $y=2-11k$.\n\n**Étape 6 : réciproque.** Pour tout $k\\in\\mathbb{Z}$, on vérifie : $11(-2+12k)+12(2-11k)=-22+132k+24-132k=2$. Les couples obtenus sont donc bien solutions.\n\n**Conclusion :**\n$$S=\\{(-2+12k,\\;2-11k)\\;;\\;k\\in\\mathbb{Z}\\}.$$",
+ "option": null,
+ "reponse": "S=\\{(-2+12k,\\;2-11k)\\;;\\;k\\in\\mathbb{Z}\\}",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 848
+}

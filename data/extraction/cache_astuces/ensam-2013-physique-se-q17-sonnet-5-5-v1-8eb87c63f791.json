@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Énergie stockée dans un circuit RC série à l'instant initial de la charge",
+ "astuces": [
+  {
+   "nom": "Identification du circuit utile",
+   "description": "Repérer, selon la position des interrupteurs, quels dipôles sont réellement parcourus par le courant et ramener le montage à un circuit simple.",
+   "role": "routine",
+   "etape": "Lecture du schéma : générateur, R1 et condensateurs en parallèle"
+  },
+  {
+   "nom": "Condensateurs en parallèle",
+   "description": "La capacité équivalente de condensateurs associés en parallèle est la somme de leurs capacités.",
+   "role": "routine",
+   "etape": "Calcul de C = C1 + C2 = 20 µF"
+  },
+  {
+   "nom": "Énergie d'un condensateur",
+   "description": "L'énergie stockée dans un condensateur s'exprime par (1/2)·C·u², elle ne dépend que de la tension à ses bornes.",
+   "role": "routine",
+   "etape": "Écriture de E_e = (1/2) C u_C²"
+  },
+  {
+   "nom": "Continuité de la tension capacitive",
+   "description": "La tension aux bornes d'un condensateur est continue, donc sa valeur à l'instant initial est celle imposée par les conditions initiales (ici déchargé).",
+   "role": "cle",
+   "etape": "u_C(t0) = 0 donc énergie nulle"
+  },
+  {
+   "nom": "Énergie nulle des bobines hors circuit",
+   "description": "Une bobine non parcourue par un courant ne stocke aucune énergie magnétique (1/2)·L·i².",
+   "role": "routine",
+   "etape": "Bobines non traversées par le courant donc énergie nulle"
+  }
+ ],
+ "prerequis": [
+  "Circuit RC série",
+  "Association de condensateurs",
+  "Énergie d'un condensateur",
+  "Énergie d'une bobine",
+  "Condition initiale de charge"
+ ],
+ "piege": "Calculer (1/2)CE² = 1 mJ, qui est l'énergie en régime permanent, au lieu de l'énergie à l'instant initial où les condensateurs sont déchargés.",
+ "_jetons_sortie": 707
+}

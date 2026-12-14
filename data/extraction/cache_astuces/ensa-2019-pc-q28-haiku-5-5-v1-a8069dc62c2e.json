@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Propagation d'une onde mécanique progressive, position d'un point de l'onde à une date donnée",
+ "astuces": [
+  {
+   "nom": "Propagation sans déformation",
+   "description": "Une onde progressive non dispersive conserve sa forme : chaque point caractéristique (maximum, front) se déplace à la célérité de l'onde.",
+   "role": "cle",
+   "etape": "Affirmer que le maximum M2 avance à la célérité v"
+  },
+  {
+   "nom": "Distance parcourue par une onde",
+   "description": "La distance parcourue pendant une durée donnée est le produit de la célérité par la durée écoulée.",
+   "role": "routine",
+   "etape": "Calculer d = v (t1 - t0) = 1,0 m"
+  },
+  {
+   "nom": "Lecture graphique d'une position à l'instant initial",
+   "description": "Relever sur le graphe, à la date origine, l'abscisse du point d'intérêt en la convertissant dans l'unité du système SI.",
+   "role": "routine",
+   "etape": "Lire x(M2) = 40 cm = 0,40 m à t0 = 0"
+  },
+  {
+   "nom": "Position relative par rapport à la source",
+   "description": "Déduire la distance à la source en ajoutant ou retranchant le déplacement selon le sens de propagation par rapport à la source.",
+   "role": "cle",
+   "etape": "Ajouter 1,0 m car l'onde s'éloigne de S : 0,40 + 1,0 = 1,40 m"
+  }
+ ],
+ "prerequis": [
+  "Onde progressive",
+  "Célérité d'une onde",
+  "Relation distance-vitesse-temps",
+  "Lecture graphique d'un aspect de corde",
+  "Conversion d'unités (cm vers m)"
+ ],
+ "piege": "Oublier de faire avancer le maximum pendant 0,20 s et donner la position initiale 0,40 m (réponse B).",
+ "_jetons_sortie": 625
+}

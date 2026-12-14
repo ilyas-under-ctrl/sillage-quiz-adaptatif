@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Divisibilité d'une expression rationnelle par réduction modulo un polynôme linéaire",
+ "astuces": [
+  {
+   "nom": "Réduction modulo k+3",
+   "description": "Pour déterminer quand un quotient polynomial à coefficients entiers est entier, on remplace la variable par la racine du diviseur linéaire pour obtenir le reste modulo ce diviseur.",
+   "role": "cle",
+   "etape": "Étape 2 : remplacer k par -3 dans chaque facteur pour obtenir P(k) ≡ 7 mod (k+3)"
+  },
+  {
+   "nom": "Condition de divisibilité par un reste constant",
+   "description": "Un diviseur d'une expression est équivalent à un diviseur du reste constant obtenu par congruence, ce qui ramène le problème à la liste des diviseurs entiers de ce reste.",
+   "role": "cle",
+   "etape": "Étape 3 : k+3 divise P(k) équivaut à k+3 divise 7"
+  },
+  {
+   "nom": "Résolution par diviseurs entiers",
+   "description": "On énumère tous les diviseurs positifs et négatifs d'un entier non nul, puis on retrouve la variable en inversant la translation.",
+   "role": "routine",
+   "etape": "Étape 3 : diviseurs ±1 et ±7 de 7, puis k = d - 3"
+  },
+  {
+   "nom": "Vérification numérique sur une valeur",
+   "description": "On contrôle qu'une valeur trouvée rend effectivement l'expression entière en calculant directement l'expression.",
+   "role": "routine",
+   "etape": "Étape 4 : test de k = 4 qui donne A = 800"
+  }
+ ],
+ "prerequis": [
+  "Divisibilité dans Z",
+  "Congruences",
+  "Diviseurs d'un entier",
+  "Calcul polynomial"
+ ],
+ "piege": "Oublier d'exclure les valeurs interdites k = -3 et vérifier que les candidats ne lui sont pas égaux, ou calculer le reste de chaque facteur séparément sans multiplier les restes.",
+ "_jetons_sortie": 688
+}

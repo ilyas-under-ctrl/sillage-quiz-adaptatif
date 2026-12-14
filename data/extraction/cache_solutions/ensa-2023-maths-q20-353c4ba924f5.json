@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Centre et rayon de $(C)$.** On complète les carrés :\n$$x^2+x+y^2-3y-3=\\left(x+\\tfrac12\\right)^2+\\left(y-\\tfrac32\\right)^2-\\tfrac14-\\tfrac94-3.$$\nOn obtient le centre $\\Omega\\left(-\\tfrac12,\\tfrac32\\right)$ et $r^2=\\tfrac14+\\tfrac94+3=\\tfrac{11}{2}$.\n\n**Étape 2 — Position de $A$.** On calcule\n$$A\\Omega^2=\\left(1+\\tfrac12\\right)^2+\\left(-2-\\tfrac32\\right)^2=\\tfrac94+\\tfrac{49}{4}=\\tfrac{29}{2}.$$\nComme $A\\Omega^2>r^2$, le point $A$ est extérieur au cercle : la tangente issue de $A$ existe bien.\n\n**Étape 3 — Triangle rectangle.** La tangente en $M$ est perpendiculaire au rayon $[\\Omega M]$, donc le triangle $A M \\Omega$ est rectangle en $M$. Par le théorème de Pythagore :\n$$AM^2=A\\Omega^2-r^2=\\tfrac{29}{2}-\\tfrac{11}{2}=9.$$\nDonc $AM=3$.\n\n**Vérification rapide (puissance du point $A$).** La puissance de $A$ par rapport au cercle s'obtient en remplaçant $x$ et $y$ par les coordonnées de $A$ dans l'équation :\n$$1+4+1+6-3=9=AM^2.$$\n\n**Conclusion.** La bonne réponse est la proposition **C**. Les propositions A, B et D ne correspondent à aucun calcul cohérent : $AM^2$ vaut exactement $9$.",
+ "option": 2,
+ "reponse": "3",
+ "valeur_numerique": 3,
+ "confiance": 0.98,
+ "_jetons_sortie": 851
+}

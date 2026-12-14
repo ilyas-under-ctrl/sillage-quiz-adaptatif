@@ -1,0 +1,30 @@
+{
+ "options": {
+  "1": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "son signe est positif et il se factorise en $+i\\sin\\frac\\theta2$"
+  },
+  "2": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  },
+  "3": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "le facteur $2$ de la partie réelle doit aussi apparaître devant la parenthèse"
+  },
+  "4": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "c'est l'angle moitié qui apparaît dans la factorisation"
+  },
+  "5": {
+   "fuite": true,
+   "type": "option",
+   "extrait": "la proposition correcte est bien présente"
+  }
+ },
+ "_jetons_sortie": 240
+}

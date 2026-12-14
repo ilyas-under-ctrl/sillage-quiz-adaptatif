@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Quantificateur conservé, et « ≠0 » remplacé par « >0 »",
+   "categorie": "raisonnement",
+   "retour": "En niant $\\forall x,\\ P(x)$, le quantificateur doit changer. Et nier $f(x)=0$ donne $f(x)\\neq0$, pas forcément $f(x)>0$ : une valeur négative convient aussi.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Quantificateur universel gardé, seule l'égalité est niée",
+   "categorie": "raisonnement",
+   "retour": "Tu as nié l'égalité mais pas le quantificateur. Pour que $f$ ne soit pas nulle, il suffit qu'elle soit non nulle en un point : teste avec $f(x)=x$, qui s'annule en $0$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Proposition initiale recopiée, négation non effectuée",
+   "categorie": "notion",
+   "retour": "Cette proposition est exactement l'énoncé de départ, pas sa négation. Applique la règle : la négation de $\\forall x,\\ P(x)$ est $\\exists x,\\ \\text{non}\\,P(x)$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 432
+}

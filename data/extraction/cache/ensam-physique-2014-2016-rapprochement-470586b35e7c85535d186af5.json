@@ -1,0 +1,2124 @@
+{
+ "rapprochements": [
+  {
+   "id": "ensam-2014-physique-sm-q01",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$l' = l_0 - \\dfrac{mg}{2k\\sin\\alpha_0}$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "À l'équilibre, la composante verticale des tensions des deux ressorts compense le poids : $2k(l_0-l')\\sin\\alpha_0=mg$. On en tire $l'$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2014-physique-sm-q04",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$T = 1{,}79\\ \\mathrm{s}$",
+   "reponse_numerique": 1.79,
+   "reponse_corrige": null,
+   "explication": "Pour $\\alpha_0\\to90^\\circ$, le terme en $\\cos^2\\alpha_0$ de l'équation de la question 3 s'annule. Il reste $\\omega^2=2k/m$, donc $T=2\\pi\\sqrt{m/(2k)}$. L'application numérique du corrigé donne $1{,}79\\ \\mathrm{s}$.",
+   "notes": "La transcription précédente donnait $2\\pi\\sqrt{50}\\approx44{,}4\\ \\mathrm{s}$, probablement une erreur d'unités. Vérifier les valeurs de $m$ et $k$ dans l'énoncé."
+  },
+  {
+   "id": "ensam-2014-physique-sm-q05",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$\\vec 0$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "La force gravitationnelle est centrale, donc colinéaire à $\\overrightarrow{OA}$. Son moment en $O$ est nul et le moment cinétique se conserve.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2014-physique-sm-q06",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$\\vec{\\mathcal{M}}_O = m r^2\\dot\\theta\\,\\vec e_z$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "En coordonnées polaires, $\\vec v=\\dot r\\vec e_r+r\\dot\\theta\\vec e_\\theta$. Avec $\\overrightarrow{OA}=r\\vec e_r$, on obtient $r\\vec e_r\\wedge m\\vec v=mr^2\\dot\\theta\\,\\vec e_z$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2014-physique-sm-q07",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$E_p = -\\dfrac{GMm}{r}$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "$\\vec F=-\\dfrac{GMm}{r^2}\\vec e_r=-\\dfrac{dE_p}{dr}\\vec e_r$. Avec $E_p(\\infty)=0$, on obtient $E_p=-GMm/r$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2014-physique-sm-q08",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$E_m = -\\dfrac{GMm}{2r}$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Sur l'orbite circulaire, $mv^2/r=GMm/r^2$, d'où $E_c=GMm/(2r)$. Alors $E_m=E_c+E_p=-GMm/(2r)$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2014-physique-sm-q09",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$T_{rev} = 2\\pi\\dfrac{r^{3/2}}{\\sqrt{GM}}$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "$v=\\sqrt{GM/r}$ et $T_{rev}=2\\pi r/v=2\\pi r^{3/2}/\\sqrt{GM}$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2014-physique-sm-q10",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$\\dfrac{dz}{dt} = -V\\cos\\psi$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "La vitesse, de norme $V$, fait l'angle $\\psi$ avec la verticale descendante, donc $\\dot z=-V\\cos\\psi$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2014-physique-sm-q11",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$\\dfrac{dV}{dz} = \\dfrac{\\alpha}{m\\cos\\psi}V\\exp(-z/H)$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "On écrit $\\dfrac{dV}{dz}=\\dfrac{dV/dt}{dz/dt}$ avec $m\\,dV/dt=-\\alpha V^2e^{-z/H}$ et $dz/dt=-V\\cos\\psi$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2014-physique-sm-q12",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$\\ln\\left(\\dfrac{V}{V_i}\\right) = -\\dfrac{\\alpha H}{m\\cos\\psi}\\left[e^{-z/H}-e^{-z_i/H}\\right]\\approx-\\dfrac{\\alpha H}{m\\cos\\psi}e^{-z/H}$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "On sépare les variables : $dV/V=\\dfrac{\\alpha}{m\\cos\\psi}e^{-z/H}dz$. En intégrant de $z_i$ à $z$, on obtient l'expression exacte, puis l'approximation si $e^{-z/H}\\gg e^{-z_i/H}$.",
+   "notes": "Le corrigé donne la forme exacte ; la forme approchée est équivalente sous l'hypothèse de l'énoncé."
+  },
+  {
+   "id": "ensam-2014-physique-sm-q14",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$u_C(\\infty)=E=10\\ \\mathrm{V}$",
+   "reponse_numerique": 10,
+   "reponse_corrige": null,
+   "explication": "En régime permanent, le courant est nul : il n'y a plus de chute de tension dans $R_1$, donc $u_C=E$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2014-physique-sm-q15",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$u_C(t)=(U_0-E)e^{-t/\\tau}+E$ avec $\\tau=R_1C$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "On résout $u_C+R_1C\\dfrac{du_C}{dt}=E$ avec la condition initiale $u_C(0)=U_0$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2014-physique-sm-q16",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$t_0=\\tau\\ln\\dfrac{1-\\alpha}{1-\\beta}$, $\\tau=R_1C$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "On écrit $\\beta E=E+(\\alpha-1)Ee^{-t_0/\\tau}$, d'où $e^{-t_0/\\tau}=\\dfrac{1-\\beta}{1-\\alpha}$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2014-physique-sm-q17",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$\\Delta t=R_1C\\ln19\\approx5{,}9\\ \\mathrm{\\mu s}$",
+   "reponse_numerique": 5.9e-06,
+   "reponse_corrige": "$t_m=\\tau\\ln19=2{,}94\\ \\mu s$",
+   "explication": "D'après la question 4 avec $\\alpha=0{,}05$ et $\\beta=0{,}95$, $\\Delta t=\\tau\\ln19$. Avec $C=0{,}2\\ \\mu\\mathrm{F}$ et $R_1=10\\ \\Omega$, $\\tau=2\\ \\mu\\mathrm{s}$, d'où $\\Delta t\\approx5{,}89\\ \\mu\\mathrm{s}$.",
+   "notes": "désaccord corrigé : les autres réponses du même corrigé imposent $C=0{,}2\\ \\mu F$ ($\\tfrac12CE^2=10\\ \\mu J$ avec $E=10$ V) et $R_1=10\\ \\Omega$ (questions 13-14). On a donc $\\tau=2\\ \\mu s$, alors que le corrigé a pris $\\tau=1\\ \\mu s$."
+  },
+  {
+   "id": "ensam-2014-physique-sm-q18",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$W=\\tfrac12CE^2=10\\ \\mu\\mathrm{J}$",
+   "reponse_numerique": 1e-05,
+   "reponse_corrige": null,
+   "explication": "En régime permanent, $u_C=E$ et l'énergie stockée vaut $\\tfrac12CE^2=10\\ \\mu\\mathrm{J}$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2014-physique-sm-q19",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$i_1(0^+)=0$",
+   "reponse_numerique": 0,
+   "reponse_corrige": null,
+   "explication": "Le courant dans une bobine est continu ; il était nul avant la fermeture.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2014-physique-sm-q21",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$L=\\tau_1(R_1+r)=20\\ \\mathrm{mH}$",
+   "reponse_numerique": 0.02,
+   "reponse_corrige": null,
+   "explication": "$\\tau_1=\\dfrac{L}{R_1+r}$, donc $L=10^{-3}\\times20=20\\ \\mathrm{mH}$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2014-physique-sm-q22",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$u_{R1}(t)=E\\dfrac{R_1}{R_1+r}\\left(1-e^{-t/\\tau_1}\\right)$, $\\tau_1=\\dfrac{L}{R_1+r}$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "On résout $\\dfrac{di_1}{dt}+\\dfrac{R_1+r}{L}i_1=\\dfrac EL$ avec $i_1(0)=0$, puis on multiplie par $R_1$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2014-physique-sm-q23",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$i_1(\\infty)=\\dfrac{E}{R_1+r}=0{,}5\\ \\mathrm{A}$",
+   "reponse_numerique": 0.5,
+   "reponse_corrige": null,
+   "explication": "En régime permanent, la bobine se comporte comme sa résistance $r$ : $i_1=10/20=0{,}5\\ \\mathrm{A}$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2014-physique-sm-q24",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$W=\\tfrac12LI^2=2{,}5\\ \\mathrm{mJ}$",
+   "reponse_numerique": 0.0025,
+   "reponse_corrige": null,
+   "explication": "$W=\\tfrac12\\times0{,}02\\times0{,}5^2=2{,}5\\times10^{-3}\\ \\mathrm{J}$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2014-physique-sm-q25",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$i_1(0^+)=\\dfrac{E}{R_1+R_2}=0{,}25\\ \\mathrm{A}$",
+   "reponse_numerique": 0.25,
+   "reponse_corrige": null,
+   "explication": "À $t=0^+$, la bobine (courant nul) se comporte comme un interrupteur ouvert : le courant traverse $R_1$ et $R_2$ en série.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2014-physique-sm-q26",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$u_L(0^+)=E\\dfrac{R_2}{R_1+R_2}=7{,}5\\ \\mathrm{V}$",
+   "reponse_numerique": 7.5,
+   "reponse_corrige": null,
+   "explication": "La bobine est en parallèle sur $R_2$ et n'est traversée par aucun courant à $t=0^+$ : $u_L=R_2i_1=30\\times0{,}25=7{,}5\\ \\mathrm{V}$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2014-physique-sm-q27",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$R_{eq}(0^+)=R_1+R_2=40\\ \\Omega$",
+   "reponse_numerique": 40,
+   "reponse_corrige": null,
+   "explication": "À $t=0^+$, la branche de la bobine est équivalente à un circuit ouvert.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2014-physique-sm-q28",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$R_{eq}(\\infty)=R_1+\\dfrac{rR_2}{r+R_2}=17{,}5\\ \\Omega$",
+   "reponse_numerique": 17.5,
+   "reponse_corrige": null,
+   "explication": "En régime permanent, la bobine se réduit à $r=10\\ \\Omega$, en parallèle avec $R_2=30\\ \\Omega$ : $10+7{,}5=17{,}5\\ \\Omega$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2014-physique-sm-q29",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$i_5(\\infty)=\\dfrac{E}{R_{eq}}\\dfrac{r}{r+R_2}\\approx0{,}143\\ \\mathrm{A}$",
+   "reponse_numerique": 0.143,
+   "reponse_corrige": null,
+   "explication": "Le courant total vaut $10/17{,}5$ A. Par le diviseur de courant, $i_5=0{,}571\\times\\dfrac{10}{40}\\approx0{,}143\\ \\mathrm{A}$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2014-physique-sm-q31",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 0,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "À $t=4$ s : $x=10-\\tfrac12\\cdot2\\cdot16=-6\\ \\mathrm{m}$ et $v=-8\\ \\mathrm{m/s}$. À $t=7$ s : $x=-6-8\\times3=-30\\ \\mathrm{m}$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2014-physique-sm-q32",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 3,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "$2T\\sin\\theta=F$ avec $\\sin\\theta\\approx h/(L/2)=1/15$. On obtient $T\\approx\\dfrac{1000\\times15}{2}=7500\\ \\mathrm{N}$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2014-physique-sm-q33",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 0,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "L'énergie du ressort donne $v_0=x\\sqrt{k/m}$. La durée de chute est $\\sqrt{2h/g}$, d'où $\\ell=\\sqrt{\\dfrac{2hk}{gm}}\\,x$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2014-physique-sm-q34",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 2,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Chute libre : $v=\\sqrt{2gH}\\approx6{,}26\\ \\mathrm{m/s}$, réponse retenue par le corrigé.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2014-physique-sm-q35",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 2,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Conservation de la quantité de mouvement : $Mv=(M+m)V$. Avec le rapport des masses de l'énoncé, $V=\\tfrac56v$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2014-physique-sm-q36",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 0,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "$a=\\dfrac{V^2}{2s}$ avec $V=\\tfrac56v$ et $s=0{,}05\\ \\mathrm{m}$, soit $a\\approx272{,}5\\ \\mathrm{m/s^2}$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2014-physique-sm-q37",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 1,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "PFD sur l'ensemble : $F_r-(M+m)g=(M+m)a$. Le corrigé obtient $F_r\\approx16{,}35\\ \\mathrm{kN}$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2014-physique-sm-q38",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 2,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "En mode alternatif, un voltmètre affiche la valeur efficace.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2014-physique-sm-q39",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 3,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "L'impédance d'un dipôle quelconque dépend de la fréquence, dans un sens ou dans l'autre selon le dipôle.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2014-physique-sm-q40",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 2,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "En régime permanent, $L\\,di/dt=0$ : la bobine se réduit à sa résistance.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2014-physique-sm-q41",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 0,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "La charge $q=Cu$ est continue, donc la tension aux bornes d'un condensateur l'est aussi.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2014-physique-sm-q42",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 0,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "En régime apériodique, le courant, nul au départ, croît, passe par un extremum puis tend vers sa valeur finale sans osciller.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2014-physique-sm-q43",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 1,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Les solutions sont en $e^{-Rt/(2L)}$, donc la constante d'amortissement vaut $\\tau=2L/R$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2014-physique-sm-q44",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 0,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Les fils mettent les trois résistances $3R$ en parallèle entre deux nœuds, ce qui équivaut à $R$. Total : $R+R+R=3R$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2014-physique-se-q01",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$\\vec P=-mg\\,\\vec j$ ; $\\vec T=-k(r-l_0)\\,\\vec e_r$",
+   "reponse_numerique": null,
+   "reponse_corrige": "$\\vec P=-mg\\vec j$ et $\\vec T=-k(l_0-r)\\vec e_r$",
+   "explication": "Le poids est vertical descendant. Un ressort allongé ($r>l_0$) rappelle $M$ vers $O$, d'où $\\vec T=-k(r-l_0)\\vec e_r$.",
+   "notes": "désaccord corrigé : le signe de $\\vec T$ donné par le corrigé est inversé. Ses propres réponses 2 et 6 ($\\ddot r=r\\dot\\theta^2-(r-l_0)k/m-g\\sin\\theta$) utilisent $-k(r-l_0)\\vec e_r$."
+  },
+  {
+   "id": "ensam-2014-physique-se-q02",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$r_e=l_0+\\dfrac{mg}{k}$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "À l'équilibre (masse sous $O$), $k(r_e-l_0)=mg$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2014-physique-se-q03",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$\\vec j=\\sin\\theta\\,\\vec e_r+\\cos\\theta\\,\\vec e_\\theta$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "On projette $\\vec j$ sur la base polaire, $\\theta$ étant repéré par rapport à $\\vec i$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2014-physique-se-q04",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$\\vec v=\\dot r\\,\\vec e_r+r\\dot\\theta\\,\\vec e_\\theta$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "On dérive $r\\vec e_r$ avec $\\dot{\\vec e}_r=\\dot\\theta\\vec e_\\theta$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2014-physique-se-q05",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$\\vec\\gamma=(\\ddot r-r\\dot\\theta^2)\\vec e_r+(r\\ddot\\theta+2\\dot r\\dot\\theta)\\vec e_\\theta$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "On dérive la vitesse polaire en utilisant $\\dot{\\vec e}_\\theta=-\\dot\\theta\\vec e_r$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2014-physique-se-q06",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$\\ddot r=r\\dot\\theta^2-(r-l_0)\\dfrac km-g\\sin\\theta$ ; $\\ddot\\theta=-\\dfrac{g\\cos\\theta}{r}-\\dfrac{2\\dot r\\dot\\theta}{r}$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "On projette $m\\vec\\gamma=\\vec P+\\vec T$ sur $\\vec e_r$ et $\\vec e_\\theta$, avec $\\vec P=-mg(\\sin\\theta\\vec e_r+\\cos\\theta\\vec e_\\theta)$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2014-physique-se-q07",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$g(\\theta)\\dfrac km=f(\\theta)-g\\sin\\theta$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "L'équation radiale réécrite avec les fonctions définies dans l'énoncé donne $f(\\theta)=g\\sin\\theta+\\dfrac km g(\\theta)$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2014-physique-se-q08",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$\\dfrac km\\approx10\\ \\mathrm{s^{-2}}$",
+   "reponse_numerique": 10,
+   "reponse_corrige": null,
+   "explication": "Le rapport $(f-g\\sin\\theta)/g(\\theta)$, lu sur les deux figures, vaut en moyenne environ 10.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2014-physique-se-q09",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$k\\approx50\\ \\mathrm{N/m}$ et $l_0\\approx2\\ \\mathrm{m}$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "On en déduit $k=10m$, puis $l_0=r_e-mg/k=r_e-g/10\\approx2\\ \\mathrm{m}$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2014-physique-se-q10",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$r_1=a\\left(1+\\dfrac{mg}{2ak}\\right)$ ; $r_2=a\\left(1-\\dfrac{mg}{2ak}\\right)$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "On combine l'équilibre $k(r_1-r_2)=mg$ et la contrainte $r_1+r_2=2a$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2014-physique-se-q12",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$T=2\\pi\\sqrt{\\dfrac{m}{2k(1-l_0/a)}}$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Pour $\\delta\\ll a$, $\\ddot x=-\\dfrac{2k}{m}\\left(1-\\dfrac{l_0}{a}\\right)x$, ce qui donne la période.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2014-physique-se-q13",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 1,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "$y_1$ représente la tension aux bornes de la bobine.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2014-physique-se-q14",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$E=10\\ \\mathrm{V}$",
+   "reponse_numerique": 10,
+   "reponse_corrige": null,
+   "explication": "Valeur lue sur l'oscillogramme à $t=0^+$ (tension de la bobine).",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2014-physique-se-q15",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$R=R_1+r$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Résistance totale du circuit série.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2014-physique-se-q16",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$u_1(t)=E\\dfrac{R_1}{R_1+r}\\left(1-e^{-t/\\tau}\\right)$, $\\tau=\\dfrac{L}{R_1+r}$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Établissement du courant dans le circuit RL, puis $u_1=R_1i_1$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2014-physique-se-q17",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$A=I_1(\\infty)=0{,}8\\ \\mathrm{A}$",
+   "reponse_numerique": 0.8,
+   "reponse_corrige": null,
+   "explication": "$A=\\dfrac{u_1(\\infty)}{R_1}=\\dfrac{E}{R_1+r}=0{,}8\\ \\mathrm{A}$.",
+   "notes": "Le corrigé écrit « $A=I_1(\\infty)/R_1$ », notation maladroite ; la valeur est $0{,}8$ A."
+  },
+  {
+   "id": "ensam-2014-physique-se-q18",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$r=\\dfrac{u_2(\\infty)}{I_1(\\infty)}=2{,}5\\ \\Omega$",
+   "reponse_numerique": 2.5,
+   "reponse_corrige": null,
+   "explication": "En régime permanent, la tension de la bobine vaut $ri$, d'où $r=2/0{,}8=2{,}5\\ \\Omega$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2014-physique-se-q19",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$\\tau=1\\ \\mathrm{ms}$",
+   "reponse_numerique": 0.001,
+   "reponse_corrige": null,
+   "explication": "Lecture graphique (tangente à l'origine ou 63 % de la valeur finale).",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2014-physique-se-q20",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$L=\\tau(R_1+r)=12{,}5\\ \\mathrm{mH}$",
+   "reponse_numerique": 0.0125,
+   "reponse_corrige": null,
+   "explication": "$L=10^{-3}\\times12{,}5=12{,}5\\ \\mathrm{mH}$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2014-physique-se-q21",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$w=\\tfrac12LI^2=4\\ \\mathrm{mJ}$",
+   "reponse_numerique": 0.004,
+   "reponse_corrige": null,
+   "explication": "$\\tfrac12\\times0{,}0125\\times0{,}8^2=4\\times10^{-3}\\ \\mathrm{J}$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2014-physique-se-q22",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$i_1(0^+)=\\dfrac{E}{R_1+R_2}=0{,}5\\ \\mathrm{A}$",
+   "reponse_numerique": 0.5,
+   "reponse_corrige": null,
+   "explication": "À $t=0^+$, la bobine ne laisse passer aucun courant : $R_1$ et $R_2$ sont en série.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2014-physique-se-q24",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$i_2(t)=\\dfrac{E}{R_1}\\left(1-e^{-t/\\tau_1}\\right)$, $\\tau_1=L_1\\left(\\dfrac1{R_1}+\\dfrac1{R_2}\\right)$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "On résout $L_1\\left(\\dfrac1{R_1}+\\dfrac1{R_2}\\right)\\dfrac{di_2}{dt}+i_2=\\dfrac E{R_1}$ avec $i_2(0)=0$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2014-physique-se-q25",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$u_1(t)=E\\left(1-\\dfrac{R_2}{R_1+R_2}e^{-t/\\tau_1}\\right)$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "On calcule $u_1=R_1i_1$, avec $i_1=i_2+i_3$ exprimé à partir de $i_2(t)$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2014-physique-se-q26",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$i_1(\\infty)=\\dfrac E{R_1}=1\\ \\mathrm{A}$ et $i_3(\\infty)=0$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "En régime permanent, la bobine idéale court-circuite $R_2$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2014-physique-se-q27",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$t_m=\\tau_1\\ln9\\approx4{,}394\\ \\mathrm{ms}$",
+   "reponse_numerique": 0.004394,
+   "reponse_corrige": null,
+   "explication": "$t_{90}-t_{10}=\\tau_1(\\ln10-\\ln\\tfrac{10}{9})=\\tau_1\\ln9$ avec $\\tau_1=2\\ \\mathrm{ms}$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2014-physique-se-q28",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$R_{eq}=R_1=10\\ \\Omega$",
+   "reponse_numerique": 10,
+   "reponse_corrige": null,
+   "explication": "La bobine idéale court-circuite $R_2$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2014-physique-se-q30",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$i_2(t)=i_2(0)e^{-t/\\tau_2}$ avec $i_2(0)=1\\ \\mathrm{A}$ et $\\tau_2=\\dfrac{L_1}{R_2}=1\\ \\mathrm{ms}$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "On résout $i_2+\\dfrac{L_1}{R_2}\\dfrac{di_2}{dt}=0$ ; la continuité du courant dans la bobine donne $i_2(0)=1$ A.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2014-physique-se-q31",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 1,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Réponse b du corrigé (QCM 1.1).",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2014-physique-se-q32",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 2,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Réponse c du corrigé (QCM 1.2) : $t_c=\\dfrac{2v_0}{3g}$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2014-physique-se-q33",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 0,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "À l'équilibre sur la rampe, $k(l-l_0)=mg\\sin\\theta$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2014-physique-se-q34",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 2,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Réponse c du corrigé (QCM 2.2), obtenue par conservation de l'énergie.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2014-physique-se-q35",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 1,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Mouvement circulaire uniforme de rayon $r=l\\sin\\varphi$ : $a=\\omega^2l\\sin\\varphi$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2014-physique-se-q36",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 1,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "$\\cos\\varphi=\\dfrac g{l\\omega^2}\\le1$ impose $\\omega\\ge\\sqrt{g/l}$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2014-physique-se-q37",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 3,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "$r=l\\sin\\varphi=\\sqrt{l^2-l^2\\cos^2\\varphi}=\\sqrt{l^2-g^2/\\omega^4}$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2014-physique-se-q38",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 2,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "En mode alternatif, un voltmètre affiche la valeur efficace.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2014-physique-se-q39",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 3,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "L'impédance d'un dipôle quelconque varie avec la fréquence.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2014-physique-se-q40",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 2,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "En régime permanent, $L\\,di/dt=0$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2014-physique-se-q41",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 0,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "La charge, donc la tension, d'un condensateur est continue.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2014-physique-se-q42",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 0,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Le courant passe par un extremum puis tend vers sa valeur finale sans osciller.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2014-physique-se-q43",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 1,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Les solutions sont en $e^{-Rt/(2L)}$ : $\\tau=2L/R$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2014-physique-se-q44",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 0,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Les trois $3R$ sont en parallèle ($R$), en série avec deux $R$ : $3R$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2015-physique-sm-q01",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$v_1=\\dfrac{2d}{T}-v_2$ ; $\\gamma=\\dfrac{2}{T^2}(Tv_2-d)$",
+   "reponse_numerique": null,
+   "reponse_corrige": "$v_1=\\dfrac{2d}{T}-v_2$ ; $\\gamma=\\dfrac{2}{T^2}(d-Tv_2)$",
+   "explication": "$d=v_1T+\\tfrac12\\gamma T^2$ et $v_2=v_1+\\gamma T$. On en déduit $d=v_2T-\\tfrac12\\gamma T^2$, d'où $\\gamma=2(Tv_2-d)/T^2$ et $v_1=2d/T-v_2$.",
+   "notes": "désaccord corrigé : le signe de $\\gamma$ est inversé dans le corrigé. Avec les données de la question 2, il donnerait $\\gamma=-2\\ \\mathrm{m/s^2}$ et $D<0$, en contradiction avec $D=1/16$ m."
+  },
+  {
+   "id": "ensam-2015-physique-sm-q02",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$D=\\dfrac{v_1^2}{2\\gamma}=\\dfrac1{16}\\ \\mathrm{m}$",
+   "reponse_numerique": 0.0625,
+   "reponse_corrige": null,
+   "explication": "On trouve $v_1=0{,}5\\ \\mathrm{m/s}$ et $\\gamma=2\\ \\mathrm{m/s^2}$, d'où $D=0{,}25/4=1/16\\ \\mathrm{m}$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2015-physique-sm-q03",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$\\gamma=\\dfrac{M_1\\sin\\alpha+M_2}{M_1+M_2+J/R^2}\\,g$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "On applique le théorème de l'énergie cinétique (ou le PFD) au système des deux blocs et de la poulie, d'inertie équivalente $J/R^2$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2015-physique-sm-q04",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$T_1=M_1g\\,\\dfrac{M_2(1-\\sin\\alpha)-(J/R^2)\\sin\\alpha}{M_1+M_2+J/R^2}$ ; $T_2=M_2g\\,\\dfrac{M_1(1-\\sin\\alpha)+J/R^2}{M_1+M_2+J/R^2}$",
+   "reponse_numerique": null,
+   "reponse_corrige": "$T_1=M_1g\\frac{M_2(1-\\sin\\alpha)-J/R^2\\sin\\alpha}{M_1+M_2+J/R^2}$ ; $T_2=M_2g\\frac{M_1(1+\\sin\\alpha)+J/R^2\\sin\\alpha}{M_1+M_2+J/R^2}$",
+   "explication": "Pour $M_2$ : $T_2=M_2(g-\\gamma)$, ce qui donne l'expression ci-dessus. Vérification avec la poulie : $(T_2-T_1)R=J\\gamma/R$ est bien satisfait.",
+   "notes": "désaccord corrigé : le $T_2$ du corrigé ne vérifie ni $T_2=M_2(g-\\gamma)$ ni la relation de la poulie $T_2-T_1=J\\gamma/R^2$. $T_1$ est correct."
+  },
+  {
+   "id": "ensam-2015-physique-sm-q05",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "Inégalité : $1+\\sin\\alpha\\le\\mu\\cos\\alpha$ ; équation : $1+\\sin\\alpha=\\mu\\cos\\alpha$",
+   "reponse_numerique": null,
+   "reponse_corrige": "Inégalité : $1+\\cos\\alpha\\le\\mu\\sin\\alpha$ ; équation : $1+\\cos\\alpha=\\mu\\sin\\alpha$",
+   "explication": "Avec $M_1=M_2=M$, la force motrice vaut $Mg(1+\\sin\\alpha)$ et le frottement maximal $\\mu N=\\mu Mg\\cos\\alpha$.",
+   "notes": "désaccord corrigé : sinus et cosinus sont permutés dans le corrigé. Sa propre réponse 6, $x(t)=\\frac{1+\\sin\\alpha-\\mu\\cos\\alpha}{5}gt^2$, utilise $\\mu\\cos\\alpha$."
+  },
+  {
+   "id": "ensam-2015-physique-sm-q06",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$x(t)=\\dfrac{1+\\sin\\alpha-\\mu\\cos\\alpha}{5}\\,g\\,t^2$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "On a $\\gamma=\\dfrac{Mg(1+\\sin\\alpha-\\mu\\cos\\alpha)}{2M+M/2}$, puis $x=\\tfrac12\\gamma t^2$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2015-physique-sm-q10",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$R_N=\\dfrac{mv^2}{R}+mg\\cos\\theta$ ; $\\gamma_t=g\\sin\\theta$ (en norme)",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "On projette le PFD sur la normale, $R_N-mg\\cos\\theta=mv^2/R$, et sur la tangente, $|\\gamma_t|=g\\sin\\theta$.",
+   "notes": "Le corrigé donne $\\gamma_t=g\\sin\\theta$. En valeur algébrique, dans le sens des $\\theta$ croissants (repérés depuis le bas), $\\gamma_t=-g\\sin\\theta$."
+  },
+  {
+   "id": "ensam-2015-physique-sm-q11",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$v_0=\\sqrt{Rg}$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Au sommet, la condition $R_N\\ge0$ s'écrit $mv^2/R\\ge mg$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2015-physique-sm-q12",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$x_0=\\sqrt{\\dfrac{5mgR}{k}}$",
+   "reponse_numerique": null,
+   "reponse_corrige": "$x_0=\\sqrt{\\dfrac{6mRg}{k}}$",
+   "explication": "Conservation de l'énergie entre le ressort comprimé (au niveau du bas du rail) et le sommet : $\\tfrac12kx_0^2=\\tfrac12mv_0^2+2mgR=\\tfrac52mgR$.",
+   "notes": "désaccord corrigé : le corrigé donne un facteur 6 au lieu de 5. Réponse incertaine : à vérifier sur la figure (hauteur du ressort par rapport au bas du rail)."
+  },
+  {
+   "id": "ensam-2015-physique-sm-q13",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$E_m=\\dfrac{mR^2\\dot\\theta^2}{2}+mgR(1-\\cos\\theta)$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "$v=R\\dot\\theta$ et la hauteur par rapport au point bas vaut $R(1-\\cos\\theta)$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2015-physique-sm-q14",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$\\ddot\\theta+\\dfrac gR\\sin\\theta=0$ ; $T=2\\pi\\sqrt{R/g}$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "On dérive $E_m=$ cte. Pour les petits angles, $\\omega_0=\\sqrt{g/R}$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2015-physique-sm-q15",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$\\ddot\\theta+2\\lambda\\dot\\theta+\\dfrac gR\\sin\\theta=0$ ; $A=\\dfrac{\\theta_0(\\omega_1+\\lambda)}{2\\omega_1}$, $B=\\dfrac{\\theta_0(\\omega_1-\\lambda)}{2\\omega_1}$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "On ajoute le frottement $-2\\lambda mR\\dot\\theta$ dans la projection tangentielle. Les conditions initiales $\\theta(0)=\\theta_0$ et $\\dot\\theta(0)=0$ fixent $A$ et $B$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2015-physique-sm-q16",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 2,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Quand la corde est horizontale, la vitesse est verticale : la bille monte puis redescend selon une droite verticale.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2015-physique-sm-q17",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 2,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Le poids s'oppose à la montée ($W_P<0$) ; la tension est dans le sens du mouvement ($W_T>0$).",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2015-physique-sm-q18",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 1,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "$\\vec V=(-4,\\,-3+3t^2)=(-4,\\,9)$ à $t=2$ s, d'où $\\|\\vec V\\|=\\sqrt{97}$ cm/s.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2015-physique-sm-q21",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 0,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "$\\vec V=(-4,9)$ est dans le deuxième quadrant : angle $=\\pi/2+\\arctan(4/9)$.",
+   "notes": "Correspond à la seconde ligne de la question 18 du corrigé."
+  },
+  {
+   "id": "ensam-2015-physique-sm-q19",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 0,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Réponse a du corrigé : $23\\ \\mathrm{J}$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2015-physique-sm-q20",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 0,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Théorème de l'énergie cinétique avec $W=23$ J : réponse a, $\\sqrt{131}$ m/s.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2015-physique-sm-q22",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$E=(R_1+R_2)C_1\\dfrac{dU_1}{dt}+U_1$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Loi des mailles avec $i=C_1\\,dU_1/dt$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2015-physique-sm-q23",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$\\tau=(R_1+R_2)C_1$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Constante de temps lue directement sur l'équation différentielle.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2015-physique-sm-q24",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$T\\approx3\\tau$ ($=\\tau\\ln20$)",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "$9{,}5=10(1-e^{-t/\\tau})$ donne $t=\\tau\\ln20\\approx3\\tau$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2015-physique-sm-q25",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$I(\\infty)=0\\ \\mathrm{A}$",
+   "reponse_numerique": 0,
+   "reponse_corrige": null,
+   "explication": "Une fois le condensateur chargé, plus aucun courant ne circule.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2015-physique-sm-q26",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$U_1(t_1)=10\\ \\mathrm{V}$",
+   "reponse_numerique": 10,
+   "reponse_corrige": null,
+   "explication": "Le condensateur est complètement chargé : $U_1=E$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2015-physique-sm-q27",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$W=\\dfrac12C_1U_1(t_1)^2$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Énergie stockée dans un condensateur.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2015-physique-sm-q28",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$U_1(\\infty)=\\dfrac{C_2E}{C_1+C_2}$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Deux condensateurs en série alimentés par $E$ : ils portent la même charge et la tension se partage en raison inverse des capacités.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2015-physique-sm-q29",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$U_2(\\infty)=\\dfrac{C_1}{C_1+C_2}E+\\dfrac{C_2}{C_1+C_2}U_{20}$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "On combine la conservation de la charge au nœud commun et la loi des mailles $U_1+U_2=E$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2015-physique-sm-q30",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$\\dfrac{d^2I_3}{dt^2}+\\dfrac{R_3}{L}\\dfrac{dI_3}{dt}+\\dfrac{1}{LC_2}I_3=0$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Circuit RLC série libre : on dérive la loi des mailles.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2015-physique-sm-q31",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$U_2(\\infty)=0\\ \\mathrm{V}$",
+   "reponse_numerique": 0,
+   "reponse_corrige": null,
+   "explication": "Le condensateur se décharge entièrement dans le circuit RLC amorti.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2015-physique-sm-q32",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "La ligne 1 du QCM n'est pas cochée dans le corrigé."
+  },
+  {
+   "id": "ensam-2015-physique-sm-q33",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 2,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "$C_{eq}=C/5<C$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2015-physique-sm-q34",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 1,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "La voie 1 mesure la tension aux bornes de $R$, qui vaut $RI$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2015-physique-sm-q35",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 0,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "$u_R=20e^{-t/RC}=7{,}4$ donne $e^{-t/RC}=0{,}37$, d'où $t=RC$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2015-physique-sm-q36",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 0,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "$U/R=2U/(L\\omega)$ donne $R=L\\omega/2$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2015-physique-sm-q37",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 1,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "$C=It/U=2\\times10^{-3}\\times5/10=1\\ \\mathrm{mF}$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2015-physique-sm-q38",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 2,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "L'oscillogramme part de $E$ : c'est la tension du condensateur, continue à la bascule.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2015-physique-sm-q39",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 3,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "$R_n=r\\,\\|\\,(2r+R_{n-1})=\\dfrac{r(2r+R_{n-1})}{3r+R_{n-1}}$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2015-physique-sm-q40",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 0,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "$R_{AG}=\\dfrac r3+\\dfrac r6+\\dfrac r3=\\dfrac56r=5\\ \\Omega$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2015-physique-sm-q41",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 3,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Montage aval : l'ampèremètre mesure aussi le courant du voltmètre, donc $I$ est surestimé.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2015-physique-se-q01",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Aucun corrigé SE 2015. Le corrigé SM (question identique) donne $\\gamma=\\frac2{T^2}(d-Tv_2)$, de signe inversé et faux ; la transcription est correcte."
+  },
+  {
+   "id": "ensam-2015-physique-se-q02",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 2,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "$C_{eq}=C/5<C$.",
+   "notes": "Réponse tirée du corrigé SM 2015 (question identique, QCM 2)."
+  },
+  {
+   "id": "ensam-2015-physique-se-q03",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 1,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "La voie 1 mesure $u_R=RI$.",
+   "notes": "Réponse tirée du corrigé SM 2015 (QCM 3)."
+  },
+  {
+   "id": "ensam-2015-physique-se-q04",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 0,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "$20e^{-t/RC}=7{,}4$ donne $t=RC$.",
+   "notes": "Réponse tirée du corrigé SM 2015 (QCM 4)."
+  },
+  {
+   "id": "ensam-2015-physique-se-q05",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 0,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "$U/R=2U/(L\\omega)$ donne $R=L\\omega/2$.",
+   "notes": "Réponse tirée du corrigé SM 2015 (QCM 5)."
+  },
+  {
+   "id": "ensam-2015-physique-se-q06",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 1,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "$C=It/U=1\\ \\mathrm{mF}$.",
+   "notes": "Réponse tirée du corrigé SM 2015 (QCM 6)."
+  },
+  {
+   "id": "ensam-2015-physique-se-q07",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 2,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "La courbe part de $E$ : c'est la tension du condensateur.",
+   "notes": "Réponse tirée du corrigé SM 2015 (QCM 7)."
+  },
+  {
+   "id": "ensam-2015-physique-se-q08",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 3,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "$R_n=r\\,\\|\\,(2r+R_{n-1})=\\dfrac{r(2r+R_{n-1})}{3r+R_{n-1}}$.",
+   "notes": "Réponse tirée du corrigé SM 2015 (QCM 8). La transcription précédente indiquait c ; vérifier que la figure est identique à celle du sujet SM."
+  },
+  {
+   "id": "ensam-2015-physique-se-q09",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 0,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "$R_{AG}=\\tfrac56r=5\\ \\Omega$.",
+   "notes": "Réponse tirée du corrigé SM 2015 (QCM 9)."
+  },
+  {
+   "id": "ensam-2015-physique-se-q10",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 3,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "L'ampèremètre mesure aussi le courant dans le voltmètre.",
+   "notes": "Réponse tirée du corrigé SM 2015 (QCM 10)."
+  },
+  {
+   "id": "ensam-2015-physique-se-q11",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Pas de corrigé SE. Le corrigé SM donne $\\sqrt{6mRg/k}$, alors que la résolution du modèle donne $\\sqrt{5mgR/k}$ ; à vérifier sur la figure."
+  },
+  {
+   "id": "ensam-2015-physique-se-q12",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$E_m=\\dfrac{mR^2\\dot\\theta^2}{2}+mgR(1-\\cos\\theta)$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "$v=R\\dot\\theta$ et la hauteur vaut $R(1-\\cos\\theta)$.",
+   "notes": "Réponse tirée du corrigé SM 2015 (question 13 identique)."
+  },
+  {
+   "id": "ensam-2015-physique-se-q13",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$\\ddot\\theta+\\dfrac gR\\sin\\theta=0$ ; $T=2\\pi\\sqrt{R/g}$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "On dérive $E_m=$ cte ; pour les petits angles, $\\omega_0=\\sqrt{g/R}$.",
+   "notes": "Réponse tirée du corrigé SM 2015 (question 14 identique)."
+  },
+  {
+   "id": "ensam-2015-physique-se-q14",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Pas de corrigé SE."
+  },
+  {
+   "id": "ensam-2015-physique-se-q15",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Pas de corrigé SE."
+  },
+  {
+   "id": "ensam-2015-physique-se-q16",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 2,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Quand la corde est horizontale, la vitesse est verticale : trajectoire rectiligne verticale.",
+   "notes": "Réponse tirée du corrigé SM 2015 (QCM 16)."
+  },
+  {
+   "id": "ensam-2015-physique-se-q17",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 2,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "$W_P<0$ (résistant) et $W_T>0$ (moteur).",
+   "notes": "Réponse tirée du corrigé SM 2015 (QCM 17)."
+  },
+  {
+   "id": "ensam-2015-physique-se-q18",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 1,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "$\\vec V=(-4,9)$ cm/s, d'où $\\|\\vec V\\|=\\sqrt{97}$ cm/s.",
+   "notes": "Réponse tirée du corrigé SM 2015 (QCM 18)."
+  },
+  {
+   "id": "ensam-2015-physique-se-q18b",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 0,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "$\\vec V=(-4,9)$ : angle $\\pi/2+\\arctan(4/9)$.",
+   "notes": "Réponse tirée du corrigé SM 2015 (QCM 18, seconde ligne)."
+  },
+  {
+   "id": "ensam-2015-physique-se-q19",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 0,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Réponse a : $23\\ \\mathrm{J}$.",
+   "notes": "Réponse tirée du corrigé SM 2015 (QCM 19)."
+  },
+  {
+   "id": "ensam-2015-physique-se-q20",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 0,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Théorème de l'énergie cinétique : $\\sqrt{131}$ m/s.",
+   "notes": "Réponse tirée du corrigé SM 2015 (QCM 20)."
+  },
+  {
+   "id": "ensam-2015-physique-se-q21",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Pas de corrigé SE ; le circuit diffère du sujet SM."
+  },
+  {
+   "id": "ensam-2015-physique-se-q22",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Pas de corrigé SE."
+  },
+  {
+   "id": "ensam-2015-physique-se-q23",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Pas de corrigé SE."
+  },
+  {
+   "id": "ensam-2015-physique-se-q24",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Pas de corrigé SE."
+  },
+  {
+   "id": "ensam-2015-physique-se-q25",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Pas de corrigé SE."
+  },
+  {
+   "id": "ensam-2015-physique-se-q28",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Pas de corrigé SE (le corrigé SM donne la même équation que la transcription)."
+  },
+  {
+   "id": "ensam-2015-physique-se-q29",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Pas de corrigé SE."
+  },
+  {
+   "id": "ensam-2015-physique-se-q30",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Pas de corrigé SE."
+  },
+  {
+   "id": "ensam-2015-physique-se-q31",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Pas de corrigé SE ; la ligne 1 du QCM SM n'est pas cochée."
+  },
+  {
+   "id": "ensam-2016-physique-sm-q01",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "La fiche Physique I (mécanique) du corrigé est vierge."
+  },
+  {
+   "id": "ensam-2016-physique-sm-q02",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé vierge."
+  },
+  {
+   "id": "ensam-2016-physique-sm-q03",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé vierge."
+  },
+  {
+   "id": "ensam-2016-physique-sm-q04",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé vierge."
+  },
+  {
+   "id": "ensam-2016-physique-sm-q05",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé vierge."
+  },
+  {
+   "id": "ensam-2016-physique-sm-q06",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé vierge."
+  },
+  {
+   "id": "ensam-2016-physique-sm-q07",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé vierge."
+  },
+  {
+   "id": "ensam-2016-physique-sm-q08",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé vierge."
+  },
+  {
+   "id": "ensam-2016-physique-sm-q09",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé vierge."
+  },
+  {
+   "id": "ensam-2016-physique-sm-q10",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé vierge."
+  },
+  {
+   "id": "ensam-2016-physique-sm-q11",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 2,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "$v=2\\sqrt{1+t^2}$ et $|\\dot x\\ddot y-\\dot y\\ddot x|=4$, d'où $R_c=v^3/4=2(1+t^2)^{3/2}$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2016-physique-sm-q12",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 1,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": "a",
+   "explication": "Roulement sans glissement : $E_c=\\tfrac12m\\dot x^2+\\tfrac12J(\\dot x/R)^2=\\tfrac34m\\dot x^2$, d'où $\\ddot x+\\dfrac{2k}{3m}x=0$.",
+   "notes": "désaccord corrigé : les corrigés SM et SE cochent a ($\\ddot x+\\frac km x=0$), ce qui correspondrait à un contact sans frottement (pas de rotation). Si l'énoncé impose un roulement sans glissement, la bonne réponse est b. Vérifier l'énoncé."
+  },
+  {
+   "id": "ensam-2016-physique-sm-q13",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 1,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Pour $h\\ll R$, $g\\approx g_0$ et la durée de chute est $\\sqrt{2h/g_0}$. L'expression exacte comporte $\\sqrt{(1+z/R)(1+h/R)}$ et non $(1+z/R)$ : l'option c n'est pas exacte.",
+   "notes": "La transcription précédente indiquait c ; le corrigé (SM et SE) coche b."
+  },
+  {
+   "id": "ensam-2016-physique-sm-q14",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 3,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "$k_1$ et $k_2$ en série, $\\dfrac{k_1k_2}{k_1+k_2}$, agissent en parallèle avec $k_3$ sur $M$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2016-physique-sm-q15",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 3,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": "c",
+   "explication": "Choc élastique frontal : $v_1=\\dfrac{1-k}{1+k}v_0$, donc $E_{c1}=\\left(\\dfrac{1-k}{1+k}\\right)^2E_{c0}$. Après $n$ chocs, l'exposant vaut $2n$.",
+   "notes": "désaccord corrigé : le corrigé coche c (exposant $n$), qui est le rapport des vitesses et non des énergies."
+  },
+  {
+   "id": "ensam-2016-physique-sm-q16",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 2,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "$\\sqrt{G_1/G_2}=\\dfrac{R+z_2}{R+z_1}$, ce qui donne $R=\\dfrac{z_2-z_1}{\\sqrt{G_1/G_2}-1}-z_1$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2016-physique-sm-q19",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$i_{C1}(\\infty)=0\\ \\mathrm{A}$",
+   "reponse_numerique": 0,
+   "reponse_corrige": null,
+   "explication": "En régime permanent, le courant dans un condensateur est nul.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2016-physique-sm-q20",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$w=\\dfrac12\\dfrac{q_0^2}{C}$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "D'après le corrigé, $q_1(t)=q_0e^{-t/RC}$ : le condensateur se décharge entièrement et toute son énergie initiale $q_0^2/(2C)$ est dissipée par effet Joule.",
+   "notes": "La transcription précédente donnait $q_0^2/(4C)$ (partage de charge entre deux condensateurs). À vérifier sur le schéma de l'énoncé."
+  },
+  {
+   "id": "ensam-2016-physique-sm-q25",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$\\dfrac{d^2i_2}{dt^2}+\\left(\\dfrac rL+\\dfrac1{RC}\\right)\\dfrac{di_2}{dt}+\\dfrac{R+r}{RLC}i_2=0$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "On écrit $u=Ri_2$, $i=i_2+C\\dot u$ et $L\\dot i+ri+u=0$, puis on élimine $i$ et $u$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2016-physique-sm-q26",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$i_2(t)=0{,}2\\,e^{-100t}\\cos(100\\sqrt{10}\\,t)\\ \\mathrm{A}$",
+   "reponse_numerique": null,
+   "reponse_corrige": "$i_2(t)=A\\sin(\\omega t)\\,e^{-\\alpha\\omega_0t}$, $\\omega_0=\\sqrt{\\frac{R+r}{RLC}}$, $\\alpha=\\frac12\\frac{RrC+L}{\\sqrt{RLC(R+r)}}$",
+   "explication": "On a $\\alpha\\omega_0=\\tfrac12(r/L+1/RC)=100\\ \\mathrm{s^{-1}}$ et $\\omega=\\sqrt{\\omega_0^2-100^2}=100\\sqrt{10}$. Avec $u(0)=E$ et $i_L(0)=0$ : $i_2(0)=E/R=0{,}2$ A et $\\dot i_2(0)=-20$ A/s, ce qui donne un cosinus pur.",
+   "notes": "désaccord corrigé : la forme en sinus du corrigé impose $i_2(0)=0$, donc $u(0)=0$, ce qui contredit sa réponse 2.4 ($U_{max}=E$). Réponse incertaine : vérifier les conditions initiales dans l'énoncé."
+  },
+  {
+   "id": "ensam-2016-physique-sm-q27",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$(i_2)_{min}\\approx-7{,}8\\times10^{-2}\\ \\mathrm{A}$",
+   "reponse_numerique": -0.078,
+   "reponse_corrige": "$i_{2min}=0\\ \\mathrm{A}$",
+   "explication": "$\\dot i_2=0$ donne $\\tan\\omega t=-0{,}316$, soit $t\\approx9{,}0$ ms. Alors $i_2=0{,}2e^{-0{,}897}\\cos(2{,}835)\\approx-0{,}078$ A.",
+   "notes": "désaccord corrigé : l'oscillation amortie fait passer $i_2$ par des valeurs négatives, alors que le corrigé indique 0 A. Réponse incertaine, liée aux conditions initiales."
+  },
+  {
+   "id": "ensam-2016-physique-sm-q28",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$U_{max}=E=200\\ \\mathrm{V}$",
+   "reponse_numerique": 200,
+   "reponse_corrige": null,
+   "explication": "$u=Ri_2$, maximal à $t=0$ où $u=E$ ; ensuite la tension décroît en oscillant de façon amortie.",
+   "notes": "La transcription précédente donnait $278$ V via $E-R(i_2)_{min}$, relation incompatible avec $u=Ri_2$ (topologie cohérente avec l'équation de 2.1)."
+  },
+  {
+   "id": "ensam-2016-physique-sm-q29",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 0,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": "c",
+   "explication": "Après bascule, la charge initiale se partage entre $C_1$ et $C_2$ : $Q_1=Q_0\\dfrac{C_1}{C_1+C_2}\\approx2{,}86\\ \\mu\\mathrm{C}$ (les options a et b correspondent aux deux parts $Q_1$ et $Q_2$).",
+   "notes": "désaccord corrigé : les corrigés SM et SE cochent c (10 µC, charge inchangée). Réponse incertaine : vérifier le schéma (connexion des condensateurs en position 2)."
+  },
+  {
+   "id": "ensam-2016-physique-sm-q30",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 0,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": "c",
+   "explication": "Après partage, $W=\\dfrac{Q_0^2}{2(C_1+C_2)}\\approx14{,}3\\ \\mu\\mathrm{J}$, inférieure à l'énergie initiale de 50 µJ (dissipation).",
+   "notes": "désaccord corrigé : le corrigé coche c (50 µJ, énergie initiale). Réponse incertaine, liée à la question précédente."
+  },
+  {
+   "id": "ensam-2016-physique-sm-q31",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 0,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "À la résonance, les impédances de $L$ et de $C$ se compensent : $Z=R$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2016-physique-sm-q32",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 0,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "RLC parallèle : régime critique pour $\\dfrac1{2RC}=\\dfrac1{\\sqrt{LC}}$, soit $R=\\tfrac12\\sqrt{L/C}$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2016-physique-sm-q33",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 0,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Réponse a du corrigé : $R_{eq}=R$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2016-physique-sm-q34",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 1,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Un voltmètre (idéal) se comporte comme un interrupteur ouvert, de résistance infinie.",
+   "notes": "Le corrigé coche b ; la transcription précédente indiquait d (voltmètre réel, résistance $>1\\ \\mathrm{M\\Omega}$)."
+  },
+  {
+   "id": "ensam-2016-physique-se-q01",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "La fiche mécanique du corrigé est vierge."
+  },
+  {
+   "id": "ensam-2016-physique-se-q02",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé vierge."
+  },
+  {
+   "id": "ensam-2016-physique-se-q03",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé vierge."
+  },
+  {
+   "id": "ensam-2016-physique-se-q04",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé vierge."
+  },
+  {
+   "id": "ensam-2016-physique-se-q05",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé vierge."
+  },
+  {
+   "id": "ensam-2016-physique-se-q06",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé vierge."
+  },
+  {
+   "id": "ensam-2016-physique-se-q07",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé vierge."
+  },
+  {
+   "id": "ensam-2016-physique-se-q08",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé vierge."
+  },
+  {
+   "id": "ensam-2016-physique-se-q09",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé vierge."
+  },
+  {
+   "id": "ensam-2016-physique-se-q10",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé vierge."
+  },
+  {
+   "id": "ensam-2016-physique-se-q11",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 2,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "$R_c=v^3/|\\dot x\\ddot y-\\dot y\\ddot x|=2(1+t^2)^{3/2}$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2016-physique-se-q12",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 1,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": "a",
+   "explication": "Roulement sans glissement : $E_c=\\tfrac34m\\dot x^2$, d'où $\\ddot x+\\dfrac{2k}{3m}x=0$.",
+   "notes": "désaccord corrigé : le corrigé coche a, ce qui suppose un contact sans frottement. Si l'énoncé impose le roulement sans glissement, la réponse est b. Vérifier l'énoncé."
+  },
+  {
+   "id": "ensam-2016-physique-se-q13",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 1,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Pour $h\\ll R$, $g\\approx g_0$ et $t=\\sqrt{2h/g_0}$ ; l'option c n'est pas l'expression exacte.",
+   "notes": "La transcription précédente indiquait c ; le corrigé coche b."
+  },
+  {
+   "id": "ensam-2016-physique-se-q14",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 3,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "$k_1$ et $k_2$ en série, en parallèle avec $k_3$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2016-physique-se-q15",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 3,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": "c",
+   "explication": "$v_1=\\dfrac{1-k}{1+k}v_0$, donc le rapport des énergies vaut $\\left(\\dfrac{1-k}{1+k}\\right)^2$ par choc, soit l'exposant $2n$ après $n$ chocs.",
+   "notes": "désaccord corrigé : le corrigé coche c (exposant $n$), qui est le rapport des vitesses."
+  },
+  {
+   "id": "ensam-2016-physique-se-q16",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 2,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "$\\sqrt{G_1/G_2}=(R+z_2)/(R+z_1)$, d'où l'option c.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2016-physique-se-q17",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$Q_0=CE$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "En régime permanent, $u_C=E$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2016-physique-se-q18",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$i(\\infty)=0$",
+   "reponse_numerique": 0,
+   "reponse_corrige": null,
+   "explication": "Le condensateur chargé bloque le courant continu.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2016-physique-se-q19",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$i(0)=\\dfrac{2E}{R+r}$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Juste après la bascule, $u_C=E$ (continuité) et la nouvelle source impose $3E$ : la tension aux bornes de $R+r$ vaut $2E$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2016-physique-se-q20",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$q(\\infty)=Cu_C(\\infty)=3EC$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "En régime permanent, $u_C$ égale la tension de la source en position (2), soit $3E$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2016-physique-se-q21",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$A=3EC$, $B=-2EC$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "$q(t)=A+Be^{-t/\\tau}$ avec $q(\\infty)=3EC$ et $q(0)=EC$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2016-physique-se-q22",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "Constante de temps, $\\tau=(R+r)C$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Constante de temps du circuit RC série.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2016-physique-se-q23",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$i(t)=C\\dfrac{2E}{\\tau}e^{-t/\\tau}=\\dfrac{2E}{R+r}e^{-t/\\tau}$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "$i=dq/dt=-\\dfrac B\\tau e^{-t/\\tau}$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2016-physique-se-q24",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$i_1(t)=\\dfrac E{R_1}\\left(1-e^{-R_1t/L}\\right)$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Établissement du courant dans la branche RL alimentée par $E$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2016-physique-se-q25",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$i_2(t)=\\dfrac E{R_2}e^{-t/(R_2C)}$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Charge du condensateur à travers $R_2$ sous la tension $E$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2016-physique-se-q26",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$t_0=\\dfrac{\\ln(R_2^2C/L)}{R_1/L-1/(R_2C)}=\\ln(2\\times10^6)\\approx14{,}5\\ \\mathrm{s}$ ; $i_{max}\\approx\\dfrac E{R_1}=2\\ \\mathrm{A}$",
+   "reponse_numerique": null,
+   "reponse_corrige": "$t_0=\\infty$ ; $i_{max}=E/R_1$",
+   "explication": "$\\dfrac{di}{dt}=\\dfrac ELe^{-R_1t/L}-\\dfrac E{R_2^2C}e^{-t/R_2C}=0$ donne $4e^{-2t}=2\\times10^{-6}e^{-t}$, soit $t_0=\\ln(2\\times10^6)\\approx14{,}5$ s, et $i(t_0)\\approx2$ A.",
+   "notes": "désaccord corrigé : le maximum est atteint à un instant fini, $t_0\\approx14{,}5$ s, et non à l'infini. La valeur $i_{max}\\approx E/R_1=2$ A concorde avec le corrigé."
+  },
+  {
+   "id": "ensam-2016-physique-se-q27",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 0,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": "c",
+   "explication": "Partage de la charge entre $C_1$ et $C_2$ : $Q_1=Q_0\\dfrac{C_1}{C_1+C_2}\\approx2{,}86\\ \\mu\\mathrm{C}$.",
+   "notes": "désaccord corrigé : le corrigé coche c (10 µC). Réponse incertaine : vérifier le schéma."
+  },
+  {
+   "id": "ensam-2016-physique-se-q28",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 0,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": "c",
+   "explication": "$W=\\dfrac{Q_0^2}{2(C_1+C_2)}\\approx14{,}3\\ \\mu\\mathrm{J}$.",
+   "notes": "désaccord corrigé : le corrigé coche c (50 µJ). Réponse incertaine."
+  },
+  {
+   "id": "ensam-2016-physique-se-q29",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 0,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "À la résonance, $Z=R$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2016-physique-se-q30",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 0,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Régime critique du RLC parallèle : $R=\\tfrac12\\sqrt{L/C}$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2016-physique-se-q31",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 0,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Réponse a du corrigé : $R$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2016-physique-se-q32",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 1,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Un voltmètre idéal équivaut à un interrupteur ouvert, de résistance infinie.",
+   "notes": "Le corrigé coche b ; la transcription précédente indiquait d."
+  },
+  {
+   "id": "ensam-2016-physique-se-q33",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 0,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "À la résonance, $Z=R$.",
+   "notes": "Doublon de q29."
+  },
+  {
+   "id": "ensam-2016-physique-se-q34",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 0,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "$R=\\tfrac12\\sqrt{L/C}$.",
+   "notes": "Doublon de q30."
+  },
+  {
+   "id": "ensam-2016-physique-se-q35",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 0,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Réponse a du corrigé : $R$.",
+   "notes": "Doublon de q31."
+  },
+  {
+   "id": "ensam-2016-physique-se-q36",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 1,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Voltmètre idéal : interrupteur ouvert.",
+   "notes": "Doublon de q32 ; le corrigé coche b."
+  }
+ ]
+}

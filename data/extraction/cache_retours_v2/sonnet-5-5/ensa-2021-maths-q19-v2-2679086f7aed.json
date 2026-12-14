@@ -1,0 +1,14 @@
+{
+ "options": {
+  "A": {
+   "retour": "Tu as pris $\\sin\\theta$ comme module et tu as perdu l'angle $3\\theta$ : le module de $z$ n'est pas ce que tu crois. Factorise $z$ en sortant le facteur commun de ses deux termes pour faire apparaître une forme module-argument, puis applique Moivre à la puissance $-3$."
+  },
+  "B": {
+   "retour": "Tu as lu un terme en $\\sin 3\\theta$, qui relève de la partie imaginaire, alors que l'énoncé demande la partie réelle. Vérifie aussi le module de $z$ avant d'écrire le dénominateur."
+  },
+  "D": {
+   "retour": "Tu as gardé $\\sin\\theta$ sans appliquer la formule de Moivre : l'angle doit être multiplié par l'exposant $-3$ avant de lire la partie réelle. Reprends la forme exponentielle de $z$ et élève-la à la puissance $-3$."
+  }
+ },
+ "_jetons_sortie": 343
+}

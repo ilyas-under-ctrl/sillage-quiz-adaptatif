@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Système et forces.** On étudie le chariot dans le référentiel terrestre, supposé galiléen. Il subit trois forces :\n- son poids $\\vec P$ ;\n- la réaction normale $\\vec R$ du plan, perpendiculaire au plan car il n'y a pas de frottement ;\n- la tension $\\vec T$ du ressort, dirigée vers le support fixe, donc vers le haut de la pente.\n\n**Étape 2 — Équilibre.** D'après le principe d'inertie (ou la condition d'équilibre) : $$\\vec P + \\vec R + \\vec T = \\vec 0$$\n\n**Étape 3 — Projection sur l'axe de la pente.** On oriente l'axe le long du plan, vers le haut.\n- La réaction $\\vec R$ a une projection nulle, car elle est perpendiculaire au plan.\n- Le poids donne $-mg\\sin\\theta$.\n- La tension vaut $T = k(l - l_0)$, dirigée vers le haut, car le ressort est étiré.\n\nOn obtient : $$k(l-l_0) - mg\\sin\\theta = 0$$\n\n**Étape 4 — Résultat.** On isole $l$ : $$l = l_0 + \\frac{mg\\sin\\theta}{k}$$\n\n**Vérification.**\n- Pour $\\theta = 0$, plan horizontal, on retrouve $l = l_0$ : le ressort n'est pas étiré.\n- On a bien $l > l_0$, comme l'indique l'énoncé.\n- $\\frac{mg\\sin\\theta}{k}$ a la dimension d'une longueur.\n\n**Rejet des autres options.**\n- B : le terme $l_0$ est absent, et la composante du poids prise est la mauvaise ($\\cos\\theta$ correspond à la composante normale, compensée par $\\vec R$).\n- C et D : elles ne sont pas homogènes à une longueur.\n\nRéponse : **A**",
+ "option": 0,
+ "reponse": "l=l_0+\\dfrac{mg\\sin\\theta}{k}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 791
+}

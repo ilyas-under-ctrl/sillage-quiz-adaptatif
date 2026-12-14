@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Régime transitoire RL/RC, résistance équivalente à t=0+ (continuité du courant dans la bobine)",
+ "astuces": [
+  {
+   "nom": "Continuité du courant dans une bobine",
+   "description": "Le courant traversant une bobine ne peut pas varier instantanément : sa valeur juste après une commutation est égale à celle juste avant.",
+   "role": "cle",
+   "etape": "Étape 2 : déduire i_L(0+) = 0, donc la branche de la bobine est ouverte à t=0+"
+  },
+  {
+   "nom": "Équivalence des éléments en circuit ouvert",
+   "description": "Une branche parcourue par un courant nul (interrupteur ouvert ou élément dont le courant est nul) est remplacée par un circuit ouvert et ne participe pas à la résistance équivalente.",
+   "role": "routine",
+   "etape": "Étape 3 : élimination de la branche du condensateur (K2 ouvert)"
+  },
+  {
+   "nom": "Association de résistances en série",
+   "description": "Des résistances placées en série s'additionnent pour donner la résistance équivalente vue par la source.",
+   "role": "routine",
+   "etape": "Étape 4 : calcul de R1 + R2 = 40 Ω"
+  }
+ ],
+ "prerequis": [
+  "Régime transitoire d'un circuit RL et RC",
+  "Continuité du courant dans une bobine",
+  "Association de résistances en série et en parallèle",
+  "Équivalent d'une branche en circuit ouvert"
+ ],
+ "piege": "Confondre le régime initial (t=0+, bobine = circuit ouvert) avec le régime permanent (bobine = simple résistance r), ce qui conduit à la valeur erronée de 17,5 Ω.",
+ "_jetons_sortie": 576
+}

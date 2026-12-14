@@ -1,0 +1,8 @@
+{
+ "solution": "**Méthode.** $\\Omega(a,b)$ est centre de symétrie de $\\mathcal C_f$ si et seulement si, pour tout $x$ du domaine $D_f$ (supposé symétrique par rapport à $a$), on a $f(a+x)+f(a-x)=2b$. Ici $a=0$ et $b=\\ln 2$.\n\n**Étape 1 – Condition de symétrie.** Il faut $f(x)+f(-x)=2\\ln2=\\ln4$ pour tout $x\\in D_f$. Comme $\\ln a+\\ln b=\\ln(ab)$ pour $a,b>0$, cela s'écrit :\n$$\\left(\\sqrt{2x^2+4}+\\varepsilon x\\right)\\left(\\sqrt{2x^2+4}-\\varepsilon x\\right)=4 .$$\n\n**Étape 2 – Développement.** Le produit est de la forme $(u+v)(u-v)=u^2-v^2$ :\n$$2x^2+4-\\varepsilon^2x^2=4 \\iff (2-\\varepsilon^2)\\,x^2=0 .$$\nCette égalité doit valoir pour tout $x$ du domaine, donc $\\varepsilon^2=2$, soit $\\varepsilon=\\pm\\sqrt2$.\n\n**Étape 3 – Vérification du domaine.** Pour $\\varepsilon=\\pm\\sqrt2$, on a $\\sqrt{2x^2+4}>\\sqrt{2x^2}=\\sqrt2\\,|x|\\ge -\\varepsilon x$. Donc $\\varepsilon x+\\sqrt{2x^2+4}>0$ pour tout réel $x$, et $D_f=\\mathbb R$ est bien symétrique par rapport à $0$.\n\n**Étape 4 – Conclusion.** $\\Omega$ est centre de symétrie si et seulement si $\\varepsilon\\in\\{-\\sqrt2,\\sqrt2\\}$, avec $\\sqrt2\\approx1{,}414$.\n\n**Examen des options.**\n- A et B sont fausses : on obtient deux valeurs, et aucune n'est dans $]2,+\\infty[$ ni dans $]-\\infty,-2[$.\n- C est fausse : $\\pm\\sqrt2\\notin[-1,1]$.\n- D est un piège. On factorise $\\varepsilon^3+3\\varepsilon^2-2\\varepsilon-6=(\\varepsilon+3)(\\varepsilon^2-2)$. Cette équation admet aussi la racine $\\varepsilon=-3$, qui ne convient pas. L'équivalence « si et seulement si » est donc fausse.\n\n**Réponse : E**",
+ "option": 4,
+ "reponse": "\\varepsilon=\\pm\\sqrt{2}",
+ "valeur_numerique": null,
+ "confiance": 0.75,
+ "_jetons_sortie": 2384
+}

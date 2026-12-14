@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Circuit étudié.** Avec $K_1$ et $K_2$ fermés, $K_3$ et $K_4$ ouverts, le générateur charge le condensateur $C$ à travers $R_1$. Les branches $R_2$–$L$ et $R_3$ ne sont parcourues par aucun courant. On suppose le générateur idéal, sans résistance interne : on a donc un circuit $RC$ série.\n\n**Étape 2 — Constante de temps.** On applique la loi d'additivité des tensions : $E = R_1 i + u_C$, avec $i = C\\dfrac{du_C}{dt}$. On obtient\n$$R_1C\\frac{du_C}{dt}+u_C=E.$$\nLa constante de temps est donc $\\tau = R_1 C$.\n\n**Étape 3 — Expression de $C$.**\n$$C=\\frac{\\tau}{R_1}.$$\n\n**Étape 4 — Application numérique.**\n$$C=\\frac{0{,}4\\times10^{-3}\\ \\mathrm{s}}{20\\ \\Omega}=2\\times10^{-5}\\ \\mathrm{F}=20\\ \\mu\\mathrm{F}.$$\n\n**Piège à éviter :** oublier de convertir les millisecondes en secondes. On trouverait alors $0{,}02\\ \\mathrm{F}$, ce qui est faux.",
+ "option": null,
+ "reponse": "C=2\\times10^{-5}\\ \\mathrm{F}",
+ "valeur_numerique": 2e-05,
+ "confiance": 0.93,
+ "_jetons_sortie": 635
+}

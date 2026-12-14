@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Négation d'une proposition quantifiée et valeur de vérité d'une inégalité",
+ "astuces": [
+  {
+   "nom": "Négation d'un quantificateur universel",
+   "description": "La négation de « pour tout x, P(x) » est « il existe x tel que non P(x) », le domaine restant inchangé.",
+   "role": "routine",
+   "etape": "Étape 1 : transformer ∀ en ∃ et nier l'inégalité."
+  },
+  {
+   "nom": "Négation d'une inégalité",
+   "description": "La négation de ≥ est la inégalité stricte < (et non ≤), car ¬(x ≥ y) équivaut à x < y.",
+   "role": "cle",
+   "etape": "Étape 1 : remplacer ≥ par < dans la négation."
+  },
+  {
+   "nom": "Réduction au même dénominateur",
+   "description": "Pour montrer une inégalité, on forme la différence et on la réduit au même dénominateur afin d'obtenir une expression factorisable.",
+   "role": "routine",
+   "etape": "Étape 2 : écrire a + 1/a − 2 sous forme de quotient."
+  },
+  {
+   "nom": "Étude de signe par carré",
+   "description": "Reconnaître un carré parfait au numérateur (positivité de x²) et combiner avec le signe du dénominateur pour conclure au signe d'une fraction.",
+   "role": "cle",
+   "etape": "Étape 3 : identifier (a−1)² ≥ 0 et a > 0 pour conclure."
+  }
+ ],
+ "prerequis": [
+  "Logique des propositions",
+  "Quantificateurs universel et existentiel",
+  "Négation d'une proposition",
+  "Inégalités dans R",
+  "Signe d'un carré",
+  "Signe d'un quotient"
+ ],
+ "piege": "Écrire « ≤ 2 » au lieu de « < 2 » dans la négation de « ≥ 2 ».",
+ "_jetons_sortie": 621
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "1. Le point $C$ est relié à la masse. L'oscilloscope mesure donc $u_{AC}$ (voie reliée à $A$) et $u_{BC}=u_R$ (voie reliée à $B$).\n\n2. Après la fermeture de $K$, le point $A$ est relié directement à la borne $+$ du générateur. On a donc $u_{AC}=E$ à chaque instant : cette tension est constante. Elle correspond à la courbe 1, horizontale à $12\\ \\mathrm{V}$.\n\n3. La tension $u_R=R\\,i(t)$ part de $0$, car le courant est nul à $t=0$ : la bobine s'oppose à l'établissement du courant. Elle croît ensuite vers une limite. C'est la courbe 2, qui tend vers $10\\ \\mathrm{V}$.\n\n4. On en déduit $E=u_{AC}=12\\ \\mathrm{V}$.\n\n5. Piège à éviter (option A) : $10\\ \\mathrm{V}$ est la valeur finale de $u_R$, pas $E$. Les $2\\ \\mathrm{V}$ restants (option C) correspondent à la tension $r\\,I_0$ aux bornes de la bobine en régime permanent.\n\nRéponse : B",
+ "option": 1,
+ "reponse": "E = 12\\ \\mathrm{V}",
+ "valeur_numerique": 12,
+ "confiance": 0.97,
+ "_jetons_sortie": 512
+}

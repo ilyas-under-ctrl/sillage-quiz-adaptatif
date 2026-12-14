@@ -1,0 +1,8 @@
+{
+ "solution": "**1. Constante de temps.** Pour un circuit RC, $\\tau = RC$. Donc $\\tau = 100\\times10^{3}\\ \\Omega \\times 100\\times10^{-6}\\ \\mathrm{F} = 10\\ \\mathrm{s}$.\n\n**2. Loi de décharge.** Lors de la décharge, la tension aux bornes du condensateur vaut $u_C(t) = U\\,e^{-t/\\tau}$.\n\n**3. Intensité du courant.** Le condensateur se décharge directement dans $R$, donc $u_R = u_C$. La loi d'Ohm donne alors, en valeur absolue :\n$$i(t) = \\frac{U}{R}\\,e^{-t/\\tau}.$$\n\n**4. Courant initial.** $I_0 = \\dfrac{U}{R} = \\dfrac{1000\\ \\mathrm{V}}{10^{5}\\ \\Omega} = 10^{-2}\\ \\mathrm{A} = 10\\,000\\ \\mu\\mathrm{A}$.\n\n**5. Application à $t = 50\\ \\mathrm{s}$.** On a $t/\\tau = 5$, d'où :\n$$i_{50} = 10\\,000\\ \\mu\\mathrm{A} \\times e^{-5} \\approx 10\\,000 \\times 6{,}74\\times10^{-3} \\approx 67{,}4\\ \\mu\\mathrm{A}.$$\n\n**Remarque.** À $t = 5\\tau$, le courant ne vaut plus que 0,67 % de sa valeur initiale : on considère en pratique que la décharge est terminée.\n\n**Résultat :** $i_{50} \\approx 67{,}4\\ \\mu\\mathrm{A}$.",
+ "option": null,
+ "reponse": "i_{50}=\\frac{U}{R}e^{-5}\\approx 67{,}4\\ \\mu\\mathrm{A}",
+ "valeur_numerique": 67.4,
+ "confiance": 0.92,
+ "_jetons_sortie": 834
+}

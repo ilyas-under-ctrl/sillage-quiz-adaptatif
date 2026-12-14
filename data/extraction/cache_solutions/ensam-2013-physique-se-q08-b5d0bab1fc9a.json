@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Choix du repère.** L'axe est orienté vers le bas et $\\vec g$ est dirigé vers le bas. Le poids d'une masse $m$ s'écrit donc $\\vec P = m g\\,\\vec u_x$, où $\\vec u_x$ est le vecteur unitaire vers le bas.\n\n**Étape 2 – Lien entre énergie potentielle et poids.** On utilise $dE_p = -\\delta W(\\vec P) = -m g\\,dx$. On intègre entre la position de référence $x_0$, où $E_p = 0$, et la position $x$ :\n$$E_p(x) = -m g\\,(x - x_0).$$\nCe signe est cohérent : quand la masse descend ($x$ augmente), son énergie potentielle de pesanteur diminue.\n\n**Étape 3 – Masse $m_1$.** La référence est $E_{p1}(x_{01}) = 0$, d'où :\n$$E_{p1} = -m_1 g\\,(x_1 - x_{01}) = m_1 g\\,(x_{01} - x_1).$$\n\n**Étape 4 – Poulie mobile de masse $m_2$.** Son centre $O_2$ est repéré par $x_2$ et la référence est $E_{p2}(x_{02}) = 0$, d'où :\n$$E_{p2} = -m_2 g\\,(x_2 - x_{02}) = m_2 g\\,(x_{02} - x_2).$$\n\n**Piège classique :** écrire $E_p = +m g x$. Cette forme n'est valable que pour un axe orienté vers le haut ; ici l'axe est orienté vers le bas, d'où le signe moins.",
+ "option": null,
+ "reponse": "E_{p1}=-m_1 g\\,(x_1-x_{01}),\\qquad E_{p2}=-m_2 g\\,(x_2-x_{02})",
+ "valeur_numerique": null,
+ "confiance": 0.93,
+ "_jetons_sortie": 699
+}

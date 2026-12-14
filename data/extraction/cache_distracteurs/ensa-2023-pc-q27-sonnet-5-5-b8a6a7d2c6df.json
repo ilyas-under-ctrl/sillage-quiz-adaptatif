@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Conversion mA en A fausse (facteur 100 d'écart)",
+   "categorie": "unite",
+   "retour": "Revois ta conversion : $5\\ \\mathrm{mA}=5\\times10^{-3}\\ \\mathrm{A}$. Refais $R=U/I_0$ en travaillant en ampères et exprime bien le résultat en ohms avant de le passer en $\\mathrm{k\\Omega}$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Intensité lue en mA utilisée comme si c'était des A, mal convertie",
+   "categorie": "unite",
+   "retour": "Ton résultat est trop petit d'un facteur $10^3$ : l'intensité lue est en mA, pas en A. Convertis $I_0$ en ampères avant de calculer $R=U/I_0$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Division par $I_0$ avec puissance de dix mal gérée",
+   "categorie": "unite",
+   "retour": "Ta valeur est dix fois trop faible : vérifie la puissance de dix de $I_0$ en ampères ($5\\ \\mathrm{mA}=5\\times10^{-3}\\ \\mathrm{A}$). Refais $R=U/I_0$ pas à pas avec cette valeur.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 467
+}

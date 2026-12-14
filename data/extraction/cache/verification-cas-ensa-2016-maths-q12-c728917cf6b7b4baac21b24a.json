@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\ni, j = symbols('i j')\nreponse = summation(summation((i+j)**2, (j, 1, 10)), (i, 1, 10))\nvaleurs = [10000, 10750, 13000, 13750]\noption = valeurs.index(reponse) if reponse in valeurs else None",
+ "remarque": "Calcul direct de la double somme avec SymPy, puis recherche de l'indice de l'option égale au résultat."
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "L'énoncé ne rappelle ni le nombre de questions ni le nombre de propositions par question. On suppose, comme dans l'épreuve ENSAM 2021, $n=30$ questions à 5 propositions (A à E) dont une seule est juste. Cette hypothèse est la seule, parmi celles testées, qui redonne l'une des valeurs proposées.\n\n1) **Modèle.** Les réponses sont indépendantes et chacune est juste avec la probabilité $p=\\frac15$. Le nombre $X$ de bonnes réponses suit donc la loi binomiale $\\mathcal B(30;\\,0{,}2)$ :\n$$P(X=k)=\\binom{30}{k}(0{,}2)^k(0{,}8)^{30-k}.$$\n\n2) **Traduction de l'événement.** Le nombre de réponses fausses vaut $30-X$. La condition « bonnes au moins égales aux fausses » s'écrit $X\\ge 30-X$, soit $X\\ge 15$.\n\n3) **Calcul des termes dominants.**\n- $P(X=15)=\\binom{30}{15}(0{,}2)^{15}(0{,}8)^{15}\\approx 155117520\\times1{,}153\\times10^{-12}\\approx1{,}79\\times10^{-4}$\n- $P(X=16)\\approx4{,}19\\times10^{-5}$\n- $P(X=17)\\approx8{,}6\\times10^{-6}$\n- $P(X=18)\\approx1{,}6\\times10^{-6}$\n- $P(X=19)\\approx2{,}5\\times10^{-7}$\n- Les termes suivants sont négligeables.\n\n4) **Somme.**\n$$P(X\\ge15)=\\sum_{k=15}^{30}P(X=k)\\approx2{,}3\\times10^{-4}.$$\n\n5) **Options écartées.** La valeur $2{,}7\\times10^{-3}$ (D) correspondrait plutôt à $20$ questions ($P\\approx2{,}6\\times10^{-3}$). Les valeurs de A et B sont beaucoup trop petites.\n\nRéponse : **C**.",
+ "option": 2,
+ "reponse": "P(X\\ge 15)\\approx 2{,}3\\times10^{-4}",
+ "valeur_numerique": 0.00023,
+ "confiance": 0.8,
+ "_jetons_sortie": 2189
+}

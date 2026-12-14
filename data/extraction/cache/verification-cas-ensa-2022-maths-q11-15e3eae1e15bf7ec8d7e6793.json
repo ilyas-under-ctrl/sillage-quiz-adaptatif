@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = Symbol('x')\nreponse = integrate((1 - x**2)/(1 + x**2), (x, 0, 1))\nreponse = simplify(reponse)\nvaleurs = [pi/2 + 1, pi/2 - 1, -1 + pi/4, -1 - pi/4]\noption = 0\nfor i in range(4):\n    if simplify(valeurs[i] - reponse) == 0:\n        option = i\n",
+ "remarque": "L'intégrale vaut π/2 - 1, ce qui correspond à l'option 1."
+}

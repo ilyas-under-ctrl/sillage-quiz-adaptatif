@@ -1,0 +1,4 @@
+{
+ "programme": "reponse = sum(1 for b in range(0, 51) if 1000 - 20*b >= 0 and (1000 - 20*b) % 10 == 0)",
+ "remarque": "Comptage des couples (a,b) tels que 10a+20b=1000, soit 51 façons."
+}

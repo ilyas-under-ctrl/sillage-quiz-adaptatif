@@ -1,0 +1,14 @@
+{
+ "options": {
+  "A": {
+   "retour": "Ton équation n'est pas homogène : $\\frac{di}{dt}$ s'exprime en $\\mathrm{A\\cdot s^{-1}}$ alors que $(r+R)\\,i$ est une tension. Reviens à la loi des mailles, puis reprends ta mise sous forme normalisée en vérifiant que tous les termes subissent la même opération."
+  },
+  "B": {
+   "retour": "Tu as multiplié par $L$ au lieu de diviser sur le terme en $i$. Pour isoler $\\frac{di}{dt}$, pense à l'opération inverse, puis contrôle par les unités : le coefficient de $i$ doit être l'inverse d'un temps."
+  },
+  "C": {
+   "retour": "Ton traitement du terme en $i$ est correct, mais la même opération doit s'appliquer à tous les termes de l'équation, second membre compris. Vérifie l'homogénéité de ton second membre avec celle de $\\frac{di}{dt}$."
+  }
+ },
+ "_jetons_sortie": 352
+}

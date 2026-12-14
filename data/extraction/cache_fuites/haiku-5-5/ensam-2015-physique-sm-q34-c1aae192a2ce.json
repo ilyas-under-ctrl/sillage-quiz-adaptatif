@@ -1,0 +1,20 @@
+{
+ "options": {
+  "0": {
+   "fuite": true,
+   "type": "option",
+   "extrait": "la loi d'Ohm lie tension et courant : aux bornes de $R$, $u_R = R\\,I$, donc une mesure de tension donne directement $I$. Relis le rôle de la voie 1."
+  },
+  "2": {
+   "fuite": true,
+   "type": "option",
+   "extrait": "Le courant est $I = C\\,du_C/dt$, une dérivée, pas une grandeur proportionnelle. La voie 2 ne donne pas $I$."
+  },
+  "3": {
+   "fuite": true,
+   "type": "option",
+   "extrait": "la voie 1 seule suffit : $u_1 = u_R = R\\,I$."
+  }
+ },
+ "_jetons_sortie": 238
+}

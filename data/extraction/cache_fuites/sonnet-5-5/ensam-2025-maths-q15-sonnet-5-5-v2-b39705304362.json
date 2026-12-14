@@ -1,0 +1,25 @@
+{
+ "options": {
+  "0": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Recalcule $\\left[-\\frac1x\\right]_1^2$ en gardant la fraction : $-\\frac12-(-1)$."
+  },
+  "1": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  },
+  "2": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "il faut relier l'intégrande à $\\frac{x^2}{1+x^4}$ par la décomposition $1=(1+x^4)-x^4$"
+  },
+  "3": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "l'intégrande vaut $\\frac1{x^2}-\\frac{x^2}{1+x^4}$, pas l'opposé"
+  }
+ },
+ "_jetons_sortie": 264
+}

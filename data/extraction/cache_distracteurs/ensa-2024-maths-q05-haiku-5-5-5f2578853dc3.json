@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Confusion entre la borne de l'inégalité et la limite ; prend $\\frac14$ comme limite",
+   "categorie": "raisonnement",
+   "retour": "Tu as confondu la valeur maximale de $x(1-x)$, qui vaut $\\frac14$, avec la limite de la suite. Passe à la limite dans $(1-u_n)u_{n+1}\\ge\\frac14$ et résous $(1-\\ell)\\ell=\\frac14$ pour trouver $\\ell$.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Sens de l'inégalité inversé lors de la division par $1-u_n$",
+   "categorie": "signe",
+   "retour": "Vérifie le sens de la monotonie : avec $(1-u_n)u_{n+1}>\\frac14\\ge(1-u_n)u_n$ et $1-u_n>0$, on obtient $u_{n+1}>u_n$. Refais la division par $1-u_n$ en regardant le signe de ce facteur.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Oubli du théorème de convergence des suites monotones bornées",
+   "categorie": "hypothese",
+   "retour": "La suite est monotone et bornée (par $1$), donc elle converge. Rappelle-toi le théorème de la limite monotone : une suite croissante majorée converge.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 483
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Sens de la phrase.** « $h$ atteint toutes les valeurs de $\\mathbb{N}$ » signifie : chaque entier naturel $n$ possède au moins un antécédent réel par $h$. Autrement dit, $\\mathbb{N} \\subset h(\\mathbb{R})$.\n\n**Étape 2 — Choix et ordre des quantificateurs.**\n- L'entier $n$ est quelconque, d'où « $\\forall n \\in \\mathbb{N}$ », placé en premier.\n- Pour cet entier, il existe au moins un réel $x$ tel que $h(x)=n$, d'où « $\\exists x \\in \\mathbb{R}$ », placé ensuite.\n\n**Étape 3 — Traduction.**\n$$\\forall n \\in \\mathbb{N},\\ \\exists x \\in \\mathbb{R},\\ h(x) = n$$\n\n**Remarque (piège classique).** L'ordre des quantificateurs est essentiel. La proposition $\\exists x \\in \\mathbb{R},\\ \\forall n \\in \\mathbb{N},\\ h(x)=n$ affirmerait qu'un même réel $x$ a pour image tous les entiers à la fois. C'est impossible, puisque $h(x)$ est une valeur unique.",
+ "option": null,
+ "reponse": "\\forall n \\in \\mathbb{N},\\ \\exists x \\in \\mathbb{R},\\ h(x) = n",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 608
+}

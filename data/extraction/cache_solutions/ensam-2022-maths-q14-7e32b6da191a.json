@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Résultat admis.** Pour tout entier $n$, on a $n^3-n=(n-1)n(n+1)$. C'est le produit de trois entiers consécutifs, donc l'un d'eux est multiple de $3$. Ainsi $3 \\mid n^3-n$, c'est-à-dire $n^3\\equiv n \\pmod 3$.\n\n**Étape 2 — Application à $a$, $b$, $c$.** On applique ce résultat à chacun des trois entiers :\n$$a^3\\equiv a,\\quad b^3\\equiv b,\\quad c^3\\equiv c \\pmod 3.$$\n\n**Étape 3 — Somme des congruences.** Les congruences de même module s'additionnent :\n$$a^3+b^3+c^3\\equiv a+b+c=S \\pmod 3.$$\nAutrement dit, $(a^3+b^3+c^3)-S=(a^3-a)+(b^3-b)+(c^3-c)$ est une somme de trois multiples de $3$, donc un multiple de $3$.\n\n**Étape 4 — Conséquence.** On obtient :\n$$3\\mid a^3+b^3+c^3 \\iff 3\\mid S.$$\n\n**Remarque.** Les propositions du QCM d'origine ne sont pas fournies dans l'énoncé, donc aucune lettre ne peut être désignée. La propriété démontrée ci-dessus est celle qui doit être retenue.",
+ "option": null,
+ "reponse": "a^3+b^3+c^3\\equiv S \\pmod 3 \\text{, donc } 3\\mid a^3+b^3+c^3 \\iff 3\\mid S",
+ "valeur_numerique": null,
+ "confiance": 0.75,
+ "_jetons_sortie": 763
+}

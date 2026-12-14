@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Confond f' ≤ a f avec f' ≥ 0 : croissance supposée",
+   "categorie": "raisonnement",
+   "retour": "L'hypothèse $f'(x)\\le a f(x)$ est une majoration de $f'$, elle ne donne aucun signe pour $f'$. Étudie plutôt la fonction $e^{-ax}f(x)$ et ses variations avant de conclure.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Déduit f' ≤ 0 de f' ≤ a f, en oubliant que f ≥ 0",
+   "categorie": "raisonnement",
+   "retour": "Tu as lu $f'\\le a f$ comme « $f'$ est négative » : or $a f(x)\\ge 0$, donc cette majoration ne donne pas le signe de $f'$. Pose $g(x)=e^{-ax}f(x)$ et utilise $f\\ge 0$ ainsi que $f(0)=0$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Oublie la condition f(0)=0 : constante non nulle choisie",
+   "categorie": "lecture_enonce",
+   "retour": "Une constante vérifie bien $f'=0\\le a f$, mais relis la donnée en $0$ : elle impose la valeur de cette constante. Une constante non nulle est-elle compatible avec $f(0)=0$ ?",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 494
+}

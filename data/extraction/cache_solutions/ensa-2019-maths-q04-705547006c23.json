@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Intégration par parties.** On pose $u=\\sqrt{4+x^2}$, donc $u'=\\dfrac{x}{\\sqrt{4+x^2}}$, et $v'=1$, donc $v=x$. On obtient :\n$$I=\\int_0^1\\sqrt{4+x^2}\\,dx=\\Big[x\\sqrt{4+x^2}\\Big]_0^1-\\int_0^1\\frac{x^2}{\\sqrt{4+x^2}}\\,dx=\\sqrt5-\\int_0^1\\frac{x^2}{\\sqrt{4+x^2}}\\,dx.$$\n\n**Étape 2 — Faire réapparaître $I$.** On écrit $x^2=(4+x^2)-4$ :\n$$\\int_0^1\\frac{x^2}{\\sqrt{4+x^2}}\\,dx=\\int_0^1\\sqrt{4+x^2}\\,dx-4\\int_0^1\\frac{dx}{\\sqrt{4+x^2}}=I-4J,$$\noù $J=\\displaystyle\\int_0^1\\frac{dx}{\\sqrt{4+x^2}}$.\n\n**Étape 3 — Calcul de $J$ avec la primitive donnée.**\n$$J=\\Big[\\ln\\left(x+\\sqrt{4+x^2}\\right)\\Big]_0^1=\\ln(1+\\sqrt5)-\\ln 2=\\ln\\frac{1+\\sqrt5}{2}.$$\n\n**Étape 4 — Résolution.** En reportant dans l'étape 1 : $I=\\sqrt5-(I-4J)$, d'où $2I=\\sqrt5+4J$, puis\n$$I=\\frac{\\sqrt5}{2}+2\\ln\\frac{1+\\sqrt5}{2}.$$\n\n**Étape 5 — Mise en forme.** Par la propriété $2\\ln a=\\ln a^2$ :\n$$2\\ln\\frac{1+\\sqrt5}{2}=\\ln\\left(\\frac{1+\\sqrt5}{2}\\right)^2=\\ln\\frac{6+2\\sqrt5}{4}=\\ln\\frac{3+\\sqrt5}{2}.$$\nDonc\n$$I=\\ln\\left(\\frac{3+\\sqrt5}{2}\\right)+\\frac{\\sqrt5}{2}\\approx 2{,}08.$$\n\n**Vérification de cohérence.** Sur $[0,1]$, on a $2\\le\\sqrt{4+x^2}\\le\\sqrt5$, donc $I$ est compris entre $2$ et $\\sqrt5\\approx 2{,}24$. Les options A, B et C donnent des valeurs inférieures à $1$ (et même négative pour C) : elles sont impossibles. L'option A correspond à l'erreur de signe classique sur le terme $\\frac{\\sqrt5}{2}$.\n\n**Réponse : D**",
+ "option": 3,
+ "reponse": "\\ln\\left(\\frac{3+\\sqrt5}{2}\\right)+\\frac{\\sqrt5}{2}",
+ "valeur_numerique": 2.0805,
+ "confiance": 0.97,
+ "_jetons_sortie": 1600
+}

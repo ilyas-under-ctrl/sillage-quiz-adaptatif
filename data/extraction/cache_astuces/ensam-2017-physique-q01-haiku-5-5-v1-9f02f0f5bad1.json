@@ -1,0 +1,50 @@
+{
+ "type_exercice": "Chute libre verticale avec vitesse initiale (montée)",
+ "astuces": [
+  {
+   "nom": "Référentiel et bilan des forces",
+   "description": "Choisir un référentiel galiléen et un axe orienté, puis ne retenir que les forces réellement appliquées (poids seul si frottements négligés).",
+   "role": "routine",
+   "etape": "Étape 1 : choix de Oz et bilan des forces"
+  },
+  {
+   "nom": "Deuxième loi de Newton en projection",
+   "description": "Appliquer la deuxième loi de Newton et la projeter sur l'axe pour obtenir l'accélération scalaire.",
+   "role": "routine",
+   "etape": "Étape 2 : accélération a_z = -g"
+  },
+  {
+   "nom": "Équations horaires par intégration",
+   "description": "Intégrer l'accélération constante en tenant compte des conditions initiales de vitesse et de position pour obtenir v(t) et z(t).",
+   "role": "routine",
+   "etape": "Étape 3 : v_z(t) et z(t)"
+  },
+  {
+   "nom": "Condition d'annulation de la vitesse au sommet",
+   "description": "Au point le plus haut d'une trajectoire verticale, la vitesse scalaire s'annule ; cette condition donne la date de l'extremum.",
+   "role": "cle",
+   "etape": "Étape 4 : durée de la montée Δt"
+  },
+  {
+   "nom": "Substitution de la date extrémale",
+   "description": "Reporter l'instant trouvé dans l'équation horaire de position pour obtenir la valeur extrémale de l'altitude.",
+   "role": "routine",
+   "etape": "Étape 5 : hauteur maximale h_m"
+  },
+  {
+   "nom": "Conservation de l'énergie mécanique",
+   "description": "En l'absence de frottements, l'énergie cinétique initiale se convertit en énergie potentielle de pesanteur ; permet de recouper un résultat cinématique.",
+   "role": "cle",
+   "etape": "Étape 6 : vérification énergétique"
+  }
+ ],
+ "prerequis": [
+  "Deuxième loi de Newton",
+  "Mouvement rectiligne uniformément varié",
+  "Chute libre",
+  "Énergie cinétique et énergie potentielle de pesanteur",
+  "Conservation de l'énergie mécanique"
+ ],
+ "piege": "Oublier le facteur 1/2 dans la hauteur maximale et écrire h_m = v_0^2/g au lieu de v_0^2/(2g).",
+ "_jetons_sortie": 821
+}

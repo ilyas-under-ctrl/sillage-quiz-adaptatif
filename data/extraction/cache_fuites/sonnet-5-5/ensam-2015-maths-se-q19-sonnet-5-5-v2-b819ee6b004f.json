@@ -1,0 +1,22 @@
+{
+ "options": {
+  "0": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "si c'est un multiple de $v_n$, ce n'est pas une différence constante",
+   "explication": "Dit que v_{n+1} est un multiple de v_n (donc géométrique), ce qui désigne B par élimination de A."
+  },
+  "2": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  },
+  "3": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Réécris $v_{n+1}$ avec $\\ln\\sqrt{x}=\\frac12\\ln x$ : tu obtiens une relation simple avec $v_n$.",
+   "explication": "Donne u_{n+1}=2√u_n et la règle du log, d'où v_{n+1}=½v_n en une étape immédiate, ce qui mène à B."
+  }
+ },
+ "_jetons_sortie": 289
+}

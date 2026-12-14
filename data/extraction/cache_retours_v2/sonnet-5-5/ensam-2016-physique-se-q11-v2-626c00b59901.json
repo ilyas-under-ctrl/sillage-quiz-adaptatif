@@ -1,0 +1,14 @@
+{
+ "options": {
+  "A": {
+   "retour": "Ton expression a l'allure de la norme de la vitesse $v$, pas d'un rayon de courbure : tu as sans doute arrêté le calcul trop tôt. Reprends la relation entre $a_n$, $v$ et $R_c$ et vérifie la puissance de $(1+t^2)$ obtenue à la fin."
+  },
+  "B": {
+   "retour": "Ce que tu proposes ressemble à l'accélération normale $a_n$, pas au rayon de courbure : tu t'es arrêté avant la dernière étape. Il reste à relier $a_n$ à $R_c$ en faisant intervenir la vitesse."
+  },
+  "D": {
+   "retour": "Tu as inversé le rapport entre $v^2$ et $a_n$ dans la relation $a_n=v^2/R_c$. Réexprime $R_c$ à partir de cette relation et vérifie le sens avec une idée physique : à accélération normale faible, la trajectoire est-elle plus ou moins courbée ?"
+  }
+ },
+ "_jetons_sortie": 355
+}

@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Oscillateur mécanique non amorti : période propre à partir de l'amplitude et de la vitesse maximale",
+ "astuces": [
+  {
+   "nom": "Amplitude depuis les conditions initiales",
+   "description": "Lâcher sans vitesse initiale depuis une position écartée fixe l'amplitude égale à cet écart, la position de lâcher étant un extremum du mouvement.",
+   "role": "routine",
+   "etape": "Étape 1 : identifier z_m à partir de l'écart initial de 5 cm"
+  },
+  {
+   "nom": "Vitesse maximale d'un oscillateur sinusoïdal",
+   "description": "Pour un mouvement sinusoïdal, la vitesse est maximale au passage par la position d'équilibre et vaut l'amplitude multipliée par la pulsation.",
+   "role": "cle",
+   "etape": "Étape 2 : exprimer v_m = z_m ω_0 en dérivant z(t)"
+  },
+  {
+   "nom": "Pulsation propre par rapport vitesse-amplitude",
+   "description": "La pulsation propre s'obtient en divisant la vitesse maximale par l'amplitude, ce qui évite de connaître la raideur et la masse.",
+   "role": "cle",
+   "etape": "Étape 3 : calculer ω_0 = 0,25 / 0,05 = 5 rad·s⁻¹"
+  },
+  {
+   "nom": "Relation pulsation-période",
+   "description": "La période propre est liée à la pulsation propre par T = 2π/ω.",
+   "role": "routine",
+   "etape": "Étape 4 : calculer T_0 = 2π/5 ≈ 1,26 s"
+  }
+ ],
+ "prerequis": [
+  "Oscillateur harmonique",
+  "Équation horaire sinusoïdale",
+  "Dérivation d'une fonction sinusoïdale",
+  "Pulsation propre et période",
+  "Vitesse maximale d'un oscillateur"
+ ],
+ "piege": "Confondre la position de lâcher (extremum, vitesse nulle) avec le passage par l'équilibre, où la vitesse est maximale, ou oublier de convertir 5 cm en 0,05 m.",
+ "_jetons_sortie": 715
+}

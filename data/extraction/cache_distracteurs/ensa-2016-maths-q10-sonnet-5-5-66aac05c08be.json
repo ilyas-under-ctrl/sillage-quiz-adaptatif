@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "A pris un seul cas particulier (x=0) comme règle générale",
+   "categorie": "raisonnement",
+   "retour": "Un exemple où le minimum s'annule ne prouve rien pour tous les $(x,y,z)$. Teste d'autres valeurs, par exemple $x=y=z=\\frac12$, et cherche une majoration valable pour tout le cube.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Inégalité inversée : minorant pris pour majorant",
+   "categorie": "signe",
+   "retour": "Tu as inversé le sens de l'inégalité. Compare $\\alpha^3$ au produit des trois quantités, puis majore chaque $t(1-t)$ sur $[0,1]$ pour voir de quel côté de $\\frac14$ se trouve $\\alpha$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "A cru que le maximum est atteint strictement sous 1/4",
+   "categorie": "hypothese",
+   "retour": "Tu as exclu le cas d'égalité : la majoration $t(1-t)\\le\\frac14$ est atteinte en $t=\\frac12$. Calcule $\\alpha$ pour $x=y=z=\\frac12$ et vérifie si l'inégalité est stricte ou large.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 459
+}

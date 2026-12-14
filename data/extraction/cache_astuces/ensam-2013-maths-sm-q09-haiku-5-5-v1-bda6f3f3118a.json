@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Cardinal d'un ensemble de parties itéré",
+ "astuces": [
+  {
+   "nom": "Cardinal de l'ensemble des parties",
+   "description": "Un ensemble fini à k éléments possède 2^k parties, car chaque élément est soit retenu soit écarté.",
+   "role": "cle",
+   "etape": "Étapes 1 et 2 : passage de {1,2} à P({1,2}) de cardinal 4"
+  },
+  {
+   "nom": "Application itérée d'une propriété",
+   "description": "Lorsqu'une opération est appliquée à un ensemble déjà obtenu par cette même opération, on réapplique la formule au résultat intermédiaire.",
+   "role": "cle",
+   "etape": "Étape 3 : appliquer 2^k à P(P({1,2})) avec k = 4"
+  },
+  {
+   "nom": "Explicitation des parties",
+   "description": "Lister concrètement les parties d'un petit ensemble permet de vérifier le cardinal obtenu par la formule.",
+   "role": "routine",
+   "etape": "Étape 2 : écriture explicite de P({1,2})"
+  }
+ ],
+ "prerequis": [
+  "Ensembles finis",
+  "Ensemble des parties",
+  "Cardinal d'un ensemble",
+  "Puissances"
+ ],
+ "piege": "S'arrêter à 4 (cardinal de P({1,2})) au lieu de réappliquer la formule, ou confondre avec 2^2 × 2^2.",
+ "_jetons_sortie": 479
+}

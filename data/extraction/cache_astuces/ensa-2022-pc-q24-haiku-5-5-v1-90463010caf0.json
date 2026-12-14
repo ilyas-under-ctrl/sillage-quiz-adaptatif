@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Équilibre d'un solide sur plan incliné relié à un ressort",
+ "astuces": [
+  {
+   "nom": "Bilan des forces et projection sur la pente",
+   "description": "Lister les forces agissant sur le solide (poids, réaction, tension) puis projeter la condition d'équilibre sur un axe parallèle au plan incliné, où la réaction n'intervient pas.",
+   "role": "cle",
+   "etape": "Étapes 1 à 3 : bilan des forces et projection sur la pente"
+  },
+  {
+   "nom": "Composante du poids sur un plan incliné",
+   "description": "La composante du poids parallèle à un plan incliné d'angle donné vaut mg sin(angle), la composante perpendiculaire mg cos(angle).",
+   "role": "routine",
+   "etape": "Étape 3 : composante du poids sur la pente"
+  },
+  {
+   "nom": "Loi de Hooke et signe de l'allongement",
+   "description": "La tension d'un ressort vaut k fois son allongement algébrique (longueur actuelle moins longueur à vide), en signalant par le signe si le ressort est allongé ou comprimé.",
+   "role": "cle",
+   "etape": "Étape 4 : tension du ressort T = k(l_e − l_0)"
+  },
+  {
+   "nom": "Vérification du signe par la physique",
+   "description": "Contrôler qu'une expression donnant un sinus positif correspond bien au sens physique de la situation (ressort tendu, solide retenu vers le haut de la pente).",
+   "role": "routine",
+   "etape": "Étape 5 et écartement de la proposition A"
+  }
+ ],
+ "prerequis": [
+  "Équilibre d'un solide",
+  "Bilan des forces",
+  "Réaction d'un support",
+  "Poids et composantes sur un plan incliné",
+  "Loi de Hooke",
+  "Trigonométrie dans le triangle rectangle"
+ ],
+ "piege": "Oublier le signe de l'allongement (écrire l_0 − l_e au lieu de l_e − l_0) ou utiliser tan α au lieu de sin α pour la projection le long de la pente.",
+ "_jetons_sortie": 690
+}

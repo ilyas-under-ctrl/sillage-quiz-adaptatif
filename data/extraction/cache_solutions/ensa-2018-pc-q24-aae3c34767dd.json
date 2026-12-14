@@ -1,0 +1,8 @@
+{
+ "solution": "**1. Bilan des forces sur AB.** Le mobile subit son poids $\\vec P$ et la réaction $\\vec R$ de la piste. La piste est lisse, donc $\\vec R$ est normale à la trajectoire et son travail est nul.\n\n**2. Dénivelé entre A et B.** A est au niveau du centre du cercle et B au point le plus bas du quart de cercle. Le dénivelé vaut donc $h = r = 1\\ \\mathrm{m}$.\n\n**3. Théorème de l'énergie cinétique entre A et B.**\n$$\\tfrac12 m v_B^2 - \\tfrac12 m v_A^2 = W(\\vec P) + W(\\vec R) = m g r + 0$$\nLa masse se simplifie :\n$$v_B^2 = v_A^2 + 2 g r$$\n\n**4. Application numérique.**\n$$v_B^2 = 2^2 + 2\\times 10\\times 1 = 24\\ \\mathrm{m^2\\cdot s^{-2}}$$\n$$v_B = \\sqrt{24} = 2\\sqrt6 \\approx 4{,}9\\ \\mathrm{m\\cdot s^{-1}}$$\n\n**5. Options écartées.** A ($\\sqrt6$) ne vérifie pas $v_B^2 = 24$. C ($3\\sqrt6$) et D ($5\\sqrt6$) donneraient $v_B^2 = 54$ et $150\\ \\mathrm{m^2\\cdot s^{-2}}$, valeurs incompatibles avec le bilan énergétique. Le frottement $f$ n'intervient que sur BC : il ne joue aucun rôle ici.\n\nRéponse : **B**",
+ "option": 1,
+ "reponse": "v_B=2\\sqrt{6}\\ \\mathrm{m\\cdot s^{-1}}",
+ "valeur_numerique": 4.899,
+ "confiance": 0.97,
+ "_jetons_sortie": 775
+}

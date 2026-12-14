@@ -1,0 +1,84 @@
+{
+ "questions": [
+  {
+   "id": "ensa-2025-pc-q34",
+   "concours": "ENSA",
+   "annee": 2025,
+   "matiere": "physique",
+   "chapitre": "P02",
+   "filiere": null,
+   "origine": "annale",
+   "source": {
+    "fichier": "ensa-2025-image-09-att9460.jpg",
+    "page": 1,
+    "question_originale": "Q34"
+   },
+   "groupe": null,
+   "contexte": null,
+   "depend_de": null,
+   "enonce": "La valeur de la nouvelle largeur $L_2$ de la tâche centrale qui sera observée est plus proche de :",
+   "type": "qcm",
+   "options": [
+    "$L_2 = 1{,}50\\ \\mathrm{cm}$",
+    "$L_2 = 2\\ \\mathrm{cm}$",
+    "$L_2 = 2{,}5\\ \\mathrm{cm}$",
+    "$L_2 = 3\\ \\mathrm{cm}$"
+   ],
+   "bonne_reponse": 1,
+   "reponse": null,
+   "reponse_numerique": null,
+   "tolerance": null,
+   "unite": null,
+   "provenance_reponse": "modele",
+   "explication": "Pour une diffraction par un fil de diamètre $a$, la largeur de la tache centrale vaut $L = \\dfrac{2\\lambda D}{a}$. Il faut l'appliquer aux nouvelles conditions de l'expérience, données sur la page précédente.",
+   "difficulte_estimee": 2,
+   "figure": null,
+   "confiance_extraction": 0.3,
+   "langue": "fr",
+   "forme": null,
+   "statut": "a_valider",
+   "annotateur": "claude:claude-opus-5-5",
+   "notes": "Question de l'exercice 6 (groupe ensa-2025-pc-ex6). `groupe` est mis à null parce que le contexte de l'exercice est sur une page absente de ce lot : on ne peut pas le recopier sans l'inventer. Le début de la question et le contexte de l'exercice 6 manquent ; seule la fin de l'énoncé et les options sont visibles. Réponse incertaine : choix arbitraire faute de données, à recalculer avec la page précédente."
+  },
+  {
+   "id": "ensa-2025-pc-q35",
+   "concours": "ENSA",
+   "annee": 2025,
+   "matiere": "physique",
+   "chapitre": "P02",
+   "filiere": null,
+   "origine": "annale",
+   "source": {
+    "fichier": "ensa-2025-image-09-att9460.jpg",
+    "page": 1,
+    "question_originale": "Q35"
+   },
+   "groupe": null,
+   "contexte": null,
+   "depend_de": null,
+   "enonce": "Quelle est la valeur du diamètre du cheveu utilisé ?\nLa valeur du diamètre du cheveu utilisé est plus proche de :",
+   "type": "qcm",
+   "options": [
+    "$a = 450\\ \\mu\\mathrm{m}$",
+    "$a = 550\\ \\mu\\mathrm{m}$",
+    "$a = 60\\ \\mu\\mathrm{m}$",
+    "$a = 70\\ \\mu\\mathrm{m}$"
+   ],
+   "bonne_reponse": 2,
+   "reponse": null,
+   "reponse_numerique": null,
+   "tolerance": null,
+   "unite": null,
+   "provenance_reponse": "modele",
+   "explication": "Le diamètre se déduit de $a = \\dfrac{2\\lambda D}{L}$, avec les données de l'exercice 6 (page précédente).",
+   "difficulte_estimee": 2,
+   "figure": null,
+   "confiance_extraction": 0.3,
+   "langue": "fr",
+   "forme": null,
+   "statut": "a_valider",
+   "annotateur": "claude:claude-opus-5-5",
+   "notes": "Question de l'exercice 6 (groupe ensa-2025-pc-ex6). `groupe` est mis à null parce que le contexte de l'exercice est sur une page absente de ce lot : on ne peut pas le recopier sans l'inventer. Les données de l'exercice 6 manquent. Réponse incertaine : choix fondé sur l'ordre de grandeur usuel d'un cheveu (60 à 70 µm), à recalculer."
+  }
+ ]
+}

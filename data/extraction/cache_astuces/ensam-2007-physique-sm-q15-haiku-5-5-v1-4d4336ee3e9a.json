@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Rayon de trajectoire d'un électron dans un champ magnétique (accélération puis déviation, bobines de Helmholtz)",
+ "astuces": [
+  {
+   "nom": "Conservation de l'énergie cinétique",
+   "description": "Le travail de la force électrique entre deux points égale la variation d'énergie cinétique, ce qui donne la vitesse acquise à partir de la tension accélératrice.",
+   "role": "routine",
+   "etape": "Relation (1) : vitesse V ne dépendant que de U"
+  },
+  {
+   "nom": "Rayon de Larmor",
+   "description": "Une particule chargée entrant perpendiculairement à un champ magnétique uniforme décrit un cercle dont le rayon vient de l'égalité entre force magnétique et force centripète.",
+   "role": "cle",
+   "etape": "Relation (2) : R = mV/(eB)"
+  },
+  {
+   "nom": "Champ proportionnel au courant",
+   "description": "Dans une bobine ou un système de bobines à géométrie fixe, le champ magnétique est proportionnel à l'intensité du courant qui la traverse.",
+   "role": "cle",
+   "etape": "Passage de B à I via B = kI"
+  },
+  {
+   "nom": "Dépendance fonctionnelle par substitution",
+   "description": "Éliminer une grandeur intermédiaire entre deux relations pour exprimer directement la grandeur cherchée en fonction des paramètres variables.",
+   "role": "routine",
+   "etape": "Combinaison de (1) et (2) pour obtenir R en fonction de I et U"
+  },
+  {
+   "nom": "Analyse de variation à grandeur fixée",
+   "description": "Identifier quelles grandeurs restent constantes et en déduire le sens de variation de la grandeur cherchée par la forme de l'expression obtenue.",
+   "role": "routine",
+   "etape": "R inversement proportionnel à I, donc diminue quand I augmente"
+  }
+ ],
+ "prerequis": [
+  "Énergie cinétique et théorème de l'énergie cinétique",
+  "Travail de la force électrique",
+  "Force de Lorentz",
+  "Mouvement circulaire uniforme",
+  "Champ magnétique créé par des bobines de Helmholtz"
+ ],
+ "piege": "Oublier que B dépend de I : on croit à tort que R reste constant ou augmente, alors qu'à U fixée le champ magnétique croît avec I et courbe davantage la trajectoire.",
+ "_jetons_sortie": 802
+}

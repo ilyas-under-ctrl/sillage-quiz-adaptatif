@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Conversion L en m³ faite avec 10^4 au lieu de 10^3",
+   "categorie": "unite",
+   "retour": "Tu as dû diviser le volume en litres par $10^4$ pour passer aux m³. Rappelle-toi que $1\\ \\mathrm{m^3} = 10^3\\ \\mathrm{L}$, et refais la conversion.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Conversion L en m³ : division par 100 au lieu de 1000",
+   "categorie": "unite",
+   "retour": "Ton volume en litres est correct, mais la conversion est fausse : il faut diviser par $10^3$ et non par $10^2$ pour obtenir des m³. Revérifie $1\\ \\mathrm{m^3} = 10^3\\ \\mathrm{L}$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Volume en litres pris pour des dm³ puis mal converti en m³",
+   "categorie": "unite",
+   "retour": "Ton volume en litres est correct (de l'ordre de $10^5\\ \\mathrm{L}$), mais tu as dû convertir en m³ en divisant par $10$ seulement. Rappelle-toi que $1\\ \\mathrm{m^3}$ vaut $1000\\ \\mathrm{L}$, donc il faut diviser par $10^3$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 488
+}

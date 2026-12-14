@@ -1,0 +1,43 @@
+{
+ "type_exercice": "Problème d'âges avec chiffres inversés (nombres à deux chiffres)",
+ "astuces": [
+  {
+   "nom": "Écriture décimale en dizaines et unités",
+   "description": "Écrire un nombre à deux chiffres sous la forme 10a+b pour traduire en équation les chiffres d'un âge et leur inversion.",
+   "role": "cle",
+   "etape": "Étape 1 : mise en équation de l'âge de Youssef et de celui de ses parents"
+  },
+  {
+   "nom": "Mise en équation à partir des relations temporelles",
+   "description": "Exprimer chaque âge à une date donnée (passée, présente, future) en ajoutant ou retranchant le nombre d'années écoulées.",
+   "role": "routine",
+   "etape": "Étape 2 : calcul des âges actuels des parents"
+  },
+  {
+   "nom": "Traitement des retenues dans les chiffres",
+   "description": "Distinguer les cas où le chiffre des unités ne subit pas de retenue lors d'un ajout de 2 et ceux où il y en a une, puis examiner chaque cas.",
+   "role": "cle",
+   "etape": "Étapes 3 et 4 : étude des cas b ≤ 7 et b ≥ 8"
+  },
+  {
+   "nom": "Argument de parité",
+   "description": "Utiliser la parité d'un membre d'une équation pour écarter une solution impossible.",
+   "role": "routine",
+   "etape": "Étape 4 : élimination du cas avec retenue"
+  },
+  {
+   "nom": "Vérification par substitution",
+   "description": "Reporter la solution trouvée dans toutes les conditions de l'énoncé pour valider le résultat.",
+   "role": "routine",
+   "etape": "Vérification finale"
+  }
+ ],
+ "prerequis": [
+  "Équations du premier degré",
+  "Écriture décimale d'un entier",
+  "Raisonnement par disjonction de cas",
+  "Parité des entiers"
+ ],
+ "piege": "Oublier que le chiffre des unités peut changer par retenue lorsqu'on ajoute 2 à l'âge de Youssef, et ne traiter que le cas sans retenue.",
+ "_jetons_sortie": 699
+}

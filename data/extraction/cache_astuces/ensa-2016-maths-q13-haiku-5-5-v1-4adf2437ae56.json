@@ -1,0 +1,34 @@
+{
+ "type_exercice": "Dérivabilité et continuité : implication dérivable ⇒ continue et contraposée",
+ "astuces": [
+  {
+   "nom": "Dérivable implique continue",
+   "description": "Si une fonction est dérivable en un point, elle y est continue, car l'écriture f(x)-f(a)=taux d'accroissement multiplié par (x-a) tend vers 0.",
+   "role": "cle",
+   "etape": "Étape 1 : justification du lien entre dérivabilité et continuité"
+  },
+  {
+   "nom": "Contraposée de l'implication",
+   "description": "Pour passer d'une implication à son contraposé : si la conclusion est fausse, l'hypothèse l'est aussi ; on en déduit la non-dérivabilité à partir de la discontinuité.",
+   "role": "cle",
+   "etape": "Étape 2 : déduction par contraposée"
+  },
+  {
+   "nom": "Contre-exemple par fonction usuelle",
+   "description": "Pour réfuter une proposition universelle, exhiber une fonction usuelle qui la contredit (partie entière, fonction signe, etc.).",
+   "role": "routine",
+   "etape": "Étape 3 : élimination de D par la partie entière"
+  }
+ ],
+ "prerequis": [
+  "continuité en un point",
+  "dérivabilité en un point",
+  "taux d'accroissement",
+  "limite",
+  "raisonnement par contraposée",
+  "fonctions constantes et périodiques",
+  "fonction partie entière"
+ ],
+ "piege": "Confondre « discontinue » et « non dérivable » avec des notions symétriques, ou croire qu'une fonction non dérivable est forcément discontinue : la réciproque du lien est fausse (par exemple |x| est continue mais non dérivable en 0).",
+ "_jetons_sortie": 570
+}

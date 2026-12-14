@@ -1,0 +1,11 @@
+{
+ "options": {
+  "0": {
+   "erreur": "quantificateurs permutés : « pour tous y, z, il existe x » confondu avec l'énoncé",
+   "categorie": "raisonnement",
+   "retour": "Tu as inversé l'ordre des quantificateurs : dans l'énoncé, $x$ est choisi avant $y$ et $z$, donc un seul $x$ doit marcher pour tous les couples. Reprends l'ordre $\\exists x,\\ \\forall y,\\ \\forall z$ et cherche si un $x$ fixe peut convenir pour tout $z$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 211
+}

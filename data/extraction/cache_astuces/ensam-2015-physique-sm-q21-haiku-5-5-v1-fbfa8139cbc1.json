@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Orientation du vecteur vitesse à partir des coordonnées paramétriques",
+ "astuces": [
+  {
+   "nom": "Dérivation des coordonnées",
+   "description": "Obtenir les composantes du vecteur vitesse en dérivant chaque coordonnée par rapport au temps.",
+   "role": "routine",
+   "etape": "Calcul de v_x = dx/dt et v_y = dy/dt"
+  },
+  {
+   "nom": "Évaluation à un instant donné",
+   "description": "Remplacer le temps par la valeur demandée dans les composantes de la vitesse pour obtenir le vecteur numérique.",
+   "role": "routine",
+   "etape": "Calcul de v_x et v_y à t = 2 s"
+  },
+  {
+   "nom": "Localisation par quadrant",
+   "description": "Déterminer le quadrant du vecteur à partir du signe de ses composantes afin de fixer l'intervalle de l'angle.",
+   "role": "cle",
+   "etape": "Repérage du vecteur (-4 ; 9) dans le deuxième quadrant"
+  },
+  {
+   "nom": "Correction de l'arctangente selon le quadrant",
+   "description": "Pour retrouver l'angle polaire à partir de la tangente, ajouter ou retrancher π selon le quadrant, car arctan donne une valeur dans ]-π/2 ; π/2[.",
+   "role": "cle",
+   "etape": "Passage de tan θ = -9/4 à θ = π - arctan(9/4)"
+  },
+  {
+   "nom": "Identité arctan(a) + arctan(1/a)",
+   "description": "Utiliser la relation entre l'arctangente d'un réel strictement positif et celle de son inverse pour exprimer l'angle sous une forme comparable aux propositions.",
+   "role": "routine",
+   "etape": "Réécriture de arctan(9/4) en π/2 - arctan(4/9)"
+  }
+ ],
+ "prerequis": [
+  "Dérivée d'une fonction polynomiale",
+  "Composantes d'un vecteur dans le plan",
+  "Vitesse d'un point en coordonnées cartésiennes",
+  "Fonction arctangente et ses valeurs",
+  "Angle polaire d'un vecteur et quadrants",
+  "Identité arctan(a) + arctan(1/a) = π/2"
+ ],
+ "piege": "Appliquer directement arctan(v_y/v_x) sans tenir compte du signe de v_x, ce qui conduit à un angle erroné (option D ou C).",
+ "_jetons_sortie": 817
+}

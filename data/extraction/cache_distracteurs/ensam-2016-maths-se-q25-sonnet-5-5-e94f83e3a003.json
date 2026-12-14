@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Valeurs prises au hasard, sans identifier les fonctions des flèches",
+   "categorie": "raisonnement",
+   "retour": "Ces valeurs ne découlent d'aucune règle cohérente. Commence par trouver la fonction de chaque type de flèche avec des couples connus (ex. $6 \\to 2$ et $11 \\to 7$), puis refais les calculs pas à pas.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Haut : 17 trouvé avec +4 au lieu de +3 pour la flèche droite",
+   "categorie": "calcul",
+   "retour": "Pour 17, tu as probablement utilisé « $+4$ » (comme la flèche du bas) au lieu de « $+3$ ». Vérifie avec $8 \\to 11$ et $4 \\to 7$ : la flèche vers la droite ajoute $3$, et $17+3 \\neq 21$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Réponse « aucune » choisie sans avoir trouvé les fonctions des flèches",
+   "categorie": "raisonnement",
+   "retour": "Avant de conclure qu'aucune proposition ne convient, détermine chaque fonction avec des exemples de l'énoncé, puis calcule les deux valeurs manquantes et compare-les aux propositions.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 462
+}

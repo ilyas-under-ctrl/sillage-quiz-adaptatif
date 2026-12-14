@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = Symbol('x')\n# |cos| <= 1, donc la limite vaut 0 par encadrement ; on vérifie avec l'encadrement\nl1 = limit(-1/x, x, oo)\nl2 = limit(1/x, x, oo)\nreponse = l1 if l1 == l2 else None\noption = 0 if reponse == 0 else 3",
+ "remarque": "Par encadrement -1/x <= cos(...)/x <= 1/x, la limite est 0 (option 0)."
+}

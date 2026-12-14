@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nn=Symbol('n')\nformule=lambda k: binomial(20,k)*Rational(1,4)**k*Rational(3,4)**(20-k)\nopts=[lambda k: binomial(20,k)*3**k/Integer(4)**20,\n lambda k: binomial(20,k)*3**(20-k)/Integer(4)**20,\n lambda k: binomial(20,3)*3**(20-k)/Integer(20)**4,\n lambda k: binomial(20,3)*3**k/Integer(80)]\nok=[all(o(k)==formule(k) for k in range(0,21)) for o in opts]\noption=ok.index(True)\nreponse=binomial(20,n)*3**(20-n)/Integer(4)**20",
+ "remarque": "Loi binomiale B(20,1/4) : P(A_n)=C(20,n)3^(20-n)/4^20, option 1."
+}

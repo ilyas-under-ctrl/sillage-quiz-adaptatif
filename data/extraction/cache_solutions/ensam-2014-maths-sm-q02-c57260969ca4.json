@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Substitution.** La seconde équation donne $\\cos y=\\sqrt2-\\sin x$. On remplace dans la première :\n$$\\sqrt2\\cos x-\\cos x(\\sqrt2-\\sin x)=\\tfrac12 \\iff \\cos x\\sin x=\\tfrac12 \\iff \\sin 2x=1.$$\n\n**Étape 2 – Valeurs de $x$.** On a $\\sin 2x=1 \\iff 2x=\\frac{\\pi}{2}+2k\\pi$, soit $x=\\frac{\\pi}{4}+k\\pi$. Dans $[0,2\\pi]$, cela donne $x=\\frac{\\pi}{4}$ ou $x=\\frac{5\\pi}{4}$.\n\n**Étape 3 – Cas $x=\\frac{5\\pi}{4}$.** On a $\\sin x=-\\frac{\\sqrt2}{2}$, donc $\\cos y=\\sqrt2+\\frac{\\sqrt2}{2}=\\frac{3\\sqrt2}{2}$. Or $\\frac{3\\sqrt2}{2}>1$, ce cas est donc impossible.\n\n**Étape 4 – Cas $x=\\frac{\\pi}{4}$.** On a $\\sin x=\\frac{\\sqrt2}{2}$, donc $\\cos y=\\frac{\\sqrt2}{2}$. Dans $[0,2\\pi]$, cela donne $y=\\frac{\\pi}{4}$ ou $y=\\frac{7\\pi}{4}$.\n\n**Étape 5 – Vérification.** Pour $x=\\frac{\\pi}{4}$ et $\\cos y=\\frac{\\sqrt2}{2}$ :\n- première équation : $\\sqrt2\\cdot\\frac{\\sqrt2}{2}-\\frac{\\sqrt2}{2}\\cdot\\frac{\\sqrt2}{2}=1-\\frac12=\\frac12$ ✓ ;\n- seconde équation : $\\frac{\\sqrt2}{2}+\\frac{\\sqrt2}{2}=\\sqrt2$ ✓.\n\nConclusion :\n$$S=\\left\\{\\left(\\tfrac{\\pi}{4},\\tfrac{\\pi}{4}\\right),\\left(\\tfrac{\\pi}{4},\\tfrac{7\\pi}{4}\\right)\\right\\}.$$\n\nPiège à éviter : oublier de vérifier que $|\\cos y|\\le 1$, ce qui ajouterait à tort des solutions avec $x=\\frac{5\\pi}{4}$.",
+ "option": null,
+ "reponse": "S=\\left\\{\\left(\\frac{\\pi}{4},\\frac{\\pi}{4}\\right),\\left(\\frac{\\pi}{4},\\frac{7\\pi}{4}\\right)\\right\\}",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 1346
+}

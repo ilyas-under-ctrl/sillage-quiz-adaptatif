@@ -1,0 +1,29 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Domaine restreint à R+ sans justification, par réflexe",
+   "categorie": "hypothese",
+   "retour": "Tu as cru qu'il fallait $x\\geq 0$ pour que la racine ou le logarithme existe. Or $\\sqrt{1+x^2}$ est défini pour tout réel, et il faut comparer $\\sqrt{1+x^2}$ à $|x|$ pour étudier le signe de $x+\\sqrt{1+x^2}$ quand $x<0$.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Point d'inflexion supposé en 1/2 sans étudier f''",
+   "categorie": "raisonnement",
+   "retour": "Tu as retenu une abscisse sans calculer la dérivée seconde. Calcule $f'(x)=\\frac{1}{\\sqrt{1+x^2}}$ puis $f''(x)$ et cherche où elle s'annule en changeant de signe.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Parité confondue : f(-x) simplifié sans conjugué, conclu paire",
+   "categorie": "notion",
+   "retour": "Tu as probablement remplacé $x$ par $-x$ sans voir que $\\sqrt{1+x^2}-x$ est l'inverse de $x+\\sqrt{1+x^2}$. Multiplie par la quantité conjuguée et compare $f(-x)$ à $f(x)$ et à $-f(x)$.",
+   "plausible": true
+  },
+  "4": {
+   "erreur": "Aucune erreur typique ne mène à « Autre réponse »",
+   "categorie": "autre",
+   "retour": "Cette option n'est atteinte par aucune erreur courante : reprends l'étude pas à pas (domaine, parité, dérivées) en testant chaque proposition.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 635
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Réécriture.** On a $f(x)\\le x \\iff \\dfrac{x+1}{\\sqrt{x^2+1}}-1\\le x \\iff \\dfrac{x+1}{\\sqrt{x^2+1}}\\le x+1$.\nOn pose $u=\\dfrac{1}{\\sqrt{x^2+1}}>0$. L'inéquation devient $(x+1)\\,u\\le x+1$, c'est-à-dire $(x+1)(u-1)\\le 0$.\n\n**Étape 2 — Signe de $u-1$.** Pour tout réel $x$, $x^2+1\\ge 1$, donc $\\sqrt{x^2+1}\\ge 1$, donc $u\\le 1$. Ainsi $u-1\\le 0$, avec égalité si et seulement si $x=0$.\n\n**Étape 3 — Cas $x>-1$.** On a $x+1>0$ et $u-1\\le 0$, donc $(x+1)(u-1)\\le 0$. L'inéquation est toujours vérifiée.\n\n**Étape 4 — Cas $x=-1$.** On a $f(-1)=0-1=-1\\le -1$. L'inéquation est vérifiée.\n\n**Étape 5 — Cas $x<-1$.** On a $x+1<0$. Il faudrait $u-1\\ge 0$, donc $u=1$, ce qui impose $x=0$. C'est incompatible avec $x<-1$ : aucune solution.\n\n**Conclusion.** $S=[-1,+\\infty[$.",
+ "option": null,
+ "reponse": "S=[-1,+\\infty[",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 778
+}

@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "ln 4 pris égal à ln 2 : facteur 2 oublié partout",
+   "categorie": "calcul",
+   "retour": "Tu as perdu le facteur $2$ : en $\\sqrt3$, $\\ln(x^2+1)=\\ln 4$, qui vaut $2\\ln 2$, et le crochet comme l'intégrale restante en sont affectés. Reprends l'évaluation du crochet puis le calcul de $\\frac{2}{3}\\int\\frac{x^4}{x^2+1}dx$ en gardant ce facteur.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Signe + au lieu de − devant l'intégrale, et ln 4 mal réduit",
+   "categorie": "signe",
+   "retour": "Dans l'intégration par parties, le deuxième terme est précédé du signe $-$ : $\\int uv' = [uv]-\\int u'v$. Vérifie aussi la valeur de $\\ln 4$ en fonction de $\\ln 2$ dans le crochet.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Intégrale de x⁴/(x²+1) oubliée ou crochet ln 4 mal réduit",
+   "categorie": "raisonnement",
+   "retour": "Tu t'es arrêté au terme entre crochets, ou tu as annulé trop vite l'intégrale restante. Après l'intégration par parties, il reste $-\\frac23\\int_0^{\\sqrt3}\\frac{x^4}{x^2+1}dx$ à calculer : décompose la fraction pour voir qu'elle ne s'annule pas.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 578
+}

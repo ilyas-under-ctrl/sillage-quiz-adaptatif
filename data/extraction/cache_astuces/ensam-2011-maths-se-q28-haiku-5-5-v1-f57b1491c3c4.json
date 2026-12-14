@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Limite en +∞ d'un quotient avec racine cubique, par factorisation du terme dominant",
+ "astuces": [
+  {
+   "nom": "Factorisation par le terme dominant",
+   "description": "Mettre en facteur la plus haute puissance de x à l'intérieur d'une expression pour faire apparaître un terme tendant vers 1 ou vers 0 à l'infini.",
+   "role": "cle",
+   "etape": "Étape 1 : écrire x³ + 3x = x³(1 + 3/x²) sous la racine cubique."
+  },
+  {
+   "nom": "Sortie de racine cubique d'un cube",
+   "description": "Utiliser que la racine cubique de a³ vaut a pour tout réel a, ce qui permet de sortir un facteur puissance parfaite de la racine.",
+   "role": "routine",
+   "etape": "Étape 1 : sortir x de la racine cubique car ∛(x³) = x."
+  },
+  {
+   "nom": "Simplification par le terme dominant",
+   "description": "Diviser numérateur et dénominateur par la puissance dominante de x pour faire disparaître la forme indéterminée et faire apparaître des termes de la forme 1/x ou 1/x² qui tendent vers 0.",
+   "role": "cle",
+   "etape": "Étape 3 : simplifier le quotient par x pour x > 0."
+  },
+  {
+   "nom": "Continuité de la fonction racine",
+   "description": "Une fonction racine (carrée ou cubique) est continue en tout point de son domaine, donc la limite de la racine est la racine de la limite.",
+   "role": "routine",
+   "etape": "Étape 4 : passer à la limite sous la racine cubique, qui tend vers 1."
+  }
+ ],
+ "prerequis": [
+  "Limites en l'infini",
+  "Factorisation de polynômes",
+  "Racine n-ième et ses propriétés",
+  "Continuité des fonctions usuelles",
+  "Opérations sur les limites",
+  "Forme indéterminée"
+ ],
+ "piege": "Écrire ∛(x³+3x) = x∛(...) sans précaution : c'est valable pour x > 0 seulement, donc il faut bien se placer au voisinage de +∞ où x est positif.",
+ "_jetons_sortie": 723
+}

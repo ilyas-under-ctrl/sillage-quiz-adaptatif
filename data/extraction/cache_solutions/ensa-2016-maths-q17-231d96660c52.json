@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Regrouper les facteurs.** On associe les facteurs de sorte que les deux produits aient les mêmes termes en $x^2$ et en $x$ :\n$$(x-7)(x+6)=x^2-x-42,\\qquad (x-5)(x+4)=x^2-x-20.$$\n\n**Étape 2 — Changer de variable.** On pose $y=x^2-x$. L'équation devient :\n$$(y-42)(y-20)=608 \\iff y^2-62y+840-608=0 \\iff y^2-62y+232=0.$$\n\n**Étape 3 — Résoudre en $y$.** Le discriminant réduit vaut $\\Delta'=31^2-232=961-232=729=27^2$. Donc $y=31\\pm27$, soit $y=58$ ou $y=4$.\n\n**Étape 4 — Revenir à $x$.** On obtient deux équations du second degré :\n- $x^2-x-58=0$, de discriminant $1+232=233>0$ : deux racines réelles, de produit $-58$ ;\n- $x^2-x-4=0$, de discriminant $1+16=17>0$ : deux racines réelles, de produit $-4$.\n\nLes quatre racines sont donc bien réelles.\n\n**Étape 5 — Calculer le produit.** D'après les relations de Viète appliquées à chaque équation :\n$$\\prod_{i=1}^{4} r_i=(-58)\\times(-4)=232.$$\nOn retrouve ce résultat directement : le polynôme développé est unitaire, de degré pair, et son terme constant vaut $232$.\n\n**Piège classique.** La réponse B ($608$) confond le second membre avec le terme constant du polynôme. La réponse D ($840$) oublie de retrancher $608$ au produit $42\\times20$.\n\n**Réponse : C**",
+ "option": 2,
+ "reponse": "232",
+ "valeur_numerique": 232,
+ "confiance": 0.98,
+ "_jetons_sortie": 935
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**1. Expression du champ.** D'après le théorème de Gauss (ou la loi de Newton), le champ créé par une planète à symétrie sphérique de masse $M$ et de rayon $R$, à l'altitude $z$, vaut :\n$$G(z)=\\frac{\\mathcal{G}M}{(R+z)^2}$$\n\n**2. Rapport des deux mesures.** La masse $M$ s'élimine :\n$$\\frac{G_1}{G_2}=\\left(\\frac{R+z_2}{R+z_1}\\right)^2 \\;\\Rightarrow\\; k=\\sqrt{\\frac{G_1}{G_2}}=\\frac{R+z_2}{R+z_1}$$\n\n**3. Isoler $R$.** On a $R+z_2=k(R+z_1)$, donc $R(k-1)=z_2-k\\,z_1$. En écrivant $z_2-k z_1=(z_2-z_1)-(k-1)z_1$, on obtient :\n$$R=\\frac{z_2-z_1}{\\sqrt{\\frac{G_1}{G_2}}-1}-z_1$$\nC'est la proposition C.\n\n**4. Remarque sur D.** En échangeant les rôles des indices 1 et 2, le même calcul donne $R=\\dfrac{z_1-z_2}{\\sqrt{G_2/G_1}-1}-z_2$. C'est exactement la proposition D, qui est donc aussi correcte : C et D sont deux écritures équivalentes du même résultat. L'énoncé est ambigu sur ce point ; on retient C, la forme directe.\n\n**5. Options à écarter.** A et B oublient la racine carrée : le champ varie en $1/(R+z)^2$ et non en $1/(R+z)$.\n\nRéponse : **C** (D est équivalente).",
+ "option": 2,
+ "reponse": "R=\\frac{z_2-z_1}{\\sqrt{\\frac{G_1}{G_2}}-1}-z_1",
+ "valeur_numerique": null,
+ "confiance": 0.6,
+ "_jetons_sortie": 1087
+}

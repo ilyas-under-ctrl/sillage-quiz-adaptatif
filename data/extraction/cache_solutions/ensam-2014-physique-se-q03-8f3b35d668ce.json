@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Vecteurs polaires dans la base fixe.** L'angle $\\theta=(\\vec i,\\vec e_r)$ est orienté dans le sens trigonométrique. On a donc :\n$$\\vec e_r=\\cos\\theta\\,\\vec i+\\sin\\theta\\,\\vec j$$\nOn obtient $\\vec e_\\theta$ par rotation de $+\\pi/2$ de $\\vec e_r$ :\n$$\\vec e_\\theta=-\\sin\\theta\\,\\vec i+\\cos\\theta\\,\\vec j$$\n\n**Étape 2 – Projection de $\\vec j$.** La base polaire est orthonormée, donc $\\vec j=(\\vec j\\cdot\\vec e_r)\\,\\vec e_r+(\\vec j\\cdot\\vec e_\\theta)\\,\\vec e_\\theta$. Les produits scalaires se lisent sur les expressions de l'étape 1 :\n$$\\vec j\\cdot\\vec e_r=\\sin\\theta,\\qquad \\vec j\\cdot\\vec e_\\theta=\\cos\\theta$$\n\n**Étape 3 – Résultat.**\n$$\\vec j=\\sin\\theta\\,\\vec e_r+\\cos\\theta\\,\\vec e_\\theta$$\n\n**Vérification.** Pour $\\theta=-\\pi/2$ (masse en position verticale basse, équilibre), on trouve $\\vec j=-\\vec e_r$. C'est cohérent, car $\\vec e_r$ pointe alors vers le bas.\n\n**Piège à éviter.** Sur la figure, M est sous l'horizontale, donc $\\theta<0$. Il ne faut pas changer les signes dans la formule pour autant : le signe est porté par $\\theta$ lui-même.",
+ "option": null,
+ "reponse": "\\vec j=\\sin\\theta\\,\\vec e_r+\\cos\\theta\\,\\vec e_\\theta",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 868
+}

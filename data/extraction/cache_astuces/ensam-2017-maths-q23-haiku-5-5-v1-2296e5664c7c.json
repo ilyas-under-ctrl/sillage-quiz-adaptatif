@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Équation diophantienne x²−y²=p (factorisation et nombre premier)",
+ "astuces": [
+  {
+   "nom": "Factorisation par identité remarquable",
+   "description": "Réécrire une différence de deux carrés sous forme de produit de deux facteurs pour exploiter une égalité entre produit et entier donné.",
+   "role": "cle",
+   "etape": "Étape 1 : écriture (x−y)(x+y)=p"
+  },
+  {
+   "nom": "Contrainte de signe sur les facteurs",
+   "description": "Utiliser la positivité des inconnues et du second membre pour déduire le signe de chaque facteur et leur ordre de grandeur.",
+   "role": "routine",
+   "etape": "Étape 2 : x−y>0 et x+y>0, avec x−y ≤ x+y"
+  },
+  {
+   "nom": "Exploitation de la primalité",
+   "description": "Un nombre premier n'a que 1 et lui-même comme diviseurs positifs, ce qui impose les valeurs possibles des facteurs d'un produit égal à ce nombre.",
+   "role": "cle",
+   "etape": "Étape 3 : x−y=1 et x+y=p"
+  },
+  {
+   "nom": "Résolution d'un système linéaire 2×2",
+   "description": "Additionner et soustraire deux équations linéaires pour isoler les deux inconnues.",
+   "role": "routine",
+   "etape": "Étape 4 : calcul de x et y"
+  },
+  {
+   "nom": "Vérification de la solution",
+   "description": "Réinjecter les valeurs trouvées dans l'équation initiale pour valider la résolution.",
+   "role": "routine",
+   "etape": "Étape 5 : vérification algébrique"
+  }
+ ],
+ "prerequis": [
+  "Identités remarquables",
+  "Nombres premiers et diviseurs",
+  "Divisibilité dans N et Z",
+  "Systèmes linéaires 2×2",
+  "Parité des entiers"
+ ],
+ "piege": "Oublier de vérifier que x−y et x+y sont positifs et que la factorisation tient compte de l'ordre (x−y ≤ x+y), ou admettre à tort la paire (−1,−p) qui n'est pas dans N².",
+ "_jetons_sortie": 719
+}

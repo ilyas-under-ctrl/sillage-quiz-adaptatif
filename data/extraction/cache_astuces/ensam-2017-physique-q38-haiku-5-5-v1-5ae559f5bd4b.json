@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Période propre d'un circuit LC (oscillations libres)",
+ "astuces": [
+  {
+   "nom": "Loi des mailles en régime libre",
+   "description": "Écrire que la somme des tensions aux bornes des dipôles en série d'un circuit fermé est nulle, en exprimant chaque tension par la relation caractéristique du dipôle (condensateur, bobine).",
+   "role": "routine",
+   "etape": "Étape 1 : écriture de u_C + L di/dt = 0"
+  },
+  {
+   "nom": "Relation intensité-tension du condensateur",
+   "description": "Exprimer l'intensité traversant un condensateur comme la dérivée temporelle de sa charge, soit i = C du/dt, pour la reporter dans une équation de mailles.",
+   "role": "routine",
+   "etape": "Étape 1 : passage de i à u_C via i = C2 du_C/dt"
+  },
+  {
+   "nom": "Équation différentielle d'ordre 2 sans terme source",
+   "description": "Combiner les relations pour obtenir une équation différentielle linéaire du second ordre de la forme y'' + ω0² y = 0, dont l'identification donne la pulsation propre.",
+   "role": "cle",
+   "etape": "Étape 2 : obtention de d²u_C/dt² + u_C/(LC2) = 0"
+  },
+  {
+   "nom": "Identification de la pulsation propre",
+   "description": "Identifier le coefficient de la fonction sinusoïdale solution d'une équation d'oscillateur harmonique, puis relier la pulsation à la période par T = 2π/ω.",
+   "role": "cle",
+   "etape": "Étape 3 : (2π/T0)² = 1/(LC2), donc T0 = 2π√(LC2)"
+  },
+  {
+   "nom": "Vérification dimensionnelle",
+   "description": "Contrôler l'homogénéité d'une formule en vérifiant que son membre de droite a la dimension attendue, ici une durée, en utilisant les unités de L et C.",
+   "role": "routine",
+   "etape": "Étape 4 : [LC] = s², donc √(LC) est une durée"
+  }
+ ],
+ "prerequis": [
+  "Loi des mailles",
+  "Relation intensité-charge du condensateur",
+  "Auto-induction et tension aux bornes d'une bobine",
+  "Équation différentielle de l'oscillateur harmonique",
+  "Période et pulsation",
+  "Analyse dimensionnelle"
+ ],
+ "piege": "Confondre la pulsation propre ω0 = 1/√(LC) avec la période, ou oublier le facteur 2π lors du passage de la pulsation à la période (choisir B ou D par erreur de placement du 2π).",
+ "_jetons_sortie": 883
+}

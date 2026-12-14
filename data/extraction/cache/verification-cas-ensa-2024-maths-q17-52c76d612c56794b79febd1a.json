@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nA = Point(2, 6)\nB = Point(3, 1)\nC = Point(4, 7)\nd = Line(B, C).distance(A)\nreponse = simplify(d)\nopts = [35/sqrt(37), 6/sqrt(37), 11/sqrt(37), 1/sqrt(37)]\noption = 0\nfor i in range(4):\n    if simplify(opts[i] - reponse) == 0:\n        option = i\n",
+ "remarque": "Distance de A à (BC) = 11/sqrt(37), option 2."
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Force à l'altitude $z$.** Le corps est à la distance $d=R+z$ du centre de la Terre, donc $F=\\dfrac{GMm}{(R+z)^2}$.\n\n**Étape 2 – Introduire $g_0$.** Au sol ($z=0$), le poids est égal à la force d'attraction : $mg_0=\\dfrac{GMm}{R^2}$. On en déduit $GM=g_0R^2$, et donc\n$$F=\\dfrac{m\\,g_0R^2}{(R+z)^2}.$$\n\n**Étape 3 – Intégrer.** On part de $dE_{pp}=F\\,dz$ et on intègre de $0$ à $z$, avec la référence $E_{pp}(0)=0$. Une primitive de $\\dfrac{1}{(R+z')^2}$ est $-\\dfrac{1}{R+z'}$, d'où\n$$E_{pp}(z)=\\int_0^z \\dfrac{m g_0R^2}{(R+z')^2}\\,dz'=m g_0R^2\\left[-\\dfrac{1}{R+z'}\\right]_0^z=m g_0R^2\\left(\\dfrac1R-\\dfrac1{R+z}\\right).$$\n\n**Étape 4 – Simplifier.** On réduit au même dénominateur : $\\dfrac1R-\\dfrac1{R+z}=\\dfrac{z}{R(R+z)}$. On obtient\n$$E_{pp}(z)=\\dfrac{m\\,g_0\\,R\\,z}{R+z}.$$\n\n**Vérification.** Pour $z\\ll R$, $\\dfrac{R}{R+z}\\approx 1$, donc $E_{pp}\\approx m g_0 z$. On retrouve l'expression habituelle dans un champ de pesanteur uniforme.",
+ "option": null,
+ "reponse": "E_{pp}(z)=\\dfrac{m\\,g_0\\,R\\,z}{R+z}",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 831
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Traduire $p$.** « Mohammed ne voyage jamais sans bagages » signifie : chaque fois que Mohammed voyage, il a des bagages. On peut l'écrire $\\forall$ voyage $v$, $B(v)$, où $B(v)$ signifie « il a des bagages lors du voyage $v$ ».\n\n**Étape 2 — Comparer avec $q$.** « Mohammed voyage toujours avec des bagages » s'écrit aussi $\\forall v,\\ B(v)$. Donc $q$ est **équivalente** à $p$ : elle n'en est pas la négation.\n\n**Étape 3 — Écrire la vraie négation.** La négation d'un énoncé universel est un énoncé existentiel : $\\neg(\\forall v,\\ B(v)) \\iff \\exists v,\\ \\neg B(v)$. Autrement dit : « Il arrive au moins une fois que Mohammed voyage sans bagages ».\n\n**Conclusion :** la proposition « $q$ est la négation de $p$ » est fausse. Réponse **B**.\n\nPiège classique : la double négation « ne… jamais sans » se lit « toujours avec ». Elle ne change pas le sens de $p$ et ne produit donc pas sa négation.",
+ "option": 1,
+ "reponse": "\\text{Faux}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 573
+}

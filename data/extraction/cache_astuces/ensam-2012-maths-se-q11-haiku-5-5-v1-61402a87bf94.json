@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Différence symétrique d'ensembles avec un ensemble et son complémentaire",
+ "astuces": [
+  {
+   "nom": "Réécriture de la définition ensembliste",
+   "description": "Traduire la différence symétrique A Δ B en (A ∪ B) \\ (A ∩ B) pour pouvoir appliquer les règles usuelles sur l'union, l'intersection et le complémentaire.",
+   "role": "cle",
+   "etape": "Étape 1, réécriture de A Δ B"
+  },
+  {
+   "nom": "Simplification avec un sur-ensemble",
+   "description": "Si A est inclus dans un ensemble de référence E, alors A ∪ E = E et A ∩ E = A, ce qui simplifie directement l'expression.",
+   "role": "routine",
+   "etape": "Étape 2, calcul de A Δ E"
+  },
+  {
+   "nom": "Lois du complémentaire",
+   "description": "Pour un sous-ensemble A d'un ensemble E, A ∪ C_E(A) = E et A ∩ C_E(A) = ∅ (ensemble vide).",
+   "role": "cle",
+   "etape": "Étape 3, calcul de A Δ C_E(A)"
+  },
+  {
+   "nom": "Différence avec l'ensemble vide",
+   "description": "Retrancher l'ensemble vide à un ensemble ne le modifie pas : X \\ ∅ = X.",
+   "role": "routine",
+   "etape": "Étape 3, conclusion A Δ C_E(A) = E"
+  }
+ ],
+ "prerequis": [
+  "Opérations sur les ensembles (union, intersection)",
+  "Complémentaire d'un ensemble",
+  "Différence de deux ensembles",
+  "Ensemble vide"
+ ],
+ "piege": "Confondre A Δ E avec A ∪ E ou oublier que A ∩ E = A ; une fois réécrite la définition, il suffit de bien distinguer les cas où A ∩ B vaut A, B ou ∅.",
+ "_jetons_sortie": 648
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Repérer la forme $\\frac{u'}{u}$.** On pose $u(x)=\\cos(x)+\\sin(x)$. Alors $u'(x)=-\\sin(x)+\\cos(x)$, qui est exactement le numérateur.\n\n**Étape 2 — Vérifier que $u$ ne s'annule pas.** Sur $\\left[0,\\frac{\\pi}{4}\\right]$, on a $\\cos x>0$ et $\\sin x\\ge 0$, donc $u(x)>0$.\n\n**Étape 3 — Écrire une primitive.** Comme $u>0$, une primitive de $\\frac{u'}{u}$ est $\\ln(u)$. Donc :\n$$I=\\Big[\\ln\\big(\\cos x+\\sin x\\big)\\Big]_0^{\\pi/4}.$$\n\n**Étape 4 — Évaluer aux bornes.**\n- En $\\frac{\\pi}{4}$ : $\\cos\\frac{\\pi}{4}+\\sin\\frac{\\pi}{4}=\\frac{\\sqrt2}{2}+\\frac{\\sqrt2}{2}=\\sqrt2$.\n- En $0$ : $\\cos 0+\\sin 0=1$.\n\nD'où :\n$$I=\\ln\\sqrt2-\\ln 1=\\frac{1}{2}\\ln 2\\approx 0{,}347.$$",
+ "option": null,
+ "reponse": "\\frac{\\ln 2}{2}",
+ "valeur_numerique": 0.34657,
+ "confiance": 0.99,
+ "_jetons_sortie": 671
+}

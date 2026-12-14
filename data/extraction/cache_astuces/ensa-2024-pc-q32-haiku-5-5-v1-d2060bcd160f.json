@@ -1,0 +1,32 @@
+{
+ "type_exercice": "Énergie emmagasinée dans un condensateur en fin de charge",
+ "astuces": [
+  {
+   "nom": "Régime permanent du condensateur",
+   "description": "En régime permanent continu, le courant est nul et le condensateur se comporte comme un interrupteur ouvert ; sa tension est alors égale à la force électromotrice du générateur.",
+   "role": "cle",
+   "etape": "Étape 1 : lecture de l'asymptote donnant E = 5 V"
+  },
+  {
+   "nom": "Formule de l'énergie d'un condensateur",
+   "description": "L'énergie électrique stockée dans un condensateur de capacité C sous tension u vaut un demi C u au carré.",
+   "role": "routine",
+   "etape": "Étape 2 : écriture de W = 1/2 C u²"
+  },
+  {
+   "nom": "Conversion des unités préfixées",
+   "description": "Convertir les préfixes du système international (micro, milli) en puissances de dix avant tout calcul numérique.",
+   "role": "routine",
+   "etape": "Étape 3 : conversion de 1 µF en 10⁻⁶ F"
+  }
+ ],
+ "prerequis": [
+  "Condensateur et charge",
+  "Régime permanent continu",
+  "Énergie électrique d'un condensateur",
+  "Lecture graphique d'une asymptote",
+  "Puissances de dix et unités SI"
+ ],
+ "piege": "Confondre 1 µF avec 1 F ou 10⁻³ F, ce qui fausse l'ordre de grandeur de l'énergie et conduit aux mauvaises propositions B ou D.",
+ "_jetons_sortie": 520
+}

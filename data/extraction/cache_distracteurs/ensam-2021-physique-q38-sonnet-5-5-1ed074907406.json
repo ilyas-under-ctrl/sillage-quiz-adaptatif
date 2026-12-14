@@ -1,0 +1,29 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Courant du régime permanent donné à t=0 (bobine ignorée)",
+   "categorie": "notion",
+   "retour": "Tu as traité la bobine comme un simple fil au moment de la fermeture. À $t=0^+$, la continuité de $i$ dans une bobine impose de regarder le courant juste avant la fermeture, pas la valeur finale.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Valeur de régime permanent prise pour le courant initial",
+   "categorie": "notion",
+   "retour": "Tu as calculé $E_{th}/(R_{th}+R_L)$, qui est le courant final, pas celui de l'instant initial. Pour une bobine, $i(0^+)=i(0^-)$ par continuité ; que valait $i$ avant que $K_3$ ne se ferme ?",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Courant de résistor pur appliqué à la bobine",
+   "categorie": "notion",
+   "retour": "Tu as appliqué la loi d'Ohm comme si la bobine se comportait en résistor pur, dont le courant peut sauter. Une bobine s'oppose aux variations brusques : $u_L=L\\,\\dfrac{di}{dt}$ interdit toute discontinuité de $i$.",
+   "plausible": true
+  },
+  "4": {
+   "erreur": "Rejet à tort de la bonne valeur",
+   "categorie": "raisonnement",
+   "retour": "Une des propositions est correcte : tu n'as pas conclu sur la continuité du courant dans la bobine. Détermine $i(0^-)$ (interrupteur $K_3$ ouvert) puis applique $i(0^+)=i(0^-)$.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 594
+}

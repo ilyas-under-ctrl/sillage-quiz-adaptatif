@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Écrire $p$.** Pour une fonction $f$ définie sur $D$ symétrique par rapport à $0$ :\n$$p : \\forall x\\in D,\\ f(-x)=f(x).$$\n\n**Étape 2 — Écrire sa négation.** Nier un « pour tout » donne un « il existe » :\n$$\\neg p : \\exists x\\in D,\\ f(-x)\\neq f(x).$$\nC'est-à-dire « $f$ n'est pas paire ». Ce n'est pas « $f$ est impaire » ($\\forall x,\\ f(-x)=-f(x)$).\n\n**Étape 3 — Vérifier sur des contre-exemples.** Si $q$ était la négation de $p$, exactement une des deux propositions serait vraie pour toute fonction.\n- La fonction nulle $f(x)=0$ est à la fois paire et impaire : $p$ et $q$ sont toutes deux vraies.\n- La fonction $f(x)=x+1$ n'est ni paire ni impaire : $p$ et $q$ sont toutes deux fausses.\n\n**Conclusion.** $q$ n'est pas la négation de $p$. Il ne faut pas confondre « contraire » et « négation » : « pas paire » ne veut pas dire « impaire ».\n\nRéponse : **B**",
+ "option": 1,
+ "reponse": "\\text{Faux}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 615
+}

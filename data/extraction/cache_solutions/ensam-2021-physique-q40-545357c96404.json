@@ -1,0 +1,8 @@
+{
+ "solution": "La figure 3 n'étant pas fournie, on raisonne sur la structure du circuit ; la forme de $i(t)$ suffit pour choisir l'option, mais $E_{th}$ et $R_{th}$ ne peuvent pas être calculés ici.\n\n1. Vu des bornes A et B, le reste du circuit équivaut à un générateur de Thévenin $(E_{th}, R_{th})$ (partie B). On branche entre A et B la bobine $(L, R_L)$ à la place de $R$.\n\n2. Loi des mailles : $E_{th}=(R_{th}+R_L)i+L\\frac{di}{dt}$, soit $\\frac{di}{dt}+\\frac{i}{\\tau'}=\\frac{E_{th}}{L}$ avec $\\tau'=\\frac{L}{R_{th}+R_L}$.\n\n3. Condition initiale : avant $t=0$ aucun courant ne circule dans la bobine, et le courant dans une bobine est continu, donc $i(0^+)=0$.\n\n4. Régime permanent ($\\frac{di}{dt}=0$) : $i(\\infty)=\\frac{E_{th}}{R_{th}+R_L}$.\n\n5. Solution générale $i(t)=i(\\infty)+Ke^{-t/\\tau'}$ ; la condition $i(0)=0$ impose $K=-i(\\infty)$, d'où $$i(t)=i(\\infty)\\left(1-e^{-t/\\tau'}\\right)$$ (établissement du courant dans un circuit RL).\n\nA et C décrivent une décroissance (rupture du courant), ce qui ne correspond pas à la première fermeture. D est incohérente puisque $i(0)=0$ donnerait un courant identiquement nul.\n\nRéponse : B",
+ "option": 1,
+ "reponse": "i(t)=i(\\infty)\\left(1-e^{-\\frac{t}{\\tau'}}\\right)",
+ "valeur_numerique": null,
+ "confiance": 0.8,
+ "_jetons_sortie": 1750
+}

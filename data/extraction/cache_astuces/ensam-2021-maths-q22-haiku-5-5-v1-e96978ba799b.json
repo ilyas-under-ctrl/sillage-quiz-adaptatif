@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Équation trigonométrique à linéarisation et nombre de solutions dans un intervalle",
+ "astuces": [
+  {
+   "nom": "Linéarisation des puissances trigonométriques",
+   "description": "Exprimer une puissance de sinus ou de cosinus comme combinaison linéaire de sinus ou cosinus d'angles multiples, à l'aide des formules de linéarisation.",
+   "role": "cle",
+   "etape": "Étape 1 : remplacer sin³x et cos³x par leurs expressions linéarisées."
+  },
+  {
+   "nom": "Reconnaissance d'une formule d'addition",
+   "description": "Regrouper des produits de sinus et cosinus de même type pour reconnaître le développement de sin(a+b) ou cos(a−b) et ainsi simplifier l'expression.",
+   "role": "cle",
+   "etape": "Étape 2 : simplifier le membre de gauche en sin 4x."
+  },
+  {
+   "nom": "Résolution de sin(u)=constante",
+   "description": "Résoudre une équation de la forme sin(u)=a en donnant la famille générale de solutions indexée par un entier relatif.",
+   "role": "routine",
+   "etape": "Étape 3 : résoudre sin 4x = 1."
+  },
+  {
+   "nom": "Dénombrement des solutions dans un intervalle",
+   "description": "Faire varier l'entier de la famille de solutions et encadrer chaque valeur pour ne retenir que celles situées dans l'intervalle imposé.",
+   "role": "routine",
+   "etape": "Étape 4 : compter les valeurs de k donnant x dans [-3, 2]."
+  }
+ ],
+ "prerequis": [
+  "Formules de linéarisation",
+  "Formule d'addition des sinus",
+  "Équations trigonométriques élémentaires",
+  "Périodicité du sinus",
+  "Encadrement numérique de π"
+ ],
+ "piege": "Oublier la solution proche de la borne 2 (k=1, x≈1,963) ou mal évaluer les bornes, ce qui conduit à compter 3 solutions au lieu de 4.",
+ "_jetons_sortie": 683
+}

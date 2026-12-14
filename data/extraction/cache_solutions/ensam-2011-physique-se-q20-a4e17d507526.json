@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Charge identique des deux condensateurs.** Avec K en position (1), $C_1$ et $C_2$ sont en série aux bornes du générateur. On suppose les condensateurs initialement déchargés, car l'énoncé ne le précise pas. Le même courant les traverse pendant toute la charge. Ils portent donc la même charge : $Q_1 = Q_2 = Q$.\n\n**Étape 2 – Loi d'additivité des tensions (régime permanent).** On a $E = u_{C_1} + u_{C_2}$, avec $u_{C_i} = \\dfrac{Q}{C_i}$. Il vient :\n$$E = Q\\left(\\frac{1}{C_1}+\\frac{1}{C_2}\\right) = Q\\,\\frac{C_1+C_2}{C_1C_2}$$\n\n**Étape 3 – Expression de la charge.** On en déduit :\n$$Q_2 = \\frac{C_1C_2}{C_1+C_2}\\,E = C_{eq}\\,E$$\n\n**Étape 4 – Application numérique.** La capacité équivalente vaut :\n$$C_{eq} = \\frac{10\\times150}{160}\\ \\mu\\mathrm{F} = 9{,}375\\ \\mu\\mathrm{F}$$\nD'où :\n$$Q_2 = 9{,}375\\times10^{-6}\\ \\mathrm{F}\\times 24\\ \\mathrm{V} = 2{,}25\\times10^{-4}\\ \\mathrm{C} = 225\\ \\mu\\mathrm{C}$$",
+ "option": null,
+ "reponse": "Q_2=\\frac{C_1C_2}{C_1+C_2}E = 2{,}25\\times10^{-4}\\ \\mathrm{C}",
+ "valeur_numerique": 0.000225,
+ "confiance": 0.9,
+ "_jetons_sortie": 790
+}

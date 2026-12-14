@@ -1,0 +1,14 @@
+{
+ "options": {
+  "A": {
+   "retour": "Ton résultat s'obtient en changeant le signe du terme constant lors de l'intégration : fais attention au signe en passant de $-1$ à sa primitive. Recalcule la primitive, puis évalue-la entre $0$ et $1$."
+  },
+  "C": {
+   "retour": "Ton résultat vient d'une primitive où le coefficient du terme en $\\arctan$ n'est pas le bon. Reprends la décomposition de la fraction et vérifie quel coefficient multiplie $\\frac{1}{1+x^2}$ avant d'intégrer."
+  },
+  "D": {
+   "retour": "Ta réponse cumule deux erreurs sur la primitive : le coefficient du terme en $\\arctan$ et son signe. Regarde le signe de $\\frac{1}{1+x^2}$ dans la décomposition, puis contrôle le signe de ton résultat avec celui de l'intégrande sur $[0,1]$."
+  }
+ },
+ "_jetons_sortie": 333
+}

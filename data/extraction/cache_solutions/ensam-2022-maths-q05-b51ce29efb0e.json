@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Réécrire le second terme.** Pour tout réel $x$ :\n$$\\frac{xe^x}{1+e^x}=x\\cdot\\frac{(1+e^x)-1}{1+e^x}=x-\\frac{x}{1+e^x}.$$\nDonc\n$$f(x)=\\frac{\\ln x}{\\sqrt x}-x+\\frac{x}{1+e^x}.$$\n\n**Étape 2 – Étudier $f(x)-(-x)$.**\n$$f(x)+x=\\frac{\\ln x}{\\sqrt x}+\\frac{x}{1+e^x}.$$\n\n**Étape 3 – Limites des deux termes.**\n- Par croissances comparées, $\\dfrac{\\ln x}{\\sqrt x}\\xrightarrow[x\\to+\\infty]{}0$.\n- De plus $0<\\dfrac{x}{1+e^x}<\\dfrac{x}{e^x}=xe^{-x}$, et $xe^{-x}\\xrightarrow[x\\to+\\infty]{}0$. Par encadrement, ce terme tend vers $0$.\n\n**Étape 4 – Conclusion.** On a $\\lim_{x\\to+\\infty}\\big(f(x)-(-x)\\big)=0$. La courbe $\\mathcal{C}_f$ admet donc au voisinage de $+\\infty$ la droite d'équation $y=-x$ comme asymptote oblique.\n\n**Remarque – Position relative.** Pour $x>1$, on a $\\ln x>0$, donc $f(x)+x>0$. La courbe est alors au-dessus de son asymptote.",
+ "option": null,
+ "reponse": "\\text{une asymptote oblique d'équation } y=-x",
+ "valeur_numerique": null,
+ "confiance": 0.9,
+ "_jetons_sortie": 839
+}

@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Projectile : sommet de trajectoire imposé, angle de lancement",
+ "astuces": [
+  {
+   "nom": "Repère centré sur le point de départ",
+   "description": "Choisir l'origine au point de lancement et exprimer les coordonnées des points d'arrivée dans ce repère, en tenant compte des décalages verticaux.",
+   "role": "routine",
+   "etape": "Étape 1 : coordonnées de C"
+  },
+  {
+   "nom": "Équations horaires par Newton",
+   "description": "Si seul le poids agit, l'accélération est constante égale à g ; on en déduit x(t) et y(t) par intégration de la deuxième loi de Newton.",
+   "role": "routine",
+   "etape": "Étape 2 : équations horaires"
+  },
+  {
+   "nom": "Vitesse nulle sur un axe comme condition",
+   "description": "Une vitesse parallèle à un axe se traduit par l'annulation de la composante orthogonale, ce qui fixe un instant particulier de la trajectoire.",
+   "role": "cle",
+   "etape": "Étape 3 : condition au point C"
+  },
+  {
+   "nom": "Rapport des coordonnées du sommet",
+   "description": "Éliminer la vitesse initiale en formant le rapport y/x de la position d'un point de la trajectoire pour obtenir directement la tangente de l'angle de lancement.",
+   "role": "cle",
+   "etape": "Étape 5 : rapport des coordonnées"
+  }
+ ],
+ "prerequis": [
+  "Deuxième loi de Newton",
+  "Mouvement dans un champ de pesanteur uniforme",
+  "Projection de vecteurs vitesse et accélération",
+  "Équations horaires du mouvement parabolique",
+  "Trigonométrie : tan, sin, cos"
+ ],
+ "piege": "Oublier le facteur 2 dans le rapport y/x (y_S/x_S = tan(α)/2) ou prendre BC au lieu de BC − OA pour la hauteur de C.",
+ "_jetons_sortie": 648
+}

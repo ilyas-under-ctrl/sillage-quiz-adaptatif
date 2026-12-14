@@ -1,0 +1,32 @@
+{
+ "type_exercice": "Association de condensateurs en parallèle, comparaison de capacité équivalente",
+ "astuces": [
+  {
+   "nom": "Loi d'association en parallèle",
+   "description": "Des condensateurs en parallèle partagent la même tension, leurs charges s'additionnent et leurs capacités s'ajoutent.",
+   "role": "cle",
+   "etape": "Étape 1 : calcul de la capacité équivalente C_eq = C_1 + C_2"
+  },
+  {
+   "nom": "Positivité des capacités",
+   "description": "Une capacité étant strictement positive, ajouter une capacité strictement positive à une autre donne une somme strictement supérieure à chacune des deux.",
+   "role": "routine",
+   "etape": "Étape 2 : comparaison de C_eq avec max(C_1, C_2)"
+  },
+  {
+   "nom": "Comparaison par majorant",
+   "description": "Pour établir qu'une quantité est supérieure à une autre, on exhibe la différence et on montre qu'elle est strictement positive.",
+   "role": "routine",
+   "etape": "Étape 2 : encadrement C_eq > C_1 = max(C_1, C_2)"
+  }
+ ],
+ "prerequis": [
+  "Condensateur et capacité",
+  "Charge d'un condensateur Q = CU",
+  "Association de condensateurs en parallèle",
+  "Association de condensateurs en série",
+  "Comparaison d'inégalités"
+ ],
+ "piege": "Confondre avec l'association en série, où 1/C_eq = 1/C_1 + 1/C_2 et où C_eq est inférieure à la plus petite capacité.",
+ "_jetons_sortie": 525
+}

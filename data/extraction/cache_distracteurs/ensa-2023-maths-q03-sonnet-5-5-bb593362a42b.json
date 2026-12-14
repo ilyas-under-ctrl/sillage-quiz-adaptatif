@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Couples non ordonnés comptés : (a,b) et (b,a) confondus",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as compté chaque paire une seule fois, alors qu'un couple est ordonné : $(2,75)$ et $(75,2)$ sont deux couples distincts. Relis la notion de couple et recompte en tenant compte de l'ordre.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Nombre de facteurs premiers comptés avec multiplicité, 3+3 ou 2×3",
+   "categorie": "raisonnement",
+   "retour": "Ton décompte ne repose pas sur les choix possibles pour chaque puissance première. Écris $150=2\\times3\\times5^2$ et demande-toi où placer chaque puissance, entièrement dans $a$ ou dans $b$.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Séparation de $5^2$ en $5\\times 5$ entre a et b",
+   "categorie": "hypothese",
+   "retour": "Tu as autorisé à répartir $5^2$ entre $a$ et $b$, mais alors $5$ diviserait les deux et le pgcd ne vaudrait plus $1$. Chaque puissance première doit rester entière d'un seul côté.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 459
+}

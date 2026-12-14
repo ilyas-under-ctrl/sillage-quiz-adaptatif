@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Théorème de l'énergie mécanique avec force motrice sur une portion de trajet, puis conservation",
+ "astuces": [
+  {
+   "nom": "Théorème de l'énergie mécanique",
+   "description": "La variation de l'énergie mécanique entre deux positions est égale au travail des forces non conservatives qui s'exercent sur le système.",
+   "role": "cle",
+   "etape": "Passage de A à B : ΔEm égale le travail de la force F."
+  },
+  {
+   "nom": "Travail d'une force constante",
+   "description": "Le travail d'une force constante sur un déplacement rectiligne vaut le produit scalaire de la force par le vecteur déplacement, soit F·d lorsque force et déplacement sont colinéaires et de même sens.",
+   "role": "routine",
+   "etape": "Calcul de W_AB(F) = F × AB."
+  },
+  {
+   "nom": "Conservation de l'énergie mécanique",
+   "description": "En l'absence de forces non conservatives (ici sans frottement et sans force appliquée), l'énergie mécanique reste constante le long du trajet.",
+   "role": "cle",
+   "etape": "De B à D, Em reste égale à sa valeur en B."
+  },
+  {
+   "nom": "Choix de l'origine de l'énergie potentielle",
+   "description": "L'énergie potentielle de pesanteur est définie à une constante près ; on la fixe en prenant le niveau de référence choisi par l'énoncé, ce qui simplifie les bilans.",
+   "role": "routine",
+   "etape": "Fixation de Ep = 0 en A (niveau horizontal de la piste)."
+  }
+ ],
+ "prerequis": [
+  "Énergie cinétique",
+  "Énergie potentielle de pesanteur",
+  "Énergie mécanique",
+  "Théorème de l'énergie mécanique",
+  "Travail d'une force constante",
+  "Conservation de l'énergie mécanique"
+ ],
+ "piege": "Croire que l'énergie mécanique en D dépend de l'énergie potentielle de pesanteur en D, alors qu'elle est entièrement fixée par le travail de F entre A et B ; ne pas confondre Em et Ec.",
+ "_jetons_sortie": 707
+}

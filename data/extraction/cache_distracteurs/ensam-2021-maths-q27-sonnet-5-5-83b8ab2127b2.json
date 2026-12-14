@@ -1,0 +1,29 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Signe du mineur (m-5 à la place de 4m-5) et du second terme",
+   "categorie": "signe",
+   "retour": "Le résultat est exactement l'opposé du bon polynôme. Reprends chaque mineur et le signe alterné $+,-,+$ du développement ; une erreur de signe globale vient souvent d'un mineur inversé.",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "Signe global inversé sur le déterminant",
+   "categorie": "signe",
+   "retour": "Ton polynôme est l'opposé du bon à un terme près : un signe a dû basculer dans le développement. Vérifie le mineur $\\begin{vmatrix}-1&1-2m\\\\2&3\\end{vmatrix}$ et le signe du terme central.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Signe de $-3$ oublié devant le second mineur",
+   "categorie": "signe",
+   "retour": "Le deuxième terme du développement est $-3\\times(-m-4)$ : n'oublie pas le signe alterné ni celui du mineur. Recalcule chaque terme avec son signe avant de les additionner.",
+   "plausible": true
+  },
+  "4": {
+   "erreur": "Aucune erreur typique n'y mène",
+   "categorie": "autre",
+   "retour": "Cette option n'est pas atteinte par une erreur courante : refais le calcul pas à pas avec la règle des signes $+,-,+$ du développement.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 511
+}

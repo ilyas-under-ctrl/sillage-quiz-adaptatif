@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Parité d'une fonction logarithmique (étude de f(-x))",
+ "astuces": [
+  {
+   "nom": "Vérification du domaine symétrique",
+   "description": "Avant tout calcul de parité, vérifier que l'ensemble de définition est symétrique par rapport à 0, c'est-à-dire que x appartient au domaine si et seulement si -x y appartient.",
+   "role": "routine",
+   "etape": "Étape 1 : domaine"
+  },
+  {
+   "nom": "Calcul de f(-x) par substitution",
+   "description": "Remplacer x par -x dans l'expression de f puis simplifier les termes pairs ou impairs (par exemple les carrés) pour exprimer f(-x) en fonction de f(x).",
+   "role": "routine",
+   "etape": "Étape 2 : calcul de f(-x)"
+  },
+  {
+   "nom": "Inverse d'un logarithme",
+   "description": "Utiliser la propriété ln(1/a) = -ln(a) pour a > 0 afin de faire apparaître l'opposé du logarithme lorsque l'argument est inversé.",
+   "role": "cle",
+   "etape": "Étape 3 : propriété du logarithme"
+  },
+  {
+   "nom": "Conclusion de parité par comparaison",
+   "description": "Comparer f(-x) à f(x) : si f(-x) = f(x) la fonction est paire, si f(-x) = -f(x) elle est impaire, sinon elle n'a pas de parité particulière.",
+   "role": "routine",
+   "etape": "Étape 4 : conclusion"
+  }
+ ],
+ "prerequis": [
+  "Ensemble de définition symétrique",
+  "Parité d'une fonction",
+  "Propriétés du logarithme népérien",
+  "Valeur absolue"
+ ],
+ "piege": "Oublier de vérifier que le domaine est symétrique, ou confondre ln|(1-x)/(1+x)| avec ln|(1+x)/(1-x)| sans appliquer la propriété de l'inverse.",
+ "_jetons_sortie": 653
+}

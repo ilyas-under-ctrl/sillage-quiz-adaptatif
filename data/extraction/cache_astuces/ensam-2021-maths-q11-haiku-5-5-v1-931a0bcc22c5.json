@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Division euclidienne de polynômes et somme des coefficients",
+ "astuces": [
+  {
+   "nom": "Division euclidienne par étapes",
+   "description": "Diviser le polynôme par celui de plus haut degré en éliminant successivement le monôme de tête, jusqu'à obtenir un reste de degré strictement inférieur au diviseur.",
+   "role": "cle",
+   "etape": "Trois étapes successives de soustraction des multiples de B pour obtenir Q et R"
+  },
+  {
+   "nom": "Écriture du diviseur avec coefficients nuls",
+   "description": "Écrire explicitement les monômes absents (coefficient nul) du diviseur pour ne pas oublier de termes lors des soustractions.",
+   "role": "routine",
+   "etape": "Réécriture de B = X^3 - 5X^2 + 0·X + b"
+  },
+  {
+   "nom": "Somme des coefficients par évaluation en 1",
+   "description": "La somme des coefficients d'un polynôme P est égale à P(1), ce qui permet de la calculer directement sans développer.",
+   "role": "cle",
+   "etape": "Calcul de R(1) pour obtenir la somme des coefficients de R"
+  },
+  {
+   "nom": "Vérification du degré du reste",
+   "description": "Contrôler que le degré du reste obtenu est strictement inférieur au degré du diviseur, critère d'arrêt de la division.",
+   "role": "routine",
+   "etape": "Constat que deg R = 2 < 3 et arrêt de la division"
+  }
+ ],
+ "prerequis": [
+  "Division euclidienne des polynômes",
+  "Degré d'un polynôme",
+  "Somme des coefficients d'un polynôme et évaluation en 1",
+  "Calcul algébrique sur les polynômes à paramètres"
+ ],
+ "piege": "Commettre une erreur de signe lors des soustractions successives (par exemple sur le terme en X^2 du quotient) ou confondre la somme des coefficients de R avec son coefficient constant.",
+ "_jetons_sortie": 654
+}

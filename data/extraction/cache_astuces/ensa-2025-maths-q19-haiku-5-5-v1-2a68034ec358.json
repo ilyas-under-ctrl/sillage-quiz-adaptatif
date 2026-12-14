@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Probabilités totales avec test diagnostique (sensibilité et spécificité)",
+ "astuces": [
+  {
+   "nom": "Formule des probabilités totales",
+   "description": "Pour un événement observé, le décomposer selon un système complet d'événements (une cause et son contraire) en sommant les probabilités conditionnelles pondérées par les probabilités des causes.",
+   "role": "cle",
+   "etape": "Étape 2 : écriture de p = P(D)P_D(T) + P(D̄)P_D̄(T)"
+  },
+  {
+   "nom": "Lecture des probabilités conditionnelles",
+   "description": "Traduire correctement un énoncé en probabilités conditionnelles en identifiant l'événement conditionnant et l'événement conditionné.",
+   "role": "routine",
+   "etape": "Étape 1 : identification de P(D), P_D(T) et P_D̄(T)"
+  },
+  {
+   "nom": "Passage au complémentaire",
+   "description": "Déduire la probabilité d'un événement contraire à partir de P(A) = 1 − P(Ā).",
+   "role": "routine",
+   "etape": "Étape 1 : calcul de P(D̄) = 0,999"
+  },
+  {
+   "nom": "Calcul en notation décimale puis pourcentage",
+   "description": "Effectuer les produits de probabilités en notation décimale, puis convertir le résultat final en pourcentage.",
+   "role": "routine",
+   "etape": "Étape 3 : calcul de 0,0009 + 0,00999 puis conversion en 1,089 %"
+  }
+ ],
+ "prerequis": [
+  "probabilités conditionnelles",
+  "système complet d'événements",
+  "formule des probabilités totales",
+  "événement contraire",
+  "conversion décimal-pourcentage"
+ ],
+ "piege": "Oublier la contribution des composants non défectueux (les fausses alertes, 0,999 × 0,01), ce qui conduit à la valeur erronée 1 %.",
+ "_jetons_sortie": 635
+}

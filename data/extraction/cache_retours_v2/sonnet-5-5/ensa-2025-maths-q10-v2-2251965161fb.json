@@ -1,0 +1,14 @@
+{
+ "options": {
+  "A": {
+   "retour": "Tu as pris la valeur du premier terme, $u_1=1$, pour la limite de toute la suite, alors qu'une limite dépend du comportement quand $n$ grandit. Regarde comment évolue le terme le plus extérieur sous la première racine quand $n$ augmente, et ce que cela impose à $u_n$."
+  },
+  "B": {
+   "retour": "Une constante comme $\\frac{\\pi}{2}$ ne ressort d'aucun calcul ici : tu l'as devinée comme limite « classique ». Au lieu de deviner, cherche un lien simple entre $u_n$ et une suite dont tu connais la limite, en utilisant la croissance de la racine carrée."
+  },
+  "D": {
+   "retour": "Tu as pensé que les racines imbriquées écrasent l'expression vers $0$, mais chaque racine contient un terme positif $n$, $n-1$, etc. Compare $u_n$ à un seul de ces termes en te rappelant que la racine carrée est croissante, et vois ce que cela dit de la limite."
+  }
+ },
+ "_jetons_sortie": 372
+}

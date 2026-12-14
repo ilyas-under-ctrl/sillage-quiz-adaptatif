@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx=Symbol('x')\nf=(x-2)/(2*x-1)\nff=simplify(f.subs(x,f))\n# ff == x => periodique de periode 2\nfix=solve(Eq(f,x),x)\nreponse = 2 if (ff==x) else None\noption = 2 if (ff==x) else 4",
+ "remarque": "f(f(x)) = x et pas de point fixe réel, donc la suite est périodique de période 2 (option 2)."
+}

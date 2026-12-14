@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Rapport k1/k2 posé sans équation d'équilibre ni distance d",
+   "categorie": "raisonnement",
+   "retour": "Ton expression ne contient pas la distance $d$ entre les supports, alors que $l_1+l_2=d$ doit intervenir. Écris l'égalité des tensions $k_1(l_1-l_0)=k_2(l_2-l_0)$ et résous-la pour $l_1$.",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "Dénominateur k1k2 : résolution fausse, expression non homogène",
+   "categorie": "calcul",
+   "retour": "Vérifie l'homogénéité : ton résultat n'est pas une longueur (raideur × longueur divisé par raideur²). En isolant $l_1$, tu dois factoriser par $(k_1+k_2)$ : regroupe bien les termes en $l_1$ d'un côté.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Signes inversés en regroupant les termes lors de l'isolement de l1",
+   "categorie": "signe",
+   "retour": "Revois le passage des termes de $l_1$ d'un membre à l'autre : $-k_2 l_1$ devient $+k_2 l_1$ à gauche, ce qui donne $k_1+k_2$ et non $k_1-k_2$. Teste ton résultat avec $k_1=k_2$ : il ne doit pas diverger.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 504
+}

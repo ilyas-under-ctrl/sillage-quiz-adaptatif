@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Dérivabilité en un point via le taux d'accroissement, fonction avec terme oscillant borné",
+ "astuces": [
+  {
+   "nom": "Taux d'accroissement en un point",
+   "description": "Pour étudier la dérivabilité en un point, écrire le quotient (f(x)-f(a))/(x-a) et simplifier par le facteur (x-a) lorsque c'est possible.",
+   "role": "cle",
+   "etape": "Étape 1 : calcul de (f(x)-f(0))/(x-0) pour x non nul"
+  },
+  {
+   "nom": "Majoration d'un terme borné",
+   "description": "Majorer un produit dont un facteur est borné (fonction trigonométrique) par la valeur absolue de l'autre facteur, pour pouvoir appliquer le théorème des gendarmes.",
+   "role": "cle",
+   "etape": "Étape 2 : encadrement de x^2 cos(1/x) par x^2"
+  },
+  {
+   "nom": "Théorème des gendarmes",
+   "description": "Si une fonction est encadrée par deux fonctions de même limite en un point, elle admet cette limite au même point.",
+   "role": "routine",
+   "etape": "Étape 2 : passage à la limite de x^2 cos(1/x) en 0"
+  },
+  {
+   "nom": "Passage à la limite du taux d'accroissement",
+   "description": "La dérivée en un point est la limite du taux d'accroissement lorsque la variable tend vers ce point ; si cette limite est finie, la fonction est dérivable et la dérivée vaut cette limite.",
+   "role": "routine",
+   "etape": "Étape 3 : conclusion f'(0)=0"
+  }
+ ],
+ "prerequis": [
+  "Dérivée en un point",
+  "Taux d'accroissement",
+  "Théorème des gendarmes",
+  "Limites de fonctions",
+  "Majoration de cosinus"
+ ],
+ "piege": "Croire que f' n'existe pas parce que cos(1/x) n'a pas de limite en 0 : le facteur x^2 écrase l'oscillation, donc la dérivée existe et vaut 0.",
+ "_jetons_sortie": 690
+}

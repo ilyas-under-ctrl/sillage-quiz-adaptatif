@@ -1,0 +1,35 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Confusion entre g et l'exponentielle, ou dérivée de e^x + x mal conclue",
+   "categorie": "notion",
+   "retour": "La réciproque de $x+\\ln x$ n'est pas $e^x$ plus quelque chose : $g$ n'a pas d'expression simple. Utilise la formule $g'(x)=\\dfrac{1}{f'(g(x))}$ avec $f'(t)=1+\\dfrac{1}{t}$.",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "Inverse oublié : calcule f'(g(x)) au lieu de 1/f'(g(x))",
+   "categorie": "formule",
+   "retour": "Tu as calculé $f'(g(x))=1+\\dfrac{1}{g(x)}$, mais la formule de la réciproque est $g'(x)=\\dfrac{1}{f'(g(x))}$. Pense à prendre l'inverse.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Dérivée de la réciproque confondue avec composition g(ln x)",
+   "categorie": "notion",
+   "retour": "Dériver $g$ ne revient pas à composer $g$ avec $\\ln$. Reprends la formule $g'(x)=\\dfrac{1}{f'(g(x))}$ et remplace $f'(t)=1+\\dfrac{1}{t}$ en $t=g(x)$.",
+   "plausible": false
+  },
+  "4": {
+   "erreur": "Confusion entre g et ln, ou dérivation appliquée à f^{-1} comme à ln",
+   "categorie": "notion",
+   "retour": "$\\ln(g(x))$ n'est pas la dérivée de $g$ : on ne passe pas à $g'$ en composant par $\\ln$. Utilise $g'(x)=\\dfrac{1}{f'(g(x))}$ avec $f'(t)=\\dfrac{t+1}{t}$.",
+   "plausible": false
+  },
+  "5": {
+   "erreur": "Réponse « autre » : l'expression exacte figure parmi les propositions",
+   "categorie": "autre",
+   "retour": "Une des propositions donne bien $g'$ : refais le calcul pas à pas avec $g'(x)=\\dfrac{1}{f'(g(x))}$ et simplifie la fraction.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 799
+}

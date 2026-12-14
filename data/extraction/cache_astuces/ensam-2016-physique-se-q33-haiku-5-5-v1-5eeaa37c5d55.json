@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Impédance équivalente d'un dipôle RLC parallèle à la résonance",
+ "astuces": [
+  {
+   "nom": "Association en parallèle par admittances",
+   "description": "Les admittances de dipôles en parallèle s'ajoutent, et l'impédance équivalente est l'inverse de l'admittance totale.",
+   "role": "routine",
+   "etape": "Étape 1 : calcul de l'admittance Y = 1/R + 1/(jLω) + jCω"
+  },
+  {
+   "nom": "Condition de résonance par annulation de la partie imaginaire",
+   "description": "À la pulsation de résonance, les termes réactifs capacitif et inductif se compensent exactement, de sorte que la partie imaginaire de l'admittance s'annule.",
+   "role": "cle",
+   "etape": "Étape 3 : égalité Cω₀ = 1/(Lω₀) qui annule la partie imaginaire"
+  },
+  {
+   "nom": "Substitution de la pulsation propre",
+   "description": "Remplacer la pulsation par son expression en fonction des composants (L, C) pour simplifier les termes réactifs et comparer leurs valeurs.",
+   "role": "routine",
+   "etape": "Étape 2 : calcul de Cω₀ et de 1/(Lω₀) avec ω₀ = 1/√(LC)"
+  },
+  {
+   "nom": "Analyse d'homogénéité et élimination des pièges",
+   "description": "Vérifier qu'une proposition est bien une impédance (en ohms) et comparer les cas limites (circuit ouvert ou court-circuit) pour écarter les distracteurs.",
+   "role": "routine",
+   "etape": "Élimination des propositions B, C et D"
+  }
+ ],
+ "prerequis": [
+  "Impédances complexes des dipôles R, L et C",
+  "Admittance et association de dipôles en parallèle",
+  "Résonance d'un circuit RLC parallèle",
+  "Pulsation propre ω₀ d'un circuit LC"
+ ],
+ "piege": "Confondre le comportement du circuit LC parallèle seul (impédance infinie à la résonance) avec celui du circuit RLC parallèle, dont l'impédance vaut R à la résonance.",
+ "_jetons_sortie": 725
+}

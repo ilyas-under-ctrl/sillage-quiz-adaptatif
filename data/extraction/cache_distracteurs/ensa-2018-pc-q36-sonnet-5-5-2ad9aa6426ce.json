@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Puissance de dix fausse (facteur 10) dans le calcul de la concentration",
+   "categorie": "unite",
+   "retour": "Ton résultat est dix fois trop grand : vérifie les puissances de dix quand tu convertis les mL en L et quand tu calcules $n=C\\times V$. Refais $n_1$, $n_2$ puis divise par le volume total en litres.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Aucune erreur courante n'y mène ; valeur de remplissage",
+   "categorie": "autre",
+   "retour": "Cette valeur ne ressort d'aucun calcul classique. Refais pas à pas : $[\\mathrm{H_3O^+}]=10^{-\\mathrm{pH}}$, puis $n=C\\times V$ pour chaque solution, additionne les $n$ et divise par $V_{total}$.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Aucune erreur courante n'y mène ; valeur de remplissage",
+   "categorie": "autre",
+   "retour": "Cette valeur ne ressort d'aucun calcul classique. Refais pas à pas : $[\\mathrm{H_3O^+}]=10^{-\\mathrm{pH}}$, puis $n=C\\times V$ pour chaque solution, additionne les $n$ et divise par $V_{total}$.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 483
+}

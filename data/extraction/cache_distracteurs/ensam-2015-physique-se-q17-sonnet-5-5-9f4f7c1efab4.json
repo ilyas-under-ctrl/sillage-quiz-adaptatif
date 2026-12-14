@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Travaux supposés tous deux moteurs, signe du poids ignoré",
+   "categorie": "signe",
+   "retour": "Tu as attribué un travail positif au poids : compare le sens de $\\vec P$ avec celui du déplacement. Quand la force est opposée au mouvement, $\\cos\\alpha<0$ et le travail est résistant.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Travail de la tension jugé résistant par confusion avec le poids",
+   "categorie": "signe",
+   "retour": "Tu as mis un travail négatif pour la tension : regarde l'angle entre $\\vec T$ (le long du câble, vers le haut) et le déplacement. Si la force a le même sens que le mouvement, le travail est positif.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Signes des deux travaux inversés (poids moteur, tension résistante)",
+   "categorie": "signe",
+   "retour": "Tu as inversé les signes : le poids est dirigé vers le bas alors que la masse monte, et la tension vers le haut. Détermine l'angle $\\alpha$ de chaque force avec le déplacement, puis le signe de $\\cos\\alpha$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 428
+}

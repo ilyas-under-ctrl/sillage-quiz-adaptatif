@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Mise au carré.** Les deux membres sont positifs, donc l'égalité équivaut à $|z-\\alpha|^2=|2z-\\alpha|^2$. On utilise $|u-v|^2=|u|^2-2\\,\\mathrm{Re}(u\\bar v)+|v|^2$ :\n$$|z|^2-2\\,\\mathrm{Re}(z\\bar\\alpha)+|\\alpha|^2=4|z|^2-4\\,\\mathrm{Re}(z\\bar\\alpha)+|\\alpha|^2.$$\n\n**Étape 2 — Simplification.** Les termes $|\\alpha|^2$ s'éliminent :\n$$3|z|^2-2\\,\\mathrm{Re}(z\\bar\\alpha)=0 \\iff |z|^2-\\tfrac{2}{3}\\mathrm{Re}(z\\bar\\alpha)=0.$$\n\n**Étape 3 — Forme canonique.** On complète le carré avec la même identité :\n$$\\left|z-\\tfrac{\\alpha}{3}\\right|^2=|z|^2-\\tfrac{2}{3}\\mathrm{Re}(z\\bar\\alpha)+\\tfrac{|\\alpha|^2}{9}.$$\nL'équation devient donc\n$$\\left|z-\\tfrac{\\alpha}{3}\\right|^2=\\tfrac{|\\alpha|^2}{9}, \\quad\\text{soit}\\quad \\left|z-\\tfrac{\\alpha}{3}\\right|=\\tfrac{|\\alpha|}{3}.$$\n\n**Étape 4 — Conclusion.** Si $\\alpha\\neq 0$, $\\Gamma$ est le cercle de centre $\\Omega\\left(\\tfrac{\\alpha}{3}\\right)$ et de rayon $\\tfrac{|\\alpha|}{3}$. Ce cercle passe par l'origine $O$. Si $\\alpha=0$, l'équation devient $|z|=2|z|$, donc $\\Gamma=\\{O\\}$.\n\n**Remarque géométrique.** Soit $A(\\alpha)$ et $B(\\alpha/2)$. La relation s'écrit $MA=2MB$ : c'est un cercle d'Apollonius. On vérifie qu'il passe par $O$ et par le point d'affixe $\\tfrac{2\\alpha}{3}$.",
+ "option": null,
+ "reponse": "\\Gamma=\\left\\{z\\in\\mathbb{C} : \\left|z-\\frac{\\alpha}{3}\\right|=\\frac{|\\alpha|}{3}\\right\\} \\text{ : cercle de centre } \\frac{\\alpha}{3} \\text{ et de rayon } \\frac{|\\alpha|}{3} \\text{ (réduit à } \\{0\\} \\text{ si } \\alpha=0)",
+ "valeur_numerique": null,
+ "confiance": 0.93,
+ "_jetons_sortie": 1337
+}

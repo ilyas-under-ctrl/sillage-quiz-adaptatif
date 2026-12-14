@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Équation du mouvement.** Le système $M$ n'est soumis qu'à son poids. Dans le référentiel terrestre supposé galiléen, la deuxième loi de Newton donne sur l'axe $(Oz)$ orienté vers le haut : $m\\ddot z=-mg$, soit $\\ddot z=-g$.\n\n**Étape 2 – Lois horaires.** On intègre avec $z(0)=0$ et $\\dot z(0)=V_0$ :\n$$v_z(t)=V_0-gt,\\qquad z(t)=V_0t-\\frac{1}{2}gt^2.$$\n\n**Étape 3 – Retour en $O$.** Le corps repasse en $O$ lorsque $z(t)=0$ avec $t\\neq 0$ :\n$$t\\left(V_0-\\frac{g t}{2}\\right)=0\\;\\Rightarrow\\;\\Delta t=\\frac{2V_0}{g}.$$\n\n**Étape 4 – Vérification par symétrie.** En $A$, la vitesse s'annule, ce qui donne la durée de montée $t_A=V_0/g=1\\ \\mathrm{s}$. Sans frottement, le mouvement est symétrique : la descente dure aussi $1\\ \\mathrm{s}$.\n\n**Étape 5 – Application numérique.**\n$$\\Delta t=\\frac{2\\times 10\\ \\mathrm{m\\cdot s^{-1}}}{10\\ \\mathrm{m\\cdot s^{-2}}}=2\\ \\mathrm{s}.$$\n\nRemarque : la masse $m$ n'intervient pas en l'absence de frottement.",
+ "option": null,
+ "reponse": "\\Delta t=\\frac{2V_0}{g}=2\\ \\mathrm{s}",
+ "valeur_numerique": 2,
+ "confiance": 0.97,
+ "_jetons_sortie": 713
+}

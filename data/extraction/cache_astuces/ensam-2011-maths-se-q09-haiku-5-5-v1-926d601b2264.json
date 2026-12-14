@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Traduction d'une proposition en quantificateurs, surjectivité sur une partie de R",
+ "astuces": [
+  {
+   "nom": "Lecture du sens de la phrase",
+   "description": "Reformuler l'énoncé en langage mathématique précis avant de le quantifier, par exemple en termes d'inclusion d'ensembles ou d'antécédents.",
+   "role": "routine",
+   "etape": "Étape 1 : traduire « atteint toutes les valeurs » par l'existence d'antécédents réels pour chaque entier"
+  },
+  {
+   "nom": "Ordre des quantificateurs",
+   "description": "Placer en premier le quantificateur universel portant sur la variable qui est quelconque, puis le quantificateur existentiel dont le témoin dépend de cette variable.",
+   "role": "cle",
+   "etape": "Étape 2 : choix de « ∀ n ∈ N » suivi de « ∃ x ∈ R »"
+  },
+  {
+   "nom": "Vérification de l'inversion des quantificateurs",
+   "description": "Tester la proposition obtenue en inversant l'ordre des quantificateurs pour s'assurer qu'elle ne signifie pas autre chose, par exemple en cherchant un réel unique valant pour toutes les valeurs.",
+   "role": "cle",
+   "etape": "Remarque finale : écarter la forme ∃ x, ∀ n qui serait fausse"
+  }
+ ],
+ "prerequis": [
+  "Quantificateurs universel et existentiel",
+  "Image et antécédent d'une fonction",
+  "Ensembles de nombres N et R",
+  "Inclusion d'ensembles"
+ ],
+ "piege": "Inverser l'ordre des quantificateurs : « ∃ x ∈ R, ∀ n ∈ N, h(x)=n » impose à un seul réel d'avoir toutes les images, ce qui est impossible.",
+ "_jetons_sortie": 619
+}

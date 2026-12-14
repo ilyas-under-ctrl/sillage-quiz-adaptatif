@@ -1,0 +1,14 @@
+{
+ "options": {
+  "A": {
+   "retour": "Ta courbe démarre à une valeur non nulle, ce qui oublie une propriété de la bobine. Reprends ce que cette propriété impose au courant juste après la fermeture de $K$, sachant qu'il était nul juste avant."
+  },
+  "C": {
+   "retour": "Tu as confondu deux situations : cette allure décroissante relève d'un circuit dont on interrompt l'alimentation. Ici, relis l'énoncé : que fait l'interrupteur à $t=0$, et que devient le courant dans un circuit dont la source vient d'être branchée ?"
+  },
+  "D": {
+   "retour": "Une décroissance linéaire ne correspond à aucun régime d'un circuit $RL$ : l'équation $E=L\\frac{di}{dt}+(R+r)i$ conduit à des exponentielles. Écris-la avec la condition initiale du courant à $t=0$ et étudie le sens de variation de sa solution."
+  }
+ },
+ "_jetons_sortie": 333
+}

@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Circuit RC série en charge, équation différentielle du premier ordre",
+ "astuces": [
+  {
+   "nom": "Association de condensateurs en parallèle",
+   "description": "Des condensateurs en parallèle ont la même tension et se remplacent par un condensateur équivalent de capacité égale à la somme des capacités.",
+   "role": "routine",
+   "etape": "Remplacement de C1 et C2 par le condensateur équivalent C = C1 + C2"
+  },
+  {
+   "nom": "Loi des mailles",
+   "description": "La somme algébrique des tensions le long d'une maille fermée est nulle, ce qui permet d'écrire la tension du générateur comme somme des tensions aux bornes des dipôles de la maille.",
+   "role": "routine",
+   "etape": "Écriture de u_R1 + u_C1 = E"
+  },
+  {
+   "nom": "Relation courant-tension du condensateur",
+   "description": "Le courant traversant un condensateur en convention récepteur est égal à la capacité multipliée par la dérivée de sa tension par rapport au temps.",
+   "role": "cle",
+   "etape": "Expression de i1 = C du_C1/dt puis substitution dans la loi d'Ohm"
+  },
+  {
+   "nom": "Mise sous forme canonique d'une équation différentielle",
+   "description": "Réécrire l'équation différentielle du premier ordre sous forme normalisée en faisant apparaître la constante de temps du circuit.",
+   "role": "routine",
+   "etape": "Identification de la constante de temps tau = R1 C"
+  }
+ ],
+ "prerequis": [
+  "Loi d'Ohm",
+  "Condensateur et relation i = C du/dt",
+  "Association de condensateurs en parallèle",
+  "Loi des mailles",
+  "Équation différentielle du premier ordre",
+  "Constante de temps d'un circuit RC"
+ ],
+ "piege": "Oublier de remplacer C1 et C2 par leur capacité équivalente C = C1 + C2, ou confondre la tension du générateur E avec la tension aux bornes de R1.",
+ "_jetons_sortie": 670
+}

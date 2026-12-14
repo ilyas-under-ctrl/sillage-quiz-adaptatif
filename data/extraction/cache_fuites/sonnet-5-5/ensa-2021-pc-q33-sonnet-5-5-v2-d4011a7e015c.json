@@ -1,0 +1,20 @@
+{
+ "options": {
+  "0": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "le rapport $a_0/a$ vaut $10$, donc c'est $\\ln(10)$ qu'il faut utiliser"
+  },
+  "1": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Le rapport $a_0/a=10^{16}/10^{15}$ vaut $10$ ; remplace ce rapport dans $t=\\frac{t_{1/2}}{\\ln 2}\\ln\\frac{a_0}{a}$ et lis bien la valeur de $\\ln(10)$ donnée."
+  },
+  "2": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  }
+ },
+ "_jetons_sortie": 243
+}

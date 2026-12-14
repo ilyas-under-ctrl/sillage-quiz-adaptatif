@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : traduire la première condition.**\n$$\\left|\\frac{z-i}{z+2i}\\right|=1 \\iff |z-i|=|z+2i| \\quad (z\\neq -2i).$$\nLe point $M(z)$ est donc à égale distance de $A(i)$ et de $B(-2i)$. Il appartient à la médiatrice de $[AB]$.\n\n**Étape 2 : identifier cette médiatrice.**\n$A$ et $B$ sont sur l'axe imaginaire, d'ordonnées $1$ et $-2$. Leur milieu a pour ordonnée $\\frac{1+(-2)}{2}=-\\frac12$. La médiatrice est la droite horizontale d'équation $y=-\\frac12$.\n\nOn écrit donc $z=x-\\frac{i}{2}$ avec $x\\in\\mathbb{R}$.\n\n**Étape 3 : utiliser $|z|=\\frac52$.**\n$$x^2+\\frac14=\\frac{25}{4}\\ \\Rightarrow\\ x^2=6.$$\n\n**Étape 4 : calculer $|z+3i|$.**\nOn a $z+3i=x+\\frac{5}{2}i$, donc\n$$|z+3i|^2=x^2+\\frac{25}{4}=6+\\frac{25}{4}=\\frac{49}{4},$$\nd'où\n$$|z+3i|=\\frac72.$$\n\n**Conclusion :** option 1.\n\n**Remarque sur les autres options :** $\\sqrt{10}$ et $2\\sqrt3$ correspondraient à une erreur sur la partie imaginaire de $z$ (par exemple en prenant $y=\\frac12$ au lieu de $-\\frac12$).",
+ "option": 1,
+ "reponse": "\\frac{7}{2}",
+ "valeur_numerique": 3.5,
+ "confiance": 0.98,
+ "_jetons_sortie": 816
+}

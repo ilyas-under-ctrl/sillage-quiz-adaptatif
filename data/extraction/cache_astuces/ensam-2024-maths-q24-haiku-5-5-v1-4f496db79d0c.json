@@ -1,0 +1,40 @@
+{
+ "type_exercice": "Résolution d'équation polynomiale complexe de degré 3 avec racine imaginaire pure donnée",
+ "astuces": [
+  {
+   "nom": "Recherche d'une racine imaginaire pure",
+   "description": "Poser z = iy avec y réel, développer le polynôme puis annuler séparément partie réelle et partie imaginaire pour trouver les valeurs réelles de y compatibles.",
+   "role": "cle",
+   "etape": "Étape 1 à 3 : substitution z = iy et annulation des parties réelle et imaginaire"
+  },
+  {
+   "nom": "Égalité de deux complexes",
+   "description": "Un nombre complexe est nul si et seulement si ses parties réelle et imaginaire sont toutes deux nulles, ce qui fournit un système d'équations en réels.",
+   "role": "routine",
+   "etape": "Étape 2 : annulation de la partie réelle puis de la partie imaginaire"
+  },
+  {
+   "nom": "Factorisation par une racine connue",
+   "description": "Si z0 est racine d'un polynôme, écrire le polynôme comme (z - z0) fois un polynôme de degré inférieur et identifier les coefficients.",
+   "role": "cle",
+   "etape": "Étape 4 : écriture P(z) = (z+i)(z^2+az+b) et identification"
+  },
+  {
+   "nom": "Résolution d'équation du second degré complexe",
+   "description": "Calculer le discriminant complexe, l'écrire sous la forme d'un carré d'un complexe, puis appliquer la formule des racines.",
+   "role": "routine",
+   "etape": "Étape 5 : résolution de z^2 - 8z + 17 = 0"
+  }
+ ],
+ "prerequis": [
+  "Nombres complexes : partie réelle et imaginaire",
+  "Égalité de deux nombres complexes",
+  "Puissances de i",
+  "Factorisation d'un polynôme par une racine",
+  "Identification des coefficients",
+  "Équation du second degré à coefficients réels",
+  "Racine carrée d'un nombre complexe"
+ ],
+ "piege": "Ne pas oublier de vérifier que y = 0 est rejeté : il annule la partie réelle mais pas la partie imaginaire, et la racine imaginaire pure est donc unique.",
+ "_jetons_sortie": 740
+}

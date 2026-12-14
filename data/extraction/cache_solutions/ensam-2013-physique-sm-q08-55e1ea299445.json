@@ -1,0 +1,8 @@
+{
+ "solution": "1. Système : le piston (masse $m = m_p$), étudié dans le référentiel terrestre supposé galiléen, à l'équilibre statique ($\\dot{x} = 0$, donc la force de frottement $\\vec{f} = -\\lambda\\dot{x}\\vec{i}$ est nulle).\n\n2. Forces appliquées, avec $\\vec{i}$ orienté vers le haut :\n- le poids $\\vec{P} = -mg\\,\\vec{i}$ ;\n- la force du ressort, comprimé de $L_0 - L > 0$, qui pousse le piston vers le haut : $\\vec{T} = K(L_0 - L)\\,\\vec{i}$.\n\n3. Condition d'équilibre (première loi de Newton) : $\\vec{P} + \\vec{T} = \\vec{0}$, soit\n$$-mg + K(L_0 - L) = 0.$$\n\n4. On en déduit la compression statique du ressort :\n$$L_0 - L = \\frac{mg}{K}.$$\n\n5. Vérification : $L_0 - L > 0$ ; le ressort est bien raccourci sous le poids du piston, ce qui est cohérent avec la figure 2.",
+ "option": null,
+ "reponse": "L_0 - L = \\frac{mg}{K}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 490
+}

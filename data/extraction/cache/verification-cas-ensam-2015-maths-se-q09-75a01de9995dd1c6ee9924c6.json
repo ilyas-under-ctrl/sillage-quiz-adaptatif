@@ -1,0 +1,4 @@
+{
+ "programme": "x = Symbol('x', positive=True)\nf = 1/(x*log(x))\nG = integrate(f, x)\nC = 1 - G.subs(x, E)\nreponse = simplify(G + C)",
+ "remarque": "La primitive est F(x) = ln(ln x) + 1, car ln(ln e) = 0, donc la constante vaut 1."
+}

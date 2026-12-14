@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Traduction vectorielle.** Le point $P$ est aux deux tiers du segment en partant de $P_1$. Cela s'écrit :\n$$\\overrightarrow{P_1P}=\\frac{2}{3}\\overrightarrow{P_1P_2}.$$\n\n**Étape 2 – Coordonnées du vecteur $\\overrightarrow{P_1P_2}$.**\n$$\\overrightarrow{P_1P_2}=(6-(-8),\\;11-5)=(14,\\;6).$$\n\n**Étape 3 – Abscisse de $P$.**\n$$x=-8+\\frac{2}{3}\\times 14=-8+\\frac{28}{3}=\\frac{4}{3}.$$\n\n**Étape 4 – Ordonnée de $P$.**\n$$y=5+\\frac{2}{3}\\times 6=5+4=9.$$\n\n**Étape 5 – Vérification par le barycentre.** $P$ est le barycentre de $(P_1,1)$ et $(P_2,2)$ :\n$$P=\\frac{P_1+2P_2}{3}=\\left(\\frac{-8+12}{3},\\;\\frac{5+22}{3}\\right)=\\left(\\frac{4}{3},\\;9\\right).$$\nOn retrouve bien le même point.\n\n**Piège classique :** prendre les poids $(2,1)$ au lieu de $(1,2)$. On obtiendrait alors le point situé au tiers depuis $P_1$, soit $\\left(-\\frac{10}{3},\\,7\\right)$.\n\n**Résultat :** $P\\left(\\dfrac{4}{3},\\,9\\right)$.",
+ "option": null,
+ "reponse": "P\\left(\\frac{4}{3},\\,9\\right)",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 744
+}

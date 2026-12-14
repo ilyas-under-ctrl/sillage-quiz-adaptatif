@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Suite de Chebyshev-type : puissances d'une racine complexe de module 1 et formule de Moivre",
+ "astuces": [
+  {
+   "nom": "Résolution d'équation du second degré complexe",
+   "description": "Calculer le discriminant, l'écrire comme carré d'un imaginaire pur pour obtenir des racines complexes conjuguées.",
+   "role": "routine",
+   "etape": "Étape 1 : calcul des racines de z² − 2cos(α)z + 1 = 0"
+  },
+  {
+   "nom": "Racines inverses par produit des racines",
+   "description": "Si le produit des racines vaut 1, les deux racines sont inverses l'une de l'autre, donc 1/a est l'autre racine.",
+   "role": "cle",
+   "etape": "Étape 2 : identification de 1/a comme la seconde racine"
+  },
+  {
+   "nom": "Formule de Moivre et formule d'Euler",
+   "description": "Élever une exponentielle complexe de module 1 à la puissance n, puis regrouper les termes conjugués en 2cos via la formule d'Euler.",
+   "role": "cle",
+   "etape": "Étape 3 : passage de e^{±inα} + e^{∓inα} à 2cos(nα)"
+  },
+  {
+   "nom": "Vérification par cas particuliers",
+   "description": "Tester la formule pour n = 0 ou n = 1 afin de contrôler le résultat avec une valeur connue.",
+   "role": "routine",
+   "etape": "Vérification finale avec n = 0 et n = 1"
+  }
+ ],
+ "prerequis": [
+  "Nombres complexes",
+  "Équation du second degré à coefficients complexes",
+  "Forme exponentielle",
+  "Formule de Moivre",
+  "Formules d'Euler",
+  "Relations coefficients-racines"
+ ],
+ "piege": "Oublier que le discriminant peut être négatif et que la racine double ±1 (cas sin α = 0) reste couverte par la même formule.",
+ "_jetons_sortie": 639
+}

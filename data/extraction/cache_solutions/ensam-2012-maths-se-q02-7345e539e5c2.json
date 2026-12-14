@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Factorisation.** On utilise l'identité $a^2-b^2=(a-b)(a+b)$ avec $a=\\cos^2 x$ et $b=\\sin^2 x$ :\n$$\\cos^4 x-\\sin^4 x=(\\cos^2 x-\\sin^2 x)(\\cos^2 x+\\sin^2 x).$$\n\n**Étape 2 — Simplification.** On a $\\cos^2 x+\\sin^2 x=1$ et $\\cos^2 x-\\sin^2 x=\\cos(2x)$ (formule de duplication). Donc :\n$$\\cos^4 x-\\sin^4 x=\\cos(2x).$$\n\n**Étape 3 — Résolution.** L'équation devient $\\cos(2x)=1$. Or $\\cos\\theta=1 \\iff \\theta=2k\\pi$ avec $k\\in\\mathbb{Z}$. Ainsi :\n$$2x=2k\\pi \\iff x=k\\pi,\\quad k\\in\\mathbb{Z}.$$\n\n**Étape 4 — Vérification.** Pour $x=k\\pi$, on a $\\sin x=0$ et $\\cos^4 x=(\\pm1)^4=1$, donc $\\cos^4 x-\\sin^4 x=1$ : l'égalité est bien vérifiée.\n\n**Conclusion :**\n$$S=\\{k\\pi,\\ k\\in\\mathbb{Z}\\}.$$",
+ "option": null,
+ "reponse": "S=\\{k\\pi,\\ k\\in\\mathbb{Z}\\}",
+ "valeur_numerique": null,
+ "confiance": 0.98,
+ "_jetons_sortie": 662
+}

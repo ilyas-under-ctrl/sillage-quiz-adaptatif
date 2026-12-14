@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Limite en 0+ d'un produit à facteur oscillant borné minoré",
+ "astuces": [
+  {
+   "nom": "Encadrement d'un facteur oscillant",
+   "description": "Encadrer une fonction trigonométrique bornée par ses valeurs extrêmes pour la remplacer par une constante minorante ou majorante.",
+   "role": "cle",
+   "etape": "Étape 1 : écrire 1 ≤ 1 + sin²(1/x) ≤ 2 pour x > 0."
+  },
+  {
+   "nom": "Inversion du sens par multiplication négative",
+   "description": "Multiplier une inégalité par un nombre négatif inverse son sens, ce qui permet de comparer un produit à un terme de signe connu.",
+   "role": "cle",
+   "etape": "Étape 2 : multiplier par ln x < 0 pour obtenir (1 + sin²(1/x)) ln x ≤ ln x."
+  },
+  {
+   "nom": "Théorème de comparaison pour limite infinie",
+   "description": "Si une fonction est majorée par une fonction tendant vers −∞, alors elle tend aussi vers −∞.",
+   "role": "routine",
+   "etape": "Étape 3 : conclure par comparaison avec ln x → −∞ en 0+."
+  },
+  {
+   "nom": "Limite usuelle du logarithme",
+   "description": "Connaître lim_{x→0+} ln x = −∞ et le signe de ln x sur ]0,1[.",
+   "role": "routine",
+   "etape": "Étape 2 et 3 : utiliser ln x < 0 près de 0+ et sa limite."
+  }
+ ],
+ "prerequis": [
+  "Limites",
+  "Encadrement de fonctions trigonométriques",
+  "Inégalités et signe",
+  "Théorème de comparaison",
+  "Fonction logarithme népérien"
+ ],
+ "piege": "Le facteur sin²(1/x) n'a pas de limite en 0+, donc ne pas conclure à une limite nulle par « borné × quelque chose » ; et ne pas confondre le signe de ln x près de 0+ (négatif).",
+ "_jetons_sortie": 689
+}

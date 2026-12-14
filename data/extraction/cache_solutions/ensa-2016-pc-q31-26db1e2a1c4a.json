@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Loi de décroissance radioactive.** La masse de noyaux restants suit la même loi que leur nombre :\n$$m(t) = m_0\\,e^{-\\lambda t} = m_0 \\left(\\frac{1}{2}\\right)^{t/t_{1/2}}$$\nen utilisant $\\lambda = \\dfrac{\\ln 2}{t_{1/2}}$.\n\n**Étape 2 — Nombre de demi-vies écoulées.** On a $\\dfrac{t_1}{t_{1/2}} = \\dfrac{36\\ \\text{j}}{18\\ \\text{j}} = 2$ : deux demi-vies se sont écoulées.\n\n**Étape 3 — Application numérique.**\n$$m(t_1) = m_0 \\left(\\frac{1}{2}\\right)^2 = \\frac{1\\ \\mu\\mathrm{g}}{4} = 0{,}25\\ \\mu\\mathrm{g}$$\n\n**Étape 4 — Pièges à éviter.** La réponse D ($0{,}50\\ \\mu\\mathrm{g}$) correspond à une seule demi-vie, soit 18 jours. Ce serait le cas si l'on oubliait que la masse est divisée par 2 **à chaque** demi-vie.\n\n**Réponse : A**",
+ "option": 0,
+ "reponse": "0{,}25\\ \\mu\\mathrm{g}",
+ "valeur_numerique": 0.25,
+ "confiance": 0.98,
+ "_jetons_sortie": 554
+}

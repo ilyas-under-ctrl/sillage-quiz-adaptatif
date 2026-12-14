@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Intégrale de polynôme trigonométrique en sin² et cos²",
+ "astuces": [
+  {
+   "nom": "Linéarisation des carrés trigonométriques",
+   "description": "Remplacer cos²x ou sin²x par une expression affine de cos 2x (via 2cos²x = 1 + cos 2x et sin²x = 1 − cos²x) pour se ramener à une somme de termes intégrables directement.",
+   "role": "cle",
+   "etape": "Étape 1 : réécriture de l'intégrande en 2 + cos 2x"
+  },
+  {
+   "nom": "Primitive de fonction affine en cos(ax)",
+   "description": "Intégrer une constante et un cosinus de argument linéaire ax en utilisant la primitive sin(ax)/a.",
+   "role": "routine",
+   "etape": "Étape 2 : primitive 2x + sin 2x / 2"
+  },
+  {
+   "nom": "Évaluation d'intégrale définie par primitive",
+   "description": "Calculer une intégrale définie en prenant la différence de la primitive aux bornes, en utilisant les valeurs remarquables des fonctions trigonométriques.",
+   "role": "routine",
+   "etape": "Étape 3 : évaluation entre 0 et π/2"
+  },
+  {
+   "nom": "Vérification par symétrie des intégrales de sin² et cos²",
+   "description": "Utiliser l'égalité des intégrales de sin² et cos² sur un intervalle symétrique pour obtenir un contrôle indépendant du résultat.",
+   "role": "routine",
+   "etape": "Étape 4 : vérification par symétrie"
+  }
+ ],
+ "prerequis": [
+  "Formules de linéarisation",
+  "Relation sin² + cos² = 1",
+  "Primitives usuelles",
+  "Intégrale définie",
+  "Valeurs remarquables de sin et cos"
+ ],
+ "piege": "Traiter 3cos²x comme 3 sur l'intervalle ou oublier le facteur 1/2 dans la linéarisation, ce qui conduit à 3π/2 (options C et E).",
+ "_jetons_sortie": 680
+}

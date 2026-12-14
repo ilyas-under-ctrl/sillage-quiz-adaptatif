@@ -1,0 +1,20 @@
+{
+ "options": {
+  "0": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Ici $z=\\cos\\theta\\,e^{i\\theta}$, donc c'est $\\cos^3\\theta$ qui apparaît au dénominateur, pas $\\sin^3\\theta$. Et Moivre fait apparaître $\\cos 3\\theta$"
+  },
+  "1": {
+   "fuite": true,
+   "type": "valeur",
+   "extrait": "Refais $z^{-3}=\\frac{e^{-3i\\theta}}{\\cos^3\\theta}$ et lis bien la partie réelle."
+  },
+  "3": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Le dénominateur $\\cos^3\\theta$ est bon, mais le numérateur doit venir de $\\cos(-3\\theta)$."
+  }
+ },
+ "_jetons_sortie": 286
+}

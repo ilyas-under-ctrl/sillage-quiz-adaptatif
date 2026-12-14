@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Résultat en grammes exprimé en milligrammes",
+   "categorie": "unite",
+   "retour": "Ton calcul semble juste, mais l'unité est fausse : $M = 56\\ \\mathrm{g\\cdot mol^{-1}}$ donne une masse en grammes, pas en milligrammes. Vérifie l'unité de ta masse.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Volume pris égal à 2,5 L au lieu de 250 mL",
+   "categorie": "unite",
+   "retour": "Ta masse est dix fois trop grande : tu as converti $250\\ \\mathrm{mL}$ en $2{,}5\\ \\mathrm{L}$. Reprends la conversion : $250\\ \\mathrm{mL} = 0{,}250\\ \\mathrm{L}$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Facteur 10 sur le volume et masse en mg",
+   "categorie": "unite",
+   "retour": "Tu cumules deux erreurs d'unités : la conversion de $250\\ \\mathrm{mL}$ en litres et l'unité de la masse finale. Reprends chaque conversion séparément et vérifie que $M$ est en $\\mathrm{g\\cdot mol^{-1}}$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 463
+}

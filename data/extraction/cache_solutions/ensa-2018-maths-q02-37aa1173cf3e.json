@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : encadrer le numérateur.** Pour tout entier $n$, on a $0 \\le \\sin^2 n \\le 1$ et $-1 \\le \\cos^3 n \\le 1$. Par somme d'inégalités :\n$$-1 \\le \\sin^2 n - \\cos^3 n \\le 2.$$\nLe numérateur est donc borné.\n\n**Étape 2 : diviser par $n$.** Pour $n \\ge 1$, on a $n > 0$, donc le sens des inégalités est conservé :\n$$-\\frac{1}{n} \\le \\frac{\\sin^2 n - \\cos^3 n}{n} \\le \\frac{2}{n}.$$\n\n**Étape 3 : conclure.** On a $\\lim_{n\\to+\\infty} -\\frac{1}{n} = 0$ et $\\lim_{n\\to+\\infty} \\frac{2}{n} = 0$. D'après le théorème des gendarmes :\n$$\\lim_{n\\to+\\infty}\\frac{\\sin^2 n-\\cos^3 n}{n}=0.$$\n\n**Étape 4 : écarter les autres options.**\n- B : le numérateur n'a pas de limite, mais il reste borné, et une quantité bornée divisée par $n$ tend vers $0$, pas vers $1$.\n- C et D : un numérateur borné ne peut pas produire une limite infinie.\n\n**Réponse : A**",
+ "option": 0,
+ "reponse": "0",
+ "valeur_numerique": 0,
+ "confiance": 0.99,
+ "_jetons_sortie": 570
+}

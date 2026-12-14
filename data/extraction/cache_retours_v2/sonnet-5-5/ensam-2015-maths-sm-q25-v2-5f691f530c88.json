@@ -1,0 +1,14 @@
+{
+ "options": {
+  "A": {
+   "retour": "Ta comparaison traite $N$ comme s'il était égal à un seul morceau, alors qu'il s'écrit comme un produit de deux entiers. Cherche une factorisation de $a^4+4b^4$ en complétant le carré, puis compare $N$ à chaque facteur en te souvenant de la taille minimale de l'autre."
+  },
+  "B": {
+   "retour": "Ton inégalité stricte ne tient pas compte du fait que $N$ est un produit de deux facteurs, dont l'autre peut être petit. Factorise $a^4+4b^4$ en complétant le carré, puis demande-toi si l'inégalité peut être stricte, par exemple en testant de petites valeurs de $a$ et $b$."
+  },
+  "C": {
+   "retour": "Tu n'as pas reconnu que $a^4+4b^4$ se factorise. Écris $a^4+4b^4=(a^2+2b^2)^2-(2ab)^2$ et utilise $x^2-y^2=(x-y)(x+y)$, puis examine la taille des deux facteurs obtenus avant de conclure sur la primalité."
+  }
+ },
+ "_jetons_sortie": 394
+}

@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Limite de suite de la forme 1^∞ (passage par l'exponentielle et développement limité)",
+ "astuces": [
+  {
+   "nom": "Passage à l'exponentielle",
+   "description": "Écrire une expression de la forme u^v, avec u>0, sous la forme exp(v·ln u) pour transformer la limite en celle d'un produit dans l'exposant, puis appliquer la continuité de l'exponentielle.",
+   "role": "cle",
+   "etape": "Étape 1 : écriture de u_n sous forme exponentielle"
+  },
+  {
+   "nom": "Développement limité au voisinage de zéro",
+   "description": "Remplacer une fonction usuelle (cosinus, logarithme) par son développement limité d'ordre 2 au voisinage de 0 pour faire apparaître la partie principale de l'expression.",
+   "role": "cle",
+   "etape": "Étapes 2 et 3 : DL du cosinus puis du logarithme"
+  },
+  {
+   "nom": "Équivalent et simplification de puissance",
+   "description": "Multiplier un terme négligeable par un facteur qui tend vers l'infini (par exemple 1/x² avec x→0) pour obtenir une limite finie de l'exposant.",
+   "role": "routine",
+   "etape": "Étape 4 : calcul de la limite de l'exposant"
+  },
+  {
+   "nom": "Continuité de l'exponentielle",
+   "description": "Passer à la limite dans l'exponentielle en utilisant sa continuité sur R, ce qui donne la limite de la suite à partir de la limite de l'exposant.",
+   "role": "routine",
+   "etape": "Étape 5 : conclusion"
+  }
+ ],
+ "prerequis": [
+  "Exponentielle et logarithme népérien",
+  "Développements limités usuels (cosinus, ln(1+h))",
+  "Limites de suites et forme indéterminée 1^∞",
+  "Continuité de la fonction exponentielle"
+ ],
+ "piege": "Ne pas conclure +∞ en pensant que base→1 et exposant→+∞ donne +∞ : c'est une forme indéterminée 1^∞ qui impose un développement limité.",
+ "_jetons_sortie": 705
+}

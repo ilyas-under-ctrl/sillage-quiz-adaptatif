@@ -1,0 +1,11 @@
+{
+ "options": {
+  "1": {
+   "erreur": "confusion avec l'association en parallèle, où la capacité équivalente est la somme",
+   "categorie": "notion",
+   "retour": "Tu as appliqué la règle du parallèle : ici les condensateurs sont en série, donc $\\frac{1}{C_{eq}} = \\frac{1}{C_1} + \\frac{1}{C_2}$ et non $C_{eq} = C_1 + C_2$. Refais la comparaison de $C_{eq}$ avec $C_1$ à partir de cette relation.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 200
+}

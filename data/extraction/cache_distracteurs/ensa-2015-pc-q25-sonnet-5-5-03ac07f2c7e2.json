@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Durée divisée par 4 ou vitesse mal calculée",
+   "categorie": "calcul",
+   "retour": "Refais pas à pas : convertis 15 nœuds en m/s, calcule la durée de l'aller-retour de l'onde, puis multiplie les deux. Aucune erreur courante ne mène clairement à cette valeur.",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "Aller-retour oublié : durée d/c au lieu de 2d/c",
+   "categorie": "lecture_enonce",
+   "retour": "Le trajet est émetteur – fond – récepteur : l'onde parcourt deux fois la profondeur. Utilise $\\Delta t = 2d/c$ et non $d/c$ pour la durée.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Mauvaise conversion des nœuds ou de km/h en m/s",
+   "categorie": "unite",
+   "retour": "Vérifie ta conversion : $15\\times1{,}8=27\\ \\mathrm{km\\cdot h^{-1}}$, puis divise par $3{,}6$ pour passer en $\\mathrm{m\\cdot s^{-1}}$. Refais ensuite $D=v\\,\\Delta t$ avec $\\Delta t=2d/c$.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 460
+}

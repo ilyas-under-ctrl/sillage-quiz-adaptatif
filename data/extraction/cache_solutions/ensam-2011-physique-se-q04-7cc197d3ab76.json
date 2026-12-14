@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Loi de Newton.** On applique la 2e loi de Newton au solide dans $R$ galiléen : $m\\vec a = m\\vec g + \\vec R$.\n- Projection sur $\\vec y$ : il n'y a pas de mouvement vertical, donc $N = mg$.\n- Projection sur $\\vec x$ : $T$ s'oppose au mouvement, donc $T = -\\mu N$ et $ma = -\\mu mg$, soit $a = -\\mu g$.\n\n**Étape 2 – Nature du mouvement.** L'accélération est constante : le mouvement est rectiligne uniformément décéléré. On a donc $v(t) = v_0 - \\mu g t$ et $x(t) = v_0 t - \\frac{1}{2}\\mu g t^2$.\n\n**Étape 3 – Instant d'arrêt.** Le solide s'arrête quand $v(t_1) = 0$, d'où $t_1 = \\dfrac{v_0}{\\mu g}$.\n\n**Étape 4 – Distance parcourue.** On remplace $t_1$ dans $x(t)$ :\n$$d = v_0 t_1 - \\frac{1}{2}\\mu g t_1^2 = \\frac{v_0^2}{2\\mu g},$$\nd'où $\\mu g = \\dfrac{v_0^2}{2d}$.\n\n**Étape 5 – Expression de $t_1$.** On élimine $\\mu g$ :\n$$t_1 = \\frac{v_0}{\\mu g} = \\frac{2d}{v_0}.$$\nInterprétation : $d$ est parcourue à la vitesse moyenne $\\dfrac{v_0}{2}$.\n\n**Étape 6 – Application numérique.**\n$$t_1 = \\frac{2 \\times 50\\ \\mathrm{m}}{10\\ \\mathrm{m/s}} = 10\\ \\mathrm{s}.$$\nAu passage, $\\mu = \\dfrac{v_0^2}{2gd} = 0{,}1$.",
+ "option": null,
+ "reponse": "t_1=\\frac{2d}{v_0}=10\\ \\mathrm{s}",
+ "valeur_numerique": 10,
+ "confiance": 0.97,
+ "_jetons_sortie": 890
+}

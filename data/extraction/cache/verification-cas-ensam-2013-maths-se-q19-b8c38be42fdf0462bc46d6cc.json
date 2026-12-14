@@ -1,0 +1,4 @@
+{
+ "programme": "x = Symbol('x', real=True)\nu = x + sqrt(1 + x**2)\nreponse = simplify((1/u) * diff(u, x))\n",
+ "remarque": "Dérivée d'une composée : F'(x) = u'/u = 1/sqrt(1+x^2)."
+}

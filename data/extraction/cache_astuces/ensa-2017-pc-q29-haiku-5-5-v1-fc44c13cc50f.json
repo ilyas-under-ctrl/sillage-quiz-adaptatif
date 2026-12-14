@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Trajectoire parabolique d'un projectile, passage au-dessus d'un obstacle",
+ "astuces": [
+  {
+   "nom": "Équation cartésienne de la trajectoire",
+   "description": "Éliminer le temps entre les équations horaires d'un mouvement dans le champ de pesanteur pour obtenir y en fonction de x, en utilisant 1/cos² = 1 + tan².",
+   "role": "cle",
+   "etape": "étape 3, obtention de y(x) en fonction de tan α"
+  },
+  {
+   "nom": "Équations horaires par intégration",
+   "description": "Intégrer l'accélération constante (ici le poids, en négligeant l'air) en tenant compte des conditions initiales de position et de vitesse pour obtenir x(t) et y(t).",
+   "role": "routine",
+   "etape": "étape 2, équations horaires x(t) et y(t)"
+  },
+  {
+   "nom": "Condition de franchissement d'un obstacle",
+   "description": "Traduire le passage au-dessus d'un obstacle situé à une abscisse donnée par une inégalité sur l'ordonnée de la trajectoire à cette abscisse.",
+   "role": "cle",
+   "etape": "étape 5, comparaison de y(D) à la hauteur du filet"
+  },
+  {
+   "nom": "Résolution d'inéquation du second degré",
+   "description": "Déterminer le signe d'un trinôme du second degré en calculant le discriminant puis les racines, pour en déduire l'intervalle de solutions.",
+   "role": "routine",
+   "etape": "étape 5, résolution de 5T² − 10T + 4,7 < 0"
+  },
+  {
+   "nom": "Prise en compte de la taille de l'objet",
+   "description": "Lorsque l'objet a un rayon non nul, il faut imposer que sa surface inférieure, et non seulement son centre, dépasse l'obstacle (condition y > h + rayon).",
+   "role": "routine",
+   "etape": "étape 6, variante avec le rayon du ballon"
+  }
+ ],
+ "prerequis": [
+  "Deuxième loi de Newton",
+  "Mouvement dans le champ de pesanteur uniforme",
+  "Équations horaires et trajectoire",
+  "Fonctions trigonométriques, tan = sin/cos",
+  "Second degré et discriminant",
+  "Inéquations"
+ ],
+ "piege": "Confondre la condition pour le centre d'inertie (y(D) > h) avec celle pour le ballon entier (y(D) > h + a), ou oublier que le filet est à 10 m de la verticale de lancement et non de A.",
+ "_jetons_sortie": 844
+}

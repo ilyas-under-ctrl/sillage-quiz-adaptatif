@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Passage à l'exponentielle.** Pour $n\\ge 1$, on a $\\frac1n\\in\\,]0,1]$, donc $\\cos\\frac1n>0$. On peut donc écrire :\n$$u_n=e^{\\,n^2\\ln\\left(\\cos\\frac1n\\right)}.$$\n\n**Étape 2 — Développement limité du cosinus.** On pose $x=\\frac1n\\to 0$. On utilise $\\cos x = 1-\\frac{x^2}{2}+o(x^2)$.\n\n**Étape 3 — Développement du logarithme.** Avec $\\ln(1+h)=h+o(h)$ quand $h\\to0$, et ici $h=-\\frac{x^2}{2}+o(x^2)$, on obtient :\n$$\\ln(\\cos x)=-\\frac{x^2}{2}+o(x^2).$$\n\n**Étape 4 — Limite de l'exposant.** Comme $n^2=\\frac{1}{x^2}$ :\n$$n^2\\ln\\left(\\cos\\tfrac1n\\right)=\\frac{1}{x^2}\\left(-\\frac{x^2}{2}+o(x^2)\\right)=-\\frac12+o(1)\\xrightarrow[n\\to+\\infty]{}-\\frac12.$$\n\n**Étape 5 — Conclusion.** L'exponentielle est continue, donc :\n$$\\lim_{n\\to+\\infty}u_n=e^{-\\frac12}=\\frac{1}{\\sqrt e}\\approx 0{,}607.$$\n\n**Piège classique :** l'option A ($\\sqrt e$) provient d'une erreur de signe dans le développement $\\cos x\\approx 1-\\frac{x^2}{2}$. L'option D vient de l'idée fausse « $\\text{base}\\to1$ et exposant $\\to+\\infty$ donne $+\\infty$ ». C'est en réalité une forme indéterminée $1^{\\infty}$.\n\n**Réponse : E**",
+ "option": 4,
+ "reponse": "e^{-\\frac12}",
+ "valeur_numerique": 0.6065,
+ "confiance": 0.98,
+ "_jetons_sortie": 810
+}

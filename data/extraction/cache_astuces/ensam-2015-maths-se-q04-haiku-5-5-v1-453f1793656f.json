@@ -1,0 +1,32 @@
+{
+ "type_exercice": "Somme de cosinus via racines de l'unité et partie réelle",
+ "astuces": [
+  {
+   "nom": "Partie réelle et formule d'Euler",
+   "description": "Pour une puissance d'une racine de l'unité d'argument θ, la partie réelle de z^k donne cos(kθ), ce qui permet de transformer une somme de cosinus en partie réelle d'une somme complexe.",
+   "role": "routine",
+   "etape": "Étape 1 : identifier Re(a) à S grâce à z^k = e^{2kπi/7}."
+  },
+  {
+   "nom": "Somme plus conjugué égale double partie réelle",
+   "description": "Pour tout nombre complexe u, u + ū = 2 Re(u), ce qui convertit une somme avec conjugué en une quantité réelle exploitable.",
+   "role": "cle",
+   "etape": "Étape 2 : écrire a + b = a + ā = 2 Re(a) = 2S grâce à b = ā."
+  },
+  {
+   "nom": "Somme des racines de l'unité nulle",
+   "description": "Pour une racine primitive n-ième de l'unité z ≠ 1, la somme 1 + z + … + z^{n-1} vaut (z^n − 1)/(z − 1) = 0, ce qui fournit une relation entre les puissances de z.",
+   "role": "routine",
+   "etape": "Justification de a + b = −1 (donné) en remarque."
+  }
+ ],
+ "prerequis": [
+  "Nombres complexes",
+  "Forme exponentielle et formule d'Euler",
+  "Partie réelle et conjugué",
+  "Racines de l'unité",
+  "Somme géométrique"
+ ],
+ "piege": "Confondre S avec a ou b seul : S est la partie réelle de a, il faut passer par a + b = 2 Re(a) pour obtenir S, et ne pas oublier le facteur 2.",
+ "_jetons_sortie": 614
+}

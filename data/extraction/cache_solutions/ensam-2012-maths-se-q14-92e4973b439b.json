@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Primitive.** On cherche une primitive de la forme $F(x)=e^{-x}(a\\sin x+b\\cos x)$. On dérive :\n$$F'(x)=e^{-x}\\big[(-a-b)\\sin x+(a-b)\\cos x\\big].$$\nPour avoir $F'(x)=e^{-x}\\sin x$, il faut $-a-b=1$ et $a-b=0$, donc $a=b=-\\tfrac12$. Ainsi\n$$F(x)=-\\tfrac12\\,e^{-x}(\\sin x+\\cos x).$$\n\n**Étape 2 – Valeurs aux bornes.** Pour tout entier $k$, $\\sin(k\\pi)=0$ et $\\cos(k\\pi)=(-1)^k$, donc\n$$F(k\\pi)=-\\tfrac12(-1)^k e^{-k\\pi}.$$\n\n**Étape 3 – Calcul de $J$.**\n$$J=F((n+1)\\pi)-F(n\\pi)=-\\tfrac12(-1)^{n+1}e^{-(n+1)\\pi}+\\tfrac12(-1)^n e^{-n\\pi}.$$\nComme $-(-1)^{n+1}=(-1)^n$, on obtient\n$$J=\\frac{(-1)^n}{2}\\left(e^{-(n+1)\\pi}+e^{-n\\pi}\\right)=\\frac{(-1)^n e^{-n\\pi}\\,(1+e^{-\\pi})}{2}.$$\n\n**Étape 4 – Vérification.** Pour $n=0$, on trouve $J=\\frac{1+e^{-\\pi}}{2}>0$. C'est cohérent, car $\\sin x\\ge 0$ sur $[0,\\pi]$. Le signe de $J$ alterne ensuite avec celui de $\\sin x$ sur $[n\\pi,(n+1)\\pi]$.",
+ "option": null,
+ "reponse": "J=\\frac{(-1)^n e^{-n\\pi}(1+e^{-\\pi})}{2}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 1096
+}

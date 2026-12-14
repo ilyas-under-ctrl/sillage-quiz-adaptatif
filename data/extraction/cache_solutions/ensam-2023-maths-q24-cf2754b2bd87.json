@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Vérification de la solution particulière.** Pour $y_p=\\cos x$, on a $y_p'=-\\sin x$ et $y_p''=-\\cos x$. Donc $y_p''-2y_p'+2y_p=-\\cos x+2\\sin x+2\\cos x=\\cos x+2\\sin x$. La fonction $\\cos$ est bien solution de $(E)$.\n\n**Étape 2 — Équation homogène.** L'équation $y''-2y'+2y=0$ a pour équation caractéristique $r^2-2r+2=0$. Son discriminant vaut $\\Delta=4-8=-4=(2i)^2$, d'où les racines $r=1\\pm i$. Les solutions homogènes sont donc $y_h(x)=e^{x}(a\\cos x+b\\sin x)$, avec $a,b\\in\\mathbb{R}$.\n\n**Étape 3 — Solution générale.** Elle s'écrit $y(x)=\\cos x+e^{x}(a\\cos x+b\\sin x)$.\n\n**Étape 4 — Condition de passage par l'origine.** $y(0)=1+a=0$, donc $a=-1$.\n\n**Étape 5 — Condition sur la tangente.** On dérive : $y'(x)=-\\sin x+e^{x}(a\\cos x+b\\sin x)+e^{x}(-a\\sin x+b\\cos x)$. Donc $y'(0)=a+b=-1$, d'où $b=0$.\n\n**Étape 6 — Résultat.** $$y_0(x)=\\cos x-e^{x}\\cos x=(1-e^{x})\\cos x$$\n\n**Vérification.** On a $y_0(0)=0$. De plus, $y_0'(x)=-e^{x}\\cos x-(1-e^{x})\\sin x$, donc $y_0'(0)=-1$. Les deux conditions sont bien satisfaites.",
+ "option": null,
+ "reponse": "y_0(x)=(1-e^{x})\\cos x",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 1010
+}

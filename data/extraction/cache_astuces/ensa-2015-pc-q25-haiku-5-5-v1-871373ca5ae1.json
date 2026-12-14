@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Sonar, écho aller-retour et déplacement d'un mobile pendant la propagation",
+ "astuces": [
+  {
+   "nom": "Conversion d'unités de vitesse",
+   "description": "Convertir une vitesse exprimée en km/h ou en nœuds vers m/s en multipliant ou divisant par 3,6 ou en utilisant la valeur fournie du nœud.",
+   "role": "routine",
+   "etape": "passage de 27 km/h à 7,5 m/s"
+  },
+  {
+   "nom": "Aller-retour de l'onde",
+   "description": "Pour une onde réfléchie par un obstacle et captée au même point, la distance parcourue vaut deux fois la distance à l'obstacle.",
+   "role": "cle",
+   "etape": "distance parcourue par l'onde égale à 2d"
+  },
+  {
+   "nom": "Durée de propagation par la célérité",
+   "description": "Calculer la durée d'un trajet en divisant la distance parcourue par la célérité de l'onde dans le milieu.",
+   "role": "routine",
+   "etape": "Δt = 2d/c"
+  },
+  {
+   "nom": "Déplacement d'un mobile pendant une durée",
+   "description": "La distance parcourue par un mobile à vitesse constante pendant une durée donnée est le produit de sa vitesse par cette durée.",
+   "role": "routine",
+   "etape": "D = v_b × Δt"
+  },
+  {
+   "nom": "Négligence devant la distance principale",
+   "description": "Justifier de remplacer une longueur de trajet oblique par la distance verticale lorsque le décalage latéral est très petit devant cette distance, et vérifier l'erreur.",
+   "role": "routine",
+   "etape": "approximation du trajet oblique par 2d et vérification numérique"
+  }
+ ],
+ "prerequis": [
+  "Ondes mécaniques progressives",
+  "Célérité et relation distance-durée-vitesse",
+  "Réflexion d'une onde et écho",
+  "Conversion d'unités",
+  "Mouvement rectiligne uniforme"
+ ],
+ "piege": "Oublier que l'onde fait un aller-retour (distance 2d et non d), ce qui conduit au mauvais choix B (4 m).",
+ "_jetons_sortie": 716
+}

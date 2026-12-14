@@ -1,0 +1,46 @@
+{
+ "type_exercice": "Équation différentielle d'un circuit RL série en régime transitoire",
+ "astuces": [
+  {
+   "nom": "Loi d'additivité des tensions",
+   "description": "Dans un circuit série, la somme des tensions aux bornes des dipôles est égale à la tension délivrée par le générateur.",
+   "role": "routine",
+   "etape": "Écrire E = u_bobine + u_R pour t ≥ 0"
+  },
+  {
+   "nom": "Modèle de la bobine réelle",
+   "description": "Une bobine d'inductance L et de résistance interne r se modélise en série par une tension L di/dt + r i en convention récepteur.",
+   "role": "cle",
+   "etape": "Exprimer u_bobine = L di/dt + r i"
+  },
+  {
+   "nom": "Loi d'Ohm en convention récepteur",
+   "description": "La tension aux bornes d'un conducteur ohmique de résistance R, parcouru par un courant i, vaut u = R i.",
+   "role": "routine",
+   "etape": "Exprimer u_R = R i"
+  },
+  {
+   "nom": "Normalisation de l'équation différentielle",
+   "description": "Diviser tous les termes de l'équation par le coefficient de la dérivée pour obtenir la forme di/dt + i/τ = (second membre)/L, en divisant aussi le second membre.",
+   "role": "cle",
+   "etape": "Diviser l'équation par L pour obtenir la forme normalisée"
+  },
+  {
+   "nom": "Contrôle d'homogénéité",
+   "description": "Vérifier que chaque terme d'une équation différentielle a la même unité (ici en V ou en A·s⁻¹) pour éliminer les expressions fausses.",
+   "role": "routine",
+   "etape": "Éliminer A et B (non homogènes) et C (second membre mal divisé)"
+  }
+ ],
+ "prerequis": [
+  "Circuit RL série",
+  "Loi d'additivité des tensions",
+  "Loi d'Ohm",
+  "Bobine réelle (inductance et résistance interne)",
+  "Équation différentielle du premier ordre",
+  "Constante de temps d'un circuit RL",
+  "Analyse dimensionnelle"
+ ],
+ "piege": "Oublier de diviser le second membre E par L lors de la normalisation de l'équation, ce qui donne la proposition C.",
+ "_jetons_sortie": 751
+}

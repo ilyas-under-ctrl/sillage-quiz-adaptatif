@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nA = Matrix([1,1,0])\nB = Matrix([1,0,1])\nC = Matrix([0,1,1])\nreponse = simplify((B-A).cross(C-A).norm()/2)",
+ "remarque": "Aire = moitié de la norme du produit vectoriel AB x AC, soit sqrt(3)/2."
+}

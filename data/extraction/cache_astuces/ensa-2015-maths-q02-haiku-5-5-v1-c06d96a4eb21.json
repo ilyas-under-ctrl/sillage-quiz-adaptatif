@@ -1,0 +1,50 @@
+{
+ "type_exercice": "Somme double de fonction minimum, interversion des sommes",
+ "astuces": [
+  {
+   "nom": "Minimum comme comptage",
+   "description": "Écrire min(i,j) comme une somme de indicatrices sur un indice auxiliaire k, ce qui transforme le minimum en produit de conditions d'ordre.",
+   "role": "cle",
+   "etape": "Étape 1 : réécriture de Min(i,j) en somme d'indicatrices 1_{k≤i}·1_{k≤j}"
+  },
+  {
+   "nom": "Interversion de sommes finies",
+   "description": "Permuter l'ordre de sommations finies pour regrouper les facteurs qui ne dépendent que d'un seul indice.",
+   "role": "routine",
+   "etape": "Étape 2 : permutation de la somme sur i,j avec celle sur k"
+  },
+  {
+   "nom": "Comptage d'indices dans un intervalle",
+   "description": "Dénombrer le nombre d'entiers compris entre deux bornes données, soit b−a+1 entiers entre a et b.",
+   "role": "routine",
+   "etape": "Étape 3 : nombre d'indices i tels que k≤i≤n"
+  },
+  {
+   "nom": "Changement d'indice par symétrie",
+   "description": "Poser une nouvelle variable qui parcourt le même intervalle à l'envers afin de retrouver une somme de référence.",
+   "role": "routine",
+   "etape": "Étape 4 : passage de k à m=n−k+1"
+  },
+  {
+   "nom": "Somme des carrés des entiers",
+   "description": "Utiliser la formule classique de la somme des carrés des n premiers entiers.",
+   "role": "routine",
+   "etape": "Étape 4 : évaluation de la somme des m²"
+  },
+  {
+   "nom": "Vérification sur petite valeur",
+   "description": "Tester la formule obtenue pour n=2 en calculant directement la somme et en éliminant les propositions incompatibles.",
+   "role": "routine",
+   "etape": "Étape 5 : contrôle numérique pour n=2"
+  }
+ ],
+ "prerequis": [
+  "Sommes finies et permutation des sommations",
+  "Fonction minimum sur les entiers",
+  "Somme des carrés des entiers",
+  "Indicatrice d'une condition",
+  "Changement d'indice dans une somme"
+ ],
+ "piege": "Oublier que min(i,j) n'est pas une simple somme séparable et tenter de développer sans passer par le comptage, ou se tromper sur le nombre d'indices (n−k+1 et non n−k).",
+ "_jetons_sortie": 831
+}

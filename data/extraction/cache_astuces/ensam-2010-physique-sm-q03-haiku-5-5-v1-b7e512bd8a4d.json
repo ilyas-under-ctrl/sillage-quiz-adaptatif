@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Pesanteur en fonction de l'altitude (loi de gravitation universelle)",
+ "astuces": [
+  {
+   "nom": "Poids égal à la gravitation",
+   "description": "Négliger la rotation du corps d'étude pour identifier le poids à la force de gravitation exercée par l'autre corps.",
+   "role": "routine",
+   "etape": "Étape 1 : écriture de mg = G M m / d²"
+  },
+  {
+   "nom": "Distance au centre",
+   "description": "Dans une loi en 1/d², la distance à prendre est celle entre les centres des deux corps, soit le rayon plus l'altitude.",
+   "role": "cle",
+   "etape": "Étape 1 : d = R + z"
+  },
+  {
+   "nom": "Élimination du paramètre inconnu",
+   "description": "Exprimer la constante produit G·M à partir de la valeur connue au sol, puis la substituer pour ne garder que les grandeurs demandées.",
+   "role": "cle",
+   "etape": "Étape 2 et 3 : GM = g₀R² puis substitution"
+  },
+  {
+   "nom": "Vérification par cas limite",
+   "description": "Contrôler la formule en annulant le paramètre de variation (altitude nulle) pour retrouver la valeur de référence.",
+   "role": "routine",
+   "etape": "Vérification : z = 0 donne g = g₀"
+  }
+ ],
+ "prerequis": [
+  "Loi d'attraction universelle",
+  "Poids d'un corps et champ de pesanteur",
+  "Dépendance en 1/d² d'une force de gravitation",
+  "Substitution algébrique"
+ ],
+ "piege": "Oublier le carré sur (R+z) et écrire R/(R+z) au lieu de R²/(R+z)², alors que la force varie en 1/d².",
+ "_jetons_sortie": 578
+}

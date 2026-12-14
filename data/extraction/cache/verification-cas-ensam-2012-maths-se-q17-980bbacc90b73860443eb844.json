@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nt=Symbol('t',real=True)\n# cas t>=1\ns1=[s for s in solve(Eq((t+1)+(t-1),1),t) if s>=1]\n# cas 0<=t<1\ns2=[]\nif simplify((t+1)+(1-t)-1)==0:\n    s2=['tout']\nsols=s1+s2\nreponse=FiniteSet() if len(sols)==0 else None\n",
+ "remarque": "En posant t=sqrt(x-1), l'équation devient t+1+|t-1|=1, ce qui est impossible : ensemble vide."
+}

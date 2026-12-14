@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Signe du quotient oublié : $(-i)^{2023}$ pris comme $i^{2023}$",
+   "categorie": "signe",
+   "retour": "Tu as ignoré le signe moins du quotient $-i$ en élevant à la puissance. Écris $(-i)^{2023}=(-1)^{2023}i^{2023}$ et vérifie le signe de chaque facteur, puis de leur produit.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Réduction de l'exposant modulo 2 au lieu de modulo 4",
+   "categorie": "raisonnement",
+   "retour": "Tu as sans doute utilisé une période de 2 pour les puissances de $i$, ce qui donne $i^2=-1$. La période est 4 car $i^4=1$ : refais la division euclidienne de 2023 par 4.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Aucune erreur typique n'y mène : somme $i+1$ sans lien avec les puissances",
+   "categorie": "autre",
+   "retour": "Une puissance de $-i$ ne peut valoir que $1$, $-1$, $i$ ou $-i$ : ce résultat n'est donc pas atteignable. Refais le calcul pas à pas : simplifie le quotient, puis utilise la période 4 de $i$.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 466
+}

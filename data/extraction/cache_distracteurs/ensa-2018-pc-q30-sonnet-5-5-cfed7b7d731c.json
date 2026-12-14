@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Puissance de dix perdue dans la conversion ou le calcul de N",
+   "categorie": "unite",
+   "retour": "Ton résultat est trop petit d'un facteur 1000 environ : une puissance de dix a été perdue. Refais la conversion des secondes en années et le calcul de $N=\\frac{m}{M}N_A$ en suivant les exposants.",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "Erreur de puissance de dix sur N, λ ou la conversion",
+   "categorie": "calcul",
+   "retour": "Ton résultat est trop petit d'un facteur 100 environ : vérifie les puissances de dix dans $N$, puis dans $\\lambda=A/N$, puis dans la conversion secondes-années.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Masse molaire 238 oubliée ou conversion s-an fausse d'un facteur 10",
+   "categorie": "formule",
+   "retour": "Ton résultat est environ 10 fois trop petit : pour obtenir $N$, il faut diviser la masse par la masse molaire avant de multiplier par $N_A$. Sinon, revérifie la conversion des secondes en années.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 422
+}

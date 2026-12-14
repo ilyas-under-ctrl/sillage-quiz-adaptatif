@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Demi-vie à partir de l'activité d'un échantillon",
+ "astuces": [
+  {
+   "nom": "Nombre de noyaux par la mole",
+   "description": "Convertir une masse d'échantillon en nombre de noyaux à l'aide de la masse molaire et du nombre d'Avogadro.",
+   "role": "routine",
+   "etape": "calcul de N à partir de m, M et N_A"
+  },
+  {
+   "nom": "Relation activité-constante radioactive",
+   "description": "L'activité est le produit de la constante radioactive par le nombre de noyaux présents, A = λN, ce qui permet de déduire λ.",
+   "role": "cle",
+   "etape": "calcul de λ = A/N"
+  },
+  {
+   "nom": "Demi-vie par logarithme népérien",
+   "description": "La demi-vie se déduit de la constante radioactive par t_1/2 = ln2 / λ.",
+   "role": "cle",
+   "etape": "calcul de t_1/2 en secondes"
+  },
+  {
+   "nom": "Conversion d'unités temporelles",
+   "description": "Ramener une durée exprimée en secondes à une durée en années à l'aide du nombre de secondes dans une année.",
+   "role": "routine",
+   "etape": "conversion de t_1/2 en années"
+  },
+  {
+   "nom": "Vérification de l'ordre de grandeur",
+   "description": "Comparer le résultat aux valeurs connues de l'isotope et aux propositions pour choisir la réponse la plus proche, en vérifiant les facteurs de 10 oubliés.",
+   "role": "routine",
+   "etape": "choix de la proposition D"
+  }
+ ],
+ "prerequis": [
+  "Activité radioactive",
+  "Constante radioactive",
+  "Demi-vie",
+  "Mole et nombre d'Avogadro",
+  "Masse molaire",
+  "Logarithme népérien"
+ ],
+ "piege": "Oublier de diviser la masse par la masse molaire (238), ce qui fausse le nombre de noyaux d'un facteur 238, ou se tromper dans la conversion secondes-années.",
+ "_jetons_sortie": 668
+}

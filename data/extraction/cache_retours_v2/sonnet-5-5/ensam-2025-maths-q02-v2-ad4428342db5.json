@@ -1,0 +1,21 @@
+{
+ "options": {
+  "B": {
+   "retour": "Ton ordre place $h''(6)$ avant $h'(6)$, donc tu as pris $f'(6)$ négatif ou nul. Rappelle-toi que $h''=f'$, puis examine le sens de variation de $f$ au voisinage de $x=6$ sur la courbe.",
+   "justification": ""
+  },
+  "C": {
+   "retour": "Tu as traité $h(6)$ comme une aire positive. Or $h(6)=\\int_0^6 f(t)\\,dt$ est une aire signée : regarde le signe de $f$ sur $[0,6]$ avant de la comparer aux autres quantités.",
+   "justification": ""
+  },
+  "D": {
+   "retour": "Deux de tes signes semblent inversés, ceux de $h(6)$ et de $h''(6)$. Revois d'abord le signe de $f$ sur $[0,6]$ pour l'intégrale, puis la monotonie de $f$ près de $6$ pour $f'(6)$.",
+   "justification": ""
+  },
+  "E": {
+   "retour": "Ton classement est inversé par rapport aux signes réels. Rappelle-toi que $h'=f$ et $h''=f'$, puis détermine séparément le signe ou la valeur de chacune des trois quantités avant de les ranger.",
+   "justification": ""
+  }
+ },
+ "_jetons_sortie": 448
+}

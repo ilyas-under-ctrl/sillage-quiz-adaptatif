@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Spécialiser $x$.** L'égalité est vraie pour tout réel $x$. On choisit $x=-b$, qui annule le membre de droite :\n$$(-b-a)(-b-10)+1=0 \\iff (a+b)(b+10)=-1.$$\n\n**Étape 2 — Utiliser l'arithmétique.** $a+b$ et $b+10$ sont des entiers dont le produit vaut $-1$. Ils valent donc $1$ et $-1$, dans un ordre ou dans l'autre.\n\n**Étape 3 — Cas $b+10=1$.** On obtient $b=-9$ et $a+b=-1$, donc $a=8$. Alors :\n$$(x-8)(x-10)+1=x^2-18x+81=(x-9)^2.$$\nPar identification avec $(x+b)(x+c)=(x-9)(x+c)$, on trouve $c=-9$.\n\n**Étape 4 — Cas $b+10=-1$.** On obtient $b=-11$ et $a+b=1$, donc $a=12$. Alors :\n$$(x-12)(x-10)+1=x^2-22x+121=(x-11)^2.$$\nPar identification, on trouve $c=-11$.\n\n**Étape 5 — Vérification.** Dans les deux cas, les coefficients de $x^2$, de $x$ et le terme constant coïncident. L'identité est donc vraie pour tout $x$.\n\n**Remarque.** $b$ et $c$ jouent des rôles symétriques, et ici $b=c$ dans chaque cas. Il n'existe donc pas d'autre solution.\n\n**Conclusion :** $(a,b,c)=(8,-9,-9)$ ou $(a,b,c)=(12,-11,-11)$.",
+ "option": null,
+ "reponse": "(a,b,c)=(8,-9,-9)\\ \\text{ou}\\ (a,b,c)=(12,-11,-11)",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 934
+}

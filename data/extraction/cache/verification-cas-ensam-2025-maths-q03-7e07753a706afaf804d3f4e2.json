@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = Symbol('x')\nh = Function('h')\n# g'(t) = h(t-1) ; f''(t) = g'(t+1) = h(t)\nt = Symbol('t')\ngp = Lambda(t, h(t-1))\nfpp = Lambda(t, gp(t+1))\nreponse = simplify(fpp(2*x))\noption = 2 if reponse == h(2*x) else 4",
+ "remarque": "f''(x)=g'(x+1)=h(x), donc f''(2x)=h(2x), option 2."
+}

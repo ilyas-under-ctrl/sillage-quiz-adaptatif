@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Forme indéterminée.** Posons $f(x)=\\sqrt3\\sin x-\\cos x$. On a $f\\left(\\frac{\\pi}{6}\\right)=\\sqrt3\\cdot\\frac12-\\frac{\\sqrt3}{2}=0$. La limite est donc de la forme $\\frac{0}{0}$.\n\n**Étape 2 — Taux d'accroissement.** Comme $f\\left(\\frac{\\pi}{6}\\right)=0$, on peut écrire\n$$\\frac{f(x)}{x-\\frac{\\pi}{6}}=\\frac{f(x)-f\\left(\\frac{\\pi}{6}\\right)}{x-\\frac{\\pi}{6}}.$$\nC'est le taux d'accroissement de $f$ en $\\frac{\\pi}{6}$. La fonction $f$ est dérivable, donc la limite vaut $f'\\left(\\frac{\\pi}{6}\\right)$.\n\n**Étape 3 — Calcul de la dérivée.** On a $f'(x)=\\sqrt3\\cos x+\\sin x$. Donc\n$$f'\\left(\\tfrac{\\pi}{6}\\right)=\\sqrt3\\cdot\\frac{\\sqrt3}{2}+\\frac12=\\frac32+\\frac12=2.$$\n\n**Étape 4 — Vérification par une autre méthode.** On factorise : $\\sqrt3\\sin x-\\cos x=2\\left(\\frac{\\sqrt3}{2}\\sin x-\\frac12\\cos x\\right)$. Avec la formule $\\sin(a-b)=\\sin a\\cos b-\\cos a\\sin b$, cela donne $2\\sin\\left(x-\\frac{\\pi}{6}\\right)$. On pose $h=x-\\frac{\\pi}{6}$ et on utilise $\\lim_{h\\to0}\\frac{\\sin h}{h}=1$ :\n$$\\lim_{h\\to0}\\frac{2\\sin h}{h}=2.$$\n\n**Conclusion :** la limite vaut $2$, réponse **C**.\n\n**Pièges à éviter.** Répondre A ($0$), c'est confondre la valeur du numérateur avec celle de la limite. Répondre D ($+\\infty$), c'est oublier que le numérateur tend aussi vers $0$.",
+ "option": 2,
+ "reponse": "2",
+ "valeur_numerique": 2,
+ "confiance": 0.99,
+ "_jetons_sortie": 1005
+}

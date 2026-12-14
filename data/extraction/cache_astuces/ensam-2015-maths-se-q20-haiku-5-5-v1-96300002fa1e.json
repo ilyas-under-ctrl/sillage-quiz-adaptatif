@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Étude de bornitude d'une fonction logarithmique en ±∞",
+ "astuces": [
+  {
+   "nom": "Simplification par propriétés du logarithme",
+   "description": "Regrouper des termes logarithmiques (somme, différence, produit, quotient) en un seul logarithme pour faire disparaître un terme qui tend vers l'infini.",
+   "role": "cle",
+   "etape": "Écrire f(x) = ln(e^x) − ln|2e^x − 1| puis f(x) = −ln|2 − e^{−x}|"
+  },
+  {
+   "nom": "Limite par continuité du logarithme",
+   "description": "Calculer la limite d'une fonction composée ln(u(x)) en calculant d'abord la limite de u(x) puis en appliquant la continuité de ln en ce point.",
+   "role": "routine",
+   "etape": "Passer à la limite e^{−x} → 0 puis f(x) → −ln 2 en +∞"
+  },
+  {
+   "nom": "Bornitude via limite finie",
+   "description": "Une fonction admettant une limite finie en un point (ou en ±∞) est bornée au voisinage de ce point.",
+   "role": "cle",
+   "etape": "Conclure que f est bornée au voisinage de +∞"
+  },
+  {
+   "nom": "Équivalent en −∞",
+   "description": "Déterminer le comportement asymptotique d'une fonction en −∞ en repérant le terme dominant (exponentielle tendant vers 0 et logarithme d'une quantité bornée).",
+   "role": "routine",
+   "etape": "Montrer que f(x) ~ x → −∞ en −∞, donc non bornée"
+  }
+ ],
+ "prerequis": [
+  "Logarithme népérien et propriétés algébriques",
+  "Fonction exponentielle et limites usuelles",
+  "Limites en ±∞",
+  "Continuité de la fonction ln",
+  "Fonction bornée au voisinage d'un point",
+  "Domaine de définition d'une fonction logarithme"
+ ],
+ "piege": "Conclure trop vite que f n'est pas bornée en +∞ à cause du terme x, alors que ce terme se compense avec le logarithme ; simplifier d'abord l'expression.",
+ "_jetons_sortie": 719
+}

@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Élément unique choisi parmi les $n$ de $E$ au lieu de $A$",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as compté $n$ choix pour l'élément imposé, comme s'il pouvait être pris dans tout $E$. Or la condition porte sur $A$ : combien de singletons $X\\cap A$ sont possibles ?",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Facteur $n$ ajouté en plus du choix dans $A$",
+   "categorie": "raisonnement",
+   "retour": "Tu comptes deux fois le choix de l'élément : une fois parmi $p$ puis encore avec un facteur $n$. Le choix de $X\\cap A$ et celui de $X\\cap\\overline{A}$ sont indépendants, il ne reste qu'un seul facteur pour le premier.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Oubli du choix de l'élément unique de $A$",
+   "categorie": "raisonnement",
+   "retour": "Tu as compté seulement les parties de $E\\setminus A$ et oublié de choisir quel élément de $A$ appartient à $X$. Multiplie par le nombre de singletons possibles dans $A$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 443
+}

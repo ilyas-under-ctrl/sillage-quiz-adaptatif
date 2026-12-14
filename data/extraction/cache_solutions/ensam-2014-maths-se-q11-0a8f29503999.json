@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Simplifier la valeur absolue.** Pour $x>0$, on a $e^{2x}=e^x\\cdot e^x>e^x$ car $e^x>1$. Donc $|e^x-e^{2x}|=e^{2x}-e^x$ et\n$$h(x)=\\ln\\left(e^{2x}-e^x\\right).$$\n\n**Étape 2 – Monotonie.** On calcule\n$$h'(x)=\\frac{2e^{2x}-e^x}{e^{2x}-e^x}=\\frac{e^x(2e^x-1)}{e^x(e^x-1)}=\\frac{2e^x-1}{e^x-1}.$$\nPour $x>0$, on a $e^x>1$. Le numérateur et le dénominateur sont donc strictement positifs, et $h'(x)>0$. La fonction $h$ est continue et strictement croissante sur $\\mathbb{R}_+^*$.\n\n**Étape 3 – Limites.** Quand $x\\to0^+$, $e^{2x}-e^x\\to0^+$, donc $h(x)\\to-\\infty$. Quand $x\\to+\\infty$, $e^{2x}-e^x\\to+\\infty$, donc $h(x)\\to+\\infty$.\nD'après le théorème de la bijection, $h$ réalise une bijection de $\\mathbb{R}_+^*$ sur $\\mathbb{R}$. Ainsi $D_{h^{-1}}=\\mathbb{R}$.\n\n**Étape 4 – Résolution de $h(y)=x$.** Soit $x\\in\\mathbb{R}$ et $y>0$. On cherche $y$ tel que $e^{2y}-e^y=e^x$. On pose $t=e^y$, avec $t>1$, ce qui donne\n$$t^2-t-e^x=0.$$\nLe discriminant vaut $\\Delta=1+4e^x>0$. Les racines sont $t=\\dfrac{1\\pm\\sqrt{1+4e^x}}{2}$.\nLa racine avec le signe $-$ est négative, donc à rejeter. La racine avec le signe $+$ est strictement supérieure à $1$, car $\\sqrt{1+4e^x}>1$ : elle convient.\n\n**Étape 5 – Conclusion.** En revenant à $y=\\ln t$ :\n$$h^{-1}:\\mathbb{R}\\to\\mathbb{R}_+^*,\\qquad h^{-1}(x)=\\ln\\left(\\frac{1+\\sqrt{1+4e^x}}{2}\\right).$$",
+ "option": null,
+ "reponse": "D_{h^{-1}}=\\mathbb{R},\\quad h^{-1}(x)=\\ln\\left(\\frac{1+\\sqrt{1+4e^{x}}}{2}\\right)",
+ "valeur_numerique": null,
+ "confiance": 0.93,
+ "_jetons_sortie": 1274
+}

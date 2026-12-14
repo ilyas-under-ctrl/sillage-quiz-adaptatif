@@ -1,0 +1,8 @@
+{
+ "solution": "1) Si la direction du vecteur vitesse $\\vec v$ reste constante, le vecteur unitaire tangent $\\vec u_T$ est fixe. La trajectoire est donc une **droite** : le mouvement est rectiligne.\n\n2) Dans le repère de Frenet, $\\vec a = \\dfrac{dv}{dt}\\,\\vec u_T + \\dfrac{v^2}{\\rho}\\,\\vec u_N$. Pour une droite, $\\rho \\to \\infty$, donc $a_N = 0$ et $\\vec a = \\dfrac{dv}{dt}\\,\\vec u_T$. L'accélération est uniquement tangentielle, de valeur quelconque.\n\n3) A : un repère lié à $G$ n'est galiléen que s'il est en translation rectiligne uniforme par rapport au repère fixe, c'est-à-dire si $\\vec a = \\vec 0$. Ce n'est pas imposé par l'énoncé, donc A n'est pas nécessairement vraie.\n\n4) B : une accélération centripète est portée par $\\vec u_N$. Ici $a_N = 0$, donc B est fausse.\n\n5) C : $a_T = \\dfrac{dv}{dt}$ peut être nul, par exemple pour un mouvement rectiligne uniforme. C n'est donc pas nécessairement vraie.\n\n6) D : rien n'impose que $\\dfrac{dv}{dt}$ soit constant. D n'est pas nécessairement vraie.\n\nConclusion : avec l'énoncé tel qu'il est donné, aucune proposition n'est vraie dans tous les cas. On sait seulement que le mouvement est rectiligne et que $\\vec a$ est colinéaire à $\\vec v$. L'énoncé est probablement mal recopié. S'il s'agissait de « la **valeur** de la vitesse est constante », on aurait $a_T = 0$ et $\\vec a = \\dfrac{v^2}{\\rho}\\,\\vec u_N$, et la réponse attendue serait B (accélération centripète).",
+ "option": null,
+ "reponse": "\\text{Aucune proposition n'est nécessairement vraie : le mouvement est rectiligne et } \\vec a \\parallel \\vec v",
+ "valeur_numerique": null,
+ "confiance": 0.45,
+ "_jetons_sortie": 1315
+}

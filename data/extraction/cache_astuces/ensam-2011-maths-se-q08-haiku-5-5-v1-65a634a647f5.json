@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Négation d'une proposition quantifiée (injectivité)",
+ "astuces": [
+  {
+   "nom": "Négation des quantificateurs",
+   "description": "La négation de « pour tout » est « il existe », et inversement, la proposition niée se portant sur le prédicat.",
+   "role": "cle",
+   "etape": "Passer de « pour tout (x,y) » à « il existe (x,y) »"
+  },
+  {
+   "nom": "Négation d'une implication",
+   "description": "La négation de « A implique B » est « A et non B », et non une autre implication.",
+   "role": "cle",
+   "etape": "Transformer g(x)=g(y) ⇒ x=y en g(x)=g(y) et x≠y"
+  },
+  {
+   "nom": "Rappel de la définition formelle",
+   "description": "Écrire d'abord la définition exacte de la propriété (ici l'injectivité) avec quantificateurs avant de la nier.",
+   "role": "routine",
+   "etape": "Écrire la définition de l'injectivité sur E"
+  }
+ ],
+ "prerequis": [
+  "Quantificateurs universel et existentiel",
+  "Négation d'une proposition",
+  "Implication logique",
+  "Injectivité d'une fonction"
+ ],
+ "piege": "Écrire « x≠y ⇒ g(x)=g(y) » au lieu de la conjonction « x≠y et g(x)=g(y) » : la négation d'une implication n'est pas une implication.",
+ "_jetons_sortie": 463
+}

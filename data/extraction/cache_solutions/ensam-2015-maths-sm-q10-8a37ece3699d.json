@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Mise sous forme de Riemann.** On factorise $n^2$ au dénominateur :\n$$u_n=\\sum_{k=1}^{n}\\frac{n}{n^2\\left(1+\\frac{k^2}{n^2}\\right)}=\\frac{1}{n}\\sum_{k=1}^{n}\\frac{1}{1+\\left(\\frac{k}{n}\\right)^2}.$$\n\n**Étape 2 — Identification de la fonction.** On pose $f(x)=\\dfrac{1}{1+x^2}$. Alors\n$$u_n=\\frac{1}{n}\\sum_{k=1}^{n}f\\left(\\frac{k}{n}\\right).$$\nC'est une somme de Riemann de $f$ sur $[0,1]$, avec un pas $\\frac{1}{n}$ et les points $\\frac{k}{n}$.\n\n**Étape 3 — Passage à la limite.** La fonction $f$ est continue sur $[0,1]$. Le théorème des sommes de Riemann donne donc\n$$\\lim_{n\\to+\\infty}u_n=\\int_0^1\\frac{dx}{1+x^2}.$$\n\n**Étape 4 — Calcul de l'intégrale.** Une primitive de $\\dfrac{1}{1+x^2}$ est $\\arctan x$. Donc\n$$\\int_0^1\\frac{dx}{1+x^2}=\\left[\\arctan x\\right]_0^1=\\arctan 1-\\arctan 0=\\frac{\\pi}{4}-0.$$\n\n**Conclusion :**\n$$\\lim_{n\\to+\\infty}u_n=\\frac{\\pi}{4}.$$",
+ "option": null,
+ "reponse": "\\frac{\\pi}{4}",
+ "valeur_numerique": 0.7853981634,
+ "confiance": 0.99,
+ "_jetons_sortie": 738
+}

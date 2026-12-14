@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = Symbol('x', positive=True)\na = 2*sqrt(2)\nS = x*(a-x)\nxs = solve(diff(S, x), x)[0]\nreponse = simplify(S.subs(x, xs))",
+ "remarque": "Aire maximale du rectangle inscrit avec un sommet à l'angle droit : a^2/4 = 2 m^2."
+}

@@ -1,0 +1,29 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Aucune erreur typique ne mène à cette valeur",
+   "categorie": "autre",
+   "retour": "Refais le calcul pas à pas : pose $d_1=\\frac{v t_1}{2}$, $d_2=v t_2$, utilise $t_1+t_2=10$ pour trouver $v$, puis $a=\\frac{v^2}{2d_1}$.",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "",
+   "categorie": "autre",
+   "retour": "",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Aucune erreur typique ne mène à cette valeur",
+   "categorie": "autre",
+   "retour": "Refais le calcul pas à pas : détermine d'abord la vitesse finale à partir de la durée totale des deux phases, puis applique $v^2=2ad_1$.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Aucune erreur typique ne mène à cette valeur",
+   "categorie": "autre",
+   "retour": "Refais le calcul pas à pas : la phase d'accélération n'a pas la même durée que la phase uniforme, car sa vitesse moyenne est $v/2$. Reprends la somme des durées.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 1006
+}

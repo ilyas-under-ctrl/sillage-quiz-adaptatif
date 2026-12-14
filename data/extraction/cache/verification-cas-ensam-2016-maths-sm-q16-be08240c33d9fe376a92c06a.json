@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nn = Symbol('n', positive=True)\nlim_arg = limit(log(n)/(n-log(n)), n, oo)\n# l'argument tend vers 0 par valeurs positives, donc E = 0 pour n grand\nvaleurs = [floor(log(Integer(10)**k)/(Integer(10)**k-log(Integer(10)**k)))/Integer(10)**k for k in range(2,8)]\nreponse = Integer(0) if lim_arg == 0 and all(v == 0 for v in valeurs) else None\n",
+ "remarque": "L'argument de la partie entière est dans (0,1) pour n grand, donc E vaut 0 et la limite est 0."
+}

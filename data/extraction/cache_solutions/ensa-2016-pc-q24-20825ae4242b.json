@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Système et forces.** On étudie le plongeur (centre d'inertie $G$) dans le référentiel terrestre, supposé galiléen. Les frottements de l'air sont négligés : la seule force est le poids, qui est conservatif. L'énergie mécanique se conserve donc entre $G_0$ et $H$.\n\n**Étape 2 – Conservation de l'énergie mécanique.** L'origine de l'énergie potentielle est au niveau de l'eau ($z=0$), donc $z_{G_0}=h$ et $z_H=0$ :\n$$\\frac12 m v_0^2 + m g h = \\frac12 m v_H^2 + 0$$\n\n**Étape 3 – Expression de la vitesse.** La masse se simplifie :\n$$v_H=\\sqrt{v_0^2+2gh}$$\nL'angle de $45^\\circ$ n'intervient pas : la norme de la vitesse ne dépend que de la variation d'altitude.\n\n**Étape 4 – Application numérique.**\n$$v_H=\\sqrt{(4{,}5)^2+2\\times10\\times5}=\\sqrt{20{,}25+100}=\\sqrt{120{,}25}\\approx 10{,}97\\ \\mathrm{m\\cdot s^{-1}}$$\nsoit environ $11\\ \\mathrm{m\\cdot s^{-1}}$.\n\n**Étape 5 – Options écartées.** La proposition A ($10\\ \\mathrm{m\\cdot s^{-1}}$) correspond à l'erreur classique qui oublie la vitesse initiale : $\\sqrt{2gh}=10\\ \\mathrm{m\\cdot s^{-1}}$. Les propositions C et D surestiment la vitesse.\n\n**Réponse : B**",
+ "option": 1,
+ "reponse": "v_H\\approx 11\\ \\mathrm{m\\cdot s^{-1}}",
+ "valeur_numerique": 11,
+ "confiance": 0.97,
+ "_jetons_sortie": 784
+}

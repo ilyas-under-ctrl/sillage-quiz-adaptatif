@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Vitesse trop faible : v0'^2=50 ; aucune erreur typique identifiée",
+   "categorie": "autre",
+   "retour": "Avec $v_0'=5\\sqrt2$, la balle n'atteindrait pas $x=15\\ \\mathrm{m}$ à la bonne altitude. Reprends $z=x-\\dfrac{g x^2}{v_0'^2}$ avec $z=10$ et $x=15$, puis calcule $v_0'^2$ pas à pas.",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "Vitesse trop faible : v0'^2=200 ; aucune erreur typique identifiée",
+   "categorie": "autre",
+   "retour": "Vérifie en remplaçant $v_0'^2=200$ dans $z=x-\\dfrac{g x^2}{v_0'^2}$ pour $x=15$ : tu n'obtiens pas la hauteur de passage voulue. Résous $\\dfrac{2250}{v_0'^2}=15-z$ proprement.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Vitesse trop faible : v0'^2=128 ; aucune erreur typique identifiée",
+   "categorie": "autre",
+   "retour": "Avec $v_0'^2=128$, le terme $\\dfrac{g x^2}{v_0'^2}$ est trop grand et la balle retombe avant l'arbre. Refais l'isolement de $v_0'^2$ à partir de $z=x-\\dfrac{g x^2}{v_0'^2}$.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 553
+}

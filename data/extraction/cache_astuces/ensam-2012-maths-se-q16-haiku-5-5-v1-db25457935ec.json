@@ -1,0 +1,51 @@
+{
+ "type_exercice": "Détermination de paramètres par continuité en un point et limite en l'infini",
+ "astuces": [
+  {
+   "nom": "Limite de (1-cos u)/u²",
+   "description": "Utiliser la limite remarquable (1-cos u)/u² → 1/2 en 0, en factorisant c² pour se ramener à la variable u = cx.",
+   "role": "cle",
+   "etape": "Étape 1 : calcul de la limite en 0 du terme en cosinus"
+  },
+  {
+   "nom": "Expression conjuguée",
+   "description": "Multiplier et diviser par la quantité conjuguée pour lever une indétermination de type différence de racine carrée et de polynôme.",
+   "role": "cle",
+   "etape": "Étape 4 : étude de √(x⁴+1) − x² en +∞"
+  },
+  {
+   "nom": "Encadrement (théorème des gendarmes)",
+   "description": "Encadrer une expression bornée par des termes tendant vers 0 pour conclure sur sa limite.",
+   "role": "routine",
+   "etape": "Étape 3 : limite du terme en cosinus en +∞"
+  },
+  {
+   "nom": "Factorisation par le terme dominant",
+   "description": "Factoriser par la puissance dominante de x pour analyser le comportement à l'infini d'une somme.",
+   "role": "routine",
+   "etape": "Étape 4 : écriture de √(x⁴+1) − ax² sous forme x²(…)"
+  },
+  {
+   "nom": "Condition de continuité en un point",
+   "description": "Une fonction est continue en un point si sa limite en ce point égale sa valeur en ce point, ce qui fournit une équation sur les paramètres.",
+   "role": "routine",
+   "etape": "Étape 2 : écriture de la condition lim f = f(0) = 0"
+  },
+  {
+   "nom": "Résolution d'équations pour les paramètres",
+   "description": "Relier les conditions obtenues aux limites pour en déduire les valeurs des paramètres, en pensant aux deux racines d'une équation du second degré.",
+   "role": "routine",
+   "etape": "Étapes 5 et 6 : détermination de b puis de c"
+  }
+ ],
+ "prerequis": [
+  "Limites en un point et à l'infini",
+  "Limites remarquables (1-cos u)/u²",
+  "Quantité conjuguée",
+  "Théorème des gendarmes",
+  "Continuité en un point",
+  "Fonctions de référence (racine carrée, cosinus)"
+ ],
+ "piege": "Oublier que c peut être négatif et ne garder que c = 2, alors que c² = 4 donne deux valeurs ; ou ignorer le cas a ≠ 1 qui fait diverger la limite.",
+ "_jetons_sortie": 873
+}

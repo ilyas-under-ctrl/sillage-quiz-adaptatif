@@ -1,0 +1,20 @@
+{
+ "options": {
+  "0": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  },
+  "1": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Le minimum est inférieur ou égal à chacune des trois quantités, donc à leur produit en cube : écris cette relation proprement avant de majorer chaque facteur."
+  },
+  "2": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Examine si les bornes que tu utilises sont atteintes pour une valeur de la variable, puis calcule $\\alpha$ avec cette valeur pour trancher entre inégalité large et stricte."
+  }
+ },
+ "_jetons_sortie": 208
+}

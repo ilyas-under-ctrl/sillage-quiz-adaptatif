@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Équation fonctionnelle, dérivation par rapport à une variable",
+ "astuces": [
+  {
+   "nom": "Valeur en zéro",
+   "description": "Substituer des valeurs particulières (souvent nulles) dans une équation fonctionnelle pour déterminer la valeur de la fonction en un point.",
+   "role": "routine",
+   "etape": "Étape 1 : calcul de f(0) avec x = y = 0"
+  },
+  {
+   "nom": "Dérivation par rapport à une variable",
+   "description": "Fixer une variable et dériver les deux membres d'une égalité fonctionnelle par rapport à l'autre variable, en utilisant la dérivation d'un produit et la dérivée de la composée.",
+   "role": "cle",
+   "etape": "Étape 2 : dérivation de la relation par rapport à y, x fixé"
+  },
+  {
+   "nom": "Substitution de valeur annulant un terme",
+   "description": "Dans une égalité obtenue par dérivation, substituer la valeur qui annule une variable pour simplifier les termes et isoler la quantité recherchée.",
+   "role": "cle",
+   "etape": "Étape 3 : passage à y = 0 en utilisant f(0) = 0"
+  },
+  {
+   "nom": "Simplification par facteur strictement positif",
+   "description": "Diviser par une quantité strictement positive pour isoler l'expression recherchée, en justifiant qu'elle ne s'annule pas.",
+   "role": "routine",
+   "etape": "Étape 4 : division par 1 + f(x)^2 > 0"
+  }
+ ],
+ "prerequis": [
+  "Dérivabilité et dérivée d'un produit",
+  "Dérivée d'une fonction composée",
+  "Équations fonctionnelles",
+  "Résolution d'équations polynomiales simples",
+  "Fonction tangente et formule d'addition (pour la vérification)"
+ ],
+ "piege": "Oublier de justifier que 1 + f(x)^2 est strictement positif avant de diviser, ou vouloir déterminer f'(0) alors que la réponse attendue est l'expression en f'(0).",
+ "_jetons_sortie": 685
+}

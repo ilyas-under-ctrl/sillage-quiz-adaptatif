@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Ordonner selon $y$.** On considère le dividende comme un polynôme en $y$, avec $x$ fixé :\n$$P(y)=5y^2+(20x-10)y+(6-12x).$$\n\n**Étape 2 — Regrouper les termes en $x$.** On remarque que $20xy-12x=4x(5y-3)$. Donc\n$$P(y)=4x(5y-3)+\\left(5y^2-10y+6\\right).$$\n\n**Étape 3 — Diviser $5y^2-10y+6$ par $5y-3$.**\n- Premier terme du quotient : $\\dfrac{5y^2}{5y}=y$, et $y(5y-3)=5y^2-3y$. Il reste $-7y+6$.\n- Deuxième terme : $\\dfrac{-7y}{5y}=-\\dfrac75$, et $-\\dfrac75(5y-3)=-7y+\\dfrac{21}{5}$. Il reste $6-\\dfrac{21}{5}=\\dfrac95$.\n\nOn obtient $5y^2-10y+6=(5y-3)\\left(y-\\dfrac75\\right)+\\dfrac95$.\n\n**Étape 4 — Conclure.** En rassemblant les étapes 2 et 3 :\n$$20xy+5y^2-10y-12x+6=(5y-3)\\left(y+4x-\\frac75\\right)+\\frac95.$$\nLe quotient est donc $y+4x-\\dfrac75$ et le reste vaut $\\dfrac95$.\n\n**Étape 5 — Vérifier le reste.** D'après le théorème du reste, le reste de la division par $5y-3$ est $P\\left(\\tfrac35\\right)$ :\n$$P\\left(\\tfrac35\\right)=12x+\\frac95-6-12x+6=\\frac95.$$\nLe résultat est confirmé.\n\n**Remarque.** Le reste n'est pas nul, donc la division ne tombe pas juste. L'énoncé contient peut-être une coquille, mais tel qu'il est écrit, le résultat est celui-ci.",
+ "option": null,
+ "reponse": "20xy+5y^2-10y-12x+6=(5y-3)\\left(y+4x-\\frac{7}{5}\\right)+\\frac{9}{5}",
+ "valeur_numerique": null,
+ "confiance": 0.8,
+ "_jetons_sortie": 1180
+}

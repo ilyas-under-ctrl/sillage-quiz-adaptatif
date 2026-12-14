@@ -1,0 +1,20 @@
+{
+ "options": {
+  "1": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "pour $x\\ge 0$, on a $x+1\\ge 1$, donc $\\ln(x+1)\\ge 0$"
+  },
+  "2": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "$\\ln(x+1)$ ne change pas de signe sur $[0,+\\infty[$"
+  },
+  "3": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  }
+ },
+ "_jetons_sortie": 162
+}

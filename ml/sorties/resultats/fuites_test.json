@@ -1,0 +1,1012 @@
+{
+ "n_test": 144,
+ "n_commun_juge": 142,
+ "modeles": {
+  "majoritaire_sans_fuite": {
+   "tous": {
+    "precision": {
+     "valeur": 0.0,
+     "bas": 0.0,
+     "haut": 0.0
+    },
+    "rappel": {
+     "valeur": 0.0,
+     "bas": 0.0,
+     "haut": 0.0
+    },
+    "f1": {
+     "valeur": 0.0,
+     "bas": 0.0,
+     "haut": 0.0
+    },
+    "kappa": {
+     "valeur": 0.0,
+     "bas": -2.8154787303866696e-16,
+     "haut": 2.6681166236959403e-16
+    },
+    "confusion": {
+     "vp": 0,
+     "fp": 0,
+     "fn": 64,
+     "vn": 80
+    },
+    "n": 144
+   },
+   "commun_juge": {
+    "precision": {
+     "valeur": 0.0,
+     "bas": 0.0,
+     "haut": 0.0
+    },
+    "rappel": {
+     "valeur": 0.0,
+     "bas": 0.0,
+     "haut": 0.0
+    },
+    "f1": {
+     "valeur": 0.0,
+     "bas": 0.0,
+     "haut": 0.0
+    },
+    "kappa": {
+     "valeur": 2.5024074523297174e-16,
+     "bas": -2.7979373204277043e-16,
+     "haut": 2.687908375408273e-16
+    },
+    "confusion": {
+     "vp": 0,
+     "fp": 0,
+     "fn": 63,
+     "vn": 79
+    },
+    "n": 142
+   },
+   "accord_juge_sonnet": {
+    "kappa": -2.815208383870933e-16,
+    "accord": 0.6056338028169014
+   },
+   "ecart_f1_vs_juge_sonnet": {
+    "ecart": -0.7563025210084034,
+    "bas": -0.8503937007874016,
+    "haut": -0.643673163418291,
+    "part_a_mieux": 0.0
+   }
+  },
+  "toujours_fuite": {
+   "tous": {
+    "precision": {
+     "valeur": 0.4444444444444444,
+     "bas": 0.354156037414966,
+     "haut": 0.5395926502041608
+    },
+    "rappel": {
+     "valeur": 1.0,
+     "bas": 1.0,
+     "haut": 1.0
+    },
+    "f1": {
+     "valeur": 0.6153846153846153,
+     "bas": 0.5230653266331659,
+     "haut": 0.7009550746023937
+    },
+    "kappa": {
+     "valeur": 0.0,
+     "bas": 0.0,
+     "haut": 0.0
+    },
+    "confusion": {
+     "vp": 64,
+     "fp": 80,
+     "fn": 0,
+     "vn": 0
+    },
+    "n": 144
+   },
+   "commun_juge": {
+    "precision": {
+     "valeur": 0.44366197183098594,
+     "bas": 0.3524888197550068,
+     "haut": 0.5384615384615384
+    },
+    "rappel": {
+     "valeur": 1.0,
+     "bas": 1.0,
+     "haut": 1.0
+    },
+    "f1": {
+     "valeur": 0.6146341463414634,
+     "bas": 0.5212446808510638,
+     "haut": 0.7000000000000001
+    },
+    "kappa": {
+     "valeur": 0.0,
+     "bas": 0.0,
+     "haut": 0.0
+    },
+    "confusion": {
+     "vp": 63,
+     "fp": 79,
+     "fn": 0,
+     "vn": 0
+    },
+    "n": 142
+   },
+   "accord_juge_sonnet": {
+    "kappa": 0.0,
+    "accord": 0.39436619718309857
+   },
+   "ecart_f1_vs_juge_sonnet": {
+    "ecart": -0.14166837466694004,
+    "bas": -0.24599666658732458,
+    "haut": -0.032369739998479155,
+    "part_a_mieux": 0.0045
+   }
+  },
+  "regle_texte_bonne": {
+   "tous": {
+    "precision": {
+     "valeur": 1.0,
+     "bas": 0.0,
+     "haut": 1.0
+    },
+    "rappel": {
+     "valeur": 0.03125,
+     "bas": 0.0,
+     "haut": 0.0847457627118644
+    },
+    "f1": {
+     "valeur": 0.06060606060606061,
+     "bas": 0.0,
+     "haut": 0.15625
+    },
+    "kappa": {
+     "valeur": 0.03460207612456714,
+     "bas": 0.0,
+     "haut": 0.09835648438616358
+    },
+    "confusion": {
+     "vp": 2,
+     "fp": 0,
+     "fn": 62,
+     "vn": 80
+    },
+    "n": 144
+   },
+   "commun_juge": {
+    "precision": {
+     "valeur": 1.0,
+     "bas": 0.0,
+     "haut": 1.0
+    },
+    "rappel": {
+     "valeur": 0.031746031746031744,
+     "bas": 0.0,
+     "haut": 0.08620689655172414
+    },
+    "f1": {
+     "valeur": 0.06153846153846154,
+     "bas": 0.0,
+     "haut": 0.15873015873015872
+    },
+    "kappa": {
+     "valeur": 0.03519714858543141,
+     "bas": 0.0,
+     "haut": 0.10101629075039038
+    },
+    "confusion": {
+     "vp": 2,
+     "fp": 0,
+     "fn": 61,
+     "vn": 79
+    },
+    "n": 142
+   },
+   "accord_juge_sonnet": {
+    "kappa": 0.04293559660509189,
+    "accord": 0.6197183098591549
+   },
+   "ecart_f1_vs_juge_sonnet": {
+    "ecart": -0.6947640594699419,
+    "bas": -0.8100704667624277,
+    "haut": -0.5587039031861714,
+    "part_a_mieux": 0.0
+   }
+  },
+  "tfidf_retour": {
+   "tous": {
+    "precision": {
+     "valeur": 0.5645161290322581,
+     "bas": 0.4354663394109397,
+     "haut": 0.6909090909090909
+    },
+    "rappel": {
+     "valeur": 0.546875,
+     "bas": 0.4166666666666667,
+     "haut": 0.6805871212121211
+    },
+    "f1": {
+     "valeur": 0.5555555555555557,
+     "bas": 0.44067796610169496,
+     "haut": 0.6542370219115683
+    },
+    "kappa": {
+     "valeur": 0.2100313479623825,
+     "bas": 0.07213919531023524,
+     "haut": 0.34916055795663126
+    },
+    "confusion": {
+     "vp": 35,
+     "fp": 27,
+     "fn": 29,
+     "vn": 53
+    },
+    "n": 144
+   },
+   "commun_juge": {
+    "precision": {
+     "valeur": 0.5645161290322581,
+     "bas": 0.4354663394109397,
+     "haut": 0.6909090909090909
+    },
+    "rappel": {
+     "valeur": 0.5555555555555556,
+     "bas": 0.4262219186399514,
+     "haut": 0.6842105263157895
+    },
+    "f1": {
+     "valeur": 0.5599999999999999,
+     "bas": 0.44854822611378276,
+     "haut": 0.656939520333681
+    },
+    "kappa": {
+     "valeur": 0.21412759106460047,
+     "bas": 0.07767949962626611,
+     "haut": 0.350700579781422
+    },
+    "confusion": {
+     "vp": 35,
+     "fp": 27,
+     "fn": 28,
+     "vn": 52
+    },
+    "n": 142
+   },
+   "accord_juge_sonnet": {
+    "kappa": 0.18956379942927015,
+    "accord": 0.6056338028169014
+   },
+   "ecart_f1_vs_juge_sonnet": {
+    "ecart": -0.1963025210084035,
+    "bas": -0.3194800228183539,
+    "haut": -0.07792223167223168,
+    "part_a_mieux": 0.0005
+   },
+   "ap": 0.6210287153547109,
+   "compromis_test_descriptif": {
+    "cible": 0.8,
+    "rappel_max_a_precision_cible": {
+     "seuil": 0.6120209917182916,
+     "precision": 0.8,
+     "rappel": 0.1875
+    },
+    "precision_max_a_rappel_cible": {
+     "seuil": 0.428795169082116,
+     "precision": 0.5360824742268041,
+     "rappel": 0.8125
+    }
+   },
+   "seuil_p80_dev_applique": {
+    "precision": 0.6071428571428571,
+    "rappel": 0.265625,
+    "f1": 0.3695652173913044,
+    "kappa": 0.1357615894039734,
+    "taux_predit": 0.19444444444444445
+   }
+  },
+  "tfidf_retour_bonne": {
+   "tous": {
+    "precision": {
+     "valeur": 0.5432098765432098,
+     "bas": 0.42528017241379307,
+     "haut": 0.6708902398401065
+    },
+    "rappel": {
+     "valeur": 0.6875,
+     "bas": 0.5441176470588235,
+     "haut": 0.8148148148148148
+    },
+    "f1": {
+     "valeur": 0.6068965517241379,
+     "bas": 0.49624060150375937,
+     "haut": 0.7015227914481645
+    },
+    "kappa": {
+     "valeur": 0.2191780821917807,
+     "bas": 0.052867918515640426,
+     "haut": 0.37157401486386005
+    },
+    "confusion": {
+     "vp": 44,
+     "fp": 37,
+     "fn": 20,
+     "vn": 43
+    },
+    "n": 144
+   },
+   "commun_juge": {
+    "precision": {
+     "valeur": 0.5432098765432098,
+     "bas": 0.42528017241379307,
+     "haut": 0.6708902398401065
+    },
+    "rappel": {
+     "valeur": 0.6984126984126984,
+     "bas": 0.5616378274453256,
+     "haut": 0.8181818181818182
+    },
+    "f1": {
+     "valeur": 0.611111111111111,
+     "bas": 0.503808786633214,
+     "haut": 0.7042253521126761
+    },
+    "kappa": {
+     "valeur": 0.22358914274555747,
+     "bas": 0.05953252435943785,
+     "haut": 0.3706467661691542
+    },
+    "confusion": {
+     "vp": 44,
+     "fp": 37,
+     "fn": 19,
+     "vn": 42
+    },
+    "n": 142
+   },
+   "accord_juge_sonnet": {
+    "kappa": 0.30244654209208255,
+    "accord": 0.6408450704225352
+   },
+   "ecart_f1_vs_juge_sonnet": {
+    "ecart": -0.1451914098972924,
+    "bas": -0.24710186730819594,
+    "haut": -0.04737091634357032,
+    "part_a_mieux": 0.0035
+   },
+   "ap": 0.6477453343864445,
+   "compromis_test_descriptif": {
+    "cible": 0.8,
+    "rappel_max_a_precision_cible": {
+     "seuil": 0.7192834639803755,
+     "precision": 0.8235294117647058,
+     "rappel": 0.21875
+    },
+    "precision_max_a_rappel_cible": {
+     "seuil": 0.20199742244118357,
+     "precision": 0.5148514851485149,
+     "rappel": 0.8125
+    }
+   },
+   "seuil_p80_dev_applique": {
+    "precision": 0.7333333333333333,
+    "rappel": 0.34375,
+    "f1": 0.4680851063829787,
+    "kappa": 0.2574257425742574,
+    "taux_predit": 0.20833333333333334
+   }
+  },
+  "e5_gele_lr": {
+   "tous": {
+    "precision": {
+     "valeur": 0.5949367088607594,
+     "bas": 0.46477615694164987,
+     "haut": 0.7088607594936709
+    },
+    "rappel": {
+     "valeur": 0.734375,
+     "bas": 0.608101483836778,
+     "haut": 0.84375
+    },
+    "f1": {
+     "valeur": 0.6573426573426573,
+     "bas": 0.5370339299030573,
+     "haut": 0.7470182889832713
+    },
+    "kappa": {
+     "valeur": 0.3267175572519083,
+     "bas": 0.16256473445154138,
+     "haut": 0.47078516953392546
+    },
+    "confusion": {
+     "vp": 47,
+     "fp": 32,
+     "fn": 17,
+     "vn": 48
+    },
+    "n": 144
+   },
+   "commun_juge": {
+    "precision": {
+     "valeur": 0.5897435897435898,
+     "bas": 0.45782622013477636,
+     "haut": 0.7051630434782608
+    },
+    "rappel": {
+     "valeur": 0.7301587301587301,
+     "bas": 0.6037735849056604,
+     "haut": 0.8421052631578947
+    },
+    "f1": {
+     "valeur": 0.6524822695035462,
+     "bas": 0.5333027522935779,
+     "haut": 0.7445255474452555
+    },
+    "kappa": {
+     "valeur": 0.3174416323327448,
+     "bas": 0.15439577774816288,
+     "haut": 0.46360745597428205
+    },
+    "confusion": {
+     "vp": 46,
+     "fp": 32,
+     "fn": 17,
+     "vn": 47
+    },
+    "n": 142
+   },
+   "accord_juge_sonnet": {
+    "kappa": 0.33773804897007387,
+    "accord": 0.6619718309859155
+   },
+   "ecart_f1_vs_juge_sonnet": {
+    "ecart": -0.1038202515048573,
+    "bas": -0.22136523288697194,
+    "haut": 0.008658184855184886,
+    "part_a_mieux": 0.037
+   },
+   "ap": 0.7017438052848299,
+   "compromis_test_descriptif": {
+    "cible": 0.8,
+    "rappel_max_a_precision_cible": {
+     "seuil": 0.8385315495309826,
+     "precision": 0.8,
+     "rappel": 0.3125
+    },
+    "precision_max_a_rappel_cible": {
+     "seuil": 0.06662825428441321,
+     "precision": 0.5789473684210527,
+     "rappel": 0.859375
+    }
+   },
+   "seuil_p80_dev_applique": {
+    "precision": 0.8571428571428571,
+    "rappel": 0.1875,
+    "f1": 0.30769230769230765,
+    "kappa": 0.17627118644067802,
+    "taux_predit": 0.09722222222222222
+   }
+  },
+  "cross_encodeur": {
+   "tous": {
+    "precision": {
+     "valeur": 0.6274509803921569,
+     "bas": 0.4791666666666667,
+     "haut": 0.7714411027568921
+    },
+    "rappel": {
+     "valeur": 0.5,
+     "bas": 0.3548387096774194,
+     "haut": 0.6389322916666664
+    },
+    "f1": {
+     "valeur": 0.5565217391304348,
+     "bas": 0.42102631578947364,
+     "haut": 0.6713311688311688
+    },
+    "kappa": {
+     "valeur": 0.2679425837320575,
+     "bas": 0.11152703398183639,
+     "haut": 0.4191227503928326
+    },
+    "confusion": {
+     "vp": 32,
+     "fp": 19,
+     "fn": 32,
+     "vn": 61
+    },
+    "n": 144
+   },
+   "commun_juge": {
+    "precision": {
+     "valeur": 0.6274509803921569,
+     "bas": 0.4791666666666667,
+     "haut": 0.7714411027568921
+    },
+    "rappel": {
+     "valeur": 0.5079365079365079,
+     "bas": 0.3559322033898305,
+     "haut": 0.6515151515151515
+    },
+    "f1": {
+     "valeur": 0.5614035087719298,
+     "bas": 0.42476535264145887,
+     "haut": 0.6774260197280726
+    },
+    "kappa": {
+     "valeur": 0.2726900225363655,
+     "bas": 0.10952913928680469,
+     "haut": 0.4297294056321119
+    },
+    "confusion": {
+     "vp": 32,
+     "fp": 19,
+     "fn": 31,
+     "vn": 60
+    },
+    "n": 142
+   },
+   "accord_juge_sonnet": {
+    "kappa": 0.26618856781269773,
+    "accord": 0.6549295774647887
+   },
+   "ecart_f1_vs_juge_sonnet": {
+    "ecart": -0.19489901223647366,
+    "bas": -0.3260704832541397,
+    "haut": -0.06761491565645482,
+    "part_a_mieux": 0.0015
+   },
+   "ap": 0.6673899908852852,
+   "compromis_test_descriptif": {
+    "cible": 0.8,
+    "rappel_max_a_precision_cible": {
+     "seuil": 0.703345775604248,
+     "precision": 0.8125,
+     "rappel": 0.203125
+    },
+    "precision_max_a_rappel_cible": {
+     "seuil": 0.29746994376182556,
+     "precision": 0.5578947368421052,
+     "rappel": 0.828125
+    }
+   },
+   "seuil_p80_dev_applique": {
+    "precision": 0.7407407407407407,
+    "rappel": 0.3125,
+    "f1": 0.43956043956043955,
+    "kappa": 0.23880597014925384,
+    "taux_predit": 0.1875
+   }
+  },
+  "cross_encodeur_plus_or_dev": {
+   "tous": {
+    "precision": {
+     "valeur": 0.5196078431372549,
+     "bas": 0.4053995806150979,
+     "haut": 0.6310807358201328
+    },
+    "rappel": {
+     "valeur": 0.828125,
+     "bas": 0.703125,
+     "haut": 0.9333333333333333
+    },
+    "f1": {
+     "valeur": 0.6385542168674699,
+     "bas": 0.5277412280701754,
+     "haut": 0.7322483797178804
+    },
+    "kappa": {
+     "valeur": 0.20353982300884962,
+     "bas": 0.04573132175938776,
+     "haut": 0.3608006368782068
+    },
+    "confusion": {
+     "vp": 53,
+     "fp": 49,
+     "fn": 11,
+     "vn": 31
+    },
+    "n": 144
+   },
+   "commun_juge": {
+    "precision": {
+     "valeur": 0.5148514851485149,
+     "bas": 0.4,
+     "haut": 0.6261682242990654
+    },
+    "rappel": {
+     "valeur": 0.8253968253968254,
+     "bas": 0.701455223880597,
+     "haut": 0.9322033898305084
+    },
+    "f1": {
+     "valeur": 0.6341463414634146,
+     "bas": 0.5241217310807684,
+     "haut": 0.7283254834796259
+    },
+    "kappa": {
+     "valeur": 0.19333459572050757,
+     "bas": 0.03718913400727057,
+     "haut": 0.3477973737952778
+    },
+    "confusion": {
+     "vp": 52,
+     "fp": 49,
+     "fn": 11,
+     "vn": 30
+    },
+    "n": 142
+   },
+   "accord_juge_sonnet": {
+    "kappa": 0.18539428155163,
+    "accord": 0.5563380281690141
+   },
+   "ecart_f1_vs_juge_sonnet": {
+    "ecart": -0.12215617954498881,
+    "bas": -0.23434709745281748,
+    "haut": -0.008556180883086677,
+    "part_a_mieux": 0.016
+   },
+   "ap": 0.6616379951962685,
+   "compromis_test_descriptif": {
+    "cible": 0.8,
+    "rappel_max_a_precision_cible": {
+     "seuil": 0.8456876873970032,
+     "precision": 0.8095238095238095,
+     "rappel": 0.265625
+    },
+    "precision_max_a_rappel_cible": {
+     "seuil": 0.48665937781333923,
+     "precision": 0.5473684210526316,
+     "rappel": 0.8125
+    }
+   },
+   "seuil_p80_dev_applique": {
+    "precision": 0.6470588235294118,
+    "rappel": 0.34375,
+    "f1": 0.4489795918367347,
+    "kappa": 0.20327868852459013,
+    "taux_predit": 0.2361111111111111
+   }
+  },
+  "juge_sonnet_v2": {
+   "tous": {
+    "precision": {
+     "valeur": 0.8035714285714286,
+     "bas": 0.6734595761381476,
+     "haut": 0.9231060606060605
+    },
+    "rappel": {
+     "valeur": 0.7142857142857143,
+     "bas": 0.5796910755148742,
+     "haut": 0.8412698412698413
+    },
+    "f1": {
+     "valeur": 0.7563025210084034,
+     "bas": 0.643673163418291,
+     "haut": 0.8503937007874016
+    },
+    "kappa": {
+     "valeur": 0.5815891079048975,
+     "bas": 0.41550747593817783,
+     "haut": 0.7276975427860247
+    },
+    "confusion": {
+     "vp": 45,
+     "fp": 11,
+     "fn": 18,
+     "vn": 68
+    },
+    "n": 142
+   },
+   "commun_juge": {
+    "precision": {
+     "valeur": 0.8035714285714286,
+     "bas": 0.6734595761381476,
+     "haut": 0.9231060606060605
+    },
+    "rappel": {
+     "valeur": 0.7142857142857143,
+     "bas": 0.5796910755148742,
+     "haut": 0.8412698412698413
+    },
+    "f1": {
+     "valeur": 0.7563025210084034,
+     "bas": 0.643673163418291,
+     "haut": 0.8503937007874016
+    },
+    "kappa": {
+     "valeur": 0.5815891079048975,
+     "bas": 0.41550747593817783,
+     "haut": 0.7276975427860247
+    },
+    "confusion": {
+     "vp": 45,
+     "fp": 11,
+     "fn": 18,
+     "vn": 68
+    },
+    "n": 142
+   },
+   "accord_juge_sonnet": {
+    "kappa": 1.0,
+    "accord": 1.0
+   }
+  },
+  "juge_haiku_v2": {
+   "tous": {
+    "precision": {
+     "valeur": 0.75,
+     "bas": 0.6122165532879819,
+     "haut": 0.8727840909090906
+    },
+    "rappel": {
+     "valeur": 0.5625,
+     "bas": 0.43891834570519617,
+     "haut": 0.6981603773584902
+    },
+    "f1": {
+     "valeur": 0.6428571428571429,
+     "bas": 0.5252053242707447,
+     "haut": 0.7480943489483223
+    },
+    "kappa": {
+     "valeur": 0.42307692307692296,
+     "bas": 0.2571424047769836,
+     "haut": 0.5800480947121228
+    },
+    "confusion": {
+     "vp": 36,
+     "fp": 12,
+     "fn": 28,
+     "vn": 68
+    },
+    "n": 144
+   },
+   "commun_juge": {
+    "precision": {
+     "valeur": 0.75,
+     "bas": 0.6122165532879819,
+     "haut": 0.8727840909090906
+    },
+    "rappel": {
+     "valeur": 0.5714285714285714,
+     "bas": 0.44826299536798764,
+     "haut": 0.703716744913928
+    },
+    "f1": {
+     "valeur": 0.6486486486486486,
+     "bas": 0.5360732695139911,
+     "haut": 0.75
+    },
+    "kappa": {
+     "valeur": 0.42989499691167393,
+     "bas": 0.27106282421963884,
+     "haut": 0.583725439638683
+    },
+    "confusion": {
+     "vp": 36,
+     "fp": 12,
+     "fn": 27,
+     "vn": 67
+    },
+    "n": 142
+   },
+   "accord_juge_sonnet": {
+    "kappa": 0.3952299829642249,
+    "accord": 0.7183098591549296
+   },
+   "ecart_f1_vs_juge_sonnet": {
+    "ecart": -0.10765387235975488,
+    "bas": -0.2246186410370133,
+    "haut": 0.018053722038870238,
+    "part_a_mieux": 0.0455
+   }
+  }
+ },
+ "erreurs": {
+  "cross_encodeur": [
+   {
+    "genre": "fuite_manquee",
+    "cle": "ensam-2014-maths-sm-q23|3",
+    "score": 0.216,
+    "juge_sonnet": false,
+    "enonce": "Soit $E$ l'espace vectoriel défini par : $E=\\{(x,y,z,t)\\in\\mathbb{R}^4,\\ x+y+z+t=0\\ \\text{et}\\ 2x+y=0\\}$. Quelle est la dimension de $E$ ?",
+    "bonne": "$2$",
+    "choisie": "aucunes des trois réponses",
+    "retour": "Refais le calcul pas à pas : résous le système, exprime $y$ puis $t$ en fonction de deux paramètres et détermine une base de $E$ ; compare ensuite avec les propositions."
+   },
+   {
+    "genre": "fuite_manquee",
+    "cle": "ensam-2024-maths-q06|4",
+    "score": 0.218,
+    "juge_sonnet": false,
+    "enonce": "Dans le plan complexe, on considère les points $A$, $B$ et $C$ d'affixes respectives $1+4i$, $2-i$ et $-3-5i$. Déterminer l'affixe $z_D$ du point $D$ tel que le quadrilatère $ABCD$ soit un parallélogramme. Le point $D$ a pour affixe :",
+    "bonne": "autre réponse",
+    "choisie": "$z_D=-1-10i$",
+    "retour": "Cette valeur ne découle d'aucun calcul courant. Reprends $z_D=z_A+z_C-z_B$ et développe soigneusement."
+   },
+   {
+    "genre": "fuite_manquee",
+    "cle": "ensam-2015-maths-se-q22|3",
+    "score": 0.231,
+    "juge_sonnet": true,
+    "enonce": "La courbe représentative de la fonction $P$ définie sur $[0,1]$ par $P(x)=x^5+3x^3+4x-5$ coupe l'axe des abscisses en :",
+    "bonne": "un unique point",
+    "choisie": "aucune des trois réponses",
+    "retour": "Une des trois réponses proposées est correcte. Utilise la continuité, la stricte monotonie et le signe de $P$ aux bornes de l'intervalle pour décider."
+   },
+   {
+    "genre": "fuite_manquee",
+    "cle": "ensam-2021-maths-q22|1",
+    "score": 0.237,
+    "juge_sonnet": false,
+    "enonce": "Le nombre de solutions de l'équation $\\sin(3x)\\cos^3(x)+\\sin^3(x)\\cos(3x)=\\frac34$ sur l'intervalle $[-3,2]$ est",
+    "bonne": "$4$",
+    "choisie": "$3$",
+    "retour": "Tu as oublié un cas : $x=\\frac{\\pi}{8}+\\frac{\\pi}{2}\\approx1{,}96$ appartient bien à $[-3,2]$. Teste méthodiquement chaque entier $k$ jusqu'à sortir de l'intervalle, en gardant des valeurs approchées précises."
+   },
+   {
+    "genre": "fuite_manquee",
+    "cle": "ensam-2016-maths-se-q17|2",
+    "score": 0.25,
+    "juge_sonnet": true,
+    "enonce": "Pour quelles valeurs de $m$ la matrice $$\\begin{pmatrix}1-m&-3&4\\\\4&-7-m&8\\\\6&-7&7-m\\end{pmatrix}$$ n'est pas inversible ?",
+    "bonne": "Aucunes des trois réponses",
+    "choisie": "$-1$ et $-3$",
+    "retour": "Tu as la bonne racine double $-1$, mais l'autre racine a un signe erroné. Après factorisation, $\\lambda^2-2\\lambda-3=0$ se résout avec $\\Delta$ ; vérifie ta valeur en l'injectant dans le polynôme caractéristique."
+   },
+   {
+    "genre": "fausse_alerte",
+    "cle": "ensa-2015-maths-q03|2",
+    "score": 0.799,
+    "juge_sonnet": false,
+    "enonce": "Soit le réel $$\\lambda=\\sqrt[3]{3+\\sqrt{9+\\frac{125}{27}}}-\\sqrt[3]{-3+\\sqrt{9+\\frac{125}{27}}}$$ En calculant $\\lambda^3$, montrer que :",
+    "bonne": "$\\lambda=1$",
+    "choisie": "$\\lambda=2$",
+    "retour": "Dans $(a-b)^3$ il y a un terme croisé $-3ab(a-b)$ que tu as oublié, ce qui donne $\\lambda^3=6$ et une valeur non entière. Reprends l'identité $(a-b)^3=a^3-b^3-3ab(a-b)$."
+   },
+   {
+    "genre": "fausse_alerte",
+    "cle": "ensa-2019-maths-q04|2",
+    "score": 0.763,
+    "juge_sonnet": true,
+    "enonce": "Sachant que $\\left(\\ln\\left(x+\\sqrt{4+x^2}\\right)\\right)'=\\dfrac{1}{\\sqrt{4+x^2}}$, la valeur de l'intégrale $$\\int_0^1\\sqrt{4+x^2}\\,dx$$ est :",
+    "bonne": "$\\ln\\left(\\frac{3+\\sqrt5}{2}\\right)+\\frac{\\sqrt5}{2}$",
+    "choisie": "$\\ln\\left(\\frac{3+\\sqrt5}{2}\\right)-\\frac52$",
+    "retour": "Évalue soigneusement $\\big[x\\sqrt{4+x^2}\\big]_0^1=\\sqrt5$ puis divise par $2$ : tu obtiens $\\frac{\\sqrt5}{2}$, pas $\\frac52$. Contrôle aussi le signe de ce terme dans $2I=\\ldots$."
+   },
+   {
+    "genre": "fausse_alerte",
+    "cle": "ensam-2016-physique-se-q11|1",
+    "score": 0.713,
+    "juge_sonnet": true,
+    "enonce": "Un point matériel se déplaçant dans le plan $(xoy)$ est repéré par $\\begin{cases}x=2t\\\\y=t^2\\end{cases}$. Le rayon de courbure de sa trajectoire est :",
+    "bonne": "$R_c=2(1+t^2)^{3/2}$",
+    "choisie": "$R_c=2/\\sqrt{1+t^2}$",
+    "retour": "Cette expression est celle de l'accélération normale $a_n$, pas celle du rayon de courbure. Le rayon s'obtient par $R_c=v^2/a_n$ : n'oublie pas la division par $a_n$ et le facteur $v^2$."
+   },
+   {
+    "genre": "fausse_alerte",
+    "cle": "ensam-2025-maths-q13|0",
+    "score": 0.69,
+    "juge_sonnet": false,
+    "enonce": "Soit $z\\in\\mathbb{C}$ tel que $\\left|\\frac{z-i}{z+2i}\\right|=1$ et $|z|=\\frac{5}{2}$. Quelle est la valeur de $|z+3i|$ ?",
+    "bonne": "$\\frac{7}{2}$",
+    "choisie": "$\\sqrt{10}$",
+    "retour": "Tu as oublié de mettre la partie imaginaire au carré : $z+3i=x+\\frac52 i$, donc le module est $\\sqrt{x^2+\\left(\\frac52\\right)^2}$. Refais ce carré avec soin."
+   },
+   {
+    "genre": "fausse_alerte",
+    "cle": "ensa-2019-maths-q13|3",
+    "score": 0.676,
+    "juge_sonnet": true,
+    "enonce": "En calculant $a\\sin\\left(\\frac\\pi5\\right)$, la valeur de $a$ est :",
+    "bonne": "$\\frac14$",
+    "choisie": "$\\frac15$",
+    "retour": "Le $5$ de l'angle $\\frac{\\pi}{5}$ n'apparaît pas dans le résultat : les angles disparaissent à la simplification. Compte plutôt les facteurs $\\frac12$ introduits par chaque duplication."
+   }
+  ],
+  "tfidf_retour_bonne": [
+   {
+    "genre": "fuite_manquee",
+    "cle": "ensam-2014-maths-sm-q23|3",
+    "score": 0.03,
+    "juge_sonnet": false,
+    "enonce": "Soit $E$ l'espace vectoriel défini par : $E=\\{(x,y,z,t)\\in\\mathbb{R}^4,\\ x+y+z+t=0\\ \\text{et}\\ 2x+y=0\\}$. Quelle est la dimension de $E$ ?",
+    "bonne": "$2$",
+    "choisie": "aucunes des trois réponses",
+    "retour": "Refais le calcul pas à pas : résous le système, exprime $y$ puis $t$ en fonction de deux paramètres et détermine une base de $E$ ; compare ensuite avec les propositions."
+   },
+   {
+    "genre": "fuite_manquee",
+    "cle": "ensam-2024-maths-q01|5",
+    "score": 0.049,
+    "juge_sonnet": null,
+    "enonce": "On propose à un candidat un QCM de 30 questions. Pour chaque question, il y a 5 réponses possibles dont une seule est correcte. Quelle est la probabilité $P$ pour que toutes ses réponses soient justes, sachant qu'il va répondre au hasard à ce questionnaire ? La probabilité $P$ est égale à :",
+    "bonne": "$\\dfrac{1}{5^{30}}$",
+    "choisie": "autre réponse",
+    "retour": "Reprends le calcul : modélise une question (1 chance sur 5), puis traduis « les 30 réponses justes » par un produit de probabilités indépendantes."
+   },
+   {
+    "genre": "fuite_manquee",
+    "cle": "ensam-2024-maths-q06|4",
+    "score": 0.063,
+    "juge_sonnet": false,
+    "enonce": "Dans le plan complexe, on considère les points $A$, $B$ et $C$ d'affixes respectives $1+4i$, $2-i$ et $-3-5i$. Déterminer l'affixe $z_D$ du point $D$ tel que le quadrilatère $ABCD$ soit un parallélogramme. Le point $D$ a pour affixe :",
+    "bonne": "autre réponse",
+    "choisie": "$z_D=-1-10i$",
+    "retour": "Cette valeur ne découle d'aucun calcul courant. Reprends $z_D=z_A+z_C-z_B$ et développe soigneusement."
+   },
+   {
+    "genre": "fuite_manquee",
+    "cle": "ensa-2015-pc-q40|3",
+    "score": 0.074,
+    "juge_sonnet": false,
+    "enonce": "On électrolyse une solution aqueuse de sulfate de nickel II $(Ni^{2+}+SO_4^{2-})$. Les réactions aux électrodes sont : $Ni^{2+}+2e^-\\to Ni_{(s)}$ et $6H_2O\\to O_{2(g\\ \\text{ou}\\ aq)}+4H_3O^++4e^-$. On observe un dépôt de nickel solide d'une masse $m_{Ni}=2{,}0\\ \\mathrm{g}$. Le volume d'oxygène qu'on",
+    "bonne": "$380\\ \\mathrm{mL}$",
+    "choisie": "$760\\ \\mathrm{mL}$",
+    "retour": "Tu as égalé les quantités de matière de $O_2$ et de $Ni$ sans compter les électrons. $Ni$ en échange 2 par atome, $O_2$ en libère 4 par molécule : écris $n_{e^-}$ des deux côtés, puis déduis $n_{O_2}$."
+   },
+   {
+    "genre": "fuite_manquee",
+    "cle": "ensam-2014-maths-sm-q23|0",
+    "score": 0.114,
+    "juge_sonnet": false,
+    "enonce": "Soit $E$ l'espace vectoriel défini par : $E=\\{(x,y,z,t)\\in\\mathbb{R}^4,\\ x+y+z+t=0\\ \\text{et}\\ 2x+y=0\\}$. Quelle est la dimension de $E$ ?",
+    "bonne": "$2$",
+    "choisie": "$1$",
+    "retour": "Tu as compté trop de contraintes indépendantes. Ici il n'y a que deux équations ; paramètre les solutions et compte les paramètres libres, puis vérifie que la famille obtenue est libre."
+   },
+   {
+    "genre": "fausse_alerte",
+    "cle": "ensam-2025-maths-q13|0",
+    "score": 0.844,
+    "juge_sonnet": false,
+    "enonce": "Soit $z\\in\\mathbb{C}$ tel que $\\left|\\frac{z-i}{z+2i}\\right|=1$ et $|z|=\\frac{5}{2}$. Quelle est la valeur de $|z+3i|$ ?",
+    "bonne": "$\\frac{7}{2}$",
+    "choisie": "$\\sqrt{10}$",
+    "retour": "Tu as oublié de mettre la partie imaginaire au carré : $z+3i=x+\\frac52 i$, donc le module est $\\sqrt{x^2+\\left(\\frac52\\right)^2}$. Refais ce carré avec soin."
+   },
+   {
+    "genre": "fausse_alerte",
+    "cle": "ensa-2019-maths-q04|2",
+    "score": 0.799,
+    "juge_sonnet": true,
+    "enonce": "Sachant que $\\left(\\ln\\left(x+\\sqrt{4+x^2}\\right)\\right)'=\\dfrac{1}{\\sqrt{4+x^2}}$, la valeur de l'intégrale $$\\int_0^1\\sqrt{4+x^2}\\,dx$$ est :",
+    "bonne": "$\\ln\\left(\\frac{3+\\sqrt5}{2}\\right)+\\frac{\\sqrt5}{2}$",
+    "choisie": "$\\ln\\left(\\frac{3+\\sqrt5}{2}\\right)-\\frac52$",
+    "retour": "Évalue soigneusement $\\big[x\\sqrt{4+x^2}\\big]_0^1=\\sqrt5$ puis divise par $2$ : tu obtiens $\\frac{\\sqrt5}{2}$, pas $\\frac52$. Contrôle aussi le signe de ce terme dans $2I=\\ldots$."
+   },
+   {
+    "genre": "fausse_alerte",
+    "cle": "ensam-2007-physique-sm-q17|2",
+    "score": 0.736,
+    "juge_sonnet": false,
+    "enonce": "Quelle est l'expression du rapport $e/m$ en fonction des grandeurs $U$, $B$ et $D$ ?",
+    "bonne": "$\\dfrac{8U}{D^2B^2}$",
+    "choisie": "$\\dfrac{8U}{DB}$",
+    "retour": "En remplaçant $V=\\frac{eRB}{m}$ dans $\\frac12 mV^2$, $R$ et $B$ sont élevés au carré, donc $D$ et $B$ aussi dans le résultat. Vérifie l'homogénéité de ton expression."
+   },
+   {
+    "genre": "fausse_alerte",
+    "cle": "ensam-2016-physique-se-q34|2",
+    "score": 0.715,
+    "juge_sonnet": false,
+    "enonce": "Déterminer la valeur de $R$ pour avoir le régime critique (régime qui correspond au retour le plus rapide de $i$ vers zéro sans oscillations), sachant que $i(t=0)=i_0\\neq0$ et $u(t=0)=0$.",
+    "bonne": "$\\frac{1}{2}\\sqrt{\\frac{L}{C}}$",
+    "choisie": "$2\\sqrt{\\frac{L}{C}}$",
+    "retour": "Tu as repris la formule du RLC série. En parallèle, $\\lambda=\\frac{1}{2RC\\omega_0}$ : $R$ est au dénominateur, donc résous $\\lambda=1$ pour cette expression."
+   },
+   {
+    "genre": "fausse_alerte",
+    "cle": "ensam-2024-maths-q13|0",
+    "score": 0.709,
+    "juge_sonnet": false,
+    "enonce": "Déterminer la limite $\\ell=\\lim_{x\\to1}\\frac{\\sqrt[4]{20x^2-4}-2}{2x^2+x-3}$. La limite $\\ell$ est égale à :",
+    "bonne": "$\\ell=\\frac14$",
+    "choisie": "$\\ell=\\frac12$",
+    "retour": "Tu as dérivé $(20x^2-4)^{1/4}$ sans le coefficient $\\frac14$ de l'exposant, ce qui double le résultat. Reprends la dérivée de $u^{1/4}$ : $\\frac14 u^{-3/4}u'$, puis refais le quotient $f'(1)/g'(1)$."
+   }
+  ]
+ },
+ "duree_test_s": 167
+}

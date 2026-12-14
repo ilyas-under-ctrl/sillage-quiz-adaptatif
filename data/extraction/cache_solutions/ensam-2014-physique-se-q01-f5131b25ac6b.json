@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Bilan des forces.** On étudie le point M dans le référentiel galiléen $\\mathcal{R}$. Les frottements de l'air sont négligés, donc M subit deux forces : son poids $\\vec P$ et la tension $\\vec T$ du ressort.\n\n**Étape 2 – Expression de $\\vec j$ dans la base polaire.** On a $\\vec e_r=\\cos\\theta\\,\\vec i+\\sin\\theta\\,\\vec j$ et $\\vec e_\\theta=-\\sin\\theta\\,\\vec i+\\cos\\theta\\,\\vec j$. En inversant ces relations :\n$$\\vec j=\\sin\\theta\\,\\vec e_r+\\cos\\theta\\,\\vec e_\\theta$$\n\n**Étape 3 – Poids.** $\\vec g$ est vertical descendant, donc $\\vec P=-mg\\,\\vec j$. Dans la base polaire :\n$$\\vec P=-mg\\sin\\theta\\,\\vec e_r-mg\\cos\\theta\\,\\vec e_\\theta$$\nVérification : sur la figure, $\\theta<0$, donc $-mg\\sin\\theta>0$. Le poids tire bien M vers l'extérieur, selon $+\\vec e_r$.\n\n**Étape 4 – Tension du ressort.** On applique la loi de Hooke. La tension est dirigée selon l'axe du ressort et opposée à l'allongement $r-l_0$ :\n$$\\vec T=-k\\,(r-l_0)\\,\\vec e_r$$\nSi le ressort est allongé ($r>l_0$), la tension est dirigée vers O.\n\n**Étape 5 – Application numérique du poids.** $P=mg=5\\times 9{,}81=49{,}05\\ \\mathrm{N}$.",
+ "option": null,
+ "reponse": "\\vec P=-mg\\,\\vec j=-mg\\sin\\theta\\,\\vec e_r-mg\\cos\\theta\\,\\vec e_\\theta\\ ;\\quad \\vec T=-k(r-l_0)\\,\\vec e_r",
+ "valeur_numerique": null,
+ "confiance": 0.9,
+ "_jetons_sortie": 985
+}

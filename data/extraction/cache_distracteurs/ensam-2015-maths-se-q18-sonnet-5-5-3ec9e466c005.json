@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Point correct, mais conclusion sur P non démontrée (non-vérification)",
+   "categorie": "raisonnement",
+   "retour": "Tu as bien vérifié que $(1,0)\\in D$, mais cela ne prouve pas que $D$ soit un produit $A\\times B$. Suppose que $D=A\\times B$ et regarde ce que donnent ensemble $(1,0)$ et $(0,1)$ pour les éléments de $A$ et $B$.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Point correct, mais P jugée vraie sans contradiction testée",
+   "categorie": "raisonnement",
+   "retour": "Le fait que $(0,1)\\in D$ est exact, mais cela n'établit pas l'existence de $A$ et $B$ avec $D=A\\times B$. Raisonne par l'absurde : dans un produit cartésien, quels autres points doivent aussi appartenir à $D$ ?",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "A cru que les trois réponses étaient fausses (erreur d'élimination)",
+   "categorie": "lecture_enonce",
+   "retour": "Relis bien la proposition : « P est fausse » figure parmi les choix. Vérifie si $P$ peut être vraie en cherchant un point de $A\\times B$ qui sortirait du disque.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 478
+}

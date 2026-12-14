@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Conservation de l'énergie mécanique avec ressort (énergie élastique vers énergie cinétique)",
+ "astuces": [
+  {
+   "nom": "Loi de Hooke",
+   "description": "Déterminer la raideur d'un ressort à partir de la force nécessaire pour produire une déformation connue, via F = k·Δl.",
+   "role": "routine",
+   "etape": "Calcul de la raideur k à partir de F = 5 N pour Δl = 1 cm"
+  },
+  {
+   "nom": "Compression par différence de longueurs",
+   "description": "Obtenir la déformation d'un ressort comme la différence entre sa longueur à vide et sa longueur comprimée, puis la convertir en unités SI.",
+   "role": "routine",
+   "etape": "Calcul de x = l0 − l1 = 6 cm = 0,06 m"
+  },
+  {
+   "nom": "Conservation de l'énergie mécanique",
+   "description": "En l'absence de frottements et si l'énergie potentielle de pesanteur ne varie pas, l'énergie élastique stockée se transforme intégralement en énergie cinétique.",
+   "role": "cle",
+   "etape": "Égalité ½kx² = ½mv² entre énergie élastique et énergie cinétique à la sortie"
+  },
+  {
+   "nom": "Expression de la vitesse par bilan énergétique",
+   "description": "Isoler la vitesse dans l'égalité des énergies en simplifiant et en résolvant une racine carrée.",
+   "role": "routine",
+   "etape": "Calcul de v = x√(k/m) = 6 m·s⁻¹"
+  }
+ ],
+ "prerequis": [
+  "Loi de Hooke",
+  "Énergie potentielle élastique",
+  "Énergie cinétique",
+  "Conservation de l'énergie mécanique",
+  "Conversion d'unités"
+ ],
+ "piege": "Oublier de convertir les cm en m et les g en kg, ce qui fausse la raideur et la vitesse ; la hauteur h est inutile ici.",
+ "_jetons_sortie": 656
+}

@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Impédance d'une bobine en régime sinusoïdal",
+ "astuces": [
+  {
+   "nom": "Impédance complexe d'une bobine",
+   "description": "Une bobine d'inductance L a une impédance dont le module vaut L·ω, proportionnelle à la pulsation ω = 2πN.",
+   "role": "cle",
+   "etape": "Écriture de Z en fonction de L et ω pour la bobine idéale"
+  },
+  {
+   "nom": "Impédance d'une association série",
+   "description": "Pour une bobine réelle modélisée par une résistance et une inductance en série, le module de l'impédance est la racine de la somme des carrés des parties résistive et réactive.",
+   "role": "routine",
+   "etape": "Calcul de Z = √(r² + (Lω)²) pour la bobine réelle"
+  },
+  {
+   "nom": "Analyse de variation en fonction de la fréquence",
+   "description": "Pour déterminer le sens de variation d'une grandeur, on regarde comment elle dépend de la fréquence ou de la pulsation, par croissance d'un terme dans l'expression.",
+   "role": "routine",
+   "etape": "Passage de la hausse de N à la hausse de Lω puis de Z"
+  },
+  {
+   "nom": "Comparaison bobine et condensateur",
+   "description": "L'impédance d'un condensateur est 1/(Cω) et diminue quand la fréquence augmente, alors que celle d'une bobine croît avec la fréquence.",
+   "role": "routine",
+   "etape": "Mise en garde contre la confusion avec le condensateur"
+  }
+ ],
+ "prerequis": [
+  "Régime sinusoïdal forcé",
+  "Pulsation et fréquence",
+  "Impédance d'une bobine",
+  "Impédance d'un condensateur",
+  "Association série R-L"
+ ],
+ "piege": "Confondre le comportement de la bobine avec celui du condensateur, dont l'impédance diminue quand la fréquence augmente.",
+ "_jetons_sortie": 639
+}

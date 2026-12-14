@@ -1,0 +1,29 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Stabilité de R_-^2 niée sans utiliser exp > 0",
+   "categorie": "raisonnement",
+   "retour": "Tu as conclu à l'absence de stabilité sans vérifier les signes. Si $x,x',y,y'\\le 0$, regarde le signe de $x+x'$ et de $ye^{x'}+y'e^{-x}$ en te rappelant que l'exponentielle est strictement positive.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Commutativité supposée sans tester ; e^{x'} et e^{-x} non échangés",
+   "categorie": "raisonnement",
+   "retour": "Tu as supposé la loi commutative comme pour l'addition. Calcule $(x,y)*(x',y')$ et $(x',y')*(x,y)$ : les exponentielles $e^{x'}$ et $e^{-x}$ ne jouent pas des rôles symétriques, teste avec des valeurs simples.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Stabilité de R_+^2 niée sans utiliser exp > 0",
+   "categorie": "raisonnement",
+   "retour": "Tu as nié la stabilité sans étudier les signes. Si $x,x',y,y'\\ge 0$, la somme $x+x'$ et l'expression $ye^{x'}+y'e^{-x}$ sont des sommes de produits de réels positifs, donc de signe connu.",
+   "plausible": true
+  },
+  "4": {
+   "erreur": "Option de remplissage, aucune erreur typique n'y mène",
+   "categorie": "autre",
+   "retour": "Cette option n'est atteinte par aucune erreur courante. Reprends pas à pas : associativité, neutre, symétrique, puis sous-groupe, et compare avec chaque proposition.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 627
+}

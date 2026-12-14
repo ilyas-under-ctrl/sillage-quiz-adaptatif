@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Condition de phase.** Une onde progressive non amortie qui part de P atteint L, à la distance $d$, avec un retard $\\tau = \\dfrac{d}{v}$. Le déphasage entre les vibrations de P et de L vaut donc :\n$$\\Delta\\varphi = \\frac{2\\pi d}{\\lambda}.$$\n\n**Étape 2 – Points en phase.** Les vibrations de P et de L sont en phase si $\\Delta\\varphi = 2k\\pi$, avec $k\\in\\mathbb{N}^*$. Cela équivaut à :\n$$d = k\\lambda.$$\n\n**Étape 3 – Valeur minimale.** On exclut $k=0$, car L serait alors confondu avec P. La plus petite distance non nulle correspond à $k=1$ :\n$$d_{min} = \\lambda = 12\\ \\mathrm{cm} = 0{,}12\\ \\mathrm{m}.$$\n\n**Remarque.** Les données du ressort ($k$, $m$, $a$) ne servent pas ici : seule la longueur d'onde intervient. Le piège classique est de répondre $\\lambda/2$, qui correspond à des vibrations en **opposition** de phase.",
+ "option": null,
+ "reponse": "d_{min}=\\lambda=0{,}12\\ \\mathrm{m}",
+ "valeur_numerique": 0.12,
+ "confiance": 0.95,
+ "_jetons_sortie": 558
+}

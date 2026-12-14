@@ -1,0 +1,8 @@
+{
+ "solution": "1) On étudie la bille dans le référentiel terrestre, supposé galiléen. Elle est soumise à son poids $\\vec P = m\\vec g$ et à la tension $\\vec T$ du fil. Son mouvement est circulaire uniforme, de rayon $r = L\\sin\\alpha$ et de centre $O'$.\n\n2) On applique la deuxième loi de Newton : $\\vec P + \\vec T = m\\vec a$. L'accélération est centripète et vaut $a = r\\omega^2 = L\\sin\\alpha\\,\\omega^2$.\n\n3) On projette sur les deux axes :\n- sur l'axe radial : $T\\sin\\alpha = mL\\omega^2\\sin\\alpha$, donc pour $\\alpha \\neq 0$ : $T = mL\\omega^2$ ;\n- sur l'axe vertical : $T\\cos\\alpha = mg$.\n\n4) En combinant les deux relations : $$\\cos\\alpha = \\frac{g}{L\\omega^2}.$$\n\n5) Un écart existe ($\\alpha \\neq 0$) seulement si $\\cos\\alpha < 1$, c'est-à-dire si $\\omega^2 > \\dfrac{g}{L}$. On en déduit : $$\\omega_{min} = \\sqrt{\\frac{g}{L}}.$$\n\n6) Application numérique : $\\omega_{min} = \\sqrt{\\dfrac{10\\ \\mathrm{m\\cdot s^{-2}}}{0{,}50\\ \\mathrm{m}}} = \\sqrt{20} = 2\\sqrt{5} \\approx 4{,}47\\ \\mathrm{rad\\cdot s^{-1}}$.\n\nPiège : $\\sqrt{5}$ (A) correspond à une erreur d'un facteur 2 sur la longueur. La valeur $\\omega = 10\\ \\mathrm{rad\\cdot s^{-1}}$ de l'énoncé est bien supérieure à $\\omega_{min}$, ce qui est cohérent.\n\nRéponse : C",
+ "option": 2,
+ "reponse": "\\omega_{min}=\\sqrt{\\frac{g}{L}}=2\\sqrt{5}\\ \\mathrm{rad\\cdot s^{-1}}",
+ "valeur_numerique": 4.472,
+ "confiance": 0.95,
+ "_jetons_sortie": 945
+}

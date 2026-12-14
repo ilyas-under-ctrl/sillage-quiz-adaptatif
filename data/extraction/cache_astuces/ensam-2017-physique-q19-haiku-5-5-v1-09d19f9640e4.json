@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Énergie potentielle de pesanteur sur une piste circulaire",
+ "astuces": [
+  {
+   "nom": "Altitude par projection trigonométrique",
+   "description": "Exprimer la hauteur d'un point repéré sur un cercle par projection du rayon sur la verticale, à partir de l'angle mesuré depuis la verticale.",
+   "role": "cle",
+   "etape": "Calcul de l'altitude z = R cos θ de la bille"
+  },
+  {
+   "nom": "Énergie potentielle de pesanteur avec référence",
+   "description": "Écrire l'énergie potentielle de pesanteur sous la forme mgz + C et fixer la constante C grâce au plan de référence choisi.",
+   "role": "routine",
+   "etape": "Détermination de E_p = mgR cos θ avec C = 0"
+  },
+  {
+   "nom": "Vérification par cas limites",
+   "description": "Contrôler une expression en évaluant la grandeur à des positions particulières simples (sommet, niveau de référence) pour valider le résultat.",
+   "role": "routine",
+   "etape": "Contrôle de E_p en θ = 0 et θ = π/2"
+  }
+ ],
+ "prerequis": [
+  "Énergie potentielle de pesanteur",
+  "Trigonométrie dans le triangle rectangle",
+  "Choix d'un plan de référence",
+  "Repérage angulaire sur un cercle"
+ ],
+ "piege": "Confondre l'angle θ mesuré depuis la verticale ascendante O'B avec un angle mesuré depuis l'horizontale, ce qui conduit à écrire sin θ au lieu de cos θ.",
+ "_jetons_sortie": 533
+}

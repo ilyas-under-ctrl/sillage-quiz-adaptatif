@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Rapport des masses mal évalué ; 195 j correspond à environ 10,8 demi-vies",
+   "categorie": "approximation",
+   "retour": "Ton résultat correspond à plus de 10 demi-vies : vérifie le rapport $m_0/m_1$ et la valeur de $\\ln(10^3)$. Compare avec $2^{10}\\approx 1000$ pour contrôler ton ordre de grandeur.",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "Rapport des masses mal évalué ; 190 j correspond à environ 10,6 demi-vies",
+   "categorie": "approximation",
+   "retour": "Ton résultat dépasse 10 demi-vies : refais le calcul pas à pas, en écrivant $m_0/m_1$ avec des puissances de dix cohérentes. Contrôle avec $2^{10}\\approx 1000$.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Arrondi prématuré des logarithmes (par ex. $\\ln10$ pris trop grand)",
+   "categorie": "approximation",
+   "retour": "Ton résultat est proche mais un peu trop grand : revois comment tu utilises $\\ln 10 = 2{,}3$ et $\\ln 2 = 0{,}7$ dans $t_1=\\dfrac{18\\ln(10^3)}{\\ln 2}$. Un arrondi mal placé ou mal appliqué te décale de quelques jours.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 520
+}

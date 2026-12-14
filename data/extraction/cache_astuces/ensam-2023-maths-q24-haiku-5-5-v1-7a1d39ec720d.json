@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Équation différentielle linéaire d'ordre 2 à coefficients constants avec second membre, solution particulière imposée par conditions initiales",
+ "astuces": [
+  {
+   "nom": "Vérification de solution particulière",
+   "description": "Vérifier qu'une fonction donnée satisfait l'équation en calculant ses dérivées successives et en les reportant dans le membre de gauche.",
+   "role": "routine",
+   "etape": "Étape 1 : vérification de cos x comme solution de (E)"
+  },
+  {
+   "nom": "Équation caractéristique à racines complexes",
+   "description": "Associer à l'équation homogène ay''+by'+cy=0 son polynôme caractéristique, puis, si le discriminant est négatif, en déduire des racines complexes conjuguées α±iβ et la forme e^{αx}(A cos βx + B sin βx).",
+   "role": "cle",
+   "etape": "Étape 2 : résolution de l'homogène r²-2r+2=0, racines 1±i"
+  },
+  {
+   "nom": "Solution générale par superposition",
+   "description": "La solution générale de l'équation avec second membre est la somme d'une solution particulière et de la solution générale de l'homogène.",
+   "role": "routine",
+   "etape": "Étape 3 : écriture de y = cos x + e^x(a cos x + b sin x)"
+  },
+  {
+   "nom": "Conditions initiales sur la fonction et sa dérivée",
+   "description": "Traduire le passage par un point en une équation sur la valeur de la fonction, et le coefficient directeur de la tangente en une équation sur sa dérivée, puis résoudre le système pour les constantes.",
+   "role": "cle",
+   "etape": "Étapes 4 et 5 : y(0)=0 donne a=-1, y'(0)=-1 donne b=0"
+  },
+  {
+   "nom": "Vérification finale des conditions",
+   "description": "Reporter la solution obtenue dans les conditions imposées pour s'assurer qu'elles sont bien vérifiées.",
+   "role": "routine",
+   "etape": "Vérification : y0(0)=0 et y0'(0)=-1"
+  }
+ ],
+ "prerequis": [
+  "Équations différentielles linéaires d'ordre 2 à coefficients constants",
+  "Équation caractéristique",
+  "Solutions réelles d'une équation à racines complexes",
+  "Principe de superposition",
+  "Dérivation (produit, composée)",
+  "Interprétation géométrique de la dérivée (coefficient directeur de tangente)"
+ ],
+ "piege": "Oublier la solution homogène et ne retenir que la particulière cos x, ou mal dériver le produit e^x(a cos x + b sin x) lors de l'imposition de la condition de tangente.",
+ "_jetons_sortie": 895
+}

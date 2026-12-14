@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Inversion de L et C dans la racine, non homogène à une résistance",
+   "categorie": "calcul",
+   "retour": "Ton expression est en $\\sqrt{C/L}$ : ce n'est pas homogène à une résistance (en $\\Omega$). Refais $R=\\frac{1}{2C\\omega_0}$ avec $\\omega_0=\\frac{1}{\\sqrt{LC}}$ et simplifie $\\frac{\\sqrt{LC}}{C}$ avec soin.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Condition du RLC série ($R=2\\sqrt{L/C}$) appliquée au circuit parallèle",
+   "categorie": "formule",
+   "retour": "Tu as repris la condition du circuit RLC série. Ici $\\lambda=\\frac{1}{2RC\\omega_0}$ : pose $\\lambda=1$ et isole $R$, l'amortissement augmente quand $R$ diminue.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Facteur 2 au numérateur et L, C inversés dans la racine",
+   "categorie": "formule",
+   "retour": "Cette expression est en $\\sqrt{C/L}$, donc non homogène à une résistance, et le facteur 2 est mal placé. Pars de $\\lambda=1$, soit $R=\\frac{1}{2C\\omega_0}$, et calcule sans recopier la formule du circuit série.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 521
+}

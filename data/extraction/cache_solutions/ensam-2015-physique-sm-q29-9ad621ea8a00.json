@@ -1,0 +1,8 @@
+{
+ "solution": "1) Une fois $K_0$ et $K_3$ fermés, $E$, $R_1$, $C_1$ et $C_2$ sont en série. Ils sont donc parcourus par le même courant $i$. Entre $t_0$ et le régime permanent, la même charge $q=\\int i\\,dt$ traverse les deux condensateurs.\n\n2) Variations des tensions, avec la relation $\\Delta U=\\Delta q/C$ :\n$$U_1=0+\\frac{q}{C_1},\\qquad U_2=U_{20}+\\frac{q}{C_2}$$\n\n3) En régime permanent, le courant est nul, donc la tension aux bornes de $R_1$ est nulle. La loi des mailles donne alors :\n$$U_1+U_2=E$$\n\n4) On remplace $U_1$ et $U_2$ :\n$$q\\left(\\frac{1}{C_1}+\\frac{1}{C_2}\\right)=E-U_{20}\\;\\Rightarrow\\; q=\\frac{C_1C_2}{C_1+C_2}\\,(E-U_{20})$$\n\n5) On en déduit la valeur permanente de $U_2$ :\n$$U_2(\\infty)=U_{20}+\\frac{C_1}{C_1+C_2}(E-U_{20})=\\frac{C_1E+C_2U_{20}}{C_1+C_2}$$\n\n6) Application numérique avec $E=10\\ \\mathrm{V}$ :\n$$U_2(\\infty)=\\frac{10\\,C_1+C_2U_{20}}{C_1+C_2}\\ \\mathrm{V}$$\nLes valeurs de $C_1$ et $C_2$ ne sont pas fournies ici, la réponse reste donc littérale.\n\nPiège : on n'a pas le droit d'écrire $U_2=E$. Le courant nul impose seulement $U_1+U_2=E$, et la condition initiale $U_{20}\\neq 0$ intervient dans le résultat.",
+ "option": null,
+ "reponse": "U_2(\\infty)=\\dfrac{C_1E+C_2U_{20}}{C_1+C_2}",
+ "valeur_numerique": null,
+ "confiance": 0.8,
+ "_jetons_sortie": 1062
+}

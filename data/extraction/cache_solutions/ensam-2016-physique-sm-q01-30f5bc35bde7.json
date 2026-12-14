@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : géométrie.** On prend $O$ pour origine, l'axe $(Ox)$ le long de la tige horizontale et l'axe $(Oy)$ vertical ascendant. Alors $A=(0,h)$ et $M=(x,0)$, d'où\n$$\\overrightarrow{AM}=x\\,\\vec e_x-h\\,\\vec e_y,\\qquad l=AM=\\sqrt{x^2+h^2}.$$\n\n**Étape 2 : loi de Hooke.** La force exercée par le ressort sur $M$ est proportionnelle à l'allongement $l-l_0$. Elle est dirigée selon le vecteur unitaire $\\vec u=\\dfrac{\\overrightarrow{AM}}{AM}$, dans le sens qui tend à ramener $M$ vers $A$ si le ressort est étiré :\n$$\\vec T=-k\\,(l-l_0)\\,\\vec u.$$\n\n**Étape 3 : expression vectorielle.**\n$$\\vec T=-k\\left(\\sqrt{x^2+h^2}-l_0\\right)\\frac{x\\,\\vec e_x-h\\,\\vec e_y}{\\sqrt{x^2+h^2}}=-k\\left(1-\\frac{l_0}{\\sqrt{x^2+h^2}}\\right)\\left(x\\,\\vec e_x-h\\,\\vec e_y\\right).$$\n\n**Étape 4 : composante utile.** Seule la composante selon la tige intervient dans le mouvement de $M$ :\n$$T_x=-k\\,x\\left(1-\\frac{l_0}{\\sqrt{x^2+h^2}}\\right).$$\nLa composante verticale est compensée par la réaction de la tige et le poids.\n\n**Contrôle :** l'intensité vaut $T=k\\left|\\sqrt{x^2+h^2}-l_0\\right|$, en newtons ($k$ en $\\mathrm{N\\,m^{-1}}$, longueurs en m).",
+ "option": null,
+ "reponse": "\\vec T=-k\\left(1-\\frac{l_0}{\\sqrt{x^2+h^2}}\\right)\\left(x\\,\\vec e_x-h\\,\\vec e_y\\right)",
+ "valeur_numerique": null,
+ "confiance": 0.8,
+ "_jetons_sortie": 999
+}

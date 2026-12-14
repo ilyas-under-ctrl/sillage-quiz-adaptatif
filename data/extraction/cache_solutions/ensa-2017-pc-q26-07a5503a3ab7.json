@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Hauteur de D.** Le point $D$ est sur l'arc de centre $O$ et de rayon $a$, avec $\\widehat{COD}=\\alpha$. Sa hauteur au-dessus de la piste horizontale est :\n$$h_D = a - a\\cos\\alpha = a(1-\\cos\\alpha) = 1\\times(1-0{,}5) = 0{,}5\\ \\mathrm{m}.$$\n\n**Étape 2 – Condition minimale.** La force minimale correspond au cas où le mobile arrive en $D$ avec une vitesse nulle : $v_D = 0$. On part aussi de $v_A = 0$.\n\n**Étape 3 – Théorème de l'énergie cinétique entre A et D.** Il n'y a pas de frottement et la réaction de la piste est perpendiculaire au mouvement, donc elle ne travaille pas. Seuls travaillent $\\vec F$ (uniquement sur $AB$) et le poids :\n$$0 - 0 = F\\cdot AB - m g h_D \\quad\\Rightarrow\\quad F = \\frac{m g\\, a(1-\\cos\\alpha)}{AB}.$$\n\n**Étape 4 – Application numérique avec $m = 0{,}5\\ \\mathrm{kg}$.**\n$$F = \\frac{0{,}5\\times 10\\times 0{,}5}{1} = 2{,}5\\ \\mathrm{N}.$$\n\n**Remarque sur l'énoncé.** Avec $m = 0{,}5\\ \\mathrm{g} = 5\\times10^{-4}\\ \\mathrm{kg}$, on obtiendrait $F = 2{,}5\\times10^{-3}\\ \\mathrm{N}$, valeur qui ne figure pas parmi les propositions. Les options supposent donc $m = 0{,}5\\ \\mathrm{kg}$ (ou des forces exprimées en mN) : l'énoncé contient une incohérence d'unité. Le résultat physique reste $F = mga(1-\\cos\\alpha)/AB$.\n\n**Options écartées.**\n- D ($1{,}25\\ \\mathrm{N}$) : erreur sur la hauteur, par exemple $h = a\\cos\\alpha/2$ au lieu de $a(1-\\cos\\alpha)$.\n- C ($5\\ \\mathrm{N}$) : on a pris $h = a$, en oubliant le facteur $1-\\cos\\alpha$.\n\nRéponse : **A**",
+ "option": 0,
+ "reponse": "F_{min}=\\frac{mga(1-\\cos\\alpha)}{AB}=2{,}5\\ \\mathrm{N}",
+ "valeur_numerique": 2.5,
+ "confiance": 0.85,
+ "_jetons_sortie": 1203
+}

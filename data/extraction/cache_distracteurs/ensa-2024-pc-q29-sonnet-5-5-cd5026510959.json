@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Amplitude initiale mal lue (U1 trop grand) ou écart de tension mal estimé",
+   "categorie": "lecture_enonce",
+   "retour": "Revois ta lecture de l'oscillogramme : compte bien les carreaux avec la sensibilité verticale de $2\\ \\mathrm{V/div}$ pour chacun des deux maxima. Une lecture un peu trop grande de $U_1$ ou $U_2$ fausse l'écart $U_1^2-U_2^2$.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Conversion de nF fausse : $10^{-7}$ pris pour $10^{-9}$ (facteur 100)",
+   "categorie": "unite",
+   "retour": "Vérifie la conversion de la capacité : $1\\ \\mathrm{nF}=10^{-9}\\ \\mathrm{F}$. Ton résultat a le bon chiffre mais une puissance de dix 100 fois trop grande.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Conversion de nF fausse (facteur 100) et lecture de tension trop forte",
+   "categorie": "unite",
+   "retour": "Reprends la conversion $1\\ \\mathrm{nF}=10^{-9}\\ \\mathrm{F}$ : ta puissance de dix est 100 fois trop grande. Relis aussi les deux amplitudes sur l'oscillogramme avant de calculer $\\tfrac12 C(U_1^2-U_2^2)$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 536
+}

@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Charge d'un condensateur dans un circuit RC série (équation différentielle)",
+ "astuces": [
+  {
+   "nom": "Relation charge-tension du condensateur",
+   "description": "Exprimer le courant traversant un condensateur à partir de sa tension via q = C·u, donc i = C du/dt.",
+   "role": "cle",
+   "etape": "Étape 2 : expression de i en fonction de dU_1/dt"
+  },
+  {
+   "nom": "Loi des mailles en régime transitoire",
+   "description": "Écrire la somme des tensions le long d'une maille série (générateur = somme des chutes de tension) en remplaçant chaque tension résistive par R·i.",
+   "role": "cle",
+   "etape": "Étape 3 : écriture de E = R_1 i + U_1 + R_2 i"
+  },
+  {
+   "nom": "Mise sous forme canonique d'un dipôle RC",
+   "description": "Diviser par le coefficient de la dérivée pour faire apparaître la constante de temps τ = R·C et identifier l'équation du premier ordre.",
+   "role": "routine",
+   "etape": "Étape 4 : passage à la forme dU/dt + U/τ = E/τ"
+  },
+  {
+   "nom": "Association de résistances en série",
+   "description": "Additionner les résistances placées dans la même maille parcourue par le même courant pour obtenir une résistance équivalente.",
+   "role": "routine",
+   "etape": "Étape 3 : regroupement de R_1 + R_2"
+  }
+ ],
+ "prerequis": [
+  "Loi des mailles",
+  "Loi d'Ohm",
+  "Relation q = Cu du condensateur",
+  "Équation différentielle du premier ordre",
+  "Constante de temps d'un circuit RC",
+  "Association de résistances en série"
+ ],
+ "piege": "Oublier que R_1 et R_2 sont toutes deux dans la maille et ne prendre que R_1 (ou R_2) dans la constante de temps.",
+ "_jetons_sortie": 635
+}

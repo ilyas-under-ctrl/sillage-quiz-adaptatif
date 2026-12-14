@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Circuit RL série en régime transitoire, établissement du courant",
+ "astuces": [
+  {
+   "nom": "Équation différentielle par additivité des tensions",
+   "description": "Écrire la loi des mailles dans le circuit série en faisant intervenir la tension aux bornes de chaque dipôle (résistance, bobine) puis substituer la loi d'Ohm pour obtenir une équation en une seule grandeur.",
+   "role": "routine",
+   "etape": "Étape 1 : écriture de E = u_R' + L di/dt + r i et mise sous forme τ du/dt + u = U_0'"
+  },
+  {
+   "nom": "Solution en régime permanent",
+   "description": "Faire tendre t vers l'infini dans la solution de la forme A + B e^{-t/τ} : l'exponentielle décroissante s'annule et la constante A correspond à la valeur asymptotique de la grandeur.",
+   "role": "routine",
+   "etape": "Étape 2 : identification de A = U_0' à partir de t → ∞"
+  },
+  {
+   "nom": "Continuité du courant dans la bobine",
+   "description": "La bobine s'oppose aux variations brusques du courant, donc l'intensité est continue à t = 0 et se déduit de la valeur nulle juste avant la fermeture ; on en tire la condition initiale sur la grandeur étudiée.",
+   "role": "cle",
+   "etape": "Étape 3 : i(0+) = i(0-) = 0, donc u_R'(0) = 0 et A + B = 0"
+  },
+  {
+   "nom": "Élimination par éliminations de propositions",
+   "description": "Vérifier chaque proposition par les conditions limite (valeur finale et valeur initiale) et écarter celles qui sont incompatibles avec le signe ou la continuité physique.",
+   "role": "routine",
+   "etape": "Options écartées : D donne u(0)=2U_0', A et B donnent une valeur finale négative"
+  }
+ ],
+ "prerequis": [
+  "Loi des mailles",
+  "Loi d'Ohm",
+  "Inductance et f.é.m. auto-induite",
+  "Équation différentielle du premier ordre",
+  "Continuité de l'intensité dans une bobine",
+  "Constante de temps d'un circuit RL"
+ ],
+ "piege": "Oublier la continuité du courant dans la bobine et écrire la condition initiale sur u_R' sans la justifier, ou confondre le signe de la constante B avec celui de A.",
+ "_jetons_sortie": 805
+}

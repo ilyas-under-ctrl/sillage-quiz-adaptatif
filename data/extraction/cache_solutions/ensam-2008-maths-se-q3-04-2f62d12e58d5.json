@@ -1,0 +1,8 @@
+{
+ "solution": "Soient $f$ et $g$ deux fonctions négatives et décroissantes sur un intervalle $I$. Soient $x<y$ dans $I$.\n\n1. Décroissance : $f(x)-f(y)\\ge 0$ et $g(x)-g(y)\\ge 0$.\n\n2. Signe : $f(x)\\le 0$ et $g(y)\\le 0$.\n\n3. On décompose la différence en ajoutant et retranchant $f(x)g(y)$ :\n$$f(x)g(x)-f(y)g(y)=f(x)\\big(g(x)-g(y)\\big)+g(y)\\big(f(x)-f(y)\\big).$$\n\n4. Signe de chaque terme :\n- $f(x)\\big(g(x)-g(y)\\big)$ est le produit d'un nombre $\\le 0$ par un nombre $\\ge 0$, donc il est $\\le 0$ ;\n- $g(y)\\big(f(x)-f(y)\\big)$ est aussi le produit d'un nombre $\\le 0$ par un nombre $\\ge 0$, donc il est $\\le 0$.\n\nLa somme est donc $\\le 0$, soit $(fg)(x)\\le (fg)(y)$.\n\n5. Conclusion : $fg$ est croissante sur $I$. Intuitivement, $-f$ et $-g$ sont positives et croissantes, et $fg=(-f)(-g)$. L'affirmation est vraie.\n\nPiège : avec deux fonctions positives décroissantes, le produit serait décroissant. C'est le signe négatif qui inverse le sens de variation.\n\nRéponse : A",
+ "option": 0,
+ "reponse": "\\text{Vrai}",
+ "valeur_numerique": null,
+ "confiance": 0.9,
+ "_jetons_sortie": 944
+}

@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Équation fonctionnelle de Cauchy exponentielle avec hypothèse de dérivabilité",
+ "astuces": [
+  {
+   "nom": "Valeurs particulières en 0",
+   "description": "Substituer des valeurs particulières (souvent 0 ou 1) dans l'équation fonctionnelle pour contraindre les valeurs possibles de f en un point.",
+   "role": "routine",
+   "etape": "Étape 1 : x=y=0 donne f(0)=f(0)^2, d'où f(0) dans {0,1}"
+  },
+  {
+   "nom": "Traitement du cas nul",
+   "description": "Dans une équation fonctionnelle, examiner séparément le cas où f s'annule en un point, car il peut donner une solution identiquement nulle.",
+   "role": "routine",
+   "etape": "Étape 2 : y=0 montre que f est nulle si f(0)=0"
+  },
+  {
+   "nom": "Dérivation par rapport à une variable",
+   "description": "Dériver les deux membres d'une équation fonctionnelle par rapport à une variable pour obtenir une équation différentielle, en utilisant la dérivabilité de la fonction.",
+   "role": "cle",
+   "etape": "Étape 3 : dérivation en y, puis y=0, pour obtenir f'(x)=a f(x)"
+  },
+  {
+   "nom": "Résolution d'équation différentielle linéaire d'ordre 1",
+   "description": "Résoudre y'=ay en déterminant la forme générale C e^{ax} puis fixer la constante avec une condition initiale.",
+   "role": "routine",
+   "etape": "Étape 4 : f(x)=C e^{ax} avec C=1 grâce à f(0)=1"
+  },
+  {
+   "nom": "Vérification réciproque",
+   "description": "Vérifier que les fonctions trouvées satisfont bien l'équation fonctionnelle initiale et les hypothèses de l'énoncé.",
+   "role": "routine",
+   "etape": "Étape 5 : e^{a(x+y)}=e^{ax}e^{ay}"
+  }
+ ],
+ "prerequis": [
+  "Équations fonctionnelles",
+  "Dérivabilité et dérivée partielle",
+  "Équations différentielles linéaires d'ordre 1",
+  "Fonction exponentielle",
+  "Propriétés de l'exponentielle (e^{a+b}=e^a e^b)"
+ ],
+ "piege": "Oublier la fonction nulle, qui est solution mais n'est pas de la forme e^{ax}.",
+ "_jetons_sortie": 823
+}

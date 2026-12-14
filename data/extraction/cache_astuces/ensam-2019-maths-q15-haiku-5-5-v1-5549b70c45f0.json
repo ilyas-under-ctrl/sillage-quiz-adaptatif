@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Asymptote oblique d'une fonction logarithmique en +∞",
+ "astuces": [
+  {
+   "nom": "Factorisation par le terme dominant",
+   "description": "Écrire une somme ou un logarithme de type ln(a+b^x) en factorisant le terme dominant pour faire apparaître une expression proche d'une fonction affine plus un reste tendant vers 0.",
+   "role": "cle",
+   "etape": "Étape 1 : réécriture de ln(1+e^x) sous la forme x + ln(1+e^{-x})"
+  },
+  {
+   "nom": "Propriétés du logarithme",
+   "description": "Utiliser ln(ab) = ln a + ln b pour séparer un logarithme de produit et isoler la partie linéaire.",
+   "role": "routine",
+   "etape": "Étape 1 : passage de ln(e^x(1+e^{-x})) à x + ln(1+e^{-x})"
+  },
+  {
+   "nom": "Limites des exponentielles en +∞",
+   "description": "Déterminer la limite de e^{-x} et de l'inverse de 1+e^x lorsque x tend vers +∞, puis en déduire la limite des termes résiduels.",
+   "role": "routine",
+   "etape": "Étape 2 : calcul des limites de ln(1+e^{-x}) et de 1/(1+e^x)"
+  },
+  {
+   "nom": "Étude de la position relative par changement de variable",
+   "description": "Poser t égal à une exponentielle tendant vers 0 pour ramener la différence f(x)-(ax+b) à une fonction d'une seule variable, puis étudier son signe par dérivation et valeur en 0.",
+   "role": "cle",
+   "etape": "Étape 4 : étude du signe de f(x)-x via t=e^{-x} et de la fonction g"
+  },
+  {
+   "nom": "Étude de signe par dérivée monotone",
+   "description": "Calculer la dérivée d'une fonction auxiliaire, montrer qu'elle est de signe constant, et conclure grâce à la valeur en un point de référence.",
+   "role": "routine",
+   "etape": "Étape 4 : monotonie de g et utilisation de g(0)=0"
+  }
+ ],
+ "prerequis": [
+  "Fonction logarithme népérien",
+  "Fonction exponentielle",
+  "Limites en +∞",
+  "Asymptote oblique",
+  "Dérivation et sens de variation",
+  "Position relative de deux courbes"
+ ],
+ "piege": "Conclure à une asymptote horizontale ou ne pas factoriser le terme e^x, ce qui empêche de voir que f(x) - x tend vers 0 ; ne pas penser à étudier la position relative pour déterminer si la courbe est au-dessus ou en dessous de l'asymptote.",
+ "_jetons_sortie": 903
+}

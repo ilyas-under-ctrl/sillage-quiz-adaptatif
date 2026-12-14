@@ -1,0 +1,4 @@
+{
+ "programme": "n = Symbol('n', integer=True, nonnegative=True)\nu = Function('u')\nsol = rsolve(u(n+1) - 3*u(n) + 1, u(n), {u(0): 1})\nreponse = simplify(sol)",
+ "remarque": "Résolution de la récurrence u_{n+1}=3u_n-1 avec u_0=1 par rsolve, ce qui donne u_n = (3^n + 1)/2."
+}

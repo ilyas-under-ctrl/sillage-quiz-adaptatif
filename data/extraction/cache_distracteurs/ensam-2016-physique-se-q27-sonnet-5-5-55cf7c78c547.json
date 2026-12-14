@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Charge de C2 donnée au lieu de celle de C1",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as calculé la charge portée par l'autre condensateur : $C_2U$ au lieu de $C_1U$. Relis la grandeur demandée, puis calcule $Q_1=C_1U$ avec la tension commune $U$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Charge initiale de C1 avant basculement conservée",
+   "categorie": "raisonnement",
+   "retour": "Tu as donné la charge de $C_1$ avant le passage en position 2. Après le basculement, la charge totale $Q_0$ se répartit entre $C_1$ et $C_2$ : $C_1$ n'en garde qu'une partie.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Aucune erreur typique ; ordre de grandeur sans rapport",
+   "categorie": "unite",
+   "retour": "Cette valeur est bien trop grande : les charges ici valent quelques $\\mu\\mathrm{C}$ (avec $C$ en $\\mu\\mathrm{F}$ et $U$ de l'ordre de 10 V). Refais le calcul pas à pas en vérifiant les puissances de dix.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 451
+}

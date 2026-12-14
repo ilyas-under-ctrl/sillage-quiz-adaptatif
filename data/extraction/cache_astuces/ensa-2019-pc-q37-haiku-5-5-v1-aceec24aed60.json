@@ -1,0 +1,46 @@
+{
+ "type_exercice": "Décharge d'un condensateur dans une résistance (circuit RC, régime transitoire après commutation)",
+ "astuces": [
+  {
+   "nom": "Régime permanent du condensateur",
+   "description": "En régime continu permanent, un condensateur se comporte comme un interrupteur ouvert, ce qui permet de déterminer les tensions et courants initiaux.",
+   "role": "routine",
+   "etape": "Étape 1 : calcul de l'état initial en position (1), courant nul et tension u_C = E"
+  },
+  {
+   "nom": "Continuité de la tension du condensateur",
+   "description": "La tension aux bornes d'un condensateur ne peut pas varier brusquement, ce qui fixe les conditions initiales lors d'une commutation.",
+   "role": "cle",
+   "etape": "Étape 3 : u_C(0+) = E, d'où le courant initial après commutation"
+  },
+  {
+   "nom": "Résistance équivalente en série",
+   "description": "Des résistances placées en série dans une même maille s'additionnent pour former la résistance équivalente vue par le condensateur.",
+   "role": "routine",
+   "etape": "Étape 2 : résistance totale 2R_2 dans la maille de décharge"
+  },
+  {
+   "nom": "Équation différentielle du premier ordre",
+   "description": "Appliquer la loi des mailles et la relation i = -C du_C/dt pour obtenir une équation différentielle linéaire du premier ordre à coefficients constants, dont la solution est une exponentielle de constante de temps τ = RC.",
+   "role": "cle",
+   "etape": "Étape 4 : 2R_2 C di/dt + i = 0, solution i(t) = E/(2R_2) exp(-t/(2R_2 C))"
+  },
+  {
+   "nom": "Identification graphique par conditions initiales",
+   "description": "Associer une courbe expérimentale ou théorique à une solution en comparant sa valeur initiale, son sens de variation et son allure (croissance, décroissance).",
+   "role": "routine",
+   "etape": "Étape 5 : la courbe décroissante partant de E/(2R_2) est la courbe (d)"
+  }
+ ],
+ "prerequis": [
+  "Condensateur et continuité de la tension",
+  "Loi d'Ohm",
+  "Association de résistances en série",
+  "Loi des mailles",
+  "Circuit RC, régime transitoire",
+  "Équation différentielle du premier ordre",
+  "Régime permanent en courant continu"
+ ],
+ "piege": "Confondre la charge (courbe croissante partant de E/(2R_2+R_1)) avec la décharge après commutation, et oublier que R_1 n'appartient plus au circuit en position (2).",
+ "_jetons_sortie": 874
+}

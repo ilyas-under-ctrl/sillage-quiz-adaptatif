@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Mouvement dans le champ de pesanteur uniforme, vitesse initiale oblique (trajectoire parabolique)",
+ "astuces": [
+  {
+   "nom": "Bilan des forces et seconde loi de Newton",
+   "description": "Faire le bilan des forces extérieures (en négligeant les frottements, seul le poids agit) puis appliquer la deuxième loi de Newton pour en déduire le vecteur accélération.",
+   "role": "routine",
+   "etape": "Étape 1 et 2 : bilan des forces et calcul de l'accélération a = g"
+  },
+  {
+   "nom": "Projection de la vitesse initiale",
+   "description": "Décomposer le vecteur vitesse initial sur les axes du repère en tenant compte de son angle avec l'horizontale et de son sens par rapport à l'orientation des axes.",
+   "role": "cle",
+   "etape": "Étape 3 : composantes V0x = V0 cos α et V0z = −V0 sin α"
+  },
+  {
+   "nom": "Intégration successive avec conditions initiales",
+   "description": "Intégrer l'accélération une première fois pour obtenir la vitesse, puis une seconde fois pour obtenir la position, en fixant les constantes d'intégration par les conditions initiales.",
+   "role": "routine",
+   "etape": "Étapes 4 et 5 : passage de l'accélération à la vitesse puis à la position"
+  },
+  {
+   "nom": "Indépendance des mouvements horizontal et vertical",
+   "description": "Sur un axe sans force, la composante de vitesse reste constante ; l'autre composante évolue sous l'effet de la force, ce qui permet de traiter séparément les deux axes.",
+   "role": "cle",
+   "etape": "Étapes 4 et 5 : x(t) linéaire en t, z(t) quadratique en t"
+  }
+ ],
+ "prerequis": [
+  "Deuxième loi de Newton",
+  "Poids et champ de pesanteur",
+  "Projection de vecteurs",
+  "Équations horaires et intégration des équations du mouvement",
+  "Conditions initiales",
+  "Référentiel galiléen"
+ ],
+ "piege": "Oubli du signe de la composante verticale de la vitesse initiale : V0 est dirigée vers le bas alors que l'axe Oz est orienté vers le haut, donc V0z = −V0 sin α.",
+ "_jetons_sortie": 771
+}

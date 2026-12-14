@@ -1,0 +1,4 @@
+{
+ "programme": "n = Symbol('n', positive=True, integer=True)\nk = Symbol('k', positive=True, integer=True)\nu = summation(1/(k*(k+1)), (k, 1, n))\nreponse = limit(simplify(u), n, oo)",
+ "remarque": "La somme télescopique vaut n/(n+1), dont la limite est 1."
+}

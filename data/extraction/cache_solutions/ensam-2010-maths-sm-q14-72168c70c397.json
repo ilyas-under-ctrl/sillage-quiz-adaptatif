@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : écriture avec les quantificateurs.** « $n$ est multiple de $m$ » signifie qu'il existe $k\\in\\mathbb{Z}$ tel que $n=km$. La proposition s'écrit donc :\n$$\\exists n\\in\\mathbb{Z},\\ \\forall m\\in\\mathbb{Z},\\ \\exists k\\in\\mathbb{Z},\\ n=km.$$\n\n**Étape 2 : recherche d'un candidat.** On cherche un entier $n$ qui soit multiple de tout entier $m$. Essayons $n=0$.\n\n**Étape 3 : vérification.** Pour tout $m\\in\\mathbb{Z}$, on a $0=0\\times m$ avec $k=0\\in\\mathbb{Z}$. Donc $0$ est multiple de tout entier.\n\n**Étape 4 : conclusion.** La proposition est vraie, avec $n=0$. C'est aussi le cas si l'on travaille dans $\\mathbb{N}$, puisque $0\\in\\mathbb{N}$.\n\n**Piège classique.** On pense spontanément à des entiers non nuls et l'on conclut « fausse ». Pour $n\\neq0$, la proposition échoue en effet : $n$ n'est pas multiple de $2|n|$. Mais $0$ suffit à la rendre vraie.\n\n**Réponse : A**",
+ "option": 0,
+ "reponse": "\\text{Vraie : } \\exists n\\in\\mathbb{Z},\\ \\forall m\\in\\mathbb{Z},\\ \\exists k\\in\\mathbb{Z},\\ n=km \\ (n=0)",
+ "valeur_numerique": null,
+ "confiance": 0.88,
+ "_jetons_sortie": 767
+}

@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Limite d'une suite définie par une intégrale, changement de variable implicite par primitive exacte",
+ "astuces": [
+  {
+   "nom": "Primitive explicite d'exponentielle",
+   "description": "Primitiver une exponentielle de la forme e^{ax} en divisant par le coefficient a, puis évaluer aux bornes.",
+   "role": "routine",
+   "etape": "Étape 1 : calcul de u_n par primitive"
+  },
+  {
+   "nom": "Reconnaissance d'un taux d'accroissement",
+   "description": "Réécrire une expression e^{h}-1 divisée par h pour faire apparaître la limite usuelle en 0 de (e^h-1)/h.",
+   "role": "cle",
+   "etape": "Étape 2 : passage à la limite avec h=1/n"
+  },
+  {
+   "nom": "Encadrement par croissance de l'intégrale",
+   "description": "Encadrer l'intégrande par deux fonctions simples sur l'intervalle d'intégration, puis intégrer l'inégalité pour obtenir un encadrement de la suite.",
+   "role": "routine",
+   "etape": "Étape 3 : vérification par gendarmes"
+  },
+  {
+   "nom": "Élimination par raisonnement sur l'intégrande",
+   "description": "Déterminer la limite de l'intégrande et tenir compte de la longueur de l'intervalle pour écarter les propositions incompatibles.",
+   "role": "routine",
+   "etape": "Étape 4 : élimination des options A, B, C"
+  }
+ ],
+ "prerequis": [
+  "Intégrale définie",
+  "Primitive de l'exponentielle",
+  "Limite usuelle (e^h-1)/h",
+  "Théorème des gendarmes",
+  "Croissance de l'intégrale",
+  "Limite d'une suite"
+ ],
+ "piege": "Confondre la limite de l'intégrande e^{x/n} (qui tend vers e et non vers e^0=1) avec celle de la suite, ou oublier que l'intervalle [n, n+1] est de longueur 1.",
+ "_jetons_sortie": 666
+}

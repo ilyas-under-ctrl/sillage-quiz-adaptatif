@@ -1,0 +1,25 @@
+{
+ "options": {
+  "0": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Avec $\\varphi=-\\pi/2$ tu obtiens $\\dot z(0)>0$, donc un passage vers le bas. L'axe $z$ étant orienté vers le bas et (S) montant à $t=0$, il faut $\\dot z(0)<0$ : revois le signe de $\\sin\\varphi$."
+  },
+  "2": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  },
+  "3": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "$3\\pi/2$ équivaut à $-\\pi/2$ à $2\\pi$ près et donne $\\dot z(0)>0$ (descente). Reprends le sens du mouvement à $t=0$ par rapport à l'axe $z$ orienté vers le bas."
+  },
+  "4": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  }
+ },
+ "_jetons_sortie": 327
+}

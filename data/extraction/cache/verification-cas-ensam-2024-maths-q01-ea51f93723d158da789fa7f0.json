@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nreponse = Rational(1, 5**30)\n# comparaison avec les options\nopts = [Rational(1, 30**5), factorial(5)/factorial(25), factorial(25)/factorial(30), Rational(1, 5), Rational(1, 5**30)]\noption = 5\nfor i in range(5):\n    if opts[i] == reponse:\n        option = i",
+ "remarque": "Chaque question a une probabilité 1/5 d'être juste, indépendance, donc P = 1/5^30 (option 4)."
+}

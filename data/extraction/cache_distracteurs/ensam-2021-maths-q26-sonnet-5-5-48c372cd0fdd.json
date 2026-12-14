@@ -1,0 +1,29 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Aire du trapèze sous la corde, au lieu de l'aire entre corde et courbe",
+   "categorie": "lecture_enonce",
+   "plausible": true,
+   "retour": "Tu as calculé l'aire sous la corde $[AB]$, pas celle du domaine hachuré. Il faut en retrancher l'aire sous la parabole, ou intégrer directement la différence corde $-$ parabole."
+  },
+  "1": {
+   "erreur": "Aire sous la parabole calculée, corde oubliée",
+   "categorie": "lecture_enonce",
+   "plausible": true,
+   "retour": "Tu as calculé $\\int_a^b mx^2\\,dx$, l'aire sous la courbe jusqu'à l'axe. Le domaine hachuré est situé entre la corde et la courbe : cherche l'équation de la corde et intègre la différence."
+  },
+  "3": {
+   "erreur": "Mauvais coefficient dans l'intégrale de $(x-a)(b-x)$",
+   "categorie": "calcul",
+   "plausible": true,
+   "retour": "La structure $m(b-a)^3\\times$ constante est bonne, mais la constante est fausse. Refais $\\int_0^h t(h-t)\\,dt=\\frac{h^3}{2}-\\frac{h^3}{3}$ en soignant la fraction."
+  },
+  "4": {
+   "erreur": "Aucune erreur typique ne mène à « Autre réponse »",
+   "categorie": "autre",
+   "plausible": false,
+   "retour": "Cette option est un simple remplissage. Refais le calcul pas à pas : équation de la corde, différence corde $-$ parabole, puis intégrale entre $a$ et $b$."
+  }
+ },
+ "_jetons_sortie": 567
+}

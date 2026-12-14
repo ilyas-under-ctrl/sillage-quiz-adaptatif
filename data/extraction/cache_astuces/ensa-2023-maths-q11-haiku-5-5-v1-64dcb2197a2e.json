@@ -1,0 +1,51 @@
+{
+ "type_exercice": "Intégrale trigonométrique avec polynôme, par somme-différence et intégrations par parties",
+ "astuces": [
+  {
+   "nom": "Combinaison somme et différence",
+   "description": "Pour deux intégrales dont les intégrandes diffèrent par un facteur trigonométrique complémentaire, calculer séparément leur somme (identité pythagoricienne) et leur différence (formule de l'angle double), puis résoudre le système linéaire obtenu.",
+   "role": "cle",
+   "etape": "Étapes 1 et 2 : calcul de I+J et de J-I"
+  },
+  {
+   "nom": "Linéarisation par angle double",
+   "description": "Remplacer cos²x − sin²x par cos 2x pour ramener une intégrale à un produit polynôme × fonction trigonométrique simple.",
+   "role": "routine",
+   "etape": "Étape 2 : écriture de J-I comme intégrale de x² cos 2x"
+  },
+  {
+   "nom": "Intégration par parties répétée",
+   "description": "Lorsque l'intégrande est un polynôme multiplié par une fonction trigonométrique, intégrer par parties en dérivant le polynôme à chaque étape pour faire baisser son degré jusqu'à une intégrale élémentaire.",
+   "role": "cle",
+   "etape": "Étapes 3 et 4 : deux intégrations par parties successives"
+  },
+  {
+   "nom": "Annulation des crochets aux bornes",
+   "description": "Vérifier que les termes tout intégrés s'annulent ou se simplifient en évaluant les fonctions trigonométriques aux bornes du segment (valeurs remarquables en 0 et π/2).",
+   "role": "routine",
+   "etape": "Étapes 3 et 4 : évaluation des crochets en 0 et π/2"
+  },
+  {
+   "nom": "Primitive de fonction trigonométrique simple",
+   "description": "Utiliser les primitives usuelles de sin(ax) et cos(ax) pour calculer les intégrales restantes sans terme polynomial.",
+   "role": "routine",
+   "etape": "Étape 4 : intégrale de cos 2x/2 et calcul du crochet"
+  },
+  {
+   "nom": "Vérification par positivité et élimination",
+   "description": "Contrôler le signe du résultat (une intégrale d'une fonction positive sur un intervalle croissant est positive) et comparer les candidats aux erreurs de calcul typiques (oubli d'un facteur 2, oubli d'un terme).",
+   "role": "routine",
+   "etape": "Élimination des options A, B, C"
+  }
+ ],
+ "prerequis": [
+  "Intégrale définie",
+  "Intégration par parties",
+  "Formules trigonométriques (sin²+cos²=1, cos 2x)",
+  "Primitives usuelles de sin et cos",
+  "Intégrale d'une puissance",
+  "Résolution de système linéaire à deux inconnues"
+ ],
+ "piege": "Oublier le terme de différence et prendre (I+J)/2, ou oublier de diviser la somme par 2 après avoir résolu le système.",
+ "_jetons_sortie": 1008
+}

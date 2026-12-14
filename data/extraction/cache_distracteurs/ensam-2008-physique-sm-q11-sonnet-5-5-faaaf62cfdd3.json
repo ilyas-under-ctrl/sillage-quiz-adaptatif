@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Tension visualisée confondue avec celle de la bobine seule",
+   "categorie": "lecture_enonce",
+   "retour": "La bobine est entre A et B, mais la courbe 1 est constante alors que $u_{AB}$ varie, car le courant s'établit progressivement. Utilise $u_{AB}=L\\frac{di}{dt}+ri$ pour voir qu'elle n'est pas constante.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Tension aux bornes du conducteur ohmique prise pour la courbe 1",
+   "categorie": "notion",
+   "retour": "Tu confonds les deux courbes : $u_{BC}=R\\,i(t)$ est proportionnelle au courant, qui croît à cause de l'auto-induction de la bobine. Elle part donc de zéro et ne peut pas être constante.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Loi d'additivité des tensions appliquée sans reconnaître $u_{AB}$",
+   "categorie": "raisonnement",
+   "retour": "Calcule $E-u_{BC}$ : par additivité des tensions, c'est la tension aux bornes de la bobine, qui varie dans le temps. Une tension constante ne peut pas varier avec $i(t)$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 453
+}

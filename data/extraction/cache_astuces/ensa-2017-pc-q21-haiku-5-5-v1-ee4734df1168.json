@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Décroissance radioactive, temps pour atteindre une fraction donnée de la masse initiale",
+ "astuces": [
+  {
+   "nom": "Loi de décroissance exponentielle",
+   "description": "Une quantité radioactive décroît selon m(t) = m0·e^(−λt), avec λ = ln2 / t_1/2 liée à la demi-vie.",
+   "role": "routine",
+   "etape": "Écriture de la loi de décroissance et de la constante radioactive"
+  },
+  {
+   "nom": "Traduction d'un pourcentage en rapport",
+   "description": "Une disparition de p % de la quantité initiale se traduit par un rapport m(t)/m0 égal au complémentaire de p, exprimé en fraction décimale.",
+   "role": "routine",
+   "etape": "Traduction de 99,9 % disparu en m(t)/m0 = 10^(-3)"
+  },
+  {
+   "nom": "Résolution d'une équation exponentielle par logarithme",
+   "description": "Pour résoudre e^(−λt) = a, on passe au logarithme népérien pour obtenir λt = −ln a, puis on isole t.",
+   "role": "cle",
+   "etape": "Passage au logarithme pour obtenir t_d = 3 ln10 / ln2 · t_1/2"
+  },
+  {
+   "nom": "Application numérique avec données imposées",
+   "description": "Substituer les valeurs numériques fournies par l'énoncé (ln, demi-vie) plutôt que leurs valeurs exactes, pour obtenir le résultat attendu par le barème du concours.",
+   "role": "routine",
+   "etape": "Calcul 3×2,3/0,7 × 28 ans ≈ 276 ans"
+  }
+ ],
+ "prerequis": [
+  "Décroissance radioactive",
+  "Demi-vie",
+  "Constante radioactive",
+  "Fonction exponentielle",
+  "Logarithme népérien",
+  "Puissances de 10"
+ ],
+ "piege": "Utiliser les valeurs exactes des logarithmes (ln 2 ≈ 0,693, ln 10 ≈ 2,303) conduit à environ 279 ans et donc à D ; il faut utiliser les valeurs approchées de l'énoncé (ln 2 = 0,7 et ln 10 = 2,3).",
+ "_jetons_sortie": 750
+}

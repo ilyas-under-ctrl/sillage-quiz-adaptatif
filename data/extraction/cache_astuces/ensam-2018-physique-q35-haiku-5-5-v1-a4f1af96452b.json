@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Modulation d'amplitude : lecture de la fréquence du signal modulant sur chronogramme",
+ "astuces": [
+  {
+   "nom": "Lecture de l'enveloppe",
+   "description": "Identifier la courbe qui relie les sommets des oscillations rapides pour isoler le signal modulant de la porteuse.",
+   "role": "cle",
+   "etape": "Repérer les maxima et minima de l'enveloppe sur le chronogramme"
+  },
+  {
+   "nom": "Période à partir de maxima successifs",
+   "description": "Mesurer la période d'un signal périodique comme l'intervalle entre deux maxima consécutifs, puis en déduire la fréquence par f = 1/T.",
+   "role": "routine",
+   "etape": "Calcul de T_m = t_2 − t_1 puis f_m = 1/T_m"
+  },
+  {
+   "nom": "Distinguer demi-période et période",
+   "description": "Ne pas confondre l'écart entre maximum et minimum (demi-période) avec la période complète, qui relie deux maxima successifs.",
+   "role": "routine",
+   "etape": "Écarter la proposition 20 kHz"
+  }
+ ],
+ "prerequis": [
+  "Modulation d'amplitude",
+  "Signal porteur et signal modulant",
+  "Période et fréquence",
+  "Lecture de chronogramme"
+ ],
+ "piege": "Confondre la fréquence de la porteuse (oscillations rapides, ici environ 200 kHz) avec celle du signal modulant (l'enveloppe), ou prendre l'écart maximum–minimum pour la période complète.",
+ "_jetons_sortie": 520
+}

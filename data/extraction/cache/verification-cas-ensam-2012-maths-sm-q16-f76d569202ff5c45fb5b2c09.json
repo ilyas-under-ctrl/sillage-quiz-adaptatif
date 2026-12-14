@@ -1,0 +1,4 @@
+{
+ "programme": "n, k = symbols('n k', integer=True, positive=True)\nS = summation(k**2, (k, 1, n))\nreponse = factor(simplify(S))",
+ "remarque": "La somme des carrés de 1 à n est calculée symboliquement et donne n(n+1)(2n+1)/6."
+}

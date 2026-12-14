@@ -1,0 +1,14 @@
+{
+ "options": {
+  "A": {
+   "retour": "Ta phase $-\\pi/2$ ne tient pas compte du sens de l'axe $z$ : pars de $\\dot z(t)=-z_m\\omega\\sin(\\omega t+\\varphi)$ et traduis, avec l'axe orienté vers le bas, le fait que (S) monte à $t=0$ en une condition sur le signe de $\\dot z(0)$."
+  },
+  "D": {
+   "retour": "Ta phase $3\\pi/2$ ne tient pas compte du sens de l'axe $z$ : à $2\\pi$ près, calcule le signe de $\\sin\\varphi$ qu'elle impose dans $\\dot z(0)$ et compare-le au sens réel du mouvement à $t=0$ (axe $z$ vers le bas, (S) qui monte)."
+  },
+  "E": {
+   "retour": "Ne rejette pas tout trop vite : écris les deux conditions à $t=0$, $z(0)=0$ puis le signe de $\\dot z(0)$ (axe $z$ vers le bas, (S) qui monte), et teste-les une à une sur chaque phase proposée."
+  }
+ },
+ "_jetons_sortie": 400
+}

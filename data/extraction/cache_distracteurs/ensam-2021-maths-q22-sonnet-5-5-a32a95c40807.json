@@ -1,0 +1,29 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Solution k=1 (≈1,963) oubliée, trop proche de la borne 2",
+   "categorie": "raisonnement",
+   "retour": "Tu as oublié un cas : $x=\\frac{\\pi}{8}+\\frac{\\pi}{2}\\approx1{,}96$ appartient bien à $[-3,2]$. Teste méthodiquement chaque entier $k$ jusqu'à sortir de l'intervalle, en gardant des valeurs approchées précises.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Période mal prise (2π/4 mal comptée) ou solutions manquées dans l'intervalle",
+   "categorie": "raisonnement",
+   "retour": "Tu perds des solutions : les solutions de $\\sin 4x=1$ sont espacées de $\\frac{\\pi}{2}\\approx1{,}57$, et l'intervalle $[-3,2]$ a une longueur de $5$. Refais le décompte en listant les valeurs de $k$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Une seule solution retenue, l'intervalle et la périodicité négligés",
+   "categorie": "hypothese",
+   "retour": "Tu t'es probablement arrêté à une solution principale, sans tenir compte de la périodicité sur l'intervalle. Écris toutes les solutions $x=\\frac{\\pi}{8}+\\frac{k\\pi}{2}$ puis garde celles qui sont dans $[-3,2]$.",
+   "plausible": true
+  },
+  "4": {
+   "erreur": "Option de remplissage, nombre différent de 4 non atteint naturellement",
+   "categorie": "autre",
+   "retour": "Cette option n'est atteinte par aucune erreur courante. Refais le calcul pas à pas : linéarise, simplifie en $\\sin 4x$, résous, puis compte les solutions dans l'intervalle.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 666
+}

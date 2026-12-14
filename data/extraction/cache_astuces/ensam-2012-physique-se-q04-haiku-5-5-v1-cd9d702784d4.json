@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Mouvement rectiligne à accélération constante par phases successives",
+ "astuces": [
+  {
+   "nom": "Vitesse en mouvement uniformément accéléré",
+   "description": "Pour un mobile partant du repos avec une accélération constante, la vitesse à un instant donné vaut l'accélération multipliée par le temps écoulé.",
+   "role": "routine",
+   "etape": "Calcul de la vitesse en t1 (phase 1)"
+  },
+  {
+   "nom": "Durée à partir de la variation de vitesse",
+   "description": "Avec une accélération constante, la variation de vitesse est égale à l'accélération multipliée par la durée, ce qui permet de déduire la durée d'une phase à partir de la vitesse initiale et finale.",
+   "role": "cle",
+   "etape": "Calcul de Δt2 à partir de v - v1 = γ2 Δt2"
+  },
+  {
+   "nom": "Instants cumulés par phases",
+   "description": "Chaque instant de transition s'obtient en ajoutant la durée de la phase précédente à l'instant de début, ou en remontant depuis la fin du trajet connue pour une phase de freinage terminale.",
+   "role": "routine",
+   "etape": "Calcul de t2 = t1 + Δt2 puis de t3 = T - 6"
+  },
+  {
+   "nom": "Remontée depuis la fin du mouvement",
+   "description": "Lorsque la durée d'une phase finale est connue et que l'instant de fin est donné, l'instant de début de cette phase s'obtient par soustraction depuis la fin totale.",
+   "role": "cle",
+   "etape": "Calcul de t3 = T - 6 s"
+  }
+ ],
+ "prerequis": [
+  "Mouvement rectiligne uniformément accéléré",
+  "Vitesse et accélération",
+  "Accélération constante et variation de vitesse",
+  "Décélération et arrêt",
+  "Découpage d'un mouvement en phases"
+ ],
+ "piege": "Ne pas confondre la durée de la phase 2 (Δt2 = 4 s) avec l'instant t2 = 10 s, et oublier que le freinage de 6 s se termine à T = 40 s, donc commence à t3 = 34 s.",
+ "_jetons_sortie": 722
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "1) Traduction avec les quantificateurs : « certains réels » signifie « il existe au moins un réel ». La proposition s'écrit donc\n$$\\exists x \\in \\mathbb{R},\\ x > x^2.$$\n\n2) Factorisation : $x > x^2 \\iff x - x^2 > 0 \\iff x(1-x) > 0$.\n\n3) Signe du trinôme : $x(1-x)$ a pour racines $0$ et $1$ et un coefficient dominant négatif. Il est donc strictement positif entre ses racines : $x(1-x)>0 \\iff x \\in \\,]0;1[$.\n\n4) Exemple explicite : pour $x = \\frac{1}{2}$, on a $x^2 = \\frac{1}{4}$ et $\\frac{1}{2} > \\frac{1}{4}$. Pour prouver une proposition existentielle, un seul exemple suffit.\n\n5) Conclusion : la proposition est vraie. Réponse : A.\n\nPiège à éviter : croire que l'on a toujours $x^2 \\geq x$. C'est faux sur $]0;1[$, où élever au carré fait diminuer le nombre.",
+ "option": 0,
+ "reponse": "\\exists x \\in \\mathbb{R},\\ x > x^2 \\text{ : vraie (ex. } x=\\tfrac{1}{2})",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 560
+}

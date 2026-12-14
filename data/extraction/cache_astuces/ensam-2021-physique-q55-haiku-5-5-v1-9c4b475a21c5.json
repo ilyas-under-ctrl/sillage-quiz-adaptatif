@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Oscillateur mécanique non amorti, équation horaire : amplitude et phase initiale",
+ "astuces": [
+  {
+   "nom": "Amplitude à partir de l'élongation extrême",
+   "description": "Dans un oscillateur non amorti lâché sans vitesse initiale, l'amplitude est égale à l'écart initial à la position d'équilibre.",
+   "role": "routine",
+   "etape": "Étape 1 : lecture de z_m = 5 cm"
+  },
+  {
+   "nom": "Phase initiale par conditions initiales",
+   "description": "Les conditions initiales (position et sens du mouvement à t=0) fixent la phase initiale en résolvant z(0) puis le signe de la vitesse.",
+   "role": "cle",
+   "etape": "Étapes 2 et 3 : z(0)=0 donne φ=±π/2, et le sens de la vitesse départage"
+  },
+  {
+   "nom": "Signe de la vitesse selon l'orientation de l'axe",
+   "description": "Relier le sens physique du mouvement au signe de la dérivée temporelle en tenant compte de l'orientation de l'axe choisi.",
+   "role": "cle",
+   "etape": "Étape 3 : ż(0)<0 car (S) monte, axe orienté vers le bas"
+  },
+  {
+   "nom": "Équation horaire en cosinus",
+   "description": "Écrire l'élongation sous la forme z_m cos(ωt+φ) et dériver pour exprimer la vitesse afin d'exploiter les conditions initiales.",
+   "role": "routine",
+   "etape": "Étape 3 : expression de ż(t) = -z_m ω sin(ωt+φ)"
+  }
+ ],
+ "prerequis": [
+  "Oscillateur harmonique",
+  "Équation horaire",
+  "Conditions initiales",
+  "Dérivation d'une fonction sinusoïdale",
+  "Repérage sur un axe orienté"
+ ],
+ "piege": "Oublier que l'axe z est orienté vers le bas : le signe de la vitesse à t=0 est négatif, ce qui impose sinφ>0 et écarte φ=-π/2 (et son équivalent 3π/2).",
+ "_jetons_sortie": 709
+}

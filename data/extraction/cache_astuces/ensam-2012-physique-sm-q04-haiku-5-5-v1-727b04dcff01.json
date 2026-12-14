@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Dynamique newtonienne d'un mobile sur plan incliné avec résistances (roulement et air), force motrice à partir d'une loi de vitesse trapézoïdale",
+ "astuces": [
+  {
+   "nom": "Bilan des forces et projection",
+   "description": "Recenser toutes les forces agissant sur le système puis les projeter sur l'axe du mouvement, en précisant leur signe selon le sens choisi.",
+   "role": "routine",
+   "etape": "Bilan des forces et projection sur l'axe de la pente"
+  },
+  {
+   "nom": "Deuxième loi de Newton",
+   "description": "Écrire la somme des forces projetées égale à la masse multipliée par la dérivée de la vitesse par rapport au temps.",
+   "role": "cle",
+   "etape": "Application de la deuxième loi de Newton"
+  },
+  {
+   "nom": "Lecture de l'accélération sur un graphe v(t)",
+   "description": "Obtenir l'accélération comme la pente d'une portion linéaire du graphe vitesse-temps, à partir des valeurs aux extrémités et de la durée.",
+   "role": "cle",
+   "etape": "Accélération au début de la décélération, pente de -vmax/Δt"
+  },
+  {
+   "nom": "Conversion d'unités et calcul numérique",
+   "description": "Convertir les vitesses de km/h en m/s avant d'appliquer les formules, puis effectuer l'application numérique avec les données.",
+   "role": "routine",
+   "etape": "Conversion de vmax et calculs numériques"
+  }
+ ],
+ "prerequis": [
+  "Deuxième loi de Newton",
+  "Composante du poids sur un plan incliné",
+  "Force de résistance de l'air quadratique",
+  "Résistance au roulement",
+  "Dérivée et pente d'un graphe v(t)",
+  "Conversion d'unités"
+ ],
+ "piege": "Oublier le signe de la décélération (dv/dt négatif) ou ne pas convertir vmax en m/s avant de calculer la force de l'air et le terme m·vmax/Δt.",
+ "_jetons_sortie": 673
+}

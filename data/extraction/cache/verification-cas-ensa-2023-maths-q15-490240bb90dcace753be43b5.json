@@ -1,0 +1,4 @@
+{
+ "programme": "z = ((7-15*I)/(15+7*I))**2023\nreponse = simplify(expand_complex(z))\nopts = [I, -I, -1, 1+I]\noption = [k for k in range(4) if simplify(opts[k]-reponse) == 0][0]",
+ "remarque": "Le quotient vaut -i, et (-i)^2023 = i car 2023 ≡ 3 mod 4, donc option 0."
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Notations.** On pose $a=\\sqrt[4]{\\frac{7+3\\sqrt5}{2}}$ et $b=\\sqrt[4]{\\frac{7-3\\sqrt5}{2}}$. Le nombre $b$ est bien défini car $3\\sqrt5=\\sqrt{45}<7$, donc $7-3\\sqrt5>0$. On a alors $\\lambda=a-b$.\n\n**Étape 2 — Produit et somme des puissances 4.**\n$$a^4b^4=\\frac{(7+3\\sqrt5)(7-3\\sqrt5)}{4}=\\frac{49-45}{4}=1.$$\nComme $a,b>0$, on obtient $ab=1$. De plus :\n$$a^4+b^4=\\frac{7+3\\sqrt5}{2}+\\frac{7-3\\sqrt5}{2}=7.$$\n\n**Étape 3 — Calcul de $a^2+b^2$.**\n$$(a^2+b^2)^2=a^4+b^4+2a^2b^2=7+2=9.$$\nComme $a^2+b^2>0$, on en déduit $a^2+b^2=3$.\n\n**Étape 4 — Développement de $\\lambda^4$ (formule du binôme).**\n$$\\lambda^4=(a-b)^4=a^4+b^4-4ab(a^2+b^2)+6a^2b^2.$$\nOn remplace par les valeurs trouvées :\n$$\\lambda^4=7-4\\cdot1\\cdot3+6\\cdot1=1.$$\n\n**Étape 5 — Signe de $\\lambda$.** On a $\\frac{7+3\\sqrt5}{2}>\\frac{7-3\\sqrt5}{2}$ et la fonction racine quatrième est croissante, donc $a>b$, c'est-à-dire $\\lambda>0$. Comme $\\lambda^4=1$, on conclut $\\lambda=1$.\n\n**Vérification.** Avec $\\varphi=\\frac{1+\\sqrt5}{2}$, on a $\\varphi^4=\\frac{7+3\\sqrt5}{2}$. Donc $a=\\varphi$, $b=\\frac1\\varphi$, et $\\lambda=\\varphi-\\frac1\\varphi=1$.\n\n**Options écartées.** L'option A ($\\lambda=0$) est exclue car $a\\neq b$. Les options C et D donneraient $\\lambda^4=16$ ou $81$, et non $1$.\n\nRéponse : **B**",
+ "option": 1,
+ "reponse": "\\lambda=1",
+ "valeur_numerique": 1,
+ "confiance": 0.99,
+ "_jetons_sortie": 1277
+}

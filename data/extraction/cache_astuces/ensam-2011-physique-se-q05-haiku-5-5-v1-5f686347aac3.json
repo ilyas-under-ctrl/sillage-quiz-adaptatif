@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Glissement avec frottement sur plan incliné, théorème de l'énergie cinétique",
+ "astuces": [
+  {
+   "nom": "Théorème de l'énergie cinétique",
+   "description": "La variation d'énergie cinétique entre deux instants est égale à la somme des travaux des forces appliquées pendant le déplacement.",
+   "role": "cle",
+   "etape": "Étape 4 : écriture du bilan énergétique entre le départ et l'arrêt"
+  },
+  {
+   "nom": "Projection de Newton sur l'axe normal",
+   "description": "Sans mouvement perpendiculaire au plan, la somme des composantes des forces suivant la normale est nulle, ce qui donne la réaction normale.",
+   "role": "routine",
+   "etape": "Étape 2 : détermination de N = mg cos α"
+  },
+  {
+   "nom": "Travail d'une force constante",
+   "description": "Le travail d'une force constante vaut le produit scalaire force-déplacement ; une force perpendiculaire au déplacement ne travaille pas, et le poids dépend de la dénivelée parcourue.",
+   "role": "routine",
+   "etape": "Étape 3 : calcul des travaux de P, N et T sur la distance d"
+  },
+  {
+   "nom": "Loi de Coulomb du frottement",
+   "description": "Le frottement de glissement a pour intensité μN et son sens est opposé au mouvement relatif du solide par rapport au support.",
+   "role": "routine",
+   "etape": "Étape 1 : orientation de T vers le bas de la pente et relation T = -μN"
+  },
+  {
+   "nom": "Isolement d'un paramètre",
+   "description": "Après simplification par la masse, on isole le coefficient recherché dans l'égalité des travaux et énergies.",
+   "role": "routine",
+   "etape": "Étape 5 : expression finale de μ"
+  }
+ ],
+ "prerequis": [
+  "Théorème de l'énergie cinétique",
+  "Travail d'une force",
+  "Poids et dénivelée",
+  "Réaction normale d'un plan incliné",
+  "Loi de Coulomb du frottement",
+  "Trigonométrie du plan incliné"
+ ],
+ "piege": "Oublier que le frottement s'oppose au mouvement vers le haut, donc que T travaille négativement, ou prendre à tort le travail du poids avec d au lieu de d sin α.",
+ "_jetons_sortie": 767
+}

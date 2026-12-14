@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Signe faux sur le terme $-\\frac{4}{\\pi^3}$ (ou sur $\\cos\\pi$)",
+   "categorie": "signe",
+   "retour": "Tu obtiens $\\frac{1}{\\pi}+\\frac{4}{\\pi^3}$ : le signe de la seconde intégration par parties est inversé. Revérifie $-\\frac{1}{\\pi}\\int_0^1\\sin(\\pi x)\\,dx$ et la valeur de $\\cos\\pi$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Crochet $\\frac{1}{\\pi}$ du premier terme oublié, signe de $J$ perdu",
+   "categorie": "calcul",
+   "retour": "Tu as gardé seulement le terme en $\\frac{1}{\\pi^3}$ et perdu le crochet $\\left[-\\frac{x^2\\cos(\\pi x)}{\\pi}\\right]_0^1$ ainsi que le signe de $J$. Reprends chaque terme de la première intégration par parties et son signe.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Crochet $\\frac{1}{\\pi}$ oublié dans la première intégration par parties",
+   "categorie": "calcul",
+   "retour": "Tu as omis le terme tout intégré $\\left[-\\frac{x^2\\cos(\\pi x)}{\\pi}\\right]_0^1$. De plus, l'intégrande est positive sur $[0,1]$ : le résultat ne peut pas être négatif.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 563
+}

@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Partie réelle d'une puissance négative d'un complexe, forme trigonométrique",
+ "astuces": [
+  {
+   "nom": "Factorisation en forme exponentielle",
+   "description": "Mettre en facteur le module réel d'un complexe écrit sous la forme a(cos x + i sin x) pour l'écrire sous la forme r·e^{ix}.",
+   "role": "cle",
+   "etape": "Étape 1 : écrire z = cos θ · e^{iθ}"
+  },
+  {
+   "nom": "Formule de Moivre",
+   "description": "Pour un réel n, (r e^{ix})^n = r^n e^{inx}, ce qui s'applique aussi aux puissances négatives.",
+   "role": "cle",
+   "etape": "Étape 2 : calculer z^{-3} = e^{-3iθ}/cos^3 θ"
+  },
+  {
+   "nom": "Lecture de la partie réelle",
+   "description": "Développer e^{-ix} en cos x − i sin x puis identifier la partie réelle, qui est le cosinus.",
+   "role": "routine",
+   "etape": "Étape 3 : extraire cos 3θ / cos^3 θ"
+  },
+  {
+   "nom": "Élimination par cohérence des termes",
+   "description": "Écarter les propositions dont les fonctions trigonométriques ne correspondent pas à celles produites par la formule de Moivre.",
+   "role": "routine",
+   "etape": "Étape 4 : rejeter A, B et D"
+  }
+ ],
+ "prerequis": [
+  "Forme trigonométrique d'un complexe",
+  "Forme exponentielle",
+  "Formule de Moivre",
+  "Puissance négative d'un complexe",
+  "Partie réelle et partie imaginaire"
+ ],
+ "piege": "Oublier que l'inverse de e^{iθ} est e^{-iθ} et confondre la partie réelle de z^{-3} avec un quotient en sin, ou oublier la condition cos θ ≠ 0.",
+ "_jetons_sortie": 642
+}

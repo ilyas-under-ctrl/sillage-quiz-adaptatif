@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Équilibre d'un point matériel suspendu à un ressort vertical",
+ "astuces": [
+  {
+   "nom": "Bilan des forces",
+   "description": "Recenser toutes les forces agissant sur le point matériel (poids, tension ou rappel élastique) et les exprimer dans la base adaptée.",
+   "role": "routine",
+   "etape": "Étape 1 : poids et tension du ressort"
+  },
+  {
+   "nom": "Condition d'équilibre",
+   "description": "À l'équilibre, la somme vectorielle des forces est nulle, ce qui se traduit par une projection sur l'axe concerné.",
+   "role": "cle",
+   "etape": "Étape 2 : écriture mg - k(r_e - l_0) = 0"
+  },
+  {
+   "nom": "Loi de Hooke et allongement",
+   "description": "La force de rappel élastique est proportionnelle à l'écart entre la longueur courante et la longueur à vide, dirigée vers le point d'attache.",
+   "role": "cle",
+   "etape": "Étape 2 : expression de la tension -k(r - l_0) e_r"
+  },
+  {
+   "nom": "Isolement du résultat littéral",
+   "description": "Isoler la grandeur demandée dans la relation d'équilibre pour obtenir une expression littérale en fonction des paramètres.",
+   "role": "routine",
+   "etape": "Étape 3 : r_e = l_0 + mg/k"
+  }
+ ],
+ "prerequis": [
+  "Équilibre d'un point matériel",
+  "Poids",
+  "Force de rappel élastique (loi de Hooke)",
+  "Base polaire",
+  "Repérage d'un vecteur sur une base"
+ ],
+ "piege": "Ne pas oublier que le ressort est allongé à l'équilibre : la tension est dirigée vers O, donc le signe de la projection sur e_r doit être choisi avec soin, et l'allongement vaut mg/k et non la longueur totale.",
+ "_jetons_sortie": 629
+}

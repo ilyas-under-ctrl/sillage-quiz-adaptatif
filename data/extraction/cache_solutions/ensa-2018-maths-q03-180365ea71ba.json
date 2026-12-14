@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Changement de variable.** On pose $t = \\ln x$. Quand $x \\to 1^+$, on a $t \\to 0^+$, car $\\ln$ est continue et croissante et $\\ln 1 = 0$. La limite cherchée devient donc :\n$$\\lim_{t\\to 0^+} t\\ln t.$$\n\n**Étape 2 — Limite usuelle.** Par croissances comparées, on sait que $\\lim_{t\\to 0^+} t\\ln t = 0$. On peut le vérifier en posant $t = \\dfrac{1}{u}$ avec $u \\to +\\infty$ :\n$$t\\ln t = -\\frac{\\ln u}{u} \\to 0.$$\n\n**Étape 3 — Conclusion.**\n$$\\lim_{x\\to1^+}\\ln x\\cdot\\ln(\\ln x)=0.$$\n\n**Piège à éviter.** On obtient une forme indéterminée $0\\times(-\\infty)$. Répondre $-\\infty$ (D) revient à oublier que le facteur $\\ln x$ tend vers $0$ « plus vite » que $\\ln(\\ln x)$ ne tend vers $-\\infty$.\n\n**Réponse : B**",
+ "option": 1,
+ "reponse": "0",
+ "valeur_numerique": 0,
+ "confiance": 0.98,
+ "_jetons_sortie": 500
+}

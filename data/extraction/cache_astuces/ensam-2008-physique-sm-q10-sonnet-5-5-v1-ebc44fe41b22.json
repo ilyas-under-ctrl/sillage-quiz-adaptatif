@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Pendule de torsion : vitesse angulaire maximale au passage par la position d'équilibre",
+ "astuces": [
+  {
+   "nom": "Équation différentielle du pendule de torsion",
+   "description": "Appliquer la relation fondamentale de la dynamique en rotation avec le couple de rappel de torsion pour obtenir une équation d'oscillateur harmonique, de solution sinusoïdale.",
+   "role": "routine",
+   "etape": "Établir J\\ddot\\theta + C\\theta = 0 et la solution sinusoïdale"
+  },
+  {
+   "nom": "Vitesse maximale d'un oscillateur harmonique",
+   "description": "Dériver l'élongation sinusoïdale : la vitesse est maximale au passage par la position d'équilibre et vaut amplitude × pulsation.",
+   "role": "cle",
+   "etape": "Dériver θ(t) et prendre le sinus égal à ±1 en θ=0"
+  },
+  {
+   "nom": "Choix de la période adaptée",
+   "description": "Identifier parmi les données la période correspondant au système étudié (avec ou sans surcharges) pour calculer la pulsation.",
+   "role": "cle",
+   "etape": "Retenir T2 car la barre porte les surcharges"
+  },
+  {
+   "nom": "Conversion degrés en radians",
+   "description": "Convertir l'amplitude angulaire en radians avant toute application numérique.",
+   "role": "routine",
+   "etape": "90° = π/2 rad puis calcul de π²/T2"
+  }
+ ],
+ "prerequis": [
+  "Pendule de torsion",
+  "Relation fondamentale de la dynamique en rotation",
+  "Oscillateur harmonique : période et pulsation",
+  "Dérivation de fonctions sinusoïdales"
+ ],
+ "piege": "Utiliser T1 (barre seule) au lieu de T2, ou laisser l'amplitude en degrés.",
+ "_jetons_sortie": 603
+}

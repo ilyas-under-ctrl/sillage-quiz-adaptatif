@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Fonction continue périodique bornée, réduction à une période",
+ "astuces": [
+  {
+   "nom": "Réduction à une période",
+   "description": "Ramener tout réel à un représentant dans un intervalle de longueur égale à la période grâce à la périodicité, pour ne study que cet intervalle.",
+   "role": "cle",
+   "etape": "Étape 1 : passage de x à y = x - nT dans [0, T]"
+  },
+  {
+   "nom": "Théorème des bornes",
+   "description": "Une fonction continue sur un segment fermé borné est bornée et atteint ses bornes.",
+   "role": "cle",
+   "etape": "Étape 2 : bornitude de f sur [0, T]"
+  },
+  {
+   "nom": "Contre-exemple classique",
+   "description": "Pour infirmer une propriété universelle, exhiber une fonction vérifiant les hypothèses mais pas la conclusion, ou au contraire vérifiant la conclusion sans être concluante.",
+   "role": "routine",
+   "etape": "Étape 4 : cas de la fonction sinus"
+  },
+  {
+   "nom": "Rôle de l'hypothèse de continuité",
+   "description": "Tester la nécessité d'une hypothèse en cherchant un contre-exemple qui la viole.",
+   "role": "routine",
+   "etape": "Remarque finale : la fonction tangente prolongée"
+  }
+ ],
+ "prerequis": [
+  "fonctions périodiques",
+  "continuité",
+  "théorème des bornes sur un segment",
+  "fonctions bornées",
+  "fonctions trigonométriques"
+ ],
+ "piege": "Confondre « périodique » avec « bornée » et croire que la périodicité suffit à borner f, alors que c'est la continuité sur un segment qui le garantit.",
+ "_jetons_sortie": 568
+}

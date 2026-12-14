@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Dérivée n-ième d'une fonction exponentielle-trigonométrique",
+ "astuces": [
+  {
+   "nom": "Écriture complexe de la fonction",
+   "description": "Exprimer un produit exponentielle fois sinus ou cosinus comme partie imaginaire ou réelle d'une exponentielle complexe, pour ramener la dérivation à une multiplication par une constante complexe.",
+   "role": "cle",
+   "etape": "Étape 1 : écriture f(x) = Im(e^{(-1+i)x})"
+  },
+  {
+   "nom": "Dérivation par multiplication complexe",
+   "description": "La dérivée n-ième de e^{ax} vaut a^n e^{ax} ; la partie réelle ou imaginaire commutant avec la dérivation, on peut dériver directement la partie utile.",
+   "role": "cle",
+   "etape": "Étape 2 : f^{(n)} = Im((-1+i)^n e^{(-1+i)x})"
+  },
+  {
+   "nom": "Puissance d'un nombre complexe",
+   "description": "Calculer une puissance entière d'un nombre complexe en élevant successivement au carré et en utilisant i² = -1.",
+   "role": "routine",
+   "etape": "Étape 3 : calcul de (-1+i)^4 = -4"
+  },
+  {
+   "nom": "Sortie d'un facteur réel",
+   "description": "Un facteur réel constant peut sortir de l'opérateur partie imaginaire, ce qui permet de reconnaître f(x) dans l'expression.",
+   "role": "routine",
+   "etape": "Étape 4 : conclusion f^{(4)} = -4f"
+  },
+  {
+   "nom": "Vérification par dérivations successives",
+   "description": "Calculer directement les premières dérivées par la règle du produit pour contrôler le résultat obtenu par la méthode complexe.",
+   "role": "routine",
+   "etape": "Étape 5 : vérification directe jusqu'à f^{(4)}"
+  }
+ ],
+ "prerequis": [
+  "Nombres complexes",
+  "Partie imaginaire",
+  "Dérivée d'une exponentielle",
+  "Règle du produit",
+  "Formules trigonométriques de dérivation"
+ ],
+ "piege": "Oublier que i² = -1 lors du calcul de (-2i)² et conclure à +4f au lieu de -4f.",
+ "_jetons_sortie": 767
+}

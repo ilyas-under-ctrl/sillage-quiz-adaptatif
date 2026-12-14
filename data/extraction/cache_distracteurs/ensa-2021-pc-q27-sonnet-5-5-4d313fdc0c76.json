@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Puissance de dix perdue : $T_0^2$ calculé avec $T_0=10^{-2}$ mal élevé au carré",
+   "categorie": "unite",
+   "retour": "Vérifie la conversion de $T_0$ en secondes et le carré : $(10^{-2})^2=10^{-4}$. Un facteur 10 d'écart vient souvent d'une puissance de dix mal gérée dans $L=\\frac{T_0^2}{4\\pi^2 C}$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Période mal lue ou formule sans le carré de $T_0$",
+   "categorie": "formule",
+   "retour": "Dans $T_0=2\\pi\\sqrt{LC}$, c'est $T_0^2$ qui intervient pour isoler $L$. Revérifie aussi ta lecture de la période sur le quadrillage (nombre de divisions $\\times$ 2 ms).",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Confusion unités : $C$ pris en F ou $T_0$ en ms sans conversion",
+   "categorie": "unite",
+   "retour": "Convertis $C=5\\ \\mu\\mathrm{F}=5\\times10^{-6}\\ \\mathrm{F}$ et $T_0$ en secondes avant de calculer $L=\\frac{T_0^2}{4\\pi^2 C}$. Refais le calcul pas à pas avec les puissances de dix.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 520
+}

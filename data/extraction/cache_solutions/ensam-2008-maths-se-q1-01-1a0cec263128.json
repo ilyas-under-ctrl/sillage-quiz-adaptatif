@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Développer.** On distribue le facteur $(1-q)$ :\n$$(1+q+\\cdots+q^n)(1-q)=(1+q+\\cdots+q^n)-(q+q^2+\\cdots+q^{n+1}).$$\n\n**Étape 2 — Simplifier (somme télescopique).** Les termes $q, q^2, \\dots, q^n$ apparaissent dans les deux sommes et s'annulent. Il reste le premier terme de la première somme, $1$, et le dernier terme de la seconde, $q^{n+1}$.\n\n**Étape 3 — Conclure.**\n$$(1+q+q^2+\\cdots+q^n)(1-q)=1-q^{n+1}.$$\n\n**Remarque.** Pour $q\\neq 1$, on retrouve la somme des termes d'une suite géométrique :\n$$1+q+\\cdots+q^n=\\dfrac{1-q^{n+1}}{1-q}.$$\n\n**Piège à éviter :** écrire $1-q^n$. La somme $1+q+\\cdots+q^n$ compte $n+1$ termes, donc l'exposant final est $n+1$.",
+ "option": null,
+ "reponse": "1-q^{n+1}",
+ "valeur_numerique": null,
+ "confiance": 0.98,
+ "_jetons_sortie": 491
+}

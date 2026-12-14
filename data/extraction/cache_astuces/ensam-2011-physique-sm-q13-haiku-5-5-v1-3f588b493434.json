@@ -1,0 +1,52 @@
+{
+ "type_exercice": "Pendule pesant : petites oscillations d'un solide en rotation autour d'un axe fixe",
+ "astuces": [
+  {
+   "nom": "Théorème du moment cinétique",
+   "description": "Appliquer le théorème du moment cinétique par rapport à un axe fixe : J·θ̈ égale la somme des moments des forces extérieures ; les actions dont le bras de levier est nul (réaction de l'axe) n'interviennent pas.",
+   "role": "cle",
+   "etape": "Étape 2 : équation du mouvement J·θ̈ = −mgb·sinθ"
+  },
+  {
+   "nom": "Moment d'inertie d'un solide",
+   "description": "Utiliser le moment d'inertie du solide par rapport à l'axe de rotation, donné ou calculé à partir de la géométrie et de la masse, pour écrire l'équation dynamique.",
+   "role": "routine",
+   "etape": "Étape 2 : remplacement de J par 5mb²/3"
+  },
+  {
+   "nom": "Position du centre de gravité",
+   "description": "Repérer la distance entre l'axe de rotation et le centre de gravité (bras de levier du poids) à partir de la géométrie du solide.",
+   "role": "routine",
+   "etape": "Étape 1 : OG = b"
+  },
+  {
+   "nom": "Linéarisation pour petites oscillations",
+   "description": "Remplacer sinθ par θ pour de petits angles, ce qui ramène l'équation à celle d'un oscillateur harmonique de pulsation propre ω₀ = √(coefficient / ...).",
+   "role": "cle",
+   "etape": "Étape 3 : passage à θ̈ + ω₀²θ = 0"
+  },
+  {
+   "nom": "Période et pulsation propre",
+   "description": "Déduire la période propre T = 2π/ω₀ de la pulsation propre de l'oscillateur harmonique.",
+   "role": "routine",
+   "etape": "Étape 4 : calcul de T ≈ 0,81 s"
+  },
+  {
+   "nom": "Équation horaire par conditions initiales",
+   "description": "Écrire la solution générale θ(t) = θm cos(ω₀t + φ) puis déterminer φ et l'amplitude à partir de la position et de la vitesse initiales (lâcher sans vitesse).",
+   "role": "routine",
+   "etape": "Étape 5 : θ(t) = (π/20)cos(7,75 t)"
+  }
+ ],
+ "prerequis": [
+  "Théorème du moment cinétique",
+  "Moment d'inertie",
+  "Moment d'une force",
+  "Petites oscillations",
+  "Oscillateur harmonique",
+  "Période et pulsation propre",
+  "Conditions initiales"
+ ],
+ "piege": "Oublier que la réaction de l'axe en O n'a pas de moment, ou confondre le bras de levier du poids (OG = b, et non 2b, la longueur du côté).",
+ "_jetons_sortie": 947
+}

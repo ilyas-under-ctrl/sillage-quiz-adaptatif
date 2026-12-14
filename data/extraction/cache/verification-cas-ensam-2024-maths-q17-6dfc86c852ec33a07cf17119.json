@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nn = symbols('n', integer=True, positive=True)\nreponse = summation(n/Integer(5)**n, (n, 1, oo))\nreponse = simplify(reponse)",
+ "remarque": "Somme de x/(1-x)^2 avec x=1/5 : le résultat est 5/16."
+}

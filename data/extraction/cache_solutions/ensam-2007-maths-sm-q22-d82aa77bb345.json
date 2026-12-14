@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 (relation sur $v_n$).** En inversant la relation de récurrence, on obtient $v_{n+2}=\\dfrac{v_{n+1}+v_n}{2}$. On a donc $V_{n+1}=AV_n$, d'où $V_n=PD^{n-1}P^{-1}V_1$.\n\n**Étape 2 (inverse de $P$).** On a $\\det P=-3$, donc\n$$P^{-1}=\\frac13\\begin{pmatrix}1&2\\\\1&-1\\end{pmatrix}.$$\nAinsi $P^{-1}V_1=\\dfrac13\\begin{pmatrix}v_0+2v_1\\\\ v_0-v_1\\end{pmatrix}$.\n\n**Étape 3 (limite de $D^{n-1}$).** Comme $\\left|-\\tfrac12\\right|<1$, on a $\\left(-\\tfrac12\\right)^{n-1}\\to 0$. Donc $D^{n-1}\\to\\begin{pmatrix}1&0\\\\0&0\\end{pmatrix}$.\n\n**Étape 4 (limite de $V_n$).** On en déduit\n$$V_n\\to P\\begin{pmatrix}\\frac{v_0+2v_1}{3}\\\\0\\end{pmatrix}=\\frac{v_0+2v_1}{3}\\begin{pmatrix}1\\\\1\\end{pmatrix}.$$\nPar conséquent $v_n\\to \\dfrac{v_0+2v_1}{3}=\\dfrac{1}{3}\\left(\\dfrac{1}{u_0}+\\dfrac{2}{u_1}\\right)=\\dfrac{u_1+2u_0}{3u_0u_1}$.\n\n**Vérification.** La quantité $v_{n+1}+\\tfrac12 v_n$ est invariante. Si $v_n\\to L$, alors $\\tfrac32L=v_1+\\tfrac12v_0$, ce qui redonne bien $L=\\dfrac{v_0+2v_1}{3}$.\n\n**Étape 5 (conclusion).** Cette limite est strictement positive. Par continuité de $x\\mapsto 1/x$ en un point non nul :\n$$\\lim_{n\\to\\infty}u_n=\\frac{3u_0u_1}{2u_0+u_1}.$$\n\n**Piège à éviter :** l'expression n'est pas symétrique en $u_0$ et $u_1$. Le poids $2$ porte sur $v_1=1/u_1$ dans la limite de $v_n$, ce qui donne $2u_0$ au dénominateur de la limite de $u_n$.",
+ "option": null,
+ "reponse": "\\dfrac{3u_0u_1}{2u_0+u_1}",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 1300
+}

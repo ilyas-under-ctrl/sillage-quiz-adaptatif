@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Nombre de solutions d'une équation par monotonie et théorème des valeurs intermédiaires",
+ "astuces": [
+  {
+   "nom": "Dérivation d'un produit",
+   "description": "Dériver une fonction produit de deux fonctions en appliquant la formule (uv)' = u'v + uv'.",
+   "role": "routine",
+   "etape": "Calcul de f'(x) à l'étape 2"
+  },
+  {
+   "nom": "Étude de signe de la dérivée",
+   "description": "Déterminer le signe de la dérivée sur l'intervalle en étudiant séparément le signe de chaque terme, pour en déduire la monotonie de la fonction.",
+   "role": "cle",
+   "etape": "Justification que f est strictement croissante à l'étape 2"
+  },
+  {
+   "nom": "Calcul des valeurs aux bornes",
+   "description": "Évaluer la fonction aux extrémités de l'intervalle en utilisant les valeurs remarquables des fonctions usuelles pour en déduire le signe de chaque borne.",
+   "role": "routine",
+   "etape": "Calcul de f(1) et f(π) à l'étape 3"
+  },
+  {
+   "nom": "Théorème de la bijection",
+   "description": "Une fonction continue et strictement monotone sur un intervalle, changeant de signe aux bornes, s'annule exactement une fois sur cet intervalle.",
+   "role": "cle",
+   "etape": "Conclusion sur le nombre de solutions à l'étape 4"
+  }
+ ],
+ "prerequis": [
+  "Dérivation et formule du produit",
+  "Monotonie et signe de la dérivée",
+  "Valeurs remarquables de ln, cos, sin",
+  "Continuité",
+  "Théorème des valeurs intermédiaires",
+  "Corollaire de la bijection"
+ ],
+ "piege": "Conclure à l'existence sans prouver la stricte monotonie : sans elle, le TVI ne donne que l'existence, pas l'unicité.",
+ "_jetons_sortie": 641
+}

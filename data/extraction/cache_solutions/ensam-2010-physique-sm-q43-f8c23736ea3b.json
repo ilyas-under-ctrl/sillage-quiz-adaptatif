@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Loi de décroissance radioactive.** La masse restante après une durée $t$ s'écrit\n$$m(t)=m_0\\,2^{-t/t_{1/2}}$$\nAprès $n$ demi-vies, la masse est donc divisée par $2^n$.\n\n**Étape 2 – Strontium 90.** Avec $t_{1/2}=25$ ans, on a $n=\\dfrac{100}{25}=4$ demi-vies, d'où\n$$m_{Sr}=\\frac{8\\ \\text{mg}}{2^4}=\\frac{8}{16}=0{,}5\\ \\text{mg}$$\n\n**Étape 3 – Césium 137.** Avec $t_{1/2}=33{,}333\\approx\\dfrac{100}{3}$ ans, on a $n=\\dfrac{100}{100/3}=3$ demi-vies, d'où\n$$m_{Cs}=\\frac{8\\ \\text{mg}}{2^3}=\\frac{8}{8}=1\\ \\text{mg}$$\n\n**Étape 4 – Masse totale restante.**\n$$m=m_{Sr}+m_{Cs}=0{,}5+1=1{,}5\\ \\text{mg}$$\n\n**Piège classique :** les produits de désintégration (yttrium 90, baryum 137) ne sont pas comptés. Seules les masses de $^{90}Sr$ et de $^{137}Cs$ restantes interviennent.",
+ "option": null,
+ "reponse": "1{,}5\\ \\text{mg}",
+ "valeur_numerique": 1.5,
+ "confiance": 0.88,
+ "_jetons_sortie": 666
+}

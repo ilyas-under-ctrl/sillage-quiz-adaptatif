@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Module.**\n$$|w|^2=(2-\\sqrt3)+(2+\\sqrt3)=4\\quad\\Rightarrow\\quad |w|=2,$$\noù $w=\\sqrt{2-\\sqrt3}-i\\sqrt{2+\\sqrt3}$.\n\n**Étape 2 – Simplifier les racines.**\nOn utilise $\\cos 15^\\circ=\\frac{\\sqrt6+\\sqrt2}{4}$ et $\\sin 15^\\circ=\\frac{\\sqrt6-\\sqrt2}{4}$.\nOn a $\\left(\\frac{\\sqrt6\\pm\\sqrt2}{2}\\right)^2=\\frac{8\\pm2\\sqrt{12}}{4}=2\\pm\\sqrt3$, et ces nombres sont positifs. Donc :\n$$\\sqrt{2-\\sqrt3}=2\\sin\\frac{\\pi}{12}=2\\cos\\frac{5\\pi}{12},\\qquad \\sqrt{2+\\sqrt3}=2\\cos\\frac{\\pi}{12}=2\\sin\\frac{5\\pi}{12}.$$\n\n**Étape 3 – Forme exponentielle.**\n$$w=2\\left(\\cos\\frac{5\\pi}{12}-i\\sin\\frac{5\\pi}{12}\\right)=2e^{-i\\frac{5\\pi}{12}}.$$\n\n**Étape 4 – Formule de Moivre.**\n$$z=w^{42}=2^{42}e^{-i\\frac{42\\times5\\pi}{12}}=2^{42}e^{-i\\frac{35\\pi}{2}}.$$\n\n**Étape 5 – Réduire l'argument.**\n$-\\frac{35\\pi}{2}=-16\\pi-\\frac{3\\pi}{2}\\equiv-\\frac{3\\pi}{2}\\equiv\\frac{\\pi}{2}\\ [2\\pi]$.\nDonc $e^{-i\\frac{35\\pi}{2}}=e^{i\\frac{\\pi}{2}}=i$.\n\n**Conclusion :**\n$$z=2^{42}\\,i.$$",
+ "option": null,
+ "reponse": "z=2^{42}\\,i",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 1090
+}

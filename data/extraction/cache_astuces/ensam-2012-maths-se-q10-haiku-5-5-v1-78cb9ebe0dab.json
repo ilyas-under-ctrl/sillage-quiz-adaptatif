@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Dénombrement d'entiers dans un intervalle, partie entière",
+ "astuces": [
+  {
+   "nom": "Paramétrage des entiers pairs",
+   "description": "Écrire les entiers d'une forme donnée (ici pairs) sous la forme 2k avec k entier, pour ramener le problème à un dénombrement sur k.",
+   "role": "routine",
+   "etape": "Étape 1 : écrire n = 2k avec k ∈ ℕ"
+  },
+  {
+   "nom": "Passage à la partie entière",
+   "description": "Pour un entier k, la condition k ≤ réel équivaut à k ≤ partie entière de ce réel ; cela transforme une inégalité réelle en borne entière.",
+   "role": "cle",
+   "etape": "Étape 3 : k ≤ x/2 équivaut à k ≤ E(x/2)"
+  },
+  {
+   "nom": "Dénombrement d'un intervalle d'entiers",
+   "description": "Le nombre d'entiers consécutifs de 0 à m est m + 1, en pensant à compter la valeur 0.",
+   "role": "routine",
+   "etape": "Étape 4 : valeurs k = 0, …, E(x/2), soit E(x/2) + 1"
+  }
+ ],
+ "prerequis": [
+  "Entiers naturels et pairs",
+  "Partie entière",
+  "Inégalités et division par un réel positif",
+  "Dénombrement d'intervalles d'entiers"
+ ],
+ "piege": "Oublier l'entier 0 (compté dans le dénombrement) ou ne pas préciser si les bornes sont incluses.",
+ "_jetons_sortie": 521
+}

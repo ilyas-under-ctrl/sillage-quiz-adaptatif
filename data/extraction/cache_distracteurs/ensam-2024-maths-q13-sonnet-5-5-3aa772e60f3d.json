@@ -1,0 +1,35 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Oubli du facteur 1/4 devant la dérivée de la racine quatrième",
+   "categorie": "formule",
+   "retour": "Tu as dérivé $(20x^2-4)^{1/4}$ sans le coefficient $\\frac14$ de l'exposant, ce qui double le résultat. Reprends la dérivée de $u^{1/4}$ : $\\frac14 u^{-3/4}u'$, puis refais le quotient $f'(1)/g'(1)$.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Limite conclue nulle car le numérateur tend vers 0",
+   "categorie": "raisonnement",
+   "retour": "Le numérateur et le dénominateur tendent tous deux vers $0$ : c'est une forme indéterminée $\\frac00$, pas une limite nulle. Compare leurs vitesses avec les nombres dérivés ou factorise $2x^2+x-3$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Dérivée de la racine: $f'(1)=5$ (facteur 1/4 et puissance -3/4 oubliés)",
+   "categorie": "formule",
+   "retour": "Tu sembles avoir dérivé en ne gardant que $40x$ et le coefficient $\\frac14$ ou la puissance $-\\frac34$ ont disparu. Dérive proprement $u^{1/4}$ en $\\frac14u^{-3/4}u'$ et évalue $16^{3/4}$.",
+   "plausible": true
+  },
+  "4": {
+   "erreur": "Oubli du facteur 1/4 dans f'(1), gardant seulement 1/16^{3/4}",
+   "categorie": "calcul",
+   "retour": "Avec $f'(1)=\\frac14\\cdot\\frac{40}{8}$ tu dois obtenir $\\frac54$ ; il semble que tu aies mal évalué $16^{3/4}$ ou une fraction. Refais ce calcul pas à pas, puis divise par $g'(1)$.",
+   "plausible": true
+  },
+  "5": {
+   "erreur": "Aucune erreur typique n'y mène",
+   "categorie": "autre",
+   "retour": "Une des valeurs proposées est atteignable, donc refais le calcul pas à pas : dérive $f$, évalue en $1$, dérive $g$, puis divise.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 808
+}

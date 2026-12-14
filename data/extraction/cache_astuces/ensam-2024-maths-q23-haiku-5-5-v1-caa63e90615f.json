@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Primitive d'une fonction de la forme u'·sin(u) par reconnaissance de composée",
+ "astuces": [
+  {
+   "nom": "Reconnaissance de la forme u' f(u)",
+   "description": "Repérer dans l'expression un facteur qui est la dérivée d'une fonction interne u, de sorte que l'intégrande s'écrive u'(x)·g(u(x)).",
+   "role": "cle",
+   "etape": "Étape 2 : poser u(x)=√x et reconnaître u'(x)=1/(2√x) dans f(x)"
+  },
+  {
+   "nom": "Ajustement par constante multiplicative",
+   "description": "Lorsque la dérivée de la fonction interne n'apparaît qu'à un facteur près, multiplier et diviser par la constante nécessaire pour faire apparaître exactement u'.",
+   "role": "routine",
+   "etape": "Étape 2 : écrire f(x)=2·u'(x)·sin(u(x)) en introduisant le facteur 2"
+  },
+  {
+   "nom": "Primitive par dérivée de composée",
+   "description": "Utiliser que la dérivée de G∘u vaut u'·G'(u), donc une primitive de u'·sin(u) est −cos(u).",
+   "role": "routine",
+   "etape": "Étape 3 : primitive F(x)=−2cos(√x)"
+  },
+  {
+   "nom": "Vérification par dérivation",
+   "description": "Dériver la primitive trouvée pour retrouver la fonction d'origine, afin de contrôler les signes et les constantes.",
+   "role": "routine",
+   "etape": "Étape 4 : dériver −2cos(√x) et retrouver f(x)"
+  },
+  {
+   "nom": "Ensemble des primitives sur un intervalle",
+   "description": "Sur un intervalle, deux primitives d'une même fonction diffèrent d'une constante additive ; l'ensemble des primitives est donc une famille à un paramètre réel.",
+   "role": "routine",
+   "etape": "Étape 5 : écrire P avec la constante C réelle"
+  }
+ ],
+ "prerequis": [
+  "Primitives",
+  "Dérivée d'une fonction composée",
+  "Dérivées usuelles (racine carrée, cosinus, sinus)",
+  "Continuité et existence de primitives sur un intervalle",
+  "Primitives à une constante près"
+ ],
+ "piege": "Oublier le facteur 2 provenant de la dérivée 1/(2√x) de √x, ce qui donne une primitive fausse d'un facteur 2.",
+ "_jetons_sortie": 829
+}

@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Circuit RLC série libre, bilan énergétique et énergie dissipée par effet Joule",
+ "astuces": [
+  {
+   "nom": "Conservation de l'énergie totale",
+   "description": "Dans un circuit RLC libre, la variation de l'énergie totale stockée (condensateur plus bobine) est égale à l'opposé de l'énergie dissipée par effet Joule.",
+   "role": "cle",
+   "etape": "Écrire E_J(t) = E_t(0) − E_t(t) à partir de la courbe"
+  },
+  {
+   "nom": "Lecture graphique d'une grandeur",
+   "description": "Relever sur un graphe énergie-temps les valeurs de l'énergie à des instants donnés, en tenant compte de l'échelle des axes.",
+   "role": "routine",
+   "etape": "Lire E_t(0) = 31,25 µJ et E_t(20 ms) = 11,25 µJ"
+  },
+  {
+   "nom": "Soustraction des énergies",
+   "description": "Calculer une énergie dissipée comme la différence entre l'énergie initiale et l'énergie restante à l'instant considéré.",
+   "role": "routine",
+   "etape": "Calculer 31,25 − 11,25 = 20 µJ"
+  },
+  {
+   "nom": "Circuit RLC libre sans entretien",
+   "description": "Reconnaître qu'après ouverture de l'interrupteur qui retire la source, le circuit n'est plus alimenté et son énergie ne fait que décroître par dissipation.",
+   "role": "routine",
+   "etape": "Justifier que l'énergie ne fait que diminuer après ouverture de K2"
+  }
+ ],
+ "prerequis": [
+  "circuit RLC série",
+  "énergie d'un condensateur (1/2 C u²)",
+  "énergie d'une bobine (1/2 L i²)",
+  "effet Joule",
+  "régime libre amorti",
+  "lecture de graphe"
+ ],
+ "piege": "Confondre l'énergie dissipée depuis t=0 (20 µJ) avec l'énergie restant stockée dans le circuit à t=20 ms (11,25 µJ).",
+ "_jetons_sortie": 695
+}

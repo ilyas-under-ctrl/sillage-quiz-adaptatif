@@ -1,0 +1,8 @@
+{
+ "solution": "1) Avant $t=0$, les interrupteurs n'ont pas encore basculé. $K_3$ est donc ouvert et la branche A–B contenant la bobine n'est parcourue par aucun courant : $i(0^-)=0$.\n\n2) Pour une bobine, $u_L = L\\,\\dfrac{di}{dt}$. Une discontinuité de $i$ imposerait une tension infinie, ce qui est physiquement impossible. L'intensité du courant traversant une bobine est donc continue : $i(0^+)=i(0^-)$.\n\n3) On en déduit $i(0^+)=0\\ \\mathrm{mA}$. Le courant croîtra ensuite progressivement vers sa valeur de régime permanent $\\dfrac{E_{th}}{R_{th}+R_L}$.\n\nPiège classique : les options A, B et C confondent l'instant initial avec le régime permanent, ou avec le cas d'un résistor pur. Seul un résistor peut voir son courant sauter instantanément.\n\nRéponse : D",
+ "option": 3,
+ "reponse": "i(0)=0\\ \\mathrm{mA}",
+ "valeur_numerique": 0,
+ "confiance": 0.88,
+ "_jetons_sortie": 528
+}

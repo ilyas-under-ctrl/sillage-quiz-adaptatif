@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Largeur de la tache centrale.** Pour un fil de diamètre $a$, l'écart angulaire est $\\theta = \\dfrac{\\lambda}{a}$. Pour un petit angle, $\\tan\\theta \\approx \\theta = \\dfrac{L/2}{D}$. On en déduit :\n$$L = \\frac{2\\lambda D}{a}$$\n\n**Étape 2 – Proportionnalité à $\\lambda$.** Le fil ($a$) et l'écran ($D$) ne changent pas. La largeur $L$ est donc proportionnelle à la longueur d'onde :\n$$\\frac{L_2}{L_1} = \\frac{\\lambda_{\\text{bleu}}}{\\lambda_{\\text{rouge}}}$$\n\n**Étape 3 – Application numérique.**\n$$L_2 = L_1 \\cdot \\frac{\\lambda_{\\text{bleu}}}{\\lambda_{\\text{rouge}}} = 3{,}20\\ \\mathrm{cm} \\times \\frac{413\\ \\mathrm{nm}}{630\\ \\mathrm{nm}} \\approx 2{,}10\\ \\mathrm{cm}$$\n\n**Étape 4 – Choix de l'option.** La valeur la plus proche est $2\\ \\mathrm{cm}$, c'est-à-dire l'option B.\n\n**Remarque.** Le bleu a une longueur d'onde plus courte que le rouge, donc la tache rétrécit. Cela élimine l'option D (3 cm), trop proche de $L_1$. Les options A (1,50 cm) et C (2,5 cm) sont trop éloignées du résultat calculé.\n\n**Réponse : B**",
+ "option": 1,
+ "reponse": "L_2 = L_1\\frac{\\lambda_{bleu}}{\\lambda_{rouge}} \\approx 2{,}1\\ \\mathrm{cm} \\approx 2\\ \\mathrm{cm}",
+ "valeur_numerique": 2.1,
+ "confiance": 0.97,
+ "_jetons_sortie": 809
+}

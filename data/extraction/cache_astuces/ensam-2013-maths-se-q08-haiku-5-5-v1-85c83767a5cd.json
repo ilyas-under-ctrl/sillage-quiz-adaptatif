@@ -1,0 +1,49 @@
+{
+ "type_exercice": "Interpolation polynomiale de degré minimal par un système linéaire",
+ "astuces": [
+  {
+   "nom": "Degré par nombre de conditions",
+   "description": "Avec n conditions ponctuelles distinctes, il existe un unique polynôme de degré au plus n−1 qui les vérifie ; on pose donc un polynôme générique de ce degré.",
+   "role": "cle",
+   "etape": "Étape 1 : choix du degré et de la forme ax³+bx²+cx+d"
+  },
+  {
+   "nom": "Évaluation directe en un point",
+   "description": "Substituer une valeur de la variable dans l'expression générique donne immédiatement un coefficient ou une relation linéaire entre les coefficients.",
+   "role": "routine",
+   "etape": "Étape 2 : P(0)=d=1"
+  },
+  {
+   "nom": "Combinaison de deux équations symétriques",
+   "description": "Additionner (ou soustraire) les équations obtenues en x et −x fait disparaître les coefficients des puissances d'un certain parité et isole les autres coefficients.",
+   "role": "cle",
+   "etape": "Étape 3 : addition de P(1) et P(−1) pour obtenir b"
+  },
+  {
+   "nom": "Résolution par substitution d'un système linéaire",
+   "description": "Éliminer successivement les inconnues en remplaçant l'une par son expression issue d'une équation précédente, jusqu'à obtenir toutes les inconnues.",
+   "role": "routine",
+   "etape": "Étapes 3 et 4 : substitution de c=1−a puis résolution en a"
+  },
+  {
+   "nom": "Vérification sur les conditions",
+   "description": "Recalculer le polynôme obtenu en quelques points imposés pour s'assurer qu'il satisfait bien les conditions de départ.",
+   "role": "routine",
+   "etape": "Étape 5 : contrôle en x=2 et x=−1"
+  },
+  {
+   "nom": "Unicité de l'interpolant et minimalité",
+   "description": "Si le polynôme trouvé de degré n−1 a un coefficient dominant non nul, aucun polynôme de degré strictement inférieur ne peut satisfaire les mêmes conditions, par unicité de l'interpolant.",
+   "role": "routine",
+   "etape": "Étape 6 : justification que le degré 3 est minimal"
+  }
+ ],
+ "prerequis": [
+  "polynômes",
+  "système d'équations linéaires",
+  "interpolation de Lagrange",
+  "degré d'un polynôme"
+ ],
+ "piege": "Croire qu'il suffit de vérifier les quatre conditions sans justifier l'unicité : il faut montrer qu'aucun polynôme de degré inférieur ne convient, ce qui repose sur l'unicité de l'interpolant de degré au plus 3.",
+ "_jetons_sortie": 916
+}

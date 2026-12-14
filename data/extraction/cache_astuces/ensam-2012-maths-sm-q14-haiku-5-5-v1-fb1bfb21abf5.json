@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Suite récurrente linéaire d'ordre 2 à coefficients constants, recherche de la relation de récurrence",
+ "astuces": [
+  {
+   "nom": "Réécriture en suites géométriques",
+   "description": "Écrire chaque terme d'une suite comme somme de puissances d'une même base (ou de bases) pour faire apparaître des suites géométriques élémentaires.",
+   "role": "routine",
+   "etape": "Étape 1 : écrire 2^{3n+4} = 16·8^n"
+  },
+  {
+   "nom": "Équation caractéristique",
+   "description": "Une suite géométrique q^n vérifie une relation de récurrence linéaire d'ordre 2 si et seulement si q est racine de l'équation caractéristique x² − ax − b = 0.",
+   "role": "cle",
+   "etape": "Étape 2 : imposer que 25 et 8 soient racines de x² − ax − b = 0"
+  },
+  {
+   "nom": "Relations coefficients-racines",
+   "description": "Pour une équation du second degré, la somme des racines donne l'opposé du coefficient de x et le produit des racines donne le terme constant.",
+   "role": "routine",
+   "etape": "Étape 3 : a = 25 + 8 et −b = 25×8"
+  },
+  {
+   "nom": "Linéarité de la relation",
+   "description": "Une relation de récurrence linéaire vérifiée par plusieurs suites l'est aussi par toute combinaison linéaire de celles-ci.",
+   "role": "cle",
+   "etape": "Étape 4 : conclure que u_n vérifie la relation car elle est vérifiée par 25^n et 8^n"
+  },
+  {
+   "nom": "Vérification numérique et unicité",
+   "description": "Contrôler la relation sur les premiers termes calculés, puis vérifier que le système en (a, b) n'a qu'une solution (déterminant non nul).",
+   "role": "routine",
+   "etape": "Étape 5 : test sur u_2, u_3 et déterminant du système"
+  }
+ ],
+ "prerequis": [
+  "Suites géométriques",
+  "Suites récurrentes linéaires d'ordre 2",
+  "Équation du second degré",
+  "Relations entre coefficients et racines",
+  "Puissances et exposants"
+ ],
+ "piege": "Oublier que 2^{3n+4} doit être ramené à une suite géométrique de raison 8 (et non 2^3 ou 2^n) avant d'appliquer l'équation caractéristique.",
+ "_jetons_sortie": 804
+}

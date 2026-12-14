@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Intégrale trigonométrique de puissances de sinus et cosinus",
+ "astuces": [
+  {
+   "nom": "Linéarisation par formules de l'angle moitié",
+   "description": "Remplacer les puissances paires de sin et cos par des expressions affines en cos(2t) ou cos(4t) à l'aide des formules cos²x=(1+cos2x)/2 et sin²x=(1−cos2x)/2, pour rendre l'intégrande intégrable directement.",
+   "role": "cle",
+   "etape": "Étape 1 : écriture de cos⁴t sin²t sous forme de combinaison de sin²2t et cos2t sin²2t"
+  },
+  {
+   "nom": "Intégration par primitive de la forme u'u^n",
+   "description": "Reconnaître un produit u'·u^n dans l'intégrande, dont la primitive est u^(n+1)/(n+1), pour éviter tout calcul de primitive compliqué.",
+   "role": "routine",
+   "etape": "Étape 3 : intégration de cos2t sin²2t via u = sin2t"
+  },
+  {
+   "nom": "Primitive de sin² par linéarisation",
+   "description": "Intégrer une puissance paire de sinus en la ramenant à une constante plus un cosinus de l'angle double, dont l'intégrale est explicite.",
+   "role": "routine",
+   "etape": "Étape 2 : calcul de l'intégrale de sin²2t"
+  },
+  {
+   "nom": "Intégrales de Wallis et récurrence",
+   "description": "Utiliser les intégrales de Wallis W_n = ∫ sin^n ou cos^n sur [0, π/2], avec leurs valeurs connues pour les indices pairs, pour vérifier un résultat par décomposition en différences de Wallis.",
+   "role": "routine",
+   "etape": "Vérification finale : I = W4 − W6"
+  }
+ ],
+ "prerequis": [
+  "Formules de linéarisation trigonométrique",
+  "Formules de l'angle double",
+  "Primitives usuelles (sin, cos, puissances)",
+  "Intégrales de Wallis",
+  "Changement de variable dans une intégrale"
+ ],
+ "piege": "Oublier le facteur 1/2 dans la formule de cos²t ou de sin²2t, ce qui fausse la constante, ou se tromper sur la valeur de π/4 lors de la primitive de sin²2t.",
+ "_jetons_sortie": 787
+}

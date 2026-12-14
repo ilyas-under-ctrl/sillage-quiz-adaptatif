@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Puissance d'un complexe par la forme exponentielle (formule de Moivre)",
+ "astuces": [
+  {
+   "nom": "Calcul du module",
+   "description": "Le module d'un complexe a + ib est la racine carrée de a² + b², qui sert à factoriser le complexe sous la forme r(cos θ + i sin θ).",
+   "role": "routine",
+   "etape": "Étape 1 : calcul de |1+i√3| = 2"
+  },
+  {
+   "nom": "Forme exponentielle via un angle remarquable",
+   "description": "Écrire un complexe sous la forme r·e^{iθ} en reconnaissant les valeurs remarquables du cosinus et du sinus de l'angle θ.",
+   "role": "cle",
+   "etape": "Étape 1 : reconnaissance de 1+i√3 = 2e^{iπ/3}"
+  },
+  {
+   "nom": "Formule de Moivre",
+   "description": "Élever un nombre complexe sous forme exponentielle à une puissance n revient à élever son module à la puissance n et à multiplier son argument par n.",
+   "role": "cle",
+   "etape": "Étape 2 : (2e^{iπ/3})^9 = 2^9 e^{i3π}"
+  },
+  {
+   "nom": "Réduction modulo 2π",
+   "description": "Ramener un argument à son représentant dans un intervalle de longueur 2π pour simplifier l'exponentielle complexe.",
+   "role": "routine",
+   "etape": "Étape 3 : e^{i3π} = e^{iπ} = -1"
+  }
+ ],
+ "prerequis": [
+  "Module d'un nombre complexe",
+  "Forme trigonométrique et exponentielle d'un complexe",
+  "Valeurs remarquables du cosinus et du sinus",
+  "Formule de Moivre",
+  "Parties réelle et imaginaire"
+ ],
+ "piege": "Oublier de réduire l'argument modulo 2π (ou se tromper sur le signe en écrivant e^{i3π} sans le ramener à e^{iπ} = -1) conduit à une erreur de signe sur la partie réelle.",
+ "_jetons_sortie": 688
+}

@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Angle supposé nul : argument de $re^{i\\theta}$ pris comme $0$",
+   "categorie": "notion",
+   "retour": "Tu as oublié que $\\theta$ est l'argument de $t$ : il ne s'annule pas en général. L'angle $(\\overrightarrow{AB},\\overrightarrow{AC})$ est égal à $\\arg(t)$, donc à $\\theta$, pas à $0$ (colinéarité seulement si $\\theta=0$).",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Rapport $|t|$ inversé : $AB/AC$ au lieu de $AC/AB$",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as inversé les rôles de $AB$ et $AC$. Écris $|t|=\\frac{|c-a|}{|b-a|}$ : le numérateur $c-a$ correspond à quelle longueur ? Reprends la correspondance module-longueur.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Module confondu avec son carré : $|t|^2=r^2$ utilisé",
+   "categorie": "formule",
+   "retour": "Tu as utilisé $r^2$ à la place de $r$ : ici $|t|=\\left|re^{i\\theta}\\right|=r$, sans carré. Le carré n'apparaît que si on calcule $|t|^2$ ou $t^2$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 505
+}

@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Résultat A doublé sans justification (aucun calcul typique)",
+   "categorie": "autre",
+   "retour": "Ce nombre de moles dépasse la quantité d'acide introduite au départ ($n_0 = CV$), ce qui est impossible. Refais le tableau d'avancement pas à pas : $n_f = n_0 - x_f$.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Volume pris égal à 10 mL au lieu de 100 mL",
+   "categorie": "unite",
+   "retour": "Vérifie la conversion du volume : $100\\ \\mathrm{mL} = 0{,}100\\ \\mathrm{L}$. Une erreur d'un facteur 10 sur $V$ change tout l'ordre de grandeur de $n_0$ et de $x_f$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Facteur 10 sur le volume, puis résultat doublé (hasard)",
+   "categorie": "autre",
+   "retour": "Cette valeur ne découle d'aucun calcul cohérent. Recalcule $n_0 = CV$, puis $x_f = [\\mathrm{H_3O^+}]V$ avec $V$ en litres, et fais la soustraction $n_0 - x_f$.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 451
+}

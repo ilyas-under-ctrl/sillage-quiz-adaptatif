@@ -1,0 +1,14 @@
+{
+ "options": {
+  "A": {
+   "retour": "Ton facteur $n$ suppose que l'élément imposé peut être pris n'importe où dans $E$. Relis la condition : où doit se trouver cet élément unique, et combien de candidats cela laisse-t-il ?"
+  },
+  "B": {
+   "retour": "Tu comptes le choix de l'élément à deux reprises : ton facteur $n$ fait doublon avec un autre facteur de ton produit. Décompose $X$ en $X\\cap A$ et $X\\cap\\overline{A}$ et vérifie que chaque choix n'apparaît qu'une seule fois."
+  },
+  "D": {
+   "retour": "Ton résultat ne compte que les parties de $E\\setminus A$ : tu as oublié que $X\\cap A$ doit lui aussi être choisi. Combien de possibilités y a-t-il pour cette partie, et comment les combiner avec ton décompte ?"
+  }
+ },
+ "_jetons_sortie": 319
+}

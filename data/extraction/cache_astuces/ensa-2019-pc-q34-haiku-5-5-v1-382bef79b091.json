@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Régime transitoire d'un circuit RC en parallèle sur générateur parfait à la fermeture",
+ "astuces": [
+  {
+   "nom": "Continuité de la tension aux bornes d'un condensateur",
+   "description": "La tension aux bornes d'un condensateur ne peut pas subir de discontinuité ; on utilise sa valeur juste avant l'événement pour fixer les conditions initiales.",
+   "role": "routine",
+   "etape": "Détermination de u_C(0-) = 0 puis de la tension juste après la fermeture"
+  },
+  {
+   "nom": "Impulsion de courant dans un condensateur",
+   "description": "Un saut fini de tension aux bornes d'un condensateur en durée nulle correspond à une dérivée infinie, donc à un courant impulsionnel de valeur infinie.",
+   "role": "cle",
+   "etape": "Calcul de i_C = C du_C/dt qui tend vers l'infini à t = 0"
+  },
+  {
+   "nom": "Loi des nœuds sur branches parallèles",
+   "description": "Le courant fourni par le générateur est la somme des courants traversant les branches montées en parallèle.",
+   "role": "routine",
+   "etape": "Écriture de i = E/R + i_C"
+  },
+  {
+   "nom": "Identification du montage série ou parallèle",
+   "description": "Vérifier si le condensateur est en série avec une résistance (régime exponentiel en RC) ou directement sur le générateur (saut de courant), avant d'appliquer une loi de charge.",
+   "role": "cle",
+   "etape": "Choix de la bonne forme de solution et rejet de l'option exponentielle"
+  }
+ ],
+ "prerequis": [
+  "Condensateur : relation i = C du/dt",
+  "Continuité de la tension aux bornes d'un condensateur",
+  "Loi des nœuds",
+  "Loi d'Ohm",
+  "Régime transitoire du circuit RC série",
+  "Régime permanent"
+ ],
+ "piege": "Appliquer la loi exponentielle i = (E/R)e^{-t/RC} du circuit série (a) alors que, sur le circuit (b), le condensateur est directement sur le générateur et le courant est impulsionnel, donc infini à la fermeture.",
+ "_jetons_sortie": 728
+}

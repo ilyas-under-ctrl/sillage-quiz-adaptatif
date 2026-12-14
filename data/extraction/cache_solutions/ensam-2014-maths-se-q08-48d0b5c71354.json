@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Forme indéterminée.** Quand $x\\to0$, on a $\\cos x\\to1$. Donc le numérateur $\\cos\\left(\\frac\\pi2\\cos x\\right)\\to\\cos\\frac\\pi2=0$. Le dénominateur $x\\sin(\\sin x)$ tend aussi vers $0$. On est face à une forme $\\frac00$.\n\n**Étape 2 – Transformation du numérateur.** On utilise $\\cos\\left(\\frac\\pi2-a\\right)=\\sin a$ avec $a=\\frac\\pi2(1-\\cos x)$ :\n$$\\cos\\left(\\frac\\pi2\\cos x\\right)=\\cos\\left(\\frac\\pi2-\\frac\\pi2(1-\\cos x)\\right)=\\sin\\left(\\frac\\pi2(1-\\cos x)\\right).$$\n\n**Étape 3 – Équivalent du numérateur.** On a $u=\\frac\\pi2(1-\\cos x)\\to0$, donc $\\sin u\\sim u$. Par ailleurs $1-\\cos x\\sim\\frac{x^2}{2}$. On obtient :\n$$\\cos\\left(\\frac\\pi2\\cos x\\right)\\sim\\frac\\pi2\\cdot\\frac{x^2}{2}=\\frac{\\pi x^2}{4}.$$\n\n**Étape 4 – Équivalent du dénominateur.** Comme $\\sin x\\to0$, on a $\\sin(\\sin x)\\sim\\sin x\\sim x$. Donc :\n$$x\\sin(\\sin x)\\sim x^2.$$\n\n**Étape 5 – Conclusion.** Le quotient de deux équivalents donne la limite :\n$$j=\\lim_{x\\to0}\\frac{\\pi x^2/4}{x^2}=\\frac\\pi4.$$",
+ "option": null,
+ "reponse": "\\frac{\\pi}{4}",
+ "valeur_numerique": 0.7853981634,
+ "confiance": 0.97,
+ "_jetons_sortie": 845
+}

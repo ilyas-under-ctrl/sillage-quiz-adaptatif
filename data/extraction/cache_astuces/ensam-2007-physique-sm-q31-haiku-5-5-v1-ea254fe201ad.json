@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Vitesse en bas d'une piste circulaire sans frottement (théorème de l'énergie cinétique)",
+ "astuces": [
+  {
+   "nom": "Théorème de l'énergie cinétique",
+   "description": "La variation d'énergie cinétique entre deux positions est égale à la somme des travaux des forces appliquées.",
+   "role": "cle",
+   "etape": "Écriture de ½mv_B² − 0 = mgr entre A et B"
+  },
+  {
+   "nom": "Travail d'une réaction normale nul",
+   "description": "Une force perpendiculaire à la trajectoire (réaction sans frottement) ne travaille pas.",
+   "role": "routine",
+   "etape": "Justification de W(R) = 0 sur l'arc AB"
+  },
+  {
+   "nom": "Travail du poids par dénivellation",
+   "description": "Le travail du poids ne dépend que de la différence d'altitude entre le point de départ et le point d'arrivée.",
+   "role": "routine",
+   "etape": "Calcul de W(P) = mgh avec h = r"
+  },
+  {
+   "nom": "Conversion d'unités en SI",
+   "description": "Convertir toutes les grandeurs (longueurs en cm, masses en g) en unités du système international avant le calcul numérique.",
+   "role": "routine",
+   "etape": "Conversion de 15 cm en 0,15 m"
+  }
+ ],
+ "prerequis": [
+  "Théorème de l'énergie cinétique",
+  "Travail du poids",
+  "Réaction normale et travail nul",
+  "Énergie cinétique",
+  "Conversion d'unités"
+ ],
+ "piege": "Oublier de convertir le rayon de 15 cm en 0,15 m avant d'appliquer la formule v = √(2gr).",
+ "_jetons_sortie": 563
+}

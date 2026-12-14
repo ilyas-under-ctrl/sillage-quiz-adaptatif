@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Lieu géométrique dans le plan complexe défini par un rapport de distances (cercle d'Apollonius)",
+ "astuces": [
+  {
+   "nom": "Élévation au carré des modules",
+   "description": "Quand une égalité relie deux modules positifs, on élève les deux membres au carré pour supprimer les racines et faire apparaître des carrés de parties réelles et imaginaires.",
+   "role": "routine",
+   "etape": "Passage de |z-3| = k|z-5| à 2|z-3|² = |z-5|²"
+  },
+  {
+   "nom": "Module en parties réelle et imaginaire",
+   "description": "Écrire z = x + iy et utiliser |a+ib|² = a² + b² pour traduire une condition sur les modules en équation cartésienne.",
+   "role": "routine",
+   "etape": "Remplacement de z par x+iy et calcul des carrés de modules"
+  },
+  {
+   "nom": "Forme canonique d'un cercle",
+   "description": "Ramener une équation x² + y² + ax + by + c = 0 à la forme (x-α)² + (y-β)² = R² par complétion du carré pour identifier centre et rayon.",
+   "role": "cle",
+   "etape": "Passage de x²+y²-2x-7=0 à (x-1)²+y²=8"
+  },
+  {
+   "nom": "Lieu d'Apollonius",
+   "description": "L'ensemble des points dont le rapport des distances à deux points fixes est une constante différente de 1 est un cercle ; si la constante vaut 1, c'est la médiatrice.",
+   "role": "cle",
+   "etape": "Identification de S comme cercle car le rapport √2/2 est différent de 1"
+  },
+  {
+   "nom": "Vérification numérique d'un point",
+   "description": "Tester un point de l'ensemble trouvé dans l'égalité initiale pour valider le lieu obtenu et éliminer les erreurs de calcul.",
+   "role": "routine",
+   "etape": "Contrôle avec z = 1 - 2√2"
+  }
+ ],
+ "prerequis": [
+  "Nombres complexes : affixe et module",
+  "Module d'un complexe et distance dans le plan",
+  "Équation cartésienne du cercle",
+  "Complétion du carré",
+  "Lieux géométriques (cercle d'Apollonius)"
+ ],
+ "piege": "Oublier que l'égalité des modules impose de traiter le rapport comme un facteur multiplicatif lors de l'élévation au carré (le coefficient 2 vient de (√2/2)⁻²), et confondre la nature du lieu : avec un rapport différent de 1 c'est un cercle, non une médiatrice.",
+ "_jetons_sortie": 864
+}

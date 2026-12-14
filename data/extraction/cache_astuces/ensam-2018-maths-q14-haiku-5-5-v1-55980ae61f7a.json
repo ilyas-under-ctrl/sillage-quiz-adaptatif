@@ -1,0 +1,51 @@
+{
+ "type_exercice": "Inéquation trigonométrique se ramenant à un trinôme en cos",
+ "astuces": [
+  {
+   "nom": "Réécriture en sinus et cosinus",
+   "description": "Remplacer tan par son quotient sin/cos pour faire apparaître une expression commune à un seul type de fonction trigonométrique.",
+   "role": "routine",
+   "etape": "Étape 1 : écriture de tan x comme sin x / cos x"
+  },
+  {
+   "nom": "Suppression du dénominateur par signe connu",
+   "description": "Multiplier une inégalité par une quantité strictement positive connue sans changer son sens, après avoir vérifié son signe sur l'intervalle.",
+   "role": "cle",
+   "etape": "Étape 2 : multiplication par cos x > 0"
+  },
+  {
+   "nom": "Identité pythagoricienne",
+   "description": "Remplacer sin² par 1 − cos² pour exprimer toute l'inéquation en une seule fonction trigonométrique.",
+   "role": "cle",
+   "etape": "Étape 2 : passage de sin²x à 1 − cos²x"
+  },
+  {
+   "nom": "Factorisation du trinôme par le discriminant",
+   "description": "Calculer le discriminant d'un trinôme du second degré, en déduire ses racines et l'écrire sous forme factorisée pour étudier son signe.",
+   "role": "routine",
+   "etape": "Étape 3 : factorisation de 2t² + 3t − 2"
+  },
+  {
+   "nom": "Étude du signe d'un produit",
+   "description": "Déterminer le signe d'un produit de facteurs en étudiant le signe de chaque facteur, en éliminant ceux de signe constant.",
+   "role": "routine",
+   "etape": "Étape 4 : facteur cos x + 2 toujours positif"
+  },
+  {
+   "nom": "Résolution par monotonie de la fonction de référence",
+   "description": "Utiliser la stricte monotonie de cos sur l'intervalle étudié et une valeur remarquable pour transformer une inégalité sur cos en inégalité sur x.",
+   "role": "cle",
+   "etape": "Étape 5 : comparaison de cos x à cos π/3 par décroissance"
+  }
+ ],
+ "prerequis": [
+  "Rapport trigonométrique tan = sin/cos",
+  "Identité sin² + cos² = 1",
+  "Trinôme du second degré et discriminant",
+  "Signe d'un trinôme et d'un produit",
+  "Variations de la fonction cosinus",
+  "Valeurs remarquables du cosinus"
+ ],
+ "piege": "Oublier que cos x est strictement positif sur ]0, π/2[ avant de multiplier par cos x, ou inverser le sens de l'inégalité lors du passage de cos x < 1/2 à x > π/3 (cos est décroissante).",
+ "_jetons_sortie": 920
+}

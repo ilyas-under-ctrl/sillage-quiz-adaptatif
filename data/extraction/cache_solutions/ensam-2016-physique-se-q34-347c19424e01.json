@@ -1,0 +1,8 @@
+{
+ "solution": "**1. Origine de l'équation.**\nLa bobine impose $u = L\\dfrac{di}{dt}$. La loi des nœuds donne $\\dfrac{u}{R} + C\\dfrac{du}{dt} + i = 0$.\nEn remplaçant $u$, on obtient $\\dfrac{d^2i}{dt^2} + \\dfrac{1}{RC}\\dfrac{di}{dt} + \\dfrac{1}{LC}\\,i = 0$.\nOn identifie $2\\lambda\\omega_0 = \\dfrac{1}{RC}$, d'où $\\lambda = \\dfrac{1}{2RC\\omega_0}$, conforme à l'énoncé.\n\n**2. Condition du régime critique.**\nL'équation caractéristique est $r^2 + 2\\lambda\\omega_0 r + \\omega_0^2 = 0$.\nSon discriminant réduit vaut $\\Delta' = \\omega_0^2(\\lambda^2 - 1)$.\nLe régime critique correspond à $\\Delta' = 0$, soit $\\lambda = 1$. On a alors une racine double $r = -\\omega_0$, ce qui donne le retour à zéro le plus rapide sans oscillation.\n\n**3. Calcul de $R$.**\nLa condition $\\lambda = 1$ s'écrit $\\dfrac{1}{2RC\\omega_0} = 1$, donc $R = \\dfrac{1}{2C\\omega_0}$.\nAvec $\\omega_0 = \\dfrac{1}{\\sqrt{LC}}$ :\n$$R = \\frac{\\sqrt{LC}}{2C} = \\frac{1}{2}\\sqrt{\\frac{L}{C}}$$\n\n**4. Vérification dimensionnelle.**\n$\\sqrt{L/C}$ s'exprime en ohms, ce qui est cohérent. Le terme $\\sqrt{C/L}$ des options B et D a la dimension d'une conductance, ce qui les élimine.\n\n**5. Option C.**\n$2\\sqrt{L/C}$ est la résistance critique du circuit RLC **série**. C'est un piège classique : en parallèle, l'amortissement est d'autant plus fort que $R$ est petit.\n\nRéponse : **A**",
+ "option": 0,
+ "reponse": "R=\\frac{1}{2}\\sqrt{\\frac{L}{C}}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 1063
+}

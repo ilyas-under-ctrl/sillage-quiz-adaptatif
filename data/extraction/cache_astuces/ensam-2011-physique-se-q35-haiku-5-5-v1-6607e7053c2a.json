@@ -1,0 +1,32 @@
+{
+ "type_exercice": "Association de condensateurs en série, comparaison de capacités",
+ "astuces": [
+  {
+   "nom": "Loi d'association en série",
+   "description": "Des condensateurs en série portent la même charge et leurs tensions s'additionnent, ce qui donne l'inverse de la capacité équivalente comme somme des inverses.",
+   "role": "cle",
+   "etape": "Étape 1 : écrire 1/C_eq = 1/C_1 + 1/C_2"
+  },
+  {
+   "nom": "Comparaison par inverses",
+   "description": "Pour comparer une grandeur à une somme d'inverses, on compare les inverses : un terme strictement positif ajouté à 1/C_1 rend 1/C_eq strictement plus grand, donc C_eq strictement plus petite.",
+   "role": "cle",
+   "etape": "Étape 2 : montrer 1/C_eq > 1/C_1, soit C_eq < C_1, puis idem avec C_2"
+  },
+  {
+   "nom": "Conclusion par cas particulier",
+   "description": "Vérifier une inégalité générale sur un exemple simple (capacités égales) permet de contrôler le résultat obtenu.",
+   "role": "routine",
+   "etape": "Exemple : C_1 = C_2 = C donne C_eq = C/2"
+  }
+ ],
+ "prerequis": [
+  "Condensateur et capacité",
+  "Charge et tension d'un condensateur",
+  "Association de condensateurs en série",
+  "Association de condensateurs en parallèle",
+  "Inégalités sur les réels strictement positifs"
+ ],
+ "piege": "Confondre avec l'association en parallèle, où la capacité équivalente est la somme et donc supérieure à la plus grande capacité.",
+ "_jetons_sortie": 560
+}

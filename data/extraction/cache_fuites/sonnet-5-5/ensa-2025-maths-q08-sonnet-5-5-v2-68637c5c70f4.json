@@ -1,0 +1,20 @@
+{
+ "options": {
+  "0": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Compare plutôt les équivalents $\\frac{1}{2}\\ln n$ et $3\\ln n$, qui ne sont pas du même ordre."
+  },
+  "1": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "$\\ln(n^{1/2})=\\frac12\\ln n$ et $\\ln(n^3)=3\\ln n$. Fais ensuite le quotient des coefficients"
+  },
+  "3": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "$\\ln\\sqrt n=\\frac12\\ln n$ et non $\\ln n$. Ce facteur $\\frac12$ doit apparaître dans ta limite."
+  }
+ },
+ "_jetons_sortie": 265
+}

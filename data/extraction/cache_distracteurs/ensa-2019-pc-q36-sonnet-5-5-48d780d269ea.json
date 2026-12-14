@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Confond les rôles : croit que C court-circuite R1",
+   "categorie": "notion",
+   "retour": "En régime permanent continu, c'est la bobine qui se comporte comme un fil, et le condensateur comme un interrupteur ouvert. Le condensateur ne court-circuite donc pas $R_1$ : refais le schéma équivalent.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Diviseur de tension R1/(R1+R2), oubliant que L court-circuite R2",
+   "categorie": "hypothese",
+   "retour": "Tu appliques un pont diviseur comme si $R_2$ était parcourue par du courant. En régime permanent, la bobine idéale est un fil : quelle est alors la tension aux bornes de $R_2\\parallel L$ ?",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Expression non homogène, formée au hasard avec R1, R2, C, L",
+   "categorie": "formule",
+   "retour": "Vérifie l'homogénéité : $\\dfrac{R_1R_2C}{L}$ n'est pas sans dimension, donc multiplié par $E$ ce n'est pas une tension. Revois le comportement de $C$ et $L$ en régime permanent et applique la loi des mailles.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 450
+}

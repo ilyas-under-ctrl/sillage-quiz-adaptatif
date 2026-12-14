@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Positions en phase.** Les signaux émis et reçus sont en phase lorsque la distance émetteur–récepteur est un multiple entier de la longueur d'onde : $d = k\\lambda$. Deux positions en phase consécutives sont donc séparées de $\\lambda$.\n\n**Étape 2 – Manipulation 1 (rapprochement).** On note $x$ la distance entre $M_1$ et la première position en phase rencontrée en se rapprochant de E. La deuxième position en phase est un intervalle $\\lambda$ plus loin :\n$$M_1M_2 = x + \\lambda.$$\n\n**Étape 3 – Manipulation 2 (éloignement).** Dans l'autre sens, la première position en phase est à $\\lambda - x$ de $M_1$. Chaque nouvelle mise en phase ajoute $\\lambda$, donc la quatrième est à :\n$$M_1M_3 = (\\lambda - x) + 3\\lambda = 4\\lambda - x.$$\n\n**Étape 4 – Élimination de $x$.** On additionne les deux relations :\n$$M_1M_2 + M_1M_3 = 5\\lambda \\Rightarrow \\lambda = \\frac{1{,}36 + 2{,}04}{5} = \\frac{3{,}40}{5} = 0{,}68\\ \\mathrm{cm}.$$\n\n**Étape 5 – Vérification.** On en déduit $x = 1{,}36 - 0{,}68 = 0{,}68\\ \\mathrm{cm} = \\lambda$. Cela signifie que les signaux étaient déjà en phase en $M_1$, cette position n'étant pas comptée. On retrouve alors $M_1M_2 = 2\\lambda = 1{,}36\\ \\mathrm{cm}$ et $M_1M_3 = 3\\lambda = 2{,}04\\ \\mathrm{cm}$ : les deux mesures sont cohérentes.\n\n**Étape 6 – Options écartées.** On écarte A, C et D. Diviser chaque distance par le rang de la mise en phase ($1{,}36/2$ ou $2{,}04/4$) ne donne pas un résultat cohérent, car $M_1$ n'est pas a priori une position en phase.\n\n**Réponse : B**",
+ "option": 1,
+ "reponse": "\\lambda = 0{,}68\\ \\mathrm{cm}",
+ "valeur_numerique": 0.68,
+ "confiance": 0.88,
+ "_jetons_sortie": 1209
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**1. Définition de la valeur efficace.** La valeur efficace d'une tension $u(t)$ est la racine carrée de la moyenne de son carré :\n$$U_{\\text{eff}} = \\sqrt{\\frac{1}{T}\\int_0^T u^2(t)\\,dt}$$\n\n**2. Cas sinusoïdal.** Pour $u(t) = U_m\\cos(\\omega t + \\varphi)$ avec $U_m > 0$, on a $\\langle \\cos^2\\rangle = \\tfrac{1}{2}$, donc :\n$$U_{\\text{eff}} = \\frac{U_m}{\\sqrt{2}} > 0$$\n\n**3. Conclusion.** Une racine carrée est toujours positive ou nulle : la valeur efficace ne peut pas être négative. C'est la valeur instantanée $u(t)$ qui change de signe, pas la valeur efficace.\n\n**Piège à éviter :** l'option A (Vrai) confond la valeur instantanée, qui peut être négative, avec la valeur efficace, toujours positive.\n\nRéponse : **B** (Faux).",
+ "option": 1,
+ "reponse": "\\text{Faux}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 462
+}

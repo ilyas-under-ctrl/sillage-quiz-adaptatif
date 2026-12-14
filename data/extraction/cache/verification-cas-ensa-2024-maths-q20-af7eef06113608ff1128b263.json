@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\np1=Rational(2,3)\np2=Rational(1,3)\nd1=Rational(3,100)\nd2=Rational(4,100)\nreponse=p1*d1/(p1*d1+p2*d2)\noptions=[Rational(2,10),Rational(4,10),Rational(6,10),Rational(8,10)]\noption=options.index(reponse)",
+ "remarque": "Formule de Bayes : P(S1|D)=0,06/0,10=0,6, soit l'option d'indice 2."
+}

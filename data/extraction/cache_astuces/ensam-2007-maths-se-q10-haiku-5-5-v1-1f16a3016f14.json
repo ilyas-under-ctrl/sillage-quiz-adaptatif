@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Inégalité intégrale et lemme de Grönwall",
+ "astuces": [
+  {
+   "nom": "Passage à la primitive",
+   "description": "Poser F(x) = intégrale de 0 à x de f pour transformer une inégalité impliquant une intégrale en une inégalité différentielle sur F, avec F' = f par continuité.",
+   "role": "cle",
+   "etape": "Étape 1 : définition de F et de ses propriétés"
+  },
+  {
+   "nom": "Facteur intégrant exponentiel",
+   "description": "Multiplier une fonction par une exponentielle e^{-kx} pour faire apparaître une dérivée de signe constant et obtenir la monotonie d'une fonction auxiliaire.",
+   "role": "cle",
+   "etape": "Étape 3 : construction de G et étude de sa décroissance"
+  },
+  {
+   "nom": "Majoration par valeur initiale",
+   "description": "Utiliser la monotonie d'une fonction et sa valeur en 0 pour encadrer ses valeurs sur un intervalle et en déduire un signe.",
+   "role": "routine",
+   "etape": "Étape 3 : G(x) ≤ G(0) = 0"
+  },
+  {
+   "nom": "Encadrement par positivité",
+   "description": "Combiner une majoration obtenue et une minoration par 0 pour conclure qu'une fonction positive et majorée par 0 est identiquement nulle.",
+   "role": "routine",
+   "etape": "Étapes 4 et 5 : F ≡ 0 puis f ≡ 0"
+  }
+ ],
+ "prerequis": [
+  "Intégrale fonction de sa borne supérieure",
+  "Théorème fondamental de l'analyse",
+  "Dérivée et monotonie",
+  "Produit et dérivation d'une exponentielle",
+  "Inégalités et encadrement"
+ ],
+ "piege": "Oublier que F(0)=0 et que F est positive : sans ces deux informations, on ne peut pas conclure que F est nulle, et l'élève peut croire à tort que le résultat dépend du signe de k.",
+ "_jetons_sortie": 673
+}

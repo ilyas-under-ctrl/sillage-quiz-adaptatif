@@ -1,0 +1,11 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Confusion : croire que $x^2 \\geq x$ pour tout réel, donc aucun réel ne convient",
+   "categorie": "raisonnement",
+   "retour": "Tu as conclu que $x \\leq x^2$ pour tout réel, ce qui est faux : sur $]0;1[$, on a $x^2 < x$. Pour une proposition « il existe », un seul contre-exemple positif suffit à la rendre vraie ; essaie par exemple $x=\\frac{1}{2}$ et compare $x$ et $x^2$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 210
+}

@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Limite de somme de Riemann (forme 1/n somme de f(k/n))",
+ "astuces": [
+  {
+   "nom": "Reconnaissance de somme de Riemann",
+   "description": "Repérer qu'une expression de la forme (1/n) somme de f(k/n) sur k, avec f continue, tend vers l'intégrale de f sur [0,1].",
+   "role": "cle",
+   "etape": "Étape 1 : écrire la somme comme (1/n) somme f(k/n) avec f(x)=(a+x)^2"
+  },
+  {
+   "nom": "Ajustement des bornes de la somme",
+   "description": "Compléter une somme de Riemann incomplète en ajoutant ou retirant un terme isolé, dont la contribution (de l'ordre de 1/n) tend vers 0.",
+   "role": "routine",
+   "etape": "Étape 2 : traiter le terme k=n manquant qui vaut (a+1)^2/n"
+  },
+  {
+   "nom": "Calcul d'intégrale par primitive",
+   "description": "Calculer une intégrale définie de polynôme en utilisant une primitive évidente de type (u(x))^(n+1)/(n+1) après changement de forme.",
+   "role": "routine",
+   "etape": "Étape 4 : primitive de (a+x)^2 égale à (a+x)^3/3 puis évaluation entre 0 et 1"
+  },
+  {
+   "nom": "Vérification par sommes de puissances",
+   "description": "Développer le carré et utiliser les formules des sommes des entiers et des carrés des entiers pour contrôler la limite directement.",
+   "role": "routine",
+   "etape": "Vérification finale : sommes de k et de k^2 dans le développement"
+  }
+ ],
+ "prerequis": [
+  "Sommes de Riemann",
+  "Continuité sur un segment",
+  "Intégrale définie et primitives",
+  "Sommes usuelles d'entiers et de carrés",
+  "Limite de suites"
+ ],
+ "piege": "Oublier le terme k=n (ou k=0) manquant dans la somme de Riemann, ou croire qu'il change la limite alors qu'il tend vers 0.",
+ "_jetons_sortie": 698
+}

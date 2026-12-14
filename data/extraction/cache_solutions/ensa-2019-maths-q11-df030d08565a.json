@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Forme algébrique.** On a $z = (\\sqrt2 - 1) + i$, donc $\\operatorname{Re}(z) = \\sqrt2 - 1 > 0$ et $\\operatorname{Im}(z) = 1 > 0$. Le point d'affixe $z$ est dans le premier quadrant, donc $\\arg(z) \\in \\left]0, \\frac{\\pi}{2}\\right[$.\n\n**Étape 2 – Tangente de l'argument.** Pour un argument $\\theta$ dans le premier quadrant :\n$$\\tan\\theta = \\frac{\\operatorname{Im}(z)}{\\operatorname{Re}(z)} = \\frac{1}{\\sqrt2 - 1}.$$\nOn multiplie par la quantité conjuguée $\\sqrt2 + 1$ :\n$$\\tan\\theta = \\frac{\\sqrt2 + 1}{(\\sqrt2)^2 - 1} = \\sqrt2 + 1.$$\n\n**Étape 3 – Valeur remarquable.** La formule $\\tan(2a) = \\frac{2\\tan a}{1 - \\tan^2 a}$ avec $a = \\frac{\\pi}{8}$ donne :\n$$\\frac{2t}{1 - t^2} = \\tan\\frac{\\pi}{4} = 1, \\quad \\text{où } t = \\tan\\frac{\\pi}{8}.$$\nOn obtient $t^2 + 2t - 1 = 0$. Comme $t > 0$, on garde $t = \\sqrt2 - 1$.\nPar suite :\n$$\\tan\\frac{3\\pi}{8} = \\tan\\left(\\frac{\\pi}{2} - \\frac{\\pi}{8}\\right) = \\frac{1}{\\tan\\frac{\\pi}{8}} = \\frac{1}{\\sqrt2 - 1} = \\sqrt2 + 1.$$\n\n**Étape 4 – Conclusion.** La fonction $\\tan$ est injective sur $\\left]0, \\frac{\\pi}{2}\\right[$, donc $\\arg(z) = \\frac{3\\pi}{8} \\ [2\\pi]$.\n\n**Options écartées.**\n- D ($\\frac{\\pi}{8}$) : on aurait $\\tan\\theta = \\sqrt2 - 1$, ce qui revient à inverser partie réelle et partie imaginaire.\n- B ($\\frac{5\\pi}{8}$) et C ($\\frac{7\\pi}{8}$) : ces angles correspondent à une partie réelle négative, ce qui est impossible ici.\n\nRéponse : **A**",
+ "option": 0,
+ "reponse": "\\arg(z)=\\frac{3\\pi}{8}\\ [2\\pi]",
+ "valeur_numerique": 1.1781,
+ "confiance": 0.97,
+ "_jetons_sortie": 1178
+}

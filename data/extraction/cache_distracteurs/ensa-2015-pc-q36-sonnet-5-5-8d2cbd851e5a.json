@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Masse en mg au lieu de g : facteur 10^3 de trop",
+   "categorie": "unite",
+   "retour": "Tu as obtenu la bonne valeur numérique mais avec la mauvaise unité. Avec $n$ en mol et $M$ en $\\mathrm{g\\cdot mol^{-1}}$, le produit $nM$ s'exprime en grammes, pas en milligrammes.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Volume 250 mL non converti en L : facteur 10 en trop",
+   "categorie": "unite",
+   "retour": "Vérifie la conversion du volume : $250\\ \\mathrm{mL}$ s'écrit $0{,}250\\ \\mathrm{L}$. Un facteur 10 s'est glissé dans ton calcul de la quantité de matière ou de la concentration, refais-le en indiquant les unités à chaque ligne.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Facteur 10 en trop et masse exprimée en mg",
+   "categorie": "unite",
+   "retour": "Deux erreurs d'unité se cumulent ici : le volume de $250\\ \\mathrm{mL}$ doit être converti en litres, et le résultat de $nM$ est déjà en grammes. Refais le calcul pas à pas en notant les unités.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 475
+}

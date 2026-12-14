@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Évaluation d'un polynôme en un point paramétré, sommes géométriques",
+ "astuces": [
+  {
+   "nom": "Regroupement des termes de même coefficient",
+   "description": "Factoriser le paramètre commun aux coefficients d'un polynôme pour isoler une somme de puissances consécutives.",
+   "role": "routine",
+   "etape": "Étape 1 : écriture de P sous la forme x^n + a(x^{n-1}+...+1)"
+  },
+  {
+   "nom": "Somme géométrique finie",
+   "description": "Reconnaître une somme de puissances successives d'un même nombre comme (x^n - 1)/(x - 1), valable pour x différent de 1.",
+   "role": "cle",
+   "etape": "Étape 1 et 2 : remplacer la somme par (x^n-1)/(x-1)"
+  },
+  {
+   "nom": "Substitution au point dépendant du paramètre",
+   "description": "Évaluer un polynôme en une expression du paramètre choisie pour annuler le terme gênant, ici x - 1 = -a.",
+   "role": "cle",
+   "etape": "Étape 2 : poser x = 1 - a pour que le dénominateur x - 1 se simplifie avec a"
+  },
+  {
+   "nom": "Traitement séparé du cas dégénéré",
+   "description": "Vérifier à part les valeurs du paramètre qui annulent un dénominateur ou font disparaître un terme, car la formule générale n'est alors plus valable.",
+   "role": "routine",
+   "etape": "Étape 3 : cas a = 0 traité directement avec P = X^n"
+  }
+ ],
+ "prerequis": [
+  "Polynômes à coefficients réels",
+  "Somme géométrique",
+  "Puissances et calcul algébrique",
+  "Évaluation d'un polynôme en un point"
+ ],
+ "piege": "Oublier le cas a = 0, pour lequel la division par a dans la somme géométrique n'est pas permise.",
+ "_jetons_sortie": 634
+}

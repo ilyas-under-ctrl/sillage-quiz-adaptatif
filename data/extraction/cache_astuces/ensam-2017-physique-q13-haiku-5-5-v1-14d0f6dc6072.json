@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Mouvement sur plan incliné sans frottement après coupure d'un fil (vitesse initiale imposée par une poulie)",
+ "astuces": [
+  {
+   "nom": "Continuité de la vitesse au contact",
+   "description": "Un fil inextensible qui ne glisse pas sur une poulie impose que la vitesse du point du fil égale la vitesse linéaire d'un point de la gorge, soit v = r·ω.",
+   "role": "cle",
+   "etape": "Détermination de la vitesse initiale v0 = r·ω0 juste après la coupure"
+  },
+  {
+   "nom": "Bilan des forces et réaction normale",
+   "description": "Faire le bilan des forces sur le solide (poids, réaction) et noter que sans frottement la réaction est perpendiculaire à la surface, donc sans composante parallèle au mouvement.",
+   "role": "routine",
+   "etape": "Identification des forces agissant sur la bille après la coupure"
+  },
+  {
+   "nom": "Projection de la loi de Newton sur la piste",
+   "description": "Appliquer la deuxième loi de Newton et projeter sur l'axe parallèle à la piste, orienté dans le sens du mouvement, pour obtenir l'accélération à partir de la composante tangentielle du poids.",
+   "role": "cle",
+   "etape": "Calcul de l'accélération a = -g·sin α"
+  },
+  {
+   "nom": "Intégration d'un mouvement uniformément accéléré",
+   "description": "Lorsque l'accélération est constante, intégrer une fois en tenant compte de la vitesse initiale et de la date initiale pour obtenir v(t) = v0 + a(t - t0).",
+   "role": "routine",
+   "etape": "Expression de v(t) à partir de v0 et a"
+  },
+  {
+   "nom": "Domaine de validité de la solution",
+   "description": "Vérifier sur quel intervalle de temps l'expression obtenue reste valable, en identifiant l'instant où le mobile change de phase (arrêt, retour).",
+   "role": "routine",
+   "etape": "Précision de la durée de la phase de montée"
+  }
+ ],
+ "prerequis": [
+  "Deuxième loi de Newton",
+  "Poids et composante tangentielle sur un plan incliné",
+  "Liaison fil inextensible et poulie sans glissement",
+  "Vitesse linéaire et vitesse angulaire",
+  "Mouvement rectiligne uniformément varié"
+ ],
+ "piege": "Oublier que la vitesse de la bille est r·ω0 (et non ω0 seul) ou prendre le mauvais signe pour l'accélération, la composante du poids s'opposant à la montée.",
+ "_jetons_sortie": 868
+}

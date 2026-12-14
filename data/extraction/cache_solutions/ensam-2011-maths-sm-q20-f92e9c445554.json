@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Relation de récurrence.** On a $u_1=\\sqrt2$ et, pour tout $n\\ge1$, $u_{n+1}=\\sqrt{2u_n}$.\n\n**Étape 2 — Forme exponentielle.** On pose $u_n=2^{a_n}$, avec $a_1=\\tfrac12$. La relation de récurrence donne\n$$2^{a_{n+1}}=\\left(2\\cdot 2^{a_n}\\right)^{1/2}=2^{\\frac{1+a_n}{2}},$$\ndonc $a_{n+1}=\\dfrac{1+a_n}{2}$.\n\n**Étape 3 — Suite géométrique.** On écrit\n$$a_{n+1}-1=\\frac{1+a_n}{2}-1=\\frac12\\,(a_n-1).$$\nLa suite $(a_n-1)$ est donc géométrique de raison $\\tfrac12$ et de premier terme $a_1-1=-\\tfrac12$. On en déduit\n$$a_n=1-\\frac{1}{2^n}.$$\n\n**Étape 4 — Expression explicite.** On obtient $u_n=2^{\\,1-\\frac{1}{2^n}}$.\n\n**Étape 5 — Passage à la limite.** Comme $\\frac{1}{2^n}\\to0$, on a $a_n\\to1$. La fonction $x\\mapsto 2^x$ est continue, donc $u_n\\to 2^1=2$.\n\n**Vérification.** Si la suite converge vers $\\ell>0$, alors $\\ell=\\sqrt{2\\ell}$, d'où $\\ell^2=2\\ell$ et $\\ell=2$. Ce résultat est cohérent avec le calcul précédent.",
+ "option": null,
+ "reponse": "2",
+ "valeur_numerique": 2,
+ "confiance": 0.99,
+ "_jetons_sortie": 711
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : la suite est bien définie et positive.**\nPar récurrence, $u_n > 0$ pour tout $n$. En effet, $u_0 = 1 > 0$, et si $u_n > 0$ alors $1 + 2u_n > 0$, donc $u_{n+1} > 0$. La suite $v_n = \\dfrac{1}{u_n}$ est donc bien définie.\n\n**Étape 2 : nature de $(v_n)$.**\n$$v_{n+1} = \\frac{1+2u_n}{u_n} = \\frac{1}{u_n} + 2 = v_n + 2.$$\nLa suite $(v_n)$ est donc arithmétique de raison $2$, de premier terme $v_0 = \\dfrac{1}{u_0} = 1$.\n\n**Étape 3 : expressions explicites.**\nOn a $v_n = 1 + 2n$, donc $u_n = \\dfrac{1}{2n+1}$.\n\n**Étape 4 : calcul de la limite.**\n$$n u_n = \\frac{n}{2n+1} = \\frac{1}{2 + \\frac{1}{n}} \\xrightarrow[n\\to+\\infty]{} \\frac{1}{2}.$$\n\n**Conclusion.** Réponse C.\n\nOn écarte A : certes $u_n \\to 0$, mais $u_n$ tend vers $0$ à la même vitesse que $\\dfrac{1}{2n}$, donc le produit $n u_n$ ne tend pas vers $0$.",
+ "option": 2,
+ "reponse": "\\lim_{n\\to+\\infty} n u_n = \\frac{1}{2}",
+ "valeur_numerique": 0.5,
+ "confiance": 0.99,
+ "_jetons_sortie": 625
+}

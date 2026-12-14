@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Existence et unicité de $u_n$.** Sur $[0,+\\infty[$, on a $f_n'(x)=e^x+2nx>0$. Donc $f_n$ est strictement croissante et continue. De plus $f_n(0)=1-3=-2<0$ et $\\lim_{x\\to+\\infty}f_n(x)=+\\infty$. Par le théorème des valeurs intermédiaires (bijection), $f_n$ s'annule en un unique point $u_n>0$.\n\n**Étape 2 — Comparer $f_{n+1}$ et $f_n$ au point $u_n$.** On a $f_{n+1}(x)=f_n(x)+x^2$. Comme $f_n(u_n)=0$ :\n$$f_{n+1}(u_n)=f_n(u_n)+u_n^2=u_n^2>0.$$\n\n**Étape 3 — Conclusion par monotonie.** On a $f_{n+1}(u_n)>0=f_{n+1}(u_{n+1})$. Or $f_{n+1}$ est strictement croissante sur $[0,+\\infty[$. Donc $u_{n+1}<u_n$ : la suite $(u_n)$ est strictement décroissante.\n\n**Réponse : B.**\n\n**Pourquoi écarter les autres propositions :**\n- A est faux : le terme $nx^2$ grandit avec $n$, ce qui « pousse » la racine vers $0$.\n- C et D sont impossibles pour une suite strictement décroissante.",
+ "option": 1,
+ "reponse": "(u_n)\\ \\text{est décroissante}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 719
+}

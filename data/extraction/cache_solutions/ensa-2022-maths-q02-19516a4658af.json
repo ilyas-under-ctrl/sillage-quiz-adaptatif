@@ -1,0 +1,8 @@
+{
+ "solution": "1) On décompose chaque facteur en produit de nombres premiers :\n$$546 = 2\\times 3\\times 7\\times 13,\\qquad 840 = 2^3\\times 3\\times 5\\times 7.$$\n\n2) On multiplie en additionnant les exposants des mêmes nombres premiers :\n$$546\\times 840 = 2^{4}\\times 3^{2}\\times 5^{1}\\times 7^{2}\\times 13^{1}.$$\n\n3) On applique la formule du nombre de diviseurs. Si $n=p_1^{a_1}\\cdots p_k^{a_k}$, alors le nombre de diviseurs positifs de $n$ est $(a_1+1)\\cdots(a_k+1)$. Ici :\n$$(4+1)(2+1)(1+1)(2+1)(1+1)=5\\times3\\times2\\times3\\times2=180.$$\n\n4) Piège à éviter : il ne faut pas multiplier les nombres de diviseurs de $546$ ($16$) et de $840$ ($32$). Ces deux nombres ne sont pas premiers entre eux : ils ont en commun les facteurs $2$, $3$ et $7$.\n\nRéponse : A.",
+ "option": 0,
+ "reponse": "180",
+ "valeur_numerique": 180,
+ "confiance": 0.98,
+ "_jetons_sortie": 550
+}

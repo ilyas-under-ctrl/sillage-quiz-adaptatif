@@ -1,0 +1,32 @@
+{
+ "type_exercice": "Proposition logique avec quantificateur universel, contre-exemple et domaine de définition",
+ "astuces": [
+  {
+   "nom": "Contre-exemple pour nier un universel",
+   "description": "Pour montrer qu'une proposition « pour tout » est fausse, il suffit d'exhiber une valeur particulière qui la contredit.",
+   "role": "cle",
+   "etape": "choix de n=1 et x=1 (ou x=1/n) pour produire un cas défini problématique"
+  },
+  {
+   "nom": "Condition d'existence du logarithme",
+   "description": "Un logarithme n'est défini que pour un argument strictement positif ; il faut le vérifier avant tout calcul.",
+   "role": "routine",
+   "etape": "vérification que nx>0, donc que ln(nx) existe"
+  },
+  {
+   "nom": "Dénominateur nul dans un quotient",
+   "description": "Une fraction n'est un réel que si son dénominateur est non nul ; il faut chercher les valeurs qui l'annulent.",
+   "role": "cle",
+   "etape": "constat que ln(nx)=0 rend le quotient non défini"
+  }
+ ],
+ "prerequis": [
+  "quantificateurs",
+  "négation d'une proposition universelle",
+  "fonction logarithme népérien",
+  "domaine de définition d'une fraction",
+  "ensembles de nombres réels"
+ ],
+ "piege": "Vérifier que ln(nx) existe (nx>0) mais oublier que le dénominateur ln(nx) peut s'annuler, notamment pour nx=1.",
+ "_jetons_sortie": 503
+}

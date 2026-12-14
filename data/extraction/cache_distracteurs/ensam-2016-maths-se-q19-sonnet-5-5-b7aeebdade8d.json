@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Limite du taux d'accroissement mal calculée : forme indéterminée prise pour une divergence",
+   "categorie": "raisonnement",
+   "retour": "Pose $t=\\frac1x$ avec $t\\to-\\infty$ : le taux d'accroissement s'écrit $m\\,t^3e^{t}$. Rappelle-toi qu'à $-\\infty$ l'exponentielle l'emporte sur toute puissance (croissances comparées) ; conclus alors sur la dérivabilité.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Symétrie par rapport à l'axe des ordonnées confondue avec celle par rapport à l'axe des abscisses",
+   "categorie": "notion",
+   "retour": "Compare $f_{-m}(x)$ avec $f_m(x)$ et avec $f_m(-x)$. Une symétrie par rapport à l'axe des ordonnées exige $f_{-m}(x)=f_m(-x)$ ; ici, que vaut réellement $f_{-m}(x)$ en fonction de $f_m(x)$ ?",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Maximum non étudié ou mal calculé, donc on rejette la proposition C",
+   "categorie": "raisonnement",
+   "retour": "Pour $x<0$, pose $t=\\frac1x$ et étudie $g(t)=t^2e^t$ sur $]-\\infty,0[$ : dérivée, signe, valeur au point critique. Compare ensuite avec les valeurs aux bornes avant de dire qu'aucune proposition n'est vraie.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 572
+}

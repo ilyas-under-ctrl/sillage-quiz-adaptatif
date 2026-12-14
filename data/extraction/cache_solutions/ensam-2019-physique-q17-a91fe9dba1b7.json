@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Équilibre du corps (A).** (A) est soumis à son poids et à la tension $T_1$ du fil. La condition $\\sum \\vec F=\\vec 0$ donne :\n$$T_1=m_1g=2mg$$\n\n**Étape 2 – Équilibre des poulies solidaires.** L'axe $(\\Delta)$ passe par les centres, donc le poids des poulies et la réaction de l'axe ont un moment nul. Les deux fils tirent de part et d'autre de l'axe, donc leurs moments sont opposés. Le théorème des moments $\\sum \\mathcal M_\\Delta=0$ donne :\n$$T_1R_1=T_2R_2\\ \\Rightarrow\\ T_2=\\frac{2mg\\cdot R}{2R}=mg$$\n\n**Étape 3 – Équilibre du corps (B).** (B) est soumis à son poids, à la réaction normale du plan (pas de frottement), à la tension $T_2$ et à la force du ressort. Le fil tire (B) vers la poulie. Le ressort, fixé en bas du plan, est allongé de $\\Delta l_0$ : il tire (B) vers le bas de la pente. On projette sur $(O'x)$, orienté vers la poulie :\n$$T_2-m_2g\\sin\\alpha-k\\Delta l_0=0$$\n\n**Étape 4 – Relation demandée.** Avec $m_2=m$, $T_2=mg$ et $\\sin 30^\\circ=\\tfrac12$ :\n$$mg-\\frac{mg}{2}=k\\Delta l_0\\ \\Rightarrow\\ k\\Delta l_0=\\frac{mg}{2}$$\n\nPiège classique : écrire $T_2=T_1$. Les rayons des deux poulies sont différents, donc les tensions ne sont pas égales.",
+ "option": null,
+ "reponse": "k\\,\\Delta l_0=\\dfrac{mg}{2}",
+ "valeur_numerique": null,
+ "confiance": 0.88,
+ "_jetons_sortie": 1059
+}

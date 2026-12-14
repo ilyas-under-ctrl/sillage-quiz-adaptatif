@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Continuité du courant dans une bobine à la fermeture d'un circuit (régime transitoire, t=0+)",
+ "astuces": [
+  {
+   "nom": "Continuité du courant dans une bobine",
+   "description": "L'intensité traversant une bobine ne peut pas subir de discontinuité : elle vaut à l'instant t=0+ celle qu'elle avait à t=0-.",
+   "role": "cle",
+   "etape": "Passage de i(0-)=0 à i(0+)=0 par continuité de l'intensité"
+  },
+  {
+   "nom": "État initial d'une branche ouverte",
+   "description": "Avant la commutation, une branche coupée par un interrupteur ouvert ne est parcourue par aucun courant, ce qui fixe la valeur initiale.",
+   "role": "routine",
+   "etape": "Constat que K3 est ouvert avant t=0, donc i(0-)=0"
+  },
+  {
+   "nom": "Distinction régime initial et permanent",
+   "description": "Ne pas confondre la valeur initiale d'une grandeur en régime transitoire avec sa valeur de régime permanent atteinte après la commutation.",
+   "role": "routine",
+   "etape": "Rappel que i tend ensuite vers E_th/(R_th+R_L)"
+  }
+ ],
+ "prerequis": [
+  "Bobine idéale et loi u_L = L di/dt",
+  "Continuité de l'intensité dans une bobine",
+  "Régime transitoire d'un circuit RL",
+  "Théorème de Thévenin"
+ ],
+ "piege": "Confondre l'instant initial avec le régime permanent, ou supposer comme pour un résistor que le courant peut sauter instantanément.",
+ "_jetons_sortie": 551
+}

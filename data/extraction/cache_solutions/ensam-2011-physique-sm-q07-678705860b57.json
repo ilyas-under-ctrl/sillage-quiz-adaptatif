@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Bilan des forces.** La bille est soumise à son poids $\\vec P = -mg\\,\\vec z$ et à la force de frottement $\\vec f = -\\alpha \\vec v$. La poussée d'Archimède est négligée. On note $v = \\dot z$ la composante algébrique de la vitesse sur $(Oz)$.\n\n**Étape 2 – Deuxième loi de Newton.** On projette $m\\dfrac{d\\vec v}{dt} = \\vec P + \\vec f$ sur $(Oz)$ :\n$$m\\frac{dv}{dt} = -mg - \\alpha v \\quad\\Longleftrightarrow\\quad \\frac{dv}{dt} + \\frac{\\alpha}{m}v = -g.$$\n\n**Étape 3 – Identification de $\\tau$.** On injecte $v(t) = -\\dfrac{mg}{\\alpha} + A e^{-t/\\tau}$ dans l'équation :\n$$-\\frac{A}{\\tau}e^{-t/\\tau} + \\frac{\\alpha}{m}\\left(-\\frac{mg}{\\alpha} + A e^{-t/\\tau}\\right) = -g.$$\nLes termes constants se compensent ($-g = -g$). Il reste $A e^{-t/\\tau}\\left(\\dfrac{\\alpha}{m} - \\dfrac{1}{\\tau}\\right) = 0$ pour tout $t$. On en déduit $\\tau = \\dfrac{m}{\\alpha}$, homogène à un temps (en s).\n\n**Étape 4 – Identification de $A$.** La bille est lâchée sans vitesse initiale, donc $v(0) = 0$ :\n$$-\\frac{mg}{\\alpha} + A = 0 \\;\\Rightarrow\\; A = \\frac{mg}{\\alpha}.$$\n\n**Étape 5 – Vérification.** On obtient $v(t) = -\\dfrac{mg}{\\alpha}\\left(1 - e^{-\\alpha t/m}\\right)$. Cette vitesse est négative (la bille descend) et tend vers la vitesse limite $-\\dfrac{mg}{\\alpha}$.",
+ "option": null,
+ "reponse": "A=\\dfrac{mg}{\\alpha},\\quad \\tau=\\dfrac{m}{\\alpha}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 961
+}

@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Impédance d'un condensateur en régime continu (vrai ou faux)",
+ "astuces": [
+  {
+   "nom": "Impédance selon la pulsation",
+   "description": "Exprimer le module de l'impédance d'un dipôle élémentaire (condensateur, bobine, résistor) en fonction de la pulsation du régime sinusoïdal.",
+   "role": "routine",
+   "etape": "Étape 1 : rappel de Z_C = 1/(Cω)"
+  },
+  {
+   "nom": "Passage à la limite en régime continu",
+   "description": "Pour analyser un régime continu, poser la fréquence nulle (donc la pulsation nulle) et calculer la limite de l'expression de l'impédance quand la pulsation tend vers zéro.",
+   "role": "cle",
+   "etape": "Étape 2 : passage à ω → 0 donnant Z_C → +∞"
+  },
+  {
+   "nom": "Équivalence du condensateur en régime permanent",
+   "description": "En régime continu permanent, un condensateur est équivalent à un interrupteur ouvert car le courant qui le traverse s'annule (i = C du/dt = 0).",
+   "role": "cle",
+   "etape": "Étape 3 : interprétation, interrupteur ouvert"
+  },
+  {
+   "nom": "Comparaison au comportement de la bobine",
+   "description": "Confronter le comportement du condensateur à celui de la bobine idéale pour éviter de les confondre lors d'une question de type vrai ou faux.",
+   "role": "routine",
+   "etape": "Étape 4 : conclusion et rappel du piège"
+  }
+ ],
+ "prerequis": [
+  "Impédance complexe",
+  "Régime sinusoïdal",
+  "Pulsation et fréquence",
+  "Condensateur idéal (relation i = C du/dt)",
+  "Limite de fonction"
+ ],
+ "piege": "Confondre le condensateur avec la bobine : c'est la bobine idéale qui a une impédance nulle en continu (Z_L = Lω = 0), alors que le condensateur a une impédance infinie.",
+ "_jetons_sortie": 673
+}

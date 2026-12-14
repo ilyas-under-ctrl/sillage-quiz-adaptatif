@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Même courant dans la branche série.** Le condensateur $C$ (tension $u_1$) est en série avec l'association parallèle des deux autres. Cette association a pour capacité $2C$ et pour tension $u_2$. Les deux flèches de tension ont la même orientation et le même courant $i$ traverse les deux éléments :\n$$i=C\\frac{du_1}{dt}=2C\\frac{du_2}{dt}.$$\n\n**Étape 2 – Intégration avec les conditions initiales.** On intègre entre $0$ et $t$, avec $u_1(0)=u_2(0)=5\\ \\mathrm{V}$ (données de l'énoncé, valables pour toute la suite) :\n$$u_1(t)-5=2\\,(u_2(t)-5)\\ \\Rightarrow\\ u_1=2u_2-5.$$\n\n**Étape 3 – Loi d'additivité des tensions.** On a $U=u_1+u_2$, donc $u_2=U-u_1$.\n\n**Étape 4 – Élimination de $u_2$.** On remplace dans la relation de l'étape 2 :\n$$u_1=2(U-u_1)-5\\ \\Rightarrow\\ 3u_1=2U-5,$$\nd'où\n$$u_1=\\frac{2}{3}\\left(U-\\frac{5}{2}\\right).$$\n\n**Étape 5 – Identification.** Par comparaison avec $u_1=\\lambda\\,(U+\\gamma)$ :\n$$\\lambda=\\frac{2}{3},\\qquad \\gamma=-\\frac{5}{2}\\ \\mathrm{V}=-2{,}5\\ \\mathrm{V}.$$\n\n**Vérification.** À $t=0$, $U=10\\ \\mathrm{V}$, donc $u_1=\\frac{2}{3}\\times 7{,}5=5\\ \\mathrm{V}$, ce qui est cohérent avec l'énoncé.\n\n**Piège à éviter :** sans conditions initiales, on obtiendrait $u_1=\\frac{2}{3}U$ (soit $\\gamma=0$). C'est faux ici, car les condensateurs étaient déjà chargés à $t=0$.",
+ "option": null,
+ "reponse": "(\\lambda,\\gamma)=\\left(\\frac{2}{3},\\,-\\frac{5}{2}\\ \\mathrm{V}\\right)",
+ "valeur_numerique": null,
+ "confiance": 0.85,
+ "_jetons_sortie": 1205
+}

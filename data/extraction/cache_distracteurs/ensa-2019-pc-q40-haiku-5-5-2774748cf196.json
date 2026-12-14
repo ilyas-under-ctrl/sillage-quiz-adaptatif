@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "coefficients stœchiométriques inversés au numérateur et au dénominateur",
+   "categorie": "formule",
+   "retour": "Tu as inversé les exposants : vérifie quel ion est produit (Cu^{2+}, au numérateur) et quel ion est consommé (Au^{3+}, au dénominateur), avec leurs coefficients de l'équation bilan équilibrée.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "coefficients stœchiométriques oubliés dans le quotient",
+   "categorie": "formule",
+   "retour": "Tu écris le quotient avec les concentrations sans leurs coefficients : relis l'équation bilan $2Au^{3+}+3Cu \\rightarrow 2Au+3Cu^{2+}$ et reporte chaque coefficient en exposant.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "quotient de la réaction écrite dans le sens inverse",
+   "categorie": "signe",
+   "retour": "Tu as pris le quotient de la réaction dans le mauvais sens. Repars du sens réel d'évolution déterminé par le courant (pôle + = or, réduction de Au^{3+}) pour placer les ions produits et consommés.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 431
+}

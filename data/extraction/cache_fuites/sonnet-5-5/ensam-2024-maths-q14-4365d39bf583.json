@@ -1,0 +1,30 @@
+{
+ "options": {
+  "1": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Tu as écrit le conjugué de $z$ : la partie imaginaire $2\\sin^2\\frac\\theta2$ garde son signe + après mise en facteur."
+  },
+  "2": {
+   "fuite": true,
+   "type": "valeur",
+   "extrait": "Après duplication, $\\sin\\theta=2\\sin\\frac\\theta2\\cos\\frac\\theta2$ est la partie réelle : le cosinus va avec le réel."
+  },
+  "3": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Dans $2\\sin\\frac\\theta2\\cos\\frac\\theta2$, le facteur $2$ fait partie du module qu'on factorise."
+  },
+  "4": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Après $\\sin\\theta=2\\sin\\frac\\theta2\\cos\\frac\\theta2$, le facteur commun aux deux termes est $2\\sin\\frac\\theta2$."
+  },
+  "5": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  }
+ },
+ "_jetons_sortie": 391
+}

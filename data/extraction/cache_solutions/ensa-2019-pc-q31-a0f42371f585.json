@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Mouvement de A.** L'objet $A$ effectue un mouvement sinusoïdal vertical de période $T$. À $t=0$, il est au sommet, d'où :\n$$y_A(t)=Y_m\\cos\\left(\\frac{2\\pi t}{T}\\right),\\quad Y_m=2{,}0\\ \\mathrm{m}.$$\n\n**Étape 2 – Condition « creux ».** $A$ est au creux lorsque $y_A=-Y_m$, c'est-à-dire $\\cos\\left(\\frac{2\\pi t}{T}\\right)=-1$. Il faut donc $\\frac{2\\pi t}{T}=\\pi+2n\\pi$, avec $n\\in\\mathbb{N}$.\n\n**Étape 3 – Dates.** On en déduit $t=\\left(n+\\frac{1}{2}\\right)T$. Physiquement, le creux arrive une demi-période après chaque sommet. Le premier creux a lieu à $t=T/2\\approx 4{,}55\\ \\mathrm{s}$.\n\n**Étape 4 – Élimination des autres options.**\n- A et C donnent les dates où $A$ est au **sommet**.\n- B mélange sommets ($n$ pair) et creux ($n$ impair).\n- La distance $d=51\\ \\mathrm{m}$ (égale à la longueur d'onde $\\lambda$) n'intervient pas ici.\n\n**Réponse : D**",
+ "option": 3,
+ "reponse": "t=\\left(n+\\dfrac{1}{2}\\right)T",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 602
+}

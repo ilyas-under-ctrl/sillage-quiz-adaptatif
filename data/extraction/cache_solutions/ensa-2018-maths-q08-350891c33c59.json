@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Faire apparaître le taux d'accroissement.** On ajoute et on retranche $af(a)$ au numérateur :\n$$xf(a)-af(x)=xf(a)-af(a)+af(a)-af(x)=(x-a)f(a)-a\\big(f(x)-f(a)\\big).$$\n\n**Étape 2 – Diviser par $x-a$** (pour $x\\neq a$) :\n$$\\frac{xf(a)-af(x)}{x-a}=f(a)-a\\,\\frac{f(x)-f(a)}{x-a}.$$\n\n**Étape 3 – Passer à la limite.** $f$ est dérivable en $a$, donc par définition du nombre dérivé $\\displaystyle\\lim_{x\\to a}\\frac{f(x)-f(a)}{x-a}=f'(a)$. Par somme et produit de limites :\n$$\\lim_{x\\to a}\\frac{xf(a)-af(x)}{x-a}=f(a)-af'(a).$$\n\n**Étape 4 – Vérification.** Avec $f(x)=x^2$ : le quotient vaut $\\dfrac{xa^2-ax^2}{x-a}=\\dfrac{-ax(x-a)}{x-a}=-ax$, qui tend vers $-a^2$. La formule donne bien $a^2-a\\cdot 2a=-a^2$.\n\n**Pourquoi pas les autres options ?** L'option B correspond à une erreur de signe. Les options A et C oublient l'un des deux termes ou le facteur $a$.\n\nRéponse : **D**.",
+ "option": 3,
+ "reponse": "f(a)-af'(a)",
+ "valeur_numerique": null,
+ "confiance": 0.98,
+ "_jetons_sortie": 700
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "1) Entre $B$ et $C$ se trouve le conducteur ohmique. En convention récepteur, la loi d'Ohm donne $$u_{BC}(t)=R\\,i(t),\\qquad R=40\\ \\Omega.$$\n2) $R$ est une constante positive. $u_{BC}$ est donc proportionnelle à $i$ : la courbe a la même forme et le même signe que $i(t)$. Seule l'échelle change : $u_{BC}$ varie entre $RI_0$ et $-RI_0$.\n3) Le courant part de $0$, croît linéairement jusqu'à $I_0$, décroît linéairement jusqu'à $-I_0$, puis remonte. C'est un signal triangulaire alternatif.\n4) La courbe c) a exactement cette allure : elle part de $0$, monte jusqu'à un maximum positif, descend jusqu'à un minimum négatif, puis remonte. C'est donc l'allure de $u_{BC}$.\n5) Pourquoi écarter les autres courbes :\n- La courbe d), un créneau, correspond à $u_{AB}=L\\,\\frac{di}{dt}$. C'est le piège classique : on confond la tension aux bornes de la bobine avec celle aux bornes de la résistance.\n- La courbe a) reste toujours positive, alors que $i$ change de signe.\n- La courbe b) présente des sauts de tension. Elle correspondrait à $u_{AC}=Ri+L\\frac{di}{dt}$, c'est-à-dire à une bobine en série avec la résistance.\n\nRéponse : C",
+ "option": 2,
+ "reponse": "u_{BC}=R\\,i(t)\\ \\text{: courbe c)}",
+ "valeur_numerique": null,
+ "confiance": 0.93,
+ "_jetons_sortie": 724
+}

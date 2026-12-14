@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Nombre initial de noyaux à partir d'une masse et d'une masse molaire",
+ "astuces": [
+  {
+   "nom": "Conversion masse-quantité de matière",
+   "description": "Diviser la masse d'un échantillon par sa masse molaire pour obtenir la quantité de matière en moles.",
+   "role": "routine",
+   "etape": "Étape 1 : calcul de n0 = m0/M"
+  },
+  {
+   "nom": "Passage à un nombre d'entités par Avogadro",
+   "description": "Multiplier la quantité de matière en moles par le nombre d'Avogadro pour obtenir le nombre d'entités (atomes ou noyaux).",
+   "role": "cle",
+   "etape": "Étape 2 : calcul de N0 = n0 × N_A"
+  },
+  {
+   "nom": "Vérification d'ordre de grandeur",
+   "description": "Comparer le résultat à une estimation grossière pour repérer une erreur de puissance de 10 ou une confusion avec une fraction du nombre initial.",
+   "role": "routine",
+   "etape": "Étape 3 : élimination des propositions incohérentes"
+  }
+ ],
+ "prerequis": [
+  "Masse molaire",
+  "Quantité de matière",
+  "Nombre d'Avogadro",
+  "Notation scientifique"
+ ],
+ "piege": "Confondre le nombre initial de noyaux N0 avec le nombre restant après une période (N0/2), ou oublier de multiplier par le nombre d'Avogadro et répondre en moles.",
+ "_jetons_sortie": 493
+}

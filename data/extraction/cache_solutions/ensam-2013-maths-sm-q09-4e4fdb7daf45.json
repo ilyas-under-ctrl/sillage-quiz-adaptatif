@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Cardinal de l'ensemble des parties.** Si un ensemble fini $A$ a $k$ éléments, alors $\\mathrm{card}(\\mathcal{P}(A)) = 2^k$. En effet, chaque élément est soit dans la partie, soit hors de la partie, ce qui donne 2 choix par élément.\n\n**Étape 2 — Premier niveau.** On a $\\mathrm{card}(\\{1,2\\}) = 2$, donc $\\mathrm{card}(\\mathcal{P}(\\{1,2\\})) = 2^2 = 4$. Concrètement :\n$$\\mathcal{P}(\\{1,2\\}) = \\{\\emptyset, \\{1\\}, \\{2\\}, \\{1,2\\}\\}.$$\n\n**Étape 3 — Second niveau.** On applique la même propriété à $\\mathcal{P}(\\{1,2\\})$, qui a 4 éléments :\n$$n = \\mathrm{card}(E) = 2^4 = 16.$$\n\n**Piège à éviter :** ne pas s'arrêter à $4$, qui est le cardinal de $\\mathcal{P}(\\{1,2\\})$ seulement. Ne pas non plus calculer $2^{2}\\times 2^{2}$ ou $2^{2\\cdot 2}$ par erreur de raisonnement. La bonne formule est $2^{2^2} = 16$.\n\n**Réponse :** $n = 16$.",
+ "option": null,
+ "reponse": "16",
+ "valeur_numerique": 16,
+ "confiance": 0.98,
+ "_jetons_sortie": 601
+}

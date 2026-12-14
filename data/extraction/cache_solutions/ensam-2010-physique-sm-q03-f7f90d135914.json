@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Champ de pesanteur à l'altitude $z$.** On néglige la rotation de la Terre : le poids se confond avec la force de gravitation. Un corps de masse $m$ situé à l'altitude $z$ est à la distance $d = R+z$ du centre de la Terre. On a donc\n$$mg = G\\frac{Mm}{(R+z)^2} \\quad\\Rightarrow\\quad g = \\frac{GM}{(R+z)^2}.$$\n\n**Étape 2 — Au niveau du sol.** Pour $z=0$, on obtient $g_0 = \\dfrac{GM}{R^2}$, d'où $GM = g_0R^2$.\n\n**Étape 3 — Élimination de $GM$.** En remplaçant $GM$ par $g_0R^2$ dans l'expression de $g$ :\n$$g = g_0\\,\\frac{R^2}{(R+z)^2}.$$\n\n**Vérification.** Pour $z=0$, on retrouve bien $g=g_0$. L'intensité $g$ décroît quand l'altitude augmente.\n\n**Piège à éviter :** écrire $\\dfrac{R}{R+z}$ sans le carré. La force varie en $1/d^2$, pas en $1/d$.",
+ "option": null,
+ "reponse": "g = g_0\\dfrac{R^2}{(R+z)^2}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 520
+}

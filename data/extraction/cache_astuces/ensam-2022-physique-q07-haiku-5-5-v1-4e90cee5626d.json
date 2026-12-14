@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Circuit RLC série libre, équation différentielle de la tension aux bornes du condensateur",
+ "astuces": [
+  {
+   "nom": "Relation courant-tension du condensateur",
+   "description": "Exprimer l'intensité traversant un condensateur comme la dérivée de sa charge, soit i = ±C du/dt selon l'orientation choisie.",
+   "role": "routine",
+   "etape": "Écriture de i en fonction de du/dt"
+  },
+  {
+   "nom": "Loi d'additivité des tensions",
+   "description": "Dans une maille, la somme algébrique des tensions est nulle ; on écrit la tension aux bornes d'un dipôle inductif-résistif en fonction de l'intensité, avec u_L = ri + L di/dt.",
+   "role": "routine",
+   "etape": "Écriture de la loi des mailles sur le circuit série"
+  },
+  {
+   "nom": "Substitution pour obtenir une équation en u",
+   "description": "Éliminer l'intensité entre la relation du condensateur et la loi des mailles, en dérivant si nécessaire pour faire apparaître une équation différentielle du second ordre en la seule grandeur recherchée.",
+   "role": "cle",
+   "etape": "Remplacement de i et di/dt par des dérivées de u"
+  },
+  {
+   "nom": "Court-circuit de branches par interrupteurs",
+   "description": "Un interrupteur fermé en parallèle d'un dipôle court-circuite ce dipôle, et une branche ouverte ne conduit pas le courant ; il faut identifier le circuit effectivement parcouru avant d'écrire les lois.",
+   "role": "cle",
+   "etape": "Identification du circuit équivalent selon les positions de K1 à K4"
+  },
+  {
+   "nom": "Identification à la forme canonique",
+   "description": "Comparer l'équation obtenue à la forme d²u/dt² + A du/dt + Bu = 0 pour lire A et B en fonction des paramètres du circuit.",
+   "role": "routine",
+   "etape": "Lecture de A = r/L et B = 1/(LC)"
+  }
+ ],
+ "prerequis": [
+  "Condensateur : i = C du/dt",
+  "Bobine réelle : u = ri + L di/dt",
+  "Loi des mailles",
+  "Équation différentielle du second ordre",
+  "Oscillateur RLC série libre"
+ ],
+ "piege": "Oublier que K2 et K3 court-circuitent R_r et G, ou ne pas voir que K4 ouvert isole la branche des deux condensateurs série, ce qui change le condensateur équivalent et l'expression de B.",
+ "_jetons_sortie": 853
+}

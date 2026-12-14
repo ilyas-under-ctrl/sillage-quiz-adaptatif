@@ -1,0 +1,22 @@
+{
+ "date": "2026-12-14T03:10:09+00:00",
+ "modele": "lr_e5",
+ "hyper": {
+  "C": 100.0,
+  "poids": null
+ },
+ "corrections_lues": 0,
+ "etiquettes_modifiees": 0,
+ "modifiees_dans_test": 0,
+ "test": 374,
+ "avant": {
+  "exactitude": 0.7245989304812834,
+  "macro_f1": 0.6438628471421837,
+  "top3": 0.9598930481283422
+ },
+ "apres": {
+  "exactitude": 0.7245989304812834,
+  "macro_f1": 0.6438628471421837,
+  "top3": 0.9598930481283422
+ }
+}

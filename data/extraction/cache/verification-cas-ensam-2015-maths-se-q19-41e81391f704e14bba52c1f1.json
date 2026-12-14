@@ -1,0 +1,3 @@
+{
+ "programme": "from sympy import *\nu = symbols('u', positive=True)\n# u_{n+1} = 2*sqrt(u_n)\nv_n = log(u/4)\nv_next = log(2*sqrt(u)/4)\nrapport = simplify(expand_log(v_next, force=True) - expand_log(v_n, force=True)/2)\nv1 = log(Rational(1, 4))\nif rapport == 0 and v1 != 0:\n    option = 1\nelse:\n    option = 3\nreponse = Rational(1, 2)\n"
+}

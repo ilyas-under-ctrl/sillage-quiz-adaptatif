@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Repère.** D'après la figure 1, l'axe $(O,z)$ est orienté vers le haut. Son origine $O$ est la position d'équilibre de la bille.\n\n**Étape 2 – Amplitude $z_m$.** On écarte la bille de $5\\ \\mathrm{cm}$ vers le bas et on la lâche sans vitesse initiale. En l'absence de frottements, l'oscillation est sinusoïdale et non amortie. L'écart initial, atteint à vitesse nulle, est donc l'élongation maximale :\n$$z_m = 5\\ \\mathrm{cm} = 5\\times10^{-2}\\ \\mathrm{m}$$\n\n**Étape 3 – Condition sur la position à $t=0$.** À $t=0$, la bille passe par sa position d'équilibre, donc $z(0)=z_m\\cos\\varphi = 0$. Il en résulte $\\varphi = \\pm\\dfrac{\\pi}{2}$.\n\n**Étape 4 – Condition sur la vitesse à $t=0$.** La vitesse s'écrit $\\dot z(t) = -z_m\\omega_0\\sin(\\omega_0 t+\\varphi)$. À $t=0$, la bille descend, donc $\\dot z(0) = -z_m\\omega_0\\sin\\varphi < 0$. Comme $z_m\\omega_0>0$, il faut $\\sin\\varphi>0$, d'où :\n$$\\varphi = +\\frac{\\pi}{2}$$\n\n**Étape 5 – Vérification de cohérence.** La vitesse au passage par l'équilibre vaut $V_m = z_m\\omega_0$. On en déduit $\\omega_0 = \\dfrac{0{,}25}{0{,}05} = 5\\ \\mathrm{rad\\cdot s^{-1}}$, valeur cohérente.\n\n**Résultat :** $z_m = 5\\ \\mathrm{cm}$ et $\\varphi = \\dfrac{\\pi}{2}\\ \\mathrm{rad}$, soit $z(t) = 0{,}05\\cos\\left(5t+\\dfrac{\\pi}{2}\\right)$ en mètres.\n\n**Piège classique :** prendre $\\varphi=-\\dfrac{\\pi}{2}$ en oubliant que l'axe $z$ est orienté vers le haut. Une descente correspond à une vitesse **négative**.",
+ "option": null,
+ "reponse": "z_m = 5\\ \\mathrm{cm},\\quad \\varphi = \\frac{\\pi}{2}\\ \\mathrm{rad}",
+ "valeur_numerique": null,
+ "confiance": 0.85,
+ "_jetons_sortie": 1200
+}

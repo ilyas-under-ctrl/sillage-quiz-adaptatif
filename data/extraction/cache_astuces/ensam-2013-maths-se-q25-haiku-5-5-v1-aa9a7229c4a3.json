@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Système linéaire 2×2 à deux inconnues (problème de la boîte et des bonbons)",
+ "astuces": [
+  {
+   "nom": "Mise en système linéaire",
+   "description": "Traduire chaque information numérique de l'énoncé par une équation linéaire, puis regrouper ces équations pour former un système à résoudre.",
+   "role": "routine",
+   "etape": "Étape 2 : écriture des deux équations P + c = 1000 et c − P = 900"
+  },
+  {
+   "nom": "Élimination par addition ou soustraction",
+   "description": "Additionner ou soustraire membre à membre deux équations pour faire disparaître une inconnue et obtenir une équation à une seule inconnue.",
+   "role": "cle",
+   "etape": "Étape 3 : soustraction de la deuxième équation à la première pour éliminer c"
+  },
+  {
+   "nom": "Vérification par substitution",
+   "description": "Reporter les valeurs trouvées dans toutes les équations de départ pour contrôler la cohérence du résultat.",
+   "role": "routine",
+   "etape": "Étape 4 : contrôle de 50 + 950 = 1000 et 950 − 50 = 900"
+  },
+  {
+   "nom": "Harmonisation des unités",
+   "description": "Convertir toutes les grandeurs dans une même unité avant de mettre en équation (ici le kilogramme en gramme).",
+   "role": "routine",
+   "etape": "Étape 2 : conversion de 1 kg en 1000 g"
+  }
+ ],
+ "prerequis": [
+  "Équations du premier degré",
+  "Systèmes linéaires 2×2",
+  "Méthode d'élimination",
+  "Conversion d'unités de masse"
+ ],
+ "piege": "Répondre 100 g en calculant 1000 − 900 : la boîte ne pèserait alors que 800 g de moins que les bonbons, et non 900 g.",
+ "_jetons_sortie": 611
+}

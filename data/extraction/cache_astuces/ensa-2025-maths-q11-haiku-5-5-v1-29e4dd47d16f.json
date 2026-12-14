@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Limite d'une somme de n+1 termes par encadrement (théorème des gendarmes)",
+ "astuces": [
+  {
+   "nom": "Encadrement par termes extrêmes",
+   "description": "Pour une somme dont les termes sont monotones en l'indice, encadrer chaque terme entre ses valeurs extrêmes, puis sommer les bornes.",
+   "role": "cle",
+   "etape": "Étape 1 : encadrer 1/√(n²+k) entre 1/(n+1) et 1/√(n²+1)"
+  },
+  {
+   "nom": "Monotonie d'une fonction de référence",
+   "description": "Utiliser le sens de variation d'une fonction usuelle (ici x ↦ 1/√x décroissante) pour transformer un encadrement de l'argument en encadrement de l'image.",
+   "role": "routine",
+   "etape": "Étape 1 : passage de n²+1 ≤ n²+k ≤ (n+1)² à l'inverse de la racine"
+  },
+  {
+   "nom": "Somme de termes constants",
+   "description": "Une somme de p termes tous encadrés par la même borne donne un encadrement par p fois cette borne.",
+   "role": "routine",
+   "etape": "Étape 2 : multiplication des bornes par le nombre de termes 2n+1"
+  },
+  {
+   "nom": "Théorème des gendarmes",
+   "description": "Si une suite est encadrée par deux suites ayant la même limite, elle admet cette limite.",
+   "role": "routine",
+   "etape": "Étape 4 : conclusion de la limite égale à 2"
+  }
+ ],
+ "prerequis": [
+  "Suites et limites",
+  "Théorème des gendarmes",
+  "Monotonie des fonctions usuelles",
+  "Sommes finies",
+  "Racine carrée"
+ ],
+ "piege": "Croire que S_n tend vers 0 parce que chaque terme tend vers 0, en oubliant que le nombre de termes (2n+1) croît au même rythme que le terme diminue.",
+ "_jetons_sortie": 650
+}

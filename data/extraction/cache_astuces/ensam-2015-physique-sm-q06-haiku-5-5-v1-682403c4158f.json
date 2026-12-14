@@ -1,0 +1,53 @@
+{
+ "type_exercice": "Système poulie-deux masses sur plan incliné avec frottement (mouvement rectiligne uniformément accéléré)",
+ "astuces": [
+  {
+   "nom": "Liaison inextensible et sans glissement",
+   "description": "Un fil inextensible passant sur une poulie sans glisser impose que les deux solides liés aient la même accélération en valeur absolue, et que la poulie tourne avec une accélération angulaire égale à l'accélération tangentielle divisée par le rayon.",
+   "role": "routine",
+   "etape": "Étape 1 : relation entre a, ω̇ et les accélérations des deux blocs"
+  },
+  {
+   "nom": "Frottement de Coulomb en mouvement",
+   "description": "Lorsqu'un solide glisse, la norme de la force de frottement vaut le coefficient de frottement multiplié par la norme de la réaction normale, et la réaction normale s'obtient par projection de la 2e loi de Newton perpendiculairement à la surface.",
+   "role": "cle",
+   "etape": "Étape 2 : calcul de |T| = μMg cos α"
+  },
+  {
+   "nom": "Projection de la 2e loi de Newton",
+   "description": "Appliquer la 2e loi de Newton à chaque solide séparément, en projetant sur un axe bien orienté (le long du plan ou verticalement), en isolant les tensions et les forces de contact.",
+   "role": "routine",
+   "etape": "Étapes 2 et 3 : équations pour M1 et M2"
+  },
+  {
+   "nom": "Théorème du moment cinétique sur la poulie",
+   "description": "Pour un solide en rotation autour d'un axe fixe, la dérivée du moment cinétique par rapport à cet axe est égale à la somme des moments des forces extérieures ; le couple des tensions de part et d'autre de la poulie donne J·ω̇ = (T2 − T1)R.",
+   "role": "cle",
+   "etape": "Étape 4 : relation T2 − T1 = Ma/2"
+  },
+  {
+   "nom": "Élimination des tensions par addition",
+   "description": "Additionner les équations de Newton des différents solides pour éliminer les tensions internes de la corde et obtenir directement l'accélération du système.",
+   "role": "routine",
+   "etape": "Étape 5 : calcul de a = (2g/5)(1 + sin α − μ cos α)"
+  },
+  {
+   "nom": "Intégration d'un mouvement uniformément accéléré",
+   "description": "Lorsque l'accélération est constante et que les conditions initiales de position et de vitesse sont nulles, la position s'obtient par x(t) = ½ a t².",
+   "role": "routine",
+   "etape": "Étape 6 : équation horaire x(t)"
+  }
+ ],
+ "prerequis": [
+  "2e loi de Newton",
+  "Frottement de Coulomb",
+  "Réaction normale sur plan incliné",
+  "Tension d'un fil inextensible",
+  "Théorème du moment cinétique",
+  "Moment d'inertie d'un disque",
+  "Mouvement rectiligne uniformément accéléré",
+  "Intégration d'une accélération constante"
+ ],
+ "piege": "Oublier que la tension de part et d'autre de la poulie diffère (T1 ≠ T2) à cause de l'inertie de la poulie, ou appliquer le frottement avec le mauvais signe en le prenant opposé au mouvement.",
+ "_jetons_sortie": 1111
+}

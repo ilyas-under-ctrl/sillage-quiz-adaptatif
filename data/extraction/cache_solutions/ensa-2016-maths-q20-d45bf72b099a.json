@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Somme $I+J$.** Par linéarité de l'intégrale :\n$$I+J=\\int_0^{\\frac\\pi2}\\frac{\\sin x+\\cos x}{\\cos x+\\sin x}\\,dx=\\int_0^{\\frac\\pi2}1\\,dx=\\frac\\pi2.$$\n\n**Étape 2 — Changement de variable dans $I$.** On pose $x=\\frac\\pi2-t$, donc $dx=-dt$. On utilise $\\sin\\left(\\frac\\pi2-t\\right)=\\cos t$ et $\\cos\\left(\\frac\\pi2-t\\right)=\\sin t$. Les bornes $0$ et $\\frac\\pi2$ s'échangent, ce qui compense le signe $-$ :\n$$I=\\int_{\\frac\\pi2}^{0}\\frac{\\cos t}{\\sin t+\\cos t}\\,(-dt)=\\int_0^{\\frac\\pi2}\\frac{\\cos t}{\\cos t+\\sin t}\\,dt=J.$$\n\n**Étape 3 — Conclusion.** De $I=J$ et $I+J=\\frac\\pi2$, on tire $2I=\\frac\\pi2$, donc $I=J=\\frac\\pi4$.\n\n**Pourquoi écarter les autres options :**\n- A : les intégrandes sont strictement positifs sur $\\left]0,\\frac\\pi2\\right[$, donc $I>0$ et $J>0$.\n- B et D : elles ne vérifient pas $I+J=\\frac\\pi2$.\n\nRéponse : **C**",
+ "option": 2,
+ "reponse": "I=J=\\frac{\\pi}{4}",
+ "valeur_numerique": 0.7853981634,
+ "confiance": 0.99,
+ "_jetons_sortie": 672
+}

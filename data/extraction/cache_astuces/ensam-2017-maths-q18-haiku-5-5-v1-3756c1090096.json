@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Dénombrement de codes : combinaisons (ordre imposé) et arrangements (ordre compté)",
+ "astuces": [
+  {
+   "nom": "Combinaison quand l'ordre est imposé",
+   "description": "Lorsque les éléments d'un choix doivent être rangés dans un ordre unique imposé, chaque sous-ensemble ne donne qu'une seule écriture : on compte alors des combinaisons.",
+   "role": "cle",
+   "etape": "Étape 1 : passage des 3 chiffres distincts rangés en ordre croissant à C_9^3"
+  },
+  {
+   "nom": "Arrangement quand l'ordre compte",
+   "description": "Lorsque l'ordre des éléments choisis distingue deux configurations, on compte des arrangements, de formule A_n^p = n!/(n-p)!.",
+   "role": "cle",
+   "etape": "Étape 2 : les deux lettres distinctes ordonnées donnent A_4^2"
+  },
+  {
+   "nom": "Principe multiplicatif",
+   "description": "Lorsque plusieurs choix successifs sont indépendants, le nombre total de configurations est le produit des nombres de choix de chaque étape.",
+   "role": "routine",
+   "etape": "Étape 3 : produit 84 × 12 pour obtenir le nombre total de codes"
+  },
+  {
+   "nom": "Calcul de combinaison et d'arrangement",
+   "description": "Calculer C_n^p = n(n-1)...(n-p+1)/p! et A_n^p = n(n-1)...(n-p+1) pour des petites valeurs.",
+   "role": "routine",
+   "etape": "Étape 1 et 2 : calcul numérique de C_9^3 = 84 et A_4^2 = 12"
+  }
+ ],
+ "prerequis": [
+  "Combinaisons",
+  "Arrangements",
+  "Principe multiplicatif",
+  "Factorielle"
+ ],
+ "piege": "Compter les chiffres avec des arrangements (A_9^3 = 504) alors que l'ordre croissant est imposé, ou compter les lettres avec des combinaisons (C_4^2 = 6) alors que l'ordre des lettres compte.",
+ "_jetons_sortie": 711
+}

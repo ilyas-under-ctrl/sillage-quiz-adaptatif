@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Équations horaires.** Seul le poids agit sur le ballon. La deuxième loi de Newton donne $\\vec a=\\vec g=-g_0\\vec j$. Avec $A(0\\,;h_A)$ comme position initiale :\n$$x(t)=v_0\\cos\\alpha\\, t,\\qquad y(t)=-\\tfrac12 g_0t^2+v_0\\sin\\alpha\\, t+h_A$$\n\n**Étape 2 — Équation de la trajectoire.** On élimine $t$ en posant $t=\\dfrac{x}{v_0\\cos\\alpha}$ :\n$$y=-\\frac{g_0}{2v_0^2\\cos^2\\alpha}x^2+x\\tan\\alpha+h_A$$\nPour $\\alpha=45^\\circ$, on a $\\cos^2\\alpha=\\tfrac12$ et $\\tan\\alpha=1$, d'où :\n$$y=-\\frac{g_0}{v_0^2}x^2+x+h_A$$\n\n**Étape 3 — Condition de passage par C.** Le centre d'inertie doit passer par $C(d\\,;h_C)$ :\n$$h_C=-\\frac{g_0d^2}{v_0^2}+d+h_A\\;\\Rightarrow\\; v_0^2=\\frac{g_0d^2}{d+h_A-h_C}$$\n\n**Étape 4 — Application numérique.**\n$$v_0^2=\\frac{10\\times 36}{6+2{,}05-3{,}05}=\\frac{360}{5}=72\\ \\mathrm{m^2\\cdot s^{-2}}$$\n$$v_0=\\sqrt{72}=6\\sqrt2\\approx 8{,}49\\ \\mathrm{m\\cdot s^{-1}}$$\n\n**Étape 5 — Piège à éviter.** La trajectoire part de $A$ à la hauteur $h_A$, et non de l'origine $O$. Oublier le terme $h_A$ fausse le résultat.\n\nRéponse : **B**",
+ "option": 1,
+ "reponse": "v_0=6\\sqrt{2}\\ \\mathrm{m\\cdot s^{-1}}",
+ "valeur_numerique": 8.485,
+ "confiance": 0.95,
+ "_jetons_sortie": 970
+}

@@ -1,0 +1,58 @@
+{
+ "type_exercice": "Aire entre deux courbes (intégrale définie, fonctions paires)",
+ "astuces": [
+  {
+   "nom": "Points d'intersection par substitution",
+   "description": "Pour trouver les abscisses où deux courbes se coupent, égaler leurs expressions, chasser les dénominateurs, puis poser une variable auxiliaire pour ramener l'équation à une équation du second degré.",
+   "role": "routine",
+   "etape": "Étape 1 : résolution de x^4+x^2-2=0 avec X=x^2"
+  },
+  {
+   "nom": "Rejet des racines incompatibles",
+   "description": "Éliminer les solutions d'une équation en X=x^2 qui sont négatives, car un carré ne peut pas être négatif.",
+   "role": "cle",
+   "etape": "Étape 1 : rejet de X=-2 car X=x^2 ≥ 0"
+  },
+  {
+   "nom": "Position relative par test ponctuel",
+   "description": "Pour savoir quelle courbe est au-dessus de l'autre sur un intervalle, évaluer les deux fonctions en un point intérieur simple et comparer.",
+   "role": "routine",
+   "etape": "Étape 2 : comparaison en x=0"
+  },
+  {
+   "nom": "Aire par intégrale de la différence",
+   "description": "L'aire comprise entre deux courbes où f est au-dessus de g sur [a,b] s'obtient par l'intégrale de f moins g sur [a,b].",
+   "role": "cle",
+   "etape": "Étape 3 : écriture de l'intégrale de (cloche - parabole)"
+  },
+  {
+   "nom": "Exploitation de la parité",
+   "description": "Lorsque l'intégrande est une fonction paire et que l'intervalle est symétrique par rapport à 0, ramener l'intégrale au double de l'intégrale sur [0,b].",
+   "role": "routine",
+   "etape": "Étape 3 : passage de [-1,1] à 2 fois [0,1]"
+  },
+  {
+   "nom": "Primitives usuelles",
+   "description": "Reconnaître les primitives de référence, notamment celle de 1/(1+x^2) qui est arctan, et intégrer les monômes.",
+   "role": "routine",
+   "etape": "Étape 4 : primitives arctan x et x^3/6"
+  },
+  {
+   "nom": "Valeurs remarquables de fonctions usuelles",
+   "description": "Connaître les valeurs de la fonction arctan aux points remarquables comme 1 ou 0 pour conclure le calcul.",
+   "role": "routine",
+   "etape": "Étape 4 : arctan 1 = π/4"
+  }
+ ],
+ "prerequis": [
+  "Équations du second degré",
+  "Changement de variable algébrique",
+  "Position relative de courbes",
+  "Intégrale définie",
+  "Aire entre deux courbes",
+  "Parité de fonctions et intégrales",
+  "Primitives usuelles (arctan, polynômes)"
+ ],
+ "piege": "Oublier de soustraire l'aire sous la parabole, ou inverser l'ordre de soustraction (prendre parabole moins cloche) alors que c'est la cloche qui est au-dessus.",
+ "_jetons_sortie": 1030
+}

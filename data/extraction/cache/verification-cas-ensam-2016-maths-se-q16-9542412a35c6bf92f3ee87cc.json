@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nn = Symbol('n', positive=True)\n# la partie entiere vaut 0 pour n grand\nvals = []\nfor k in [10, 100, 1000, 10**6]:\n    v = floor(log(Integer(k))/(Integer(k)-log(Integer(k))))\n    vals.append(v/Integer(k))\nreponse = Integer(0) if all(v == 0 for v in vals[1:]) else None\n",
+ "remarque": "ln n/(n-ln n) tend vers 0 par valeurs positives inférieures à 1, donc E vaut 0 et la limite est 0."
+}

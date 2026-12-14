@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 (itération).** On remplace $x$ par $\\frac{x}{3}$ dans la relation $f(3x)=f(x)$, ce qui donne $f(x)=f\\left(\\frac{x}{3}\\right)$ pour tout $x\\in\\mathbb{R}$. Par récurrence immédiate :\n$$\\forall n\\in\\mathbb{N},\\quad f(x)=f\\left(\\frac{x}{3^n}\\right).$$\n\n**Étape 2 (passage à la limite).** Fixons $x\\in\\mathbb{R}$. La suite $u_n=\\frac{x}{3^n}$ tend vers $0$, car $\\left|\\frac{1}{3}\\right|<1$. Comme $f$ est continue en $0$, la caractérisation séquentielle de la continuité donne $f(u_n)\\to f(0)$.\n\n**Étape 3 (conclusion).** La suite $\\big(f(u_n)\\big)_n$ est constante, égale à $f(x)$. Sa limite est donc $f(x)$. Par unicité de la limite, $f(x)=f(0)$ pour tout réel $x$ : $f$ est constante.\n\n**Étape 4 (réciproque).** Toute fonction constante $f(x)=c$, avec $c\\in\\mathbb{R}$, est continue en $0$ et vérifie $f(3x)=c=f(x)$.\n\n**Résultat :** les solutions sont exactement les fonctions constantes $x\\mapsto c$, avec $c\\in\\mathbb{R}$.",
+ "option": null,
+ "reponse": "f(x)=c \\text{ pour tout } x\\in\\mathbb{R},\\ c\\in\\mathbb{R} \\text{ (fonctions constantes)}",
+ "valeur_numerique": null,
+ "confiance": 0.98,
+ "_jetons_sortie": 688
+}

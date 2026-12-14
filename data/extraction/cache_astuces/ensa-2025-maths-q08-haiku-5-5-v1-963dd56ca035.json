@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Limite de suite avec logarithmes, forme indéterminée ∞/∞",
+ "astuces": [
+  {
+   "nom": "Factorisation par le terme dominant",
+   "description": "Pour simplifier un logarithme d'une somme, factoriser par le terme dominant puis utiliser la propriété du logarithme d'un produit pour séparer un terme principal d'un terme négligeable.",
+   "role": "cle",
+   "etape": "Étapes 1 et 2 : écriture de ln(1+√n) et ln(1+n³) comme somme d'un terme en ln n et d'un terme tendant vers 0"
+  },
+  {
+   "nom": "Division par le terme de référence",
+   "description": "Diviser numérateur et dénominateur par le terme de croissance principal (ici ln n) pour faire apparaître une forme où les termes négligeables tendent vers 0.",
+   "role": "routine",
+   "etape": "Étape 3 : division du numérateur et du dénominateur par ln n"
+  },
+  {
+   "nom": "Croissance comparée du logarithme",
+   "description": "Le quotient d'une quantité bornée ou tendant vers 0 par une quantité tendant vers l'infini tend vers 0, ce qui permet de négliger les termes d'ordre inférieur.",
+   "role": "cle",
+   "etape": "Étape 4 : passage à la limite, ln(1+1/√n)/ln n et ln(1+1/n³)/ln n tendent vers 0"
+  },
+  {
+   "nom": "Limite par quotient de coefficients dominants",
+   "description": "Lorsque le numérateur et le dénominateur ont pour limites des constantes non nulles après simplification, la limite du quotient est le quotient des limites.",
+   "role": "routine",
+   "etape": "Étape 4 : calcul de (1/2)/3 = 1/6"
+  }
+ ],
+ "prerequis": [
+  "Propriétés du logarithme (produit, puissance)",
+  "Limites usuelles du logarithme (ln x → +∞ en +∞)",
+  "Équivalents et négligeabilité",
+  "Limite d'un quotient",
+  "Forme indéterminée ∞/∞"
+ ],
+ "piege": "Confondre les exposants : ln(√n) = ½ ln n et ln(n³) = 3 ln n, et ne pas oublier le ½ qui donne le résultat 1/6.",
+ "_jetons_sortie": 770
+}

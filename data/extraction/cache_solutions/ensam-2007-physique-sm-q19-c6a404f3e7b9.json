@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Relation entre valeur maximale et valeur efficace.** Pour une tension sinusoïdale, l'amplitude $U_m$ et la valeur efficace $U$ sont liées par :\n$$U_m = U\\sqrt{2}$$\n\n**Étape 2 — Application numérique.** La valeur efficace délivrée par le générateur est $U = 10\\ \\mathrm V$, donc :\n$$U_m = 10 \\times \\sqrt{2} \\approx 14{,}14\\ \\mathrm V$$\n\n**Étape 3 — Écarter les autres options.**\n- B ($7{,}07\\ \\mathrm V$) : c'est l'erreur classique qui consiste à diviser par $\\sqrt{2}$ au lieu de multiplier.\n- C ($10\\ \\mathrm V$) : c'est la valeur efficace, pas la valeur maximale.\n- D ($5\\ \\mathrm V$) : aucune justification physique.\n\n**Réponse : A.**",
+ "option": 0,
+ "reponse": "U_m = 10\\sqrt{2} \\approx 14{,}14\\ \\mathrm{V}",
+ "valeur_numerique": 14.14,
+ "confiance": 0.97,
+ "_jetons_sortie": 446
+}

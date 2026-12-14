@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Conclut $nu_n\\to0$ car $u_n\\to0$ (forme indéterminée ignorée)",
+   "categorie": "raisonnement",
+   "retour": "Tu as vu que $u_n\\to0$ et conclu que le produit $nu_n$ tend vers $0$, mais c'est une forme indéterminée $\\infty\\times0$. Calcule explicitement $u_n$ via $v_n$ puis étudie $\\frac{n}{2n+1}$.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Oublie la raison 2 : prend $v_n=n+1$, donc $u_n\\sim 1/n$",
+   "categorie": "calcul",
+   "retour": "Vérifie la raison de la suite $(v_n)$ : $v_{n+1}=\\frac{1+2u_n}{u_n}$ ajoute $2$ et non $1$ à chaque étape. Ton expression de $u_n$ est à refaire avant de calculer la limite.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Raison 4 au lieu de 2 pour $(v_n)$, d'où $u_n\\sim 1/(4n)$",
+   "categorie": "calcul",
+   "retour": "En calculant $v_{n+1}=\\frac{1}{u_n}+\\frac{2u_n}{u_n}$, tu dois obtenir une constante ajoutée égale à $2$, pas $4$. Reprends la simplification et la forme de $v_n$, puis la limite de $\\frac{n}{2n+1}$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 551
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Signe de la fonction.** Sur $[0,\\frac{\\pi}{4}]$, on a $\\tan x \\ge 0$. La courbe est donc au-dessus de l'axe des abscisses, et l'aire s'écrit :\n$$A=\\int_0^{\\pi/4}\\tan x\\,dx \\times (1\\,\\mathrm{cm})^2.$$\n\n**Étape 2 — Primitive.** On écrit $\\tan x=\\dfrac{\\sin x}{\\cos x}=-\\dfrac{u'(x)}{u(x)}$ avec $u(x)=\\cos x>0$ sur l'intervalle. Une primitive est donc $-\\ln(\\cos x)$.\n\n**Étape 3 — Calcul de l'intégrale.**\n$$\\int_0^{\\pi/4}\\tan x\\,dx=\\Big[-\\ln(\\cos x)\\Big]_0^{\\pi/4}=-\\ln\\frac{\\sqrt2}{2}+\\ln 1=\\ln\\sqrt2=\\frac{\\ln 2}{2}.$$\n\n**Étape 4 — Unité d'aire.** L'unité d'aire vaut $1\\,\\mathrm{cm}\\times 1\\,\\mathrm{cm}=1\\,\\mathrm{cm}^2$, d'où :\n$$A=\\frac{\\ln 2}{2}\\,\\mathrm{cm}^2\\approx 0{,}347\\,\\mathrm{cm}^2.$$",
+ "option": null,
+ "reponse": "A=\\frac{\\ln 2}{2}\\ \\mathrm{cm}^2",
+ "valeur_numerique": 0.3466,
+ "confiance": 0.98,
+ "_jetons_sortie": 696
+}

@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Confond oxydation et réduction à l'électrode de cuivre",
+   "categorie": "notion",
+   "retour": "Le courant sort de la demi-pile à l'or : l'or est le pôle $(+)$ et le cuivre le pôle $(-)$. Au pôle $(-)$, le métal cède des électrons : demande-toi si cela correspond à une oxydation ou à une réduction.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Sens de migration des cations pris à l'envers",
+   "categorie": "signe",
+   "retour": "À l'intérieur de la pile, les cations migrent dans le sens du courant, c'est-à-dire vers la cathode. Repère d'abord quelle électrode est la cathode, puis dans quel sens les cations vont réellement.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Cathode identifiée au cuivre au lieu de l'or",
+   "categorie": "notion",
+   "retour": "La cathode est l'électrode où a lieu la réduction, c'est-à-dire celle qui capte des électrons. Utilise le sens du courant pour trouver le pôle $(+)$, puis demande-toi quel métal y réagit.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 421
+}

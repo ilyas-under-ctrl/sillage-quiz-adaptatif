@@ -1,0 +1,724 @@
+{
+ "rapprochements": [
+  {
+   "id": "ensam-2023-maths-q01",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "une unique solution",
+   "reponse_numerique": 1,
+   "reponse_corrige": null,
+   "explication": "Soit $f(x)=\\ln(x)e^x-\\cos x-1$ sur $[1,\\pi]$. On a $f'(x)=\\frac{e^x}{x}+\\ln(x)e^x+\\sin x>0$, donc $f$ est strictement croissante. De plus $f(1)=-\\cos 1-1<0$ et $f(\\pi)=\\ln(\\pi)e^{\\pi}>0$. Par le TVI et la stricte monotonie, l'équation admet une unique solution.",
+   "notes": "Corrigé : option C (solution unique)."
+  },
+  {
+   "id": "ensam-2023-maths-q02",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$S_n=\\frac12+\\frac{1}{2\\cdot 3^n}$, et $\\lim S_n=\\frac12$",
+   "reponse_numerique": 0.5,
+   "reponse_corrige": null,
+   "explication": "$S_n=1-\\frac13\\sum_{k=0}^{n-1}\\frac{1}{3^k}=1-\\frac13\\cdot\\frac{1-3^{-n}}{1-\\frac13}=1-\\frac12\\left(1-\\frac{1}{3^n}\\right)=\\frac12+\\frac{1}{2\\cdot3^n}$. Comme $\\frac{1}{3^n}\\to0$, on obtient $\\lim S_n=\\frac12$.",
+   "notes": "Corrigé : option C."
+  },
+  {
+   "id": "ensam-2023-maths-q03",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$\\lim u_n=2$",
+   "reponse_numerique": 2,
+   "reponse_corrige": null,
+   "explication": "Les points fixes positifs de $f(x)=\\sqrt[3]{x^2+2x}$ vérifient $x^3-x^2-2x=0$, c'est-à-dire $x(x-2)(x+1)=0$, d'où $x=0$ ou $x=2$. Par récurrence, $0\\le u_n\\le2$. La suite est croissante et majorée, donc elle converge. Sa limite est un point fixe supérieur ou égal à $u_0=\\frac12$, donc elle vaut $2$.",
+   "notes": "Corrigé : option B (le corrigé écrit S_n au lieu de u_n dans les propositions)."
+  },
+  {
+   "id": "ensam-2023-maths-q04",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$\\ell=\\frac{2}{n}$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "On écrit $\\frac{kf(x/k)}{x}=\\frac{f(x/k)-f(0)}{x/k}\\to f'(0)$ pour chaque $k$. Le dénominateur divisé par $x$ tend donc vers $nf'(0)=\\frac n2$. La limite cherchée est l'inverse : $\\ell=\\frac2n$.",
+   "notes": "Corrigé : option A."
+  },
+  {
+   "id": "ensam-2023-maths-q05",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé publié (énoncé seul)."
+  },
+  {
+   "id": "ensam-2023-maths-q06",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé publié."
+  },
+  {
+   "id": "ensam-2023-maths-q07",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé publié."
+  },
+  {
+   "id": "ensam-2023-maths-q08",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé publié."
+  },
+  {
+   "id": "ensam-2023-maths-q09",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue ; le document indique « QCM 09 : contient une erreur »."
+  },
+  {
+   "id": "ensam-2023-maths-q10",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé publié."
+  },
+  {
+   "id": "ensam-2023-maths-q11",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé publié."
+  },
+  {
+   "id": "ensam-2023-maths-q12",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé publié (le document écrit 1+cos x+2cos(2x), à vérifier contre le sujet)."
+  },
+  {
+   "id": "ensam-2023-maths-q13",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé publié."
+  },
+  {
+   "id": "ensam-2023-maths-q15",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé publié."
+  },
+  {
+   "id": "ensam-2023-maths-q16",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé publié."
+  },
+  {
+   "id": "ensam-2023-maths-q17",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé publié."
+  },
+  {
+   "id": "ensam-2023-maths-q18",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé publié."
+  },
+  {
+   "id": "ensam-2023-maths-q19",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé publié."
+  },
+  {
+   "id": "ensam-2023-maths-q20",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue ; le document écrit l'exposant $\\frac{1}{\\ln x}$ (et non $\\frac{2}{\\ln x}$), à vérifier contre le sujet."
+  },
+  {
+   "id": "ensam-2023-maths-q21",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé publié."
+  },
+  {
+   "id": "ensam-2023-maths-q22",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé publié."
+  },
+  {
+   "id": "ensam-2023-maths-q23",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé publié."
+  },
+  {
+   "id": "ensam-2023-maths-q24",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé publié."
+  },
+  {
+   "id": "ensam-2023-maths-q25",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé publié."
+  },
+  {
+   "id": "ensam-2023-physique-q01",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement."
+  },
+  {
+   "id": "ensam-2023-physique-q02",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement."
+  },
+  {
+   "id": "ensam-2023-physique-q03",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement."
+  },
+  {
+   "id": "ensam-2023-physique-q04",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement."
+  },
+  {
+   "id": "ensam-2023-physique-q05",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement."
+  },
+  {
+   "id": "ensam-2023-physique-q06",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement."
+  },
+  {
+   "id": "ensam-2023-physique-q07",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement."
+  },
+  {
+   "id": "ensam-2023-physique-q08",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement."
+  },
+  {
+   "id": "ensam-2023-physique-q09",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement."
+  },
+  {
+   "id": "ensam-2023-physique-q10",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement."
+  },
+  {
+   "id": "ensam-2023-physique-q11",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement."
+  },
+  {
+   "id": "ensam-2023-physique-q12",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement."
+  },
+  {
+   "id": "ensam-2023-physique-q13",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement."
+  },
+  {
+   "id": "ensam-2023-physique-q14",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement."
+  },
+  {
+   "id": "ensam-2023-physique-q15",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement."
+  },
+  {
+   "id": "ensam-2023-physique-q16",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement."
+  },
+  {
+   "id": "ensam-2023-physique-q17",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement."
+  },
+  {
+   "id": "ensam-2023-physique-q18",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement."
+  },
+  {
+   "id": "ensam-2023-physique-q19",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement."
+  },
+  {
+   "id": "ensam-2023-physique-q20",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement."
+  },
+  {
+   "id": "ensam-2023-physique-q21",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement."
+  },
+  {
+   "id": "ensam-2023-physique-q22",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement."
+  },
+  {
+   "id": "ensam-2023-physique-q23",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement."
+  },
+  {
+   "id": "ensam-2023-physique-q24",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement."
+  },
+  {
+   "id": "ensam-2023-physique-q25",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement."
+  },
+  {
+   "id": "ensam-2023-physique-q26",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement."
+  },
+  {
+   "id": "ensam-2023-physique-q27",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement."
+  },
+  {
+   "id": "ensam-2023-physique-q28",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement."
+  },
+  {
+   "id": "ensam-2023-physique-q29",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement."
+  },
+  {
+   "id": "ensam-2023-physique-q30",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement."
+  },
+  {
+   "id": "ensam-2023-physique-q31",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement."
+  },
+  {
+   "id": "ensam-2023-physique-q32",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement."
+  },
+  {
+   "id": "ensam-2023-physique-q33",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement."
+  },
+  {
+   "id": "ensam-2023-physique-q34",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement."
+  },
+  {
+   "id": "ensam-2023-physique-q35",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement."
+  },
+  {
+   "id": "ensam-2023-physique-q36",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement."
+  },
+  {
+   "id": "ensam-2023-physique-q37",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement."
+  },
+  {
+   "id": "ensam-2023-physique-q38",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement."
+  },
+  {
+   "id": "ensam-2023-physique-q39",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement."
+  },
+  {
+   "id": "ensam-2023-physique-q40",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement."
+  },
+  {
+   "id": "ensam-2023-physique-q41",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement."
+  },
+  {
+   "id": "ensam-2023-physique-q42",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement."
+  },
+  {
+   "id": "ensam-2023-physique-q43",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement."
+  },
+  {
+   "id": "ensam-2023-physique-q44",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement."
+  },
+  {
+   "id": "ensam-2023-physique-q45",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement."
+  },
+  {
+   "id": "ensam-2023-physique-q46",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement."
+  },
+  {
+   "id": "ensam-2023-physique-q47",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement."
+  },
+  {
+   "id": "ensam-2023-physique-q48",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement."
+  }
+ ]
+}

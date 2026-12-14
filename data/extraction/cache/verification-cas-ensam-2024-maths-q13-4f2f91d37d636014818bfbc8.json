@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx=Symbol('x')\nreponse=limit((( 20*x**2-4)**Rational(1,4)-2)/(2*x**2+x-3),x,1)\nopts=[Rational(1,2),0,1,Rational(1,4),Rational(1,8)]\noption=5\nfor i in range(5):\n    if simplify(reponse-opts[i])==0:\n        option=i",
+ "remarque": "Forme 0/0, dérivées : (5/4)/5 = 1/4, soit l'option 3."
+}

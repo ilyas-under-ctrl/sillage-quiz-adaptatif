@@ -1,0 +1,50 @@
+{
+ "type_exercice": "Équation diophantienne de la forme x²−y²=N (différence de deux carrés)",
+ "astuces": [
+  {
+   "nom": "Factorisation par identité remarquable",
+   "description": "Écrire une différence de deux carrés sous forme de produit (a−b)(a+b) pour transformer l'équation en un produit égal à un entier.",
+   "role": "cle",
+   "etape": "Étape 1 : passage de x²−y²−21=0 à (x−y)(x+y)=21"
+  },
+  {
+   "nom": "Étude des signes et ordre des facteurs",
+   "description": "Utiliser la positivité des entiers naturels et le signe du produit pour déterminer le signe de chaque facteur et imposer une inégalité entre eux.",
+   "role": "routine",
+   "etape": "Étape 2 : déduire x+y>0, x−y>0 et x−y≤x+y"
+  },
+  {
+   "nom": "Recensement des couples de diviseurs",
+   "description": "Lister les décompositions d'un entier en produit de deux diviseurs positifs rangés dans un ordre donné.",
+   "role": "cle",
+   "etape": "Étape 3 : couples (1,21) et (3,7) pour le produit 21"
+  },
+  {
+   "nom": "Condition de parité pour l'entiereté",
+   "description": "Vérifier que la somme et la différence des deux facteurs ont la même parité afin que la demi-somme et la demi-différence soient entières.",
+   "role": "routine",
+   "etape": "Étape 3 : parité commune de 1 et 21, puis de 3 et 7"
+  },
+  {
+   "nom": "Résolution d'un système somme-différence",
+   "description": "Retrouver x et y à partir de x−y et x+y en résolvant le système linéaire par addition et soustraction.",
+   "role": "routine",
+   "etape": "Étape 4 : calcul de x et y pour chacun des deux systèmes"
+  },
+  {
+   "nom": "Vérification par substitution",
+   "description": "Remplacer les couples trouvés dans l'équation initiale pour confirmer qu'ils sont bien solutions.",
+   "role": "routine",
+   "etape": "Étape 5 : vérification 121−100=21 et 25−4=21"
+  }
+ ],
+ "prerequis": [
+  "Identités remarquables",
+  "Diviseurs et décomposition d'un entier en produit",
+  "Ensembles N et N²",
+  "Parité des entiers",
+  "Systèmes linéaires à deux inconnues"
+ ],
+ "piege": "Oublier de considérer les deux décompositions 1×21 et 3×7 (ou ne pas tenir compte de l'ordre x−y≤x+y) et ainsi ne trouver qu'une seule solution, ou négliger la condition de parité.",
+ "_jetons_sortie": 887
+}

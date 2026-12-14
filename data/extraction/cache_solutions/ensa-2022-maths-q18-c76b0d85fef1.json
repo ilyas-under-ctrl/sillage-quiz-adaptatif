@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Centre de la sphère.** On complète les carrés :\n$$x^2-6x=(x-3)^2-9,\\qquad z^2+10z=(z+5)^2-25.$$\nL'équation devient $(x-3)^2+y^2+(z+5)^2=36$. Le centre est donc $\\Omega(3\\,;0\\,;-5)$ et le rayon vaut $R=6$.\n\n**Étape 2 — Direction de la droite.** Une droite perpendiculaire au plan $P$ a pour vecteur directeur un vecteur normal de $P$. On lit ce vecteur sur l'équation $2x-y-2z+2=0$ : $\\vec n(2\\,;-1\\,;-2)$.\n\n**Étape 3 — Représentation paramétrique.** La droite passe par $\\Omega$ et est dirigée par $\\vec n$ :\n$$\\begin{cases}x=3+2t\\\\y=-t\\\\z=-5-2t\\end{cases},\\ t\\in\\mathbb{R}.$$\nC'est exactement la proposition A.\n\n**Étape 4 — Élimination des autres options.**\n- B : le vecteur directeur $(-2\\,;1\\,;-2)$ n'est pas colinéaire à $\\vec n$.\n- C : en $t=0$, on obtient le point $(3\\,;0\\,;5)$, qui n'est pas le centre (erreur de signe sur $z$).\n- D : en $t=0$, on obtient le point $(-3\\,;0\\,;-5)$, qui n'est pas le centre (erreur de signe sur $x$).\n\nRéponse : **A**",
+ "option": 0,
+ "reponse": "\\begin{cases}x=3+2t\\\\y=-t\\\\z=-5-2t\\end{cases},\\ t\\in\\mathbb{R}",
+ "valeur_numerique": null,
+ "confiance": 0.98,
+ "_jetons_sortie": 794
+}

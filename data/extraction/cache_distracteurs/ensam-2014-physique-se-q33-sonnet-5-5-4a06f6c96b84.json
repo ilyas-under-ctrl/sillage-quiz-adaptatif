@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "cos au lieu de sin, et l₀ oublié (l pris pour l'allongement)",
+   "categorie": "formule",
+   "retour": "Tu as projeté le poids sur la normale au plan : $\\cos\\theta$ est compensé par la réaction $\\vec R$. Projette sur l'axe de la pente, puis n'oublie pas que $T=k(l-l_0)$ donne l'allongement, pas la longueur $l$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "k multiplié au lieu de divisé, cos au lieu de sin",
+   "categorie": "calcul",
+   "retour": "En isolant $l$ dans $k(l-l_0)=\\dots$, il faut diviser par $k$ et non multiplier. Vérifie aussi l'homogénéité : $mgk$ n'est pas une longueur, et la composante utile du poids n'est pas en $\\cos\\theta$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "expression non homogène, termes mélangés sans logique",
+   "categorie": "calcul",
+   "retour": "Cette expression n'est pas homogène à une longueur, aucune erreur classique n'y mène. Refais le calcul pas à pas : équilibre sur l'axe de la pente, $T=k(l-l_0)$, puis isole $l$.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 468
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Terme général.** On note $S_n=\\sum_{k=1}^{n}\\frac{kn}{n^3+k}$. Pour $1\\le k\\le n$, on a $n^3+1\\le n^3+k\\le n^3+n$. Comme $kn>0$, on en déduit l'encadrement :\n$$\\frac{kn}{n^3+n}\\le \\frac{kn}{n^3+k}\\le \\frac{kn}{n^3+1}.$$\n\n**Étape 2 — Sommation.** On somme pour $k$ de $1$ à $n$ et on utilise $\\sum_{k=1}^n k=\\frac{n(n+1)}{2}$ :\n$$\\frac{n^2(n+1)}{2(n^3+n)}\\le S_n\\le \\frac{n^2(n+1)}{2(n^3+1)}.$$\n\n**Étape 3 — Limites des bornes.** Ce sont des fractions rationnelles en $n$. On les compare par leurs termes de plus haut degré :\n$$\\frac{n^3+n^2}{2n^3+2n}\\to\\frac12 \\quad\\text{et}\\quad \\frac{n^3+n^2}{2n^3+2}\\to\\frac12.$$\n\n**Étape 4 — Conclusion.** D'après le théorème des gendarmes :\n$$Q_1=\\frac12.$$",
+ "option": null,
+ "reponse": "\\frac{1}{2}",
+ "valeur_numerique": 0.5,
+ "confiance": 0.98,
+ "_jetons_sortie": 697
+}

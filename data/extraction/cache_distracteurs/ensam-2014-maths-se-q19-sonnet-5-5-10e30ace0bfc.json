@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Jetons de même lettre traités comme uniques : 1 cas favorable",
+   "categorie": "raisonnement",
+   "retour": "Les 5 jetons A (et les 2 jetons R) sont des objets distincts dans la boîte. Compte de combien de façons on peut choisir 2 A parmi 5 et 1 R parmi 2, puis refais le quotient.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Tirage avec remise supposé : dénominateur $14^5$ au lieu de $\\binom{14}{5}$",
+   "categorie": "hypothese",
+   "retour": "L'énoncé précise que le tirage se fait sans remise, donc on ne peut pas utiliser $14^5$ comme nombre de cas. Compte plutôt les parties de 5 jetons parmi 14, puisque l'ordre est quelconque.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Aucune erreur typique : option de remplissage",
+   "categorie": "autre",
+   "retour": "Refais le calcul pas à pas : compte les jetons de chaque lettre, détermine le nombre de tirages possibles, puis les tirages favorables, et simplifie la fraction obtenue.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 428
+}

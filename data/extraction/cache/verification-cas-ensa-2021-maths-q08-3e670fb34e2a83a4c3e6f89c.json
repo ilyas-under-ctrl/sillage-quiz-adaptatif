@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx=Symbol('x')\nreponse=limit((sqrt(3)*sin(x)-cos(x))/(x-pi/6),x,pi/6)\nreponse=simplify(reponse)\noption=[0,1,2,oo].index(reponse)",
+ "remarque": "La limite est f'(π/6) avec f(x)=√3 sin x − cos x, ce qui donne 2, soit l'option d'indice 2."
+}

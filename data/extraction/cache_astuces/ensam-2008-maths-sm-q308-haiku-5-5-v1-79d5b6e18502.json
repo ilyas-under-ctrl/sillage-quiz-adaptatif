@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Vérification d'appartenance à un ensemble de fonctions (équation fonctionnelle)",
+ "astuces": [
+  {
+   "nom": "Vérification directe d'une équation fonctionnelle",
+   "description": "Pour montrer qu'une fonction donnée appartient à un ensemble défini par une équation fonctionnelle, on substitue l'expression explicite dans les deux membres et on vérifie leur égalité pour tous les réels.",
+   "role": "cle",
+   "etape": "Étapes 2 à 4 : calcul des deux membres et conclusion"
+  },
+  {
+   "nom": "Propriétés des puissances",
+   "description": "Utiliser les règles de calcul sur les puissances (produit de puissances de même base, puissance d'une puissance) pour regrouper les exposants.",
+   "role": "routine",
+   "etape": "Étapes 2 et 3 : regroupement des exposants"
+  },
+  {
+   "nom": "Identité remarquable pour simplifier une somme de carrés",
+   "description": "Développer (a+b)^2 + (a-b)^2 pour faire disparaître les doubles produits et obtenir une expression simplifiée.",
+   "role": "routine",
+   "etape": "Étape 2 : simplification de (x+y)^2 + (x-y)^2"
+  },
+  {
+   "nom": "Vérification des conditions de régularité et de signe",
+   "description": "Contrôler que la fonction candidate satisfait les autres conditions de l'ensemble (continuité, signe en un point particulier) avant de conclure.",
+   "role": "routine",
+   "etape": "Étape 1 : continuité et valeur en 0"
+  }
+ ],
+ "prerequis": [
+  "Fonctions exponentielles et puissances de base quelconque",
+  "Continuité des fonctions usuelles",
+  "Identités remarquables",
+  "Propriétés des puissances"
+ ],
+ "piege": "Oublier de vérifier la condition de signe f(0) ≥ 0 ou la continuité, ou se tromper dans le développement de (x+y)^2 + (x-y)^2 en gardant des doubles produits.",
+ "_jetons_sortie": 679
+}

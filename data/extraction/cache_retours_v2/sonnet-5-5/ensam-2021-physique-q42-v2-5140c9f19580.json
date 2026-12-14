@@ -1,0 +1,11 @@
+{
+ "options": {
+  "D": {
+   "retour": "Ta valeur, $4\\ \\mathrm{V}$, ne correspond pas à $V_{CD}$ : tu as sans doute pris la tension d'un autre élément du circuit. Reprends la question : $V_{CD}$ est la tension aux bornes du pont, et $R_5$ est en série avec lui."
+  },
+  "E": {
+   "retour": "Ne te fie pas à l'option « Aucune » sans avoir fini le calcul. Réduis d'abord le pont entre C et D (deux branches en parallèle), puis applique un diviseur de tension avec $R_5$, et compare ton résultat aux propositions."
+  }
+ },
+ "_jetons_sortie": 230
+}

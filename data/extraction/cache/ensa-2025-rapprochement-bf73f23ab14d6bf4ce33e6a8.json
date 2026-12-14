@@ -1,0 +1,404 @@
+{
+ "rapprochements": [
+  {
+   "id": "ensa-2025-maths-q01",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 3,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "$z_1=(-1+i\\sqrt3)^{2010}=\\left(2e^{i\\frac{2\\pi}{3}}\\right)^{2010}=2^{2010}e^{i\\,1340\\pi}=2^{2010}$, donc $Z=z_1+\\overline{z_1}=2\\,\\mathrm{Re}(z_1)=2^{2011}$.",
+   "notes": "Corrigé vérifié. Coquille de transcription : l'option B doit être $2\\cos\\left(\\frac{2\\pi}{3}\\right)\\exp\\left(\\frac{i4\\pi}{3}\\right)$ (et non $2i\\sin\\ldots$). À corriger dans le fichier source."
+  },
+  {
+   "id": "ensa-2025-maths-q02",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 3,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Pour $z\\neq0$, $|z|^6=|1-i|\\,|\\overline z|=\\sqrt2\\,|z|$, donc $|z|^5=\\sqrt2$ et $|z|=2^{1/10}$.",
+   "notes": "Corrigé vérifié."
+  },
+  {
+   "id": "ensa-2025-maths-q03",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 0,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "$(z+1)(z^2+z+1)=1\\Leftrightarrow z^3+2z^2+2z=0\\Leftrightarrow z(z^2+2z+2)=0$. Les solutions non réelles $-1\\pm i$ ont le même module $\\sqrt2$.",
+   "notes": "Corrigé vérifié."
+  },
+  {
+   "id": "ensa-2025-maths-q04",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 2,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "$|z-3|^2=\\tfrac12|z-5|^2\\Leftrightarrow 2|z-3|^2=|z-5|^2\\Leftrightarrow (x-1)^2+y^2=8$ : cercle de centre $(1,0)$ et de rayon $2\\sqrt2$.",
+   "notes": "Corrigé vérifié."
+  },
+  {
+   "id": "ensa-2025-maths-q05",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé (énoncé seul)."
+  },
+  {
+   "id": "ensa-2025-maths-q06",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé (énoncé seul)."
+  },
+  {
+   "id": "ensa-2025-maths-q07",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé (énoncé seul)."
+  },
+  {
+   "id": "ensa-2025-maths-q08",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé (énoncé seul)."
+  },
+  {
+   "id": "ensa-2025-maths-q09",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé (énoncé seul)."
+  },
+  {
+   "id": "ensa-2025-maths-q10",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé (énoncé seul)."
+  },
+  {
+   "id": "ensa-2025-maths-q11",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé (énoncé seul)."
+  },
+  {
+   "id": "ensa-2025-maths-q12",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé (énoncé seul)."
+  },
+  {
+   "id": "ensa-2025-maths-q13",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé (énoncé seul)."
+  },
+  {
+   "id": "ensa-2025-maths-q14",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé (énoncé seul)."
+  },
+  {
+   "id": "ensa-2025-maths-q15",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé (énoncé seul)."
+  },
+  {
+   "id": "ensa-2025-maths-q16",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé (énoncé seul)."
+  },
+  {
+   "id": "ensa-2025-maths-q17",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé (énoncé seul)."
+  },
+  {
+   "id": "ensa-2025-maths-q18",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé (énoncé seul)."
+  },
+  {
+   "id": "ensa-2025-maths-q19",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé (énoncé seul)."
+  },
+  {
+   "id": "ensa-2025-maths-q20",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé (énoncé seul)."
+  },
+  {
+   "id": "ensa-2025-pc-q21",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Hors couverture du corrigé fourni (épreuve de physique-chimie non corrigée dans les pages disponibles)."
+  },
+  {
+   "id": "ensa-2025-pc-q22",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Hors couverture du corrigé fourni (épreuve de physique-chimie non corrigée dans les pages disponibles)."
+  },
+  {
+   "id": "ensa-2025-pc-q23",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Hors couverture du corrigé fourni (épreuve de physique-chimie non corrigée dans les pages disponibles)."
+  },
+  {
+   "id": "ensa-2025-pc-q24",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Hors couverture du corrigé fourni (épreuve de physique-chimie non corrigée dans les pages disponibles)."
+  },
+  {
+   "id": "ensa-2025-pc-q25",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Hors couverture du corrigé fourni (épreuve de physique-chimie non corrigée dans les pages disponibles)."
+  },
+  {
+   "id": "ensa-2025-pc-q26",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Hors couverture du corrigé fourni (épreuve de physique-chimie non corrigée dans les pages disponibles)."
+  },
+  {
+   "id": "ensa-2025-pc-q27",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Hors couverture du corrigé fourni (épreuve de physique-chimie non corrigée dans les pages disponibles)."
+  },
+  {
+   "id": "ensa-2025-pc-q28",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Hors couverture du corrigé fourni (épreuve de physique-chimie non corrigée dans les pages disponibles)."
+  },
+  {
+   "id": "ensa-2025-pc-q29",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Hors couverture du corrigé fourni (épreuve de physique-chimie non corrigée dans les pages disponibles)."
+  },
+  {
+   "id": "ensa-2025-pc-q30",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Hors couverture du corrigé fourni (épreuve de physique-chimie non corrigée dans les pages disponibles)."
+  },
+  {
+   "id": "ensa-2025-pc-q31",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Hors couverture du corrigé fourni (épreuve de physique-chimie non corrigée dans les pages disponibles)."
+  },
+  {
+   "id": "ensa-2025-pc-q32",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Hors couverture du corrigé fourni (épreuve de physique-chimie non corrigée dans les pages disponibles)."
+  },
+  {
+   "id": "ensa-2025-pc-q33",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Hors couverture du corrigé fourni (épreuve de physique-chimie non corrigée dans les pages disponibles)."
+  },
+  {
+   "id": "ensa-2025-pc-q34",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Hors couverture du corrigé fourni (épreuve de physique-chimie non corrigée dans les pages disponibles)."
+  },
+  {
+   "id": "ensa-2025-pc-q35",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Hors couverture du corrigé fourni (épreuve de physique-chimie non corrigée dans les pages disponibles)."
+  },
+  {
+   "id": "ensa-2025-pc-q36",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Hors couverture du corrigé fourni (épreuve de physique-chimie non corrigée dans les pages disponibles)."
+  },
+  {
+   "id": "ensa-2025-pc-q37",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Hors couverture du corrigé fourni (épreuve de physique-chimie non corrigée dans les pages disponibles)."
+  },
+  {
+   "id": "ensa-2025-pc-q38",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Hors couverture du corrigé fourni (épreuve de physique-chimie non corrigée dans les pages disponibles)."
+  },
+  {
+   "id": "ensa-2025-pc-q39",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Hors couverture du corrigé fourni (épreuve de physique-chimie non corrigée dans les pages disponibles)."
+  },
+  {
+   "id": "ensa-2025-pc-q40",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Hors couverture du corrigé fourni (épreuve de physique-chimie non corrigée dans les pages disponibles)."
+  }
+ ]
+}

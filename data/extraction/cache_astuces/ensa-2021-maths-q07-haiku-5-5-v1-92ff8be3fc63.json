@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Limite de suite via parité de suite entière et sinus à argument tendant vers 0",
+ "astuces": [
+  {
+   "nom": "Suite de somme de puissances conjuguées",
+   "description": "Poser S_n = a^n + b^n où a et b sont racines conjuguées d'un trinôme à coefficients entiers, établir la relation de récurrence linéaire vérifiée par S_n et en déduire que S_n est entier.",
+   "role": "routine",
+   "etape": "Étape 1 : établissement de la récurrence S_{n+2}=6S_{n+1}-4S_n et de la parité de S_n"
+  },
+  {
+   "nom": "Démonstration de parité par récurrence",
+   "description": "Vérifier la propriété aux deux premiers rangs puis montrer qu'elle se transmet grâce à une relation de récurrence à coefficients entiers pairs ou compatibles avec la parité.",
+   "role": "routine",
+   "etape": "Étape 1 : justification que S_n est un entier pair"
+  },
+  {
+   "nom": "Réduction modulo la périodicité",
+   "description": "Exploiter la 2π-périodicité du sinus pour remplacer un argument entier multiple de 2π par un terme équivalent, en utilisant l'imparité du sinus pour changer de signe.",
+   "role": "cle",
+   "etape": "Étape 2 : réécriture de sin((3+√5)^n π) en -sin((3-√5)^n π)"
+  },
+  {
+   "nom": "Passage à la limite par continuité",
+   "description": "Lorsqu'une suite tend vers une valeur réelle en laquelle la fonction est continue, la limite de la composée est l'image de la limite ; encadrer la base pour obtenir la convergence vers 0.",
+   "role": "routine",
+   "etape": "Étape 3 : limite de sin((3-√5)^n π) quand (3-√5)^n tend vers 0"
+  }
+ ],
+ "prerequis": [
+  "Suites récurrentes linéaires d'ordre 2",
+  "Parité et récurrence",
+  "Périodicité et imparité du sinus",
+  "Continuité du sinus",
+  "Encadrement de racines carrées",
+  "Limite d'une suite géométrique de raison dans ]0,1["
+ ],
+ "piege": "Croire que (3+√5)^n π tend vers un multiple de π ou vers un angle particulier : il faut passer par la parité de S_n pour transformer l'argument en un terme tendant vers 0.",
+ "_jetons_sortie": 807
+}

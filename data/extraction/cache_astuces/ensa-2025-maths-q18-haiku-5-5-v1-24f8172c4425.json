@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Probabilité conditionnelle sur deux lancers de pièce",
+ "astuces": [
+  {
+   "nom": "Univers équiprobable",
+   "description": "Lister toutes les issues d'une expérience répétée et vérifier qu'elles sont équiprobables avant tout calcul.",
+   "role": "routine",
+   "etape": "Étape 1 : construction de l'univers Ω à quatre issues"
+  },
+  {
+   "nom": "Définition de la probabilité conditionnelle",
+   "description": "Calculer P_B(A) comme le quotient P(A∩B)/P(B) en identifiant l'événement qui sert de condition.",
+   "role": "cle",
+   "etape": "Étape 4 : calcul de p = P(A∩B)/P(B)"
+  },
+  {
+   "nom": "Simplification par inclusion",
+   "description": "Si A est inclus dans B, alors A∩B = A, ce qui évite un calcul d'intersection.",
+   "role": "routine",
+   "etape": "Étape 3 : identification de A∩B = A"
+  },
+  {
+   "nom": "Réduction de l'univers conditionnel",
+   "description": "Sachant qu'un événement est réalisé, restreindre l'univers aux issues compatibles avec lui et recalculer la probabilité dans ce nouvel univers.",
+   "role": "cle",
+   "etape": "Autre lecture : sachant le premier face, seul le second jet reste à étudier"
+  }
+ ],
+ "prerequis": [
+  "Univers et issues d'une expérience aléatoire",
+  "Probabilité d'un événement sur un univers équiprobable",
+  "Probabilité conditionnelle",
+  "Indépendance d'événements",
+  "Inclusion d'événements"
+ ],
+ "piege": "Confondre la probabilité conditionnelle avec la probabilité non conditionnelle de FF (1/4), ou prendre la condition « au moins un face » (1/3) au lieu de « premier jet face ».",
+ "_jetons_sortie": 626
+}

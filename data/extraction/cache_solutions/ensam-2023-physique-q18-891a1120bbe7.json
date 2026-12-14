@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Additivité des tensions.** Le condensateur de tension $u_1$ est en série avec l'association des deux condensateurs en parallèle, de tension $u_2$. On a donc $U(t)=u_1(t)+u_2(t)$.\n\n**Étape 2 – Même courant, même variation de charge.** Les deux branches sont en série : le même courant les traverse. Avec $i=\\dfrac{dq}{dt}$, la charge de chacune varie de la même quantité depuis $t=0$ :\n$$q_1(t)-q_1(0)=q_2(t)-q_2(0)$$\n\n**Étape 3 – Relation charge–tension.** Pour le condensateur seul, $q_1=C\\,u_1$. Pour les deux condensateurs en parallèle, la capacité est $2C$, donc $q_2=2C\\,u_2$. En reportant dans l'étape 2 :\n$$C\\,(u_1-5)=2C\\,(u_2-5)\\ \\Rightarrow\\ u_1=2u_2-5\\ \\text{(V)}$$\n\n**Étape 4 – Expression de $u_2$.** On remplace $u_1$ dans l'étape 1 :\n$$U=3u_2-5\\ \\Rightarrow\\ u_2(t)=\\frac{U(t)+5}{3}\\ \\text{(V)}$$\n\n**Vérification à $t=0$.** $U(0)=5+5=10\\ \\mathrm{V}$, donc $u_2(0)=\\dfrac{10+5}{3}=5\\ \\mathrm{V}$, ce qui est conforme à l'énoncé.\n\n**Piège à éviter.** Écrire $u_2=U/3$ suppose des charges initiales égales. Ce n'est pas le cas ici : $q_1(0)=5C$ alors que $q_2(0)=10C$.",
+ "option": null,
+ "reponse": "u_2(t)=\\frac{U(t)+5}{3}",
+ "valeur_numerique": null,
+ "confiance": 0.7,
+ "_jetons_sortie": 1814
+}

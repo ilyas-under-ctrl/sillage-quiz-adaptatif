@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Confond tension nulle et courant nul ; oublie le terme inductif",
+   "categorie": "notion",
+   "retour": "Tu as pris $u_B(0)=0$ et $t_1=\\frac{a}{b}$, ce qui correspond à l'annulation du courant $i$. La tension d'une bobine réelle vaut $u=Ri+L\\frac{di}{dt}$ : le terme $L\\frac{di}{dt}$ ne s'annule pas avec $i$.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Oublie le terme $L\\,di/dt$ : bobine traitée comme simple résistance",
+   "categorie": "formule",
+   "retour": "Tu as écrit $u=Ri$, donc $Ra$ à $t=0$ et annulation en même temps que le courant. Une bobine a aussi une inductance : ajoute $L\\frac{di}{dt}$ avec $\\frac{di}{dt}=-b$, puis résous $u(t_1)=0$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Signe de $\\frac{di}{dt}$ ignoré à $t=0$ ; $L\\frac{di}{dt}$ pris $+bL$ pour $t_1$",
+   "categorie": "signe",
+   "retour": "Ton résultat n'est pas cohérent : la dérivée de $a-bt$ est $-b$, donc le terme inductif vaut $-bL$ aussi bien à $t=0$ que dans l'équation $u(t_1)=0$. Refais le calcul en gardant ce signe partout, et en ne négligeant pas $L\\frac{di}{dt}$ à $t=0$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 593
+}

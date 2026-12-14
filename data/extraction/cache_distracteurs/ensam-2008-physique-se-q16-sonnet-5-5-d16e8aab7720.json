@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Aucune erreur typique identifiée ; valeur de remplissage",
+   "categorie": "autre",
+   "retour": "Refais le calcul pas à pas : $I=U_R/R$ avec $U_R$ lu sur la voie A, puis convertis soigneusement en mA. Vérifie l'ordre de grandeur de ton résultat.",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "Puissance de 10 manquante lors de la conversion A en mA",
+   "categorie": "unite",
+   "retour": "Tu trouves bien $I\\approx 3{,}33\\times10^{-2}$ A, mais tu as converti avec un facteur 10 de trop. Rappelle-toi que $1\\ \\mathrm{A}=1000\\ \\mathrm{mA}$ et refais la conversion.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Puissance de 10 en trop lors de la conversion A en mA",
+   "categorie": "unite",
+   "retour": "Ton calcul de $I=U_R/R$ est juste, mais la conversion en mA est fausse : $0{,}0333\\ \\mathrm{A}$ ne vaut pas autant que tu l'écris en mA. Vérifie que $1\\ \\mathrm{A}=10^3\\ \\mathrm{mA}$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 470
+}

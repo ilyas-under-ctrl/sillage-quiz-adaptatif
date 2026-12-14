@@ -1,0 +1,8 @@
+{
+ "solution": "1. **Hauteur de B.** Le centre de l'arc est à la verticale de A, à la distance $R$ au-dessus. Le point B est repéré par l'angle $\\alpha$ par rapport à cette verticale. Sa hauteur au-dessus de A vaut donc :\n$$h_B = R - R\\cos\\alpha = R(1-\\cos\\alpha)$$\n\n2. **Conservation de l'énergie mécanique.** Il n'y a pas de frottement et la réaction de la piste ne travaille pas, car elle est perpendiculaire au déplacement. Entre l'état initial (ressort comprimé de $d$, bille au repos, au niveau de A) et le point B :\n$$\\frac{1}{2}kd^2 = \\frac{1}{2}mv_B^2 + mgR(1-\\cos\\alpha)$$\n\n3. **Condition pour quitter la piste.** La bille doit atteindre B avec une vitesse non nulle, soit $v_B^2 \\ge 0$ à la limite :\n$$\\frac{1}{2}kd^2 \\ge mgR(1-\\cos\\alpha)$$\n\n4. **Pas de décollage avant B.** La bille roule à l'intérieur de l'arc (côté concave, centre au-dessus). La réaction normale reste donc positive sur tout l'arc et la bille ne décolle pas avant B. La seule condition est bien celle de l'étape 3.\n\n5. **Résultat.** On isole $k$ :\n$$k_{min} = \\frac{2mgR}{d^2}(1-\\cos\\alpha)$$\n\n**Réponse : B.**\n\n6. **Options écartées.**\n- A utilise la longueur d'arc $R\\alpha$ au lieu de la hauteur : seule la variation d'altitude compte pour l'énergie potentielle.\n- C contient $(1+\\cos\\alpha)$ : c'est une erreur de signe sur la hauteur.\n- D n'est pas homogène à une raideur (en $\\mathrm{N\\,m^{-1}}$).",
+ "option": 1,
+ "reponse": "k_{min}=\\dfrac{2mgR}{d^2}(1-\\cos\\alpha)",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 929
+}

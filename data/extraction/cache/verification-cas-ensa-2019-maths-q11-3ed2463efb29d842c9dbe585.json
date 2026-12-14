@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nz = -1 + sqrt(2) + I\na = atan2(1, sqrt(2)-1)\nopts = [3*pi/8, 5*pi/8, 7*pi/8, pi/8]\nvals = [N(a - o) for o in opts]\noption = 0\nfor i in range(4):\n    if abs(vals[i]) < 1e-9:\n        option = i\nreponse = opts[option]",
+ "remarque": "arg(z)=atan(1/(√2-1))=atan(√2+1)=3π/8, option 0."
+}

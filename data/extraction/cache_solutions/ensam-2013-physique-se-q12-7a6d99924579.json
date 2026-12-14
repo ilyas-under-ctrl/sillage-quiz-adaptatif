@@ -1,0 +1,8 @@
+{
+ "solution": "1) Le câble est inextensible : $L=x_1+2x_2+C$ est constante. En dérivant par rapport au temps, on obtient $\\dot x_1+2\\dot x_2=0$, soit $v_1=-2v_2$. En dérivant encore : $a_1=-2a_2$.\n\n2) Poulie mobile : son accélération vaut $a_2=\\gamma$, constante. Le mouvement est donc rectiligne uniformément varié. Avec $v_2(0)=0$ et $x_2(0)=x_{02}$ :\n$$v_2(t)=\\gamma t,\\qquad x_2(t)=\\tfrac12\\gamma t^2+x_{02}.$$\n\n3) Masse $m_1$ : d'après la relation de liaison, $a_1=-2\\gamma$, constante. Avec $v_1(0)=0$ et $x_1(0)=x_{01}$ :\n$$v_1(t)=-2\\gamma t,\\qquad x_1(t)=-\\gamma t^2+x_{01}.$$\n\n4) Vérification : $x_1+2x_2=x_{01}+2x_{02}$ reste constant, ce qui est cohérent avec l'inextensibilité du câble. Quand la poulie mobile descend ($\\gamma>0$), la masse $m_1$ monte, deux fois plus vite.",
+ "option": null,
+ "reponse": "v_2(t)=\\gamma t,\\; x_2(t)=\\frac{1}{2}\\gamma t^2+x_{02},\\; v_1(t)=-2\\gamma t,\\; x_1(t)=-\\gamma t^2+x_{01}",
+ "valeur_numerique": null,
+ "confiance": 0.9,
+ "_jetons_sortie": 699
+}

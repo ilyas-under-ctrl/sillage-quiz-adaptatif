@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Probabilité d'une intersection par probabilités composées (arbre pondéré)",
+ "astuces": [
+  {
+   "nom": "Probabilités des partitions à partir d'un rapport",
+   "description": "Traduire un rapport de quantités entre sous-populations en probabilités, en écrivant chaque effectif en fonction d'une inconnue puis en normalisant par le total.",
+   "role": "routine",
+   "etape": "Étape 1 : passage du rapport 2 pour 1 à P(S1)=2/3 et P(S2)=1/3"
+  },
+  {
+   "nom": "Formule des probabilités composées",
+   "description": "Calculer la probabilité d'une intersection d'événements comme le produit de la probabilité d'un événement par la probabilité conditionnelle de l'autre sachant le premier.",
+   "role": "cle",
+   "etape": "Étape 3 : P(S1 ∩ D) = P(S1) × P_S1(D)"
+  },
+  {
+   "nom": "Distinguer probabilité conditionnelle et intersection",
+   "description": "Ne pas confondre la probabilité conditionnelle d'un événement sachant un autre avec la probabilité de leur intersection, qui nécessite de pondérer par la probabilité de la condition.",
+   "role": "cle",
+   "etape": "Identification du piège de l'option C"
+  }
+ ],
+ "prerequis": [
+  "Probabilités conditionnelles",
+  "Formule des probabilités composées",
+  "Partition de l'univers",
+  "Proportions et rapports"
+ ],
+ "piege": "Confondre la probabilité conditionnelle P_S1(D)=0,03 avec la probabilité de l'intersection, qu'il faut pondérer par P(S1)=2/3.",
+ "_jetons_sortie": 562
+}

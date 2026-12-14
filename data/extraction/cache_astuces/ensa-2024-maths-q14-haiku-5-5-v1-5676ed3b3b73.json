@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Reste de la division euclidienne par un nombre premier, puissances modulaires",
+ "astuces": [
+  {
+   "nom": "Petit théorème de Fermat",
+   "description": "Pour un nombre premier p ne divisant pas a, a^(p-1) est congru à 1 modulo p, ce qui permet de réduire les grands exposants.",
+   "role": "cle",
+   "etape": "Étape 1 : ordre de 2 modulo 11, soit 2^10 ≡ 1"
+  },
+  {
+   "nom": "Réduction de l'exposant par division euclidienne",
+   "description": "On écrit l'exposant sous la forme q×(ordre) + r pour ramener la puissance à une puissance de petit exposant.",
+   "role": "routine",
+   "etape": "Étapes 2 et 4 : 123 = 10×12 + 3 et 121 = 5×24 + 1"
+  },
+  {
+   "nom": "Recherche d'un ordre modulaire",
+   "description": "On calcule les premières puissances de la base modulo n jusqu'à obtenir 1, ce qui donne la période exploitable pour réduire l'exposant.",
+   "role": "routine",
+   "etape": "Étape 3 : 3^5 ≡ 1 modulo 11"
+  },
+  {
+   "nom": "Réduction finale modulo n",
+   "description": "On additionne les restes partiels puis on réduit le résultat dans l'intervalle [0, n-1] pour obtenir le reste de la division.",
+   "role": "routine",
+   "etape": "Étape 5 : 8+3 = 11 ≡ 0"
+  }
+ ],
+ "prerequis": [
+  "Division euclidienne",
+  "Congruences modulo n",
+  "Petit théorème de Fermat",
+  "Puissances modulaires"
+ ],
+ "piege": "S'arrêter à 8+3=11 sans le réduire modulo 11 : le reste doit être compris entre 0 et 10.",
+ "_jetons_sortie": 621
+}

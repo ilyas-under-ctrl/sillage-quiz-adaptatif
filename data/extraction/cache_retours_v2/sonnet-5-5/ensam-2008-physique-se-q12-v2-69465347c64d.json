@@ -1,0 +1,14 @@
+{
+ "options": {
+  "A": {
+   "retour": "Ta valeur, $1\\ \\mathrm{ms}$, trahit une puissance de dix perdue en convertissant $\\mathrm{k\\Omega}$ ou $\\mu\\mathrm{F}$. Écris $R$ et $C$ en unités SI avec leurs puissances de dix avant de calculer $\\tau=RC$, puis repasse en ms."
+  },
+  "C": {
+   "retour": "Ta valeur, $100\\ \\mathrm{ms}$, trahit une puissance de dix mal gérée en convertissant $\\mathrm{k\\Omega}$ ou $\\mu\\mathrm{F}$. Écris $R$ et $C$ en unités SI avec leurs puissances de dix avant de calculer $\\tau=RC$, puis repasse en ms."
+  },
+  "D": {
+   "retour": "Ta valeur, $1000\\ \\mathrm{ms}$, suggère des erreurs de conversion cumulées (sur $\\mathrm{k\\Omega}$ et $\\mu\\mathrm{F}$) ou une confusion entre secondes et millisecondes. Refais $\\tau=RC$ en unités SI, puis convertis proprement le résultat en ms."
+  }
+ },
+ "_jetons_sortie": 434
+}

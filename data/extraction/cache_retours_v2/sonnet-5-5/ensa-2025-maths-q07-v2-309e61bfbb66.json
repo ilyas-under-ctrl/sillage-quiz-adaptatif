@@ -1,0 +1,11 @@
+{
+ "options": {
+  "B": {
+   "retour": "Le $-5$ seul ne suffit pas à rendre l'expression divisible par $5$ : une différence n'est multiple de $5$ que si les deux termes le sont tous les deux. Étudie le reste de $3^{123}$ dans la division par $5$ en utilisant la périodicité des puissances de $3$ modulo $5$."
+  },
+  "C": {
+   "retour": "Tu postules un facteur $5$ commun, puis tu passes à $5^2$ sans rien vérifier. Commence par te demander si $5$ divise $3^{123}-5$ : étudie $3^{123}$ modulo $5$ avant d'envisager des puissances de $5$."
+  }
+ },
+ "_jetons_sortie": 241
+}

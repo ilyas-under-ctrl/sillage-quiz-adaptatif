@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Tension en fin de charge.** Pendant la charge ($t\\in[0,T/2]$), on a $u_C(t)=U_0\\left(1-e^{-t/RC}\\right)$. La constante de temps vaut $\\tau=RC=10^4\\times10^{-5}=0{,}1\\ \\mathrm{s}$. Comme $T/2\\gg RC$, le régime permanent est atteint et $u_C(T/2)=U_0=10\\ \\mathrm{V}$.\n\n**Étape 2 – Énergie stockée.** L'énergie électrique emmagasinée dans un condensateur de tension $u_C$ est $E=\\dfrac{1}{2}C\\,u_C^2$. En fin de charge :\n$$E=\\frac{1}{2}C\\,U_0^2.$$\n\n**Étape 3 – Application numérique.**\n$$E=\\frac{1}{2}\\times10\\times10^{-6}\\ \\mathrm{F}\\times(10\\ \\mathrm{V})^2=5\\times10^{-4}\\ \\mathrm{J}.$$\n\n**Piège à éviter :** convertir correctement $C=10\\ \\mu\\mathrm{F}=10^{-5}\\ \\mathrm{F}$, et ne pas oublier le facteur $\\dfrac{1}{2}$ (sans lui, on obtiendrait $10^{-3}\\ \\mathrm{J}$).",
+ "option": null,
+ "reponse": "E=\\frac{1}{2}CU_0^2=5\\times10^{-4}\\ \\mathrm{J}",
+ "valeur_numerique": 0.0005,
+ "confiance": 0.97,
+ "_jetons_sortie": 644
+}

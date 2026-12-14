@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "signe de la partie imaginaire inversé",
+   "categorie": "signe",
+   "retour": "Tu as pris $y=-\\sqrt3$ : vérifie le signe quand tu additionnes les deux équations $x+\\sqrt3\\,y=4$ et $-x+\\sqrt3\\,y=2$, puis reporte la valeur de $y$ dans la première. Refais la vérification avec $|w-c|$ : la distance au point $C(0,2\\sqrt3)$ doit être égale aux autres.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "signe de la partie réelle inversé dans $-x+\\sqrt3 y=2$",
+   "categorie": "signe",
+   "retour": "Une erreur de signe sur $x$ dans l'égalité $\\Omega A=\\Omega C$ donne le mauvais centre. Reprends le développement de $(x-2)^2+y^2=x^2+(y-2\\sqrt3)^2$ et fais attention au signe de $-4x$ et de $+4$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "signes opposés sur les deux coordonnées",
+   "categorie": "signe",
+   "retour": "Tu as changé le signe des deux coordonnées à la fois : c'est le symétrique par rapport à O, qui n'est pas le centre ici. Vérifie chaque équation $\\Omega A=\\Omega B$ et $\\Omega A=\\Omega C$ en reportant ton point dans les distances.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 531
+}

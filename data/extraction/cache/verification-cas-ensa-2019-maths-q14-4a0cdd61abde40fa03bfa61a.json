@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nb = sin(pi/5)*sin(2*pi/5)\nreponse = nsimplify(simplify(b**2))\nreponse = sqrt(reponse)\nvaleur = N(b)\noptions = [Rational(5,4), sqrt(5)/4, Rational(1,4), sqrt(Rational(5,4))]\noption = 0\nfor i in range(4):\n    if abs(N(options[i]) - valeur) < 1e-9:\n        option = i\n",
+ "remarque": "b = sqrt(5)/4 (≈0,559), option d'indice 1."
+}

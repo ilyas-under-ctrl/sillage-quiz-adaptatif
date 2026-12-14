@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Trajectoire parabolique d'un projectile dans un champ de pesanteur uniforme",
+ "astuces": [
+  {
+   "nom": "Bilan des forces et PFD",
+   "description": "Appliquer la deuxième loi de Newton à un point matériel soumis à son seul poids pour en déduire l'accélération, en négligeant les frottements.",
+   "role": "routine",
+   "etape": "Étape 1 : détermination de l'accélération à partir du PFD"
+  },
+  {
+   "nom": "Intégration des équations du mouvement",
+   "description": "Intégrer l'accélération en tenant compte des conditions initiales pour obtenir d'abord les vitesses, puis les positions en fonction du temps.",
+   "role": "routine",
+   "etape": "Étapes 2 et 3 : vitesses puis équations horaires"
+  },
+  {
+   "nom": "Élimination du temps",
+   "description": "Exprimer le temps en fonction de l'une des coordonnées (par exemple t = x/v0x) et le reporter dans l'autre équation pour obtenir l'équation cartésienne de la trajectoire.",
+   "role": "cle",
+   "etape": "Étape 4 : obtention de z(x) par substitution de t"
+  },
+  {
+   "nom": "Identification de coefficients et analyse dimensionnelle",
+   "description": "Identifier les coefficients d'une équation polynomiale donnée, puis vérifier le signe et l'homogénéité des expressions obtenues pour éliminer les mauvaises propositions.",
+   "role": "routine",
+   "etape": "Étape 5 et vérification finale des propositions"
+  }
+ ],
+ "prerequis": [
+  "Deuxième loi de Newton",
+  "Mouvement dans le champ de pesanteur uniforme",
+  "Équations horaires et vecteur vitesse",
+  "Équation cartésienne de la trajectoire",
+  "Analyse dimensionnelle"
+ ],
+ "piege": "Oublier le facteur 1/2 dans l'équation horaire en z ou le signe négatif de a, l'axe OZ étant orienté vers le haut.",
+ "_jetons_sortie": 678
+}

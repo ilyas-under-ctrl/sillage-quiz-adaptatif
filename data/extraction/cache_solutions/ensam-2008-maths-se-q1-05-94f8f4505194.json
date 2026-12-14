@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Périmètre d'un rondin.** La hauteur du rondin est son diamètre : $d = 31{,}83\\ \\mathrm{cm}$. Son périmètre vaut donc\n$$P = \\pi d = \\pi \\times 31{,}83 \\approx 100\\ \\mathrm{cm}.$$\n\n**Étape 2 – Avance du centre du rondin.** Le rondin roule sans glisser sur le sol. En un tour, son centre avance d'une distance égale au périmètre, soit $100\\ \\mathrm{cm}$ par rapport au sol.\n\n**Étape 3 – Avance de la planche.** La planche ne glisse pas sur le rondin. Le point de contact avec la planche est le sommet du rondin. Le roulement se fait autour du point de contact avec le sol, qui est immobile. Le sommet est situé à une distance $2R$ de ce point, contre $R$ pour le centre. Sa vitesse est donc le double de celle du centre : $v_{\\text{sommet}} = 2\\,v_{\\text{centre}}$.\n\nAutre façon de voir : par rapport au centre du rondin, la planche défile d'un périmètre, soit $100\\ \\mathrm{cm}$. Le centre avance lui-même de $100\\ \\mathrm{cm}$ par rapport au sol.\n\n**Étape 4 – Résultat.** L'avance de la planche par rapport au sol est\n$$D = 2\\pi d \\approx 2 \\times 100 = 200\\ \\mathrm{cm}.$$\n\n**Piège classique :** répondre $100\\ \\mathrm{cm}$. Cela oublie que les rondins avancent eux aussi.",
+ "option": null,
+ "reponse": "200\\ \\mathrm{cm}",
+ "valeur_numerique": 200,
+ "confiance": 0.9,
+ "_jetons_sortie": 769
+}

@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Intégrale à paramètre, calcul par primitive et limite de la suite",
+ "astuces": [
+  {
+   "nom": "Primitive par reconnaissance de forme u'e^u",
+   "description": "Reconnaître dans l'intégrande la dérivée d'une exponentielle composée, à un facteur constant près, pour écrire directement une primitive.",
+   "role": "cle",
+   "etape": "Étape 1 : primitive de x e^{-nx^2}"
+  },
+  {
+   "nom": "Inversion des bornes d'intégration",
+   "description": "Lorsque la borne inférieure est supérieure à la borne supérieure, l'intégrale change de signe et la primitive s'évalue dans le sens donné par les bornes.",
+   "role": "routine",
+   "etape": "Étape 2 : évaluation de [F]_1^0"
+  },
+  {
+   "nom": "Encadrement pour la limite d'une suite",
+   "description": "Majorer la valeur absolue d'une suite par une suite de limite connue tendant vers 0 pour conclure par le théorème d'encadrement.",
+   "role": "cle",
+   "etape": "Étape 4 : limite de I_n"
+  },
+  {
+   "nom": "Élimination par vérification d'expression",
+   "description": "Comparer le signe et la forme d'une expression proposée avec le résultat obtenu pour écarter les propositions incorrectes.",
+   "role": "routine",
+   "etape": "Étape 3 : examen de la proposition A"
+  }
+ ],
+ "prerequis": [
+  "Primitives usuelles",
+  "Dérivation de fonctions composées",
+  "Intégrale définie et bornes",
+  "Limite de suite et théorème d'encadrement",
+  "Fonction exponentielle"
+ ],
+ "piege": "Oublier que les bornes sont inversées (1 à 0), ce qui change le signe de I_n et peut faire juger fausse une proposition correcte ou vraie une proposition fausse.",
+ "_jetons_sortie": 625
+}

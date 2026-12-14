@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Limite d'une suite trigonométrique via conjugué et périodicité",
+ "astuces": [
+  {
+   "nom": "Nombres conjugués et somme entière",
+   "description": "Pour un nombre de la forme a+√b, introduire son conjugué a−√b : la somme des puissances de ces deux nombres conjugués est entière, ce qui permet d'exprimer une puissance en fonction de l'autre.",
+   "role": "cle",
+   "etape": "Étape 1 : poser a=3+√5, b=3−√5 et écrire a^n = 2k_n − b^n"
+  },
+  {
+   "nom": "Périodicité et parité du cosinus",
+   "description": "Utiliser la 2π-périodicité et la parité de la fonction cosinus pour ramener le cosinus d'une quantité modulo un entier pair à celui d'une quantité plus simple.",
+   "role": "cle",
+   "etape": "Étape 2 : cos(a^nπ) = cos(−b^nπ) = cos(b^nπ)"
+  },
+  {
+   "nom": "Limite d'une suite géométrique",
+   "description": "Une suite géométrique de raison strictement comprise entre −1 et 1 tend vers 0 ; pour la justifier, encadrer la raison entre deux entiers ou valeurs connues.",
+   "role": "routine",
+   "etape": "Étape 3 : encadrer 0 < b < 1 puis conclure b^n → 0"
+  },
+  {
+   "nom": "Continuité du cosinus",
+   "description": "Passer une limite à travers une fonction continue en évaluant la fonction en la valeur limite.",
+   "role": "routine",
+   "etape": "Étape 4 : cos(b^nπ) → cos 0 = 1"
+  }
+ ],
+ "prerequis": [
+  "Nombres conjugués et quantités irrationnelles",
+  "Suites géométriques et leur limite",
+  "Périodicité et parité du cosinus",
+  "Continuité d'une fonction en un point",
+  "Encadrement de racines carrées"
+ ],
+ "piege": "Croire que (3+√5)^nπ tend vers l'infini et donc que la limite n'existe pas, alors que la combinaison avec le conjugué ramène le cosinus à une quantité qui tend vers 0.",
+ "_jetons_sortie": 734
+}

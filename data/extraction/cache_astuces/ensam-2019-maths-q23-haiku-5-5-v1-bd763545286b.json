@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Équation diophantienne du second degré à deux inconnues par factorisation",
+ "astuces": [
+  {
+   "nom": "Factorisation pour diviseurs",
+   "description": "Factoriser une équation polynomiale à deux inconnues entières en un produit égal à une constante entière, afin de ramener le problème à la recherche des diviseurs de cette constante.",
+   "role": "cle",
+   "etape": "Étape 1 : réécrire 3x²+xy−11=0 sous la forme x(3x+y)=11."
+  },
+  {
+   "nom": "Diviseurs d'un nombre premier",
+   "description": "Exploiter le fait qu'un entier qui divise un nombre premier ne peut prendre que les valeurs ±1 et ± ce nombre premier.",
+   "role": "cle",
+   "etape": "Étape 2 : déduire que x ∈ {−11, −1, 1, 11} puisque 11 est premier."
+  },
+  {
+   "nom": "Expression de l'inconnue restante",
+   "description": "Une fois une inconnue fixée, isoler la seconde dans l'équation pour obtenir son expression explicite et calculer ses valeurs associées.",
+   "role": "routine",
+   "etape": "Étape 3 : calculer y = 11/x − 3x pour chaque valeur de x."
+  },
+  {
+   "nom": "Vérification par substitution",
+   "description": "Reporter chaque couple trouvé dans l'équation initiale pour contrôler qu'il la satisfait bien.",
+   "role": "routine",
+   "etape": "Étape 4 : vérifier, par exemple, le couple (11, −32) dans 3x²+xy−11."
+  }
+ ],
+ "prerequis": [
+  "Divisibilité dans Z",
+  "Nombres premiers",
+  "Diviseurs d'un entier",
+  "Équations diophantiennes",
+  "Factorisation algébrique"
+ ],
+ "piege": "Oublier les diviseurs négatifs de 11 (−1 et −11), ce qui fait perdre la moitié des solutions.",
+ "_jetons_sortie": 656
+}

@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "flèche droite lue « +2 » au lieu de « +3 »",
+   "categorie": "lecture_enonce",
+   "retour": "Reprends la flèche horizontale : de $8$ on arrive à $11$, et de $4$ à $7$, donc l'écart vaut $11-8=3$, pas $2$. Refais la case du haut avec cet écart.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "case du haut trouvée avec $17+3=20$ mal recalculé",
+   "categorie": "calcul",
+   "retour": "Vérifie l'addition : si la case du haut était $17$, alors $17+3$ vaut $20$, et non $21$. Recalcule $?_{haut}+3=21$ en isolant l'inconnue.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "affirme qu'aucune valeur ne convient, sans vérifier",
+   "categorie": "raisonnement",
+   "retour": "Tu as conclu trop vite : les valeurs $18$ et $9$ vérifient toutes les flèches (haut : $18+3=21$ ; bas : $11-2=9$ puis $9-2=7$). Vérifie chaque flèche avant de rejeter une proposition.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 430
+}

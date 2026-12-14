@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Équilibre statique d'un système à poulies et ressort (tension, Hooke)",
+ "astuces": [
+  {
+   "nom": "Équilibre de la poulie mobile",
+   "description": "Une poulie mobile de masse négligée suspendue à plusieurs brins de câble : la somme des tensions de ces brins équilibre le poids suspendu.",
+   "role": "cle",
+   "etape": "Équilibre de la poulie mobile B : 2T_0 = mg"
+  },
+  {
+   "nom": "Théorème du moment cinétique",
+   "description": "Pour une poulie d'axe fixe, la somme des moments des tensions par rapport à l'axe est égale au produit du moment d'inertie par l'accélération angulaire ; à l'équilibre cette accélération est nulle.",
+   "role": "routine",
+   "etape": "Équilibre de la poulie fixe A : égalité des tensions de part et d'autre"
+  },
+  {
+   "nom": "Loi de Hooke",
+   "description": "La tension d'un ressort en équilibre est égale à sa raideur multipliée par son allongement, et cette tension se transmet à travers un câble sans masse en série.",
+   "role": "cle",
+   "etape": "Allongement du ressort : k Δl_0 = T_0"
+  },
+  {
+   "nom": "Application numérique avec unités",
+   "description": "Remplacer les grandeurs par leurs valeurs dans le système SI et vérifier l'ordre de grandeur du résultat.",
+   "role": "routine",
+   "etape": "Calcul Δl_0 = 12,5 mm"
+  }
+ ],
+ "prerequis": [
+  "Équilibre de translation",
+  "Tension d'un câble",
+  "Théorème du moment cinétique",
+  "Loi de Hooke",
+  "Poulies"
+ ],
+ "piege": "Oublier que la poulie mobile répartit le poids sur deux brins et écrire Δl_0 = mg/k, ce qui double la valeur.",
+ "_jetons_sortie": 630
+}

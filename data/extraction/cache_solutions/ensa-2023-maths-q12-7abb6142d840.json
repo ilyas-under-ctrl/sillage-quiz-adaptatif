@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Reconnaître la forme $u'u^n$.** On pose $u(x)=\\cos x$, donc $u'(x)=-\\sin x$. L'intégrande s'écrit :\n$$(\\cos x)^{1445}\\sin x = -u'(x)\\,u(x)^{1445}.$$\n\n**Étape 2 — Primitive.** On utilise la formule $\\int u'u^n = \\dfrac{u^{n+1}}{n+1}$ (valable pour $n\\neq -1$). Une primitive est donc :\n$$F(x) = -\\frac{(\\cos x)^{1446}}{1446}.$$\n\n**Étape 3 — Calcul de l'intégrale.** On a $\\cos\\frac{\\pi}{2}=0$ et $\\cos 0=1$, d'où :\n$$\\int_0^{\\frac{\\pi}{2}}(\\cos x)^{1445}\\sin x\\,dx = F\\left(\\tfrac{\\pi}{2}\\right)-F(0) = 0-\\left(-\\frac{1}{1446}\\right) = \\frac{1}{1446}.$$\n\n**Étape 4 — Élimination des autres options.**\n- A : c'est l'erreur classique qui consiste à oublier d'augmenter l'exposant de 1.\n- B et D : elles contiennent un terme en $\\pi$, impossible ici car la primitive ne fait intervenir que $\\cos x$.\n- B est de plus négative, alors que l'intégrande est positive sur $[0,\\frac{\\pi}{2}]$.\n\n**Réponse : C**",
+ "option": 2,
+ "reponse": "\\frac{1}{1446}",
+ "valeur_numerique": 0.000691563,
+ "confiance": 0.99,
+ "_jetons_sortie": 644
+}

@@ -1,0 +1,24 @@
+{
+ "type_exercice": "Probabilité d'un tirage dans une urne (équiprobabilité)",
+ "astuces": [
+  {
+   "nom": "Équiprobabilité des issues",
+   "description": "Lorsque le tirage est au hasard, chaque élément a la même probabilité d'être tiré, donc la probabilité d'un événement est le nombre de cas favorables divisé par le nombre total de cas.",
+   "role": "cle",
+   "etape": "Étape 2 : calcul de P_1 = 2/5"
+  },
+  {
+   "nom": "Dénombrement de la composition",
+   "description": "Compter les boules de chaque couleur dans l'urne pour en déduire le nombre total de boules et le nombre de cas favorables.",
+   "role": "routine",
+   "etape": "Étape 1 : 3 jaunes et 2 vertes, soit 5 boules"
+  }
+ ],
+ "prerequis": [
+  "Probabilité classique (équiprobabilité)",
+  "Dénombrement",
+  "Fraction et écriture décimale"
+ ],
+ "piege": "Confondre P_1 avec P_2 ou avec un autre calcul de probabilité composée : pour la première urne, il suffit de la composition initiale, sans tenir compte des transferts de boules.",
+ "_jetons_sortie": 401
+}

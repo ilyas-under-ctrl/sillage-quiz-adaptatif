@@ -1,0 +1,8 @@
+{
+ "solution": "On suppose, d'après la figure, que le fil (1) est enroulé sur la petite gorge (rayon $r_1$) et le fil (2) sur la grande (rayon $r_2$). C'est une lecture de la figure, non une donnée explicite de l'énoncé.\n\n**Étape 1 : équilibre de la bille.** $\\vec P+\\vec T_1=\\vec 0$, donc $T_1=mg$.\n\n**Étape 2 : équilibre du ressort.** Ressort et fil (2) sont de masse négligeable, donc $T_2=k\\,\\Delta l_0$.\n\n**Étape 3 : équilibre de la poulie.** Théorème des moments par rapport à $(\\Delta)$ : $\\sum \\mathcal M_\\Delta=0$. Le poids de la poulie et la réaction de l'axe ont un moment nul (ils passent par l'axe). Il reste $$T_1 r_1 - T_2 r_2=0 \\;\\Rightarrow\\; mg\\,r_1=k\\,\\Delta l_0\\,r_2$$\n\n**Étape 4 : résultat.** $$\\Delta l_0=\\frac{m g r_1}{k r_2}$$\n\nSi l'affectation des gorges était inversée, on obtiendrait $\\Delta l_0=\\dfrac{m g r_2}{k r_1}$.",
+ "option": null,
+ "reponse": "\\Delta l_0=\\dfrac{m g r_1}{k r_2}",
+ "valeur_numerique": null,
+ "confiance": 0.8,
+ "_jetons_sortie": 1515
+}

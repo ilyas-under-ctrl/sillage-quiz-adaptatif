@@ -1,0 +1,32 @@
+{
+ "type_exercice": "Impédance d'un condensateur en régime continu",
+ "astuces": [
+  {
+   "nom": "Impédance complexe du condensateur",
+   "description": "Exprimer le module de l'impédance d'un dipôle capacitif en fonction de sa capacité et de la pulsation du régime sinusoïdal.",
+   "role": "cle",
+   "etape": "Étape 1 : écriture de Z_C = 1/(Cω)"
+  },
+  {
+   "nom": "Passage à la limite en régime continu",
+   "description": "Pour déterminer le comportement d'un dipôle en régime continu, faire tendre la pulsation vers zéro dans l'expression de l'impédance et étudier la limite.",
+   "role": "cle",
+   "etape": "Étape 2 : limite de 1/(Cω) quand ω tend vers 0"
+  },
+  {
+   "nom": "Interprétation par le courant nul",
+   "description": "Relier l'état stationnaire d'un condensateur à la relation i = C du/dt pour conclure qu'il se comporte comme un interrupteur ouvert.",
+   "role": "routine",
+   "etape": "Étape 3 : courant nul car tension constante"
+  }
+ ],
+ "prerequis": [
+  "Impédance complexe",
+  "Régime sinusoïdal forcé",
+  "Pulsation et fréquence",
+  "Relation courant-tension du condensateur",
+  "Comportement des dipôles RLC en régime continu"
+ ],
+ "piege": "Confondre condensateur et bobine : la bobine a une impédance nulle en continu (comportement de fil), le condensateur une impédance infinie (comportement d'interrupteur ouvert).",
+ "_jetons_sortie": 533
+}

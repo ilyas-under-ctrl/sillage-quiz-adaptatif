@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Masse molaire erronée ou arrondi menant à C trop grand",
+   "categorie": "calcul",
+   "retour": "Refais pas à pas $n=m/M$ puis $C=n/V$, sans arrondir trop tôt ; avec une valeur correcte de $C$, compare-la à $[H_3O^+]=10^{-pH}$. Une erreur sur $C$ fausse directement $\\tau=[H_3O^+]/C$.",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "Volume pris en compte une seule fois (ex. 250 mL)",
+   "categorie": "lecture_enonce",
+   "retour": "Le calcul de $\\tau$ doit utiliser le même volume pour $x_f$ et $x_{max}$, et le volume de la solution est celui donné dans l'énoncé. Revérifie le volume utilisé pour $C$ : une petite erreur d'unité ou de lecture décale le taux.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Confusion pH et concentration, ou arrondi de n et C",
+   "categorie": "approximation",
+   "retour": "Ne confonds pas le pH et la concentration : $[H_3O^+]=10^{-pH}$. Arrondis $C$ avec soin (ne le prends pas égal à $10^{-2}$ ou à une valeur plus petite) avant de diviser.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 486
+}

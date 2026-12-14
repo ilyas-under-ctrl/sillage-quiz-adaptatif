@@ -1,0 +1,8 @@
+{
+ "solution": "Dans le repère $(A,\\overrightarrow{AB},\\overrightarrow{AD},\\overrightarrow{AE})$, on lit les coordonnées des sommets utiles.\n\n1. Comme $\\overrightarrow{AD}$ est le deuxième vecteur de base, $D(0,1,0)$.\n2. $F$ est au-dessus de $B$, donc $\\overrightarrow{AF}=\\overrightarrow{AB}+\\overrightarrow{BF}=\\overrightarrow{AB}+\\overrightarrow{AE}$. On obtient $F(1,0,1)$.\n3. Les coordonnées d'un vecteur s'obtiennent par « extrémité moins origine » :\n$$\\overrightarrow{FD}=(x_D-x_F,\\;y_D-y_F,\\;z_D-z_F)=(0-1,\\;1-0,\\;0-1)=(-1,1,-1).$$\n4. Vérification : pour aller de $F$ à $D$, on recule selon $\\overrightarrow{AB}$, on avance selon $\\overrightarrow{AD}$ et on descend selon $\\overrightarrow{AE}$. Les signes sont donc $(-,+,-)$, ce qui est cohérent.\n\nPièges : la proposition B, $(-1,1,1)$, néglige que $D$ est en bas et $F$ en haut. La proposition A, $(1,1,1)$, correspond au vecteur $\\overrightarrow{AG}$.\n\nRéponse : C.",
+ "option": 2,
+ "reponse": "\\overrightarrow{FD}(-1,1,-1)",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 670
+}

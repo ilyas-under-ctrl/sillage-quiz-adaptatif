@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Capacités additionnées (loi du parallèle) : 0,5 + 0,5 = 1 µF",
+   "categorie": "formule",
+   "retour": "Tu as additionné les capacités, ce qui correspond au montage en dérivation. En série, ce sont les inverses qui s'additionnent : $\\frac{1}{C_{eq}}=\\frac{1}{C_1}+\\frac{1}{C_2}$.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Capacités mal combinées : produit sur somme mal utilisé, ou 2 − 1 = 1",
+   "categorie": "formule",
+   "retour": "Revois la loi d'association en série : $C_{eq}=\\frac{C_1C_2}{C_1+C_2}$. Pour ce couple tu obtiens une valeur inférieure à 1 µF, donc ce n'est pas $C_{eq}=1\\ \\mu\\mathrm{F}$. Rappelle-toi aussi que $C_{eq}$ doit être plus petite que chacune des deux capacités.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Confusion série/parallèle : 1 µF + 1 µF ou capacités égales à C",
+   "categorie": "notion",
+   "retour": "Avec deux capacités de 1 µF chacune en série, $C_{eq}=\\frac{1\\times 1}{1+1}$. C'est plus petit que 1 µF : en série la capacité diminue. Il faut donc des capacités plus grandes que celle qu'on veut obtenir.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 549
+}

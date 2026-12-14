@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Équation exponentielle se ramenant à un trinôme du second degré (changement de variable t = e^x)",
+ "astuces": [
+  {
+   "nom": "Changement de variable exponentielle",
+   "description": "Poser t = e^x (bijection de R sur ]0,+∞[) pour transformer une équation en e^{kx} en équation polynomiale en t, puis revenir à x en tenant compte de la contrainte t > 0.",
+   "role": "cle",
+   "etape": "Étape 1 : on pose t = e^x et on transforme (E) en t² - 2mt + 1 = 0 avec t > 0."
+  },
+  {
+   "nom": "Discriminant réduit",
+   "description": "Calculer le discriminant réduit d'un trinôme du second degré pour déterminer le nombre de racines réelles selon le paramètre.",
+   "role": "routine",
+   "etape": "Étape 2 : calcul de Δ' = m² - 1 et étude du signe."
+  },
+  {
+   "nom": "Signe des racines par produit et somme",
+   "description": "Utiliser la somme et le produit des racines (relations coefficients-racines) pour déterminer leur signe sans les calculer explicitement.",
+   "role": "cle",
+   "etape": "Étape 3 : produit t1 t2 = 1 > 0 et somme t1 + t2 = 2m pour trancher le signe lorsque |m| ≥ 1."
+  },
+  {
+   "nom": "Discussion par cas sur un paramètre",
+   "description": "Partitionner l'ensemble des valeurs du paramètre en intervalles selon les conditions d'existence et de signe, puis examiner chaque cas séparément avant de conclure.",
+   "role": "routine",
+   "etape": "Étapes 3 et 4 : distinction des cas m ≤ -1, m ≥ 1 et -1 < m < 1, puis conclusion."
+  }
+ ],
+ "prerequis": [
+  "Fonction exponentielle et bijectivité",
+  "Trinôme du second degré",
+  "Discriminant",
+  "Relations entre coefficients et racines",
+  "Inéquations"
+ ],
+ "piege": "Ne retenir que Δ' < 0 (soit ]-1,1[) en oubliant que pour m ≤ -1 les racines en t existent mais sont négatives, donc impossibles puisque e^x > 0.",
+ "_jetons_sortie": 760
+}

@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Résistance équivalente par transformation triangle-étoile (Kennelly)",
+ "astuces": [
+  {
+   "nom": "Transformation triangle vers étoile",
+   "description": "Remplacer un montage en triangle de trois résistances par une étoile équivalente, chaque résistance de l'étoile valant le produit des deux résistances du triangle issues de son sommet divisé par la somme des trois résistances du triangle.",
+   "role": "cle",
+   "etape": "Passage du triangle C–D–B (R6, R3, R4) à l'étoile de centre O"
+  },
+  {
+   "nom": "Association de résistances en série",
+   "description": "Additionner les résistances placées bout à bout pour obtenir une résistance équivalente.",
+   "role": "routine",
+   "etape": "Calcul de R2+RC, R1+RD et ajout de RB pour obtenir Rth"
+  },
+  {
+   "nom": "Association de résistances en parallèle",
+   "description": "Calculer la résistance équivalente de deux branches en parallèle par le produit sur la somme.",
+   "role": "routine",
+   "etape": "Association des branches A–C–O et A–D–O en RAO"
+  },
+  {
+   "nom": "Identification du circuit par ouverture d'interrupteurs",
+   "description": "Ouvrir ou fermer les interrupteurs pour supprimer les branches non concernées et repérer le schéma effectif entre les deux bornes étudiées.",
+   "role": "routine",
+   "etape": "Repérage du pont formé par R2, R1, R4, R3, R6 avec K1 et K3 ouverts"
+  }
+ ],
+ "prerequis": [
+  "Régime continu",
+  "Associations de résistances série et parallèle",
+  "Théorème de Kennelly",
+  "Résistance de Thévenin"
+ ],
+ "piege": "Oublier de supprimer les branches déconnectées (E, R5, Rc, C) ou mal associer les résistances de l'étoile en série avec R_B, ce qui conduit à ajouter une résistance parasite de 100 Ω ou 200 Ω.",
+ "_jetons_sortie": 670
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Domaine du paramètre.** Pour que $\\log_a$ ait un sens, il faut $a>0$ et $a\\neq 1$. Avec $a<1$, on a donc $0<a<1$, d'où $\\ln a<0$. On écrit :\n$$h(x)=\\frac{\\ln x}{\\ln a}-\\frac{\\ln a}{\\ln x}, \\qquad x>1 .$$\n\n**Étape 2 – Monotonie de $h$.** On dérive terme à terme :\n$$h'(x)=\\frac{1}{x\\ln a}+\\frac{\\ln a}{x(\\ln x)^2}=\\frac1x\\left(\\frac{1}{\\ln a}+\\frac{\\ln a}{(\\ln x)^2}\\right).$$\nLes deux termes de la parenthèse sont strictement négatifs, donc $h'(x)<0$ sur $]1,+\\infty[$. La fonction $h$ est continue et strictement décroissante : c'est une bijection de $]1,+\\infty[$ sur son image. Comme $h'$ ne s'annule pas, $h^{-1}$ est dérivable.\n\n**Étape 3 – Antécédent de 0.** On résout $h(x)=0$ :\n$$\\frac{\\ln x}{\\ln a}=\\frac{\\ln a}{\\ln x} \\iff (\\ln x)^2=(\\ln a)^2 .$$\nComme $x>1$, on a $\\ln x>0$. Puisque $\\ln a<0$, la seule possibilité est $\\ln x=-\\ln a$, soit $x=\\dfrac1a$.\n\n**Étape 4 – Calcul de $h'(1/a)$.** En $x=\\dfrac1a$, on a $\\dfrac1x=a$ et $(\\ln x)^2=(\\ln a)^2$. Donc :\n$$h'\\left(\\tfrac1a\\right)=a\\left(\\frac{1}{\\ln a}+\\frac{1}{\\ln a}\\right)=\\frac{2a}{\\ln a}.$$\n\n**Étape 5 – Dérivée de la réciproque.** On applique la formule $(h^{-1})'(y)=\\dfrac{1}{h'(h^{-1}(y))}$ avec $y=0$ et $h^{-1}(0)=\\dfrac1a$ :\n$$(h^{-1})'(0)=\\frac{1}{h'(1/a)}=\\frac{\\ln a}{2a}.$$\n\n**Vérification.** Ce résultat est négatif, ce qui est cohérent avec la décroissance de $h^{-1}$.",
+ "option": null,
+ "reponse": "\\dfrac{\\ln a}{2a}",
+ "valeur_numerique": null,
+ "confiance": 0.93,
+ "_jetons_sortie": 1312
+}

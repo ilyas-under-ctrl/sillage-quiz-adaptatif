@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Reste 11 non réduit, ou 2^123 ≡ 8 et 3^121 ≡ 4 mal calculés",
+   "categorie": "calcul",
+   "retour": "Vérifie chaque reste séparément : écris $123 = 10\\times 12+3$ et $121 = 5\\times 24+1$, puis recompte $2^3$ et $3^1$ modulo 11. Pense aussi à réduire la somme modulo 11 avant de conclure.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Exposants mal réduits : 2^123 ≡ 2^1 ou 2^3 avec 3^121 ≡ 3^... erroné",
+   "categorie": "formule",
+   "retour": "Tu as mal appliqué la périodicité des puissances : $2^{10}\\equiv 1$ et $3^5\\equiv 1 \\pmod{11}$. Refais la division euclidienne de chaque exposant par la période, puis additionne les deux restes et réduis modulo 11.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "A pris 2^123 ≡ 0 et gardé seulement 3^121 ≡ 3",
+   "categorie": "raisonnement",
+   "retour": "Tu as semble-t-il oublié un des deux termes ou mal évalué $2^{123}$ modulo 11. Calcule $2^{123}$ et $3^{121}$ chacun modulo 11 avec le petit théorème de Fermat, puis additionne les deux restes.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 530
+}

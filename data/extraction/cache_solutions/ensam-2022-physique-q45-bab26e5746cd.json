@@ -1,0 +1,8 @@
+{
+ "solution": "On lit la figure 4 ainsi : le câble part du ressort, passe sur la poulie A, descend sous la poulie mobile B, puis remonte se fixer au support.\n\n1. **Équilibre de la poulie mobile B et de la masse.** B a une masse négligée et est soutenue par deux brins de tension $T_0$. À l'équilibre, $2T_0=mg$, donc $T_0=\\dfrac{mg}{2}$.\n\n2. **Équilibre de la poulie fixe A.** À l'équilibre, $\\ddot\\theta=0$. Le théorème du moment cinétique sur $(A,\\vec z)$ donne $R(T_1-T_0)=J\\ddot\\theta=0$, donc $T_1=T_0$ : même tension des deux côtés.\n\n3. **Le ressort.** Il est en série avec le brin qui arrive sur A, donc tendu par $T_0$. Loi de Hooke : $k\\,\\Delta l_0=T_0=\\dfrac{mg}{2}$, d'où $$\\Delta l_0=\\frac{mg}{2k}$$\n\n4. **Application numérique.** $\\Delta l_0=\\dfrac{25\\times10}{2\\times10^4}=1{,}25\\times10^{-2}\\ \\mathrm{m}=12{,}5\\ \\mathrm{mm}$.\n\n**Piège :** écrire $mg/k$ en oubliant que la poulie mobile répartit le poids sur deux brins donne une valeur deux fois trop grande.",
+ "option": null,
+ "reponse": "\\Delta l_0=\\dfrac{mg}{2k}=1{,}25\\times10^{-2}\\ \\mathrm{m}",
+ "valeur_numerique": 0.0125,
+ "confiance": 0.85,
+ "_jetons_sortie": 1443
+}

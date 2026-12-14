@@ -1,0 +1,57 @@
+{
+ "type_exercice": "Intégrale d'une fraction rationnelle, dénominateur quadratique à racines réelles irrationnelles",
+ "astuces": [
+  {
+   "nom": "Factorisation par racines réelles",
+   "description": "Factoriser un trinôme ayant deux racines réelles, même irrationnelles, pour le réécrire comme produit de deux facteurs linéaires.",
+   "role": "routine",
+   "etape": "Étape 1 : écriture de x²−2 sous la forme (x−√2)(x+√2)"
+  },
+  {
+   "nom": "Décomposition en éléments simples",
+   "description": "Écrire une fraction rationnelle comme somme de fractions simples dont les coefficients se déterminent en réduisant au même dénominateur.",
+   "role": "cle",
+   "etape": "Étape 1 : séparation de 1/(x²−2) en deux fractions simples de coefficients ±1/(2√2)"
+  },
+  {
+   "nom": "Primitive logarithmique",
+   "description": "Reconnaître que la primitive d'une fraction simple 1/(x−a) est ln|x−a|, puis combiner les logarithmes pour obtenir une primitive globale.",
+   "role": "routine",
+   "etape": "Étape 2 : construction de la primitive F(x) en valeur absolue du logarithme"
+  },
+  {
+   "nom": "Vérification de non-annulation sur l'intervalle",
+   "description": "S'assurer que le dénominateur ne s'annule pas sur l'intervalle d'intégration, ce qui valide l'usage d'une primitive continue.",
+   "role": "routine",
+   "etape": "Étape 2 : comparaison de √2 à 1 pour justifier que x±√2 ne s'annule pas sur [−1,1]"
+  },
+  {
+   "nom": "Propriété de l'inverse dans le logarithme",
+   "description": "Utiliser ln(1/u) = −ln(u) lorsque deux quantités sont inverses l'une de l'autre, pour simplifier la différence F(b)−F(a).",
+   "role": "cle",
+   "etape": "Étape 4 : F(1)−F(−1) réduit à 2·ln((√2−1)/(√2+1)) grâce à l'inversion"
+  },
+  {
+   "nom": "Rationalisation par produit conjugué",
+   "description": "Multiplier numérateur et dénominateur par l'expression conjuguée pour simplifier une fraction contenant des radicaux.",
+   "role": "routine",
+   "etape": "Étape 5 : (√2−1)(√2+1)=1 permet de réécrire le quotient comme (√2−1)²"
+  },
+  {
+   "nom": "Contrôle du signe de l'intégrale",
+   "description": "Vérifier le signe du résultat en étudiant le signe de la fonction intégrée sur l'intervalle.",
+   "role": "routine",
+   "etape": "Contrôle final : intégrande strictement négatif donc I négatif"
+  }
+ ],
+ "prerequis": [
+  "Primitives usuelles",
+  "Intégrale définie et théorème fondamental",
+  "Décomposition en éléments simples",
+  "Propriétés du logarithme népérien",
+  "Calcul avec radicaux et expression conjuguée",
+  "Signe d'une fonction rationnelle"
+ ],
+ "piege": "Oublier la valeur absolue dans la primitive ln|x−√2|/|x+√2| ou ne pas vérifier que √2 > 1 pour justifier l'absence de points singuliers sur [−1,1].",
+ "_jetons_sortie": 1138
+}

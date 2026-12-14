@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Impédance d'un condensateur en régime sinusoïdal, variation avec la fréquence",
+ "astuces": [
+  {
+   "nom": "Formule de l'impédance capacitive",
+   "description": "Exprimer l'impédance d'un condensateur en régime sinusoïdal par Z = 1/(Cω) avec ω = 2πf.",
+   "role": "cle",
+   "etape": "1) rappel de Z_C = 1/(2πfC)"
+  },
+  {
+   "nom": "Étude de variation par proportionnalité inverse",
+   "description": "Déterminer le sens de variation d'une grandeur en la comparant à une fonction inverse de la variable (grandeur en 1/x : si x diminue, la grandeur augmente).",
+   "role": "routine",
+   "etape": "2) Z_C inversement proportionnelle à f, donc augmente quand f diminue"
+  },
+  {
+   "nom": "Étude aux valeurs limites",
+   "description": "Vérifier un sens de variation en examinant le comportement de la grandeur aux bornes du domaine (fréquence nulle ou infinie) pour interpréter physiquement le résultat.",
+   "role": "routine",
+   "etape": "3) cas f→0 (continu, bloqué) et f→∞ (fil)"
+  },
+  {
+   "nom": "Comparaison bobine et condensateur",
+   "description": "Distinguer le comportement fréquentiel opposé de la bobine et du condensateur pour éviter la confusion entre les deux dipôles.",
+   "role": "routine",
+   "etape": "4) rappel du piège avec Z_L = Lω"
+  }
+ ],
+ "prerequis": [
+  "Régime sinusoïdal forcé",
+  "Impédance complexe",
+  "Condensateur",
+  "Pulsation et fréquence",
+  "Bobine (comparaison)"
+ ],
+ "piege": "Confondre le comportement du condensateur avec celui de la bobine, dont l'impédance varie en sens inverse avec la fréquence.",
+ "_jetons_sortie": 640
+}

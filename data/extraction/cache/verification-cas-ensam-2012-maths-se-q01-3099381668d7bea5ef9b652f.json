@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = Symbol('x')\nf = sin(x/2) + cos(x)\nreponse = periodicity(f, x)\n",
+ "remarque": "La période est le PPCM de 4π et 2π, soit 4π."
+}

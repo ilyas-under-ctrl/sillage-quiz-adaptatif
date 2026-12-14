@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Probabilité d'une suite d'épreuves indépendantes, événement contraire et produit",
+ "astuces": [
+  {
+   "nom": "Passage à l'événement contraire",
+   "description": "Pour calculer la probabilité d'un événement, on calcule souvent d'abord celle de son contraire, qui vaut 1 moins la probabilité de l'événement.",
+   "role": "routine",
+   "etape": "Étape 2 : passer de la probabilité de crever à celle de rater"
+  },
+  {
+   "nom": "Produit pour événements indépendants",
+   "description": "La probabilité que plusieurs événements indépendants se réalisent simultanément est le produit de leurs probabilités.",
+   "role": "cle",
+   "etape": "Étape 3 : probabilité que les deux tirs ratent"
+  },
+  {
+   "nom": "Traduction d'un énoncé en événement",
+   "description": "Reformuler la condition demandée en termes d'événements élémentaires (succès ou échec à chaque épreuve) avant de calculer.",
+   "role": "routine",
+   "etape": "Étape 1 : identifier que l'événement est « échec puis échec »"
+  }
+ ],
+ "prerequis": [
+  "Probabilité d'un événement contraire",
+  "Événements indépendants",
+  "Probabilité de l'intersection",
+  "Schéma de succession d'épreuves indépendantes"
+ ],
+ "piege": "Confondre la probabilité que le ballon soit intact (deux échecs consécutifs) avec celle qu'il soit crevé au bout de deux tirs, et oublier de prendre le complémentaire de 0,2.",
+ "_jetons_sortie": 520
+}

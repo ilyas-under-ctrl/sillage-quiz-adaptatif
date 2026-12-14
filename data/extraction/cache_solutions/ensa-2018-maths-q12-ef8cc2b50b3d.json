@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Coordonnées.** Dans le repère $(A,\\overrightarrow{AB},\\overrightarrow{AD},\\overrightarrow{AE})$, on a $D(0,1,0)$. Le point $F$ est au-dessus de $B$, donc $\\overrightarrow{AF}=\\overrightarrow{AB}+\\overrightarrow{AE}$ et $F(1,0,1)$.\n\n**Étape 2 – Vecteur directeur.** $$\\overrightarrow{FD}=D-F=(0-1,\\ 1-0,\\ 0-1)=(-1,\\,1,\\,-1).$$\n\n**Étape 3 – Représentation paramétrique.** On prend la droite passant par $D(0,1,0)$, de vecteur directeur $(-1,1,-1)$ :\n$$x=-t,\\quad y=t+1,\\quad z=-t,\\quad t\\in\\mathbb{R}.$$\n\n**Étape 4 – Vérification.** Pour $t=0$, on obtient $(0,1,0)=D$. Pour $t=-1$, on obtient $(1,0,1)=F$. La droite passe bien par $F$ et $D$.\n\n**Élimination des autres options.**\n- Les options A et D sont identiques. Leur vecteur directeur $(1,1,-1)$ n'est pas colinéaire à $(-1,1,-1)$.\n- L'option B a pour vecteur directeur $(-1,-1,-1)$, qui n'est pas colinéaire à $(-1,1,-1)$ : c'est une erreur de signe sur $y$.\n\nRéponse : **C**",
+ "option": 2,
+ "reponse": "x=-t,\\ y=t+1,\\ z=-t,\\ t\\in\\mathbb{R}",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 823
+}

@@ -1,0 +1,45 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+.~lock.*
+
+# Annales téléchargées : droits de réutilisation non vérifiés, hors dépôt
+data/raw/**/*.pdf
+data/raw/**/*.jpg
+data/raw/**/*.png
+
+# Images rendues et figures recadrées des annales : mêmes droits non vérifiés,
+# hors dépôt. Nécessaires à l'affichage (montées dans Docker via ./data) ; on
+# les régénère depuis data/raw avec :
+#   python pipeline/render_pages.py
+#   python pipeline/recadrer_figures.py
+data/pages/
+data/figures/
+
+# Secrets et bases locales
+.env
+db.sqlite3
+*.sqlite3
+
+# Builds et dépendances
+node_modules/
+dist/
+staticfiles/
+
+# Sauvegardes des bases locales
+*.sqlite3.bak*
+
+# Jeux de données publics externes (licences propres : jamais redistribués),
+# cache de modèles Hugging Face et points de contrôle entraînés
+data/externes/
+ml/cache_hf/
+ml/sorties/modeles/
+ml/sorties/cache/
+.venv-ml/
+
+# Réponses brutes des classes simulées (reproductibles avec ml/foule/modal_app.py) et journaux
+ml/sorties/foule/classe_*.jsonl
+ml/sorties/foule/essai_*.jsonl
+ml/sorties/foule/logs/

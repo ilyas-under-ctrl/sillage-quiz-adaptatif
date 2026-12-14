@@ -1,0 +1,20 @@
+{
+ "options": {
+  "0": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Reprends ces deux relations et substitue $i$ dans la première."
+  },
+  "1": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Substitue $i=-\\frac{u_R}{R}$ dans $u_b=L\\frac{di}{dt}$ et vérifie que $L/R$ a bien la dimension d'un temps."
+  },
+  "3": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Pars de $u_b=L\\frac{di}{dt}$ et $i=-\\frac{u_R}{R}$."
+  }
+ },
+ "_jetons_sortie": 219
+}

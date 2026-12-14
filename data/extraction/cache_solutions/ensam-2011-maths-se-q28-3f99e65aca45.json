@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Factoriser sous la racine cubique.** Pour $x>0$, on met $x^3$ en facteur :\n$$\\sqrt[3]{x^3+3x}=\\sqrt[3]{x^3\\left(1+\\frac{3}{x^2}\\right)}=x\\,\\sqrt[3]{1+\\frac{3}{x^2}}.$$\nOn utilise $\\sqrt[3]{x^3}=x$, ce qui est vrai pour tout réel $x$.\n\n**Étape 2 — Factoriser le numérateur.** On écrit $2x+1=x\\left(2+\\frac{1}{x}\\right)$.\n\n**Étape 3 — Simplifier par $x$.** Pour $x>0$ :\n$$\\frac{2x+1}{\\sqrt[3]{x^3+3x}}=\\frac{2+\\frac{1}{x}}{\\sqrt[3]{1+\\frac{3}{x^2}}}.$$\n\n**Étape 4 — Passer à la limite.** Quand $x\\to+\\infty$, $\\frac{1}{x}\\to0$ et $\\frac{3}{x^2}\\to0$. La fonction racine cubique est continue en $1$, donc $\\sqrt[3]{1+\\frac{3}{x^2}}\\to1$. Par conséquent :\n$$\\lim_{x\\to+\\infty}\\frac{2x+1}{\\sqrt[3]{x^3+3x}}=\\frac{2}{1}=2.$$",
+ "option": null,
+ "reponse": "2",
+ "valeur_numerique": 2,
+ "confiance": 0.99,
+ "_jetons_sortie": 617
+}

@@ -1,0 +1,30 @@
+{
+ "type_exercice": "Valeur efficace d'une tension sinusoïdale à partir de la valeur maximale",
+ "astuces": [
+  {
+   "nom": "Relation valeur efficace et valeur maximale",
+   "description": "Pour un signal sinusoïdal, la valeur efficace est égale à la valeur maximale divisée par racine de 2.",
+   "role": "cle",
+   "etape": "Étape 1 : passage de U_max à U_eff par division par racine de 2"
+  },
+  {
+   "nom": "Application numérique avec arrondi",
+   "description": "Calculer le quotient numériquement puis comparer au résultat donné en tenant compte des règles d'arrondi des chiffres significatifs.",
+   "role": "routine",
+   "etape": "Étape 2 : calcul de 5/racine de 2 et comparaison avec 3,53 V"
+  },
+  {
+   "nom": "Vérification de l'ordre de grandeur",
+   "description": "Contrôler qu'une valeur efficace est inférieure à la valeur maximale, ce qui écarte les erreurs de multiplication par racine de 2.",
+   "role": "routine",
+   "etape": "Étape 4 : écarter la multiplication par racine de 2 qui donnerait 7,07 V"
+  }
+ ],
+ "prerequis": [
+  "Grandeurs sinusoïdales",
+  "Valeur maximale et valeur efficace",
+  "Chiffres significatifs et arrondis"
+ ],
+ "piege": "Multiplier la valeur maximale par racine de 2 au lieu de la diviser, ce qui donne environ 7,07 V.",
+ "_jetons_sortie": 512
+}

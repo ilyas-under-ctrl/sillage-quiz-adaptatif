@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Période du comptage.** Le motif est : pouce (1), index (2), majeur (3), annulaire (4), auriculaire (5), annulaire (6), majeur (7), index (8). Puis on revient au pouce (9) et le cycle recommence : index (10), majeur (11), etc. Le comptage est donc périodique de période $8$.\n\n**Étape 2 — Correspondance avec le reste modulo 8.** Le doigt associé à $n$ dépend uniquement du reste $r$ de $n$ modulo $8$ :\n- $r=1$ : pouce ;\n- $r=2$ ou $r=0$ : index ;\n- $r=3$ ou $r=7$ : majeur ;\n- $r=4$ ou $r=6$ : annulaire ;\n- $r=5$ : auriculaire.\n\n**Étape 3 — Division euclidienne.** On a $9999 = 8\\times 1249 + 7$, car $8\\times1249 = 9992$. Donc $9999 \\equiv 7 \\pmod 8$.\n\n**Étape 4 — Conclusion.** Un reste égal à $7$ correspond au même doigt que le nombre $7$ : le majeur.\n\n**Piège à éviter :** prendre une période de $5$ (le nombre de doigts) ou de $10$. Le pouce et l'auriculaire ne sont touchés qu'une fois par aller-retour, d'où une période de $8$.",
+ "option": null,
+ "reponse": "\\text{le majeur}",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 760
+}

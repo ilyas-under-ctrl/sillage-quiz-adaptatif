@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Circuit étudié.** Avec $K_1$ et $K_2$ fermés, $K_3$ et $K_4$ ouverts, le circuit se réduit à un circuit série RC : le générateur $E$, la résistance $R_1$ et le condensateur $C$.\n\n**Étape 2 – Régime permanent.** Le condensateur se charge. En régime permanent, il est complètement chargé et aucun courant ne circule : $i=0$.\n\n**Étape 3 – Tension aux bornes de $C$.** La loi des mailles donne $E = R_1 i + u_C$. Avec $i=0$, on obtient $u_C = E = 10\\ \\mathrm{V}$.\n\n**Étape 4 – Énergie emmagasinée.** L'énergie électrique stockée dans un condensateur vaut $\\mathcal{E}_e = \\frac{1}{2} C u_C^2$. Application numérique :\n$$\\mathcal{E}_e = \\frac{1}{2}\\times 200\\times10^{-9}\\ \\mathrm{F}\\times (10\\ \\mathrm{V})^2 = 1{,}0\\times10^{-5}\\ \\mathrm{J}$$\n\n**Remarque.** La résistance $R_1$ fixe seulement la durée de la charge ($\\tau = R_1C$). Elle n'intervient pas dans l'énergie finale.",
+ "option": null,
+ "reponse": "\\mathcal{E}_e=\\frac{1}{2}CE^2=1{,}0\\times10^{-5}\\ \\mathrm{J}",
+ "valeur_numerique": 1e-05,
+ "confiance": 0.95,
+ "_jetons_sortie": 659
+}

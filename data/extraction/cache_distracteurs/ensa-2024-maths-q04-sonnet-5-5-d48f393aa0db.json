@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Dérivée de cos(2x/3) mal calculée (facteur 2/3 oublié) et dénominateur oublié",
+   "categorie": "formule",
+   "retour": "Vérifie la dérivée de $\\cos\\left(\\frac{2}{3}x\\right)$ : il faut multiplier par la dérivée de l'intérieur. N'oublie pas non plus de diviser par $D'(\\pi/4)$ ; refais chaque étape.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Division par D'(π/4) oubliée, signe seul corrigé",
+   "categorie": "raisonnement",
+   "retour": "Tu as bien calculé $N'(\\pi/4)$, mais la limite est le quotient $\\frac{N'(\\pi/4)}{D'(\\pi/4)}$. Calcule $D'(x)=-2\\sin(2x)$ en $\\pi/4$ et divise.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Erreur sur la dérivée de sin(2x-π/3) (facteur 2 oublié) ou de D",
+   "categorie": "formule",
+   "retour": "Dérive bien les fonctions composées : la dérivée de $\\sin\\left(2x-\\frac{\\pi}{3}\\right)$ contient le facteur $2$ ; de même pour $\\cos(2x)$. Recompte chaque facteur.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 500
+}

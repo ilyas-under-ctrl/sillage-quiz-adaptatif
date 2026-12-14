@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Définition.** Pour tout réel $x$, $E(x)$ est l'unique entier $n$ tel que $n \\le x < n+1$.\n\n**Étape 2 — Cas $x \\in \\mathbb{Z}$.** On a $E(x)=x$ et $E(-x)=-x$, car $-x$ est aussi un entier. Donc $A = x + (-x) = 0$.\n\n**Étape 3 — Cas $x \\notin \\mathbb{Z}$.** Posons $n=E(x)$. Comme $x$ n'est pas entier, l'inégalité est stricte : $n < x < n+1$.\n\n**Étape 4 — Encadrement de $-x$.** En multipliant par $-1$, on obtient $-n-1 < -x < -n$. Puisque $-n-1$ est un entier, cela donne $E(-x) = -n-1$.\n\n**Étape 5 — Conclusion du cas non entier.** $A = n + (-n-1) = -1$.\n\n**Résultat :**\n$$A=\\begin{cases}0 & \\text{si } x\\in\\mathbb{Z}\\\\-1 & \\text{si } x\\notin\\mathbb{Z}\\end{cases}$$\n\n**Piège classique :** croire que $E(-x)=-E(x)$. C'est faux en général : par exemple $E(-0{,}5)=-1$, alors que $-E(0{,}5)=0$.",
+ "option": null,
+ "reponse": "A=\\begin{cases}0 & \\text{si } x\\in\\mathbb{Z}\\\\ -1 & \\text{si } x\\notin\\mathbb{Z}\\end{cases}",
+ "valeur_numerique": null,
+ "confiance": 0.85,
+ "_jetons_sortie": 673
+}

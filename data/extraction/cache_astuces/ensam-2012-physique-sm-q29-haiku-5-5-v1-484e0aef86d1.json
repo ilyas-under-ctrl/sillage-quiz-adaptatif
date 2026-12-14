@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Circuit RLC série, influence de la résistance interne sur la pseudo-période",
+ "astuces": [
+  {
+   "nom": "Modélisation d'une bobine réelle",
+   "description": "Une bobine réelle se modélise par une inductance pure en série avec une résistance interne, ce qui transforme le circuit LC idéal en circuit RLC série.",
+   "role": "cle",
+   "etape": "Étape 1 : identifier le circuit comme RLC série"
+  },
+  {
+   "nom": "Équation différentielle de la charge",
+   "description": "Appliquer la loi des mailles et la relation intensité-charge pour obtenir une équation différentielle du second ordre en la charge du condensateur.",
+   "role": "routine",
+   "etape": "Étape 1 : écriture de l'équation différentielle"
+  },
+  {
+   "nom": "Pseudo-période en régime faiblement amorti",
+   "description": "Reconnaître le régime pseudo-périodique et utiliser l'expression de la pseudo-période en fonction de la pulsation propre et du facteur d'amortissement.",
+   "role": "routine",
+   "etape": "Étape 2 : expression de la pseudo-période"
+  },
+  {
+   "nom": "Approximation des faibles amortissements",
+   "description": "Lorsque le terme d'amortissement est négligeable devant la pulsation propre, la pseudo-période se confond avec la période propre.",
+   "role": "cle",
+   "etape": "Étape 3 : comparaison de T et T0"
+  },
+  {
+   "nom": "Distinction amplitude et période",
+   "description": "Séparer l'effet d'un amortissement sur la décroissance de l'amplitude de son effet sur la période d'oscillation.",
+   "role": "routine",
+   "etape": "Étape 4 : interprétation physique"
+  }
+ ],
+ "prerequis": [
+  "Circuit LC et période propre",
+  "Circuit RLC série",
+  "Équation différentielle du second ordre",
+  "Régimes pseudo-périodique et apériodique",
+  "Amortissement et décroissance de l'amplitude"
+ ],
+ "piege": "Le candidat répond Vrai par approximation sans voir que la résistance allonge strictement la pseudo-période, et que l'énoncé « on peut considérer » est ambigu, ce qui rend la réponse discutable.",
+ "_jetons_sortie": 744
+}

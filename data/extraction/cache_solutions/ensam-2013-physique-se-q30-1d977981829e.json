@@ -1,0 +1,8 @@
+{
+ "solution": "**1. Identifier le circuit.**\n- $k_1$ en position (2) relie la borne supérieure de $C_1$ à la borne (2) de $k_4$.\n- $k_2$ en position (1) relie $C_2$ au même nœud que $C_1$. Les deux condensateurs sont donc en parallèle, de capacité équivalente $C=C_1+C_2=20\\ \\mu\\mathrm{F}$.\n- $k_4$ en position (2) ferme ce dipôle sur la branche série $L_3$–$R_3$.\n\nOn obtient un circuit $RLC$ série libre, avec $R_3$, $L_3$ et $C$. Le générateur n'est pas dans cette maille.\n\n**2. Loi d'additivité des tensions.** Dans la maille, avec $u_{L_3}=L_3\\dfrac{di_3}{dt}$ (bobine idéale) et $u_{R_3}=R_3 i_3$ (loi d'Ohm) :\n$$u_{L_3}+u_{R_3}-u_{C_1}=0.$$\n\n**3. Expression du courant.** Le courant $i_3$ sort des condensateurs, qui se déchargent :\n$$i_3=-(C_1+C_2)\\frac{du_{C_1}}{dt}.$$\n\n**4. Substitution.** En remplaçant $i_3$ dans la loi des mailles :\n$$L_3(C_1+C_2)\\frac{d^2u_{C_1}}{dt^2}+R_3(C_1+C_2)\\frac{du_{C_1}}{dt}+u_{C_1}=0.$$\n\n**5. Forme canonique.** En divisant par $L_3(C_1+C_2)$ :\n$$\\frac{d^2u_{C_1}}{dt^2}+\\frac{R_3}{L_3}\\frac{du_{C_1}}{dt}+\\frac{1}{L_3(C_1+C_2)}u_{C_1}=0.$$\n\n**6. Application numérique.**\n- $\\dfrac{R_3}{L_3}=\\dfrac{100\\ \\Omega}{0{,}1\\ \\mathrm{H}}=10^3\\ \\mathrm{s^{-1}}$\n- $\\dfrac{1}{L_3(C_1+C_2)}=\\dfrac{1}{0{,}1\\ \\mathrm{H}\\times 20\\times10^{-6}\\ \\mathrm{F}}=5\\times10^5\\ \\mathrm{s^{-2}}$\n\nD'où :\n$$\\frac{d^2u_{C_1}}{dt^2}+10^3\\frac{du_{C_1}}{dt}+5\\times10^5\\,u_{C_1}=0.$$",
+ "option": null,
+ "reponse": "\\frac{d^2u_{C_1}}{dt^2}+\\frac{R_3}{L_3}\\frac{du_{C_1}}{dt}+\\frac{1}{L_3(C_1+C_2)}u_{C_1}=0,\\ \\text{soit}\\ \\frac{d^2u_{C_1}}{dt^2}+10^3\\frac{du_{C_1}}{dt}+5\\times10^5u_{C_1}=0",
+ "valeur_numerique": null,
+ "confiance": 0.8,
+ "_jetons_sortie": 1553
+}

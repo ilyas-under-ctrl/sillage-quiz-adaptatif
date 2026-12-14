@@ -1,0 +1,35 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Signe de z_C inversé : z_A − z_B − z_C",
+   "categorie": "signe",
+   "retour": "Tu as soustrait $z_C$ au lieu de l'ajouter. Écris $z_B-z_A=z_C-z_D$ et isole $z_D$ en surveillant chaque signe.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Signes mélangés entre parties réelle et imaginaire",
+   "categorie": "calcul",
+   "retour": "Ce résultat ne correspond à aucune combinaison cohérente des affixes. Refais le calcul en traitant séparément partie réelle et partie imaginaire.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Signes mélangés entre parties réelle et imaginaire",
+   "categorie": "calcul",
+   "retour": "Cette valeur n'est pas atteinte par une formule cohérente. Refais le calcul pas à pas, partie réelle puis partie imaginaire.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Mauvais ordre des sommets : z_B + z_C − z_A",
+   "categorie": "raisonnement",
+   "retour": "Tu as calculé comme si $A$ était le sommet opposé à $D$. Dans $ABCD$, $\\overrightarrow{AB}=\\overrightarrow{DC}$ : revois quels sommets sont opposés.",
+   "plausible": true
+  },
+  "4": {
+   "erreur": "Aucune erreur typique identifiée",
+   "categorie": "autre",
+   "retour": "Cette valeur ne découle d'aucun calcul courant. Reprends $z_D=z_A+z_C-z_B$ et développe soigneusement.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 1235
+}

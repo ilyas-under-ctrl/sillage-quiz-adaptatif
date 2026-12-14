@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "A pris le nombre d'équations pour la dimension du sous-espace",
+   "categorie": "notion",
+   "retour": "Tu as confondu le nombre d'équations avec la dimension de $F$. Une équation indépendante retire une dimension à $\\mathbb{R}^4$ : applique le théorème du rang à la forme linéaire $x+y+z+t$.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "A cru que la contrainte retire deux dimensions (moitié de 4)",
+   "categorie": "raisonnement",
+   "retour": "Une seule équation linéaire non triviale ne retire qu'une dimension. Compte les paramètres libres : combien de variables peux-tu choisir librement quand $x=-y-z-t$ ?",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "A ignoré la contrainte et pris la dimension de $\\mathbb{R}^4$",
+   "categorie": "hypothese",
+   "retour": "Tu as oublié que $F$ est défini par la condition $x+y+z+t=0$ : ce n'est pas tout $\\mathbb{R}^4$. Utilise $\\dim F=\\dim\\mathbb{R}^4-\\operatorname{rg} f$ avec $f$ la forme linéaire associée.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 455
+}

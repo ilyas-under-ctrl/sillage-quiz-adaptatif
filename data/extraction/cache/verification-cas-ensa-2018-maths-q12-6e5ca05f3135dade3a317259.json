@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nF = Matrix([1,0,1])\nD = Matrix([0,1,0])\nv = F - D\n# options: (point a t=0, direction)\nopts = [((0,1,0),(1,1,-1)),((0,1,0),(-1,-1,-1)),((0,1,0),(-1,1,-1)),((0,1,0),(1,1,-1))]\nres = []\nfor i in range(4):\n    p = Matrix(opts[i][0])\n    d = Matrix(opts[i][1])\n    ok1 = (p - D).cross(v) == Matrix([0,0,0])\n    ok2 = d.cross(v) == Matrix([0,0,0])\n    if ok1 and ok2:\n        res.append(i)\noption = res[0]\nreponse = option",
+ "remarque": "Avec A origine, F=(1,0,1), D=(0,1,0), la droite (FD) est (-t, 1+t, -t) : option 2."
+}

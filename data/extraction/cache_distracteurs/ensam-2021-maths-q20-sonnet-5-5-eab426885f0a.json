@@ -1,0 +1,29 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Exposant $1/x^2\\to0$ appliqué directement : forme « $\\infty^0$ » prise pour $1$",
+   "categorie": "hypothese",
+   "retour": "Tu as conclu que $a^0=1$ alors que la base tend vers $+\\infty$ : c'est une forme indéterminée $\\infty^0$. Passe au logarithme et étudie $\\frac{\\ln F(x)}{x^2}$ avec un équivalent ou un encadrement de l'intégrale.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Facteur 2 ajouté en confondant $e^{t^2}$ avec $e^{2t}$ ou en dérivant mal $x^2$",
+   "categorie": "formule",
+   "retour": "Vérifie l'ordre de grandeur de l'intégrale : elle croît comme $e^{x^2}$ (à un facteur polynomial près), pas comme $e^{2x^2}$. Un facteur $2$ ne vient que d'une dérivée de $x^2$ mal placée.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Intégrale qui tend vers $+\\infty$, donc la limite conclue infinie",
+   "categorie": "raisonnement",
+   "retour": "Que la base tende vers $+\\infty$ ne suffit pas : l'exposant $\\frac1{x^2}$ tend vers $0$ et les deux effets se compensent. Étudie $\\frac{\\ln F(x)}{x^2}$ au lieu de raisonner séparément sur la base.",
+   "plausible": true
+  },
+  "4": {
+   "erreur": "Aucune erreur typique ne mène à une autre valeur ; option de remplissage",
+   "categorie": "autre",
+   "retour": "Refais le calcul pas à pas : passe au logarithme, encadre $F(x)$ entre deux quantités de type $e^{x^2}$ multipliées par un facteur polynomial, puis fais tendre $x$ vers $+\\infty$.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 698
+}

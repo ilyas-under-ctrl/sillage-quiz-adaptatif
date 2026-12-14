@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nt=Symbol('t', positive=True)\nx=Symbol('x', positive=True)\nF=integrate(t*log(t)/(1+t**2)**2,(t,1,x))\nreponse=simplify(limit(F,x,oo))",
+ "remarque": "Intégration par parties : la limite vaut ln(2)/4."
+}

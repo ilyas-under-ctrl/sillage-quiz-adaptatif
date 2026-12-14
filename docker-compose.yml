@@ -1,0 +1,109 @@
+# Plateforme complète en une commande :  docker compose up --build
+#
+# Services : base PostgreSQL (API), microservice IA (FastAPI, base SQLite
+# dédiée), API Django (gunicorn) et interface web (nginx). Les variables se
+# règlent dans un fichier .env à la racine (voir .env.example) ; sans .env,
+# les valeurs par défaut ci-dessous s'appliquent.
+#
+# Données : ./data est monté en lecture seule. Les images des annales
+# (data/pages, data/figures) ne sont pas versionnées (droits non vérifiés) ;
+# on les régénère avec :
+#   python pipeline/render_pages.py      # data/raw -> data/pages
+#   python pipeline/recadrer_figures.py  # data/pages -> data/figures
+# Sans elles, la plateforme fonctionne mais les figures ne s'affichent pas.
+
+x-healthcheck-defaults: &healthcheck-defaults
+  interval: 10s
+  timeout: 5s
+  retries: 5
+
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-plateforme}
+      POSTGRES_USER: ${POSTGRES_USER:-plateforme}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-plateforme}
+    volumes:
+      - db-data:/var/lib/postgresql/data
+    ports:
+      - "${DB_PORT:-55432}:5432"
+    healthcheck:
+      <<: *healthcheck-defaults
+      test: ["CMD-SHELL", "pg_isready -U \"$$POSTGRES_USER\" -d \"$$POSTGRES_DB\""]
+    restart: unless-stopped
+
+  ia:
+    build: ./services/ia
+    environment:
+      IA_DB_PATH: /var/lib/ia/ia.sqlite3
+      IA_EMBEDDINGS: /srv/data/embeddings/questions.npz
+      IA_CLASSIFIEUR: /srv/data/modeles/chapitres/lr_e5.npz
+    volumes:
+      # Base dédiée du modèle : journal des décisions et banque synchronisée.
+      - ia-data:/var/lib/ia
+      - ./data/embeddings:/srv/data/embeddings:ro
+      # Classifieur de chapitre (ml.chapitres.exporter_service) : rechargé à chaud, sans reconstruire.
+      - ./data/modeles:/srv/data/modeles:ro
+    ports:
+      - "${IA_PORT:-8200}:8000"
+    healthcheck:
+      <<: *healthcheck-defaults
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/sante', timeout=4)"]
+      start_period: 20s
+    restart: unless-stopped
+
+  backend:
+    build: ./backend
+    environment:
+      DATABASE_URL: postgres://${POSTGRES_USER:-plateforme}:${POSTGRES_PASSWORD:-plateforme}@db:5432/${POSTGRES_DB:-plateforme}
+      DJANGO_SECRET_KEY: ${DJANGO_SECRET_KEY:-dev-uniquement-a-changer-en-production}
+      DJANGO_DEBUG: ${DJANGO_DEBUG:-0}
+      DJANGO_ALLOWED_HOSTS: ${DJANGO_ALLOWED_HOSTS:-localhost,127.0.0.1,backend}
+      CORS_ALLOWED_ORIGINS: ${CORS_ALLOWED_ORIGINS:-http://localhost:${FRONT_PORT:-5180},http://127.0.0.1:${FRONT_PORT:-5180}}
+      IA_URL: http://ia:8000
+      DATA_DIR: /data
+      QUIZ_QUESTIONS_A_VALIDER: ${QUIZ_QUESTIONS_A_VALIDER:-1}
+      # Apprentissage en ligne des difficultés : non, en_ligne ou melange (docs/demarrage_froid.md).
+      QUIZ_DIFFICULTE_EN_LIGNE: ${QUIZ_DIFFICULTE_EN_LIGNE:-melange}
+      DEMO_MOT_DE_PASSE: ${DEMO_MOT_DE_PASSE:-}
+      GUNICORN_WORKERS: ${GUNICORN_WORKERS:-3}
+      # Tuteur IA : sans clé, l'interface affiche un message et le reste fonctionne.
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+      TUTEUR_QUOTA_JOUR: ${TUTEUR_QUOTA_JOUR:-15}
+      TUTEUR_PLAFOND_JOUR_USD: ${TUTEUR_PLAFOND_JOUR_USD:-1.00}
+    volumes:
+      - ./data:/data:ro
+      - static:/app/staticfiles
+    ports:
+      - "${API_PORT:-8100}:8000"
+    depends_on:
+      db:
+        condition: service_healthy
+      ia:
+        condition: service_healthy
+    healthcheck:
+      <<: *healthcheck-defaults
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/sante/', timeout=4)"]
+      # Migrations et import de la banque avant le démarrage de gunicorn.
+      start_period: 180s
+    restart: unless-stopped
+
+  frontend:
+    build: ./frontend
+    volumes:
+      - static:/usr/share/nginx/django-static:ro
+    ports:
+      - "${FRONT_PORT:-5180}:80"
+    depends_on:
+      backend:
+        condition: service_healthy
+    healthcheck:
+      <<: *healthcheck-defaults
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1/"]
+    restart: unless-stopped
+
+volumes:
+  db-data:
+  ia-data:
+  static:

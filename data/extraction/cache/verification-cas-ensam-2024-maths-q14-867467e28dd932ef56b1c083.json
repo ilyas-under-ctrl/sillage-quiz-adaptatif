@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nt = Symbol('theta', real=True)\nz = sin(t) + 2*I*sin(t/2)**2\nopts = [\n    2*sin(t/2)*(cos(t/2)+I*sin(t/2)),\n    2*sin(t/2)*(cos(t/2)-I*sin(t/2)),\n    2*sin(t/2)*(sin(t/2)+I*cos(t/2)),\n    sin(t/2)*(cos(t/2)+I*sin(t/2)),\n    2*sin(t)*(cos(t/2)+I*sin(t/2)),\n]\noption = 5\nfor i in range(5):\n    d = simplify(expand_trig(expand(z - opts[i])))\n    if d == 0:\n        option = i\nreponse = option\n",
+ "remarque": "z = 2 sin(θ/2)(cos(θ/2)+i sin(θ/2)), donc option 0."
+}

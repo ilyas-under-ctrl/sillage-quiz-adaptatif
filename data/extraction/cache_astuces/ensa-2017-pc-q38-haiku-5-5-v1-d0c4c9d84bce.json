@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Électrolyse, masse déposée à partir de l'intensité et de la durée (loi de Faraday)",
+ "astuces": [
+  {
+   "nom": "Conversion heures en secondes",
+   "description": "Ramener la durée donnée en heures à des secondes avant d'utiliser la relation Q = I·t, afin d'être cohérent avec les unités SI.",
+   "role": "routine",
+   "etape": "Étape 2 : conversion de t en secondes"
+  },
+  {
+   "nom": "Quantité d'électricité par Q = I·t",
+   "description": "Calculer la charge électrique traversant le circuit à partir de l'intensité constante et de la durée.",
+   "role": "routine",
+   "etape": "Étape 2 : calcul de Q"
+  },
+  {
+   "nom": "Quantité d'électrons par loi de Faraday",
+   "description": "Relier la charge totale à la quantité de matière d'électrons échangés via n(e-) = Q / F, où F est la constante de Faraday.",
+   "role": "routine",
+   "etape": "Étape 3 : calcul de n(e-)"
+  },
+  {
+   "nom": "Rapport stœchiométrique de la demi-équation",
+   "description": "Écrire la demi-équation électronique de la réduction ou de l'oxydation pour déterminer le nombre d'électrons échangés par mole de produit formé, puis appliquer ce rapport.",
+   "role": "cle",
+   "etape": "Étape 1 : demi-équation Al3+ + 3e- → Al, donc n(Al) = n(e-)/3"
+  },
+  {
+   "nom": "Conversion quantité de matière en masse",
+   "description": "Multiplier la quantité de matière obtenue par la masse molaire pour obtenir la masse du produit, puis convertir dans l'unité demandée.",
+   "role": "routine",
+   "etape": "Étape 5 : m = n·M, conversion en kg"
+  }
+ ],
+ "prerequis": [
+  "Électrolyse",
+  "Demi-équations électroniques",
+  "Loi de Faraday",
+  "Constante de Faraday",
+  "Quantité de matière",
+  "Masse molaire"
+ ],
+ "piege": "Confondre le nombre d'électrons échangés (3 pour Al3+) avec une autre valeur (par exemple 2), ce qui fausse le résultat, ou oublier de convertir les heures en secondes.",
+ "_jetons_sortie": 761
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Associer les termes deux à deux.** On regroupe $k$ avec $7-k$ : $(1,6)$, $(2,5)$, $(3,4)$. La somme vaut alors\n$$S=\\left(1^{2019}+6^{2019}\\right)+\\left(2^{2019}+5^{2019}\\right)+\\left(3^{2019}+4^{2019}\\right).$$\n\n**Étape 2 — Réduire modulo 7.** On a $7-k\\equiv -k \\pmod 7$. Par compatibilité des congruences avec les puissances :\n$$(7-k)^{2019}\\equiv(-k)^{2019}\\pmod 7.$$\n\n**Étape 3 — Utiliser la parité de l'exposant.** Comme $2019$ est impair, $(-k)^{2019}=-k^{2019}$. Donc pour chaque paire :\n$$k^{2019}+(7-k)^{2019}\\equiv k^{2019}-k^{2019}=0\\pmod 7.$$\n\n**Étape 4 — Conclure.** Les trois paires sont divisibles par $7$, donc $S\\equiv 0\\pmod 7$. Le reste de la division euclidienne de $S$ par $7$ est $r=0$.\n\n**Remarque :** on peut aussi utiliser le petit théorème de Fermat. Pour $1\\le k\\le 6$, $k^6\\equiv1 \\pmod 7$. Comme $2019=6\\times336+3$, on obtient $k^{2019}\\equiv k^3 \\pmod 7$. Or $\\sum_{k=1}^{6} k^3=\\left(\\frac{6\\times7}{2}\\right)^2=441=7\\times63\\equiv0 \\pmod 7$, ce qui confirme $r=0$.",
+ "option": null,
+ "reponse": "0",
+ "valeur_numerique": 0,
+ "confiance": 0.99,
+ "_jetons_sortie": 756
+}

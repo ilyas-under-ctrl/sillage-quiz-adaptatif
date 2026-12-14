@@ -1,0 +1,25 @@
+{
+ "options": {
+  "0": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Linéarise : $\\sin^2x+3\\cos^2x=2+\\cos 2x$, puis intègre terme à terme sur $[0,\\frac{\\pi}{2}]$."
+  },
+  "1": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "$\\int_0^{\\pi/2}2\\,dx$ vaut $2\\times\\frac{\\pi}{2}$, puis ajoute le terme en $\\cos 2x$."
+  },
+  "2": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  },
+  "4": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  }
+ },
+ "_jetons_sortie": 249
+}

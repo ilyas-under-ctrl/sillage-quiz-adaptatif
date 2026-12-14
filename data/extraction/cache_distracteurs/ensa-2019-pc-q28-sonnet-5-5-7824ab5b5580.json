@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Position initiale du maximum donnée, propagation oubliée.",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as lu la position du maximum sur la figure à $t_0=0$, mais la question porte sur la date $t_1=0{,}20\\ \\mathrm{s}$. Calcule la distance parcourue par l'onde avec $d=v\\,\\Delta t$ et ajoute-la.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Distance parcourue 1 m ajoutée à une mauvaise position, ou 0,2 m prise comme déplacement.",
+   "categorie": "lecture_enonce",
+   "retour": "Ce résultat ne correspond pas à la bonne combinaison de la position initiale du maximum et du trajet $d=v\\,\\Delta t$. Relis la figure : où est le maximum à $t_0$ ? Puis refais le calcul pas à pas.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Mauvaise position initiale prise ou distance doublée sans justification.",
+   "categorie": "calcul",
+   "retour": "Aucune erreur courante ne mène à ce résultat. Refais le calcul pas à pas : position du maximum à $t_0$ lue sur la figure, puis $d=v\\,\\Delta t$ en mètres, puis additionne.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 479
+}

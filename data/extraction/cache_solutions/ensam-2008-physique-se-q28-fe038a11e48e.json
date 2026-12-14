@@ -1,0 +1,8 @@
+{
+ "solution": "**1. Période propre d'un circuit LC idéal.** La bobine a une résistance négligeable, donc la période propre est donnée par la formule de Thomson :\n$$T_0 = 2\\pi\\sqrt{LC}$$\n\n**2. Rapport des deux périodes.** Les deux circuits utilisent la même bobine, donc $L$ est commun et s'élimine dans le rapport :\n$$\\frac{T'}{T} = \\sqrt{\\frac{C'}{C}}$$\n\n**3. Expression de $C'$.** En élevant au carré :\n$$C' = C\\left(\\frac{T'}{T}\\right)^2$$\n\n**4. Application numérique.** Avec $T = 0{,}8\\ \\mathrm{ms}$ et $T' = 0{,}4\\ \\mathrm{ms}$, le rapport vaut $\\frac{T'}{T} = \\frac{0{,}4}{0{,}8} = \\frac{1}{2}$. Donc :\n$$C' = \\frac{C}{4} = \\frac{0{,}1\\ \\mu\\mathrm{F}}{4} = 0{,}025\\ \\mu\\mathrm{F} = 2{,}5\\times10^{-8}\\ \\mathrm{F}$$\n\n**Remarque.** Diviser la période par 2 revient à diviser la capacité par 4, et non par 2, car $T$ varie comme $\\sqrt{C}$. L'amplitude $U_{max}$, identique dans les deux cas, n'intervient pas dans le calcul.",
+ "option": null,
+ "reponse": "C' = \\frac{C}{4} = 2{,}5\\times10^{-8}\\ \\mathrm{F}",
+ "valeur_numerique": 2.5e-08,
+ "confiance": 0.97,
+ "_jetons_sortie": 693
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Système et référentiel.** On étudie le colis de masse $m$ dans le référentiel terrestre, supposé galiléen. Il est soumis à deux forces :\n- son poids $\\vec P = m\\vec g$ ;\n- la réaction du plan $\\vec R = -T\\vec i + N\\vec j$, avec $T = fN$.\n\n**Étape 2 — Projection du poids.** L'axe $\\vec i$ est dirigé selon la pente vers le bas et l'axe $\\vec j$ est normal au plan, vers le haut. On obtient :\n$$\\vec P = mg\\sin\\alpha\\,\\vec i - mg\\cos\\alpha\\,\\vec j$$\n\n**Étape 3 — Deuxième loi de Newton.** $\\vec P + \\vec R = m\\vec\\gamma$, avec $\\vec\\gamma = \\gamma\\,\\vec i$.\n- Selon $\\vec j$ : le mouvement reste dans le plan, donc l'accélération normale est nulle. $N - mg\\cos\\alpha = 0$, d'où $N = mg\\cos\\alpha$.\n- Selon $\\vec i$ : $mg\\sin\\alpha - T = m\\gamma$.\n\n**Étape 4 — Loi du frottement.** $T = fN = f\\,mg\\cos\\alpha$. En reportant dans l'équation selon $\\vec i$ :\n$$m\\gamma = mg\\sin\\alpha - f\\,mg\\cos\\alpha$$\n\n**Étape 5 — Résultat.** Après simplification par $m$ :\n$$\\gamma = g\\,(\\sin\\alpha - f\\cos\\alpha)$$\nL'accélération est constante : le mouvement est rectiligne uniformément varié. Il est accéléré si $\\tan\\alpha > f = 0{,}4$.",
+ "option": null,
+ "reponse": "\\gamma = g\\,(\\sin\\alpha - f\\cos\\alpha)",
+ "valeur_numerique": null,
+ "confiance": 0.88,
+ "_jetons_sortie": 894
+}

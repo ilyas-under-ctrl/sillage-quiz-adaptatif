@@ -1,0 +1,30 @@
+{
+ "type_exercice": "Quantificateurs : vérité d'une proposition existentielle-universelle sur les entiers",
+ "astuces": [
+  {
+   "nom": "Traduction d'une divisibilité",
+   "description": "Traduire « a est multiple de b » par l'existence d'un entier k tel que a = k b, afin d'écrire la proposition avec quantificateurs.",
+   "role": "routine",
+   "etape": "Étape 1 : écriture avec les quantificateurs"
+  },
+  {
+   "nom": "Recherche d'un témoin existentiel",
+   "description": "Pour prouver une proposition de la forme « il existe », chercher un élément particulier (souvent un cas extrême ou neutre) qui vérifie la propriété.",
+   "role": "cle",
+   "etape": "Étape 2 : recherche d'un candidat"
+  },
+  {
+   "nom": "Vérification universelle par construction",
+   "description": "Vérifier qu'un candidat satisfait une propriété pour tout élément, en exhibant le coefficient k pour chaque cas.",
+   "role": "routine",
+   "etape": "Étape 3 : vérification"
+  }
+ ],
+ "prerequis": [
+  "Quantificateurs universel et existentiel",
+  "Divisibilité dans Z",
+  "Ensemble des entiers naturels et relatifs"
+ ],
+ "piege": "Chercher le témoin parmi les entiers non nuls et conclure à tort que la proposition est fausse, alors que 0 est multiple de tout entier.",
+ "_jetons_sortie": 477
+}

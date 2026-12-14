@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Équation polynomiale composée, résolution par substitution successive",
+ "astuces": [
+  {
+   "nom": "Substitution par variable intermédiaire",
+   "description": "Poser une nouvelle variable pour un bloc répété afin de ramener une équation imbriquée à une équation plus simple, qu'on résout ensuite niveau par niveau.",
+   "role": "cle",
+   "etape": "Étape 1 : poser u pour ((x^2-1)^2-2)^2 et obtenir (u-3)^2=4"
+  },
+  {
+   "nom": "Résolution d'une équation du second degré en forme carrée",
+   "description": "Une équation de la forme (y-a)^2=b se résout en y=a±√b, à condition que b soit positif.",
+   "role": "routine",
+   "etape": "Étape 1 : passer de (u-3)^2=4 à u=5 ou u=1"
+  },
+  {
+   "nom": "Élimination des racines carrées négatives",
+   "description": "Lorsqu'une égalité pose un carré égal à un réel, vérifier son signe avant de prendre la racine carrée, et écarter toute valeur négative.",
+   "role": "cle",
+   "etape": "Étapes 2 et 3 : rejeter (x^2-1)^2=2-√5 et x^2=1-√(2+√5) ou 1-√3 négatifs"
+  },
+  {
+   "nom": "Comptage des solutions par valeur de x^2",
+   "description": "Chaque valeur strictement positive de x^2 donne deux racines réelles opposées, tandis que x^2=0 n'en donne qu'une seule.",
+   "role": "routine",
+   "etape": "Étape 4 : compter 2+2+2+1 pour obtenir 7 solutions"
+  }
+ ],
+ "prerequis": [
+  "Équations du second degré",
+  "Racine carrée et signe",
+  "Changement de variable",
+  "Puissances paires et valeur absolue",
+  "Résolution de x^2 = a"
+ ],
+ "piege": "Oublier que x^2=0 ne donne qu'une seule solution (x=0) et compter deux solutions, ce qui mène à 8 au lieu de 7.",
+ "_jetons_sortie": 696
+}

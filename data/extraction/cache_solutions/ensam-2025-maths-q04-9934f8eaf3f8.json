@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Écrire $(v_n)$ comme une suite géométrique.** On a $u_n = u_0 q^n$, donc $v_n = \\frac{u_0}{2}q^n = v_0 q^n$. La suite $(v_n)$ est donc géométrique de raison $q$.\n\n**Étape 2 – Traduire le caractère arithmétique.** $(v_n)$ est arithmétique de raison $r$, donc $v_{n+1}-v_n = r$ pour tout $n$. Comme $v_{n+1} = q\\,v_n$, on obtient :\n$$v_{n+1}-v_n = (q-1)v_n = r \\quad \\text{pour tout } n.$$\n\n**Étape 3 – Comparer deux différences consécutives.** On écrit $v_1-v_0 = v_2-v_1$, soit $(q-1)v_0 = (q-1)q\\,v_0$. On en déduit :\n$$v_0(q-1)^2 = 0.$$\n\n**Étape 4 – Conclure, cas non trivial ($u_0 \\neq 0$).** Alors $v_0 \\neq 0$, donc $(q-1)^2 = 0$, d'où $q = 1$. La suite est constante, donc $r = v_1 - v_0 = 0$. Ainsi :\n$$q + r = 1 + 0 = 1.$$\n\n**Remarque – cas $u_0 = 0$.** La suite est nulle, donc $r = 0$, mais $q$ n'est pas déterminé. L'énoncé suppose implicitement une suite non nulle.\n\n**Options écartées.** La réponse A ($0$) oublie que $q = 1$ et ne retient que $r = 0$. Les réponses C et D ne correspondent à aucun cas.\n\n**Réponse : B**",
+ "option": 1,
+ "reponse": "1",
+ "valeur_numerique": 1,
+ "confiance": 0.85,
+ "_jetons_sortie": 957
+}

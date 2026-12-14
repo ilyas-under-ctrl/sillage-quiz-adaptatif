@@ -1,0 +1,51 @@
+{
+ "type_exercice": "Monotonie et bornes d'une suite définie par une expression irrationnelle",
+ "astuces": [
+  {
+   "nom": "Expression conjuguée",
+   "description": "Multiplier numérateur et dénominateur par la quantité conjuguée pour lever une racine au dénominateur ou simplifier une écriture irrationnelle.",
+   "role": "routine",
+   "etape": "Réécriture de u_n pour faire apparaître une forme plus simple"
+  },
+  {
+   "nom": "Division par la puissance dominante",
+   "description": "Diviser numérateur et dénominateur par le terme dominant (ici √n) pour faire apparaître une expression en 1/n dont on étudie le comportement.",
+   "role": "cle",
+   "etape": "Étape 2 : u_n = 1/(√(1+1/n)+1)"
+  },
+  {
+   "nom": "Monotonie par composition de fonctions monotones",
+   "description": "Déterminer le sens de variation d'une suite en composant une suite monotone avec une fonction monotone, puis en étudiant le signe du dénominateur.",
+   "role": "cle",
+   "etape": "Étape 3 : monotonie pour n≥1"
+  },
+  {
+   "nom": "Vérification des premiers termes",
+   "description": "Traiter à part les premiers termes (souvent n=0) qui ne suivent pas la même écriture générale, puis les raccorder au reste de la suite.",
+   "role": "routine",
+   "etape": "Étape 1 et étape 4 : calcul de u_0 et comparaison avec u_1"
+  },
+  {
+   "nom": "Encadrement par majoration du dénominateur",
+   "description": "Minorer le dénominateur par une quantité simple pour obtenir une majoration uniforme de la suite, et conclure à la bornitude.",
+   "role": "routine",
+   "etape": "Étape 5 : encadrement 0 ≤ u_n < 1/2"
+  },
+  {
+   "nom": "Limite pour conforter les bornes",
+   "description": "Calculer la limite de la suite pour identifier la borne atteinte asymptotiquement et valider l'encadrement obtenu.",
+   "role": "routine",
+   "etape": "Étape 5 : u_n → 1/2"
+  }
+ ],
+ "prerequis": [
+  "Suites numériques",
+  "Monotonie d'une suite",
+  "Suites bornées",
+  "Racines carrées",
+  "Limite d'une suite",
+  "Fonctions monotones et composition"
+ ],
+ "piege": "Ne pas oublier de vérifier u_0 (cas particulier) et de raccorder la monotonie au premier terme ; ne pas conclure à une décroissance en comparant seulement numérateur et dénominateur de façon grossière.",
+ "_jetons_sortie": 872
+}

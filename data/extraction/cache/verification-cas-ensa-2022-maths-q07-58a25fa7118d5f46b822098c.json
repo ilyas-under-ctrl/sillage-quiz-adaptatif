@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nn = symbols('n', positive=True)\nreponse = limit(n - sqrt((n+5)*(n+7)), n, oo)\noption = [0, -6, 6, oo].index(reponse)",
+ "remarque": "La limite vaut -6 (n - sqrt(n^2+12n+35) ~ -6), ce qui correspond à l'option 1."
+}

@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Nombre de noyaux dans un échantillon radioactif à partir de sa masse",
+ "astuces": [
+  {
+   "nom": "Quantité de matière à partir de la masse",
+   "description": "Calculer le nombre de moles en divisant la masse de l'échantillon par la masse molaire, après avoir converti la masse dans l'unité cohérente avec celle de la masse molaire.",
+   "role": "routine",
+   "etape": "Étape 1 : calcul de n = m/M"
+  },
+  {
+   "nom": "Passage moles vers nombre de particules",
+   "description": "Multiplier la quantité de matière par la constante d'Avogadro pour obtenir le nombre d'entités microscopiques, en utilisant le fait qu'un atome ne contient qu'un noyau.",
+   "role": "cle",
+   "etape": "Étape 2 : N0 = n·N_A"
+  },
+  {
+   "nom": "Conversion des préfixes de masse",
+   "description": "Convertir correctement les préfixes du système international (micro, milli, kilo) avant d'appliquer une formule, pour éviter les erreurs de puissance de dix.",
+   "role": "routine",
+   "etape": "Étape 1 : conversion de 1 µg en grammes"
+  },
+  {
+   "nom": "Vérification d'homogénéité des unités",
+   "description": "Contrôler que les unités se simplifient pour obtenir un résultat sans dimension lorsqu'on enchaîne plusieurs formules.",
+   "role": "routine",
+   "etape": "Étape 3 : vérification des unités"
+  }
+ ],
+ "prerequis": [
+  "Quantité de matière",
+  "Masse molaire",
+  "Constante d'Avogadro",
+  "Noyau atomique et nombre de nucléons",
+  "Radioactivité (échantillon de noyaux)"
+ ],
+ "piege": "Confondre 1 µg avec 1 mg (facteur 1000 d'écart), ou convertir inutilement en kilogrammes alors que la masse molaire est donnée en g·mol⁻¹.",
+ "_jetons_sortie": 659
+}

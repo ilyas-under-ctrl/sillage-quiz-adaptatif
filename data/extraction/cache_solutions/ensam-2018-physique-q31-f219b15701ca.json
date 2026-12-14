@@ -1,0 +1,8 @@
+{
+ "solution": "Étape 1 : un condensateur de capacité $C_2$ chargé sous la tension $U$ stocke l'énergie électrique $$\\varepsilon_0 = \\frac{1}{2} C_2 U^2.$$\n\nÉtape 2 : application numérique avec $C_2 = 10\\ \\mu\\mathrm F = 10^{-5}\\ \\mathrm F$ et $U = 20\\ \\mathrm V$ : $$\\varepsilon_0 = \\frac{1}{2}\\times 10^{-5}\\times 20^2 = 0{,}5\\times 10^{-5}\\times 400 = 2\\cdot10^{-3}\\ \\mathrm J.$$\n\nÉtape 3 : les fréquences mesurées ne servent pas ici ; elles servent dans d'autres questions à déterminer $L_1$ et $C_1$.\n\nLes autres options correspondent à des erreurs classiques. La B ($4\\cdot10^{-3}\\ \\mathrm J$) vient de l'oubli du facteur $\\frac{1}{2}$. La C ($10^{-3}\\ \\mathrm J$) vient d'un facteur $\\frac{1}{4}$ erroné. La D ($10^{-4}\\ \\mathrm J$) vient de l'oubli du carré de $U$ ($\\frac{1}{2}\\times10^{-5}\\times20$).\n\nRéponse : A",
+ "option": 0,
+ "reponse": "\\varepsilon_0 = 2\\cdot10^{-3}\\ \\mathrm{J}",
+ "valeur_numerique": 0.002,
+ "confiance": 0.95,
+ "_jetons_sortie": 638
+}

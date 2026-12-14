@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Conservation de l'énergie.** Il n'y a pas de frottements et les fils sont inextensibles, donc les forces non conservatives ne travaillent pas. L'énergie mécanique totale du système est constante :\n$$\\frac{dE_m}{dt}=0.$$\n\n**Étape 2 – Dérivation de $E_m$.** On part de $E_m=\\left(M+\\frac32 m\\right)\\dot z^2-mgz$ :\n$$\\frac{dE_m}{dt}=2\\left(M+\\frac32 m\\right)\\dot z\\,\\ddot z-mg\\,\\dot z=0.$$\n\n**Étape 3 – Expression de l'accélération.** Pendant le mouvement, $\\dot z\\neq0$. On peut donc simplifier par $\\dot z$ :\n$$\\ddot z=\\frac{mg}{2M+3m}.$$\nCette valeur est constante et positive : le mouvement de $(C_1)$ est uniformément accéléré vers le bas.\n\n**Étape 4 – Application numérique.**\n$$\\gamma=\\frac{0{,}5\\times10}{2\\times2+3\\times0{,}5}=\\frac{5}{5{,}5}=\\frac{10}{11}\\approx0{,}91\\ \\mathrm{m/s^2}.$$\n\n**Vérification.** L'énergie cinétique vaut $\\frac12(2m+m)v^2+2\\times\\frac12 MR^2\\left(\\frac vR\\right)^2=\\left(M+\\frac32m\\right)v^2$. L'énergie potentielle vaut $-2mgz+mgz=-mgz$, car $(C_1)$ descend de $z$ pendant que $(C_2)$ monte de $z$. On retrouve bien l'expression de $E_m$ admise par l'énoncé.",
+ "option": null,
+ "reponse": "\\gamma=\\frac{mg}{2M+3m}=\\frac{10}{11}\\approx 0{,}91\\ \\mathrm{m/s^2}",
+ "valeur_numerique": 0.909,
+ "confiance": 0.93,
+ "_jetons_sortie": 979
+}

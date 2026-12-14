@@ -1,0 +1,8 @@
+{
+ "solution": "**Hypothèse :** on considère le repère orthonormé. Dans un repère seulement orthogonal, le résultat s'exprime en unités d'aire du repère.\n\n**Étape 1 – Vecteurs.**\n$$\\vec{AB}=(2-(-1),\\,4-0)=(3,4),\\qquad \\vec{AC}=(3-(-1),\\,3-0)=(4,3).$$\n\n**Étape 2 – Déterminant.**\n$$\\det(\\vec{AB},\\vec{AC})=3\\times 3-4\\times 4=9-16=-7.$$\n\n**Étape 3 – Aire.** L'aire d'un triangle vaut la moitié de la valeur absolue de ce déterminant :\n$$\\mathcal{A}=\\frac{1}{2}\\left|\\det(\\vec{AB},\\vec{AC})\\right|=\\frac{7}{2}.$$\n\n**Vérification.** $AB=AC=5$, donc le triangle est isocèle en $A$. On a $BC=\\sqrt{1+1}=\\sqrt2$. Le milieu de $[BC]$ est $I\\left(\\tfrac52,\\tfrac72\\right)$, d'où $AI=\\sqrt{\\left(\\tfrac72\\right)^2+\\left(\\tfrac72\\right)^2}=\\tfrac{7}{\\sqrt2}$. On retrouve $\\mathcal{A}=\\tfrac12\\cdot\\sqrt2\\cdot\\tfrac{7}{\\sqrt2}=\\tfrac72$.\n\n**Résultat :** $\\mathcal{A}=\\dfrac{7}{2}$ unités d'aire.",
+ "option": null,
+ "reponse": "\\frac{7}{2}",
+ "valeur_numerique": 3.5,
+ "confiance": 0.93,
+ "_jetons_sortie": 791
+}

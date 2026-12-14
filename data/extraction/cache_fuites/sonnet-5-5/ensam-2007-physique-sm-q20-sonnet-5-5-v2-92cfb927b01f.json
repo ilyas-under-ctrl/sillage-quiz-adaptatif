@@ -1,0 +1,20 @@
+{
+ "options": {
+  "0": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  },
+  "1": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  },
+  "2": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "$1\\ \\mathrm{mA}=10^{-3}\\ \\mathrm A$, pas $10^{-2}$. Reprends $R=U_{\\text{eff}}/I_{\\text{eff}}$ avec la bonne conversion."
+  }
+ },
+ "_jetons_sortie": 177
+}

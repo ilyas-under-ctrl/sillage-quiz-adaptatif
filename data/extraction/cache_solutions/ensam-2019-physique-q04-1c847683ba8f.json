@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Accélération (2e loi de Newton).** On applique la deuxième loi de Newton au camion sur l'axe du mouvement : $m\\vec a = \\vec P + \\vec R + \\vec F$. Le poids $\\vec P$ et la réaction $\\vec R$ sont verticales, et les frottements sont négligés. On obtient donc $m a = F$, soit $a = \\dfrac{F}{m}$, qui est constante.\n\n**Étape 2 – Vitesse.** Le mouvement est rectiligne uniformément accéléré, avec $v_0 = 0$ :\n$$v(t) = a\\,t = \\frac{F}{m}\\,t$$\n\n**Étape 3 – Puissance instantanée.** $\\vec F$ est parallèle à la vitesse et de même sens, donc :\n$$P(t) = \\vec F\\cdot\\vec v = F\\,v(t) = \\frac{F^2}{m}\\,t$$\n\n**Étape 4 – Application numérique (vérification).** On a $v(40\\ \\mathrm{s}) = 72\\ \\mathrm{km/h} = 20\\ \\mathrm{m/s}$.\nD'où $a = \\dfrac{20}{40} = 0{,}5\\ \\mathrm{m/s^2}$.\nPuis $F = m a = 15000 \\times 0{,}5 = 7500\\ \\mathrm{N}$.\nAinsi $P(t) = \\dfrac{7500^2}{15000}\\,t = 3750\\,t$ (en W, avec $t$ en s).\n\n**Résultat :** $P(t) = \\dfrac{F^2\\,t}{m}$",
+ "option": null,
+ "reponse": "P(t)=\\dfrac{F^2\\,t}{m}",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 759
+}

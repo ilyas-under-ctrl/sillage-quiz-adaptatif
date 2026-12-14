@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Égalité d'ensembles avec union et différence, vrai ou faux",
+ "astuces": [
+  {
+   "nom": "Simplification de la différence d'ensembles",
+   "description": "Pour simplifier X \\setminus Y, un élément de X qui n'est pas dans Y est retenu ; si Y contient un ensemble déjà présent dans X, on peut le retirer de la différence.",
+   "role": "routine",
+   "etape": "Étape 1 : réduction de (A\\cup B)\\setminus(A\\cup C) à B\\setminus(A\\cup C)"
+  },
+  {
+   "nom": "Comparaison par inclusion d'éléments",
+   "description": "Pour montrer qu'une égalité ne tient pas, vérifier si un membre contient des éléments que l'autre exclut, ce qui force une condition sur les ensembles.",
+   "role": "cle",
+   "etape": "Étape 2 : constater que le membre de gauche ne contient aucun élément de A, d'où la condition A = \\varnothing"
+  },
+  {
+   "nom": "Recherche de contre-exemple par cas particulier",
+   "description": "Pour réfuter une affirmation universelle, chercher une valeur particulière des ensembles (souvent l'ensemble vide) pour laquelle l'égalité est vérifiée.",
+   "role": "cle",
+   "etape": "Étape 3 : choisir A = \\varnothing pour obtenir l'égalité et réfuter « on n'a jamais »"
+  }
+ ],
+ "prerequis": [
+  "Opérations sur les ensembles (union, différence)",
+  "Ensemble vide",
+  "Inclusion et égalité d'ensembles",
+  "Raisonnement par contre-exemple"
+ ],
+ "piege": "Raisonner uniquement avec un A non vide et conclure hâtivement que l'égalité est toujours impossible, sans tester le cas A = \\varnothing.",
+ "_jetons_sortie": 621
+}

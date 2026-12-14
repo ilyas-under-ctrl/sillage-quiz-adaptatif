@@ -1,0 +1,8 @@
+{
+ "solution": "1. Deux points d'un milieu de propagation vibrent en phase lorsque leur distance est un multiple entier de la longueur d'onde : $d = k\\lambda$. Ici $d$ est la plus petite distance donnant des vibrations en phase, donc $d = \\lambda = 51\\ \\mathrm{m}$.\n2. Le retard de $B$ sur $A$ vaut $\\tau = \\dfrac{d}{v} = \\dfrac{\\lambda}{\\lambda/T} = T$. On a donc $y_B(t) = y_A(t - T) = y_A(t)$, car le mouvement est périodique de période $T$.\n3. À $t=0$, $A$ est au sommet d'une vague : $y_A(0) = +2{,}0\\ \\mathrm{m}$. Donc $y_B(0) = +2{,}0\\ \\mathrm{m}$ : $B$ est lui aussi au sommet.\n4. Piège à éviter : l'option B (creux) correspondrait à deux points en opposition de phase, séparés de $\\lambda/2$, ce qui n'est pas le cas ici. L'option C (position nulle) correspondrait à un décalage de $\\lambda/4$.\n\nRéponse : A",
+ "option": 0,
+ "reponse": "\\text{au sommet}",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 490
+}

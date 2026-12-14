@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Problème de proportionnalité avec aires et conversion d'unités",
+ "astuces": [
+  {
+   "nom": "Aire d'un carré",
+   "description": "L'aire d'un carré s'obtient en élevant la longueur de son côté au carré.",
+   "role": "routine",
+   "etape": "Calcul de l'aire d'un mouchoir (étape 1)"
+  },
+  {
+   "nom": "Conversion d'unités d'aire",
+   "description": "Ramener toutes les grandeurs dans une même unité avant de effectuer un calcul, en tenant compte que les aires se convertissent avec le carré du facteur linéaire.",
+   "role": "cle",
+   "etape": "Conversion de 25 cm en 0,25 m avant le calcul de l'aire (étape 1)"
+  },
+  {
+   "nom": "Quotient de quantités totales",
+   "description": "Le nombre d'objets identiques se trouve en divisant la quantité totale de matière par la quantité consommée par objet.",
+   "role": "routine",
+   "etape": "Nombre total de mouchoirs obtenu par 6 divisé par l'aire d'un mouchoir (étape 2)"
+  },
+  {
+   "nom": "Moyenne par période",
+   "description": "Une moyenne journalière se calcule en divisant le total sur la période par le nombre de jours.",
+   "role": "routine",
+   "etape": "Division de 96 mouchoirs par 8 jours (étape 3)"
+  }
+ ],
+ "prerequis": [
+  "Aire du carré",
+  "Conversion d'unités de longueur et d'aire",
+  "Proportionnalité",
+  "Moyenne arithmétique"
+ ],
+ "piege": "Mélanger les unités (cm et m²) et diviser 6 m² par 25 cm² sans conversion, ce qui donne un résultat absurde.",
+ "_jetons_sortie": 584
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Discriminant réduit.** On écrit l'équation $az^2+2b'z+c=0$ avec $a=2$, $b'=-(m+1+i)$ et $c=m^2+(1+i)m+i$. Alors\n$$\\Delta'=b'^2-ac=(m+1+i)^2-2\\big(m^2+(1+i)m+i\\big).$$\nOn développe : $(m+1+i)^2=m^2+2(1+i)m+(1+i)^2=m^2+2(1+i)m+2i$. On obtient donc\n$$\\Delta'=m^2+2(1+i)m+2i-2m^2-2(1+i)m-2i=-m^2=(im)^2.$$\n\n**Étape 2 – Solutions.** On applique $z=\\dfrac{-b'\\pm im}{a}$ :\n$$z_1=\\frac{(m+1+i)+im}{2}=\\frac{(1+i)(m+1)}{2},\\qquad z_2=\\frac{(m+1+i)-im}{2}=\\frac{(1-i)m+1+i}{2}.$$\n\n**Étape 3 – Interprétation de l'énoncé.** On lit la demande comme $\\mathrm{Im}(z_1)\\times\\mathrm{Im}(z_2)$ (faute de frappe probable). On suppose aussi $m$ réel, ce qu'indique la forme des propositions.\n\n**Étape 4 – Parties imaginaires.** Pour $m$ réel : $\\mathrm{Im}(z_1)=\\dfrac{m+1}{2}$ et $\\mathrm{Im}(z_2)=\\dfrac{1-m}{2}$.\n\n**Étape 5 – Produit.** Par l'identité remarquable $(1+m)(1-m)=1-m^2$ :\n$$\\mathrm{Im}(z_1)\\,\\mathrm{Im}(z_2)=\\frac{(1+m)(1-m)}{4}=\\frac{1-m^2}{4}.$$\n\n**Remarque.** Si $m$ est vraiment un complexe quelconque, aucune option ne convient en toute rigueur.\n\nLes options A et B oublient le facteur $\\frac12\\times\\frac12=\\frac14$. Les options B et D se trompent de signe dans $(1+m)(1-m)$.\n\nRéponse : **C**",
+ "option": 2,
+ "reponse": "\\frac{1-m^2}{4}",
+ "valeur_numerique": null,
+ "confiance": 0.8,
+ "_jetons_sortie": 1575
+}

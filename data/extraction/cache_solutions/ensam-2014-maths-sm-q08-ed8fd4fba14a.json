@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Reconnaître un taux d'accroissement.** Posons $f(x)=(1+x)^{1/3}-(1+x)^{1/4}$, définie et dérivable au voisinage de $0$. On a $f(0)=1-1=0$, donc\n$$\\frac{\\sqrt[3]{x+1}-\\sqrt[4]{x+1}}{x}=\\frac{f(x)-f(0)}{x-0}.$$\nPar définition du nombre dérivé, la limite cherchée vaut $f'(0)$.\n\n**Étape 2 — Dériver.** On utilise $\\left((1+x)^{\\alpha}\\right)'=\\alpha(1+x)^{\\alpha-1}$ :\n$$f'(x)=\\frac13(1+x)^{-2/3}-\\frac14(1+x)^{-3/4}.$$\n\n**Étape 3 — Évaluer en $0$.**\n$$f'(0)=\\frac13-\\frac14=\\frac{1}{12}.$$\n\n**Vérification par développement limité.** On a $(1+x)^{\\alpha}=1+\\alpha x+o(x)$. Le numérateur vaut donc $\\left(\\frac13-\\frac14\\right)x+o(x)=\\frac{x}{12}+o(x)$, ce qui confirme le résultat.\n\n**Conclusion :** $j=\\dfrac{1}{12}$.",
+ "option": null,
+ "reponse": "\\frac{1}{12}",
+ "valeur_numerique": 0.0833333333,
+ "confiance": 0.99,
+ "_jetons_sortie": 620
+}

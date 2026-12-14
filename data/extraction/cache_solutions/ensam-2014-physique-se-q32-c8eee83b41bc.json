@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Vitesse de A.** On prend l'axe vertical orienté vers le haut. A part du repos et tombe en chute libre : $v_A(t)=-gt$. La norme de sa vitesse vaut donc $|v_A|=gt$.\n\n**Étape 2 – Vitesse de B.** B est lancée vers le haut avec $v_0$ et subit la même accélération $-g$ : $v_B(t)=v_0-gt$. Avant le sommet de sa trajectoire, B monte, donc $|v_B|=v_0-gt$.\n\n**Étape 3 – Condition de collision.** À l'instant $t_c$, on a $v_a=2v_b$ (en normes) :\n$$gt_c=2(v_0-gt_c)\\;\\Rightarrow\\;3gt_c=2v_0\\;\\Rightarrow\\;t_c=\\frac{2v_0}{3g}$$\n\n**Étape 4 – Vérification.** Le résultat est homogène à un temps : $\\dfrac{\\text{m·s}^{-1}}{\\text{m·s}^{-2}}=\\text{s}$. De plus, $t_c<\\dfrac{v_0}{g}$, ce qui confirme que B monte encore au moment du choc.\n\n**Élimination des autres options.**\n- A et B ne sont pas homogènes à un temps.\n- D correspondrait à la condition inverse $v_b=2v_a$.\n\nRéponse : **C**.",
+ "option": 2,
+ "reponse": "t_c=\\dfrac{2v_0}{3g}",
+ "valeur_numerique": null,
+ "confiance": 0.93,
+ "_jetons_sortie": 727
+}

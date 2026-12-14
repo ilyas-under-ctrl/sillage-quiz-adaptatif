@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Mouvement d'un point sur une tige tournante, équation différentielle en r",
+ "astuces": [
+  {
+   "nom": "Bilan des forces et liaison lisse",
+   "description": "Identifier toutes les forces et repérer que la réaction d'une liaison sans frottement n'a aucune composante le long de la direction de la liaison.",
+   "role": "routine",
+   "etape": "Étape 1 : bilan des forces (poids et réaction de la tige)"
+  },
+  {
+   "nom": "Projection du PFD sur la direction radiale",
+   "description": "Appliquer la relation fondamentale de la dynamique dans un référentiel galiléen puis la projeter sur la direction où aucune force inconnue n'intervient, pour éliminer les réactions.",
+   "role": "cle",
+   "etape": "Étape 3 : projection de m a = P + F sur u"
+  },
+  {
+   "nom": "Expression de l'accélération en coordonnées polaires",
+   "description": "Utiliser l'expression de l'accélération en base polaire mobile, avec terme centripète -r ω² et terme de Coriolis 2 ṙ ω, pour écrire la composante radiale.",
+   "role": "routine",
+   "etape": "Étape 2 : lecture de a = (r̈ - r ω0²) u + 2 ṙ ω0 n"
+  },
+  {
+   "nom": "Identification à une équation type",
+   "description": "Comparer l'équation obtenue à la forme canonique f̈ ± c² f = 0 pour en déduire la pulsation caractéristique et la nature des solutions.",
+   "role": "routine",
+   "etape": "Étape 4 : identification de c² = ω0²"
+  }
+ ],
+ "prerequis": [
+  "Relation fondamentale de la dynamique",
+  "Référentiel galiléen",
+  "Coordonnées polaires et base mobile",
+  "Accélération en mouvement circulaire",
+  "Équations différentielles linéaires du second ordre à coefficients constants"
+ ],
+ "piege": "Oublier le terme centripète -rω0² dans la composante radiale de l'accélération (ne garder que r̈) et conclure à tort à une équation sans constante c, ou confondre le signe menant à un type 2 (oscillations) au lieu du type 1 (exponentielles).",
+ "_jetons_sortie": 740
+}

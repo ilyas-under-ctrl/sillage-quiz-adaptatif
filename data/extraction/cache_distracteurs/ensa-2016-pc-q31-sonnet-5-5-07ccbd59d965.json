@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Aucune erreur typique ne mène à 0,30 µg",
+   "categorie": "autre",
+   "retour": "Cette valeur ne vient pas d'une erreur courante. Reprends le calcul pas à pas : combien de demi-vies se sont écoulées en 36 jours, et que devient la masse à chaque demi-vie ?",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Exponentielle calculée avec $\\ln 2$ approché ou $t/\\ln 2$ mal utilisé",
+   "categorie": "calcul",
+   "retour": "Tu as sans doute mal manipulé $e^{-\\lambda t}$ avec les valeurs approchées de $\\ln 2$. Ici $\\lambda t = \\frac{\\ln 2}{t_{1/2}}\\,t = 2\\ln 2$ : réécris $e^{-2\\ln 2}$ proprement.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Une seule demi-vie comptée au lieu de deux",
+   "categorie": "raisonnement",
+   "retour": "Tu as divisé la masse par 2 une seule fois. Compare 36 jours à la demi-vie de 18 jours : la masse est divisée par 2 à chacune des demi-vies écoulées.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 456
+}

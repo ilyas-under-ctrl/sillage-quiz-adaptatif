@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx=Symbol('x')\nF=(x+1)*log(x+1)-(x-1)*log(x-1)\nreponse=simplify(F.subs(x,3)-F.subs(x,2))",
+ "remarque": "Primitive (x+1)ln(x+1)-(x-1)ln(x-1), résultat 6ln2-3ln3 = 3ln(4/3)."
+}

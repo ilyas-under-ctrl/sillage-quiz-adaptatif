@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Substitution.** La seconde équation donne $\\cos y=\\sqrt2-\\sin x$. On remplace dans la première :\n$$\\sqrt2\\cos x-\\cos x(\\sqrt2-\\sin x)=\\tfrac12 \\iff \\sin x\\cos x=\\tfrac12 .$$\n\n**Étape 2 – Duplication.** On utilise $\\sin 2x=2\\sin x\\cos x$. On obtient $\\sin 2x=1$, donc $2x=\\frac{\\pi}{2}+2k\\pi$, soit $x=\\frac{\\pi}{4}+k\\pi$. Dans $[0,2\\pi]$, on a $x=\\frac{\\pi}{4}$ ou $x=\\frac{5\\pi}{4}$.\n\n**Étape 3 – Cas $x=\\frac{5\\pi}{4}$.** On a $\\sin x=-\\frac{\\sqrt2}{2}$. Alors $\\cos y=\\sqrt2+\\frac{\\sqrt2}{2}=\\frac{3\\sqrt2}{2}>1$, ce qui est impossible.\n\n**Étape 4 – Cas $x=\\frac{\\pi}{4}$.** On a $\\sin x=\\frac{\\sqrt2}{2}$. Alors $\\cos y=\\frac{\\sqrt2}{2}$, donc $y=\\frac{\\pi}{4}$ ou $y=\\frac{7\\pi}{4}$ dans $[0,2\\pi]$.\n\n**Étape 5 – Vérification dans la première équation.** On calcule $\\sqrt2\\cdot\\frac{\\sqrt2}{2}-\\frac{\\sqrt2}{2}\\cdot\\frac{\\sqrt2}{2}=1-\\frac12=\\frac12$. L'équation est bien vérifiée.\n\n**Conclusion.** $S=\\left\\{\\left(\\frac{\\pi}{4},\\frac{\\pi}{4}\\right),\\left(\\frac{\\pi}{4},\\frac{7\\pi}{4}\\right)\\right\\}$.",
+ "option": null,
+ "reponse": "S=\\left\\{\\left(\\frac{\\pi}{4},\\frac{\\pi}{4}\\right),\\left(\\frac{\\pi}{4},\\frac{7\\pi}{4}\\right)\\right\\}",
+ "valeur_numerique": null,
+ "confiance": 0.93,
+ "_jetons_sortie": 1156
+}

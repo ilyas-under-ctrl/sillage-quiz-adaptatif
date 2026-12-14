@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Plan tangent à une sphère en un point de la sphère",
+ "astuces": [
+  {
+   "nom": "Complétion du carré",
+   "description": "Mettre l'équation d'une sphère sous forme canonique (x-a)^2+(y-b)^2+(z-c)^2=R^2 en regroupant les termes de chaque variable pour lire le centre et le rayon.",
+   "role": "routine",
+   "etape": "Étape 2 : lecture du centre et du rayon"
+  },
+  {
+   "nom": "Rayon perpendiculaire au plan tangent",
+   "description": "Le plan tangent à une sphère en un point est perpendiculaire au rayon joignant le centre à ce point, donc le vecteur centre-point est un vecteur normal au plan.",
+   "role": "cle",
+   "etape": "Étape 3 : détermination du vecteur normal"
+  },
+  {
+   "nom": "Équation cartésienne d'un plan par vecteur normal",
+   "description": "Un plan passant par un point donné et de vecteur normal donné a pour équation M·n = 0 où M est le point courant, ce qui se développe en ax+by+cz+d=0.",
+   "role": "routine",
+   "etape": "Étape 4 : écriture de l'équation du plan"
+  },
+  {
+   "nom": "Vérification par distance au centre",
+   "description": "Un plan est tangent à une sphère si et seulement si la distance du centre au plan est égale au rayon.",
+   "role": "routine",
+   "etape": "Étape 5 : vérification de la tangence"
+  }
+ ],
+ "prerequis": [
+  "Équation cartésienne d'une sphère",
+  "Forme canonique et complétion du carré",
+  "Produit scalaire et orthogonalité",
+  "Équation cartésienne d'un plan",
+  "Distance d'un point à un plan",
+  "Tangence plan-sphère"
+ ],
+ "piege": "Confondre le centre de la sphère avec le point de tangence, ou oublier de vérifier que le point O appartient bien à la sphère avant d'utiliser le rayon.",
+ "_jetons_sortie": 660
+}

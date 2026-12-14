@@ -1,0 +1,8 @@
+{
+ "solution": "1) On utilise l'identité de Sophie Germain. On complète le carré :\n$$N=a^4+4b^4=(a^2+2b^2)^2-(2ab)^2.$$\n\n2) C'est une différence de deux carrés, donc\n$$N=(a^2-2ab+2b^2)(a^2+2ab+2b^2)=\\big[(a-b)^2+b^2\\big]\\,\\big[(a+b)^2+b^2\\big].$$\n\n3) Comme $b\\ge 1$, chaque facteur est un entier au moins égal à $1$. On a donc $N\\ge (a-b)^2+b^2$ et $N\\ge (a+b)^2+b^2$. Les inégalités strictes A et B sont fausses.\n\n4) Le second facteur vérifie $(a+b)^2+b^2\\ge 5$. Le premier facteur vaut $1$ seulement si $b=1$ et $a=b$, c'est-à-dire $a=b=1$.\n\n5) Dans tous les autres cas, les deux facteurs sont $\\ge 2$, donc $N$ n'est pas premier. Exemple : $a=2,\\ b=1$ donne $N=20=2\\times 10$. Ceci contredit C.\n\n6) Remarque : l'énoncé est imprécis. Le cas $a=b=1$ donne $N=5$, qui est premier. La proposition D n'est donc vraie que pour $(a,b)\\neq(1,1)$. C'est clairement la réponse attendue par le concours.\n\nRéponse : D",
+ "option": 3,
+ "reponse": "N=\\big[(a-b)^2+b^2\\big]\\big[(a+b)^2+b^2\\big]\\text{ n'est pas premier (sauf } a=b=1)",
+ "valeur_numerique": null,
+ "confiance": 0.8,
+ "_jetons_sortie": 1000
+}

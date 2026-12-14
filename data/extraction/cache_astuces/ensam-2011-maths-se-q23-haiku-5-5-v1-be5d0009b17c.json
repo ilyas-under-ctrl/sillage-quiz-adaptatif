@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Primitive par changement de variable puis intégration par parties",
+ "astuces": [
+  {
+   "nom": "Changement de variable en u = t²",
+   "description": "Poser une nouvelle variable égale à une fonction du terme composé présent dans l'intégrale, puis réécrire le facteur restant en fonction de du pour faire disparaître la variable d'origine.",
+   "role": "cle",
+   "etape": "Étape 1 : poser u = t², écrire t³ dt = u du/2"
+  },
+  {
+   "nom": "Intégration par parties",
+   "description": "Pour une primitive d'un produit d'une fonction polynomiale par une fonction trigonométrique, dériver le facteur polynomial et intégrer le facteur trigonométrique, puis appliquer la formule ∫f g' = fg − ∫f' g.",
+   "role": "cle",
+   "etape": "Étape 2 : calcul de ∫ u cos u du"
+  },
+  {
+   "nom": "Primitives trigonométriques usuelles",
+   "description": "Connaître les primitives de sin et cos, avec leurs signes, pour calculer le terme restant après intégration par parties.",
+   "role": "routine",
+   "etape": "Étape 2 : ∫ sin u du = −cos u"
+  },
+  {
+   "nom": "Retour à la variable initiale",
+   "description": "Après avoir calculé une primitive en nouvelle variable, substituer l'expression de la variable d'origine pour exprimer le résultat final.",
+   "role": "routine",
+   "etape": "Étape 3 : remplacer u par t²"
+  },
+  {
+   "nom": "Vérification par dérivation",
+   "description": "Dériver la primitive obtenue pour retrouver la fonction initiale et valider le résultat.",
+   "role": "routine",
+   "etape": "Étape 4 : dérivation de la primitive"
+  }
+ ],
+ "prerequis": [
+  "Primitives",
+  "Changement de variable",
+  "Intégration par parties",
+  "Primitives des fonctions trigonométriques",
+  "Dérivation d'un produit"
+ ],
+ "piege": "Oublier le facteur 1/2 issu de du = 2t dt, ou oublier le signe moins lors de ∫ sin u du = −cos u.",
+ "_jetons_sortie": 714
+}

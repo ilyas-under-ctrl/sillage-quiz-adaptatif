@@ -1,0 +1,29 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Poids projeté entièrement sur Ax, angle β ignoré",
+   "categorie": "formule",
+   "retour": "Tu as pris $a_x = g$ comme si la piste était verticale. Le poids n'est pas colinéaire à $Ax$ : projette-le avec l'angle $\\beta$ de la piste.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Chute libre : réaction de la piste oubliée",
+   "categorie": "raisonnement",
+   "retour": "Tu as ignoré la réaction $\\vec R$ de la piste, qui compense la composante du poids perpendiculaire à la piste. Le mouvement se fait le long de $Ax$, donc $a_y$ ne peut pas valoir $g$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Cosinus au lieu du sinus, signe négatif",
+   "categorie": "formule",
+   "retour": "Tu as confondu $\\sin\\beta$ et $\\cos\\beta$ dans la projection du poids, et le signe ne correspond pas à l'orientation de $Ax$. Fais un schéma du triangle des forces : la composante de $\\vec P$ le long de la piste fait intervenir l'angle $\\frac{\\pi}{2}-\\beta$.",
+   "plausible": true
+  },
+  "4": {
+   "erreur": "Option « AR » : réponse non proposée, aucune erreur typique",
+   "categorie": "autre",
+   "retour": "Cette option ne correspond à aucun résultat obtenu par une erreur courante. Refais le calcul pas à pas : bilan des forces, 2e loi de Newton, puis projection sur $Ax$ et $Ay$.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 588
+}

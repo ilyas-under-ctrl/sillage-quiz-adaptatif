@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Poulie mobile en équilibre dynamique à vitesse constante (tension du câble)",
+ "astuces": [
+  {
+   "nom": "Vitesse constante, accélération nulle",
+   "description": "Lorsque la vitesse de rotation est constante, les accélérations angulaire et linéaire associées sont nulles, ce qui annule les termes d'inertie dans les équations.",
+   "role": "routine",
+   "etape": "Étape 1 : déduire ÿ = 0 à partir de ω constante"
+  },
+  {
+   "nom": "Relation cinématique entre déplacements",
+   "description": "Une liaison géométrique donnée par l'énoncé (ex. x = 2y) permet de relier les vitesses et accélérations de deux points d'un même câble.",
+   "role": "routine",
+   "etape": "Étape 1 : passer de ẋ = R_t ω_t à ẏ = ẋ/2"
+  },
+  {
+   "nom": "Tension uniforme sur poulie à axe fixe",
+   "description": "Pour une poulie sans frottement dont la rotation est uniforme, le théorème du moment cinétique impose que les tensions de part et d'autre de la poulie soient égales.",
+   "role": "routine",
+   "etape": "Étape 2 : déduire T1 = T2 = T sur la poulie A"
+  },
+  {
+   "nom": "Répartition de la charge par poulie mobile",
+   "description": "Une poulie mobile dont la masse est négligée est soutenue par plusieurs brins de câble ; la charge se répartit entre ces brins, chacun tendu par la même tension.",
+   "role": "cle",
+   "etape": "Étape 3 : écrire 2T pour l'ensemble poulie B + masse m"
+  },
+  {
+   "nom": "Principe fondamental de la dynamique en translation",
+   "description": "Appliquer la somme des forces verticales égale à la masse multipliée par l'accélération, en choisissant un système isolé et un axe orienté.",
+   "role": "cle",
+   "etape": "Étape 4 : écrire 2T − mg = mÿ et résoudre pour T"
+  }
+ ],
+ "prerequis": [
+  "Principe fondamental de la dynamique",
+  "Théorème du moment cinétique",
+  "Mouvement de rotation à vitesse constante",
+  "Poulies et tensions de câble",
+  "Liaisons cinématiques (roulement sans glissement)"
+ ],
+ "piege": "Répondre T = mg = 250 N en oubliant que la poulie mobile B est soutenue par deux brins de câble, ce qui divise la tension par deux.",
+ "_jetons_sortie": 836
+}

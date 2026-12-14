@@ -1,0 +1,8 @@
+{
+ "solution": "1) La trajectoire est la droite issue de $O$ qui fait l'angle $\\psi$ avec $\\vec e_z$. Le vecteur unitaire qui la porte, orienté vers le haut, est $\\vec u = \\sin\\psi\\,\\vec e_x + \\cos\\psi\\,\\vec e_z$.\n\n2) Le mouvement est descendant : le vaisseau se rapproche de $O$, donc la vitesse est dirigée selon $-\\vec u$. Avec $V>0$ sa norme :\n$$\\vec V = -V\\left(\\sin\\psi\\,\\vec e_x + \\cos\\psi\\,\\vec e_z\\right)$$\n\n3) La vitesse verticale est la composante de $\\vec V$ sur $\\vec e_z$ :\n$$\\frac{dz}{dt} = \\vec V\\cdot\\vec e_z = -V\\cos\\psi$$\n\n4) Contrôle du signe : $\\psi<\\pi/2$, donc $\\cos\\psi>0$ et $\\dfrac{dz}{dt}<0$. L'altitude diminue, ce qui est cohérent avec la descente. Écrire $+V\\cos\\psi$ est l'erreur de signe classique.",
+ "option": null,
+ "reponse": "\\frac{dz}{dt} = -V\\cos\\psi",
+ "valeur_numerique": null,
+ "confiance": 0.88,
+ "_jetons_sortie": 637
+}

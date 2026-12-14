@@ -1,0 +1,46 @@
+{
+ "type_exercice": "Mouvement d'une masselotte sur tige tournante, référentiel non galiléen (force d'inertie d'entraînement)",
+ "astuces": [
+  {
+   "nom": "Référentiel lié à la tige",
+   "description": "Se placer dans le référentiel lié à la tige tournante, non galiléen, puis y appliquer le PFD en ajoutant les forces d'inertie.",
+   "role": "cle",
+   "etape": "Étape 1 : choix du référentiel R' lié à la tige"
+  },
+  {
+   "nom": "Force d'inertie d'entraînement",
+   "description": "Ajouter la force centrifuge m ω² HM u_ρ, dont on projette la composante sur la direction de la tige en tenant compte de l'angle entre la tige et l'axe de rotation.",
+   "role": "cle",
+   "etape": "Étape 2 : bilan des forces, projection de la force centrifuge"
+  },
+  {
+   "nom": "Projection du PFD sur la tige",
+   "description": "Projeter le principe fondamental de la dynamique sur le vecteur unitaire de la guidage pour éliminer la réaction de la tige, perpendiculaire au mouvement.",
+   "role": "routine",
+   "etape": "Étape 3 : écriture du PFD projeté sur u"
+  },
+  {
+   "nom": "Forme canonique d'une équation linéaire",
+   "description": "Diviser par la masse et regrouper les termes en la variable pour obtenir une équation différentielle linéaire du second ordre à second membre constant.",
+   "role": "routine",
+   "etape": "Étape 4 : mise sous forme canonique"
+  },
+  {
+   "nom": "Force de Coriolis perpendiculaire",
+   "description": "Vérifier que la force de Coriolis est perpendiculaire au guidage et n'intervient donc pas dans l'équation projetée sur la tige.",
+   "role": "routine",
+   "etape": "Étape 2 : justification de la nullité de la composante de Coriolis"
+  }
+ ],
+ "prerequis": [
+  "Principe fondamental de la dynamique",
+  "Référentiel non galiléen",
+  "Force d'inertie d'entraînement (centrifuge)",
+  "Force de Coriolis",
+  "Loi de Hooke pour un ressort",
+  "Projection de vecteurs",
+  "Équations différentielles linéaires du second ordre"
+ ],
+ "piege": "Oublier la force centrifuge ou ne prendre que sa composante r ω² plutôt que sa projection r ω² sin²θ0 sur la tige, et oublier le signe de la longueur à vide dans la loi du ressort.",
+ "_jetons_sortie": 845
+}

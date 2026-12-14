@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Puissance d'un complexe sous forme exponentielle (formule de Moivre)",
+ "astuces": [
+  {
+   "nom": "Passage à la forme exponentielle",
+   "description": "Mettre un nombre complexe sous forme exponentielle en calculant son module puis en factorisant pour lire son argument.",
+   "role": "routine",
+   "etape": "Étapes 1 et 2 : écriture de 1+i√3 et 1−i sous forme exponentielle"
+  },
+  {
+   "nom": "Quotient en forme exponentielle",
+   "description": "Diviser deux complexes écrits sous forme exponentielle : on divise les modules et on soustrait les arguments.",
+   "role": "routine",
+   "etape": "Étape 3 : calcul du quotient"
+  },
+  {
+   "nom": "Formule de Moivre",
+   "description": "Élever un complexe sous forme exponentielle à une puissance entière : on élève le module à la puissance et on multiplie l'argument par l'exposant.",
+   "role": "cle",
+   "etape": "Étape 4 : calcul de la puissance 20"
+  },
+  {
+   "nom": "Réduction modulo 2π",
+   "description": "Ramener un argument hors de l'intervalle usuel à un argument équivalent en lui retranchant un multiple de 2π, par périodicité de l'exponentielle complexe.",
+   "role": "cle",
+   "etape": "Étape 5 : réduction de 35π/3 en −π/3"
+  },
+  {
+   "nom": "Retour à la forme algébrique",
+   "description": "Convertir une forme exponentielle r·e^{iθ} en forme algébrique a+ib à l'aide de cos θ et sin θ connus.",
+   "role": "routine",
+   "etape": "Étape 6 : écriture de B sous forme algébrique"
+  }
+ ],
+ "prerequis": [
+  "Module d'un nombre complexe",
+  "Argument d'un nombre complexe",
+  "Forme exponentielle",
+  "Formule de Moivre",
+  "Périodicité de l'exponentielle complexe",
+  "Valeurs remarquables de cos et sin"
+ ],
+ "piege": "Oublier de réduire l'argument modulo 2π (ou se tromper sur 35π/3 = 12π − π/3) et conclure à tort avec un argument trop grand ou mal signé.",
+ "_jetons_sortie": 746
+}

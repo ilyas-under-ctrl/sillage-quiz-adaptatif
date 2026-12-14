@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nreponse = Rational(binomial(5,2)*binomial(2,1), binomial(14,5))\noption = 1",
+ "remarque": "Les jetons sont S1, A5, H1, R2, M1, O1, C1, I1, N1 ; cas favorables C(5,2)*C(2,1)=20 sur C(14,5)=2002, soit 10/1001."
+}

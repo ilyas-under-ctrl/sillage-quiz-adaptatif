@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Encadrer chaque terme.** Pour $1\\le k\\le n$, on a $n+2\\le 2k+n\\le 3n$. La fonction inverse est décroissante sur $]0,+\\infty[$, donc $$\\frac{1}{3n}\\le \\frac{1}{2k+n}\\le \\frac{1}{n+2}.$$\n\n**Étape 2 — Sommer les $n$ inégalités.** En ajoutant ces encadrements pour $k=1,\\dots,n$ : $$n\\cdot\\frac{1}{3n}\\le u_n\\le \\frac{n}{n+2},\\quad\\text{soit}\\quad \\frac13\\le u_n\\le\\frac{n}{n+2}.$$\n\n**Étape 3 — Conclure sur la borne supérieure.** Comme $n<n+2$, on a $\\frac{n}{n+2}<1$, donc $u_n<1$. La borne $\\frac13$ est atteinte pour $n=1$, car $u_1=\\frac13$.\n\n**Étape 4 — Vérification (somme de Riemann).** On peut écrire $$u_n=\\frac1n\\sum_{k=1}^{n}\\frac{1}{1+2k/n}\\longrightarrow\\int_0^1\\frac{dx}{1+2x}=\\frac{\\ln 3}{2}\\approx 0{,}55.$$ Cette limite est bien dans $\\left[\\frac13,1\\right[$.\n\n**Conclusion.** $u_n\\in\\left[\\frac13,1\\right[$ : c'est la réponse **B**.\n\nLes autres options sont exclues :\n- A est fausse, car $u_n\\ge\\frac13$ et la borne $\\frac13$ est exclue dans A alors que $u_1=\\frac13$.\n- C et D sont fausses, car $u_n<1$.",
+ "option": 1,
+ "reponse": "I=\\left[\\frac13,1\\right[",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 1499
+}

@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Inversibilité d'une matrice paramétrée via polynôme caractéristique",
+ "astuces": [
+  {
+   "nom": "Déterminant comme polynôme en le paramètre",
+   "description": "Une matrice dont les coefficients diagonaux dépendent d'un paramètre m s'écrit A - mI ; son inversibilité équivaut à l'annulation du déterminant, qui est un polynôme en m dont les racines sont les valeurs cherchées.",
+   "role": "cle",
+   "etape": "Étape 1 et étape 4 : réécriture M_m = A - mI_3 et condition det = 0 ⇔ m valeur propre de A"
+  },
+  {
+   "nom": "Invariants trace, somme des mineurs, déterminant",
+   "description": "Le polynôme caractéristique d'une matrice 3x3 se lit directement à partir de sa trace, de la somme de ses mineurs principaux d'ordre 2 et de son déterminant, sans calculer le déterminant de A - λI.",
+   "role": "routine",
+   "etape": "Étape 1 : calcul de la trace, des mineurs principaux et du déterminant de A"
+  },
+  {
+   "nom": "Polynôme caractéristique d'une matrice 3x3",
+   "description": "Pour une matrice 3x3, le polynôme caractéristique vaut λ³ - tr(A)λ² + (somme des mineurs principaux)λ - det(A).",
+   "role": "routine",
+   "etape": "Étape 2 : construction de χ_A(λ)"
+  },
+  {
+   "nom": "Factorisation par racine évidente",
+   "description": "On repère une racine simple d'un polynôme de degré 3 en testant les petites valeurs entières (±1, ±2, ±3 divisant le terme constant), puis on factorise par division polynomiale ou identification.",
+   "role": "routine",
+   "etape": "Étape 3 : racine -1 puis factorisation (λ+1)²(λ-3)"
+  },
+  {
+   "nom": "Élimination des propositions par contre-exemple",
+   "description": "Pour trancher un QCM, on teste une valeur proposée dans le polynôme caractéristique : si le résultat est non nul, la valeur est exclue.",
+   "role": "routine",
+   "etape": "Justification finale : vérification de χ_A(-3) ≠ 0 pour écarter C"
+  }
+ ],
+ "prerequis": [
+  "Déterminant d'une matrice 3x3",
+  "Valeurs propres et polynôme caractéristique",
+  "Trace d'une matrice",
+  "Matrice inversible et déterminant non nul",
+  "Factorisation d'un polynôme de degré 3"
+ ],
+ "piege": "Oublier la seconde valeur m = 3 (la racine double -1 attire l'attention) et choisir la proposition B, ou confondre le signe de m dans A - mI.",
+ "_jetons_sortie": 931
+}

@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Intégrale impropre en 0, divergence par équivalent et intégration par parties",
+ "astuces": [
+  {
+   "nom": "Équivalent au voisinage pour la divergence",
+   "description": "Remplacer les fonctions par leurs équivalents au point singulier pour prévoir la nature (convergente ou divergente) de l'intégrale impropre.",
+   "role": "routine",
+   "etape": "Étape 1 : comportement de l'intégrande en 0 via Arctan(x) ~ x"
+  },
+  {
+   "nom": "Intégration par parties",
+   "description": "Intégrer un produit en dérivant une fonction et en primitivant l'autre, pour transformer l'intégrale en une intégrale plus simple.",
+   "role": "cle",
+   "etape": "Étape 2 : choix u = Arctan et v' = 1/x², puis réduction à une intégrale rationnelle"
+  },
+  {
+   "nom": "Décomposition en éléments simples",
+   "description": "Écrire une fraction rationnelle comme somme de fractions plus simples pour en calculer une primitive.",
+   "role": "routine",
+   "etape": "Étape 3 : décomposition de 1/(x(1+x²)) en 1/x - x/(1+x²)"
+  },
+  {
+   "nom": "Passage à la limite d'une borne d'intégration",
+   "description": "Calculer l'intégrale sur un segment [a, b] puis faire tendre la borne singulière vers le point problématique, en repérant les limites usuelles.",
+   "role": "cle",
+   "etape": "Étape 5 : limite de I(a) quand a tend vers 0+, où -ln a tend vers +infini"
+  }
+ ],
+ "prerequis": [
+  "Intégrale impropre",
+  "Équivalents",
+  "Intégration par parties",
+  "Primitives usuelles (ln, Arctan)",
+  "Décomposition en éléments simples",
+  "Limites usuelles"
+ ],
+ "piege": "Oublier le terme -ln a lors du passage à la limite, ce qui conduit à une fausse valeur finie au lieu de +infini.",
+ "_jetons_sortie": 672
+}

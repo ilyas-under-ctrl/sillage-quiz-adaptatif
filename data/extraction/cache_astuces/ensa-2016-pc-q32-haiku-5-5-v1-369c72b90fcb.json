@@ -1,0 +1,49 @@
+{
+ "type_exercice": "Décroissance radioactive, calcul de la date à partir d'un rapport de masses",
+ "astuces": [
+  {
+   "nom": "Loi de décroissance exponentielle",
+   "description": "Une quantité qui se désintègre suit m(t) = m0 e^(-λt), où la constante λ se déduit de la demi-vie par λ = ln2 / t1/2.",
+   "role": "routine",
+   "etape": "Étape 1 : écrire la loi de décroissance et exprimer λ"
+  },
+  {
+   "nom": "Inversion de la loi exponentielle",
+   "description": "Pour trouver l'instant où une quantité atteint une valeur donnée, on résout m(t) = m1 en isolant t par le logarithme népérien du rapport des quantités.",
+   "role": "cle",
+   "etape": "Étape 2 : isoler t_1 par ln(m0/m1)"
+  },
+  {
+   "nom": "Conversion d'unités homogène",
+   "description": "Les deux masses doivent être exprimées dans la même unité avant de former leur rapport, car seul le rapport intervient dans le logarithme.",
+   "role": "routine",
+   "etape": "Étape 3 : passer de µg et ng à un rapport sans unité"
+  },
+  {
+   "nom": "Logarithme d'une puissance de 10",
+   "description": "Le logarithme d'une puissance de 10 se ramène à n fois ln10, ce qui permet d'utiliser les valeurs numériques fournies.",
+   "role": "routine",
+   "etape": "Étape 3 : calculer ln(10^3) = 3 ln10"
+  },
+  {
+   "nom": "Nombre de demi-vies comme contrôle",
+   "description": "Le rapport m0/m1 = 2^n donne le nombre n de demi-vies écoulées ; comparer ce nombre aux valeurs proposées permet de vérifier l'ordre de grandeur et d'éliminer les réponses aberrantes.",
+   "role": "cle",
+   "etape": "Étape 5 : vérifier que t1 correspond à environ 10 demi-vies"
+  },
+  {
+   "nom": "Estimation numérique avec les valeurs fournies",
+   "description": "Utiliser les logarithmes donnés arrondis pour calculer le résultat, puis comparer à l'écart entre les propositions de réponse.",
+   "role": "routine",
+   "etape": "Étape 4 : application numérique"
+  }
+ ],
+ "prerequis": [
+  "Radioactivité, loi de décroissance",
+  "Demi-vie",
+  "Fonction exponentielle et logarithme népérien",
+  "Conversion d'unités de masse"
+ ],
+ "piege": "Oublier de convertir les masses dans la même unité, ou arrondir trop brutalement ln(10^3) et ln2, ce qui décale le résultat de plusieurs jours entre des propositions très proches.",
+ "_jetons_sortie": 924
+}

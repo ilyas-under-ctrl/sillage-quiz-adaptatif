@@ -1,0 +1,8 @@
+{
+ "solution": "**1. K ouvert.** Seul le circuit $L_1C_1$ oscille. On suppose que $C_1$ porte une charge initiale, car l'énoncé ne le précise pas mais l'oscillation mesurée l'impose. La fréquence propre vaut :\n$$f_1=\\frac{1}{2\\pi\\sqrt{L_1C_1}}=356\\ \\mathrm{Hz}$$\n\n**2. K fermé.** $C_2$ se branche en parallèle avec $C_1$. La capacité équivalente est $C_{eq}=C_1+C_2$, d'où :\n$$f_2=\\frac{1}{2\\pi\\sqrt{L_1(C_1+C_2)}}=290{,}7\\ \\mathrm{Hz}$$\n\n**3. Rapport des fréquences.** L'inductance $L_1$ s'élimine :\n$$\\left(\\frac{f_1}{f_2}\\right)^2=\\frac{C_1+C_2}{C_1}=1+\\frac{C_2}{C_1}$$\n\n**4. Application numérique.**\n$$\\left(\\frac{356}{290{,}7}\\right)^2\\approx 1{,}50$$\nDonc $\\dfrac{C_2}{C_1}=0{,}50$, et :\n$$C_1=\\frac{C_2}{0{,}5}=\\frac{10\\ \\mu\\mathrm F}{0{,}5}=20\\ \\mu\\mathrm F$$\n\n**5. Vérification.** $L_1=\\dfrac{1}{4\\pi^2 f_1^2 C_1}=\\dfrac{1}{4\\pi^2\\times 356^2\\times 20\\times10^{-6}}\\approx 0{,}01\\ \\mathrm H$, valeur cohérente.\n\n**Piège à éviter.** Utiliser $f_1/f_2$ sans l'élever au carré donne un rapport de capacités faux. La fréquence varie en $1/\\sqrt{C}$.\n\nRéponse : **B**",
+ "option": 1,
+ "reponse": "C_1 = 20\\ \\mu\\mathrm{F}",
+ "valeur_numerique": 2e-05,
+ "confiance": 0.88,
+ "_jetons_sortie": 1028
+}

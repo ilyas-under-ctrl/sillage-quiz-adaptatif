@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Formule de portée à altitude constante, hauteur de départ oubliée",
+   "categorie": "hypothese",
+   "retour": "Tu as utilisé $v_1^2\\sin 2\\alpha/g$, valable seulement si le départ et l'arrivée sont à la même altitude. Ici la balle part de $2\\ \\mathrm{m}$ : résous $z(x)=0$ avec le terme constant.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Hauteur de départ prise trop faible ou résolution approximative",
+   "categorie": "calcul",
+   "retour": "Ta valeur est inférieure à celle de la trajectoire exacte : vérifie la hauteur de départ de la frappe (sommet en $B$, au-dessus du sol) et le calcul du discriminant de $x^2-22{,}5x-45=0$.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Hauteur de départ prise trop faible ou arrondi prématuré",
+   "categorie": "approximation",
+   "retour": "Ta valeur est proche mais un peu faible : vérifie l'altitude de $B$ ($1{,}6+0{,}4$) et évite d'arrondir $\\sqrt{\\Delta}$ ou $v_1\\cos\\alpha$ trop tôt. Refais la résolution pas à pas.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 477
+}

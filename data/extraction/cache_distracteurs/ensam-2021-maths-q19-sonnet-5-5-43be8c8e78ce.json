@@ -1,0 +1,29 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Signe inversé : primitive prise comme -ln(sin x + cos x)",
+   "categorie": "signe",
+   "retour": "Tu as perdu un signe en intégrant ou en évaluant : la dérivée de $\\sin x+\\cos x$ est bien $\\cos x-\\sin x$, sans signe moins. Vérifie aussi que l'intégrande est positif sur $[0,\\frac{\\pi}{4}]$, donc que $I$ ne peut pas être négatif.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Confusion avec la primitive de cos x - sin x, ou valeurs en 0 et π/4 prises égales",
+   "categorie": "raisonnement",
+   "retour": "Une intégrale d'une fonction positive et non identiquement nulle ne peut pas être nulle. Revérifie ta primitive et les valeurs de $\\sin x+\\cos x$ aux bornes $0$ et $\\frac{\\pi}{4}$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "ln(√2) pris pour ln 2 : racine carrée oubliée",
+   "categorie": "calcul",
+   "retour": "À la borne $\\frac{\\pi}{4}$, $\\sin x+\\cos x=\\sqrt2$, pas $2$. Calcule $\\ln\\sqrt2$ avec la propriété $\\ln\\sqrt a=\\frac12\\ln a$.",
+   "plausible": true
+  },
+  "4": {
+   "erreur": "Aucune erreur typique : option de remplissage",
+   "categorie": "autre",
+   "retour": "Cette option ne correspond à aucune erreur courante. Refais le calcul pas à pas : reconnais $\\frac{u'}{u}$, prends la primitive $\\ln u$, puis évalue aux bornes.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 641
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Réécriture.** On répartit $x^n$ entre les $n$ facteurs :\n$$\\frac{f(x)f(2x)\\cdots f(nx)}{x^n}=\\prod_{k=1}^{n}\\frac{f(kx)}{x}=\\prod_{k=1}^{n}k\\cdot\\frac{f(kx)}{kx}.$$\n\n**Étape 2 — Limite de chaque facteur.** $f$ est dérivable en $0$ et $f(0)=0$. Par définition du nombre dérivé :\n$$\\lim_{t\\to0}\\frac{f(t)-f(0)}{t}=\\lim_{t\\to0}\\frac{f(t)}{t}=f'(0)=1.$$\nPour $k\\ge1$ fixé, on pose $t=kx$, qui tend vers $0$ quand $x\\to0$. On obtient donc $\\dfrac{f(kx)}{kx}\\to1$.\n\n**Étape 3 — Produit des limites.** Le produit comporte un nombre fini $n$ de facteurs, donc la limite du produit est le produit des limites :\n$$\\lim_{x\\to0}\\frac{f(x)f(2x)\\cdots f(nx)}{x^n}=\\prod_{k=1}^{n}k\\times1=1\\times2\\times\\cdots\\times n=n!.$$\n\n**Résultat :** la limite vaut $n!$.",
+ "option": null,
+ "reponse": "n!",
+ "valeur_numerique": null,
+ "confiance": 0.98,
+ "_jetons_sortie": 596
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Vitesse du marteau avant le choc.** Le marteau chute librement d'une hauteur $h = 2\\ \\mathrm{m}$. Par conservation de l'énergie mécanique :\n$$v = \\sqrt{2gh} = \\sqrt{2 \\times 9{,}81 \\times 2} \\approx 6{,}26\\ \\mathrm{m/s}.$$\nCette valeur n'est pas nécessaire ici : les propositions sont exprimées en fonction de $v$.\n\n**Étape 2 – Système et hypothèse.** On étudie le système {marteau + pile}. Le choc est très bref, donc les forces extérieures (poids, réaction du sol) ont un effet négligeable pendant sa durée. La quantité de mouvement du système se conserve. La pile est initialement immobile.\n\n**Étape 3 – Conservation de la quantité de mouvement.** Après le choc, marteau et pile se déplacent ensemble (choc mou), à la même vitesse $V$ :\n$$Mv + m \\times 0 = (M+m)\\,V.$$\n\n**Étape 4 – Expression de $V$.**\n$$V = \\frac{M}{M+m}\\,v = \\frac{50}{60}\\,v = \\frac{5}{6}\\,v.$$\nNumériquement, $V \\approx 5{,}2\\ \\mathrm{m/s}$.\n\n**Étape 5 – Élimination des autres propositions.**\n- A ($V = v$) néglige la masse de la pile mise en mouvement.\n- B (nulle) contredit la conservation de la quantité de mouvement.\n- D ($V = \\frac{6}{5}v$) inverse le rapport des masses. C'est impossible, car l'ensemble ne peut pas aller plus vite que le marteau seul.\n\n**Réponse : C.**",
+ "option": 2,
+ "reponse": "V=\\dfrac{5}{6}v",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 718
+}

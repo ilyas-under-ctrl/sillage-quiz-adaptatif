@@ -1,0 +1,43 @@
+{
+ "type_exercice": "Circuit LC : variation de fréquence par ajout d'un condensateur en parallèle",
+ "astuces": [
+  {
+   "nom": "Fréquence propre d'un circuit LC",
+   "description": "La fréquence propre d'un circuit LC vaut 1/(2π√(LC)), et elle dépend de la capacité équivalente du circuit.",
+   "role": "routine",
+   "etape": "Écriture des fréquences f1 (K ouvert) et f2 (K fermé)"
+  },
+  {
+   "nom": "Capacités en parallèle",
+   "description": "Des condensateurs branchés en parallèle s'additionnent : C_eq = somme des capacités.",
+   "role": "routine",
+   "etape": "Calcul de la capacité équivalente C1 + C2 lorsque K est fermé"
+  },
+  {
+   "nom": "Élimination de l'inductance par rapport des fréquences",
+   "description": "Faire le rapport des carrés des fréquences de deux régimes d'un même circuit élimine l'inductance commune, inconnue ou non.",
+   "role": "cle",
+   "etape": "Passage à (f1/f2)^2 = (C1+C2)/C1 pour éliminer L1"
+  },
+  {
+   "nom": "Résolution d'une équation sur un rapport de capacités",
+   "description": "Isoler l'inconnue capacitive à partir d'un rapport numérique obtenu après élévation au carré.",
+   "role": "routine",
+   "etape": "Calcul de C2/C1 ≈ 0,5 puis C1 = C2/0,5"
+  },
+  {
+   "nom": "Vérification de cohérence par la valeur de l'inductance",
+   "description": "Recalculer le paramètre éliminé à partir de la fréquence et de la capacité trouvées pour valider le résultat.",
+   "role": "routine",
+   "etape": "Calcul de L1 ≈ 0,01 H comme contrôle"
+  }
+ ],
+ "prerequis": [
+  "Circuit LC et oscillations libres",
+  "Fréquence propre",
+  "Association de condensateurs en parallèle",
+  "Puissances et racines carrées"
+ ],
+ "piege": "Oublier d'élever le rapport des fréquences au carré : la fréquence varie en 1/√C, donc le rapport des capacités n'est pas égal au rapport des fréquences.",
+ "_jetons_sortie": 752
+}

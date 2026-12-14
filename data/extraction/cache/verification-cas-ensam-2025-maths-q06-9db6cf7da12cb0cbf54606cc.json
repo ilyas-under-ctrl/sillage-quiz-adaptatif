@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx=Symbol('x')\nf=((-1+sin(x))/(1+sin(x)))**2\nreponse=limit((f-1)/x,x,0)\nopcions=[4,2,-2,-4,0]\noption=opcions.index(reponse)",
+ "remarque": "g(x)=(f(x)-1)/x, la limite vaut f'(0)=-4."
+}

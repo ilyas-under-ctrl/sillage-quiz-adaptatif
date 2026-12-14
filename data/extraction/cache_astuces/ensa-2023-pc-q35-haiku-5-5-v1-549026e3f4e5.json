@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Activité volumique et volume de solution radioactive à injecter",
+ "astuces": [
+  {
+   "nom": "Relation activité volumique",
+   "description": "L'activité volumique est le quotient de l'activité totale par le volume de la solution, ce qui permet d'en déduire le volume correspondant à une activité donnée.",
+   "role": "cle",
+   "etape": "Étape 1 : écrire V = A0 / Av"
+  },
+  {
+   "nom": "Vérification d'homogénéité",
+   "description": "Contrôler que les unités du quotient donnent bien le volume attendu (MBq divisé par MBq·mL⁻¹ donne des mL) avant de calculer.",
+   "role": "routine",
+   "etape": "Étape 2 : vérifier que l'unité obtenue est le mL"
+  },
+  {
+   "nom": "Tri des données utiles",
+   "description": "Identifier parmi les données de l'énoncé celles qui interviennent réellement dans le calcul et écarter les grandeurs non pertinentes pour la question posée.",
+   "role": "routine",
+   "etape": "Étape 3 : écarter la demi-vie et la masse"
+  },
+  {
+   "nom": "Analyse des leurres",
+   "description": "Repérer les erreurs de calcul classiques (multiplication au lieu de division, confusion avec une grandeur donnée) qui produisent les mauvaises propositions.",
+   "role": "routine",
+   "etape": "Étape 4 : expliquer la présence de C et D"
+  }
+ ],
+ "prerequis": [
+  "Activité d'un échantillon radioactif",
+  "Activité volumique",
+  "Unités de l'activité (Bq, MBq)",
+  "Conversion d'unités",
+  "Demi-vie radioactive"
+ ],
+ "piege": "Multiplier l'activité par la masse du patient (ce qui donne 147,5 mL) au lieu de simplement diviser A0 par Av, la masse n'intervenant pas dans le calcul du volume.",
+ "_jetons_sortie": 635
+}

@@ -1,0 +1,20 @@
+{
+ "options": {
+  "0": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "nier $f(x)=0$ donne $f(x)\\neq0$, pas forcément $f(x)>0$"
+  },
+  "1": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Pour que $f$ ne soit pas nulle, il suffit qu'elle soit non nulle en un point"
+  },
+  "2": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "la négation de $\\forall x,\\ P(x)$ est $\\exists x,\\ \\text{non}\\,P(x)$"
+  }
+ },
+ "_jetons_sortie": 208
+}

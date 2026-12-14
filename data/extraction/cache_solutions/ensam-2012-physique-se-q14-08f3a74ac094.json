@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Géométrie.** En (1), le ressort est horizontal : la distance horizontale entre le point d'attache et la tige vaut $l$. En (2), la masse est descendue de $h$ le long de la tige verticale. Le ressort forme donc l'hypoténuse d'un triangle rectangle de côtés $l$ et $h$. D'après Pythagore, sa longueur est :\n$$l_2=\\sqrt{l^2+h^2}$$\n\n**Étape 2 – Énergie potentielle de pesanteur.** La référence est en (1) et l'axe vertical est orienté vers le haut. La masse descend de $h$, donc :\n$$E_{pp2}=-mgh$$\n\n**Étape 3 – Énergie potentielle élastique.** Elle est nulle à la longueur à vide. L'allongement en (2) vaut $\\sqrt{l^2+h^2}-l_0$, d'où :\n$$E_{pe2}=\\frac{1}{2}k\\left(\\sqrt{l^2+h^2}-l_0\\right)^2$$\n\n**Étape 4 – Énergie potentielle totale en (2).**\n$$E_{p2}=-mgh+\\frac{1}{2}k\\left(\\sqrt{l^2+h^2}-l_0\\right)^2$$\n\n**Étape 5 – Énergie cinétique en (2).** La masse a la vitesse $v_2$ :\n$$E_{c2}=\\frac{1}{2}mv_2^2$$\n\n**Piège à éviter :** prendre $l+h$ ou $h$ comme longueur du ressort en (2). Le ressort est oblique, il faut utiliser Pythagore.",
+ "option": null,
+ "reponse": "E_{p2}=-mgh+\\frac{1}{2}k\\left(\\sqrt{l^2+h^2}-l_0\\right)^2,\\quad E_{c2}=\\frac{1}{2}mv_2^2",
+ "valeur_numerique": null,
+ "confiance": 0.85,
+ "_jetons_sortie": 882
+}

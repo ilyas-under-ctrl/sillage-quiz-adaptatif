@@ -1,0 +1,8 @@
+{
+ "solution": "**1. Système et référentiel.** On étudie le piston dans le référentiel terrestre, supposé galiléen. Il est en translation suivant $Ox$.\n\n**2. Bilan des forces sur le piston.**\n- son poids $-m_p g\\,\\vec i$ ;\n- les frottements $-\\lambda\\dot x\\,\\vec i$ ;\n- la force de pression $-F_0\\sin\\theta\\,\\vec i$ ;\n- la réaction du support, perpendiculaire à $Ox$ ;\n- la force de la tige $\\vec F_{t/p}$, dirigée suivant $(PQ)$. Sa composante sur $\\vec i$ vaut $F_{t/p}\\cos\\beta$, avec le signe imposé par l'orientation de la tige.\n\n**3. PFD projeté sur $Ox$.** La réaction du support n'a pas de composante sur $\\vec i$, donc :\n$$m_p\\ddot x=-m_p g-\\lambda\\dot x-F_0\\sin\\theta+F_{t/p}\\cos\\beta$$\n\n**4. Approximation.** Avec $\\cos\\beta\\approx 1$ :\n$$\\|\\vec F_{t/p}\\|=\\left|\\,m_p(\\ddot x+g)+\\lambda\\dot x+F_0\\sin\\theta\\,\\right|$$\nCette expression est le plus souvent positive : la tige pousse alors le piston vers le haut, car elle est comprimée.\n\n**5. Équilibre de la tige.** La tige a une masse négligeable. Le PFD qui lui est appliqué donne $\\vec F_{p/t}+\\vec F_{b/t}=\\vec 0$.\n\n**6. Principe des actions réciproques.** On a $\\vec F_{p/t}=-\\vec F_{t/p}$ et $\\vec F_{t/b}=-\\vec F_{b/t}$. On en déduit $\\vec F_{t/b}=-\\vec F_{t/p}$.\n\n**7. Conclusion.** Les deux forces ont le même module :\n$$\\|\\vec F_{t/b}\\|=\\|\\vec F_{t/p}\\|=m_p(\\ddot x+g)+\\lambda\\dot x+F_0\\sin\\theta$$\n\n**Remarque.** Pendant la descente, $\\dot x<0$ : le terme de frottement $\\lambda\\dot x$ est négatif.",
+ "option": null,
+ "reponse": "\\|\\vec F_{t/p}\\|=\\|\\vec F_{t/b}\\|=m_p(\\ddot x+g)+\\lambda\\dot x+F_0\\sin\\theta",
+ "valeur_numerique": null,
+ "confiance": 0.8,
+ "_jetons_sortie": 1446
+}

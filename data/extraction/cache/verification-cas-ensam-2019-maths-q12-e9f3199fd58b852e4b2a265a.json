@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nA=Matrix([1,1,-1])\nB=Matrix([1,0,-1])\nC=Matrix([0,0,1])\nu=C-B\nv=A-B\nreponse=simplify(v.cross(u).norm()/u.norm())",
+ "remarque": "Hauteur issue de A = distance de A à la droite BC = |BA×BC|/|BC| = 1 cm."
+}

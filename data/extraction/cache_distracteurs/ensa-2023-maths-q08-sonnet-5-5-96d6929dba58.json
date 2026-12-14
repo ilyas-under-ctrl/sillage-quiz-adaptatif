@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Confond continue à valeurs entières avec une fonction non constante",
+   "categorie": "raisonnement",
+   "retour": "Tu supposes que la continuité impose une variation, mais le théorème des valeurs intermédiaires fait l'inverse ici. Si $f$ prenait deux valeurs entières distinctes, elle devrait prendre toutes les valeurs entre elles, dont des non-entiers.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Croit qu'une fonction continue est forcément strictement monotone",
+   "categorie": "notion",
+   "retour": "Continuité et stricte croissance sont deux notions distinctes : une fonction continue n'a aucune raison d'être monotone. Utilise le théorème des valeurs intermédiaires : l'image de $\\mathbb{R}$ est un intervalle contenu dans $\\mathbb{Z}$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Croit qu'une fonction continue est forcément strictement monotone",
+   "categorie": "notion",
+   "retour": "Rien dans l'énoncé n'impose une stricte décroissance : continuité et monotonie sont deux notions différentes. Demande-toi quels intervalles de $\\mathbb{R}$ sont inclus dans $\\mathbb{Z}$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 464
+}

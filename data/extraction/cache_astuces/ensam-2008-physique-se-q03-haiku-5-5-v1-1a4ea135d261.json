@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Mouvement rectiligne à deux phases : accélération constante puis vitesse constante",
+ "astuces": [
+  {
+   "nom": "Vitesse moyenne en mouvement uniformément accéléré",
+   "description": "Pour un mouvement uniformément accéléré partant du repos, la vitesse moyenne vaut la moitié de la vitesse finale, ce qui relie distance, durée et vitesse finale.",
+   "role": "cle",
+   "etape": "Étape 2 : relation d1 = v t1 / 2 donnant t1 = 2 d1 / v"
+  },
+  {
+   "nom": "Mouvement uniforme : distance égale vitesse fois durée",
+   "description": "Dans une phase à vitesse constante, la distance parcourue est le produit de la vitesse par la durée.",
+   "role": "routine",
+   "etape": "Étape 3 : calcul de t2 = d2 / v"
+  },
+  {
+   "nom": "Bilan des durées par phase",
+   "description": "La somme des durées des phases successives doit égaler la durée totale imposée par l'énoncé, ce qui fournit une équation pour l'inconnue restante.",
+   "role": "cle",
+   "etape": "Étape 4 : t1 + t2 = 150/v = 10 s, d'où v = 15 m/s"
+  },
+  {
+   "nom": "Relation vitesse-accélération-distance",
+   "description": "Pour un mouvement à accélération constante partant du repos, le carré de la vitesse finale vaut deux fois l'accélération multipliée par la distance parcourue.",
+   "role": "routine",
+   "etape": "Étape 5 : a = v² / (2 d1)"
+  }
+ ],
+ "prerequis": [
+  "Cinématique du point en mouvement rectiligne uniformément accéléré",
+  "Mouvement rectiligne uniforme",
+  "Vitesse moyenne",
+  "Système d'équations à une inconnue",
+  "Relation v² = 2ad"
+ ],
+ "piege": "Supposer à tort que chaque phase dure 5 s, alors que la phase accélérée dure environ 6,67 s et la phase uniforme 3,33 s.",
+ "_jetons_sortie": 693
+}

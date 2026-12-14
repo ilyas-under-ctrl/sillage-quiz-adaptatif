@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Équivalence de base.** On utilise l'équivalence $(a\\Rightarrow b)\\Leftrightarrow(\\mathrm{non}(a)\\ \\text{ou}\\ b)$.\n\n**Étape 2 — Implication intérieure.** On applique cette équivalence à $q\\Rightarrow\\mathrm{non}(r)$ :\n$$q\\Rightarrow\\mathrm{non}(r)\\ \\Leftrightarrow\\ \\mathrm{non}(q)\\ \\text{ou}\\ \\mathrm{non}(r).$$\n\n**Étape 3 — Implication extérieure.** On l'applique ensuite à $p\\Rightarrow(\\dots)$ :\n$$(*)\\ \\Leftrightarrow\\ \\mathrm{non}(p)\\ \\text{ou}\\ \\mathrm{non}(q)\\ \\text{ou}\\ \\mathrm{non}(r).$$\n\n**Étape 4 — Réorganisation.** Le « ou » est commutatif et associatif. On peut donc réordonner les termes : $\\mathrm{non}(q)\\ \\text{ou}\\ \\mathrm{non}(r)\\ \\text{ou}\\ \\mathrm{non}(p)$, ce qui est exactement $(**)$.\n\n**Étape 5 — Vérification par l'absurde.** $(*)$ est fausse seulement si $p$ est vraie et si $q\\Rightarrow\\mathrm{non}(r)$ est fausse, c'est-à-dire si $q$ et $r$ sont vraies. C'est aussi le seul cas où $(**)$ est fausse : $p$, $q$ et $r$ toutes vraies.\n\n**Conclusion.** L'équivalence est vraie : réponse **A**.",
+ "option": 0,
+ "reponse": "\\text{Vrai}",
+ "valeur_numerique": null,
+ "confiance": 0.98,
+ "_jetons_sortie": 754
+}

@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Mouvement rectiligne uniforme, équilibre des forces (principe d'inertie)",
+ "astuces": [
+  {
+   "nom": "Principe d'inertie",
+   "description": "Si un solide est en mouvement rectiligne uniforme, la somme vectorielle des forces qui lui sont appliquées est nulle.",
+   "role": "cle",
+   "etape": "Étape 1 : traduire la vitesse constante en somme des forces nulle"
+  },
+  {
+   "nom": "Projection sur l'axe du mouvement",
+   "description": "Projeter l'égalité vectorielle des forces sur l'axe du mouvement, en éliminant les forces perpendiculaires qui se compensent.",
+   "role": "routine",
+   "etape": "Étape 2 : poids et réaction normale s'annulent, reste F - f = 0"
+  },
+  {
+   "nom": "Conversion d'unités de vitesse",
+   "description": "Convertir une vitesse de km/h en m/s en la divisant par 3,6.",
+   "role": "routine",
+   "etape": "Remarque : conversion de 45 km/h en 12,5 m/s pour le calcul de l'accélération"
+  },
+  {
+   "nom": "Deuxième loi de Newton",
+   "description": "Pour un solide accéléré, la somme des forces est égale au produit de la masse par l'accélération.",
+   "role": "routine",
+   "etape": "Remarque : calcul de la force motrice pendant la phase d'accélération"
+  }
+ ],
+ "prerequis": [
+  "Principe d'inertie",
+  "Deuxième loi de Newton",
+  "Forces : poids, réaction normale, force motrice, frottements",
+  "Projection vectorielle sur un axe",
+  "Conversion d'unités de vitesse"
+ ],
+ "piege": "Croire qu'il faut une force motrice supplémentaire pour maintenir la vitesse ; à vitesse constante, la force motrice ne compense que les frottements, soit F = f = 250 N.",
+ "_jetons_sortie": 636
+}

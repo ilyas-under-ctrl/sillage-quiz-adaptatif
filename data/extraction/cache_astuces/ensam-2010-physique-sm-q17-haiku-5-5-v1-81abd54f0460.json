@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Retard de phase d'une onde progressive entre source et point récepteur",
+ "astuces": [
+  {
+   "nom": "Célérité par longueur d'onde et période",
+   "description": "La célérité d'une onde progressive périodique est le rapport entre la longueur d'onde et la période, v = λ/T.",
+   "role": "routine",
+   "etape": "Étape 2 : calcul de la célérité v = λ/T"
+  },
+  {
+   "nom": "Retard temporel dû à la propagation",
+   "description": "Un point situé à distance d de la source reproduit son mouvement avec un retard τ = d/v, de sorte que y(x,t) = y_source(t − x/v).",
+   "role": "cle",
+   "etape": "Étape 3 : retard τ = dT/λ du point L par rapport à P"
+  },
+  {
+   "nom": "Équation de l'onde progressive",
+   "description": "Un même état vibratoire (même élongation) est retrouvé en un point récepteur lorsque l'instant considéré est décalé du retard de propagation, soit t₁ − τ = t₀.",
+   "role": "cle",
+   "etape": "Étape 4 : écriture y_L(t) = y_P(t − τ) et identification de t₁"
+  },
+  {
+   "nom": "Périodicité du mouvement",
+   "description": "Un mouvement périodique repasse par la même élongation à des instants séparés d'un multiple de la période, ce qui donne des solutions supplémentaires.",
+   "role": "routine",
+   "etape": "Remarque finale sur les instants t₁ + nT"
+  }
+ ],
+ "prerequis": [
+  "Onde progressive",
+  "Célérité d'une onde",
+  "Période et longueur d'onde",
+  "Retard de propagation",
+  "Périodicité du mouvement ondulatoire"
+ ],
+ "piege": "Confondre le retard temporel τ = d/v avec le déphasage, ou oublier que le point L reproduit le mouvement de P avec un retard (t₁ − τ = t₀) et non une avance.",
+ "_jetons_sortie": 648
+}

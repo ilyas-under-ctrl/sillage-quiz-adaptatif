@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Valeur voisine, aucune erreur typique identifiée",
+   "categorie": "autre",
+   "retour": "Cette valeur ne découle d'aucune erreur courante : refais le calcul pas à pas avec $v_S=R\\sqrt{\\frac{g_0}{R+h}}$ en convertissant bien les kilomètres en mètres.",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "Valeur voisine, aucune erreur typique identifiée",
+   "categorie": "autre",
+   "retour": "Ce résultat n'est atteint par aucune erreur courante : reprends l'application numérique, calcule d'abord $R+h$ en mètres puis la racine, sans arrondir trop tôt.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Valeur voisine, aucune erreur typique identifiée",
+   "categorie": "approximation",
+   "retour": "Cette valeur ressemble à un arrondi ou un calcul approché mal mené : refais l'application numérique avec $R+h=4{,}0\\times10^{7}$ m et garde les chiffres exacts jusqu'au bout.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 844
+}

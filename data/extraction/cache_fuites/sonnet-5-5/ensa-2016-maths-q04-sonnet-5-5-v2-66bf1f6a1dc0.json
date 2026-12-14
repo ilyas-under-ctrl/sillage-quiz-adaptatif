@@ -1,0 +1,20 @@
+{
+ "options": {
+  "0": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Pour chaque élément de $E$, il y a 2 choix (dans la partie ou non) : combien de choix au total pour $n$ éléments ?"
+  },
+  "2": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Pour une partie, chaque élément a seulement deux possibilités : appartenir ou non."
+  },
+  "3": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  }
+ },
+ "_jetons_sortie": 170
+}

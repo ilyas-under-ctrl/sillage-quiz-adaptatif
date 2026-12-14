@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Grandeur sinusoïdale.** En régime alternatif sinusoïdal, la tension s'écrit $u(t) = U_m \\cos(\\omega t + \\varphi)$. Sa valeur instantanée varie en permanence et sa valeur moyenne est nulle. Un voltmètre ne peut donc afficher ni l'une ni l'autre de façon utile.\n\n**Étape 2 — Mode AC du voltmètre.** En position alternative (AC), le voltmètre est conçu pour afficher la valeur efficace :\n$$U = \\sqrt{\\langle u^2(t) \\rangle} = \\frac{U_m}{\\sqrt{2}} \\quad \\text{(en régime sinusoïdal).}$$\nC'est la tension continue qui dissiperait la même puissance moyenne dans un résistor.\n\n**Étape 3 — Exemple.** Pour le secteur, le voltmètre indique $U = 220\\ \\text{V}$, alors que $U_m = 220\\sqrt{2} \\approx 311\\ \\text{V}$.\n\n**Pièges à écarter.**\n- A : la valeur maximale $U_m$ se lit à l'oscilloscope, pas au voltmètre.\n- B : la valeur minimale vaut $-U_m$ et n'est pas mesurée par le voltmètre.\n- D : la valeur instantanée $u(t)$ change à chaque instant ; seul l'oscilloscope la visualise.\n\n**Réponse : C.**",
+ "option": 2,
+ "reponse": "U_{\\text{eff}} = \\frac{U_m}{\\sqrt{2}}",
+ "valeur_numerique": null,
+ "confiance": 0.98,
+ "_jetons_sortie": 613
+}

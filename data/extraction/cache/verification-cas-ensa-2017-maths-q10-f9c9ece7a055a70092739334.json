@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = Symbol('x')\nreponse = simplify(integrate(x*exp(x)/(x+1)**2, (x, 0, 1)))\nopts = [E/2 - 1, exp(-2) + 1, exp(-2), exp(2)]\noption = 0\nfor i in range(4):\n    if simplify(reponse - opts[i]) == 0:\n        option = i\n",
+ "remarque": "Primitive e^x/(x+1), d'où e/2 - 1, option 0."
+}

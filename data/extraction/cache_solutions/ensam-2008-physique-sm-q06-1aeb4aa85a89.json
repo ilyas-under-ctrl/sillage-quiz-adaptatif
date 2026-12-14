@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Système et forces.** On étudie le véhicule de masse $m=6000\\ \\mathrm{kg}$ sur la pente, force motrice supprimée. Il subit :\n- son poids $\\vec P$ ;\n- la réaction normale $\\vec R_N$ de la route ;\n- les frottements $\\vec f$, avec $f=250\\ \\mathrm{N}$, opposés au mouvement, donc dirigés vers le bas de la pente puisque le véhicule monte.\n\n**Étape 2 – Deuxième loi de Newton.** On projette sur l'axe parallèle à la pente, orienté vers le haut. La réaction normale est perpendiculaire à cet axe et ne contribue pas. On obtient :\n$$m a_x = -mg\\sin\\alpha - f$$\n\n**Étape 3 – Expression de l'accélération.**\n$$a_x = -\\left(g\\sin\\alpha + \\frac{f}{m}\\right)$$\nLe signe négatif signifie que le mouvement est rectiligne uniformément retardé.\n\n**Étape 4 – Application numérique.**\n$$|a| = 10\\times\\sin 10^\\circ + \\frac{250}{6000} \\approx 1{,}736 + 0{,}042 \\approx 1{,}78\\ \\mathrm{m/s^2}$$\n\n**Étape 5 – Conclusion.** La valeur trouvée, $1{,}78\\ \\mathrm{m/s^2}$, correspond à la proposition C ($1{,}77\\ \\mathrm{m/s^2}$). Le léger écart vient de l'arrondi de $\\sin 10^\\circ \\approx 0{,}17$ dans l'énoncé. La vitesse de $45\\ \\mathrm{km/h}$ n'intervient pas dans le calcul de l'accélération.\n\n**Pourquoi les autres options sont fausses.** Les propositions A, B et D sont toutes supérieures à $g\\sin 10^\\circ$ d'une quantité bien plus grande que le petit terme $f/m \\approx 0{,}04\\ \\mathrm{m/s^2}$. Elles sont donc incompatibles avec les forces en présence.\n\n**Réponse : C**",
+ "option": 2,
+ "reponse": "|a| = g\\sin 10^\\circ + \\frac{f}{m} \\approx 1{,}77\\ \\mathrm{m/s^2}",
+ "valeur_numerique": 1.77,
+ "confiance": 0.95,
+ "_jetons_sortie": 957
+}

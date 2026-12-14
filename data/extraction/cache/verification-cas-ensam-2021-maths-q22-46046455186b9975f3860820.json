@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\ncompte = 0\nfor kk in range(-10, 11):\n    x = pi/8 + kk*pi/2\n    if x >= -3 and x <= 2:\n        compte += 1\nreponse = compte\noption = 0 if compte == 4 else (1 if compte == 3 else (2 if compte == 2 else (3 if compte == 1 else 4)))\n",
+ "remarque": "L'expression vaut (3/4) sin(4x), donc sin4x=1 et x=pi/8+k*pi/2 ; 4 solutions dans [-3,2]."
+}

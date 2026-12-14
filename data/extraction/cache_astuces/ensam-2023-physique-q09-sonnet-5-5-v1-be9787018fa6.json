@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Circuit RC série alimenté par une source de courant : identification de la résistance série à partir du saut de tension",
+ "astuces": [
+  {
+   "nom": "Loi d'additivité des tensions",
+   "description": "Exprimer la tension totale aux bornes d'une association série comme la somme des tensions de chaque dipôle, en utilisant la loi d'Ohm pour le résistor.",
+   "role": "routine",
+   "etape": "Écrire u_C = R_S·I + u_CS"
+  },
+  {
+   "nom": "Continuité de la tension du condensateur",
+   "description": "La tension aux bornes d'un condensateur ne peut pas varier brutalement, contrairement à l'intensité du courant ; elle reste égale à sa valeur initiale juste après la commutation.",
+   "role": "cle",
+   "etape": "Affirmer u_CS(0+) = u_0"
+  },
+  {
+   "nom": "Lecture d'un saut sur graphe",
+   "description": "Interpréter une discontinuité verticale d'une courbe à l'instant initial comme la chute de tension ohmique apparue lorsque le courant s'établit brusquement.",
+   "role": "cle",
+   "etape": "Relier u_C(0+) = u_1 au saut observé sur la figure"
+  },
+  {
+   "nom": "Comparaison avant/après l'instant initial",
+   "description": "Écrire les conditions juste avant et juste après la commutation, puis soustraire pour isoler le terme dépendant du courant.",
+   "role": "routine",
+   "etape": "Déduire R_S = (u_1 − u_0)/I"
+  }
+ ],
+ "prerequis": [
+  "Loi d'Ohm",
+  "Additivité des tensions",
+  "Relation courant-tension du condensateur",
+  "Continuité de la tension aux bornes d'un condensateur",
+  "Lecture de graphe"
+ ],
+ "piege": "Utiliser la pente de la droite (qui vaut I/C_S) pour déterminer R_S au lieu du saut de tension à t = 0.",
+ "_jetons_sortie": 631
+}

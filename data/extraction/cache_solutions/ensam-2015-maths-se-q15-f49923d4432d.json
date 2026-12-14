@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Notations.** On note $B$ : « la pièce est bonne » et $R$ : « la pièce est rejetée ».\n\nL'énoncé donne :\n- $P(\\overline{B}) = 0{,}02$, donc $P(B) = 1 - 0{,}02 = 0{,}98$ ;\n- $P_B(\\overline{R}) = 0{,}97$ ($97\\%$ des pièces bonnes sont acceptées) ;\n- $P_{\\overline{B}}(R) = 0{,}99$ ($99\\%$ des pièces défectueuses sont rejetées).\n\n**Étape 2 — Probabilité conditionnelle utile.** Par complémentaire, une pièce bonne est rejetée avec la probabilité\n$$P_B(R) = 1 - P_B(\\overline{R}) = 1 - 0{,}97 = 0{,}03.$$\n\n**Étape 3 — Probabilité de l'intersection.** Par la formule des probabilités composées :\n$$P = P(B \\cap R) = P(B)\\times P_B(R) = 0{,}98 \\times 0{,}03 = 0{,}0294.$$\n\n**Piège classique :** il ne faut pas confondre $P(B\\cap R)$ avec $P_R(B)$ (probabilité qu'une pièce rejetée soit bonne). Celle-ci vaudrait $\\dfrac{0{,}0294}{0{,}0294+0{,}0198}\\approx 0{,}598$, car $P(\\overline{B}\\cap R) = 0{,}02\\times 0{,}99 = 0{,}0198$.\n\n**Conclusion :** $P = 0{,}0294$.",
+ "option": null,
+ "reponse": "P = 0{,}98 \\times 0{,}03 = 0{,}0294",
+ "valeur_numerique": 0.0294,
+ "confiance": 0.95,
+ "_jetons_sortie": 707
+}

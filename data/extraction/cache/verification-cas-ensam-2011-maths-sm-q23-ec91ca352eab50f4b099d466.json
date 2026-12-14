@@ -1,0 +1,4 @@
+{
+ "programme": "x = Symbol('x', positive=True)\nreponse = limit((2*x+1)/cbrt(x**3+3*x), x, oo)",
+ "remarque": "Le numérateur est équivalent à 2x et le dénominateur à x, donc la limite vaut 2."
+}

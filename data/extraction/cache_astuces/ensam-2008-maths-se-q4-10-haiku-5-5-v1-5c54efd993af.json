@@ -1,0 +1,36 @@
+{
+ "type_exercice": "Problème d'escargot dans un puits, avancée par cycles jour/nuit",
+ "astuces": [
+  {
+   "nom": "Bilan par cycle complet",
+   "description": "Calculer le gain net sur un cycle complet (phase positive puis phase négative) pour ramener le problème à une progression arithmétique.",
+   "role": "routine",
+   "etape": "Étape 1 : bilan d'un cycle jour + nuit, gain de 1 m"
+  },
+  {
+   "nom": "Position avant la dernière montée",
+   "description": "Repérer la hauteur à partir de laquelle un seul déplacement positif suffit pour atteindre l'objectif, et ne pas compter le glissement qui suit.",
+   "role": "cle",
+   "etape": "Étapes 2 et 3 : il faut être à 9 m au début du 10e jour"
+  },
+  {
+   "nom": "Vitesse constante et durée de trajet",
+   "description": "Diviser la distance parcourue pendant une phase par la vitesse constante pour obtenir la durée, puis ajouter l'heure de départ.",
+   "role": "routine",
+   "etape": "Étape 4 : 3 m à 0,25 m/h, soit 12 h, donc sortie à 20 h"
+  },
+  {
+   "nom": "Hypothèse explicite sur les durées",
+   "description": "Lorsque l'énoncé ne fixe pas une durée, poser une hypothèse raisonnable et la signaler, puis distinguer ce qui dépend de l'hypothèse de ce qui n'en dépend pas.",
+   "role": "routine",
+   "etape": "Hypothèse de l'introduction et conclusion finale"
+  }
+ ],
+ "prerequis": [
+  "Suites arithmétiques",
+  "Vitesse moyenne et proportionnalité",
+  "Raisonnement par cas et lecture d'énoncé"
+ ],
+ "piege": "Compter 12 jours en multipliant le gain de 1 m par la hauteur du puits, en oubliant que l'escargot sort dès qu'il atteint le bord pendant la journée.",
+ "_jetons_sortie": 672
+}

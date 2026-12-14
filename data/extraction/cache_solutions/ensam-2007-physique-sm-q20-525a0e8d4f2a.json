@@ -1,0 +1,8 @@
+{
+ "solution": "1. La tension $V = R\\,I$ aux bornes de $R$ est maximale quand l'intensité est maximale, c'est-à-dire à la résonance d'intensité. À $f_1 = 503\\ \\mathrm{Hz}$, on a donc $LC\\omega_1^2 = 1$.\n\n2. À la résonance, les réactances de la bobine et du condensateur se compensent. L'impédance du circuit se réduit à la résistance (car $r \\approx 0$) :\n$$Z = \\sqrt{R^2 + \\left(L\\omega - \\frac{1}{C\\omega}\\right)^2} = R$$\n\n3. La « valeur maximale de l'intensité » est l'amplitude $I_m = 10\\ \\mathrm{mA}$. On en déduit l'intensité efficace :\n$$I_{\\text{eff}} = \\frac{I_m}{\\sqrt 2} = \\frac{10\\times10^{-3}}{\\sqrt2} \\approx 7{,}07\\times10^{-3}\\ \\mathrm A$$\n\n4. La loi d'Ohm en régime sinusoïdal s'écrit $U_{\\text{eff}} = Z\\,I_{\\text{eff}} = R\\,I_{\\text{eff}}$. D'où :\n$$R = \\frac{U_{\\text{eff}}}{I_{\\text{eff}}} = \\frac{10\\sqrt2}{10\\times10^{-3}} = 1000\\sqrt2 \\approx 1414\\ \\Omega$$\n\n5. Piège classique : confondre amplitude et valeur efficace. En prenant $I = 10\\ \\mathrm{mA}$ comme valeur efficace, on obtiendrait $1000\\ \\Omega$, valeur absente des propositions. Les options A, B et C sont des erreurs de puissance de dix.\n\nRéponse : D",
+ "option": 3,
+ "reponse": "R = 1000\\sqrt{2} \\approx 1414\\ \\Omega",
+ "valeur_numerique": 1414,
+ "confiance": 0.93,
+ "_jetons_sortie": 842
+}

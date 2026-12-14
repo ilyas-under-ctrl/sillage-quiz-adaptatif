@@ -1,0 +1,8 @@
+{
+ "solution": "**1. Bilan des forces au milieu de la corde.** Le point est en équilibre sous trois forces :\n- la force $\\vec F$, verticale vers le bas ;\n- les tensions $\\vec T_1$ et $\\vec T_2$, dirigées le long de chaque brin. Elles font l'angle $\\theta$ avec l'horizontale.\n\nPar symétrie, $T_1=T_2=T$.\n\n**2. Projection de la condition d'équilibre.** On écrit $\\sum \\vec F=\\vec 0$ :\n- sur l'horizontale, les composantes $T\\cos\\theta$ se compensent ;\n- sur la verticale, on obtient $$2T\\sin\\theta = F.$$\n\n**3. Géométrie.** Chaque brin couvre une demi-portée horizontale $L/2=15\\ \\mathrm{m}$ pour une flèche $h=1\\ \\mathrm{m}$. Donc $$\\tan\\theta=\\frac{h}{L/2}=\\frac{1}{15}, \\qquad \\sin\\theta=\\frac{h}{\\sqrt{h^2+(L/2)^2}}=\\frac{1}{\\sqrt{226}}\\approx 0{,}0665.$$\nL'angle est petit, donc $\\sin\\theta\\approx\\tan\\theta$.\n\n**4. Application numérique.**\n$$T=\\frac{F}{2\\sin\\theta}=\\frac{1000\\times\\sqrt{226}}{2}\\approx 7{,}5\\times10^{3}\\ \\mathrm{N}.$$\nAvec l'approximation des petits angles, on trouve aussi $T\\approx \\dfrac{F\\,L}{4h}=\\dfrac{1000\\times 30}{4\\times 1}=7500\\ \\mathrm{N}$.\n\n**5. Options écartées.**\n- A ($500\\ \\mathrm{N}$) revient à prendre $\\theta=90^\\circ$, c'est-à-dire des brins verticaux.\n- C ($15000\\ \\mathrm{N}$) oublie le facteur 2 dû aux deux brins.\n\nUne corde presque horizontale subit une tension bien supérieure à la charge.\n\n**Réponse : D**",
+ "option": 3,
+ "reponse": "T=\\frac{F}{2\\sin\\theta}\\approx 7500\\ \\mathrm{N}",
+ "valeur_numerique": 7500,
+ "confiance": 0.95,
+ "_jetons_sortie": 1024
+}

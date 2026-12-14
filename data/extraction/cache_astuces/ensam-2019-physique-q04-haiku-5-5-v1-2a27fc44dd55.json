@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Puissance instantanée d'une force constante, mouvement rectiligne uniformément accéléré",
+ "astuces": [
+  {
+   "nom": "Deuxième loi de Newton",
+   "description": "Appliquer la deuxième loi de Newton selon l'axe du mouvement en projetant les forces ; les forces perpendiculaires à la trajectoire ne contribuent pas à l'accélération horizontale.",
+   "role": "cle",
+   "etape": "Étape 1 : détermination de l'accélération a = F/m"
+  },
+  {
+   "nom": "Vitesse en mouvement uniformément accéléré",
+   "description": "Intégrer une accélération constante avec la vitesse initiale pour obtenir la vitesse en fonction du temps.",
+   "role": "routine",
+   "etape": "Étape 2 : expression v(t) = a t"
+  },
+  {
+   "nom": "Puissance d'une force par produit scalaire",
+   "description": "La puissance instantanée d'une force est le produit scalaire de la force par la vitesse, soit P = F v lorsque force et vitesse sont colinéaires et de même sens.",
+   "role": "cle",
+   "etape": "Étape 3 : calcul de P(t) = F v(t)"
+  },
+  {
+   "nom": "Conversion d'unités de vitesse",
+   "description": "Convertir une vitesse exprimée en km/h en m/s en divisant par 3,6 avant toute application numérique.",
+   "role": "routine",
+   "etape": "Étape 4 : passage de 72 km/h à 20 m/s"
+  }
+ ],
+ "prerequis": [
+  "Deuxième loi de Newton",
+  "Mouvement rectiligne uniformément accéléré",
+  "Puissance d'une force",
+  "Produit scalaire",
+  "Conversion d'unités"
+ ],
+ "piege": "Ne pas oublier que la force motrice doit être parallèle à la vitesse pour écrire P = F v, et ne pas confondre la puissance instantanée avec le travail ou la puissance moyenne.",
+ "_jetons_sortie": 652
+}

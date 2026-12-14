@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nz = Symbol('z')\nsols = solve(Eq(z**2 - 4*I*z - 4*(1+I), 0), z)\nreponse = simplify(sum(im(expand(s)) for s in sols))\noption = [0, 4, 2, 3].index(reponse)\n",
+ "remarque": "La somme des racines vaut 4i, donc la somme des parties imaginaires vaut 4 (option 1)."
+}

@@ -1,0 +1,29 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Signe de b faux dans la deuxième racine (+bj² au lieu de −bj²)",
+   "categorie": "signe",
+   "retour": "Tu as perdu un signe en passant du facteur $z+ja+j^2b$ à sa racine. Si $z+ja+j^2b=0$, alors $z=-ja-j^2b$ : les deux termes changent de signe ensemble.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Signe de b faux dans la deuxième racine (−aj²+bj au lieu de −aj²−bj)",
+   "categorie": "signe",
+   "retour": "Tu as mal isolé $z$ dans le facteur $z+j^2a+jb$ : les deux termes en $a$ et $b$ passent de l'autre côté avec le même signe. Refais l'isolement de $z$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Signe de a faux : racines aj−bj² au lieu de −aj−bj²",
+   "categorie": "signe",
+   "retour": "En isolant $z$ dans les facteurs $z+ja+j^2b$ et $z+j^2a+jb$, il faut changer le signe de tous les termes, y compris celui en $a$. Vérifie aussi que la somme des racines est nulle (pas de terme en $z^2$).",
+   "plausible": true
+  },
+  "4": {
+   "erreur": "Aucune erreur typique ne mène à « Autre réponse »",
+   "categorie": "autre",
+   "retour": "L'une des propositions est exacte : « Autre réponse » ne convient pas. Utilise l'identité $x^3+y^3+w^3-3xyw=(x+y+w)(x+jy+j^2w)(x+j^2y+jw)$ avec $x=z$, $y=a$, $w=b$, et refais le calcul pas à pas.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 634
+}

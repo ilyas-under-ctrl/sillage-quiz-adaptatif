@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Dérivée d'un produit avec logarithme d'une valeur absolue",
+ "astuces": [
+  {
+   "nom": "Domaine de dérivabilité",
+   "description": "Déterminer l'ensemble où la fonction est définie et dérivable avant de dériver (points où l'argument du logarithme s'annule exclus).",
+   "role": "routine",
+   "etape": "Étape 1 : détermination du domaine D = R \\ {-1}"
+  },
+  {
+   "nom": "Dérivée de ln|u|",
+   "description": "Pour une fonction u dérivable et non nulle, la dérivée de ln|u| vaut u'/u, la valeur absolue supprimant le problème de signe.",
+   "role": "cle",
+   "etape": "Étape 2 : calcul de (ln|x+1|)' = 1/(x+1)"
+  },
+  {
+   "nom": "Dérivée d'un produit",
+   "description": "Dériver un produit de deux fonctions à l'aide de la formule (uv)' = u'v + uv'.",
+   "role": "routine",
+   "etape": "Étape 3 : application de la règle du produit à x · ln|x+1|"
+  },
+  {
+   "nom": "Ensemble de validité du résultat",
+   "description": "Préciser le domaine sur lequel l'expression obtenue de la dérivée est valable, en excluant les points où elle n'a pas de sens.",
+   "role": "routine",
+   "etape": "Résultat : expression valable pour x ≠ -1"
+  }
+ ],
+ "prerequis": [
+  "Dérivée du logarithme népérien",
+  "Logarithme d'une valeur absolue",
+  "Dérivée d'une fonction composée",
+  "Règle du produit des dérivées",
+  "Domaine de définition et de dérivabilité"
+ ],
+ "piege": "Oublier la valeur absolue dans le logarithme ou tenter de donner une dérivée en x = -1 alors que la fonction n'y est pas définie.",
+ "_jetons_sortie": 626
+}

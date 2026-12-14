@@ -1,0 +1,29 @@
+{
+ "options": {
+  "0": {
+   "erreur": "U=2 V (mauvaise conversion) puis énergie sans le facteur 1/2 ni cohérence",
+   "categorie": "unite",
+   "retour": "Vérifie la conversion de mA et mF en unités SI : $q = I_0 t$ puis $U = q/C$ ne donnent pas 2 V. Pour l'énergie, utilise $W_C = \\frac{1}{2}CU^2$ avec ta valeur de $U$ et regarde si elle est cohérente avec ton résultat.",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "Hors du cas demandé",
+   "categorie": "autre",
+   "retour": "",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "U=6 V sans cause claire ; énergie incohérente avec U et C",
+   "categorie": "calcul",
+   "retour": "Refais le calcul pas à pas : $q = I_0 t$ (en coulombs), puis $U = q/C$ en convertissant mF en F. Ensuite $W_C = \\frac{1}{2}CU^2$ avec ta valeur de $U$ : elle doit être cohérente avec $C = 5$ mF.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "U=2 V (erreur de conversion) puis W=½CU² avec puissance de dix fausse",
+   "categorie": "unite",
+   "retour": "Ta tension est trop faible : revois les puissances de dix dans $q = I_0 t$ (mA) et $U = q/C$ (mF). Calcule ensuite $W_C = \\frac{1}{2}CU^2$ avec $C$ en farads et contrôle l'ordre de grandeur.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 580
+}

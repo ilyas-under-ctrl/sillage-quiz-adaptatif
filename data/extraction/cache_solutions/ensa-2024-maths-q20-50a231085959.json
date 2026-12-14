@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Probabilités des sites.** Le site 1 produit deux fois plus que le site 2. En notant $S_1$ et $S_2$ les provenances : $P(S_1)=\\frac{2}{3}$ et $P(S_2)=\\frac{1}{3}$.\n\n**Étape 2 – Données de l'énoncé.** On note $D$ l'événement « le capteur est défectueux ». On a $P_{S_1}(D)=0{,}03$ et $P_{S_2}(D)=0{,}04$.\n\n**Étape 3 – Formule des probabilités totales.** Les événements $S_1$ et $S_2$ forment un système complet, donc :\n$$P(D)=P(S_1)P_{S_1}(D)+P(S_2)P_{S_2}(D)=\\frac{2}{3}\\times0{,}03+\\frac{1}{3}\\times0{,}04=\\frac{0{,}06+0{,}04}{3}=\\frac{0{,}1}{3}.$$\n\n**Étape 4 – Formule de Bayes.** On a $P(S_1\\cap D)=P(S_1)\\,P_{S_1}(D)=\\frac{0{,}06}{3}$. Donc :\n$$P_D(S_1)=\\frac{P(S_1\\cap D)}{P(D)}=\\frac{0{,}06/3}{0{,}1/3}=0{,}6.$$\n\n**Étape 5 – Pièges à éviter.** La réponse B ($0{,}4$) correspond à $P_D(S_2)$, le complémentaire de la bonne réponse. Il ne faut pas non plus prendre $P(S_1)=\\frac{1}{2}$ : le site 1 produit deux fois plus que le site 2.\n\n**Réponse : C**",
+ "option": 2,
+ "reponse": "0{,}6",
+ "valeur_numerique": 0.6,
+ "confiance": 0.98,
+ "_jetons_sortie": 785
+}

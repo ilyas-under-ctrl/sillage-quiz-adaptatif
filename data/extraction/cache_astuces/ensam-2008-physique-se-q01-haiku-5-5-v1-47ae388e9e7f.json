@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Chute libre verticale avec vitesse initiale, hauteur maximale",
+ "astuces": [
+  {
+   "nom": "Conservation de l'énergie mécanique",
+   "description": "Pour un système soumis uniquement à des forces conservatives, l'énergie mécanique (cinétique plus potentielle) reste constante entre deux instants, ce qui permet de relier vitesses et altitudes sans passer par le temps.",
+   "role": "cle",
+   "etape": "Étape 2 : égalité entre énergie cinétique initiale et énergie potentielle au sommet"
+  },
+  {
+   "nom": "Vitesse nulle au sommet",
+   "description": "Au point le plus haut d'une trajectoire verticale, la vitesse s'annule, ce qui fixe la condition d'arrivée pour écrire les équations de conservation ou de cinématique.",
+   "role": "routine",
+   "etape": "Étape 2 : fixer v = 0 au point culminant"
+  },
+  {
+   "nom": "Isolement du paramètre recherché",
+   "description": "Résoudre littéralement l'équation d'énergie pour l'inconnue avant toute application numérique, ce qui permet de simplifier et de contrôler l'homogénéité.",
+   "role": "routine",
+   "etape": "Étape 3 : expression littérale de h"
+  },
+  {
+   "nom": "Vérification par la cinématique",
+   "description": "Recalculer le résultat avec les équations du mouvement à accélération constante (temps de montée puis position) pour contrôler une réponse obtenue par l'énergie.",
+   "role": "routine",
+   "etape": "Vérification finale"
+  }
+ ],
+ "prerequis": [
+  "Énergie cinétique",
+  "Énergie potentielle de pesanteur",
+  "Conservation de l'énergie mécanique",
+  "Mouvement à accélération constante",
+  "Chute libre"
+ ],
+ "piege": "Oublier le facteur 2 dans l'expression de l'énergie cinétique ou de la hauteur, ce qui donne 250 m, valeur absente des propositions.",
+ "_jetons_sortie": 668
+}

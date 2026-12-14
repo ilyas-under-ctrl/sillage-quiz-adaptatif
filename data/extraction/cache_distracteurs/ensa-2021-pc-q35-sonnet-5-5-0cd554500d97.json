@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Écart d'un facteur 2 environ, aucune erreur typique identifiée",
+   "categorie": "autre",
+   "retour": "Cette valeur ne vient pas d'une erreur de formule courante. Refais le calcul pas à pas : calcule d'abord la célérité $v$ dans le milieu, puis $\\nu=\\dfrac{v}{\\lambda}$, en vérifiant les puissances de dix.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Utilise $c$ au lieu de $v=c/n$ dans le milieu",
+   "categorie": "formule",
+   "retour": "Tu as calculé $\\dfrac{c}{\\lambda}$, valable seulement si $\\lambda$ est la longueur d'onde dans le vide. Ici $\\lambda$ est mesurée dans le milieu d'indice $n$ : utilise la célérité $v=\\dfrac{c}{n}$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Erreur de puissance de dix lors de la conversion Hz en GHz",
+   "categorie": "unite",
+   "retour": "Ton ordre de grandeur est trop grand d'un facteur 5 environ, ce qui ne s'explique pas par une confusion simple. Reprends le calcul : $\\nu$ en Hz, puis convertis avec $1\\ \\mathrm{GHz}=10^{9}\\ \\mathrm{Hz}$ et refais l'application numérique avec $\\lambda=540\\cdot10^{-9}\\ \\mathrm{m}$.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 556
+}

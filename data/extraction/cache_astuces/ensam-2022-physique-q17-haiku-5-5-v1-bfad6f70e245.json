@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Longueur d'onde d'une radiation dans un milieu d'indice n",
+ "astuces": [
+  {
+   "nom": "Conservation de la fréquence",
+   "description": "Lors du passage d'une onde lumineuse d'un milieu à un autre, sa fréquence reste inchangée, car elle est imposée par la source.",
+   "role": "cle",
+   "etape": "Étape 1 : la fréquence ν est la même dans le vide et dans le milieu."
+  },
+  {
+   "nom": "Vitesse de la lumière dans un milieu",
+   "description": "La vitesse de la lumière dans un milieu d'indice n vaut c/n, par définition de l'indice de réfraction.",
+   "role": "routine",
+   "etape": "Étape 2 : v = c/n dans le diamant."
+  },
+  {
+   "nom": "Relation longueur d'onde, vitesse, fréquence",
+   "description": "La longueur d'onde dans un milieu est le quotient de la vitesse de propagation dans ce milieu par la fréquence, λ = v/ν.",
+   "role": "cle",
+   "etape": "Étape 3 : λ = v/ν, puis simplification en λ = λ₀/n."
+  },
+  {
+   "nom": "Application numérique avec préfixes",
+   "description": "Effectuer le calcul numérique d'une longueur d'onde en veillant à la cohérence des unités (nm).",
+   "role": "routine",
+   "etape": "Étape 4 : 624 nm / 2,418 ≈ 258 nm."
+  }
+ ],
+ "prerequis": [
+  "Indice de réfraction",
+  "Célérité de la lumière",
+  "Fréquence et longueur d'onde",
+  "Relation λ = vT",
+  "Propagation d'une onde lumineuse dans un milieu"
+ ],
+ "piege": "Croire que la longueur d'onde se conserve lors du changement de milieu (c'est la fréquence qui se conserve) ou multiplier au lieu de diviser par n.",
+ "_jetons_sortie": 635
+}

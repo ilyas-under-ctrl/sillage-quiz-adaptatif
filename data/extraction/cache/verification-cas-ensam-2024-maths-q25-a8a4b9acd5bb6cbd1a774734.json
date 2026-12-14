@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = Symbol('x')\nreponse = limit(sin(sqrt(2*x**2/(1-cos(x)))), x, 0)\n",
+ "remarque": "La limite vaut sin(2), car 2x²/(1-cos x) tend vers 4."
+}

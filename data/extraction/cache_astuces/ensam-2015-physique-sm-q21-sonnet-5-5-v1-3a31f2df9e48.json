@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Cinématique plane : direction du vecteur vitesse à partir des équations horaires",
+ "astuces": [
+  {
+   "nom": "Dérivation des coordonnées",
+   "description": "Le vecteur vitesse s'obtient en dérivant par rapport au temps chaque coordonnée de la position.",
+   "role": "routine",
+   "etape": "Calcul de v_x et v_y à partir de x(t) et y(t)"
+  },
+  {
+   "nom": "Repérage du quadrant",
+   "description": "Les signes des composantes d'un vecteur indiquent dans quel quadrant se situe son angle, ce qui fixe l'intervalle de l'angle recherché.",
+   "role": "cle",
+   "etape": "Constat que v_x<0 et v_y>0, donc angle dans ]π/2, π["
+  },
+  {
+   "nom": "Arctangente corrigée du quadrant",
+   "description": "L'angle d'un vecteur se déduit de arctan(v_y/v_x) en ajoutant π lorsque la composante en x est négative, l'arctangente seule ne donnant que des angles dans ]-π/2, π/2[.",
+   "role": "cle",
+   "etape": "Passage de tan θ = -9/4 à θ = π − arctan(9/4)"
+  },
+  {
+   "nom": "Relation arctan(a)+arctan(1/a)",
+   "description": "Pour a>0, arctan(a)+arctan(1/a)=π/2, ce qui permet de réécrire un angle sous la forme proposée.",
+   "role": "routine",
+   "etape": "Transformation de arctan(9/4) en π/2 − arctan(4/9)"
+  }
+ ],
+ "prerequis": [
+  "Dérivation de polynômes",
+  "Vecteur vitesse et ses composantes",
+  "Fonction arctangente",
+  "Angle d'un vecteur dans le plan"
+ ],
+ "piege": "Oublier le signe négatif de v_x et prendre directement arctan(v_y/v_x) ou l'angle du premier quadrant, ce qui mène à la proposition D.",
+ "_jetons_sortie": 669
+}

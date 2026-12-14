@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : équivalent au voisinage de 1.** On pose $t=x-1\\to0$. Comme $\\sin t\\sim t$ :\n$$f(x)=\\frac{\\sin t}{|t|\\,t^{p}}\\sim\\frac{t}{|t|\\,t^{p}}=\\frac{\\operatorname{sgn}(t)}{t^{p}}.$$\n\n**Étape 2 : cas $p=0$.** On obtient $f(x)\\to\\operatorname{sgn}(t)$, donc la limite vaut $1$ à droite et $-1$ à gauche. Ces deux limites sont différentes : $f$ n'a pas de limite en 1. Aucune valeur de $f(1)$ ne rend $f$ continue.\n\n**Étape 3 : cas $p\\ge1$.** On a $|f(x)|\\sim\\dfrac{1}{|t|^{p}}\\to+\\infty$. Il n'y a pas de limite finie, donc pas de prolongement par continuité possible.\n\n**Étape 4 : cas $p\\le -1$.** On pose $p=-q$ avec $q\\ge1$. Alors $f(x)\\sim\\operatorname{sgn}(t)\\,t^{q}$, donc $|f(x)|\\sim|t|^{q}\\to0$. Ainsi $\\displaystyle\\lim_{x\\to1}f(x)=0$, des deux côtés.\n\n**Conclusion.** Le prolongement par continuité n'existe que si $p<0$ (c'est-à-dire $p\\le-1$). Dans ce cas, il faut poser $f(1)=0$. Pour $p\\ge0$, aucune valeur ne convient.",
+ "option": null,
+ "reponse": "f(1)=0 \\text{ (possible seulement si } p\\le -1\\text{ ; impossible si } p\\ge 0)",
+ "valeur_numerique": 0,
+ "confiance": 0.8,
+ "_jetons_sortie": 939
+}

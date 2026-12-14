@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Valeur impossible : intégrale supérieure à celle de x sur [0,1]",
+   "categorie": "calcul",
+   "retour": "Pour $x\\in[0,1]$, on a $\\frac{x}{1+x^{2n}}\\le x$, donc $I_n\\le\\int_0^1 x\\,dx$. Fais ce calcul d'intégrale et compare avec ta valeur : elle ne peut pas être aussi grande.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Pense que $x^{2n}\\to\\infty$ et que la fraction tend vers 0 partout",
+   "categorie": "hypothese",
+   "retour": "Pour $x\\in[0,1[$, $x^{2n}\\to 0$ (et non $+\\infty$), donc l'intégrande tend vers $x$. Seul le point $x=1$ se comporte autrement, et il ne compte pas dans l'intégrale.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Valeur ponctuelle de l'intégrande à x=1 confondue avec la limite",
+   "categorie": "raisonnement",
+   "retour": "Une limite d'intégrale ne se lit pas sur une valeur isolée de l'intégrande. Cherche la limite simple de $\\frac{x}{1+x^{2n}}$ sur $[0,1[$, puis intègre cette fonction limite en justifiant l'échange.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 503
+}

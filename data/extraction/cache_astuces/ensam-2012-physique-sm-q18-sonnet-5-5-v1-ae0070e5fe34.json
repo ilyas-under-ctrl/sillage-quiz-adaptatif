@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Charge d'un condensateur dans un circuit RC série : tension finale en régime permanent",
+ "astuces": [
+  {
+   "nom": "Réduction du circuit selon les interrupteurs",
+   "description": "Identifier, à partir de l'état ouvert ou fermé des interrupteurs, les branches actives pour se ramener à un circuit simple (ici série).",
+   "role": "routine",
+   "etape": "Étape 1 : réduction au circuit série E, R1, C"
+  },
+  {
+   "nom": "Loi des mailles",
+   "description": "Écrire l'additivité des tensions dans la maille en exprimant chaque dipôle par sa relation courant-tension.",
+   "role": "routine",
+   "etape": "Étape 2 : E = R1 i + uC avec i = C duC/dt"
+  },
+  {
+   "nom": "Condensateur en régime permanent",
+   "description": "En régime continu établi, la tension aux bornes du condensateur est constante, donc le courant est nul : il se comporte comme un interrupteur ouvert.",
+   "role": "cle",
+   "etape": "Étape 3 : duC/dt = 0 donc i = 0 et uR1 = 0"
+  },
+  {
+   "nom": "Annulation de la chute ohmique",
+   "description": "Un courant nul implique une tension nulle aux bornes de la résistance, donc la tension du condensateur égale celle du générateur.",
+   "role": "routine",
+   "etape": "Étape 4 : uC = E = 10 V"
+  }
+ ],
+ "prerequis": [
+  "Loi des mailles",
+  "Relation i = C duC/dt",
+  "Loi d'Ohm",
+  "Régime permanent d'un dipôle RC"
+ ],
+ "piege": "Oublier qu'en régime permanent le courant est nul et donc que la résistance n'intervient pas dans la valeur finale de uC.",
+ "_jetons_sortie": 596
+}

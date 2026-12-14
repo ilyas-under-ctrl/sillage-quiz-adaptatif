@@ -1,0 +1,8 @@
+{
+ "solution": "1) Chaque désintégration $\\beta^-$ émet un électron de charge $e$. Le courant équivalent vaut donc $I = e\\,A_0$, où $A_0$ est l'activité initiale (nombre de désintégrations par seconde). On en tire $A_0 = \\dfrac{I}{e}$.\n\n2) Loi de décroissance radioactive : $A_0 = \\lambda N_0$ avec $\\lambda = \\dfrac{\\ln 2}{t_{1/2}}$. On obtient\n$$N_0 = \\frac{I}{e\\lambda} = \\frac{I\\,t_{1/2}}{e\\,\\ln 2}.$$\n\n3) Masse correspondante : $m_0 = \\dfrac{N_0}{N_A}\\,M = \\dfrac{M\\,I\\,t_{1/2}}{N_A\\,e\\,\\ln 2}$.\n\n4) Avec $M = 24\\ \\mathrm{g\\cdot mol^{-1}}$, $I = 10^{-4}\\ \\mathrm{A}$ et $\\ln 2 = 0{,}7$ :\n$$m_0 = \\frac{24\\times10^{-4}}{0{,}7}\\,\\frac{t_{1/2}}{N_A\\,e} = \\frac{24}{7}\\cdot10^{-3}\\,\\frac{t_{1/2}}{N_A\\,e}.$$\n\n5) Application numérique, avec $t_{1/2} = 15\\ \\mathrm{h} = 54\\,000\\ \\mathrm{s}$ et $N_A e \\approx 9{,}63\\times10^{4}\\ \\mathrm{C\\cdot mol^{-1}}$ :\n$$m_0 \\approx 1{,}9\\times10^{-3}\\ \\mathrm{g}.$$\n\n6) Les options A et D placent $t_{1/2}$ au dénominateur, ce qui est dimensionnellement faux. L'option B oublie le facteur $\\ln 2$.\n\nRéponse : C",
+ "option": 2,
+ "reponse": "m_0 = \\frac{24}{7}\\cdot10^{-3}\\,\\frac{t_{1/2}}{N_A\\,e}",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 1061
+}

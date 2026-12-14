@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Vecteur directeur.** $\\vec{BC} = (4-3,\\ 7-1) = (1,\\ 6)$.\n\n**Étape 2 – Équation cartésienne de $(BC)$.** Un point $M(x,y)$ appartient à $(BC)$ si et seulement si $\\det(\\vec{BM},\\vec{BC})=0$ :\n$$\\begin{vmatrix} x-3 & 1 \\\\ y-1 & 6 \\end{vmatrix} = 6(x-3)-(y-1)=0.$$\nOn obtient $(BC) : 6x - y - 17 = 0$.\n\n**Étape 3 – Vérification.** Pour $B$ : $18-1-17=0$. Pour $C$ : $24-7-17=0$.\n\n**Étape 4 – Formule de la distance.** Pour une droite $ax+by+c=0$, on a $d(A,(BC))=\\dfrac{|ax_A+by_A+c|}{\\sqrt{a^2+b^2}}$. Ici :\n$$d=\\frac{|6\\times 2-6-17|}{\\sqrt{36+1}}=\\frac{|-11|}{\\sqrt{37}}=\\frac{11}{\\sqrt{37}}.$$\n\n**Étape 5 – Contrôle par l'aire.** $\\det(\\vec{BA},\\vec{BC})=\\begin{vmatrix}-1 & 1\\\\ 5 & 6\\end{vmatrix}=-11$. Donc $d=\\dfrac{|\\det(\\vec{BA},\\vec{BC})|}{BC}=\\dfrac{11}{\\sqrt{37}}$, ce qui confirme le résultat.\n\n**Réponse : C.**\n\nLes options A et D proviennent d'une erreur de signe sur la constante : $|12-6+17|$ ne donne pas $35$, et $|12-6-17|$ ne donne pas $1$.",
+ "option": 2,
+ "reponse": "\\frac{11}{\\sqrt{37}}",
+ "valeur_numerique": 1.8084,
+ "confiance": 0.98,
+ "_jetons_sortie": 848
+}

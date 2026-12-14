@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Somme des célérités au dénominateur au lieu de la différence",
+   "categorie": "formule",
+   "retour": "Les deux ondes parcourent la même distance $d$ et leurs durées se soustraient : $\\Delta t = t_{eau} - t_{fonte}$. Si tu écris une somme de célérités, la formule est fausse : reprends l'équation $\\Delta t = d\\left(\\frac{1}{v_{eau}} - \\frac{1}{v_{fonte}}\\right)$.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Facteur 1/2 ajouté, comme pour un aller-retour (écho)",
+   "categorie": "lecture_enonce",
+   "retour": "Ici il n'y a pas d'écho : les deux ondes font un trajet simple, de l'impact jusqu'au capteur. Tu as divisé par 2 un résultat qui n'a pas besoin de l'être ; relis la situation et ne garde que la distance $d$ parcourue.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Facteur 2 ajouté, comme pour un aller-retour",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as doublé la distance comme pour un aller-retour, alors que chaque onde ne parcourt que $d$ une seule fois. Vérifie dans l'énoncé la nature du trajet avant d'écrire tes durées $d/v$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 507
+}

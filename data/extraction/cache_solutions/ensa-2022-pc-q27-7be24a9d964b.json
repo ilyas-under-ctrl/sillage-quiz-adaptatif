@@ -1,0 +1,8 @@
+{
+ "solution": "1) Pour une fente de largeur $a$, les minima nuls de la figure de diffraction sont repérés par $\\sin\\theta_k \\approx \\theta_k = \\dfrac{k\\lambda}{a}$, avec $k=\\pm1,\\pm2,\\dots$\n\n2) La tache centrale s'étend entre $k=-1$ et $k=+1$. Sa largeur angulaire vaut donc $2\\dfrac{\\lambda}{a}$.\n\n3) Une tache secondaire s'étend entre $k$ et $k+1$. Sa largeur angulaire vaut $\\dfrac{\\lambda}{a}$. Sur l'écran à distance $D$, on obtient donc $L_{centrale}=\\dfrac{2\\lambda D}{a}$ et $l_{secondaire}=\\dfrac{\\lambda D}{a}$ : la tache centrale est deux fois plus large que les autres.\n\n4) La diffraction étale la lumière dans la direction où l'ouverture est limitée, c'est-à-dire perpendiculairement à la fente. La fente est horizontale, donc la figure de diffraction s'étale verticalement.\n\n5) Les deux conditions sont réunies dans la proposition A.\n\nLes propositions B et D sont fausses car la tache centrale est double, pas de même largeur. La proposition C est un piège classique : la figure s'étale perpendiculairement à la fente, et non parallèlement à elle.\n\nRéponse : A",
+ "option": 0,
+ "reponse": "\\text{A : tache centrale de largeur double, figure étalée verticalement}",
+ "valeur_numerique": null,
+ "confiance": 0.93,
+ "_jetons_sortie": 600
+}

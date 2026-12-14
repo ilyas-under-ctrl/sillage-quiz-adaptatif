@@ -1,0 +1,25 @@
+{
+ "options": {
+  "0": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Écris $E=U_C+R_{eq}\\,i$ avec $R_{eq}=R_2/2$ et $i=U_C/R_1+C\\,dU_C/dt$."
+  },
+  "2": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "reprends $E=U_C+\\frac{R_2}{2}\\left(\\frac{U_C}{R_1}+C\\frac{dU_C}{dt}\\right)$ et identifie pas à pas."
+  },
+  "3": {
+   "fuite": true,
+   "type": "valeur",
+   "extrait": "Remets sur le dénominateur $R_1R_2C$ : $\\frac{R_2+2R_1}{R_1R_2C}$."
+  },
+  "4": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "$E=U_C+\\frac{R_2}{2}i$ avec $i=\\frac{U_C}{R_1}+C\\frac{dU_C}{dt}$, puis mets sous forme canonique."
+  }
+ },
+ "_jetons_sortie": 368
+}

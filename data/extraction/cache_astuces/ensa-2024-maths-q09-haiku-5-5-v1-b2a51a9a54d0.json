@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Limite de la dérivée en un point de raccordement, fonction à exponentielle plate",
+ "astuces": [
+  {
+   "nom": "Dérivée par morceaux",
+   "description": "Pour une fonction définie par plusieurs expressions, calculer séparément la dérivée sur chaque intervalle où l'expression est fixée, puis étudier les limites à gauche et à droite.",
+   "role": "routine",
+   "etape": "Étapes 1 et 2 : dérivée sur x<0 (constante nulle) puis sur x>0"
+  },
+  {
+   "nom": "Dérivée d'une exponentielle composée",
+   "description": "Utiliser la formule (e^u)' = u' e^u pour dériver une fonction de la forme exponentielle d'une fonction composée.",
+   "role": "routine",
+   "etape": "Étape 2 : calcul de f'(x) pour x>0"
+  },
+  {
+   "nom": "Changement de variable en limite",
+   "description": "Poser une nouvelle variable t = 1/x (ou équivalent) pour transformer une limite en x en une limite en t plus facile à reconnaître, en vérifiant le sens de la convergence.",
+   "role": "cle",
+   "etape": "Étape 3 : passage à t = 1/x, avec t tendant vers +infini"
+  },
+  {
+   "nom": "Croissances comparées",
+   "description": "Une exponentielle de la forme e^{t^2} l'emporte sur toute puissance de t quand t tend vers l'infini, ce qui donne une limite nulle pour t^n / e^{t^2}.",
+   "role": "cle",
+   "etape": "Étape 4 : limite de t^3 / e^{t^2} en +infini"
+  },
+  {
+   "nom": "Vérification de la continuité de la dérivée",
+   "description": "Pour conclure à l'existence d'une limite bilatérale de f', vérifier que les limites à gauche et à droite coïncident.",
+   "role": "routine",
+   "etape": "Étape 5 : conclusion par égalité des limites latérales"
+  }
+ ],
+ "prerequis": [
+  "Dérivée d'une fonction composée",
+  "Dérivée de l'exponentielle",
+  "Limites latérales",
+  "Changement de variable dans une limite",
+  "Croissances comparées",
+  "Formes indéterminées"
+ ],
+ "piege": "Le facteur 2/x^3 tend vers +infini et peut faire conclure à +infini (réponse D) alors qu'il s'agit d'une forme indéterminée que l'exponentielle décroissante tranche en faveur de 0.",
+ "_jetons_sortie": 829
+}

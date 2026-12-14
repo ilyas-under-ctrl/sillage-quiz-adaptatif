@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Équation avec partie entière et valeur absolue",
+ "astuces": [
+  {
+   "nom": "Retrait de la valeur absolue",
+   "description": "Pour résoudre |a| = k avec k > 0, on se ramène à deux équations a = k ou a = -k.",
+   "role": "routine",
+   "etape": "Étape 1 : transformer |E(x)| = 3 en E(x) = 3 ou E(x) = -3"
+  },
+  {
+   "nom": "Caractérisation de la partie entière",
+   "description": "Pour un entier n, la partie entière de x vaut n si et seulement si n ≤ x < n+1, ce qui traduit l'encadrement de x par deux entiers consécutifs.",
+   "role": "cle",
+   "etape": "Étapes 2 à 4 : traduire E(x) = 3 et E(x) = -3 en encadrements de x"
+  },
+  {
+   "nom": "Réunion d'intervalles",
+   "description": "Les solutions de plusieurs cas disjoints s'obtiennent en faisant l'union des ensembles de solutions obtenus pour chaque cas.",
+   "role": "routine",
+   "etape": "Conclusion : réunir [-3,-2[ et [3,4["
+  }
+ ],
+ "prerequis": [
+  "Partie entière",
+  "Valeur absolue",
+  "Intervalles de R",
+  "Équations et inéquations"
+ ],
+ "piege": "Pour E(x) = -3, l'intervalle est [-3,-2[ et non ]-4,-3] : la partie entière d'un réel négatif est l'entier immédiatement inférieur à x, pas à sa valeur absolue.",
+ "_jetons_sortie": 530
+}

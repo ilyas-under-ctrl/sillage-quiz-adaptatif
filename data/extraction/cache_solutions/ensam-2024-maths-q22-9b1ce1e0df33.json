@@ -1,0 +1,8 @@
+{
+ "solution": "1) On cherche les $z\\neq 1$ tels que $\\mathrm{Re}(Z)=0$. On multiplie par le conjugué du dénominateur : $Z=\\dfrac{(z+2i)\\,\\overline{(z-1)}}{|z-1|^2}$, et $|z-1|^2>0$. Il suffit donc d'annuler la partie réelle du numérateur.\n\n2) Avec $z=x+iy$ : $(z+2i)\\overline{(z-1)}=\\big(x+i(y+2)\\big)\\big((x-1)-iy\\big)$.\nSa partie réelle vaut $x(x-1)+y(y+2)=x^2-x+y^2+2y$.\n\n3) La condition devient $x^2-x+y^2+2y=0$. Par mise sous forme canonique :\n$$\\left(x-\\tfrac12\\right)^2+(y+1)^2=\\tfrac14+1=\\tfrac54.$$\nC'est le cercle de centre $C\\left(\\tfrac12;-1\\right)$ et de rayon $r=\\dfrac{\\sqrt5}{2}$.\n\n4) Le point $(1;0)$ vérifie $1-1+0+0=0$ : il est sur ce cercle. Il est pourtant exclu, car $z=1$ annule le dénominateur. On obtient donc $M(1;0)$.\n\n5) Remarque : le point d'affixe $-2i$, c'est-à-dire $(0;-2)$, donne $Z=0$. On le garde, car $0$ est considéré comme imaginaire pur, ce qui est cohérent avec l'énoncé (un seul point exclu).\n\nRésultat : $C\\left(\\tfrac12;-1\\right)$, $r=\\dfrac{\\sqrt5}{2}$, $M(1;0)$.",
+ "option": null,
+ "reponse": "C\\left(\\tfrac12;-1\\right),\\ r=\\dfrac{\\sqrt5}{2},\\ M(1;0)",
+ "valeur_numerique": null,
+ "confiance": 0.9,
+ "_jetons_sortie": 1055
+}

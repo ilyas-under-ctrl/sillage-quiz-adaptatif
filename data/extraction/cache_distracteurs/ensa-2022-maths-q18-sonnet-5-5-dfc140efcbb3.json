@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Signe du coefficient de x inversé dans le vecteur directeur",
+   "categorie": "signe",
+   "retour": "Ton vecteur directeur $(-2\\,;1\\,;-2)$ n'est pas colinéaire au vecteur normal du plan : tu as changé le signe de $x$ et de $y$ mais pas celui de $z$. Relis les coefficients de $2x-y-2z+2=0$ tels quels, sans les modifier.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Signe de la coordonnée z du centre mal lu",
+   "categorie": "signe",
+   "retour": "Avec $z^2+10z=(z+5)^2-25$, la coordonnée $z$ du centre est l'opposé de $5$, pas $5$. Refais la complétion du carré et vérifie que ton point de départ annule bien $(z-z_0)^2$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Signe de l'abscisse du centre mal lu",
+   "categorie": "signe",
+   "retour": "Pour $x^2-6x=(x-3)^2-9$, le centre a pour abscisse $3$ et non $-3$. Le signe dans $(x-x_0)^2$ est l'opposé du signe de $x_0$ : tu as pris celui qui apparaît dans l'équation développée.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 472
+}

@@ -1,0 +1,29 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Sens de variation juste, mais limite $-\\infty$ sans vérifier le signe de $f$",
+   "categorie": "raisonnement",
+   "retour": "Regarde le signe de l'intégrande : pour $x\\in[0,1]$ et $t>0$, $t+\\sin x>0$, donc $f(t)>0$. Une fonction strictement positive ne peut pas tendre vers $-\\infty$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Sens de variation inversé : $t$ croissant, intégrande jugé croissant",
+   "categorie": "signe",
+   "retour": "Compare $\\frac{1}{t_1+\\sin x}$ et $\\frac{1}{t_2+\\sin x}$ pour $t_1<t_2$ : la fonction inverse est décroissante sur $\\mathbb{R}_+^*$. Conclus ensuite par croissance de l'intégrale.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Sens de variation inversé et limite supposée infinie car $t$ grandit",
+   "categorie": "raisonnement",
+   "retour": "Quand $t$ grandit, le dénominateur $t+\\sin x$ grandit, donc l'intégrande diminue. Encadre $f(t)$ par $0$ et $\\frac1t$ pour trouver le sens de variation et la limite.",
+   "plausible": true
+  },
+  "4": {
+   "erreur": "Une des propositions A à D est correcte, donc « autre » est un leurre",
+   "categorie": "autre",
+   "retour": "Détermine le sens de variation par comparaison d'intégrales, puis la limite par l'encadrement $0<f(t)\\le\\frac1t$. Compare ensuite tes résultats aux propositions.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 615
+}

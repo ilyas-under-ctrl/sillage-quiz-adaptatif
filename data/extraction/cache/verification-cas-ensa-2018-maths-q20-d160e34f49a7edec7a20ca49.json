@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nn=symbols('n')\nreponse=sum(Rational(binomial(20,k)*3**(20-k),4**20) for k in range(6,21))\n# comparaison avec les options\nopts=[\n sum(Rational(binomial(20,k)*3**(20-k),4**20) for k in range(6,21)),\n sum(Rational(binomial(20,k)*3**(20-k),4**20) for k in range(0,7)),\n sum(Rational(binomial(20,k)*3**(20-k),20**4) for k in range(6,21)),\n sum(Rational(binomial(20,k)*3**(20-k),20**4) for k in range(0,7))\n]\noption=[i for i in range(4) if opts[i]==reponse][0]",
+ "remarque": "P(X>=6) avec X binomiale(20,1/4) : somme de C(20,n)3^(20-n)/4^20 pour n=6..20, option 0."
+}

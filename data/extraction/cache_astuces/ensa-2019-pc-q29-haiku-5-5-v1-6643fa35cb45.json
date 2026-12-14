@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Mouvement sinusoïdal, lecture graphique de y(t) et condition initiale",
+ "astuces": [
+  {
+   "nom": "Lecture de l'amplitude",
+   "description": "Repérer l'amplitude maximale d'un signal sinusoïdal sur un graphe y(t) pour éliminer les courbes incompatibles.",
+   "role": "routine",
+   "etape": "Étape 1 : comparaison de l'amplitude 2 m avec celle des représentations"
+  },
+  {
+   "nom": "Condition initiale en t=0",
+   "description": "Utiliser la position du mobile à l'instant initial, donnée par l'énoncé, pour choisir la phase de l'expression sinusoïdale et le graphe correspondant.",
+   "role": "cle",
+   "etape": "Étape 2 : écriture de y_A(t) = Y_m cos(2πt/T) et lecture de y(0)"
+  },
+  {
+   "nom": "Vérification de la période",
+   "description": "Mesurer sur le graphe l'intervalle de temps entre deux maxima successifs et le comparer à la période donnée.",
+   "role": "routine",
+   "etape": "Étape 3 : retour du maximum suivant vers t ≈ 9 s, cohérent avec T = 9,1 s"
+  }
+ ],
+ "prerequis": [
+  "Ondes progressives sinusoïdales",
+  "Période et amplitude",
+  "Équation horaire d'un mouvement sinusoïdal",
+  "Lecture graphique de y(t)"
+ ],
+ "piege": "La représentation 1 a la bonne amplitude mais part de y=0 au lieu du sommet d'une vague à t=0.",
+ "_jetons_sortie": 539
+}

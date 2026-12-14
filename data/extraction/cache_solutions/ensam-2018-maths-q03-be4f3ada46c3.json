@@ -1,0 +1,8 @@
+{
+ "solution": "**1. Domaine.** Il faut $\\frac{2\\sqrt2\\,x}{1+x^2}>0$. Comme $1+x^2>0$, cela équivaut à $x>0$, donc $D_g=]0,+\\infty[$. Sur ce domaine, on peut écrire :\n$$g(x)=\\ln(2\\sqrt2)+\\ln x-\\ln(1+x^2).$$\n\n**2. Dérivée première.** Par dérivation de $\\ln u$ (dérivée $\\frac{u'}{u}$) :\n$$g'(x)=\\frac1x-\\frac{2x}{1+x^2}.$$\n\n**3. Dérivée seconde.** Par la règle du quotient :\n$$g''(x)=-\\frac1{x^2}-\\frac{2(1+x^2)-4x^2}{(1+x^2)^2}=-\\frac1{x^2}-\\frac{2-2x^2}{(1+x^2)^2}.$$\nAu même dénominateur :\n$$g''(x)=\\frac{-(1+x^2)^2-x^2(2-2x^2)}{x^2(1+x^2)^2}=\\frac{x^4-4x^2-1}{x^2(1+x^2)^2}.$$\n\n**4. Signe de $g''$.** Le dénominateur est strictement positif, donc $g''$ a le signe de $x^4-4x^2-1$. On pose $X=x^2$ et on résout $X^2-4X-1=0$ : $\\Delta=16+4=20$, d'où $X=\\frac{4\\pm 2\\sqrt5}{2}=2\\pm\\sqrt5$. On garde la racine positive $X=2+\\sqrt5$, ce qui donne, pour $x>0$, $x_0=\\sqrt{2+\\sqrt5}$.\n\n**5. Conclusion.** $g''(x)<0$ sur $]0,x_0[$ et $g''(x)>0$ sur $]x_0,+\\infty[$. La dérivée seconde s'annule en changeant de signe, donc la courbe admet un unique point d'inflexion. Son abscisse est :\n$$x_0=\\sqrt{2+\\sqrt5}\\approx 2{,}058.$$",
+ "option": null,
+ "reponse": "\\text{Oui, } x=\\sqrt{2+\\sqrt5}",
+ "valeur_numerique": 2.058,
+ "confiance": 0.93,
+ "_jetons_sortie": 1180
+}

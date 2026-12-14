@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = Symbol('x', nonnegative=True)\nf = x + log(x + 1)\nd = diff(f, x)\nf0 = f.subs(x, 0)\ndpos = simplify(d).is_positive\nif f0 == 0 and dpos:\n    option = 0\nelse:\n    option = None\nreponse = option\n",
+ "remarque": "Sur [0,+oo[, f(x)=x+ln(x+1) est croissante avec f(0)=0, donc positive : option 0."
+}

@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Régime permanent d'un dipôle RL soumis à un échelon de tension",
+ "astuces": [
+  {
+   "nom": "Loi d'additivité des tensions",
+   "description": "Écrire la loi des mailles pour un circuit série en exprimant chaque tension aux bornes des dipôles (bobine et résistance) en fonction du courant.",
+   "role": "cle",
+   "etape": "Écriture de E = u_L3 + u_R3 dans le circuit série E, L3, R3"
+  },
+  {
+   "nom": "Régime permanent d'une bobine",
+   "description": "En régime permanent continu, la dérivée du courant est nulle, donc la tension aux bornes d'une bobine idéale (résistance interne négligeable) s'annule et elle se comporte comme un fil.",
+   "role": "cle",
+   "etape": "Annulation de di/dt et de u_L3 en régime permanent"
+  },
+  {
+   "nom": "Loi d'Ohm",
+   "description": "Déterminer le courant d'un conducteur ohmique parcouru en régime continu en divisant la tension à ses bornes par sa résistance.",
+   "role": "routine",
+   "etape": "Calcul de I3 = E/R3"
+  },
+  {
+   "nom": "Application numérique avec conversion d'unités",
+   "description": "Effectuer le calcul numérique du courant puis le convertir dans l'unité demandée par l'énoncé.",
+   "role": "routine",
+   "etape": "Conversion de 0,1 A en 100 mA"
+  }
+ ],
+ "prerequis": [
+  "Dipôle RL en régime transitoire",
+  "Loi des mailles",
+  "Loi d'Ohm",
+  "Bobine idéale en régime continu",
+  "Régime permanent"
+ ],
+ "piege": "Ne pas confondre le régime permanent avec le régime transitoire : la valeur de L3 n'intervient pas dans le courant final, seulement dans la constante de temps.",
+ "_jetons_sortie": 623
+}

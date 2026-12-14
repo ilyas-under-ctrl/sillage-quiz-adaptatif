@@ -1,0 +1,8 @@
+{
+ "solution": "Posons $f(x)=10x^3+x-1$, définie sur $[0,1]$.\n\n1. $f$ est un polynôme, donc continue sur $[0,1]$.\n2. On calcule les valeurs aux bornes : $f(0)=-1<0$ et $f(1)=10+1-1=10>0$.\n3. Comme $f(0)\\,f(1)<0$, le théorème des valeurs intermédiaires assure l'existence d'au moins un $c\\in\\,]0,1[$ tel que $f(c)=0$.\n4. De plus, $f'(x)=30x^2+1>0$, donc $f$ est strictement croissante et cette solution est unique. Par exemple, $f(0{,}4)=0{,}04>0$ et $f(0{,}3)=-0{,}43<0$, donc $c\\approx 0{,}39$.\n\nL'affirmation est vraie : réponse A.",
+ "option": 0,
+ "reponse": "\\text{Vrai}",
+ "valeur_numerique": null,
+ "confiance": 0.99,
+ "_jetons_sortie": 369
+}

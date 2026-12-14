@@ -1,0 +1,4 @@
+{
+ "programme": "x = Symbol('x')\nf = (x-1)*exp(x)\nf2 = diff(f, x, 2)\nsols = solve(f2, x)\n# point d'inflexion si f'' change de signe\nx0 = sols[0]\ng = simplify(f2/exp(x))\navant = g.subs(x, x0-1)\napres = g.subs(x, x0+1)\ny0 = simplify(f.subs(x, x0))\nconvexe = False\nconcave = False\nmax0 = (diff(f, x).subs(x, 0) == 0) and (f2.subs(x, 0) < 0)\ninfl = (avant*apres < 0) and (x0 == -1) and (simplify(y0 + 2/E) == 0)\noption = 3 if infl else None\nreponse = (x0, y0)\n",
+ "remarque": "f''(x)=(x+1)e^x change de signe en -1 et f(-1)=-2/e, donc l'option 3 est correcte."
+}

@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Prendre $\\ln x \\to 0$ ou $\\sin^2\\to 0$ et conclure à $1$ sans justification",
+   "categorie": "raisonnement",
+   "retour": "Le facteur $\\sin^2(1/x)$ n'a pas de limite en $0^+$ et $\\ln x$ ne tend pas vers $0$ ni vers une limite finie. Encadre le facteur oscillant puis compare avec $\\ln x$ en tenant compte de son signe.",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "Croire qu'un facteur borné multiplié par $\\ln x$ donne $0$",
+   "categorie": "hypothese",
+   "retour": "Un facteur borné ne donne $0$ que si l'autre facteur tend vers $0$. Ici $\\ln x\\to-\\infty$ et le facteur $1+\\sin^2(1/x)$ reste minoré par $1$ : regarde ce que cela impose.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Oublier que $\\ln x<0$ près de $0^+$ (signe de la limite)",
+   "categorie": "signe",
+   "retour": "Tu as ignoré le signe de $\\ln x$ pour $0<x<1$ : le facteur positif ne change pas ce signe. Multiplier par $\\ln x<0$ inverse aussi le sens des inégalités.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 496
+}

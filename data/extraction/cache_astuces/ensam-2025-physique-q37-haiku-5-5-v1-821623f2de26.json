@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Mouvement dans le champ de pesanteur avec frottements, comparaison de vitesses initiales",
+ "astuces": [
+  {
+   "nom": "Trajectoire parabolique sans frottements",
+   "description": "Dans le champ de pesanteur seul, la trajectoire est une parabole z(x) dont on identifie les coefficients à partir de points de passage connus.",
+   "role": "routine",
+   "etape": "Détermination de tan α et v0x à partir des deux points de passage"
+  },
+  {
+   "nom": "Théorème de l'énergie cinétique",
+   "description": "La variation d'énergie cinétique entre deux points est égale à la somme des travaux des forces, poids et frottements inclus.",
+   "role": "cle",
+   "etape": "Écriture de l'égalité énergétique entre O et la lucarne pour relier v0r à vB et au travail des frottements"
+  },
+  {
+   "nom": "Effet dissipatif des frottements",
+   "description": "Une force de frottement opposée à la vitesse a un travail négatif, ce qui réduit l'énergie mécanique et impose une vitesse initiale plus grande pour atteindre un même point.",
+   "role": "cle",
+   "etape": "Interprétation du signe du travail des frottements et comparaison v0r > v0"
+  },
+  {
+   "nom": "Comparaison par la composante horizontale",
+   "description": "Les frottements diminuent la composante horizontale de la vitesse au cours du mouvement, ce qui impose une vitesse initiale plus élevée pour parcourir la même distance horizontale.",
+   "role": "routine",
+   "etape": "Argument qualitatif confirmant le sens de l'inégalité"
+  }
+ ],
+ "prerequis": [
+  "Mouvement dans le champ de pesanteur",
+  "Équation de la trajectoire parabolique",
+  "Théorème de l'énergie cinétique",
+  "Travail d'une force",
+  "Frottements fluides",
+  "Conservation de l'énergie mécanique"
+ ],
+ "piege": "Confondre le cas sans frottements (v0r = v0) avec le cas réel, ou croire que les frottements augmentent la vitesse en oubliant que leur travail est négatif.",
+ "_jetons_sortie": 708
+}

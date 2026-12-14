@@ -1,0 +1,11 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Association y1 à R1 d'après l'ordre de l'énoncé, sans analyse",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as associé $y_1$ à $R_1$ parce que l'énoncé cite $R_1$ en premier, mais l'ordre ne prouve rien. Regarde la valeur à $t=0$ : à cet instant $i=0$ (continuité du courant dans la bobine), donc $u_{R_1}=R_1 i$ vaut $0$ ; compare avec la courbe $y_1$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 214
+}

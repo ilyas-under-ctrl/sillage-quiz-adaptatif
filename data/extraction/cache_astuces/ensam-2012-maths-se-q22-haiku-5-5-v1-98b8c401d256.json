@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Projection orthogonale d'un point sur une droite du plan",
+ "astuces": [
+  {
+   "nom": "Vecteur normal à une droite",
+   "description": "Lire les coefficients de x et y d'une équation cartésienne ax+by+c=0 pour obtenir un vecteur normal (a,b) à la droite.",
+   "role": "routine",
+   "etape": "Étape 1 : identifier le vecteur normal n(1,3) de (D)"
+  },
+  {
+   "nom": "Paramétrage du projeté par la normale",
+   "description": "Le projeté orthogonal d'un point sur une droite est atteint en ajoutant à ce point un multiple du vecteur normal, ce qui traduit la colinéarité de MH avec la normale.",
+   "role": "cle",
+   "etape": "Étape 1 : écrire H = M + t·n"
+  },
+  {
+   "nom": "Injection du paramétrage dans l'équation de droite",
+   "description": "Substituer les coordonnées paramétrées dans l'équation cartésienne de la droite pour obtenir une équation linéaire en le paramètre, qu'on résout.",
+   "role": "cle",
+   "etape": "Étape 2 : imposer H ∈ (D) et déterminer t"
+  },
+  {
+   "nom": "Calcul des coordonnées du projeté",
+   "description": "Remplacer le paramètre trouvé dans l'expression paramétrique du point pour exprimer ses coordonnées en fonction de celles du point de départ.",
+   "role": "routine",
+   "etape": "Étape 3 : calculer x_H et y_H"
+  },
+  {
+   "nom": "Vérification de la projection",
+   "description": "Contrôler que le point obtenu appartient à la droite et que le vecteur reliant le point initial au projeté est colinéaire à la normale.",
+   "role": "routine",
+   "etape": "Étape 4 : vérifier l'appartenance et l'orthogonalité"
+  }
+ ],
+ "prerequis": [
+  "Équation cartésienne de droite",
+  "Vecteur normal à une droite",
+  "Colinéarité de vecteurs",
+  "Produit scalaire et orthogonalité",
+  "Résolution d'équation linéaire"
+ ],
+ "piege": "Confondre le vecteur directeur et le vecteur normal de la droite, ce qui conduit à projeter dans une mauvaise direction.",
+ "_jetons_sortie": 759
+}

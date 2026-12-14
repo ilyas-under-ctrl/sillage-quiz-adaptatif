@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Circuit étudié.** Avec $K_1$ et $K_3$ fermés, et $K_2$ et $K_4$ ouverts, le circuit est un circuit série $R_1$ – bobine $(L, r)$ alimenté par $E$. On suppose la bobine initialement sans courant : $i(0)=0$.\n\n**Étape 2 – Équation différentielle.** La loi d'additivité des tensions donne :\n$$E = R_1 i + r i + L\\frac{di}{dt}$$\nsoit\n$$\\frac{di}{dt}+\\frac{R_1+r}{L}\\,i=\\frac{E}{L}.$$\n\n**Étape 3 – Solution.** La solution est de la forme $i(t)=I_0\\left(1-e^{-t/\\tau}\\right)$, où :\n- $I_0=\\dfrac{E}{R_1+r}$ est le courant en régime permanent ;\n- $\\tau=\\dfrac{L}{R_1+r}$ est la constante de temps.\n\nOn vérifie que cette forme satisfait bien la condition initiale $i(0)=0$.\n\n**Étape 4 – Tension aux bornes de $R_1$.** La loi d'Ohm donne $u_{R1}=R_1 i$, d'où :\n$$u_{R1}(t)=\\frac{R_1E}{R_1+r}\\left(1-e^{-\\frac{(R_1+r)}{L}t}\\right).$$\n\n**Étape 5 – Application numérique.** En régime permanent :\n$$\\frac{R_1E}{R_1+r}=\\frac{10\\times 10}{20}=5\\ \\mathrm{V}.$$",
+ "option": null,
+ "reponse": "u_{R1}(t)=\\frac{R_1E}{R_1+r}\\left(1-e^{-\\frac{R_1+r}{L}t}\\right)",
+ "valeur_numerique": null,
+ "confiance": 0.88,
+ "_jetons_sortie": 838
+}

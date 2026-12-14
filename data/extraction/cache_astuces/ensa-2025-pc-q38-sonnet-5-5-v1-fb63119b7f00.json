@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Électrolyse à anode inattaquable : dépôt métallique et concentration minimale de l'électrolyte",
+ "astuces": [
+  {
+   "nom": "Conversion d'unités d'épaisseur",
+   "description": "Convertir les micromètres en centimètres (ou toutes les longueurs dans la même unité) avant de calculer un volume.",
+   "role": "routine",
+   "etape": "Convertir 20 µm en cm"
+  },
+  {
+   "nom": "Volume d'une couche mince",
+   "description": "Le volume d'un dépôt en couche mince s'obtient en multipliant la surface recouverte par l'épaisseur.",
+   "role": "routine",
+   "etape": "Calcul du volume d'argent déposé"
+  },
+  {
+   "nom": "Masse à partir de la masse volumique",
+   "description": "Déduire la masse d'un dépôt du produit de la masse volumique par le volume.",
+   "role": "routine",
+   "etape": "Calcul de la masse d'argent"
+  },
+  {
+   "nom": "Quantité de matière par la masse molaire",
+   "description": "Calculer la quantité de matière d'un solide en divisant sa masse par sa masse molaire.",
+   "role": "routine",
+   "etape": "Calcul de n(Ag)"
+  },
+  {
+   "nom": "Bilan matière à l'électrode inattaquable",
+   "description": "Quand l'anode est inattaquable, elle ne régénère pas le cation métallique : tout le métal déposé provient des ions initialement en solution, d'où n0(ion) = n(métal déposé) au minimum.",
+   "role": "cle",
+   "etape": "Relier n(Ag) à n0(Ag+) puis C = n/V"
+  }
+ ],
+ "prerequis": [
+  "Demi-équation de réduction Ag+ + e- → Ag",
+  "Masse volumique",
+  "Masse molaire",
+  "Concentration molaire",
+  "Électrolyse : anode et cathode"
+ ],
+ "piege": "Oublier de convertir l'épaisseur de µm en cm, ou croire que l'anode en platine régénère les ions Ag+.",
+ "_jetons_sortie": 650
+}

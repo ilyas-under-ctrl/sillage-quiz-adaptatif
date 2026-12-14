@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Rapport des longueurs d'onde mal estimé, environ 1/2 au lieu de 0,66",
+   "categorie": "approximation",
+   "retour": "Tu as sous-estimé le rapport $\\lambda_{bleu}/\\lambda_{rouge}$ en le prenant proche de $1/2$. Calcule-le précisément : $413/630$ est nettement plus grand que $0{,}5$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Rapport des longueurs d'onde arrondi trop haut (0,78 au lieu de 0,66)",
+   "categorie": "approximation",
+   "retour": "Ton rapport $\\lambda_{bleu}/\\lambda_{rouge}$ est trop grand : vérifie la division $413/630$ sans arrondir prématurément, puis multiplie par $3{,}20$ cm.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Pense que la largeur varie peu ou ne change pas avec la couleur",
+   "categorie": "notion",
+   "retour": "La largeur de la tache centrale $L=\\frac{2\\lambda D}{a}$ est proportionnelle à $\\lambda$ : une longueur d'onde plus courte donne une tache nettement plus étroite que $3{,}20$ cm.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 460
+}

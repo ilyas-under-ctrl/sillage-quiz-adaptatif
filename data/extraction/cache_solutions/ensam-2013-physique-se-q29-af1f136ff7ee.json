@@ -1,0 +1,8 @@
+{
+ "solution": "1) En partie D : $k_1$ en (3) relie $L_1$ au nœud de $C_1$, $k_2$ en (1) met $C_2$ en parallèle avec $C_1$, $k_3$ en (1) met $L_1$ et $L_2$ en série. On obtient un circuit $LC$ idéal à un seul courant ; le courant dans $L_1$ est celui du circuit.\n2) Grandeurs équivalentes : $C=C_1+C_2=20\\ \\mu\\mathrm{F}$ (parallèle) et $L=L_1+L_2=100\\ \\mathrm{mH}$ (série).\n3) Sans résistance, l'énergie se conserve. Le courant est maximal quand le condensateur est déchargé :\n$$\\tfrac12 C U_0^2=\\tfrac12 L I_{max}^2 \\Rightarrow I_{max}=U_0\\sqrt{\\frac{C}{L}}$$\n4) Avec $U_0=5\\ \\mathrm{V}$ : $I_{max}=5\\sqrt{\\frac{20\\times10^{-6}}{0{,}1}}=5\\times1{,}414\\times10^{-2}\\ \\mathrm{A}\\approx 70{,}7\\ \\mathrm{mA}$.\nHypothèse : $C_2$ est lui aussi chargé à $5\\ \\mathrm{V}$ en $t_0$, ce que l'énoncé ne précise pas. Si $C_2$ était déchargé, le partage de charge donnerait $2{,}5\\ \\mathrm{V}$ et $I_{max}\\approx 35{,}4\\ \\mathrm{mA}$.",
+ "option": null,
+ "reponse": "I_{max}=U_0\\sqrt{\\frac{C_1+C_2}{L_1+L_2}}=50\\sqrt{2}\\ \\mathrm{mA}\\approx 70{,}7\\ \\mathrm{mA}",
+ "valeur_numerique": 70.7,
+ "confiance": 0.6,
+ "_jetons_sortie": 2134
+}

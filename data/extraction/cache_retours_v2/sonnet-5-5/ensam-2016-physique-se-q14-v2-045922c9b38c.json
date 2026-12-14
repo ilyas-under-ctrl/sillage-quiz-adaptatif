@@ -1,0 +1,14 @@
+{
+ "options": {
+  "A": {
+   "retour": "Tu as additionné les trois raideurs comme si tous les ressorts agissaient indépendamment sur $M$. Demande-toi si les ressorts sont tous montés de la même façon : que se passe-t-il pour la tension et les allongements quand deux ressorts sont attachés l'un à la suite de l'autre ?"
+  },
+  "B": {
+   "retour": "Tu as appliqué la formule des ressorts en série à une paire qui ne convient pas : un ressort en série avec un autre doit être directement relié à lui, sans la masse entre les deux. Reprends la figure et vérifie, pour chaque paire, si $M$ s'intercale ou non."
+  },
+  "C": {
+   "retour": "Tu as associé en série deux ressorts qui ne sont pas consécutifs sur la figure. Pour qu'une association soit en série, les ressorts doivent se suivre directement sans autre élément entre eux ; relis la figure en suivant la chaîne depuis le mur gauche."
+  }
+ },
+ "_jetons_sortie": 345
+}

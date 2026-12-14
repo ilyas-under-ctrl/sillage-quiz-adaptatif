@@ -1,0 +1,4 @@
+{
+ "programme": "x = Symbol('x')\ng = sin(log((exp(2*x)+1)/(exp(2*x)+3)))\nreponse = simplify(diff(g, x))",
+ "remarque": "Dérivation directe avec SymPy de g(x) = sin(ln((e^{2x}+1)/(e^{2x}+3))), puis simplification de l'expression obtenue."
+}

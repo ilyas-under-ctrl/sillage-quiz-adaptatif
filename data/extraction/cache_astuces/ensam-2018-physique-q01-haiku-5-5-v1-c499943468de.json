@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Équilibre d'une poulie à deux gorges reliée à un ressort et une masse suspendue",
+ "astuces": [
+  {
+   "nom": "Équilibre d'un point matériel",
+   "description": "Un point matériel au repos est soumis à une somme vectorielle nulle de forces, ce qui donne la tension d'un fil portant une charge.",
+   "role": "routine",
+   "etape": "Étape 1 : équilibre de la bille, T1 = mg"
+  },
+  {
+   "nom": "Tension d'un ressort à l'équilibre",
+   "description": "Un ressort de masse négligeable et de raideur k, à l'équilibre, exerce une tension égale à k fois son allongement par rapport à la longueur à vide.",
+   "role": "routine",
+   "etape": "Étape 2 : équilibre du ressort et du fil (2), T2 = k Δl0"
+  },
+  {
+   "nom": "Théorème des moments sur un axe fixe",
+   "description": "Pour un solide en rotation autour d'un axe fixe, la somme des moments des forces par rapport à cet axe est nulle à l'équilibre ; les forces passant par l'axe n'interviennent pas.",
+   "role": "cle",
+   "etape": "Étape 3 : équilibre de la poulie, T1 r1 - T2 r2 = 0"
+  },
+  {
+   "nom": "Lecture des rayons sur la figure",
+   "description": "Identifier sur le schéma quelle gorge (petit ou grand rayon) porte chaque fil afin d'affecter correctement les bras de levier dans les moments.",
+   "role": "cle",
+   "etape": "Étape 3 : affectation de r1 au fil (1) et r2 au fil (2)"
+  }
+ ],
+ "prerequis": [
+  "Équilibre d'un point matériel",
+  "Loi de Hooke",
+  "Théorème des moments",
+  "Poids et tension d'un fil",
+  "Liaison pivot d'axe fixe"
+ ],
+ "piege": "Inverser l'affectation des rayons des gorges (fil (1) sur la petite gorge r1, fil (2) sur la grande r2), ce qui donne le mauvais rapport r1/r2.",
+ "_jetons_sortie": 706
+}

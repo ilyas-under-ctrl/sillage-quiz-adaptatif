@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Domaine.** On a $e^x-1=0 \\iff x=0$, donc $f$ est définie sur $\\mathbb{R}^*$.\n\n**Étape 2 – Proposition A.** Au voisinage de $0$, $|e^x-1|\\sim|x|$. On écrit $f(x)=x\\ln|x|+x\\ln\\left|\\frac{e^x-1}{x}\\right|$. Le premier terme tend vers $0$ par croissance comparée. Dans le second, le logarithme tend vers $\\ln 1=0$. Donc $\\lim_{x\\to0}f(x)=0$ : $f$ est prolongeable par continuité en $0$. **A est vraie.**\n\n**Étape 3 – Calcul de $f'$.** Pour $x\\neq0$ :\n$$f'(x)=\\ln|e^x-1|+\\frac{x\\,e^x}{e^x-1}.$$\n\n**Étape 4 – Calcul de $f''$.** On dérive le quotient, puis on simplifie :\n$$f''(x)=\\frac{e^x}{e^x-1}+\\frac{(1+x)e^x(e^x-1)-x\\,e^{2x}}{(e^x-1)^2}=\\frac{e^x\\,\\big[2(e^x-1)-x\\big]}{(e^x-1)^2}.$$\n\n**Étape 5 – Propositions B et D.** Pour $x>0$, on a $e^x-1>x$, donc $2(e^x-1)-x>x>0$. Ainsi $f''>0$ sur $]0,+\\infty[$.\n- $f$ est convexe sur cet intervalle, et non concave : **B est fausse.**\n- $f'$ est croissante sur cet intervalle : **D est vraie.**\n\n**Étape 6 – Proposition C.** Le signe de $f''$ est celui de $g(x)=2e^x-2-x$.\n- On a $g'(x)=2e^x-1$, qui s'annule en $x=-\\ln2$.\n- La valeur en ce point est $g(-\\ln 2)=\\ln2-1<0$.\n- De plus, $\\lim_{x\\to-\\infty}g(x)=+\\infty$.\n\nDonc $g$ s'annule en changeant de signe en un point $x_0<-\\ln2$. Ce point est un point d'inflexion de $f$ : **C est vraie.**\n\n**Conclusion.** La mauvaise réponse est **B**. Le piège est de confondre concave et convexe : sur $]0,+\\infty[$, $f''>0$.",
+ "option": 1,
+ "reponse": "B",
+ "valeur_numerique": null,
+ "confiance": 0.93,
+ "_jetons_sortie": 1489
+}

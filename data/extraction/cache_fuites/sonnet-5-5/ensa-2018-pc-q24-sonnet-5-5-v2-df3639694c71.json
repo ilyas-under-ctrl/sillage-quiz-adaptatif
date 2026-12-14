@@ -1,0 +1,20 @@
+{
+ "options": {
+  "0": {
+   "fuite": true,
+   "type": "valeur",
+   "extrait": "Tu as bien obtenu $v_B^2=24$, mais $\\sqrt{24}$ ne vaut pas $\\sqrt6$ : factorise $24=4\\times 6$ et sors le carré parfait de la racine."
+  },
+  "2": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "$v_B^2=v_A^2+2gr$ avec les valeurs de l'énoncé"
+  },
+  "3": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "énergie cinétique en A, travail du poids sur le dénivelé $r$, puis $v_B^2$"
+  }
+ },
+ "_jetons_sortie": 232
+}

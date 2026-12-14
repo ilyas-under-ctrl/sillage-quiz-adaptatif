@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Décalage de 3 jours au lieu de 5 (ou 10)",
+   "categorie": "calcul",
+   "retour": "Tu as obtenu un reste de $3$ ou $10$ au lieu de $5$ : refais le décompte des jours restants mois par mois, puis la division par $7$.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Reste nul : total pris multiple de 7",
+   "categorie": "calcul",
+   "retour": "Un reste $0$ signifie retomber sur le même jour : vérifie ton total de jours et ta division par $7$, car le décompte est faux.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Reste 2 : décompte erroné de plusieurs jours",
+   "categorie": "calcul",
+   "retour": "Tu avances de seulement $2$ jours : recompte les jours entre le 17/07/2023 et le 29/02/2024, puis le reste modulo $7$.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 335
+}

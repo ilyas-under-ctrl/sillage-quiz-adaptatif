@@ -1,0 +1,11 @@
+{
+ "options": {
+  "B": {
+   "retour": "Tu as traité numérateur et dénominateur comme s'ils croissaient au même rythme, ce qui donne le rapport $1$. Identifie d'abord le terme dominant de chacun en factorisant, puis regarde ce que devient leur quotient."
+  },
+  "D": {
+   "retour": "Un résultat en $-\\infty$ exige un quotient négatif pour $x$ grand : tu as sans doute mal jugé le signe du dénominateur $x-\\ln x$. Compare $\\ln x$ et $x$ en $+\\infty$ (croissances comparées), puis étudie le signe de chaque terme."
+  }
+ },
+ "_jetons_sortie": 227
+}

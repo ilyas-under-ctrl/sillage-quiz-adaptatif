@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Constante de temps d'un circuit RC en décharge",
+ "astuces": [
+  {
+   "nom": "Identification du régime transitoire",
+   "description": "Repérer le dipôle RC série formé par un condensateur chargé et une résistance lorsqu'un interrupteur les connecte, puis identifier le régime (charge ou décharge).",
+   "role": "routine",
+   "etape": "Étape 1 : identification du circuit étudié lorsque k2 bascule en position (2)"
+  },
+  {
+   "nom": "Constante de temps d'un dipôle RC",
+   "description": "La constante de temps d'un dipôle RC série est le produit de la résistance par la capacité, τ = RC.",
+   "role": "cle",
+   "etape": "Étape 2 : calcul de τ = R2·C2 avec les valeurs initiales"
+  },
+  {
+   "nom": "Isolement d'une grandeur par relation inverse",
+   "description": "Pour obtenir une grandeur imposée, isoler la résistance dans la relation τ = RC en la divisant par la capacité.",
+   "role": "routine",
+   "etape": "Étape 3 : calcul de R2 = τ'/C2 pour τ' = 10 ms"
+  },
+  {
+   "nom": "Conversion des unités SI",
+   "description": "Convertir les préfixes (µF, ms, kΩ) en unités du Système International avant tout calcul numérique.",
+   "role": "routine",
+   "etape": "Étape 3 : passage de 10 µF à 10^-5 F et de 10 ms à 10^-2 s"
+  }
+ ],
+ "prerequis": [
+  "Dipôle RC",
+  "Constante de temps",
+  "Condensateur et charge électrique",
+  "Régime transitoire de décharge",
+  "Conversion d'unités"
+ ],
+ "piege": "Oublier de convertir µF et ms en unités SI, ce qui fausse la valeur de R2 d'un facteur 1000.",
+ "_jetons_sortie": 620
+}

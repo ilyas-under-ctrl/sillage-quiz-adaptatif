@@ -1,0 +1,29 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Frottements confondus avec une force motrice : signe du travail inversé",
+   "categorie": "signe",
+   "retour": "Tu as supposé que les frottements aident le ballon à avancer. Or $\\vec f$ est opposée à la vitesse, donc $W(\\vec f)<0$ : l'énergie est dissipée, ce qui impose une vitesse initiale plus grande, pas plus petite.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Confusion avec le cas sans frottements, où la vitesse initiale est inchangée",
+   "categorie": "raisonnement",
+   "retour": "Le résultat $v_0$ correspond au cas idéal sans frottements. Avec frottements, reprends le théorème de l'énergie cinétique entre $O$ et $B$ : le terme $W(\\vec f)$ n'est pas nul, donc $v_{0r}$ change.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Conclusion qu'il manque une donnée alors que le théorème de l'énergie cinétique suffit",
+   "categorie": "hypothese",
+   "retour": "Les données $h_2$, $v_B$ et le travail des frottements suffisent à comparer les vitesses par le théorème de l'énergie cinétique. Vérifie le signe de $W(\\vec f)$ dans $v_{0r}^2=v_B^2+2gh_2+\\frac{2|W(\\vec f)|}{m}$ avant de conclure à une indétermination.",
+   "plausible": false
+  },
+  "4": {
+   "erreur": "Réponse « AR » : option sans contenu mathématique ou physique",
+   "categorie": "autre",
+   "retour": "Cette option ne correspond à aucune relation entre $v_{0r}$ et $v_0$. Compare plutôt les deux vitesses à l'aide du théorème de l'énergie cinétique entre $O$ et la lucarne.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 663
+}

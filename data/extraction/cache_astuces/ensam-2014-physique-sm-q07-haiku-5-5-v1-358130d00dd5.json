@@ -1,0 +1,34 @@
+{
+ "type_exercice": "Énergie potentielle gravitationnelle d'un point matériel (champ à symétrie sphérique)",
+ "astuces": [
+  {
+   "nom": "Force conservative et énergie potentielle",
+   "description": "Une force conservative dérive d'une énergie potentielle, reliée à la force par son opposé du gradient ; pour une force radiale ne dépendant que de la distance, on passe à la dérivée selon r.",
+   "role": "cle",
+   "etape": "Étape 1 : écrire F_r = -dEp/dr à partir de la force donnée"
+  },
+  {
+   "nom": "Intégration avec constante fixée",
+   "description": "Intégrer la dérivée de l'énergie potentielle par rapport à la variable radiale, puis déterminer la constante d'intégration à l'aide de la référence de potentiel imposée.",
+   "role": "routine",
+   "etape": "Étape 2 : intégrer dEp/dr en r, puis Étape 3 : fixer la constante"
+  },
+  {
+   "nom": "Vérification par calcul du travail",
+   "description": "L'énergie potentielle en un point est égale au travail de la force entre ce point et la position de référence, changé de signe selon la convention.",
+   "role": "routine",
+   "etape": "Étape 5 : contrôle du résultat par l'intégrale du travail entre r et l'infini"
+  }
+ ],
+ "prerequis": [
+  "Forces conservatives",
+  "Énergie potentielle",
+  "Gradient",
+  "Force gravitationnelle de Newton",
+  "Champ gravitationnel",
+  "Travail d'une force",
+  "Intégration"
+ ],
+ "piege": "Confondre le signe de la force avec celui de l'énergie potentielle : la force est attractive (dirigée vers O) mais la référence à l'infini impose un Ep négatif, et il faut bien tenir compte du signe moins dans F = -dEp/dr.",
+ "_jetons_sortie": 612
+}

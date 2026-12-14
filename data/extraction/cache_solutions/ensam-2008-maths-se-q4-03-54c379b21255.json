@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Forme indéterminée.** Quand $x\\to+\\infty$, $\\sqrt{x^2+x+1}\\to+\\infty$ et $x\\to+\\infty$ : on obtient la forme $\\infty-\\infty$. On multiplie donc par l'expression conjuguée.\n\n**Étape 2 — Expression conjuguée.** Comme $\\sqrt{x^2+x+1}+x>0$ pour $x>0$ :\n$$\\sqrt{x^2+x+1}-x=\\frac{(x^2+x+1)-x^2}{\\sqrt{x^2+x+1}+x}=\\frac{x+1}{\\sqrt{x^2+x+1}+x}.$$\n\n**Étape 3 — Factorisation par $x$.** Pour $x>0$, on a $\\sqrt{x^2}=x$, d'où :\n$$\\frac{x+1}{\\sqrt{x^2+x+1}+x}=\\frac{x\\left(1+\\frac1x\\right)}{x\\left(\\sqrt{1+\\frac1x+\\frac1{x^2}}+1\\right)}=\\frac{1+\\frac1x}{\\sqrt{1+\\frac1x+\\frac1{x^2}}+1}.$$\n\n**Étape 4 — Passage à la limite.** Comme $\\frac1x\\to0$ et $\\frac1{x^2}\\to0$, le numérateur tend vers $1$ et le dénominateur vers $\\sqrt{1}+1=2$. Donc :\n$$\\lim_{x\\to+\\infty}\\left(\\sqrt{x^2+x+1}-x\\right)=\\frac12.$$\n\n**Remarque.** Attention à ne pas répondre $0$ en pensant que $\\sqrt{x^2+x+1}\\approx x$ : le terme en $x$ sous la racine contribue $\\frac{1}{2}$ à la limite.",
+ "option": null,
+ "reponse": "\\frac{1}{2}",
+ "valeur_numerique": 0.5,
+ "confiance": 0.99,
+ "_jetons_sortie": 752
+}

@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Aucune erreur typique ne mène à cette valeur",
+   "categorie": "autre",
+   "retour": "Refais le calcul pas à pas : exprime la vitesse finale $v$ en fonction de $t_1$ avec la vitesse moyenne $v/2$ sur la phase accélérée, puis écris que $t_1+t_2=10$ s.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Vitesse moyenne supposée sans le facteur 2 en phase accélérée",
+   "categorie": "formule",
+   "retour": "Vérifie la relation entre $d_1$, $v$ et $t_1$ : en partant du repos, la vitesse moyenne vaut $v/2$, pas $v$. Reprends $t_1+t_2=10$ avec $v=\\frac{2d_1}{t_1}$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Durée de la seconde phase donnée à la place de la première",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as calculé la durée de la phase à vitesse constante, pas celle de la phase accélérée demandée. Relis la question : après avoir trouvé $t_1$ et $t_2$, choisis la bonne.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 435
+}

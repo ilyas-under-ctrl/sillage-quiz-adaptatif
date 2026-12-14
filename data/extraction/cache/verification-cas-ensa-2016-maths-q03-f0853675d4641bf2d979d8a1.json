@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nu = Symbol('u', real=True)\nv = Symbol('v', real=True)\nt = u + I*v\nps = re(expand(t))\nsol = solve(ps, u)\nreponse = sol\noption = 0\n",
+ "remarque": "Rectangle en A équivaut à Re(t)=0, soit t imaginaire pur (option 0), t non nul car C différent de A."
+}

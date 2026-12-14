@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx=symbols('x', positive=True)\nt=symbols('t', positive=True)\nfp=lambda u: log(u)/(1+u**2)\ngp=fp(x)-fp(1/x)*diff(1/x,x)\nreponse=simplify(gp)",
+ "remarque": "g'(x)=f'(x)+f'(1/x)/x^2=0, donc g est constante (nulle)."
+}

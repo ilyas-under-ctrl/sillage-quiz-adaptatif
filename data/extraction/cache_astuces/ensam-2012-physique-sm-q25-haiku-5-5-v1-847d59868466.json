@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Oscillations libres LC, détermination d'une inductance à partir de la pseudo-période",
+ "astuces": [
+  {
+   "nom": "Lecture de la pseudo-période",
+   "description": "Mesurer la période d'un signal pseudo-périodique amorti entre deux maxima (ou minima) successifs, en tenant compte de l'échelle de temps du graphique.",
+   "role": "routine",
+   "etape": "Lecture de T sur la figure 3 à partir des maxima de uC"
+  },
+  {
+   "nom": "Assimilation pseudo-période et période propre",
+   "description": "Lorsque l'amortissement est faible, la pseudo-période est approximativement égale à la période propre de l'oscillateur LC, donnée par la formule de Thomson.",
+   "role": "cle",
+   "etape": "Passage de T à T0 = 2π√(L'C)"
+  },
+  {
+   "nom": "Isolement de l'inductance",
+   "description": "Élever au carré la formule de la période propre puis isoler l'inductance en fonction de la période et de la capacité.",
+   "role": "routine",
+   "etape": "Expression L' = T²/(4π²C)"
+  },
+  {
+   "nom": "Conversion des unités",
+   "description": "Convertir les grandeurs données (capacité en microfarads, temps en millisecondes) en unités SI avant le calcul numérique.",
+   "role": "routine",
+   "etape": "Application numérique avec C = 5,0×10⁻⁵ F et T = 1,0×10⁻³ s"
+  }
+ ],
+ "prerequis": [
+  "Circuit LC et oscillations libres",
+  "Formule de Thomson",
+  "Régime pseudo-périodique et amortissement",
+  "Lecture graphique d'oscillogramme",
+  "Puissances de 10 et conversion d'unités"
+ ],
+ "piege": "Confondre la pseudo-période avec la demi-période, c'est-à-dire lire l'intervalle entre un maximum et le minimum suivant, qui ne vaut que T/2.",
+ "_jetons_sortie": 651
+}

@@ -1,0 +1,14 @@
+{
+ "options": {
+  "A": {
+   "retour": "Ton numérateur $3r+3R_{n-1}$ vient d'une association série mal composée : $R_{n-1}$ ne se multiplie pas. Repars de la figure, repère quelles résistances sont traversées par le même courant que le reste du réseau, additionne-les, puis mets le résultat en parallèle avec la résistance entre A et B."
+  },
+  "B": {
+   "retour": "Le terme $r/3$ de ton numérateur ne correspond à aucune association de résistances dans cette cellule. Reprends la figure : écris la résistance de la branche série (éléments traversés par le même courant que $R_{n-1}$), puis applique la règle du parallèle avec la résistance entre A et B."
+  },
+  "C": {
+   "retour": "Ton numérateur $r+3R_{n-1}$ suggère que tu as mal compté les résistances de la branche série et affecté un coefficient à $R_{n-1}$. Relis la figure ligne par ligne, compte ce que chaque ligne apporte en série, puis refais le parallèle avec la résistance entre A et B."
+  }
+ },
+ "_jetons_sortie": 377
+}

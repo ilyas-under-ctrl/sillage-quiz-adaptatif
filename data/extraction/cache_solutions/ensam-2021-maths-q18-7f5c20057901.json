@@ -1,0 +1,8 @@
+{
+ "solution": "On pose $t = x\\ln 2$. Pour $x\\neq0$, $2^x - 1 = e^{t}-1$, donc $$f(x)=\\frac{1}{t}-\\frac{1}{e^t-1}.$$\n\n**Étape 1 – développement limité.** On part de $e^t-1 = t\\left(1+\\frac t2+\\frac{t^2}{6}+\\frac{t^3}{24}+o(t^3)\\right)$. On inverse la parenthèse avec $\\frac{1}{1+u}=1-u+u^2-u^3+o(u^3)$, où $u=\\frac t2+\\frac{t^2}{6}+\\frac{t^3}{24}$. On obtient $$\\frac{1}{e^t-1}=\\frac1t-\\frac12+\\frac{t}{12}-\\frac{t^3}{720}+o(t^3).$$\nDonc $$f(x)=\\frac12-\\frac{t}{12}+\\frac{t^3}{720}+o(t^3)=\\frac12-\\frac{\\ln2}{12}\\,x+\\frac{(\\ln 2)^3}{720}\\,x^3+o(x^3).$$\n\n**Étape 2 – continuité et dérivabilité en 0.** On a $\\lim_{x\\to0}f(x)=\\frac12=f(0)$, donc $f$ est continue en $0$. Le DL d'ordre 1 donne $$\\frac{f(x)-f(0)}{x}\\to-\\frac{\\ln2}{12}.$$ Ainsi $f$ est dérivable en $0$ et $f'(0)=-\\frac{\\ln 2}{12}$ : A est fausse, B est vraie.\n\n**Étape 3 – limite de $f''$ en 0.** La fonction $g(t)=\\frac1t-\\frac{1}{e^t-1}$ se prolonge en une fonction développable en série entière au voisinage de $0$ (rayon $2\\pi$). Ses dérivées se lisent donc sur le développement. Le terme en $x^2$ étant nul, $\\lim_{x\\to0}f''(x)=0\\neq1$ : C est fausse.\n\n**Étape 4 – comportement en $-\\infty$.** Quand $x\\to-\\infty$, $\\frac{1}{x\\ln2}\\to0$ et $2^x-1\\to-1$, donc $f(x)\\to1$. La courbe admet l'asymptote horizontale $y=1$, et non une branche parabolique : D est fausse.\n\n**Réponse : B.**",
+ "option": 1,
+ "reponse": "f'(0)=-\\frac{\\ln 2}{12}",
+ "valeur_numerique": -0.05776,
+ "confiance": 0.95,
+ "_jetons_sortie": 1189
+}

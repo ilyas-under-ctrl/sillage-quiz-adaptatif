@@ -1,0 +1,36 @@
+{
+ "type_exercice": "Partie entière d'une somme E(x)+E(-x)",
+ "astuces": [
+  {
+   "nom": "Distinction cas entier et non entier",
+   "description": "Séparer l'étude selon que le réel est entier ou non, car la partie entière d'un entier coïncide avec lui-même alors qu'un réel non entier vérifie une inégalité stricte.",
+   "role": "cle",
+   "etape": "Étude des cas x entier (étape 2) puis x non entier (étape 3)"
+  },
+  {
+   "nom": "Encadrement par la partie entière",
+   "description": "Utiliser la caractérisation E(x) = n avec n ≤ x < n+1 pour encadrer le réel et en déduire la valeur de la partie entière.",
+   "role": "routine",
+   "etape": "Définition puis posage n = E(x) et encadrement de x"
+  },
+  {
+   "nom": "Passage à l'opposé d'un encadrement",
+   "description": "Multiplier un encadrement par -1 en inversant les inégalités, puis identifier la partie entière de l'opposé grâce à la borne entière inférieure.",
+   "role": "cle",
+   "etape": "Encadrement de -x (étape 4)"
+  },
+  {
+   "nom": "Somme de parties entières",
+   "description": "Additionner les deux parties entières obtenues pour simplifier l'expression et conclure sur la valeur constante.",
+   "role": "routine",
+   "etape": "Conclusion du cas non entier (étape 5)"
+  }
+ ],
+ "prerequis": [
+  "Partie entière",
+  "Inégalités et encadrements",
+  "Ensemble des entiers relatifs"
+ ],
+ "piege": "Confondre E(-x) avec -E(x) : la partie entière n'est pas impaire, par exemple E(-0,5) = -1 alors que -E(0,5) = 0.",
+ "_jetons_sortie": 592
+}

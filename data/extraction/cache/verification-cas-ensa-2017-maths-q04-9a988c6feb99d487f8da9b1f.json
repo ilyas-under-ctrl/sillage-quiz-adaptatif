@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nn = Symbol('n', positive=True, integer=True)\n# (-1)^n est borné par 1 en valeur absolue : on encadre par les deux cas de parité\nk = Symbol('k', positive=True, integer=True)\npair = limit((2*k - 1)/(2*k + 1), k, oo)\nimpair = limit(((2*k+1) + 1)/((2*k+1) - 1), k, oo)\nreponse = pair if pair == impair else None\nlst = [0, 1, 2, 3]\noption = lst.index(reponse)\n",
+ "remarque": "Les sous-suites paire et impaire tendent toutes deux vers 1, donc la limite vaut 1 (option 1)."
+}

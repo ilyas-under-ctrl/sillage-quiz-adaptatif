@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Loi de décroissance radioactive.** La masse restante suit $m(t)=m_0\\,e^{-\\lambda t}$, avec la constante radioactive $\\lambda=\\dfrac{\\ln 2}{t_{1/2}}$. On peut donc l'écrire :\n$$m(t)=m_0\\,2^{-t/t_{1/2}}$$\n\n**Étape 2 — Nombre de demi-vies écoulées.**\n$$\\frac{t}{t_{1/2}}=\\frac{12\\ \\mathrm{h}}{8\\ \\mathrm{h}}=\\frac{3}{2}$$\nLes deux durées sont en heures, le rapport est sans dimension.\n\n**Étape 3 — Expression exacte.**\n$$m=105\\times 2^{-3/2}=\\frac{105}{2\\sqrt{2}}=\\frac{105\\sqrt{2}}{4}\\ \\mathrm{g}$$\n\n**Étape 4 — Application numérique.**\n$$m\\approx\\frac{105}{2{,}828}\\approx 37{,}1\\ \\mathrm{g}$$\n\n**Vérification.** Le résultat est cohérent : après 8 h, il reste 52,5 g ; après 16 h, il reste 26,25 g. La masse à 12 h doit donc se situer entre ces deux valeurs, ce qui est bien le cas.\n\n**Piège à éviter.** Il ne faut pas interpoler linéairement entre 52,5 g et 26,25 g, ce qui donnerait 39,4 g. La décroissance est exponentielle, pas linéaire.",
+ "option": null,
+ "reponse": "m=\\frac{105\\sqrt{2}}{4}\\approx 37{,}1\\ \\mathrm{g}",
+ "valeur_numerique": 37.12,
+ "confiance": 0.93,
+ "_jetons_sortie": 766
+}

@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Établissement du courant dans un circuit RL série (régime transitoire)",
+ "astuces": [
+  {
+   "nom": "Équivalent de Thévenin",
+   "description": "Remplacer une partie linéaire du circuit, vue depuis deux bornes, par un générateur de tension équivalent en série avec une résistance équivalente.",
+   "role": "cle",
+   "etape": "Réduction du circuit de la figure 3 à (E_th, R_th) vu des bornes A et B"
+  },
+  {
+   "nom": "Équation différentielle du premier ordre",
+   "description": "Écrire la loi des mailles dans un circuit RL série et la mettre sous la forme di/dt + i/τ = cste/L, avec τ = L/R_total.",
+   "role": "cle",
+   "etape": "Loi des mailles conduisant à l'équation en i avec τ' = L/(R_th+R_L)"
+  },
+  {
+   "nom": "Continuité du courant dans une bobine",
+   "description": "Le courant traversant une bobine ne peut pas subir de discontinuité ; sa valeur juste après une commutation est égale à celle juste avant.",
+   "role": "routine",
+   "etape": "Détermination de la condition initiale i(0+) = 0"
+  },
+  {
+   "nom": "Régime permanent en courant continu",
+   "description": "En régime permanent continu, la dérivée du courant est nulle et la bobine se comporte comme un simple conducteur de résistance R_L.",
+   "role": "routine",
+   "etape": "Calcul de i(∞) = E_th/(R_th+R_L)"
+  },
+  {
+   "nom": "Solution générale d'une équation linéaire du premier ordre",
+   "description": "La solution est la somme d'une solution particulière (régime permanent) et de la solution de l'équation sans second membre Ke^{-t/τ}, la constante K étant fixée par la condition initiale.",
+   "role": "routine",
+   "etape": "Détermination de i(t) = i(∞)(1 − e^{−t/τ'})"
+  }
+ ],
+ "prerequis": [
+  "Loi des mailles",
+  "Générateur de Thévenin",
+  "Dipôle RL et constante de temps",
+  "Continuité du courant dans une bobine",
+  "Équations différentielles linéaires du premier ordre",
+  "Régime permanent en continu"
+ ],
+ "piege": "Confondre établissement (fermeture, courant croissant depuis 0 vers i(∞)) avec rupture (courant décroissant), et choisir une expression en décroissance exponentielle.",
+ "_jetons_sortie": 816
+}

@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Réflexe « n² + 2n ≈ n² donc √ − [√] = 0 »",
+   "categorie": "approximation",
+   "retour": "Tu as remplacé $\\sqrt{n^2+2n}$ par $n$ en négligeant le terme $2n$, alors que la différence est une forme indéterminée $\\infty-\\infty$. Lève-la avec la quantité conjuguée et regarde où tend le quotient.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Numérateur 2n retenu, dénominateur √(1+2/n)+1 pris égal à 1",
+   "categorie": "calcul",
+   "retour": "Après la quantité conjuguée tu obtiens $\\frac{2}{\\sqrt{1+2/n}+1}$ ; ici le dénominateur tend vers $1+1$, pas vers $1$. Recalcule soigneusement cette limite.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Aucune erreur typique ne mène à 3",
+   "categorie": "autre",
+   "retour": "Cette valeur ne vient pas d'une erreur courante. Refais le calcul pas à pas : détermine d'abord la partie entière de $\\sqrt{n^2+2n}$, puis lève l'indétermination par la quantité conjuguée.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 464
+}

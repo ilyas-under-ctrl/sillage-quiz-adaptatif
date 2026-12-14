@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nval = expand((1+I)**2000)\nopts = [Integer(1), Integer(4)**1000, Integer(4)**500, Integer(4)**200]\noption = None\nfor k in range(4):\n    if simplify(val - opts[k]) == 0:\n        option = k\nreponse = val",
+ "remarque": "(1+i)^2000 = 2^1000 = 4^500, soit l'option d'indice 2."
+}

@@ -1,0 +1,57 @@
+{
+ "type_exercice": "Système trigonométrique non linéaire, substitution puis duplication d'angle",
+ "astuces": [
+  {
+   "nom": "Substitution d'une équation linéaire",
+   "description": "Exprimer une variable trigonométrique à partir de l'équation où elle apparaît seule, puis la reporter dans l'autre équation pour éliminer une inconnue.",
+   "role": "cle",
+   "etape": "Étape 1 : on tire cos y de la seconde équation et on le remplace dans la première"
+  },
+  {
+   "nom": "Factorisation par facteur commun",
+   "description": "Regrouper les termes contenant un même facteur trigonométrique pour simplifier une équation.",
+   "role": "routine",
+   "etape": "Étape 1 : mise en facteur de cos x dans la première équation après substitution"
+  },
+  {
+   "nom": "Formule de duplication du sinus",
+   "description": "Transformer le produit sin a cos a en sin 2a à l'aide de sin 2a = 2 sin a cos a, pour ramener l'équation à une forme élémentaire.",
+   "role": "cle",
+   "etape": "Étape 2 : passage de sin x cos x = 1/2 à sin 2x = 1"
+  },
+  {
+   "nom": "Résolution d'une équation sin = constante",
+   "description": "Résoudre sin u = a sur un intervalle en identifiant la solution de base puis en ajoutant les périodes 2kπ, et en retenant les valeurs situées dans l'intervalle imposé.",
+   "role": "routine",
+   "etape": "Étape 2 : résolution de sin 2x = 1 puis recherche des x dans [0, 2π]"
+  },
+  {
+   "nom": "Rejet par borne de la valeur absolue",
+   "description": "Écarter une branche de solutions en constatant qu'un cosinus ou sinus obtenu dépasse 1 en valeur absolue, donc est impossible.",
+   "role": "routine",
+   "etape": "Étape 3 : cas x = 5π/4 rejeté car cos y = 3√2/2 > 1"
+  },
+  {
+   "nom": "Résolution de cos y = constante sur un intervalle",
+   "description": "Trouver les deux angles symétriques par rapport à l'axe des abscisses dans un intervalle de longueur 2π, à partir de la valeur de cosinus donnée.",
+   "role": "routine",
+   "etape": "Étape 4 : cos y = √2/2 donne y = π/4 et y = 7π/4"
+  },
+  {
+   "nom": "Vérification de la solution finale",
+   "description": "Reporter les couples obtenus dans l'équation qui n'a pas servi à la substitution pour confirmer qu'aucune solution parasite n'a été introduite.",
+   "role": "routine",
+   "etape": "Étape 5 : contrôle des couples dans la première équation"
+  }
+ ],
+ "prerequis": [
+  "Équations trigonométriques élémentaires",
+  "Formules de duplication",
+  "Valeurs remarquables de sin et cos",
+  "Intervalle de périodicité 2π",
+  "Bornes de sin et cos entre -1 et 1",
+  "Systèmes d'équations non linéaires"
+ ],
+ "piege": "Oublier de vérifier que le cas x = 5π/4 conduit à cos y > 1 (impossible), ou oublier la solution y = 7π/4 en ne retenant que la valeur π/4 de l'arc principal.",
+ "_jetons_sortie": 1108
+}

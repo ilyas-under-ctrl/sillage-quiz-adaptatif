@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Tension aux bornes du supercondensateur.** Les deux dipôles sont en série et traversés par le même courant $I$. D'après la loi d'additivité des tensions et la loi d'Ohm :\n$$u_C(t)=u_{R_S}+u_{C_S}=R_S\\,I+u_{C_S}(t).$$\n\n**Étape 2 – Juste avant $t=0$.** Aucun courant ne circule, donc $u_{R_S}=0$. On a alors $u_C(0^-)=u_{C_S}(0)=u_0=1{,}55\\ \\mathrm{V}$.\n\n**Étape 3 – Juste après $t=0$.** La tension aux bornes d'un condensateur est continue, donc $u_{C_S}(0^+)=u_0$. En revanche, le courant passe brutalement de $0$ à $I$. On en déduit :\n$$u_C(0^+)=R_S\\,I+u_0=u_1.$$\nLe saut vertical observé sur la figure 2.b correspond donc à la chute de tension $R_S I$ dans la résistance.\n\n**Étape 4 – Expression de $R_S$.**\n$$R_S=\\frac{u_1-u_0}{I}.$$\n\n**Étape 5 – Application numérique.**\n$$u_1-u_0=\\frac{5}{3}-\\frac{31}{20}=\\frac{7}{60}\\ \\mathrm{V}\\approx 0{,}117\\ \\mathrm{V}.$$\n$$R_S=\\frac{7/60\\ \\mathrm{V}}{100\\ \\mathrm{A}}=\\frac{7}{6000}\\ \\Omega\\approx 1{,}17\\times10^{-3}\\ \\Omega.$$\n\n**Piège à éviter :** ne pas utiliser la pente de la droite pour trouver $R_S$. La pente vaut $I/C_S$ et sert à déterminer $C_S$, pas $R_S$.",
+ "option": null,
+ "reponse": "R_S=\\frac{u_1-u_0}{I}=\\frac{7}{6000}\\ \\Omega\\approx 1{,}17\\ \\mathrm{m}\\Omega",
+ "valeur_numerique": 0.001167,
+ "confiance": 0.9,
+ "_jetons_sortie": 1003
+}

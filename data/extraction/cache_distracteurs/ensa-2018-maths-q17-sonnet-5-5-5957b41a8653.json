@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Addition 20 + 4 au lieu du principe multiplicatif",
+   "categorie": "raisonnement",
+   "retour": "Tu as additionné le nombre de questions et le nombre de réponses ($20+4$). Pour des choix successifs et indépendants, on multiplie : chaque question offre le même nombre de possibilités, d'où une puissance.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Base et exposant inversés : 20^4 au lieu de 4^20",
+   "categorie": "formule",
+   "retour": "Tu as inversé la base et l'exposant. La base est le nombre de choix possibles pour une question, l'exposant est le nombre de questions : relis qui joue quel rôle.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Produit 20 × 4 au lieu d'une puissance",
+   "categorie": "raisonnement",
+   "retour": "Tu as calculé $20\\times 4$, comme si chaque question ne contribuait qu'une fois au total. Le principe multiplicatif multiplie 20 fois le nombre de choix : $4\\times4\\times\\cdots$, ce qui s'écrit avec une puissance.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 416
+}

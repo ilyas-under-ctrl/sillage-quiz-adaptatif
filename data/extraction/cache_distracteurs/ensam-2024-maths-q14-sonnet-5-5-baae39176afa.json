@@ -1,0 +1,35 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Signe de la partie imaginaire changé : conjugué de z obtenu",
+   "categorie": "signe",
+   "retour": "Tu as écrit le conjugué de $z$ : la partie imaginaire $2\\sin^2\\frac\\theta2$ garde son signe + après mise en facteur. Vérifie le signe en redéveloppant ton résultat.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Rôles de cos et sin échangés lors de la factorisation",
+   "categorie": "calcul",
+   "retour": "En redéveloppant ta proposition, la partie réelle serait $2\\sin^2\\frac\\theta2$ au lieu de $\\sin\\theta$. Après duplication, $\\sin\\theta=2\\sin\\frac\\theta2\\cos\\frac\\theta2$ est la partie réelle : le cosinus va avec le réel.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Facteur 2 oublié en factorisant $2\\sin\\frac\\theta2$",
+   "categorie": "calcul",
+   "retour": "Redéveloppe ton résultat : tu ne retrouves pas $\\sin\\theta$. Dans $2\\sin\\frac\\theta2\\cos\\frac\\theta2$, le facteur $2$ fait partie du module qu'on factorise.",
+   "plausible": true
+  },
+  "4": {
+   "erreur": "Facteur commun pris égal à $2\\sin\\theta$ au lieu de $2\\sin\\frac\\theta2$",
+   "categorie": "formule",
+   "retour": "Tu as confondu $\\sin\\theta$ et $\\sin\\frac\\theta2$ dans le facteur commun. Après $\\sin\\theta=2\\sin\\frac\\theta2\\cos\\frac\\theta2$, le facteur commun aux deux termes est $2\\sin\\frac\\theta2$.",
+   "plausible": true
+  },
+  "5": {
+   "erreur": "Aucune erreur typique : option de remplissage",
+   "categorie": "autre",
+   "retour": "Refais le calcul pas à pas : duplication de $\\sin\\theta$, puis factorisation du terme commun aux deux parties. Une des propositions proposées s'obtient ainsi.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 787
+}

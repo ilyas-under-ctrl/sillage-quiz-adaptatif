@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Conversion des vitesses en unités SI.**\n$v_0 = 100\\ \\mathrm{km/h} = \\dfrac{100}{3{,}6} \\approx 27{,}78\\ \\mathrm{m/s}$.\n$v_1 = 75\\ \\mathrm{km/h} = \\dfrac{75}{3{,}6} \\approx 20{,}83\\ \\mathrm{m/s}$.\n\n**Étape 2 – Accélération tangentielle.**\nLe freinage se fait avec une accélération tangentielle constante, donc $\\gamma_t = \\dfrac{dv}{dt} = \\dfrac{\\Delta v}{\\Delta t}$.\n$$\\gamma_t = \\frac{20{,}83 - 27{,}78}{8} = \\frac{-6{,}94}{8} \\approx -0{,}87\\ \\mathrm{m/s^2}$$\nLe signe négatif traduit le ralentissement : $\\gamma_t$ est opposée au sens du mouvement.\n\n**Étape 3 – Accélération normale au début du freinage.**\nPour un mouvement circulaire, $\\gamma_n = \\dfrac{v^2}{R}$. On prend $v = v_0$ et $R = 750\\ \\mathrm{m}$ :\n$$\\gamma_n = \\frac{(27{,}78)^2}{750} \\approx \\frac{771{,}6}{750} \\approx 1{,}03\\ \\mathrm{m/s^2}$$\n$\\gamma_n$ est dirigée vers le centre du virage.\n\n**Remarque – Piège classique.**\nIl ne faut pas utiliser les vitesses en km/h. Il ne faut pas non plus prendre $v_1$ pour $\\gamma_n$ : celle-ci varie pendant le freinage et se calcule ici au début du freinage.\n\n**Résultat.**\n$\\gamma_t \\approx -0{,}87\\ \\mathrm{m/s^2}$ et $\\gamma_n \\approx 1{,}03\\ \\mathrm{m/s^2}$.",
+ "option": null,
+ "reponse": "\\gamma_t \\approx -0{,}87\\ \\mathrm{m/s^2},\\quad \\gamma_n \\approx 1{,}03\\ \\mathrm{m/s^2}",
+ "valeur_numerique": null,
+ "confiance": 0.88,
+ "_jetons_sortie": 1009
+}

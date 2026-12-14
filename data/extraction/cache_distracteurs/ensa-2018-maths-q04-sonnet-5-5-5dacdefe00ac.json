@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Majoration fausse de la somme, bornée par une constante trop petite",
+   "categorie": "raisonnement",
+   "retour": "Tu affirmes que la différence est petite sans le justifier. Teste ton inégalité pour $n=1$ : calcule $u_2-u_1$ et compare. Minore plutôt chaque terme de la somme $\\sum_{k=n+1}^{2n}\\frac1k$.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Inégalité stricte avec borne trop petite, non testée sur n=1",
+   "categorie": "raisonnement",
+   "retour": "Une inégalité valable pour tout $n$ doit l'être pour $n=1$ : calcule $u_2-u_1$. Compte aussi les $n$ termes de $\\sum_{k=n+1}^{2n}\\frac1k$ et minore chacun par son plus petit dénominateur.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Majoration stricte au lieu d'une minoration, cas d'égalité n=1 oublié",
+   "categorie": "hypothese",
+   "retour": "Chaque terme $\\frac1k$ est au moins égal à $\\frac1{2n}$ ; as-tu pensé au sens de l'inégalité ? Vérifie aussi le cas limite $n=1$ : l'inégalité stricte y est-elle satisfaite ?",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 493
+}

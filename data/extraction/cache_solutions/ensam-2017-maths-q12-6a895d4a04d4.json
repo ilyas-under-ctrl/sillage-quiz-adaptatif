@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Encadrement de l'intégrande.**\nSur $\\left[0,\\frac{\\pi}{2}\\right]$, on a $\\sin x \\ge \\frac{2x}{\\pi}$ (inégalité de Jordan).\nLa fonction $t \\mapsto e^{-nt}$ est décroissante, donc :\n$$0 < e^{-n\\sin x} \\le e^{-\\frac{2n x}{\\pi}}.$$\n\n**Étape 2 — Intégration (croissance de l'intégrale, bornes $0 \\le \\frac{\\pi}{2}$).**\n$$0 \\le I_n \\le \\int_0^{\\pi/2} e^{-\\frac{2n x}{\\pi}}\\,dx.$$\n\n**Étape 3 — Calcul de la primitive.**\nUne primitive de $e^{-\\frac{2n x}{\\pi}}$ est $-\\frac{\\pi}{2n}e^{-\\frac{2n x}{\\pi}}$. Donc :\n$$\\int_0^{\\pi/2} e^{-\\frac{2n x}{\\pi}}\\,dx = \\left[-\\frac{\\pi}{2n}e^{-\\frac{2n x}{\\pi}}\\right]_0^{\\pi/2} = \\frac{\\pi}{2n}\\left(1-e^{-n}\\right).$$\n\n**Étape 4 — Encadrement obtenu.**\n$$0 \\le I_n \\le \\frac{\\pi}{2n}\\left(1-e^{-n}\\right) \\le \\frac{\\pi}{2n}.$$\n\n**Étape 5 — Passage à la limite (théorème des gendarmes).**\nComme $\\frac{\\pi}{2n} \\to 0$ quand $n \\to +\\infty$, on obtient :\n$$\\lim_{n\\to+\\infty} I_n = 0.$$",
+ "option": null,
+ "reponse": "0",
+ "valeur_numerique": 0,
+ "confiance": 0.99,
+ "_jetons_sortie": 744
+}

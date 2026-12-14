@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Formule du volume de révolution.** Pour une rotation autour de l'axe des abscisses, le volume en unités de volume (u.v.) est :\n$$V=\\pi\\int_0^{\\sqrt2} f(x)^2\\,dx=\\pi\\int_0^{\\sqrt2}\\frac{\\ln^2(x+\\sqrt2)}{x+\\sqrt2}\\,dx.$$\nIci $1\\ \\text{u.v.}=\\|\\vec i\\|^3=(2\\ \\mathrm{cm})^3=8\\ \\mathrm{cm}^3$.\n\n**Étape 2 – Primitive.** L'intégrande est de la forme $u'u^2$ avec $u(x)=\\ln(x+\\sqrt2)$ et $u'(x)=\\dfrac{1}{x+\\sqrt2}$. Une primitive est donc $\\dfrac{u^3}{3}=\\dfrac{\\ln^3(x+\\sqrt2)}{3}$.\n\n**Étape 3 – Bornes.**\n- En $x=\\sqrt2$ : $\\ln(2\\sqrt2)=\\ln\\left(2^{3/2}\\right)=\\tfrac32\\ln2$.\n- En $x=0$ : $\\ln(\\sqrt2)=\\ln\\left(2^{1/2}\\right)=\\tfrac12\\ln2$.\n\n**Étape 4 – Calcul de l'intégrale.**\n$$\\int_0^{\\sqrt2} f(x)^2\\,dx=\\frac13\\left(\\frac{27}{8}-\\frac18\\right)\\ln^3 2=\\frac{13}{12}\\ln^3 2.$$\nOn en déduit $V=\\dfrac{13\\pi}{12}\\ln^3 2\\ \\text{u.v.}$\n\n**Étape 5 – Conversion en cm³.**\n$$V=\\frac{13\\pi}{12}\\ln^3 2\\times 8\\ \\mathrm{cm}^3=\\frac{26\\pi}{3}\\ln^3 2\\ \\mathrm{cm}^3\\approx 9{,}07\\ \\mathrm{cm}^3.$$\n\n**Piège classique :** oublier le facteur $8$, puisque l'unité de longueur vaut $2$ cm, donc l'unité de volume vaut $2^3=8\\ \\mathrm{cm}^3$.",
+ "option": null,
+ "reponse": "\\frac{26\\pi}{3}(\\ln 2)^3\\ \\mathrm{cm}^3",
+ "valeur_numerique": 9.067,
+ "confiance": 0.92,
+ "_jetons_sortie": 1277
+}

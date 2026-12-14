@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Expression de la constante de temps.** Pour un dipôle RL (bobine d'inductance $L$ en série avec une résistance totale $R$), l'équation différentielle du circuit s'écrit :\n$$L\\frac{di}{dt} + Ri = E \\quad\\Longleftrightarrow\\quad \\frac{L}{R}\\frac{di}{dt} + i = \\frac{E}{R}$$\nOn l'identifie à la forme canonique $\\tau \\frac{di}{dt} + i = \\text{cte}$, ce qui donne :\n$$\\tau = \\frac{L}{R}$$\n\n**Étape 2 — Vérification de l'homogénéité.** On a $[L] = \\mathrm{V\\cdot s\\cdot A^{-1}}$ et $[R] = \\mathrm{V\\cdot A^{-1}}$. Le rapport $\\frac{L}{R}$ s'exprime donc bien en secondes.\n\n**Étape 3 — Conclusion.** À $L$ fixée, $\\tau = \\frac{L}{R}$ est proportionnelle à $\\frac{1}{R}$. La constante de temps est donc inversement proportionnelle à $R$ : l'affirmation est vraie.\n\n**Piège classique.** Il ne faut pas confondre avec le dipôle RC, pour lequel $\\tau = RC$ est proportionnelle à $R$. C'est ce qui pourrait faire choisir B à tort.\n\nRéponse : **A**",
+ "option": 0,
+ "reponse": "\\text{Vrai} : \\tau = \\frac{L}{R}",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 608
+}

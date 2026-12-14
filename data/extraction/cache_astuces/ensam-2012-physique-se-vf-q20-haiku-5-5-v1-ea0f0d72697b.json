@@ -1,0 +1,32 @@
+{
+ "type_exercice": "Régime libre d'un circuit RLC série, nature du régime selon R",
+ "astuces": [
+  {
+   "nom": "Équation différentielle par additivité des tensions",
+   "description": "Écrire la loi des mailles dans un circuit série en remplaçant chaque tension par son expression en fonction de l'intensité, puis dériver pour obtenir une équation différentielle en la grandeur recherchée.",
+   "role": "routine",
+   "etape": "Étape 1 : établissement de l'équation LC u_C'' + RC u_C' + u_C = 0"
+  },
+  {
+   "nom": "Équation caractéristique et discriminant",
+   "description": "Associer à une équation différentielle linéaire du second ordre à coefficients constants son équation caractéristique, puis étudier le signe de son discriminant pour déterminer la nature des solutions.",
+   "role": "cle",
+   "etape": "Étape 2 : écriture de LCr² + RCr + 1 = 0 et de son discriminant"
+  },
+  {
+   "nom": "Classification des régimes par résistance critique",
+   "description": "Comparer la résistance du circuit à la résistance critique 2√(L/C) pour distinguer les régimes pseudopériodique, critique et apériodique, en tenant compte du cas limite R nulle.",
+   "role": "cle",
+   "etape": "Étape 3 : distinction des régimes selon R par rapport à R_c"
+  }
+ ],
+ "prerequis": [
+  "Équations différentielles linéaires du second ordre à coefficients constants",
+  "Loi des mailles et tensions aux bornes des dipôles R, L, C",
+  "Régimes libres d'un circuit RLC série",
+  "Résistance critique",
+  "Oscillations amorties et pseudopériodicité"
+ ],
+ "piege": "Le mot « toujours » : la tension n'est pseudopériodique que si R < 2√(L/C), elle devient apériodique ou critique pour des résistances plus élevées.",
+ "_jetons_sortie": 636
+}

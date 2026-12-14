@@ -1,0 +1,51 @@
+{
+ "type_exercice": "Satellite en orbite circulaire autour de la Terre, comparaison de grandeurs cinématiques",
+ "astuces": [
+  {
+   "nom": "Application de la 2e loi de Newton",
+   "description": "Appliquer le principe fondamental de la dynamique dans un référentiel galiléen à un système soumis à une seule force connue pour en déduire son accélération.",
+   "role": "routine",
+   "etape": "Étape 1 : expression de l'accélération à partir de la force de gravitation"
+  },
+  {
+   "nom": "Loi de gravitation universelle",
+   "description": "Exprimer la force d'attraction gravitationnelle entre deux corps en fonction de leurs masses et de la distance qui les sépare, avec dépendance en inverse du carré.",
+   "role": "cle",
+   "etape": "Étape 1 : force de gravitation exercée par la Terre sur le satellite"
+  },
+  {
+   "nom": "Rapport de grandeurs à dépendance en puissance",
+   "description": "Former le rapport de deux grandeurs proportionnelles à une puissance d'une variable, en simplifiant les constantes communes pour faire apparaître directement la dépendance.",
+   "role": "routine",
+   "etape": "Étape 2 : calcul du rapport des accélérations"
+  },
+  {
+   "nom": "Accélération centripète en mouvement circulaire uniforme",
+   "description": "Dans un mouvement circulaire uniforme, l'accélération est centripète et de norme v²/R, ce qui permet de relier vitesse et rayon.",
+   "role": "routine",
+   "etape": "Étape 3 : expression de la vitesse orbitale"
+  },
+  {
+   "nom": "Vitesse angulaire et vitesse linéaire",
+   "description": "La vitesse angulaire d'un mouvement circulaire est le rapport de la vitesse linéaire au rayon de la trajectoire.",
+   "role": "routine",
+   "etape": "Étape 4 : expression de la vitesse angulaire"
+  },
+  {
+   "nom": "Troisième loi de Kepler",
+   "description": "Pour un satellite en orbite circulaire, la période de révolution est liée au rayon orbital et à la masse du corps central, croissant avec le rayon.",
+   "role": "routine",
+   "etape": "Étape 5 : expression et variation de la période"
+  }
+ ],
+ "prerequis": [
+  "Loi de gravitation universelle",
+  "Principe fondamental de la dynamique",
+  "Référentiel géocentrique galiléen",
+  "Mouvement circulaire uniforme",
+  "Vitesse angulaire",
+  "Troisième loi de Kepler"
+ ],
+ "piege": "Inverser le rapport des rayons dans le rapport des accélérations, alors que l'accélération varie en 1/R² et donne (R2/R1)².",
+ "_jetons_sortie": 906
+}

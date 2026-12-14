@@ -1,0 +1,8 @@
+{
+ "solution": "1) $G$ est le centre du carré de côté $2b$ et $O$ est le milieu d'un côté, donc $OG = b$.\n\n2) L'axe $(Ox)$ est vertical descendant. L'énergie potentielle de pesanteur s'écrit $E_p = -mg\\,x_G + C$, car l'altitude augmente quand $x$ diminue.\n\n3) Pour un angle $\\theta$, la projection de $OG$ sur $(Ox)$ donne $x_G = b\\cos\\theta$. On a donc $E_p = -mgb\\cos\\theta + C$.\n\n4) La condition $E_p(0)=0$ impose $-mgb + C = 0$, d'où $C = mgb$.\n\n$$E_p = mgb\\,(1-\\cos\\theta)$$\n\nVérification : $E_p$ est minimale ($E_p=0$) en $\\theta=0$, ce qui correspond bien à la position d'équilibre stable.",
+ "option": null,
+ "reponse": "E_p = mgb(1-\\cos\\theta)",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 450
+}

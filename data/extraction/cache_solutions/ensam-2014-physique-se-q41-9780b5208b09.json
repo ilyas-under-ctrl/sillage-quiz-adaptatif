@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Relation charge–tension du condensateur.** Pour un condensateur, $q = C\\,u_C$. L'intensité vaut $i = \\dfrac{dq}{dt} = C\\,\\dfrac{du_C}{dt}$.\n\n**Étape 2 — Argument physique.** Une discontinuité de $u_C$ donnerait $\\dfrac{du_C}{dt}$ infini, donc un courant infini, ce qui est physiquement impossible. De même, l'énergie stockée $E_e = \\dfrac{1}{2}C\\,u_C^2$ ne peut pas varier instantanément, car cela exigerait une puissance infinie. La tension aux bornes d'un condensateur est donc continue.\n\n**Étape 3 — Cas de la bobine.** Pour une bobine, $u_L = L\\,\\dfrac{di}{dt} + r\\,i$. C'est l'intensité $i$ qui est continue, car l'énergie $\\dfrac{1}{2}L i^2$ ne varie pas brusquement. La tension $u_L$, elle, peut subir une discontinuité, par exemple à la fermeture de l'interrupteur dans un circuit RL.\n\n**Étape 4 — Conducteur ohmique et interrupteur.** Aux bornes d'un conducteur ohmique, $u_R = R\\,i$ : elle peut être discontinue, par exemple lors de la charge d'un condensateur, où $i$ saute brusquement. La tension aux bornes d'un interrupteur passe brusquement de $E$ à $0$ quand on le ferme : elle est discontinue.\n\n**Conclusion.** La bonne réponse est **A**.\n\nPiège classique : confondre avec la bobine (B), pour laquelle c'est l'intensité, et non la tension, qui est continue.",
+ "option": 0,
+ "reponse": "\\text{A : aux bornes d'un condensateur}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 705
+}

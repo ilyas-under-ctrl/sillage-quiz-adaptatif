@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Idée.** On cherche une primitive de la forme $\\frac{e^x}{x+1}$. On utilise la dérivée d'un quotient $\\left(\\frac{u}{v}\\right)'=\\frac{u'v-uv'}{v^2}$ avec $u=e^x$ et $v=x+1$ :\n$$\\left(\\frac{e^x}{x+1}\\right)'=\\frac{e^x(x+1)-e^x}{(x+1)^2}=\\frac{xe^x}{(x+1)^2}.$$\n\n**Étape 2 — Primitive.** La fonction $F(x)=\\frac{e^x}{x+1}$ est donc une primitive de l'intégrande sur $[0,1]$. Elle est bien définie car $x+1\\neq 0$ sur cet intervalle.\n\n**Étape 3 — Calcul.**\n$$\\int_0^1\\frac{xe^x}{(x+1)^2}\\,dx=F(1)-F(0)=\\frac{e}{2}-\\frac{1}{1}=\\frac{e}{2}-1\\approx 0{,}359.$$\n\n**Étape 4 — Contrôle de cohérence.** L'intégrande est positive et majorée par $\\frac{e}{4}\\approx 0{,}68$ sur $[0,1]$, car $\\frac{x}{(x+1)^2}\\le \\frac14$ et $e^x\\le e$. L'intégrale vaut donc entre $0$ et $0{,}68$, ce qui est cohérent avec $0{,}359$.\n\n**Élimination des autres options.**\n- B vaut environ $1{,}14$ : c'est trop grand, au-delà de la borne $0{,}68$.\n- C vaut environ $0{,}135$ : cela ne correspond pas au calcul exact.\n- D vaut environ $7{,}39$ : c'est absurde vu la majoration.\n\n**Réponse : A**",
+ "option": 0,
+ "reponse": "\\frac{e}{2}-1",
+ "valeur_numerique": 0.3591,
+ "confiance": 0.98,
+ "_jetons_sortie": 825
+}

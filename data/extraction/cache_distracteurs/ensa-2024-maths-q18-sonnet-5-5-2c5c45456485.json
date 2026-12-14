@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Normale fausse, plan seulement ajusté pour passer par C",
+   "categorie": "autre",
+   "retour": "Ce plan passe bien par $C$, mais sa normale n'est pas colinéaire au rayon. Calcule le centre $\\Omega$ comme milieu de $[AB]$, puis prends $\\overrightarrow{\\Omega C}$ comme vecteur normal.",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "Normale fausse, plan seulement ajusté pour passer par C",
+   "categorie": "autre",
+   "retour": "Passer par $C$ ne suffit pas : la normale doit être $\\overrightarrow{\\Omega C}$, avec $\\Omega$ milieu de $[AB]$. Refais le calcul des coordonnées de $\\Omega$ pas à pas.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Normale fausse, plan seulement ajusté pour passer par C",
+   "categorie": "autre",
+   "retour": "Vérifier que $C$ appartient au plan ne suffit pas. Le plan tangent est orthogonal à $\\overrightarrow{\\Omega C}$ : calcule d'abord $\\Omega$, puis ce vecteur, et refais l'équation.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 1380
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : factoriser.** On factorise le numérateur et le dénominateur :\n$$k^2+5k+6=(k+2)(k+3),\\qquad k^2+5k+4=(k+1)(k+4).$$\n\n**Étape 2 : séparer le produit.** On obtient deux produits :\n$$u_n=\\prod_{k=0}^{n}\\frac{k+2}{k+1}\\times\\prod_{k=0}^{n}\\frac{k+3}{k+4}.$$\n\n**Étape 3 : premier produit (télescopique).**\n$$\\frac{2}{1}\\cdot\\frac{3}{2}\\cdots\\frac{n+2}{n+1}=n+2.$$\n\n**Étape 4 : second produit (télescopique).**\n$$\\frac{3}{4}\\cdot\\frac{4}{5}\\cdots\\frac{n+3}{n+4}=\\frac{3}{n+4}.$$\n\n**Étape 5 : conclusion.**\n$$u_n=\\frac{3(n+2)}{n+4}=\\frac{3n+6}{n+4}.$$\n\n**Vérification pour $n=0$ :** $u_0=\\frac{6}{4}=\\frac{3}{2}$, ce qui est cohérent avec $\\frac{6}{4}$.\n\nLa proposition B est l'inverse du bon résultat. Les propositions A et C ne donnent pas $\\frac{3}{2}$ pour $n=0$.\n\nRéponse : **D**",
+ "option": 3,
+ "reponse": "\\frac{3n+6}{n+4}",
+ "valeur_numerique": null,
+ "confiance": 0.98,
+ "_jetons_sortie": 757
+}

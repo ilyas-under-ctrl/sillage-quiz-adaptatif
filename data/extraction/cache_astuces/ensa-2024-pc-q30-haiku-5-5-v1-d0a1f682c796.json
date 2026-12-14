@@ -1,0 +1,33 @@
+{
+ "type_exercice": "Charge d'un condensateur (circuit RC), détermination de la résistance à partir de la constante de temps",
+ "astuces": [
+  {
+   "nom": "Constante de temps par tangente à l'origine",
+   "description": "Pour une réponse exponentielle en charge, la tangente à l'origine de la courbe coupe l'asymptote à l'instant égal à la constante de temps τ.",
+   "role": "cle",
+   "etape": "Lecture de τ = 100 µs sur l'intersection de la tangente avec l'asymptote u = E"
+  },
+  {
+   "nom": "Relation τ = RC",
+   "description": "La constante de temps d'un circuit RC série vaut le produit de la résistance par la capacité, ce qui permet d'en déduire la résistance connaissant τ et C.",
+   "role": "routine",
+   "etape": "Calcul de R = τ/C"
+  },
+  {
+   "nom": "Conversion des unités SI",
+   "description": "Convertir les grandeurs lues (µs, µF) en unités du Système International avant d'effectuer le calcul numérique afin d'éviter les erreurs de puissance de dix.",
+   "role": "routine",
+   "etape": "Passage de 100 µs à 1,0×10⁻⁴ s et de 1 µF à 1,0×10⁻⁶ F"
+  }
+ ],
+ "prerequis": [
+  "Circuit RC série",
+  "Constante de temps",
+  "Charge d'un condensateur",
+  "Régime transitoire du premier ordre",
+  "Tangente à une courbe",
+  "Conversion d'unités"
+ ],
+ "piege": "Confondre la constante de temps τ (intersection de la tangente avec l'asymptote) avec la durée de charge complète (≈5τ), ce qui conduit à R = 500 Ω ou à une erreur de facteur 10³ sur la résistance.",
+ "_jetons_sortie": 597
+}

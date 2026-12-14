@@ -1,0 +1,20 @@
+{
+ "options": {
+  "0": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Écris $mgz_1=\\frac{1}{2}mgz_0$ et itère."
+  },
+  "2": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "À chaque rebond, $z_n$ est multiplié par $\\frac{1}{2}$, ce qui donne une suite géométrique de raison $\\frac{1}{2}$."
+  },
+  "3": {
+   "fuite": true,
+   "type": "valeur",
+   "extrait": "$z_n$ est $z_{n-1}$ divisé par 2, donc $z_0$ divisé par une puissance de 2."
+  }
+ },
+ "_jetons_sortie": 224
+}

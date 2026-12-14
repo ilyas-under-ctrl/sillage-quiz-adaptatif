@@ -1,0 +1,36 @@
+{
+ "type_exercice": "Traduction d'une proposition en quantificateurs et étude de sa véracité",
+ "astuces": [
+  {
+   "nom": "Traduction en quantificateurs",
+   "description": "Traduire une phrase en langage courant (certains, aucun, tous) par les quantificateurs ∃ et ∀ avec la propriété correspondante.",
+   "role": "routine",
+   "etape": "Écriture de la proposition avec ∃ x ∈ ℝ"
+  },
+  {
+   "nom": "Factorisation d'une inéquation",
+   "description": "Passer tous les termes d'un côté et factoriser pour se ramener à l'étude du signe d'un produit.",
+   "role": "routine",
+   "etape": "x > x² ⇔ x(1−x) > 0"
+  },
+  {
+   "nom": "Signe d'un trinôme",
+   "description": "Utiliser les racines et le signe du coefficient dominant pour déterminer où un trinôme est positif ou négatif.",
+   "role": "routine",
+   "etape": "Résolution de x(1−x) > 0 sur ]0;1["
+  },
+  {
+   "nom": "Exemple pour prouver ∃",
+   "description": "Une proposition existentielle se démontre en exhibant un seul élément qui vérifie la propriété.",
+   "role": "cle",
+   "etape": "Choix de x = 1/2 comme contre-exemple valide"
+  }
+ ],
+ "prerequis": [
+  "Quantificateurs ∃ et ∀",
+  "Signe d'un trinôme du second degré",
+  "Inéquations"
+ ],
+ "piege": "Croire que x² ≥ x pour tout réel, alors que sur ]0;1[ le carré est plus petit que le nombre.",
+ "_jetons_sortie": 692
+}

@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Établissement du courant dans un dipôle RL, régime permanent et détermination d'une résistance",
+ "astuces": [
+  {
+   "nom": "Loi des mailles en régime transitoire",
+   "description": "Écrire la loi des mailles sur le circuit alimenté par un échelon de tension, en faisant apparaître la tension aux bornes de chaque dipôle (résistance, bobine).",
+   "role": "routine",
+   "etape": "Écriture de E = R2 i_L + L di_L/dt"
+  },
+  {
+   "nom": "Régime permanent d'une bobine",
+   "description": "En régime permanent continu, la dérivée du courant est nulle : la bobine se comporte comme un fil (résistance négligeable) et le courant final ne dépend que de la résistance du circuit.",
+   "role": "cle",
+   "etape": "Annulation de di_L/dt pour obtenir I0 = E/R2"
+  },
+  {
+   "nom": "Lecture graphique du palier",
+   "description": "Lire la valeur asymptotique d'une grandeur sur une courbe de réponse en tenant compte de l'échelle verticale (nombre de divisions multiplié par la valeur d'une division).",
+   "role": "routine",
+   "etape": "Palier à 4 divisions soit I0 = 0,4 A"
+  },
+  {
+   "nom": "Loi d'Ohm appliquée au régime final",
+   "description": "Déduire une résistance inconnue du rapport entre la tension imposée par le générateur et le courant stationnaire mesuré.",
+   "role": "routine",
+   "etape": "Calcul R2 = E/I0 = 25 Ω"
+  }
+ ],
+ "prerequis": [
+  "Dipôle RL",
+  "Loi des mailles",
+  "Loi d'Ohm",
+  "Régime permanent continu",
+  "Lecture graphique d'une courbe de réponse",
+  "Inductance d'une bobine"
+ ],
+ "piege": "Ne pas confondre la valeur finale du courant (régime permanent, di/dt = 0) avec la pente à l'origine, et ne pas oublier de multiplier le nombre de divisions par 0,1 A.",
+ "_jetons_sortie": 692
+}

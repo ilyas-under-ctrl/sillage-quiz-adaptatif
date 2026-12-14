@@ -1,0 +1,8 @@
+{
+ "solution": "**1. Nature de l'onde.** L'onde émise et l'onde réfléchie se superposent et forment une onde stationnaire entre le sonar et le fond. Le fond est un ventre. Le capteur enregistre un maximum d'amplitude : il y a donc aussi un ventre au niveau du sonar.\n\n**2. Condition entre deux ventres.** Deux ventres consécutifs sont séparés de $\\frac{\\lambda}{2}$. La profondeur $d$ vérifie donc :\n$$d = n\\frac{\\lambda}{2} = n\\frac{v}{2f}\\quad\\Rightarrow\\quad f_n = n\\frac{v}{2d},\\ n\\in\\mathbb{N}^*$$\n\n**3. Deux maxima consécutifs.** Ils correspondent à $n$ et $n+1$. Leur écart de fréquence vaut :\n$$\\Delta f = f' - f = \\frac{v}{2d}\\quad\\Rightarrow\\quad d = \\frac{v}{2(f'-f)}$$\n\n**4. Application numérique.**\n$$d = \\frac{1500\\ \\mathrm{m\\cdot s^{-1}}}{2\\times(1150-1100)\\ \\mathrm{Hz}} = \\frac{1500}{100} = 15\\ \\mathrm{m}$$\n\n**5. Vérification.** On trouve $n = \\frac{f}{\\Delta f} = \\frac{1100}{50} = 22$, qui est bien un entier. Le résultat est cohérent.\n\n**6. Piège classique.** Oublier le facteur 2 (aller-retour, distance $\\lambda/2$ entre ventres) donne $\\frac{v}{\\Delta f} = 30\\ \\mathrm{m}$, soit l'option D, qui est fausse.\n\n**Réponse : B**",
+ "option": 1,
+ "reponse": "d = 15\\ \\mathrm{m}",
+ "valeur_numerique": 15,
+ "confiance": 0.93,
+ "_jetons_sortie": 862
+}

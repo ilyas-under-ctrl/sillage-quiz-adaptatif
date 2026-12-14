@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Traduire l'énoncé.** $x$ et $y$ sont inverses l'un de l'autre, donc $xy=1$. La condition s'écrit :\n$$(x+y)^2+(x^2+y^2)=10.$$\n\n**Étape 2 – Développer.** Par l'identité remarquable, $(x+y)^2=x^2+2xy+y^2=x^2+y^2+2$. La condition devient :\n$$2(x^2+y^2)+2=10 \\iff x^2+y^2=4.$$\n\n**Étape 3 – Se ramener à une seule inconnue.** Comme $y=\\dfrac1x$, on a $y^2=\\dfrac1{x^2}$. On pose $t=x^2>0$ :\n$$t+\\frac1t=4 \\iff t^2-4t+1=0.$$\n\n**Étape 4 – Résoudre l'équation du second degré.** Le discriminant vaut $\\Delta=16-4=12$, d'où\n$$t=\\frac{4\\pm 2\\sqrt3}{2}=2\\pm\\sqrt3.$$\nLes deux valeurs sont strictement positives, car $\\sqrt3<2$. Elles sont donc toutes deux acceptables pour un carré.\n\n**Étape 5 – Écarter les autres options.** $1-\\sqrt3$ (C), $1-\\sqrt5$ (B) et $2-\\sqrt5$ (D) sont négatifs. Ils ne peuvent pas être le carré d'un réel.\n\nRéponse : **A**.",
+ "option": 0,
+ "reponse": "x^2=2-\\sqrt3 \\text{ ou } x^2=2+\\sqrt3",
+ "valeur_numerique": null,
+ "confiance": 0.98,
+ "_jetons_sortie": 760
+}

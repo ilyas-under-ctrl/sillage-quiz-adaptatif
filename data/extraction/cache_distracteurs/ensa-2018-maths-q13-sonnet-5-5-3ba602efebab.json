@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Produit scalaire mal calculé ou conclusion hâtive sans vérification",
+   "categorie": "calcul",
+   "retour": "Refais soigneusement $\\overrightarrow{FD}\\cdot\\overrightarrow{IJ}$ et $\\overrightarrow{FD}\\cdot\\overrightarrow{IK}$ avec les bonnes coordonnées des milieux ; vérifie chaque terme et son signe avant de conclure.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Confusion entre droite orthogonale au plan et droite contenue dans le plan",
+   "categorie": "notion",
+   "retour": "Une droite orthogonale à un plan coupe ce plan en un seul point et n'y est jamais contenue. Pour qu'elle y soit, il faudrait que $\\overrightarrow{FD}$ soit combinaison de $\\overrightarrow{IJ}$ et $\\overrightarrow{IK}$ et que le point $F$ appartienne au plan.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Confusion entre orthogonalité et parallélisme avec le plan",
+   "categorie": "notion",
+   "retour": "Droite parallèle au plan signifie $\\overrightarrow{FD}\\cdot\\vec n=0$ avec $\\vec n$ normal au plan. Ici, calcule plutôt $\\overrightarrow{FD}\\cdot\\overrightarrow{IJ}$ et $\\overrightarrow{FD}\\cdot\\overrightarrow{IK}$ : que dit leur nullité sur la direction de $\\overrightarrow{FD}$ ?",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 590
+}

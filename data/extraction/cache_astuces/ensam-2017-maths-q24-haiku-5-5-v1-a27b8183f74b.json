@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Chiffre des unités d'une puissance, réduction modulo 10",
+ "astuces": [
+  {
+   "nom": "Réduction modulo 10",
+   "description": "Le chiffre des unités d'un entier s'obtient en remplaçant sa base par son reste dans la division par 10 avant d'élever à la puissance.",
+   "role": "cle",
+   "etape": "Étape 1 : passage de 2017 à 7 modulo 10"
+  },
+  {
+   "nom": "Périodicité des puissances modulo n",
+   "description": "Les puissances successives d'un entier modulo n reviennent périodiquement ; repérer la période permet de réduire l'exposant.",
+   "role": "cle",
+   "etape": "Étape 2 : calcul de 7, 7², 7³, 7⁴ modulo 10 et observation de la période 4"
+  },
+  {
+   "nom": "Division euclidienne de l'exposant",
+   "description": "Écrire l'exposant sous la forme (période)×q + r pour ramener le calcul à la puissance r de la période.",
+   "role": "routine",
+   "etape": "Étape 3 : 2016 = 4×504, reste 0"
+  },
+  {
+   "nom": "Puissance d'une puissance modulo n",
+   "description": "Regrouper la puissance de la période en (a^p)^q et utiliser que a^p ≡ 1 pour simplifier.",
+   "role": "routine",
+   "etape": "Étape 4 : 7²⁰¹⁶ = (7⁴)⁵⁰⁴ ≡ 1"
+  }
+ ],
+ "prerequis": [
+  "Division euclidienne",
+  "Congruences modulo n",
+  "Chiffre des unités",
+  "Puissances d'entiers",
+  "Arithmétique modulaire"
+ ],
+ "piege": "Oublier de réduire la base modulo 10 avant de chercher la période, ou confondre l'exposant avec la base et se perdre dans le calcul de 2017²⁰¹⁶.",
+ "_jetons_sortie": 634
+}

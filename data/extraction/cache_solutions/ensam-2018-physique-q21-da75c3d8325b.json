@@ -1,0 +1,8 @@
+{
+ "solution": "1) Avec $K_1$ fermé et $K_2$ ouvert, le circuit se divise en deux mailles indépendantes. D'un côté, la bobine $(L,r)$ est alimentée par $E$ à travers $K_1$. De l'autre, le condensateur $C$ est isolé du générateur et se décharge dans $R$.\n2) Maille $C$–$R$ : $C$ et $R$ sont en parallèle, donc $u_C=u_R$. Le courant de décharge vérifie $i=-C\\dfrac{du_R}{dt}=\\dfrac{u_R}{R}$, d'où $$RC\\frac{du_R}{dt}+u_R=0 .$$\n3) Avec $u_R(0)=10\\ \\mathrm V$, la solution est $u_R(t)=10\\,e^{-t/(RC)}$.\n4) À $t=0{,}5\\ \\mathrm{ms}$ : $e^{-t/(RC)}=\\dfrac{3{,}7}{10}=0{,}37\\approx e^{-1}$. On en déduit $\\dfrac{t}{RC}\\approx 1$, donc $RC\\approx 0{,}5\\ \\mathrm{ms}$.\n5) Application numérique : $$C=\\frac{0{,}5\\times10^{-3}\\ \\mathrm s}{5\\ \\Omega}=1{,}0\\times10^{-4}\\ \\mathrm F=100\\ \\mu\\mathrm F .$$\nRemarque : le $\\tau=0{,}5\\ \\mathrm{ms}$ de l'énoncé est la constante de temps $L/r$ de la bobine. Ici, c'est la valeur $0{,}37\\approx e^{-1}$ qui montre que $RC$ vaut aussi $0{,}5\\ \\mathrm{ms}$.",
+ "option": null,
+ "reponse": "C = 100\\ \\mu\\mathrm{F}",
+ "valeur_numerique": 100,
+ "confiance": 0.88,
+ "_jetons_sortie": 990
+}

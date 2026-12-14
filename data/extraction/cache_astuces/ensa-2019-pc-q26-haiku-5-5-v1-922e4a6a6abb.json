@@ -1,0 +1,32 @@
+{
+ "type_exercice": "Ressorts en série, équilibre de masses suspendues",
+ "astuces": [
+  {
+   "nom": "Équilibre d'un point matériel",
+   "description": "Écrire que la somme des forces appliquées à un solide immobile est nulle, puis traduire la tension d'un ressort par la loi de Hooke.",
+   "role": "routine",
+   "etape": "Étape 1 : équilibre de M2 pour trouver l'allongement du ressort du bas"
+  },
+  {
+   "nom": "Isolement d'un sous-système",
+   "description": "Isoler un ensemble de solides et de ressorts de masse négligeable pour que la tension du ressort supérieur équilibre le poids total suspendu.",
+   "role": "cle",
+   "etape": "Étape 2 : système {M1, ressort du bas, M2} pour le ressort du haut"
+  },
+  {
+   "nom": "Loi de Hooke en équilibre",
+   "description": "À l'équilibre, la tension d'un ressort de raideur k et d'allongement Δl vaut k·Δl, ce qui donne Δl = poids portés / k.",
+   "role": "routine",
+   "etape": "Étapes 1 et 2 : calcul numérique des allongements"
+  }
+ ],
+ "prerequis": [
+  "Équilibre d'un solide",
+  "Loi de Hooke",
+  "Poids d'un corps",
+  "Ressort de masse négligeable",
+  "Association de ressorts en série"
+ ],
+ "piege": "Croire que le ressort du haut ne porte que M1 alors qu'il supporte le poids de M1 et de M2, soit 20 cm et non 10 cm.",
+ "_jetons_sortie": 524
+}

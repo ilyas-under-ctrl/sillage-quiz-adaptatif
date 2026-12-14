@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Décroissance radioactive, activité initiale et loi de décroissance",
+ "astuces": [
+  {
+   "nom": "Loi de décroissance exponentielle",
+   "description": "Le nombre de noyaux radioactifs d'un échantillon décroît exponentiellement avec le temps selon N(t)=N0 e^(-λt).",
+   "role": "routine",
+   "etape": "Étape 1 : écriture de N(t) en fonction de N0 et λ"
+  },
+  {
+   "nom": "Dérivation de l'activité",
+   "description": "L'activité est l'opposé de la dérivée du nombre de noyaux par rapport au temps ; on dérive l'exponentielle en tenant compte du signe.",
+   "role": "cle",
+   "etape": "Étape 2 : calcul de A = -dN/dt"
+  },
+  {
+   "nom": "Identification par comparaison de formes",
+   "description": "Pour déterminer une constante littérale, on compare l'expression obtenue à la forme imposée, en isolant le facteur indépendant du temps.",
+   "role": "routine",
+   "etape": "Étape 3 : identification de A0 avec λN0"
+  },
+  {
+   "nom": "Passage du nombre de noyaux à la masse",
+   "description": "Le nombre de noyaux se relie à la masse par la masse molaire et la constante d'Avogadro : N0 = (m0/M) × N_A.",
+   "role": "routine",
+   "etape": "Remarque finale : expression de A0 en fonction de la masse initiale"
+  }
+ ],
+ "prerequis": [
+  "Loi de décroissance radioactive",
+  "Activité d'un échantillon radioactif",
+  "Dérivation des fonctions exponentielles",
+  "Constante d'Avogadro et quantité de matière",
+  "Masse molaire"
+ ],
+ "piege": "Oublier le signe moins dans la définition de l'activité, ce qui conduirait à une activité négative au lieu de A0 = λN0 positif.",
+ "_jetons_sortie": 632
+}

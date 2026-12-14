@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Faire apparaître $\\sin\\left(\\frac{2\\pi}{5}\\right)$.**\nOn utilise la formule de duplication $\\sin(2x)=2\\sin x\\cos x$, donc $\\sin x\\cos x=\\frac12\\sin(2x)$. Avec $x=\\frac\\pi5$ :\n$$a\\sin\\left(\\tfrac\\pi5\\right)=\\sin\\left(\\tfrac\\pi5\\right)\\cos\\left(\\tfrac\\pi5\\right)\\cos\\left(\\tfrac{2\\pi}5\\right)=\\tfrac12\\sin\\left(\\tfrac{2\\pi}5\\right)\\cos\\left(\\tfrac{2\\pi}5\\right).$$\n\n**Étape 2 — Appliquer à nouveau la duplication.**\nAvec $x=\\frac{2\\pi}5$, on obtient :\n$$a\\sin\\left(\\tfrac\\pi5\\right)=\\tfrac14\\sin\\left(\\tfrac{4\\pi}5\\right).$$\n\n**Étape 3 — Utiliser la symétrie du sinus.**\nComme $\\sin(\\pi-x)=\\sin x$, on a $\\sin\\left(\\frac{4\\pi}5\\right)=\\sin\\left(\\pi-\\frac{\\pi}5\\right)=\\sin\\left(\\frac\\pi5\\right)$. Donc :\n$$a\\sin\\left(\\tfrac\\pi5\\right)=\\tfrac14\\sin\\left(\\tfrac\\pi5\\right).$$\n\n**Étape 4 — Conclure.**\nOn a $\\sin\\left(\\frac\\pi5\\right)\\neq0$ car $0<\\frac\\pi5<\\pi$. On peut donc diviser par ce terme : $a=\\frac14$.\n\n**Remarque :** l'option A ($\\frac12$) correspond à une erreur fréquente, qui consiste à n'appliquer la duplication qu'une seule fois.\n\n**Réponse : C**",
+ "option": 2,
+ "reponse": "\\frac14",
+ "valeur_numerique": 0.25,
+ "confiance": 0.99,
+ "_jetons_sortie": 928
+}

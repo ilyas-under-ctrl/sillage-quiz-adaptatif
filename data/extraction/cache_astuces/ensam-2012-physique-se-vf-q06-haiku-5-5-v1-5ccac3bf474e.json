@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Circuit LC parfait : oscillations libres non amorties",
+ "astuces": [
+  {
+   "nom": "Loi d'additivité des tensions",
+   "description": "Écrire la somme des tensions aux bornes des dipôles en série dans une maille fermée, en exprimant chaque tension selon la loi du dipôle concerné.",
+   "role": "routine",
+   "etape": "Écriture de la relation u_C + L di/dt = 0 dans la maille"
+  },
+  {
+   "nom": "Équation différentielle de l'oscillateur harmonique",
+   "description": "Remplacer le courant par la dérivée de la charge ou de la tension, puis reconnaître une équation de la forme y'' + ω² y = 0 dont la solution est sinusoïdale.",
+   "role": "cle",
+   "etape": "Obtention de d²u_C/dt² + u_C/(LC) = 0 et de sa solution sinusoïdale"
+  },
+  {
+   "nom": "Conservation de l'énergie mécanique",
+   "description": "En l'absence de dissipation (résistance nulle), l'énergie totale d'un système oscillant reste constante et ne fait que passer d'une forme à une autre.",
+   "role": "routine",
+   "etape": "Justification énergétique de l'amplitude constante"
+  },
+  {
+   "nom": "Distinction régime libre amorti et non amorti",
+   "description": "Identifier la présence ou l'absence de résistance pour savoir si les oscillations sont entretenues (conservation) ou décroissent vers zéro (dissipation).",
+   "role": "cle",
+   "etape": "Conclusion que u_C n'tend pas vers zéro sans résistance"
+  }
+ ],
+ "prerequis": [
+  "Loi d'additivité des tensions",
+  "Dipôles L, C et R",
+  "Équation différentielle du second ordre",
+  "Oscillations libres d'un circuit LC",
+  "Énergie d'un condensateur et d'une bobine",
+  "Circuit RLC et amortissement"
+ ],
+ "piege": "Confondre le circuit LC parfait avec un circuit RLC : c'est la résistance (dissipation par effet Joule) qui fait tendre u_C vers zéro, pas l'inductance ou la capacité seule.",
+ "_jetons_sortie": 725
+}

@@ -1,0 +1,32 @@
+{
+ "type_exercice": "Nombre de diviseurs d'une factorielle (décomposition en facteurs premiers)",
+ "astuces": [
+  {
+   "nom": "Formule de Legendre",
+   "description": "L'exposant d'un nombre premier p dans n! se calcule en sommant les parties entières de n divisé par les puissances successives de p.",
+   "role": "cle",
+   "etape": "Étape 1 : calcul des exposants de 2, 3, 5 et 7 dans 10!"
+  },
+  {
+   "nom": "Décomposition en facteurs premiers",
+   "description": "Écrire un entier comme produit de puissances de nombres premiers distincts, puis vérifier le résultat par recalcul.",
+   "role": "routine",
+   "etape": "Étape 1 et 2 : écriture de 10! = 2^8 × 3^4 × 5^2 × 7 et vérification numérique"
+  },
+  {
+   "nom": "Formule du nombre de diviseurs",
+   "description": "Si n = produit de p_i^(a_i), le nombre de diviseurs positifs de n est le produit des (a_i + 1).",
+   "role": "cle",
+   "etape": "Étape 3 : calcul de (8+1)(4+1)(2+1)(1+1) = 270"
+  }
+ ],
+ "prerequis": [
+  "Factorielle",
+  "Nombres premiers",
+  "Partie entière",
+  "Décomposition en facteurs premiers",
+  "Dénombrement des diviseurs"
+ ],
+ "piege": "Confondre la factorielle 10! avec 10, ou compter les diviseurs en ajoutant les exposants au lieu de multiplier les (exposant + 1).",
+ "_jetons_sortie": 532
+}

@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Intégrale par parties avec logarithme d'une somme de carrés",
+ "astuces": [
+  {
+   "nom": "Intégration par parties",
+   "description": "Pour une intégrale d'un produit, dériver la fonction qui se simplifie (le logarithme) et primitiver l'autre facteur (polynôme), puis appliquer la formule uv - ∫u'v.",
+   "role": "cle",
+   "etape": "Étape 1 : choix de u = ln(x²+1) et v' = x², puis écriture de la formule."
+  },
+  {
+   "nom": "Évaluation de l'intégrale aux bornes",
+   "description": "Remplacer les bornes dans le terme tout intégré en simplifiant les puissances et les logarithmes, en se souvenant que le terme en 0 s'annule.",
+   "role": "routine",
+   "etape": "Étape 2 : calcul du crochet en √3 et en 0."
+  },
+  {
+   "nom": "Division euclidienne de polynômes",
+   "description": "Pour intégrer une fraction rationnelle à numérateur de degré supérieur ou égal au dénominateur, effectuer la division euclidienne pour faire apparaître une partie polynomiale et un terme simple.",
+   "role": "cle",
+   "etape": "Étape 3 : décomposition de x⁴/(x²+1)."
+  },
+  {
+   "nom": "Primitive de l'arctangente",
+   "description": "Reconnaître que 1/(1+x²) a pour primitive arctan et utiliser une valeur remarquable de arctan pour conclure.",
+   "role": "routine",
+   "etape": "Étape 4 : calcul de l'intégrale restante, arctan(√3) = π/3."
+  },
+  {
+   "nom": "Simplification des constantes",
+   "description": "Regrouper les facteurs numériques et factoriser pour obtenir la forme demandée par les propositions.",
+   "role": "routine",
+   "etape": "Étape 5 : conclusion et mise sous forme factorisée."
+  }
+ ],
+ "prerequis": [
+  "Intégration par parties",
+  "Primitives usuelles (logarithme, arctangente, polynômes)",
+  "Division euclidienne de polynômes",
+  "Propriétés du logarithme (ln 4 = 2 ln 2)",
+  "Valeurs remarquables de la fonction arctan"
+ ],
+ "piege": "Oublier le facteur 2 issu de la dérivée de ln(x²+1), ou écrire ln 4 comme ln 2 sans le facteur 2, ce qui conduit à la proposition A.",
+ "_jetons_sortie": 827
+}

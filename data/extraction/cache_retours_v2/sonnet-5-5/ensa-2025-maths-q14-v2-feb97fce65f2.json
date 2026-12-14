@@ -1,0 +1,11 @@
+{
+ "options": {
+  "B": {
+   "retour": "Ta valeur $\\frac{3}{2}$ est trop grande : compare l'intégrande à une fonction plus simple sur $[0,1]$ (que vaut le dénominateur $1+x^{2n}$ par rapport à $1$ ?) pour majorer $I_n$ avant de conclure."
+  },
+  "C": {
+   "retour": "Pour $x\\in[0,1[$, $x^{2n}$ tend vers $0$ et non vers $+\\infty$ : revois le comportement de $x^{2n}$ quand $0\\le x<1$, puis demande-toi vers quelle fonction tend l'intégrande."
+  }
+ },
+ "_jetons_sortie": 231
+}

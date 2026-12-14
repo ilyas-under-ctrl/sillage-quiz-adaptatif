@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Longueur prise égale à 1 m (L = 50 cm mal converti)",
+   "categorie": "unite",
+   "retour": "Tu obtiens $\\sqrt{g/L}$ avec $L=1$ m, comme si 50 cm valait 1 m. Reconvertis $L$ en mètres avec soin ($L = 0{,}50$ m) avant de faire l'application numérique.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Aucune erreur typique ne mène à cette valeur",
+   "categorie": "autre",
+   "retour": "Cette valeur ne vient pas d'une erreur courante. Refais le calcul pas à pas : condition $\\cos\\alpha<1$ avec $\\cos\\alpha = g/(L\\omega^2)$, puis application numérique.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Rapport g/L inversé ou facteur 4 de trop sous la racine",
+   "categorie": "formule",
+   "retour": "Tu as mal appliqué $\\omega_{min}=\\sqrt{g/L}$ : vérifie que $g$ est au numérateur et que $L$ vaut bien $0{,}50$ m. Refais $g/L$ avec les bonnes valeurs.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 445
+}

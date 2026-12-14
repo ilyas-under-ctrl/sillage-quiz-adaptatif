@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Théorème de l'énergie cinétique avec force motrice puis chute sur piste circulaire",
+ "astuces": [
+  {
+   "nom": "Théorème de l'énergie cinétique",
+   "description": "La variation d'énergie cinétique entre deux points est égale à la somme des travaux des forces appliquées entre ces points.",
+   "role": "cle",
+   "etape": "Écriture de ½mV_D² = F·AB − mg h_D entre A et D"
+  },
+  {
+   "nom": "Travail nul des forces normales",
+   "description": "Une force perpendiculaire au déplacement, comme la réaction normale d'une piste sans frottement, ne travaille pas et peut être négligée dans le bilan énergétique.",
+   "role": "routine",
+   "etape": "Justification de l'absence de travail de la réaction sur AB et CD"
+  },
+  {
+   "nom": "Dénivelé sur arc de cercle",
+   "description": "Pour un arc de rayon a et d'angle au centre θ partant de la verticale du centre, la hauteur atteinte vaut a(1 − cos θ) au-dessus du point le plus bas.",
+   "role": "routine",
+   "etape": "Calcul de h_D = a(1 − cos α) = 0,5 m"
+  },
+  {
+   "nom": "Vérification d'homogénéité des données",
+   "description": "Avant d'appliquer une formule, vérifier la cohérence des ordres de grandeur et des unités des données numériques, et repérer une éventuelle erreur d'énoncé.",
+   "role": "cle",
+   "etape": "Constat que F = 150 N avec m = 0,5 g donne une vitesse irréaliste et incompatible avec les propositions"
+  }
+ ],
+ "prerequis": [
+  "Théorème de l'énergie cinétique",
+  "Travail d'une force constante",
+  "Travail du poids et énergie potentielle de pesanteur",
+  "Mouvement sur piste circulaire",
+  "Conversion d'unités"
+ ],
+ "piege": "Ne pas oublier de convertir la masse en kg et de vérifier la cohérence des données : avec F = 150 N et m = 0,5 g, la vitesse trouvée (≈ 775 m/s) ne correspond à aucune proposition, ce qui signale une erreur d'énoncé.",
+ "_jetons_sortie": 745
+}

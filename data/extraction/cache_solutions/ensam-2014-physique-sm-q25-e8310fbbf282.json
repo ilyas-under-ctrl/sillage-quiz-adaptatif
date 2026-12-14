@@ -1,0 +1,8 @@
+{
+ "solution": "**Hypothèse :** avant $t=0$, le circuit est ouvert et la bobine n'est parcourue par aucun courant. L'énoncé ne précise pas l'état initial ; c'est l'interprétation habituelle.\n\n1. **Continuité du courant dans la bobine.** L'énergie $\\frac{1}{2}Li^2$ ne peut pas varier de façon discontinue. Donc $i_4(0^+)=i_4(0^-)=0$. À $t=0^+$, la branche $(L,r)$ se comporte comme un interrupteur ouvert.\n\n2. **Circuit équivalent à $t=0^+$.** $K_2$ est ouvert, donc $i_2=0$. Le seul chemin du courant est $E \\to R_1 \\to R_2$. La loi des nœuds donne $i_1=i_3=i_4+i_5=i_5$.\n\n3. **Loi des mailles** dans la maille $E$, $R_1$, $R_2$ :\n$$E=R_1 i_1 + R_2 i_1 \\quad\\Rightarrow\\quad i_1(0^+)=\\frac{E}{R_1+R_2}$$\n\n4. **Application numérique :**\n$$i_1(0^+)=\\frac{10\\ \\mathrm{V}}{10\\ \\Omega+30\\ \\Omega}=0{,}25\\ \\mathrm{A}$$\n\n**Piège classique :** remplacer la bobine par un fil, ce qui donne $R_2\\parallel r$. Ce n'est valable qu'en régime permanent ($t\\to\\infty$), pas à $t=0^+$.",
+ "option": null,
+ "reponse": "i_1(0^+)=\\frac{E}{R_1+R_2}=0{,}25\\ \\mathrm{A}",
+ "valeur_numerique": 0.25,
+ "confiance": 0.85,
+ "_jetons_sortie": 809
+}

@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Reste d'une somme de puissances modulo un entier premier",
+ "astuces": [
+  {
+   "nom": "Regroupement par complémentaires",
+   "description": "Regrouper les termes d'une somme indexée par des entiers de 1 à p-1 en paires (k, p-k) afin de faire apparaître des congruences opposées.",
+   "role": "cle",
+   "etape": "Étape 1 : association des termes (1,6), (2,5), (3,4)"
+  },
+  {
+   "nom": "Réduction modulo n",
+   "description": "Remplacer un entier par son résidu opposé modulo n (a = n - k implique a ≡ -k mod n) pour simplifier les calculs.",
+   "role": "routine",
+   "etape": "Étape 2 : écriture de 7-k ≡ -k (mod 7)"
+  },
+  {
+   "nom": "Compatibilité des congruences avec les puissances",
+   "description": "Si a ≡ b mod n alors a^m ≡ b^m mod n pour tout entier naturel m.",
+   "role": "routine",
+   "etape": "Étape 2 : élévation de la congruence à la puissance 2019"
+  },
+  {
+   "nom": "Parité de l'exposant",
+   "description": "Pour un exposant impair m, (-x)^m = -x^m, ce qui permet d'annuler une paire de termes opposés.",
+   "role": "cle",
+   "etape": "Étape 3 : passage de (-k)^2019 à -k^2019"
+  },
+  {
+   "nom": "Petit théorème de Fermat",
+   "description": "Si p est premier et a non divisible par p, alors a^(p-1) ≡ 1 mod p, ce qui réduit les grandes puissances modulo p.",
+   "role": "routine",
+   "etape": "Remarque : réduction de k^2019 en k^3 modulo 7"
+  }
+ ],
+ "prerequis": [
+  "Divisibilité et division euclidienne",
+  "Congruences modulo n",
+  "Compatibilité des congruences avec les opérations",
+  "Petit théorème de Fermat",
+  "Parité des puissances de -1"
+ ],
+ "piege": "Oublier que l'exposant 2019 est impair : pour un exposant pair, les termes ne s'annuleraient pas et la somme ne serait pas nulle modulo 7.",
+ "_jetons_sortie": 736
+}

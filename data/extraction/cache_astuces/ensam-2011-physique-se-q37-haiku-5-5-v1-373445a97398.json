@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Capacité d'un condensateur plan, influence de la géométrie",
+ "astuces": [
+  {
+   "nom": "Formule de la capacité du condensateur plan",
+   "description": "Exprimer la capacité d'un condensateur plan à partir de la surface des armatures, de la permittivité du diélectrique et de la distance entre armatures.",
+   "role": "cle",
+   "etape": "Étape 1 : écriture de C = εS/e"
+  },
+  {
+   "nom": "Proportionnalité inverse",
+   "description": "Déterminer comment une grandeur varie lorsqu'un paramètre varie, en repérant si la dépendance est directe ou inverse.",
+   "role": "routine",
+   "etape": "Étape 2 : C inversement proportionnel à e, donc C augmente quand e diminue"
+  },
+  {
+   "nom": "Lien champ électrique et tension",
+   "description": "Relier le champ électrique uniforme entre deux armatures à la tension appliquée et à leur distance, puis en déduire la charge stockée par la relation Q = CU.",
+   "role": "routine",
+   "etape": "Étape 3 : interprétation physique avec E = U/e et Q = CU"
+  },
+  {
+   "nom": "Distinguer capacité et résistance",
+   "description": "Ne pas confondre les formules de deux grandeurs voisines dont les dépendances géométriques sont opposées, comme la capacité et la résistance d'un conducteur.",
+   "role": "routine",
+   "etape": "Étape 4 : écarter le piège de la résistance"
+  }
+ ],
+ "prerequis": [
+  "Condensateur plan",
+  "Capacité d'un condensateur",
+  "Permittivité diélectrique",
+  "Champ électrique uniforme",
+  "Relation Q = CU",
+  "Résistance d'un conducteur"
+ ],
+ "piege": "Confondre la dépendance de la capacité avec celle de la résistance, qui augmente avec la longueur et diminue avec la section, alors que la capacité croît quand l'épaisseur diminue.",
+ "_jetons_sortie": 652
+}

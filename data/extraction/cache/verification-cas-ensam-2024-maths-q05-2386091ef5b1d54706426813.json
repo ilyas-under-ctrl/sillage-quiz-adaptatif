@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nu = exp(2*pi*I/5)\nval = 1+u+u**2+u**3\nopts = [1/u, 1/(u-1), -1/u, 1/(u+1), -1/(u+1)]\noption = 5\nfor i in range(5):\n    if abs(N(val - opts[i], 30)) < 1e-20:\n        option = i\nreponse = option\n",
+ "remarque": "Comme 1+u+u^2+u^3+u^4=0 et u^5=1, la somme vaut -u^4 = -1/u, soit l'option d'indice 2."
+}

@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Distance d'un point à une droite de l'espace",
+ "astuces": [
+  {
+   "nom": "Passage en équations paramétriques",
+   "description": "Poser le paramètre commun égal à t dans une équation cartésienne de droite pour en obtenir un point et un vecteur directeur.",
+   "role": "routine",
+   "etape": "Étape 1 : obtention de B(1,-1,0) et de u(2,1,1)"
+  },
+  {
+   "nom": "Distance par produit vectoriel",
+   "description": "La distance d'un point à une droite se calcule comme la norme du produit vectoriel du vecteur joignant un point de la droite au point, par le vecteur directeur, divisée par la norme du vecteur directeur.",
+   "role": "cle",
+   "etape": "Étape 2 : application de la formule d = ||BA ∧ u|| / ||u||"
+  },
+  {
+   "nom": "Calcul du produit vectoriel",
+   "description": "Calculer les trois composantes du produit vectoriel de deux vecteurs de l'espace par la règle du déterminant 2x2 et en déduire sa norme.",
+   "role": "routine",
+   "etape": "Étape 3 : produit vectoriel AB ∧ u = (0,2,-2) et norme 2√2"
+  },
+  {
+   "nom": "Vérification par projeté orthogonal",
+   "description": "Écrire un point générique de la droite, imposer l'orthogonalité du vecteur joignant le point au point donné avec le vecteur directeur pour trouver le pied de la perpendiculaire, puis calculer la distance correspondante.",
+   "role": "routine",
+   "etape": "Vérification finale : projeté H pour t = -1/3"
+  }
+ ],
+ "prerequis": [
+  "Équation cartésienne et paramétrique d'une droite de l'espace",
+  "Vecteur directeur d'une droite",
+  "Produit scalaire",
+  "Produit vectoriel et sa norme",
+  "Norme d'un vecteur, racines carrées",
+  "Projection orthogonale d'un point sur une droite"
+ ],
+ "piege": "Confondre le vecteur directeur de la droite, lu directement au dénominateur (2,1,1), avec un point de la droite : oublier de prendre le point B(1,-1,0) ou de rationaliser 2/√3.",
+ "_jetons_sortie": 747
+}

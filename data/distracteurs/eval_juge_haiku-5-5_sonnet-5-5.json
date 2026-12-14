@@ -1,0 +1,746 @@
+{
+ "juge": "claude-haiku-5-5",
+ "consigne_juge": "v2",
+ "auteur": "claude-sonnet-5-5",
+ "diagnostic": "v1",
+ "etalons": {
+  "etalon_fuites_sonnet.json": {
+   "items": 144,
+   "evalues": 144,
+   "manquants": [],
+   "juge": {
+    "n": 144,
+    "vp": 32,
+    "fp": 16,
+    "fn": 28,
+    "vn": 68,
+    "precision": 0.667,
+    "rappel": 0.533,
+    "f1": 0.593,
+    "kappa": 0.353,
+    "taux_fuite_etalon": 0.417,
+    "taux_fuite_predit": 0.333
+   },
+   "juge_et_heuristique": {
+    "n": 144,
+    "vp": 32,
+    "fp": 16,
+    "fn": 28,
+    "vn": 68,
+    "precision": 0.667,
+    "rappel": 0.533,
+    "f1": 0.593,
+    "kappa": 0.353,
+    "taux_fuite_etalon": 0.417,
+    "taux_fuite_predit": 0.333
+   },
+   "desaccords": [
+    {
+     "cle": "ensa-2015-maths-q04|1",
+     "etalon": true,
+     "juge": false,
+     "type": "aucune",
+     "extrait": "",
+     "retour": "Tu as confondu la base majorée par $\\frac13$ avec la limite de la suite. La puissance $n$ change tout : que devient $q^n$ quand $|q|<1$ ?"
+    },
+    {
+     "cle": "ensa-2015-maths-q14|0",
+     "etalon": true,
+     "juge": false,
+     "type": "aucune",
+     "extrait": "",
+     "retour": "Tu as oublié de diviser par 5, le nombre de boules de l'urne $U_{n+1}$. Écris $P_{n+1}=\\frac{3P_n+2(1-P_n)}{5}$ puis ne perds pas le dénominateur ; une probabilité reste toujours $\\le 1$."
+    },
+    {
+     "cle": "ensa-2015-maths-q14|1",
+     "etalon": true,
+     "juge": false,
+     "type": "aucune",
+     "extrait": "",
+     "retour": "Après la formule des probabilités totales, tu as perdu le facteur $\\frac15$ et mal regroupé les termes en $P_n$. Refais $\\frac35P_n+\\frac25(1-P_n)$ pas à pas en gardant le dénominateur."
+    },
+    {
+     "cle": "ensa-2016-maths-q09|1",
+     "etalon": true,
+     "juge": false,
+     "type": "aucune",
+     "extrait": "",
+     "retour": "Tu as inversé les rôles : chaque question offre 4 choix, et il y a 20 questions. Demande-toi combien de choix tu as à chaque question, puis combien de fois tu répètes ce choix."
+    },
+    {
+     "cle": "ensa-2016-maths-q19|1",
+     "etalon": true,
+     "juge": false,
+     "type": "aucune",
+     "extrait": "",
+     "retour": "Tu obtiens $\\frac{1}{\\pi}+\\frac{4}{\\pi^3}$ : le signe de la seconde intégration par parties est inversé. Revérifie $-\\frac{1}{\\pi}\\int_0^1\\sin(\\pi x)\\,dx$ et la valeur de $\\cos\\pi$."
+    },
+    {
+     "cle": "ensa-2016-maths-q19|2",
+     "etalon": true,
+     "juge": false,
+     "type": "aucune",
+     "extrait": "",
+     "retour": "Tu as gardé seulement le terme en $\\frac{1}{\\pi^3}$ et perdu le crochet $\\left[-\\frac{x^2\\cos(\\pi x)}{\\pi}\\right]_0^1$ ainsi que le signe de $J$. Reprends chaque terme de la première intégration par parties et son signe."
+    },
+    {
+     "cle": "ensa-2017-maths-q02|3",
+     "etalon": false,
+     "juge": true,
+     "type": "option",
+     "extrait": "Teste ensuite ta valeur dans l'équation de degré 3 obtenue : elle doit la vérifier.",
+     "retour": "Revois le développement de $(a-b)^3=a^3-3a^2b+3ab^2-b^3$ et le coefficient devant $ab(a-b)$. Teste ensuite ta valeur dans l'équation de degré 3 obtenue : elle doit la vérifier."
+    },
+    {
+     "cle": "ensa-2018-pc-q29|0",
+     "etalon": true,
+     "juge": false,
+     "type": "aucune",
+     "extrait": "",
+     "retour": "Ton résultat est dix fois trop petit : vérifie les puissances de dix, par exemple $P=2\\times10^{-3}$ W et $\\lambda_0=630\\times10^{-9}$ m. Refais $N=P\\lambda_0/(hc)$ en gardant les exposants à part."
+    },
+    {
+     "cle": "ensa-2018-pc-q29|2",
+     "etalon": true,
+     "juge": false,
+     "type": "aucune",
+     "extrait": "",
+     "retour": "Ton résultat est dix fois trop grand : une conversion est fausse, par exemple 2 mW pris pour $2\\times10^{-2}$ W ou nm mal converti. Recompte les exposants dans $N=P\\lambda_0/(hc)$."
+    },
+    {
+     "cle": "ensa-2018-pc-q29|3",
+     "etalon": true,
+     "juge": false,
+     "type": "aucune",
+     "extrait": "",
+     "retour": "Ton résultat est cent fois trop grand : tu as sans doute oublié un préfixe, par exemple milli ($10^{-3}$) pour la puissance, ou mal converti les nanomètres. Reprends chaque conversion en mètres et en watts avant de calculer $N=P/E$."
+    },
+    {
+     "cle": "ensa-2019-maths-q03|1",
+     "etalon": true,
+     "juge": false,
+     "type": "aucune",
+     "extrait": "",
+     "retour": "Tu as intégré $\\frac{1}{1+2x}$ comme $\\ln(1+2x)$. Dérive ton résultat : la dérivée intérieure $2$ apparaît, donc il faut compenser par un coefficient."
+    },
+    {
+     "cle": "ensa-2019-pc-q40|1",
+     "etalon": true,
+     "juge": false,
+     "type": "aucune",
+     "extrait": "",
+     "retour": "Tu as pris les exposants dans le mauvais sens : ils viennent des coefficients stœchiométriques de l'équation bilan, pas des électrons échangés par l'autre couple. Écris l'équation équilibrée en électrons et lis les coefficients de $Cu^{2+}$ et $Au^{3+}$."
+    },
+    {
+     "cle": "ensa-2019-pc-q40|2",
+     "etalon": false,
+     "juge": true,
+     "type": "etape",
+     "extrait": "Équilibre d'abord les électrons échangés (3 et 2), puis utilise les coefficients comme exposants.",
+     "retour": "Tu as écrit le quotient sans exposants, comme si $Au^{3+}$ et $Cu^{2+}$ étaient échangés mole à mole. Équilibre d'abord les électrons échangés (3 et 2), puis utilise les coefficients comme exposants."
+    },
+    {
+     "cle": "ensa-2021-pc-q21|0",
+     "etalon": true,
+     "juge": false,
+     "type": "aucune",
+     "extrait": "",
+     "retour": "Tu as une vitesse deux fois trop grande : avec $v_0^2=\\frac{gD^2}{2\\,(H-x)}$, cela correspond à une descente de $0{,}25$ m, soit seulement l'écart $H-x$ mal évalué. Recalcule la hauteur du centre de la balle au niveau du filet ($h$ plus $35$ cm) puis la chute $H-x$."
+    },
+    {
+     "cle": "ensa-2021-pc-q21|3",
+     "etalon": false,
+     "juge": true,
+     "type": "etape",
+     "extrait": "détermine d'abord la hauteur du centre de la balle au passage du filet, puis la chute depuis $H$, puis $v_0$",
+     "retour": "Ce résultat suppose $v_0^2=4500$, soit une chute d'environ $0{,}11$ m, incompatible avec les données. Refais le calcul pas à pas : détermine d'abord la hauteur du centre de la balle au passage du filet, puis la chute depuis $H$, puis $v_0$."
+    },
+    {
+     "cle": "ensa-2021-pc-q25|1",
+     "etalon": true,
+     "juge": false,
+     "type": "aucune",
+     "extrait": "",
+     "retour": "Tu as écrit $u=Ri$, donc $Ra$ à $t=0$ et annulation en même temps que le courant. Une bobine a aussi une inductance : ajoute $L\\frac{di}{dt}$ avec $\\frac{di}{dt}=-b$, puis résous $u(t_1)=0$."
+    },
+    {
+     "cle": "ensa-2023-maths-q06|3",
+     "etalon": false,
+     "juge": true,
+     "type": "option",
+     "extrait": "ramène-toi à une limite usuelle en $0$",
+     "retour": "Le sinus oscille quand son argument tend vers l'infini, mais ici l'argument $e^{-x}$ tend vers $0$ : aucune oscillation. Avec $t=e^{-x}$, ramène-toi à une limite usuelle en $0$."
+    },
+    {
+     "cle": "ensa-2023-maths-q09|1",
+     "etalon": true,
+     "juge": false,
+     "type": "aucune",
+     "extrait": "",
+     "retour": "Teste ta réponse en $x=0$ : comme $f(0)=0$, le membre de gauche s'évalue directement et ne laisse aucune constante parasite. Refais la dérivation pas à pas."
+    },
+    {
+     "cle": "ensa-2023-maths-q13|0",
+     "etalon": true,
+     "juge": false,
+     "type": "aucune",
+     "extrait": "",
+     "retour": "Tu as sans doute supposé que les racines sont opposées ou conjuguées, donc de parties imaginaires qui s'annulent. Ce n'est vrai que pour des coefficients réels ; ici $b=-4i$ n'est pas réel. Utilise $z_1+z_2=-\\dfrac{b}{a}$ puis prends la partie imaginaire."
+    },
+    {
+     "cle": "ensa-2023-pc-q23|3",
+     "etalon": false,
+     "juge": true,
+     "type": "option",
+     "extrait": "Cette proposition est correcte",
+     "retour": "Quand l'interrupteur est ouvert, le circuit est coupé : que vaut le courant dans une branche ouverte ? Cette proposition est correcte, réfléchis à la notion de circuit ouvert."
+    },
+    {
+     "cle": "ensa-2024-maths-q05|0",
+     "etalon": true,
+     "juge": false,
+     "type": "aucune",
+     "extrait": "",
+     "retour": "Tu as retenu la valeur $\\frac14$ qui apparaît dans l'énoncé comme si c'était la limite. Passe à la limite dans l'inégalité et utilise $x(1-x)\\le\\frac14$ : cela te dit en quel point le maximum est atteint, et c'est là que se trouve $\\ell$."
+    },
+    {
+     "cle": "ensa-2024-maths-q05|1",
+     "etalon": true,
+     "juge": false,
+     "type": "aucune",
+     "extrait": "",
+     "retour": "Revois la comparaison de $u_{n+1}$ et $u_n$ : de $(1-u_n)u_{n+1}>\\frac14\\ge(1-u_n)u_n$, divise par $1-u_n>0$ et regarde le sens obtenu. La valeur $\\frac14$ n'est pas la limite : cherche le point où $x(1-x)=\\frac14$."
+    },
+    {
+     "cle": "ensa-2024-maths-q05|3",
+     "etalon": false,
+     "juge": true,
+     "type": "option",
+     "extrait": "Rappelle-toi le théorème de la limite monotone : une suite monotone et bornée converge toujours.",
+     "retour": "Tu n'as pas exploité la monotonie ni le fait que $u_n\\in]0,1[$. Rappelle-toi le théorème de la limite monotone : une suite monotone et bornée converge toujours."
+    },
+    {
+     "cle": "ensam-2008-physique-se-q15|3",
+     "etalon": false,
+     "juge": true,
+     "type": "etape",
+     "extrait": "quel est l'exposant de $i$ ?",
+     "retour": "Rappelle-toi la formule de l'énergie magnétique d'une bobine, $\\mathcal{E}=\\frac{1}{2}Li^2$ : quel est l'exposant de $i$ ? Compare avec l'énergie d'un condensateur $\\frac{1}{2}Cu^2$."
+    },
+    {
+     "cle": "ensam-2008-physique-sm-q10|0",
+     "etalon": true,
+     "juge": false,
+     "type": "aucune",
+     "extrait": "",
+     "retour": "Tu as pris une amplitude de $0{,}5$ rad au lieu de $\\pi/2$ rad pour $90^\\circ$. Convertis correctement l'angle en radians avant de calculer $\\theta_m\\frac{2\\pi}{T_2}$."
+    },
+    {
+     "cle": "ensam-2008-physique-sm-q10|1",
+     "etalon": true,
+     "juge": false,
+     "type": "aucune",
+     "extrait": "",
+     "retour": "Tu as pris $\\theta_m=\\pi$ rad, soit le double de la bonne valeur : $90^\\circ$ correspond à un quart de tour, pas à un demi-tour. Reconvertis l'amplitude puis refais $\\theta_m\\frac{2\\pi}{T_2}$."
+    },
+    {
+     "cle": "ensam-2008-physique-sm-q10|3",
+     "etalon": true,
+     "juge": false,
+     "type": "aucune",
+     "extrait": "",
+     "retour": "Tu as pris $\\theta_m=1$ rad, donc $\\dot\\theta_{max}=2\\pi/T_2$ sans l'amplitude. La vitesse maximale vaut $\\theta_m\\omega$, où $\\theta_m$ est l'amplitude convertie en radians ($90^\\circ$ pour cet énoncé)."
+    },
+    {
+     "cle": "ensam-2011-physique-se-q35|1",
+     "etalon": true,
+     "juge": false,
+     "type": "aucune",
+     "extrait": "",
+     "retour": "Tu as sans doute appliqué la loi du parallèle, $C_{eq}=C_1+C_2$, à l'association en série. En série, ce sont les inverses qui s'additionnent : $\\frac{1}{C_{eq}}=\\frac{1}{C_1}+\\frac{1}{C_2}$. Compare ensuite $\\frac{1}{C_{eq}}$ à $\\frac{1}{C_1}$ puis à $\\frac{1}{C_2}$."
+    },
+    {
+     "cle": "ensam-2015-maths-se-q25|1",
+     "etalon": true,
+     "juge": false,
+     "type": "aucune",
+     "extrait": "",
+     "retour": "Tu généralises une concavité observée sur un intervalle à tout $\\mathbb{R}$. Étudie le signe de $f''(x)=(x+1)e^x$ : change-t-il ?"
+    },
+    {
+     "cle": "ensam-2015-physique-sm-q34|2",
+     "etalon": false,
+     "juge": true,
+     "type": "option",
+     "extrait": "Rappelle-toi que $I = \\dfrac{dq}{dt} = C\\dfrac{du_C}{dt}$ : le courant correspond à la dérivée de cette tension.",
+     "retour": "La voie 2 donne la tension du condensateur, proportionnelle à la charge $q$ et non à $I$. Rappelle-toi que $I = \\dfrac{dq}{dt} = C\\dfrac{du_C}{dt}$ : le courant correspond à la dérivée de cette tension."
+    },
+    {
+     "cle": "ensam-2016-physique-se-q16|0",
+     "etalon": true,
+     "juge": false,
+     "type": "aucune",
+     "extrait": "",
+     "retour": "Tu as traité le champ comme proportionnel à $1/(R+z)$. La loi de Newton donne une dépendance en $1/(R+z)^2$ : le rapport $G_1/G_2$ est donc un carré, il faut prendre sa racine."
+    },
+    {
+     "cle": "ensam-2016-physique-se-q16|1",
+     "etalon": true,
+     "juge": false,
+     "type": "aucune",
+     "extrait": "",
+     "retour": "Tu as oublié que $G$ varie en $1/(R+z)^2$ : le rapport des champs est un carré et la racine carrée disparaît à tort. Reprends aussi l'ordre des indices en isolant $R$."
+    },
+    {
+     "cle": "ensam-2021-maths-q20|4",
+     "etalon": true,
+     "juge": false,
+     "type": "aucune",
+     "extrait": "",
+     "retour": "Refais le calcul pas à pas : passe au logarithme, encadre $F(x)$ entre deux quantités de type $e^{x^2}$ multipliées par un facteur polynomial, puis fais tendre $x$ vers $+\\infty$."
+    },
+    {
+     "cle": "ensam-2021-maths-q29|2",
+     "etalon": false,
+     "juge": true,
+     "type": "etape",
+     "extrait": "Vérifie sur la ligne 1 : l'écart 275-218 donne-t-il directement 114 ? Il manque un facteur.",
+     "retour": "Tu as bien repéré qu'une différence intervient, mais ta règle est incomplète. Vérifie sur la ligne 1 : l'écart 275-218 donne-t-il directement 114 ? Il manque un facteur."
+    },
+    {
+     "cle": "ensam-2021-maths-q29|4",
+     "etalon": false,
+     "juge": true,
+     "type": "option",
+     "extrait": "Une des propositions vérifie bien la règle valable sur les trois premières lignes.",
+     "retour": "Une des propositions vérifie bien la règle valable sur les trois premières lignes. Cherche la relation entre $a$, $b$ et $c$ (différence, puis multiplication) et applique-la à la dernière ligne."
+    },
+    {
+     "cle": "ensam-2021-physique-q42|4",
+     "etalon": false,
+     "juge": true,
+     "type": "option",
+     "extrait": "Une des propositions convient.",
+     "retour": "Une des propositions convient. Refais le calcul pas à pas : résistance du pont, puis diviseur de tension avec $R_5$."
+    },
+    {
+     "cle": "ensam-2021-physique-q55|3",
+     "etalon": false,
+     "juge": true,
+     "type": "option",
+     "extrait": "$3\\pi/2$ équivaut à $-\\pi/2$ à $2\\pi$ près et donne $\\dot z(0)>0$ (descente)",
+     "retour": "$3\\pi/2$ équivaut à $-\\pi/2$ à $2\\pi$ près et donne $\\dot z(0)>0$ (descente). Reprends le sens du mouvement à $t=0$ par rapport à l'axe $z$ orienté vers le bas."
+    },
+    {
+     "cle": "ensam-2021-physique-q55|4",
+     "etalon": false,
+     "juge": true,
+     "type": "option",
+     "extrait": "Une des propositions respecte à la fois $z(0)=0$ et $\\dot z(0)<0$",
+     "retour": "Une des propositions respecte à la fois $z(0)=0$ et $\\dot z(0)<0$ ; vérifie ces deux conditions pour chaque phase avant de conclure qu'aucune ne convient."
+    },
+    {
+     "cle": "ensam-2024-maths-q14|1",
+     "etalon": true,
+     "juge": false,
+     "type": "aucune",
+     "extrait": "",
+     "retour": "Tu as écrit le conjugué de $z$ : la partie imaginaire $2\\sin^2\\frac\\theta2$ garde son signe + après mise en facteur. Vérifie le signe en redéveloppant ton résultat."
+    },
+    {
+     "cle": "ensam-2024-maths-q14|3",
+     "etalon": true,
+     "juge": false,
+     "type": "aucune",
+     "extrait": "",
+     "retour": "Redéveloppe ton résultat : tu ne retrouves pas $\\sin\\theta$. Dans $2\\sin\\frac\\theta2\\cos\\frac\\theta2$, le facteur $2$ fait partie du module qu'on factorise."
+    },
+    {
+     "cle": "ensam-2024-maths-q14|5",
+     "etalon": false,
+     "juge": true,
+     "type": "option",
+     "extrait": "Une des propositions proposées s'obtient ainsi.",
+     "retour": "Refais le calcul pas à pas : duplication de $\\sin\\theta$, puis factorisation du terme commun aux deux parties. Une des propositions proposées s'obtient ainsi."
+    },
+    {
+     "cle": "ensam-2025-physique-q37|4",
+     "etalon": false,
+     "juge": true,
+     "type": "option",
+     "extrait": "Une des propositions précédentes est vraie.",
+     "retour": "Une des propositions précédentes est vraie. Compare $v_{0r}$ et $v_0$ avec le théorème de l'énergie cinétique, sachant que $W(\\vec f)<0$, avant de conclure."
+    },
+    {
+     "cle": "ensam-2025-physique-q54|1",
+     "etalon": true,
+     "juge": false,
+     "type": "aucune",
+     "extrait": "",
+     "retour": "Tu confonds les deux réactions nucléaires productrices d'énergie. Regarde le sens : ici un noyau lourd est frappé par un neutron et donne deux noyaux plus légers, alors que dans une fusion deux noyaux légers s'unissent."
+    },
+    {
+     "cle": "ensam-2025-physique-q54|4",
+     "etalon": false,
+     "juge": true,
+     "type": "option",
+     "extrait": "Une des propositions correspond exactement.",
+     "retour": "Avant d'écarter les propositions, identifie la particule X avec les lois de Soddy, puis compare la réaction aux définitions. Une des propositions correspond exactement."
+    }
+   ]
+  },
+  "etalon_fuites_sonnet_test.json": {
+   "items": 144,
+   "evalues": 144,
+   "manquants": [],
+   "juge": {
+    "n": 144,
+    "vp": 36,
+    "fp": 12,
+    "fn": 28,
+    "vn": 68,
+    "precision": 0.75,
+    "rappel": 0.562,
+    "f1": 0.643,
+    "kappa": 0.423,
+    "taux_fuite_etalon": 0.444,
+    "taux_fuite_predit": 0.333
+   },
+   "juge_et_heuristique": {
+    "n": 144,
+    "vp": 36,
+    "fp": 12,
+    "fn": 28,
+    "vn": 68,
+    "precision": 0.75,
+    "rappel": 0.562,
+    "f1": 0.643,
+    "kappa": 0.423,
+    "taux_fuite_etalon": 0.444,
+    "taux_fuite_predit": 0.333
+   },
+   "desaccords": [
+    {
+     "cle": "ensa-2018-maths-q01|2",
+     "etalon": false,
+     "juge": true,
+     "type": "etape",
+     "extrait": "$u_n$ se comporte comme $n$ fois une constante, donc le quotient reste fini.",
+     "retour": "Il est vrai que $u_n\\to+\\infty$, mais on te demande la limite du quotient $\\frac{u_n}{n}$. Pense au lemme de Cesàro : $u_n$ se comporte comme $n$ fois une constante, donc le quotient reste fini."
+    },
+    {
+     "cle": "ensa-2018-maths-q10|0",
+     "etalon": true,
+     "juge": false,
+     "type": "aucune",
+     "extrait": "",
+     "retour": "Attention : $\\ln 4=\\ln(2^2)=2\\ln 2$ et non $\\ln 2$. Le crochet vaut donc deux fois ce que tu as écrit ; reprends aussi le facteur $\\frac23$ devant l'intégrale restante."
+    },
+    {
+     "cle": "ensa-2018-maths-q10|3",
+     "etalon": true,
+     "juge": false,
+     "type": "aucune",
+     "extrait": "",
+     "retour": "Après l'intégration par parties, il reste $-\\frac23\\int_0^{\\sqrt3}\\frac{x^4}{x^2+1}dx$, qui n'est pas nulle : divise $x^4$ par $x^2+1$ pour la calculer. Vérifie aussi que $\\ln 4=2\\ln 2$."
+    },
+    {
+     "cle": "ensa-2018-maths-q19|0",
+     "etalon": true,
+     "juge": false,
+     "type": "aucune",
+     "extrait": "",
+     "retour": "Le facteur $3$ correspond aux 3 mauvaises réponses possibles, donc aux $20-n$ questions ratées, pas aux $n$ réussies. Reprends $\\binom{20}{n}p^{n}q^{20-n}$ et vérifie à quelle issue chaque puissance se rapporte."
+    },
+    {
+     "cle": "ensa-2018-pc-q31|0",
+     "etalon": true,
+     "juge": false,
+     "type": "aucune",
+     "extrait": "",
+     "retour": "Cette valeur ne découle d'aucune erreur courante : refais le calcul pas à pas avec $v_S=R\\sqrt{\\frac{g_0}{R+h}}$ en convertissant bien les kilomètres en mètres."
+    },
+    {
+     "cle": "ensa-2018-pc-q31|2",
+     "etalon": false,
+     "juge": true,
+     "type": "etape",
+     "extrait": "refais l'application numérique avec $R+h=4{,}0\\times10^{7}$ m",
+     "retour": "Cette valeur ressemble à un arrondi ou un calcul approché mal mené : refais l'application numérique avec $R+h=4{,}0\\times10^{7}$ m et garde les chiffres exacts jusqu'au bout."
+    },
+    {
+     "cle": "ensa-2019-maths-q04|0",
+     "etalon": true,
+     "juge": false,
+     "type": "aucune",
+     "extrait": "",
+     "retour": "En isolant $I$ dans $I=\\sqrt5-(I-4J)$, fais attention au signe : $I$ passe à gauche avec le signe $+$, donc $2I=\\sqrt5+4J$. Reprends ce passage terme par terme."
+    },
+    {
+     "cle": "ensa-2019-maths-q04|2",
+     "etalon": false,
+     "juge": true,
+     "type": "etape",
+     "extrait": "tu obtiens $\\frac{\\sqrt5}{2}$, pas $\\frac52$",
+     "retour": "Évalue soigneusement $\\big[x\\sqrt{4+x^2}\\big]_0^1=\\sqrt5$ puis divise par $2$ : tu obtiens $\\frac{\\sqrt5}{2}$, pas $\\frac52$. Contrôle aussi le signe de ce terme dans $2I=\\ldots$."
+    },
+    {
+     "cle": "ensa-2019-maths-q13|3",
+     "etalon": false,
+     "juge": true,
+     "type": "etape",
+     "extrait": "Compte plutôt les facteurs $\\frac12$ introduits par chaque duplication.",
+     "retour": "Le $5$ de l'angle $\\frac{\\pi}{5}$ n'apparaît pas dans le résultat : les angles disparaissent à la simplification. Compte plutôt les facteurs $\\frac12$ introduits par chaque duplication."
+    },
+    {
+     "cle": "ensa-2021-maths-q04|3",
+     "etalon": true,
+     "juge": false,
+     "type": "aucune",
+     "extrait": "",
+     "retour": "Pour $t^2-4t+1=0$, le discriminant est $b^2-4ac$ avec $c=1$ : fais attention au signe de $-4ac$. Recalcule $\\Delta$ puis les racines."
+    },
+    {
+     "cle": "ensa-2023-pc-q37|0",
+     "etalon": true,
+     "juge": false,
+     "type": "aucune",
+     "extrait": "",
+     "retour": "Ton résultat vaut la moitié du bon : tu as sans doute divisé par 2 en trop (par exemple en prenant 5/4 au lieu de 5/2). Reprends l'équation-bilan $2\\,\\mathrm{MnO_4^-}+5\\,\\mathrm{H_2O_2}$ et écris $n(\\mathrm{H_2O_2})/5=n(\\mathrm{MnO_4^-})/2$ avec soin."
+    },
+    {
+     "cle": "ensa-2023-pc-q37|3",
+     "etalon": false,
+     "juge": true,
+     "type": "etape",
+     "extrait": "À l'équivalence, $n(\\mathrm{H_2O_2})/5=n(\\mathrm{MnO_4^-})/2$",
+     "retour": "Tu as appliqué $2/5$ au lieu de $5/2$. À l'équivalence, $n(\\mathrm{H_2O_2})/5=n(\\mathrm{MnO_4^-})/2$ : il y a plus de moles de $\\mathrm{H_2O_2}$ que de $\\mathrm{MnO_4^-}$, vérifie le sens de ton rapport avec l'équation-bilan."
+    },
+    {
+     "cle": "ensa-2024-maths-q16|0",
+     "etalon": true,
+     "juge": false,
+     "type": "aucune",
+     "extrait": "",
+     "retour": "Tu as perdu le signe en calculant $(2i)^2$ : rappelle-toi que $i^2=-1$, donc $(2i)^2=-4$ et non $4$. Refais le calcul de $(1+i)^4$ et de $(i-1)^4$ pas à pas avant de conclure sur le signe de $Z$."
+    },
+    {
+     "cle": "ensa-2024-maths-q16|1",
+     "etalon": false,
+     "juge": true,
+     "type": "option",
+     "extrait": "Calcule d'abord $Z$ complètement, puis cherche son argument.",
+     "retour": "$\\frac{\\pi}{4}$ est l'argument de $1+i$, mais $Z$ contient des puissances 4 : l'argument se multiplie par 4 pour $(1+i)^4$. Calcule d'abord $Z$ complètement, puis cherche son argument."
+    },
+    {
+     "cle": "ensa-2025-maths-q01|0",
+     "etalon": true,
+     "juge": false,
+     "type": "aucune",
+     "extrait": "",
+     "retour": "Tu as bien trouvé que chaque terme vaut $2^{2010}$, mais la somme de deux termes identiques vaut $2\\times 2^{2010}$, pas la moitié. Vérifie l'addition des deux puissances."
+    },
+    {
+     "cle": "ensa-2025-maths-q10|0",
+     "etalon": true,
+     "juge": false,
+     "type": "aucune",
+     "extrait": "",
+     "retour": "Tu as retenu la valeur du premier terme $u_1=1$ comme limite. Compare plutôt $u_n$ à $\\sqrt{n}$ et regarde ce que devient le terme extérieur $n$ quand $n$ grandit."
+    },
+    {
+     "cle": "ensa-2025-maths-q10|1",
+     "etalon": true,
+     "juge": false,
+     "type": "aucune",
+     "extrait": "",
+     "retour": "Une limite comme $\\frac{\\pi}{2}$ n'apparaît ici par aucun calcul. Minore $u_n$ par $\\sqrt{n}$ et applique le théorème de comparaison au lieu de deviner une constante."
+    },
+    {
+     "cle": "ensam-2007-physique-sm-q17|1",
+     "etalon": true,
+     "juge": false,
+     "type": "aucune",
+     "extrait": "",
+     "retour": "Quand tu passes de $R$ à $D$, rappelle-toi que $R^2=\\frac{D^2}{4}$ et non $\\frac{D^2}{2}$ ; refais la substitution dans $\\frac{2U}{R^2B^2}$ en gardant le facteur 2 du départ."
+    },
+    {
+     "cle": "ensam-2008-maths-sm-q308|1",
+     "etalon": true,
+     "juge": false,
+     "type": "aucune",
+     "extrait": "",
+     "retour": "Tu as sans doute cru que $(x+y)^2+(x-y)^2$ ne se simplifie pas, ou que les deux membres diffèrent. Développe soigneusement : les termes en $2xy$ s'annulent, puis compare avec $(f(x)f(y))^2$."
+    },
+    {
+     "cle": "ensam-2011-maths-se-q01|0",
+     "etalon": true,
+     "juge": false,
+     "type": "aucune",
+     "extrait": "",
+     "retour": "Tu appliques une propriété qui n'est vraie que pour deux fonctions de même sens de variation. Teste le cas d'une fonction croissante et d'une décroissante, par exemple $e^x$ et $-x$, et regarde la somme."
+    },
+    {
+     "cle": "ensam-2012-physique-se-vf-q06|0",
+     "etalon": false,
+     "juge": true,
+     "type": "option",
+     "extrait": "Tu appliques à un circuit sans résistance le comportement d'un circuit $RLC$ amorti.",
+     "retour": "Tu appliques à un circuit sans résistance le comportement d'un circuit $RLC$ amorti. Sans effet Joule, que devient l'énergie totale $\\frac{1}{2}Cu_C^2+\\frac{1}{2}Li^2$ ? Que peux-tu en déduire sur l'amplitude des oscillations ?"
+    },
+    {
+     "cle": "ensam-2014-maths-sm-q23|0",
+     "etalon": true,
+     "juge": false,
+     "type": "aucune",
+     "extrait": "",
+     "retour": "Tu as compté trop de contraintes indépendantes. Ici il n'y a que deux équations ; paramètre les solutions et compte les paramètres libres, puis vérifie que la famille obtenue est libre."
+    },
+    {
+     "cle": "ensam-2014-maths-sm-q23|2",
+     "etalon": true,
+     "juge": false,
+     "type": "aucune",
+     "extrait": "",
+     "retour": "Tu n'as retenu qu'une des deux équations, par exemple $x+y+z+t=0$. Les deux conditions doivent être vérifiées en même temps : combine-les et compte les paramètres libres restants."
+    },
+    {
+     "cle": "ensam-2014-maths-sm-q23|3",
+     "etalon": true,
+     "juge": false,
+     "type": "aucune",
+     "extrait": "",
+     "retour": "Refais le calcul pas à pas : résous le système, exprime $y$ puis $t$ en fonction de deux paramètres et détermine une base de $E$ ; compare ensuite avec les propositions."
+    },
+    {
+     "cle": "ensam-2015-maths-se-q22|1",
+     "etalon": false,
+     "juge": true,
+     "type": "option",
+     "extrait": "Une fonction strictement croissante ne peut prendre la valeur $0$ qu'une seule fois.",
+     "retour": "Une fonction strictement croissante ne peut prendre la valeur $0$ qu'une seule fois. Étudie le signe de $P'(x)=5x^4+9x^2+4$ pour voir si $P$ peut revenir sur l'axe."
+    },
+    {
+     "cle": "ensam-2016-maths-se-q17|2",
+     "etalon": true,
+     "juge": false,
+     "type": "aucune",
+     "extrait": "",
+     "retour": "Tu as la bonne racine double $-1$, mais l'autre racine a un signe erroné. Après factorisation, $\\lambda^2-2\\lambda-3=0$ se résout avec $\\Delta$ ; vérifie ta valeur en l'injectant dans le polynôme caractéristique."
+    },
+    {
+     "cle": "ensam-2016-physique-se-q11|0",
+     "etalon": true,
+     "juge": false,
+     "type": "aucune",
+     "extrait": "",
+     "retour": "Tu as probablement confondu le rayon de courbure avec la norme de la vitesse $v=2\\sqrt{1+t^2}$. Utilise $R_c=v^2/a_n$ avec $a_n=\\dfrac{2}{\\sqrt{1+t^2}}$ et regarde l'exposant final."
+    },
+    {
+     "cle": "ensam-2016-physique-se-q34|1",
+     "etalon": false,
+     "juge": true,
+     "type": "option",
+     "extrait": "Ta valeur a la dimension d'une conductance (siemens), pas d'une résistance.",
+     "retour": "Ta valeur a la dimension d'une conductance (siemens), pas d'une résistance. Vérifie l'unité de $\\sqrt{C/L}$, puis isole $R$ et non $1/R$ dans $\\lambda=1$."
+    },
+    {
+     "cle": "ensam-2017-physique-q26|3",
+     "etalon": false,
+     "juge": true,
+     "type": "etape",
+     "extrait": "Repère la graduation exacte du trait horizontal de $u_{AM}$ et vérifie qu'elle reste supérieure à la limite de $u_{R'}$ sans la dépasser trop.",
+     "retour": "Tu as lu une valeur trop haute sur l'axe vertical. Repère la graduation exacte du trait horizontal de $u_{AM}$ et vérifie qu'elle reste supérieure à la limite de $u_{R'}$ sans la dépasser trop."
+    },
+    {
+     "cle": "ensam-2021-maths-q13|2",
+     "etalon": true,
+     "juge": false,
+     "type": "aucune",
+     "extrait": "",
+     "retour": "Le nombre de solutions (deux) est bon, mais vérifie leur position : $\\sqrt2\\approx1{,}414$ est-il dans $[-1,1]$ ? Garde en tête que $\\varepsilon^2=2$ n'est pas $|\\varepsilon|\\le1$."
+    },
+    {
+     "cle": "ensam-2021-maths-q13|3",
+     "etalon": true,
+     "juge": false,
+     "type": "aucune",
+     "extrait": "",
+     "retour": "Factorise ce polynôme : il contient bien $\\varepsilon^2-2$, mais aussi un autre facteur. Une équivalence exige qu'aucune autre solution ne convienne ; teste la racine supplémentaire dans la condition de symétrie."
+    },
+    {
+     "cle": "ensam-2021-maths-q27|0",
+     "etalon": true,
+     "juge": false,
+     "type": "aucune",
+     "extrait": "",
+     "retour": "Le résultat est exactement l'opposé du bon polynôme. Reprends chaque mineur et le signe alterné $+,-,+$ du développement ; une erreur de signe globale vient souvent d'un mineur inversé."
+    },
+    {
+     "cle": "ensam-2021-physique-q38|1",
+     "etalon": false,
+     "juge": true,
+     "type": "etape",
+     "extrait": "Pour une bobine, $i(0^+)=i(0^-)$ par continuité ; que valait $i$ avant que $K_3$ ne se ferme ?",
+     "retour": "Tu as calculé $E_{th}/(R_{th}+R_L)$, qui est le courant final, pas celui de l'instant initial. Pour une bobine, $i(0^+)=i(0^-)$ par continuité ; que valait $i$ avant que $K_3$ ne se ferme ?"
+    },
+    {
+     "cle": "ensam-2021-physique-q38|4",
+     "etalon": false,
+     "juge": true,
+     "type": "option",
+     "extrait": "Une des propositions est correcte : tu n'as pas conclu sur la continuité du courant dans la bobine.",
+     "retour": "Une des propositions est correcte : tu n'as pas conclu sur la continuité du courant dans la bobine. Détermine $i(0^-)$ (interrupteur $K_3$ ouvert) puis applique $i(0^+)=i(0^-)$."
+    },
+    {
+     "cle": "ensam-2021-physique-q62|0",
+     "etalon": true,
+     "juge": false,
+     "type": "aucune",
+     "extrait": "",
+     "retour": "Tu as donné la part d'énergie perdue au lieu de celle qui reste en B. L'énoncé dit que $E_c^A$ diminue de $20\\%$ : écris $E_c^B=E_c^A-\\text{perte}$."
+    },
+    {
+     "cle": "ensam-2021-physique-q62|2",
+     "etalon": true,
+     "juge": false,
+     "type": "aucune",
+     "extrait": "",
+     "retour": "Tu as élevé au carré, comme si la perte de $20\\%$ s'appliquait deux fois entre A et B. Il n'y a qu'une seule perte sur AB, et elle porte sur $E_c^A$ : ne confonds pas ce qui est perdu avec ce qui reste."
+    },
+    {
+     "cle": "ensam-2024-maths-q01|0",
+     "etalon": true,
+     "juge": false,
+     "type": "aucune",
+     "extrait": "",
+     "retour": "Tu as permuté la base et l'exposant. Chaque question offre 5 choix et il y a 30 questions : le nombre d'issues est une puissance de 5, pas de 30."
+    },
+    {
+     "cle": "ensam-2024-maths-q01|3",
+     "etalon": true,
+     "juge": false,
+     "type": "aucune",
+     "extrait": "",
+     "retour": "Tu as donné la probabilité de réussir une seule question. L'énoncé demande que les 30 réponses soient justes : combine ces événements indépendants."
+    },
+    {
+     "cle": "ensam-2024-maths-q01|5",
+     "etalon": true,
+     "juge": false,
+     "type": "aucune",
+     "extrait": "",
+     "retour": "Reprends le calcul : modélise une question (1 chance sur 5), puis traduis « les 30 réponses justes » par un produit de probabilités indépendantes."
+    },
+    {
+     "cle": "ensam-2024-maths-q06|4",
+     "etalon": true,
+     "juge": false,
+     "type": "aucune",
+     "extrait": "",
+     "retour": "Cette valeur ne découle d'aucun calcul courant. Reprends $z_D=z_A+z_C-z_B$ et développe soigneusement."
+    }
+   ]
+  }
+ }
+}

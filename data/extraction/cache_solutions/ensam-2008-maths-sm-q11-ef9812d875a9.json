@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Somme des trois équations.** En additionnant les trois équations, on obtient $6x+6y+6z=3$. Donc $$x+y+z=\\frac{1}{2}.$$\n\n**Étape 2 — On soustrait $x+y+z=\\frac12$ à chaque équation.**\n- Équation 1 : $y+2z=-\\frac12$, donc $y=-\\frac12-2z$.\n- Équation 2 : $2x+z=\\frac12$, donc $x=\\frac14-\\frac z2$.\n- Équation 3 : $x+2y=\\frac32$.\n\n**Étape 3 — Calcul de $z$.** On remplace $x$ et $y$ dans $x+2y=\\frac32$ :\n$$\\frac14-\\frac z2-1-4z=\\frac32.$$\nCela donne $-\\frac{9z}{2}=\\frac94$, donc $z=-\\frac12$.\n\n**Étape 4 — Calcul de $x$ et $y$.**\n- $x=\\frac14+\\frac14=\\frac12$.\n- $y=-\\frac12+1=\\frac12$.\n\n**Étape 5 — Vérification.**\n- $\\frac12+1-\\frac32=0$\n- $\\frac32+\\frac12-1=1$\n- $1+\\frac32-\\frac12=2$\n\nLes trois équations sont vérifiées. Le déterminant du système vaut $18\\neq0$, donc la solution est unique.\n\n**Résultat :** $(x,y,z)=\\left(\\frac12,\\frac12,-\\frac12\\right)$.",
+ "option": null,
+ "reponse": "(x,y,z)=\\left(\\frac{1}{2},\\frac{1}{2},-\\frac{1}{2}\\right)",
+ "valeur_numerique": null,
+ "confiance": 0.98,
+ "_jetons_sortie": 1026
+}

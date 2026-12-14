@@ -1,0 +1,20 @@
+{
+ "options": {
+  "0": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "cela te dit en quel point le maximum est atteint, et c'est là que se trouve $\\ell$."
+  },
+  "1": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "de $(1-u_n)u_{n+1}>\\frac14\\ge(1-u_n)u_n$, divise par $1-u_n>0$ et regarde le sens obtenu."
+  },
+  "3": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "une suite monotone et bornée converge toujours."
+  }
+ },
+ "_jetons_sortie": 195
+}

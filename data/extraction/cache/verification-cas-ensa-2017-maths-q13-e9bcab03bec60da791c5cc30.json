@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nt = Symbol('t')\nsol = solve(3 + t, t)[0]\nB = (1 + 3*sol, 2 + 2*sol, 3 + sol)\nreponse = B\noption = 2 if B == (-8, -4, 0) else None\n",
+ "remarque": "Le paramètre t = -3 annule z, ce qui donne B = (-8,-4,0), soit l'option 2."
+}

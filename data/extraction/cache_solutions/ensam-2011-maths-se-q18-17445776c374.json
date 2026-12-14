@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Séparer la somme.** On écrit le terme général comme somme de deux termes :\n$$\\frac{2^k+3^{k+2}}{5^{k+1}}=\\frac15\\left(\\frac25\\right)^k+\\frac95\\left(\\frac35\\right)^k .$$\n\n**Étape 2 — Rappel.** Pour $q\\neq1$, la somme d'une suite géométrique vaut $\\displaystyle\\sum_{k=1}^{n}q^k=q\\,\\frac{1-q^n}{1-q}$.\n\n**Étape 3 — Première somme ($q=\\frac25$).**\n$$\\frac15\\sum_{k=1}^{n}\\left(\\frac25\\right)^k=\\frac15\\cdot\\frac{2/5}{3/5}\\left(1-\\left(\\frac25\\right)^n\\right)=\\frac{2}{15}\\left(1-\\left(\\frac25\\right)^n\\right).$$\n\n**Étape 4 — Deuxième somme ($q=\\frac35$).**\n$$\\frac95\\sum_{k=1}^{n}\\left(\\frac35\\right)^k=\\frac95\\cdot\\frac{3/5}{2/5}\\left(1-\\left(\\frac35\\right)^n\\right)=\\frac{27}{10}\\left(1-\\left(\\frac35\\right)^n\\right).$$\n\n**Étape 5 — Addition.** Les termes constants donnent $\\frac{2}{15}+\\frac{27}{10}=\\frac{4+81}{30}=\\frac{17}{6}$. D'où\n$$\\alpha=\\frac{17}{6}-\\frac{2}{15}\\left(\\frac25\\right)^n-\\frac{27}{10}\\left(\\frac35\\right)^n .$$\n\n**Étape 6 — Vérification pour $n=1$.**\n- Calcul direct : $\\frac{2+27}{25}=\\frac{29}{25}$.\n- Avec la formule : $\\frac{17}{6}-\\frac{4}{75}-\\frac{81}{50}=\\frac{425-8-243}{150}=\\frac{174}{150}=\\frac{29}{25}$.\n\nLes deux résultats coïncident.",
+ "option": null,
+ "reponse": "\\alpha=\\frac{17}{6}-\\frac{2}{15}\\left(\\frac{2}{5}\\right)^n-\\frac{27}{10}\\left(\\frac{3}{5}\\right)^n",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 1306
+}

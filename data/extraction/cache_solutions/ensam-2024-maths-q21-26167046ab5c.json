@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Linéarisation.** On a $\\cos^4 t\\,\\sin^2 t = \\cos^2 t\\,(\\sin t\\cos t)^2$. On utilise $\\sin t\\cos t=\\frac{\\sin 2t}{2}$ et $\\cos^2 t=\\frac{1+\\cos 2t}{2}$ :\n$$\\cos^4 t\\sin^2 t=\\frac{1+\\cos 2t}{2}\\cdot\\frac{\\sin^2 2t}{4}=\\frac{1}{8}\\left(\\sin^2 2t+\\cos 2t\\,\\sin^2 2t\\right).$$\n\n**Étape 2 — Premier terme.** Comme $\\sin^2 2t=\\frac{1-\\cos 4t}{2}$ :\n$$\\int_0^{\\pi/2}\\sin^2 2t\\,dt=\\left[\\frac{t}{2}-\\frac{\\sin 4t}{8}\\right]_0^{\\pi/2}=\\frac{\\pi}{4}.$$\n\n**Étape 3 — Second terme.** La fonction $\\cos 2t\\,\\sin^2 2t$ est de la forme $\\frac12 u'u^2$ avec $u=\\sin 2t$ :\n$$\\int_0^{\\pi/2}\\cos 2t\\,\\sin^2 2t\\,dt=\\left[\\frac{\\sin^3 2t}{6}\\right]_0^{\\pi/2}=0.$$\n\n**Étape 4 — Conclusion.**\n$$I=\\frac18\\cdot\\frac{\\pi}{4}=\\frac{\\pi}{32}.$$\n\n**Vérification par les intégrales de Wallis.** On écrit $\\sin^2 t=1-\\cos^2 t$, d'où $I=W_4-W_6$. Avec $W_4=\\frac{3\\pi}{16}$ et $W_6=\\frac{15\\pi}{96}$ :\n$$I=\\frac{18\\pi}{96}-\\frac{15\\pi}{96}=\\frac{3\\pi}{96}=\\frac{\\pi}{32}.$$",
+ "option": null,
+ "reponse": "\\dfrac{\\pi}{32}",
+ "valeur_numerique": 0.0981747704,
+ "confiance": 0.98,
+ "_jetons_sortie": 1109
+}

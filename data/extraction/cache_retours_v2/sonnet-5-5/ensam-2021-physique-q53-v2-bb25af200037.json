@@ -1,0 +1,14 @@
+{
+ "options": {
+  "A": {
+   "retour": "Dans ton coefficient, le terme venant de $(S_0)$ a un signe « $-$ », ce qui trahit une erreur de signe quelque part dans ton raisonnement. Reprends la RFD de $(S_0)$ avec un axe orienté vers le haut, puis réécris le théorème du moment cinétique sur la poulie en vérifiant le signe de $m\\ddot y$."
+  },
+  "C": {
+   "retour": "Le terme $M\\left(\\frac{r_1}{r_2}\\right)^2$ apparaît avec un signe « $-$ » dans ton coefficient, ce qui suggère que tu as mal orienté la tension $T_1$ ou l'accélération de (S). Reprends la RFD de (S) avec un axe orienté, exprime $T_1$ en fonction de $\\ddot\\theta$, puis remplace-la dans le moment cinétique de la poulie."
+  },
+  "D": {
+   "retour": "Tu as mis la masse $M$ dans le moment d'inertie de la tige. Relis l'énoncé et la figure : qui est porté par la tige, et que représente $M$ ? Recalcule ensuite $J_\\Delta$ à partir de ces masses seulement."
+  }
+ },
+ "_jetons_sortie": 430
+}

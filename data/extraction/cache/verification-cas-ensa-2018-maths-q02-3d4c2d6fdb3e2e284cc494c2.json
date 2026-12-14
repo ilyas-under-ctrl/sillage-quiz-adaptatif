@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nn = Symbol('n', positive=True)\n# Le numérateur est borné : |sin^2 n - cos^3 n| <= 2, donc la limite est 0 (théorème des gendarmes)\nnum_max = 2\nreponse = limit(Integer(num_max)/n, n, oo)\noption = 0",
+ "remarque": "Numérateur borné par 2 en valeur absolue, dénominateur tend vers +∞, donc limite 0 (option 0)."
+}

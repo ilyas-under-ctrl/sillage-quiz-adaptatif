@@ -1,0 +1,8 @@
+{
+ "solution": "1. Les tensions observables sont mesurées par rapport à la masse C : on visualise donc $u_{AC}$ et $u_{BC}$.\n\n2. D'après la loi d'additivité des tensions, $u_{AC}=u_{AB}+u_{BC}$. Après la fermeture de K, $u_{AC}$ est la tension aux bornes du générateur idéal : $u_{AC}=E$. Elle est constante.\n\n3. D'après la loi d'Ohm, $u_{BC}=R\\,i(t)$. Le courant s'établit progressivement à cause de l'auto-induction de la bobine : $u_{BC}$ croît depuis $0$. C'est la courbe 2, qui tend vers $R I_0 = 10\\ \\mathrm{V}$.\n\n4. La courbe 1, horizontale à $12\\ \\mathrm{V}$, représente donc $u_{AC}=E=12\\ \\mathrm{V}$.\n\n5. On écarte les autres options :\n- A : $u_{AB}=E-u_{BC}$ décroît de $12\\ \\mathrm{V}$ vers $2\\ \\mathrm{V}$, elle n'est pas constante.\n- B : $u_{BC}$ correspond à la courbe 2.\n- D : $E-u_{BC}$ est égale à $u_{AB}$, donc variable elle aussi.\n\nRéponse : C",
+ "option": 2,
+ "reponse": "u_{AC}",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 621
+}

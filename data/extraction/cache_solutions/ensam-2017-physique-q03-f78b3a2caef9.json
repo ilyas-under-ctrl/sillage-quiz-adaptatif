@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Système et référentiel.** On étudie la bille (S) dans le référentiel terrestre, supposé galiléen. Les frottements sont négligés, donc la bille n'est soumise qu'à son poids $\\vec P = m\\vec g$.\n\n**Étape 2 – Deuxième loi de Newton.** $m\\vec a = m\\vec g$, donc $\\vec a = \\vec g$. On prend le repère $(O,\\vec i,\\vec j)$ avec $\\vec i$ horizontal et $\\vec j$ vertical vers le haut. On obtient $a_x = 0$ et $a_y = -g$.\n\n**Étape 3 – Équations horaires.** On intègre avec les conditions initiales $\\vec v(0) = (v_0\\cos\\alpha,\\ v_0\\sin\\alpha)$ et départ en $O$ :\n$$x(t) = v_0\\cos\\alpha\\, t, \\qquad y(t) = -\\frac{1}{2}g t^2 + v_0\\sin\\alpha\\, t$$\n\n**Étape 4 – Instant d'impact.** La bille retombe au sol quand $y = 0$ avec $t \\neq 0$ :\n$$t\\left(v_0\\sin\\alpha - \\frac{1}{2}g t\\right) = 0 \\;\\Rightarrow\\; t_P = \\frac{2v_0\\sin\\alpha}{g}$$\n\n**Étape 5 – Portée.** On reporte $t_P$ dans $x(t)$ et on utilise $2\\sin\\alpha\\cos\\alpha = \\sin 2\\alpha$ :\n$$OP = x(t_P) = v_0\\cos\\alpha \\cdot \\frac{2v_0\\sin\\alpha}{g} = \\frac{v_0^2\\sin(2\\alpha)}{g}$$\n\n**Remarque.** Pour $v_0$ donnée, la portée est maximale pour $\\alpha = 45^\\circ$.",
+ "option": null,
+ "reponse": "OP = \\frac{v_0^2 \\sin(2\\alpha)}{g}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 797
+}

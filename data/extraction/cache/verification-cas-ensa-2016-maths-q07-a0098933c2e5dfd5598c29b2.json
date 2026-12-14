@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = Symbol('x')\nf = lambda t: 2*t/(1+t**2)\nnon_inj = (f(Integer(2)) == f(Rational(1, 2)))\nsurj_test = solve(Eq(2*x, 2*(1+x**2)), x)\nsurjective = len([s for s in surj_test if s.is_real]) > 0\nif non_inj:\n    option = 2\nelse:\n    option = 0\nreponse = option\n",
+ "remarque": "f(2)=f(1/2)=4/5 donc non injective ; l'image est [-1,1] donc non surjective ; option 2."
+}

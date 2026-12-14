@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : vérifier que $O$ est sur la sphère.** On remplace $x=y=z=0$ dans l'équation : $0+0+0-0-0=0$. Donc $O\\in\\mathcal{S}$.\n\n**Étape 2 : centre et rayon de $\\mathcal{S}$.** On complète les carrés :\n$$(x-1)^2+(y-1)^2+z^2=2.$$\nLe centre est $\\Omega(1,1,0)$ et le rayon vaut $R=\\sqrt{2}$.\n\n**Étape 3 : vecteur normal au plan tangent.** Le plan tangent en $O$ est perpendiculaire au rayon $[\\Omega O]$. Le vecteur $\\overrightarrow{O\\Omega}=(1,1,0)$ est donc normal à $\\mathcal{P}$.\n\n**Étape 4 : équation du plan.** Le plan passe par $O$ et admet $(1,1,0)$ comme vecteur normal. Il vérifie donc $\\overrightarrow{OM}\\cdot\\overrightarrow{O\\Omega}=0$, soit :\n$$(E):\\ x+y=0.$$\n\n**Étape 5 : vérification.** La distance de $\\Omega$ au plan vaut $d(\\Omega,\\mathcal{P})=\\dfrac{|1+1|}{\\sqrt{1^2+1^2}}=\\sqrt{2}=R$. Le plan est bien tangent à la sphère.",
+ "option": null,
+ "reponse": "x+y=0",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 639
+}

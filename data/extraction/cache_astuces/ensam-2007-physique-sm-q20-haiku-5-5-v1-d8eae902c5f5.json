@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Résonance d'intensité en RLC série, valeur de R à partir de l'intensité maximale",
+ "astuces": [
+  {
+   "nom": "Résonance d'intensité",
+   "description": "Dans un circuit RLC série, l'intensité efficace est maximale lorsque les réactances inductive et capacitive se compensent, soit LCω² = 1.",
+   "role": "cle",
+   "etape": "Identifier que V = RI est maximale à la fréquence de résonance f₁"
+  },
+  {
+   "nom": "Impédance à la résonance",
+   "description": "À la résonance, l'impédance d'un circuit série se réduit à sa partie résistive totale, les réactances s'annulant.",
+   "role": "cle",
+   "etape": "Écrire Z = R car L ω − 1/(Cω) = 0 et r ≈ 0"
+  },
+  {
+   "nom": "Conversion amplitude efficace",
+   "description": "La valeur efficace d'un signal sinusoïdal est égale à son amplitude divisée par racine de 2.",
+   "role": "routine",
+   "etape": "Calculer l'intensité efficace à partir de l'intensité maximale de 10 mA"
+  },
+  {
+   "nom": "Loi d'Ohm en régime sinusoïdal",
+   "description": "En régime sinusoïdal, le rapport des valeurs efficaces tension/intensité donne le module de l'impédance.",
+   "role": "routine",
+   "etape": "Calculer R = U_eff / I_eff"
+  }
+ ],
+ "prerequis": [
+  "Circuit RLC série",
+  "Impédance complexe",
+  "Résonance d'intensité",
+  "Valeur efficace et amplitude",
+  "Loi d'Ohm en régime sinusoïdal"
+ ],
+ "piege": "Confondre la valeur maximale de l'intensité (amplitude) avec la valeur efficace, ce qui fait obtenir 1000 Ω au lieu de 1414 Ω.",
+ "_jetons_sortie": 629
+}

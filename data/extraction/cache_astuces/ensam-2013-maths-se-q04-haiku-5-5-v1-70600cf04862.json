@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Négation d'une proposition universelle avec quantificateur implicite",
+ "astuces": [
+  {
+   "nom": "Traduction en quantificateur universel",
+   "description": "Reformuler un énoncé en langage courant (négations implicites, « jamais », « toujours ») sous la forme d'un quantificateur universel portant sur une propriété.",
+   "role": "cle",
+   "etape": "Étape 1 : écrire « ne … jamais sans » comme « pour tout voyage, il a des bagages »."
+  },
+  {
+   "nom": "Comparaison d'équivalence logique",
+   "description": "Vérifier si deux énoncés ont le même sens (équivalence) ou s'opposent (négation) en les mettant sous une forme logique commune.",
+   "role": "routine",
+   "etape": "Étape 2 : constater que q s'écrit aussi ∀v, B(v), donc q est équivalente à p."
+  },
+  {
+   "nom": "Négation d'un énoncé universel",
+   "description": "La négation de « pour tout x, P(x) » est « il existe x tel que non P(x) ».",
+   "role": "cle",
+   "etape": "Étape 3 : écrire la vraie négation ∃v, non B(v), soit un voyage sans bagages."
+  }
+ ],
+ "prerequis": [
+  "Quantificateurs universel et existentiel",
+  "Négation des quantificateurs",
+  "Équivalence de propositions",
+  "Lois de De Morgan et double négation"
+ ],
+ "piege": "Une double négation « ne … jamais sans » se lit « toujours avec » : cet énoncé est équivalent à p et non à sa négation.",
+ "_jetons_sortie": 525
+}

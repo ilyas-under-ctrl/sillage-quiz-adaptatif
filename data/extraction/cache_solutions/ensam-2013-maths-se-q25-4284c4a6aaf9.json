@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Inconnues.** Soit $P$ le poids de la boîte vide et $c$ le poids des bonbons, en grammes.\n\n**Étape 2 — Mise en équations.** La boîte pleine pèse $1\\ \\mathrm{kg} = 1000\\ \\mathrm{g}$, donc $P + c = 1000$. La boîte vide pèse $900\\ \\mathrm{g}$ de moins que les bonbons, donc $c - P = 900$.\n\n**Étape 3 — Résolution.** On soustrait la deuxième équation de la première :\n$$(P + c) - (c - P) = 1000 - 900 \\iff 2P = 100 \\iff P = 50\\ \\mathrm{g}.$$\nOn en déduit $c = 950\\ \\mathrm{g}$.\n\n**Étape 4 — Vérification.** On a $50 + 950 = 1000\\ \\mathrm{g}$ et $950 - 50 = 900\\ \\mathrm{g}$.\n\n**Piège classique :** répondre $100\\ \\mathrm{g}$ (soit $1000 - 900$). Avec $P = 100\\ \\mathrm{g}$, les bonbons pèseraient $900\\ \\mathrm{g}$. La boîte ne pèserait alors que $800\\ \\mathrm{g}$ de moins qu'eux, et non $900\\ \\mathrm{g}$.\n\n**Réponse :** $P = 50\\ \\mathrm{g}$.",
+ "option": null,
+ "reponse": "P = 50\\ \\mathrm{g}",
+ "valeur_numerique": 50,
+ "confiance": 0.98,
+ "_jetons_sortie": 630
+}

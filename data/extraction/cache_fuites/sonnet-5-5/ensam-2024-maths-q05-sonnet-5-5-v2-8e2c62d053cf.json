@@ -1,0 +1,30 @@
+{
+ "options": {
+  "0": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  },
+  "1": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "il suffit d'en retirer $u^4$ et d'exprimer $u^4$ avec $u^5=1$"
+  },
+  "3": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  },
+  "4": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "somme géométrique nulle, puis $u^4$ en fonction de $u$ grâce à $u^5=1$"
+  },
+  "5": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Tu as sans doute obtenu $-u^4$ sans reconnaître que cela s'écrit avec $u$ : utilise $u\\cdot u^4=u^5=1$"
+  }
+ },
+ "_jetons_sortie": 282
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "1) Dans le circuit (c), le générateur parfait impose la tension $E$ aux bornes de $R$ et de $L$, qui sont en parallèle. On a donc $i = i_R + i_L$.\n\n2) Branche $R$ (loi d'Ohm) : $i_R = \\dfrac{E}{R}$. Ce courant s'établit instantanément et reste constant.\n\n3) Branche $L$ : le courant dans une bobine est continu, donc $i_L(0^+) = i_L(0^-) = 0$. Juste après la fermeture, la bobine se comporte comme un interrupteur ouvert.\n\n4) À l'instant de la fermeture : $$i(0^+) = \\frac{E}{R} + 0 = \\frac{E}{R}$$\n\n5) Ensuite, $L\\dfrac{di_L}{dt} = E$ donne $i_L = \\dfrac{E}{L}t$. Le courant total vaut donc $$i(t) = \\frac{E}{R} + \\frac{E}{L}t$$ Il croît linéairement sans limite, car le générateur est idéal et la bobine sans résistance.\n\n6) Réponse retenue : **B**, valeur prise par $i$ dès la fermeture de $K$.\n\nRemarque sur l'ambiguïté : l'énoncé est ambigu. Si la question porte sur l'évolution de $i(t)$ plutôt que sur sa valeur initiale, il faudrait retenir **D**.\n\nOptions écartées :\n- **A** : $i=0$ oublie la branche $R$, parcourue immédiatement par $E/R$.\n- **C** : une décroissance exponentielle de constante $L/R$ correspondrait à un circuit $R$, $L$ en série, pas en parallèle.",
+ "option": 1,
+ "reponse": "i(0^+)=\\dfrac{E}{R}",
+ "valeur_numerique": null,
+ "confiance": 0.6,
+ "_jetons_sortie": 1076
+}

@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = Symbol('x', positive=True)\n# Intégration par parties : I = [x ln(x+sqrt(2+x^2))]_0^1 - ∫ x/sqrt(2+x^2) dx\nf = log(x + sqrt(2 + x**2))\nF = integrate(f, x)\nI = simplify(F.subs(x, 1) - limit(F, x, 0, '+'))\n# vérification directe par la formule de l'IPP\nJ = log(1 + sqrt(3)) - (sqrt(3) - sqrt(2))\nreponse = simplify(J)",
+ "remarque": "IPP : I = ln(1+√3) − (√3 − √2), car ∫ x/√(2+x²) dx = √(2+x²)."
+}

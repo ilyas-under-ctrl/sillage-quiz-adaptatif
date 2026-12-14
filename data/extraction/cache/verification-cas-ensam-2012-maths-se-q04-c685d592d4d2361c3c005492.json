@@ -1,0 +1,4 @@
+{
+ "programme": "a = Symbol('a', real=True)\nz = (1 + a*I)/(2*a + (a**2 - 1)*I)\nr = simplify(re(z))\nsol = solve(Eq(numer(together(r)), 0), a)\nsol = [s for s in sol if simplify(im(z.subs(a, s))) != 0]\nreponse = FiniteSet(*sol)",
+ "remarque": "Re(z)=0 donne a(a^2+1)=0, donc a=0, et z=i est bien imaginaire pur."
+}

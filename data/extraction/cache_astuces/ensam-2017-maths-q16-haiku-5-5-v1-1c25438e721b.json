@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Maximum d'aire d'un rectangle inscrit dans un cercle",
+ "astuces": [
+  {
+   "nom": "Diagonale égale au diamètre",
+   "description": "Les sommets d'un rectangle inscrit dans un cercle étant sur le cercle, ses diagonales sont des diamètres et on en déduit la longueur de la diagonale à partir du rayon.",
+   "role": "routine",
+   "etape": "Paramétrage : d = 2R"
+  },
+  {
+   "nom": "Pythagore sur les côtés",
+   "description": "Dans un rectangle, le carré de la diagonale est égal à la somme des carrés des deux côtés, ce qui relie les côtés entre eux par une contrainte.",
+   "role": "routine",
+   "etape": "Paramétrage : x² + y² = d²"
+  },
+  {
+   "nom": "Inégalité de la moyenne arithmétique-géométrique",
+   "description": "Pour deux réels positifs, le produit est majoré par la moitié de la somme de leurs carrés, grâce à (x−y)² ≥ 0 ; l'égalité définit le cas extrémal.",
+   "role": "cle",
+   "etape": "Majoration de S = xy"
+  },
+  {
+   "nom": "Paramétrage trigonométrique et maximum",
+   "description": "Exprimer les côtés en fonction d'un angle à l'aide de cosinus et sinus, puis utiliser la formule de l'angle double pour ramener l'aire à une fonction sinus dont on connaît le maximum.",
+   "role": "routine",
+   "etape": "Étape 4, vérification par angle"
+  }
+ ],
+ "prerequis": [
+  "Théorème de Pythagore",
+  "Cercle et diamètre",
+  "Inégalités (carré d'un réel)",
+  "Formule de l'angle double",
+  "Fonction sinus et son maximum"
+ ],
+ "piege": "Oublier que la diagonale du rectangle est un diamètre (et non le rayon), ce qui fausse la contrainte x² + y² = 4R² et donc la valeur maximale.",
+ "_jetons_sortie": 669
+}

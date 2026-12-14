@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Vitesse initiale.** Le fil est inextensible et ne glisse pas sur la gorge de la poulie. Le point de contact du fil a donc la vitesse d'un point de la périphérie de la poulie. À $t_0$, la bille a donc la vitesse :\n$$v_0 = r\\,\\omega_0$$\n\n**Étape 2 – Forces après la coupure.** On assimile la bille à un point matériel. Après $t_0$, elle n'est soumise qu'à son poids $\\vec P$ et à la réaction normale $\\vec R_N$ de la piste, puisque les frottements sont négligés.\n\n**Étape 3 – Accélération.** On applique la 2e loi de Newton, projetée sur l'axe de la pente orienté dans le sens de la montée. La réaction normale n'a pas de composante sur cet axe :\n$$m\\,a = -m g\\sin\\alpha \\;\\Rightarrow\\; a = -g\\sin\\alpha$$\nLe mouvement est donc rectiligne uniformément décéléré.\n\n**Étape 4 – Distance d'arrêt.** On utilise la relation indépendante du temps, avec une vitesse finale nulle :\n$$v^2 - v_0^2 = 2a\\,d \\;\\Rightarrow\\; 0 - r^2\\omega_0^2 = -2g\\sin\\alpha\\, d$$\n\n**Résultat.**\n$$d = \\frac{r^2\\,\\omega_0^2}{2\\,g\\,\\sin\\alpha}$$\n\nOn retrouve le même résultat par le théorème de l'énergie cinétique : $0-\\frac12 m r^2\\omega_0^2 = -m g\\,d\\sin\\alpha$.",
+ "option": null,
+ "reponse": "d=\\dfrac{r^2\\omega_0^2}{2g\\sin\\alpha}",
+ "valeur_numerique": null,
+ "confiance": 0.85,
+ "_jetons_sortie": 867
+}

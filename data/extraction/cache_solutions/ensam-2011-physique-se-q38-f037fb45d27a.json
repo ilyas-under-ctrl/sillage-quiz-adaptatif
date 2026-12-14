@@ -1,0 +1,8 @@
+{
+ "solution": "1. Relation caractéristique d'un condensateur en convention récepteur : $$i = C\\,\\frac{du_C}{dt}.$$\n2. En régime continu (régime permanent établi), toutes les grandeurs électriques sont constantes dans le temps ; en particulier $u_C = \\text{cte}$.\n3. On a donc $\\dfrac{du_C}{dt} = 0$, d'où $i = C \\times 0 = 0$.\n4. Le condensateur se comporte alors comme un interrupteur ouvert : aucun courant ne le traverse. C'est ainsi que l'on calcule, par exemple, la tension finale aux bornes d'un condensateur dans un circuit RC alimenté par un générateur de tension continue.\n5. Piège à éviter : pendant le régime transitoire (charge ou décharge), $u_C$ varie et le courant n'est pas nul. L'énoncé porte cependant sur le régime continu établi, où le courant est bien nul.\n\nRéponse : A (Vrai).",
+ "option": 0,
+ "reponse": "\\text{Vrai}",
+ "valeur_numerique": null,
+ "confiance": 0.9,
+ "_jetons_sortie": 445
+}

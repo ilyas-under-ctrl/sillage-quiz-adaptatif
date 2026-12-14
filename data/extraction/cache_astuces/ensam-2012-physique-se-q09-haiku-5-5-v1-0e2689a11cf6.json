@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Transmission par courroie inextensible, rapport de vitesses angulaires",
+ "astuces": [
+  {
+   "nom": "Vitesse commune d'une courroie",
+   "description": "Un brin de courroie inextensible sans glissement impose la même vitesse linéaire à tous les points de contact avec les poulies, ce qui relie les vitesses angulaires aux rayons de contact.",
+   "role": "cle",
+   "etape": "Étape 1 : égalité des vitesses de la courroie sur l'arbre moteur et sur la roue"
+  },
+  {
+   "nom": "Rayon de contact",
+   "description": "Dans une relation vitesse linéaire = rayon × vitesse angulaire, retenir le rayon effectivement en contact avec le support d'entraînement, et non un autre rayon de la même pièce.",
+   "role": "cle",
+   "etape": "Étape 1 : choix de R1 plutôt que R pour la roue"
+  },
+  {
+   "nom": "Dérivation d'une relation à rayons constants",
+   "description": "Si les rayons sont constants, la relation entre vitesses angulaires se dérive directement par rapport au temps pour obtenir la relation entre accélérations angulaires.",
+   "role": "routine",
+   "etape": "Étape 3 : relation entre accélérations angulaires"
+  },
+  {
+   "nom": "Rapport de réduction",
+   "description": "Le rapport des vitesses angulaires de sortie et d'entrée d'une transmission par poulies est égal au rapport inverse des rayons de contact.",
+   "role": "routine",
+   "etape": "Étape 4 : calcul de G et application numérique"
+  }
+ ],
+ "prerequis": [
+  "Vitesse linéaire et vitesse angulaire d'un solide en rotation",
+  "Mouvement de rotation autour d'axe fixe",
+  "Dérivation temporelle",
+  "Transmission par courroie sans glissement",
+  "Rapport de réduction"
+ ],
+ "piege": "Utiliser le grand rayon R de la roue au lieu du rayon R1 où passe la courroie.",
+ "_jetons_sortie": 670
+}

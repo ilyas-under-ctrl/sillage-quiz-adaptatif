@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Négation d'une implication (logique propositionnelle)",
+ "astuces": [
+  {
+   "nom": "Formalisation par propositions",
+   "description": "Remplacer les phrases du langage courant par des propositions notées par des lettres pour manipuler la structure logique de l'énoncé.",
+   "role": "routine",
+   "etape": "Poser V et M et écrire P : V ⇒ M"
+  },
+  {
+   "nom": "Réécriture de l'implication",
+   "description": "Transformer une implication (A ⇒ B) en disjonction (non A ou B) afin de pouvoir appliquer les règles de négation.",
+   "role": "cle",
+   "etape": "Utiliser (V ⇒ M) ≡ (non V ou M)"
+  },
+  {
+   "nom": "Lois de De Morgan",
+   "description": "La négation d'une disjonction est la conjonction des négations (et réciproquement), avec double négation éliminée.",
+   "role": "cle",
+   "etape": "Nier (non V ou M) pour obtenir V et non M"
+  },
+  {
+   "nom": "Traduction en langage courant",
+   "description": "Reformuler le résultat symbolique en une phrase française correspondant aux propositions initiales.",
+   "role": "routine",
+   "etape": "Écrire « le carreau est vert et il n'est pas en marbre »"
+  }
+ ],
+ "prerequis": [
+  "Implication logique",
+  "Négation",
+  "Lois de De Morgan",
+  "Équivalence logique"
+ ],
+ "piege": "Croire que la négation d'une implication est une implication (par exemple « si V alors non M ») au lieu d'une conjonction « V et non M ».",
+ "_jetons_sortie": 524
+}

@@ -1,0 +1,29 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Croit que la suite tend vers 0 car X_0 = 0 ou car 2/3 < 1",
+   "categorie": "raisonnement",
+   "retour": "Tu as confondu la limite de $(X_n)$ avec celle du terme $\\left(\\frac{2}{3}\\right)^n$, ou avec la valeur initiale $X_0=0$. Écris $X_n=Y_n+a^2$ et regarde ce qu'il reste quand $Y_n\\to 0$.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "A pris la valeur de X_1 pour la limite",
+   "categorie": "raisonnement",
+   "retour": "$\\frac{1}{3}a^2$ n'est que le terme suivant $X_1$ : calculer un terme ne donne pas la limite. Résous plutôt $\\ell=\\frac{2}{3}\\ell+\\frac{1}{3}a^2$ ou utilise la suite géométrique $(Y_n)$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "A confondu la raison 2/3 avec un coefficient de la limite",
+   "categorie": "formule",
+   "retour": "Tu as sans doute recopié le coefficient $\\frac{2}{3}$ de la récurrence sans résoudre l'équation de point fixe. Remplace $X_n$ et $X_{n+1}$ par $\\ell$ dans la relation et isole $\\ell$ : $\\ell\\left(1-\\frac{2}{3}\\right)=\\frac{1}{3}a^2$.",
+   "plausible": true
+  },
+  "4": {
+   "erreur": "Choix de remplissage, sans erreur typique menant à une autre valeur",
+   "categorie": "autre",
+   "retour": "Aucune erreur courante ne conduit à cette option : refais le calcul pas à pas. Montre que $(Y_n)$ est géométrique de raison $\\frac{2}{3}$, puis déduis la limite de $X_n=Y_n+a^2$.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 700
+}

@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = Symbol('x', positive=True)\nS = 2*x*sqrt(1-x**2)\nsol = solve(diff(S, x), x)\nreponse = simplify(max([S.subs(x, s) for s in sol], key=lambda v: float(v)))\n",
+ "remarque": "Rayon 1, rectangle de largeur 2x et hauteur sqrt(1-x^2) ; l'aire maximale est 1 cm^2."
+}

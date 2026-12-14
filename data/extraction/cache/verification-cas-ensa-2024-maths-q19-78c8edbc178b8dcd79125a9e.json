@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\np1 = Rational(2,3)\nreponse = p1*Rational(3,100)\noption = 1 if reponse == Rational(1,50) else None\n",
+ "remarque": "P = 2/3 * 0,03 = 0,02, soit l'option d'indice 1."
+}

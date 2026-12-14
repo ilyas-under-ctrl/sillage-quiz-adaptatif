@@ -1,0 +1,14 @@
+{
+ "options": {
+  "A": {
+   "retour": "Ton coefficient de $\\dfrac{dU_{AB}}{dt}$ est inversé : $\\dfrac{L}{r}$ est un temps, alors qu'il doit s'exprimer en $\\mathrm{s^{-1}}$. Reprends la loi des mailles avec $i=C_2\\dfrac{dU_{AB}}{dt}$, puis divise soigneusement chaque terme."
+  },
+  "B": {
+   "retour": "Ton coefficient de $U_{AB}$, $LC_2$, a la dimension de $\\mathrm{s^2}$ alors qu'il doit être en $\\mathrm{s^{-2}}$ comme le terme en $\\dfrac{d^2U_{AB}}{dt^2}$ : la mise sous forme canonique a été mal faite. Reprends la division de tous les termes par le coefficient de la dérivée seconde et contrôle l'homogénéité."
+  },
+  "C": {
+   "retour": "Ton signe $-$ devant le terme en $U_{AB}$ vient d'une convention de signe incohérente dans la loi des mailles, et il donnerait des solutions divergentes au lieu d'oscillations. Reprends l'additivité des tensions en convention récepteur pour le condensateur et la bobine, en vérifiant le signe de chaque terme."
+  }
+ },
+ "_jetons_sortie": 466
+}

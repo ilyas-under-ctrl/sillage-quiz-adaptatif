@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 (factorisation).** En développant :\n$$(xP+P')(P+xP')=xP^2+x^2PP'+PP'+xP'^2=(x^2+1)PP'+x(P^2+P'^2).$$\nDonc $Q=(xP+P')(P+xP')$.\n\n**Étape 2 (réécriture de chaque facteur comme une dérivée).** On a\n$$xP+P'=e^{-x^2/2}\\,f'(x)\\quad\\text{avec } f(x)=e^{x^2/2}P(x),$$\n$$P+xP'=g'(x)\\quad\\text{avec } g(x)=xP(x).$$\n\n**Étape 3 (premier facteur, Rolle).** Soient $1<a_1<\\dots<a_n$ des racines distinctes consécutives de $P$, de sorte que $P$ ne s'annule pas entre elles. La fonction $f$ s'annule aux $a_i$. D'après le théorème de Rolle, $f'$ s'annule en au moins $n-1$ points $c_i\\in\\,]a_i,a_{i+1}[$.\n\n**Étape 4 (second facteur, Rolle).** La fonction $g$ s'annule en $0,a_1,\\dots,a_n$, soit $n+1$ points distincts. Donc $g'$ s'annule en un point $d_0\\in\\,]0,a_1[$ et en $n-1$ points $d_i\\in\\,]a_i,a_{i+1}[$.\n\n**Étape 5 (distinction des racines).** Supposons $xP+P'=0$ et $P+xP'=0$ en un même point $x$. Alors $P'=-xP$, d'où $P(1-x^2)=0$.\n- Pour $x>1$, cela impose $P(x)=0$. Or les $c_i$ et les $d_i$ sont strictement entre deux racines consécutives, où $P\\neq0$. Donc $c_i\\neq d_i$.\n- Le point $d_0$ est inférieur à $a_1$, alors que tous les $c_i$ sont supérieurs à $a_1$. Donc $d_0$ est distinct des $c_i$.\n\n**Étape 6 (conclusion).** $Q$ admet au moins $(n-1)+(n-1)+1=2n-1=2\\left(n-\\frac12\\right)$ racines réelles distinctes.\n\nL'option A ($2n-2$) oublie la racine $d_0$ apportée par le zéro $x=0$ de $xP$. Les options C et D surestiment le nombre de racines garanties.\n\nRéponse : **B**",
+ "option": 1,
+ "reponse": "m=2\\left(n-\\frac12\\right)=2n-1",
+ "valeur_numerique": null,
+ "confiance": 0.85,
+ "_jetons_sortie": 1934
+}

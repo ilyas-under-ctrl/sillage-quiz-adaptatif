@@ -1,0 +1,20 @@
+{
+ "options": {
+  "0": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  },
+  "1": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Regarde si $i$ est constant ou non."
+  },
+  "3": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "En régime variable, $\\frac{di}{dt}\\neq 0$, donc $u = ri + L\\frac{di}{dt}$ contient un terme inductif. La bobine n'est alors pas équivalente à un simple conducteur ohmique."
+  }
+ },
+ "_jetons_sortie": 189
+}

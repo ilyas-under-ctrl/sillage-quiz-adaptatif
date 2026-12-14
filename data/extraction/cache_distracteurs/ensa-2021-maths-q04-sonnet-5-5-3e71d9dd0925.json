@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Équation x²+1/x²=4 mal posée ; racines de t²-2t-4=0 obtenues",
+   "categorie": "calcul",
+   "retour": "Vérifie ton équation en $t=x^2$ : après avoir multiplié par $t$, quel est le coefficient de $t$ et quel est le discriminant ? Des racines en $1\\pm\\sqrt5$ viennent d'un autre polynôme ; reprends le calcul pas à pas.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Équation t²-2t-2=0 obtenue après erreur sur x²+y²",
+   "categorie": "formule",
+   "retour": "Vérifie le développement de $(x+y)^2$ : le terme $2xy$ vaut ici $2$, et il faut bien le retrancher avant de résoudre. Une erreur à cette étape donne des racines en $1\\pm\\sqrt3$ ; refais le calcul.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Discriminant faux : 16+4=20 au lieu de 16-4=12",
+   "categorie": "signe",
+   "retour": "Pour $t^2-4t+1=0$, le discriminant est $b^2-4ac$ avec $c=1$ : fais attention au signe de $-4ac$. Recalcule $\\Delta$ puis les racines.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 476
+}

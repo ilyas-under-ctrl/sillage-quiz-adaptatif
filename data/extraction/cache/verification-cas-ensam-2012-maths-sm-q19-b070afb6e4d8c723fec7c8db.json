@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = Symbol('x')\nP = Poly(x**3 + 2*x - 1, x)\na3, a2, a1, a0 = P.all_coeffs()\n# relations de Viete\ne1 = -a2/a3\ne2 = a1/a3\ne3 = -a0/a3\nreponse = simplify(e1**3 - 3*e1*e2 + 3*e3)\n",
+ "remarque": "Identité de Newton p3 = e1^3 - 3 e1 e2 + 3 e3 avec e1=0, e2=2, e3=1, ce qui donne 3."
+}

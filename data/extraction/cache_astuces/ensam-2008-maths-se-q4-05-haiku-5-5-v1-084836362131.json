@@ -1,0 +1,32 @@
+{
+ "type_exercice": "Dérivée d'une fonction de la forme u ln u (différence de deux termes)",
+ "astuces": [
+  {
+   "nom": "Dérivée de u ln u",
+   "description": "Dériver un produit u·ln(u) en appliquant la règle du produit et la dérivée de ln(u) égale à u'/u, ce qui donne u'(ln u + 1).",
+   "role": "cle",
+   "etape": "Étapes 2 et 3 : dérivée de (x+1)ln(x+1) et de (x-1)ln(x-1)"
+  },
+  {
+   "nom": "Dérivation par linéarité",
+   "description": "La dérivée d'une différence de deux fonctions est la différence de leurs dérivées ; les constantes issues de chaque terme peuvent alors se simplifier.",
+   "role": "routine",
+   "etape": "Étape 4 : soustraction des dérivées, élimination des 1"
+  },
+  {
+   "nom": "Regroupement par logarithme du quotient",
+   "description": "Transformer une différence de logarithmes en logarithme d'un quotient grâce à ln a − ln b = ln(a/b) pour a, b > 0.",
+   "role": "routine",
+   "etape": "Étape 5 : écriture finale sous forme de logarithme du quotient"
+  }
+ ],
+ "prerequis": [
+  "Dérivée d'un produit",
+  "Dérivée de ln(u)",
+  "Dérivée d'une somme ou différence",
+  "Propriétés algébriques du logarithme népérien",
+  "Domaine de définition d'une fonction logarithme"
+ ],
+ "piege": "Oublier le terme « +1 » issu de la dérivée du produit u·ln u (en écrivant seulement u' ln u) ; ici il se simplifie, mais l'oublier avant la soustraction donne un résultat faux si le terme n'est pas symétrique.",
+ "_jetons_sortie": 603
+}

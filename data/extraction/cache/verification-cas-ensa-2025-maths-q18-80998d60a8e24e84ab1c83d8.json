@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nomega = [('P','P'),('P','F'),('F','P'),('F','F')]\nA = [w for w in omega if w == ('F','F')]\nB = [w for w in omega if w[0] == 'F']\nreponse = Rational(len(A), len(B))\noptions = [Rational(1,2), Rational(1,3), Rational(1,4), Rational(3,4)]\noption = options.index(reponse)\n",
+ "remarque": "Probabilité conditionnelle sur 4 issues équiprobables : P = 1/2, donc option 0."
+}

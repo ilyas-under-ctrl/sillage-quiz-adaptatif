@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Traduire l'hypothèse.** La proposition $(p\\ \\text{ou}\\ r)$ est fausse si et seulement si ses deux membres sont faux. On a donc $p$ faux et $r$ faux.\n\n**Étape 2 — Appliquer la table de vérité de l'implication.** Une implication $A\\Rightarrow B$ n'est fausse que lorsque $A$ est vraie et $B$ est fausse. Elle est donc vraie dès que $A$ est fausse.\n\n**Étape 3 — Conclure.** Ici $A = p$ est faux. L'expression $(*)$ : $p\\Rightarrow\\big(q\\Rightarrow \\mathrm{non}(r)\\big)$ est donc vraie, quelle que soit la valeur de $q$. On peut vérifier : $r$ faux donne $\\mathrm{non}(r)$ vrai, donc $q\\Rightarrow\\mathrm{non}(r)$ est vrai aussi, ce qui confirme le résultat.\n\n**Réponse : A (Vrai).** Répondre B reviendrait à oublier qu'une implication dont l'hypothèse est fausse est toujours vraie.",
+ "option": 0,
+ "reponse": "\\text{Vrai}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 512
+}

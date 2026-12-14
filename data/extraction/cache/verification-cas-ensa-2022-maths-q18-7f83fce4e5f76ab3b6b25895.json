@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx,y,z=symbols('x y z')\nS=x**2-6*x+y**2+z**2+10*z-2\nc=(solve(diff(S,x),x)[0], solve(diff(S,y),y)[0], solve(diff(S,z),z)[0])\nn=Matrix([2,-1,-2])\nopts=[((3,0,-5),(2,-1,-2)),((3,0,-5),(-2,1,-2)),((3,0,5),(2,-1,-2)),((-3,0,-5),(2,-1,-2))]\noption=None\nfor i in range(4):\n    p,d=opts[i]\n    if tuple(p)==tuple(c) and Matrix(d).cross(n)==Matrix([0,0,0]):\n        option=i\nreponse=c",
+ "remarque": "Centre (3,0,-5), vecteur normal (2,-1,-2) : option 0."
+}

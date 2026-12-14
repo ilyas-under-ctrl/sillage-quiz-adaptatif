@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Mouvement vertical sous le seul poids, durée d'aller-retour",
+ "astuces": [
+  {
+   "nom": "Deuxième loi de Newton sur un axe",
+   "description": "Appliquer la deuxième loi de Newton dans le référentiel galiléen en projetant les forces sur l'axe vertical orienté, pour obtenir l'accélération.",
+   "role": "routine",
+   "etape": "Étape 1 : écriture de m z'' = -mg"
+  },
+  {
+   "nom": "Intégration des lois horaires",
+   "description": "Intégrer l'accélération constante en tenant compte des conditions initiales de position et de vitesse pour obtenir vitesse et position en fonction du temps.",
+   "role": "routine",
+   "etape": "Étape 2 : calcul de v(t) et z(t)"
+  },
+  {
+   "nom": "Résolution de la condition de retour au sol",
+   "description": "Chercher les instants où la position s'annule, puis retenir la solution non nulle, qui correspond au retour au point de départ.",
+   "role": "cle",
+   "etape": "Étape 3 : résolution de z(t)=0 avec t non nul"
+  },
+  {
+   "nom": "Symétrie de la trajectoire",
+   "description": "Sans frottement, la durée de montée jusqu'au sommet (vitesse nulle) est égale à celle de descente, ce qui permet de vérifier le résultat.",
+   "role": "routine",
+   "etape": "Étape 4 : vérification par symétrie"
+  }
+ ],
+ "prerequis": [
+  "Deuxième loi de Newton",
+  "Mouvement rectiligne uniformément varié",
+  "Équations horaires de la chute libre",
+  "Référentiel galiléen",
+  "Résolution d'équation du second degré simplifiée"
+ ],
+ "piege": "Oublier que la masse n'intervient pas sans frottement et chercher à l'utiliser, ou confondre la solution t=0 avec le retour en O (il faut la solution non nulle).",
+ "_jetons_sortie": 645
+}

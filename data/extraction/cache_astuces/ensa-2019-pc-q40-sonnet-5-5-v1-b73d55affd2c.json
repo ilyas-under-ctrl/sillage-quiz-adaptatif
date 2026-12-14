@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Pile électrochimique : équation bilan et quotient de réaction initial",
+ "astuces": [
+  {
+   "nom": "Sens du courant et pôles",
+   "description": "À l'extérieur de la pile, le courant circule du pôle + vers le pôle − ; on en déduit quelle électrode est la cathode (réduction, pôle +) et laquelle est l'anode (oxydation, pôle −).",
+   "role": "cle",
+   "etape": "Identifier les pôles de la pile à partir du sens du courant"
+  },
+  {
+   "nom": "Écriture des demi-équations redox",
+   "description": "On écrit la réduction pour le couple de la cathode et l'oxydation pour le couple de l'anode, avec les électrons échangés.",
+   "role": "routine",
+   "etape": "Écrire les demi-équations aux deux électrodes"
+  },
+  {
+   "nom": "Équilibrage des électrons échangés",
+   "description": "On multiplie chaque demi-équation par un coefficient pour que le nombre d'électrons cédés égale celui capté (plus petit multiple commun), puis on additionne.",
+   "role": "cle",
+   "etape": "Obtenir l'équation bilan avec 6 électrons échangés"
+  },
+  {
+   "nom": "Quotient de réaction sans les solides",
+   "description": "Le quotient s'écrit produits sur réactifs, chaque concentration élevée à son coefficient stœchiométrique, les solides (activité 1) étant exclus.",
+   "role": "routine",
+   "etape": "Exprimer Q_i à partir de l'équation bilan"
+  }
+ ],
+ "prerequis": [
+  "Pile électrochimique",
+  "Oxydation et réduction",
+  "Cathode et anode",
+  "Quotient de réaction",
+  "Coefficients stœchiométriques"
+ ],
+ "piege": "Oublier d'équilibrer les électrons et intervertir les exposants 2 et 3, ou écrire le quotient pour la réaction dans le sens inverse.",
+ "_jetons_sortie": 642
+}

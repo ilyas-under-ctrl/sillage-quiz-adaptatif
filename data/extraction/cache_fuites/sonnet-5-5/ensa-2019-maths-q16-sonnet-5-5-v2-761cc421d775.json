@@ -1,0 +1,20 @@
+{
+ "options": {
+  "0": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "en développant $3(n+2)$ tu n'as pas multiplié les deux termes par 3"
+  },
+  "1": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Ton résultat est l'inverse de $u_n$"
+  },
+  "2": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "le facteur 3 n'est pas distribué sur $n+2$, et la fraction est à l'envers"
+  }
+ },
+ "_jetons_sortie": 172
+}

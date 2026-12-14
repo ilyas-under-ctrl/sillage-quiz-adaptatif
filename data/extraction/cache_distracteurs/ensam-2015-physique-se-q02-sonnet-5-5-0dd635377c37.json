@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Confond série et dérivation pour les condensateurs",
+   "categorie": "notion",
+   "retour": "Tu as inversé les deux associations : c'est en dérivation que les capacités s'additionnent et que la capacité augmente. En série, ce sont les inverses $\\frac{1}{C_i}$ qui s'additionnent.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Croit que la capacité ne change pas en série",
+   "categorie": "raisonnement",
+   "retour": "Associer des condensateurs identiques en série ne laisse pas la capacité inchangée. Écris la loi $\\frac{1}{C_{eq}}=\\sum\\frac{1}{C_i}$ avec 5 termes égaux et simplifie.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Additionne les capacités comme des résistances en série",
+   "categorie": "formule",
+   "retour": "Tu as appliqué la règle des résistances en série ($R_{eq}=\\sum R_i$) aux condensateurs. Pour les condensateurs, c'est la dérivation qui additionne les capacités ; en série, additionne les inverses.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 408
+}

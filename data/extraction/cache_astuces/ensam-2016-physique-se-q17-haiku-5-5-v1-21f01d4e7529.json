@@ -1,0 +1,32 @@
+{
+ "type_exercice": "Charge d'un condensateur en régime permanent",
+ "astuces": [
+  {
+   "nom": "Régime permanent du condensateur",
+   "description": "En régime permanent continu, le courant dans la maille du condensateur est nul, donc la tension aux bornes des résistances en série est nulle.",
+   "role": "cle",
+   "etape": "Étape 2 et 3 : annulation du courant et de la tension aux bornes de R"
+  },
+  {
+   "nom": "Loi des mailles",
+   "description": "La somme algébrique des tensions le long d'une maille fermée est nulle, ce qui permet d'exprimer la tension aux bornes du condensateur à partir des forces électromotrices.",
+   "role": "routine",
+   "etape": "Étape 4 : u_C + u_R = E, donc u_C = E"
+  },
+  {
+   "nom": "Relation charge-tension du condensateur",
+   "description": "La charge d'un condensateur est proportionnelle à la tension à ses bornes, le coefficient étant sa capacité.",
+   "role": "routine",
+   "etape": "Étape 5 : Q_0 = C u_C"
+  }
+ ],
+ "prerequis": [
+  "Condensateur et capacité",
+  "Régime permanent continu",
+  "Loi d'Ohm",
+  "Loi des mailles",
+  "Générateur de tension idéal"
+ ],
+ "piege": "Ne pas confondre le régime permanent (courant nul, condensateur chargé) avec le régime transitoire ; oublier que la tension aux bornes de R est nulle conduit à conclure que u_C = E.",
+ "_jetons_sortie": 505
+}

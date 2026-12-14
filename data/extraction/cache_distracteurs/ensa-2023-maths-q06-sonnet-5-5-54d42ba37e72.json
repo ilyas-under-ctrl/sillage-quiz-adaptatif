@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Conclut 0 car sin(e^{-x}) tend vers 0, sans voir la forme indéterminée",
+   "categorie": "raisonnement",
+   "retour": "Tu as traité $\\sin(e^{-x})\\to 0$ comme si ce facteur gagnait, alors que $e^{x}\\to+\\infty$ : c'est une forme indéterminée $\\infty\\times 0$. Pose $t=e^{-x}$ et reconnais une limite usuelle.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Signe parasite: confond avec une limite négative sans justification",
+   "categorie": "signe",
+   "retour": "Vérifie le signe : quand $x\\to+\\infty$, $t=e^{-x}$ est strictement positif et proche de $0$, donc $\\sin t$ et $t$ ont le même signe. Refais le changement de variable pas à pas.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Croit que l'oscillation du sinus empêche la limite d'exister",
+   "categorie": "notion",
+   "retour": "Le sinus oscille quand son argument tend vers l'infini, mais ici l'argument $e^{-x}$ tend vers $0$ : aucune oscillation. Avec $t=e^{-x}$, ramène-toi à une limite usuelle en $0$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 476
+}

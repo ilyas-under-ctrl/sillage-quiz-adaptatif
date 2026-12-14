@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Encadrer chaque terme.** Pour $1 \\le k \\le 2n+1$, on a $n^2+1 \\le n^2+k \\le n^2+2n+1=(n+1)^2$. La fonction $x\\mapsto \\frac{1}{\\sqrt{x}}$ est décroissante sur $]0,+\\infty[$, donc :\n$$\\frac{1}{n+1} \\le \\frac{1}{\\sqrt{n^2+k}} \\le \\frac{1}{\\sqrt{n^2+1}}.$$\nDe plus $\\sqrt{n^2+1} > n$, donc $\\frac{1}{\\sqrt{n^2+1}} < \\frac{1}{n}$.\n\n**Étape 2 — Sommer l'encadrement.** La somme $S_n$ comporte $2n+1$ termes. En sommant :\n$$\\frac{2n+1}{n+1} \\le S_n \\le \\frac{2n+1}{n}.$$\n\n**Étape 3 — Limites des bornes.**\n$$\\frac{2n+1}{n+1}=\\frac{2+\\frac1n}{1+\\frac1n}\\to 2 \\quad\\text{et}\\quad \\frac{2n+1}{n}=2+\\frac1n\\to 2.$$\n\n**Étape 4 — Conclusion.** D'après le théorème des gendarmes, $\\lim\\limits_{n\\to+\\infty} S_n = 2$.\n\n**Options écartées.** Le piège classique est de croire que la somme tend vers $0$ parce que chaque terme tend vers $0$ (option A). Or le nombre de termes, $2n+1$, croît aussi vite que chaque terme décroît ($\\approx \\frac1n$).\n\n**Réponse : D**",
+ "option": 3,
+ "reponse": "2",
+ "valeur_numerique": 2,
+ "confiance": 0.98,
+ "_jetons_sortie": 795
+}

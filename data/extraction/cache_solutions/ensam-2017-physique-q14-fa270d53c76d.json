@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Repérage.** L'axe $(Ox')$ est porté par la droite (AO) et orienté de O vers A. A est situé au-dessus de O, et (AO) fait l'angle $\\alpha$ avec l'horizontale. Une bille d'abscisse $x'>0$ se trouve donc au-dessus du plan horizontal passant par O.\n\n**Étape 2 – Altitude de la bille.** On projette la position sur l'axe vertical $(Oz)$ orienté vers le haut :\n$$z = x'\\sin\\alpha$$\n\n**Étape 3 – Énergie potentielle de pesanteur.** On utilise $E_p = mgz + C$. L'état de référence est le plan horizontal passant par O : $E_p = 0$ pour $z=0$, donc $C = 0$.\n\n**Étape 4 – Résultat.**\n$$E_p = mg\\,x'\\sin\\alpha$$\n\n**Piège à éviter :** utiliser $\\cos\\alpha$ au lieu de $\\sin\\alpha$. L'angle $\\alpha$ est mesuré par rapport à l'horizontale, donc la hauteur est le côté opposé à cet angle.",
+ "option": null,
+ "reponse": "E_p = m\\,g\\,x'\\sin\\alpha",
+ "valeur_numerique": null,
+ "confiance": 0.93,
+ "_jetons_sortie": 545
+}

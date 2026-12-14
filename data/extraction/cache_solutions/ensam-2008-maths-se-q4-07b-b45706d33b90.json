@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Variations.** La fonction $f(x)=\\sin x$ est continue sur $I=]0,\\pi]$. On a $f'(x)=\\cos x$, qui est positif sur $]0,\\frac{\\pi}{2}]$ et négatif sur $[\\frac{\\pi}{2},\\pi]$. Donc $f$ est strictement croissante sur $]0,\\frac{\\pi}{2}]$ et strictement décroissante sur $[\\frac{\\pi}{2},\\pi]$.\n\n**Étape 2 — Sur $]0,\\frac{\\pi}{2}]$.** La fonction $f$ est continue et strictement croissante. De plus $\\lim_{x\\to 0^+}\\sin x=0$ et $\\sin\\frac{\\pi}{2}=1$. Comme $0$ est exclu de l'intervalle, on obtient :\n$$f\\left(]0,\\tfrac{\\pi}{2}]\\right)=]0,1].$$\n\n**Étape 3 — Sur $[\\frac{\\pi}{2},\\pi]$.** La fonction $f$ est continue et strictement décroissante, avec $\\sin\\pi=0$. On obtient :\n$$f\\left([\\tfrac{\\pi}{2},\\pi]\\right)=[\\sin\\pi,\\sin\\tfrac{\\pi}{2}]=[0,1].$$\n\n**Étape 4 — Réunion.**\n$$f(I)=]0,1]\\cup[0,1]=[0,1].$$\n\n**Piège à éviter.** Il ne faut pas répondre $]0,1]$ en « reportant » le crochet ouvert en $0$. La valeur $0$ est bien atteinte, puisque $\\sin\\pi=0$ et que $\\pi\\in I$.",
+ "option": null,
+ "reponse": "f(I)=[0,1]",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 773
+}

@@ -1,0 +1,504 @@
+{
+ "rapprochements": [
+  {
+   "id": "ensam-2015-maths-sm-q01",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$\\overline{P} : \\exists a\\in\\mathbb{R}_+^*;\\ a+\\frac{1}{a}<2$ ; $P$ est vraie",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "La négation échange $\\forall$ et $\\exists$ et remplace $\\geq$ par $<$. $P$ est vraie car $a+\\frac1a-2=\\frac{(a-1)^2}{a}\\geq0$ pour tout $a>0$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2015-maths-sm-q02",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$2048$",
+   "reponse_numerique": 2048,
+   "reponse_corrige": null,
+   "explication": "On choisit la position du chiffre 1 : 4 choix. Chacune des 3 autres positions reçoit un chiffre parmi $2,\\dots,9$ : 8 choix. Total : $4\\times8^3=2048$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2015-maths-sm-q03",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$S=-\\frac{1}{2}$",
+   "reponse_numerique": -0.5,
+   "reponse_corrige": null,
+   "explication": "On a $S=\\mathrm{Re}(a)$. Comme $\\overline{b}=a$, $\\mathrm{Re}(b)=\\mathrm{Re}(a)$. Alors $a+b=-1$ donne $2S=-1$, soit $S=-\\frac12$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2015-maths-sm-q04",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$z=\\cos\\frac{\\pi}{3}+i\\sin\\frac{\\pi}{3}$ ; $\\theta=\\frac{\\pi}{3}\\ [2\\pi]$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "$z=\\frac{-3-i\\sqrt3}{-3+i\\sqrt3}=\\frac{(-3-i\\sqrt3)^2}{12}=\\frac{1+i\\sqrt3}{2}=e^{i\\pi/3}$. Comme $c-a=z(b-a)$, la rotation de centre $A$ et d'angle $\\frac{\\pi}{3}$ transforme $B$ en $C$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2015-maths-sm-q05",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$S=\\left\\{\\pm\\frac{\\pi}{3}+2k\\pi,\\ k\\in\\mathbb{Z}\\right\\}$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "On pose $t=3^{\\cos x}>0$. L'inéquation s'écrit $t+\\frac3t\\leq2\\sqrt3$, soit $(t-\\sqrt3)^2\\leq0$. Donc $t=\\sqrt3$, puis $\\cos x=\\frac12$, d'où $x=\\pm\\frac\\pi3+2k\\pi$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2015-maths-sm-q06",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$\\frac{3}{4}$",
+   "reponse_numerique": 0.75,
+   "reponse_corrige": null,
+   "explication": "Au voisinage de 0, $e^{x^2}=1+x^2+o(x^2)$ et $\\cos x=1-\\frac{x^2}{2}+o(x^2)$. Le numérateur vaut donc $\\frac32x^2+o(x^2)$, et la limite est $\\frac{3}{4}$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2015-maths-sm-q07",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$a=1$",
+   "reponse_numerique": 1,
+   "reponse_corrige": null,
+   "explication": "Pour $x>0$, $g(x)=\\frac{x\\ln x}{x+1}-\\ln(x+1)+1$. Quand $x\\to0^+$, $x\\ln x\\to0$ et $\\ln(x+1)\\to0$, donc $g(x)\\to1$. La continuité en 0 impose $a=1$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2015-maths-sm-q08",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$D_{f^{-1}}=]0,+\\infty[$ ; $f^{-1}(x)=-\\ln(e^x-1)$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "$f$ est strictement décroissante de $\\mathbb{R}$ sur $]0,+\\infty[$. De $y=\\ln(1+e^{-x})$ on tire $e^{-x}=e^y-1$, donc $x=-\\ln(e^y-1)$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2015-maths-sm-q09",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$F(x)=\\ln(\\ln x)+1$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "On reconnaît la forme $\\frac{u'}{u}$ avec $u=\\ln x>0$ sur $]1,+\\infty[$. Donc $F(x)=\\ln(\\ln x)+C$. Comme $F(e)=0+C=1$, on obtient $C=1$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2015-maths-sm-q10",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$\\frac{\\pi}{4}$",
+   "reponse_numerique": 0.785398,
+   "reponse_corrige": null,
+   "explication": "$u_n=\\frac1n\\sum_{k=1}^n\\frac{1}{1+(k/n)^2}$ est une somme de Riemann. Elle tend vers $\\int_0^1\\frac{dx}{1+x^2}=\\frac\\pi4$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2015-maths-sm-q11",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$A=\\frac{\\pi}{4}-\\ln 2\\ \\mathrm{cm^2}$",
+   "reponse_numerique": 0.092251,
+   "reponse_corrige": null,
+   "explication": "$f'(x)=-\\frac{2x^2}{(1+x^2)^2}\\leq0$ et $f(0)=0$, donc $f\\leq0$ sur $[0,1]$. Ainsi $A=\\int_0^1(\\arctan x-\\frac{x}{1+x^2})dx=\\left(\\frac\\pi4-\\frac{\\ln2}{2}\\right)-\\frac{\\ln2}{2}=\\frac\\pi4-\\ln2$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2015-maths-sm-q12",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$0$",
+   "reponse_numerique": 0,
+   "reponse_corrige": null,
+   "explication": "On a $0\\leq I_n\\leq\\ln2\\int_0^1x^n\\,dx=\\frac{\\ln2}{n+1}\\to0$. Donc $\\lim I_n=0$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2015-maths-sm-q13",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$y_0(x)=\\sin^2(x)+\\sqrt2\\cos(2x)+\\frac12\\sin(2x)$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Les solutions sont $y=\\sin^2x+\\alpha\\cos2x+\\beta\\sin2x$. On a $y(0)=\\alpha=\\sqrt2$ et $y'(0)=2\\beta=1$, donc $\\beta=\\frac12$. Forme équivalente : $\\frac12+(\\sqrt2-\\frac12)\\cos2x+\\frac12\\sin2x$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2015-maths-sm-q14",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$x+y=0$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "La sphère a pour centre $\\Omega(1,1,0)$. Le plan tangent en $O$ est normal à $\\overrightarrow{O\\Omega}=(1,1,0)$ et passe par $O$ : $x+y=0$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2015-maths-sm-q15",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$r=2$",
+   "reponse_numerique": 2,
+   "reponse_corrige": null,
+   "explication": "$10^{100}=10^{99}\\cdot10\\equiv10\\ [27]$ et $100^{10}=10^{18}\\cdot10^2\\equiv100\\equiv19\\ [27]$. La somme vaut $29\\equiv2\\ [27]$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2015-maths-sm-q16",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$S=\\{(0,1),(0,-1),(1,-1),(-1,1)\\}$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "L'équation s'écrit $(x-y)(x+2y)=-2$. On résout les quatre systèmes correspondant aux factorisations $(1,-2),(-1,2),(2,-1),(-2,1)$, ce qui donne $(0,-1),(0,1),(1,-1),(-1,1)$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2015-maths-sm-q17",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$P=0{,}0294$",
+   "reponse_numerique": 0.0294,
+   "reponse_corrige": null,
+   "explication": "$P(\\text{bonne}\\cap\\text{rejetée})=0{,}98\\times0{,}03=0{,}0294=\\frac{294}{10000}$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2015-maths-sm-q18",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 3,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "$A$ envoie $e_1\\mapsto e_2$, $e_2\\mapsto e_3$ et $e_3\\mapsto2e_1$, donc $A^3=2I$. Il s'ensuit que $A\\cdot\\frac12A^2=I$ : $A$ est inversible et $A^{-1}=\\frac12A^2$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2015-maths-sm-q19",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 2,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "La fonction $\\frac t2e^{2t}$ a pour dérivée $(t+\\frac12)e^{2t}$, donc $g(x)=\\frac12xe^{2x}=\\frac12f_2$. Comme $f_1,f_2$ sont libres et engendrent $E$, $B$ est une base et les coordonnées de $g$ sont $(0,\\frac12)$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2015-maths-sm-q20",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 2,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Si $D=A\\times B$, alors $(1,0)\\in D$ et $(0,1)\\in D$ donnent $1\\in A$ et $1\\in B$. On aurait donc $(1,1)\\in D$, ce qui est faux. $P$ est fausse.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2015-maths-sm-q21",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 3,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "$h(x)=f(x)-1+x^n$ est strictement croissante, donc il y a au plus une solution. Mais $f$ n'est pas supposée continue : le TVI ne s'applique pas et l'existence n'est pas garantie. Aucune des trois affirmations n'est toujours vraie.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2015-maths-sm-q22",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 2,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Pour $x$ grand, $f(x)=-\\ln(2-e^{-x})\\to-\\ln2$ : $f$ est bornée au voisinage de $+\\infty$. En $-\\infty$, $f(x)\\to-\\infty$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2015-maths-sm-q23",
+   "resolue_par_corrige": false,
+   "bonne_reponse": 3,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": "A",
+   "explication": "$\\frac{f(x)}{x}\\to+\\infty$ en $+\\infty$ car $\\frac{e^x}{x^2}\\to+\\infty$ : la branche parabolique a la direction de l'axe des ordonnées, pas de $y=0$, et il n'y a pas d'asymptote oblique. De plus $f(x)\\to-\\infty$ en $0^+$, donc la courbe n'est pas au-dessus de $y=0$. Réponse : aucune des trois.",
+   "notes": "désaccord corrigé : le corrigé coche la branche parabolique de direction $y=0$. Or $f(x)/x\\to+\\infty$, ce qui donne une direction asymptotique selon l'axe $(Oy)$."
+  },
+  {
+   "id": "ensam-2015-maths-sm-q24",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 2,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "$\\cos^4x+\\sin^4x=1-\\frac12\\sin^2(2x)=1$ équivaut à $\\sin2x=0$, soit $x=\\frac{k\\pi}{2}$.",
+   "notes": "coquille du sujet : sur $[-\\pi,\\pi]$ fermé, on trouve 5 solutions ($-\\pi,-\\frac\\pi2,0,\\frac\\pi2,\\pi$). La réponse « 4 solutions » du corrigé correspond à un intervalle semi-ouvert $]-\\pi,\\pi]$. Aucune option n'est rigoureusement exacte."
+  },
+  {
+   "id": "ensam-2015-maths-sm-q25",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 3,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Identité de Sophie Germain : $N=((a+b)^2+b^2)((a-b)^2+b^2)$. Le second facteur est supérieur ou égal à 1 et le premier est supérieur à 1, donc $N$ est composé dès que $(a-b)^2+b^2>1$.",
+   "notes": "coquille du sujet : pour $a=b=1$, $N=5$ est premier, donc « $N$ n'est pas premier » n'est pas vrai pour tout couple. On retient la réponse du corrigé (cas général)."
+  },
+  {
+   "id": "ensam-2015-maths-se-q01",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$\\overline{P} : \\exists a\\in\\mathbb{R}_+^*;\\ a+\\frac{1}{a}<2$ ; $P$ est vraie",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "$a+\\frac1a-2=\\frac{(a-1)^2}{a}\\geq0$ pour $a>0$, donc $P$ est vraie. La négation s'obtient en échangeant les quantificateurs et en niant l'inégalité.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2015-maths-se-q02",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$A$ est fausse",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "$P(2015)-P(1)=a(2015^3-1)+b(2015^2-1)+c(2015-1)$ est divisible par 2014. Or cette différence vaudrait 1 : contradiction, donc $A$ est fausse.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2015-maths-se-q03",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$2048$",
+   "reponse_numerique": 2048,
+   "reponse_corrige": null,
+   "explication": "4 positions possibles pour le chiffre 1, et 8 choix pour chacune des 3 autres positions : $4\\times8^3=2048$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2015-maths-se-q04",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$S=-\\frac12$",
+   "reponse_numerique": -0.5,
+   "reponse_corrige": null,
+   "explication": "$S=\\mathrm{Re}(a)=\\mathrm{Re}(b)$. Comme $a+b=-1$, on a $2S=-1$, d'où $S=-\\frac12$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2015-maths-se-q05",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$z=\\cos\\frac{\\pi}{3}+i\\sin\\frac{\\pi}{3}$ ; $\\theta=\\frac{\\pi}{3}\\ [2\\pi]$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "$z=\\frac{-3-i\\sqrt3}{-3+i\\sqrt3}=\\frac{1+i\\sqrt3}{2}=e^{i\\pi/3}$. Comme $c-a=z(b-a)$, la rotation de centre $A$ a pour angle $\\frac\\pi3$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2015-maths-se-q06",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$0$",
+   "reponse_numerique": 0,
+   "reponse_corrige": null,
+   "explication": "On a l'encadrement $\\frac{n}{n+n^2}\\leq u_n\\leq\\frac{n}{1+n^2}$, et les deux bornes tendent vers 0.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2015-maths-se-q07",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$\\frac34$",
+   "reponse_numerique": 0.75,
+   "reponse_corrige": null,
+   "explication": "$e^{x^2}-\\cos x=\\frac32x^2+o(x^2)$, donc la limite vaut $\\frac34$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2015-maths-se-q08",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$D_{f^{-1}}=]0,+\\infty[$ ; $f^{-1}(x)=-\\ln(e^x-1)$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "$f$ est une bijection décroissante de $\\mathbb{R}$ sur $]0,+\\infty[$. De $e^{-x}=e^y-1$ on tire $x=-\\ln(e^y-1)$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2015-maths-se-q09",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$F(x)=\\ln(\\ln x)+1$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Forme $\\frac{u'}{u}$ avec $u=\\ln x$ : $F(x)=\\ln(\\ln x)+C$, et $F(e)=1$ donne $C=1$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2015-maths-se-q10",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$A=\\frac{\\ln2}{2}\\ \\mathrm{cm^2}$",
+   "reponse_numerique": 0.346574,
+   "reponse_corrige": null,
+   "explication": "$\\tan\\geq0$ sur $[0,\\frac\\pi4]$, donc $A=\\int_0^{\\pi/4}\\tan x\\,dx=[-\\ln\\cos x]_0^{\\pi/4}=\\ln\\sqrt2=\\frac{\\ln2}{2}$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2015-maths-se-q11",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$0$",
+   "reponse_numerique": 0,
+   "reponse_corrige": null,
+   "explication": "$0\\leq I_n\\leq\\frac{\\ln2}{n+1}\\to0$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2015-maths-se-q12",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$x+y=0$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Le centre est $\\Omega(1,1,0)$. Le plan tangent en $O$ a pour vecteur normal $(1,1,0)$ : $x+y=0$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2015-maths-se-q13",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$S=\\{1,4\\}$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Pour $x>0$, en prenant le logarithme : $\\frac x2\\ln x=\\sqrt x\\ln x$. Soit $\\ln x=0$, d'où $x=1$ ; soit $\\frac x2=\\sqrt x$, d'où $x=4$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2015-maths-se-q14",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$y_0(x)=\\sin^2(x)+\\sqrt2\\cos(2x)+\\frac12\\sin(2x)$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Les solutions sont $y=\\sin^2x+\\alpha\\cos2x+\\beta\\sin2x$. Les conditions $y(0)=\\sqrt2$ et $y'(0)=1$ donnent $\\alpha=\\sqrt2$ et $\\beta=\\frac12$. Forme équivalente : $\\frac12+(\\sqrt2-\\frac12)\\cos2x+\\frac12\\sin2x$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2015-maths-se-q15",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$P=0{,}0294$",
+   "reponse_numerique": 0.0294,
+   "reponse_corrige": null,
+   "explication": "$P=0{,}98\\times0{,}03=0{,}0294$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2015-maths-se-q16",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$P_m=40$",
+   "reponse_numerique": 40,
+   "reponse_corrige": null,
+   "explication": "Le périmètre vaut $2\\left(x+\\frac{100}{x}\\right)\\geq2\\cdot2\\sqrt{100}=40$, avec égalité pour $x=10$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2015-maths-se-q17",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$S=\\{2k\\pi,\\ k\\in\\mathbb{Z}\\}$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "L'équation devient $2\\cos^2x+\\cos x-3=0$, de racines $\\cos x=1$ et $\\cos x=-\\frac32$ (impossible). Donc $x=2k\\pi$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2015-maths-se-q18",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 2,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "$(1,0)$ et $(0,1)$ appartiennent à $D$. Si $D=A\\times B$, on aurait $(1,1)\\in D$, ce qui est absurde. $P$ est fausse.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2015-maths-se-q19",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 1,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "$2\\ln u_{n+1}=\\ln4+\\ln u_n$, donc $v_{n+1}=\\frac{\\ln u_n+\\ln4}{2}-\\ln4=\\frac12v_n$. Comme $v_1=-\\ln4\\neq0$, $(v_n)$ est géométrique de raison $\\frac12$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2015-maths-se-q20",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 2,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "En $+\\infty$, $f(x)=-\\ln(2-e^{-x})\\to-\\ln2$ : $f$ est bornée. En $-\\infty$, $f\\to-\\infty$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2015-maths-se-q21",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 2,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "$f(x)=\\frac{x\\ln x}{x+1}-\\ln(x+1)+1\\to1$ quand $x\\to0^+$, donc $a=1$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2015-maths-se-q22",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 0,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "$P'(x)=5x^4+9x^2+4>0$, donc $P$ est strictement croissante sur $[0,1]$. Avec $P(0)=-5<0$ et $P(1)=3>0$, le TVI donne un unique point d'intersection.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2015-maths-se-q23",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 3,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "$f$ est définie sur $[0,+\\infty[$ avec $f(0)=1$. Pour $x>0$, $f'(x)=e^x-\\frac{e^x}{\\sqrt{e^x-1}}\\to-\\infty$ en $0^+$ : la demi-tangente en $A(0,1)$ est verticale et dirigée vers le bas.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2015-maths-se-q24",
+   "resolue_par_corrige": false,
+   "bonne_reponse": 3,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": "A",
+   "explication": "$\\frac{f(x)}{x}\\to+\\infty$ en $+\\infty$ : la branche parabolique a la direction de l'axe $(Oy)$, et il n'y a pas d'asymptote oblique. De plus $f\\to-\\infty$ en $0^+$, donc la courbe n'est pas au-dessus de $y=0$. Aucune des trois.",
+   "notes": "désaccord corrigé : le corrigé coche la direction asymptotique $y=0$. Or $f(x)/x\\to+\\infty$, ce qui donne une direction selon l'axe des ordonnées."
+  },
+  {
+   "id": "ensam-2015-maths-se-q25",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 3,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "$f'(x)=xe^x$ et $f''(x)=(x+1)e^x$, qui change de signe en $-1$. Point d'inflexion en $(-1,f(-1))=(-1,-\\frac2e)$. En 0, $f$ admet un minimum (et non un maximum).",
+   "notes": ""
+  }
+ ]
+}

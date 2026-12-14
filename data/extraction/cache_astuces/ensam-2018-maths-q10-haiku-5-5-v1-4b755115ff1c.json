@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Intégrale par parties avec linéarisation trigonométrique et changement de variable",
+ "astuces": [
+  {
+   "nom": "Choix de la partie dérivable",
+   "description": "Choisir u comme le facteur qui se simplifie par dérivation (polynôme) et dv comme le reste, dont on connaît une primitive immédiate.",
+   "role": "cle",
+   "etape": "Étape 1 : u(x)=x et v'(x)=cos^4 x sin x"
+  },
+  {
+   "nom": "Primitive par reconnaissance de la dérivée",
+   "description": "Reconnaître dans l'intégrande la forme g'(x) g(x)^n, dont la primitive est g(x)^(n+1)/(n+1).",
+   "role": "routine",
+   "etape": "Étape 1 : v(x)=-cos^5 x/5 car (cos^5 x)' = -5 cos^4 x sin x"
+  },
+  {
+   "nom": "Annulation du crochet",
+   "description": "Vérifier que le terme tout intégré s'annule aux bornes, ce qui élimine le crochet de la formule d'intégration par parties.",
+   "role": "routine",
+   "etape": "Étape 2 : crochet nul car cos(π/2)=0 et x=0 en 0"
+  },
+  {
+   "nom": "Changement de variable trigonométrique",
+   "description": "Pour une intégrale de puissance impaire de cosinus, écrire cos^(2k+1) = (1-sin^2)^k cos puis poser t = sin x pour se ramener à une intégrale polynomiale.",
+   "role": "cle",
+   "etape": "Étape 3 : écriture de cos^5 x et substitution t = sin x"
+  },
+  {
+   "nom": "Intégration de polynôme",
+   "description": "Intégrer terme à terme un polynôme sur un intervalle et évaluer aux bornes.",
+   "role": "routine",
+   "etape": "Étape 3 : calcul de l'intégrale de 1 - 2t^2 + t^4 sur [0,1]"
+  }
+ ],
+ "prerequis": [
+  "Intégration par parties",
+  "Primitives usuelles",
+  "Dérivée d'une composée",
+  "Formule de linéarisation et identité trigonométrique sin^2+cos^2=1",
+  "Changement de variable dans une intégrale",
+  "Calcul de primitives polynomiales"
+ ],
+ "piege": "Oublier que le facteur x doit rester dans u (il ne se primitive pas en un terme simple) et ne pas annuler le crochet en vérifiant les deux bornes.",
+ "_jetons_sortie": 832
+}

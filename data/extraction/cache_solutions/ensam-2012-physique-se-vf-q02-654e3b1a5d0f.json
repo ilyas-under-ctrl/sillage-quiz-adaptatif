@@ -1,0 +1,8 @@
+{
+ "solution": "1. Lors de l'établissement du courant dans un circuit RL soumis à un échelon de tension $E$, la loi d'additivité des tensions donne $L\\dfrac{di}{dt}+Ri=E$. La solution est $$i(t)=I_0\\left(1-e^{-t/\\tau}\\right),\\quad I_0=\\frac{E}{R},\\quad \\tau=\\frac{L}{R}.$$\n2. À l'instant $t=\\tau$ : $i(\\tau)=I_0(1-e^{-1})\\approx 0{,}63\\,I_0$. Le courant n'atteint donc que 63 % de sa valeur finale : il n'est pas encore stabilisé.\n3. En théorie, l'exponentielle n'atteint $I_0$ qu'au bout d'un temps infini. En pratique, on considère le régime permanent atteint vers $t\\approx 5\\tau$, où $i(5\\tau)=I_0(1-e^{-5})\\approx 0{,}99\\,I_0$.\n4. La constante de temps $\\tau$ caractérise la rapidité de l'établissement du courant, mais elle n'est pas la durée de stabilisation. L'affirmation est fausse.\n\nPiège classique : confondre $\\tau$ (63 % de la valeur finale) avec la durée du régime transitoire (environ $5\\tau$).\n\nRéponse : B",
+ "option": 1,
+ "reponse": "\\text{Faux}",
+ "valeur_numerique": null,
+ "confiance": 0.93,
+ "_jetons_sortie": 543
+}

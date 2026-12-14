@@ -1,0 +1,30 @@
+{
+ "type_exercice": "Condensateur en régime continu permanent (courant nul après charge)",
+ "astuces": [
+  {
+   "nom": "Relation courant-tension du condensateur",
+   "description": "Le courant traversant un condensateur est proportionnel à la dérivée temporelle de sa tension, avec la capacité comme coefficient.",
+   "role": "routine",
+   "etape": "Étape 1 : écriture de i_C = C du_C/dt"
+  },
+  {
+   "nom": "Régime permanent continu",
+   "description": "En régime continu établi, toutes les grandeurs sont constantes, donc leurs dérivées temporelles sont nulles.",
+   "role": "cle",
+   "etape": "Étape 2 : constatation que u_C ne varie plus, donc du_C/dt = 0"
+  },
+  {
+   "nom": "Condensateur équivalent à un interrupteur ouvert",
+   "description": "En régime continu permanent, un condensateur chargé se comporte comme un circuit ouvert et n'est traversé par aucun courant.",
+   "role": "cle",
+   "etape": "Étape 3 : conclusion i_C = 0"
+  }
+ ],
+ "prerequis": [
+  "Condensateur : relation i = C du/dt",
+  "Régime permanent continu",
+  "Régime transitoire d'un circuit RC"
+ ],
+ "piege": "Croire que le courant est non nul parce que le circuit contient une source et des résistances ; il faut raisonner sur la dérivée de u_C en régime établi, pas sur la valeur de E ou des résistances.",
+ "_jetons_sortie": 495
+}

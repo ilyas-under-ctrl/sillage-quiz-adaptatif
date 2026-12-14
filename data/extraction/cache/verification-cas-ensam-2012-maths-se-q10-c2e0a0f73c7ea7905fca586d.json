@@ -1,0 +1,4 @@
+{
+ "programme": "x = Symbol('x', positive=True)\nreponse = floor(x/2) + 1",
+ "remarque": "On compte les pairs 0,2,...,2*floor(x/2), soit floor(x/2)+1 en incluant 0 ; l'énoncé est ambigu sur l'inclusion de 0."
+}

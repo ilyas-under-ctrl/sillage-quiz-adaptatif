@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Encadrement d'un terme.** Pour $1\\le k\\le n$, on a $n^4+1\\le n^4+k\\le n^4+n$. La fonction racine carrée est croissante, donc :\n$$\\frac{n}{\\sqrt{n^4+n}}\\le \\frac{n}{\\sqrt{n^4+k}}\\le \\frac{n}{\\sqrt{n^4+1}}.$$\n\n**Étape 2 — Sommation.** La somme comporte $n$ termes ($k=1,\\dots,n$). En sommant l'encadrement :\n$$v_n=\\frac{n^2}{\\sqrt{n^4+n}}\\le u_n\\le \\frac{n^2}{\\sqrt{n^4+1}}=w_n.$$\n\n**Étape 3 — Limites des bornes.** On factorise $n^4$ sous la racine :\n$$v_n=\\frac{1}{\\sqrt{1+\\frac{1}{n^3}}}\\xrightarrow[n\\to+\\infty]{}1,\\qquad w_n=\\frac{1}{\\sqrt{1+\\frac{1}{n^4}}}\\xrightarrow[n\\to+\\infty]{}1.$$\n\n**Étape 4 — Conclusion.** D'après le théorème des gendarmes, $\\lim\\limits_{n\\to+\\infty}u_n=1$.\n\n**Piège classique :** chaque terme tend vers $0$, mais le nombre de termes augmente avec $n$. On ne peut donc pas conclure que la limite est nulle.",
+ "option": null,
+ "reponse": "1",
+ "valeur_numerique": 1,
+ "confiance": 0.99,
+ "_jetons_sortie": 723
+}

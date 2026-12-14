@@ -1,0 +1,22 @@
+{
+ "options": {
+  "1": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Une fonction strictement croissante ne peut prendre la valeur $0$ qu'une seule fois.",
+   "note": "Combined with the hint to check P' > 0, the student concludes unique point immediately."
+  },
+  "2": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  },
+  "3": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Une des trois réponses proposées est correcte.",
+   "note": "Eliminates D directly; student left with A, B, C with strong hints (continuity, strict monotonicity, sign at bounds) pointing to A."
+  }
+ },
+ "_jetons_sortie": 224
+}

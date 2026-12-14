@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Charge d'un condensateur à travers une résistance, énergie maximale",
+ "astuces": [
+  {
+   "nom": "Régime permanent du condensateur",
+   "description": "En régime continu permanent, le courant s'annule dans la branche contenant le condensateur, qui se comporte alors comme un circuit ouvert et porte la tension de la source.",
+   "role": "cle",
+   "etape": "Affirmer que u_C tend vers E, donc que l'énergie est maximale pour u_C = E"
+  },
+  {
+   "nom": "Énergie stockée dans un condensateur",
+   "description": "L'énergie emmagasinée par un condensateur de capacité C sous la tension u vaut (1/2)C u².",
+   "role": "routine",
+   "etape": "Écrire E_max = (1/2) C E² puis appliquer la formule"
+  },
+  {
+   "nom": "Conversion d'unités SI",
+   "description": "Convertir les préfixes (micro, milli, kilo) en puissances de 10 avant tout calcul numérique, pour obtenir le résultat en unités SI.",
+   "role": "routine",
+   "etape": "Écrire C = 1×10⁻⁶ F et convertir le joule en microjoule"
+  },
+  {
+   "nom": "Rôle de la résistance dans la charge",
+   "description": "La résistance d'un circuit RC ne modifie pas la tension finale atteinte par le condensateur ; elle fixe uniquement la constante de temps τ = RC qui gouverne la durée de la charge.",
+   "role": "routine",
+   "etape": "Justifier que R n'intervient pas dans l'énergie finale et calculer τ"
+  }
+ ],
+ "prerequis": [
+  "Régime transitoire d'un circuit RC",
+  "Constante de temps RC",
+  "Énergie stockée dans un condensateur",
+  "Régime permanent en courant continu",
+  "Puissances de 10 et conversion d'unités"
+ ],
+ "piege": "Oublier le préfixe micro du farad (ou mal convertir le joule en microjoule) conduit aux mauvaises propositions B, C ou D.",
+ "_jetons_sortie": 677
+}

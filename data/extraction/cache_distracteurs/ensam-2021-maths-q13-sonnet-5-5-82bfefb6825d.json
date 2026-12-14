@@ -1,0 +1,29 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Confond la condition ε²=2 avec |ε|>2 ; compare mal ε à 2.",
+   "categorie": "calcul",
+   "retour": "Tu as sans doute confondu $\\varepsilon^2=2$ avec une condition sur $\\varepsilon$ lui-même. Résous $\\varepsilon^2=2$ puis compare soigneusement les valeurs obtenues à $2$ et à $-2$.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Mauvaise comparaison de -√2 avec -2 ; unicité erronée.",
+   "categorie": "raisonnement",
+   "retour": "L'équation $\\varepsilon^2=2$ donne deux solutions, pas une seule. Compare $-\\sqrt2$ à $-2$ : appartient-il vraiment à $]-\\infty,-2[$ ?",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Prend ±√2 pour des valeurs de [-1,1] ; confond ε² et ε.",
+   "categorie": "approximation",
+   "retour": "Le nombre de solutions (deux) est bon, mais vérifie leur position : $\\sqrt2\\approx1{,}414$ est-il dans $[-1,1]$ ? Garde en tête que $\\varepsilon^2=2$ n'est pas $|\\varepsilon|\\le1$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Cubique contenant ε²=2 mais ajoutant la racine parasite ε=-3.",
+   "categorie": "raisonnement",
+   "retour": "Factorise ce polynôme : il contient bien $\\varepsilon^2-2$, mais aussi un autre facteur. Une équivalence exige qu'aucune autre solution ne convienne ; teste la racine supplémentaire dans la condition de symétrie.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 644
+}

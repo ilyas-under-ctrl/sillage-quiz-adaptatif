@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Intégrale par parties avec primitive de 1/cos²",
+ "astuces": [
+  {
+   "nom": "Intégration par parties",
+   "description": "Pour intégrer un produit de fonctions, poser u dont la dérivée est simple et v' dont une primitive est connue, puis appliquer la formule à crochets moins l'intégrale de u'v.",
+   "role": "cle",
+   "etape": "Étape 2 : application de la formule avec u = x et v = tan x"
+  },
+  {
+   "nom": "Primitive de 1/cos² via la tangente",
+   "description": "Reconnaître que la dérivée de tan est 1/cos², ce qui fournit directement une primitive de l'inverse du carré du cosinus.",
+   "role": "routine",
+   "etape": "Étape 1 : choix de v = tan x comme primitive de v'"
+  },
+  {
+   "nom": "Primitive de tan par logarithme",
+   "description": "Écrire tan comme −(cos)'/cos pour reconnaître une forme u'/u dont la primitive est −ln|u|.",
+   "role": "routine",
+   "etape": "Étape 4 : calcul de l'intégrale de tan x sur l'intervalle"
+  },
+  {
+   "nom": "Évaluation de valeurs trigonométriques remarquables",
+   "description": "Connaître les valeurs de sin, cos et tan aux angles remarquables pour évaluer les bornes des crochets.",
+   "role": "routine",
+   "etape": "Étapes 3 et 4 : évaluation en π/3 et en 0"
+  }
+ ],
+ "prerequis": [
+  "Intégration par parties",
+  "Primitives usuelles (tan, 1/cos², 1/u)",
+  "Logarithme népérien",
+  "Valeurs trigonométriques remarquables",
+  "Fonctions de classe C¹"
+ ],
+ "piege": "Oublier le signe moins de la formule d'intégration par parties, ou se tromper de signe en primitivant tan (la primitive est −ln|cos x|, non +ln|cos x|).",
+ "_jetons_sortie": 657
+}

@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Dérivée d'une composée de fonctions (sinus, logarithme, exponentielle)",
+ "astuces": [
+  {
+   "nom": "Dérivée de fonction composée",
+   "description": "Pour h = f∘u, la dérivée vaut u'(x)·f'(u(x)) ; on identifie la fonction extérieure et la fonction intérieure avant de dériver.",
+   "role": "cle",
+   "etape": "Étape 2 : écriture g = sin∘u et g' = u'·cos(u)"
+  },
+  {
+   "nom": "Propriété du logarithme d'un quotient",
+   "description": "Pour a, b > 0, ln(a/b) = ln a − ln b, ce qui transforme un quotient sous le logarithme en différence plus facile à dériver.",
+   "role": "routine",
+   "etape": "Étape 2 : réécriture de u(x) en différence de deux logarithmes"
+  },
+  {
+   "nom": "Dérivée du logarithme d'une fonction",
+   "description": "La dérivée de ln(v) est v'/v, à appliquer avec v strictement positive.",
+   "role": "routine",
+   "etape": "Étape 3 : calcul de u'(x)"
+  },
+  {
+   "nom": "Dérivée de l'exponentielle composée",
+   "description": "La dérivée de e^{ax} est a·e^{ax}, à utiliser pour les exposants linéaires.",
+   "role": "routine",
+   "etape": "Étape 3 : dérivée de e^{2x} égale à 2e^{2x}"
+  },
+  {
+   "nom": "Réduction au même dénominateur",
+   "description": "Mettre une somme ou différence de fractions au même dénominateur, puis simplifier le numérateur par développement.",
+   "role": "routine",
+   "etape": "Étape 4 : simplification de u'(x) en 4e^{2x}/((e^{2x}+1)(e^{2x}+3))"
+  }
+ ],
+ "prerequis": [
+  "Dérivée d'une fonction composée",
+  "Dérivées de sin, cos, ln, exp",
+  "Propriétés du logarithme",
+  "Domaine de définition d'une fonction composée",
+  "Calcul de fractions"
+ ],
+ "piege": "Oublier de dériver la fonction intérieure (le facteur u'(x)), ou ne pas réduire le logarithme d'un quotient avant de dériver, ce qui complique inutilement le calcul.",
+ "_jetons_sortie": 780
+}

@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = Symbol('x', positive=True)\nreponse = limit(sqrt(x**2 + x + 1) - x, x, oo)",
+ "remarque": "La limite vaut 1/2, car sqrt(x^2+x+1)-x = (x+1)/(sqrt(x^2+x+1)+x), qui tend vers 1/2."
+}

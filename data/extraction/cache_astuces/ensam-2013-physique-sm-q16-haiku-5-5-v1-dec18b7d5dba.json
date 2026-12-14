@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Circuit RC série en charge, courant en régime permanent",
+ "astuces": [
+  {
+   "nom": "Association de condensateurs en parallèle",
+   "description": "Des condensateurs montés en parallèle se remplacent par un condensateur équivalent dont la capacité est la somme des capacités.",
+   "role": "routine",
+   "etape": "Étape 1 : remplacement de C1 et C2 par C = C1 + C2"
+  },
+  {
+   "nom": "Loi des mailles et équation différentielle du circuit RC",
+   "description": "Écrire la loi d'additivité des tensions le long de la maille, puis remplacer le courant par C du/dt pour obtenir une équation différentielle du premier ordre en la tension aux bornes du condensateur.",
+   "role": "cle",
+   "etape": "Étape 2 : relation E = R1 i1 + uC avec i1 = C duC/dt"
+  },
+  {
+   "nom": "Régime permanent d'un condensateur",
+   "description": "En régime continu permanent, la tension aux bornes d'un condensateur est constante, donc son courant est nul : il se comporte comme un interrupteur ouvert.",
+   "role": "cle",
+   "etape": "Étape 4 : t tend vers l'infini, uC = E, donc i1 = 0"
+  },
+  {
+   "nom": "Solution de la charge d'un circuit RC",
+   "description": "Résoudre l'équation différentielle de charge avec condition initiale nulle donne une exponentielle croissante vers la force électromotrice, de constante de temps égale au produit R fois C.",
+   "role": "routine",
+   "etape": "Étape 3 : uC(t) = E(1 - exp(-t/tau)) et i1(t) = (E/R1) exp(-t/tau)"
+  }
+ ],
+ "prerequis": [
+  "Circuit RC série",
+  "Condensateur en régime continu",
+  "Association de condensateurs en parallèle",
+  "Équation différentielle du premier ordre",
+  "Régime permanent"
+ ],
+ "piege": "Confondre le courant initial E/R1 (à t=0+) avec le courant en régime permanent, qui est nul.",
+ "_jetons_sortie": 692
+}

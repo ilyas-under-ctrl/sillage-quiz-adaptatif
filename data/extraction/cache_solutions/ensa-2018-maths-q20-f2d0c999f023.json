@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : modèle.** Les 20 réponses sont cochées au hasard, de façon indépendante. Chaque réponse est correcte avec la probabilité $p=\\frac14$ et incorrecte avec la probabilité $\\frac34$. Le nombre $X$ de bonnes réponses suit donc la loi binomiale $\\mathcal{B}\\left(20,\\frac14\\right)$.\n\n**Étape 2 : probabilité de $A_n$.** D'après la formule de la loi binomiale,\n$$P(A_n)=\\binom{20}{n}\\left(\\frac14\\right)^n\\left(\\frac34\\right)^{20-n}=\\frac{\\binom{20}{n}\\,3^{20-n}}{4^{20}}.$$\n\n**Étape 3 : « au moins 6 ».** L'événement « au moins 6 bonnes réponses » est la réunion des événements $A_6, A_7, \\dots, A_{20}$. Ces événements sont deux à deux incompatibles, donc les probabilités s'additionnent :\n$$P(X\\ge 6)=\\sum_{n=6}^{20}\\frac{\\binom{20}{n}3^{20-n}}{4^{20}}.$$\n\n**Étape 4 : élimination des autres options.**\n- Les options 1 et 3 somment de $n=0$ à $n=6$ : elles calculent « au plus 6 », pas « au moins 6 ».\n- Les options 2 et 3 utilisent le dénominateur $20^4$. Or le nombre total de grilles possibles est $4^{20}$ (4 choix pour chacune des 20 questions), et non $20^4$.\n\n**Réponse : option 0.**",
+ "option": 0,
+ "reponse": "\\sum_{n=6}^{20}\\frac{\\binom{20}{n}3^{20-n}}{4^{20}}",
+ "valeur_numerique": null,
+ "confiance": 0.98,
+ "_jetons_sortie": 697
+}

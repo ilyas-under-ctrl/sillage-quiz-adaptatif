@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Confond e^{-1/x²} avec e^0 en x→0, oubliant le facteur 2/x³",
+   "categorie": "raisonnement",
+   "retour": "Tu remplaces l'exponentielle par sa valeur « en 0 » comme si $-\\frac{1}{x^2}$ tendait vers 0, alors qu'elle tend vers $-\\infty$. Écris $f'(x)=\\frac{2}{x^3}e^{-1/x^2}$ et étudie ce produit entier.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Prend e^{-1/x²}→e^{-1}≈ valeur finie, ou remplace x par 1",
+   "categorie": "calcul",
+   "retour": "Tu as évalué l'exposant avec une valeur fixe au lieu de faire tendre $x$ vers $0$. Étudie la limite de $-\\frac{1}{x^2}$ quand $x\\to0^+$, puis celle de $\\frac{2}{x^3}e^{-1/x^2}$.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Conclut que 2/x³→+∞ l'emporte, sans croissances comparées",
+   "categorie": "raisonnement",
+   "retour": "Tu regardes seulement le facteur $\\frac{2}{x^3}$ qui tend vers $+\\infty$ en oubliant que $e^{-1/x^2}$ tend vers 0 : c'est une forme indéterminée $\\infty\\times0$. Pose $t=\\frac1x$ et compare $t^3$ et $e^{t^2}$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 568
+}

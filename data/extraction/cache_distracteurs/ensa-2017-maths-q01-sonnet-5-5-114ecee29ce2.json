@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Exposant négatif ignoré : fraction non inversée, puis arrondi",
+   "categorie": "signe",
+   "retour": "Vérifie le signe de l'exposant : $a^{-1/2}$ n'est pas $a^{1/2}$, il faut inverser la fraction. Refais le calcul en regroupant tout sous une seule racine.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Aucune erreur typique n'y mène ; option de remplissage",
+   "categorie": "autre",
+   "retour": "Refais le calcul pas à pas : écris $a^{-1/2}=\\sqrt{1/a}$, regroupe sous une racine, puis simplifie $\\frac{9{,}8\\times 375}{147}$ avant de prendre la racine.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Mauvaise simplification de $\\frac{9{,}8\\times375}{147}$ puis racine fausse",
+   "categorie": "calcul",
+   "retour": "Vérifie ta simplification de la fraction sous la racine : calcule bien $9{,}8\\times 375$ puis divise par $147$. Teste ensuite si le résultat est un carré parfait.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 425
+}

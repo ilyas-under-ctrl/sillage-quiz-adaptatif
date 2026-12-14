@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Fonction continue à valeurs entières sur un intervalle",
+ "astuces": [
+  {
+   "nom": "Image d'un intervalle par une fonction continue",
+   "description": "Une fonction continue sur un intervalle envoie cet intervalle sur un intervalle (théorème des valeurs intermédiaires).",
+   "role": "cle",
+   "etape": "Étape 1 : justifier que f(ℝ) est un intervalle"
+  },
+  {
+   "nom": "Raisonnement par l'absurde",
+   "description": "Supposer la négation de la conclusion et aboutir à une contradiction pour conclure.",
+   "role": "routine",
+   "etape": "Étape 2 : supposer f(a) ≠ f(b)"
+  },
+  {
+   "nom": "Contradiction avec un intervalle à valeurs entières",
+   "description": "Un intervalle contenant deux entiers distincts contient un réel non entier ; s'il est atteint, il contredit la valeur dans ℤ.",
+   "role": "cle",
+   "etape": "Étapes 2 et 3 : exhiber un réel non entier atteint par f"
+  },
+  {
+   "nom": "Élimination des options par cohérence",
+   "description": "Vérifier qu'une conclusion (constante) exclut les propriétés de monotonie stricte et contredit l'hypothèse de non-constance.",
+   "role": "routine",
+   "etape": "Pourquoi écarter les autres options"
+  }
+ ],
+ "prerequis": [
+  "Continuité",
+  "Théorème des valeurs intermédiaires",
+  "Intervalles de ℝ",
+  "Ensemble ℤ des entiers relatifs",
+  "Raisonnement par l'absurde",
+  "Monotonie stricte"
+ ],
+ "piege": "Confondre « non constante » avec « strictement monotone » : une fonction constante n'est ni croissante ni décroissante au sens strict, et le raisonnement doit porter sur la connexité de ℝ, pas sur une étude de variations.",
+ "_jetons_sortie": 638
+}

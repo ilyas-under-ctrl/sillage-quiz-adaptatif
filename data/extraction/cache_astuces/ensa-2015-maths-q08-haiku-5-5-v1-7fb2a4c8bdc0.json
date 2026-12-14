@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Intégrale de forme u'/u^2 avec exponentielle",
+ "astuces": [
+  {
+   "nom": "Changement de variable par la dérivée",
+   "description": "Reconnaître dans l'intégrande un multiple de u'/u^2 où u est une fonction dont la dérivée apparaît au numérateur, pour se ramener à une primitive immédiate.",
+   "role": "cle",
+   "etape": "Étape 1 : écrire l'intégrande comme -1/3 · u'/u^2 avec u = 10 - 3e^x"
+  },
+  {
+   "nom": "Primitive d'une fonction u'/u^n",
+   "description": "Utiliser que la primitive de u'/u^2 est -1/u, en gardant le coefficient multiplicatif issu de la réécriture.",
+   "role": "routine",
+   "etape": "Étape 2 : déterminer la primitive F(x) = 1/(3(10 - 3e^x))"
+  },
+  {
+   "nom": "Vérification par dérivation",
+   "description": "Dériver la primitive trouvée pour retrouver l'intégrande et ainsi valider le signe et le coefficient.",
+   "role": "routine",
+   "etape": "Étape 3 : contrôler que F'(x) redonne l'intégrande"
+  },
+  {
+   "nom": "Vérifier le domaine de la primitive",
+   "description": "S'assurer que le dénominateur de la primitive ne s'annule pas sur l'intervalle d'intégration.",
+   "role": "routine",
+   "etape": "Étape 2 : vérifier 3e^x < 10 sur [0,1]"
+  },
+  {
+   "nom": "Formule de Newton-Leibniz",
+   "description": "Calculer l'intégrale définie comme F(b) - F(a) à partir d'une primitive.",
+   "role": "routine",
+   "etape": "Étape 4 : calcul de F(1) - F(0)"
+  }
+ ],
+ "prerequis": [
+  "Primitives",
+  "Dérivée de fonction composée",
+  "Fonction exponentielle",
+  "Changement de variable",
+  "Intégrale définie (Newton-Leibniz)"
+ ],
+ "piege": "Oublier le facteur -1/3 issu de la dérivée de 10 - 3e^x, ce qui fausse le coefficient et le signe de la primitive.",
+ "_jetons_sortie": 744
+}

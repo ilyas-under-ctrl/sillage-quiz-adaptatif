@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Limite en 0, forme indéterminée 0/0 avec équivalents",
+ "astuces": [
+  {
+   "nom": "Identité des cofonctions",
+   "description": "Transformer un cosinus de la forme cos(π/2 − a) en sin(a) pour faire apparaître un argument qui tend vers 0.",
+   "role": "cle",
+   "etape": "Étape 2 : réécriture du numérateur en sinus"
+  },
+  {
+   "nom": "Équivalent de sinus en 0",
+   "description": "Remplacer sin(u) par u lorsque u tend vers 0 afin de simplifier un produit ou un quotient.",
+   "role": "routine",
+   "etape": "Étape 3 : sin u ∼ u pour le numérateur"
+  },
+  {
+   "nom": "Équivalent du cosinus en 0",
+   "description": "Utiliser 1 − cos x ∼ x²/2 au voisinage de 0 pour estimer une différence de cosinus.",
+   "role": "cle",
+   "etape": "Étape 3 : passage de 1 − cos x à x²/2"
+  },
+  {
+   "nom": "Équivalent de composée en 0",
+   "description": "Pour f(u) avec u tendant vers 0 et f(u) ∼ u, substituer l'équivalent de l'argument intérieur (sin(sin x) ∼ sin x ∼ x).",
+   "role": "routine",
+   "etape": "Étape 4 : équivalent du dénominateur"
+  },
+  {
+   "nom": "Quotient d'équivalents",
+   "description": "Un quotient de deux expressions équivalentes à des monômes se calcule en comparant leurs coefficients et puissances dominantes.",
+   "role": "routine",
+   "etape": "Étape 5 : calcul final de la limite"
+  }
+ ],
+ "prerequis": [
+  "Limites usuelles en 0",
+  "Équivalents",
+  "Formules trigonométriques (cofonctions)",
+  "Développement limité de cos",
+  "Composition de limites"
+ ],
+ "piege": "Oublier que le numérateur ne tend vers 0 qu'à cause de cos(π/2) = 0 et chercher à l'équivalent directement sans passer par l'identité cos(π/2 − a) = sin a, ce qui fait perdre le facteur π/2 et le facteur 1/2 issu de 1 − cos x.",
+ "_jetons_sortie": 757
+}

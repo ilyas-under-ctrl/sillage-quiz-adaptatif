@@ -1,0 +1,8 @@
+{
+ "solution": "1) Loi des mailles pendant la charge ($0\\le t\\le T/2$) : $U_0 = Ri + u_C$ avec $i = C\\dfrac{du_C}{dt}$. On obtient l'équation différentielle :\n$$RC\\dfrac{du_C}{dt} + u_C = U_0.$$\n\n2) Le condensateur est initialement déchargé : $u_C(0)=0$. La solution est donc\n$$u_C(t) = U_0\\left(1-e^{-t/\\tau}\\right),\\quad \\tau = RC = 10^{4}\\times 10^{-5} = 0{,}1\\ \\mathrm{s}.$$\n\n3) L'énergie électrique stockée par un condensateur vaut $E = \\dfrac12 C u_C^2$. À chaque instant de la charge :\n$$E(t) = \\dfrac12 C U_0^2\\left(1-e^{-t/RC}\\right)^2.$$\n\n4) En fin de charge ($T/2 \\gg RC$), on a $e^{-t/\\tau}\\to 0$, donc $u_C \\to U_0$ et\n$$E_{\\max} = \\dfrac12 C U_0^2 = \\dfrac12\\times 10\\times10^{-6}\\times 10^2 = 5\\times 10^{-4}\\ \\mathrm{J}.$$\n\nRéponse : $E(t)=\\dfrac12 CU_0^2\\left(1-e^{-t/RC}\\right)^2$, et en fin de charge $E = 5\\times10^{-4}\\ \\mathrm{J}$.",
+ "option": null,
+ "reponse": "E(t)=\\frac12 CU_0^2\\left(1-e^{-t/RC}\\right)^2 ;\\ E_{\\text{fin}}=\\frac12 CU_0^2=5\\times10^{-4}\\ \\mathrm{J}",
+ "valeur_numerique": 0.0005,
+ "confiance": 0.95,
+ "_jetons_sortie": 791
+}

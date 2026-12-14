@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Énergie stockée dans un circuit RC à l'instant initial",
+ "astuces": [
+  {
+   "nom": "Association de condensateurs en parallèle",
+   "description": "Des condensateurs montés en parallèle s'additionnent en capacité équivalente.",
+   "role": "routine",
+   "etape": "calcul de C = C1 + C2 = 20 µF"
+  },
+  {
+   "nom": "Énergie stockée dans un condensateur",
+   "description": "L'énergie électrostatique d'un condensateur vaut un demi de sa capacité fois le carré de la tension à ses bornes, et elle est nulle si la tension est nulle.",
+   "role": "cle",
+   "etape": "calcul de l'énergie du condensateur équivalent à t0 avec uC(t0)=0"
+  },
+  {
+   "nom": "Identification des éléments énergétiques",
+   "description": "Seuls les condensateurs et bobines parcourus par du courant ou chargés stockent de l'énergie ; les résistances dissipent par effet Joule sans stocker.",
+   "role": "routine",
+   "etape": "constat que les bobines ne sont pas parcourues par le courant à t0"
+  },
+  {
+   "nom": "Conditions initiales d'un circuit",
+   "description": "À l'instant de basculement, la tension aux bornes d'un condensateur déchargé est nulle et le courant dans une bobine est nul, ce qui fixe les conditions initiales.",
+   "role": "cle",
+   "etape": "détermination de uC(t0)=0 et de l'absence de courant dans les bobines"
+  }
+ ],
+ "prerequis": [
+  "Condensateur et énergie électrostatique",
+  "Bobine et énergie magnétique",
+  "Association de condensateurs en parallèle",
+  "Circuit RC et régime transitoire",
+  "Conditions initiales"
+ ],
+ "piege": "Ne pas confondre l'énergie à t0 (nulle, condensateurs déchargés) avec l'énergie finale en régime permanent ½CE² = 1 mJ.",
+ "_jetons_sortie": 656
+}

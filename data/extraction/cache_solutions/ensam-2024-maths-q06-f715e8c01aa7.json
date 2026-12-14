@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Caractérisation.** $ABCD$ est un parallélogramme si et seulement si $\\overrightarrow{AB}=\\overrightarrow{DC}$. Cela équivaut à $z_B-z_A=z_C-z_D$, donc $z_D=z_A+z_C-z_B$. De façon équivalente, les diagonales $[AC]$ et $[BD]$ ont le même milieu.\n\n**Étape 2 — Calcul.**\n$$z_D=(1+4i)+(-3-5i)-(2-i)=(1-3-2)+(4-5+1)i=-4.$$\n\n**Étape 3 — Vérification.** Le milieu de $[AC]$ a pour affixe $\\frac{(1+4i)+(-3-5i)}{2}=-1-\\frac{i}{2}$. Le milieu de $[BD]$ a pour affixe $\\frac{(2-i)+(-4)}{2}=-1-\\frac{i}{2}$. Les deux milieux coïncident. On vérifie aussi que $A$, $B$, $C$ ne sont pas alignés : $\\frac{z_C-z_A}{z_B-z_A}=\\frac{-4-9i}{1-5i}$ n'est pas réel. Le parallélogramme est donc non aplati.\n\n**Étape 4 — Conclusion.** $z_D=-4$. Aucune des propositions A à E ne convient : ce sont des pièges de signe ou d'ordre des sommets (par exemple $z_A+z_B-z_C$ ou $z_B+z_C-z_A$, qui ne donnent pas non plus les valeurs proposées).\n\nRéponse : **F**",
+ "option": 5,
+ "reponse": "z_D=-4",
+ "valeur_numerique": -4,
+ "confiance": 0.93,
+ "_jetons_sortie": 761
+}

@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nbest = Rational(0)\nN = 20\nfor i in range(N+1):\n    for j in range(N+1):\n        for k in range(N+1):\n            x = Rational(i, N)\n            y = Rational(j, N)\n            z = Rational(k, N)\n            a = min(x*(1-y), y*(1-z), z*(1-x))\n            if a > best:\n                best = a\nreponse = best\nif best <= Rational(1, 4):\n    option = 3\nelse:\n    option = 1\n",
+ "remarque": "Le produit des trois termes est au plus 1/64, donc alpha <= 1/4 avec égalité en (1/2,1/2,1/2) ; option 3."
+}

@@ -1,0 +1,4 @@
+{
+ "programme": "# A, B, C alignés <=> (c-a)/(b-a) réel (les points sont distincts donc t non nul)\n# Vérification : t = r (réel) => c = a + r(b-a) est sur la droite (AB) ; réciproquement\n# c sur (AB) => c-a = r(b-a) avec r réel.\nr = Symbol('r', real=True)\na, b = symbols('a b')\nc = a + r*(b-a)\nt = simplify((c-a)/(b-a))\nest_reel = t.is_real\n# t réel correspond à l'option 3 (R tout entier, pas seulement R+)\noption = 3 if est_reel else None\nreponse = option",
+ "remarque": "L'alignement équivaut à t réel (non nul, car les points sont distincts), donc l'option 3."
+}

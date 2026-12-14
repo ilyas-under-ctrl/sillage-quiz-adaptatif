@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Énergie mécanique initiale d'un mobile lâché sans vitesse initiale (référence de l'énergie potentielle)",
+ "astuces": [
+  {
+   "nom": "Énergie mécanique au lâcher",
+   "description": "Lâché sans vitesse initiale, le mobile a une énergie cinétique nulle, donc son énergie mécanique vaut son énergie potentielle de pesanteur initiale.",
+   "role": "cle",
+   "etape": "Calcul de E_c = 0 puis E_m = E_p = mgh au départ"
+  },
+  {
+   "nom": "Choix de la référence d'énergie potentielle",
+   "description": "L'énergie potentielle de pesanteur ne dépend que de la hauteur par rapport à la référence choisie ; on lit la hauteur du point de départ au-dessus de ce plan de référence.",
+   "role": "routine",
+   "etape": "Prise de E_p = 0 sur le plan horizontal passant par O, donc E_p = mgh"
+  },
+  {
+   "nom": "Conservation de l'énergie mécanique sans frottements",
+   "description": "Sans frottements et si la réaction du support ne travaille pas, l'énergie mécanique reste constante le long de la trajectoire.",
+   "role": "routine",
+   "etape": "Justification que E_m reste égale à 2mgD en tout point"
+  },
+  {
+   "nom": "Substitution d'une grandeur géométrique",
+   "description": "Remplacer une grandeur littérale par la relation donnée dans l'énoncé pour obtenir l'expression finale.",
+   "role": "routine",
+   "etape": "Remplacement de h par 2D"
+  }
+ ],
+ "prerequis": [
+  "Énergie cinétique",
+  "Énergie potentielle de pesanteur",
+  "Énergie mécanique",
+  "Conservation de l'énergie mécanique",
+  "Choix d'une référence d'énergie potentielle"
+ ],
+ "piege": "Confondre la hauteur h du point de départ avec le diamètre D ou le rayon (mgD ou 0,5mgD) au lieu d'utiliser h = 2D.",
+ "_jetons_sortie": 685
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Substitution.** La contrainte $x+2y=5$ donne $x = 5-2y$. On remplace dans l'expression :\n$$f(y) = (5-2y)^2 + y^2 = 5y^2 - 20y + 25.$$\n\n**Étape 2 – Forme canonique.** On factorise et on complète le carré :\n$$f(y) = 5(y^2 - 4y) + 25 = 5(y-2)^2 + 5.$$\nComme $5(y-2)^2 \\ge 0$, on a $f(y) \\ge 5$. L'égalité a lieu pour $y = 2$, d'où $x = 5-2\\times 2 = 1$.\n\n**Étape 3 – Vérification géométrique.** $x^2+y^2$ est le carré de la distance de l'origine $O$ au point $(x,y)$. Le minimum est donc le carré de la distance de $O$ à la droite $x+2y-5=0$ :\n$$d = \\frac{|0+0-5|}{\\sqrt{1^2+2^2}} = \\frac{5}{\\sqrt5} = \\sqrt5,$$\nd'où $d^2 = 5$. On retrouve le même résultat.\n\n**Conclusion.** Le minimum vaut $5$. Il est atteint au point $(x,y)=(1,2)$.",
+ "option": null,
+ "reponse": "5",
+ "valeur_numerique": 5,
+ "confiance": 0.98,
+ "_jetons_sortie": 568
+}

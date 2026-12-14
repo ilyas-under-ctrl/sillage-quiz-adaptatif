@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Système symétrique : somme et produit de deux réels, équation du second degré en le carré",
+ "astuces": [
+  {
+   "nom": "Identité remarquable du carré",
+   "description": "Développer le carré d'une somme pour faire apparaître la somme des carrés et le double produit.",
+   "role": "routine",
+   "etape": "Étape 2 : développement de (x+y)^2"
+  },
+  {
+   "nom": "Exploitation de la relation produit = 1",
+   "description": "Utiliser la relation entre les deux inconnues (inverses l'un de l'autre) pour remplacer le double produit par une constante.",
+   "role": "cle",
+   "etape": "Étape 1 et 2 : xy = 1 simplifie la condition"
+  },
+  {
+   "nom": "Changement de variable par le carré",
+   "description": "Poser t égal au carré de l'inconnue pour transformer une relation t + 1/t = constante en équation polynomiale de degré 2.",
+   "role": "cle",
+   "etape": "Étape 3 : poser t = x^2 et multiplier par t"
+  },
+  {
+   "nom": "Résolution d'une équation du second degré",
+   "description": "Calculer le discriminant puis les racines par la formule quadratique.",
+   "role": "routine",
+   "etape": "Étape 4 : calcul de Delta et des racines 2 ± racine de 3"
+  },
+  {
+   "nom": "Contrôle de signe d'un carré",
+   "description": "Éliminer les valeurs négatives, car un carré de réel est toujours positif ou nul.",
+   "role": "routine",
+   "etape": "Étape 5 : écarter les options négatives"
+  }
+ ],
+ "prerequis": [
+  "identités remarquables",
+  "produit et somme de racines",
+  "équation du second degré",
+  "discriminant",
+  "carré d'un réel positif"
+ ],
+ "piege": "Oublier que x^2 doit être positif et ne pas éliminer les options négatives, ou chercher x directement au lieu de son carré.",
+ "_jetons_sortie": 629
+}

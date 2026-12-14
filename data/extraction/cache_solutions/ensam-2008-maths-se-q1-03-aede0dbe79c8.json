@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Changement de variable.** On pose $t=e^x$. L'application $x\\mapsto e^x$ est une bijection de $\\mathbb{R}$ sur $]0,+\\infty[$. Donc $(E)$ a une racine réelle si et seulement si l'équation $t^2-2mt+1=0$ a une racine $t>0$.\n\n**Étape 2 — Discriminant.** On calcule le discriminant réduit : $\\Delta'=m^2-1$.\n- Si $-1<m<1$, alors $\\Delta'<0$. Il n'y a pas de racine $t$ réelle, donc pas de racine $x$.\n\n**Étape 3 — Signe des racines lorsque $|m|\\ge 1$.** Les racines $t_1,t_2$ vérifient :\n- produit : $t_1t_2=1>0$, donc elles sont de même signe ;\n- somme : $t_1+t_2=2m$.\n\nOn distingue deux cas :\n- Si $m\\le -1$, la somme est négative, donc les deux racines sont négatives. Il n'y a pas de racine $t>0$, donc $(E)$ n'a pas de solution.\n- Si $m\\ge 1$, les deux racines sont positives et $(E)$ admet des solutions. Par exemple, pour $m=1$ : $t=1$, donc $x=0$.\n\n**Étape 4 — Conclusion.** $(E)$ n'admet pas de racine réelle si et seulement si $m<1$.\n\n**Piège classique :** ne retenir que $\\Delta'<0$ donne $]-1,1[$. On oublie alors le cas $m\\le -1$, où les racines en $t$ existent mais sont négatives, alors que $e^x>0$.",
+ "option": null,
+ "reponse": "]-\\infty\\,;1[",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 836
+}

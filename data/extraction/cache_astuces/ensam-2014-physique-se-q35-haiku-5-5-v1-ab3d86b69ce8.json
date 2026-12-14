@@ -1,0 +1,32 @@
+{
+ "type_exercice": "Mouvement circulaire uniforme, accélération centripète (régulateur de Watt)",
+ "astuces": [
+  {
+   "nom": "Accélération centripète",
+   "description": "Un point animé d'un mouvement circulaire uniforme de rayon r et de vitesse angulaire ω a une accélération dirigée vers le centre, de norme ω²r.",
+   "role": "cle",
+   "etape": "Étape 2 : expression de l'accélération a = ω²r"
+  },
+  {
+   "nom": "Projection géométrique du rayon",
+   "description": "Le rayon d'une trajectoire circulaire se relie à la longueur d'une barre inclinée par la projection trigonométrique de cette barre sur le plan perpendiculaire à l'axe.",
+   "role": "cle",
+   "etape": "Étape 3 : r = l sin φ"
+  },
+  {
+   "nom": "Analyse dimensionnelle",
+   "description": "Vérifier qu'une expression littérale a la dimension attendue pour la grandeur demandée afin d'éliminer les propositions incohérentes.",
+   "role": "routine",
+   "etape": "Étape 5 : contrôle de l'homogénéité en m·s⁻²"
+  }
+ ],
+ "prerequis": [
+  "Mouvement circulaire uniforme",
+  "Accélération centripète",
+  "Vitesse angulaire",
+  "Trigonométrie dans le triangle rectangle",
+  "Analyse dimensionnelle"
+ ],
+ "piege": "Confondre l'accélération avec la vitesse linéaire ωr ou oublier que le rayon de la trajectoire est l sin φ et non l.",
+ "_jetons_sortie": 528
+}

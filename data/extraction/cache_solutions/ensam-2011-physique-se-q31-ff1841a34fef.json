@@ -1,0 +1,8 @@
+{
+ "solution": "1. L'impédance d'un condensateur de capacité $C$ en régime sinusoïdal de pulsation $\\omega = 2\\pi f$ est : $$Z_C = \\frac{1}{C\\omega} = \\frac{1}{2\\pi f C}$$\n2. $Z_C$ est inversement proportionnelle à la fréquence $f$ ($C$ étant constante).\n3. Si $f$ augmente, $Z_C$ diminue. À haute fréquence, le condensateur se comporte presque comme un fil. À basse fréquence, ou en continu ($f \\to 0$), il se comporte comme un interrupteur ouvert.\n4. L'affirmation est donc fausse.\n\nPiège classique : confondre avec la bobine, dont l'impédance $Z_L = L\\omega$ augmente avec la fréquence.\n\nRéponse : B.",
+ "option": 1,
+ "reponse": "\\text{Faux : } Z_C = \\frac{1}{2\\pi f C} \\text{ diminue quand } f \\text{ augmente}",
+ "valeur_numerique": null,
+ "confiance": 0.98,
+ "_jetons_sortie": 437
+}

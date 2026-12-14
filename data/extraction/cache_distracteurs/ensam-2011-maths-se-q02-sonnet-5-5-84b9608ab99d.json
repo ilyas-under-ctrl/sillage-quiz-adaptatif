@@ -1,0 +1,11 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Dénominateur nul oublié : seule l'existence du logarithme vérifiée",
+   "categorie": "hypothese",
+   "retour": "Tu as vérifié que $\\ln(x-1)$ existe pour $x>1$, mais pour un quotient il faut aussi que le dénominateur soit non nul. Cherche si $\\ln(x-1)$ peut s'annuler pour une valeur de $x>1$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 167
+}

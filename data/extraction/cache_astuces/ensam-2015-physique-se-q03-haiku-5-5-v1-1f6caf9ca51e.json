@@ -1,0 +1,30 @@
+{
+ "type_exercice": "Mesure du courant par oscilloscope aux bornes d'une résistance",
+ "astuces": [
+  {
+   "nom": "Loi d'Ohm pour la mesure de courant",
+   "description": "Le courant traversant une résistance se déduit de la tension mesurée à ses bornes par la relation I = U/R.",
+   "role": "cle",
+   "etape": "Passage de u1 = U_R à I = u1/R"
+  },
+  {
+   "nom": "Branchement de masse de l'oscilloscope",
+   "description": "Identifier le point commun relié à la masse de l'oscilloscope pour savoir quelle tension chaque voie mesure réellement.",
+   "role": "routine",
+   "etape": "Repérage des branchements des voies 1 et 2"
+  },
+  {
+   "nom": "Relation courant-tension du condensateur",
+   "description": "Le courant dans un condensateur est proportionnel à la dérivée de sa tension, I = C dV/dt, et non à la tension elle-même.",
+   "role": "cle",
+   "etape": "Justification que la voie 2 ne donne pas directement I"
+  }
+ ],
+ "prerequis": [
+  "Loi d'Ohm",
+  "Condensateur et relation i = C dv/dt",
+  "Utilisation de l'oscilloscope à deux voies et masse commune"
+ ],
+ "piege": "Croire que la voie 2, qui mesure directement une tension, donne le courant : c'est la tension aux bornes de R (voie 1) qui est proportionnelle à I, pas celle du condensateur.",
+ "_jetons_sortie": 495
+}

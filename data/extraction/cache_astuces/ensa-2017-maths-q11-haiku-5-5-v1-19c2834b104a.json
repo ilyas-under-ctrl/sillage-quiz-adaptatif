@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Représentation paramétrique d'une droite orthogonale à un plan",
+ "astuces": [
+  {
+   "nom": "Vecteur normal au plan",
+   "description": "Lire directement dans l'équation cartésienne d'un plan les coefficients de x, y, z pour obtenir un vecteur normal au plan.",
+   "role": "cle",
+   "etape": "Étape 1 : lecture de n(2,-3,4) comme vecteur directeur de la droite"
+  },
+  {
+   "nom": "Droite orthogonale à un plan",
+   "description": "Une droite orthogonale à un plan a pour vecteur directeur un vecteur normal de ce plan.",
+   "role": "cle",
+   "etape": "Étape 1 : justification du choix du vecteur directeur"
+  },
+  {
+   "nom": "Représentation paramétrique à partir d'un point et d'un vecteur directeur",
+   "description": "Écrire M(x,y,z) tel que le vecteur AM soit colinéaire au vecteur directeur, en posant AM = t·u, puis traduire composante par composante.",
+   "role": "routine",
+   "etape": "Étape 2 : écriture du système paramétrique passant par A"
+  },
+  {
+   "nom": "Vérification par colinéarité des vecteurs directeurs",
+   "description": "Éliminer les mauvaises propositions en vérifiant que leur vecteur directeur n'est pas proportionnel au vecteur normal du plan.",
+   "role": "routine",
+   "etape": "Étape 3 : comparaison et élimination des propositions A, B, C"
+  }
+ ],
+ "prerequis": [
+  "Équation cartésienne d'un plan",
+  "Vecteur normal à un plan",
+  "Vecteur directeur d'une droite",
+  "Orthogonalité droite-plan",
+  "Représentation paramétrique d'une droite",
+  "Colinéarité de vecteurs"
+ ],
+ "piege": "Confondre les coefficients du plan avec un point de la droite, ou oublier que le point de passage est A et non l'origine, ce qui conduit à des propositions erronées comme C.",
+ "_jetons_sortie": 672
+}

@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Tir parabolique dans le champ de pesanteur, portée sur sol horizontal",
+ "astuces": [
+  {
+   "nom": "Bilan des forces et loi de Newton",
+   "description": "Appliquer le bilan des forces sur le système dans un référentiel galiléen puis la deuxième loi de Newton pour en déduire le vecteur accélération.",
+   "role": "routine",
+   "etape": "Étapes 1 et 2 : seul le poids agit, donc a = g"
+  },
+  {
+   "nom": "Projection sur un repère orthonormé",
+   "description": "Choisir un repère adapté (un axe horizontal, un axe vertical orienté vers le haut) et projeter les vecteurs vitesse et accélération sur ses axes.",
+   "role": "routine",
+   "etape": "Étape 2 : obtention de a_x = 0 et a_y = -g"
+  },
+  {
+   "nom": "Intégration avec conditions initiales",
+   "description": "Intégrer les équations de l'accélération deux fois en temps, en tenant compte de la vitesse et de la position initiales.",
+   "role": "routine",
+   "etape": "Étape 3 : équations horaires x(t) et y(t)"
+  },
+  {
+   "nom": "Instant d'impact par la condition au sol",
+   "description": "Déterminer la date d'arrivée au sol en résolvant y(t)=0 et en écartant la solution t=0 correspondant au lancer.",
+   "role": "cle",
+   "etape": "Étape 4 : calcul de t_P = 2 v0 sinα / g"
+  },
+  {
+   "nom": "Formule de duplication trigonométrique",
+   "description": "Simplifier une expression contenant un produit sinus-cosinus en utilisant sin(2a) = 2 sin a cos a.",
+   "role": "cle",
+   "etape": "Étape 5 : passage de v0² sinα cosα à v0² sin(2α)/g"
+  }
+ ],
+ "prerequis": [
+  "Deuxième loi de Newton",
+  "Référentiel galiléen",
+  "Chute libre",
+  "Mouvement dans un champ uniforme",
+  "Équations horaires",
+  "Trigonométrie (sin 2a)"
+ ],
+ "piege": "Oublier d'écarter la racine t=0 (qui correspond au départ de O) ou confondre la portée avec la hauteur maximale ; vérifier aussi que l'angle est bien mesuré par rapport à l'horizontale.",
+ "_jetons_sortie": 789
+}

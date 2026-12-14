@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Logique propositionnelle, tautologies et contradictions",
+ "astuces": [
+  {
+   "nom": "Équivalence de l'implication",
+   "description": "Réécrire une implication $P\\Rightarrow Q$ sous la forme $\\text{non}(P)\\text{ ou }Q$ pour raisonner sur des connecteurs ou.",
+   "role": "routine",
+   "etape": "Rappel de $(P\\Rightarrow Q)\\equiv(\\text{non}P\\text{ ou }Q)$ au début de la correction"
+  },
+  {
+   "nom": "Reconnaître la forme R ou non R",
+   "description": "Une disjonction d'une assertion et de sa négation est toujours vraie : c'est une tautologie, à identifier sans calcul de table de vérité.",
+   "role": "cle",
+   "etape": "Étude de B, où $(P\\text{ et non}Q)=\\text{non}(P\\Rightarrow Q)$, puis de A et D"
+  },
+  {
+   "nom": "Simplification par équivalences",
+   "description": "Transformer une assertion en une forme plus simple (par exemple une équivalence avec la négation des deux membres) pour en lire la valeur de vérité.",
+   "role": "routine",
+   "etape": "Étude de C : $(\\text{non}P\\Leftrightarrow\\text{non}Q)\\equiv(P\\Leftrightarrow Q)$"
+  },
+  {
+   "nom": "Recherche de contre-exemple par table de vérité",
+   "description": "Pour montrer qu'une assertion n'est pas toujours fausse, exhiber une combinaison de valeurs de vérité qui la rend vraie.",
+   "role": "cle",
+   "etape": "Conclusion : vérifier qu'aucune proposition A à D n'est une contradiction"
+  }
+ ],
+ "prerequis": [
+  "Connecteurs logiques (et, ou, non)",
+  "Implication et équivalence",
+  "Tautologie et contradiction",
+  "Lois de De Morgan et contraposée",
+  "Tables de vérité"
+ ],
+ "piege": "L'assertion B, de forme $(P\\Rightarrow Q)$ ou $(P$ et non$Q)$, paraît contradictoire alors qu'elle est une tautologie $R$ ou non$R$.",
+ "_jetons_sortie": 753
+}

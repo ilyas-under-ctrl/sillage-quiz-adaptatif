@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Vecteurs.**\n$\\overrightarrow{BA}=(0,1,0)$ et $\\overrightarrow{BC}=(-1,0,2)$.\n\n**Étape 2 — Produit scalaire.**\n$\\overrightarrow{BA}\\cdot\\overrightarrow{BC}=0\\times(-1)+1\\times 0+0\\times 2=0$.\nLes droites $(BA)$ et $(BC)$ sont donc perpendiculaires : le triangle $ABC$ est rectangle en $B$.\n\n**Étape 3 — Hauteur.**\nLa hauteur issue de $A$ est perpendiculaire à la droite $(BC)$. Comme $(BA)\\perp(BC)$, le pied de cette hauteur est le point $B$. On a donc :\n$$h=AB=\\|\\overrightarrow{BA}\\|=\\sqrt{0^2+1^2+0^2}=1\\ \\mathrm{cm}.$$\n\n**Étape 4 — Vérification par l'aire.**\n$\\overrightarrow{AB}=(0,-1,0)$ et $\\overrightarrow{AC}=(-1,-1,2)$, d'où $\\overrightarrow{AB}\\wedge\\overrightarrow{AC}=(-2,0,-1)$, de norme $\\sqrt5$.\nL'aire du triangle vaut $\\mathcal A=\\dfrac{\\sqrt5}{2}\\ \\mathrm{cm^2}$, et $BC=\\sqrt5\\ \\mathrm{cm}$.\nAvec $\\mathcal A=\\dfrac{1}{2}\\,BC\\times h$ :\n$$h=\\frac{2\\mathcal A}{BC}=\\frac{\\sqrt5}{\\sqrt5}=1\\ \\mathrm{cm}.$$\nLes deux méthodes concordent : $h=1\\ \\mathrm{cm}$.",
+ "option": null,
+ "reponse": "h = 1\\ \\mathrm{cm}",
+ "valeur_numerique": 1,
+ "confiance": 0.97,
+ "_jetons_sortie": 1004
+}

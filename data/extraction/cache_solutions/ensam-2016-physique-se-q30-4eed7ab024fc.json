@@ -1,0 +1,8 @@
+{
+ "solution": "**1. Établir l'équation différentielle.** Les trois dipôles sont en parallèle, donc ils ont la même tension : $u = L\\frac{di}{dt}$.\nLe dipôle AB est isolé (régime libre). La loi des nœuds donne :\n$$\\frac{u}{R} + i + C\\frac{du}{dt} = 0.$$\nOn remplace $u$ par $L\\frac{di}{dt}$ :\n$$\\frac{L}{R}\\frac{di}{dt} + i + LC\\frac{d^2i}{dt^2} = 0.$$\nEn divisant par $LC$ :\n$$\\frac{d^2i}{dt^2} + \\frac{1}{RC}\\frac{di}{dt} + \\frac{1}{LC}\\,i = 0.$$\nOn retrouve bien $\\omega_0 = \\frac{1}{\\sqrt{LC}}$ et $2\\lambda\\omega_0 = \\frac{1}{RC}$.\n\n**2. Condition du régime critique.** L'équation caractéristique est $r^2 + 2\\lambda\\omega_0 r + \\omega_0^2 = 0$. Son discriminant réduit vaut $\\Delta' = \\omega_0^2(\\lambda^2 - 1)$.\nLe régime critique correspond à $\\Delta' = 0$, c'est-à-dire $\\lambda = 1$.\n\n**3. Calcul de $R$.**\n$$\\frac{1}{2RC\\omega_0} = 1 \\;\\Rightarrow\\; R = \\frac{1}{2C\\omega_0} = \\frac{\\sqrt{LC}}{2C} = \\frac{1}{2}\\sqrt{\\frac{L}{C}}.$$\nLes conditions initiales $i(0) = i_0$ et $u(0) = 0$ fixent seulement les constantes d'intégration. Elles ne changent pas la valeur de $R$.\n\n**4. Vérification et options écartées.** $\\sqrt{L/C}$ est homogène à une résistance (en $\\Omega$). Les options B et D, en $\\sqrt{C/L}$, ne sont donc pas homogènes à une résistance.\nL'option C, $2\\sqrt{L/C}$, est la condition du circuit RLC **série**. C'est un piège classique : en parallèle, l'amortissement augmente quand $R$ diminue.\n\n**Réponse : A**",
+ "option": 0,
+ "reponse": "R=\\frac{1}{2}\\sqrt{\\frac{L}{C}}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 1115
+}

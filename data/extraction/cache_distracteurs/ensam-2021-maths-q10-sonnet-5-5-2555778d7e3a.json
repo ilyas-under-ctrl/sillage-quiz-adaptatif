@@ -1,0 +1,29 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Confond la somme a+b+c avec c, en remplaçant (X+2) par X.",
+   "categorie": "raisonnement",
+   "retour": "Tu obtiens $\\frac{1}{-m}$ comme si le facteur $(X+2)$ avait été remplacé par $X$ dans le calcul de $c$. Revois l'évaluation en $X=-2$ : que devient $X+m$, et que vaut $X+3$ ?",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "Évalue X+3 en X=-2 mais oublie le terme +2 dans X+m.",
+   "categorie": "calcul",
+   "retour": "Tu as bien trouvé le numérateur $1$, mais le dénominateur $1-m$ ne correspond pas à $-2+m$. Reprends l'évaluation de $(X+m)$ en $X=-2$, puis calcule $a+b+c$ sans oublier la relation entre $a$ et $b$.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Écrit $c=\\frac{1}{2-m}$ au lieu de $\\frac{1}{m-2}$ (signe de $-2+m$).",
+   "categorie": "signe",
+   "retour": "Ton résultat est l'opposé de la valeur attendue : en $X=-2$, $X+m$ vaut $m-2$ et non $2-m$. Vérifie le signe, par exemple en testant avec $m=0$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Prend le numérateur 3-m de a pour la somme, sans calcul complet.",
+   "categorie": "formule",
+   "retour": "Le $3-m$ ressemble au numérateur de $a$, mais $a+b+c$ n'est pas $a$. Utilise la limite de $X\\,F_m(X)$ en $+\\infty$ pour trouver $a+b$, puis calcule $c$ en $X=-2$.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 669
+}

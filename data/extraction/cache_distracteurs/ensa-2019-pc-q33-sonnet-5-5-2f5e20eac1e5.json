@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Confusion entre u_R en régime permanent et u_C ou u_R à t=0+",
+   "categorie": "notion",
+   "retour": "Tu as pris la valeur de $u_R$ juste après la fermeture, ou la tension du condensateur. Quand $t\\to\\infty$, le condensateur est chargé : quel est alors le courant, et donc $u_R=Ri$ ?",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Partage égal de la tension entre R et C, sans justification",
+   "categorie": "raisonnement",
+   "retour": "Tu as supposé que $E$ se répartit équitablement entre $R$ et $C$, ce qui n'a aucune justification. Utilise la loi des mailles $u_R+u_C=E$ avec $u_C\\to E$ en régime permanent.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Erreur de signe sur la tension, confusion avec u_C ou la charge",
+   "categorie": "signe",
+   "retour": "Une tension négative n'a pas de sens ici : le générateur impose $E>0$ et le courant de charge garde un signe constant. Refais la loi des mailles et regarde la limite de $i$ en régime permanent.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 431
+}

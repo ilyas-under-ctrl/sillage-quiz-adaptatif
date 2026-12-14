@@ -1,0 +1,11 @@
+{
+ "options": {
+  "A": {
+   "retour": "Ton intervalle exclut sa borne inférieure : ce choix suppose que $u_n$ reste strictement au-dessus de ce minimum. Teste la plus petite valeur possible de $n$ et regarde si le minimum de ton encadrement est effectivement atteint."
+  },
+  "D": {
+   "retour": "Tu as sans doute majoré chaque terme par $\\frac1n$ et conclu que la somme vaut environ $1$, ce qui est trop grossier. Reprends l'inégalité sur le dénominateur $2k+n$ pour $k\\ge1$ : la majoration de chaque terme doit être plus fine, puis compare la somme obtenue à $1$."
+  }
+ },
+ "_jetons_sortie": 248
+}

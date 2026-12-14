@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\n# apres tirage d'une jaune : 9 boules dont 3 rouges\nreponse = Rational(3, 9)\nopts = [Rational(4,17), Rational(5,17), Rational(8,17), Rational(9,17)]\noption = None\nfor i in range(4):\n    if opts[i] == reponse:\n        option = i\n",
+ "remarque": "P = 3/9 = 1/3, qui ne figure pas parmi les options (toutes sur 17) ; aucune option ne correspond, option = None."
+}

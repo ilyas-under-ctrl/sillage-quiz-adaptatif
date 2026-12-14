@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Loi de décroissance de l'activité.** L'activité suit la même loi que le nombre de noyaux :\n$$A(t)=A_0\\,e^{-\\lambda t},\\qquad \\lambda=\\frac{\\ln 2}{t_{1/2}}.$$\n\n**Étape 2 – Expression en fonction de la demi-vie.** Comme $e^{-\\lambda t}=e^{-\\ln 2\\cdot t/t_{1/2}}=2^{-t/t_{1/2}}$, on obtient :\n$$A(t)=\\frac{A_0}{2^{\\,t/t_{1/2}}}.$$\n\n**Étape 3 – Nombre de demi-vies écoulées.**\n$$\\frac{t}{t_{1/2}}=\\frac{45\\ \\mathrm{s}}{15\\ \\mathrm{s}}=3.$$\n\n**Étape 4 – Application numérique.**\n$$A(45\\ \\mathrm{s})=\\frac{3\\times10^{8}}{2^3}=\\frac{3\\times10^{8}}{8}=3{,}75\\times10^{7}\\ \\mathrm{Bq}.$$\n\n**Résultat :** $A = 3{,}75\\times10^{7}\\ \\mathrm{Bq}$.\n\nPiège à éviter : diviser par $3$ (le nombre de demi-vies) au lieu de $2^3=8$.",
+ "option": null,
+ "reponse": "A = 3{,}75\\times10^{7}\\ \\mathrm{Bq}",
+ "valeur_numerique": 37500000,
+ "confiance": 0.98,
+ "_jetons_sortie": 631
+}

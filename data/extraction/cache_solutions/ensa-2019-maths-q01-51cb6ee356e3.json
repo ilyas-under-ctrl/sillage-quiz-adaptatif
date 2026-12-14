@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : point fixe.** Si $u_n=\\dfrac{a}{b}$, le numérateur vaut $(b^2+ab-a^2)\\dfrac{a}{b}-a^2=\\dfrac{a(b^2-a^2)}{b}$. Le dénominateur vaut $ab+b^2-ab-a^2=b^2-a^2$. Donc $u_{n+1}=\\dfrac{a}{b}$ : c'est un point fixe. C'est pourquoi on pose $v_n=\\dfrac{b}{bu_n-a}$.\n\n**Étape 2 : premier terme de $(v_n)$.** On a $v_0=\\dfrac{b}{b\\cdot\\frac{b}{a}-a}=\\dfrac{ab}{b^2-a^2}$.\n\n**Étape 3 : raison de $(v_n)$.** Avec $u_0=\\dfrac{b}{a}$ :\n- numérateur : $\\dfrac{b^3+ab^2-a^2b-a^3}{a}$ ;\n- dénominateur : $\\dfrac{b^3+ab^2-a^2b-a^3}{a}$.\n\nDonc $u_1=1$ et $v_1=\\dfrac{b}{b-a}$. La raison est $r=v_1-v_0=\\dfrac{b(b+a)-ab}{b^2-a^2}=\\dfrac{b^2}{b^2-a^2}$.\n\n**Étape 4 : expression de $v_n$.** La suite étant arithmétique :\n$$v_n=v_0+nr=\\frac{ab+nb^2}{b^2-a^2}=\\frac{b(bn+a)}{b^2-a^2}.$$\n\n**Étape 5 : retour à $u_n$.** De $v_n=\\dfrac{b}{bu_n-a}$ on tire $bu_n-a=\\dfrac{b}{v_n}=\\dfrac{b^2-a^2}{bn+a}$. Donc :\n$$u_n=\\frac{1}{b}\\left(a+\\frac{b^2-a^2}{bn+a}\\right)=\\frac{abn+b^2}{b(bn+a)}=\\frac{an+b}{bn+a}.$$\n\n**Vérification :** pour $n=0$ on retrouve $\\dfrac{b}{a}$, et pour $n=1$ on retrouve $1$.\n\n**Options écartées :**\n- C donne $u_1=\\dfrac{a-b}{b-a}=-1\\neq 1$.\n- B et D ne sont pas homogènes en $a,b$ : elles ne redonnent pas $u_0=\\dfrac{b}{a}$ pour tout $a$ (B), ni $u_1=1$ (D).\n\n**Réponse : A**",
+ "option": 0,
+ "reponse": "u_n=\\dfrac{an+b}{bn+a}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 1600
+}

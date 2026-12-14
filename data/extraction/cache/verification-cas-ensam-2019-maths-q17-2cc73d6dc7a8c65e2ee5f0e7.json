@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nL = Symbol('L')\nsols = solve(Eq(L*(L+2), 2*L+3), L)\n# la suite est croissante et a_0=1, donc la limite est >= 1\nvalides = [s for s in sols if s >= 1]\nreponse = valides[0]\n",
+ "remarque": "Point fixe L^2=3, on garde la racine >= 1, soit sqrt(3)."
+}

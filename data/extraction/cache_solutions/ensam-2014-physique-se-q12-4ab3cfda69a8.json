@@ -1,0 +1,8 @@
+{
+ "solution": "**1. Position et longueurs.** On repère la masse par son abscisse $x$ sur l'axe $AA'$, avec $x=0$ à l'équilibre. Avec l'approximation $r_1=r_2=a$, chaque ressort a pour longueur $L=\\sqrt{a^2+x^2}$.\n\n**2. Force horizontale.** Chaque ressort exerce une tension de norme $k(L-l_0)$, dirigée de $M$ vers son point d'attache. Sa composante horizontale vaut $-k(L-l_0)\\dfrac{x}{L}$. Les composantes verticales des deux ressorts, le poids et la réaction du support n'ont pas d'effet selon $x$. Le guidage se fait sans frottement. La force totale suivant $x$ est donc :\n$$F_x=-2kx\\left(1-\\frac{l_0}{\\sqrt{a^2+x^2}}\\right)$$\n\n**3. Petites oscillations.** Comme $|x|\\le\\delta\\ll a$, on a $\\sqrt{a^2+x^2}\\approx a$ au premier ordre. Il vient :\n$$F_x\\approx-2k\\left(1-\\frac{l_0}{a}\\right)x=-\\frac{2k(a-l_0)}{a}\\,x$$\nC'est une force de rappel linéaire, car $a>l_0$.\n\n**4. Équation du mouvement.** La deuxième loi de Newton projetée sur l'axe $x$ donne :\n$$m\\ddot x+\\frac{2k(a-l_0)}{a}\\,x=0$$\nC'est l'équation d'un oscillateur harmonique de pulsation $\\omega_0=\\sqrt{\\dfrac{2k(a-l_0)}{ma}}$.\n\n**5. Période.**\n$$T=\\frac{2\\pi}{\\omega_0}=2\\pi\\sqrt{\\frac{ma}{2k(a-l_0)}}$$\n\n**Remarque :** les deux ressorts agissent comme deux ressorts en parallèle, d'où le facteur 2. La période ne dépend pas de l'amplitude $\\delta$ : c'est l'isochronisme des petites oscillations.",
+ "option": null,
+ "reponse": "T=2\\pi\\sqrt{\\dfrac{m\\,a}{2k\\,(a-l_0)}}",
+ "valeur_numerique": null,
+ "confiance": 0.88,
+ "_jetons_sortie": 1047
+}

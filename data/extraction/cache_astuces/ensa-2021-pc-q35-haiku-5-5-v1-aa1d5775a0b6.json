@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Fréquence d'une onde lumineuse dans un milieu d'indice donné",
+ "astuces": [
+  {
+   "nom": "Vitesse de la lumière dans un milieu",
+   "description": "La célérité d'une onde dans un milieu d'indice n est la célérité dans le vide divisée par n.",
+   "role": "routine",
+   "etape": "calcul de v = c/n à l'étape 1"
+  },
+  {
+   "nom": "Relation onde-fréquence-célérité",
+   "description": "La longueur d'onde est égale à la célérité de l'onde divisée par sa fréquence, la fréquence ne change pas en changeant de milieu.",
+   "role": "cle",
+   "etape": "passage de λ = v/ν à ν = v/λ à l'étape 2"
+  },
+  {
+   "nom": "Conversion d'unités préfixées",
+   "description": "Ramener les puissances de dix et les préfixes (nm, GHz) aux unités du Système international avant d'interpréter le résultat.",
+   "role": "routine",
+   "etape": "conversion du résultat en GHz à l'étape 4"
+  }
+ ],
+ "prerequis": [
+  "Indice de réfraction absolu",
+  "Célérité de la lumière dans un milieu",
+  "Longueur d'onde et fréquence",
+  "Puissances de dix et conversion d'unités"
+ ],
+ "piege": "Utiliser c au lieu de v dans la relation ν = v/λ, car λ est donnée dans le milieu et non dans le vide, ce qui conduit à la réponse C.",
+ "_jetons_sortie": 496
+}

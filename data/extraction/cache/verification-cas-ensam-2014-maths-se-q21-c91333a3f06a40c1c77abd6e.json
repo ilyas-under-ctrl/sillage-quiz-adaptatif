@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx,y,z=symbols('x y z')\nA=Matrix([-1,1,1])\nB=Matrix([7,-5,5])\nC=Matrix([1,1,-1])\nO=(A+B)/2\nn=C-O\nplan=n[0]*(x-C[0])+n[1]*(y-C[1])+n[2]*(z-C[2])\nopts=[2*x-3*y+4*z+5,4*x+3*y+2*z-5,2*x+2*y-z-5,4*x+2*y+2*z-5]\noption=None\nfor i in range(4):\n    q=simplify(plan/opts[i])\n    if q.is_number and q!=0:\n        option=i\nreponse=option",
+ "remarque": "Plan tangent en C de normale OC, centre (3,-2,3); on trouve 2x-3y+4z+5=0, option 0."
+}

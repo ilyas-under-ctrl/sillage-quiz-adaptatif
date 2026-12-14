@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Conversion ms en s fausse, facteur 100 d'écart sur T",
+   "categorie": "unite",
+   "retour": "Vérifie la conversion de la sensibilité horizontale : $0{,}1\\ \\mathrm{ms}=10^{-4}\\ \\mathrm{s}$. Refais $T$ en secondes puis $f=1/T$ : l'ordre de grandeur de ta fréquence est trop faible.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Conversion ms en s fausse, facteur 10 d'écart sur T",
+   "categorie": "unite",
+   "retour": "Ta puissance de dix est décalée : $0{,}1\\ \\mathrm{ms}$ vaut $10^{-4}\\ \\mathrm{s}$, pas $10^{-3}\\ \\mathrm{s}$. Convertis $T$ en secondes avant de calculer $f=1/T$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Pseudo-période lue sur 4 divisions au lieu de 2",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as mesuré entre deux maxima non consécutifs. La pseudo-période est l'intervalle entre deux maxima successifs : recompte le nombre de divisions puis convertis avec $0{,}1\\ \\mathrm{ms/div}$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 491
+}

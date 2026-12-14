@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Mouvement rectiligne uniformément accéléré, remontée à la distance de départ par deux mesures de vitesse",
+ "astuces": [
+  {
+   "nom": "Équation horaire à partir de la vitesse finale",
+   "description": "Exprimer la distance parcourue pendant une durée donnée à partir de la vitesse d'arrivée et de l'accélération constante, en remontant le mouvement depuis la fin.",
+   "role": "cle",
+   "etape": "Étape 1 : écriture de d = v2·T − ½γT² pour le trajet entre les portes"
+  },
+  {
+   "nom": "Isolement de l'accélération",
+   "description": "Extraire l'accélération constante d'une relation de mouvement uniformément varié connaissant les grandeurs mesurées.",
+   "role": "routine",
+   "etape": "Étape 2 : calcul de γ = 2 m/s²"
+  },
+  {
+   "nom": "Vitesse intermédiaire par la loi horaire des vitesses",
+   "description": "Déterminer la vitesse en un point intermédiaire en utilisant v = v0 + γt entre deux instants.",
+   "role": "routine",
+   "etape": "Étape 3 : calcul de v1 = 0,5 m/s"
+  },
+  {
+   "nom": "Relation vitesse-distance indépendante du temps",
+   "description": "Relier vitesses initiale et finale et distance parcourue par v² − v0² = 2γx lorsque le temps n'est pas connu ou pas utile.",
+   "role": "cle",
+   "etape": "Étape 4 : passage du repos à PO1 donnant D = v1²/(2γ)"
+  }
+ ],
+ "prerequis": [
+  "Mouvement rectiligne uniformément varié",
+  "Équations horaires de position et de vitesse",
+  "Relation vitesse-distance indépendante du temps",
+  "Résolution d'équations du premier et du second degré"
+ ],
+ "piege": "Confondre la distance d entre les portes avec la distance D de départ, ou oublier que le mobile part sans vitesse initiale depuis le repos avant PO1.",
+ "_jetons_sortie": 678
+}

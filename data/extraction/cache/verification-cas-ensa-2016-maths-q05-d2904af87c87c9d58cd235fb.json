@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nn, p = symbols('n p')\nk = symbols('k', integer=True, nonnegative=True)\n# choix de l'élément de A : p façons ; partie quelconque de E\\A : 2^(n-p)\ntotal = p * 2**(n-p)\nopts = [n*2**(n-p), p*n*2**(n-p), p*2**(n-p), 2**(n-p)]\n# vérification numérique : p*sum_k C(n-p,k)\nverif = [binomial(p0,1)*sum([binomial(n0-p0,j) for j in range(n0-p0+1)]) for n0, p0 in [(5,2),(6,3),(7,2)]]\nattendu = [p0*2**(n0-p0) for n0, p0 in [(5,2),(6,3),(7,2)]]\nassert verif == attendu\noption = 2\nreponse = total\n",
+ "remarque": "Choix de l'élément de A (p façons) puis partie quelconque de E\\A (2^(n-p)) : p·2^(n-p), option 2."
+}

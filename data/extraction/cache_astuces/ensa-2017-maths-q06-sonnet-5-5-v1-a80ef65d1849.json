@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Limite en un point d'un quotient de polynômes, forme indéterminée 0/0",
+ "astuces": [
+  {
+   "nom": "Test de la forme indéterminée",
+   "description": "Évaluer numérateur et dénominateur au point limite pour détecter une forme 0/0 avant toute manipulation.",
+   "role": "routine",
+   "etape": "Étape 1 : substitution x = -1 dans numérateur et dénominateur"
+  },
+  {
+   "nom": "Factorisation par regroupement",
+   "description": "Regrouper les termes d'un polynôme deux à deux pour faire apparaître un facteur commun et factoriser sans division.",
+   "role": "cle",
+   "etape": "Étape 2 : factorisation du numérateur en (x+1)^2(x-1)"
+  },
+  {
+   "nom": "Factorisation par racine évidente",
+   "description": "Utiliser une racine connue pour factoriser un polynôme de degré 3 par (x - a), puis vérifier en développant.",
+   "role": "cle",
+   "etape": "Étape 3 : factorisation du dénominateur en (x+1)^2(x-2)"
+  },
+  {
+   "nom": "Simplification du facteur nul",
+   "description": "Simplifier le facteur commun qui s'annule au point limite (valable pour x différent de ce point), puis lever l'indétermination.",
+   "role": "routine",
+   "etape": "Étape 4 : simplification par (x+1)^2"
+  },
+  {
+   "nom": "Substitution après simplification",
+   "description": "Une fois l'indétermination levée, calculer la limite de la fraction rationnelle simplifiée par simple substitution.",
+   "role": "routine",
+   "etape": "Étape 5 : calcul de (x-1)/(x-2) en x = -1"
+  }
+ ],
+ "prerequis": [
+  "Limite d'une fonction rationnelle",
+  "Formes indéterminées",
+  "Factorisation de polynômes",
+  "Racine d'un polynôme",
+  "Identité remarquable a²-b²"
+ ],
+ "piege": "Inverser numérateur et dénominateur et choisir 3/2 au lieu de 2/3.",
+ "_jetons_sortie": 687
+}

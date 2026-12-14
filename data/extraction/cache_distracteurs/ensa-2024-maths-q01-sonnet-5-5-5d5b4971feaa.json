@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Aucune erreur courante ne mène à 10 ; valeur de remplissage",
+   "categorie": "autre",
+   "retour": "Refais le calcul pas à pas : une feuille est jaune et porte le logo si son numéro $n$ est multiple de $3$ et de $4$. Détermine ce qu'impliquent ces deux conditions, puis compte les valeurs de $n$ entre $1$ et $100$.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "A pris le PPCM 12 comme résultat au lieu de compter ses multiples",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as trouvé que les feuilles concernées sont les multiples de $12$, mais la question demande combien il y en a jusqu'à $100$. Compte ces multiples avec $\\lfloor 100/12 \\rfloor$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Compté les multiples de 6 (ou 100/6) au lieu de 12",
+   "categorie": "calcul",
+   "retour": "Ton résultat correspond à $\\lfloor 100/6\\rfloor$ : tu as pris un mauvais PPCM. Comme $3$ et $4$ sont premiers entre eux, le PPCM de $3$ et $4$ est leur produit ; recalcule-le puis divise $100$ par ce nombre.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 484
+}

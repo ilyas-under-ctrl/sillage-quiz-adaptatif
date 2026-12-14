@@ -1,0 +1,8 @@
+{
+ "solution": "**1. Condition de maximum.** Dans un RLC série, la tension $V = RI$ aux bornes de $R$ est maximale à la résonance d'intensité. Celle-ci a lieu pour $LC\\omega^2 = 1$, c'est-à-dire :\n$$f_0 = \\frac{1}{2\\pi\\sqrt{LC}}.$$\n\n**2. Écriture des deux résonances.**\n$$f_1 = \\frac{1}{2\\pi\\sqrt{LC}}, \\qquad f_2 = \\frac{1}{2\\pi\\sqrt{L(C+C_1)}}.$$\n\n**3. Élimination de $L$.** En faisant le rapport des deux expressions :\n$$\\left(\\frac{f_1}{f_2}\\right)^2 = \\frac{C+C_1}{C} = 1 + \\frac{C_1}{C}.$$\nD'où :\n$$C = \\frac{C_1}{(f_1/f_2)^2 - 1}.$$\n\n**4. Calcul de $C$.** On a $\\frac{f_1}{f_2} = \\frac{503}{205} \\approx 2{,}454$, donc $\\left(\\frac{f_1}{f_2}\\right)^2 \\approx 6{,}02$. Ainsi :\n$$C \\approx \\frac{5\\times10^{-6}}{5{,}02} \\approx 1{,}0\\times10^{-6}\\ \\mathrm F.$$\n\n**5. Calcul de $L$.** On utilise la première résonance :\n$$L = \\frac{1}{4\\pi^2 f_1^2 C} = \\frac{1}{39{,}48 \\times 503^2 \\times 10^{-6}} \\approx \\frac{1}{9{,}99} \\approx 0{,}1\\ \\mathrm H.$$\n\n**6. Conclusion.** Le couple $(L, C) = (0{,}1\\ \\mathrm H,\\ 10^{-6}\\ \\mathrm F)$ correspond à l'option C.\n\n**Pourquoi pas les autres ?** Les couples A et D donnent un produit $LC$ incompatible avec $f_1 = 503\\ \\mathrm{Hz}$ (on obtient environ $1590\\ \\mathrm{Hz}$ et $159\\ \\mathrm{Hz}$). Le couple B donne environ $159\\ \\mathrm{Hz}$ et ne respecte pas le rapport $C_1/C \\approx 5$.",
+ "option": 2,
+ "reponse": "(L, C) = (0{,}1\\ \\mathrm{H},\\ 10^{-6}\\ \\mathrm{F})",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 1190
+}

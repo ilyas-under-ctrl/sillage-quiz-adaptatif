@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Primitive d'une fonction de la forme u'/u (logarithme d'une fonction positive)",
+ "astuces": [
+  {
+   "nom": "Reconnaissance de la forme u'/u",
+   "description": "Repérer qu'une fonction s'écrit u'/u, avec u strictement positive, pour en déduire une primitive de la forme ln(u) + C.",
+   "role": "cle",
+   "etape": "Étapes 1 à 4 : poser u = 1+(ln x)^2, calculer u' puis identifier f = u'/u"
+  },
+  {
+   "nom": "Dérivation d'une fonction composée",
+   "description": "Calculer la dérivée d'une composée en appliquant la dérivée de la fonction extérieure multipliée par celle de l'intérieure.",
+   "role": "routine",
+   "etape": "Étape 2 : calcul de u'(x) par dérivation de (ln x)^2"
+  },
+  {
+   "nom": "Condition initiale pour fixer la constante",
+   "description": "Utiliser la valeur imposée en un point pour déterminer la constante d'intégration dans l'ensemble des primitives.",
+   "role": "routine",
+   "etape": "Étape 5 : calcul de F(1) et détermination de C = 0"
+  },
+  {
+   "nom": "Vérification par dérivation",
+   "description": "Dériver la primitive obtenue pour s'assurer qu'elle redonne la fonction de départ.",
+   "role": "routine",
+   "etape": "Étape 6 : contrôle que F' = f"
+  }
+ ],
+ "prerequis": [
+  "Primitives",
+  "Fonction logarithme népérien et ses propriétés",
+  "Dérivation de fonctions composées",
+  "Primitive de u'/u",
+  "Condition initiale et constante d'intégration"
+ ],
+ "piege": "Oublier le facteur 2 présent au numérateur de f : la primitive de u'/u est ln(u), sans coefficient, et dériver (ln x)^2 ou doubler le résultat conduit aux mauvais choix B ou C.",
+ "_jetons_sortie": 659
+}

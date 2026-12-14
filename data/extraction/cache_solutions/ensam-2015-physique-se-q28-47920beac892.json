@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Circuit étudié.** $K_4$ est fermé et $K_5$ ouvert. Le condensateur $C_2$ (charge $q$, tension $U_2=q/C_2$) se décharge dans la branche série formée de $R_3$ et de la bobine idéale $L$. On a donc un circuit $RLC$ série libre, parcouru par le courant $I_3$.\n\n**Étape 2 – Loi d'additivité des tensions (loi des mailles).** La tension aux bornes de $C_2$ est égale à la somme des tensions aux bornes de $R_3$ et de $L$ :\n$$U_2=R_3I_3+L\\frac{dI_3}{dt}$$\n\n**Étape 3 – Relation courant-charge.** Le condensateur se décharge, donc $I_3=-\\frac{dq}{dt}$. On en déduit :\n$$\\frac{dU_2}{dt}=\\frac{1}{C_2}\\frac{dq}{dt}=-\\frac{I_3}{C_2}$$\n\n**Étape 4 – Dérivation de la loi des mailles.** En dérivant l'équation de l'étape 2 par rapport au temps :\n$$-\\frac{I_3}{C_2}=R_3\\frac{dI_3}{dt}+L\\frac{d^2I_3}{dt^2}$$\n\n**Étape 5 – Forme canonique.** On divise par $L$ :\n$$\\frac{d^2I_3}{dt^2}+\\frac{R_3}{L}\\frac{dI_3}{dt}+\\frac{1}{LC_2}I_3=0$$\n\n**Étape 6 – Identification des coefficients.** Par comparaison avec l'équation de l'énoncé :\n$$\\alpha=\\frac{R_3}{L},\\qquad \\beta=\\frac{1}{LC_2}$$\n\n**Vérification des unités.** $\\alpha$ s'exprime en $\\mathrm{s^{-1}}$ et $\\beta=\\omega_0^2$ en $\\mathrm{s^{-2}}$, ce qui est cohérent.",
+ "option": null,
+ "reponse": "\\alpha=\\frac{R_3}{L},\\quad \\beta=\\frac{1}{LC_2}",
+ "valeur_numerique": null,
+ "confiance": 0.88,
+ "_jetons_sortie": 1023
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : raison de la suite $(v_n)$.**\nOn calcule $v_{n+1}$ à partir de la relation de récurrence :\n$$v_{n+1} = u_{n+1} - \\tfrac12 = 3u_n - 1 - \\tfrac12 = 3u_n - \\tfrac32 = 3\\left(u_n - \\tfrac12\\right) = 3v_n.$$\nDonc $(v_n)$ est géométrique de raison $q = 3$.\n\n**Étape 2 : premier terme.**\n$$v_0 = u_0 - \\tfrac12 = 1 - \\tfrac12 = \\tfrac12.$$\n\n**Étape 3 : terme général de $(v_n)$.**\nPour une suite géométrique, $v_n = v_0\\, q^n$, donc\n$$v_n = \\tfrac12 \\cdot 3^n.$$\n\n**Étape 4 : expression de $u_n$.**\nComme $u_n = v_n + \\tfrac12$ :\n$$u_n = \\frac{3^n}{2} + \\frac12 = \\frac{3^n + 1}{2}.$$\n\n**Vérification :**\n- $u_0 = \\frac{1+1}{2} = 1$ ;\n- $u_1 = \\frac{3+1}{2} = 2$, et la récurrence donne bien $3\\times 1 - 1 = 2$.",
+ "option": null,
+ "reponse": "u_n = \\frac{3^n+1}{2}",
+ "valeur_numerique": null,
+ "confiance": 0.98,
+ "_jetons_sortie": 645
+}

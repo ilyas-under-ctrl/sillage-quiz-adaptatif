@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nvals = [binomial(22,k)*20**(22-k)*21**k for k in range(23)]\nm = max(vals)\nkmax = vals.index(m)\nreponse = kmax\nopts = [8,9,10,11]\noption = opts.index(kmax)\n",
+ "remarque": "On calcule tous les termes u_k pour k de 0 à 22 et on prend l'indice du maximum."
+}

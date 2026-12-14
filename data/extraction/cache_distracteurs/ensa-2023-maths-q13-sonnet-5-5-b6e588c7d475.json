@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Confusion entre parties imaginaires et racines conjuguées ou opposées",
+   "categorie": "notion",
+   "retour": "Tu as sans doute supposé que les racines sont opposées ou conjuguées, donc de parties imaginaires qui s'annulent. Ce n'est vrai que pour des coefficients réels ; ici $b=-4i$ n'est pas réel. Utilise $z_1+z_2=-\\dfrac{b}{a}$ puis prends la partie imaginaire.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Facteur 2 perdu : Im(z1+z2) divisé par 2 (moyenne des racines)",
+   "categorie": "formule",
+   "retour": "Tu as probablement pris la demi-somme des racines, $-\\dfrac{b}{2a}$, au lieu de la somme $-\\dfrac{b}{a}$. Reviens aux relations de Viète et recalcule la somme complète avant d'en prendre la partie imaginaire.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Aucune erreur typique ne mène à cette valeur",
+   "categorie": "autre",
+   "retour": "Cette valeur ne découle d'aucune erreur courante. Refais le calcul pas à pas : détermine $z_1+z_2$ avec les relations coefficients-racines, puis prends la partie imaginaire.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 489
+}

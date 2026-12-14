@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Domaine.** Il faut $\\sin x\\neq 0$, et $\\cos x\\neq 0$ pour que $\\tan x$ soit défini et que $\\ln|\\cos x|$ ait un sens. Donc $x\\neq k\\frac{\\pi}{2}$, $k\\in\\mathbb{Z}$.\n\n**Étape 2 – Regrouper les logarithmes.** On utilise $\\ln a+\\ln b=\\ln(ab)$ pour $a,b>0$ :\n$$\\ln\\big(|\\sin x|\\,|\\tan x|\\big)=\\ln|\\cos x|.$$\nComme $\\ln$ est injective sur $]0,+\\infty[$, cela équivaut à $|\\sin x|\\,|\\tan x|=|\\cos x|$.\n\n**Étape 3 – Simplifier.** Avec $|\\tan x|=\\dfrac{|\\sin x|}{|\\cos x|}$, on obtient $\\dfrac{\\sin^2 x}{|\\cos x|}=|\\cos x|$, soit $\\sin^2 x=\\cos^2 x$.\n\n**Étape 4 – Résoudre.** On a $\\cos^2x-\\sin^2x=\\cos 2x$, donc l'équation s'écrit $\\cos 2x=0$. On en déduit $2x=\\frac{\\pi}{2}+k\\pi$, c'est-à-dire $x=\\frac{\\pi}{4}+k\\frac{\\pi}{2}$.\n\n**Étape 5 – Vérification.** Pour ces valeurs, $|\\sin x|=|\\cos x|=\\frac{\\sqrt2}{2}\\neq 0$. Elles sont donc toutes dans le domaine.\n\n**Conclusion :**\n$$Q_{13}=\\left\\{\\frac{\\pi}{4}+k\\frac{\\pi}{2},\\ k\\in\\mathbb{Z}\\right\\}.$$\nSi l'énoncé d'origine restreint $x$ à un intervalle (non précisé ici), il suffit de garder les valeurs de cet ensemble qui y appartiennent.",
+ "option": null,
+ "reponse": "Q_{13}=\\left\\{\\frac{\\pi}{4}+\\frac{k\\pi}{2},\\ k\\in\\mathbb{Z}\\right\\}",
+ "valeur_numerique": null,
+ "confiance": 0.85,
+ "_jetons_sortie": 1074
+}

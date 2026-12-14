@@ -1,0 +1,14 @@
+{
+ "options": {
+  "B": {
+   "retour": "Ton expression de $u_n$ n'est pas homogène en $a$ et $b$ : un coefficient a disparu au numérateur lors de la mise au même dénominateur. Reprends le passage de $v_n$ à $u_n$ en développant soigneusement, puis teste ton résultat avec $n=1$ (tu dois retrouver $u_1=1$ pour tous $a,b>0$)."
+  },
+  "C": {
+   "retour": "Il y a une erreur de signe dans ton calcul (inversion de $v_n$, ou raison de la suite arithmétique). Calcule $u_1$ directement avec la relation de récurrence, puis compare-le à ce que donne ta formule pour $n=1$."
+  },
+  "D": {
+   "retour": "Ton expression n'est pas homogène en $a$ et $b$ : il manque un facteur au dénominateur lors de l'inversion de $v_n$. Reprends cette inversion pas à pas, puis vérifie ta formule avec $n=1$, en comparant à $u_1$ calculé par la récurrence."
+  }
+ },
+ "_jetons_sortie": 463
+}

@@ -1,0 +1,29 @@
+{
+ "options": {
+  "0": {
+   "erreur": "A pris l'énergie perdue (20 %) pour l'énergie restante",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as donné la part d'énergie perdue au lieu de celle qui reste en B. L'énoncé dit que $E_c^A$ diminue de $20\\%$ : écris $E_c^B=E_c^A-\\text{perte}$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Facteur 0,2 appliqué deux fois (carré), perte confondue avec reste",
+   "categorie": "raisonnement",
+   "retour": "Tu as élevé au carré, comme si la perte de $20\\%$ s'appliquait deux fois entre A et B. Il n'y a qu'une seule perte sur AB, et elle porte sur $E_c^A$ : ne confonds pas ce qui est perdu avec ce qui reste.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Perte de 20 % appliquée deux fois entre A et B",
+   "categorie": "raisonnement",
+   "retour": "Tu as appliqué deux fois le facteur $0{,}8$, peut-être en mêlant la seconde perte (entre B et C) à celle de AB. Entre A et B, il n'y a qu'une seule perte de $20\\%$ de $E_c^A$ : un seul facteur suffit.",
+   "plausible": true
+  },
+  "4": {
+   "erreur": "Rejet de toutes les propositions, une valeur existe pourtant",
+   "categorie": "raisonnement",
+   "retour": "Une des propositions est correcte. Traduis « perd $20\\%$ de $E_c^A$ » par $E_c^B=E_c^A-0{,}2E_c^A$ et simplifie.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 608
+}

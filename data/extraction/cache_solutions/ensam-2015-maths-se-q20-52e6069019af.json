@@ -1,0 +1,8 @@
+{
+ "solution": "1. Domaine : $2e^x-1\\neq 0$, donc $x\\neq -\\ln 2$.\n2. Simplification : $f(x)=\\ln(e^x)-\\ln|2e^x-1|=-\\ln\\left|\\frac{2e^x-1}{e^x}\\right|=-\\ln|2-e^{-x}|$.\n3. En $+\\infty$ : $e^{-x}\\to 0$, donc $|2-e^{-x}|\\to 2$ et $f(x)\\to -\\ln 2$ par continuité de $\\ln$. Une fonction ayant une limite finie est bornée au voisinage de ce point : $f$ est bornée au voisinage de $+\\infty$. C est vraie, B est fausse.\n4. En $-\\infty$ : $e^{-x}\\to+\\infty$, donc $f(x)\\to-\\infty$ (plus précisément $f(x)=x-\\ln(1-2e^x)\\sim x$). $f$ n'est pas bornée au voisinage de $-\\infty$ : A est fausse.\n5. Conclusion : C, donc D est exclue. Piège classique : conclure trop vite que $f$ est non bornée en $+\\infty$ à cause du terme $x$, qui se compense avec le logarithme.\n\nRéponse : C",
+ "option": 2,
+ "reponse": "f \\text{ est bornée au voisinage de } +\\infty \\ (\\lim_{+\\infty} f=-\\ln 2)",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 1295
+}

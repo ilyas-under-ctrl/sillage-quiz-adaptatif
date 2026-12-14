@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Reste de 2019 modulo 4 pris égal à 1",
+   "categorie": "calcul",
+   "retour": "Tu as mal effectué la division euclidienne de $2019$ par $4$ : ton reste est faux. Refais-la avec $2019 = 4q + r$ et vérifie que $0 \\le r < 4$.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Reste de 2019 modulo 4 pris égal à 2",
+   "categorie": "calcul",
+   "retour": "Ta division de $2019$ par $4$ donne un mauvais reste. Vérifie $4 \\times 504$ puis compare à $2019$ pour retrouver le bon reste.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Reste nul : 2019 supposé multiple de 4",
+   "categorie": "calcul",
+   "retour": "Tu as conclu que $2019$ est divisible par $4$, ce qui est faux (un multiple de $4$ est pair). Calcule le reste exact de $2019$ modulo $4$ avant de lire le cycle des unités de $3^n$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 393
+}

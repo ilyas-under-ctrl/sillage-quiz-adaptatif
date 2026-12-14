@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Idée.** Pour $x\\in[0,1[$, on a $x^{2n}\\to 0$, donc l'intégrande tend vers $x$. On s'attend donc à $L=\\int_0^1 x\\,dx=\\dfrac12$. Il reste à le justifier proprement.\n\n**Étape 2 — Écart à $\\frac12$.** Comme $\\int_0^1 x\\,dx=\\frac12$, on écrit :\n$$I_n-\\frac12=\\int_0^1 x\\left(\\frac{1}{1+x^{2n}}-1\\right)dx=-\\int_0^1 \\frac{x^{2n+1}}{1+x^{2n}}\\,dx.$$\n\n**Étape 3 — Majoration.** Sur $[0,1]$, on a $1+x^{2n}\\ge 1$, donc $0\\le \\dfrac{x^{2n+1}}{1+x^{2n}}\\le x^{2n+1}$. Par positivité de l'intégrale :\n$$0\\le \\frac12-I_n\\le \\int_0^1 x^{2n+1}\\,dx=\\frac{1}{2n+2}.$$\n\n**Étape 4 — Conclusion.** Comme $\\dfrac{1}{2n+2}\\to 0$, le théorème des gendarmes donne $I_n\\to \\dfrac12$.\n\n**Options écartées.**\n- B est impossible : $0\\le I_n\\le \\int_0^1 x\\,dx=\\frac12$.\n- C ($L=0$) est faux : on a même $I_n\\ge \\frac12-\\frac{1}{2n+2}$.\n- D ne convient pas, car $\\frac{\\sqrt2}{2}>\\frac12$.\n\n**Réponse : A**",
+ "option": 0,
+ "reponse": "L=\\dfrac{1}{2}",
+ "valeur_numerique": 0.5,
+ "confiance": 0.98,
+ "_jetons_sortie": 807
+}

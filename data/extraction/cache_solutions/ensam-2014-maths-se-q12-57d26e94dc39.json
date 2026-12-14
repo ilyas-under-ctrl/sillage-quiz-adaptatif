@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Intégration par parties.** Sur $[1,x]$, on pose $u(t)=\\ln t$ et $v'(t)=\\dfrac{t}{(1+t^2)^2}$. On a alors $u'(t)=\\dfrac1t$ et $v(t)=-\\dfrac{1}{2(1+t^2)}$. D'où\n$$\\int_1^x\\frac{t\\ln t}{(1+t^2)^2}dt=\\left[-\\frac{\\ln t}{2(1+t^2)}\\right]_1^x+\\frac12\\int_1^x\\frac{dt}{t(1+t^2)}.$$\n\n**Étape 2 – Terme entre crochets.** Comme $\\ln 1=0$, ce terme vaut $-\\dfrac{\\ln x}{2(1+x^2)}$. Par croissances comparées, il tend vers $0$ quand $x\\to+\\infty$.\n\n**Étape 3 – Décomposition en éléments simples.**\n$$\\frac{1}{t(1+t^2)}=\\frac1t-\\frac{t}{1+t^2}.$$\nOn en déduit\n$$\\int_1^x\\frac{dt}{t(1+t^2)}=\\left[\\ln t-\\tfrac12\\ln(1+t^2)\\right]_1^x=\\ln\\frac{x}{\\sqrt{1+x^2}}+\\frac12\\ln 2.$$\n\n**Étape 4 – Passage à la limite.** Quand $x\\to+\\infty$, $\\dfrac{x}{\\sqrt{1+x^2}}\\to1$, donc $\\ln\\dfrac{x}{\\sqrt{1+x^2}}\\to0$. L'intégrale de l'étape 3 tend donc vers $\\dfrac{\\ln 2}{2}$.\n\n**Conclusion.** En multipliant par le facteur $\\frac12$ de l'étape 1 :\n$$I=\\frac12\\cdot\\frac{\\ln2}{2}=\\frac{\\ln 2}{4}\\approx 0{,}173.$$",
+ "option": null,
+ "reponse": "\\dfrac{\\ln 2}{4}",
+ "valeur_numerique": 0.1733,
+ "confiance": 0.97,
+ "_jetons_sortie": 1224
+}

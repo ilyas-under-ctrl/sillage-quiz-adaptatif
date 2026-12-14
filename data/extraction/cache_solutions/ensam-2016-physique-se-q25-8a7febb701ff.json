@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Tension aux bornes de la branche.** Le générateur est idéal (résistance négligeable). Une fois $K$ fermé, la branche $(R_2,C)$ est donc soumise directement à la tension $E$, indépendamment de la branche $(R_1,L)$.\n\n**Étape 2 – Loi des mailles.** Avec $u_C=\\dfrac{q}{C}$ et $i_2=\\dfrac{dq}{dt}$ :\n$$E = R_2\\, i_2 + \\frac{q}{C}$$\n\n**Étape 3 – Équation différentielle.** On dérive par rapport au temps ($E$ est constante) :\n$$0 = R_2\\frac{di_2}{dt} + \\frac{i_2}{C} \\quad\\Longrightarrow\\quad \\frac{di_2}{dt} + \\frac{i_2}{R_2C} = 0$$\n\n**Étape 4 – Solution générale.** C'est une équation du premier ordre sans second membre. Avec $\\tau_2 = R_2C$ :\n$$i_2(t) = A\\,e^{-t/\\tau_2}$$\n\n**Étape 5 – Condition initiale.** La tension aux bornes d'un condensateur est continue. Comme $u_C(0^-)=0$, on a $u_C(0^+)=0$. La loi des mailles à $t=0^+$ donne alors $E = R_2\\, i_2(0^+)$, soit $A = \\dfrac{E}{R_2}$.\n\n**Résultat :**\n$$i_2(t) = \\frac{E}{R_2}\\,e^{-t/(R_2C)}$$\nCe courant décroît de $E/R_2$ à $0$ : en régime permanent, le condensateur chargé se comporte comme un interrupteur ouvert.",
+ "option": null,
+ "reponse": "i_2(t)=\\frac{E}{R_2}\\,e^{-\\frac{t}{R_2C}}",
+ "valeur_numerique": null,
+ "confiance": 0.88,
+ "_jetons_sortie": 839
+}

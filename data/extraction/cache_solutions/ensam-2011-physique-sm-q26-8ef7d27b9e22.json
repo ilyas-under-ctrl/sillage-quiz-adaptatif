@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Circuit de charge.** En position (1), le condensateur se charge à travers $R_1$ seule. La constante de temps de ce dipôle RC est donc :\n$$\\tau = R_1 C$$\n\n**Étape 2 – Expression de $R_1$.**\n$$R_1 = \\frac{\\tau}{C}$$\n\n**Étape 3 – Application numérique.** On convertit dans le système international : $\\tau = 0{,}9\\ \\mathrm{ms} = 0{,}9\\times10^{-3}\\ \\mathrm{s}$ et $C = 42\\ \\mu\\mathrm{F} = 42\\times10^{-6}\\ \\mathrm{F}$.\n$$R_1 = \\frac{0{,}9\\times10^{-3}\\ \\mathrm{s}}{42\\times10^{-6}\\ \\mathrm{F}} \\approx 21{,}4\\ \\Omega$$\n\n**Étape 4 – Vérification d'homogénéité.** Le produit $RC$ a bien la dimension d'un temps ($\\Omega\\cdot\\mathrm{F} = \\mathrm{s}$), donc le rapport $\\tau/C$ s'exprime bien en ohms.\n\n**Remarque :** $R_2$ n'intervient pas. Elle ne fait partie que du circuit de décharge, en position (2).",
+ "option": null,
+ "reponse": "R_1=\\frac{\\tau}{C}\\approx 21{,}4\\ \\Omega",
+ "valeur_numerique": 21.43,
+ "confiance": 0.9,
+ "_jetons_sortie": 615
+}

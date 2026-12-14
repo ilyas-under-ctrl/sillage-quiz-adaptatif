@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Formule utilisée.** Pour $x\\in[0,\\pi/2]$, on a $\\cos x\\ge 0$. La formule $\\cos^2 x=\\dfrac{1+\\cos 2x}{2}$ donne donc :\n$$\\cos x=\\sqrt{\\dfrac{1+\\cos 2x}{2}}.$$\n\n**Étape 2 — Calcul de $\\cos(\\pi/8)$.** On part de $\\cos(\\pi/4)=\\dfrac{\\sqrt2}{2}$ :\n$$\\cos\\frac{\\pi}{8}=\\sqrt{\\dfrac{1+\\frac{\\sqrt2}{2}}{2}}=\\sqrt{\\dfrac{2+\\sqrt2}{4}}=\\frac12\\sqrt{2+\\sqrt2}.$$\n\n**Étape 3 — Calcul de $\\cos(\\pi/16)$.** On applique la même formule avec $x=\\pi/16$ :\n$$\\cos\\frac{\\pi}{16}=\\sqrt{\\dfrac{1+\\frac12\\sqrt{2+\\sqrt2}}{2}}=\\sqrt{\\dfrac{2+\\sqrt{2+\\sqrt2}}{4}}=\\frac12\\sqrt{2+\\sqrt{2+\\sqrt2}}.$$\n\n**Étape 4 — Vérification numérique.** $\\cos(\\pi/16)\\approx 0{,}9808$. La formule obtenue donne aussi $\\approx 0{,}9808$.\n\n**Étape 5 — Options écartées.**\n- B est négligeable devant 1 (vaut environ $0{,}195$, c'est $\\sin(\\pi/16)$), alors que $\\pi/16$ est un petit angle et que son cosinus doit être proche de 1.\n- C contient un facteur $\\frac1{16}$ erroné.\n- A comporte un mauvais signe sous la racine intérieure.\n\n**Réponse : D**",
+ "option": 3,
+ "reponse": "\\frac12\\sqrt{2+\\sqrt{2+\\sqrt2}}",
+ "valeur_numerique": 0.9808,
+ "confiance": 0.99,
+ "_jetons_sortie": 972
+}

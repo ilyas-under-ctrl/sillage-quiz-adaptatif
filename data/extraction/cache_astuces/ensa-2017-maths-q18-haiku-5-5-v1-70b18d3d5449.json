@@ -1,0 +1,32 @@
+{
+ "type_exercice": "Module d'un quotient de nombres complexes",
+ "astuces": [
+  {
+   "nom": "Module d'un quotient",
+   "description": "Le module d'un quotient de deux nombres complexes est le quotient de leurs modules.",
+   "role": "cle",
+   "etape": "Étape 1 : passage de |Z| à |z_1|/|z_2|"
+  },
+  {
+   "nom": "Module d'un complexe sous forme algébrique",
+   "description": "Le module de a + ib vaut la racine carrée de a² + b², à calculer pour chaque nombre complexe.",
+   "role": "routine",
+   "etape": "Étapes 2 et 3 : calcul de |z_1| et |z_2|"
+  },
+  {
+   "nom": "Simplification de racines carrées",
+   "description": "Simplifier une racine carrée en extrayant les facteurs carrés (√8 = 2√2) pour faire apparaître un rapport simple.",
+   "role": "routine",
+   "etape": "Étapes 2 à 4 : écriture de √8 puis simplification du quotient"
+  }
+ ],
+ "prerequis": [
+  "Nombres complexes",
+  "Forme algébrique",
+  "Module d'un nombre complexe",
+  "Propriétés du module",
+  "Racines carrées"
+ ],
+ "piege": "Diviser séparément les parties réelles et imaginaires au lieu d'utiliser le quotient des modules, ou oublier la racine carrée dans le calcul du module.",
+ "_jetons_sortie": 466
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**1. Position 1 (charge de $C_1$).** $C_1$ est branché directement aux bornes du générateur. Il se charge sous $E=10\\ \\mathrm{V}$, donc :\n$$Q_0=C_1E=1\\times10^{-6}\\times10=10\\ \\mathrm{\\mu C}$$\n\n**2. Position 2 (partage des charges).** $C_1$ est maintenant relié à $C_2$, initialement déchargé. Le circuit est isolé du générateur, donc la charge totale se conserve :\n$$Q_1+Q_2=Q_0$$\n\n**3. Tension commune.** À l'équilibre, les deux condensateurs sont en parallèle et ont la même tension $U$. On a donc $C_1U+C_2U=Q_0$, d'où :\n$$U=\\frac{Q_0}{C_1+C_2}=\\frac{10\\ \\mathrm{\\mu C}}{3{,}5\\ \\mathrm{\\mu F}}\\approx2{,}86\\ \\mathrm{V}$$\n\n**4. Charge de $C_1$.**\n$$Q_1=C_1U=1\\ \\mathrm{\\mu F}\\times2{,}86\\ \\mathrm{V}\\approx2{,}86\\ \\mathrm{\\mu C}$$\nOn en déduit $Q_2=C_2U\\approx7{,}14\\ \\mathrm{\\mu C}$, ce qui vérifie bien $Q_1+Q_2=10\\ \\mathrm{\\mu C}$.\n\n**5. Options écartées.**\n- B correspond à la charge de $C_2$, et non à celle de $C_1$.\n- C est la charge de $C_1$ avant le basculement en position 2.\n- D est sans rapport avec les ordres de grandeur du montage.\n\n**Réponse : A**",
+ "option": 0,
+ "reponse": "Q_1\\approx 2{,}86\\ \\mu\\mathrm{C}",
+ "valeur_numerique": 2.86e-06,
+ "confiance": 0.95,
+ "_jetons_sortie": 828
+}

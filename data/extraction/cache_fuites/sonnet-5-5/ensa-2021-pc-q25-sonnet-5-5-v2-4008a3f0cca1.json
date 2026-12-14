@@ -1,0 +1,20 @@
+{
+ "options": {
+  "0": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  },
+  "1": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "ajoute $L\\frac{di}{dt}$ avec $\\frac{di}{dt}=-b$, puis résous $u(t_1)=0$."
+  },
+  "2": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "le terme inductif vaut $-bL$ aussi bien à $t=0$ que dans l'équation $u(t_1)=0$"
+  }
+ },
+ "_jetons_sortie": 186
+}

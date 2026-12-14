@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Équation fonctionnelle encadrée par des inégalités, déduction par double inégalité",
+ "astuces": [
+  {
+   "nom": "Changement de variable bijectif",
+   "description": "Poser une nouvelle variable par une application bijective de R sur R (ici une homothétie) pour simplifier l'hypothèse sans perdre de valeurs.",
+   "role": "routine",
+   "etape": "Étape 1 : poser t = 2021x pour se ramener à une condition sur tout réel t"
+  },
+  {
+   "nom": "Décalage d'argument dans une inégalité",
+   "description": "Appliquer une inégalité vraie pour tout réel à un réel translaté, afin d'obtenir une inégalité dans le sens opposé sur la même quantité.",
+   "role": "cle",
+   "etape": "Étape 3 : appliquer l'inégalité de gauche en t+2022 pour obtenir f(t+2022) ≤ t"
+  },
+  {
+   "nom": "Encadrement par double inégalité",
+   "description": "Lorsqu'une quantité est à la fois minorée et majorée par la même valeur, en déduire l'égalité.",
+   "role": "cle",
+   "etape": "Étape 4 : combiner f(t+2022) ≥ t et f(t+2022) ≤ t pour obtenir l'égalité"
+  },
+  {
+   "nom": "Vérification de la solution",
+   "description": "Remplacer la fonction trouvée dans les hypothèses initiales pour confirmer qu'elles sont satisfaites.",
+   "role": "routine",
+   "etape": "Étape 5 : vérifier que f(t)+2022 ≤ t ≤ f(t+2022) est vraie pour f(x)=x-2022"
+  }
+ ],
+ "prerequis": [
+  "Fonctions de R vers R",
+  "Inégalités et propriétés de l'ordre",
+  "Changement de variable",
+  "Bijection et translation",
+  "Équations fonctionnelles"
+ ],
+ "piege": "Ne pas se contenter d'une seule des deux inégalités : c'est leur combinaison (décalée d'une translation de 2022) qui donne l'égalité f(t+2022)=t.",
+ "_jetons_sortie": 705
+}

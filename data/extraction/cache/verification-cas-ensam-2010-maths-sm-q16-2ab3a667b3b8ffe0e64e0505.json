@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nantecedent = all([Integer(v) < 0 for v in [-2, -1, 0, 1, 2]])\nx = Symbol('x', negative=True)\nconsequent = simplify(sqrt(x**2) + x) == 0\nimplication = (not antecedent) or consequent\noption = 0 if implication else 1\nreponse = option\n",
+ "remarque": "L'antécédent « pour tout x réel, x<0 » est faux, donc l'implication est vraie (et même lue comme ∀x<0, √(x²)=-x elle est vraie)."
+}

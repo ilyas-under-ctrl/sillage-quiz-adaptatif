@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Traduction d'une propriété avec quantificateurs (fonction constante sur un intervalle)",
+ "astuces": [
+  {
+   "nom": "Ordre des quantificateurs",
+   "description": "Une variable qui ne dépend pas d'une autre doit être quantifiée avant elle ; inverser l'ordre change le sens de la proposition.",
+   "role": "cle",
+   "etape": "Étape 2 : placer ∃c avant ∀x car c ne dépend pas de x"
+  },
+  {
+   "nom": "Traduction d'une propriété en quantificateurs",
+   "description": "Traduire une phrase en langage courant en formule logique en identifiant l'objet existant (la constante) et la portée universelle (tous les points de l'intervalle).",
+   "role": "routine",
+   "etape": "Étape 1 : reformuler « même valeur en tout point » en « il existe c tel que f(x)=c pour tout x »"
+  },
+  {
+   "nom": "Formulation par deux points quelconques",
+   "description": "Remplacer une propriété d'égalité à une constante par une condition universelle portant sur des couples de points de l'intervalle.",
+   "role": "routine",
+   "etape": "Étape 3 : écrire f(x)=f(y) pour tout couple (x,y) de l'intervalle"
+  }
+ ],
+ "prerequis": [
+  "Quantificateurs universel et existentiel",
+  "Fonction constante",
+  "Intervalle de réels",
+  "Négation des quantificateurs"
+ ],
+ "piege": "Écrire ∀x ∃c au lieu de ∃c ∀x : la phrase obtenue est vraie pour toute fonction, donc elle ne traduit pas la constance.",
+ "_jetons_sortie": 547
+}

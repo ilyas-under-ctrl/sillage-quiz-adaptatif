@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Décomposition.** On fait apparaître des taux d'accroissement en $0$ :\n$$\\frac{e^{10x}-e^{7x}}{x}=\\frac{e^{10x}-1}{x}-\\frac{e^{7x}-1}{x}.$$\n\n**Étape 2 — Limite usuelle.** On utilise $\\lim_{u\\to0}\\frac{e^{u}-1}{u}=1$. En posant $u=10x$ :\n$$\\frac{e^{10x}-1}{x}=10\\cdot\\frac{e^{10x}-1}{10x}\\xrightarrow[x\\to0]{}10.$$\nDe même, avec $u=7x$ : $\\frac{e^{7x}-1}{x}\\to 7$.\n\n**Étape 3 — Conclusion.** Par différence des limites :\n$$\\lim_{x\\to0}\\frac{e^{10x}-e^{7x}}{x}=10-7=3.$$\n\n**Vérification.** C'est le nombre dérivé en $0$ de $f(x)=e^{10x}-e^{7x}$. On a $f(0)=0$ et $f'(x)=10e^{10x}-7e^{7x}$, donc $f'(0)=10-7=3$.\n\n**Pièges.** Écrire $e^{10x-7x}$ à la place de la différence est faux. Oublier les coefficients $10$ et $7$ en appliquant la limite usuelle donne $1-1=0$, qui n'est pas proposé.\n\nRéponse : **C**",
+ "option": 2,
+ "reponse": "3",
+ "valeur_numerique": 3,
+ "confiance": 0.99,
+ "_jetons_sortie": 600
+}

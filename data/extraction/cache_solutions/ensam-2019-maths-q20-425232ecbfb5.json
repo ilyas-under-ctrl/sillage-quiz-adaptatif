@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Les plans sont-ils sécants ?**\nLes vecteurs normaux sont $\\vec n_P=(1,-1,-1)$ et $\\vec n_Q=(2,1,-1)$. Ils ne sont pas colinéaires, car $\\frac{2}{1}\\neq\\frac{1}{-1}$. Les plans sont donc sécants suivant une droite $(D)$.\n\n**Étape 2 — Un point de $(D)$.**\nLes deux équations n'ont pas de terme constant. L'origine $O(0,0,0)$ appartient donc aux deux plans, donc à $(D)$.\n\n**Étape 3 — Un vecteur directeur.**\nLa droite $(D)$ est orthogonale aux deux normales, donc dirigée par leur produit vectoriel :\n$$\\vec u=\\vec n_P\\wedge\\vec n_Q=\\big((-1)(-1)-(-1)(1),\\ (-1)(2)-(1)(-1),\\ (1)(1)-(-1)(2)\\big)=(2,-1,3).$$\n\n**Étape 4 — Vérification.**\nLe point $(2,-1,3)$ vérifie les deux équations :\n- dans $(P)$ : $2+1-3=0$ ;\n- dans $(Q)$ : $4-1-3=0$.\n\n**Étape 5 — Conclusion.**\n$$(P)\\cap(Q)=(D):\\ \\begin{cases}x=2t\\\\ y=-t\\\\ z=3t\\end{cases}\\quad (t\\in\\mathbb R)$$\nC'est la droite passant par $O$ et dirigée par $\\vec u(2,-1,3)$.\n\n**Variante sans produit vectoriel.**\nEn additionnant les deux équations, on obtient $3x-2z=0$, d'où $z=\\frac32x$. En reportant dans $(P)$, $y=x-z=-\\frac12x$. Avec $x=2t$, on retrouve le même résultat.",
+ "option": null,
+ "reponse": "(P)\\cap(Q)=\\{(2t,-t,3t)\\mid t\\in\\mathbb{R}\\} : \\text{droite passant par } O \\text{ dirigée par } \\vec u(2,-1,3)",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 1060
+}

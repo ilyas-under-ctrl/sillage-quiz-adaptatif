@@ -1,0 +1,8 @@
+{
+ "solution": "1. Pour deux condensateurs en série, la charge est la même et les tensions s'additionnent : $u = u_1 + u_2 = \\dfrac{q}{C_1} + \\dfrac{q}{C_2}$. On en déduit $$\\frac{1}{C_{eq}} = \\frac{1}{C_1} + \\frac{1}{C_2}.$$\n2. Supposons $C_1 \\le C_2$, donc $C_{min} = C_1$. Comme $C_2 > 0$, on a $\\dfrac{1}{C_2} > 0$, donc $$\\frac{1}{C_{eq}} > \\frac{1}{C_1}.$$\n3. Les capacités étant positives, en passant aux inverses on obtient $C_{eq} < C_1 = C_{min}$.\n4. On le vérifie aussi avec la forme explicite : $C_{eq} = \\dfrac{C_1 C_2}{C_1 + C_2} = C_1 \\cdot \\dfrac{C_2}{C_1 + C_2}$. Or $\\dfrac{C_2}{C_1 + C_2} < 1$, donc $C_{eq} < C_1$.\n5. Exemple numérique : avec $C_1 = 2\\ \\mu F$ et $C_2 = 3\\ \\mu F$, on trouve $C_{eq} = \\dfrac{6}{5} = 1{,}2\\ \\mu F < 2\\ \\mu F$.\n6. L'affirmation est donc vraie. Le piège classique est de confondre avec l'association en parallèle, où $C_{eq} = C_1 + C_2$ est supérieure à la plus grande capacité. Réponse : A.",
+ "option": 0,
+ "reponse": "\\text{Vrai}",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 703
+}

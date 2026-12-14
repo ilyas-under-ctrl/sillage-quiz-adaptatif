@@ -1,0 +1,8 @@
+{
+ "solution": "1) Altitude du point de frappe B : $z_B = 1{,}6 + 0{,}4 = 2\\ \\mathrm{m}$.\n\n2) Après la frappe, la balle n'est soumise qu'à son poids. La deuxième loi de Newton donne $\\vec a = \\vec g$, soit $a_x = 0$ et $a_z = -g$.\n\n3) Avec $\\alpha = 0$, la vitesse initiale est horizontale. Les équations horaires sont :\n$$x = v_1 t, \\qquad z = z_B - \\frac{1}{2} g t^2.$$\nEn éliminant $t$, on obtient l'équation de la trajectoire :\n$$z = z_B - \\frac{g\\,x^2}{2 v_1^2}.$$\n\n4) La balle passe juste au-dessus du filet si $z = h$ pour $x = D$ :\n$$h = z_B - \\frac{g D^2}{2 v_1^2} \\;\\Rightarrow\\; v_1 = D\\sqrt{\\frac{g}{2(z_B - h)}}.$$\n\n5) Application numérique :\n$$v_1 = 12\\sqrt{\\frac{10}{2\\times(2-1)}} = 12\\sqrt{5}\\ \\mathrm{m\\cdot s^{-1}} \\approx 26{,}8\\ \\mathrm{m\\cdot s^{-1}}.$$\n\n6) Réponse : D.\n\nPiège : si l'on oublie les 0,4 m entre A et B et que l'on prend $z = 1{,}6\\ \\mathrm{m}$, la chute vaut seulement 0,6 m et le résultat ne correspond à aucune proposition. Les options A, B et C correspondent à des vitesses trop faibles : avec elles, la balle tombe dans le filet.",
+ "option": 3,
+ "reponse": "v_1 = 12\\sqrt{5}\\ \\mathrm{m\\cdot s^{-1}}",
+ "valeur_numerique": 26.83,
+ "confiance": 0.95,
+ "_jetons_sortie": 849
+}

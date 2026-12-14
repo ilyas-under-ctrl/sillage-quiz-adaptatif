@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Prend a-b pour 0 car les deux radicandes semblent voisins",
+   "categorie": "raisonnement",
+   "retour": "Tu as conclu trop vite que les deux racines cubiques se compensent. Comme $\\sqrt5+2>\\sqrt5-2$, on a $a>b$ donc $X>0$ ; calcule $X^3$ avec $(a-b)^3=a^3-b^3-3ab(a-b)$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Oublie le terme -3ab(a-b) ; ou confond a^3-b^3=4 avec X",
+   "categorie": "formule",
+   "retour": "Tu as sans doute confondu $a^3-b^3=4$ avec $X$, ou oublié le terme $-3ab(a-b)$ dans $(a-b)^3$. Écris l'identité complète, utilise $ab=1$ et vérifie ta valeur dans l'équation obtenue.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Développe (a-b)^3 avec 3ab(a-b) mal signé ou coefficient faux",
+   "categorie": "formule",
+   "retour": "Revois le développement de $(a-b)^3=a^3-3a^2b+3ab^2-b^3$ et le coefficient devant $ab(a-b)$. Teste ensuite ta valeur dans l'équation de degré 3 obtenue : elle doit la vérifier.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 510
+}

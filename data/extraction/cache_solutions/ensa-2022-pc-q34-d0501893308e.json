@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Loi de décroissance de l'activité.** On a $a(t)=a_0\\,e^{-\\lambda t}$ avec $\\lambda=\\dfrac{\\ln 2}{t_{1/2}}$. On peut aussi l'écrire $a(t)=a_0\\,2^{-t/t_{1/2}}$.\n\n**Étape 2 – Rapport des activités.** On prend comme origine la date de réception, avec $a_0=16\\times10^{9}\\ \\mathrm{Bq}$. Huit jours plus tard, $a=1\\times10^{9}\\ \\mathrm{Bq}$. Donc\n$$\\frac{a_0}{a}=\\frac{16\\times10^{9}}{1\\times10^{9}}=16=2^{4}.$$\n\n**Étape 3 – Nombre de périodes écoulées.** Comme $\\dfrac{a_0}{a}=2^{t/t_{1/2}}=2^4$, on obtient $\\dfrac{t}{t_{1/2}}=4$. En 8 jours, il s'est donc écoulé 4 périodes.\n\n**Étape 4 – Calcul de la période.**\n$$t_{1/2}=\\frac{8\\ \\text{jours}}{4}=2\\ \\text{jours}.$$\n\n**Étape 5 – Remarque.** Les 2 jours d'expédition n'interviennent pas ici. Ils serviront à calculer l'activité au moment de l'expédition.\n\n**Pièges à écarter.**\n- C (8 jours) confond la durée d'observation avec la période.\n- A (1 jour) correspondrait à une activité divisée par $2^8=256$, et non par 16.\n\n**Réponse : B**",
+ "option": 1,
+ "reponse": "t_{1/2}=2\\ \\text{jours}",
+ "valeur_numerique": 2,
+ "confiance": 0.98,
+ "_jetons_sortie": 712
+}

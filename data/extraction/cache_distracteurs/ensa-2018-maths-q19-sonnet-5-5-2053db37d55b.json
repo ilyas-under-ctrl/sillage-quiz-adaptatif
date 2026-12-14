@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Exposant 3^n au lieu de 3^(20-n) : facteur 3 attaché aux réussites",
+   "categorie": "formule",
+   "retour": "Le facteur $3$ correspond aux 3 mauvaises réponses possibles, donc aux $20-n$ questions ratées, pas aux $n$ réussies. Reprends $\\binom{20}{n}p^{n}q^{20-n}$ et vérifie à quelle issue chaque puissance se rapporte.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Coefficient binomial fixe \\binom{20}{3} et dénominateur 20^4 sans justification",
+   "categorie": "formule",
+   "retour": "Le coefficient binomial compte les façons de choisir les $n$ bonnes réponses parmi 20 : il doit donc contenir $n$. Le dénominateur vient de $4^n\\cdot 4^{20-n}$, pas de $20^4$ ; reprends la loi binomiale.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Coefficient \\binom{20}{3} fixe, exposant 3^n et dénominateur 80 arbitraires",
+   "categorie": "formule",
+   "retour": "Cette expression ne ressemble à aucune loi de probabilité cohérente : le coefficient ne dépend pas de $n$ et le dénominateur $80$ n'a pas de sens ici. Refais pas à pas : $p=\\frac14$, $q=\\frac34$, puis $\\binom{20}{n}p^{n}q^{20-n}$.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 553
+}

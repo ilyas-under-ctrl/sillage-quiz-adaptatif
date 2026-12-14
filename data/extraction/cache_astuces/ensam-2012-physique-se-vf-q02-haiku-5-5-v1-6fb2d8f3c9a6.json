@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Établissement du courant dans un circuit RL, constante de temps",
+ "astuces": [
+  {
+   "nom": "Équation différentielle du premier ordre",
+   "description": "Appliquer la loi d'additivité des tensions à un circuit comportant une bobine et une résistance pour obtenir une équation différentielle linéaire du premier ordre en l'intensité.",
+   "role": "routine",
+   "etape": "Écriture de L di/dt + Ri = E"
+  },
+  {
+   "nom": "Solution de l'équation avec échelon",
+   "description": "Résoudre une équation différentielle linéaire du premier ordre à second membre constant en identifiant la valeur finale et la constante de temps, puis en utilisant la condition initiale.",
+   "role": "cle",
+   "etape": "Expression de i(t) = I0(1 - e^{-t/τ})"
+  },
+  {
+   "nom": "Évaluation de la fraction à l'instant τ",
+   "description": "Calculer la valeur d'une grandeur exponentielle à l'instant égal à la constante de temps pour en déduire la fraction de la valeur finale atteinte.",
+   "role": "routine",
+   "etape": "Calcul de i(τ) ≈ 0,63 I0"
+  },
+  {
+   "nom": "Durée pratique du régime transitoire",
+   "description": "Estimer la durée à partir de laquelle un régime exponentiel est pratiquement établi en comparant l'écart résiduel à la valeur finale à un seuil usuel, exprimé en multiples de la constante de temps.",
+   "role": "routine",
+   "etape": "Vérification que i(5τ) ≈ 0,99 I0"
+  }
+ ],
+ "prerequis": [
+  "Circuit RL",
+  "Loi d'additivité des tensions",
+  "Équation différentielle du premier ordre",
+  "Régime transitoire et régime permanent",
+  "Constante de temps"
+ ],
+ "piege": "Confondre la constante de temps τ, qui correspond à 63 % de la valeur finale, avec la durée réelle de stabilisation (environ 5τ).",
+ "_jetons_sortie": 670
+}

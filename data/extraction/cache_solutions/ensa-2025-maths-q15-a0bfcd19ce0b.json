@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Intégration par parties.** On pose $u(x)=\\ln(x^2+1)$ et $v'(x)=x^2$. Alors $u'(x)=\\dfrac{2x}{x^2+1}$ et $v(x)=\\dfrac{x^3}{3}$. Ces fonctions sont de classe $C^1$ sur $[0,\\sqrt3]$, donc\n$$I=\\left[\\frac{x^3}{3}\\ln(x^2+1)\\right]_0^{\\sqrt3}-\\frac{2}{3}\\int_0^{\\sqrt3}\\frac{x^4}{x^2+1}\\,dx.$$\n\n**Étape 2 – Terme entre crochets.** En $x=\\sqrt3$ : $\\dfrac{3\\sqrt3}{3}\\ln 4=2\\sqrt3\\ln2$. En $x=0$, le terme vaut $0$.\n\n**Étape 3 – Décomposition de la fraction.** Par division euclidienne de $x^4$ par $x^2+1$ :\n$$\\frac{x^4}{x^2+1}=x^2-1+\\frac{1}{x^2+1}.$$\n\n**Étape 4 – Calcul de l'intégrale restante.** Une primitive de $\\dfrac{1}{x^2+1}$ est $\\arctan x$, et $\\arctan\\sqrt3=\\dfrac{\\pi}{3}$. Donc\n$$\\int_0^{\\sqrt3}\\frac{x^4}{x^2+1}\\,dx=\\left[\\frac{x^3}{3}-x+\\arctan x\\right]_0^{\\sqrt3}=\\sqrt3-\\sqrt3+\\frac{\\pi}{3}=\\frac{\\pi}{3}.$$\n\n**Étape 5 – Conclusion.**\n$$I=2\\sqrt3\\ln2-\\frac{2}{3}\\cdot\\frac{\\pi}{3}=2\\left(\\sqrt3\\ln2-\\frac{\\pi}{9}\\right)\\approx 1{,}704.$$\n\nLa proposition A correspond à l'oubli de $\\ln4=2\\ln2$ et du facteur $2$ issu de la dérivée de $\\ln(x^2+1)$.\n\n**Réponse : C**",
+ "option": 2,
+ "reponse": "I = 2\\left(\\sqrt{3}\\ln 2 - \\dfrac{\\pi}{9}\\right)",
+ "valeur_numerique": 1.7036,
+ "confiance": 0.97,
+ "_jetons_sortie": 1227
+}

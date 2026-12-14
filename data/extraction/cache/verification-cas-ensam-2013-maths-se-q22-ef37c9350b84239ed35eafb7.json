@@ -1,0 +1,4 @@
+{
+ "programme": "x = Symbol('x')\n# x^2-5x+6 = (x-2)(x-3) : positif sur [0,2], négatif sur [2,3], positif sur [3,11]\nf = x**2 - 5*x + 6\nreponse = integrate(f, (x, 0, 2)) - integrate(f, (x, 2, 3)) + integrate(f, (x, 3, 11))",
+ "remarque": "On découpe l'intervalle aux racines 2 et 3 pour retirer la valeur absolue, puis on intègre chaque morceau avec SymPy."
+}

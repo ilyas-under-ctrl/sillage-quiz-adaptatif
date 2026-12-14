@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = symbols('x', positive=True)\nreponse = simplify(integrate(log(x)/sqrt(x), (x, 1, exp(2))))\n",
+ "remarque": "Calcul direct de l'intégrale avec SymPy ; par parties : [2√x ln x] − ∫2/√x dx = 4e − 4(e − 1) = 4."
+}

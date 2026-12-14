@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Nombres complexes : module, médiatrice et lieu géométrique",
+ "astuces": [
+  {
+   "nom": "Quotient de modules en distances",
+   "description": "Traduire une égalité de modules de quotient en égalité de distances entre l'affixe inconnue et les affixes données, donc en lieu géométrique (médiatrice).",
+   "role": "cle",
+   "etape": "Étape 1 : passer de |(z-i)/(z+2i)|=1 à |z-i|=|z+2i|"
+  },
+  {
+   "nom": "Médiatrice d'un segment",
+   "description": "Un point équidistant de deux points appartient à la médiatrice du segment qui les joint, passant par son milieu et perpendiculaire à lui.",
+   "role": "cle",
+   "etape": "Étape 2 : identifier la droite horizontale passant par le milieu de [AB] pour fixer Im(z)"
+  },
+  {
+   "nom": "Module d'un complexe et coordonnées",
+   "description": "Écrire z = x + iy avec x, y réels puis exprimer le module comme racine de la somme des carrés des parties réelle et imaginaire.",
+   "role": "routine",
+   "etape": "Étape 3 : écrire |z|^2 = x^2 + 1/4 et en déduire x^2"
+  },
+  {
+   "nom": "Calcul du module d'un complexe translaté",
+   "description": "Pour calculer le module de z plus un complexe donné, ajouter ce complexe à z, réduire la forme algébrique puis appliquer la formule du module.",
+   "role": "routine",
+   "etape": "Étape 4 : calcul de |z+3i| = sqrt(x^2 + 25/4)"
+  }
+ ],
+ "prerequis": [
+  "Module d'un nombre complexe",
+  "Quotient de modules",
+  "Affixe d'un point et distance",
+  "Médiatrice d'un segment",
+  "Forme algébrique d'un complexe"
+ ],
+ "piege": "Oublier la condition z différent de -2i avant de simplifier le quotient, ou ne pas voir que la médiatrice impose une partie imaginaire fixe, ce qui ramène le problème à une seule inconnue réelle.",
+ "_jetons_sortie": 709
+}

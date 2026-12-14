@@ -1,0 +1,8 @@
+{
+ "solution": "1) Après ouverture de $K_2$, le circuit est un circuit RLC série libre. Il n'y a pas de générateur d'entretien. L'énergie totale $E_t=\\frac{1}{2}Cu^2+\\frac{1}{2}Li^2$ diminue uniquement à cause de l'effet Joule dans les résistances.\n\n2) Par conservation de l'énergie, l'énergie dissipée par effet Joule entre $t=0$ et $t$ vaut :\n$$E_J(t)=E_t(0)-E_t(t)$$\n\n3) On lit sur la figure 2 : $E_t(0)=31{,}25\\ \\mu\\mathrm J$ et $E_t(20\\ \\mathrm{ms})=11{,}25\\ \\mu\\mathrm J$.\n\n4) Application numérique :\n$$E_J=31{,}25-11{,}25=20\\ \\mu\\mathrm J$$\n\n5) Il s'agit de l'énergie cumulée dissipée de $t=0$ à $t=20\\ \\mathrm{ms}$. Ce n'est pas $11{,}25\\ \\mu\\mathrm J$ : cette valeur est l'énergie encore stockée dans le circuit à cet instant, piège classique.",
+ "option": null,
+ "reponse": "E_J = 20\\ \\mu\\mathrm{J}",
+ "valeur_numerique": 20,
+ "confiance": 0.88,
+ "_jetons_sortie": 607
+}

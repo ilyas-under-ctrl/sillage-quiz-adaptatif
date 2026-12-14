@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "A pris la diagonale $\\overrightarrow{AG}$ au lieu de $\\overrightarrow{FD}$",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as donné les coordonnées d'une autre diagonale du cube (celle partant de $A$). Calcule bien « extrémité moins origine » avec $F$ et $D$ : $D-F$.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Cote de $\\overrightarrow{FD}$ prise positive, hauteur de $F$ oubliée",
+   "categorie": "signe",
+   "retour": "Tu as bien trouvé les deux premières coordonnées, mais $F$ est en haut et $D$ en bas : la cote est $z_D-z_F$, avec $z_F=1$. Regarde le sens du déplacement vertical.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Coordonnées de $F$ mal lues, $z_F=0$ et $x_F=0$",
+   "categorie": "lecture_enonce",
+   "retour": "Ce résultat revient à placer $F$ à l'origine, alors que $F$ est au-dessus de $B$ : $\\overrightarrow{AF}=\\overrightarrow{AB}+\\overrightarrow{AE}$. Reprends les coordonnées de $F$ et de $D$ avant de soustraire.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 489
+}

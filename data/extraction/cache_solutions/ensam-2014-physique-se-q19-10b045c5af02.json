@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Méthode graphique.** Pour un régime transitoire $RL$ du premier ordre, la tangente à l'origine d'une courbe exponentielle coupe l'asymptote horizontale à l'instant $t=\\tau$.\n\n**Étape 2 – Lecture sur $y_2=g(t)$.** L'asymptote est $8\\ \\mathrm{V}$. La tangente tracée à l'origine atteint $8\\ \\mathrm{V}$ pour $t\\approx 1\\ \\mathrm{ms}$. On en déduit :\n$$\\tau \\approx 1\\ \\mathrm{ms}.$$\n\n**Étape 3 – Vérification sur $y_1=f(t)$ (méthode des 37 %).** La courbe $y_1$ évolue de $10\\ \\mathrm{V}$ vers $2\\ \\mathrm{V}$, soit un écart de $8\\ \\mathrm{V}$. À $t=\\tau$, il reste environ 37 % de cet écart :\n$$y_1(\\tau)=2+0{,}37\\times 8\\approx 5\\ \\mathrm{V}.$$\nSur le graphe, $y_1$ vaut environ $5\\ \\mathrm{V}$ vers $t\\approx 1\\ \\mathrm{ms}$, ce qui confirme la valeur trouvée.\n\n**Étape 4 – Conversion en secondes.**\n$$\\tau = 1\\ \\mathrm{ms} = 1\\times10^{-3}\\ \\mathrm{s}.$$\n\n**Remarque :** l'énoncé attribue $y_1$ à $R_1$ et $y_2$ à la bobine. Or, lors de l'établissement du courant, la tension aux bornes de $R_1$ devrait croître et celle de la bobine décroître. Les rôles des deux courbes semblent donc intervertis par rapport aux étiquettes. Cela ne change pas la valeur de $\\tau$, qui est la même pour les deux courbes.",
+ "option": null,
+ "reponse": "\\tau \\approx 1\\ \\mathrm{ms} = 10^{-3}\\ \\mathrm{s}",
+ "valeur_numerique": 0.001,
+ "confiance": 0.9,
+ "_jetons_sortie": 1006
+}

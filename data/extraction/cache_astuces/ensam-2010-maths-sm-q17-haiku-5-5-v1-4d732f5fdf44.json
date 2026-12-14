@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Négation de quantificateurs imbriqués (∃ ∀)",
+ "astuces": [
+  {
+   "nom": "Négation de quantificateurs",
+   "description": "Pour nier une proposition quantifiée, on change chaque quantificateur (∀ en ∃, ∃ en ∀) et on nie la proposition qui suit.",
+   "role": "cle",
+   "etape": "Étape 2 : écrire la négation de la proposition (b)"
+  },
+  {
+   "nom": "Contre-exemple par construction",
+   "description": "Pour réfuter une assertion de type « pour tout », on construit explicitement des valeurs qui violent la propriété, en fonction des paramètres déjà fixés.",
+   "role": "cle",
+   "etape": "Étape 3 : choisir y = 1 et z = 2x pour tout x non nul"
+  },
+  {
+   "nom": "Vérifier les conditions de domaine",
+   "description": "Contrôler que les valeurs choisies appartiennent bien à l'ensemble imposé (ici ℝ*), ce qui justifie la validité du contre-exemple.",
+   "role": "routine",
+   "etape": "Étape 3 : vérifier que y et z sont non nuls"
+  }
+ ],
+ "prerequis": [
+  "Quantificateurs universel et existentiel",
+  "Négation d'une proposition quantifiée",
+  "Ordre des quantificateurs",
+  "Ensembles de nombres réels ℝ*"
+ ],
+ "piege": "Confondre l'ordre des quantificateurs : « pour tous y, z, il existe x » (proposition A, vraie avec x = z/y) n'a pas le même sens que « il existe x, pour tous y, z » (proposition B, fausse).",
+ "_jetons_sortie": 556
+}

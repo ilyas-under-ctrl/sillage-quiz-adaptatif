@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Oubli de la solution x=0 évidente (f(0)=0)",
+   "categorie": "raisonnement",
+   "retour": "Tu as compté une solution par intervalle intérieur mais oublié le premier intervalle. Vérifie la valeur de $f$ en $x=0$ : est-ce une solution ?",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Solution comptée à tort sur le dernier intervalle",
+   "categorie": "raisonnement",
+   "retour": "Sur le dernier intervalle, $f$ croît mais ne dépasse pas une valeur négative en $\\frac{2\\pi}{3}$. Calcule $f\\left(\\frac{2\\pi}{3}\\right)$ avant de conclure à une racine sans y avoir regardé le signe.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Aucune erreur typique ; option de remplissage",
+   "categorie": "autre",
+   "retour": "Refais le décompte pas à pas : liste les valeurs interdites, la monotonie sur chaque intervalle, puis les limites aux bornes.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 392
+}

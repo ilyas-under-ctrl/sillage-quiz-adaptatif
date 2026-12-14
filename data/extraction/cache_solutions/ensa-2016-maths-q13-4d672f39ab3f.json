@@ -1,0 +1,8 @@
+{
+ "solution": "1. On utilise le résultat du cours : si $f$ est dérivable en $a$, alors $f$ est continue en $a$. En effet, $f(x)-f(a)=\\dfrac{f(x)-f(a)}{x-a}\\,(x-a)\\xrightarrow[x\\to a]{} f'(a)\\cdot 0=0$.\n\n2. Par contraposée : si $f$ n'est pas continue en un point $a$, alors $f$ n'est pas dérivable en $a$. Une fonction discontinue est donc non dérivable, au moins en ses points de discontinuité.\n\n3. On écarte les autres propositions :\n- A est fausse : une fonction constante est continue.\n- C est fausse : elle contredit le point 2.\n- D est fausse : la fonction partie entière $x\\mapsto E(x)$ est discontinue mais n'est pas périodique.\n\nRéponse : **B**.",
+ "option": 1,
+ "reponse": "\\text{non dérivable}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 431
+}

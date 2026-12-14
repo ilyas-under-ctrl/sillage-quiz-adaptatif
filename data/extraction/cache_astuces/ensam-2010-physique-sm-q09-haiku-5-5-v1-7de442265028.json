@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Énergie potentielle de pesanteur à altitude variable (champ newtonien)",
+ "astuces": [
+  {
+   "nom": "Référence d'énergie potentielle",
+   "description": "Fixer l'origine de l'énergie potentielle (valeur nulle en un point donné) pour déterminer la constante d'intégration.",
+   "role": "routine",
+   "etape": "Intégration de 0 à z avec E_pp(0)=0"
+  },
+  {
+   "nom": "Substitution de la constante par une grandeur mesurable",
+   "description": "Remplacer une constante physique (ici GM) par une grandeur plus simple, déduite d'une condition d'équilibre (poids égal à la force d'attraction au sol).",
+   "role": "cle",
+   "etape": "Étape 2 : écrire GM = g_0 R^2 à partir de mg_0 = GMm/R^2"
+  },
+  {
+   "nom": "Primitive d'une fonction en puissance inverse",
+   "description": "Utiliser la primitive de 1/(a+x)^2, égale à -1/(a+x), pour intégrer une force en inverse carré.",
+   "role": "routine",
+   "etape": "Étape 3 : intégration de F dz"
+  },
+  {
+   "nom": "Réduction au même dénominateur",
+   "description": "Mettre une différence de fractions sous forme d'une fraction unique pour simplifier l'expression finale.",
+   "role": "routine",
+   "etape": "Étape 4 : simplification de 1/R - 1/(R+z)"
+  },
+  {
+   "nom": "Vérification par développement limité",
+   "description": "Contrôler l'expression obtenue en la comparant au cas limite z petit devant R, où l'on retrouve le modèle de pesanteur uniforme.",
+   "role": "routine",
+   "etape": "Vérification finale"
+  }
+ ],
+ "prerequis": [
+  "loi d'attraction universelle",
+  "poids et champ de pesanteur",
+  "énergie potentielle de pesanteur",
+  "intégrale et primitives",
+  "opérations sur les fractions rationnelles"
+ ],
+ "piege": "Oublier de remplacer GM par g_0 R^2 (ou confondre d avec z) et garder la constante G dans l'expression finale.",
+ "_jetons_sortie": 718
+}

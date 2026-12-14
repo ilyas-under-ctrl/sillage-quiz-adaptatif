@@ -1,0 +1,8 @@
+{
+ "solution": "On suppose que $\\theta$ est repéré par rapport à la verticale ascendante : la masse est au-dessus de l'axe (pendule inversé).\n\n**1. Forces conservatives.** Le disque tourne sans frottement. Seuls le poids de $m$ et la force du ressort travaillent, donc $E_p=E_{p,\\text{pes}}+E_{p,\\text{él}}$.\n\n**2. Énergie élastique.** Le fil est inextensible et ne glisse pas sur le disque. Quand le disque tourne de $\\theta$, le ressort s'allonge de $\\Delta\\ell=r\\theta$. Il est au repos pour $\\theta=0$, d'où $E_{p,\\text{él}}=\\frac12 k(r\\theta)^2=\\frac12 k r^2\\theta^2$.\n\n**3. Énergie de pesanteur.** On prend l'origine des altitudes au niveau de l'axe $O$. La masse $m$ est à l'extrémité de la tige de longueur $l$, inclinée de $\\theta$ par rapport à la verticale ascendante. Son altitude est $z=l\\cos\\theta$, donc $E_{p,\\text{pes}}=mgl\\cos\\theta$.\n\n**4. Énergie potentielle totale.**\n$$E_p(\\theta)=\\frac12 k r^2\\theta^2+mgl\\cos\\theta\\quad(+\\text{cte})$$\n\n**5. Cohérence avec la suite.** On a $\\frac{dE_p}{d\\theta}=kr^2\\theta-mgl\\sin\\theta$. Les équilibres vérifient donc $\\frac{\\sin\\theta}{\\theta}=\\frac{kr^2}{mgl}$, ce qui explique la courbe de $\\sin x/x$. La stabilité en $\\theta=0$ exige $kr^2>mgl$, d'où $r_{min}=\\sqrt{mgl/k}$.",
+ "option": null,
+ "reponse": "E_p(\\theta)=\\frac{1}{2}k r^2\\theta^2+m g l\\cos\\theta+\\text{cte}",
+ "valeur_numerique": null,
+ "confiance": 0.8,
+ "_jetons_sortie": 2041
+}

@@ -1,0 +1,17 @@
+{
+ "options": {
+  "A": {
+   "retour": "Ton erreur est de passer d'une condition sur $\\varepsilon^2$ à une condition sur $\\varepsilon$. Reprends la condition de symétrie $f(x)+f(-x)=\\ln 4$ et vois ce qu'elle impose sur $\\varepsilon$ avant de le situer par rapport à $2$."
+  },
+  "B": {
+   "retour": "Le raisonnement est à reprendre sur deux points : le nombre de valeurs de $\\varepsilon$ qui satisfont la condition de symétrie, puis leur position réelle par rapport à $-2$. Fais l'encadrement numérique au lieu de te fier à l'intuition."
+  },
+  "C": {
+   "retour": "Ton erreur est de confondre une condition sur $\\varepsilon^2$ avec une condition sur $\\varepsilon$. Donne un encadrement numérique des valeurs que tu obtiens avant de les comparer à l'intervalle proposé."
+  },
+  "D": {
+   "retour": "Cette équation est certes liée à la condition de symétrie, mais une équivalence demande que toutes ses solutions conviennent. Factorise le polynôme, puis teste chaque racine dans la condition $f(x)+f(-x)=\\ln 4$."
+  }
+ },
+ "_jetons_sortie": 440
+}

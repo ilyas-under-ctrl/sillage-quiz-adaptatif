@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Domaine et monotonie de $f$.** Pour tout réel $x$, on a $1+e^{-x}>1>0$, donc $f$ est définie sur $\\mathbb{R}$. On calcule $f'(x)=\\dfrac{-e^{-x}}{1+e^{-x}}<0$. Ainsi $f$ est continue et strictement décroissante sur $\\mathbb{R}$.\n\n**Étape 2 — Limites.** Quand $x\\to-\\infty$, $e^{-x}\\to+\\infty$, donc $f(x)\\to+\\infty$. Quand $x\\to+\\infty$, $e^{-x}\\to0$, donc $f(x)\\to\\ln 1=0^+$.\n\n**Étape 3 — Bijection.** D'après le théorème de la bijection, $f$ réalise une bijection de $\\mathbb{R}$ sur $]0,+\\infty[$. On a donc $D_{f^{-1}}=]0,+\\infty[$.\n\n**Étape 4 — Expression de $f^{-1}$.** Soit $y>0$. On résout $y=\\ln(1+e^{-x})$ :\n$$e^{y}=1+e^{-x}\\iff e^{-x}=e^{y}-1.$$\nComme $y>0$, on a $e^y-1>0$, donc le logarithme est bien défini et $x=-\\ln(e^{y}-1)$.\n\n**Conclusion.**\n$$f^{-1}:\\ ]0,+\\infty[\\to\\mathbb{R},\\quad f^{-1}(x)=-\\ln(e^{x}-1)=\\ln\\left(\\frac{1}{e^x-1}\\right).$$",
+ "option": null,
+ "reponse": "D_{f^{-1}}=]0,+\\infty[,\\quad f^{-1}(x)=-\\ln(e^{x}-1)",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 833
+}

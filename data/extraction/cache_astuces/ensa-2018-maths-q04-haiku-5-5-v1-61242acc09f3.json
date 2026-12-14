@@ -1,0 +1,43 @@
+{
+ "type_exercice": "Somme partielle de la série harmonique, encadrement de la différence u_{2n}-u_n",
+ "astuces": [
+  {
+   "nom": "Télescopage des sommes partielles",
+   "description": "Pour comparer deux sommes partielles d'une même suite, écrire leur différence comme la somme des seuls termes non communs, en éliminant les termes identiques par simplification.",
+   "role": "cle",
+   "etape": "Étape 1 : réduire u_{2n}-u_n à la somme de k=n+1 à 2n"
+  },
+  {
+   "nom": "Comptage du nombre de termes",
+   "description": "Pour une somme de la forme somme de k=a à b, le nombre de termes vaut b-a+1 ; il faut le déterminer correctement avant de sommer des bornes.",
+   "role": "routine",
+   "etape": "Étape 1 : compter les n termes restants"
+  },
+  {
+   "nom": "Minoration terme à terme par la borne extrême",
+   "description": "Pour minorer une somme de fractions dont le dénominateur est borné par une constante, remplacer chaque terme par la fraction ayant le dénominateur maximal, puis sommer les inégalités obtenues.",
+   "role": "cle",
+   "etape": "Étapes 2 et 3 : remplacer chaque 1/k par 1/(2n) puis sommer n termes"
+  },
+  {
+   "nom": "Vérification sur des petites valeurs",
+   "description": "Tester l'inégalité trouvée sur les premiers entiers pour vérifier l'égalité dans les cas limites et l'absence d'erreur de signe ou de borne.",
+   "role": "routine",
+   "etape": "Étape 4 : contrôle pour n=1 et n=2"
+  },
+  {
+   "nom": "Élimination des propositions par contre-exemple",
+   "description": "Pour réfuter une inégalité stricte affirmée dans un QCM, chercher une valeur de n où l'inégalité échoue ou devient une égalité.",
+   "role": "routine",
+   "etape": "Étape 5 : contre-exemple n=1 pour écarter C et D"
+  }
+ ],
+ "prerequis": [
+  "Sommes finies et changement d'indice",
+  "Inégalités et monotonie de la fonction inverse",
+  "Suites numériques",
+  "Divergence de la série harmonique"
+ ],
+ "piege": "Confondre le nombre de termes de la somme restante (n et non 2n) ou croire à tort que l'inégalité est stricte alors qu'elle admet l'égalité pour n=1.",
+ "_jetons_sortie": 822
+}

@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Somme de coefficients binomiaux pondérés par dérivation de (x+1)^n",
+ "astuces": [
+  {
+   "nom": "Développement par la formule du binôme",
+   "description": "Développer une puissance d'un binôme en une somme de termes C_n^k x^k pour faire apparaître explicitement les coefficients binomiaux.",
+   "role": "routine",
+   "etape": "Étape 1 : écriture de f(x) comme somme sur k de C_n^k x^k"
+  },
+  {
+   "nom": "Dérivation terme à terme d'une somme",
+   "description": "Dériver une somme finie de monômes en appliquant la règle x^k -> k x^(k-1), le terme constant disparaissant.",
+   "role": "routine",
+   "etape": "Étape 2 : obtention de f'(x) sous forme de somme avec facteurs k C_n^k"
+  },
+  {
+   "nom": "Dérivation d'une puissance de fonction composée",
+   "description": "Dériver (u(x))^n en utilisant la formule n u' u^(n-1) pour obtenir une forme fermée de la dérivée.",
+   "role": "routine",
+   "etape": "Étape 3 : calcul direct de f'(x) = n(x+1)^(n-1)"
+  },
+  {
+   "nom": "Double calcul de la même dérivée",
+   "description": "Calculer une même quantité de deux façons différentes puis égaliser les expressions obtenues pour identifier une somme inconnue en la spécialisant en un point choisi.",
+   "role": "cle",
+   "etape": "Étape 4 : égalité des deux expressions de f'(x) prise en x = 1"
+  },
+  {
+   "nom": "Spécialisation en un point",
+   "description": "Remplacer la variable par une valeur bien choisie (ici 1) pour transformer une identité de fonctions en identité numérique, ce qui fait apparaître les puissances de 2.",
+   "role": "cle",
+   "etape": "Étape 4 : évaluation en x = 1 pour obtenir 2^(n-1)"
+  }
+ ],
+ "prerequis": [
+  "Formule du binôme de Newton",
+  "Coefficients binomiaux",
+  "Dérivation d'une somme",
+  "Dérivée d'une puissance de fonction composée",
+  "Calcul sur les puissances"
+ ],
+ "piege": "Oublier que la dérivée de C_n^k x^k est k C_n^k x^(k-1) (le facteur k est ce qui crée le poids), ou évaluer en x = 0 au lieu de x = 1, ce qui ne donne pas la somme voulue.",
+ "_jetons_sortie": 838
+}

@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Diffraction de Fraunhofer par une fente, largeur de la tache centrale",
+ "astuces": [
+  {
+   "nom": "Position des minima de diffraction",
+   "description": "Les minima d'une figure de diffraction par une ouverture de largeur donnée sont repérés par sin θ_k = kλ/largeur, avec k entier non nul, pour un écran lointain.",
+   "role": "cle",
+   "etape": "Étape 1 : établir la position angulaire des minima θ_k = kλ/a."
+  },
+  {
+   "nom": "Largeur angulaire de la tache centrale",
+   "description": "La tache centrale s'étend entre les deux premiers minima de part et d'autre de l'axe, soit une largeur angulaire double de celle d'une tache secondaire.",
+   "role": "cle",
+   "etape": "Étape 2 : déduire la largeur angulaire 2λ/a de la tache centrale."
+  },
+  {
+   "nom": "Largeur linéaire sur un écran lointain",
+   "description": "La largeur linéaire d'une tache sur un écran placé à distance D s'obtient en multipliant la largeur angulaire par D.",
+   "role": "routine",
+   "etape": "Étape 3 : passer des largeurs angulaires aux largeurs sur l'écran."
+  },
+  {
+   "nom": "Direction d'étalement de la diffraction",
+   "description": "La diffraction étale la lumière perpendiculairement à la direction de l'ouverture limitée, donc perpendiculairement à la fente.",
+   "role": "routine",
+   "etape": "Étape 4 : orienter la figure par rapport à la fente horizontale."
+  }
+ ],
+ "prerequis": [
+  "diffraction de Fraunhofer",
+  "conditions des minima de diffraction",
+  "longueur d'onde et largeur de fente",
+  "petits angles",
+  "géométrie de l'écran"
+ ],
+ "piege": "Confondre la direction d'étalement de la figure, qui est perpendiculaire à la fente, avec la direction de la fente elle-même.",
+ "_jetons_sortie": 658
+}

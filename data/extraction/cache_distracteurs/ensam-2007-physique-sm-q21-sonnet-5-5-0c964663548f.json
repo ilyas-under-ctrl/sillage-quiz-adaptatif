@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Croit que le condensateur dissipe de l'énergie comme la résistance",
+   "categorie": "notion",
+   "retour": "Tu confonds stockage et dissipation d'énergie. Un condensateur idéal emmagasine puis restitue $\\frac{1}{2}Cu^2$ : sa puissance moyenne sur une période est nulle, donc il ne chauffe pas.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Associe la bobine à un échauffement (fils, énergie magnétique)",
+   "categorie": "notion",
+   "retour": "Une bobine stocke de l'énergie magnétique $\\frac{1}{2}Li^2$ puis la restitue ; seule sa résistance $r$ dissipe. Ici $r$ est négligeable, donc $r I_{\\text{eff}}^2 \\approx 0$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Pense que le faible courant ou la tension de 10 V ne chauffe rien",
+   "categorie": "raisonnement",
+   "retour": "Le courant efficace traverse la résistance et y produit une puissance $R I_{\\text{eff}}^2 > 0$ : l'effet Joule existe dès que $R \\neq 0$. Demande-toi quel élément reçoit effectivement une puissance moyenne non nulle.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 473
+}

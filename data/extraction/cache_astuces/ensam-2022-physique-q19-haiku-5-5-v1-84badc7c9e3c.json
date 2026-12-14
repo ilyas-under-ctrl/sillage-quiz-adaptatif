@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Fréquence d'une onde lumineuse à partir de la longueur d'onde",
+ "astuces": [
+  {
+   "nom": "Relation célérité-longueur d'onde-fréquence",
+   "description": "Pour une onde se propageant à vitesse connue, la fréquence est le quotient de la célérité par la longueur d'onde dans le même milieu.",
+   "role": "cle",
+   "etape": "Étape 1 : écrire ν = c/λ"
+  },
+  {
+   "nom": "Conversion d'unités en mètres",
+   "description": "Exprimer toutes les grandeurs dans le Système International avant d'effectuer le calcul numérique, en utilisant les puissances de dix pour les préfixes (nm → m).",
+   "role": "routine",
+   "etape": "Étape 2 : convertir 600 nm en 6×10⁻⁷ m"
+  },
+  {
+   "nom": "Calcul numérique en notation scientifique",
+   "description": "Diviser les mantisses et soustraire les exposants de dix pour obtenir le résultat en notation scientifique.",
+   "role": "routine",
+   "etape": "Étape 3 : calcul de 3×10⁸ / 6×10⁻⁷"
+  },
+  {
+   "nom": "Tri des données utiles",
+   "description": "Identifier parmi les données de l'énoncé celles qui servent au résultat demandé et écarter celles qui concernent d'autres grandeurs (diffraction, géométrie).",
+   "role": "routine",
+   "etape": "Remarque : e et D inutiles pour la fréquence"
+  }
+ ],
+ "prerequis": [
+  "Ondes lumineuses et célérité de la lumière",
+  "Relation λ = c/ν",
+  "Puissances de dix et conversion d'unités",
+  "Notation scientifique"
+ ],
+ "piege": "Oublier de convertir les nanomètres en mètres, ou utiliser les données géométriques e et D (diffraction) alors que la fréquence ne dépend que de la source.",
+ "_jetons_sortie": 640
+}

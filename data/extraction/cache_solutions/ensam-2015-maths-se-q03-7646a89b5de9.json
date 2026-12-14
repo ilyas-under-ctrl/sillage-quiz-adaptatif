@@ -1,0 +1,8 @@
+{
+ "solution": "Les chiffres non nuls sont $1, 2, \\dots, 9$ : il y a $9$ chiffres possibles.\n\n**Étape 1 — Position du 1.** Le code contient exactement un chiffre 1. On choisit sa place parmi les $4$ positions : $\\binom{4}{1} = 4$ choix.\n\n**Étape 2 — Les trois autres positions.** Elles ne doivent contenir ni $0$ ni $1$. Chacune prend donc une valeur parmi $\\{2, \\dots, 9\\}$, soit $8$ choix. Les répétitions sont permises, ce qui donne $8^3 = 512$ possibilités.\n\n**Étape 3 — Principe multiplicatif.** Les deux choix sont indépendants, donc on multiplie :\n$$N = 4 \\times 8^3 = 4 \\times 512 = 2048.$$\n\n**Piège à éviter.** Il ne faut pas compter les codes contenant **au moins** un 1. Leur nombre serait $9^4 - 8^4 = 6561 - 4096 = 2465$, ce qui n'est pas demandé.\n\n**Réponse :** il y a $2048$ codes.",
+ "option": null,
+ "reponse": "4\\times 8^3 = 2048",
+ "valeur_numerique": 2048,
+ "confiance": 0.97,
+ "_jetons_sortie": 527
+}

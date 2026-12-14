@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : traduire la première condition.** On a $\\left|\\frac{z-i}{z+2i}\\right|=1$, avec $z\\neq -2i$. Cela équivaut à $|z-i|=|z+2i|$. Le point $M(z)$ est donc équidistant des points $A(i)$ et $B(-2i)$. Il appartient à la médiatrice de $[AB]$.\n\n**Étape 2 : trouver la partie imaginaire.** Le segment $[AB]$ est vertical, donc sa médiatrice est horizontale. Elle passe par le milieu de $[AB]$, d'affixe $\\frac{i+(-2i)}{2}=-\\frac{i}{2}$. Donc $\\operatorname{Im}(z)=-\\frac12$, et l'on écrit $z=x-\\frac{i}{2}$ avec $x\\in\\mathbb{R}$.\n\n**Étape 3 : utiliser le module.** $$|z|^2=x^2+\\frac14=\\frac{25}{4}\\ \\Rightarrow\\ x^2=6.$$\n\n**Étape 4 : calculer $|z+3i|$.** On a $z+3i=x+\\frac{5}{2}i$. Donc $$|z+3i|=\\sqrt{x^2+\\frac{25}{4}}=\\sqrt{6+\\frac{25}{4}}=\\sqrt{\\frac{49}{4}}=\\frac72.$$\n\nLa réponse est **B**.",
+ "option": 1,
+ "reponse": "\\frac{7}{2}",
+ "valeur_numerique": 3.5,
+ "confiance": 0.98,
+ "_jetons_sortie": 710
+}

@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Mesure d'un courant à l'oscilloscope via tension aux bornes d'un résistor",
+ "astuces": [
+  {
+   "nom": "Loi d'Ohm pour un résistor",
+   "description": "La tension aux bornes d'une résistance est proportionnelle au courant qui la traverse, le coefficient étant la résistance.",
+   "role": "cle",
+   "etape": "Passage de u_1 = u_R à I = u_1 / R (étape 3)"
+  },
+  {
+   "nom": "Masse commune et mesure de tension",
+   "description": "Une voie d'oscilloscope mesure la tension entre sa borne et la masse ; avec une masse commune, on identifie directement la tension aux bornes du dipôle situé entre la borne et ce point commun.",
+   "role": "routine",
+   "etape": "Identification de u_1 comme tension aux bornes de R et de u_2 comme tension aux bornes de C (étapes 1 et 2)"
+  },
+  {
+   "nom": "Relation courant-tension du condensateur",
+   "description": "La tension aux bornes d'un condensateur est proportionnelle à sa charge, et le courant est la dérivée temporelle de cette charge, donc il n'est pas proportionnel à la tension du condensateur.",
+   "role": "cle",
+   "etape": "Élimination de la voie 2 comme donnant accès à I (étape 4)"
+  },
+  {
+   "nom": "Élimination par analyse des propositions",
+   "description": "Vérifier qu'une proposition universelle ou une proposition de négation est contredite par un seul cas valable pour écarter les mauvais choix d'un QCM.",
+   "role": "routine",
+   "etape": "Écarter A (la voie 1 suffit) et C, D (la voie 2 ne donne pas I) (étape 5)"
+  }
+ ],
+ "prerequis": [
+  "Loi d'Ohm",
+  "Tension aux bornes d'un condensateur",
+  "Intensité comme dérivée de la charge",
+  "Montage à l'oscilloscope et masse commune",
+  "Dipôles RC en série"
+ ],
+ "piege": "Croire que la voie 2, reliée au condensateur, donne le courant alors qu'elle donne la tension u_C, dont la dérivée seule est liée à I.",
+ "_jetons_sortie": 734
+}

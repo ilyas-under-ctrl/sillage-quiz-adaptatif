@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Continuité du courant dans la bobine.** Juste avant $t=0$, la branche de la bobine est ouverte, donc le courant dans $L_1$ est nul. Le courant dans une bobine ne subit pas de discontinuité (l'énergie $\\frac12 L i^2$ ne peut pas varier instantanément). Donc $i_2(0^+)=i_2(0^-)=0$.\n\n**Étape 2 – Comportement de la bobine à $t=0^+$.** Puisque $i_2(0^+)=0$, la bobine se comporte comme un interrupteur ouvert. Tout le courant du générateur traverse donc la branche $(K_3, R_2)$ : $i_3(0^+)=i_1(0^+)$.\n\n**Étape 3 – Loi des mailles.** Dans la maille formée par $E$, $R_1$ et $R_2$ :\n$$E=R_1\\,i_1+R_2\\,i_1 \\;\\Rightarrow\\; i_1(0^+)=\\frac{E}{R_1+R_2}=\\frac{E}{20\\ \\Omega}.$$\n\n**Étape 4 – Application numérique.** La valeur de $E$ ne figure pas dans l'énoncé fourni ; elle était probablement déterminée dans la partie A. Le résultat reste donc littéral : $i_1(0^+)=\\dfrac{E}{20}$, avec $E$ en V et $i_1$ en A. À titre d'exemple seulement, si $E=12\\ \\mathrm{V}$, on aurait $i_1(0^+)=0{,}6\\ \\mathrm{A}$.\n\n**Piège classique :** prendre $i_1=E/R_1$, ce qui revient à considérer la bobine comme un fil. Ce n'est vrai qu'en régime permanent ($t\\to\\infty$), pas à $t=0^+$.",
+ "option": null,
+ "reponse": "i_1(0^+)=\\dfrac{E}{R_1+R_2}=\\dfrac{E}{20}",
+ "valeur_numerique": null,
+ "confiance": 0.5,
+ "_jetons_sortie": 1066
+}

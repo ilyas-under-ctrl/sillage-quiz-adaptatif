@@ -1,0 +1,43 @@
+{
+ "type_exercice": "Équation différentielle non linéaire y' + a y² = 0 (variables séparables) avec condition initiale",
+ "astuces": [
+  {
+   "nom": "Changement de fonction inverse",
+   "description": "Pour une équation de type y' = k y² avec y non nulle, diviser par y² et poser z = 1/y pour se ramener à une équation z' = constante.",
+   "role": "cle",
+   "etape": "Division par y² et passage à (1/y)' = 3"
+  },
+  {
+   "nom": "Intégration directe",
+   "description": "Intégrer une dérivée constante pour obtenir une fonction affine avec une constante d'intégration, puis revenir à la fonction initiale par inversion.",
+   "role": "routine",
+   "etape": "Obtention de 1/y = 3x + c puis y = 1/(3x+c)"
+  },
+  {
+   "nom": "Détermination de la constante par condition",
+   "description": "Traduire une condition géométrique (intersection avec la droite y = x) en condition sur la fonction, puis résoudre l'équation en la constante.",
+   "role": "routine",
+   "etape": "Utilisation de y0(1) = 1 pour trouver c = -2"
+  },
+  {
+   "nom": "Prolongement par continuité en borne",
+   "description": "Quand la condition porte sur une borne exclue de l'intervalle, on l'interprète par la limite ou le prolongement par continuité de la solution.",
+   "role": "cle",
+   "etape": "Interprétation de y0(1)=1 sur l'intervalle ouvert ]1,+∞["
+  },
+  {
+   "nom": "Vérification de la solution",
+   "description": "Contrôler que la fonction trouvée est définie, ne s'annule pas sur l'intervalle et vérifie l'équation en la dérivant.",
+   "role": "routine",
+   "etape": "Vérification du signe de 3x-2 et de y0' = -3y0²"
+  }
+ ],
+ "prerequis": [
+  "Équations différentielles du premier ordre",
+  "Dérivée de la fonction inverse",
+  "Primitives usuelles",
+  "Continuité et prolongement par continuité"
+ ],
+ "piege": "Oublier que la condition est en x = 1, borne exclue de l'intervalle, et ne pas l'interpréter comme valeur de prolongement par continuité.",
+ "_jetons_sortie": 718
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : la parité de $S_n$.** Posons $a=3+\\sqrt5$, $b=3-\\sqrt5$ et $S_n=a^n+b^n$. On a $a+b=6$ et $ab=4$, donc $a$ et $b$ sont racines de $x^2=6x-4$. Il en découle la récurrence $S_{n+2}=6S_{n+1}-4S_n$. Avec $S_0=2$ et $S_1=6$, une récurrence immédiate montre que $S_n$ est un entier pair. On note $S_n=2k_n$ avec $k_n\\in\\mathbb{Z}$.\n\n**Étape 2 : réécriture.** On a $(3+\\sqrt5)^n\\pi=2k_n\\pi-(3-\\sqrt5)^n\\pi$. Le sinus est $2\\pi$-périodique et impair, donc :\n$$\\sin\\left((3+\\sqrt5)^n\\pi\\right)=\\sin\\left(-(3-\\sqrt5)^n\\pi\\right)=-\\sin\\left((3-\\sqrt5)^n\\pi\\right).$$\n\n**Étape 3 : la limite.** Comme $2<\\sqrt5<3$, on a $0<3-\\sqrt5<1$, donc $(3-\\sqrt5)^n\\to0$. Par continuité du sinus en $0$, $\\sin\\left((3-\\sqrt5)^n\\pi\\right)\\to\\sin 0=0$.\n\n**Conclusion :** $\\displaystyle\\lim_{n\\to+\\infty}\\sin\\left((3+\\sqrt5)^n\\pi\\right)=0$, réponse **C**.\n\n**Options écartées :** D est impossible car un sinus est toujours compris entre $-1$ et $1$. A et B correspondraient à un argument proche de $\\frac{\\pi}{2}$ (resp. $-\\frac{\\pi}{2}$) modulo $2\\pi$, alors qu'ici il est proche d'un multiple pair de $\\pi$.",
+ "option": 2,
+ "reponse": "0",
+ "valeur_numerique": 0,
+ "confiance": 0.98,
+ "_jetons_sortie": 922
+}

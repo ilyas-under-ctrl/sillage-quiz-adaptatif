@@ -1,0 +1,29 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Arrondi par excès de 0,63662 à 0,6367",
+   "categorie": "approximation",
+   "retour": "Tu as arrondi 2/π = 0,63662… vers le haut alors que le chiffre suivant (2) impose de garder la décimale. Revois la règle d'arrondi au 10^{-4}.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Troncature trop poussée ou valeur de π approchée grossièrement",
+   "categorie": "approximation",
+   "retour": "Ta valeur est trop basse : une approximation grossière de $\\pi$ (ou une troncature) fausse la 4e décimale. Calcule $2/\\pi$ avec plus de chiffres avant d'arrondir.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Approximation de π trop grossière (3,1427) ou arrondi erroné",
+   "categorie": "approximation",
+   "retour": "Tu perds de la précision en utilisant une valeur approchée de $\\pi$ trop grossière ou en tronquant trop tôt. Garde plus de décimales jusqu'à l'arrondi final.",
+   "plausible": true
+  },
+  "4": {
+   "erreur": "Limite fausse (par ex. $\\pi/2$ ou $1/\\pi$), donc valeur hors liste",
+   "categorie": "formule",
+   "retour": "Si tu penses qu'aucune valeur proposée ne convient, vérifie ta limite : pose $u=\\frac{\\pi}{2}-\\frac{\\pi}{2x}$ et utilise $\\tan u\\sim u$ en 0 en suivant bien les constantes.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 573
+}

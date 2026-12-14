@@ -1,0 +1,32 @@
+{
+ "type_exercice": "Charge d'un condensateur dans un circuit RC série",
+ "astuces": [
+  {
+   "nom": "Loi des mailles et relation i-tension",
+   "description": "Écrire la loi des mailles dans le circuit série et exprimer le courant en fonction de la dérivée de la tension aux bornes du condensateur pour obtenir une équation différentielle du premier ordre.",
+   "role": "routine",
+   "etape": "Étape 1 : mise en équation de la charge"
+  },
+  {
+   "nom": "Solution d'une équation différentielle du premier ordre",
+   "description": "Résoudre une équation linéaire du premier ordre en ajoutant à une solution particulière constante la solution générale de l'équation sans second membre, puis fixer la constante avec la condition initiale.",
+   "role": "cle",
+   "etape": "Étape 2 : solution U1(t) avec condition initiale"
+  },
+  {
+   "nom": "Inversion de l'exponentielle par logarithme",
+   "description": "Isoler l'exponentielle dans une égalité, puis appliquer le logarithme népérien pour exprimer l'instant recherché en fonction de la constante de temps.",
+   "role": "routine",
+   "etape": "Étape 3 : résolution de e^(-t/τ)=1/20"
+  }
+ ],
+ "prerequis": [
+  "Circuit RC et constante de temps",
+  "Loi des mailles",
+  "Relation courant-tension d'un condensateur",
+  "Équations différentielles du premier ordre",
+  "Logarithme népérien"
+ ],
+ "piege": "Confondre la tension finale E avec la tension cible 9,5 V et oublier que la valeur 95 % correspond à e^(-t/τ)=0,05, donc à ln 20 et non à ln 10 ou à τ seul.",
+ "_jetons_sortie": 578
+}

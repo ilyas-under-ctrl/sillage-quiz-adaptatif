@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nI = Matrix([Rational(1,2),0,0])\nJ = Matrix([0,Rational(1,2),1])\nK = Matrix([1,Rational(1,2),0])\ndef ps(P,Q,R):\n    return (Q-P).dot(R-P)\nsommets = [J, K, I]\nres = [ps(J,I,K), ps(K,I,J), ps(I,J,K)]\nd = [(I-J).norm(), (J-K).norm(), (K-I).norm()]\nif d[0]==d[1] and d[1]==d[2]:\n    option = 0\nelif res[0]==0:\n    option = 1\nelif res[1]==0:\n    option = 2\nelse:\n    option = 3\nreponse = option\n",
+ "remarque": "Le produit scalaire IJ·IK vaut 0, donc le triangle est rectangle en I (option 3)."
+}

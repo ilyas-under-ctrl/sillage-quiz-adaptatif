@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Charge d'un condensateur en régime permanent (circuit RC série)",
+ "astuces": [
+  {
+   "nom": "Régime permanent du condensateur",
+   "description": "En régime permanent continu, la dérivée de la tension aux bornes d'un condensateur est nulle, donc le courant qui le traverse est nul et il se comporte comme un interrupteur ouvert.",
+   "role": "cle",
+   "etape": "Étape 3 : annulation de du_C/dt et du courant, donc de u_R1"
+  },
+  {
+   "nom": "Loi des mailles",
+   "description": "La somme algébrique des tensions le long d'une maille fermée est nulle ; le générateur est égal à la somme des tensions des dipôles qui lui sont branchés en série.",
+   "role": "routine",
+   "etape": "Étape 2 et étape 4 : écriture de E = R1 i + u_C puis passage au régime permanent"
+  },
+  {
+   "nom": "Relation courant-tension du condensateur",
+   "description": "Pour un condensateur, le courant est proportionnel à la dérivée temporelle de la tension à ses bornes, i = C du/dt.",
+   "role": "routine",
+   "etape": "Étape 2 : expression de i en fonction de du_C/dt"
+  }
+ ],
+ "prerequis": [
+  "Loi des mailles",
+  "Condensateur : relation i = C du/dt",
+  "Régime permanent continu",
+  "Loi d'Ohm"
+ ],
+ "piege": "Confondre la tension aux bornes du condensateur avec la tension aux bornes de R1 : en régime permanent c'est toute la f.é.m. E qui se retrouve aux bornes du condensateur, la résistance R1 n'intervenant pas puisque le courant est nul.",
+ "_jetons_sortie": 571
+}

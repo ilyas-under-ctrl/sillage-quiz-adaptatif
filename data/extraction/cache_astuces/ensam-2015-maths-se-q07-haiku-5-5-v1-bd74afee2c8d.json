@@ -1,0 +1,33 @@
+{
+ "type_exercice": "Limite en 0, forme indéterminée 0/0 avec exponentielle et cosinus",
+ "astuces": [
+  {
+   "nom": "Développement limité à l'ordre 2",
+   "description": "Remplacer chaque fonction usuelle par son développement limité au voisinage de 0 à l'ordre nécessaire, en composant avec un argument tendant vers 0 si besoin.",
+   "role": "cle",
+   "etape": "Étape 2 : développements de e^{x^2} et de cos x"
+  },
+  {
+   "nom": "Simplification de la forme 0/0",
+   "description": "Lorsque numérateur et dénominateur tendent tous deux vers 0, factoriser le terme de plus bas degré pour faire apparaître le quotient du coefficient dominant.",
+   "role": "routine",
+   "etape": "Étape 3 et 4 : réduction du numérateur à 3/2 x^2 puis division par 2x^2"
+  },
+  {
+   "nom": "Limites usuelles en 0",
+   "description": "Utiliser les limites standard (exp(u)-1 sur u, 1-cos(x) sur x^2) pour calculer une limite sans développement limité.",
+   "role": "routine",
+   "etape": "Étape 5 : vérification par décomposition en deux limites usuelles"
+  }
+ ],
+ "prerequis": [
+  "Développements limités",
+  "Limites usuelles en 0",
+  "Forme indéterminée",
+  "Composition de développements limités",
+  "Fonction exponentielle",
+  "Fonction cosinus"
+ ],
+ "piege": "Oublier le signe moins devant cos x dans le numérateur, ce qui donne 1-1/2 au lieu de 1+1/2 et la fausse valeur 1/4.",
+ "_jetons_sortie": 560
+}

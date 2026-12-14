@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Décroissance radioactive, calcul de masse restante à partir de la demi-vie",
+ "astuces": [
+  {
+   "nom": "Loi de décroissance par demi-vie",
+   "description": "La quantité restante d'un échantillon radioactif s'écrit m0 multiplié par 2 puissance moins le rapport du temps écoulé à la demi-vie.",
+   "role": "cle",
+   "etape": "Étape 1 : écriture de m(t) = m0 · 2^(-t/t1/2)"
+  },
+  {
+   "nom": "Rapport de durées homogènes",
+   "description": "Pour calculer le nombre de demi-vies écoulées, on exprime le temps et la demi-vie dans la même unité afin d'obtenir un rapport sans dimension.",
+   "role": "routine",
+   "etape": "Étape 2 : calcul de t/t1/2 = 12/8 = 3/2"
+  },
+  {
+   "nom": "Simplification de puissances fractionnaires",
+   "description": "Une puissance de 2 à exposant fractionnaire se réécrit sous forme de racine carrée ou de produit simplifié pour obtenir une expression exacte.",
+   "role": "routine",
+   "etape": "Étape 3 : 2^(-3/2) = 1/(2√2)"
+  },
+  {
+   "nom": "Encadrement de vérification",
+   "description": "Vérifier qu'un résultat intermédiaire est plausible en le comparant aux valeurs obtenues pour des durées entières de demi-vies.",
+   "role": "routine",
+   "etape": "Vérification : comparaison aux masses restantes à 8 h et 16 h"
+  }
+ ],
+ "prerequis": [
+  "Radioactivité",
+  "Loi de décroissance radioactive",
+  "Demi-vie",
+  "Constante radioactive",
+  "Fonction exponentielle",
+  "Puissances et racines"
+ ],
+ "piege": "Ne pas interpoler linéairement entre deux valeurs : la décroissance est exponentielle, et une interpolation linéaire donne un résultat faux (39,4 g au lieu de 37,1 g).",
+ "_jetons_sortie": 681
+}

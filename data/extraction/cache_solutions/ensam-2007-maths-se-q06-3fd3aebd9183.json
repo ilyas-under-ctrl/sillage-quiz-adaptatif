@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Critère de divisibilité.** Un polynôme $P$ est divisible par $(x-a)$ si et seulement si $P(a)=0$. Or $(2-x)=-(x-2)$ : diviser par $(2-x)$ revient à diviser par $(x-2)$. Il suffit donc de calculer $P(2)$.\n\n**Étape 2 — Calcul de $P(2)$.**\n$$P(2)=2^3-6\\cdot 2^2+13\\cdot 2-10=8-24+26-10=0.$$\n\n**Étape 3 — Conclusion.** Comme $P(2)=0$, le polynôme $(x-2)$ divise $P(x)$, donc $(2-x)$ aussi.\n\n**Étape 4 — Vérification par la factorisation.** On trouve\n$$P(x)=(x-2)(x^2-4x+5)=-(2-x)(x^2-4x+5).$$\nOn peut contrôler en développant : $(x-2)(x^2-4x+5)=x^3-4x^2+5x-2x^2+8x-10=x^3-6x^2+13x-10$.\n\n**Piège à éviter :** le signe $-$ de $(2-x)$ ne change rien à la divisibilité. Il modifie seulement le quotient, qui devient $-(x^2-4x+5)$.\n\nRéponse : **A** (Vrai).",
+ "option": 0,
+ "reponse": "\\text{Vrai}",
+ "valeur_numerique": null,
+ "confiance": 0.98,
+ "_jetons_sortie": 581
+}

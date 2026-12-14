@@ -1,0 +1,51 @@
+{
+ "type_exercice": "Centre de symétrie d'une courbe, condition f(a+x)+f(a-x)=2b avec paramètre",
+ "astuces": [
+  {
+   "nom": "Condition de centre de symétrie",
+   "description": "Un point (a,b) est centre de symétrie de la courbe si, pour tout x du domaine symétrique par rapport à a, on a f(a+x)+f(a-x)=2b.",
+   "role": "cle",
+   "etape": "Écrire f(x)+f(-x)=2 ln 2 pour tout x"
+  },
+  {
+   "nom": "Regroupement logarithmique",
+   "description": "La somme de logarithmes se transforme en logarithme d'un produit, ce qui permet de ramener la condition à une égalité algébrique.",
+   "role": "routine",
+   "etape": "Passer de ln(…)+ln(…)=ln4 au produit des arguments égal à 4"
+  },
+  {
+   "nom": "Identité remarquable différence de carrés",
+   "description": "Le produit (u+v)(u-v) se réduit à u²-v², ce qui élimine les racines carrées.",
+   "role": "cle",
+   "etape": "Développer le produit en 2x²+4-ε²x²=4"
+  },
+  {
+   "nom": "Identification sur un intervalle infini",
+   "description": "Une expression polynomiale en x nulle pour tout x du domaine impose que chaque coefficient soit nul.",
+   "role": "routine",
+   "etape": "Déduire (2-ε²)x²=0 pour tout x, donc ε²=2"
+  },
+  {
+   "nom": "Vérification du domaine de définition",
+   "description": "Il faut vérifier que l'argument du logarithme reste strictement positif pour que le domaine soit bien symétrique par rapport à a.",
+   "role": "routine",
+   "etape": "Montrer que εx+√(2x²+4)>0 pour ε=±√2"
+  },
+  {
+   "nom": "Vérification des options par factorisation",
+   "description": "Une équation polynomiale peut avoir des racines parasites ; il faut factoriser pour contrôler les solutions réellement admissibles.",
+   "role": "routine",
+   "etape": "Factoriser ε³+3ε²-2ε-6 et constater la racine parasite ε=-3"
+  }
+ ],
+ "prerequis": [
+  "Fonction logarithme népérien",
+  "Propriétés de ln (somme et produit)",
+  "Symétrie de courbe et centre de symétrie",
+  "Identités remarquables",
+  "Racines carrées",
+  "Factorisation de polynômes"
+ ],
+ "piege": "L'option D est une équation polynomiale dont la racine ±√2 est bonne mais qui admet aussi la racine parasite ε=-3, ce qui rend l'équivalence fausse.",
+ "_jetons_sortie": 892
+}

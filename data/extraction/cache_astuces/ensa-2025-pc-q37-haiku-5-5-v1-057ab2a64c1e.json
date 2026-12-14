@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Égalité d'activités de deux radioisotopes (loi de décroissance radioactive)",
+ "astuces": [
+  {
+   "nom": "Demi-vie vers constante de désintégration",
+   "description": "Convertir la demi-vie en constante de désintégration par la relation λ = ln2 / t_1/2, en veillant à l'homogénéité des unités de temps.",
+   "role": "routine",
+   "etape": "calcul de λ1 et λ2 à partir des demi-vies"
+  },
+  {
+   "nom": "Nombre de noyaux initial depuis la masse",
+   "description": "Déterminer le nombre de noyaux initial à partir de la masse, de la masse molaire et du nombre d'Avogadro, N0 = (m/M)·N_A.",
+   "role": "routine",
+   "etape": "calcul de N01 et N02"
+  },
+  {
+   "nom": "Égalité des activités en exponentielles",
+   "description": "Écrire l'égalité de deux activités de la forme λN0·exp(−λt) puis résoudre en t par passage au logarithme.",
+   "role": "cle",
+   "etape": "mise en équation et isolement de t"
+  },
+  {
+   "nom": "Approximation logarithmique par décomposition",
+   "description": "Simplifier un logarithme en décomposant le rapport en produit de nombres premiers et en utilisant les valeurs de ln fournies.",
+   "role": "routine",
+   "etape": "évaluation de ln(λ2/λ1)"
+  },
+  {
+   "nom": "Vérification d'ordre de grandeur",
+   "description": "Convertir le résultat dans l'unité demandée et le comparer aux propositions pour choisir la valeur la plus proche, en tenant compte des approximations.",
+   "role": "routine",
+   "etape": "conversion en jours et choix de la réponse"
+  }
+ ],
+ "prerequis": [
+  "Loi de décroissance radioactive",
+  "Activité d'un échantillon radioactif",
+  "Demi-vie et constante de désintégration",
+  "Logarithme népérien",
+  "Quantité de matière et nombre d'Avogadro"
+ ],
+ "piege": "Oublier de convertir la demi-vie de l'iode 131 en heures (8,1 jours = 194,4 h) avant de calculer λ, ce qui fausse toute la suite.",
+ "_jetons_sortie": 740
+}

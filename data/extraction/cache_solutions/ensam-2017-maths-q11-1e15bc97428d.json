@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Formule du volume de révolution.** Pour une fonction continue $f$ sur $[a,b]$, le solide engendré par la rotation de $C_f$ autour de l'axe des abscisses a pour volume\n$$V=\\pi\\int_a^b f(x)^2\\,dx \\times \\text{u.v.},$$\noù l'unité de volume vaut $1\\ \\mathrm{cm}^3$ ici, puisque $\\|\\vec i\\|=\\|\\vec j\\|=1\\ \\mathrm{cm}$.\n\n**Étape 2 – Carré de la fonction.** Sur $\\left[0,\\frac{\\pi}{2}\\right]$, on a $\\sin x\\ge 0$ et $1+\\cos x>0$. Donc\n$$f(x)^2=\\frac{\\sin x}{1+\\cos x}.$$\n\n**Étape 3 – Primitive.** Le numérateur est l'opposé de la dérivée du dénominateur : $\\sin x=-(1+\\cos x)'$. On reconnaît la forme $-\\frac{u'}{u}$, avec $u=1+\\cos x>0$, dont une primitive est $-\\ln u$. Ainsi\n$$\\int_0^{\\pi/2}\\frac{\\sin x}{1+\\cos x}\\,dx=\\Big[-\\ln(1+\\cos x)\\Big]_0^{\\pi/2}=-\\ln 1+\\ln 2=\\ln 2.$$\n\n**Étape 4 – Résultat.**\n$$V=\\pi\\ln 2\\ \\mathrm{cm}^3\\approx 2{,}18\\ \\mathrm{cm}^3.$$",
+ "option": null,
+ "reponse": "V=\\pi\\ln 2\\ \\mathrm{cm}^3",
+ "valeur_numerique": 2.1776,
+ "confiance": 0.97,
+ "_jetons_sortie": 780
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 (majoration par 2).** Par récurrence : $u_0=\\frac12\\in\\,]0;2[$. Supposons $0<u_n<2$. La fonction $x\\mapsto x^2+2x$ est strictement croissante sur $[0;+\\infty[$. On a donc $0<u_n^2+2u_n<2^2+2\\cdot 2=8$. La racine cubique est croissante, d'où $0<u_{n+1}<\\sqrt[3]{8}=2$.\n\n**Étape 2 (convergence).** La suite est croissante (donnée de l'énoncé) et majorée par $2$. D'après le théorème de la limite monotone, elle converge vers un réel $\\ell$ tel que $\\frac12\\le \\ell\\le 2$.\n\n**Étape 3 (équation de la limite).** La fonction $f(x)=\\sqrt[3]{x^2+2x}$ est continue sur $[0;+\\infty[$. En passant à la limite dans $u_{n+1}=f(u_n)$, on obtient $\\ell=f(\\ell)$. En élevant au cube : $\\ell^3=\\ell^2+2\\ell$.\n\n**Étape 4 (résolution).** On factorise : $\\ell(\\ell^2-\\ell-2)=0$, soit $\\ell(\\ell-2)(\\ell+1)=0$. Les solutions sont donc $\\ell\\in\\{-1;0;2\\}$.\n\n**Étape 5 (conclusion).** Comme $\\ell\\ge\\frac12$, on écarte $-1$ et $0$. Il reste $\\ell=2$.\n\n**Piège classique :** ne pas retenir $0$, qui est aussi un point fixe. La suite croissante part de $\\frac12>0$, donc sa limite vérifie $\\ell\\ge\\frac12$.",
+ "option": null,
+ "reponse": "2",
+ "valeur_numerique": 2,
+ "confiance": 0.98,
+ "_jetons_sortie": 838
+}

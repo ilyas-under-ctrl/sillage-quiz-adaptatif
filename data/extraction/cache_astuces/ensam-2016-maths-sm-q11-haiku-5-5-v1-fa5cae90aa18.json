@@ -1,0 +1,50 @@
+{
+ "type_exercice": "Limite en +∞ d'une puissance de forme indéterminée ∞^0 avec argument de tangente",
+ "astuces": [
+  {
+   "nom": "Réduction à un angle complémentaire",
+   "description": "Réécrire l'argument d'une fonction trigonométrique comme π/2 moins un petit terme pour se ramener à une limite en 0.",
+   "role": "cle",
+   "etape": "Étape 1 : écrire πx/(2x+1) = π/2 − π/(2(2x+1)) et poser ε."
+  },
+  {
+   "nom": "Identité de la tangente des angles complémentaires",
+   "description": "Utiliser tan(π/2 − u) = 1/tan(u) pour transformer une tangente proche de π/2 en inverse d'une tangente proche de 0.",
+   "role": "routine",
+   "etape": "Étape 2 : passer de tan(π/2 − ε) à 1/tan(ε)."
+  },
+  {
+   "nom": "Équivalent usuel en 0",
+   "description": "Remplacer une fonction tendant vers 0 par son équivalent usuel (par exemple tan u ~ u en 0) pour obtenir un comportement asymptotique.",
+   "role": "routine",
+   "etape": "Étape 2 : tan ε ~ ε, d'où la tangente équivalente à 4x/π."
+  },
+  {
+   "nom": "Passage par le logarithme pour une puissance",
+   "description": "Écrire une puissance f(x)^g(x) sous la forme exp(g(x) ln f(x)) pour lever une forme indéterminée de type puissance.",
+   "role": "cle",
+   "etape": "Étape 3 : écriture exponentielle de (tan ...)^(1/x)."
+  },
+  {
+   "nom": "Croissances comparées",
+   "description": "Utiliser que le logarithme est négligeable devant toute puissance positive, donc ln(x)/x tend vers 0 en +∞.",
+   "role": "routine",
+   "etape": "Étape 4 : limite de (ln x)/x égale à 0."
+  },
+  {
+   "nom": "Continuité de l'exponentielle",
+   "description": "Conclure qu'une limite de l'exposant L donne une limite e^L pour l'expression exponentielle.",
+   "role": "routine",
+   "etape": "Étape 5 : passage à la limite dans exp."
+  }
+ ],
+ "prerequis": [
+  "Fonction tangente et angles remarquables",
+  "Équivalents usuels",
+  "Croissances comparées",
+  "Logarithme et exponentielle",
+  "Formes indéterminées"
+ ],
+ "piege": "Oublier que la tangente tend vers +∞ et non vers une valeur finie, et négliger le terme ln(x)/x qui n'est pas forcément évident à identifier dans l'exposant.",
+ "_jetons_sortie": 901
+}

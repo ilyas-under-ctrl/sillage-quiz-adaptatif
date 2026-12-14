@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Vecteurs côtés.**\n$\\vec{AB}=(0,-1,1)$ et $\\vec{AC}=(-1,0,1)$.\n\n**Étape 2 – Produit vectoriel.**\n$$\\vec{AB}\\wedge\\vec{AC}=\\big((-1)(1)-(1)(0),\\;(1)(-1)-(0)(1),\\;(0)(0)-(-1)(-1)\\big)=(-1,-1,-1).$$\n\n**Étape 3 – Norme du produit vectoriel.**\n$\\|\\vec{AB}\\wedge\\vec{AC}\\|=\\sqrt{1+1+1}=\\sqrt{3}$.\n\n**Étape 4 – Aire du triangle.**\nL'aire d'un triangle vaut $S=\\dfrac12\\|\\vec{AB}\\wedge\\vec{AC}\\|$, donc $S=\\dfrac{\\sqrt3}{2}$.\n\n**Vérification.**\n$AB=BC=CA=\\sqrt2$, donc le triangle est équilatéral. Son aire vaut alors $\\dfrac{\\sqrt3}{4}(\\sqrt2)^2=\\dfrac{\\sqrt3}{2}$ (en unités d'aire), ce qui confirme le résultat.",
+ "option": null,
+ "reponse": "\\frac{\\sqrt{3}}{2}",
+ "valeur_numerique": 0.8660254,
+ "confiance": 0.98,
+ "_jetons_sortie": 685
+}

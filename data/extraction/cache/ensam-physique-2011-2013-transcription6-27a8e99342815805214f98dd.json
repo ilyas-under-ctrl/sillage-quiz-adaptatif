@@ -1,0 +1,471 @@
+{
+ "fichiers": [
+  {
+   "sortie": "data/questions/ensam/ensam-2013-physique-sm.json",
+   "sujet": {
+    "concours": "ENSAM",
+    "annee": 2013,
+    "matiere": "physique",
+    "fichiers": [
+     "ensam-physique-ab-2013.pdf"
+    ],
+    "tache": "ensam-physique-2011-2013",
+    "remarque": "Transcription par agent, à valider. Lot 6/7 : uniquement la partie Physique II (Électricité), pages 3 à 5. Physique I et Physique II sont numérotées chacune de 1 à 15 ; pour éviter les doublons d'id, la question k de Physique II reçoit le numéro 15+k (q16 à q30). Dans l'image de la page 3, plusieurs symboles et le tableau des valeurs des composants sont absents. La page 4 (fiche réponses Physique I) et la page 5 (fiche réponses Physique II, partiellement remplie à la main) ne contiennent aucun nouvel énoncé.",
+    "ignorees": [],
+    "manquantes": [
+     {
+      "question_originale": "Physique II Q2",
+      "raison": "valeurs des composants (tableau) absentes de l'image, réponse numérique impossible"
+     },
+     {
+      "question_originale": "Physique II Q3",
+      "raison": "valeurs des composants absentes de l'image"
+     },
+     {
+      "question_originale": "Physique II Q5",
+      "raison": "expression de i1(t) donnée dans l'énoncé illisible (absente de l'image)"
+     },
+     {
+      "question_originale": "Physique II Q7",
+      "raison": "valeurs de R2 et de u_C2(t0) absentes de l'image"
+     },
+     {
+      "question_originale": "Physique II Q10",
+      "raison": "valeurs de Q2(t0), Q3(t0) et des capacités absentes de l'image"
+     },
+     {
+      "question_originale": "Physique II Q11",
+      "raison": "données absentes de l'image"
+     },
+     {
+      "question_originale": "Physique II Q12",
+      "raison": "valeurs des inductances absentes de l'image"
+     },
+     {
+      "question_originale": "Physique II Q13",
+      "raison": "valeurs des composants et de u_C1(t0) absentes de l'image"
+     },
+     {
+      "question_originale": "Physique II Q14",
+      "raison": "valeurs des composants absentes de l'image"
+     }
+    ]
+   },
+   "questions": [
+    {
+     "id": "ensam-2013-physique-sm-q16",
+     "concours": "ENSAM",
+     "annee": 2013,
+     "matiere": "physique",
+     "chapitre": "P05",
+     "filiere": "SM",
+     "origine": "annale",
+     "source": {
+      "fichier": "ensam-physique-ab-2013.pdf",
+      "page": 3,
+      "question_originale": "Physique II Q1"
+     },
+     "groupe": "ensam-2013-physique-sm-ex2",
+     "contexte": "Le montage est alimenté par un générateur idéal de tension continue de force électromotrice $E=10\\ \\mathrm{V}$. Il comporte trois condensateurs de capacités $C_1$, $C_2$ et $C_3$, trois bobines d'inductances $L_1$, $L_2$ et $L_3$ de résistances internes négligeables, quatre conducteurs ohmiques $R_1$, $R_2$, $R_3$ et $R_4$, et quatre interrupteurs $k_1$, $k_2$, $k_3$ et $k_4$ (voir schéma).\nPartie A : $k_1$ est en position (1) et $k_2$ est en position (1). On note $C$ la capacité du condensateur équivalent aux deux condensateurs $C_1$ et $C_2$ en parallèle, et $t=0$ l'instant où les interrupteurs basculent. On suppose qu'à cet instant les condensateurs sont totalement déchargés.",
+     "depend_de": null,
+     "enonce": "Quelle est la valeur du courant $i_1$ en régime permanent ?",
+     "type": "reponse_courte",
+     "options": [],
+     "bonne_reponse": null,
+     "reponse": "$i_1=0$",
+     "reponse_numerique": 0,
+     "tolerance": 0.01,
+     "unite": "A",
+     "provenance_reponse": "modele",
+     "explication": "En régime permanent, les condensateurs sont chargés et $\\frac{du_C}{dt}=0$ : le courant $i_1=C\\frac{du_C}{dt}$ est nul.",
+     "difficulte_estimee": 1,
+     "figure": {
+      "page": "data/pages/ensam-physique-ab-2013/p03.png",
+      "bbox": [
+       0.39,
+       0.08,
+       0.93,
+       0.29
+      ],
+      "description": "Schéma du montage : générateur E, résistances R1 à R4, condensateurs C1 à C3, bobines L1 à L3, interrupteurs k1 à k4"
+     },
+     "confiance_extraction": 0.8,
+     "langue": "fr",
+     "forme": null,
+     "statut": "a_valider",
+     "annotateur": "agent-claude",
+     "notes": "Certains symboles de la page sont absents de l'image ; contexte reconstitué à partir du schéma et de la fiche réponses."
+    },
+    {
+     "id": "ensam-2013-physique-sm-q19",
+     "concours": "ENSAM",
+     "annee": 2013,
+     "matiere": "physique",
+     "chapitre": "P05",
+     "filiere": "SM",
+     "origine": "annale",
+     "source": {
+      "fichier": "ensam-physique-ab-2013.pdf",
+      "page": 3,
+      "question_originale": "Physique II Q4"
+     },
+     "groupe": "ensam-2013-physique-sm-ex2",
+     "contexte": "Le montage est alimenté par un générateur idéal de tension continue de force électromotrice $E=10\\ \\mathrm{V}$. Il comporte trois condensateurs de capacités $C_1$, $C_2$ et $C_3$, trois bobines d'inductances $L_1$, $L_2$ et $L_3$ de résistances internes négligeables, quatre conducteurs ohmiques $R_1$, $R_2$, $R_3$ et $R_4$, et quatre interrupteurs $k_1$, $k_2$, $k_3$ et $k_4$ (voir schéma).\nPartie A : $k_1$ est en position (1) et $k_2$ est en position (1). On note $C$ la capacité du condensateur équivalent aux deux condensateurs $C_1$ et $C_2$ en parallèle, et $t=0$ l'instant où les interrupteurs basculent. On suppose qu'à cet instant les condensateurs sont totalement déchargés.",
+     "depend_de": null,
+     "enonce": "Quelle est l'équation différentielle vérifiée par la tension $u_{C_1}$ en fonction de $R_1$, $C$ et $E$ ?",
+     "type": "reponse_courte",
+     "options": [],
+     "bonne_reponse": null,
+     "reponse": "$R_1C\\dfrac{du_{C_1}}{dt}+u_{C_1}=E$",
+     "reponse_numerique": null,
+     "tolerance": 0.01,
+     "unite": null,
+     "provenance_reponse": "modele",
+     "explication": "Loi des mailles : $E=R_1 i_1+u_{C_1}$ avec $i_1=C\\frac{du_{C_1}}{dt}$ ($C=C_1+C_2$ en parallèle). On obtient $R_1C\\frac{du_{C_1}}{dt}+u_{C_1}=E$.",
+     "difficulte_estimee": 1,
+     "figure": {
+      "page": "data/pages/ensam-physique-ab-2013/p03.png",
+      "bbox": [
+       0.39,
+       0.08,
+       0.93,
+       0.29
+      ],
+      "description": "Schéma du montage"
+     },
+     "confiance_extraction": 0.7,
+     "langue": "fr",
+     "forme": null,
+     "statut": "a_valider",
+     "annotateur": "agent-claude",
+     "notes": "Les symboles « u_{C_1} » et « R_1, C » sont absents de l'énoncé dans l'image ; complétés d'après la fiche réponses."
+    },
+    {
+     "id": "ensam-2013-physique-sm-q21",
+     "concours": "ENSAM",
+     "annee": 2013,
+     "matiere": "physique",
+     "chapitre": "P05",
+     "filiere": "SM",
+     "origine": "annale",
+     "source": {
+      "fichier": "ensam-physique-ab-2013.pdf",
+      "page": 3,
+      "question_originale": "Physique II Q6"
+     },
+     "groupe": "ensam-2013-physique-sm-ex2",
+     "contexte": "Le montage est alimenté par un générateur idéal de tension continue de force électromotrice $E=10\\ \\mathrm{V}$. Il comporte trois condensateurs $C_1$, $C_2$, $C_3$, trois bobines $L_1$, $L_2$, $L_3$, quatre conducteurs ohmiques $R_1$ à $R_4$ et quatre interrupteurs $k_1$ à $k_4$ (voir schéma).\nPartie B : $k_2$ est en position (2). On note $t_0$ l'instant où l'interrupteur $k_2$ bascule vers la position (2), et on suppose que $u_{C_2}(t_0)$ est connue (valeur illisible dans l'image).",
+     "depend_de": null,
+     "enonce": "Donner l'expression temporelle de la tension $u_{C_2}(t)$ en fonction de $R_2$ et $C_2$.",
+     "type": "reponse_courte",
+     "options": [],
+     "bonne_reponse": null,
+     "reponse": "$u_{C_2}(t)=u_{C_2}(t_0)\\,e^{-(t-t_0)/(R_2C_2)}$",
+     "reponse_numerique": null,
+     "tolerance": 0.01,
+     "unite": "V",
+     "provenance_reponse": "modele",
+     "explication": "$C_2$ se décharge dans $R_2$ : $R_2C_2\\frac{du_{C_2}}{dt}+u_{C_2}=0$, d'où une décroissance exponentielle de constante de temps $\\tau=R_2C_2$ à partir de $u_{C_2}(t_0)$.",
+     "difficulte_estimee": 2,
+     "figure": {
+      "page": "data/pages/ensam-physique-ab-2013/p03.png",
+      "bbox": [
+       0.39,
+       0.08,
+       0.93,
+       0.29
+      ],
+      "description": "Schéma du montage"
+     },
+     "confiance_extraction": 0.5,
+     "langue": "fr",
+     "forme": null,
+     "statut": "a_valider",
+     "annotateur": "agent-claude",
+     "notes": "La valeur de $u_{C_2}(t_0)$ est absente de l'image ; la fiche réponses manuscrite suggère 10 V, soit $u_{C_2}(t)=10\\,e^{-(t-t_0)/(R_2C_2)}$."
+    },
+    {
+     "id": "ensam-2013-physique-sm-q23",
+     "concours": "ENSAM",
+     "annee": 2013,
+     "matiere": "physique",
+     "chapitre": "P05",
+     "filiere": "SM",
+     "origine": "annale",
+     "source": {
+      "fichier": "ensam-physique-ab-2013.pdf",
+      "page": 3,
+      "question_originale": "Physique II Q8"
+     },
+     "groupe": "ensam-2013-physique-sm-ex2",
+     "contexte": "Le montage est alimenté par un générateur idéal de tension continue de force électromotrice $E=10\\ \\mathrm{V}$. Il comporte trois condensateurs $C_1$, $C_2$, $C_3$, trois bobines $L_1$, $L_2$, $L_3$, quatre conducteurs ohmiques $R_1$ à $R_4$ et quatre interrupteurs $k_1$ à $k_4$ (voir schéma).\nPartie B : $k_2$ est en position (2). On note $t_0$ l'instant où l'interrupteur $k_2$ bascule vers la position (2), et on suppose que $u_{C_2}(t_0)$ est connue (valeur illisible dans l'image).",
+     "depend_de": null,
+     "enonce": "Quelle sera l'énergie stockée dans le condensateur $C_2$ en régime permanent ?",
+     "type": "reponse_courte",
+     "options": [],
+     "bonne_reponse": null,
+     "reponse": "$0$",
+     "reponse_numerique": 0,
+     "tolerance": 0.01,
+     "unite": "J",
+     "provenance_reponse": "modele",
+     "explication": "En régime permanent, $C_2$ est complètement déchargé dans $R_2$ : $u_{C_2}\\to0$, donc $E_e=\\frac12C_2u_{C_2}^2=0$.",
+     "difficulte_estimee": 1,
+     "figure": {
+      "page": "data/pages/ensam-physique-ab-2013/p03.png",
+      "bbox": [
+       0.39,
+       0.08,
+       0.93,
+       0.29
+      ],
+      "description": "Schéma du montage"
+     },
+     "confiance_extraction": 0.8,
+     "langue": "fr",
+     "forme": null,
+     "statut": "a_valider",
+     "annotateur": "agent-claude",
+     "notes": ""
+    },
+    {
+     "id": "ensam-2013-physique-sm-q24",
+     "concours": "ENSAM",
+     "annee": 2013,
+     "matiere": "physique",
+     "chapitre": "P05",
+     "filiere": "SM",
+     "origine": "annale",
+     "source": {
+      "fichier": "ensam-physique-ab-2013.pdf",
+      "page": 3,
+      "question_originale": "Physique II Q9"
+     },
+     "groupe": "ensam-2013-physique-sm-ex2",
+     "contexte": "Le montage comporte trois condensateurs $C_1$, $C_2$, $C_3$, trois bobines, quatre conducteurs ohmiques et quatre interrupteurs $k_1$ à $k_4$ (voir schéma).\nPartie C : $k_2$ est en position (3). On note $Q_2$ et $Q_3$ respectivement les charges des condensateurs $C_2$ et $C_3$, et $t_0$ l'instant où l'interrupteur $k_2$ bascule vers la position (3).",
+     "depend_de": null,
+     "enonce": "Quelle sera l'expression de la charge $Q_3$ (en régime permanent) en fonction de $Q_2(t_0)$, $Q_3(t_0)$, $C_2$ et $C_3$ ?",
+     "type": "reponse_courte",
+     "options": [],
+     "bonne_reponse": null,
+     "reponse": "$Q_3=\\dfrac{C_3\\,\\big(Q_2(t_0)+Q_3(t_0)\\big)}{C_2+C_3}$",
+     "reponse_numerique": null,
+     "tolerance": 0.01,
+     "unite": null,
+     "provenance_reponse": "modele",
+     "explication": "$C_2$ et $C_3$ sont reliés en parallèle : la charge totale se conserve, $Q_2+Q_3=Q_2(t_0)+Q_3(t_0)$, et à l'équilibre les tensions sont égales, $Q_2/C_2=Q_3/C_3$. D'où $Q_3=C_3\\frac{Q_2(t_0)+Q_3(t_0)}{C_2+C_3}$.",
+     "difficulte_estimee": 3,
+     "figure": {
+      "page": "data/pages/ensam-physique-ab-2013/p03.png",
+      "bbox": [
+       0.39,
+       0.08,
+       0.93,
+       0.29
+      ],
+      "description": "Schéma du montage"
+     },
+     "confiance_extraction": 0.5,
+     "langue": "fr",
+     "forme": null,
+     "statut": "a_valider",
+     "annotateur": "agent-claude",
+     "notes": "réponse incertaine : on suppose les armatures de même polarité reliées entre elles (convention de signe non lisible). Plusieurs symboles sont absents de l'image. La fiche manuscrite donne « −10 e^{-t/R_2C_2} », ce qui semble erroné."
+    },
+    {
+     "id": "ensam-2013-physique-sm-q30",
+     "concours": "ENSAM",
+     "annee": 2013,
+     "matiere": "physique",
+     "chapitre": "P07",
+     "filiere": "SM",
+     "origine": "annale",
+     "source": {
+      "fichier": "ensam-physique-ab-2013.pdf",
+      "page": 3,
+      "question_originale": "Physique II Q15"
+     },
+     "groupe": "ensam-2013-physique-sm-ex2",
+     "contexte": "Le montage comporte un générateur $E$, trois condensateurs $C_1$, $C_2$, $C_3$, trois bobines $L_1$, $L_2$, $L_3$ de résistances internes négligeables, quatre conducteurs ohmiques $R_1$ à $R_4$ et quatre interrupteurs $k_1$ à $k_4$ (voir schéma).\nPartie E : $k_1$ est en position (2), $k_2$ en position (1) et $k_4$ en position (2).",
+     "depend_de": null,
+     "enonce": "Donner l'équation différentielle vérifiée par la tension $u_{C_1}$.",
+     "type": "reponse_courte",
+     "options": [],
+     "bonne_reponse": null,
+     "reponse": "$\\dfrac{d^2u_{C_1}}{dt^2}+\\dfrac{R_3}{L_3}\\dfrac{du_{C_1}}{dt}+\\dfrac{1}{L_3C_1}u_{C_1}=0$",
+     "reponse_numerique": null,
+     "tolerance": 0.01,
+     "unite": null,
+     "provenance_reponse": "modele",
+     "explication": "Le condensateur $C_1$ est fermé sur la bobine $L_3$ et la résistance $R_3$ en série (circuit RLC libre). Loi des mailles : $L_3\\frac{di}{dt}+R_3i+u_{C_1}=0$ avec $i=C_1\\frac{du_{C_1}}{dt}$, d'où l'équation.",
+     "difficulte_estimee": 3,
+     "figure": {
+      "page": "data/pages/ensam-physique-ab-2013/p03.png",
+      "bbox": [
+       0.39,
+       0.08,
+       0.93,
+       0.29
+      ],
+      "description": "Schéma du montage"
+     },
+     "confiance_extraction": 0.5,
+     "langue": "fr",
+     "forme": null,
+     "statut": "a_valider",
+     "annotateur": "agent-claude",
+     "notes": "réponse incertaine : topologie déduite du schéma (k1 en 2 relié à k4 en 2, puis L3 et R3) ; $C_2$ est également en parallèle sur $C_1$ via $k_2$ en (1). Dans ce cas, remplacer $C_1$ par $C_1+C_2$. Interrupteur k4 lu sur le schéma."
+    }
+   ]
+  },
+  {
+   "sortie": "data/questions/ensam/ensam-2013-physique-se.json",
+   "sujet": {
+    "concours": "ENSAM",
+    "annee": 2013,
+    "matiere": "physique",
+    "fichiers": [
+     "ensam-physique-svt-2013.pdf"
+    ],
+    "tache": "ensam-physique-2011-2013",
+    "remarque": "Transcription par agent, à valider. Lot 6/7 : page 1 uniquement (Physique I, questions 1 à 3).",
+    "ignorees": [],
+    "manquantes": []
+   },
+   "questions": [
+    {
+     "id": "ensam-2013-physique-se-q01",
+     "concours": "ENSAM",
+     "annee": 2013,
+     "matiere": "physique",
+     "chapitre": "P09",
+     "filiere": "SE",
+     "origine": "annale",
+     "source": {
+      "fichier": "ensam-physique-svt-2013.pdf",
+      "page": 1,
+      "question_originale": "Q1"
+     },
+     "groupe": "ensam-2013-physique-se-ex1",
+     "contexte": "Un système est composé de 3 solides : un piston de masse $m_p$, une tige rigide (PQ) de longueur $l$ et de masse négligeable, et un bras (OP) de longueur $R$, de masse $m_b$ et de moment d'inertie $I_b$ par rapport à l'axe fixe $(O,\\Delta)$. La tige relie le bras (en P) au piston (en Q). Le piston est en translation suivant l'axe vertical $Ox$ ; le bras tourne autour de $(O,\\Delta)$ à la vitesse angulaire constante $\\omega_0$. On note $\\theta(t)$ l'angle de rotation du bras, $\\beta(t)$ l'angle d'inclinaison de la tige par rapport à $Ox$, $x(t)$ la position du piston telle que $\\overrightarrow{OQ}=x(t)\\vec i$, $\\varepsilon=R/l$ et $\\vec g=-g\\vec i$. L'étude concerne $0\\le\\theta(t)\\le\\pi$ (descente du piston).",
+     "depend_de": null,
+     "enonce": "Par un raisonnement géométrique dans le triangle OPQ, exprimer $\\sin\\beta(t)$ en fonction de $\\theta(t)$ et $\\varepsilon$, puis la position $x(t)$ du piston en fonction de $R$, $l$ et $\\theta(t)$.",
+     "type": "reponse_courte",
+     "options": [],
+     "bonne_reponse": null,
+     "reponse": "$\\sin\\beta=\\varepsilon\\sin\\theta$ ; $x=R\\cos\\theta+l\\sqrt{1-\\varepsilon^2\\sin^2\\theta}$",
+     "reponse_numerique": null,
+     "tolerance": 0.01,
+     "unite": null,
+     "provenance_reponse": "modele",
+     "explication": "La distance de P à l'axe $Ox$ vaut $R\\sin\\theta=l\\sin\\beta$, d'où $\\sin\\beta=\\varepsilon\\sin\\theta$. En projection sur $Ox$ : $x=R\\cos\\theta+l\\cos\\beta=R\\cos\\theta+l\\sqrt{1-\\varepsilon^2\\sin^2\\theta}$.",
+     "difficulte_estimee": 3,
+     "figure": {
+      "page": "data/pages/ensam-physique-svt-2013/p01.png",
+      "bbox": [
+       0.36,
+       0.73,
+       0.68,
+       0.97
+      ],
+      "description": "Fig. 1 : bras OP, tige PQ et piston coulissant sur l'axe vertical Ox, avec les angles θ et β"
+     },
+     "confiance_extraction": 0.85,
+     "langue": "fr",
+     "forme": null,
+     "statut": "a_valider",
+     "annotateur": "agent-claude",
+     "notes": ""
+    },
+    {
+     "id": "ensam-2013-physique-se-q02",
+     "concours": "ENSAM",
+     "annee": 2013,
+     "matiere": "physique",
+     "chapitre": "P09",
+     "filiere": "SE",
+     "origine": "annale",
+     "source": {
+      "fichier": "ensam-physique-svt-2013.pdf",
+      "page": 1,
+      "question_originale": "Q2"
+     },
+     "groupe": "ensam-2013-physique-se-ex1",
+     "contexte": "Un système est composé de 3 solides : un piston de masse $m_p$, une tige rigide (PQ) de longueur $l$ et de masse négligeable, et un bras (OP) de longueur $R$, de masse $m_b$ et de moment d'inertie $I_b$ par rapport à l'axe fixe $(O,\\Delta)$. La tige relie le bras (en P) au piston (en Q). Le piston est en translation suivant l'axe vertical $Ox$ ; le bras tourne autour de $(O,\\Delta)$ à la vitesse angulaire constante $\\omega_0$. On note $\\theta(t)$ l'angle de rotation du bras, $\\beta(t)$ l'angle d'inclinaison de la tige par rapport à $Ox$, $x(t)$ la position du piston telle que $\\overrightarrow{OQ}=x(t)\\vec i$, $\\varepsilon=R/l$ et $\\vec g=-g\\vec i$. L'étude concerne $0\\le\\theta(t)\\le\\pi$ (descente du piston).",
+     "depend_de": "ensam-2013-physique-se-q01",
+     "enonce": "Quelle approximation peut-on considérer pour que $x(t)$ puisse s'écrire $x(t)\\approx A\\cos\\theta(t)+B$ ? Identifier les constantes $A$ et $B$.",
+     "type": "reponse_courte",
+     "options": [],
+     "bonne_reponse": null,
+     "reponse": "$\\varepsilon\\ll1$ (soit $R\\ll l$) ; $A=R$, $B=l$",
+     "reponse_numerique": null,
+     "tolerance": 0.01,
+     "unite": null,
+     "provenance_reponse": "modele",
+     "explication": "Si $\\varepsilon\\ll1$, on a $\\varepsilon^2\\sin^2\\theta\\ll1$, donc $\\sqrt{1-\\varepsilon^2\\sin^2\\theta}\\approx1$. Il reste $x\\approx R\\cos\\theta+l$, d'où $A=R$ et $B=l$.",
+     "difficulte_estimee": 2,
+     "figure": {
+      "page": "data/pages/ensam-physique-svt-2013/p01.png",
+      "bbox": [
+       0.36,
+       0.73,
+       0.68,
+       0.97
+      ],
+      "description": "Fig. 1 : système bielle-manivelle-piston"
+     },
+     "confiance_extraction": 0.85,
+     "langue": "fr",
+     "forme": null,
+     "statut": "a_valider",
+     "annotateur": "agent-claude",
+     "notes": ""
+    },
+    {
+     "id": "ensam-2013-physique-se-q03",
+     "concours": "ENSAM",
+     "annee": 2013,
+     "matiere": "physique",
+     "chapitre": "P09",
+     "filiere": "SE",
+     "origine": "annale",
+     "source": {
+      "fichier": "ensam-physique-svt-2013.pdf",
+      "page": 1,
+      "question_originale": "Q3"
+     },
+     "groupe": "ensam-2013-physique-se-ex1",
+     "contexte": "Un système est composé de 3 solides : un piston de masse $m_p$, une tige rigide (PQ) de longueur $l$ et de masse négligeable, et un bras (OP) de longueur $R$, de masse $m_b$ et de moment d'inertie $I_b$ par rapport à l'axe fixe $(O,\\Delta)$. La tige relie le bras (en P) au piston (en Q). Le piston est en translation suivant l'axe vertical $Ox$ ; le bras tourne autour de $(O,\\Delta)$ à la vitesse angulaire constante $\\omega_0$. On note $\\theta(t)$ l'angle de rotation du bras, $\\beta(t)$ l'angle d'inclinaison de la tige par rapport à $Ox$, $x(t)$ la position du piston telle que $\\overrightarrow{OQ}=x(t)\\vec i$, $\\varepsilon=R/l$ et $\\vec g=-g\\vec i$. L'étude concerne $0\\le\\theta(t)\\le\\pi$ (descente du piston). On utilise l'approximation $x(t)=A\\cos\\theta(t)+B$.",
+     "depend_de": "ensam-2013-physique-se-q02",
+     "enonce": "Exprimer $\\theta(t)$ (sachant que $\\theta(t=0)=0$), la vitesse $v(t)$ puis l'accélération $\\gamma(t)$ du piston en fonction de $R$, $\\omega_0$ et du temps $t$.",
+     "type": "reponse_courte",
+     "options": [],
+     "bonne_reponse": null,
+     "reponse": "$\\theta=\\omega_0t$ ; $v=-R\\omega_0\\sin(\\omega_0t)$ ; $\\gamma=-R\\omega_0^2\\cos(\\omega_0t)$",
+     "reponse_numerique": null,
+     "tolerance": 0.01,
+     "unite": null,
+     "provenance_reponse": "modele",
+     "explication": "La rotation est uniforme avec $\\theta(0)=0$, donc $\\theta=\\omega_0t$. On dérive $x=R\\cos(\\omega_0t)+l$ : $v=-R\\omega_0\\sin(\\omega_0t)$, puis $\\gamma=-R\\omega_0^2\\cos(\\omega_0t)$.",
+     "difficulte_estimee": 1,
+     "figure": {
+      "page": "data/pages/ensam-physique-svt-2013/p01.png",
+      "bbox": [
+       0.36,
+       0.73,
+       0.68,
+       0.97
+      ],
+      "description": "Fig. 1 : système bielle-manivelle-piston"
+     },
+     "confiance_extraction": 0.9,
+     "langue": "fr",
+     "forme": null,
+     "statut": "a_valider",
+     "annotateur": "agent-claude",
+     "notes": ""
+    }
+   ]
+  }
+ ]
+}

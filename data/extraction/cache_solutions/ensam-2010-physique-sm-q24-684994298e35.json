@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Définition.** L'énergie d'ionisation est l'énergie minimale à fournir pour arracher l'électron à l'atome pris dans son état fondamental ($n=1$). L'électron passe alors à l'état ionisé ($n\\to\\infty$), où son énergie vaut $E_\\infty = 0$.\n\n**Étape 2 — Énergie de l'état fondamental.** Avec $E_n = -\\dfrac{E_0}{n^2}$ et $n = 1$ :\n$$E_1 = -\\dfrac{13{,}6}{1^2} = -13{,}6\\ \\mathrm{eV}$$\n\n**Étape 3 — Calcul de $E_i$.** L'énergie d'ionisation est la différence entre l'état final et l'état initial :\n$$E_i = E_\\infty - E_1 = 0 - (-13{,}6) = 13{,}6\\ \\mathrm{eV}$$\nEn joules : $E_i = 13{,}6 \\times 1{,}602\\times10^{-19} \\approx 2{,}18\\times10^{-18}\\ \\mathrm{J}$.\n\n**Piège classique.** L'énergie d'ionisation est une énergie **fournie** à l'atome. Elle est donc positive : il ne faut pas répondre $-13{,}6\\ \\mathrm{eV}$, qui est l'énergie $E_1$ de l'état fondamental.\n\n**Résultat :** $E_i = E_0 = 13{,}6\\ \\mathrm{eV}$.",
+ "option": null,
+ "reponse": "E_i = E_0 = 13{,}6\\ \\mathrm{eV}",
+ "valeur_numerique": 13.6,
+ "confiance": 0.97,
+ "_jetons_sortie": 622
+}

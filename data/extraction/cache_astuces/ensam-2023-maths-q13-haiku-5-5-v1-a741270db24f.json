@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Équation diophantienne quadratique, obstruction modulaire",
+ "astuces": [
+  {
+   "nom": "Réduction modulo un entier",
+   "description": "Réduire une équation entière modulo un entier bien choisi pour obtenir une congruence nécessaire que les solutions doivent vérifier.",
+   "role": "cle",
+   "etape": "Étape 1 : passer l'équation modulo 3 pour obtenir x² ≡ 2 (mod 3)"
+  },
+  {
+   "nom": "Liste des carrés modulaires",
+   "description": "Dresser la table des carrés des restes possibles modulo un entier pour identifier les classes atteignables par un carré.",
+   "role": "cle",
+   "etape": "Étape 2 : calculer les carrés des classes 0, 1, 2 modulo 3"
+  },
+  {
+   "nom": "Conclusion par contradiction modulaire",
+   "description": "Constater qu'une congruence nécessaire est impossible, ce qui prouve l'absence de solution entière.",
+   "role": "routine",
+   "etape": "Étape 3 : x² ≡ 2 (mod 3) est impossible, donc aucune solution"
+  }
+ ],
+ "prerequis": [
+  "Congruences",
+  "Restes modulo n",
+  "Carrés modulaires",
+  "Équations diophantiennes"
+ ],
+ "piege": "Confondre avec une équation de Pell-Fermat (second membre 1) qui a une infinité de solutions ; ici le second membre 8 rend l'équation impossible modulo 3.",
+ "_jetons_sortie": 496
+}

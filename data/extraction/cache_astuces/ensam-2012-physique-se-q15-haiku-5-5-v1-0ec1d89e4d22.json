@@ -1,0 +1,51 @@
+{
+ "type_exercice": "Conservation de l'énergie mécanique avec ressort oblique et glissière verticale",
+ "astuces": [
+  {
+   "nom": "Conservation de l'énergie mécanique",
+   "description": "Si les seules forces qui travaillent dérivent d'une énergie potentielle, l'énergie mécanique totale reste constante entre deux positions.",
+   "role": "cle",
+   "etape": "Égalité E1 = E2 entre la position de départ et la position d'arrivée"
+  },
+  {
+   "nom": "Réaction normale sans travail",
+   "description": "Une liaison glissante sans frottement a une réaction perpendiculaire au déplacement, qui ne travaille donc pas et n'intervient pas dans le bilan énergétique.",
+   "role": "routine",
+   "etape": "Analyse des forces sur la masse, pour écarter la réaction de la tige"
+  },
+  {
+   "nom": "Énergie potentielle élastique",
+   "description": "Un ressort de raideur k et de longueur l stocke l'énergie ½k(l − l0)², où l0 est la longueur à vide.",
+   "role": "routine",
+   "etape": "Écriture de l'énergie en (1) puis en (2)"
+  },
+  {
+   "nom": "Longueur par Pythagore",
+   "description": "Lorsque l'attache, la position initiale et la position finale forment un triangle rectangle, la longueur du ressort se calcule par le théorème de Pythagore.",
+   "role": "cle",
+   "etape": "Calcul de la longueur du ressort en (2) à partir de l et h"
+  },
+  {
+   "nom": "Énergie potentielle de pesanteur",
+   "description": "Une descente de hauteur h diminue l'énergie potentielle de pesanteur de mgh, avec la référence prise à la position initiale.",
+   "role": "routine",
+   "etape": "Écriture de E2 avec le terme −mgh"
+  },
+  {
+   "nom": "Isolement de la vitesse",
+   "description": "On isole la vitesse au carré dans l'égalité des énergies, puis on prend la racine positive.",
+   "role": "routine",
+   "etape": "Expression littérale de v2"
+  }
+ ],
+ "prerequis": [
+  "Énergie mécanique",
+  "Conservation de l'énergie mécanique",
+  "Énergie potentielle de pesanteur",
+  "Énergie potentielle élastique",
+  "Liaison sans frottement",
+  "Théorème de Pythagore"
+ ],
+ "piege": "Oublier que le ressort s'allonge pendant la descente : il stocke de l'énergie et freine la masse, donc v2 est inférieure à √(2gh).",
+ "_jetons_sortie": 843
+}

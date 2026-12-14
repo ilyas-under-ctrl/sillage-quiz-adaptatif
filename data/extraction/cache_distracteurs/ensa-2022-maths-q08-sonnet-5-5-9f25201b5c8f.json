@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Limite à droite fausse, trouvée égale à 2 au lieu de -1/2",
+   "categorie": "calcul",
+   "retour": "Ta valeur de $b$ ne correspond à aucun développement limité correct de $\\ln(1+x)$. Reprends $\\ln(1+x)=x-\\frac{x^2}{2}+o(x^2)$, remplace dans le numérateur et simplifie par $x^2$ pas à pas.",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "Limite à droite fausse, trouvée égale à 1 ; a=0 imposé sans raison",
+   "categorie": "formule",
+   "retour": "Le développement de $\\ln(1+x)$ s'arrête à l'ordre 2 : le terme en $x^2$ est $-\\frac{x^2}{2}$, pas $x^2$. De plus, $a$ n'intervient pas dans la continuité en $0$ : revérifie ce qu'impose la condition.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Signe et valeur de b faux ; a fixé par confusion avec dérivabilité",
+   "categorie": "signe",
+   "retour": "Dans $\\ln(1+x)-x$, le terme restant est $-\\frac{x^2}{2}$ : surveille le signe de la limite. Et la continuité ne fixe pas $a$ ; cette condition viendrait de la dérivabilité, qui n'est pas demandée ici.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 516
+}

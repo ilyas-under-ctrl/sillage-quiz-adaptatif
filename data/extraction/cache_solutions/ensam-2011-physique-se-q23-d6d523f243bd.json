@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Circuit étudié.** En position (2), seul le condensateur $C_2$ est relié à la bobine idéale $L$. On obtient un circuit $LC$ sans résistance : les oscillations sont libres et non amorties.\n\n**Étape 2 – Équation différentielle.** On note $q$ la charge de $C_2$ et $i = \\dfrac{dq}{dt}$ l'intensité. La loi d'additivité des tensions dans la maille donne $u_L + u_C = 0$, avec $u_L = L\\dfrac{di}{dt}$ et $u_C = \\dfrac{q}{C_2}$. On en déduit :\n$$L\\frac{d^2q}{dt^2} + \\frac{q}{C_2} = 0 \\quad\\Longleftrightarrow\\quad \\frac{d^2q}{dt^2} + \\frac{1}{LC_2}\\,q = 0$$\n\n**Étape 3 – Pulsation propre.** C'est l'équation d'un oscillateur harmonique, de pulsation propre :\n$$\\omega_0 = \\frac{1}{\\sqrt{LC_2}}$$\n\n**Étape 4 – Période propre.** On utilise $T_0 = \\dfrac{2\\pi}{\\omega_0}$, d'où :\n$$T_0 = 2\\pi\\sqrt{LC_2}$$\n\nCette période peut se lire sur la Fig. 5. Elle permet ensuite de calculer $L = \\dfrac{T_0^2}{4\\pi^2 C_2}$.",
+ "option": null,
+ "reponse": "T_0 = 2\\pi\\sqrt{L C_2}",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 697
+}

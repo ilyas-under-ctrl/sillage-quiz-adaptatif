@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "A pris pour un seul des deux facteurs, sans voir que N est leur produit",
+   "categorie": "raisonnement",
+   "retour": "Tu compares N à un seul facteur alors que N est le produit des deux : $N=\\big[(a-b)^2+b^2\\big]\\big[(a+b)^2+b^2\\big]$. Comme l'autre facteur est $\\ge 1$, l'inégalité stricte ne peut pas tenir ; teste avec $a=b=1$.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Inégalité stricte posée alors que l'autre facteur peut valoir 1",
+   "categorie": "raisonnement",
+   "retour": "Tu as bien repéré un facteur de la factorisation de Sophie Germain, mais N est le produit des deux facteurs, pas un facteur seul. L'autre facteur étant $\\ge 1$, on a $N\\ge (a+b)^2+b^2$ ; vérifie avec $a=b=1$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Factorisation de Sophie Germain non reconnue, N cru premier",
+   "categorie": "raisonnement",
+   "retour": "Tu as conclu à partir d'un cas particulier comme $a=b=1$ qui donne un nombre premier. Complète le carré : $a^4+4b^4=(a^2+2b^2)^2-(2ab)^2$, puis factorise et regarde si les deux facteurs peuvent être $\\ge 2$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 533
+}

@@ -1,0 +1,3 @@
+{
+ "programme": "from sympy import *\nX = Symbol('X', real=True)\nsols = solve(X**3 + 3*X - 4, X)\nval = real_root(sqrt(5)+2, 3) - real_root(sqrt(5)-2, 3)\nreponse = nsimplify(round(float(val.evalf(30)), 12))\nvaleurs = [0, 1, 2, 3]\noption = valeurs.index(reponse)\n"
+}

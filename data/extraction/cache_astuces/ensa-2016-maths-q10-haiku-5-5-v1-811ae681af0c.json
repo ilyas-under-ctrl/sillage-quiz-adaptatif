@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Minimum de trois expressions, majoration par produit et inégalité de la forme t(1-t) ≤ 1/4",
+ "astuces": [
+  {
+   "nom": "Minorant du minimum par produit",
+   "description": "Si une quantité positive est le minimum de plusieurs termes positifs, elle est inférieure à chacun d'eux, donc son cube est majoré par leur produit.",
+   "role": "cle",
+   "etape": "Étape 1 : α³ ≤ produit des trois quantités"
+  },
+  {
+   "nom": "Regroupement des facteurs",
+   "description": "Réordonner les facteurs d'un produit pour faire apparaître des expressions identiques de même variable.",
+   "role": "routine",
+   "etape": "Étape 2 : regroupement en [x(1-x)][y(1-y)][z(1-z)]"
+  },
+  {
+   "nom": "Majoration par forme canonique",
+   "description": "Écrire t(1-t) = 1/4 - (t-1/2)² pour majorer un produit de la forme t(1-t) par le maximum atteint en t = 1/2.",
+   "role": "cle",
+   "etape": "Étape 3 : chaque facteur est majoré par 1/4"
+  },
+  {
+   "nom": "Passage à la racine par croissance",
+   "description": "Pour passer de α³ ≤ c à α ≤ c^(1/3) sur des réels positifs, utiliser la croissance de la fonction cube.",
+   "role": "routine",
+   "etape": "Étape 4 : de α³ ≤ 1/64 on déduit α ≤ 1/4"
+  },
+  {
+   "nom": "Contre-exemple pour éliminer des propositions",
+   "description": "Pour réfuter une égalité ou une inégalité stricte affirmée de façon générale, exhiber une valeur particulière des variables qui la contredit.",
+   "role": "routine",
+   "etape": "Étape 5 : contre-exemple x = y = z = 1/2 donnant α = 1/4"
+  }
+ ],
+ "prerequis": [
+  "Inégalités et ordre dans R",
+  "Fonction cube croissante",
+  "Forme canonique d'un trinôme",
+  "Minimum de plusieurs réels",
+  "Produit de quantités positives"
+ ],
+ "piege": "Croire que α est toujours strictement inférieur à 1/4 ou nul, alors que le cas x = y = z = 1/2 donne exactement α = 1/4.",
+ "_jetons_sortie": 785
+}

@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Épaisseur convertie avec 10^-5 au lieu de 10^-4 cm",
+   "categorie": "unite",
+   "retour": "Tu as fait une erreur de puissance de dix en convertissant les $\\mu\\mathrm{m}$ en cm : un facteur 10 de trop dans l'autre sens. Rappelle-toi que $1\\ \\mu\\mathrm{m} = 10^{-4}\\ \\mathrm{cm}$ et refais $V = S\\cdot e$ puis $m=\\mu V$.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Épaisseur convertie avec 10^-3 au lieu de 10^-4 cm",
+   "categorie": "unite",
+   "retour": "Ta conversion des $\\mu\\mathrm{m}$ en cm est fausse d'un facteur 10 : $1\\ \\mu\\mathrm{m}$ vaut $10^{-4}\\ \\mathrm{cm}$ et non $10^{-3}\\ \\mathrm{cm}$. Reprends le calcul du volume $V = S\\cdot e$ avec la bonne puissance de dix.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Épaisseur convertie avec 10^-2 au lieu de 10^-4 cm",
+   "categorie": "unite",
+   "retour": "Tu as converti l'épaisseur avec un facteur $10^{-2}$ au lieu de $10^{-4}$, ce qui multiplie la masse par 100. Vérifie la conversion $\\mu\\mathrm{m}\\to\\mathrm{cm}$ avant d'appliquer $m=\\mu V$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 597
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Régime permanent.** Le courant ne varie plus, donc $\\dfrac{di_2}{dt}=0$. La bobine a une inductance $L_1=10\\ \\mathrm{mH}$ et une résistance interne négligeable. La tension à ses bornes vaut donc $u_2=L_1\\dfrac{di_2}{dt}=0$ : la bobine se comporte comme un fil.\n\n**Étape 2 – Branche de $R_2$.** $R_2$ est en parallèle avec la bobine, donc la tension à ses bornes est aussi $u_2=0$. Par la loi d'Ohm : $i_3=\\dfrac{u_2}{R_2}=0\\ \\mathrm{A}$. La bobine idéale court-circuite $R_2$.\n\n**Étape 3 – Maille générateur–$R_1$–bobine.** La loi des mailles donne $E=u_1+u_2=R_1 i_1+0$, d'où :\n$$i_1=\\frac{E}{R_1}=\\frac{E}{10\\ \\Omega}$$\n\n**Étape 4 – Loi des nœuds.** $i_1=i_2+i_3$ avec $i_3=0$, donc $i_2=i_1=\\dfrac{E}{R_1}$. Tout le courant passe par la bobine.\n\n**Remarque :** la valeur de $E$ ne figure pas dans l'extrait fourni (elle est sans doute donnée dans une partie précédente du sujet). On ne peut donc pas calculer $i_1$ numériquement : il suffit de remplacer $E$ par sa valeur dans $i_1=\\dfrac{E}{10}$ (en A).",
+ "option": null,
+ "reponse": "i_1=\\frac{E}{R_1}=\\frac{E}{10}\\ \\mathrm{A},\\quad i_3=0",
+ "valeur_numerique": null,
+ "confiance": 0.7,
+ "_jetons_sortie": 852
+}

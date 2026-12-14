@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Charge d'un condensateur à travers une résistance (régime transitoire RC, association de condensateurs en parallèle)",
+ "astuces": [
+  {
+   "nom": "Association de condensateurs en parallèle",
+   "description": "Des condensateurs en parallèle portant la même tension se ramènent à un condensateur unique dont la capacité est la somme des capacités.",
+   "role": "routine",
+   "etape": "remplacer C1 et C2 par C = C1 + C2 avant d'écrire l'équation du circuit"
+  },
+  {
+   "nom": "Loi d'additivité des tensions",
+   "description": "Dans une maille, la somme des tensions aux bornes des dipôles en série est égale à la tension du générateur.",
+   "role": "routine",
+   "etape": "écrire E = uR1 + uC1 puis remplacer uR1 par R1 i1"
+  },
+  {
+   "nom": "Équation différentielle du premier ordre",
+   "description": "La relation courant-tension d'un condensateur, i = C du/dt, injectée dans la loi des mailles donne une équation différentielle linéaire du premier ordre à coefficients constants.",
+   "role": "cle",
+   "etape": "obtenir R1 C du/dt + u = E"
+  },
+  {
+   "nom": "Identification de solution proposée",
+   "description": "Reporter une expression candidate dans l'équation différentielle et identifier les coefficients, en imposant la vérification pour tout instant t.",
+   "role": "cle",
+   "etape": "annuler le terme en exponentielle et identifier le terme constant pour obtenir A et B"
+  },
+  {
+   "nom": "Constante de temps d'un circuit RC",
+   "description": "Le produit de la résistance par la capacité donne la constante de temps, dont l'inverse est le coefficient de décroissance exponentielle.",
+   "role": "routine",
+   "etape": "identifier B = 1/(R1 C) et vérifier tau = 2 ms"
+  }
+ ],
+ "prerequis": [
+  "Loi des mailles",
+  "Relation courant-tension d'un condensateur",
+  "Association de condensateurs en parallèle",
+  "Équation différentielle du premier ordre",
+  "Régime transitoire RC et constante de temps"
+ ],
+ "piege": "Prendre C1 seul au lieu de la capacité équivalente C = C1 + C2 dans la constante de temps, ce qui fausse B d'un facteur 2.",
+ "_jetons_sortie": 777
+}

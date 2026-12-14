@@ -1,0 +1,8 @@
+{
+ "solution": "1. En régime permanent, chaque boule décrit un cercle horizontal de rayon $r$ à la vitesse angulaire constante $\\omega$ : c'est un mouvement circulaire uniforme.\n2. Dans ce cas, l'accélération est centripète, dirigée vers l'axe, de norme $$a = \\omega^2 r.$$\n3. Géométrie : la barre de longueur $l$ fait l'angle $\\varphi$ avec l'arbre vertical. La distance de la boule à l'axe vaut donc $$r = l\\sin\\varphi.$$\n4. On en déduit $$a = \\omega^2 l\\sin\\varphi.$$\n5. Vérification par les dimensions : seule l'expression B est homogène à une accélération ($\\mathrm{m\\,s^{-2}}$). A est en $\\mathrm{m^2\\,s^{-1}}$, C est une vitesse en $\\mathrm{m\\,s^{-1}}$, et D n'a pas la bonne dimension.\n\nRéponse : B",
+ "option": 1,
+ "reponse": "\\omega^2 l\\sin\\varphi",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 427
+}

@@ -1,0 +1,29 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Prolongement jugé impossible : forme indéterminée 0·ln 0 non levée",
+   "categorie": "hypothese",
+   "retour": "En $0$, tu as la forme $0\\times(-\\infty)$ et tu conclus trop vite à l'absence de limite. Factorise $f(x)=x\\ln|x|+x\\ln\\left|\\frac{e^x-1}{x}\\right|$ et utilise les croissances comparées pour calculer la limite.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Changement de signe de f'' mal étudié, point d'inflexion non vu",
+   "categorie": "raisonnement",
+   "retour": "Étudie le signe de $2e^x-2-x$ sur tout $\\mathbb{R}^*$, pas seulement sur $]0,+\\infty[$. Regarde son minimum et sa limite en $-\\infty$ pour voir s'il y a un changement de signe.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Croissance de f' mal reliée au signe de f''",
+   "categorie": "raisonnement",
+   "retour": "$f'$ est croissante exactement quand $f''\\ge 0$. Calcule $f''$ correctement et compare $e^x-1$ à $x$ pour $x>0$ afin d'en déduire son signe.",
+   "plausible": true
+  },
+  "4": {
+   "erreur": "Option de remplissage, atteinte par aucune erreur typique",
+   "categorie": "autre",
+   "retour": "Vérifie chaque proposition l'une après l'autre : calcule $f'$ puis $f''$, étudie son signe, et regarde si exactement une des trois premières est fausse avant de choisir « Autre ».",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 598
+}

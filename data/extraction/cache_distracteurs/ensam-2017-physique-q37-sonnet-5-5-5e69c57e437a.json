@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Coefficient de dU/dt inversé : L/r au lieu de r/L",
+   "categorie": "formule",
+   "retour": "Tu as inversé le coefficient du terme en $\\dfrac{dU_{AB}}{dt}$ : après division par $LC_2$, le terme $rC_2\\dfrac{dU_{AB}}{dt}$ donne $\\dfrac{r}{L}$. Contrôle l'homogénéité : ce coefficient doit s'exprimer en $\\mathrm{s^{-1}}$.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Division par $LC_2$ oubliée ou mal faite : $LC_2$ au numérateur",
+   "categorie": "calcul",
+   "retour": "Dans le terme en $U_{AB}$, tu as écrit $LC_2$ au lieu de son inverse. Reprends $LC_2\\,U''+rC_2\\,U'+U=0$ et divise chaque terme par $LC_2$ ; vérifie que chaque coefficient a la bonne dimension.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Signe moins parasite devant le terme en $U_{AB}$",
+   "categorie": "signe",
+   "retour": "Tu as un signe $-$ devant $\\dfrac{1}{LC_2}U_{AB}$ : il vient d'une mauvaise convention de signe dans la loi des mailles. Pour deux dipôles en convention récepteur, $u_C+u_{bobine}=0$, ce qui donne des termes tous positifs.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 552
+}

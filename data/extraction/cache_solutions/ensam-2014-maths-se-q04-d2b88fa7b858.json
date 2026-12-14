@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Écriture algébrique.** On pose $z=x+iy$ avec $(x,y)\\in\\mathbb{R}^2$. Alors :\n$$iz+1=(1-y)+ix,\\qquad z+i-1=(x-1)+i(y+1).$$\n\n**Étape 2 – Traduction de la condition.** Un complexe appartient à $i\\mathbb{R}$ si et seulement si sa partie réelle est nulle (le nombre $0$ est inclus). Par la règle $\\mathrm{Re}\\big((a+ib)(c+id)\\big)=ac-bd$ :\n$$\\mathrm{Re}\\big[(iz+1)(z+i-1)\\big]=(1-y)(x-1)-x(y+1).$$\n\n**Étape 3 – Développement.**\n$$(1-y)(x-1)-x(y+1)=x-1-xy+y-xy-x=-2xy+y-1.$$\n\n**Étape 4 – Équation de $\\Gamma$.** La condition s'écrit $-2xy+y-1=0$, soit\n$$2xy-y+1=0 \\iff y(1-2x)=1.$$\nOn a nécessairement $x\\neq \\tfrac12$ (sinon on obtiendrait $0=1$). L'équation équivaut donc à\n$$y=\\frac{1}{1-2x}=\\frac{-1/2}{x-\\tfrac12}.$$\n\n**Étape 5 – Nature de $\\Gamma$.** C'est une hyperbole équilatère :\n- de centre $\\Omega\\left(\\tfrac12,0\\right)$ ;\n- d'asymptotes $x=\\tfrac12$ et $y=0$.\n\n**Vérification.** Comme $iz+1=i(z-i)$, la condition équivaut à $(z-i)\\big(z-(1-i)\\big)\\in\\mathbb{R}$. Les points d'affixes $i$ et $1-i$ doivent donc appartenir à $\\Gamma$ :\n- pour $(0,1)$ : $2\\cdot0\\cdot1-1+1=0$ ✓ ;\n- pour $(1,-1)$ : $2\\cdot1\\cdot(-1)-(-1)+1=0$ ✓.",
+ "option": null,
+ "reponse": "\\Gamma=\\{M(x,y)\\,/\\,2xy-y+1=0\\}:\\ \\text{hyperbole d'équation } y=\\frac{1}{1-2x}",
+ "valeur_numerique": null,
+ "confiance": 0.9,
+ "_jetons_sortie": 1489
+}

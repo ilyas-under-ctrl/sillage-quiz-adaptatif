@@ -1,0 +1,8 @@
+{
+ "solution": "1) Sur la figure 5, le couple vaut $T_{max}$ pour $\\omega \\le \\omega_c$, puis décroît linéairement selon $T_e = 153 - 1{,}16\\,\\omega_m$.\n\n2) La courbe est continue en $\\omega_c$. À cet endroit, la droite de décroissance prend donc la valeur du palier :\n$$T_e(\\omega_c) = T_{max} \\iff 153 - 1{,}16\\,\\omega_c = 34$$\n\n3) On isole $\\omega_c$ :\n$$\\omega_c = \\frac{153 - 34}{1{,}16} = \\frac{119}{1{,}16} \\approx 102{,}6\\ \\mathrm{rad/s}$$\n\n4) Résultat : $\\omega_c \\approx 1{,}03\\times10^{2}\\ \\mathrm{rad/s}$, soit environ $980\\ \\mathrm{tr/min}$.",
+ "option": null,
+ "reponse": "\\omega_c=\\frac{153-34}{1{,}16}\\approx 102{,}6\\ \\mathrm{rad/s}",
+ "valeur_numerique": 102.6,
+ "confiance": 0.93,
+ "_jetons_sortie": 502
+}

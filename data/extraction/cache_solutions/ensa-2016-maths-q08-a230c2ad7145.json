@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Formule de Legendre.** L'exposant d'un nombre premier $p$ dans $n!$ vaut $\\sum_{k\\ge1}\\left\\lfloor \\frac{n}{p^k}\\right\\rfloor$. On l'applique aux nombres premiers $p \\le 15$.\n\n- Pour $p=2$ : $\\lfloor 15/2\\rfloor+\\lfloor 15/4\\rfloor+\\lfloor 15/8\\rfloor = 7+3+1 = 11$.\n- Pour $p=3$ : $\\lfloor 15/3\\rfloor+\\lfloor 15/9\\rfloor = 5+1 = 6$.\n- Pour $p=5$ : $\\lfloor 15/5\\rfloor = 3$.\n- Pour $p=7$ : $\\lfloor 15/7\\rfloor = 2$.\n- Pour $p=11$ et $p=13$ : exposant $1$ chacun.\n\n**Étape 2 – Décomposition.** On obtient $$15! = 2^{11}\\cdot 3^{6}\\cdot 5^{3}\\cdot 7^{2}\\cdot 11\\cdot 13.$$\n\n**Étape 3 – Nombre de diviseurs.** Si $n=\\prod p_i^{\\alpha_i}$, alors $n$ admet $\\prod(\\alpha_i+1)$ diviseurs positifs. Ici :\n$$(11+1)(6+1)(3+1)(2+1)(1+1)(1+1) = 12\\times7\\times4\\times3\\times2\\times2 = 4032.$$\n\n**Étape 4 – Conclusion.** $15!$ admet $4032$ diviseurs positifs. Les options B, C et D sont des permutations ou des variantes des chiffres de 4032, et ne correspondent pas au calcul.\n\nRéponse : **A**",
+ "option": 0,
+ "reponse": "4032",
+ "valeur_numerique": 4032,
+ "confiance": 0.98,
+ "_jetons_sortie": 844
+}

@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Choc inélastique électron-atome, seuil d'excitation d'un niveau d'énergie",
+ "astuces": [
+  {
+   "nom": "Énergie d'excitation entre niveaux",
+   "description": "L'énergie à fournir pour passer d'un niveau à un niveau supérieur est la différence des énergies de ces niveaux, à partir de la formule des niveaux d'énergie.",
+   "role": "routine",
+   "etape": "Étape 1 : calcul de ΔE = E_n − E_1"
+  },
+  {
+   "nom": "Seuil énergétique d'un choc",
+   "description": "Pour qu'un choc puisse transférer une énergie donnée, l'énergie cinétique du projectile doit être au moins égale à cette énergie transférée.",
+   "role": "cle",
+   "etape": "Étape 2 : écriture de la condition ½mV² ≥ ΔE"
+  },
+  {
+   "nom": "Vitesse seuil par égalité",
+   "description": "La valeur minimale d'une vitesse de seuil s'obtient en prenant l'égalité dans la condition énergétique, puis en isolant la vitesse.",
+   "role": "routine",
+   "etape": "Étape 3 et 4 : cas d'égalité puis expression de V_min"
+  },
+  {
+   "nom": "Négliger le recul de la cible",
+   "description": "Lorsque la masse du projectile est très inférieure à celle de la cible, l'énergie de recul de la cible est négligeable et l'on peut écrire la conservation d'énergie sans elle.",
+   "role": "cle",
+   "etape": "Étape 2 : justification de l'absence de recul de l'atome"
+  }
+ ],
+ "prerequis": [
+  "Niveaux d'énergie de l'atome d'hydrogène",
+  "Énergie cinétique",
+  "Conservation de l'énergie lors d'un choc",
+  "Choc inélastique",
+  "Conversion eV en joule"
+ ],
+ "piege": "Oublier que le transfert d'énergie se fait par un choc inélastique et que la masse de l'électron intervient dans l'énergie cinétique, ou croire que l'atome doit atteindre l'énergie E_n d'un coup au lieu de ΔE = E_n − E_1.",
+ "_jetons_sortie": 726
+}

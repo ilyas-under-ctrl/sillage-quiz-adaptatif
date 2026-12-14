@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : formule de la distance.** Pour un point $M(x_0,y_0,z_0)$ et un plan $ax+by+cz+d=0$ :\n$$d(M,\\mathcal{P})=\\frac{|ax_0+by_0+cz_0+d|}{\\sqrt{a^2+b^2+c^2}}.$$\n\n**Étape 2 : calcul de $d_A$.** On remplace les coordonnées de $A(1,0,2)$ dans $(P):2x+y+z+4=0$ :\n$$d_A=\\frac{|2\\cdot1+0+2+4|}{\\sqrt{4+1+1}}=\\frac{8}{\\sqrt6}.$$\n\n**Étape 3 : mise sous forme $ax+by+cz+d=0$.** Le plan $(Q)$ s'écrit $-x+5y-4z-5=0$.\n\n**Étape 4 : calcul de $d_B$.** On remplace les coordonnées de $B(3,2,1)$ :\n$$d_B=\\frac{|-3+10-4-5|}{\\sqrt{1+25+16}}=\\frac{2}{\\sqrt{42}}.$$\n\n**Étape 5 : produit des distances.**\n$$d_Ad_B=\\frac{16}{\\sqrt{6\\cdot42}}=\\frac{16}{\\sqrt{252}}=\\frac{16}{6\\sqrt7}=\\frac{8}{3\\sqrt7}.$$\n\n**Piège classique.** Si l'on oublie de passer le $5$ à gauche dans l'équation de $(Q)$, on obtient $|-4+5|=1$ au numérateur au lieu de $|-2|=2$, ce qui conduit à un résultat faux.\n\nRéponse : **A**.",
+ "option": 0,
+ "reponse": "\\dfrac{8}{3\\sqrt7}",
+ "valeur_numerique": 1.0079,
+ "confiance": 0.97,
+ "_jetons_sortie": 839
+}

@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Puissance d'un nombre complexe sous forme algébrique",
+ "astuces": [
+  {
+   "nom": "Calcul du carré",
+   "description": "Calculer le carré d'un binôme complexe en développant puis en remplaçant i² par -1 pour simplifier une puissance élevée.",
+   "role": "cle",
+   "etape": "Étape 1 : calcul de (1+i)² = 2i"
+  },
+  {
+   "nom": "Puissance par regroupement",
+   "description": "Écrire une puissance élevée comme puissance d'une puissance déjà connue afin de réduire le calcul.",
+   "role": "routine",
+   "etape": "Étape 2 : (1+i)⁸ = ((1+i)²)⁴"
+  },
+  {
+   "nom": "Réduction des puissances de i",
+   "description": "Utiliser i⁴ = 1 (ou i² = -1) pour simplifier les puissances entières de l'unité imaginaire.",
+   "role": "routine",
+   "etape": "Étape 2 : (2i)⁴ = 16 car i⁴ = 1"
+  },
+  {
+   "nom": "Passage à la forme exponentielle",
+   "description": "Écrire un complexe sous forme module-argument puis élever à la puissance en multipliant les modules et les arguments, pour vérifier un résultat.",
+   "role": "routine",
+   "etape": "Vérification : (1+i)⁹ = 2^{9/2} e^{i9π/4}"
+  },
+  {
+   "nom": "Identification partie réelle et imaginaire",
+   "description": "Pour deux écritures a+ib et c+id égales, identifier les parties réelles et les parties imaginaires.",
+   "role": "routine",
+   "etape": "Conclusion : a = 16 et b = 16"
+  }
+ ],
+ "prerequis": [
+  "Nombres complexes",
+  "Unité imaginaire i et i²=-1",
+  "Forme algébrique",
+  "Module et argument",
+  "Forme exponentielle",
+  "Identification des parties réelle et imaginaire"
+ ],
+ "piege": "Oublier que i² = -1 lors du développement de (1+i)², ou se tromper de signe en écrivant 1+2i-1 comme 2i.",
+ "_jetons_sortie": 704
+}

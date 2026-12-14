@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : domaine.** On factorise $x^2+3x+2=(x+1)(x+2)$. Donc $D_f=\\mathbb{R}\\setminus\\{-2,-1\\}$.\n\n**Étape 2 : équation à résoudre.** Un réel $y$ appartient à $f(D_f)$ si et seulement si l'équation $f(x)=y$ admet une solution $x\\in D_f$. Elle s'écrit :\n$$y(x^2+3x+2)=3x+2 \\iff yx^2+3(y-1)x+2(y-1)=0.$$\n\n**Étape 3 : cas $y=0$.** L'équation devient $-3x-2=0$, soit $x=-\\tfrac{2}{3}\\in D_f$. Donc $0\\in f(D_f)$.\n\n**Étape 4 : cas $y\\neq 0$.** L'équation est du second degré. Elle admet une solution réelle si et seulement si son discriminant est positif ou nul :\n$$\\Delta=9(y-1)^2-8y(y-1)=y^2-10y+9=(y-1)(y-9).$$\nDonc $\\Delta\\ge 0 \\iff y\\le 1$ ou $y\\ge 9$.\n\n**Étape 5 : les racines sont-elles dans $D_f$ ?**\n- En $x=-1$, le membre de gauche $y(x^2+3x+2)$ vaut $0$ et le membre de droite $3x+2$ vaut $-1$ : impossible.\n- En $x=-2$, le membre de gauche vaut $0$ et le membre de droite vaut $-4$ : impossible.\n\nLes solutions trouvées appartiennent donc toujours à $D_f$.\n\n**Étape 6 : vérification aux bornes.**\n- $f(0)=\\tfrac{2}{2}=1$.\n- $f\\left(-\\tfrac{4}{3}\\right)=\\dfrac{-2}{-2/9}=9$.\n\nLes deux bornes sont bien atteintes.\n\n**Conclusion :** $f(D_f)=\\left]-\\infty,1\\right]\\cup\\left[9,+\\infty\\right[$.",
+ "option": null,
+ "reponse": "f(D_f)=\\left]-\\infty,1\\right]\\cup\\left[9,+\\infty\\right[",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 1275
+}

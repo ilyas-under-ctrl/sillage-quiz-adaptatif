@@ -1,0 +1,8 @@
+{
+ "solution": "1) La pseudo-période $T$ est la durée qui sépare deux maxima consécutifs de $u_C(t)$, dans la partie oscillante de la courbe (après $t_1$).\n\n2) Sur la Fig. 7, on repère le maximum à l'instant $t_1$ puis les maxima suivants. Ils sont régulièrement espacés d'environ 2 divisions horizontales. Pour plus de précision, on peut mesurer 3 pseudo-périodes, soit environ 6 divisions, et diviser par 3.\n\n3) La sensibilité horizontale est de $1\\ \\mathrm{ms/div}$, donc :\n$$T = 2\\ \\text{div} \\times 1\\ \\mathrm{ms/div} = 2\\ \\mathrm{ms} = 2\\times10^{-3}\\ \\mathrm{s}.$$\n\nCette valeur est une lecture graphique : l'incertitude est de l'ordre d'une fraction de division.",
+ "option": null,
+ "reponse": "T = 2\\times10^{-3}\\ \\mathrm{s}",
+ "valeur_numerique": 0.002,
+ "confiance": 0.75,
+ "_jetons_sortie": 999
+}

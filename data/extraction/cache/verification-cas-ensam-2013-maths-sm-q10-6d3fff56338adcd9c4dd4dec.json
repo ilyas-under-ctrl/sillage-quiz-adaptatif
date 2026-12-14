@@ -1,0 +1,4 @@
+{
+ "programme": "n = Symbol('n', integer=True, nonnegative=True)\nk = Symbol('k', integer=True)\nres = factor(simplify(summation(k*(2*k+1), (k, 0, n))))\n# verification numerique\nfor m in range(0, 6):\n    s = sum(max(a, b) for a in range(m+1) for b in range(m+1))\n    assert s == res.subs(n, m)\nreponse = res",
+ "remarque": "Le max vaut k pour 2k+1 couples, donc A_n = sum k(2k+1) = n(n+1)(4n+5)/6."
+}

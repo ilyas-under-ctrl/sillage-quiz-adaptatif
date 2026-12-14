@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx=Symbol('x')\na,b=symbols('a b')\ny=sin(x)**2+a*cos(2*x)+b*sin(2*x)\n# verification de l'equation\nassert simplify(diff(y,x,2)+4*y-2)==0\nsol=solve([y.subs(x,0)-sqrt(2), diff(y,x).subs(x,0)-1],[a,b])\nreponse=y.subs(sol)",
+ "remarque": "Solution générale sin²x + a cos2x + b sin2x, conditions y(0)=√2 et y'(0)=1 donnent a=√2, b=1/2."
+}

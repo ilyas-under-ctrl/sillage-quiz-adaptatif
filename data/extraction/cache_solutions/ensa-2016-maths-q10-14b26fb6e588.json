@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Idée.** On compare $\\alpha^3$ au produit des trois quantités. Par définition du minimum, chacune vaut au moins $\\alpha$. De plus $\\alpha\\ge 0$, car $x,y,z\\in[0,1]$. Donc :\n$$\\alpha^3\\le x(1-y)\\cdot y(1-z)\\cdot z(1-x).$$\n\n**Étape 2 – Regroupement.** On réordonne les facteurs :\n$$x(1-y)\\,y(1-z)\\,z(1-x)=\\big[x(1-x)\\big]\\big[y(1-y)\\big]\\big[z(1-z)\\big].$$\n\n**Étape 3 – Majoration.** Pour tout $t\\in[0,1]$ :\n$$t(1-t)=\\tfrac14-\\left(t-\\tfrac12\\right)^2\\le\\tfrac14.$$\nChaque crochet est positif et majoré par $\\frac14$. Le produit est donc au plus $\\frac1{64}$.\n\n**Étape 4 – Conclusion.** On obtient $\\alpha^3\\le\\frac1{64}$. La fonction cube est croissante, donc $\\alpha\\le\\frac14$.\n\n**Étape 5 – Élimination des autres options.**\n- A et C sont fausses : pour $x=y=z=\\frac12$, on a $\\alpha=\\frac14$, qui n'est ni nul ni strictement inférieur à $\\frac14$.\n- B est fausse d'après l'étape 4.\n\nRéponse : **D**.",
+ "option": 3,
+ "reponse": "\\alpha\\le\\frac14",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 765
+}

@@ -1,0 +1,51 @@
+{
+ "type_exercice": "Loi de composition interne non commutative, structure de groupe et sous-groupe",
+ "astuces": [
+  {
+   "nom": "Vérification de l'associativité",
+   "description": "Calculer les deux parenthésages d'un triple produit et comparer les expressions obtenues, en développant complètement chaque membre.",
+   "role": "routine",
+   "etape": "Étape 1 : comparaison de ((x,y)*(x',y'))*(x'',y'') et (x,y)*((x',y')*(x'',y''))"
+  },
+  {
+   "nom": "Recherche de l'élément neutre",
+   "description": "Chercher l'élément neutre en imposant que le produit à droite, puis à gauche, d'un élément quelconque lui soit égal, ce qui fixe les coordonnées du neutre.",
+   "role": "routine",
+   "etape": "Étape 2 : identification du neutre (0,0)"
+  },
+  {
+   "nom": "Symétrique par résolution de système",
+   "description": "Poser un symétrique avec des inconnues, imposer l'égalité au neutre composante par composante, puis vérifier le symétrique dans l'autre sens.",
+   "role": "cle",
+   "etape": "Étape 3 : détermination de (-x,-y) comme symétrique de (x,y)"
+  },
+  {
+   "nom": "Sous-groupe par stabilité et symétrique",
+   "description": "Pour montrer qu'une partie est un sous-groupe, vérifier qu'elle contient le neutre, qu'elle est stable par la loi et qu'elle contient le symétrique de chacun de ses éléments.",
+   "role": "routine",
+   "etape": "Étape 4 : validation de R×{0} comme sous-groupe"
+  },
+  {
+   "nom": "Contre-exemple pour la commutativité",
+   "description": "Pour réfuter la commutativité, choisir deux éléments simples et calculer le produit dans les deux ordres pour exhiber une différence.",
+   "role": "routine",
+   "etape": "Étape 5 : élimination de la proposition C"
+  },
+  {
+   "nom": "Stabilité par signe des composantes",
+   "description": "Étudier la stabilité d'un ensemble défini par des conditions de signe en examinant le signe de chaque composante du produit, en utilisant la positivité des exponentielles.",
+   "role": "routine",
+   "etape": "Étape 5 : élimination de B et D"
+  }
+ ],
+ "prerequis": [
+  "Lois de composition interne",
+  "Associativité, commutativité",
+  "Élément neutre et symétrique",
+  "Groupe",
+  "Sous-groupe et stabilité",
+  "Propriétés de la fonction exponentielle"
+ ],
+ "piege": "Vérifier le symétrique d'un seul côté ou oublier de contrôler que le neutre appartient bien à la partie, alors que la loi n'est pas commutative.",
+ "_jetons_sortie": 920
+}

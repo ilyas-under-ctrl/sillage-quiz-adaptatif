@@ -1,0 +1,8 @@
+{
+ "solution": "**Hypothèse :** l'énoncé ne définit pas $S$. On suppose que $S$ est le sommet de la trajectoire, c'est-à-dire le point le plus haut.\n\n**Étape 1 – Équations horaires.** On applique la 2e loi de Newton au projectile, soumis à son seul poids : $m\\vec a = m\\vec g$, donc $\\vec a = \\vec g = -g\\,\\vec k$. En intégrant avec les conditions initiales, la composante verticale de la vitesse est :\n$$v_z(t) = -g\\,t + V_0\\sin\\alpha$$\n\n**Étape 2 – Condition au sommet.** Au sommet $S$, la vitesse est horizontale, donc $v_z(t_S)=0$ :\n$$t_S = \\frac{V_0\\sin\\alpha}{g}$$\n\n**Étape 3 – Application numérique.**\n$$t_S = \\frac{100\\times\\sin 30^\\circ}{10} = \\frac{100\\times 0{,}5}{10} = 5\\ \\mathrm{s}$$\n\n**Piège à éviter :** ne pas confondre avec la durée de la portée (retour à l'altitude de $O$), qui vaut $2t_S = 10\\ \\mathrm{s}$.",
+ "option": null,
+ "reponse": "t_S=\\dfrac{V_0\\sin\\alpha}{g}=5\\ \\mathrm{s}",
+ "valeur_numerique": 5,
+ "confiance": 0.85,
+ "_jetons_sortie": 641
+}

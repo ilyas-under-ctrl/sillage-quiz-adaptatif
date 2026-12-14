@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Simplification d'une expression radicale par identité des cubes",
+ "astuces": [
+  {
+   "nom": "Substitution par variables auxiliaires",
+   "description": "Poser des variables égales aux racines cubiques pour ramener l'expression à une somme ou différence de deux termes dont on connaît la somme ou le produit.",
+   "role": "routine",
+   "etape": "Étape 1 : poser a et b pour les deux racines cubiques, donc X = a − b."
+  },
+  {
+   "nom": "Produit de conjugués sous racine",
+   "description": "Multiplier les deux radicands conjugués pour obtenir un produit simple (une différence de carrés) dont la racine cubique se calcule directement.",
+   "role": "routine",
+   "etape": "Étape 2 : (√5+2)(√5−2) = 1, donc ab = 1."
+  },
+  {
+   "nom": "Identité du cube d'une différence",
+   "description": "Développer (a−b)^3 = a^3 − b^3 − 3ab(a−b) pour faire apparaître X dans une équation polynomiale en X.",
+   "role": "cle",
+   "etape": "Étape 4 : obtenir X^3 + 3X − 4 = 0."
+  },
+  {
+   "nom": "Racine évidente et factorisation",
+   "description": "Tester les petites valeurs entières pour trouver une racine évidente, puis factoriser le polynôme pour obtenir les autres racines.",
+   "role": "routine",
+   "etape": "Étape 5 : X = 1 racine, factorisation (X−1)(X²+X+4)."
+  },
+  {
+   "nom": "Exclusion par discriminant négatif",
+   "description": "Vérifier que le facteur quadratique n'a pas de racine réelle grâce au signe du discriminant, pour conclure à l'unicité de la solution réelle.",
+   "role": "routine",
+   "etape": "Étape 5 : discriminant −15 < 0, donc X = 1 est la seule solution réelle."
+  }
+ ],
+ "prerequis": [
+  "Racine cubique réelle",
+  "Identités remarquables",
+  "Développement du cube d'une différence",
+  "Factorisation d'un polynôme",
+  "Discriminant d'un trinôme"
+ ],
+ "piege": "Oublier que le terme −3ab(a−b) fait apparaître X lui-même, ou tenter de deviner la valeur sans vérifier que X est réel et que l'équation cubique admet une seule racine réelle.",
+ "_jetons_sortie": 792
+}

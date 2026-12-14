@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Composition de l'urne.** L'urne $U_1$ contient $3$ boules jaunes et $2$ boules vertes, soit $5$ boules au total.\n\n**Étape 2 — Équiprobabilité.** Le tirage se fait au hasard, donc chaque boule a la même probabilité d'être tirée. La probabilité d'obtenir une boule verte est le nombre de boules vertes divisé par le nombre total de boules :\n$$P_1 = P(E_1) = \\frac{2}{5} = 0{,}40.$$\n\n**Étape 3 — Choix de l'option.** La valeur $0{,}40$ correspond à la proposition B.\n\n**Remarque — Pièges à écarter.**\n- $0{,}44$ (C) est la valeur de $P_2$ : $P_2 = \\frac{2}{5}\\cdot\\frac{3}{5} + \\frac{3}{5}\\cdot\\frac{2}{5} = \\frac{12}{25} = 0{,}48$ n'est pas non plus égal à $0{,}44$, donc C ne correspond à rien ici.\n- $0{,}54$ (A) et $0{,}64$ (D) ne correspondent à aucun calcul pertinent pour $P_1$.\n\nRéponse : **B**",
+ "option": 1,
+ "reponse": "P_1=\\frac{2}{5}=0{,}40",
+ "valeur_numerique": 0.4,
+ "confiance": 0.98,
+ "_jetons_sortie": 523
+}

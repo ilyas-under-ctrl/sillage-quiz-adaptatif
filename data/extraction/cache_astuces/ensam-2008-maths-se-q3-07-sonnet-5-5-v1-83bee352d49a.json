@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Ensemble de définition d'une composée de fonctions (ln et fonction homographique)",
+ "astuces": [
+  {
+   "nom": "Domaine d'une composée",
+   "description": "Pour f∘g, on exige que x soit dans le domaine de g, puis que g(x) soit dans le domaine de f.",
+   "role": "cle",
+   "etape": "Écrire les conditions pour u∘v puis pour v∘u"
+  },
+  {
+   "nom": "Condition d'existence du logarithme",
+   "description": "Un logarithme n'est défini que si son argument est strictement positif.",
+   "role": "routine",
+   "etape": "Imposer (x+1)/(x-1)>0 et x>0"
+  },
+  {
+   "nom": "Tableau de signes d'un quotient",
+   "description": "Étudier le signe du numérateur et du dénominateur pour déterminer où le quotient est strictement positif, en excluant les valeurs annulant le dénominateur.",
+   "role": "routine",
+   "etape": "Obtenir ]-∞,-1[ ∪ ]1,+∞["
+  },
+  {
+   "nom": "Exclusion des valeurs interdites",
+   "description": "Exclure les valeurs qui annulent le dénominateur, en résolvant l'équation correspondante.",
+   "role": "routine",
+   "etape": "Résoudre ln x = 1, soit x ≠ e"
+  },
+  {
+   "nom": "Contre-exemple pour réfuter l'égalité",
+   "description": "Pour montrer que deux ensembles sont différents, exhiber un élément appartenant à l'un mais pas à l'autre.",
+   "role": "routine",
+   "etape": "Choisir x=-2 pour conclure que les domaines diffèrent"
+  }
+ ],
+ "prerequis": [
+  "Ensemble de définition",
+  "Composition de fonctions",
+  "Fonction logarithme népérien",
+  "Signe d'un quotient",
+  "Résolution d'équations avec ln"
+ ],
+ "piege": "Oublier que le domaine de v∘u impose d'abord x>0 (domaine de ln) avant d'étudier le dénominateur, ou croire que les deux composées ont le même domaine.",
+ "_jetons_sortie": 696
+}

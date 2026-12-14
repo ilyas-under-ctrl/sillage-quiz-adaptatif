@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Équations du mouvement.** Le mouvement est rectiligne uniformément varié d'accélération $\\gamma$. Entre PO1 et PO2, on a $v_2 = v_1 + \\gamma T$. On prend la vitesse finale $v_2$ comme référence :\n$$d = v_2T - \\tfrac12\\gamma T^2$$\n\n**Étape 2 – Calcul de l'accélération.** On isole $\\gamma$ :\n$$\\gamma = \\frac{2(v_2T - d)}{T^2} = \\frac{2(1{,}5\\times0{,}5 - 0{,}5)}{0{,}25} = 2\\ \\mathrm{m/s^2}$$\n\n**Étape 3 – Vitesse au passage de PO1.**\n$$v_1 = v_2 - \\gamma T = 1{,}5 - 2\\times0{,}5 = 0{,}5\\ \\mathrm{m/s}$$\n\n**Étape 4 – Distance de départ.** Le mobile part du repos. La relation indépendante du temps donne $v_1^2 - 0 = 2\\gamma D$, d'où :\n$$D = \\frac{v_1^2}{2\\gamma} = \\frac{0{,}25}{4} = 0{,}0625\\ \\mathrm{m}$$\n\nLe point de départ se trouve donc à $D = 6{,}25\\ \\mathrm{cm}$ à gauche de PO1.",
+ "option": null,
+ "reponse": "D = \\frac{v_1^2}{2\\gamma} = 0{,}0625\\ \\mathrm{m}",
+ "valeur_numerique": 0.0625,
+ "confiance": 0.88,
+ "_jetons_sortie": 740
+}

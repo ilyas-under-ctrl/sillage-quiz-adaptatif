@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Méthode.** On multiplie le numérateur et le dénominateur par le conjugué du dénominateur, $\\overline{z_2} = 2-2i$ :\n$$Z = \\frac{(\\sqrt{2}+i\\sqrt{6})(2-2i)}{(2+2i)(2-2i)}.$$\n\n**Étape 2 — Dénominateur.** On utilise $|z_2|^2 = 2^2+2^2 = 8$.\n\n**Étape 3 — Numérateur.** On développe en utilisant $i^2=-1$ :\n$$(\\sqrt{2}+i\\sqrt{6})(2-2i) = 2\\sqrt{2} - 2\\sqrt{2}\\,i + 2\\sqrt{6}\\,i + 2\\sqrt{6} = 2(\\sqrt{2}+\\sqrt{6}) + 2i(\\sqrt{6}-\\sqrt{2}).$$\n\n**Étape 4 — Simplification.** On obtient\n$$Z = \\frac{\\sqrt{2}+\\sqrt{6}}{4} + i\\,\\frac{\\sqrt{6}-\\sqrt{2}}{4}.$$\nComme $\\sqrt{6}=\\sqrt{2}\\sqrt{3}$, on factorise par $\\sqrt{2}$ :\n$$Z = \\frac{\\sqrt{2}}{4}\\left(1+\\sqrt{3} + i\\sqrt{3} - i\\right).$$\n\n**Étape 5 — Vérification.** On a $|Z| = \\frac{|z_1|}{|z_2|} = \\frac{\\sqrt{8}}{\\sqrt{8}} = 1$. On calcule ensuite $\\frac{2}{16}\\left[(1+\\sqrt3)^2+(\\sqrt3-1)^2\\right] = \\frac{2\\times 8}{16} = 1$. Les deux résultats concordent.\n\n**Options écartées.**\n- B comporte une erreur de signe sur la partie réelle.\n- C et D ont pour module $\\frac{1}{2}$, et non $1$.\n\n**Réponse : A**",
+ "option": 0,
+ "reponse": "\\frac{\\sqrt{2}}{4}\\left(1+\\sqrt{3}+i(\\sqrt{3}-1)\\right)",
+ "valeur_numerique": null,
+ "confiance": 0.98,
+ "_jetons_sortie": 992
+}

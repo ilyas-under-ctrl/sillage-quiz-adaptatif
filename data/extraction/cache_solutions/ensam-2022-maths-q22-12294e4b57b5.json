@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Expression de $c$.** L'écriture complexe de la rotation de centre $O$ et d'angle $\\frac{\\pi}{3}$ est $z' = e^{i\\pi/3}z$. Donc $c = e^{i\\pi/3}a$.\n\n**Étape 2 — Calcul de $Z$.** On a $a \\neq 0$ et $i = e^{i\\pi/2}$, donc\n$$Z=\\frac{b}{c}=\\frac{ia}{e^{i\\pi/3}a}=\\frac{e^{i\\pi/2}}{e^{i\\pi/3}}=e^{i\\left(\\frac{\\pi}{2}-\\frac{\\pi}{3}\\right)}=e^{i\\pi/6}.$$\n\n**Étape 3 — Forme trigonométrique.**\n$$Z=\\cos\\frac{\\pi}{6}+i\\sin\\frac{\\pi}{6}=\\frac{\\sqrt3}{2}+\\frac{1}{2}i.$$\n\n**Étape 4 — Distances.** Le module vaut $|Z|=\\frac{|b|}{|c|}=1$, donc $|b|=|c|$, c'est-à-dire $OB=OC$. Ici $|a|=\\sqrt{3+1}=2$, d'où $OB=OC=2$.\n\n**Étape 5 — Angle.** L'argument donne l'angle orienté : $\\left(\\overrightarrow{OC},\\overrightarrow{OB}\\right)\\equiv \\arg Z \\equiv \\frac{\\pi}{6}\\ [2\\pi]$.\n\n**Conclusion.** Le triangle $OBC$ est isocèle en $O$, d'angle au sommet $\\widehat{COB}=\\frac{\\pi}{6}$. Il n'est pas équilatéral, car un triangle équilatéral aurait un angle de $\\frac{\\pi}{3}$ en $O$.",
+ "option": null,
+ "reponse": "Z=\\cos\\frac{\\pi}{6}+i\\sin\\frac{\\pi}{6}\\text{ ; } OBC \\text{ isocèle en } O \\text{ avec } \\widehat{COB}=\\frac{\\pi}{6}",
+ "valeur_numerique": null,
+ "confiance": 0.93,
+ "_jetons_sortie": 986
+}

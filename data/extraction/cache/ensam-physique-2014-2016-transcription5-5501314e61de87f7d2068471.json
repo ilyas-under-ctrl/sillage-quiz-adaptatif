@@ -1,0 +1,294 @@
+{
+ "fichiers": [
+  {
+   "sortie": "data/questions/ensam/ensam-2015-physique-sm.json",
+   "sujet": {
+    "concours": "ENSAM",
+    "annee": 2015,
+    "matiere": "physique",
+    "fichiers": [
+     "ensam-2015-sm-physique-archive.pdf",
+     "ensam-physique-ab-2015.pdf"
+    ],
+    "tache": "ensam-physique-2014-2016",
+    "remarque": "Transcription par agent, à valider. Ce lot contient seulement la page 1 du sujet (Physique I, questions 1 à 7), la fiche de réponses vierge (p06) et les corrigés (p07 pour Physique I, p08 pour Physique II). Les énoncés des questions 8 à 20 de Physique I et ceux de Physique II se trouvent sur des pages d'autres lots ; ils n'ont pas été transcrits ici.",
+    "ignorees": [
+     {
+      "question_originale": "Q7",
+      "raison": "tracé (dessiner les bilans des forces)"
+     }
+    ],
+    "manquantes": []
+   },
+   "questions": [
+    {
+     "id": "ensam-2015-physique-sm-q01",
+     "concours": "ENSAM",
+     "annee": 2015,
+     "matiere": "physique",
+     "chapitre": "P09",
+     "filiere": "SM",
+     "origine": "annale",
+     "source": {
+      "fichier": "ensam-2015-sm-physique-archive.pdf",
+      "page": 1,
+      "question_originale": "Q1"
+     },
+     "groupe": "ensam-2015-physique-sm-ex1",
+     "contexte": "Un mobile se déplace le long d'un rail rectiligne avec une accélération constante $\\gamma$. Pour mesurer sa vitesse, on utilise deux portes optiques PO1 et PO2, distantes de $d$, qui captent la valeur de la vitesse quand un objet passe devant elles. Le mobile est lâché sans vitesse initiale à une distance $d_0$ à gauche de la première porte optique. Il franchit la distance $d$ en un temps $T$ ; sa vitesse devant la deuxième porte est $v_2$.",
+     "depend_de": null,
+     "enonce": "Exprimer la vitesse $v_1$ du mobile devant la première porte, ainsi que son accélération $\\gamma$, en fonction de $T$, $d$ et $v_2$.",
+     "type": "reponse_courte",
+     "options": [],
+     "bonne_reponse": null,
+     "reponse": "$v_1=\\dfrac{2d}{T}-v_2$ ; $\\gamma=\\dfrac{2}{T^2}(Tv_2-d)$",
+     "reponse_numerique": null,
+     "tolerance": 0.01,
+     "unite": null,
+     "provenance_reponse": "modele",
+     "reponse_corrige": "$v_1=\\dfrac{2d}{T}-v_2$ ; $\\gamma=\\dfrac{2}{T^2}(d-Tv_2)$",
+     "explication": "On a $v_2=v_1+\\gamma T$ et $d=v_1T+\\tfrac12\\gamma T^2$.\nEn remplaçant $v_1=v_2-\\gamma T$, on obtient $d=v_2T-\\tfrac12\\gamma T^2$, d'où $\\gamma=\\dfrac{2(Tv_2-d)}{T^2}$.\nPuis $v_1=v_2-\\gamma T=\\dfrac{2d}{T}-v_2$.",
+     "difficulte_estimee": 2,
+     "figure": {
+      "page": "data/pages/ensam-2015-sm-physique-archive/p01.png",
+      "bbox": [
+       0.58,
+       0.38,
+       0.92,
+       0.46
+      ],
+      "description": "Fig.1 : rail avec le mobile et les deux portes optiques PO1 et PO2 séparées de d"
+     },
+     "confiance_extraction": 0.9,
+     "langue": "fr",
+     "forme": null,
+     "statut": "a_valider",
+     "annotateur": "agent-claude",
+     "notes": "désaccord corrigé : le corrigé (p07) donne $\\gamma=\\frac{2}{T^2}(d-Tv_2)$, ce qui est l'opposé du bon résultat. Avec les valeurs de la Q2, cette expression donne $-2\\ \\mathrm{m/s^2}$, alors que le corrigé obtient lui-même $D=1/16$ m avec $\\gamma=+2\\ \\mathrm{m/s^2}$. Il s'agit d'une erreur de signe."
+    },
+    {
+     "id": "ensam-2015-physique-sm-q02",
+     "concours": "ENSAM",
+     "annee": 2015,
+     "matiere": "physique",
+     "chapitre": "P09",
+     "filiere": "SM",
+     "origine": "annale",
+     "source": {
+      "fichier": "ensam-2015-sm-physique-archive.pdf",
+      "page": 1,
+      "question_originale": "Q2"
+     },
+     "groupe": "ensam-2015-physique-sm-ex1",
+     "contexte": "Un mobile se déplace le long d'un rail rectiligne avec une accélération constante $\\gamma$. Pour mesurer sa vitesse, on utilise deux portes optiques PO1 et PO2, distantes de $d$, qui captent la valeur de la vitesse quand un objet passe devant elles. Le mobile est lâché sans vitesse initiale à une distance $d_0$ à gauche de la première porte optique. Il franchit la distance $d$ en un temps $T$ ; sa vitesse devant la deuxième porte est $v_2$.",
+     "depend_de": null,
+     "enonce": "Calculer la distance $D$ entre le point de départ et la première porte pour $T=0{,}5\\ \\mathrm{s}$, $v_2=1{,}5\\ \\mathrm{m/s}$ et $d=0{,}5\\ \\mathrm{m}$.",
+     "type": "reponse_courte",
+     "options": [],
+     "bonne_reponse": null,
+     "reponse": "$D=\\dfrac{v_1^2}{2\\gamma}=\\dfrac{1}{16}\\ \\mathrm{m}$",
+     "reponse_numerique": 0.0625,
+     "tolerance": 0.01,
+     "unite": "m",
+     "provenance_reponse": "modele",
+     "explication": "$v_1=\\dfrac{2d}{T}-v_2=2-1{,}5=0{,}5\\ \\mathrm{m/s}$.\n$\\gamma=\\dfrac{2(Tv_2-d)}{T^2}=\\dfrac{2(0{,}75-0{,}5)}{0{,}25}=2\\ \\mathrm{m/s^2}$.\nLe départ se fait sans vitesse initiale, donc $D=\\dfrac{v_1^2}{2\\gamma}=\\dfrac{0{,}25}{4}=0{,}0625\\ \\mathrm{m}$.",
+     "difficulte_estimee": 2,
+     "figure": {
+      "page": "data/pages/ensam-2015-sm-physique-archive/p01.png",
+      "bbox": [
+       0.58,
+       0.38,
+       0.92,
+       0.46
+      ],
+      "description": "Fig.1 : rail avec le mobile et les deux portes optiques PO1 et PO2 séparées de d"
+     },
+     "confiance_extraction": 0.95,
+     "langue": "fr",
+     "forme": null,
+     "statut": "a_valider",
+     "annotateur": "agent-claude",
+     "notes": ""
+    },
+    {
+     "id": "ensam-2015-physique-sm-q03",
+     "concours": "ENSAM",
+     "annee": 2015,
+     "matiere": "physique",
+     "chapitre": "P09",
+     "filiere": "SM",
+     "origine": "annale",
+     "source": {
+      "fichier": "ensam-2015-sm-physique-archive.pdf",
+      "page": 1,
+      "question_originale": "Q3"
+     },
+     "groupe": "ensam-2015-physique-sm-ex2",
+     "contexte": "Le système est composé de deux blocs de masses respectives $M_1$ et $M_2$, attachés par une corde de masse négligeable. La corde passe, sans glisser, sur une poulie de rayon $R$ et de moment d'inertie $J$ par rapport à son axe de rotation (Oy). Le bloc $M_1$ repose sur un plan incliné d'un angle $\\alpha$ par rapport à l'horizontale et descend vers la poulie ; le bloc $M_2$ est suspendu verticalement (Fig.2). Le système est abandonné sans vitesse initiale.",
+     "depend_de": null,
+     "enonce": "Cas d'étude I : absence de frottement. Déterminer l'accélération $\\gamma$ des deux blocs en fonction de $M_1$, $M_2$, $J$, $R$, $\\alpha$ et $g$.",
+     "type": "reponse_courte",
+     "options": [],
+     "bonne_reponse": null,
+     "reponse": "$\\gamma=\\dfrac{M_1\\sin\\alpha+M_2}{M_1+M_2+J/R^2}\\,g$",
+     "reponse_numerique": null,
+     "tolerance": 0.01,
+     "unite": null,
+     "provenance_reponse": "modele",
+     "explication": "Pour $M_1$ : $M_1\\gamma=M_1g\\sin\\alpha+T_1$.\nPour $M_2$ : $M_2\\gamma=M_2g-T_2$.\nPour la poulie : $J\\gamma/R=(T_2-T_1)R$.\nEn sommant les trois équations : $(M_1+M_2+J/R^2)\\gamma=(M_1\\sin\\alpha+M_2)g$.",
+     "difficulte_estimee": 3,
+     "figure": {
+      "page": "data/pages/ensam-2015-sm-physique-archive/p01.png",
+      "bbox": [
+       0.66,
+       0.54,
+       0.91,
+       0.69
+      ],
+      "description": "Fig.2 : bloc M1 sur un plan incliné d'angle α relié par une poulie au bloc M2 suspendu"
+     },
+     "confiance_extraction": 0.9,
+     "langue": "fr",
+     "forme": null,
+     "statut": "a_valider",
+     "annotateur": "agent-claude",
+     "notes": ""
+    },
+    {
+     "id": "ensam-2015-physique-sm-q04",
+     "concours": "ENSAM",
+     "annee": 2015,
+     "matiere": "physique",
+     "chapitre": "P09",
+     "filiere": "SM",
+     "origine": "annale",
+     "source": {
+      "fichier": "ensam-2015-sm-physique-archive.pdf",
+      "page": 1,
+      "question_originale": "Q4"
+     },
+     "groupe": "ensam-2015-physique-sm-ex2",
+     "contexte": "Le système est composé de deux blocs de masses respectives $M_1$ et $M_2$, attachés par une corde de masse négligeable. La corde passe, sans glisser, sur une poulie de rayon $R$ et de moment d'inertie $J$ par rapport à son axe de rotation (Oy). Le bloc $M_1$ repose sur un plan incliné d'un angle $\\alpha$ par rapport à l'horizontale et descend vers la poulie ; le bloc $M_2$ est suspendu verticalement (Fig.2). Le système est abandonné sans vitesse initiale.",
+     "depend_de": null,
+     "enonce": "Cas d'étude I : absence de frottement. Déterminer les tensions $T_1$ et $T_2$ dans la corde en fonction de $M_1$, $M_2$, $J$, $R$, $\\alpha$ et $g$.",
+     "type": "reponse_courte",
+     "options": [],
+     "bonne_reponse": null,
+     "reponse": "$T_1=M_1g\\,\\dfrac{M_2(1-\\sin\\alpha)-(J/R^2)\\sin\\alpha}{M_1+M_2+J/R^2}$ ; $T_2=M_2g\\,\\dfrac{M_1(1-\\sin\\alpha)+J/R^2}{M_1+M_2+J/R^2}$",
+     "reponse_numerique": null,
+     "tolerance": 0.01,
+     "unite": null,
+     "provenance_reponse": "modele",
+     "reponse_corrige": "$T_1=M_1g\\,\\dfrac{M_2(1-\\sin\\alpha)-J/R^2\\sin\\alpha}{M_1+M_2+J/R^2}$ ; $T_2=M_2g\\,\\dfrac{M_1(1+\\sin\\alpha)+J/R^2\\sin\\alpha}{M_1+M_2+J/R^2}$",
+     "explication": "On écrit $T_1=M_1(\\gamma-g\\sin\\alpha)$ et $T_2=M_2(g-\\gamma)$, puis on remplace $\\gamma$ par son expression trouvée à la Q3.\nVérification : $T_2-T_1=\\dfrac{J}{R^2}\\gamma$, ce qui est bien l'équation de la poulie.",
+     "difficulte_estimee": 3,
+     "figure": {
+      "page": "data/pages/ensam-2015-sm-physique-archive/p01.png",
+      "bbox": [
+       0.66,
+       0.54,
+       0.91,
+       0.69
+      ],
+      "description": "Fig.2 : bloc M1 sur un plan incliné d'angle α relié par une poulie au bloc M2 suspendu"
+     },
+     "confiance_extraction": 0.85,
+     "langue": "fr",
+     "forme": null,
+     "statut": "a_valider",
+     "annotateur": "agent-claude",
+     "notes": "désaccord corrigé : le corrigé (p07) donne $T_2=M_2g\\frac{M_1(1+\\sin\\alpha)+J/R^2\\sin\\alpha}{M_1+M_2+J/R^2}$. Cette expression ne vérifie pas $T_2-T_1=J\\gamma/R^2$. Le calcul direct $T_2=M_2(g-\\gamma)$ donne $M_1(1-\\sin\\alpha)+J/R^2$ au numérateur. Pour $T_1$, le corrigé est d'accord avec ce résultat."
+    },
+    {
+     "id": "ensam-2015-physique-sm-q05",
+     "concours": "ENSAM",
+     "annee": 2015,
+     "matiere": "physique",
+     "chapitre": "P09",
+     "filiere": "SM",
+     "origine": "annale",
+     "source": {
+      "fichier": "ensam-2015-sm-physique-archive.pdf",
+      "page": 1,
+      "question_originale": "Q5"
+     },
+     "groupe": "ensam-2015-physique-sm-ex2",
+     "contexte": "Le système est composé de deux blocs de masses respectives $M_1$ et $M_2$, attachés par une corde de masse négligeable. La corde passe, sans glisser, sur une poulie de rayon $R$ et de moment d'inertie $J$ par rapport à son axe de rotation (Oy). Le bloc $M_1$ repose sur un plan incliné d'un angle $\\alpha$ par rapport à l'horizontale et descend vers la poulie ; le bloc $M_2$ est suspendu verticalement (Fig.2). Le système est abandonné sans vitesse initiale.",
+     "depend_de": null,
+     "enonce": "Cas d'étude II : présence du frottement. On note $\\vec R=\\vec N+\\vec T$ la réaction du support sur $M_1$ ($N$ normale au plan de contact, $T$ parallèle à celui-ci). Au repos, $|T|\\le\\mu N$ ; en mouvement, $|T|=\\mu N$, où $\\mu>0$ est le coefficient de frottement. $T$ est de sens contraire au mouvement du solide par rapport à son support. On prend $M_1=M_2=M$ et $J=MR^2/2$.\n\nExprimer l'inégalité que doivent vérifier $\\alpha$ et $\\mu$ pour que le système reste immobile (équilibre statique). En déduire l'équation qui donne l'angle $\\alpha$ maximal pour que le système reste en équilibre statique.",
+     "type": "reponse_courte",
+     "options": [],
+     "bonne_reponse": null,
+     "reponse": "Inégalité : $1+\\sin\\alpha\\le\\mu\\cos\\alpha$ ; équation : $1+\\sin\\alpha=\\mu\\cos\\alpha$",
+     "reponse_numerique": null,
+     "tolerance": 0.01,
+     "unite": null,
+     "provenance_reponse": "modele",
+     "reponse_corrige": "Inégalité : $1+\\cos\\alpha\\le\\mu\\sin\\alpha$ ; équation : $1+\\cos\\alpha=\\mu\\sin\\alpha$",
+     "explication": "À l'équilibre, la tension vaut $Mg$ et tire $M_1$ vers la poulie, dans le même sens que la composante du poids $Mg\\sin\\alpha$.\nLe frottement doit donc compenser $Mg(1+\\sin\\alpha)$, avec $N=Mg\\cos\\alpha$.\nCondition d'équilibre : $Mg(1+\\sin\\alpha)\\le\\mu Mg\\cos\\alpha$, soit $1+\\sin\\alpha\\le\\mu\\cos\\alpha$. L'angle maximal correspond au cas d'égalité.",
+     "difficulte_estimee": 3,
+     "figure": {
+      "page": "data/pages/ensam-2015-sm-physique-archive/p01.png",
+      "bbox": [
+       0.66,
+       0.54,
+       0.91,
+       0.69
+      ],
+      "description": "Fig.2 : bloc M1 sur un plan incliné d'angle α relié par une poulie au bloc M2 suspendu"
+     },
+     "confiance_extraction": 0.85,
+     "langue": "fr",
+     "forme": null,
+     "statut": "a_valider",
+     "annotateur": "agent-claude",
+     "notes": "désaccord corrigé : le corrigé (p07) écrit $1+\\cos\\alpha\\le\\mu\\sin\\alpha$, ce qui intervertit sin et cos. Cela contredit son propre résultat de la Q6, qui fait intervenir $1+\\sin\\alpha-\\mu\\cos\\alpha$. Avec $\\alpha$ mesuré par rapport à l'horizontale, $N=Mg\\cos\\alpha$."
+    },
+    {
+     "id": "ensam-2015-physique-sm-q06",
+     "concours": "ENSAM",
+     "annee": 2015,
+     "matiere": "physique",
+     "chapitre": "P09",
+     "filiere": "SM",
+     "origine": "annale",
+     "source": {
+      "fichier": "ensam-2015-sm-physique-archive.pdf",
+      "page": 1,
+      "question_originale": "Q6"
+     },
+     "groupe": "ensam-2015-physique-sm-ex2",
+     "contexte": "Le système est composé de deux blocs de masses respectives $M_1$ et $M_2$, attachés par une corde de masse négligeable. La corde passe, sans glisser, sur une poulie de rayon $R$ et de moment d'inertie $J$ par rapport à son axe de rotation (Oy). Le bloc $M_1$ repose sur un plan incliné d'un angle $\\alpha$ par rapport à l'horizontale et descend vers la poulie ; le bloc $M_2$ est suspendu verticalement (Fig.2). Le système est abandonné sans vitesse initiale.",
+     "depend_de": null,
+     "enonce": "Cas d'étude II : présence du frottement, avec $|T|=\\mu N$ en mouvement, $M_1=M_2=M$ et $J=MR^2/2$. Le système part sans vitesse initiale. Lors de son mouvement, déterminer l'équation horaire $x(t)$ de $M_1$ en fonction de $g$, $\\alpha$, $\\mu$ et $t$.",
+     "type": "reponse_courte",
+     "options": [],
+     "bonne_reponse": null,
+     "reponse": "$x(t)=\\dfrac{1+\\sin\\alpha-\\mu\\cos\\alpha}{5}\\,g\\,t^2$",
+     "reponse_numerique": null,
+     "tolerance": 0.01,
+     "unite": null,
+     "provenance_reponse": "modele",
+     "explication": "On écrit l'équation du mouvement pour l'ensemble : $(M+M+M/2)\\gamma=Mg+Mg\\sin\\alpha-\\mu Mg\\cos\\alpha$.\nOn en tire $\\gamma=\\tfrac25 g(1+\\sin\\alpha-\\mu\\cos\\alpha)$.\nLe départ est sans vitesse initiale, d'où $x(t)=\\tfrac12\\gamma t^2=\\dfrac{1+\\sin\\alpha-\\mu\\cos\\alpha}{5}gt^2$.",
+     "difficulte_estimee": 3,
+     "figure": {
+      "page": "data/pages/ensam-2015-sm-physique-archive/p01.png",
+      "bbox": [
+       0.66,
+       0.54,
+       0.91,
+       0.69
+      ],
+      "description": "Fig.2 : bloc M1 sur un plan incliné d'angle α relié par une poulie au bloc M2 suspendu"
+     },
+     "confiance_extraction": 0.9,
+     "langue": "fr",
+     "forme": null,
+     "statut": "a_valider",
+     "annotateur": "agent-claude",
+     "notes": "Origine de x prise à la position de départ de $M_1$."
+    }
+   ]
+  }
+ ]
+}

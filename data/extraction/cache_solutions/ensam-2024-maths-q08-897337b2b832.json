@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Puissances de 5 modulo 13.** On a $5^2=25=2\\times 13-1$, donc $5^2\\equiv -1 \\pmod{13}$. Par suite $5^4\\equiv 1 \\pmod{13}$. Le reste de $5^n$ modulo 13 ne dépend donc que du reste de $n$ modulo 4.\n\n**Étape 2 – Factorisation.** On pose $x=5^n$. Alors $A_n=1+x+x^2+x^3=(1+x)(1+x^2)$.\n\n**Étape 3 – Cas $n\\equiv 0 \\pmod 4$.** On a $x\\equiv 1$, donc $A_n\\equiv 2\\times 2=4\\not\\equiv 0 \\pmod{13}$. $A_n$ n'est pas multiple de 13.\n\n**Étape 4 – Cas $n\\equiv 1 \\pmod 4$.** On a $x\\equiv 5$, donc $1+x^2\\equiv 26\\equiv 0$. Ainsi $A_n\\equiv 0 \\pmod{13}$.\n\n**Étape 5 – Cas $n\\equiv 2 \\pmod 4$.** On a $x\\equiv -1$, donc $1+x\\equiv 0$. Ainsi $A_n\\equiv 0 \\pmod{13}$.\n\n**Étape 6 – Cas $n\\equiv 3 \\pmod 4$.** On a $x\\equiv 5^3=125\\equiv 8$, donc $x^2\\equiv 64\\equiv 12\\equiv -1$. Alors $1+x^2\\equiv 0$, et $A_n\\equiv 0 \\pmod{13}$.\n\n**Conclusion.** $A_n$ est multiple de 13 si et seulement si $n$ n'est pas un multiple de 4 : réponse **B**.\n\nL'option C est le piège inverse : pour $n$ multiple de 4, on obtient $A_n\\equiv 4 \\pmod{13}$. Les options A et D, qui portent sur la divisibilité par 5, ne sont pas pertinentes, car l'ordre de 5 modulo 13 est 4.",
+ "option": 1,
+ "reponse": "n \\not\\equiv 0 \\pmod 4",
+ "valeur_numerique": null,
+ "confiance": 0.98,
+ "_jetons_sortie": 1075
+}

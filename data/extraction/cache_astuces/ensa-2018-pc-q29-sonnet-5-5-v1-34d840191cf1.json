@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Nombre de photons émis par seconde par un laser (puissance et énergie du photon)",
+ "astuces": [
+  {
+   "nom": "Relation de Planck-Einstein",
+   "description": "L'énergie d'un photon se calcule par E = hc/λ à partir de la longueur d'onde de la radiation dans le vide.",
+   "role": "cle",
+   "etape": "Calcul de l'énergie d'un photon"
+  },
+  {
+   "nom": "Puissance comme énergie par seconde",
+   "description": "La puissance d'une source est l'énergie émise par unité de temps, donc P = N·E où N est le nombre de photons émis par seconde.",
+   "role": "cle",
+   "etape": "Bilan d'énergie sur une seconde"
+  },
+  {
+   "nom": "Conversion des préfixes en puissances de dix",
+   "description": "Convertir milli, nano et les expressions du type « million de milliards » en puissances de dix pour effectuer l'application numérique.",
+   "role": "routine",
+   "etape": "Application numérique et conversion dans l'unité des propositions"
+  },
+  {
+   "nom": "Estimation par ordres de grandeur",
+   "description": "Comparer le résultat aux propositions séparées par des facteurs 10 pour repérer une erreur de puissance de dix.",
+   "role": "routine",
+   "etape": "Élimination des autres options"
+  }
+ ],
+ "prerequis": [
+  "Énergie d'un photon",
+  "Relation E = hc/λ",
+  "Puissance et énergie",
+  "Puissances de dix et préfixes SI"
+ ],
+ "piege": "Oublier de convertir nm en m ou mW en W, ce qui décale le résultat d'une ou plusieurs puissances de dix.",
+ "_jetons_sortie": 552
+}

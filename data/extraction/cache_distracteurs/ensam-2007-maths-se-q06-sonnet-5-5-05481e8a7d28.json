@@ -1,0 +1,11 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Croit que (2-x) diffère de (x-2) ; teste P(-2) ou rejette le signe",
+   "categorie": "raisonnement",
+   "retour": "Tu as sans doute pensé que $(2-x)$ n'est pas un facteur du type $(x-a)$. Or $2-x=-(x-2)$, donc la divisibilité se teste avec $P(2)$ : calcule-la.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 161
+}

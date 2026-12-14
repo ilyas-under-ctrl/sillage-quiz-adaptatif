@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Demi-vie et constante radioactive, loi de décroissance",
+ "astuces": [
+  {
+   "nom": "Loi de décroissance exponentielle",
+   "description": "Le nombre de noyaux restants diminue exponentiellement selon N(t) = N0 e^(-λt), λ étant la constante radioactive.",
+   "role": "routine",
+   "etape": "Étape 1 : écriture de la loi de décroissance"
+  },
+  {
+   "nom": "Définition de la demi-vie",
+   "description": "La demi-vie est la durée au bout de laquelle la moitié des noyaux initiaux a disparu, soit N(t1/2) = N0/2.",
+   "role": "cle",
+   "etape": "Étape 2 : traduction de la définition de t1/2"
+  },
+  {
+   "nom": "Résolution d'équation exponentielle par logarithme",
+   "description": "Pour isoler une durée dans une équation de la forme e^(-kt) = a, on applique le logarithme népérien aux deux membres.",
+   "role": "routine",
+   "etape": "Étape 3 : passage au logarithme népérien pour isoler t1/2"
+  },
+  {
+   "nom": "Conversion d'unités temporelles",
+   "description": "Convertir un résultat exprimé en secondes vers une unité plus parlante (années) en utilisant les équivalences de temps.",
+   "role": "routine",
+   "etape": "Application numérique : conversion secondes en années"
+  }
+ ],
+ "prerequis": [
+  "Radioactivité",
+  "Loi de décroissance radioactive",
+  "Constante radioactive",
+  "Demi-vie",
+  "Fonction exponentielle et logarithme népérien"
+ ],
+ "piege": "Confondre la demi-vie t1/2 avec la durée de vie moyenne τ = 1/λ, qui vaut environ 1,44 fois plus que t1/2 (il faut multiplier par ln 2 et non le diviser).",
+ "_jetons_sortie": 620
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Rappel.** $P\\,\\nabla\\,Q$ est le « ou exclusif ». Il est vrai si et seulement si $P$ et $Q$ ont des valeurs de vérité différentes. Une implication $R\\Rightarrow S$ n'est fausse que si $R$ est vraie et $S$ fausse. On cherche donc, pour chaque proposition, un cas où l'hypothèse est vraie et la conclusion fausse.\n\n**A.** On prend $P$ et $Q$ vraies. Alors « $P$ ou $Q$ » est vraie, mais $P\\,\\nabla\\,Q$ est fausse, car les deux assertions sont vraies. A est fausse.\n\n**B.** On prend $P$ et $Q$ fausses. Alors « non$(P)$ ou $Q$ » est vraie, mais $P\\,\\nabla\\,Q$ est fausse, car aucune des deux n'est vraie. B est fausse.\n\n**C.** L'hypothèse « $P$ et $Q$ » n'est vraie que si $P$ et $Q$ sont vraies. Dans ce cas, non$(P)$ et non$(Q)$ sont toutes deux fausses, donc $(\\text{non}(P))\\,\\nabla\\,(\\text{non}(Q))$ est fausse. C est fausse.\n\n**D.** L'hypothèse n'est vraie que si $P$ et $Q$ sont vraies. Dans ce cas, non$(P)$ est fausse et $Q$ est vraie : une et une seule des deux est vraie, donc $\\text{non}(P)\\,\\nabla\\,Q$ est vraie. Dans tous les autres cas, l'hypothèse est fausse et l'implication est vraie. D est toujours vraie.\n\n**Piège classique :** confondre $\\nabla$ (ou exclusif) avec le « ou » inclusif, ce qui ferait croire que A est juste.\n\n**Réponse : D**",
+ "option": 3,
+ "reponse": "P \\text{ et } Q \\Rightarrow \\text{non}(P)\\,\\nabla\\,Q",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 961
+}

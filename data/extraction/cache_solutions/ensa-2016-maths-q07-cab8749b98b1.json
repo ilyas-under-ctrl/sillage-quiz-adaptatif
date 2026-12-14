@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Injectivité.** On compare deux valeurs :\n$$f(2)=\\frac{4}{1+4}=\\frac{4}{5},\\qquad f\\left(\\tfrac12\\right)=\\frac{1}{1+\\frac14}=\\frac{4}{5}.$$\nOn a $f(2)=f(\\tfrac12)$ avec $2\\neq\\tfrac12$. Donc $f$ n'est pas injective.\n\nPlus généralement, pour $x\\neq 0$ :\n$$f\\left(\\tfrac1x\\right)=\\frac{2/x}{1+1/x^2}=\\frac{2x}{x^2+1}=f(x).$$\n\n**Étape 2 – Surjectivité.** Pour tout réel $x$ :\n$$1-f(x)=\\frac{(1-x)^2}{1+x^2}\\ge 0,\\qquad 1+f(x)=\\frac{(1+x)^2}{1+x^2}\\ge 0.$$\nDonc $f(\\mathbb{R})\\subset[-1,1]$. Par exemple, $2$ n'a pas d'antécédent : $f$ n'est pas surjective sur $\\mathbb{R}$.\n\n**Étape 3 – Conclusion.**\n- A est fausse : $f$ n'est pas injective.\n- B est fausse : son image est $[-1,1]$, et non $\\mathbb{R}$.\n- D est fausse : elle affirme l'injectivité.\n- C est vraie.\n\n**Réponse : C**",
+ "option": 2,
+ "reponse": "f \\text{ n'est pas injective}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 665
+}

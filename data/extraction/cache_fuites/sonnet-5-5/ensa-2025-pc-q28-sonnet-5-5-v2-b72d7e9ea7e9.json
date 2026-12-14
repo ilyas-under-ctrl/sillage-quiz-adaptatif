@@ -1,0 +1,22 @@
+{
+ "options": {
+  "0": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Reconvertis $L$ en mètres avec soin ($L = 0{,}50$ m) avant de faire l'application numérique.",
+   "note": "Le retour donne la formule √(g/L) et la valeur L=0,5 m ; il ne reste qu'une évaluation immédiate : √20 = 2√5."
+  },
+  "1": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  },
+  "3": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Tu as mal appliqué $\\omega_{min}=\\sqrt{g/L}$ : vérifie que $g$ est au numérateur et que $L$ vaut bien $0{,}50$ m. Refais $g/L$ avec les bonnes valeurs.",
+   "note": "Formule et valeurs numériques fournies ; il reste une seule évaluation, √(10/0,5)=√20=2√5."
+  }
+ },
+ "_jetons_sortie": 332
+}

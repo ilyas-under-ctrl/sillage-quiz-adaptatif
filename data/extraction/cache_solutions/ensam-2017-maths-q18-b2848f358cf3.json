@@ -1,0 +1,8 @@
+{
+ "solution": "1. Chiffres : 3 chiffres distincts parmi $\\{1,\\dots,9\\}$ (non nuls), rangés obligatoirement en ordre croissant. Un choix de 3 chiffres donne une seule écriture, donc on compte des combinaisons : $\\binom{9}{3}=\\frac{9\\times8\\times7}{3!}=84$.\n2. Lettres : 2 lettres distinctes parmi A, B, C, D. Dans un code, l'ordre compte (AB et BA sont deux codes différents), donc on compte des arrangements : $A_4^2=4\\times3=12$.\n3. Principe multiplicatif (choix indépendants) : $$N=84\\times12=1008.$$\nPièges : compter les chiffres avec $A_9^3=504$ est faux, car l'ordre croissant est imposé. Compter les lettres avec $\\binom{4}{2}=6$ donnerait 504, ce qui supposerait que l'ordre des lettres ne compte pas.",
+ "option": null,
+ "reponse": "N=\\binom{9}{3}\\times A_4^2=1008",
+ "valeur_numerique": 1008,
+ "confiance": 0.8,
+ "_jetons_sortie": 1048
+}

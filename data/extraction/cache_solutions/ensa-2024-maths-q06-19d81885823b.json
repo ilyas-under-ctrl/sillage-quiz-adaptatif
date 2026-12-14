@@ -1,0 +1,8 @@
+{
+ "solution": "**Ensemble de définition.** On a besoin de $x-1\\ge 0$, donc $x\\ge 1$. Pour $x\\ge 1$, on a aussi $x-2\\sqrt{x-1}=(\\sqrt{x-1}-1)^2\\ge 0$. Le domaine est donc $[1;+\\infty[$.\n\n**Changement de variable.** On pose $t=\\sqrt{x-1}\\ge 0$, donc $x=t^2+1$. Alors :\n$$x+2\\sqrt{x-1}=t^2+2t+1=(t+1)^2,\\qquad x-2\\sqrt{x-1}=t^2-2t+1=(t-1)^2.$$\n\n**Simplification.** On utilise $\\sqrt{a^2}=|a|$. L'équation devient :\n$$|t+1|+|t-1|=1 \\iff t+1+|t-1|=1,$$\ncar $t+1>0$.\n\n**Minoration.** Pour tout $t\\ge 0$, on a $|t-1|\\ge 0$, donc $t+1+|t-1|\\ge 1$. L'égalité imposerait à la fois $t=0$ et $|t-1|=0$, c'est-à-dire $t=0$ et $t=1$, ce qui est impossible. On peut aussi raisonner par l'inégalité triangulaire : $|t+1|+|1-t|\\ge |(t+1)+(1-t)|=2>1$. Le membre de gauche vaut donc toujours au moins $2$.\n\n**Conclusion.** L'équation n'admet aucune solution réelle.\n\n**Piège à éviter.** Écrire $\\sqrt{(t-1)^2}=t-1$ sans valeur absolue conduit à $2t=1$, soit $t=\\tfrac12$ et $x=\\tfrac54$. Or, en vérifiant, on trouve une somme égale à $2$ et non à $1$. Ce raisonnement faux ferait choisir A.\n\nRéponse : **D**",
+ "option": 3,
+ "reponse": "\\text{Aucune solution}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 853
+}

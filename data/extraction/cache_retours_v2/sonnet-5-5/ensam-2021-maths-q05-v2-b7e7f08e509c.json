@@ -1,0 +1,11 @@
+{
+ "options": {
+  "A": {
+   "retour": "Dans ta deuxième racine, le signe devant $bj^2$ est faux : quand un facteur s'annule, il faut isoler $z$ en faisant passer tous les termes de l'autre côté. Refais cette étape en vérifiant le signe de chaque terme."
+  },
+  "E": {
+   "retour": "Ce choix revient à dire que ton calcul ne donne aucune des listes proposées, alors qu'il n'y a pas d'erreur de fond à chercher ici. Factorise $z^3+a^3+b^3-3abz$ avec l'identité $x^3+y^3+w^3-3xyw=(x+y+w)(x+jy+j^2w)(x+j^2y+jw)$ en posant $x=z$, $y=a$, $w=b$, puis annule chaque facteur et compare tes racines aux propositions."
+  }
+ },
+ "_jetons_sortie": 299
+}

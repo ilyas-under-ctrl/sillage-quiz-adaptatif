@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Constante de temps (méthode de la tangente).** Pour une décharge $u_C(t)=E\\,e^{-t/\\tau}$, la tangente à l'origine coupe l'axe des temps en $t=\\tau$. Sur la Fig.3, cette tangente part de $u_C(0)=4\\ \\mathrm{V}$ et coupe l'axe des temps à 5 divisions. Avec $1\\ \\mathrm{ms/div}$ :\n$$\\tau = 5\\ \\mathrm{ms}.$$\nRemarque : la courbe tracée ne suit pas exactement une exponentielle de constante $5\\ \\mathrm{ms}$. On aurait $u_C(\\tau)=4e^{-1}\\approx1{,}5\\ \\mathrm{V}$, alors qu'on lit environ $0{,}8\\ \\mathrm{V}$. On retient donc la lecture par la tangente, qui correspond à la méthode demandée.\n\n**Étape 2 – Résistance totale du circuit de décharge.** Pour un circuit RC, $\\tau = R_{tot}\\,C$, d'où :\n$$R_{tot}=\\frac{\\tau}{C}=\\frac{5\\times10^{-3}\\ \\mathrm{s}}{50\\times10^{-6}\\ \\mathrm{F}}=100\\ \\Omega.$$\n\n**Étape 3 – Hypothèse sur le montage.** Le schéma Fig.1 n'est pas fourni. On suppose que, avec $K_2$ et $K_4$ fermés, le condensateur se décharge à travers $R_1$ et $R_3$ en série. Cette hypothèse est cohérente : en dérivation, la résistance équivalente serait inférieure à $R_1=20\\ \\Omega$, donc ne pourrait pas valoir $100\\ \\Omega$. On a alors $R_{tot}=R_1+R_3$.\n\n**Étape 4 – Résultat.**\n$$R_3 = R_{tot}-R_1 = 100-20 = 80\\ \\Omega.$$",
+ "option": null,
+ "reponse": "R_3 = 80\\ \\Omega",
+ "valeur_numerique": 80,
+ "confiance": 0.75,
+ "_jetons_sortie": 1250
+}

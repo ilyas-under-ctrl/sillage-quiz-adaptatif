@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Écriture exponentielle.** Pour $n\\geq 1$ :\n$$\\sqrt[n]{n^2}=n^{2/n}=e^{\\frac{2\\ln n}{n}}.$$\n\n**Étape 2 — Croissances comparées.** On sait que $\\lim_{n\\to+\\infty}\\dfrac{\\ln n}{n}=0$, donc $\\lim_{n\\to+\\infty}\\dfrac{2\\ln n}{n}=0$.\n\n**Étape 3 — Continuité de l'exponentielle.** La fonction $\\exp$ est continue en $0$, donc :\n$$\\lim_{n\\to+\\infty}\\sqrt[n]{n^2}=e^0=1.$$\n\n**Pièges à éviter.** On ne peut pas conclure par « $n^2\\to+\\infty$ », car l'exposant $\\frac{1}{n}$ tend vers $0$ : c'est une forme indéterminée du type $\\infty^0$. Cela élimine C. Le résultat $e$ (option D) viendrait d'une confusion avec la limite $\\left(1+\\frac{1}{n}\\right)^n\\to e$.\n\n**Réponse : A.**",
+ "option": 0,
+ "reponse": "1",
+ "valeur_numerique": 1,
+ "confiance": 0.99,
+ "_jetons_sortie": 495
+}

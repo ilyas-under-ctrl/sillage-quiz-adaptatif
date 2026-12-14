@@ -1,0 +1,51 @@
+{
+ "type_exercice": "Équation logarithmique trigonométrique",
+ "astuces": [
+  {
+   "nom": "Domaine de validité des logarithmes",
+   "description": "Avant de résoudre une équation contenant des logarithmes, déterminer les valeurs de l'inconnue qui rendent chaque argument strictement positif, et les exclure.",
+   "role": "routine",
+   "etape": "Étape 1 : détermination du domaine (sin x ≠ 0, cos x ≠ 0)"
+  },
+  {
+   "nom": "Regroupement par propriétés du logarithme",
+   "description": "Transformer une somme de logarithmes en logarithme d'un produit, puis utiliser l'injectivité de la fonction logarithme pour égaler les arguments.",
+   "role": "cle",
+   "etape": "Étape 2 : passage de ln|sin x| + ln|tan x| à ln(|sin x||tan x|) puis égalité des arguments"
+  },
+  {
+   "nom": "Simplification par identités trigonométriques",
+   "description": "Exprimer tan x en fonction de sin x et cos x pour simplifier une expression trigonométrique et faire apparaître une relation plus simple.",
+   "role": "routine",
+   "etape": "Étape 3 : remplacement de |tan x| par |sin x|/|cos x| et simplification"
+  },
+  {
+   "nom": "Ramener à une équation en cos 2x",
+   "description": "Utiliser la formule de l'angle double cos²x − sin²x = cos 2x pour transformer une égalité de carrés trigonométriques en équation élémentaire.",
+   "role": "cle",
+   "etape": "Étape 4 : passage de sin²x = cos²x à cos 2x = 0"
+  },
+  {
+   "nom": "Résolution de cos θ = 0",
+   "description": "Résoudre l'équation élémentaire cos θ = 0 en donnant toutes les solutions sous la forme π/2 + kπ, puis diviser pour retrouver l'inconnue.",
+   "role": "routine",
+   "etape": "Étape 4 : résolution de cos 2x = 0 en x = π/4 + kπ/2"
+  },
+  {
+   "nom": "Vérification du domaine après résolution",
+   "description": "Contrôler que les solutions trouvées n'annulent pas les quantités exclues au départ, notamment en calculant leurs valeurs.",
+   "role": "routine",
+   "etape": "Étape 5 : vérification que |sin x| = |cos x| = √2/2 ≠ 0"
+  }
+ ],
+ "prerequis": [
+  "Logarithme népérien : propriétés et injectivité",
+  "Valeur absolue",
+  "Fonctions trigonométriques et tangente",
+  "Identités trigonométriques (angle double)",
+  "Résolution de cos x = 0",
+  "Ensembles de solutions périodiques"
+ ],
+ "piege": "Oublier d'exclure les valeurs qui annulent sin x ou cos x avant de manipuler les logarithmes, ou perdre des solutions en simplifiant par |cos x| sans vérifier qu'il est non nul.",
+ "_jetons_sortie": 998
+}

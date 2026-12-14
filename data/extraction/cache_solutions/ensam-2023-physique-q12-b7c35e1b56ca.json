@@ -1,0 +1,8 @@
+{
+ "solution": "1) Les deux condensateurs du bas sont en parallèle. En parallèle, les capacités s'ajoutent : $C_{//}=C+C=2C$.\n\n2) Cet ensemble est en série avec le condensateur du haut. En série, les inverses des capacités s'ajoutent : $$\\frac{1}{C_{eq}}=\\frac{1}{C}+\\frac{1}{2C}=\\frac{3}{2C}\\quad\\Rightarrow\\quad C_{eq}=\\frac{2C}{3}.$$\n\n3) Vérification numérique avec les mesures. Pendant la charge à travers $R$, la tension aux bornes de l'association vaut :\n$$U(t)=E+(U_0-E)\\,e^{-t/\\tau}$$\navec $U_0=u_1(0)+u_2(0)=10\\ \\mathrm{V}$.\n\n4) À $t=5\\ \\mathrm{ms}$ : $e^{-t/\\tau}=\\dfrac{50-35{,}28}{50-10}=0{,}368\\approx e^{-1}$. On en déduit $\\tau=5\\ \\mathrm{ms}$.\n\n5) La loi des mailles donne $i_1=\\dfrac{E-U}{R}$, donc $R=\\dfrac{14{,}72\\ \\mathrm{V}}{0{,}736\\ \\mathrm{A}}=20\\ \\Omega$.\n\n6) On obtient alors $C_{eq}=\\dfrac{\\tau}{R}=\\dfrac{5\\times10^{-3}\\ \\mathrm{s}}{20\\ \\Omega}=250\\ \\mu\\mathrm{F}$, d'où $C=375\\ \\mu\\mathrm{F}$.\n\nPiège classique : ne pas écrire $3C$ (tout en parallèle) ni $C/3$ (tout en série).\n\nRéponse : $C_{eq}=\\dfrac{2C}{3}$.",
+ "option": null,
+ "reponse": "C_{eq}=\\frac{2C}{3}",
+ "valeur_numerique": null,
+ "confiance": 0.9,
+ "_jetons_sortie": 1039
+}

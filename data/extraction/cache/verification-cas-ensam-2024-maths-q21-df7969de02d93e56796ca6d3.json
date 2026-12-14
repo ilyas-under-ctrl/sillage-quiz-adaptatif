@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nt = Symbol('t')\nreponse = integrate(cos(t)**4*sin(t)**2, (t, 0, pi/2))\nreponse = simplify(reponse)",
+ "remarque": "Calcul direct de l'intégrale avec SymPy ; la valeur attendue est π/32."
+}

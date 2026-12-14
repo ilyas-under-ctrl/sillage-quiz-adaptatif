@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Limite en 0 de différence d'exponentielles (forme 0/0, taux d'accroissement)",
+ "astuces": [
+  {
+   "nom": "Décomposition en taux d'accroissement",
+   "description": "Écrire une différence de deux exponentielles divisée par x comme une différence de deux quotients de la forme (e^{ax}-1)/x pour faire apparaître des limites usuelles en 0.",
+   "role": "cle",
+   "etape": "Étape 1 : séparer la fraction en deux taux d'accroissement"
+  },
+  {
+   "nom": "Limite usuelle de exp(u) moins 1 sur u",
+   "description": "Utiliser que (e^u - 1)/u tend vers 1 quand u tend vers 0, en posant un changement de variable u = a·x pour se ramener à cette forme.",
+   "role": "cle",
+   "etape": "Étape 2 : appliquer la limite usuelle avec u = 10x puis u = 7x"
+  },
+  {
+   "nom": "Ajustement par le coefficient multiplicatif",
+   "description": "Réécrire (e^{ax}-1)/x comme a fois (e^{ax}-1)/(ax) afin de faire sortir le coefficient a de la limite.",
+   "role": "routine",
+   "etape": "Étape 2 : faire sortir les coefficients 10 et 7"
+  },
+  {
+   "nom": "Différence de limites finies",
+   "description": "Lorsque deux fonctions admettent des limites finies, la limite de leur différence est la différence des limites.",
+   "role": "routine",
+   "etape": "Étape 3 : calculer 10 - 7"
+  },
+  {
+   "nom": "Vérification par nombre dérivé",
+   "description": "Reconnaître une limite de la forme (f(x)-f(0))/x comme le nombre dérivé f'(0) et le vérifier par dérivation.",
+   "role": "routine",
+   "etape": "Vérification : calcul de f'(0)"
+  }
+ ],
+ "prerequis": [
+  "Limites",
+  "Forme indéterminée 0/0",
+  "Limites usuelles de exp",
+  "Taux d'accroissement et nombre dérivé",
+  "Dérivée de exp(ax)"
+ ],
+ "piege": "Oublier les coefficients 10 et 7 en appliquant la limite usuelle directement, ce qui donne 1 - 1 = 0 au lieu de 3.",
+ "_jetons_sortie": 772
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Idée.** On pose $K=\\int_0^{\\frac\\pi2}\\frac{\\sqrt{\\cos x}}{\\sqrt{\\sin x}+\\sqrt{\\cos x}}\\,dx$. Les fonctions intégrées sont continues sur $\\left[0,\\frac\\pi2\\right]$, car le dénominateur ne s'annule pas : $\\sin x$ et $\\cos x$ ne sont jamais nuls simultanément.\n\n**Étape 2 — Somme.** Par linéarité de l'intégrale :\n$$J+K=\\int_0^{\\frac\\pi2}\\frac{\\sqrt{\\sin x}+\\sqrt{\\cos x}}{\\sqrt{\\sin x}+\\sqrt{\\cos x}}\\,dx=\\int_0^{\\frac\\pi2}1\\,dx=\\frac\\pi2.$$\n\n**Étape 3 — Changement de variable.** Dans $J$, on pose $x=\\frac\\pi2-t$, donc $dx=-dt$.\n- Les bornes $0$ et $\\frac\\pi2$ deviennent $\\frac\\pi2$ et $0$.\n- On a $\\sin\\left(\\frac\\pi2-t\\right)=\\cos t$ et $\\cos\\left(\\frac\\pi2-t\\right)=\\sin t$.\n\nAinsi :\n$$J=\\int_{\\frac\\pi2}^{0}\\frac{\\sqrt{\\cos t}}{\\sqrt{\\cos t}+\\sqrt{\\sin t}}\\,(-dt)=\\int_0^{\\frac\\pi2}\\frac{\\sqrt{\\cos t}}{\\sqrt{\\sin t}+\\sqrt{\\cos t}}\\,dt=K.$$\n\n**Étape 4 — Conclusion.** Comme $J=K$ et $J+K=\\frac\\pi2$, on obtient $2J=\\frac\\pi2$, d'où\n$$J=\\frac\\pi4.$$",
+ "option": null,
+ "reponse": "\\frac{\\pi}{4}",
+ "valeur_numerique": 0.7853981634,
+ "confiance": 0.99,
+ "_jetons_sortie": 897
+}

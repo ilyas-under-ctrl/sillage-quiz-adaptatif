@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Repérer la forme $u'/u$.** On pose $u(x)=\\sin x+\\cos x$. Sa dérivée est $u'(x)=\\cos x-\\sin x$, qui est exactement le numérateur. L'intégrande est donc de la forme $\\frac{u'}{u}$.\n\n**Étape 2 — Vérifier le signe de $u$.** Sur $[0,\\frac{\\pi}{4}]$, on a $\\sin x\\ge 0$ et $\\cos x>0$, donc $u(x)>0$. Une primitive de $\\frac{u'}{u}$ est alors $\\ln u$.\n\n**Étape 3 — Calcul.**\n$$I=\\Big[\\ln(\\sin x+\\cos x)\\Big]_0^{\\pi/4}=\\ln\\Big(\\tfrac{\\sqrt2}{2}+\\tfrac{\\sqrt2}{2}\\Big)-\\ln(0+1)=\\ln\\sqrt2-0.$$\n\n**Étape 4 — Simplifier.** On a $\\ln\\sqrt2=\\frac{1}{2}\\ln 2$, d'où $I=\\frac{\\ln 2}{2}$.\n\n**Étape 5 — Contrôle du signe.** Sur $[0,\\frac{\\pi}{4}]$, $\\cos x\\ge\\sin x$, donc l'intégrande est positif et $I>0$. Cela élimine A (erreur de signe) et B.\n\n**Réponse : C**",
+ "option": 2,
+ "reponse": "I=\\frac{\\ln 2}{2}",
+ "valeur_numerique": 0.34657,
+ "confiance": 0.99,
+ "_jetons_sortie": 688
+}

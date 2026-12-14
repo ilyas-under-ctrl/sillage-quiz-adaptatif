@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Simplification d'une différence de racines quatrièmes par identité algébrique",
+ "astuces": [
+  {
+   "nom": "Produit des racines via quadrature",
+   "description": "Multiplier les puissances 4 de deux radicaux conjugués pour obtenir un produit simple, en utilisant l'identité remarquable (x+y)(x−y)=x²−y².",
+   "role": "routine",
+   "etape": "Étape 2 : calcul de a⁴b⁴ = 1, donc ab = 1"
+  },
+  {
+   "nom": "Identité remarquable de la somme des carrés",
+   "description": "Élever au carré une somme de puissances pour faire apparaître le double produit et ramener le calcul à une quantité connue.",
+   "role": "routine",
+   "etape": "Étape 3 : calcul de a²+b² à partir de a⁴+b⁴ et a²b²"
+  },
+  {
+   "nom": "Développement du binôme par substitution",
+   "description": "Développer une puissance quatrième d'une différence puis remplacer chaque symétrique par sa valeur connue, plutôt que de chercher les racines directement.",
+   "role": "cle",
+   "etape": "Étape 4 : écriture de λ⁴ = a⁴+b⁴−4ab(a²+b²)+6a²b² puis substitution"
+  },
+  {
+   "nom": "Détermination du signe par monotonie",
+   "description": "Lever l'ambiguïté d'une racine d'une équation de puissance en comparant les bases par croissance de la fonction racine.",
+   "role": "routine",
+   "etape": "Étape 5 : a > b donc λ > 0, et λ⁴ = 1 donne λ = 1"
+  },
+  {
+   "nom": "Vérification par reconnaissance du nombre d'or",
+   "description": "Reconnaître un nombre quadratique classique (ici le nombre d'or) dont les puissances ont une écriture de la forme (p+q√5)/2 pour confirmer le résultat.",
+   "role": "routine",
+   "etape": "Vérification finale avec φ"
+  }
+ ],
+ "prerequis": [
+  "Racine n-ième et puissances rationnelles",
+  "Identités remarquables",
+  "Formule du binôme de Newton",
+  "Croissance de la fonction racine",
+  "Racines carrées et quadratiques",
+  "Nombre d'or (utile pour la vérification)"
+ ],
+ "piege": "Oublier que a et b sont positifs et que la racine quatrième donne un signe positif, ou croire à tort que λ = 0 parce que les deux termes semblent symétriques.",
+ "_jetons_sortie": 832
+}

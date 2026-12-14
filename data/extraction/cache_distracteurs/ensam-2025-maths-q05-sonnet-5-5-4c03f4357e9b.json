@@ -1,0 +1,29 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Signe global inversé au dénominateur et inversion mal faite",
+   "categorie": "signe",
+   "retour": "Tu as mal géré les signes en simplifiant $\\frac{m}{k-m}-1$. Refais la mise au même dénominateur : le numérateur est $m-(k-m)$, pas $k-2m$ (sauf signe), puis vérifie avec $k=5$, $m=3$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Dénominateur $\\frac{m}{k-m}-1$ simplifié en oubliant le signe : $k-2m$",
+   "categorie": "signe",
+   "retour": "En calculant $\\frac{m}{k-m}-1$, tu as obtenu $k-2m$ au lieu de $2m-k$ : c'est une erreur de signe en mettant au même dénominateur. Teste ta formule sur $a_4=\\frac{5}{3}$, elle doit redonner $a_2=2$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Dernière fraction non inversée : $\\frac{m-(k-m)}{k-m}$ gardé tel quel",
+   "categorie": "calcul",
+   "retour": "Tu as oublié d'inverser la fraction à la dernière étape : $\\frac{1}{\\frac{x}{y}}=\\frac{y}{x}$. Reprends le calcul de $a_{98}=\\frac{1}{\\frac{m-(k-m)}{k-m}}$ avec soin.",
+   "plausible": true
+  },
+  "4": {
+   "erreur": "Réponse « AR » choisie sans calcul abouti",
+   "categorie": "autre",
+   "retour": "Une des propositions est correcte : il suffit d'inverser deux fois la relation $a_n=\\frac{1}{a_{n+1}-1}$ en partant de $a_{100}=\\frac{k}{m}$. Refais le calcul pas à pas et teste avec $k=5$, $m=3$.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 689
+}

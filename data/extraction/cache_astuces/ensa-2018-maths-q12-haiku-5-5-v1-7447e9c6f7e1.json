@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Représentation paramétrique d'une droite dans un repère de l'espace (cube)",
+ "astuces": [
+  {
+   "nom": "Coordonnées dans un repère orthonormé",
+   "description": "Lire les coordonnées d'un point à partir des vecteurs de base du repère, en exprimant le point comme combinaison linéaire de ces vecteurs depuis l'origine.",
+   "role": "routine",
+   "etape": "Étape 1 : déterminer les coordonnées de D et F"
+  },
+  {
+   "nom": "Vecteur directeur par différence de points",
+   "description": "Un vecteur directeur d'une droite définie par deux points est obtenu en soustrayant les coordonnées du point d'arrivée moins celles du point de départ.",
+   "role": "cle",
+   "etape": "Étape 2 : calcul de FD"
+  },
+  {
+   "nom": "Représentation paramétrique depuis un point et un vecteur",
+   "description": "Une droite passant par un point P et de vecteur directeur u admet la représentation x=x_P+t·u_x, y=y_P+t·u_y, z=z_P+t·u_z.",
+   "role": "routine",
+   "etape": "Étape 3 : écriture de la représentation paramétrique"
+  },
+  {
+   "nom": "Vérification par substitution",
+   "description": "Vérifier qu'une représentation paramétrique passe bien par les points attendus en remplaçant t par des valeurs particulières.",
+   "role": "routine",
+   "etape": "Étape 4 : contrôle avec t=0 et t=-1"
+  },
+  {
+   "nom": "Test de colinéarité des vecteurs directeurs",
+   "description": "Éliminer les propositions incorrectes en comparant leur vecteur directeur à celui trouvé, par vérification de la colinéarité.",
+   "role": "routine",
+   "etape": "Élimination des options A, B, D"
+  }
+ ],
+ "prerequis": [
+  "Repère orthonormé de l'espace",
+  "Coordonnées d'un point",
+  "Vecteur directeur d'une droite",
+  "Représentation paramétrique d'une droite",
+  "Colinéarité de vecteurs"
+ ],
+ "piege": "Confondre le signe des coordonnées (erreur de signe sur y dans l'option B) ou prendre un vecteur directeur non colinéaire, par exemple en lisant mal les coordonnées de F ou de D.",
+ "_jetons_sortie": 771
+}

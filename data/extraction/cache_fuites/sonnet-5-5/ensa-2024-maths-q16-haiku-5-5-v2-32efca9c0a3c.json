@@ -1,0 +1,20 @@
+{
+ "options": {
+  "0": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  },
+  "1": {
+   "fuite": true,
+   "type": "option",
+   "extrait": "Calcule d'abord $Z$ complètement, puis cherche son argument."
+  },
+  "2": {
+   "fuite": true,
+   "type": "option",
+   "extrait": "Vérifie la partie imaginaire de $Z$ : si elle est nulle, l'argument ne peut pas valoir $\\frac{\\pi}{2}$."
+  }
+ },
+ "_jetons_sortie": 169
+}

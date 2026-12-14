@@ -1,0 +1,3 @@
+{
+ "programme": "from sympy import *\nt = Symbol('t', negative=True)\ng = t**2*exp(t)\npts = solve(diff(g, t), t)\nval = [simplify(g.subs(t, p)) for p in pts]\nmx = val[0] + 1\n# option 2 : valeur proposée\nprop = sqrt(2) + 1\nopt2 = simplify(mx - prop) == 0\nx = Symbol('x', negative=True)\nlim = limit(exp(1/x)/x**3, x, 0, '-')\nopt0 = (lim != 0)\noption = 3 if (not opt2 and not opt0) else (2 if opt2 else 0)\nreponse = option\n"
+}

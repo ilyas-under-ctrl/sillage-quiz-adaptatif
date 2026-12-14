@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Dérivée première.** $F = f\\circ \\sin$ est une composée de fonctions dérivables. La règle de dérivation d'une composée $(f\\circ u)' = u'\\,(f'\\circ u)$ donne :\n$$F'(t)=\\cos t\\; f'(\\sin t).$$\n\n**Étape 2 — Dérivée seconde.** $F'$ est le produit de $u(t)=\\cos t$ et de $v(t)=f'(\\sin t)$. On a $u'(t)=-\\sin t$. En appliquant à nouveau la règle de la composée, $v'(t)=\\cos t\\, f''(\\sin t)$. La formule $(uv)'=u'v+uv'$ donne :\n$$F''(t)=-\\sin t\\; f'(\\sin t)+\\cos t\\cdot\\cos t\\; f''(\\sin t).$$\n\n**Étape 3 — Résultat.**\n$$F''(t)=\\cos^2 t\\; f''(\\sin t)-\\sin t\\; f'(\\sin t).$$\n\n**Remarque.** Avec $x=\\sin t$, on a $\\cos^2 t=1-x^2$. On obtient alors :\n$$F''(t)=(1-x^2)f''(x)-x\\,f'(x).$$\nCette relation sert souvent à transformer une équation différentielle par le changement de variable $x=\\sin t$.\n\n**Piège classique.** Il ne faut pas oublier le terme $-\\sin t\\, f'(\\sin t)$, qui provient de la dérivée de $\\cos t$.",
+ "option": null,
+ "reponse": "F''(t)=\\cos^2 t\\, f''(\\sin t)-\\sin t\\, f'(\\sin t)",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 748
+}

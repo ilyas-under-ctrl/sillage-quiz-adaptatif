@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nt=Symbol('t')\na,b,c,d=symbols('a b c d')\nP=a*t**3+b*t**2+c*t+d\nE=expand(P.subs(t,2*t)-diff(P,t)*diff(P,t,2))\nsol=solve(Poly(E,t).all_coeffs(),[a,b,c,d],dict=True)\nreponse=FiniteSet(*[P.subs(s) for s in sol])",
+ "remarque": "Le degré doit être 3 (ou P nul) ; on trouve P=0 et P=4t^3/9."
+}

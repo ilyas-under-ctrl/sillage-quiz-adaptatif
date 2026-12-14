@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = Symbol('x', nonnegative=True)\nf = x + log(x + 1)\nfp = simplify(diff(f, x))\nval0 = f.subs(x, 0)\npositif = fp.subs(x, 0) > 0 and val0 == 0\noption = 0 if positif else 3\nreponse = option\n",
+ "remarque": "f(0)=0 et f'(x)=1+1/(x+1)>0, donc f est croissante et positive sur [0,+∞[."
+}

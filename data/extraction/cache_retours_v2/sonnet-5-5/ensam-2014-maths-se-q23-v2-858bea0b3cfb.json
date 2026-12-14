@@ -1,0 +1,14 @@
+{
+ "options": {
+  "A": {
+   "retour": "Tu as confondu maximum et minimum en lisant les variations. Reprends la règle : selon le changement de signe de $f'$ en un point (de $-$ vers $+$ ou de $+$ vers $-$), quel type d'extremum obtiens-tu ? Contrôle ensuite avec le comportement de $f$ aux bornes de chaque intervalle."
+  },
+  "B": {
+   "retour": "Tu as repéré les deux points où $f'$ s'annule, mais tu as mal associé le type d'extremum au changement de signe de $f'$. Relis ton tableau de signes autour de ces points et rappelle-toi ce que signifie, pour une fonction, passer de décroissante à croissante."
+  },
+  "C": {
+   "retour": "Tu as bien identifié le type d'extremum, mais tu l'as cherché sur un seul côté. Étudie aussi le signe de $f'$ sur $]-\\infty,0[$ et compare avec ce que t'apporte la parité de $f$."
+  }
+ },
+ "_jetons_sortie": 351
+}

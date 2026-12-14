@@ -1,0 +1,8 @@
+{
+ "solution": "1. La tension $u_{AM}$ est prise aux bornes du générateur idéal, donc $u_{AM}(t)=E$ à tout instant.\n2. Sur la figure 2, $u_{AM}$ est la courbe horizontale constante dès $t=0$, lue à $U=12\\ \\mathrm{V}$ (lecture un peu incertaine à cause d'un second trait horizontal voisin).\n3. Vérification : en régime permanent, $u_{BM}\\to U_0=R'I_0\\approx 11\\ \\mathrm{V}$ avec $I_0=\\dfrac{E}{R'+r}$. On a $U_0<E$ car $rI_0=E-U_0\\approx 1\\ \\mathrm{V}$ se retrouve aux bornes de la bobine : c'est cohérent.\n4. Donc $E=12\\ \\mathrm{V}$.\nPiège : A ($11\\ \\mathrm{V}$) est la valeur limite de $u_{R'}$, pas la f.é.m.\nRéponse : C",
+ "option": 2,
+ "reponse": "E = 12\\ \\mathrm{V}",
+ "valeur_numerique": 12,
+ "confiance": 0.75,
+ "_jetons_sortie": 1544
+}

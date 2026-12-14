@@ -1,0 +1,8 @@
+{
+ "solution": "**1. Relier la tache à l'angle.** La largeur angulaire $\\alpha$ correspond à la largeur $d$ de la tache sur l'écran situé à la distance $D$. On a $\\tan(\\alpha/2) = \\dfrac{d}{2D}$. Comme l'angle est petit, $\\tan(\\alpha/2) \\approx \\alpha/2$, d'où :\n$$\\alpha \\approx \\frac{d}{D}.$$\n\n**2. Exprimer le rayon.** On combine avec la relation donnée $\\alpha = \\dfrac{\\lambda}{r}$ :\n$$\\frac{\\lambda}{r} = \\frac{d}{D} \\;\\Rightarrow\\; r = \\frac{\\lambda D}{d}.$$\n\n**3. Application numérique.**\n$$r = \\frac{628\\times10^{-9}\\ \\mathrm{m} \\times 1\\ \\mathrm{m}}{1{,}4\\times10^{-2}\\ \\mathrm{m}} \\approx 4{,}5\\times10^{-5}\\ \\mathrm{m} = 0{,}045\\ \\mathrm{mm}.$$\n\n**4. Calculer le diamètre.**\n$$a = 2r \\approx 9{,}0\\times10^{-5}\\ \\mathrm{m} \\approx 0{,}09\\ \\mathrm{mm}.$$\n\n**5. Conclusion.** La valeur la plus proche est $0{,}10\\ \\mathrm{mm}$.\n\nPiège : la proposition A ($0{,}05\\ \\mathrm{mm}$) correspond au rayon $r$, et non au diamètre.\n\n**Réponse : C**",
+ "option": 2,
+ "reponse": "2r=\\frac{2\\lambda D}{d}\\approx 0{,}09\\ \\mathrm{mm}\\approx 0{,}10\\ \\mathrm{mm}",
+ "valeur_numerique": 0.1,
+ "confiance": 0.88,
+ "_jetons_sortie": 891
+}

@@ -1,0 +1,4 @@
+{
+ "programme": "x = Integer(1)\nn = Integer(1)\nden = log(n*x)\n# le dénominateur s'annule pour nx=1, donc l'expression n'est pas définie\noption = 1 if den == 0 else 0\nreponse = option",
+ "remarque": "Pour nx=1 (n=1, x=1), ln(nx)=0 : le quotient n'est pas défini, donc la proposition est fausse."
+}

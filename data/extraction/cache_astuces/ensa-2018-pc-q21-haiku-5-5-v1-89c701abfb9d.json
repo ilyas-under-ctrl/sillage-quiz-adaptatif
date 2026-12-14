@@ -1,0 +1,46 @@
+{
+ "type_exercice": "Tir parabolique avec point de départ surélevé, passage par un point imposé",
+ "astuces": [
+  {
+   "nom": "Équations horaires par composantes",
+   "description": "Décomposer le mouvement d'un projectile soumis à son seul poids selon deux axes, en écrivant une accélération constante nulle sur l'horizontale et égale à -g sur la verticale, puis intégrer deux fois en tenant compte de la vitesse et de la position initiales.",
+   "role": "routine",
+   "etape": "Étape 1 : écriture de x(t) et y(t)"
+  },
+  {
+   "nom": "Équation cartésienne de la trajectoire",
+   "description": "Éliminer le temps entre les équations horaires en exprimant t en fonction de x, pour obtenir y sous forme de polynôme du second degré en x.",
+   "role": "routine",
+   "etape": "Étape 2 : élimination de t"
+  },
+  {
+   "nom": "Condition de passage par un point",
+   "description": "Traduire le fait qu'une trajectoire passe par un point donné en imposant que ses coordonnées vérifient l'équation de la trajectoire, puis résoudre l'équation obtenue pour l'inconnue recherchée.",
+   "role": "cle",
+   "etape": "Étape 3 : passage par C et résolution pour v0"
+  },
+  {
+   "nom": "Prise en compte de la hauteur initiale",
+   "description": "Ne pas confondre le point de lancer avec l'origine du repère lorsque le projectile est lancé d'une hauteur non nulle ; la hauteur de départ intervient dans l'équation de la trajectoire.",
+   "role": "cle",
+   "etape": "Étapes 1 à 3 : terme h_A dans y(t)"
+  },
+  {
+   "nom": "Simplification pour un angle de 45 degrés",
+   "description": "Utiliser cos²α = 1/2 et tanα = 1 pour alléger l'équation de la trajectoire lorsque l'angle de tir vaut 45 degrés.",
+   "role": "routine",
+   "etape": "Étape 2 : simplification de l'équation de la trajectoire"
+  }
+ ],
+ "prerequis": [
+  "Deuxième loi de Newton",
+  "Mouvement dans un champ de pesanteur uniforme",
+  "Équations horaires du mouvement parabolique",
+  "Équation de la trajectoire",
+  "Fonctions trigonométriques (cos, sin, tan)",
+  "Résolution d'équations du second degré",
+  "Calcul avec racines carrées"
+ ],
+ "piege": "Oublier la hauteur initiale h_A et partir de l'origine O, ce qui fausse la valeur de v0.",
+ "_jetons_sortie": 868
+}

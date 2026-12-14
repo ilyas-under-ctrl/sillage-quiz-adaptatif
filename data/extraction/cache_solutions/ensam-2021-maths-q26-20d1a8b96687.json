@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Équation de la corde $(AB)$.**\nLes points sont $A(a, ma^2)$ et $B(b, mb^2)$.\nLa pente vaut $\\dfrac{mb^2-ma^2}{b-a}=m(a+b)$.\nLa droite $(AB)$ a donc pour équation $y=m(a+b)x-mab$. On vérifie qu'en $x=a$ on obtient $ma^2+mab-mab=ma^2$.\n\n**Étape 2 – Position relative.**\nComme la parabole est convexe ($m>0$), la corde est au-dessus de la courbe sur $[a,b]$. La différence s'écrit :\n$$m(a+b)x-mab-mx^2=-m(x-a)(x-b)\\ge 0 \\text{ pour } x\\in[a,b].$$\n\n**Étape 3 – Expression de l'aire.**\n$$A_D=\\int_a^b -m(x-a)(x-b)\\,dx=m\\int_a^b (x-a)(b-x)\\,dx.$$\n\n**Étape 4 – Calcul de l'intégrale.**\nOn pose $t=x-a$ et $h=b-a$. Alors :\n$$\\int_0^h t(h-t)\\,dt=\\frac{h^3}{2}-\\frac{h^3}{3}=\\frac{h^3}{6}.$$\nD'où $A_D=m\\dfrac{(b-a)^3}{6}$.\n\n**Étape 5 – Élimination des autres propositions.**\nLa proposition B, $m(b-a)\\dfrac{a^2+ab+b^2}{3}=\\displaystyle\\int_a^b mx^2\\,dx$, est l'aire sous la parabole et non entre la corde et la courbe : c'est un piège classique.\nLa proposition A correspond à l'aire du trapèze sous la corde.\nOn retrouve d'ailleurs le résultat : aire du trapèze $-$ aire sous la courbe $=A-B=m\\dfrac{(b-a)^3}{6}$.\n\n**Réponse : C**",
+ "option": 2,
+ "reponse": "A_D=m\\frac{(b-a)^3}{6}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 813
+}

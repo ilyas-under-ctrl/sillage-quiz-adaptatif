@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nt = Symbol('t')\ndef racines(m):\n    return solve(t**2 - 2*m*t + 1, t)\nr = [v for v in racines(2) if v.is_real and v > 0]\no0 = len(r) == 2 and (log(r[0]) * log(r[1]) < 0)\nr1 = [v for v in racines(0) if v.is_real and v > 0]\no1 = len(r1) >= 1\nr2 = [v for v in racines(-2) if v.is_real and v > 0]\no2 = len(r2) == 2\nr3 = [v for v in racines(1) if v.is_real and v > 0]\no3 = len(r3) == 2 and all(log(v) > 0 for v in r3)\nliste = [o0, o1, o2, o3]\noption = liste.index(True)\nreponse = option\n",
+ "remarque": "Avec t=e^x, produit des racines 1 et somme 2m : seule l'option 0 est vraie (m>1 donne deux racines t, l'une <1 et l'autre >1)."
+}

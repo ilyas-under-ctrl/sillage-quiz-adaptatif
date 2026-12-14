@@ -1,0 +1,29 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Seuil pris à $X\\ge 20$ au lieu de $X\\ge 15$ (mauvais seuil)",
+   "categorie": "raisonnement",
+   "retour": "Reprends la condition : bonnes réponses au moins égales aux fausses donne $X\\ge 30-X$, soit $X\\ge 15$, et non un seuil plus élevé. Refais la somme à partir de $k=15$.",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "Seul le terme $P(X=18)$ ou un terme isolé est gardé, la somme n'est pas faite",
+   "categorie": "raisonnement",
+   "retour": "L'événement « au moins 15 bonnes » regroupe tous les $k$ de 15 à 30 : il faut additionner $P(X=15)+P(X=16)+\\dots$, pas garder un seul terme. Vérifie que tu ne t'arrêtes pas trop tôt.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Nombre de questions 20 au lieu de 30 (lecture de l'énoncé)",
+   "categorie": "lecture_enonce",
+   "retour": "Le nombre de questions n'est pas donné dans l'énoncé : il faut retrouver l'hypothèse $n=30$ de l'épreuve. Avec 20 questions, la loi serait $\\mathcal B(20;0{,}2)$ et la condition $X\\ge 10$ : ce n'est pas le bon modèle.",
+   "plausible": true
+  },
+  "4": {
+   "erreur": "Conclusion « autre réponse » après un calcul approché incorrect ou une hypothèse de $n$ non retenue",
+   "categorie": "approximation",
+   "retour": "Ton calcul est sans doute juste mais tu écartes trop vite une valeur. Recalcule $P(X=15)=\\binom{30}{15}(0{,}2)^{15}(0{,}8)^{15}$ puis additionne les termes suivants avant de conclure.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 690
+}

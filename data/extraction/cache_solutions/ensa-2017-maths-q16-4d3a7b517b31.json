@@ -1,0 +1,8 @@
+{
+ "solution": "L'énoncé détaillé de l'exercice n'est pas visible. On suppose le schéma classique compatible avec 32 issues équiprobables : $32=2^5$. Le premier ami lance 2 pièces, le second en lance 3. Celui qui obtient le plus de « face » paie. En cas d'égalité, ils partagent l'addition. La réponse dépend de cette hypothèse.\n\n1. Soit $X$ le nombre de faces du premier ami : $X\\sim\\mathcal B(2,\\tfrac12)$. Soit $Y$ celui du second : $Y\\sim\\mathcal B(3,\\tfrac12)$. $X$ et $Y$ sont indépendants.\n\n2. L'un des deux mange gratuitement si et seulement si $X\\neq Y$. On calcule d'abord $P(X=Y)$ par la formule des probabilités totales, en utilisant l'indépendance :\n$$P(X=Y)=\\sum_{k=0}^{2}P(X=k)\\,P(Y=k).$$\n\n3. Les lois binomiales donnent :\n- $P(X=0)P(Y=0)=\\tfrac14\\cdot\\tfrac18=\\tfrac1{32}$ ;\n- $P(X=1)P(Y=1)=\\tfrac24\\cdot\\tfrac38=\\tfrac6{32}$ ;\n- $P(X=2)P(Y=2)=\\tfrac14\\cdot\\tfrac38=\\tfrac3{32}$.\n\nDonc $P(X=Y)=\\tfrac{10}{32}$.\n\n4. Par l'événement contraire :\n$$P(X\\neq Y)=1-\\frac{10}{32}=\\frac{22}{32}.$$\n\n5. Les autres options ne correspondent pas à ce calcul. Le piège classique serait de répondre $\\tfrac{10}{32}$ (probabilité de partage) au lieu de l'événement contraire.\n\nRéponse : C.",
+ "option": 2,
+ "reponse": "\\dfrac{22}{32}",
+ "valeur_numerique": 0.6875,
+ "confiance": 0.55,
+ "_jetons_sortie": 1264
+}

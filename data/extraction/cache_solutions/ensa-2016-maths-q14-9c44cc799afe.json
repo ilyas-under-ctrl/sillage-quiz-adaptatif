@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Dérivabilité en 0.** On forme le taux d'accroissement :\n$$\\frac{f(x)-f(0)}{x-0}=x\\sin\\left(\\frac1x\\right).$$\nOr $\\left|x\\sin\\left(\\frac1x\\right)\\right|\\le |x|$, qui tend vers 0. Par encadrement, $f$ est dérivable en 0 et $f'(0)=0$.\n\n**Étape 2 — Dérivée pour $x\\neq0$.** On utilise la dérivée d'un produit et d'une composée :\n$$f'(x)=2x\\sin\\left(\\frac1x\\right)+x^2\\cos\\left(\\frac1x\\right)\\cdot\\left(-\\frac1{x^2}\\right)=2x\\sin\\left(\\frac1x\\right)-\\cos\\left(\\frac1x\\right).$$\n\n**Étape 3 — Comportement de $f'$ en 0.** Le terme $2x\\sin(1/x)$ tend vers 0. Il reste à étudier $\\cos(1/x)$, qui n'a pas de limite en 0. On le montre avec deux suites qui tendent vers 0 :\n- pour $x_n=\\frac1{2n\\pi}$, on a $f'(x_n)\\to -1$ ;\n- pour $y_n=\\frac1{(2n+1)\\pi}$, on a $f'(y_n)\\to 1$.\n\nLes deux limites sont différentes, donc $f'$ n'admet aucune limite en 0, ni finie ni infinie.\n\n**Étape 4 — Conclusion.** $f'$ n'est pas continue en 0 : la réponse est **A**.\n\n**Pourquoi écarter les autres options.** B et C sont fausses : $f'$ n'a pas de limite en 0. D est fausse : $f'$ reste bornée au voisinage de 0. Le piège classique est de croire que, puisque $f'(0)$ existe, $f'$ est continue en 0.",
+ "option": 0,
+ "reponse": "f' \\text{ n'est pas continue en } 0",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 853
+}

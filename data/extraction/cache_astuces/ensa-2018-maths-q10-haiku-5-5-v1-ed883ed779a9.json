@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Intégrale définie par parties avec logarithme et fraction rationnelle",
+ "astuces": [
+  {
+   "nom": "Intégration par parties",
+   "description": "Intégrer un produit en dérivant une fonction et en primitivant l'autre, pour transformer l'intégrale en une intégrale plus simple.",
+   "role": "cle",
+   "etape": "Étape 1 : choix de u = ln(x²+1) et v' = x², puis application de la formule"
+  },
+  {
+   "nom": "Dérivée d'une fonction composée",
+   "description": "Calculer la dérivée d'un logarithme d'une fonction polynomiale en multipliant par la dérivée de l'argument.",
+   "role": "routine",
+   "etape": "Étape 1 : calcul de u' = 2x/(x²+1)"
+  },
+  {
+   "nom": "Évaluation de bornes avec logarithme",
+   "description": "Substituer les bornes dans un crochet contenant un logarithme et simplifier les valeurs (ex. ln de puissances de 2).",
+   "role": "routine",
+   "etape": "Étape 2 : évaluation du crochet en √3 et en 0"
+  },
+  {
+   "nom": "Division euclidienne de polynômes",
+   "description": "Écrire le numérateur comme multiple du dénominateur plus un reste, pour décomposer une fraction rationnelle impropre.",
+   "role": "cle",
+   "etape": "Étape 3 : décomposition de x⁴/(x²+1)"
+  },
+  {
+   "nom": "Primitive de l'arctangente",
+   "description": "Reconnaître et utiliser la primitive de 1/(1+x²), soit arctan, pour intégrer une fraction de type 1/(x²+a²).",
+   "role": "routine",
+   "etape": "Étape 4 : intégration de 1/(x²+1) et calcul de arctan(√3) = π/3"
+  }
+ ],
+ "prerequis": [
+  "Intégration par parties",
+  "Primitives usuelles",
+  "Logarithme népérien et propriétés",
+  "Division euclidienne de polynômes",
+  "Fonction arctangente",
+  "Calcul d'intégrales définies"
+ ],
+ "piege": "Oublier le facteur 2 issu de la dérivée de ln(x²+1), ou confondre ln 4 avec ln 2.",
+ "_jetons_sortie": 744
+}

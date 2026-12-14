@@ -1,0 +1,50 @@
+{
+ "type_exercice": "Intégrale de fonction logarithmique avec changement de variable t=1/x",
+ "astuces": [
+  {
+   "nom": "Regroupement de logarithmes",
+   "description": "Regrouper une différence de logarithmes en un seul logarithme d'un quotient, pour simplifier l'expression à intégrer.",
+   "role": "routine",
+   "etape": "Étape 1 : écrire ln(1+x) − ln x sous la forme ln(1+1/x)"
+  },
+  {
+   "nom": "Changement de variable par inversion",
+   "description": "Poser t égal à l'inverse de la variable lorsque la dérivée de l'inverse apparaît au numérateur ou au facteur 1/x², puis transformer les bornes et le différentiel.",
+   "role": "cle",
+   "etape": "Étape 2 : poser t = 1/x, dt = −dx/x², transformer les bornes de 1,2 en 1,1/2"
+  },
+  {
+   "nom": "Inversion des bornes avec changement de signe",
+   "description": "Lorsque le différentiel porte un signe moins, inverser l'ordre des bornes pour absorber ce signe.",
+   "role": "routine",
+   "etape": "Étape 2 : passer de ∫_1^{1/2} à ∫_{1/2}^1"
+  },
+  {
+   "nom": "Primitive par vérification de dérivée",
+   "description": "Déterminer une primitive d'une fonction logarithmique en proposant une expression candidate, puis en vérifiant par dérivation qu'elle redonne l'intégrande.",
+   "role": "cle",
+   "etape": "Étape 3 : vérifier que (1+t)ln(1+t) − t a pour dérivée ln(1+t)"
+  },
+  {
+   "nom": "Évaluation d'une primitive et réduction du logarithme",
+   "description": "Calculer la différence de la primitive entre les bornes, puis exprimer les logarithmes de rationnels à l'aide de ln p et ln q pour obtenir une forme canonique.",
+   "role": "routine",
+   "etape": "Étape 4 : calculer F(1) − F(1/2) puis écrire ln(3/2) = ln3 − ln2"
+  },
+  {
+   "nom": "Vérification numérique par encadrement",
+   "description": "Contrôler la plausibilité d'un résultat exact en estimant sa valeur approchée et en la comparant à une majoration de l'intégrande.",
+   "role": "routine",
+   "etape": "Étape 5 : estimer I ≈ 0,278 et vérifier que I < ln 2"
+  }
+ ],
+ "prerequis": [
+  "Propriétés algébriques du logarithme népérien",
+  "Changement de variable dans une intégrale",
+  "Primitives usuelles et intégration par parties",
+  "Calcul intégral avec bornes",
+  "Encadrement d'une intégrale"
+ ],
+ "piege": "Oublier le signe moins de dt = −dx/x² lors du changement de variable, ou oublier les termes constants −1 et +1/2 en évaluant la primitive aux bornes.",
+ "_jetons_sortie": 992
+}

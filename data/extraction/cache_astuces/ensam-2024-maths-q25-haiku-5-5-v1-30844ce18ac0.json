@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Limite en 0 par équivalent usuel et composition de limites",
+ "astuces": [
+  {
+   "nom": "Équivalent usuel du cosinus",
+   "description": "Remplacer une expression 1 - cos(x) près de 0 par son équivalent usuel, en la réécrivant au besoin via une formule trigonométrique de linéarisation (demi-angle).",
+   "role": "cle",
+   "etape": "Étape 1 : passage de 1 - cos x à x²/2"
+  },
+  {
+   "nom": "Réécriture par formule trigonométrique",
+   "description": "Transformer une différence de cosinus en un carré de sinus (formule du demi-angle) pour faire apparaître une limite usuelle de type sin(u)/u.",
+   "role": "cle",
+   "etape": "Étape 2 : écriture de 1 - cos x = 2 sin²(x/2)"
+  },
+  {
+   "nom": "Limite usuelle sin(u)/u",
+   "description": "Utiliser la limite de sin(u)/u égale à 1 en 0 pour lever une forme indéterminée dans un quotient trigonométrique.",
+   "role": "routine",
+   "etape": "Étape 2 : passage du quotient à la limite 4"
+  },
+  {
+   "nom": "Composition de limites par continuité",
+   "description": "Appliquer successivement des fonctions continues (racine carrée, sinus) à une limite connue pour obtenir la limite de la fonction composée.",
+   "role": "routine",
+   "etape": "Étapes 3 et 4 : racine carrée puis sinus"
+  }
+ ],
+ "prerequis": [
+  "Limites usuelles",
+  "Équivalents",
+  "Formules trigonométriques (demi-angle)",
+  "Continuité des fonctions usuelles",
+  "Composition de limites"
+ ],
+ "piege": "Utiliser à tort 1 - cos x ~ x² au lieu de x²/2, ce qui donne sin√2 au lieu de sin 2.",
+ "_jetons_sortie": 634
+}

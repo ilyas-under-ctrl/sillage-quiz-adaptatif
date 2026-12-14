@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Mauvais coefficient du terme en x dans le numérateur (développement de la somme de fractions)",
+   "categorie": "calcul",
+   "retour": "Refais le développement du numérateur $3(x+2)(x+3)-4(x-1)(x+3)-9(x-1)(x+2)$ : le terme en $x^2$ est $-10x^2$ et le terme en $x$ est $-2x$, pas $-x$ ni $-12$ comme dans cette option. Vérifie chaque produit terme à terme.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Numérateur $3x^2+x-24$ : coefficient de $x^2$ erroné, provenant d'un mauvais développement ou d'un mauvais facteur commun",
+   "categorie": "calcul",
+   "retour": "Le coefficient de $x^2$ ne doit pas être 3 : après réduction, le numérateur donne $-10x^2-2x+48$, soit $-2(5x^2+x-24)$. Reprends la mise au même dénominateur et les coefficients de $x^2$ de chaque terme.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Facteur 2 au dénominateur au lieu de 3 (coefficient du dénominateur confondu avec celui du $\\frac{1}{2}$ de l'exposant)",
+   "categorie": "formule",
+   "retour": "Le facteur numérique du dénominateur vient du $6$ du dénominateur commun simplifié par le $-2$ du numérateur : il reste $3$, pas $2$. Reprends la simplification $\\dfrac{-2(5x^2+x-24)}{6(x-1)(x+2)(x+3)}$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 594
+}

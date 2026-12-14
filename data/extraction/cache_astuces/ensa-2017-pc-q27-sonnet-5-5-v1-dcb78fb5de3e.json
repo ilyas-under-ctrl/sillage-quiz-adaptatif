@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Théorème de l'énergie cinétique sur une piste sans frottement avec force motrice sur un tronçon",
+ "astuces": [
+  {
+   "nom": "Théorème de l'énergie cinétique",
+   "description": "Appliquer la variation d'énergie cinétique égale à la somme des travaux des forces entre le point de départ et le point d'arrivée, sans détailler la trajectoire intermédiaire.",
+   "role": "cle",
+   "etape": "Bilan énergétique entre A et D"
+  },
+  {
+   "nom": "Travaux nuls des forces perpendiculaires",
+   "description": "Identifier les forces qui ne travaillent pas : la réaction normale d'un support sans frottement et le poids sur un déplacement horizontal sont perpendiculaires au mouvement.",
+   "role": "routine",
+   "etape": "Tri des forces qui travaillent sur AB et CD"
+  },
+  {
+   "nom": "Travail du poids et altitude",
+   "description": "Calculer le travail du poids à partir de la variation d'altitude, obtenue par la géométrie de l'arc de cercle : h = a(1 − cos α).",
+   "role": "cle",
+   "etape": "Calcul de l'altitude de D et du travail résistant du poids"
+  },
+  {
+   "nom": "Contrôle de cohérence des unités",
+   "description": "Vérifier que l'ordre de grandeur du résultat correspond aux propositions et repérer une incohérence d'unités dans les données pour la corriger.",
+   "role": "routine",
+   "etape": "Détection de l'incohérence m en g, F en N"
+  },
+  {
+   "nom": "Application numérique et comparaison",
+   "description": "Calculer la valeur numérique puis choisir la proposition la plus proche.",
+   "role": "routine",
+   "etape": "Calcul de V_D ≈ 24,3 m/s et choix de la proposition"
+  }
+ ],
+ "prerequis": [
+  "Travail d'une force constante",
+  "Théorème de l'énergie cinétique",
+  "Travail du poids",
+  "Réaction normale d'un support sans frottement",
+  "Trigonométrie dans le triangle"
+ ],
+ "piege": "L'énoncé donne m = 0,5 g avec F = 150 N, ce qui conduit à environ 775 m/s ; il faut repérer l'incohérence d'unités (F/m = 300 m/s²) pour retrouver la valeur proche de 25 m/s.",
+ "_jetons_sortie": 761
+}

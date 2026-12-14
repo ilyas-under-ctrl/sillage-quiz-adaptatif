@@ -1,0 +1,11 @@
+{
+ "options": {
+  "B": {
+   "retour": "Ton expression en $\\sqrt{C/L}$ n'a pas la dimension d'une résistance (en $\\Omega$) : L et C sont inversés dans ta racine. Vérifie l'homogénéité, puis reprends le calcul à partir de la condition du régime critique en remplaçant $\\omega_0$ avec soin."
+  },
+  "D": {
+   "retour": "Ton expression en $\\sqrt{C/L}$ n'est pas homogène à une résistance, et le facteur 2 semble placé comme dans la formule du circuit série, qui ne s'applique pas ici. Reprends la condition du régime critique sur $\\lambda$ et exprime $R$ à partir de $\\lambda=\\frac{1}{2RC\\omega_0}$."
+  }
+ },
+ "_jetons_sortie": 278
+}

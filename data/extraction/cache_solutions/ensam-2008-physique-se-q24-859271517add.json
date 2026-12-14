@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Équation différentielle.** Sur $[T/2, T]$, le GBF impose $u=0$. La loi d'additivité des tensions donne $u_R+u_C=0$, soit $Ri+u_C=0$. Avec $i=C\\dfrac{du_C}{dt'}$, on obtient :\n$$RC\\frac{du_C}{dt'}+u_C=0.$$\n\n**Étape 2 – Détermination de $\\beta$.** On remplace $u_C=Be^{-\\beta t'}$ dans l'équation :\n$$Be^{-\\beta t'}\\,(1-RC\\beta)=0 \\quad \\text{pour tout } t'.$$\nOn en déduit $\\beta=\\dfrac{1}{RC}$.\n\n**Étape 3 – Application numérique pour $\\beta$.** On a $RC=10\\times10^{3}\\ \\Omega\\times10\\times10^{-6}\\ \\mathrm{F}=0{,}1\\ \\mathrm{s}$, donc :\n$$\\beta=10\\ \\mathrm{s^{-1}}.$$\n\n**Étape 4 – Condition initiale.** Comme $T/2\\gg RC$, le condensateur est complètement chargé à $t=T/2$, donc $u_C=U_0$. La tension aux bornes d'un condensateur est continue, d'où $u_C(t'=0)=U_0$.\n\n**Étape 5 – Détermination de $B$.** La solution donne $u_C(0)=B$, donc :\n$$B=U_0=10\\ \\mathrm{V}.$$\n\n**Conclusion :**\n$$u_C(t')=U_0\\,e^{-t'/RC}=10\\,e^{-10t'}\\ \\text{(en V)}.$$",
+ "option": null,
+ "reponse": "B=U_0=10\\ \\mathrm{V},\\quad \\beta=\\frac{1}{RC}=10\\ \\mathrm{s^{-1}}",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 743
+}

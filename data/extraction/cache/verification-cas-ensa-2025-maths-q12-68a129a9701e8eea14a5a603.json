@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nn = Symbol('n', positive=True)\nb = 3 - sqrt(5)\n# a^n = 2k - b^n, donc cos(a^n pi) = cos(b^n pi) avec 0<b<1\nreponse = limit(cos(pi*b**n), n, oo)\noption = 2\n",
+ "remarque": "a^n = (entier pair) - b^n avec 0<b<1, donc cos(a^n pi) = cos(b^n pi) tend vers 1."
+}

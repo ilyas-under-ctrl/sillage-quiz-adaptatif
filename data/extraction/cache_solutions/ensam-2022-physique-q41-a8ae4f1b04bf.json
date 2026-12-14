@@ -1,0 +1,8 @@
+{
+ "solution": "1. Le câble s'enroule sans glisser sur la poulie motrice de rayon $R_t$. La vitesse du point $M$ du câble vaut donc $\\dot x = R_t\\,\\omega$.\n2. On utilise la relation admise $x = 2y$. Elle donne $\\dot y = \\dfrac{\\dot x}{2} = \\dfrac{R_t\\,\\omega}{2}$, puis, en dérivant, $\\gamma = \\ddot y = \\dfrac{R_t}{2}\\,\\dot\\omega$.\n3. Pendant la phase (a-b), $\\omega$ croît linéairement de $0$ à $\\omega_t$ en $\\Delta t = 1\\ \\mathrm{s}$. L'accélération angulaire est donc constante : $$\\dot\\omega = \\frac{\\omega_t}{\\Delta t} = \\frac{4\\pi\\ \\mathrm{rad/s}}{1\\ \\mathrm{s}} = 4\\pi\\ \\mathrm{rad/s^2}.$$\n4. Application numérique : $$\\gamma = \\frac{0{,}2\\ \\mathrm{m}\\times 4\\pi\\ \\mathrm{rad/s^2}}{2} = 0{,}4\\pi\\ \\mathrm{m/s^2} \\approx 1{,}26\\ \\mathrm{m/s^2}.$$\n5. Piège classique : oublier le facteur $\\tfrac12$ dû à la poulie mobile $B$. On trouverait alors $0{,}8\\pi \\approx 2{,}51\\ \\mathrm{m/s^2}$, ce qui est faux.",
+ "option": null,
+ "reponse": "\\gamma = \\frac{R_t\\,\\omega_t}{2\\,\\Delta t} = 0{,}4\\pi \\approx 1{,}26\\ \\mathrm{m/s^2}",
+ "valeur_numerique": 1.2566,
+ "confiance": 0.88,
+ "_jetons_sortie": 824
+}

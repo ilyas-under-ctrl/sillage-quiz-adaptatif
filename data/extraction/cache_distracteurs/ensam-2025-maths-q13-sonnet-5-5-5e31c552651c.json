@@ -1,0 +1,29 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Calcul de x² + 5/2 au lieu de x² + 25/4",
+   "categorie": "calcul",
+   "retour": "Tu as oublié de mettre la partie imaginaire au carré : $z+3i=x+\\frac52 i$, donc le module est $\\sqrt{x^2+\\left(\\frac52\\right)^2}$. Refais ce carré avec soin.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Module pris sans racine : x² + 25/4 évalué puis mal simplifié",
+   "categorie": "calcul",
+   "retour": "Vérifie ton calcul final : $x^2+\\frac{25}{4}$ se réduit à une seule fraction, puis il faut en prendre la racine carrée. Une fraction à dénominateur 4 ne se confond pas avec son module.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Partie imaginaire de z prise égale à 1/2 (ou calcul erroné)",
+   "categorie": "calcul",
+   "retour": "Refais le calcul pas à pas : détermine d'abord $\\operatorname{Im}(z)$ à partir du milieu de $[AB]$, puis déduis $x^2$ de $|z|^2$, enfin calcule $|x+\\frac52 i|$.",
+   "plausible": false
+  },
+  "4": {
+   "erreur": "Option « AR » non atteinte par une erreur de calcul",
+   "categorie": "autre",
+   "retour": "Cette option n'est pas un résultat de calcul. Refais le calcul pas à pas : médiatrice, partie imaginaire, valeur de $x^2$, puis le module demandé.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 574
+}

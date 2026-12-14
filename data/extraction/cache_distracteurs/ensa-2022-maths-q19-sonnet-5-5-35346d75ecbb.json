@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Probabilité calculée sur un seul club ou pondération incorrecte",
+   "categorie": "raisonnement",
+   "retour": "Aucun calcul simple ne mène à cette valeur : essaie de refaire le calcul pas à pas. Compte les filles de chaque club avec leur effectif, additionne-les, puis divise par les 300 élèves.",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "Moyenne arrondie des pourcentages, ou 0,5 prise par défaut",
+   "categorie": "approximation",
+   "retour": "Tu as sans doute raisonné en moyenne de pourcentages ou arrondi trop vite, sans tenir compte des effectifs. Calcule le nombre de filles par club, additionne-les, puis divise par 300.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Pourcentage du club le plus nombreux, ou pondération mal faite",
+   "categorie": "raisonnement",
+   "retour": "Aucune erreur courante ne donne ce résultat : refais le calcul pas à pas. Calcule le nombre de filles dans chaque club, additionne puis divise par 300, ou pondère chaque pourcentage par $\\frac{\\text{effectif du club}}{300}$.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 441
+}

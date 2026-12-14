@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Mise en facteur.** On divise le numérateur et le dénominateur par $n$ :\n$$u_n=\\frac{(-1)^n n+1}{n+\\sqrt{n}}=\\frac{(-1)^n+\\frac{1}{n}}{1+\\frac{1}{\\sqrt{n}}}.$$\nOn a $\\frac1n\\to0$ et $\\frac{1}{\\sqrt n}\\to0$. Le dénominateur tend donc vers $1$. Le comportement de $u_n$ dépend de la parité de $n$, à cause de $(-1)^n$.\n\n**Étape 2 — Sous-suite des rangs pairs.** Pour $n=2p$, on a $(-1)^{2p}=1$, donc\n$$u_{2p}=\\frac{1+\\frac{1}{2p}}{1+\\frac{1}{\\sqrt{2p}}}\\xrightarrow[p\\to+\\infty]{}1.$$\n\n**Étape 3 — Sous-suite des rangs impairs.** Pour $n=2p+1$, on a $(-1)^{2p+1}=-1$, donc\n$$u_{2p+1}=\\frac{-1+\\frac{1}{2p+1}}{1+\\frac{1}{\\sqrt{2p+1}}}\\xrightarrow[p\\to+\\infty]{}-1.$$\n\n**Étape 4 — Conclusion.** Si une suite converge, toutes ses sous-suites convergent vers la même limite. Ici, les deux sous-suites extraites ont des limites différentes ($1\\neq-1$). La suite $(u_n)$ n'a donc pas de limite.\n\n**Écarter les autres options.** Les options B ($1$) et C ($-1$) sont des pièges : chacune ne correspond qu'à l'une des deux sous-suites. L'option A ($0$) est fausse car le numérateur et le dénominateur sont tous deux de l'ordre de $n$, ce qui ne donne pas une limite nulle.\n\n**Réponse : D**",
+ "option": 3,
+ "reponse": "\\text{n'a pas de limite}",
+ "valeur_numerique": null,
+ "confiance": 0.98,
+ "_jetons_sortie": 841
+}

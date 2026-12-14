@@ -1,0 +1,29 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Aucune erreur typique n'aboutit à 29.",
+   "categorie": "autre",
+   "retour": "Refais le calcul pas à pas : compte les dents qui défilent au contact, puis divise par le nombre de dents de $C$. Vérifie chaque étape.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Valeur 31 lue sur la figure, sans calcul cohérent.",
+   "categorie": "lecture_enonce",
+   "retour": "La mention « 31 » sur la figure ne répond pas à cet énoncé. Calcule les dents parcourues par $A$, puis divise par le nombre de dents de $C$.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Aucune erreur typique n'aboutit à 32.",
+   "categorie": "autre",
+   "retour": "Refais le calcul pas à pas : le nombre de dents qui défilent se conserve le long de la chaîne. Divise-le par les dents de la roue $C$.",
+   "plausible": false
+  },
+  "4": {
+   "erreur": "Autre réponse choisie par doute, calcul non abouti.",
+   "categorie": "raisonnement",
+   "retour": "Une valeur exacte découle des données. Écris la conservation des dents le long de $A$–$B$–$C$, puis calcule le nombre de tours de $C$ ; rappelle-toi que la roue intermédiaire ne modifie pas le rapport.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 492
+}

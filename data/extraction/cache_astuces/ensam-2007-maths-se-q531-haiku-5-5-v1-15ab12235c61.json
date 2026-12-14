@@ -1,0 +1,25 @@
+{
+ "type_exercice": "Fréquences de sorties observées à partir d'un effectif",
+ "astuces": [
+  {
+   "nom": "Fréquence relative",
+   "description": "Calculer la fréquence d'une modalité comme le rapport entre son effectif et l'effectif total de l'échantillon.",
+   "role": "routine",
+   "etape": "Étape 1 et 3 : calcul de chaque f_k = n_k / N"
+  },
+  {
+   "nom": "Contrôle de la somme des fréquences",
+   "description": "Vérifier que les effectifs somment à l'effectif total, et que les fréquences somment à 1, pour détecter une erreur de saisie ou de calcul.",
+   "role": "routine",
+   "etape": "Étapes 2 et 4 : vérification de N = 200 et de la somme égale à 1"
+  }
+ ],
+ "prerequis": [
+  "Fréquence d'une issue",
+  "Effectif total d'un échantillon",
+  "Division décimale",
+  "Univers fini et équiprobabilité"
+ ],
+ "piege": "Confondre effectif et fréquence, ou diviser par le nombre de faces (4) au lieu du nombre total de lancers (200).",
+ "_jetons_sortie": 375
+}

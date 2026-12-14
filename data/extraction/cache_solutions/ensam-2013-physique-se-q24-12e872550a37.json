@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Loi d'additivité des tensions.** Avec $k_4$ en position (1), le générateur, $L_3$ (résistance interne négligeable) et $R_3$ sont en série :\n$$E=u_{L_3}+u_{R_3}=L_3\\frac{di_3}{dt}+R_3\\,i_3.$$\n\n**Étape 2 – Condition initiale.** On suppose qu'à $t=0$, instant de la fermeture, le courant est nul. La bobine assure la continuité du courant, donc $i_3(0)=0$.\n\n**Étape 3 – Résolution.** L'équation différentielle du premier ordre a pour solution :\n$$i_3(t)=\\frac{E}{R_3}\\left(1-e^{-\\frac{R_3}{L_3}t}\\right).$$\n\n**Étape 4 – Tension aux bornes de la bobine.** On utilise $u_{L_3}=L_3\\dfrac{di_3}{dt}$ :\n$$u_{L_3}(t)=L_3\\cdot\\frac{E}{R_3}\\cdot\\frac{R_3}{L_3}\\,e^{-\\frac{R_3}{L_3}t}=E\\,e^{-\\frac{R_3}{L_3}t}.$$\n\n**Étape 5 – Vérification.** À $t=0$, $u_{L_3}=E$ : le courant est nul, donc $u_{R_3}=0$. En régime permanent, $u_{L_3}\\to 0$ : la bobine se comporte comme un fil.\n\n**Application numérique.** La constante de temps vaut $\\tau=\\dfrac{L_3}{R_3}=\\dfrac{0{,}1\\ \\mathrm{H}}{100\\ \\Omega}=1\\ \\mathrm{ms}$. On obtient donc $u_{L_3}=10\\,e^{-1000\\,t}$ (en V, avec $t$ en s).",
+ "option": null,
+ "reponse": "u_{L_3}(t)=E\\,e^{-\\frac{R_3}{L_3}t}",
+ "valeur_numerique": null,
+ "confiance": 0.88,
+ "_jetons_sortie": 921
+}

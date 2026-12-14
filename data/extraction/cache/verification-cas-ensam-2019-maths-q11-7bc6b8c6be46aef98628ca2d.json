@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nn = Symbol('n', positive=True)\nx = Symbol('x', positive=True)\nborne = integrate(x**(n+1), (x, 0, 1))\nreponse = limit(borne, n, oo)\n",
+ "remarque": "Encadrement 0 <= I_n <= 1/(n+2), donc la limite vaut 0."
+}

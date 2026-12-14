@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Aucune erreur typique ne mène à 3 ; probable valeur de remplissage",
+   "categorie": "autre",
+   "retour": "Refais le calcul pas à pas : réduis d'abord la base modulo $7$, puis cherche la période des puissances de cette base modulo $7$ et compare-la à l'exposant.",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "Base réduite à 2, exposant ignoré dans la conclusion",
+   "categorie": "raisonnement",
+   "retour": "Réduire la base ne suffit pas : $2^{2025}$ n'est pas égal à $2$ modulo $7$. Cherche la période des puissances de $2$ modulo $7$ et utilise-la pour l'exposant $2025$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Aucune erreur typique ne mène à 5 ; probable valeur de remplissage",
+   "categorie": "autre",
+   "retour": "Refais le calcul pas à pas : après avoir réduit la base, écris la suite des puissances successives modulo $7$ et repère quand elle revient à $1$, puis décompose l'exposant.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 1066
+}

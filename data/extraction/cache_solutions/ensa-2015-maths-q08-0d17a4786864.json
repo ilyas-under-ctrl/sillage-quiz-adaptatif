@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Forme $u'/u^2$.** On pose $u(x)=10-3e^x$, donc $u'(x)=-3e^x$. L'intégrande s'écrit alors\n$$\\frac{e^x}{(10-3e^x)^2}=-\\frac13\\,\\frac{u'(x)}{u(x)^2}.$$\n\n**Étape 2 — Primitive.** Une primitive de $\\dfrac{u'}{u^2}$ est $-\\dfrac{1}{u}$. Une primitive de l'intégrande est donc\n$$F(x)=\\frac{1}{3(10-3e^x)}.$$\nCette primitive est valable sur $[0,1]$ : $3e^x\\le 3e\\approx 8{,}15<10$, donc $u$ ne s'annule pas.\n\n**Étape 3 — Vérification.** On dérive : $F'(x)=\\frac13\\cdot\\frac{3e^x}{(10-3e^x)^2}=\\frac{e^x}{(10-3e^x)^2}$. C'est bien l'intégrande.\n\n**Étape 4 — Calcul.** Comme $F(1)=\\frac{1}{3(10-3e)}$ et $F(0)=\\frac{1}{3\\cdot 7}$, on obtient\n$$\\int_0^1\\frac{e^x}{(10-3e^x)^2}\\,dx=F(1)-F(0)=\\frac13\\left(\\frac{1}{10-3e}-\\frac17\\right)\\approx 0{,}133.$$\n\n**Les autres options.**\n- B : le coefficient $\\frac12$ et le signe $+$ sont faux.\n- C : on a oublié le facteur 3 devant $e$.\n- D : il manque le facteur $\\frac13$ et le terme en $x=0$.\n\n**Réponse : A**",
+ "option": 0,
+ "reponse": "\\frac13\\left(\\frac{1}{10-3e}-\\frac17\\right)",
+ "valeur_numerique": 0.133,
+ "confiance": 0.98,
+ "_jetons_sortie": 1008
+}

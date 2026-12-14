@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : partie lettres.** Les touches lettres sont E, N, S, A, M, soit 5 lettres distinctes. On forme un mot ordonné de 3 lettres, avec répétitions autorisées. On veut exactement deux lettres identiques :\n- on choisit la lettre répétée : $5$ choix ;\n- on choisit l'autre lettre, différente de la première : $4$ choix ;\n- on choisit la position de la lettre isolée parmi les 3 places : $3$ choix.\n\nOn obtient $5\\times4\\times3=60$ mots de lettres.\n\n**Vérification par complémentaire.** Il y a $5^3=125$ mots au total. Parmi eux, $A_5^3=60$ ont trois lettres distinctes et $5$ ont trois lettres identiques. Il reste donc $125-60-5=60$ mots avec exactement deux lettres identiques.\n\n**Étape 2 : partie chiffres.** Les chiffres non nuls sont $1,\\dots,9$, soit 9 chiffres. On forme une suite ordonnée de 4 chiffres deux à deux distincts : c'est un arrangement, $A_9^4=9\\times8\\times7\\times6=3024$.\n\n**Étape 3 : principe multiplicatif.** Le choix des lettres et celui des chiffres sont indépendants, donc :\n$$N=60\\times3024=181440.$$\n\n**Piège à éviter :** compter les lettres avec une combinaison $C_3^2$ sans tenir compte de l'ordre, ou oublier le choix de la lettre isolée.",
+ "option": null,
+ "reponse": "N = 5\\times4\\times3\\times A_9^4 = 181440",
+ "valeur_numerique": 181440,
+ "confiance": 0.93,
+ "_jetons_sortie": 778
+}

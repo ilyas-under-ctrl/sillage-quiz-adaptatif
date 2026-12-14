@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Limite de somme de taux d'accroissement, passage à l'inverse",
+ "astuces": [
+  {
+   "nom": "Nombre dérivé comme limite de taux",
+   "description": "Si f est dérivable en a, le quotient (f(t)-f(a))/(t-a) tend vers f'(a) quand t tend vers a, et cette forme sert de définition à reconnaître.",
+   "role": "cle",
+   "etape": "Étape 1 : traduire f'(0)=1/2 en limite de f(t)/t"
+  },
+  {
+   "nom": "Changement de variable t = x/k",
+   "description": "Poser t égal à une fraction de la variable x pour ramener chaque terme à une limite connue quand x tend vers 0.",
+   "role": "cle",
+   "etape": "Étape 2 : écrire k f(x/k)/x comme f(t)/t avec t = x/k"
+  },
+  {
+   "nom": "Limite d'une somme finie",
+   "description": "Une somme d'un nombre fixe de termes ayant chacun une limite admet pour limite la somme des limites.",
+   "role": "routine",
+   "etape": "Étape 3 : sommer les n limites égales à 1/2"
+  },
+  {
+   "nom": "Passage à l'inverse d'une limite",
+   "description": "Si une limite finie est non nulle, la limite de l'inverse existe et vaut l'inverse de cette limite.",
+   "role": "routine",
+   "etape": "Étape 4 : inverser la limite n/2 pour obtenir 2/n"
+  }
+ ],
+ "prerequis": [
+  "Dérivabilité en un point",
+  "Nombre dérivé et taux d'accroissement",
+  "Limite d'une somme",
+  "Opérations sur les limites et passage à l'inverse"
+ ],
+ "piege": "Oublier de multiplier chaque terme par k avant de diviser par x : il faut reconnaître k f(x/k)/x = f(x/k)/(x/k), et non f(x/k)/x seul.",
+ "_jetons_sortie": 640
+}

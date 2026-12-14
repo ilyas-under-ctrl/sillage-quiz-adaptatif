@@ -1,0 +1,29 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Dénominateur mal évalué : $\\sqrt2$ apparaît à la place de $1$",
+   "categorie": "calcul",
+   "retour": "Au dénominateur, $\\sqrt{1+\\frac{1}{\\sqrt x}\\sqrt{1+\\frac{1}{\\sqrt x}}}$ tend vers $\\sqrt{1+0}$, pas vers $\\sqrt2$. N'oublie pas que le facteur $\\frac{1}{\\sqrt x}$ tend vers $0$ avant de passer à la limite.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Dénominateur mal évalué : $\\sqrt3$ à la place de $1$",
+   "categorie": "calcul",
+   "retour": "Tu as probablement laissé les termes en $\\frac{1}{\\sqrt x}$ valoir $1$ au lieu de $0$ sous les racines. Refais la limite de chaque racine imbriquée après avoir factorisé $\\sqrt x$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Conclusion hâtive : $\\infty-\\infty$ prise pour $+\\infty$",
+   "categorie": "raisonnement",
+   "retour": "$\\infty-\\infty$ est une forme indéterminée : on ne peut pas conclure directement. Utilise la quantité conjuguée pour lever l'indétermination avant de passer à la limite.",
+   "plausible": true
+  },
+  "4": {
+   "erreur": "Aucune erreur typique ne mène à « autre réponse »",
+   "categorie": "autre",
+   "retour": "Cette proposition est un simple remplissage : la limite existe et se calcule proprement avec la quantité conjuguée. Refais le calcul pas à pas, en factorisant $\\sqrt x$ en haut et en bas.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 643
+}

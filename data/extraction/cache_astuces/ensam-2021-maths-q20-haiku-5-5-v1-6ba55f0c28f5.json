@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Limite d'une puissance dont la base est une intégrale, forme indéterminée 1^∞",
+ "astuces": [
+  {
+   "nom": "Passage à l'exponentielle du logarithme",
+   "description": "Écrire une expression de la forme u(x)^{v(x)} comme exp(v(x) ln u(x)) pour ramener le calcul à la limite d'un produit ou quotient logarithmique.",
+   "role": "routine",
+   "etape": "Réécriture de F(x)^{1/x^2} en exp(ln F(x)/x^2)"
+  },
+  {
+   "nom": "Majoration d'une intégrale par la borne maximale",
+   "description": "Majorer une fonction croissante sur un intervalle par sa valeur en la borne supérieure, puis intégrer la majoration constante pour obtenir une borne supérieure de l'intégrale.",
+   "role": "routine",
+   "etape": "Majoration F(x) ≤ x e^{x^2}"
+  },
+  {
+   "nom": "Minoration par restriction de l'intervalle d'intégration",
+   "description": "Pour une fonction positive, restreindre l'intégrale à un sous-intervalle bien choisi, puis minorer l'intégrande sur ce sous-intervalle par sa valeur minimale.",
+   "role": "cle",
+   "etape": "Minoration de F(x) sur [x-1/x, x]"
+  },
+  {
+   "nom": "Encadrement par le théorème des gendarmes",
+   "description": "Lorsque une quantité est encadrée par deux fonctions de même limite finie, sa limite est cette valeur commune.",
+   "role": "routine",
+   "etape": "Conclusion que ln F(x)/x^2 tend vers 1"
+  },
+  {
+   "nom": "Croissances comparées logarithme et puissance",
+   "description": "Le rapport ln(x)/x^k tend vers 0 en +∞ pour tout k>0.",
+   "role": "routine",
+   "etape": "Limite de ln x / x^2 égale à 0"
+  }
+ ],
+ "prerequis": [
+  "Intégrale définie et ses propriétés de monotonie",
+  "Fonction exponentielle et logarithme népérien",
+  "Limite d'une forme u^v et continuité de l'exponentielle",
+  "Théorème des gendarmes",
+  "Croissances comparées"
+ ],
+ "piege": "Croire que l'exposant 1/x^2 tend vers 0 et donc que la limite vaut 1, alors que l'intégrale croît comme e^{x^2}/(2x) et compense exactement l'exposant.",
+ "_jetons_sortie": 831
+}

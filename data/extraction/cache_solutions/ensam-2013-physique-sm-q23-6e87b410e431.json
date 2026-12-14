@@ -1,0 +1,8 @@
+{
+ "solution": "1. Avec $k_2$ en position (2), $C_2$ est relié uniquement à $R_2$ (bornes inférieures sur le fil commun) : circuit RC série sans générateur.\n2. Loi des mailles : $u_{R_2}=u_{C_2}$ et $i_2=-C_2\\dfrac{du_{C_2}}{dt}$, d'où $$\\frac{du_{C_2}}{dt}+\\frac{1}{R_2C_2}u_{C_2}=0$$\n3. Solution, avec $\\tau=R_2C_2$ : $u_{C_2}(t)=u_{C_2}(t_0)\\,e^{-(t-t_0)/\\tau}$.\n4. En régime permanent ($t-t_0\\gtrsim5\\tau$), $u_{C_2}\\to0\\ \\mathrm{V}$ : toute l'énergie initiale est dissipée par effet Joule dans $R_2$.\n5. Énergie stockée : $\\mathcal{E}_{C_2}=\\tfrac12C_2u_{C_2}^2=0\\ \\mathrm{J}$, quelle que soit la valeur de $u_{C_2}(t_0)$.",
+ "option": null,
+ "reponse": "\\mathcal{E}_{C_2}=0\\ \\mathrm{J}",
+ "valeur_numerique": 0,
+ "confiance": 0.88,
+ "_jetons_sortie": 1232
+}

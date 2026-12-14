@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Circuit RL en régime permanent, bobine assimilée à un court-circuit",
+ "astuces": [
+  {
+   "nom": "Bobine en régime permanent",
+   "description": "En régime continu permanent, le courant dans une bobine est constant, donc la tension à ses bornes se réduit à la chute ohmique de sa résistance interne ; une bobine idéale (résistance nulle) se comporte comme un fil.",
+   "role": "cle",
+   "etape": "Étape 1 : annuler di/dt, donc u = r·i = 0 car r = 0"
+  },
+  {
+   "nom": "Court-circuit d'une branche en parallèle",
+   "description": "Une branche de résistance nulle placée en parallèle avec un dipôle impose une tension nulle à ses bornes, ce qui court-circuite ce dipôle (il ne débite aucun courant).",
+   "role": "cle",
+   "etape": "Étape 2 : R2 est court-circuitée, i3 = 0"
+  },
+  {
+   "nom": "Résistance équivalente série-parallèle",
+   "description": "Pour déterminer la résistance vue par un générateur, on réduit les associations parallèles (produit sur somme) puis on additionne les résistances en série.",
+   "role": "routine",
+   "etape": "Étape 3 : Req = R1 + (R2 parallèle 0) = R1"
+  },
+  {
+   "nom": "Vérification par les courants",
+   "description": "Contrôler la cohérence de la solution en calculant les courants de branche en régime permanent et en vérifiant qu'ils sont compatibles avec la loi d'Ohm.",
+   "role": "routine",
+   "etape": "Vérification : i1 = i2 = E/R1 et i3 = 0"
+  }
+ ],
+ "prerequis": [
+  "Loi d'Ohm",
+  "Association de résistances en série et en parallèle",
+  "Bobine d'inductance et tension aux bornes",
+  "Régime permanent d'un circuit RL",
+  "Lois de Kirchhoff"
+ ],
+ "piege": "Oublier que la bobine idéale court-circuite R2 et additionner R1 + R2 = 20 Ω ou R1 + R2/2 = 15 Ω.",
+ "_jetons_sortie": 713
+}

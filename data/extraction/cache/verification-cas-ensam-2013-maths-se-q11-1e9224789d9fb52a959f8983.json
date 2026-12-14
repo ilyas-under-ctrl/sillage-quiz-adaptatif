@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nn = Symbol('n', integer=True)\nk = Symbol('k', integer=True)\nreponse = simplify(product((k**2-1)/(k**2+k-6), (k, 3, n)))\nreponse = factor(simplify(reponse))\n",
+ "remarque": "B_n = 20(n-1)/((n+2)(n+3)), obtenu par télescopage et vérifié pour n=3 (4/3)."
+}

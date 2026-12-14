@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Pile électrochimique, variation de masse d'une électrode (loi de Faraday)",
+ "astuces": [
+  {
+   "nom": "Identification de la cathode",
+   "description": "Repérer l'électrode siège de la réduction à partir de la polarité de la pile (pôle positif = cathode) pour savoir si la masse augmente ou diminue.",
+   "role": "routine",
+   "etape": "Étape 1 : écriture de la demi-équation à l'électrode d'argent"
+  },
+  {
+   "nom": "Quantité d'électricité par courant constant",
+   "description": "Calculer la charge électrique échangée en multipliant l'intensité constante par la durée, en veillant à convertir les unités (mA en A, minutes en secondes).",
+   "role": "routine",
+   "etape": "Étape 2 : calcul de Q à partir de I et Δt"
+  },
+  {
+   "nom": "Loi de Faraday",
+   "description": "Relier la charge électrique à la quantité de matière d'électrons échangés par la relation n(e⁻) = Q/F, le faraday étant la charge d'une mole d'électrons.",
+   "role": "cle",
+   "etape": "Étape 3 : détermination de n(e⁻)"
+  },
+  {
+   "nom": "Stœchiométrie de la demi-équation",
+   "description": "Utiliser les coefficients de la demi-équation électronique pour convertir la quantité d'électrons échangés en quantité de matière de l'espèce formée ou consommée.",
+   "role": "cle",
+   "etape": "Étape 4 : passage de n(e⁻) à n(Ag)"
+  },
+  {
+   "nom": "Masse à partir de la quantité de matière",
+   "description": "Calculer une variation de masse en multipliant la quantité de matière de l'espèce déposée ou consommée par sa masse molaire.",
+   "role": "routine",
+   "etape": "Étape 5 : calcul de Δm"
+  }
+ ],
+ "prerequis": [
+  "Réactions d'oxydoréduction",
+  "Demi-équations électroniques",
+  "Pile électrochimique et polarité des électrodes",
+  "Intensité du courant et charge électrique",
+  "Loi de Faraday",
+  "Quantité de matière et masse molaire"
+ ],
+ "piege": "Ne pas appliquer le coefficient 2 de l'ion Ni²⁺ à l'ion Ag⁺, qui n'échange qu'un seul électron : diviser par 2 conduit à 10 mg au lieu de 20 mg.",
+ "_jetons_sortie": 807
+}

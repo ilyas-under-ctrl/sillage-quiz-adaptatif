@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Équations horaires.** Le système est la balle, sans frottement, dans le repère $(O,x,z)$. La deuxième loi de Newton donne $\\vec a=\\vec g$, d'où :\n$$x(t)=v_0\\cos\\alpha\\, t,\\qquad z(t)=-\\frac{1}{2}g t^2+v_0\\sin\\alpha\\, t$$\n\n**Étape 2 – Équation de la trajectoire.** On élimine $t=\\dfrac{x}{v_0\\cos\\alpha}$ :\n$$z(x)=-\\frac{g}{2v_0^2\\cos^2\\alpha}\\,x^2+x\\tan\\alpha$$\n\n**Étape 3 – Altitude de $G$ au droit de l'arbre ($x=d=15\\ \\mathrm{m}$).** Avec $\\cos^2 45^\\circ=\\tfrac12$ et $\\tan 45^\\circ=1$ :\n$$z(d)=-\\frac{10\\times 15^2}{2\\times 30^2\\times 0{,}5}+15=-2{,}5+15=12{,}5\\ \\mathrm{m}$$\n\n**Étape 4 – Hauteur de passage au-dessus de l'arbre.**\n$$\\Delta z=z(d)-h=12{,}5-9{,}98=2{,}52\\ \\mathrm{m}$$\nSi l'on retire le rayon de la balle ($2\\ \\mathrm{cm}$), on obtient $2{,}50\\ \\mathrm{m}$ entre le bas de la balle et la cime.\n\n**Étape 5 – Comparaison avec les propositions.** Avec les données de l'énoncé, aucune proposition ne vaut exactement $2{,}52\\ \\mathrm{m}$. L'énoncé ou les options comportent probablement une coquille. La proposition la plus proche est B ($2{,}77\\ \\mathrm{m}$). Les options A, C et D s'écartent nettement du calcul.\n\n**Réponse retenue : B**, sous réserve de cette incohérence.",
+ "option": 1,
+ "reponse": "\\Delta z = z(d)-h \\approx 2{,}52\\ \\mathrm{m}\\ (\\text{option la plus proche : } 2{,}77\\ \\mathrm{m})",
+ "valeur_numerique": 2.52,
+ "confiance": 0.35,
+ "_jetons_sortie": 1508
+}

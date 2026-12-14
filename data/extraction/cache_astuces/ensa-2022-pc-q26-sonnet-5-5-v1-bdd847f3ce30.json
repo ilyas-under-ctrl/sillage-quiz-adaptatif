@@ -1,0 +1,44 @@
+{
+ "type_exercice": "QCM de cours sur les propriétés des ondes lumineuses (fréquence, longueur d'onde, milieu de propagation)",
+ "astuces": [
+  {
+   "nom": "Fréquence imposée par la source",
+   "description": "La fréquence d'une onde est fixée par la source et reste inchangée lors d'un changement de milieu, contrairement à la célérité et à la longueur d'onde.",
+   "role": "cle",
+   "etape": "Validation de la proposition A"
+  },
+  {
+   "nom": "Relation λ = v/ν avec indice",
+   "description": "Dans un milieu d'indice n, la célérité vaut c/n et la longueur d'onde vaut λ0/n : elle varie avec le milieu à fréquence constante.",
+   "role": "cle",
+   "etape": "Réfutation de la proposition D"
+  },
+  {
+   "nom": "Phénomènes prouvant le caractère ondulatoire",
+   "description": "Les interférences et la diffraction sont toutes deux des manifestations de la nature ondulatoire ; aucune n'est exclusive.",
+   "role": "routine",
+   "etape": "Réfutation de la proposition B"
+  },
+  {
+   "nom": "Distinction onde mécanique / électromagnétique",
+   "description": "Une onde mécanique nécessite un milieu matériel, alors qu'une onde électromagnétique se propage aussi dans le vide.",
+   "role": "routine",
+   "etape": "Réfutation de la proposition C"
+  },
+  {
+   "nom": "Élimination des propositions fausses",
+   "description": "Examiner chaque proposition d'un QCM et écarter celles qui contredisent le cours jusqu'à ne garder que la bonne.",
+   "role": "routine",
+   "etape": "Choix final de la réponse"
+  }
+ ],
+ "prerequis": [
+  "Fréquence et période d'une onde",
+  "Célérité et indice de réfraction",
+  "Longueur d'onde",
+  "Diffraction et interférences",
+  "Ondes mécaniques et ondes lumineuses"
+ ],
+ "piege": "Confondre la fréquence (invariante) avec la longueur d'onde (qui dépend de l'indice du milieu).",
+ "_jetons_sortie": 699
+}

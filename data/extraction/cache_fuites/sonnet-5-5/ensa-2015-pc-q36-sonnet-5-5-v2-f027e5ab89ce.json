@@ -1,0 +1,20 @@
+{
+ "options": {
+  "1": {
+   "fuite": true,
+   "type": "option",
+   "extrait": "Tu as obtenu la bonne valeur numérique mais avec la mauvaise unité. Avec $n$ en mol et $M$ en $\\mathrm{g\\cdot mol^{-1}}$, le produit $nM$ s'exprime en grammes, pas en milligrammes."
+  },
+  "2": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  },
+  "3": {
+   "fuite": true,
+   "type": "option",
+   "extrait": "le résultat de $nM$ est déjà en grammes"
+  }
+ },
+ "_jetons_sortie": 203
+}

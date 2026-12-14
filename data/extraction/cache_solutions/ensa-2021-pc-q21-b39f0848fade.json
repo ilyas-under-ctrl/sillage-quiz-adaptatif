@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Équations horaires.** On prend l'origine au sol, sous le point de frappe, avec $x$ vertical vers le haut et $y$ horizontal. À $t=0$, la balle est en $(x=H,\\ y=0)$ avec une vitesse horizontale $v_0$. On néglige les frottements, donc la seule force est le poids. La deuxième loi de Newton donne $\\vec a=\\vec g$, d'où :\n$$y(t)=v_0\\,t,\\qquad x(t)=H-\\frac{1}{2}g\\,t^2$$\n\n**Étape 2 — Équation de la trajectoire.** On élimine $t$ grâce à $t=\\dfrac{y}{v_0}$ :\n$$x=H-\\frac{g\\,y^2}{2v_0^2}$$\n\n**Étape 3 — Condition au niveau du filet.** En $y=D=10\\ \\mathrm{m}$, le centre d'inertie passe $35\\ \\mathrm{cm}$ au-dessus du filet :\n$$x=h+0{,}35=0{,}90+0{,}35=1{,}25\\ \\mathrm{m}$$\nLa balle est donc descendue de $H-x=2{,}25-1{,}25=1{,}00\\ \\mathrm{m}$.\n\n**Étape 4 — Calcul de $v_0$.** On écrit la descente au niveau du filet :\n$$\\frac{g D^2}{2v_0^2}=1\\ \\Rightarrow\\ v_0^2=\\frac{gD^2}{2}=\\frac{10\\times 100}{2}=500\\ \\mathrm{m^2\\,s^{-2}}$$\n$$v_0=\\sqrt{500}=10\\sqrt5\\ \\mathrm{m/s}\\approx 22{,}4\\ \\mathrm{m/s}$$\n\n**Remarque.** Un piège classique consiste à oublier d'ajouter la hauteur du filet et à prendre une descente de $2{,}25-0{,}35=1{,}9\\ \\mathrm{m}$, ce qui ne donne aucune des valeurs proposées.\n\n**Réponse : B**",
+ "option": 1,
+ "reponse": "v_0=10\\sqrt5\\ \\mathrm{m/s}",
+ "valeur_numerique": 22.36,
+ "confiance": 0.95,
+ "_jetons_sortie": 1021
+}

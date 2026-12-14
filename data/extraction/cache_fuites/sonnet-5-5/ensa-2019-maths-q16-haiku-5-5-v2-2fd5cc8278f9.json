@@ -1,0 +1,20 @@
+{
+ "options": {
+  "0": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "tu n'as pas multiplié les deux termes par 3. Redéveloppe puis teste ta formule avec $n=0$"
+  },
+  "1": {
+   "fuite": true,
+   "type": "option",
+   "extrait": "Ton résultat est l'inverse de $u_n$ : tu as sans doute inversé numérateur et dénominateur en factorisant. Vérifie avec $n=0$ : $u_0=\\frac{6}{4}$ est supérieur à 1."
+  },
+  "2": {
+   "fuite": true,
+   "type": "option",
+   "extrait": "le facteur 3 n'est pas distribué sur $n+2$, et la fraction est à l'envers"
+  }
+ },
+ "_jetons_sortie": 248
+}

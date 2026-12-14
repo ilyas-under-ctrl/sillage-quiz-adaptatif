@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Facteur 10^3 perdu : mA converti en 10^3 A",
+   "categorie": "unite",
+   "retour": "Vérifie la conversion : $10\\ \\mathrm{mA} = 10\\times10^{-3}\\ \\mathrm A$. Une erreur de puissance de dix sur l'intensité décale $R$ de plusieurs ordres de grandeur ; refais $R=U_{\\text{eff}}/I_{\\text{eff}}$ avec soin.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Puissance de dix fausse dans la conversion des mA",
+   "categorie": "unite",
+   "retour": "Ton ordre de grandeur est trop petit : revois la conversion de $10\\ \\mathrm{mA}$ en ampères et la division $U/I$. Compte précisément les puissances de dix.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Puissance de dix : 10 mA converti en 0,1 A",
+   "categorie": "unite",
+   "retour": "Tu as converti les milliampères avec un décalage d'une puissance de dix : $1\\ \\mathrm{mA}=10^{-3}\\ \\mathrm A$, pas $10^{-2}$. Reprends $R=U_{\\text{eff}}/I_{\\text{eff}}$ avec la bonne conversion.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 482
+}

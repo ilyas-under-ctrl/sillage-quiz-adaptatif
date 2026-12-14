@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : écrire le terme comme une différence.** On utilise $\\ln\\frac{a}{b}=\\ln a-\\ln b$ :\n$$v_k=\\ln(k+2)-\\ln(k+3).$$\n\n**Étape 2 : somme télescopique.**\n$$S_n=\\sum_{k=0}^{n}\\big[\\ln(k+2)-\\ln(k+3)\\big].$$\nLes termes intermédiaires se compensent. Par exemple, $-\\ln 3$ (pour $k=0$) s'annule avec $+\\ln 3$ (pour $k=1$). Il reste seulement le premier et le dernier terme :\n$$S_n=\\ln 2-\\ln(n+3)=\\ln\\left(\\frac{2}{n+3}\\right).$$\n\n**Étape 3 : passage à la limite.** On a $\\lim_{n\\to+\\infty}\\ln(n+3)=+\\infty$. Donc :\n$$\\lim_{n\\to+\\infty}S_n=-\\infty.$$\n\n**Remarque :** on a $v_n\\to 0$, mais cela ne suffit pas pour que la somme ait une limite finie. Le calcul télescopique montre qu'elle diverge vers $-\\infty$.",
+ "option": null,
+ "reponse": "-\\infty",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 549
+}

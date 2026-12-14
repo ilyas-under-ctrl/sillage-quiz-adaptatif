@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Utilise ln 12,3 au lieu de ln 26 : t = 3×2,5/0,7 ≈ 10,7",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as pris la mauvaise donnée logarithmique : $\\ln 12{,}3$ correspond à $37/3$, c'est-à-dire à l'activité volumique, pas à l'activité injectée. Le rapport à utiliser est celui de l'activité initiale injectée sur le seuil.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Divise par ln 2 mal : t = T·ln26/ln2 remplacé par 3×0,7/3,3 ou oubli de T",
+   "categorie": "calcul",
+   "retour": "Ce résultat est trop court : vérifie ta formule $t=\\dfrac{T\\ln(A_0/A)}{\\ln 2}$ et l'ordre des termes dans la fraction. Refais l'application numérique en plaçant $\\ln 2$ au dénominateur.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Confond constante radioactive et demi-vie : t = ln26 ×(T/... ) ou 10 demi-vies",
+   "categorie": "formule",
+   "retour": "Ce résultat est beaucoup trop grand : le seuil est atteint bien avant. Revois la relation entre $\\lambda$ et $T$, $\\lambda=\\dfrac{\\ln 2}{T}$, puis résous $e^{-\\lambda t}=\\dfrac{3}{78}$ pas à pas.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 561
+}

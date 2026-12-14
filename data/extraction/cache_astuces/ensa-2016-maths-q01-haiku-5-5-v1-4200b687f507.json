@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Interprétation géométrique du quotient complexe (module et argument)",
+ "astuces": [
+  {
+   "nom": "Module d'un quotient",
+   "description": "Le module d'un quotient de complexes est le quotient des modules, et il se relie à une distance entre images des points.",
+   "role": "cle",
+   "etape": "Étape 1 : passage de |t| à AC/AB"
+  },
+  {
+   "nom": "Argument d'un quotient",
+   "description": "L'argument d'un quotient est la différence des arguments, qui se lit comme un angle orienté de vecteurs.",
+   "role": "cle",
+   "etape": "Étape 2 : passage de arg(t) à l'angle (AB, AC)"
+  },
+  {
+   "nom": "Forme exponentielle et module-argument",
+   "description": "Un complexe re^{iθ} avec r>0 a pour module r et pour argument θ modulo 2π, ce qui permet de lire directement les deux informations.",
+   "role": "routine",
+   "etape": "Étape 1 et 2 : identification de |re^{iθ}| et arg(re^{iθ})"
+  },
+  {
+   "nom": "Lecture géométrique des affixes",
+   "description": "La différence d'affixes de deux points est l'affixe du vecteur correspondant, ce qui relie les modules et arguments aux longueurs et angles orientés.",
+   "role": "routine",
+   "etape": "Étape 1 et 2 : traduction de c-a et b-a en vecteurs AC et AB"
+  }
+ ],
+ "prerequis": [
+  "Nombres complexes",
+  "Module et argument",
+  "Forme exponentielle",
+  "Affixe d'un vecteur et distance",
+  "Angles orientés",
+  "Propriétés du module et de l'argument d'un quotient"
+ ],
+ "piege": "Confondre le rapport des longueurs dans le mauvais sens (AB=rAC au lieu de AC=rAB) ou prendre l'angle comme nul au lieu de θ.",
+ "_jetons_sortie": 634
+}

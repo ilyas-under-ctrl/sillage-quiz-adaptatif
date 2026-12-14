@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Nombre de termes.** $u_n=\\sum_{k=1}^{n}\\frac{1}{k+n^2}$ comporte $n$ termes.\n\n**Étape 2 — Encadrement de chaque terme.** Pour $1\\le k\\le n$, on a $1+n^2\\le k+n^2\\le n+n^2$. La fonction inverse est décroissante sur $]0,+\\infty[$, donc $$\\frac{1}{n+n^2}\\le\\frac{1}{k+n^2}\\le\\frac{1}{1+n^2}.$$\n\n**Étape 3 — Sommation des $n$ inégalités.** $$\\frac{n}{n+n^2}\\le u_n\\le\\frac{n}{1+n^2}.$$\n\n**Étape 4 — Limites des bornes.** $\\frac{n}{n+n^2}=\\frac{1}{1+n}\\to 0$ et $\\frac{n}{1+n^2}\\sim\\frac{1}{n}\\to 0$.\n\n**Étape 5 — Conclusion.** Par le théorème des gendarmes, $\\lim_{n\\to+\\infty}u_n=0$.\n\n**Piège à éviter :** ce n'est pas une somme de Riemann qui donnerait $\\ln 2$. Ce résultat correspondrait à $\\sum_{k=1}^{n}\\frac{1}{k+n}$. Ici le dénominateur est en $n^2$, donc chacun des $n$ termes est de l'ordre de $\\frac{1}{n^2}$.",
+ "option": null,
+ "reponse": "0",
+ "valeur_numerique": 0,
+ "confiance": 0.98,
+ "_jetons_sortie": 674
+}

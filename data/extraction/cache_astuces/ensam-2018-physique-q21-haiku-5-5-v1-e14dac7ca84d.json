@@ -1,0 +1,52 @@
+{
+ "type_exercice": "Décharge d'un condensateur dans une résistance (circuit RC), détermination d'une capacité",
+ "astuces": [
+  {
+   "nom": "Séparation des mailles",
+   "description": "Repérer, selon la position des interrupteurs, les sous-circuits indépendants qui ne partagent plus de générateur et étudier chacun séparément.",
+   "role": "routine",
+   "etape": "Étape 1 : identifier la maille C–R isolée du générateur"
+  },
+  {
+   "nom": "Branches en parallèle",
+   "description": "Deux dipôles en dérivation partagent la même tension, ce qui permet d'écrire une seule grandeur commune pour les deux branches.",
+   "role": "routine",
+   "etape": "Étape 2 : u_C = u_R"
+  },
+  {
+   "nom": "Équation différentielle du premier ordre",
+   "description": "Relier le courant de décharge du condensateur à la dérivée de sa tension et établir une équation différentielle linéaire homogène du premier ordre.",
+   "role": "cle",
+   "etape": "Étape 2 : écriture de RC du_R/dt + u_R = 0"
+  },
+  {
+   "nom": "Solution exponentielle décroissante",
+   "description": "Résoudre une équation différentielle homogène du premier ordre à partir de la condition initiale pour obtenir une décroissance exponentielle de constante de temps RC.",
+   "role": "routine",
+   "etape": "Étape 3 : expression de u_R(t) avec u_R(0)"
+  },
+  {
+   "nom": "Identification de la constante de temps",
+   "description": "Exploiter une valeur particulière de la fonction exponentielle (par exemple e^{-1} ≈ 0,37) pour lire directement t/τ = 1 et en déduire la constante de temps.",
+   "role": "cle",
+   "etape": "Étape 4 : 3,7/10 ≈ e^{-1}, d'où RC ≈ 0,5 ms"
+  },
+  {
+   "nom": "Calcul de la capacité à partir de la constante de temps",
+   "description": "Isoler la capacité dans l'expression τ = RC et effectuer l'application numérique en veillant aux unités (ms, µF).",
+   "role": "routine",
+   "etape": "Étape 5 : C = τ/R = 100 µF"
+  }
+ ],
+ "prerequis": [
+  "Circuit RC",
+  "Constante de temps",
+  "Condensateur (relation i = C du/dt)",
+  "Lois d'association des dipôles (parallèle)",
+  "Équation différentielle linéaire du premier ordre",
+  "Fonction exponentielle",
+  "Bobine et constante de temps L/r"
+ ],
+ "piege": "Confondre la constante de temps de la bobine (L/r = 0,5 ms, donnée par l'énoncé) avec celle du circuit RC, ou oublier que le condensateur ne se décharge que dans R lorsque K2 est ouvert et K1 fermé.",
+ "_jetons_sortie": 952
+}

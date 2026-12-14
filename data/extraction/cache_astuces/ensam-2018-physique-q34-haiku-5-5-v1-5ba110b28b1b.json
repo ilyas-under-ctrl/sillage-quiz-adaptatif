@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Lecture de fréquence de la porteuse sur un signal modulé en amplitude",
+ "astuces": [
+  {
+   "nom": "Séparation porteuse et modulant",
+   "description": "Dans un signal modulé en amplitude, distinguer l'oscillation rapide (porteuse) de la variation lente de l'enveloppe (signal modulant).",
+   "role": "cle",
+   "etape": "Repérer les deux échelles de temps sur le chronogramme"
+  },
+  {
+   "nom": "Mesure de période par maxima",
+   "description": "Déterminer la période d'un signal périodique à partir de la distance temporelle entre deux maxima successifs, puis en déduire la fréquence par f = 1/T.",
+   "role": "routine",
+   "etape": "Lecture de la période de l'enveloppe, environ 100 µs"
+  },
+  {
+   "nom": "Comptage d'oscillations",
+   "description": "Estimer la période d'un signal rapide en comptant le nombre d'oscillations contenues dans une période de référence plus longue.",
+   "role": "cle",
+   "etape": "Comptage d'environ 20 oscillations sur une période d'enveloppe pour obtenir la période de la porteuse"
+  },
+  {
+   "nom": "Conversion période-fréquence",
+   "description": "Passer d'une période exprimée en microsecondes à une fréquence en hertz puis en kilohertz en appliquant f = 1/T.",
+   "role": "routine",
+   "etape": "Calcul de f_p = 1/(5 µs) = 200 kHz"
+  }
+ ],
+ "prerequis": [
+  "Modulation d'amplitude",
+  "Porteuse et signal modulant",
+  "Période et fréquence",
+  "Puissances de 10 et conversion d'unités"
+ ],
+ "piege": "Confondre la fréquence de l'enveloppe (10 kHz, signal modulant) avec celle de la porteuse.",
+ "_jetons_sortie": 613
+}

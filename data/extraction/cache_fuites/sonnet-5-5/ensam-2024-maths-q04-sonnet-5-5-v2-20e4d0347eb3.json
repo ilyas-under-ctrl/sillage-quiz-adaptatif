@@ -1,0 +1,32 @@
+{
+ "options": {
+  "0": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "$\\cos x$ est inférieur à $1$ près de $0$",
+   "note": "Sign correction: cos x ≈ 1 - x²/2 gives exponent -1/2, immediate evaluation to e^{-1/2}"
+  },
+  "1": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  },
+  "2": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "$\\cos x = 1-\\frac{x^2}{2}+o(x^2)$",
+   "note": "gives the expansion; then ln(1+h)~h yields exponent -1/2 in one step"
+  },
+  "3": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  },
+  "4": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  }
+ },
+ "_jetons_sortie": 273
+}

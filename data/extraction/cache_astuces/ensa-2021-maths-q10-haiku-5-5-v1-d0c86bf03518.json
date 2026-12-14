@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Fonction périodique admettant une limite en plus l'infini",
+ "astuces": [
+  {
+   "nom": "Périodicité et translation par multiples de la période",
+   "description": "Pour une fonction T-périodique, la valeur en x égale la valeur en x+nT pour tout entier n, ce qui ramène l'étude à une suite constante.",
+   "role": "cle",
+   "etape": "Étape 2 : écrire f(x) = f(x+nT) pour tout n"
+  },
+  {
+   "nom": "Passage à la limite par composition",
+   "description": "Si une fonction admet une limite à l'infini et qu'une suite tend vers l'infini, la suite des images tend vers la même limite (caractérisation séquentielle).",
+   "role": "cle",
+   "etape": "Étape 3 : faire tendre n vers +∞ dans f(x+nT)"
+  },
+  {
+   "nom": "Unicité de la limite d'une suite constante",
+   "description": "Une suite constante ayant une limite, cette limite est nécessairement la valeur constante elle-même.",
+   "role": "routine",
+   "etape": "Étape 3 : identifier f(x) = L"
+  },
+  {
+   "nom": "Élimination par propriétés des fonctions constantes",
+   "description": "Une fonction constante n'est ni strictement monotone, et la limite imposée par l'énoncé exclut certaines valeurs particulières.",
+   "role": "routine",
+   "etape": "Options écartées : A, B, C"
+  }
+ ],
+ "prerequis": [
+  "Fonctions périodiques",
+  "Limite d'une fonction en plus l'infini",
+  "Caractérisation séquentielle de la limite",
+  "Suites constantes",
+  "Monotonie stricte"
+ ],
+ "piege": "Croire qu'une fonction périodique non constante peut avoir une limite finie en +∞ ; la périodicité force la fonction à être constante dès qu'elle admet une limite.",
+ "_jetons_sortie": 617
+}

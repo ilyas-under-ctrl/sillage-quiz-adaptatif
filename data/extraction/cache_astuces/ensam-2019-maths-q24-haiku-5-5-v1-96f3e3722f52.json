@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Nombre à chiffres imposés, carré parfait et divisibilité",
+ "astuces": [
+  {
+   "nom": "Écriture positionnelle du nombre",
+   "description": "Écrire un nombre à chiffres donnés comme somme de ses chiffres multipliés par les puissances de 10, puis factoriser.",
+   "role": "routine",
+   "etape": "Écriture de N=1100a+11b et factorisation par 11"
+  },
+  {
+   "nom": "Carré parfait et facteurs premiers",
+   "description": "Si un nombre premier p divise un carré parfait, alors p² divise ce carré ; on en déduit une divisibilité plus forte sur le cofacteur.",
+   "role": "cle",
+   "etape": "Passage de 11 | N à 11 | 100a+b"
+  },
+  {
+   "nom": "Congruence modulo un entier",
+   "description": "Remplacer un coefficient par son reste modulo n (par exemple 100 ≡ 1 mod 11) pour simplifier une somme pondérée.",
+   "role": "cle",
+   "etape": "Réduction de 100a+b modulo 11 en a+b"
+  },
+  {
+   "nom": "Encadrement puis résolution d'une équation diophantienne",
+   "description": "Borner la somme des chiffres pour que la condition de divisibilité impose une valeur unique, puis tester les cas restants.",
+   "role": "routine",
+   "etape": "Déduction de a+b=11 à partir de 1 ≤ a+b ≤ 18"
+  },
+  {
+   "nom": "Test d'une liste de cas finis",
+   "description": "Énumérer les valeurs possibles d'un paramètre entier borné et vérifier laquelle rend l'expression carré parfait.",
+   "role": "routine",
+   "etape": "Examen de 9a+1 pour a de 2 à 9"
+  }
+ ],
+ "prerequis": [
+  "Arithmétique élémentaire",
+  "Nombres premiers",
+  "Congruences modulo n",
+  "Carrés parfaits",
+  "Décomposition en facteurs premiers"
+ ],
+ "piege": "Oublier que 11² doit diviser N (et non seulement 11), ou oublier la contrainte b ≤ 9 qui impose a ≥ 2.",
+ "_jetons_sortie": 721
+}

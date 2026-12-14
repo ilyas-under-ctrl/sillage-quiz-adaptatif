@@ -1,0 +1,51 @@
+{
+ "type_exercice": "Décroissance radioactive, somme d'activités de deux nucléides",
+ "astuces": [
+  {
+   "nom": "Loi de décroissance exponentielle",
+   "description": "L'activité d'un échantillon radioactif décroît exponentiellement avec le temps, A(t) = A0 · 2^(−t/t1/2), où t1/2 est la demi-vie.",
+   "role": "cle",
+   "etape": "Écriture de A(t) pour chaque nucléide"
+  },
+  {
+   "nom": "Homogénéisation des unités de temps",
+   "description": "Convertir toutes les durées dans la même unité (jours, mois, années) avant de calculer le rapport t/t1/2.",
+   "role": "routine",
+   "etape": "Conversion de 10 mois en 300 jours puis en années"
+  },
+  {
+   "nom": "Rapport au nombre de demi-vies",
+   "description": "Calculer le nombre de demi-vies écoulées, t/t1/2, pour évaluer la fraction restante.",
+   "role": "routine",
+   "etape": "Calcul de 300/8 pour l'iode et de t/t1/2 pour le césium"
+  },
+  {
+   "nom": "Négligeabilité d'une contribution",
+   "description": "Lorsqu'un terme est extrêmement petit devant l'autre après de nombreuses demi-vies, on peut le négliger dans la somme.",
+   "role": "cle",
+   "etape": "L'activité de l'iode (≈10⁻⁹ kBq) est négligée devant celle du césium"
+  },
+  {
+   "nom": "Approximation exponentielle pour petit exposant",
+   "description": "Pour un exposant petit, 2^(−x) ≈ e^(−λx) ; on peut utiliser le développement limité ou le calcul direct selon la précision demandée.",
+   "role": "routine",
+   "etape": "Calcul de 50 · 2^(−0,0274) pour le césium"
+  },
+  {
+   "nom": "Additivité des activités",
+   "description": "L'activité totale d'un mélange de radionucléides indépendants est la somme des activités de chaque composant.",
+   "role": "routine",
+   "etape": "Somme A = A_I + A_Cs"
+  }
+ ],
+ "prerequis": [
+  "Radioactivité",
+  "Demi-vie",
+  "Loi de décroissance radioactive",
+  "Activité d'une source",
+  "Fonction exponentielle",
+  "Conversion d'unités de temps"
+ ],
+ "piege": "Oublier de convertir 10 mois en jours (300 j) puis en années avant d'appliquer la demi-vie du césium exprimée en années, ou croire que l'iode contribue encore après 37,5 demi-vies.",
+ "_jetons_sortie": 863
+}

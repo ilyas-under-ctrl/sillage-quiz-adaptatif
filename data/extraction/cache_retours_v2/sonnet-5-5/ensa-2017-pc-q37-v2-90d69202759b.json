@@ -1,0 +1,13 @@
+{
+ "options": {
+  "A": {
+   "retour": "Ton calcul est cohérent, mais l'arrondi final ne l'est pas : tu as retenu une proposition sans mesurer l'écart qui la sépare de ta valeur. Garde ta valeur non arrondie et calcule l'écart avec chacune des quatre durées proposées avant de trancher.",
+   "leak": false
+  },
+  "C": {
+   "retour": "Ton raisonnement est bon, mais ton arrondi final (ou une valeur trop grossière de $F$) te décale vers le haut. Refais $\\Delta t = Q/I$ avec $F = 96500$ sans arrondir en cours de route, puis compare l'écart de ta valeur avec chacune des quatre propositions.",
+   "leak": false
+  }
+ },
+ "_jetons_sortie": 259
+}

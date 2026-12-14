@@ -1,0 +1,20 @@
+{
+ "options": {
+  "0": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "on multiplie : chaque question offre le même nombre de possibilités, d'où une puissance."
+  },
+  "1": {
+   "fuite": true,
+   "type": "option",
+   "extrait": "Tu as inversé la base et l'exposant. La base est le nombre de choix possibles pour une question, l'exposant est le nombre de questions"
+  },
+  "2": {
+   "fuite": true,
+   "type": "valeur",
+   "extrait": "Le principe multiplicatif multiplie 20 fois le nombre de choix : $4\\times4\\times\\cdots$, ce qui s'écrit avec une puissance."
+  }
+ },
+ "_jetons_sortie": 219
+}

@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Le facteur $3$ correspond aux 3 mauvaises réponses possibles, donc aux $20-n$ questions ratées, pas aux $n$ réussies.",
+   "note": "Indique que 3 doit avoir l'exposant 20-n, ce qui désigne B immédiatement."
+  },
+  "2": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Le dénominateur vient de $4^n\\cdot 4^{20-n}$, pas de $20^4$ ; reprends la loi binomiale.",
+   "note": "Le coefficient avec n et le dénominateur 4^20 éliminent C et D, ne laissant que B (l'élève sait déjà que A est faux ou peut le déduire)."
+  },
+  "3": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Refais pas à pas : $p=\\frac14$, $q=\\frac34$, puis $\\binom{20}{n}p^{n}q^{20-n}$.",
+   "note": "Donne la formule binomiale complète, dont l'évaluation donne directement B."
+  }
+ },
+ "_jetons_sortie": 389
+}

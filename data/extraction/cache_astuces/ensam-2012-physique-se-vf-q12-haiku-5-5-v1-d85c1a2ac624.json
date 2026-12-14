@@ -1,0 +1,46 @@
+{
+ "type_exercice": "Impédance d'une bobine réelle en fonction de la fréquence (vrai ou faux)",
+ "astuces": [
+  {
+   "nom": "Impédance d'une bobine réelle",
+   "description": "L'impédance d'une bobine de résistance interne non nulle s'obtient par la racine de la somme des carrés de la résistance et de la réactance inductive Lω.",
+   "role": "cle",
+   "etape": "Étape 1 : écriture de Z = √(r² + (Lω)²)"
+  },
+  {
+   "nom": "Lien pulsation-fréquence",
+   "description": "La pulsation s'exprime à partir de la fréquence par ω = 2πN, ce qui permet d'exprimer la réactance en fonction de N.",
+   "role": "routine",
+   "etape": "Étape 1 : remplacement de ω par 2πN"
+  },
+  {
+   "nom": "Monotonie d'une fonction composée",
+   "description": "Une fonction construite à partir d'un terme croissant de la variable (carré, racine) hérite de sa monotonie, ce qui permet de conclure sur le sens de variation sans calcul de dérivée.",
+   "role": "cle",
+   "etape": "Étape 2 : Z croît avec N, donc diminue avec N"
+  },
+  {
+   "nom": "Étude de cas limites",
+   "description": "Examiner le comportement de l'impédance lorsque la variable tend vers zéro ou croît permet de valider le sens de variation et d'interpréter physiquement le résultat.",
+   "role": "routine",
+   "etape": "Étape 3 : cas N → 0 et N croissant"
+  },
+  {
+   "nom": "Comparaison avec le condensateur",
+   "description": "Comparer le comportement de l'élément étudié avec celui d'un dipôle dual (condensateur) permet d'identifier la confusion classique entre les deux.",
+   "role": "routine",
+   "etape": "Étape 4 : mise en garde sur la confusion avec le condensateur"
+  }
+ ],
+ "prerequis": [
+  "Impédance complexe",
+  "Réactance inductive",
+  "Régime sinusoïdal forcé",
+  "Pulsation et fréquence",
+  "Bobine réelle (résistance interne)",
+  "Condensateur en régime sinusoïdal",
+  "Fonctions croissantes et monotonie"
+ ],
+ "piege": "Confondre le comportement de la bobine avec celui du condensateur : l'impédance de la bobine diminue avec la fréquence, alors que celle du condensateur augmente quand la fréquence diminue.",
+ "_jetons_sortie": 820
+}

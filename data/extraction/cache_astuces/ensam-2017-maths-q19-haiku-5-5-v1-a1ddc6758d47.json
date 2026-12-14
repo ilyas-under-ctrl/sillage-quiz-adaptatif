@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Probabilités totales avec événement contraire",
+ "astuces": [
+  {
+   "nom": "Notations des événements et probabilités conditionnelles",
+   "description": "Nommer les événements (appartenance à une catégorie, état) et traduire chaque donnée de l'énoncé en probabilité ou probabilité conditionnelle.",
+   "role": "routine",
+   "etape": "Étape 1 : notations"
+  },
+  {
+   "nom": "Passage à l'événement contraire",
+   "description": "Obtenir la probabilité de l'événement contraire par complémentaire à 1 lorsque l'énoncé donne la probabilité de l'événement lui-même.",
+   "role": "routine",
+   "etape": "Étape 2 : probabilités d'être sain dans chaque groupe"
+  },
+  {
+   "nom": "Formule des probabilités totales",
+   "description": "Décomposer la probabilité d'un événement selon une partition de l'univers et sommer les produits probabilité de la partition × probabilité conditionnelle.",
+   "role": "cle",
+   "etape": "Étape 3 : formule des probabilités totales"
+  },
+  {
+   "nom": "Vérification par l'événement contraire",
+   "description": "Recalculer la probabilité complémentaire directement puis vérifier que la somme avec la première vaut 1.",
+   "role": "routine",
+   "etape": "Vérification"
+  }
+ ],
+ "prerequis": [
+  "Probabilités conditionnelles",
+  "Événement contraire",
+  "Partition de l'univers",
+  "Formule des probabilités totales"
+ ],
+ "piege": "Confondre la probabilité d'être malade dans chaque groupe avec la probabilité d'être sain, et oublier de passer au complémentaire avant d'appliquer la formule.",
+ "_jetons_sortie": 560
+}

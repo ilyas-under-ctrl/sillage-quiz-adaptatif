@@ -1,0 +1,8 @@
+{
+ "solution": "**Hypothèse de lecture.** L'écriture « $nI_n-1$ » est ambiguë. On la lit comme $nI_{n-1}$ (indice mal transcrit). On montre que $nI_n$ et $nI_{n-1}$ ont la même limite, $\\tan 1$. Si l'énoncé voulait dire $\\left(\\lim nI_n\\right)-1$, la réponse serait $\\tan 1-1$.\n\n**Étape 1 (intégration par parties).** On pose $u=\\tan t$ et $v'=t^n$, donc $u'=1+\\tan^2 t$ et $v=\\dfrac{t^{n+1}}{n+1}$. On obtient :\n$$I_n=\\frac{\\tan 1}{n+1}-\\frac{1}{n+1}\\int_0^1 t^{n+1}(1+\\tan^2 t)\\,dt.$$\n\n**Étape 2 (majoration du reste).** La fonction $\\tan$ est croissante et positive sur $[0,1]$, donc $0\\le 1+\\tan^2 t\\le 1+\\tan^2 1$. Ainsi :\n$$0\\le J_n=\\int_0^1 t^{n+1}(1+\\tan^2 t)\\,dt\\le \\frac{1+\\tan^2 1}{n+2}\\xrightarrow[n\\to+\\infty]{}0.$$\n\n**Étape 3.** D'après l'étape 1, $(n+1)I_n=\\tan 1-J_n$, donc $(n+1)I_n\\to\\tan 1$.\n\n**Étape 4.** On a $nI_n=\\dfrac{n}{n+1}\\,(n+1)I_n\\to\\tan 1$. De même, $nI_{n-1}$ correspond à $(n+1)I_n$ décalé d'un rang, donc $nI_{n-1}\\to\\tan 1$.\n\n**Conclusion.** $Q_{11}=\\tan 1\\approx 1{,}557$.",
+ "option": null,
+ "reponse": "\\tan 1",
+ "valeur_numerique": 1.5574,
+ "confiance": 0.6,
+ "_jetons_sortie": 1223
+}

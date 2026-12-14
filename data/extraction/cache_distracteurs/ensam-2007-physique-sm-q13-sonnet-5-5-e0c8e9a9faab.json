@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Bobines de rayons différents : caractéristique du dispositif mal retenue",
+   "categorie": "notion",
+   "retour": "Les deux bobines d'un dispositif de Helmholtz sont identiques : même rayon et même nombre de spires. Une asymétrie détruirait la symétrie qui rend le champ uniforme au centre.",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "Rayon et diamètre confondus dans la distance entre bobines",
+   "categorie": "formule",
+   "retour": "Tu as confondu rayon et diamètre. Annule la dérivée seconde de $B(z)$ au milieu : la condition $4z^2=R_b^2$ avec $z=d/2$ donne la distance entre les bobines en fonction de $R_b$, pas de $2R_b$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Sens des courants inversé : montage anti-Helmholtz confondu",
+   "categorie": "signe",
+   "retour": "Pour que le champ soit uniforme, les champs des deux bobines doivent s'additionner, donc les courants circulent dans le même sens. Avec des sens contraires, les champs se retranchent au centre : ce n'est plus du tout un champ uniforme.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 438
+}

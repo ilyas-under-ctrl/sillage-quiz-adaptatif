@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Loi d'association en parallèle.** Deux condensateurs en parallèle sont soumis à la même tension $U$. La charge totale est donc $Q = Q_1 + Q_2 = C_1U + C_2U$. On en déduit :\n$$C_{eq} = C_1 + C_2.$$\n\n**Étape 2 — Comparaison.** Une capacité est strictement positive : $C_1 > 0$ et $C_2 > 0$. Supposons $C_1 \\geq C_2$. Alors :\n$$C_{eq} = C_1 + C_2 > C_1 = \\max(C_1, C_2).$$\n\n**Étape 3 — Conclusion.** La capacité équivalente est toujours strictement supérieure à la plus grande des deux capacités. L'affirmation est vraie : **A**.\n\n**Piège classique :** ne pas confondre avec l'association en série. Dans ce cas, $\\frac{1}{C_{eq}} = \\frac{1}{C_1} + \\frac{1}{C_2}$, et $C_{eq}$ est inférieure à la plus petite capacité.",
+ "option": 0,
+ "reponse": "\\text{Vrai}",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 502
+}

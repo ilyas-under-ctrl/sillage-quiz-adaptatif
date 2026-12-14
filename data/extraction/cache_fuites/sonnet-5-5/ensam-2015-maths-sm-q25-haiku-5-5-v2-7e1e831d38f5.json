@@ -1,0 +1,20 @@
+{
+ "options": {
+  "0": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "N est le produit des deux : $N=\\big[(a-b)^2+b^2\\big]\\big[(a+b)^2+b^2\\big]$. Comme l'autre facteur est $\\ge 1$, l'inégalité stricte ne peut pas tenir"
+  },
+  "1": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "on a $N\\ge (a+b)^2+b^2$"
+  },
+  "2": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Complète le carré : $a^4+4b^4=(a^2+2b^2)^2-(2ab)^2$, puis factorise et regarde si les deux facteurs peuvent être $\\ge 2$."
+  }
+ },
+ "_jetons_sortie": 268
+}

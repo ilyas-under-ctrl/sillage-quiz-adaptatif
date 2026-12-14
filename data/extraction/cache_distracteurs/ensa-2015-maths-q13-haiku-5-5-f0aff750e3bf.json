@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Oubli du second terme de la formule des probabilités totales",
+   "categorie": "raisonnement",
+   "retour": "Tu as probablement gardé un seul chemin de l'arbre, par exemple $P(E_1)\\,P_{E_1}(E_2)=\\dfrac{2}{5}\\cdot\\dfrac{3}{5}=\\dfrac{6}{25}$, puis tu as complété par un calcul incomplet. Pense à sommer les deux branches qui mènent à $E_2$ : $\\{E_1,\\overline{E_1}\\}$ forme un système complet.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Probabilités conditionnelles inversées dans les branches",
+   "categorie": "raisonnement",
+   "retour": "Vérifie quelle urne contient 3 vertes sur 5 : c'est celle où la boule verte a été ajoutée, donc la condition $E_1$. Relis ensuite le produit $P(\\overline{E_1})\\,P_{\\overline{E_1}}(E_2)$ et les valeurs associées à chaque branche.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Probabilité obtenue par un calcul non reproductible avec les données de l'énoncé",
+   "categorie": "calcul",
+   "retour": "Refais le calcul pas à pas : $\\dfrac{2}{5}\\cdot\\dfrac{3}{5}+\\dfrac{3}{5}\\cdot\\dfrac{2}{5}$. Les deux produits sont égaux, et leur somme est une fraction de dénominateur 25, donc tu peux vérifier ta valeur décimale.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 589
+}

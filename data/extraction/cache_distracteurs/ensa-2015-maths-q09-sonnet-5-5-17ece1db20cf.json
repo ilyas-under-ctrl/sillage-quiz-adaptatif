@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Signe global inversé : $-\\frac5e$ au lieu de $2-\\frac5e$, constante $2$ perdue",
+   "categorie": "signe",
+   "retour": "Un carré est positif et les bornes sont dans l'ordre croissant, donc l'intégrale ne peut pas être négative. Revois les signes des crochets et n'oublie pas le terme constant $\\int_1^e\\frac{1}{x^2}dx$ qui apparaît dans la seconde intégration par parties.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Mauvais signe devant le terme $\\frac5e$ dans le résultat final",
+   "categorie": "signe",
+   "retour": "Tu as la bonne structure mais tu as inversé le signe de $\\frac5e$. Les crochets $\\Big[-\\frac{\\ln x}{x}\\Big]_1^e$ et $\\Big[-\\frac1x\\Big]_1^e$ donnent des termes négatifs : revérifie chaque signe, puis contrôle par l'encadrement $0\\le \\frac{\\ln x}{x}\\le \\frac1e$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Constante $2$ oubliée et signe du terme en $\\frac1e$ perdu",
+   "categorie": "calcul",
+   "retour": "Il te manque le terme constant issu de $\\int_1^e\\frac1{x^2}dx=1-\\frac1e$, et les contributions en $\\frac1e$ sont négatives. Reprends les deux intégrations par parties en soignant les crochets, puis vérifie que le résultat est inférieur à $\\frac{e-1}{e^2}$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 600
+}

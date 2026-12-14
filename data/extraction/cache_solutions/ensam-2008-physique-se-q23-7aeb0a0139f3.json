@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Loi de charge.** On applique la loi des mailles au circuit série : $u_R+u_C=U_0$, soit $RC\\,\\dfrac{du_C}{dt}+u_C=U_0$. Le condensateur est initialement déchargé, donc :\n$$q(t)=Q_{max}\\left(1-e^{-t/\\tau}\\right),\\qquad Q_{max}=CU_0,\\quad \\tau=RC.$$\n\n**Étape 2 – Constante de temps.**\n$$\\tau=RC=10\\times10^{3}\\ \\Omega\\times10\\times10^{-6}\\ \\mathrm{F}=0{,}1\\ \\mathrm{s}.$$\n\n**Étape 3 – Condition à l'instant $t_1$.** On écrit $q(t_1)=0{,}999\\,Q_{max}$. Cela donne $1-e^{-t_1/\\tau}=0{,}999$, soit $e^{-t_1/\\tau}=10^{-3}$.\n\n**Étape 4 – Expression de $t_1$.** En prenant le logarithme :\n$$t_1=\\tau\\ln(1000)=3\\,RC\\ln 10\\approx 6{,}9\\,\\tau.$$\n\n**Étape 5 – Application numérique.**\n$$t_1=0{,}1\\ \\mathrm{s}\\times6{,}908\\approx 0{,}69\\ \\mathrm{s}.$$\n\n**Vérification.** L'hypothèse $T/2\\gg RC$ assure que la charge a le temps d'atteindre ce niveau avant que la tension du GBF ne s'annule.",
+ "option": null,
+ "reponse": "t_1=RC\\ln(1000)\\approx 0{,}69\\ \\mathrm{s}",
+ "valeur_numerique": 0.691,
+ "confiance": 0.93,
+ "_jetons_sortie": 782
+}

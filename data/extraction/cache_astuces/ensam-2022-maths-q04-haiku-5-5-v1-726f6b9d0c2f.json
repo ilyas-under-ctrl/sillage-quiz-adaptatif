@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Limite d'un produit de fonctions en 0 via le nombre dérivé",
+ "astuces": [
+  {
+   "nom": "Réécriture en produit de quotients",
+   "description": "Répartir la puissance du dénominateur entre les facteurs d'un produit pour écrire l'expression comme un produit de rapports élémentaires.",
+   "role": "cle",
+   "etape": "Étape 1 : écrire x^n comme produit de n facteurs x et les répartir sur f(kx)"
+  },
+  {
+   "nom": "Taux d'accroissement et nombre dérivé",
+   "description": "Reconnaître dans un quotient f(t)/t, avec f(0)=0, le taux d'accroissement qui tend vers f'(0) quand t tend vers 0.",
+   "role": "cle",
+   "etape": "Étape 2 : identifier f(kx)/(kx) comme un taux d'accroissement en 0 et conclure vers f'(0)=1"
+  },
+  {
+   "nom": "Changement de variable en limite",
+   "description": "Poser t = u(x) avec u(x) tendant vers 0 pour ramener une limite en x à une limite connue en t.",
+   "role": "routine",
+   "etape": "Étape 2 : poser t = kx pour se ramener à la limite en t tendant vers 0"
+  },
+  {
+   "nom": "Limite d'un produit fini",
+   "description": "La limite d'un produit fini de fonctions ayant chacune une limite finie est le produit de ces limites.",
+   "role": "routine",
+   "etape": "Étape 3 : multiplier les limites des n facteurs pour obtenir n!"
+  }
+ ],
+ "prerequis": [
+  "Dérivabilité en un point",
+  "Nombre dérivé comme limite du taux d'accroissement",
+  "Limite d'un produit",
+  "Factorielle"
+ ],
+ "piege": "Oublier que f(0)=0 est nécessaire pour que f(t)/t soit bien un taux d'accroissement, et ne pas voir que le facteur k apparaît en sortant de la limite.",
+ "_jetons_sortie": 663
+}

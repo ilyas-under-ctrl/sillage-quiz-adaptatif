@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : matrice du système.**\nLe déterminant du système est celui de la matrice des coefficients :\n$$A=\\begin{pmatrix}1&3&2m\\\\-1&1-2m&2\\\\2&3&m\\end{pmatrix}$$\n\n**Étape 2 : développement selon la première ligne.**\n$$\\det A = 1\\cdot\\begin{vmatrix}1-2m&2\\\\3&m\\end{vmatrix}-3\\begin{vmatrix}-1&2\\\\2&m\\end{vmatrix}+2m\\begin{vmatrix}-1&1-2m\\\\2&3\\end{vmatrix}$$\n\n**Étape 3 : calcul des mineurs d'ordre 2.**\n- $\\begin{vmatrix}1-2m&2\\\\3&m\\end{vmatrix}=m(1-2m)-6=-2m^2+m-6$\n- $\\begin{vmatrix}-1&2\\\\2&m\\end{vmatrix}=-m-4$\n- $\\begin{vmatrix}-1&1-2m\\\\2&3\\end{vmatrix}=-3-2(1-2m)=4m-5$\n\n**Étape 4 : assemblage.**\n$$\\det A=(-2m^2+m-6)+3(m+4)+2m(4m-5)$$\n$$\\det A=-2m^2+m-6+3m+12+8m^2-10m=6m^2-6m+6$$\n\n**Conclusion :** le déterminant vaut $6m^2-6m+6$, c'est la réponse D.\n\nLes options A, B et C correspondent à des erreurs de signe. Les plus fréquentes sont d'oublier le signe $-$ devant le deuxième terme du développement, ou de se tromper dans le mineur $4m-5$.",
+ "option": 3,
+ "reponse": "6m^2-6m+6",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 951
+}

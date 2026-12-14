@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Mettre l'intégrande sous une forme adaptée.** On sort un facteur $\\cos x$ :\n$$(\\cos x)^7=(\\cos^2 x)^3\\cos x=(1-\\sin^2 x)^3\\cos x.$$\n\n**Étape 2 — Changement de variable.** On pose $t=\\sin x$, donc $dt=\\cos x\\,dx$.\nQuand $x$ va de $0$ à $\\frac{\\pi}{2}$, $t$ va de $0$ à $1$. On obtient :\n$$I=\\int_0^1 (1-t^2)^3\\,dt.$$\n\n**Étape 3 — Développer.** Par la formule du binôme :\n$$(1-t^2)^3=1-3t^2+3t^4-t^6.$$\n\n**Étape 4 — Intégrer terme à terme.**\n$$I=\\Big[t-t^3+\\tfrac{3}{5}t^5-\\tfrac{1}{7}t^7\\Big]_0^1=1-1+\\frac35-\\frac17=\\frac{21-5}{35}=\\frac{16}{35}.$$\n\n**Étape 5 — Vérification par les intégrales de Wallis.** Pour $n$ impair, $W_n=\\frac{n-1}{n}W_{n-2}$ avec $W_1=1$. Donc :\n$$W_7=\\frac67\\cdot\\frac45\\cdot\\frac23=\\frac{48}{105}=\\frac{16}{35}.$$\nLe résultat est confirmé.\n\n**Élimination des autres options.**\n- B est fausse : l'intégrande est strictement positive sur $\\left]0,\\frac{\\pi}{2}\\right[$, donc l'intégrale ne peut pas valoir $0$.\n- D est fausse : le facteur $\\pi$ n'apparaît que pour les puissances paires de $\\cos x$, pas pour une puissance impaire comme ici.\n- A est fausse : $\\frac{1}{\\pi}$ ne correspond à aucun calcul.\n\n**Réponse : C**",
+ "option": 2,
+ "reponse": "\\frac{16}{35}",
+ "valeur_numerique": 0.457142857,
+ "confiance": 0.99,
+ "_jetons_sortie": 1006
+}

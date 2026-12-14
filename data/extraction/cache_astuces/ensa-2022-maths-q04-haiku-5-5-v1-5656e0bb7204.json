@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Équation logarithmique se ramenant à un second degré avec contrôle du domaine",
+ "astuces": [
+  {
+   "nom": "Domaine de définition des logarithmes",
+   "description": "Imposer que les arguments de tous les logarithmes soient strictement positifs avant de résoudre, puis confronter les solutions obtenues à ce domaine.",
+   "role": "cle",
+   "etape": "Étape 1 et étape 5 : déterminer D puis rejeter les racines hors domaine"
+  },
+  {
+   "nom": "Regroupement des logarithmes",
+   "description": "Combiner une somme ou une différence de logarithmes en un seul logarithme du produit ou du quotient des arguments, à l'aide des propriétés de la fonction ln.",
+   "role": "routine",
+   "etape": "Étape 2 : transformer ln(x²-1) - ln(2x-1) + ln 2 en ln(2(x²-1))"
+  },
+  {
+   "nom": "Injectivité du logarithme",
+   "description": "Égaliser deux logarithmes de même base revient à égaliser leurs arguments, la fonction logarithme étant injective sur son domaine.",
+   "role": "cle",
+   "etape": "Étape 3 : passer de ln(A) = ln(B) à A = B"
+  },
+  {
+   "nom": "Résolution d'un trinôme du second degré",
+   "description": "Calculer le discriminant d'un trinôme, puis appliquer la formule des racines pour obtenir les solutions de l'équation quadratique.",
+   "role": "routine",
+   "etape": "Étape 4 : résoudre 2x²-2x-1=0 avec Δ=12"
+  }
+ ],
+ "prerequis": [
+  "Propriétés algébriques du logarithme népérien",
+  "Domaine de définition de ln",
+  "Injectivité de la fonction ln",
+  "Équations du second degré et discriminant",
+  "Simplification de racines carrées"
+ ],
+ "piege": "Garder la racine négative (1-√3)/2 sans vérifier le domaine, qui impose x > 1 ; c'est l'option C.",
+ "_jetons_sortie": 675
+}

@@ -1,0 +1,11 @@
+{
+ "options": {
+  "A": {
+   "retour": "Tu as associé le sinus à sa valeur maximale, mais $\\sin x=1$ ne se produit que près de $\\frac{\\pi}{2}$ modulo $2\\pi$. Utilise l'indication de l'énoncé pour réécrire l'argument $(3+\\sqrt5)^n\\pi$, puis détermine vers quelle valeur il tend modulo $2\\pi$."
+  },
+  "B": {
+   "retour": "Tu as retenu la valeur $-1$, qui n'est atteinte que pour un argument voisin de $-\\frac{\\pi}{2}$ modulo $2\\pi$. Pars de l'entier pair $(3+\\sqrt5)^n+(3-\\sqrt5)^n$ pour réécrire l'argument, puis étudie son comportement modulo $2\\pi$ avant de conclure."
+  }
+ },
+ "_jetons_sortie": 310
+}

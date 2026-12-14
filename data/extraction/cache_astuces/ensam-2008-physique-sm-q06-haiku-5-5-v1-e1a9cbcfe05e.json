@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Mouvement sur plan incliné avec frottements, force motrice supprimée",
+ "astuces": [
+  {
+   "nom": "Bilan des forces",
+   "description": "Recenser toutes les forces agissant sur le solide (poids, réaction, frottements) et préciser le sens de chacune par rapport au mouvement.",
+   "role": "routine",
+   "etape": "Étape 1 : bilan des forces sur le véhicule"
+  },
+  {
+   "nom": "Projection sur l'axe de la pente",
+   "description": "Projeter la deuxième loi de Newton sur l'axe parallèle à la trajectoire, où la composante du poids vaut mg sin α, en éliminant les forces perpendiculaires au mouvement.",
+   "role": "cle",
+   "etape": "Étape 2 : projection de la 2e loi de Newton sur la pente"
+  },
+  {
+   "nom": "Signe de l'accélération et mouvement retardé",
+   "description": "Interpréter le signe de l'accélération algébrique pour savoir si le mouvement est accéléré ou retardé par rapport au sens positif choisi.",
+   "role": "routine",
+   "etape": "Étape 3 : interprétation du signe négatif"
+  },
+  {
+   "nom": "Estimation d'ordre de grandeur",
+   "description": "Comparer les termes d'une somme pour vérifier la cohérence du résultat et éliminer les propositions aberrantes sans calcul précis.",
+   "role": "routine",
+   "etape": "Étape 5 : élimination des autres options"
+  }
+ ],
+ "prerequis": [
+  "Deuxième loi de Newton",
+  "Poids et composante sur un plan incliné",
+  "Réaction normale et frottements",
+  "Trigonométrie (sinus d'un angle)",
+  "Mouvement rectiligne uniformément varié"
+ ],
+ "piege": "Oublier que les frottements s'opposent au mouvement et donc s'ajoutent à la composante du poids lorsque le véhicule monte, ou croire que la vitesse de 45 km/h intervient dans le calcul de l'accélération.",
+ "_jetons_sortie": 674
+}

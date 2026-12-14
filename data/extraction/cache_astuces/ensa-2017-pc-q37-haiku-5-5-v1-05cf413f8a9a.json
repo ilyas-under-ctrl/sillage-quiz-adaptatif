@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Pile électrochimique, durée de fonctionnement à courant constant",
+ "astuces": [
+  {
+   "nom": "Réactif limitant",
+   "description": "Comparer les quantités de matière des réactifs, rapportées à leurs coefficients stœchiométriques, pour identifier celui qui s'épuise en premier et fixe l'avancement maximal.",
+   "role": "cle",
+   "etape": "Étape 3 : identifier les ions Pb2+ comme limitants"
+  },
+  {
+   "nom": "Quantité d'électricité via Faraday",
+   "description": "Relier le nombre de moles d'électrons échangés à la charge totale débitée, Q = n(e-)·F, en tenant compte du nombre d'électrons transférés par avancement.",
+   "role": "cle",
+   "etape": "Étape 4 : calcul de Qmax = 2·x_max·F"
+  },
+  {
+   "nom": "Charge à courant constant",
+   "description": "Pour un courant d'intensité constante, la charge débitée vaut Q = I·Δt, ce qui permet de déduire la durée à partir de la charge.",
+   "role": "routine",
+   "etape": "Étape 5 : calcul de Δt = Qmax / I"
+  },
+  {
+   "nom": "Quantité de matière à partir d'une masse ou d'une concentration",
+   "description": "Calculer n = m/M pour un solide et n = C·V pour une solution, avec conversion correcte des unités de volume.",
+   "role": "routine",
+   "etape": "Étape 2 : quantités initiales de Zn et de Pb2+"
+  },
+  {
+   "nom": "Équation de fonctionnement d'une pile",
+   "description": "Écrire les demi-équations d'oxydation à l'anode (borne négative) et de réduction à la cathode (borne positive), puis les additionner pour obtenir le bilan.",
+   "role": "routine",
+   "etape": "Étape 1 : bilan Zn + Pb2+ -> Zn2+ + Pb"
+  }
+ ],
+ "prerequis": [
+  "Pile électrochimique et polarité des bornes",
+  "Équilibrage des demi-équations redox",
+  "Quantité de matière (masse molaire, concentration, volume)",
+  "Réactif limitant",
+  "Constante de Faraday",
+  "Relation Q = I·t"
+ ],
+ "piege": "Croire que le zinc, de grande masse, est limitant alors que ce sont les ions Pb2+ qui s'épuisent, et oublier le facteur 2 des électrons échangés, ce qui divise la durée par deux.",
+ "_jetons_sortie": 828
+}

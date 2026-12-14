@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Loi binomiale : probabilité d'exactement n succès sur n épreuves indépendantes",
+ "astuces": [
+  {
+   "nom": "Modélisation par loi binomiale",
+   "description": "Reconnaître une succession de n épreuves indépendantes à deux issues de probabilités constantes, et identifier le nombre de succès comme suivant une loi binomiale de paramètres (n, p).",
+   "role": "cle",
+   "etape": "Étape 1 : identifier X ~ B(20, 1/4) à partir du choix au hasard parmi 4 réponses"
+  },
+  {
+   "nom": "Formule de la probabilité binomiale",
+   "description": "Calculer P(X=k) = C(n,k) p^k (1-p)^(n-k), en multipliant le coefficient binomial par la probabilité de succès à la puissance du nombre de succès et la probabilité d'échec à la puissance du nombre d'échecs.",
+   "role": "cle",
+   "etape": "Étape 2 : écrire P(A_n) = C(20,n)(1/4)^n (3/4)^(20-n)"
+  },
+  {
+   "nom": "Regroupement des puissances",
+   "description": "Mettre les fractions sous un dénominateur commun puis regrouper les puissances d'une même base pour simplifier l'expression.",
+   "role": "routine",
+   "etape": "Étape 3 : écrire (1/4)^n (3/4)^(20-n) = 3^(20-n) / 4^20"
+  },
+  {
+   "nom": "Lecture de la proposition correcte",
+   "description": "Comparer l'expression obtenue aux propositions et vérifier que chaque facteur (coefficient, numérateur, dénominateur) correspond bien au résultat établi.",
+   "role": "routine",
+   "etape": "Étape 4 : identifier la proposition B"
+  }
+ ],
+ "prerequis": [
+  "Loi binomiale",
+  "Épreuves de Bernoulli indépendantes",
+  "Coefficients binomiaux",
+  "Puissances et simplification de fractions",
+  "Probabilité d'un événement élémentaire dans un schéma de répétition"
+ ],
+ "piege": "Attacher l'exposant 3 aux bonnes réponses (3^n) alors que le facteur 3/4 correspond aux réponses fausses, donc à l'exposant 20-n.",
+ "_jetons_sortie": 761
+}

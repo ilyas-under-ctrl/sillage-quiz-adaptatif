@@ -1,0 +1,8 @@
+{
+ "solution": "1. Dans un circuit RC soumis à un échelon de tension $E$, la tension aux bornes du condensateur évolue selon $u_C(t)=E\\left(1-e^{-t/\\tau}\\right)$, avec $\\tau=RC$.\n2. L'intensité du courant vaut $i=C\\,\\dfrac{du_C}{dt}=\\dfrac{E}{R}\\,e^{-t/\\tau}$ (relation caractéristique du condensateur, en convention récepteur).\n3. Le condensateur est totalement chargé en régime permanent : $u_C=E$ est constante. On a donc $\\dfrac{du_C}{dt}=0$, d'où $i=0$. Pratiquement, c'est le cas dès $t\\approx 5\\tau$.\n4. En régime continu permanent, le condensateur chargé se comporte comme un interrupteur ouvert : aucun courant ne circule dans sa branche.\n\nRéponse : A (Vrai).",
+ "option": 0,
+ "reponse": "\\text{Vrai}",
+ "valeur_numerique": null,
+ "confiance": 0.88,
+ "_jetons_sortie": 466
+}

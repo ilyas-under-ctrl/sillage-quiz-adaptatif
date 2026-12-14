@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Loi d'une branche.** Chaque branche est une bobine $(L, R)$. Elle est soumise à la même tension $u_{AB}$, donc :\n$$u_{AB} = R\\,i_k + L\\frac{di_k}{dt}\\quad (k=1,2,3)$$\n\n**Étape 2 — Répartition du courant.** Les trois branches sont identiques et soumises à la même tension. Elles sont donc parcourues par le même courant. La loi des nœuds donne $i = i_1+i_2+i_3 = 3i_k$, d'où $i_k = \\dfrac{i}{3}$.\n\n**Étape 3 — Tension aux bornes du dipôle AB.** En remplaçant dans la loi d'une branche :\n$$u_{AB} = R\\,\\frac{i}{3} + L\\,\\frac{d}{dt}\\Big(\\frac{i}{3}\\Big) = \\frac{R}{3}\\,i + \\frac{L}{3}\\frac{di}{dt}$$\n\n**Étape 4 — Identification.** On reconnaît la loi d'une bobine unique, d'inductance $L_{eq} = \\dfrac{L}{3}$ et de résistance interne $R_{eq} = \\dfrac{R}{3}$. Les deux grandeurs sont divisées par 3, comme pour des résistances en parallèle.\n\n**Étape 5 — Comparaison avec les propositions.** Aucune proposition ne convient :\n- a. garde $L$ et $R$ inchangés ;\n- b. donne $3L$ au lieu de $L/3$ ;\n- c. donne $3R$ au lieu de $R/3$ ;\n- d. correspond à une association en série.\n\nLe sujet comporte vraisemblablement une coquille.\n\n**Réponse :** bobine équivalente d'inductance $L/3$ et de résistance $R/3$.",
+ "option": null,
+ "reponse": "L_{eq}=\\frac{L}{3},\\quad R_{eq}=\\frac{R}{3}",
+ "valeur_numerique": null,
+ "confiance": 0.85,
+ "_jetons_sortie": 917
+}

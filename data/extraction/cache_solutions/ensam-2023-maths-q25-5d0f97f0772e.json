@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Paramétrage.** La base est un rectangle de côtés $4$ et $y$ (en cm). On note $h$ la hauteur. Le volume impose :\n$$V = 4\\,y\\,h = 32 \\quad\\Longrightarrow\\quad y\\,h = 8 .$$\n\n**Étape 2 – Surface totale (boîte sans couvercle).** Elle comprend le fond et les quatre faces latérales :\n$$S = \\underbrace{4y}_{\\text{fond}} + \\underbrace{2\\cdot 4h}_{\\text{faces } 4\\times h} + \\underbrace{2\\,yh}_{\\text{faces } y\\times h} = 4y + 8h + 16 .$$\n\n**Étape 3 – Fonction d'une variable.** On remplace $h = \\dfrac{8}{y}$ :\n$$S(y) = 4y + \\frac{64}{y} + 16, \\qquad y>0 .$$\n\n**Étape 4 – Dérivée.**\n$$S'(y) = 4 - \\frac{64}{y^2}.$$\nElle s'annule pour $y^2 = 16$, soit $y = 4$ puisque $y>0$.\n\n**Étape 5 – Nature de l'extremum.** $S'(y)<0$ pour $0<y<4$ et $S'(y)>0$ pour $y>4$. La fonction $S$ admet donc un minimum en $y=4$.\n\n**Étape 6 – Hauteur et surface minimale.** On obtient $h = \\dfrac{8}{4} = 2\\ \\mathrm{cm}$, et :\n$$S_{\\min} = 16 + 16 + 16 = 48\\ \\mathrm{cm^2}.$$\n\n**Conclusion.** La boîte doit avoir une base carrée de $4\\ \\mathrm{cm}\\times 4\\ \\mathrm{cm}$ et une hauteur de $2\\ \\mathrm{cm}$.",
+ "option": null,
+ "reponse": "4\\ \\mathrm{cm}\\times 4\\ \\mathrm{cm}\\times 2\\ \\mathrm{cm}",
+ "valeur_numerique": null,
+ "confiance": 0.88,
+ "_jetons_sortie": 1024
+}

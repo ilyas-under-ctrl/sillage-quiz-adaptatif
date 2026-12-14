@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Repérer les nœuds.** Le montage est en série : $A$ – $R$ – $N_1$ – $3R$ – $N_2$ – $3R$ – $N_3$ – $3R$ – $N_4$ – $R$ – $B$.\n\n**Étape 2 – Lire les fils de court-circuit.** Un fil sans résistance relie deux nœuds au même potentiel, qu'on peut donc confondre.\n- Le fil du haut relie $N_1$ et $N_3$ : on les note $X$.\n- Le fil du bas relie $N_2$ et $N_4$ : on les note $Y$.\n\n**Étape 3 – Redessiner le circuit.** Chacune des trois résistances $3R$ est branchée entre $X$ et $Y$ :\n- la première entre $N_1=X$ et $N_2=Y$ ;\n- la deuxième entre $N_2=Y$ et $N_3=X$ ;\n- la troisième entre $N_3=X$ et $N_4=Y$.\n\nElles sont donc toutes les trois en parallèle.\n\n**Étape 4 – Association en parallèle.**\n$$\\frac{1}{R_p}=\\frac{1}{3R}+\\frac{1}{3R}+\\frac{1}{3R}=\\frac{1}{R}\\quad\\Rightarrow\\quad R_p=R$$\n\n**Étape 5 – Association en série.** On a $A$ – $R$ – $X$ – $R_p$ – $Y$ – $R$ – $B$, d'où :\n$$R_{AB}=R+R+R=3R$$\n\n**Conclusion :** réponse **A**.\n\n**Piège à éviter :** additionner toutes les résistances en série en ignorant les fils donne $11R$ (option **D**). Croire qu'une seule résistance $3R$ est court-circuitée conduit à des valeurs comme $7R$ (option **C**).",
+ "option": 0,
+ "reponse": "3R",
+ "valeur_numerique": null,
+ "confiance": 0.9,
+ "_jetons_sortie": 894
+}

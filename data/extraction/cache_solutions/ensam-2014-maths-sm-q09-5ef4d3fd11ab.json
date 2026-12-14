@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : valeur en 0.** Avec $x=1$ et $y=0$ : $f(1)=1^3f(1)+f(0)$, donc $f(0)=0$.\n\n**Étape 2 : dérivation par rapport à $y$.** On fixe $x$ et on dérive l'égalité par rapport à $y$, ce qui est permis car $f$ est dérivable : $$f'(x^4+y)=f'(y)\\quad \\forall (x,y)\\in\\mathbb{R}^2.$$\n\n**Étape 3 : $f'$ est constante.** Quand $x$ décrit $\\mathbb{R}$, $T=x^4$ décrit $[0,+\\infty[$. Ainsi $f'(y+T)=f'(y)$ pour tout $T\\ge 0$ et tout $y$. Pour $y=0$, on obtient $f'(T)=f'(0)$ pour tout $T\\ge0$. Pour $t<0$, on prend $y=t$ et $T=-t\\ge 0$, d'où $f'(t)=f'(0)$. Donc $f'$ est constante, égale à $a=f'(0)$.\n\n**Étape 4 : forme de $f$.** Une fonction de dérivée constante est affine : $f(x)=ax+b$. Comme $f(0)=0$, on a $b=0$, donc $f(x)=ax$.\n\n**Étape 5 : vérification.** Pour $f(x)=ax$ : $f(x^4+y)=ax^4+ay$ et $x^3f(x)+f(y)=ax^4+ay$. L'égalité est vérifiée pour tous $x,y$.\n\n**Conclusion :** les solutions sont les fonctions linéaires $f(x)=ax$, avec $a\\in\\mathbb{R}$.",
+ "option": null,
+ "reponse": "f(x)=ax,\\ a\\in\\mathbb{R}",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 923
+}

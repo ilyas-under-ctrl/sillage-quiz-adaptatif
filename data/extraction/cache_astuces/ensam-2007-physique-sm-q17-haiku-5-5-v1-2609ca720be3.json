@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Électron dans champ magnétique uniforme, détermination de e/m",
+ "astuces": [
+  {
+   "nom": "Force de Lorentz centripète",
+   "description": "Une particule chargée animée d'une vitesse perpendiculaire à un champ magnétique uniforme décrit un cercle dont la force de Lorentz fournit la force centripète, ce qui relie vitesse, rayon, charge et masse.",
+   "role": "cle",
+   "etape": "Étape 1 : écrire mV = eRB pour obtenir la vitesse V."
+  },
+  {
+   "nom": "Théorème de l'énergie cinétique",
+   "description": "Le travail de la force électrique lors de l'accélération d'une particule chargée sous une tension U égale la variation d'énergie cinétique, soit ½mV² = qU.",
+   "role": "cle",
+   "etape": "Étape 2 : égaliser l'énergie cinétique acquise à eU."
+  },
+  {
+   "nom": "Substitution d'une grandeur dans une relation",
+   "description": "Remplacer une grandeur intermédiaire par son expression obtenue dans une autre relation afin d'isoler le rapport recherché.",
+   "role": "routine",
+   "etape": "Étape 2 : remplacer V par eRB/m dans la relation d'énergie."
+  },
+  {
+   "nom": "Conversion rayon-diamètre",
+   "description": "Exprimer le rayon en fonction du diamètre (R = D/2) puis mettre le carré en évidence pour obtenir la forme demandée.",
+   "role": "routine",
+   "etape": "Étape 4 : remplacer R² par D²/4."
+  },
+  {
+   "nom": "Analyse dimensionnelle",
+   "description": "Vérifier l'homogénéité d'une expression littérale en contrôlant les unités, en utilisant les équivalences entre unités du champ magnétique (tesla) et du champ électrique (volt par mètre).",
+   "role": "routine",
+   "etape": "Étape 5 : vérifier que l'unité obtenue est celle de e/m."
+  }
+ ],
+ "prerequis": [
+  "Force de Lorentz",
+  "Mouvement circulaire uniforme",
+  "Théorème de l'énergie cinétique",
+  "Travail de la force électrique",
+  "Analyse dimensionnelle",
+  "Unités du tesla"
+ ],
+ "piege": "Oublier de remplacer R² par D²/4 (facteur 4 perdu), ce qui conduit à la proposition B au lieu de A.",
+ "_jetons_sortie": 810
+}

@@ -1,0 +1,32 @@
+{
+ "type_exercice": "Bobine en régime permanent continu, tension aux bornes (vrai ou faux)",
+ "astuces": [
+  {
+   "nom": "Relation tension-courant d'une bobine",
+   "description": "Écrire la tension aux bornes d'une bobine réelle comme somme d'un terme ohmique (résistance interne) et d'un terme inductif L di/dt, en convention récepteur.",
+   "role": "cle",
+   "etape": "1) écriture de u = r i + L di/dt"
+  },
+  {
+   "nom": "Annulation du terme dérivé en régime permanent",
+   "description": "Si le courant est constant, sa dérivée est nulle et le terme inductif disparaît, ne laissant que la contribution résistive.",
+   "role": "routine",
+   "etape": "2) calcul de u avec di/dt = 0"
+  },
+  {
+   "nom": "Test de validité par cas limites",
+   "description": "Pour vérifier une affirmation « forcément nul », chercher un contre-exemple en faisant varier les paramètres (résistance interne nulle ou non, courant nul ou non) pour voir si la conclusion tient dans tous les cas.",
+   "role": "cle",
+   "etape": "3) examen des cas r = 0 et I_0 ≠ 0"
+  }
+ ],
+ "prerequis": [
+  "Bobine et inductance",
+  "Convention récepteur",
+  "Modèle de la bobine réelle (inductance et résistance en série)",
+  "Régime permanent continu",
+  "Loi d'Ohm"
+ ],
+ "piege": "Croire qu'un courant constant implique une tension nulle aux bornes d'une bobine : seul le terme L di/dt s'annule, la chute ohmique r I_0 subsiste si la bobine n'est pas idéale.",
+ "_jetons_sortie": 569
+}

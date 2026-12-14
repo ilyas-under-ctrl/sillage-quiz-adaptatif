@@ -1,0 +1,8 @@
+{
+ "solution": "Posons $\\theta=\\operatorname{Arctan} x$, avec $x\\in\\mathbb{R}$. Alors $\\theta\\in\\left]-\\frac{\\pi}{2},\\frac{\\pi}{2}\\right[$ et $\\tan\\theta=x$.\n\nOn utilise l'identité $1+\\tan^2\\theta=\\dfrac{1}{\\cos^2\\theta}$, d'où $\\cos^2\\theta=\\dfrac{1}{1+x^2}$.\n\nComme $\\theta\\in\\left]-\\frac{\\pi}{2},\\frac{\\pi}{2}\\right[$, on a $\\cos\\theta>0$. On garde donc la racine positive :\n$$\\cos(\\operatorname{Arctan} x)=\\frac{1}{\\sqrt{1+x^2}}.$$\n\nVérification : pour $x=0$, $\\cos 0=1$, ce qui est cohérent.\n\nOn écarte les autres propositions :\n- C est négative, alors que le cosinus est ici positif.\n- A et D ne sont définies que pour $|x|<1$, alors que $\\operatorname{Arctan}$ est définie sur tout $\\mathbb{R}$. Elles proviennent d'une confusion avec $\\operatorname{Arcsin}$.\n\nRéponse : B",
+ "option": 1,
+ "reponse": "\\dfrac{1}{\\sqrt{1+x^2}}",
+ "valeur_numerique": null,
+ "confiance": 0.99,
+ "_jetons_sortie": 561
+}

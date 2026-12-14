@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Tension aux bornes d'un condensateur à t=0+ (continuité de la tension)",
+ "astuces": [
+  {
+   "nom": "Continuité de la tension du condensateur",
+   "description": "La tension aux bornes d'un condensateur ne peut pas varier brusquement : sa valeur à l'instant t=0+ est égale à sa valeur à t=0-.",
+   "role": "cle",
+   "etape": "Affirmer que u_C(0+) = u_C(0-) = 0, le condensateur étant initialement déchargé."
+  },
+  {
+   "nom": "Condensateur équivalent à un court-circuit à t=0+",
+   "description": "À l'instant initial suivant une fermeture d'interrupteur, un condensateur initialement déchargé se comporte comme un fil (court-circuit), sa tension étant nulle.",
+   "role": "cle",
+   "etape": "Remplacer le condensateur branché entre A et B par un court-circuit pour conclure que V_AB(0+) = 0."
+  },
+  {
+   "nom": "Lecture topologique du circuit",
+   "description": "Identifier, à partir du schéma, les branches conservées ou coupées selon la position des interrupteurs, et repérer le dipôle branché entre les deux points demandés.",
+   "role": "routine",
+   "etape": "Repérer que la branche de R6 est coupée et que le dipôle R_c // C est directement entre A et B."
+  },
+  {
+   "nom": "Calcul par pont diviseur de tension",
+   "description": "Déterminer les potentiels de deux nœuds d'un pont en appliquant la formule du diviseur de tension après avoir calculé le courant débité par le générateur.",
+   "role": "routine",
+   "etape": "Calculer V_AB en régime permanent pour vérifier que cette valeur n'est pas celle à t=0+."
+  }
+ ],
+ "prerequis": [
+  "Continuité de la tension aux bornes d'un condensateur",
+  "Régime transitoire du circuit RC",
+  "Association de résistances en parallèle et en série",
+  "Diviseur de tension",
+  "Loi d'Ohm"
+ ],
+ "piege": "Confondre la tension V_AB en régime permanent (4 V ici) ou la f.é.m. E avec la tension à t=0+, qui est nulle car le condensateur impose sa tension par continuité.",
+ "_jetons_sortie": 757
+}

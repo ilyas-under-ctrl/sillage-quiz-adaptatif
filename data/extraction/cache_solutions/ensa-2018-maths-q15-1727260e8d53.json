@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Coordonnées.** Dans le repère $(A,\\overrightarrow{AB},\\overrightarrow{AD},\\overrightarrow{AE})$, on a $B(1,0,0)$, $C(1,1,0)$, $D(0,1,0)$, $E(0,0,1)$, $F(1,0,1)$ et $H(0,1,1)$. Les milieux sont donc $I(\\tfrac12,0,0)$, $J(0,\\tfrac12,1)$ et $K(1,\\tfrac12,0)$.\n\n**Étape 2 – Vecteur normal au plan $(IJK)$.** On calcule $\\overrightarrow{IJ}=(-\\tfrac12,\\tfrac12,1)$ et $\\overrightarrow{IK}=(\\tfrac12,\\tfrac12,0)$. Leur produit vectoriel donne $\\overrightarrow{IJ}\\wedge\\overrightarrow{IK}=(-\\tfrac12,\\tfrac12,-\\tfrac12)$. Le vecteur $\\vec n(1,-1,1)$ lui est colinéaire, c'est donc un vecteur normal au plan.\n\n**Étape 3 – Équation du plan.** Le plan a une équation de la forme $x-y+z=d$. Comme il passe par $I$, on obtient $d=\\tfrac12$. D'où $(IJK) : x-y+z=\\tfrac12$.\n\n**Étape 4 – Représentation paramétrique de $(FD)$.** On a $\\overrightarrow{FD}=(-1,1,-1)$. La droite est donc l'ensemble des points $(1-t,\\ t,\\ 1-t)$, avec $t\\in\\mathbb R$.\n\n**Étape 5 – Intersection.** On reporte dans l'équation du plan : $(1-t)-t+(1-t)=\\tfrac12$, soit $2-3t=\\tfrac12$. On obtient $t=\\tfrac12$, d'où $M(\\tfrac12,\\tfrac12,\\tfrac12)$. C'est le centre du cube.\n\n**Vérification des autres options.** $B$ et $C$ ne sont pas sur $(FD)$. Par exemple, $(\\tfrac12,0,\\tfrac12)$ demanderait à la fois $t=0$ et $t=\\tfrac12$. Le point $(1,1,0)$ ne vérifie pas l'équation du plan, car $1-1+0=0\\neq\\tfrac12$.\n\n**Réponse : A**",
+ "option": 0,
+ "reponse": "M\\left(\\tfrac12,\\tfrac12,\\tfrac12\\right)",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 1331
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Formaliser.** On pose $V$ : « le carreau est vert » et $M$ : « le carreau est en marbre ». L'énoncé s'écrit $\\mathcal{P} : V \\Rightarrow M$.\n\n**Étape 2 — Réécrire l'implication.** On utilise l'équivalence logique $(V \\Rightarrow M) \\equiv (\\neg V \\lor M)$. Une implication n'est fausse que si l'hypothèse est vraie et la conclusion fausse.\n\n**Étape 3 — Nier avec les lois de De Morgan.**\n$$\\neg(V \\Rightarrow M) \\equiv \\neg(\\neg V \\lor M) \\equiv V \\land \\neg M.$$\n\n**Étape 4 — Traduire en français.** $\\neg\\mathcal{P}$ : « Le carreau est vert et il n'est pas en marbre. »\n\n**Pièges classiques à éviter :**\n- « Si le carreau est vert alors il n'est pas en marbre » est faux : la négation d'une implication n'est pas une implication.\n- « Si le carreau n'est pas vert alors il n'est pas en marbre » est la contraposée de la réciproque, pas la négation.",
+ "option": null,
+ "reponse": "\\text{Le carreau est vert et il n'est pas en marbre } (V \\land \\neg M)",
+ "valeur_numerique": null,
+ "confiance": 0.93,
+ "_jetons_sortie": 591
+}

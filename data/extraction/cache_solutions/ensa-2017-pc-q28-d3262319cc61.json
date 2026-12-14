@@ -1,0 +1,8 @@
+{
+ "solution": "1) Au point $A$, le projectile part sans vitesse ($E_c(A)=0$) et se trouve au niveau de référence ($E_p(A)=0$). Donc $E_m(A)=0$.\n\n2) Entre $A$ et $B$, d'après le théorème de l'énergie mécanique, $\\Delta E_m = W(\\vec F)$. En effet, le poids est conservatif et la réaction normale ne travaille pas, car il n'y a pas de frottement.\n$$W_{AB}(\\vec F)=F\\cdot AB=150\\times 1=150\\ \\mathrm{J}$$\nDonc $E_m(B)=150\\ \\mathrm{J}$.\n\n3) De $B$ à $D$, $\\vec F$ ne s'exerce plus. Le mobile n'est soumis qu'à son poids et à la réaction normale de la piste, sans frottement. L'énergie mécanique se conserve donc :\n$$E_m(D)=E_m(B)=150\\ \\mathrm{J}$$\n\n4) Remarque : en $D$, $E_p(D)=mga(1-\\cos\\alpha)=0{,}5\\times10^{-3}\\times10\\times0{,}5=2{,}5\\times10^{-3}\\ \\mathrm{J}$. Cette valeur ne change rien à $E_m$ : elle modifie seulement la répartition entre $E_c$ et $E_p$.\n\nLes options A, C et D ne correspondent pas au travail de $\\vec F$, qui est la seule source d'énergie.\n\nRéponse : B",
+ "option": 1,
+ "reponse": "E_m(D)=150\\ \\mathrm{J}",
+ "valeur_numerique": 150,
+ "confiance": 0.95,
+ "_jetons_sortie": 748
+}

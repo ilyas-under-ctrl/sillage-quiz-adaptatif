@@ -1,0 +1,8 @@
+{
+ "solution": "**1) Relation théorique.** Pour la diffraction par une fente de largeur $a$, la demi-ouverture angulaire de la tache centrale vérifie $\\theta = \\dfrac{\\lambda}{a}$ (petits angles). Le graphe $\\theta = f(1/a)$ est donc une droite passant par l'origine, de coefficient directeur $\\lambda$.\n\n**2) Lecture du coefficient directeur.** On choisit des points bien placés sur la droite.\n- Le point d'abscisse $1/a \\approx 2{,}4\\times10^{4}\\ \\mathrm{m^{-1}}$ a pour ordonnée $\\theta \\approx 1{,}28\\times10^{-2}\\ \\mathrm{rad}$.\n- Le dernier point est voisin de $(4{,}8\\times10^{4}\\ \\mathrm{m^{-1}} ;\\ 2{,}5\\times10^{-2}\\ \\mathrm{rad})$.\n\n$$\\lambda = \\frac{\\Delta\\theta}{\\Delta(1/a)} \\approx \\frac{1{,}28\\times10^{-2}}{2{,}4\\times10^{4}} \\approx 5{,}3\\times10^{-7}\\ \\mathrm{m}$$\n\n**3) Résultat.** On obtient $\\lambda \\approx 530\\ \\mathrm{nm}$, ce qui correspond à une lumière verte, bien dans le visible.\n\n**4) Options écartées.**\n- A ($466\\ \\mathrm{nm}$) et C ($622\\ \\mathrm{nm}$) donnent des pentes incompatibles avec la droite tracée.\n- D ($0{,}732\\ \\mathrm{\\mu m}$) serait obtenue en confondant $\\theta$ et $2\\theta$ ou en lisant mal les échelles.\n\nRemarque : la lecture graphique est délicate. Une lecture grossière (droite passant par $(5 ;\\ 2{,}5)$) donnerait $500\\ \\mathrm{nm}$, presque à mi-chemin entre A et B. Une lecture plus fine des points, pente $\\approx 5{,}2$ à $5{,}35\\times10^{-7}\\ \\mathrm{m}$, fait pencher pour B.\n\nRéponse : **B**",
+ "option": 1,
+ "reponse": "\\lambda \\approx 530\\ \\mathrm{nm}",
+ "valeur_numerique": 5.3e-07,
+ "confiance": 0.72,
+ "_jetons_sortie": 1592
+}

@@ -1,0 +1,21 @@
+{
+ "options": {
+  "0": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  },
+  "1": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "ton facteur $n$ fait doublon avec un autre facteur de ton produit",
+   "explication": "Dire que le facteur n est en trop dans p·n·2^{n-p} permet de l'enlever et d'obtenir directement p·2^{n-p}."
+  },
+  "3": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  }
+ },
+ "_jetons_sortie": 176
+}

@@ -1,0 +1,43 @@
+{
+ "type_exercice": "Chute libre avec vitesse initiale horizontale (tir horizontal, passage au-dessus d'un obstacle)",
+ "astuces": [
+  {
+   "nom": "Deuxième loi de Newton",
+   "description": "Appliquer la deuxième loi de Newton à un système soumis au seul poids pour obtenir l'accélération constante égale à g.",
+   "role": "routine",
+   "etape": "Établir les équations horaires du mouvement"
+  },
+  {
+   "nom": "Équations horaires par intégration",
+   "description": "Intégrer l'accélération en tenant compte des conditions initiales (position et vitesse) pour obtenir x(t) et y(t).",
+   "role": "routine",
+   "etape": "Écrire y(t)=v0 t et x(t)=H-½gt²"
+  },
+  {
+   "nom": "Élimination du temps",
+   "description": "Éliminer le paramètre t entre les équations horaires pour obtenir l'équation cartésienne de la trajectoire.",
+   "role": "cle",
+   "etape": "Obtenir x = H - g y²/(2v0²)"
+  },
+  {
+   "nom": "Traduction géométrique d'une condition",
+   "description": "Convertir une condition de passage (hauteur au-dessus d'un obstacle à une distance donnée) en valeurs de coordonnées sur la trajectoire.",
+   "role": "cle",
+   "etape": "Poser x=h+0,35=1,25 m en y=D"
+  },
+  {
+   "nom": "Résolution de l'équation pour v0",
+   "description": "Isoler la vitesse initiale dans l'équation de la trajectoire et simplifier le radical.",
+   "role": "routine",
+   "etape": "Calculer v0²=500 donc v0=10√5"
+  }
+ ],
+ "prerequis": [
+  "Deuxième loi de Newton",
+  "Mouvement dans le champ de pesanteur uniforme",
+  "Équations horaires et trajectoire parabolique",
+  "Conditions initiales"
+ ],
+ "piege": "Oublier d'ajouter la hauteur du filet aux 35 cm (ou mal calculer la descente H-x), ce qui fausse la valeur de v0.",
+ "_jetons_sortie": 673
+}

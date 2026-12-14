@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Proposition A.** La relation du condensateur est $u_C = \\dfrac{q}{C}$ avec $C>0$. On a donc $|u_C| = \\dfrac{|q|}{C}$. La tension est d'autant plus **grande** que $|q|$ est grande. A est fausse.\n\n**Étape 2 — Proposition B.** On applique la loi d'additivité des tensions : $u_R + u_C = E$. Avec $u_R = Ri$ et $i = \\dfrac{dq}{dt}$, on obtient\n$$R\\dfrac{dq}{dt} + \\dfrac{q}{C} = E \\iff RC\\dfrac{dq}{dt} + q = CE.$$\nLe second membre est $CE$ et non $E$. L'expression proposée n'est pas homogène : $q$ est en coulombs, $E$ en volts. B est fausse.\n\n**Étape 3 — Proposition C.** Un condensateur est formé de deux armatures conductrices séparées par un isolant, appelé diélectrique (air, mica, papier…). C est vraie.\n\n**Étape 4 — Proposition D.** La capacité d'un condensateur est toujours strictement positive. Pour un condensateur plan, $C = \\dfrac{\\varepsilon S}{e} > 0$. D est fausse.\n\n**Conclusion :** la phrase correcte est la **C**. Le piège classique est B : il manque le facteur $C$ devant $E$.",
+ "option": 2,
+ "reponse": "C",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 655
+}

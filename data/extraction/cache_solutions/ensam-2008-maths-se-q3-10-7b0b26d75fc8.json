@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Calcul de $I_1$.** On reconnaît la forme $\\dfrac{u'}{u}$ avec $u=\\sin x>0$ sur $[\\pi/6,\\pi/3]$. On utilise $\\int \\dfrac{u'}{u}=\\ln|u|$ :\n$$I_1=\\Big[\\ln(\\sin x)\\Big]_{\\pi/6}^{\\pi/3}=\\ln\\frac{\\sqrt3/2}{1/2}=\\ln\\sqrt3.$$\n\n**Étape 2 — Calcul de $I_2$.** On a $\\dfrac{\\sin x}{\\cos x}=-\\dfrac{(\\cos x)'}{\\cos x}$, avec $\\cos x>0$ sur l'intervalle :\n$$I_2=\\Big[-\\ln(\\cos x)\\Big]_{\\pi/6}^{\\pi/3}=\\ln\\frac{\\cos(\\pi/6)}{\\cos(\\pi/3)}=\\ln\\frac{\\sqrt3/2}{1/2}=\\ln\\sqrt3.$$\n\n**Étape 3 — Vérification sans calcul.** On fait le changement de variable $t=\\frac{\\pi}{2}-x$, qui échange les bornes $\\pi/6$ et $\\pi/3$. Comme $\\cos\\left(\\frac{\\pi}{2}-t\\right)=\\sin t$ et $\\sin\\left(\\frac{\\pi}{2}-t\\right)=\\cos t$, on obtient directement $I_1=I_2$.\n\n**Conclusion.** $I_1=I_2=\\ln\\sqrt3=\\frac12\\ln 3$. L'affirmation est **vraie** (option 0).",
+ "option": 0,
+ "reponse": "I_1=I_2=\\ln\\sqrt{3}",
+ "valeur_numerique": 0.5493,
+ "confiance": 0.98,
+ "_jetons_sortie": 832
+}

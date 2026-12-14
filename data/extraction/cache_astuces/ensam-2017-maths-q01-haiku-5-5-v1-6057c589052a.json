@@ -1,0 +1,43 @@
+{
+ "type_exercice": "Suite arithmético-géométrique, changement de suite auxiliaire géométrique",
+ "astuces": [
+  {
+   "nom": "Calcul de la raison par substitution",
+   "description": "Exprimer le terme suivant de la suite auxiliaire à l'aide de la relation de récurrence, puis factoriser pour faire apparaître le terme courant multiplié par une constante.",
+   "role": "cle",
+   "etape": "Étape 1 : montrer que v_{n+1} = 3 v_n, d'où la raison q = 3"
+  },
+  {
+   "nom": "Premier terme de la suite auxiliaire",
+   "description": "Calculer le premier terme de la suite auxiliaire à partir de la valeur initiale de la suite d'origine.",
+   "role": "routine",
+   "etape": "Étape 2 : calcul de v_0 = 1/2"
+  },
+  {
+   "nom": "Terme général d'une suite géométrique",
+   "description": "Utiliser la formule v_n = v_0 q^n pour exprimer le terme général d'une suite géométrique.",
+   "role": "routine",
+   "etape": "Étape 3 : v_n = (1/2) 3^n"
+  },
+  {
+   "nom": "Retour à la suite d'origine",
+   "description": "Inverser le changement de suite auxiliaire pour exprimer la suite d'origine en fonction de n.",
+   "role": "routine",
+   "etape": "Étape 4 : u_n = v_n + 1/2"
+  },
+  {
+   "nom": "Vérification sur les premiers termes",
+   "description": "Contrôler la formule obtenue en la comparant aux premiers termes calculés directement par la relation de récurrence.",
+   "role": "routine",
+   "etape": "Étape 5 : test pour n = 0 et n = 1"
+  }
+ ],
+ "prerequis": [
+  "Suites géométriques",
+  "Suites récurrentes linéaires d'ordre 1",
+  "Suites arithmético-géométriques",
+  "Terme général d'une suite géométrique"
+ ],
+ "piege": "Oublier de recalculer le premier terme v_0 = u_0 - 1/2 et le prendre égal à u_0, ce qui fausse la constante devant 3^n.",
+ "_jetons_sortie": 707
+}

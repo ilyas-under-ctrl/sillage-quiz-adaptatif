@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nn = Symbol('n', integer=True, positive=True)\nk = Symbol('k', integer=True)\n# somme télescopique : k/(k+1)! = 1/k! - 1/(k+1)!\ns = summation(1/factorial(k) - 1/factorial(k+1), (k, 1, n))\nreponse = simplify(s)\n",
+ "remarque": "Télescopage : A_n = 1 - 1/(n+1)!."
+}

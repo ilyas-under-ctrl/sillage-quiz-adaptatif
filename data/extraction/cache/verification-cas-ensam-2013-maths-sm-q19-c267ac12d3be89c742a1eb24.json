@@ -1,0 +1,4 @@
+{
+ "programme": "x = Symbol('x', real=True)\nu = x + sqrt(1 + x**2)\n# h'(u) = 1/u\nreponse = simplify((1/u) * diff(u, x))\n",
+ "remarque": "Dérivée composée avec h'(u)=1/u ; le résultat attendu est 1/sqrt(1+x^2)."
+}

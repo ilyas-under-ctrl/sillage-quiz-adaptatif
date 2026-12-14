@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Confusion pH et concentration : prise de $[\\mathrm{H_3O^+}]=5$ puis calcul erroné",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as probablement utilisé la valeur du pH $5$ directement comme concentration, ou lu la grandeur demandée à tort. Rappelle-toi que $[\\mathrm{H_3O^+}]=10^{-\\mathrm{pH}}$ et que $K$ dépend des concentrations à l'équilibre, pas du pH lui-même.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Facteur $10^{3}$ oublié : mmol non convertis en mol",
+   "categorie": "unite",
+   "retour": "Vérifie tes conversions : $1{,}5\\ \\mathrm{mmol}=1{,}5\\times10^{-3}\\ \\mathrm{mol}$. Si tu gardes $n_0$ en mmol dans le calcul de $C$ ou de $K$, tu obtiens une valeur décalée d'un facteur $10^{3}$. Refais la division $n_0/V$ en unités SI.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Concentration $C$ divisée à tort par $V$ en mL, puis $K$ mal ordonné",
+   "categorie": "unite",
+   "retour": "Attention aux unités de volume : $V=500\\ \\mathrm{mL}=0{,}500\\ \\mathrm{L}$. Une erreur sur le volume ou une mauvaise écriture de $K=\\dfrac{[\\mathrm{A^-}][\\mathrm{H_3O^+}]}{[\\mathrm{HA}]}$ conduit à une valeur très éloignée de celle attendue ; refais le calcul pas à pas avec les unités du SI.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 649
+}

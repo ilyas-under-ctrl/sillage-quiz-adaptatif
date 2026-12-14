@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Croit qu'un oscilloscope ne mesure que des tensions, jamais un courant",
+   "categorie": "notion",
+   "retour": "Un oscilloscope ne mesure pas directement un courant, mais tu peux le déduire de la tension aux bornes d'un dipôle dont tu connais la loi. Pense à la loi d'Ohm appliquée à la résistance $R$ : que relie-t-elle à $I$ ?",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Confond tension du condensateur et courant, oublie la dérivée",
+   "categorie": "formule",
+   "retour": "Pour un condensateur, $I = C\\,\\dfrac{dV_C}{dt}$ : le courant dépend de la dérivée de $V_C$, pas de $V_C$ elle-même. Vérifie quelle tension est proportionnelle à $I$ par une relation sans dérivation.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Croit que les deux voies sont nécessaires et proportionnelles à I",
+   "categorie": "raisonnement",
+   "retour": "Une seule des deux voies suffit à retrouver $I$ ; l'autre voie ne lui est pas proportionnelle. Examine chaque voie séparément avec la loi du dipôle qu'elle mesure (résistance ou condensateur).",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 473
+}

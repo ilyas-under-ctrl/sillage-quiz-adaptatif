@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Signe de α faux (e^{x/2}) et b mal déterminé avec ce signe",
+   "categorie": "signe",
+   "retour": "La partie réelle des racines est $-\\frac12$, donc l'exponentielle est $e^{-x/2}$ et non $e^{x/2}$. Recalcule $\\alpha=-\\frac{1}{2}$ puis réutilise $y'(0)=\\alpha a+\\beta b$ avec le bon $\\alpha$.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Signe de α faux (e^{x/2}), b déduit de y'(0)=½a+(3/2)b",
+   "categorie": "signe",
+   "retour": "Tu as pris $e^{x/2}$ au lieu de $e^{-x/2}$ : la partie réelle des racines de $r^2+r+\\frac52=0$ est $-\\frac12$. Avec ce mauvais signe, ta condition $y'(0)=\\alpha a+\\beta b$ donne bien $b=\\frac83$, mais l'exponentielle reste fausse.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Dérivée en 0 : signe de b ou de α·a mal géré",
+   "categorie": "calcul",
+   "retour": "Revois $y'(0)=\\alpha a+\\beta b$ avec $a=-4$ et $\\alpha=-\\frac12$ : $\\alpha a=+2$, puis $2+\\frac32 b=6$. Vérifie le signe de $b$ : ton $y$ donne $y'(0)=-2$, pas $6$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 570
+}

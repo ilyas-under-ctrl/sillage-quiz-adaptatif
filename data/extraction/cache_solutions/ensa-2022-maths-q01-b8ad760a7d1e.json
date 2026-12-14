@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Observer le motif sur de petits cas.**\n$$11^2=121,\\quad 111^2=12321,\\quad 1111^2=1234321.$$\nPour un répunit à $n$ chiffres « 1 » (avec $n\\le 9$), le carré s'écrit $123\\ldots n\\ldots 321$.\n\n**Étape 2 — Justifier ce motif.**\nOn écrit $R_n=\\sum_{k=0}^{n-1}10^k$, d'où\n$$R_n^2=\\sum_{i,j}10^{i+j}.$$\nLe coefficient de $10^m$ est le nombre de couples $(i,j)$ tels que $i+j=m$. Il vaut $1,2,\\ldots,n,\\ldots,2,1$. Pour $n\\le 9$, chacun de ces coefficients est inférieur ou égal à $9$ : il n'y a donc aucune retenue.\n\n**Étape 3 — Appliquer à $n=9$.**\n$111111111$ comporte $9$ chiffres « 1 ». On obtient donc\n$$111111111^2=12345678987654321.$$\n\n**Étape 4 — Contrôler le nombre de chiffres.**\nLe carré d'un nombre à $9$ chiffres a ici $2\\times 9-1=17$ chiffres. C'est le cas de C.\n\n**Étape 5 — Écarter les autres options.**\nA correspond à $1111111^2$ (7 chiffres « 1 »). B correspond à $11111111^2$ (8 chiffres « 1 »). D ne suit pas le motif.\n\nRéponse : **C**",
+ "option": 2,
+ "reponse": "12345678987654321",
+ "valeur_numerique": 12345678987654321,
+ "confiance": 0.99,
+ "_jetons_sortie": 643
+}

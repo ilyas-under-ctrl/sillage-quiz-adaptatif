@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : réécrire $u_n$.** On a $2^{3n+4}=16\\cdot 8^n$, donc $u_n=25^n+16\\cdot 8^n$. C'est une combinaison de deux suites géométriques de raisons $25$ et $8$.\n\n**Étape 2 : trouver une relation vérifiée par chaque terme.** Une suite $q^n$ vérifie $q^{n+2}=a\\,q^{n+1}+b\\,q^n$ si et seulement si $q^2=aq+b$. Il faut donc que $25$ et $8$ soient racines de $x^2-ax-b=0$.\n\n**Étape 3 : relations entre coefficients et racines.** Somme des racines : $a=25+8=33$. Produit des racines : $-b=25\\times 8=200$, donc $b=-200$.\n\n**Étape 4 : conclusion.** La relation est linéaire. Elle est vérifiée par $25^n$ et par $8^n$, donc aussi par $u_n=25^n+16\\cdot 8^n$ :\n$$u_{n+2}=33\\,u_{n+1}-200\\,u_n .$$\n\n**Étape 5 : vérification et unicité.** On calcule $u_0=17$, $u_1=153$, $u_2=1649$, $u_3=23817$.\n- $33\\times153-200\\times17=5049-3400=1649$ ✓\n- $33\\times1649-200\\times153=54417-30600=23817$ ✓\n\nLe système en $(a,b)$ formé par ces deux équations a pour déterminant $153^2-17\\times1649=-4624\\neq0$. Le couple $(a,b)$ est donc unique.\n\n**Réponse :** $a=33$ et $b=-200$.",
+ "option": null,
+ "reponse": "a=33,\\ b=-200",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 922
+}

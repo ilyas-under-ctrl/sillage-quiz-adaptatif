@@ -1,0 +1,8 @@
+{
+ "solution": "**1. Système et forces.** On étudie la poulie (P) en rotation autour de l'axe fixe $(\\Delta)$. Pour $t_0\\le t\\le t_1$, son poids et la réaction de l'axe passent par $(\\Delta)$ : leurs moments sont nuls. Il reste seulement le couple de freinage, de moment constant $\\mathcal{M}_c<0$.\n\n**2. Théorème de l'énergie cinétique (rotation).** Entre $t_0$ (vitesse angulaire $\\omega_0$) et l'arrêt (vitesse angulaire nulle), pour un angle balayé $\\theta$ :\n$$0-\\frac12 J_\\Delta\\omega_0^2=W(\\mathcal{M}_c)=\\mathcal{M}_c\\,\\theta$$\n\n**3. Angle balayé.** On isole $\\theta$, puis on remplace $J_\\Delta=2mr^2$ :\n$$\\theta=-\\frac{J_\\Delta\\omega_0^2}{2\\mathcal{M}_c}=-\\frac{2mr^2\\omega_0^2}{2\\mathcal{M}_c}=-\\frac{m r^2\\omega_0^2}{\\mathcal{M}_c}$$\nComme $\\mathcal{M}_c<0$, on obtient bien $\\theta>0$.\n\n**4. Nombre de tours.** Un tour correspond à $2\\pi$ rad, donc :\n$$n=\\frac{\\theta}{2\\pi}=-\\frac{m r^2\\omega_0^2}{2\\pi\\,\\mathcal{M}_c}$$\n\n**Piège à éviter :** oublier le signe moins conduirait à un nombre de tours négatif, puisque $\\mathcal{M}_c<0$.",
+ "option": null,
+ "reponse": "n=-\\dfrac{m r^2\\omega_0^2}{2\\pi\\,\\mathcal{M}_c}",
+ "valeur_numerique": null,
+ "confiance": 0.93,
+ "_jetons_sortie": 931
+}

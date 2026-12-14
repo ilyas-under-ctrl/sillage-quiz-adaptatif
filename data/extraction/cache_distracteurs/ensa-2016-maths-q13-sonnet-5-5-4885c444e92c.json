@@ -1,0 +1,29 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Croit qu'une fonction constante est discontinue ; confusion avec les fonctions en escalier.",
+   "categorie": "notion",
+   "retour": "Une fonction constante est continue sur $\\mathbb{R}$ : sa limite en tout point est égale à sa valeur. Une fonction discontinue ne peut donc pas l'être, revois la définition de la continuité.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "",
+   "categorie": "autre",
+   "retour": "",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Confond l'implication « dérivable ⇒ continue » avec sa réciproque.",
+   "categorie": "raisonnement",
+   "retour": "Tu inverses le sens du théorème : c'est la dérivabilité qui entraîne la continuité, pas l'inverse. Écris la contraposée de « dérivable ⇒ continue » et regarde ce qu'elle dit d'une fonction discontinue.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Associe discontinuité et périodicité à cause des exemples en dents de scie.",
+   "categorie": "notion",
+   "retour": "La périodicité n'a aucun lien avec la continuité : un exemple comme $x\\mapsto E(x)$ est discontinue sans être périodique. Reviens au lien entre continuité et dérivabilité.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 473
+}

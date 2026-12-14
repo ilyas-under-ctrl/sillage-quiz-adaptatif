@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Module.** Le module d'un quotient est le quotient des modules :\n$$|t|=\\frac{|c-a|}{|b-a|}=\\frac{AC}{AB}.$$\nComme $|re^{i\\theta}|=r$ (car $r>0$), on obtient $\\frac{AC}{AB}=r$, soit $AC=r\\,AB$.\n\n**Étape 2 – Argument.** L'argument d'un quotient est la différence des arguments :\n$$\\arg(t)=\\arg(c-a)-\\arg(b-a)\\equiv(\\overrightarrow{AB},\\overrightarrow{AC})\\ [2\\pi].$$\nOr $\\arg(re^{i\\theta})\\equiv\\theta\\ [2\\pi]$ puisque $r>0$. Donc $(\\overrightarrow{AB},\\overrightarrow{AC})\\equiv\\theta\\ [2\\pi]$.\n\n**Étape 3 – Conclusion.** Les deux conditions correspondent à la proposition C.\n\n**Pourquoi écarter les autres options :**\n- B inverse le rapport des longueurs : elle donne $AB=rAC$ au lieu de $AC=rAB$.\n- A impose un angle nul : elle ne vaut que pour $\\theta=0$.\n- D confond $|t|$ avec $|t|^2$.\n\n**Réponse : C**",
+ "option": 2,
+ "reponse": "AC=rAB \\text{ et } (\\overrightarrow{AB},\\overrightarrow{AC})\\equiv \\theta\\,[2\\pi]",
+ "valeur_numerique": null,
+ "confiance": 0.98,
+ "_jetons_sortie": 609
+}

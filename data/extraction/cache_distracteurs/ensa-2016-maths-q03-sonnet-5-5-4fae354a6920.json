@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Confond angle droit et alignement; impose en plus un argument nul",
+   "categorie": "notion",
+   "retour": "$t\\in\\mathbb{R}_+$ signifie $\\arg t=0$, donc $C$ est sur la demi-droite $[AB)$ : les points sont alignés, pas perpendiculaires. Pour un angle droit, $\\arg t$ doit valoir $\\pm\\frac{\\pi}{2}$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Oublie le cas d'orientation inverse, argument $-\\frac{\\pi}{2}$",
+   "categorie": "raisonnement",
+   "retour": "Tu as pris seulement l'orientation $(\\overrightarrow{AB},\\overrightarrow{AC})=+\\frac{\\pi}{2}$. Mais l'angle droit en $A$ peut aussi valoir $-\\frac{\\pi}{2}$ : quels imaginaires purs cela ajoute-t-il ?",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Confond rectangle en A avec points A, B, C alignés",
+   "categorie": "notion",
+   "retour": "$t\\in\\mathbb{R}$ signifie $\\arg t\\equiv 0\\ [\\pi]$, c'est-à-dire $A,B,C$ alignés. Pour un angle droit en $A$, il faut $\\arg t\\equiv\\frac{\\pi}{2}\\ [\\pi]$ : reprends ce que cela donne sur la forme de $t$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 556
+}

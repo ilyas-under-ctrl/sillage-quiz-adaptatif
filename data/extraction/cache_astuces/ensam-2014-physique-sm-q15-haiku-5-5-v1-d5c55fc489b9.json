@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Régime transitoire d'un circuit RC série en charge (réponse à un échelon de tension)",
+ "astuces": [
+  {
+   "nom": "Relation courant-tension du condensateur",
+   "description": "Exprimer le courant traversant un condensateur en fonction de la dérivée de sa tension, i = C du/dt, pour relier les grandeurs du circuit.",
+   "role": "routine",
+   "etape": "Étape 1 : identification de i avec i = C du_C/dt"
+  },
+  {
+   "nom": "Loi des mailles en équation différentielle",
+   "description": "Écrire la loi des mailles sur un circuit série et y substituer les expressions des tensions aux bornes des dipôles pour obtenir une équation différentielle du premier ordre.",
+   "role": "cle",
+   "etape": "Étape 2 et 3 : E = R1 C du_C/dt + u_C, puis mise sous forme τ du_C/dt + u_C = E"
+  },
+  {
+   "nom": "Solution générale d'une équation linéaire du premier ordre",
+   "description": "Écrire la solution comme somme d'une solution particulière constante et de la solution exponentielle de l'équation homogène, de constante de temps τ.",
+   "role": "cle",
+   "etape": "Étape 4 : u_C(t) = E + A e^{-t/τ}"
+  },
+  {
+   "nom": "Continuité de la tension aux bornes d'un condensateur",
+   "description": "Utiliser la continuité de la tension aux bornes d'un condensateur pour déterminer la constante d'intégration à partir de la condition initiale.",
+   "role": "routine",
+   "etape": "Étape 5 : u_C(0) = U_0 donne A = U_0 - E"
+  },
+  {
+   "nom": "Calcul de la constante de temps",
+   "description": "Calculer la constante de temps d'un circuit RC série en multipliant la résistance par la capacité et en vérifiant les unités.",
+   "role": "routine",
+   "etape": "Étape 6 : τ = R1 C = 2 µs"
+  }
+ ],
+ "prerequis": [
+  "Condensateur : relation i = C du/dt et continuité de la tension",
+  "Loi des mailles",
+  "Équation différentielle linéaire du premier ordre",
+  "Régime transitoire et constante de temps",
+  "Solution de l'équation homogène et régime permanent"
+ ],
+ "piege": "Oublier la condition initiale non nulle U_0 et écrire u_C = E(1 - e^{-t/τ}), valable seulement si U_0 = 0.",
+ "_jetons_sortie": 824
+}

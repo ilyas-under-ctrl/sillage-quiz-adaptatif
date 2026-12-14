@@ -1,0 +1,32 @@
+{
+ "type_exercice": "Coordonnées d'un vecteur dans un repère orthonormé de l'espace (cube)",
+ "astuces": [
+  {
+   "nom": "Lecture des coordonnées de points",
+   "description": "Dans un repère orthonormé donné, lire les coordonnées d'un sommet en décomposant son vecteur position sur les vecteurs de base, à partir de l'origine.",
+   "role": "routine",
+   "etape": "Détermination de D(0,1,0) et F(1,0,1) dans le repère (A, AB, AD, AE)"
+  },
+  {
+   "nom": "Relation de Chasles vectorielle",
+   "description": "Exprimer un vecteur comme somme de vecteurs de base en passant par des sommets intermédiaires, à l'aide de la relation de Chasles.",
+   "role": "routine",
+   "etape": "Écriture de AF = AB + BF = AB + AE"
+  },
+  {
+   "nom": "Coordonnées d'un vecteur par différence",
+   "description": "Calculer les coordonnées d'un vecteur AB en faisant extrémité moins origine, composante par composante.",
+   "role": "cle",
+   "etape": "Calcul de FD = D − F, soit (−1, 1, −1)"
+  }
+ ],
+ "prerequis": [
+  "Repère orthonormé de l'espace",
+  "Coordonnées d'un point et d'un vecteur",
+  "Relation de Chasles",
+  "Vecteurs égaux et translation",
+  "Coordonnées d'un vecteur par différence"
+ ],
+ "piege": "Confondre la position haute ou basse des sommets (F au-dessus de B, D sur la face de base) et oublier le signe négatif de la composante selon AE, ou prendre le vecteur AG au lieu de FD.",
+ "_jetons_sortie": 567
+}

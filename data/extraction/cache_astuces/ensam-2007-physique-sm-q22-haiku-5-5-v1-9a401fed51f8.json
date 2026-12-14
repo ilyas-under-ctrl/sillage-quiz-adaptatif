@@ -1,0 +1,45 @@
+{
+ "type_exercice": "RLC série, résonance d'intensité avec changement de capacité",
+ "astuces": [
+  {
+   "nom": "Condition de résonance d'intensité",
+   "description": "Dans un circuit RLC série alimenté en sinusoïdal, la tension aux bornes de la résistance (donc l'intensité) est maximale lorsque la pulsation vérifie LCω² = 1.",
+   "role": "cle",
+   "etape": "Écriture de la condition de maximum donnant f₀ = 1/(2π√(LC))"
+  },
+  {
+   "nom": "Élimination d'un paramètre par rapport",
+   "description": "Écrire les deux conditions de résonance et diviser l'une par l'autre pour éliminer l'inductance, inconnue commune, et obtenir une relation directe entre les capacités.",
+   "role": "cle",
+   "etape": "Rapport (f₁/f₂)² = (C+C₁)/C pour éliminer L et isoler C"
+  },
+  {
+   "nom": "Résolution d'une relation linéaire sur une capacité",
+   "description": "Isoler une inconnue dans une relation de la forme 1 + C₁/C = k en réarrangeant l'expression algébriquement avant tout calcul numérique.",
+   "role": "routine",
+   "etape": "Calcul de C = C₁/((f₁/f₂)² − 1) puis valeur numérique"
+  },
+  {
+   "nom": "Calcul de l'inductance par la fréquence de résonance",
+   "description": "Une fois la capacité connue, exprimer l'inductance à partir de la fréquence de résonance mesurée et de la capacité, puis vérifier l'ordre de grandeur.",
+   "role": "routine",
+   "etape": "L = 1/(4π²f₁²C) ≈ 0,1 H"
+  },
+  {
+   "nom": "Vérification par ordre de grandeur des fréquences",
+   "description": "Tester chaque proposition en recalculant la fréquence propre 1/(2π√(LC)) pour écarter les couples incompatibles avec les données.",
+   "role": "routine",
+   "etape": "Élimination des options A, B et D"
+  }
+ ],
+ "prerequis": [
+  "circuit RLC série",
+  "résonance d'intensité",
+  "pulsation propre et fréquence propre",
+  "association de condensateurs en parallèle",
+  "impédance d'un circuit RLC",
+  "puissance dissipée dans une résistance"
+ ],
+ "piege": "Confondre le condensateur ajouté en parallèle (capacités qui s'additionnent) avec un ajout en série, ou oublier de convertir C₁ = 5 µF en 5×10⁻⁶ F avant de calculer le rapport.",
+ "_jetons_sortie": 869
+}

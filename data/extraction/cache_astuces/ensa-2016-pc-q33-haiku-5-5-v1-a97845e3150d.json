@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Activité radioactive et courant équivalent (désintégration β⁻)",
+ "astuces": [
+  {
+   "nom": "Courant équivalent à l'activité",
+   "description": "Relier un courant électrique moyen au nombre de porteurs de charge émis par seconde : I = q × (nombre de particules émises par seconde).",
+   "role": "cle",
+   "etape": "Étape 1 : poser I = e·A0 et en déduire A0 = I/e"
+  },
+  {
+   "nom": "Loi de décroissance exponentielle",
+   "description": "L'activité est proportionnelle au nombre de noyaux présents, avec la constante de désintégration λ = ln2 / t1/2.",
+   "role": "cle",
+   "etape": "Étape 2 : écrire A0 = λN0 puis N0 = I·t1/2 / (e·ln2)"
+  },
+  {
+   "nom": "Passage du nombre de noyaux à la masse",
+   "description": "Convertir un nombre de noyaux en masse via la masse molaire M et le nombre d'Avogadro N_A : m = (N/N_A)·M.",
+   "role": "routine",
+   "etape": "Étape 3 : écrire m0 = M·N0/N_A"
+  },
+  {
+   "nom": "Analyse dimensionnelle des propositions",
+   "description": "Vérifier qu'une expression littérale est homogène (une durée doit figurer au numérateur si elle intervient dans une masse liée à une activité), ce qui permet d'éliminer des distracteurs.",
+   "role": "routine",
+   "etape": "Étape 6 : éliminer A et D par homogénéité"
+  },
+  {
+   "nom": "Simplification numérique des unités",
+   "description": "Convertir les unités (mA en A, g·mol⁻¹) et regrouper les constantes numériques pour aboutir à la forme littérale demandée.",
+   "role": "routine",
+   "etape": "Étape 4 : écrire 24×10⁻⁴/0,7 = (24/7)×10⁻³"
+  }
+ ],
+ "prerequis": [
+  "Décroissance radioactive",
+  "Constante de désintégration et demi-vie",
+  "Activité d'une source radioactive",
+  "Courant électrique et charge élémentaire",
+  "Nombre d'Avogadro et masse molaire",
+  "Radioactivité β⁻"
+ ],
+ "piege": "Confondre la demi-vie t1/2 et la constante λ, et oublier le facteur ln2 (ou le placer au numérateur) ; placer t1/2 au dénominateur est aussi une erreur fréquente.",
+ "_jetons_sortie": 832
+}

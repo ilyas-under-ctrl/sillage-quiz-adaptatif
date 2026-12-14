@@ -1,0 +1,8 @@
+{
+ "solution": "1) D'après la relation (2) (la force de Lorentz joue le rôle de force centripète), la vitesse vaut : $$V=\\frac{eRB}{m}$$\n\n2) On remplace $V$ dans la relation (1), issue du théorème de l'énergie cinétique : $$\\frac12 m\\left(\\frac{eRB}{m}\\right)^2=eU\\;\\Longrightarrow\\;\\frac{e^2R^2B^2}{2m}=eU$$\n\n3) On divise par $e$ et on isole $e/m$ : $$\\frac{e}{m}=\\frac{2U}{R^2B^2}$$\n\n4) On exprime le rayon avec le diamètre, $R=\\frac{D}{2}$, donc $R^2=\\frac{D^2}{4}$ : $$\\frac{e}{m}=\\frac{2U}{\\frac{D^2}{4}B^2}=\\frac{8U}{D^2B^2}$$\n\n5) Vérification dimensionnelle : $\\frac{U}{D^2B^2}$ s'exprime en $\\mathrm{V\\,m^{-2}\\,T^{-2}}$. Comme $1\\,\\mathrm{T}=1\\,\\mathrm{V\\,s\\,m^{-2}}$, cela donne $\\mathrm{m^2\\,V^{-1}\\,s^{-2}}$. C'est bien l'unité de $e/m$, qui vaut $\\mathrm{C\\,kg^{-1}}$.\n\nLes options C et D ne sont pas homogènes : elles ne mettent pas au carré $B$ et/ou $D$. L'option B oublie de convertir $R^2$ en $D^2/4$ et conserve à tort le facteur 4 au lieu de 8.\n\nRéponse : A",
+ "option": 0,
+ "reponse": "\\dfrac{e}{m}=\\dfrac{8U}{D^2B^2}",
+ "valeur_numerique": null,
+ "confiance": 0.98,
+ "_jetons_sortie": 795
+}

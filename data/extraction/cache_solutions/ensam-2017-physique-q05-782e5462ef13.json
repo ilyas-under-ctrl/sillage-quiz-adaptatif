@@ -1,0 +1,8 @@
+{
+ "solution": "**1. Équilibre de la bille (S).**\nLa bille est soumise à trois forces : son poids $m\\vec g$, la réaction normale $\\vec R_N$ de la piste (pas de frottement) et la tension du fil $\\vec F = F\\,\\vec i'$, dirigée vers le haut de la pente (de O vers A).\nOn projette la condition d'équilibre $\\sum \\vec F_{ext} = \\vec 0$ sur l'axe $(Ox')$, parallèle à la pente. La réaction $\\vec R_N$ y est perpendiculaire, donc sa projection est nulle :\n$$-mg\\sin\\alpha + F = 0 \\;\\Rightarrow\\; F = mg\\sin\\alpha.$$\n\n**2. Équilibre de la poulie (P).**\nLe fil a une masse négligeable. Il exerce donc sur la poulie une force de même intensité $F$ du côté de la bille. Du côté du ressort, il exerce la tension $T = k\\Delta l$.\nLe poids de la poulie et la réaction de l'axe passent par $(\\Delta)$, donc leurs moments sont nuls.\nLe théorème des moments, $\\sum \\mathcal M_\\Delta = 0$, donne :\n$$F\\,r - k\\Delta l\\, r = 0 \\;\\Rightarrow\\; k\\Delta l = F.$$\n\n**3. Conclusion.**\nEn combinant les deux résultats :\n$$k\\Delta l = mg\\sin\\alpha \\;\\Rightarrow\\; \\Delta l = \\frac{mg\\sin\\alpha}{k}.$$\n\n**Remarque.** Le moment d'inertie $J_\\Delta$ n'intervient pas, car la poulie est au repos.",
+ "option": null,
+ "reponse": "\\Delta l = \\dfrac{mg\\sin\\alpha}{k}",
+ "valeur_numerique": null,
+ "confiance": 0.93,
+ "_jetons_sortie": 899
+}

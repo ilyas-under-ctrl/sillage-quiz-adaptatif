@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nk = Symbol('k', integer=True)\nreponse = sum((-1)**j * binomial(2016, j) for j in range(0, 2017))\noption = 0 if reponse == 0 else (1 if reponse == 1 else (2 if reponse == 2 else 3))",
+ "remarque": "La somme alternée des coefficients binomiaux vaut (1-1)^2016 = 0, donc option 0."
+}

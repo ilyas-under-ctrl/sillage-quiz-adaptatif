@@ -1,0 +1,8 @@
+{
+ "solution": "**1. Équation différentielle.** On applique la deuxième loi de Newton à S, avec l'axe vertical orienté vers le bas et l'origine en $G_0$. À l'équilibre, le poids compense la tension : $mg = k\\Delta\\ell_0$. Il reste donc :\n$$m\\ddot y + k y = 0 \\quad\\Rightarrow\\quad \\ddot y + \\omega_0^2 y = 0, \\qquad \\omega_0 = \\sqrt{\\frac{k}{m}}.$$\n\n**2. Pulsation propre.**\n$$\\omega_0 = \\sqrt{\\frac{50}{0{,}050}} = \\sqrt{1000} = 10\\sqrt{10} \\approx 31{,}6\\ \\mathrm{rad\\cdot s^{-1}}.$$\n\n**3. Forme de la solution.** La solution s'écrit $y(t) = Y_m\\cos(\\omega_0 t + \\varphi)$. L'amplitude est l'écart initial : $Y_m = a = 5\\ \\mathrm{mm} = 5\\times10^{-3}\\ \\mathrm{m}$.\n\n**4. Phase à l'origine.** À $t=0$, on a $y(0) = 0$, donc $\\cos\\varphi = 0$. Le mobile se déplace dans le sens positif, donc $\\dot y(0) = -Y_m\\omega_0\\sin\\varphi > 0$, ce qui impose $\\sin\\varphi < 0$. On en déduit $\\varphi = -\\dfrac{\\pi}{2}$.\n\n**5. Résultat.**\n$$y(t) = 5\\times10^{-3}\\cos\\left(10\\sqrt{10}\\,t - \\frac{\\pi}{2}\\right) = 5\\times10^{-3}\\sin(31{,}6\\,t)\\ \\ (\\mathrm{m}).$$\n\n**Piège à éviter :** prendre $\\varphi = +\\dfrac{\\pi}{2}$, qui correspondrait à un passage par $G_0$ en montant (vitesse négative).",
+ "option": null,
+ "reponse": "y(t)=5\\times10^{-3}\\cos\\left(10\\sqrt{10}\\,t-\\frac{\\pi}{2}\\right)\\ \\mathrm{m}\\approx 5\\times10^{-3}\\sin(31{,}6\\,t)\\ \\mathrm{m}",
+ "valeur_numerique": null,
+ "confiance": 0.88,
+ "_jetons_sortie": 1091
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Hypothèse.** On lit « rayon intérieur $R$ » comme une masse qui roule à l'intérieur du cercle, plaquée contre la paroi extérieure. La réaction $\\vec N$ est alors dirigée vers le centre et la masse quitte le rail dès que $N$ s'annule.\n\n1. **Système et référentiel.** On étudie la masse $m$ dans le référentiel terrestre, supposé galiléen. Les forces sont le poids $m\\vec g$ et la réaction normale $\\vec N$ du rail ; il n'y a pas de frottement.\n\n2. **Deuxième loi de Newton au point le plus haut.** On projette sur la normale orientée vers le centre du cercle. Au sommet, le poids et la réaction sont tous deux dirigés vers le centre :\n$$mg + N = m\\frac{v_0^2}{R}$$\n\n3. **Condition de contact.** La masse reste sur le rail tant que $N \\geq 0$, donc :\n$$N = m\\frac{v_0^2}{R} - mg \\geq 0 \\iff v_0^2 \\geq gR$$\n\n4. **Vitesse minimale.** La plus petite vitesse possible correspond au cas limite $N = 0$ :\n$$v_{0,\\min} = \\sqrt{gR}$$\n\n5. **Remarque.** Avec la conservation de l'énergie, cela impose au point bas $v_{bas}^2 = v_0^2 + 4gR = 5gR$. C'est ce résultat qui sert ensuite à trouver la raideur minimale $k$ du ressort.",
+ "option": null,
+ "reponse": "v_0=\\sqrt{gR}",
+ "valeur_numerique": null,
+ "confiance": 0.8,
+ "_jetons_sortie": 1160
+}

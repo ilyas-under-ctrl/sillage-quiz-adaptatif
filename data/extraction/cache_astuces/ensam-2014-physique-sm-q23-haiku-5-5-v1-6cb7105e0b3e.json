@@ -1,0 +1,32 @@
+{
+ "type_exercice": "Régime permanent d'un circuit RL série alimenté en continu",
+ "astuces": [
+  {
+   "nom": "Bobine en régime permanent",
+   "description": "En régime continu permanent, la dérivée du courant est nulle, donc la bobine se comporte uniquement comme sa résistance interne.",
+   "role": "cle",
+   "etape": "Étape 2 : réduction de la bobine à sa résistance r"
+  },
+  {
+   "nom": "Loi des mailles",
+   "description": "La somme des tensions le long d'une maille fermée est nulle, ce qui permet d'écrire la tension du générateur comme somme des chutes de tension.",
+   "role": "routine",
+   "etape": "Étape 3 : écriture de E = (R1 + r) i1"
+  },
+  {
+   "nom": "Réduction en circuit série équivalent",
+   "description": "Identifier les branches actives d'un circuit à interrupteurs et le ramener à un circuit série simple avant de calculer.",
+   "role": "routine",
+   "etape": "Étape 1 : identification du circuit actif après fermeture de K1 et K3"
+  }
+ ],
+ "prerequis": [
+  "Loi des mailles",
+  "Loi d'Ohm",
+  "Bobine réelle (inductance et résistance interne)",
+  "Régime permanent en continu",
+  "Circuit RL série"
+ ],
+ "piege": "Oublier la résistance interne r de la bobine et calculer i1 = E/R1 = 1 A au lieu de 0,5 A.",
+ "_jetons_sortie": 482
+}

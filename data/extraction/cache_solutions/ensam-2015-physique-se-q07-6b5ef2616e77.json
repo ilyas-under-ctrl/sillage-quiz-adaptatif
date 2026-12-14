@@ -1,0 +1,8 @@
+{
+ "solution": "1. Le commutateur en position 1 charge le condensateur sous la tension $E$. Au basculement en position 2, à $t=0$, on a donc $u_C(0)=E$. Le condensateur se décharge alors dans le circuit $RLC$ série, sans générateur.\n\n2. La bobine impose la continuité du courant. Comme $i(0^-)=0$, on a $i(0^+)=0$.\n\n3. On en déduit les valeurs initiales des autres grandeurs proposées :\n- le courant vaut $i(0)=0$ ;\n- la tension aux bornes de la résistance vaut $u_R(0)=R\\,i(0)=0$ ;\n- l'énergie de la bobine vaut $E_L(0)=\\frac{1}{2}L\\,i(0)^2=0$.\n\n4. L'oscillogramme part d'une valeur maximale non nulle, puis présente des oscillations pseudo-périodiques amorties autour de $0$. Seule la tension $u_C(t)$ part d'une valeur maximale ($E$) à $t=0$. Elle vérifie l'équation $LC\\,\\ddot u_C+RC\\,\\dot u_C+u_C=0$, dont les solutions sont amorties.\n\n5. Pièges à écarter :\n- A et B : $i$ et $u_R$ sont nuls à $t=0$, donc la courbe devrait partir de $0$.\n- D : $\\frac{1}{2}Li^2$ est toujours positive et nulle à $t=0$, alors que la courbe prend des valeurs négatives.\n\nRéponse : C",
+ "option": 2,
+ "reponse": "u_C(t)",
+ "valeur_numerique": null,
+ "confiance": 0.88,
+ "_jetons_sortie": 781
+}

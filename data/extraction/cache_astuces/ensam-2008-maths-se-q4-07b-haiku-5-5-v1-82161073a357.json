@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Image d'un intervalle par une fonction continue, monotonie par morceaux",
+ "astuces": [
+  {
+   "nom": "Étude des variations",
+   "description": "Dériver la fonction et étudier le signe de la dérivée pour découper l'intervalle en sous-intervalles de monotonie.",
+   "role": "routine",
+   "etape": "Étape 1 : calcul de f' et signe de cos x sur I"
+  },
+  {
+   "nom": "Image d'un intervalle par monotonie",
+   "description": "Sur un intervalle où la fonction est continue et strictement monotone, l'image est l'intervalle formé par les limites ou valeurs aux bornes, en tenant compte du caractère ouvert ou fermé de chacune.",
+   "role": "cle",
+   "etape": "Étapes 2 et 3 : image de chaque morceau"
+  },
+  {
+   "nom": "Réunion des images partielles",
+   "description": "L'image d'une réunion de sous-intervalles est la réunion des images de chacun.",
+   "role": "routine",
+   "etape": "Étape 4 : union des deux images"
+  },
+  {
+   "nom": "Limites aux bornes ouvertes",
+   "description": "Lorsqu'une borne est exclue, remplacer la valeur en cette borne par sa limite et conserver le crochet ouvert correspondant.",
+   "role": "cle",
+   "etape": "Étape 2 : lim en 0+ et crochet ouvert en 0"
+  }
+ ],
+ "prerequis": [
+  "Continuité",
+  "Théorème des valeurs intermédiaires",
+  "Monotonie et dérivée",
+  "Limites de fonctions",
+  "Valeurs de sin",
+  "Images d'intervalles"
+ ],
+ "piege": "Reporter le crochet ouvert de la borne 0 exclue alors que la valeur 0 est atteinte en π, donc répondre ]0,1] au lieu de [0,1].",
+ "_jetons_sortie": 615
+}

@@ -1,0 +1,25 @@
+{
+ "options": {
+  "1": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  },
+  "2": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "la fonction inverse est décroissante sur $\\mathbb{R}_+^*$. Conclus ensuite par croissance de l'intégrale."
+  },
+  "3": {
+   "fuite": true,
+   "type": "valeur",
+   "extrait": "l'intégrande diminue. Encadre $f(t)$ par $0$ et $\\frac1t$ pour trouver le sens de variation et la limite."
+  },
+  "4": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "la limite par l'encadrement $0<f(t)\\le\\frac1t$"
+  }
+ },
+ "_jetons_sortie": 245
+}

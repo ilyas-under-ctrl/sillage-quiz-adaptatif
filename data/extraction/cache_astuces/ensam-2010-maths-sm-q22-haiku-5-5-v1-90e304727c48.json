@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Position relative d'une courbe et d'une asymptote oblique (étude de la différence f(x) − (ax+b))",
+ "astuces": [
+  {
+   "nom": "Différence de logarithmes",
+   "description": "Regrouper une différence de logarithmes en un seul logarithme d'un quotient, pour faire apparaître le signe de la différence.",
+   "role": "cle",
+   "etape": "Étape 1 : écrire f(x) − (−x+7) sous forme 6 ln((2x+1)/(2x+2))"
+  },
+  {
+   "nom": "Encadrement d'un quotient",
+   "description": "Encadrer un quotient de deux expressions positives à partir de l'ordre de leurs numérateur et dénominateur, pour en déduire qu'il est compris entre 0 et 1.",
+   "role": "routine",
+   "etape": "Étape 2 : fixer 0 < (2x+1)/(2x+2) < 1 pour x > −1/2"
+  },
+  {
+   "nom": "Signe du logarithme",
+   "description": "Le logarithme népérien est négatif sur ]0,1[ et positif sur ]1,+∞[ ; utiliser ce signe pour conclure sur la position de deux courbes.",
+   "role": "cle",
+   "etape": "Étape 3 : ln(quotient) < 0, donc f(x) < −x+7"
+  },
+  {
+   "nom": "Limite pour asymptote oblique",
+   "description": "Pour étudier une asymptote oblique, calculer la limite en l'infini de la différence entre la fonction et la droite ; si elle vaut 0, la droite est asymptote.",
+   "role": "routine",
+   "etape": "Remarque : limite de la différence en +∞ égale à 0"
+  }
+ ],
+ "prerequis": [
+  "logarithme népérien",
+  "propriétés algébriques du ln (ln a − ln b = ln(a/b))",
+  "signe de la fonction ln",
+  "domaine de définition d'une fonction logarithme",
+  "asymptote oblique",
+  "position relative de deux courbes"
+ ],
+ "piege": "Oublier de vérifier que les arguments des logarithmes sont strictement positifs (2x+1>0 et 2x+2>0) avant d'appliquer la propriété ln a − ln b = ln(a/b).",
+ "_jetons_sortie": 741
+}

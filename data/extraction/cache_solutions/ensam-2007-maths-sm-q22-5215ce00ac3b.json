@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Récurrence sur $v_n$.** En passant aux inverses, $v_{n+2}=\\dfrac{v_{n+1}+v_n}{2}$. On a donc $V_{n+1}=AV_n$, et $V_n=PD^{n-1}P^{-1}V_1$.\n\n**Étape 2 – Calcul de $P^{-1}$.** On a $\\det P=-1-2=-3$, d'où\n$$P^{-1}=\\begin{pmatrix}\\frac13&\\frac23\\\\ \\frac13&-\\frac13\\end{pmatrix}.$$\nAinsi\n$$P^{-1}V_1=\\begin{pmatrix}\\frac{v_0+2v_1}{3}\\\\ \\frac{v_0-v_1}{3}\\end{pmatrix}.$$\n\n**Étape 3 – Limite de $D^{n-1}$.** On a $D^{n-1}=\\begin{pmatrix}1&0\\\\0&(-\\frac12)^{n-1}\\end{pmatrix}$. Comme $|-\\frac12|<1$, $(-\\frac12)^{n-1}\\to 0$, donc $D^{n-1}\\to\\begin{pmatrix}1&0\\\\0&0\\end{pmatrix}$.\n\n**Étape 4 – Limite de $V_n$.**\n$$V_n\\to P\\begin{pmatrix}\\frac{v_0+2v_1}{3}\\\\0\\end{pmatrix}=\\frac{v_0+2v_1}{3}\\begin{pmatrix}1\\\\1\\end{pmatrix}.$$\nDonc $v_n\\to \\ell=\\dfrac{v_0+2v_1}{3}=\\dfrac{1}{3}\\left(\\dfrac1{u_0}+\\dfrac2{u_1}\\right)>0$.\n\n**Étape 5 – Retour à $u_n$.** Comme $\\ell>0$, la fonction inverse est continue en $\\ell$, et $u_n=\\dfrac1{v_n}\\to\\dfrac1\\ell$. On obtient\n$$\\lim_{n\\to\\infty}u_n=\\dfrac{3}{\\frac1{u_0}+\\frac2{u_1}}=\\dfrac{3u_0u_1}{2u_0+u_1}.$$\n\n**Vérification.** La quantité $v_{n+1}+\\frac12 v_n$ est invariante, puisque $v_{n+2}+\\frac12v_{n+1}=v_{n+1}+\\frac12v_n$. À la limite, $\\frac32\\ell=v_1+\\frac12v_0$, ce qui redonne bien $\\ell=\\dfrac{v_0+2v_1}{3}$.",
+ "option": null,
+ "reponse": "\\lim_{n\\to\\infty}u_n=\\dfrac{3u_0u_1}{2u_0+u_1}",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 1459
+}

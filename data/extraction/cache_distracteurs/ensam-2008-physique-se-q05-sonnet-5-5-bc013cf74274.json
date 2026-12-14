@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Vitesse moyenne de phase 1 confondue avec la vitesse finale (t1 = 50/v)",
+   "categorie": "formule",
+   "retour": "Tu as pris $t_1 = 50/v$, comme si le coureur allait déjà à la vitesse $v$ pendant l'accélération : $20 = 200/10$ vient de $\\frac{100}{v}=10-\\frac{50}{v}$ mal posé. Pendant l'accélération depuis le repos, la vitesse moyenne vaut $v/2$, donc $t_1=\\frac{2\\times 50}{v}$.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Plausible : aucune erreur typique ne mène clairement à 25 m/s",
+   "categorie": "autre",
+   "retour": "Cette valeur ne ressort d'aucune erreur courante. Refais le calcul pas à pas : exprime $t_1$ avec la vitesse moyenne $v/2$, $t_2$ avec $v$, puis écris que $t_1+t_2=10\\ \\mathrm{s}$.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Vitesse moyenne de phase 1 prise égale à v/2 pour tout, ou division par 10 et 2",
+   "categorie": "raisonnement",
+   "retour": "Une vitesse de $5\\ \\mathrm{m/s}$ est bien trop faible : elle donnerait $100\\ \\mathrm{m}$ en $20\\ \\mathrm{s}$ au mieux, soit plus que la durée totale. Vérifie ton résultat en recalculant $t_1+t_2$ et compare-le à $10\\ \\mathrm{s}$.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 604
+}

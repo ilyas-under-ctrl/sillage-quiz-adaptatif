@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Vérification de la solution particulière.** Pour $y_p(x)=x-1$, on a $y_p'=1$ et $y_p''=0$. Donc $0+2\\cdot 1+(x-1)=x+1$ : $y_p$ est bien solution de $(E)$.\n\n**Étape 2 — Équation homogène.** L'équation $y''+2y'+y=0$ a pour équation caractéristique $r^2+2r+1=(r+1)^2=0$. Elle admet la racine double $r=-1$. Les solutions homogènes sont donc $y_h(x)=(ax+b)e^{-x}$, avec $a,b\\in\\mathbb{R}$.\n\n**Étape 3 — Solution générale.** On ajoute la solution particulière à la solution homogène :\n$$y(x)=(ax+b)e^{-x}+x-1.$$\n\n**Étape 4 — Traduction de la condition géométrique.** L'axe des abscisses est tangent à la courbe à l'origine signifie que la courbe passe par $O$ avec une tangente horizontale :\n- la courbe passe par $O$ : $y(0)=0$ ;\n- la tangente en ce point est la droite $y=0$, de pente nulle : $y'(0)=0$.\n\n**Étape 5 — Calcul des constantes.**\n- $y(0)=b-1=0$, donc $b=1$.\n- On dérive : $y'(x)=(a-ax-b)e^{-x}+1$, d'où $y'(0)=a-b+1=0$, donc $a=b-1=0$.\n\n**Étape 6 — Conclusion.** On obtient\n$$y_0(x)=e^{-x}+x-1.$$\nVérification : $y_0(0)=1+0-1=0$ et $y_0'(0)=-1+1=0$.",
+ "option": null,
+ "reponse": "y_0(x)=e^{-x}+x-1",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 891
+}

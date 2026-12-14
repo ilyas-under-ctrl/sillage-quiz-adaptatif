@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Retirer la valeur absolue.** Pour un réel $a$, on a $|a|=3 \\iff a=3$ ou $a=-3$. L'équation équivaut donc à $E(x)=3$ ou $E(x)=-3$.\n\n**Étape 2 — Caractérisation de la partie entière.** Pour tout entier $n$ :\n$$E(x)=n \\iff n\\le x<n+1.$$\n\n**Étape 3 — Cas $E(x)=3$.** On obtient $3\\le x<4$, soit $x\\in[3,4[$.\n\n**Étape 4 — Cas $E(x)=-3$.** On obtient $-3\\le x<-2$, soit $x\\in[-3,-2[$.\n\n**Conclusion.**\n$$S=[-3,-2[\\;\\cup\\;[3,4[.$$\n\n**Piège à éviter :** ne pas écrire $]-4,-3]$ pour le cas négatif. Par exemple, $E(-3{,}5)=-4$ et non $-3$.",
+ "option": null,
+ "reponse": "S=[-3,-2[\\cup[3,4[",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 503
+}

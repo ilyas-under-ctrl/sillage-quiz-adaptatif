@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Tension aux bornes d'une bobine réelle à courant linéaire en fonction du temps",
+ "astuces": [
+  {
+   "nom": "Loi de la bobine réelle",
+   "description": "La tension aux bornes d'une bobine à résistance interne s'écrit comme la somme de la chute ohmique R·i et de la force électromotrice d'auto-induction L·di/dt, en convention récepteur.",
+   "role": "cle",
+   "etape": "Étape 1 : écriture de u_B(t) = R·i + L·di/dt"
+  },
+  {
+   "nom": "Dérivation d'une fonction affine",
+   "description": "La dérivée d'une fonction affine du temps est égale à son coefficient directeur, ce qui donne directement la pente du courant.",
+   "role": "routine",
+   "etape": "Étape 2 : calcul de di/dt = -b"
+  },
+  {
+   "nom": "Substitution dans la loi de la bobine",
+   "description": "Remplacer le courant et sa dérivée par leurs expressions dans la loi de la bobine, puis développer le résultat.",
+   "role": "routine",
+   "etape": "Étape 3 : expression de u_B(t) = R(a - bt) - Lb"
+  },
+  {
+   "nom": "Résolution d'une équation affine",
+   "description": "Pour trouver l'instant où une grandeur affine s'annule, poser l'équation égale à zéro et isoler l'inconnue temporelle.",
+   "role": "routine",
+   "etape": "Étape 5 : résolution de u_B(t_1) = 0 pour t_1"
+  }
+ ],
+ "prerequis": [
+  "Bobine réelle (inductance et résistance)",
+  "Convention récepteur",
+  "Auto-induction",
+  "Dérivée d'une fonction",
+  "Résolution d'équation du premier degré"
+ ],
+ "piege": "Oublier le terme d'auto-induction L·di/dt ou lui donner le mauvais signe, ce qui fait confondre la tension avec celle d'une simple résistance et donne Ra au lieu de Ra - bL.",
+ "_jetons_sortie": 669
+}

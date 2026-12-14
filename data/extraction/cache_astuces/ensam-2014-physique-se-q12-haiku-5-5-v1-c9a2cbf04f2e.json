@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Petites oscillations d'une masse guidée reliée à des ressorts, période propre",
+ "astuces": [
+  {
+   "nom": "Projection de la force de ressort",
+   "description": "Décomposer la tension d'un ressort incliné selon l'axe de mouvement, en la multipliant par le cosinus ou le sinus de l'angle avec cet axe.",
+   "role": "routine",
+   "etape": "Force horizontale due à chaque ressort (étape 2)"
+  },
+  {
+   "nom": "Linéarisation au voisinage de l'équilibre",
+   "description": "Remplacer une expression non linéaire par son développement au premier ordre lorsque le déplacement est petit devant une longueur caractéristique.",
+   "role": "cle",
+   "etape": "Approximation sqrt(a²+x²) ≈ a pour x ≪ a (étape 3)"
+  },
+  {
+   "nom": "Application de la deuxième loi de Newton",
+   "description": "Projeter la relation fondamentale de la dynamique sur l'axe de mouvement, les forces orthogonales et les réactions du guidage ne contribuant pas.",
+   "role": "routine",
+   "etape": "Équation du mouvement (étape 4)"
+  },
+  {
+   "nom": "Identification de l'oscillateur harmonique",
+   "description": "Reconnaître une équation de la forme mẍ + K x = 0 et en déduire la pulsation propre puis la période.",
+   "role": "routine",
+   "etape": "Calcul de la période (étape 5)"
+  },
+  {
+   "nom": "Association de ressorts en parallèle",
+   "description": "Sommer les raideurs de ressorts agissant sur le même déplacement pour obtenir une raideur équivalente.",
+   "role": "routine",
+   "etape": "Facteur 2 dans la raideur équivalente (étape 4)"
+  }
+ ],
+ "prerequis": [
+  "Loi de Hooke et tension d'un ressort",
+  "Deuxième loi de Newton",
+  "Oscillateur harmonique et pulsation propre",
+  "Développement limité au premier ordre",
+  "Association de ressorts en parallèle",
+  "Liaison sans frottement"
+ ],
+ "piege": "Oublier que chaque ressort est déjà tendu à l'équilibre (a > l₀) et que la composante horizontale de la force dépend de (1 − l₀/L) et non de L seul, ou oublier le facteur 2 lié aux deux ressorts.",
+ "_jetons_sortie": 788
+}

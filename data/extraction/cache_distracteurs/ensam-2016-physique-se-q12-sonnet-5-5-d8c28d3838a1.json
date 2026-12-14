@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Énergie cinétique de rotation du disque oubliée",
+   "categorie": "formule",
+   "retour": "Tu as traité le disque comme un point matériel qui glisse : $m\\ddot x=-kx$ donne bien $\\omega^2=k/m$. Or le disque roule sans glisser, donc il faut ajouter $\\frac12 J\\dot\\theta^2$ avec $\\dot\\theta=\\dot x/R$.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Inversion du coefficient 2/3 en 3/2",
+   "categorie": "calcul",
+   "retour": "Tu as inversé le rapport : l'inertie effective $\\frac32 m$ se trouve au dénominateur, pas au numérateur. Refais $\\frac32 m\\ddot x+kx=0$ et isole $\\ddot x$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Moment d'inertie ou coefficient mal appliqué, 2k/m obtenu",
+   "categorie": "formule",
+   "retour": "Ce coefficient ne correspond pas à une inertie totale cohérente : l'énergie cinétique totale vaut $\\frac12 m\\dot x^2$ plus la rotation, ce qui augmente la masse effective, donc diminue $\\omega^2$. Reprends le calcul de $E_c$ pas à pas avec $J=\\frac12 mR^2$.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 507
+}

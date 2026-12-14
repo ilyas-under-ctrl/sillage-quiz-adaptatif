@@ -1,0 +1,8 @@
+{
+ "solution": "L'énoncé est incomplet : la composition des urnes A et B et le protocole de tirage (contexte commun) ne sont pas fournis. On ne peut donc pas trancher entre les propositions.\n\nMéthode générale, à appliquer dès que le contexte est connu (cas classique : on tire une boule de A, on la place dans B, puis on tire une boule de B).\n\n1. On note $A_b$ l'événement « la boule tirée de A est bleue » et $B_b$ l'événement « la boule tirée de B est bleue ».\n\n2. Les événements $A_b$ et $\\overline{A_b}$ forment un système complet. La formule des probabilités totales donne :\n$$P(B_b)=P(A_b)\\,P_{A_b}(B_b)+P(\\overline{A_b})\\,P_{\\overline{A_b}}(B_b).$$\n\n3. Chaque probabilité conditionnelle se lit sur la composition de B après le transfert de la boule.\n\n4. Les dénominateurs en $25=5\\times 5$ des propositions suggèrent 5 boules dans A et 5 boules dans B après transfert.\n\nExemple purement illustratif, qui n'est pas l'énoncé réel : A contient 2 bleues et 3 rouges, B contient 1 bleue et 3 rouges. On obtient alors :\n$$P(B_b)=\\frac{2}{5}\\cdot\\frac{2}{5}+\\frac{3}{5}\\cdot\\frac{1}{5}=\\frac{7}{25}.$$\n\nFaute du contexte, aucune option ne peut être retenue avec certitude.",
+ "option": null,
+ "reponse": "\\text{Énoncé incomplet (composition des urnes manquante)}",
+ "valeur_numerique": null,
+ "confiance": 0.1,
+ "_jetons_sortie": 1151
+}

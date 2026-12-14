@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nt = Symbol('t', positive=True)\nx = Symbol('x', positive=True)\ng = 1/(t+sin(x))\nd = simplify(diff(g, t))\ndec = (d == -1/(t+sin(x))**2)\nlim = limit(1/t, t, oo)\nif dec and lim == 0:\n    option = 0\nelse:\n    option = 4\nreponse = option\n",
+ "remarque": "L'intégrande est décroissante en t et f(t) est majorée par 1/t, donc f décroît et tend vers 0 : option 0."
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Condition sur $f_n$.** La courbe de $f_n$ rencontre l'axe des abscisses, donc l'équation $f_n(x)=0$ a au moins une racine réelle. Son discriminant est donc positif ou nul :\n$$\\Delta_f=(n+1)^2-4b_n\\geq 0 \\iff b_n\\leq \\frac{(n+1)^2}{4}.$$\n\n**Étape 2 — Condition sur $g_n$.** La courbe de $g_n$ ne rencontre pas l'axe des abscisses, donc l'équation $g_n(x)=0$ n'a pas de racine réelle. Son discriminant est strictement négatif :\n$$\\Delta_g=n^2-4b_n<0 \\iff b_n>\\frac{n^2}{4}.$$\n\n**Étape 3 — Encadrement.** On regroupe les deux conditions puis on divise par $n^2>0$ :\n$$\\frac{1}{4}<\\frac{b_n}{n^2}\\leq \\frac{1}{4}\\left(1+\\frac{1}{n}\\right)^2.$$\n\n**Étape 4 — Passage à la limite.** Le membre de droite tend vers $\\frac{1}{4}$ quand $n\\to+\\infty$. Par le théorème des gendarmes :\n$$\\lim_{n\\to+\\infty}\\frac{b_n}{n^2}=\\frac{1}{4}.$$\n\nLes autres valeurs (B, C, D, E) sont toutes hors de l'encadrement obtenu, donc incompatibles avec les conditions de l'énoncé.\n\n**Réponse : A**",
+ "option": 0,
+ "reponse": "\\frac{1}{4}",
+ "valeur_numerique": 0.25,
+ "confiance": 0.98,
+ "_jetons_sortie": 759
+}

@@ -1,0 +1,52 @@
+{
+ "type_exercice": "Dérivabilité à droite en un point, demi-tangente verticale",
+ "astuces": [
+  {
+   "nom": "Domaine de définition",
+   "description": "Déterminer l'ensemble des réels où l'expression est définie (condition de positivité sous une racine carrée) avant tout calcul de limite.",
+   "role": "routine",
+   "etape": "Étape 1 : condition e^x-1 ≥ 0 donnant D_f = [0, +∞["
+  },
+  {
+   "nom": "Taux d'accroissement en un point",
+   "description": "Étudier la dérivabilité en a en calculant la limite de (f(x)-f(a))/(x-a) quand x tend vers a, à gauche ou à droite.",
+   "role": "cle",
+   "etape": "Étape 2 : écriture du taux d'accroissement à droite de 0"
+  },
+  {
+   "nom": "Limites usuelles de type exponentiel",
+   "description": "Utiliser la limite (e^x-1)/x → 1 pour lever une indétermination sur un quotient faisant intervenir l'exponentielle.",
+   "role": "routine",
+   "etape": "Étape 2 : limite du premier terme (e^x-1)/x"
+  },
+  {
+   "nom": "Factorisation par la racine",
+   "description": "Réécrire sqrt(u)/x comme sqrt(u/x) multiplié par 1/sqrt(x) pour faire apparaître une limite connue et un facteur divergent.",
+   "role": "cle",
+   "etape": "Étape 2 : traitement du terme 2sqrt(e^x-1)/x"
+  },
+  {
+   "nom": "Interprétation de la limite infinie",
+   "description": "Une limite infinie du taux d'accroissement en un point signale une demi-tangente verticale ; son signe donne le sens de la demi-tangente.",
+   "role": "routine",
+   "etape": "Étape 3 et 4 : conclusion et sens de la demi-tangente vers le bas"
+  },
+  {
+   "nom": "Développement limité au premier ordre",
+   "description": "Approcher la fonction au voisinage du point par son développement limité pour déterminer le signe de l'écart f(x)-f(a).",
+   "role": "routine",
+   "etape": "Étape 4 : f(x)-1 ≈ -2sqrt(x) < 0"
+  }
+ ],
+ "prerequis": [
+  "Dérivabilité en un point",
+  "Dérivabilité à droite et à gauche",
+  "Taux d'accroissement",
+  "Limites usuelles",
+  "Fonction exponentielle",
+  "Fonction racine carrée",
+  "Demi-tangente verticale"
+ ],
+ "piege": "Confondre le signe de la limite infinie du taux d'accroissement avec le sens de la demi-tangente, ou croire qu'une limite infinie du taux donne une tangente horizontale ou une dérivée finie.",
+ "_jetons_sortie": 923
+}

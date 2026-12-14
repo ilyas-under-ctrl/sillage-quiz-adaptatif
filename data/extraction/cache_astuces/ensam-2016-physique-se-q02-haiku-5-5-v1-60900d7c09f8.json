@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Énergie cinétique d'un solide en rotation autour d'un axe fixe (disque et masse ponctuelle)",
+ "astuces": [
+  {
+   "nom": "Énergie cinétique de rotation",
+   "description": "Un solide en rotation autour d'un axe fixe à la vitesse angulaire ω a pour énergie cinétique ½Jω², où J est son moment d'inertie par rapport à cet axe.",
+   "role": "cle",
+   "etape": "Calcul de l'énergie cinétique du disque à partir de J=½mr²"
+  },
+  {
+   "nom": "Vitesse d'un point en rotation",
+   "description": "Un point situé à la distance d de l'axe de rotation, animé d'une vitesse angulaire ω, a une vitesse v = dω.",
+   "role": "routine",
+   "etape": "Vitesse de la masse m à la distance l de l'axe"
+  },
+  {
+   "nom": "Énergie cinétique d'un point matériel",
+   "description": "Un point matériel de masse m et de vitesse v a pour énergie cinétique ½mv².",
+   "role": "routine",
+   "etape": "Énergie cinétique de la masse ponctuelle m"
+  },
+  {
+   "nom": "Additivité de l'énergie cinétique",
+   "description": "L'énergie cinétique d'un ensemble de solides liés à la même vitesse angulaire est la somme des énergies cinétiques de ses parties.",
+   "role": "routine",
+   "etape": "Somme des contributions du disque et de la masse"
+  }
+ ],
+ "prerequis": [
+  "Moment d'inertie",
+  "Énergie cinétique de rotation",
+  "Vitesse angulaire et vitesse linéaire",
+  "Solide en rotation autour d'un axe fixe"
+ ],
+ "piege": "Oublier la contribution de la masse m (point situé à la distance l de l'axe) en ne gardant que le terme du disque, ou confondre la masse m du disque et celle suspendue.",
+ "_jetons_sortie": 637
+}

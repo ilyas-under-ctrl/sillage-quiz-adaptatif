@@ -1,0 +1,29 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Signe de h(0)=-1 oublié dans f'=2hh'",
+   "categorie": "signe",
+   "retour": "Dans $f'=2h\\,h'$, tu as pris $h(0)=1$ au lieu de la vraie valeur. Recalcule $h(0)=\\frac{\\sin 0-1}{\\sin 0+1}$ en faisant attention au signe.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Facteur 2 de la dérivée d'un carré oublié",
+   "categorie": "formule",
+   "retour": "Tu as dérivé $h^2$ comme $h\\,h'$ ; or la dérivée de $u^2$ est $2uu'$. Reprends la formule de dérivation d'une composée avec le carré.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Facteur 2 oublié avec h(0)=-1 retenu",
+   "categorie": "formule",
+   "retour": "Tu as calculé $h(0)\\,h'(0)$ sans le facteur 2 : la dérivée de $h^2$ est $2h\\,h'$, pas $h\\,h'$. Reprends la dérivée d'un carré.",
+   "plausible": true
+  },
+  "4": {
+   "erreur": "Confusion limite de g avec dérivée nulle ou f(0)-1",
+   "categorie": "raisonnement",
+   "retour": "Ici $f(x)-1\\to0$, mais $g(x)=\\frac{f(x)-1}{x}$ est une forme $0/0$, pas $0$. Interprète-la comme un taux d'accroissement, donc $f'(0)$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 567
+}

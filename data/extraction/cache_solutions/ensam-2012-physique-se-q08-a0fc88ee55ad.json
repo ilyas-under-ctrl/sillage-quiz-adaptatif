@@ -1,0 +1,8 @@
+{
+ "solution": "1) La roue est formée de deux disques pleins, coaxiaux et superposés, de même hauteur $h$. Les moments d'inertie par rapport à un même axe s'additionnent : $I_r = I_R + I_{R_1}$.\n\n2) Masse de chaque cylindre : $m = \\rho_a V = \\rho_a \\pi R^2 h$ pour le grand et $m_1 = \\rho_a \\pi R_1^2 h$ pour le petit.\n\n3) Avec le rappel $I = \\tfrac12 mR^2$ :\n$$I_r = \\tfrac12 \\rho_a \\pi h R^2\\cdot R^2 + \\tfrac12 \\rho_a \\pi h R_1^2\\cdot R_1^2 = \\frac{\\pi \\rho_a h}{2}\\left(R^4 + R_1^4\\right)$$\n\n4) Application numérique en unités SI : $R = 0{,}21\\ \\mathrm{m}$, $R_1 = 0{,}115\\ \\mathrm{m}$, $h = 2\\times10^{-3}\\ \\mathrm{m}$.\n- $R^4 = 1{,}9448\\times10^{-3}\\ \\mathrm{m^4}$\n- $R_1^4 = 1{,}749\\times10^{-4}\\ \\mathrm{m^4}$\n- Somme : $R^4 + R_1^4 = 2{,}1197\\times10^{-3}\\ \\mathrm{m^4}$\n- $\\dfrac{\\pi\\rho_a h}{2} = \\dfrac{\\pi \\times 2690 \\times 2\\times10^{-3}}{2} \\approx 8{,}451\\ \\mathrm{kg\\cdot m^{-2}}$\n\n5) On obtient $I_r \\approx 8{,}451 \\times 2{,}1197\\times10^{-3} \\approx 1{,}79\\times10^{-2}\\ \\mathrm{kg\\cdot m^2}$.\n\nPiège : les deux disques sont superposés (empilés selon l'axe), ce n'est pas un disque troué. On additionne donc les deux contributions, on ne les soustrait pas. Attention aussi à convertir $h = 0{,}2\\ \\mathrm{cm}$ en $2\\times10^{-3}\\ \\mathrm{m}$.",
+ "option": null,
+ "reponse": "I_r=\\frac{\\pi\\rho_a h}{2}\\left(R^4+R_1^4\\right)\\approx 1{,}79\\times10^{-2}\\ \\mathrm{kg\\cdot m^2}",
+ "valeur_numerique": 0.0179,
+ "confiance": 0.82,
+ "_jetons_sortie": 1337
+}

@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Champ gravitationnel à deux altitudes, rayon d'un astre inconnu",
+ "astuces": [
+  {
+   "nom": "Loi en inverse du carré",
+   "description": "Un champ créé à symétrie sphérique varie en inverse du carré de la distance au centre, la distance étant le rayon plus l'altitude.",
+   "role": "routine",
+   "etape": "Écriture de G(z) = GM/(R+z)^2"
+  },
+  {
+   "nom": "Élimination de la masse par rapport",
+   "description": "Quand une grandeur inconnue (ici la masse) apparaît dans deux mesures, on fait leur rapport pour l'éliminer.",
+   "role": "cle",
+   "etape": "Calcul de G1/G2 qui fait disparaître M"
+  },
+  {
+   "nom": "Extraction de racine carrée",
+   "description": "Pour passer d'un rapport de carrés à un rapport de distances, on prend la racine carrée des deux membres en gardant le signe positif.",
+   "role": "routine",
+   "etape": "Passage à k = sqrt(G1/G2) = (R+z2)/(R+z1)"
+  },
+  {
+   "nom": "Isolement linéaire du rayon",
+   "description": "Une équation linéaire en l'inconnue se résout en regroupant les termes en cette inconnue puis en divisant par son coefficient.",
+   "role": "routine",
+   "etape": "Résolution de R(k-1) = z2 - k z1 pour obtenir R"
+  }
+ ],
+ "prerequis": [
+  "Loi de la gravitation universelle",
+  "Champ gravitationnel d'une distribution sphérique",
+  "Théorème de Gauss gravitationnel",
+  "Résolution d'équations linéaires",
+  "Racines carrées et rapports"
+ ],
+ "piege": "Oublier la racine carrée lorsque le champ varie en 1/(R+z)^2 et non en 1/(R+z), ce qui conduit aux propositions A et B.",
+ "_jetons_sortie": 638
+}

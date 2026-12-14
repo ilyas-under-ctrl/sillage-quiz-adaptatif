@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = Symbol('x')\n# u_n = (1/n) * sum 1/(1+(k/n)^2) -> integrale de 0 a 1 de 1/(1+x^2)\nreponse = integrate(1/(1+x**2), (x, 0, 1))",
+ "remarque": "La somme de Riemann donne l'intégrale de 1/(1+x^2) sur [0,1], égale à pi/4."
+}

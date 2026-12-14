@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Cinématique polaire, accélération d'un point sur un cercle",
+ "astuces": [
+  {
+   "nom": "Dérivées de la base polaire",
+   "description": "Dériver les vecteurs unitaires polaires : d e_r/dt = θ̇ e_θ et d e_θ/dt = −θ̇ e_r, pour obtenir l'accélération en coordonnées polaires.",
+   "role": "cle",
+   "etape": "Calcul de l'accélération à partir de la vitesse dérivée"
+  },
+  {
+   "nom": "Vecteur position en base polaire",
+   "description": "Exprimer le vecteur position d'un point mobile sur un cercle de centre fixe sous la forme (rayon constant) × e_r, le rayon étant constant donc sa dérivée est nulle.",
+   "role": "routine",
+   "etape": "Écriture de OM = a e_r puis dérivation"
+  },
+  {
+   "nom": "Vitesse sur un cercle",
+   "description": "Pour un mouvement circulaire de rayon constant, la vitesse est purement orthoradiale, de norme rayon × vitesse angulaire.",
+   "role": "routine",
+   "etape": "Calcul de v(M) = a θ̇ e_θ"
+  },
+  {
+   "nom": "Identification par composantes",
+   "description": "Identifier les coefficients des vecteurs de base dans l'expression obtenue avec la forme imposée par l'énoncé.",
+   "role": "routine",
+   "etape": "Identification de c et d"
+  }
+ ],
+ "prerequis": [
+  "Coordonnées polaires",
+  "Base polaire et dérivée des vecteurs unitaires",
+  "Vitesse et accélération d'un point",
+  "Mouvement circulaire uniforme et non uniforme"
+ ],
+ "piege": "L'accélération centripète est dirigée vers le centre, donc selon −e_r : c vaut −a, et non +a.",
+ "_jetons_sortie": 616
+}

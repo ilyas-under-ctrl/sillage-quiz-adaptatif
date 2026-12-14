@@ -1,0 +1,29 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Aucune erreur typique ne mène à 4/5",
+   "categorie": "autre",
+   "retour": "Refais le calcul pas à pas : trouve d'abord $P(\\overline{A}\\cap B)$ via le complémentaire de $A\\cup\\overline{B}$, puis $P(A\\cap B)$, avant de diviser.",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "Donnée $P(A\\cup\\overline{B})$ prise pour la probabilité conditionnelle",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as repris une donnée de l'énoncé au lieu de calculer ce qu'on demande. $P_B(A)$ s'écrit $\\frac{P(A\\cap B)}{P(B)}$ : il faut d'abord déterminer $P(A\\cap B)$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Division par $P(A\\cup\\overline{B})$ au lieu de $P(B)$",
+   "categorie": "formule",
+   "retour": "Le dénominateur d'une probabilité conditionnelle $P_B(A)$ est $P(B)$, pas $P(A\\cup\\overline{B})$. Calcule $P(A\\cap B)$ puis divise par $P(B)$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Mauvais dénominateur $\\frac78$ au lieu de $P(B)$",
+   "categorie": "formule",
+   "retour": "Tu divises par $P(A\\cup\\overline{B})$, ce qui ne correspond pas à la définition. Retiens $P_B(A)=\\frac{P(A\\cap B)}{P(B)}$ et trouve $P(A\\cap B)$ par De Morgan.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 1089
+}

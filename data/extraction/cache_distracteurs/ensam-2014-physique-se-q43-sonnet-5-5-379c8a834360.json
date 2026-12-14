@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Constante de temps du circuit RL reprise sans facteur 2",
+   "categorie": "notion",
+   "retour": "$L/R$ est la constante de temps d'un circuit RL. Dans le RLC, l'enveloppe est en $e^{-\\frac{R}{2L}t}$ : identifie l'exposant avec $-t/\\tau$ pour trouver $\\tau$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Produit $LR$ au lieu du quotient, sans vérification dimensionnelle",
+   "categorie": "formule",
+   "retour": "Vérifie l'homogénéité : $LR$ n'est pas un temps, alors que $L/R$ en est un. Reprends l'équation différentielle $\\ddot q+\\frac{R}{L}\\dot q+\\dots=0$ et l'exposant de l'enveloppe.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Inversion du facteur 2 : $\\frac{R}{2L}$ pris pour $\\frac{1}{\\tau}$ puis mal inversé",
+   "categorie": "calcul",
+   "retour": "L'exposant est $-\\frac{R}{2L}t=-\\frac{t}{\\tau}$, donc $\\tau$ est l'inverse de $\\frac{R}{2L}$. Fais attention : le $2$ passe au numérateur quand tu inverses la fraction.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 503
+}

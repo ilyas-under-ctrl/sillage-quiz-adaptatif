@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Puzzle arithmétique : obtenir une cible avec des chiffres donnés via opérations",
+ "astuces": [
+  {
+   "nom": "Recherche d'une fraction intermédiaire",
+   "description": "Quand les combinaisons entières échouent, chercher une cible sous forme de fraction (cible = a / (b/c)) et isoler un sous-résultat fractionnaire à fabriquer.",
+   "role": "cle",
+   "etape": "Étape 1 et 2 : constater l'échec des entiers puis écrire 21 = 6 × 7/2 = 6 / (2/7)."
+  },
+  {
+   "nom": "Réduction au même dénominateur",
+   "description": "Écrire une différence entre un entier et une fraction sous la forme d'une seule fraction en mettant tout au même dénominateur.",
+   "role": "routine",
+   "etape": "Étape 3 : transformer 1 − 5/7 en (7−5)/7 = 2/7."
+  },
+  {
+   "nom": "Division par une fraction",
+   "description": "Diviser par une fraction revient à multiplier par son inverse, ce qui permet de simplifier une expression à fraction imbriquée.",
+   "role": "routine",
+   "etape": "Étape 4 : écrire 6 / (2/7) = 6 × 7/2 = 21."
+  },
+  {
+   "nom": "Vérification des contraintes d'énoncé",
+   "description": "Contrôler que chaque chiffre donné est utilisé exactement une fois et que seuls les opérateurs autorisés apparaissent.",
+   "role": "routine",
+   "etape": "Étape 5 : vérifier l'usage unique de 1, 5, 6, 7 et les opérateurs - et /."
+  }
+ ],
+ "prerequis": [
+  "Opérations sur les nombres rationnels",
+  "Fractions et mise au même dénominateur",
+  "Inverse d'une fraction et division",
+  "Priorités des opérations et parenthèses"
+ ],
+ "piege": "Se limiter aux résultats entiers intermédiaires et ne pas envisager qu'une division produise la cible 21 via une fraction au dénominateur.",
+ "_jetons_sortie": 691
+}

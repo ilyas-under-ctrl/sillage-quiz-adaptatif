@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Mouvement dans un champ de pesanteur uniforme, durée jusqu'au sommet de la trajectoire",
+ "astuces": [
+  {
+   "nom": "Équations horaires par Newton",
+   "description": "Appliquer la 2e loi de Newton à un projectile soumis à son seul poids, puis intégrer l'accélération en tenant compte des conditions initiales pour obtenir la vitesse en fonction du temps.",
+   "role": "routine",
+   "etape": "Étape 1 : détermination de la composante verticale de la vitesse v_z(t)"
+  },
+  {
+   "nom": "Décomposition de la vitesse initiale",
+   "description": "Projeter le vecteur vitesse initiale sur les axes du repère à l'aide de l'angle qu'il fait avec l'horizontale (composantes cosinus sur l'horizontale, sinus sur la verticale).",
+   "role": "routine",
+   "etape": "Étape 1 : expression de V_0 sin α dans v_z(t)"
+  },
+  {
+   "nom": "Condition de vitesse verticale nulle",
+   "description": "Au point le plus haut d'une trajectoire parabolique, la vitesse est purement horizontale, donc sa composante verticale s'annule ; cette condition donne l'instant recherché.",
+   "role": "cle",
+   "etape": "Étape 2 : résolution de v_z(t_S)=0"
+  },
+  {
+   "nom": "Application numérique avec vérification",
+   "description": "Remplacer les valeurs numériques dans l'expression littérale obtenue et vérifier l'homogénéité et l'ordre de grandeur du résultat.",
+   "role": "routine",
+   "etape": "Étape 3 : calcul de t_S = 5 s"
+  }
+ ],
+ "prerequis": [
+  "Deuxième loi de Newton",
+  "Chute libre",
+  "Mouvement parabolique",
+  "Projection d'un vecteur dans un repère",
+  "Intégration des équations du mouvement",
+  "Fonctions trigonométriques"
+ ],
+ "piege": "Ne pas confondre la durée jusqu'au sommet (t_S = 5 s) avec la durée de la portée, qui vaut 2t_S, soit le retour à l'altitude de départ.",
+ "_jetons_sortie": 727
+}

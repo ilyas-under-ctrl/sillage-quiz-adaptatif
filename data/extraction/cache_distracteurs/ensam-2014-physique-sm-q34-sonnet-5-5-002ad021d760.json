@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Utilisation de g = 10 m/s² au lieu de 9,81",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as pris $g=10\\ \\mathrm{m/s^2}$ par habitude, alors que l'énoncé impose une autre valeur. Relis les données et refais l'application numérique de $v=\\sqrt{2gh}$ avec la valeur donnée.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Facteur 2 oublié : $\\sqrt{gh}$ au lieu de $\\sqrt{2gh}$",
+   "categorie": "formule",
+   "retour": "Tu as calculé $\\sqrt{gh}$ : le facteur 2 a disparu. Reprends $\\frac{1}{2}Mv^2 = Mgh$ et isole bien $v^2$ avant de prendre la racine.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Valeur ronde sans calcul, aucune erreur typique n'y mène",
+   "categorie": "approximation",
+   "retour": "Cette valeur ne correspond à aucun calcul courant. Refais le calcul pas à pas avec $v=\\sqrt{2gh}$ et les données de l'énoncé.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 444
+}

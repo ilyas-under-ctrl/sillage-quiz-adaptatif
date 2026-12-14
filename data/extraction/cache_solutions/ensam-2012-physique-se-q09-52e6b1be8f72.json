@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Vitesse de la courroie.** La courroie est inextensible et ne glisse ni sur l'arbre moteur ni sur la roue. Tous ses points ont donc la même vitesse $v$. Cette vitesse est aussi celle des points de contact :\n- sur l'arbre moteur (rayon $r$) : $v = r\\,\\omega_m$ ;\n- sur la roue, au niveau de la courroie (rayon $R_1$, et non $R$) : $v = R_1\\,\\omega_R$.\n\n**Étape 2 – Relation entre les vitesses angulaires.** En égalant les deux expressions :\n$$r\\,\\omega_m = R_1\\,\\omega_R \\quad\\Longrightarrow\\quad \\omega_R = \\frac{r}{R_1}\\,\\omega_m$$\n\n**Étape 3 – Relation entre les accélérations angulaires.** Les rayons $r$ et $R_1$ sont constants. On dérive donc la relation précédente par rapport au temps :\n$$\\dot\\omega_R = \\frac{r}{R_1}\\,\\dot\\omega_m$$\n\n**Étape 4 – Rapport de réduction.** On a $G = \\dfrac{\\omega_R}{\\omega_m} = \\dfrac{r}{R_1}$.\n\nApplication numérique :\n$$G = \\frac{5{,}75\\ \\mathrm{cm}}{11{,}5\\ \\mathrm{cm}} = 0{,}5$$\nLa roue tourne deux fois moins vite que le moteur, et son accélération angulaire est aussi deux fois plus faible.\n\n**Piège à éviter :** utiliser le grand rayon $R$ au lieu de $R_1$. La courroie passe sur le cylindre de rayon $R_1$.",
+ "option": null,
+ "reponse": "\\omega_R=\\frac{r}{R_1}\\omega_m,\\quad \\dot\\omega_R=\\frac{r}{R_1}\\dot\\omega_m,\\quad G=\\frac{r}{R_1}=0{,}5",
+ "valeur_numerique": 0.5,
+ "confiance": 0.95,
+ "_jetons_sortie": 879
+}

@@ -1,0 +1,14 @@
+{
+ "options": {
+  "A": {
+   "retour": "Ta valeur est trop petite d'un facteur dix : c'est une erreur de puissance de 10 dans ton calcul de $\\frac{m_0}{M}N_A$. Refais le produit en écrivant chaque nombre en notation scientifique et en additionnant soigneusement les exposants."
+  },
+  "B": {
+   "retour": "Ta valeur ressemble au nombre d'atomes restants après une période, alors que la question porte sur l'instant initial, sans aucune décroissance. Reviens à la définition de $N_0$ en fonction de $m_0$, $M$ et $N_A$."
+  },
+  "D": {
+   "retour": "Ton résultat est démesuré pour une si petite masse : vérifie l'ordre de grandeur de la quantité de matière de $5$ g avec $M=123$ g/mol avant de multiplier par $N_A$. Reprends le calcul en deux temps : d'abord $n_0$, puis $N_0$."
+  }
+ },
+ "_jetons_sortie": 336
+}

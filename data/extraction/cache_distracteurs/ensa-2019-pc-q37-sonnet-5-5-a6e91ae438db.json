@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "A pris la décharge pour une charge : courant croissant depuis zéro",
+   "categorie": "notion",
+   "retour": "Tu as choisi une courbe qui part de $0$ et croît, comme dans une charge. À $t=0^+$, le condensateur est chargé à $E$ et impose un courant non nul : ici il se décharge, regarde la valeur initiale de $i$.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "A gardé R1 dans le circuit en position (2)",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as utilisé la résistance totale $2R_2+R_1$, comme si le générateur et $R_1$ étaient encore dans la maille. En position (2), qu'est-ce qui reste dans le circuit de décharge ? Recalcule $i(0^+)=u_C(0^+)/R_{tot}$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "A pris une croissance linéaire de i(t) depuis zéro",
+   "categorie": "notion",
+   "retour": "Une droite croissante ne correspond à aucun régime transitoire d'un circuit RC : le courant n'est jamais linéaire. Détermine $i(0^+)$ avec la continuité de $u_C$, puis résous l'équation différentielle de décharge.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 462
+}

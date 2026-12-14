@@ -1,0 +1,14 @@
+{
+ "options": {
+  "A": {
+   "retour": "Ton ordre de grandeur est très éloigné de celui d'une fente de diffraction : $13\\ \\mathrm{nm}$ est bien plus petit que la longueur d'onde $633\\ \\mathrm{nm}$, donc la lumière ne pourrait pas passer. Reprends ta conversion en rappelant que $1\\ \\mathrm{nm}=10^{-9}\\ \\mathrm{m}$, et compare avec la valeur en mètres que tu as calculée."
+  },
+  "C": {
+   "retour": "Ton calcul semble correct jusqu'au bout, mais l'unité finale est fausse : tu as décalé d'une puissance de dix en convertissant des mètres en centimètres. Reprends avec $1\\ \\mathrm{cm}=10^{-2}\\ \\mathrm{m}$ et vérifie que ta valeur en mètres redonne bien ton résultat."
+  },
+  "D": {
+   "retour": "Ton calcul est bon jusqu'au résultat en mètres, mais l'exposant utilisé pour passer en $\\mu\\mathrm{m}$ est faux. Rappelle-toi que $1\\ \\mu\\mathrm{m}=10^{-6}\\ \\mathrm{m}$ et refais la conversion en comparant les puissances de dix."
+  }
+ },
+ "_jetons_sortie": 467
+}

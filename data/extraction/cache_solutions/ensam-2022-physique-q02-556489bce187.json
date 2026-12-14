@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Lecture du montage.** $K_1$ est en position (1) et $K_4$ est fermé. Le générateur $E$ alimente, à travers $R$, le nœud où arrive le courant $i(t)$. Ce courant se partage en deux branches :\n- $i_1(t)$ traverse le condensateur $C$ aux bornes duquel on mesure $u(t)$ ;\n- $i_2(t)$ traverse la branche des deux condensateurs $C$ en série (tensions $u_1$ et $u_2$). On suppose que $K_4$ ferme cette branche.\n\n**Étape 2 – Capacité équivalente.** Les deux condensateurs identiques en série ont pour capacité $\\dfrac{C\\cdot C}{C+C}=\\dfrac{C}{2}$. Cette branche est en parallèle avec le condensateur de tension $u$, donc $u_1+u_2=u$. Les capacités en parallèle s'ajoutent :\n$$C_{eq}=C+\\frac{C}{2}=\\frac{3C}{2}.$$\n\n**Étape 3 – Loi des nœuds.** $i=i_1+i_2=C\\dfrac{du}{dt}+\\dfrac{C}{2}\\dfrac{du}{dt}=\\dfrac{3C}{2}\\dfrac{du}{dt}$.\n\n**Étape 4 – Loi d'additivité des tensions.** Dans la maille du générateur : $E=Ri+u$, soit\n$$\\frac{3}{2}RC\\frac{du}{dt}+u=E.$$\n\n**Étape 5 – Identification.** Par comparaison avec $\\beta RC\\dfrac{du}{dt}+u=E$, on obtient $\\beta=\\dfrac{3}{2}$.",
+ "option": null,
+ "reponse": "\\beta=\\frac{3}{2}",
+ "valeur_numerique": 1.5,
+ "confiance": 0.75,
+ "_jetons_sortie": 1375
+}

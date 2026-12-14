@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Optimisation d'une grandeur sous contrainte de surface (rectangle, périmètre minimal)",
+ "astuces": [
+  {
+   "nom": "Mise en équation par la contrainte",
+   "description": "Éliminer une variable en exprimant la contrainte fixée (aire constante) pour écrire la grandeur à optimiser comme fonction d'une seule variable.",
+   "role": "routine",
+   "etape": "Étape 1 : exprimer la largeur en fonction de x puis le périmètre P(x)"
+  },
+  {
+   "nom": "Étude de fonction par dérivée",
+   "description": "Calculer la dérivée d'une fonction rationnelle, factoriser son numérateur et étudier son signe pour déterminer les variations et l'extremum.",
+   "role": "cle",
+   "etape": "Étapes 2 et 3 : calcul de P'(x) puis étude de son signe"
+  },
+  {
+   "nom": "Inégalité arithmético-géométrique",
+   "description": "Minorer une somme de deux termes dont le produit est constant par 2 fois la racine de ce produit, l'égalité ayant lieu pour des termes égaux.",
+   "role": "routine",
+   "etape": "Vérification par l'inégalité arithmético-géométrique"
+  },
+  {
+   "nom": "Valeur extrémale et forme optimale",
+   "description": "Identifier la valeur de la variable réalisant l'optimum et en déduire la valeur minimale de la grandeur en la substituant dans l'expression.",
+   "role": "routine",
+   "etape": "Étape 4 : calcul de P(10) = 40"
+  }
+ ],
+ "prerequis": [
+  "Dérivée d'une fonction rationnelle",
+  "Signe de la dérivée et variations",
+  "Extremum d'une fonction",
+  "Inégalité arithmético-géométrique",
+  "Périmètre et aire du rectangle"
+ ],
+ "piege": "Oublier que x doit être strictement positif, ou confondre l'extremum de P avec celui de la surface, ou ne pas vérifier que le point critique est bien un minimum.",
+ "_jetons_sortie": 674
+}

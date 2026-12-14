@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Condition nécessaire et suffisante (logique, QCM)",
+ "astuces": [
+  {
+   "nom": "Implication réciproque",
+   "description": "Pour que P soit une condition nécessaire de Q, il faut que Q implique P ; on vérifie que toute situation réalisant Q réalise aussi P.",
+   "role": "cle",
+   "etape": "Étape 1 et étape 4 : vérifier que réussir implique avoir passé le concours"
+  },
+  {
+   "nom": "Contre-exemple logique",
+   "description": "Pour écarter une proposition comme condition nécessaire, on cherche une situation où Q est vraie et P fausse, ce qui invalide l'implication.",
+   "role": "cle",
+   "etape": "Étape 2 et étape 3 : éliminer A, B et C par contre-exemple"
+  },
+  {
+   "nom": "Distinction nécessaire et suffisante",
+   "description": "Une condition suffisante entraîne le résultat sans être obligatoire, alors qu'une condition nécessaire est obligatoire sans suffire ; ne pas confondre les deux sens de l'implication.",
+   "role": "routine",
+   "etape": "Piège signalé : A est suffisante mais pas nécessaire"
+  }
+ ],
+ "prerequis": [
+  "Logique des propositions",
+  "Implication",
+  "Condition nécessaire",
+  "Condition suffisante"
+ ],
+ "piege": "Confondre condition nécessaire et condition suffisante : une proposition très forte (comme avoir tout bon) peut être suffisante sans être nécessaire.",
+ "_jetons_sortie": 507
+}

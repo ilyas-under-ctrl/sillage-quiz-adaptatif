@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Vitesse d'impact par conservation de l'énergie mécanique (chute avec vitesse initiale)",
+ "astuces": [
+  {
+   "nom": "Conservation de l'énergie mécanique",
+   "description": "Lorsque seul le poids travaille (frottements négligés), l'énergie mécanique se conserve entre deux points et permet de relier vitesses et altitudes sans calculer la trajectoire.",
+   "role": "cle",
+   "etape": "Égalité des énergies mécaniques entre G0 et H"
+  },
+  {
+   "nom": "Énergie potentielle de pesanteur de référence",
+   "description": "Choisir l'origine de l'énergie potentielle de pesanteur à un niveau donné (souvent le sol ou la surface de l'eau) et exprimer chaque altitude par rapport à ce niveau.",
+   "role": "routine",
+   "etape": "Prise de z=0 au niveau de l'eau, donc z_G0 = h et z_H = 0"
+  },
+  {
+   "nom": "Simplification par la masse",
+   "description": "Dans une équation d'énergie où toutes les termes sont proportionnels à la masse, celle-ci se simplifie et la vitesse devient indépendante de m.",
+   "role": "routine",
+   "etape": "Suppression de m dans l'égalité des énergies"
+  },
+  {
+   "nom": "Norme de vitesse indépendante de l'angle",
+   "description": "Pour un mouvement soumis au seul poids, la norme de la vitesse en un point ne dépend pas de la direction initiale de la vitesse, seulement de sa norme initiale et de la dénivellation.",
+   "role": "cle",
+   "etape": "Constatation que l'angle de 45° n'intervient pas dans v_H"
+  },
+  {
+   "nom": "Application numérique avec racine carrée",
+   "description": "Calculer v² puis prendre la racine carrée et arrondir au chiffre significatif demandé par les propositions.",
+   "role": "routine",
+   "etape": "Calcul de sqrt(20,25 + 100) ≈ 10,97 m/s"
+  }
+ ],
+ "prerequis": [
+  "Énergie cinétique",
+  "Énergie potentielle de pesanteur",
+  "Conservation de l'énergie mécanique",
+  "Référentiel galiléen",
+  "Mouvement dans le champ de pesanteur uniforme"
+ ],
+ "piege": "Oublier la vitesse initiale v0 et ne garder que sqrt(2gh) = 10 m/s (proposition A), alors que la vitesse initiale contribue à l'énergie cinétique finale.",
+ "_jetons_sortie": 843
+}

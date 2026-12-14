@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Énergie potentielle d'un système pendule-ressort à disque (stabilité d'équilibre)",
+ "astuces": [
+  {
+   "nom": "Énergie potentielle de pesanteur",
+   "description": "Exprimer l'altitude du centre de gravité d'une masse ponctuelle en fonction de l'angle de rotation puis écrire mgz.",
+   "role": "routine",
+   "etape": "Étape 2 : calcul de l'énergie potentielle de pesanteur de la masse en fonction de θ"
+  },
+  {
+   "nom": "Relation arc-longueur d'allongement",
+   "description": "Lorsqu'un fil inextensible ne glisse pas sur une poulie, le déplacement de son point d'attache vaut le rayon fois l'angle de rotation, ce qui donne l'allongement d'un ressort relié.",
+   "role": "cle",
+   "etape": "Étape 3 : allongement du ressort Δℓ = rθ"
+  },
+  {
+   "nom": "Énergie potentielle élastique",
+   "description": "Écrire l'énergie potentielle d'un ressort de raideur k en fonction de son allongement, ½kΔℓ².",
+   "role": "routine",
+   "etape": "Étape 3 : énergie potentielle élastique du ressort"
+  },
+  {
+   "nom": "Somme des énergies potentielles",
+   "description": "L'énergie potentielle totale d'un système conservatif est la somme des contributions élastiques et de pesanteur, à une constante additive près.",
+   "role": "routine",
+   "etape": "Étape 4 : énergie potentielle totale E_p(θ)"
+  },
+  {
+   "nom": "Développement limité pour stabilité",
+   "description": "Pour étudier la stabilité d'un équilibre, développer l'énergie potentielle au second ordre autour de la position d'équilibre et examiner le signe du coefficient de θ².",
+   "role": "cle",
+   "etape": "Remarque : développement de cos θ et condition de stabilité en θ=0"
+  }
+ ],
+ "prerequis": [
+  "Énergie potentielle de pesanteur",
+  "Énergie potentielle élastique",
+  "Relation arc-longueur (roulement sans glissement)",
+  "Stabilité d'un équilibre par développement limité",
+  "Conservation de l'énergie mécanique"
+ ],
+ "piege": "Confondre l'allongement du ressort avec l'angle θ au lieu de rθ, ou oublier que la masse est au-dessus de l'axe (pendule inversé) ce qui change le signe de la contribution gravitationnelle à la stabilité.",
+ "_jetons_sortie": 841
+}

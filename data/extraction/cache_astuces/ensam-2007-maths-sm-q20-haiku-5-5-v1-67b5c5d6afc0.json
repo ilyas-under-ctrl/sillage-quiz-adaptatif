@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Puissance n-ième d'une matrice par diagonalisation",
+ "astuces": [
+  {
+   "nom": "Télescopage des facteurs de passage",
+   "description": "Dans la puissance d'un produit P D P^{-1}, les facteurs P^{-1}P intermédiaires se simplifient, ce qui réduit le calcul à P D^n P^{-1}.",
+   "role": "routine",
+   "etape": "Étape 1 : simplification de (PDP^{-1})^n en PD^nP^{-1}"
+  },
+  {
+   "nom": "Inverse par comatrice",
+   "description": "L'inverse d'une matrice 2x2 inversible s'obtient par la formule de la comatrice divisée par le déterminant, après avoir vérifié que le déterminant est non nul.",
+   "role": "routine",
+   "etape": "Étape 2 : calcul de P^{-1} à partir de det P = -3"
+  },
+  {
+   "nom": "Puissance d'une matrice diagonale",
+   "description": "La puissance n-ième d'une matrice diagonale s'obtient en élevant chaque coefficient diagonal à la puissance n.",
+   "role": "cle",
+   "etape": "Étape 3 : calcul de D^n à partir de D diagonale"
+  },
+  {
+   "nom": "Produit matriciel 2x2",
+   "description": "Calcul d'un produit de matrices 2x2 coefficient par coefficient, puis factorisation d'un scalaire commun.",
+   "role": "routine",
+   "etape": "Étapes 4 et 5 : produits PD^n puis PD^nP^{-1}"
+  },
+  {
+   "nom": "Vérification par cas particuliers",
+   "description": "Contrôler le résultat en vérifiant qu'il donne I pour n=0 et la matrice initiale pour n=1.",
+   "role": "routine",
+   "etape": "Contrôle final du résultat"
+  }
+ ],
+ "prerequis": [
+  "Matrices carrées et produit matriciel",
+  "Matrice inversible et déterminant 2x2",
+  "Inverse d'une matrice par la comatrice",
+  "Diagonalisation d'une matrice",
+  "Puissance d'une matrice diagonale"
+ ],
+ "piege": "Oublier que (PDP^{-1})^n vaut PD^nP^{-1} et non PD^nP^{-1} avec P^{-1} répété, ou confondre la puissance de D (on élève chaque coefficient diagonal) avec celle de la matrice entière.",
+ "_jetons_sortie": 804
+}

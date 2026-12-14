@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Décomposition de l'intégrande.** On écrit $1=(1+x^4)-x^4$ au numérateur :\n$$\\frac{x^{-2}}{1+x^4}=\\frac{1}{x^2(1+x^4)}=\\frac{(1+x^4)-x^4}{x^2(1+x^4)}=\\frac{1}{x^2}-\\frac{x^2}{1+x^4}.$$\n**Étape 2 — Linéarité de l'intégrale.**\n$$\\int_1^2\\frac{x^{-2}}{1+x^4}\\,dx=\\int_1^2\\frac{dx}{x^2}-A.$$\n**Étape 3 — Calcul.** Une primitive de $\\frac{1}{x^2}$ est $-\\frac1x$, donc $\\int_1^2\\frac{dx}{x^2}=\\left[-\\frac1x\\right]_1^2=-\\frac12+1=\\frac12$.\n**Conclusion :** $\\int_1^2\\frac{x^{-2}}{1+x^4}\\,dx=\\frac12-A$.\nRéponse : E.\n(Piège : l'option A, $1-A$, correspond à l'erreur $\\int_1^2\\frac{dx}{x^2}=1$.)",
+ "option": 4,
+ "reponse": "\\frac{1}{2}-A",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 1223
+}

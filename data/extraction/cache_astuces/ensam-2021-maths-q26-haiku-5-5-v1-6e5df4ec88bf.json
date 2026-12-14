@@ -1,0 +1,46 @@
+{
+ "type_exercice": "Aire entre une parabole et une corde (aire de Archimède)",
+ "astuces": [
+  {
+   "nom": "Équation de la corde",
+   "description": "Déterminer l'équation d'une droite passant par deux points d'une courbe à partir de leurs coordonnées, en calculant la pente par le taux d'accroissement.",
+   "role": "routine",
+   "etape": "Étape 1 : équation de la droite (AB)"
+  },
+  {
+   "nom": "Factorisation par les racines",
+   "description": "Factoriser une différence polynomiale quadratique en repérant ses racines évidentes, ce qui donne le signe de la différence sur un intervalle.",
+   "role": "cle",
+   "etape": "Étape 2 : position relative corde/courbe, factorisation de -m(x-a)(x-b)"
+  },
+  {
+   "nom": "Aire par intégrale de différence",
+   "description": "Calculer l'aire comprise entre deux courbes en intégrant la différence de leurs fonctions sur l'intervalle, en tenant compte de l'ordre des courbes.",
+   "role": "routine",
+   "etape": "Étape 3 : écriture de A_D comme intégrale"
+  },
+  {
+   "nom": "Changement de variable de translation",
+   "description": "Translater la variable d'intégration pour ramener l'intervalle à [0, h] et simplifier le calcul de l'intégrale.",
+   "role": "routine",
+   "etape": "Étape 4 : passage à t = x - a"
+  },
+  {
+   "nom": "Vérification par aire trapèze moins aire sous courbe",
+   "description": "Contrôler un résultat d'aire en le recalculant comme différence entre une aire géométrique simple (trapèze) et une aire intégrale connue.",
+   "role": "routine",
+   "etape": "Étape 5 : vérification et élimination des distracteurs"
+  }
+ ],
+ "prerequis": [
+  "Équation de droite par deux points",
+  "Taux d'accroissement et pente",
+  "Signe d'un trinôme / factorisation",
+  "Position relative de deux courbes",
+  "Intégrale définie et aire entre courbes",
+  "Changement de variable",
+  "Aire d'un trapèze"
+ ],
+ "piege": "Confondre l'aire entre la corde et la courbe avec l'aire sous la parabole (proposition B) ou l'aire du trapèze sous la corde (proposition A).",
+ "_jetons_sortie": 766
+}

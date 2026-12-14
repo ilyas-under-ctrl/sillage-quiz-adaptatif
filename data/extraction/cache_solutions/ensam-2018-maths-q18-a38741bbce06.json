@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Vecteurs du plan.** On calcule deux vecteurs du plan $(ABC)$ :\n$$\\vec{AB}=(-1,1,-1),\\qquad \\vec{AC}=(-1,1,0).$$\n\n**Étape 2 – Vecteur normal.** Le produit vectoriel de ces deux vecteurs donne un vecteur normal au plan :\n$$\\vec n=\\vec{AB}\\wedge\\vec{AC}=\\big(1\\cdot0-(-1)\\cdot1,\\;(-1)(-1)-(-1)\\cdot0,\\;(-1)\\cdot1-1\\cdot(-1)\\big)=(1,1,0).$$\n\n**Étape 3 – Équation du plan.** Le plan a une équation de la forme $x+y+d=0$. Comme $A(1,0,1)$ appartient au plan, $1+0+d=0$, donc $d=-1$ :\n$$(ABC):\\ x+y-1=0.$$\nVérification avec $B(0,1,0)$ et $C(0,1,1)$ : $0+1-1=0$ dans les deux cas.\n\n**Étape 4 – Représentation paramétrique de $(\\Delta)$.** La droite passe par $D(1,1,0)$ et est dirigée par $\\vec u(1,1,-1)$ :\n$$x=1+t,\\quad y=1+t,\\quad z=-t,\\qquad t\\in\\mathbb R.$$\n\n**Étape 5 – Intersection.** On reporte dans l'équation du plan :\n$$(1+t)+(1+t)-1=0\\iff 2t+1=0\\iff t=-\\tfrac12.$$\nOn trouve une seule valeur de $t$, donc la droite coupe le plan en un unique point.\n\n**Étape 6 – Coordonnées du point.** Avec $t=-\\tfrac12$ : $x=\\tfrac12$, $y=\\tfrac12$, $z=\\tfrac12$.\n\nL'intersection de $(ABC)$ et $(\\Delta)$ est le point $\\left(\\tfrac12,\\tfrac12,\\tfrac12\\right)$.",
+ "option": null,
+ "reponse": "(ABC)\\cap(\\Delta)=\\left\\{\\left(\\tfrac12,\\tfrac12,\\tfrac12\\right)\\right\\}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 1092
+}

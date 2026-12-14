@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Régime des oscillations libres d'un circuit RLC (pseudo-périodique, amorti)",
+ "astuces": [
+  {
+   "nom": "Lecture de l'amortissement sur courbe",
+   "description": "Identifier le régime d'un circuit oscillant en observant si l'amplitude des oscillations décroît au cours du temps ou reste constante.",
+   "role": "cle",
+   "etape": "Analyse de la décroissance des maxima de U_AB sur la figure 6"
+  },
+  {
+   "nom": "Bilan énergétique par effet Joule",
+   "description": "Relier la décroissance de l'amplitude à la dissipation d'énergie dans la résistance du circuit, l'énergie totale du circuit diminuant au cours du temps.",
+   "role": "cle",
+   "etape": "Interprétation physique de la perte d'énergie due à r"
+  },
+  {
+   "nom": "Distinction des régimes libres",
+   "description": "Classer un régime d'oscillations libres selon qu'il est périodique (sans amortissement), pseudo-périodique (oscillant et amorti) ou apériodique (sans oscillation), et éliminer les mauvaises propositions.",
+   "role": "routine",
+   "etape": "Élimination des options B, C et D"
+  },
+  {
+   "nom": "Expression de la pseudo-période",
+   "description": "Associer la pseudo-période d'un circuit LC faiblement amorti à la période propre T_0 = 2π√(LC).",
+   "role": "routine",
+   "etape": "Rappel T ≈ T_0 = 2π√(LC_2)"
+  }
+ ],
+ "prerequis": [
+  "Oscillations libres d'un circuit RLC",
+  "Régimes pseudo-périodique, périodique, apériodique",
+  "Énergie d'un circuit LC et effet Joule",
+  "Période propre d'un circuit LC"
+ ],
+ "piege": "Confondre un régime oscillant avec un régime périodique alors que l'amplitude décroît à cause de la résistance r ; le régime est alors pseudo-périodique, non périodique.",
+ "_jetons_sortie": 670
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**1. Raideur équivalente pour un angle $\\alpha_0$ quelconque.**\nPour un petit déplacement vertical $\\Delta x$ de la masse, on décompose ce déplacement pour chaque ressort.\n- La composante le long du ressort vaut $\\Delta x\\sin\\alpha_0$. Elle allonge le ressort et donne une force de rappel de raideur $k$.\n- La composante perpendiculaire vaut $\\Delta x\\cos\\alpha_0$. Elle fait tourner le ressort, de tension $T_0=k(l_0-l')$. La force de rappel correspondante a une raideur $T_0/l_0$.\n\nAvec deux ressorts, la raideur verticale équivalente est donc :\n$$k_{eq}=2\\left[k\\sin^2\\alpha_0+\\frac{k(l_0-l')}{l_0}\\cos^2\\alpha_0\\right]$$\n\n**2. Cas limite $\\alpha_0\\to 90^\\circ$.**\nOn a $\\sin\\alpha_0\\to1$ et $\\cos\\alpha_0\\to0$. Les deux ressorts deviennent verticaux et travaillent en parallèle, d'où :\n$$k_{eq}=2k$$\n\n**3. Équation du mouvement.**\nLe principe fondamental de la dynamique, projeté sur l'axe vertical autour de l'équilibre, donne :\n$$m\\,\\ddot{\\Delta x}+2k\\,\\Delta x=0$$\nC'est un oscillateur harmonique de pulsation $\\omega_0=\\sqrt{\\dfrac{2k}{m}}$.\n\n**4. Période.**\n$$T=2\\pi\\sqrt{\\frac{m}{2k}}$$\n\n**5. Application numérique.**\n$$T=2\\pi\\sqrt{\\frac{50\\ \\mathrm{kg}}{2\\times0{,}5\\ \\mathrm{N/m}}}=2\\pi\\sqrt{50}\\ \\mathrm{s}\\approx 44{,}4\\ \\mathrm{s}$$\n\n**Piège à éviter :** il ne faut pas utiliser $k$ seul, car les deux ressorts agissent ensemble. Ils sont en parallèle, donc les raideurs s'ajoutent.",
+ "option": null,
+ "reponse": "T=2\\pi\\sqrt{\\frac{m}{2k}}\\approx 44{,}4\\ \\mathrm{s}",
+ "valeur_numerique": 44.43,
+ "confiance": 0.85,
+ "_jetons_sortie": 1222
+}

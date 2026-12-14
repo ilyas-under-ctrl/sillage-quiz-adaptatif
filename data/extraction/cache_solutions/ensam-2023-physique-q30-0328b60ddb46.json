@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Montée de O à A.** Pendant la montée, la vitesse est dirigée vers le haut. Le frottement est donc dirigé vers le bas, comme le poids.\nOn applique le théorème de l'énergie cinétique entre O et A, où la vitesse s'annule. On note $h=OA$ :\n$$0-\\tfrac12 mV_0^2=-(mg+f)\\,h \\;\\Rightarrow\\; h=\\frac{mV_0^2}{2(mg+f)}.$$\n\n**Étape 2 – Descente de A à O.** Pendant la descente, la vitesse est dirigée vers le bas. Le frottement s'oppose au mouvement, donc il est dirigé vers le haut.\nLe poids effectue un travail moteur $+mgh$, le frottement un travail résistant $-fh$. Le théorème de l'énergie cinétique entre A et O donne :\n$$\\tfrac12 mV_0'^2-0=(mg-f)\\,h.$$\n\n**Étape 3 – Élimination de $h$.** En reportant l'expression de $h$ :\n$$V_0'^2=\\frac{2(mg-f)}{m}\\cdot\\frac{mV_0^2}{2(mg+f)}=V_0^2\\,\\frac{mg-f}{mg+f}.$$\n\n**Étape 4 – Résultat.**\n$$V'_0=V_0\\sqrt{\\frac{mg-f}{mg+f}}.$$\n\n**Application numérique.** On a $mg=2\\ \\mathrm{N}$ et $f=0{,}5\\ \\mathrm{N}$, donc :\n$$V'_0=10\\sqrt{\\frac{1{,}5}{2{,}5}}=10\\sqrt{0{,}6}\\approx 7{,}75\\ \\mathrm{m\\cdot s^{-1}}.$$\nOn vérifie que $V'_0<V_0$, ce qui est cohérent : le frottement fait perdre de l'énergie mécanique.\n\n**Piège classique.** Garder le frottement dans le même sens à la montée et à la descente. En réalité, il change de sens avec la vitesse.",
+ "option": null,
+ "reponse": "V'_0=V_0\\sqrt{\\dfrac{mg-f}{mg+f}}",
+ "valeur_numerique": 7.75,
+ "confiance": 0.96,
+ "_jetons_sortie": 1032
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Valeur au point.** Pour $x=1$ :\n$$f(1)=\\ln\\left(1\\cdot e+e^{1}\\right)=\\ln(2e)=1+\\ln 2.$$\n\n**Étape 2 — Dérivée.** $f=\\ln u$ avec $u(x)=xe^x+e^{1/x}$, qui est strictement positive. On a donc $f'=\\dfrac{u'}{u}$.\n\nLa dérivée de $xe^x$ est $(1+x)e^x$ (dérivée d'un produit). La dérivée de $e^{1/x}$ est $-\\dfrac{1}{x^2}e^{1/x}$ (dérivée d'une composée). D'où :\n$$f'(x)=\\frac{(1+x)e^x-\\frac{1}{x^2}e^{1/x}}{xe^x+e^{1/x}}.$$\n\n**Étape 3 — Pente de la tangente.**\n$$f'(1)=\\frac{2e-e}{2e}=\\frac{e}{2e}=\\frac12.$$\n\n**Étape 4 — Équation de la tangente.** On utilise $(\\Delta) : y=f'(1)(x-1)+f(1)$ :\n$$y=\\frac12(x-1)+1+\\ln 2=\\frac12 x+\\frac12+\\ln 2.$$\n\n**Résultat :**\n$$(\\Delta) : y=\\frac{x}{2}+\\frac12+\\ln 2.$$",
+ "option": null,
+ "reponse": "y=\\frac{1}{2}x+\\frac{1}{2}+\\ln 2",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 763
+}

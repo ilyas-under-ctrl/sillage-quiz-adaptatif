@@ -1,0 +1,30 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Résistance R₂/2 en série oubliée dans la maille",
+   "categorie": "raisonnement",
+   "retour": "Tu as écrit la maille comme si $E$ n'alimentait que $R_1$ et $C$ : tu as oublié les deux $R_2$ en parallèle, en série avec ce dipôle. Écris $E=U_C+R_{eq}\\,i$ avec $R_{eq}=R_2/2$ et $i=U_C/R_1+C\\,dU_C/dt$.",
+   "plausible": true
+  },
+  "1": {},
+  "2": {
+   "erreur": "Mauvaise résistance équivalente : $R_2$ au lieu de $R_2/2$, forme incohérente",
+   "categorie": "formule",
+   "retour": "Ces expressions ne sont pas homogènes et ne proviennent pas de la loi des mailles. Deux résistances $R_2$ en parallèle valent $R_2/2$ ; reprends $E=U_C+\\frac{R_2}{2}\\left(\\frac{U_C}{R_1}+C\\frac{dU_C}{dt}\\right)$ et identifie pas à pas.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Rôles de R₁ et R₂ inversés dans le coefficient e",
+   "categorie": "calcul",
+   "retour": "Ton coefficient $e$ est une somme ($e=\\frac{1}{R_1C}+\\frac{2}{R_2C}$) mal réduite au même dénominateur : $R_1$ et $R_2$ sont inversés. Remets sur le dénominateur $R_1R_2C$ : $\\frac{R_2+2R_1}{R_1R_2C}$.",
+   "plausible": true
+  },
+  "4": {
+   "erreur": "Aucune erreur : l'option est en fait atteignable seulement par abandon",
+   "categorie": "autre",
+   "retour": "Une proposition valable existe : le calcul aboutit à un couple $(e,f)$ précis. Refais-le : $E=U_C+\\frac{R_2}{2}i$ avec $i=\\frac{U_C}{R_1}+C\\frac{dU_C}{dt}$, puis mets sous forme canonique.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 770
+}

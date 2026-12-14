@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nM = Matrix([[1,1,1,1],[2,1,0,0]])\nreponse = 4 - M.rank()\noption = {1:0, 2:1, 3:2}.get(reponse, 3)\n",
+ "remarque": "Le noyau d'une matrice 2x4 de rang 2 est de dimension 2, soit l'option d'indice 1."
+}

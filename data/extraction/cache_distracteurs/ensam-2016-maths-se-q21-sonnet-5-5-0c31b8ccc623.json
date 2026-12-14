@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "A : a=2 ou a=4 retenus ; B : seul b=3 pris avec ses 2 jetons, sans le cas (4,0)",
+   "categorie": "raisonnement",
+   "retour": "Tu as probablement oublié un des deux couples solutions, ou compté les jetons de $B$ de façon incohérente. Recherche pour chaque valeur de $a$ les $b$ vérifiant l'équation, puis additionne $P(a)\\times P(b)$ pour chaque couple.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Probabilité de b=3 ou b=5 prise seule, sans tenir compte de la loi de a",
+   "categorie": "raisonnement",
+   "retour": "Ce résultat ne correspond pas à une combinaison correcte des deux tirages. Le point dépend du couple $(a,b)$ : écris les couples solutions de l'équation, puis calcule $P(a)\\times P(b)$ pour chacun, en tenant compte des jetons répétés de $B$.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Compter les 9 couples distincts comme équiprobables, donnant 2/9",
+   "categorie": "raisonnement",
+   "retour": "Les couples ne sont pas équiprobables : la boîte $B$ contient des jetons répétés (deux $3$, trois $5$). Pondere chaque couple par $P(a)\\times P(b)$ avec $P(b=3)=\\frac26$ et $P(b=0)=\\frac16$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 666
+}

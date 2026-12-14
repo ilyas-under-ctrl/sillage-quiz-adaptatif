@@ -1,0 +1,8 @@
+{
+ "solution": "**1. Système et forces.** On étudie la masse $m$ dans le référentiel terrestre, supposé galiléen. Elle subit deux forces :\n- son poids $m\\vec g$ ;\n- la réaction normale $\\vec R_N$ du rail, dirigée vers le centre $O$ (il n'y a pas de frottement).\n\n**2. Base de Frenet.** On note $\\vec u_t$ le vecteur unitaire tangent, orienté dans le sens des $\\theta$ croissants, et $\\vec u_n$ le vecteur unitaire normal, dirigé de la masse vers $O$. Dans cette base, l'accélération s'écrit :\n$$\\vec a = \\frac{dv}{dt}\\,\\vec u_t + \\frac{v^2}{R}\\,\\vec u_n$$\n\n**3. Projection du poids.** L'angle $\\theta$ est mesuré à partir du point le plus bas. On obtient donc :\n$$m\\vec g = -mg\\sin\\theta\\,\\vec u_t - mg\\cos\\theta\\,\\vec u_n$$\n\n**4. Deuxième loi de Newton, projetée sur $\\vec u_n$ :**\n$$m\\frac{v^2}{R} = R_N - mg\\cos\\theta \\;\\Rightarrow\\; R_N = m\\left(\\frac{v^2}{R} + g\\cos\\theta\\right)$$\n\n**5. Deuxième loi de Newton, projetée sur $\\vec u_t$ :**\n$$m\\gamma_t = -mg\\sin\\theta \\;\\Rightarrow\\; \\gamma_t = -g\\sin\\theta$$\n\n**6. Interprétation.** Pour $0<\\theta<\\pi$, on a $\\gamma_t<0$ : la masse ralentit en montant. Seul le poids a une composante tangentielle, car la réaction est normale en l'absence de frottement.",
+ "option": null,
+ "reponse": "R_N = m\\left(\\frac{v^2}{R} + g\\cos\\theta\\right),\\quad \\gamma_t = -g\\sin\\theta",
+ "valeur_numerique": null,
+ "confiance": 0.9,
+ "_jetons_sortie": 1094
+}

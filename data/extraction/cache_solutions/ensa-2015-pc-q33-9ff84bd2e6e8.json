@@ -1,0 +1,8 @@
+{
+ "solution": "**1. Calibres.** L'énoncé inverse les deux libellés. La sensibilité verticale vaut $2\\ \\mathrm{V/div}$. La base de temps horizontale vaut $0{,}1\\ \\mathrm{ms/div} = 100\\ \\mu s/\\mathrm{div}$. La vérification est simple : la courbe démarre au maximum, à $3$ divisions au-dessus de l'axe, soit $3 \\times 2 = 6\\ \\mathrm{V}$, ce qui correspond bien à la tension de charge.\n\n**2. Lecture graphique (approximative).** La pseudo-période $T$ est la durée qui sépare deux maxima consécutifs, ou deux minima consécutifs. Pour réduire l'erreur de lecture, on mesure sur plusieurs oscillations. Sur l'écran, les minima successifs se trouvent vers $1{,}6$ ; $4{,}8$ et $8{,}0$ divisions. Deux pseudo-périodes couvrent donc environ $6{,}4$ divisions. Cette lecture faite sur la figure reste approximative.\n\n**3. Calcul.** On en déduit\n$$T \\approx \\frac{6{,}4}{2} = 3{,}2\\ \\mathrm{div}.$$\nAvec la base de temps :\n$$T \\approx 3{,}2 \\times 100\\ \\mu s = 320\\ \\mu s.$$\n\n**4. Choix.** La valeur la plus proche est $320\\ \\mu s$, soit l'option B.\n\n**5. Options écartées.** A ($290\\ \\mu s$, soit $2{,}9$ div) est trop courte. C ($340\\ \\mu s$) et D ($370\\ \\mu s$) dépassent ce qu'on mesure sur deux pseudo-périodes. Le piège classique est de lire la durée entre un maximum et le minimum suivant : on obtient alors $T/2$, et non $T$.\n\nRéponse : **B**",
+ "option": 1,
+ "reponse": "T \\approx 320\\ \\mu s",
+ "valeur_numerique": 0.00032,
+ "confiance": 0.65,
+ "_jetons_sortie": 1147
+}

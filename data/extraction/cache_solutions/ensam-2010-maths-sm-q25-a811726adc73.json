@@ -1,0 +1,8 @@
+{
+ "solution": "**Domaine.** $x^{\\sqrt{x}}=e^{\\sqrt{x}\\ln x}$ n'est défini que pour $x>0$. En $x=0$ on obtiendrait $0^0$, qui n'est pas défini, donc $x=0$ est exclu.\n\n**Passage au logarithme.** Pour $x>0$, les deux membres sont strictement positifs. Comme $\\ln$ est injective, l'équation équivaut à :\n$$\\sqrt{x}\\,\\ln x = x\\ln\\sqrt{x}=\\frac{x}{2}\\ln x.$$\n\n**Factorisation.** On obtient $\\ln x\\left(\\sqrt{x}-\\dfrac{x}{2}\\right)=0$. Un produit est nul si et seulement si l'un des facteurs est nul.\n\n**Premier cas.** $\\ln x=0$ donne $x=1$.\n\n**Second cas.** $\\sqrt{x}=\\dfrac{x}{2}$ s'écrit $\\sqrt{x}\\left(2-\\sqrt{x}\\right)=0$. Comme $\\sqrt{x}>0$, on a $\\sqrt{x}=2$, donc $x=4$.\n\n**Vérification.**\n- Pour $x=1$ : $1^1=1^1$.\n- Pour $x=4$ : $4^{2}=16$ et $2^{4}=16$.\n\n**Conclusion.** $S=\\{1\\,;\\,4\\}$.",
+ "option": null,
+ "reponse": "S=\\{1;\\,4\\}",
+ "valeur_numerique": null,
+ "confiance": 0.93,
+ "_jetons_sortie": 756
+}

@@ -1,0 +1,11 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Confond \\sqrt{x^2} avec x, ou lit la prémisse « pour tout x » seule",
+   "categorie": "raisonnement",
+   "retour": "Rappelle-toi que $\\sqrt{x^2}=|x|$, donc pour $x<0$ on obtient $-x$ ; teste avec $x=-3$. Vérifie aussi qu'une implication à prémisse fausse reste vraie.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 168
+}

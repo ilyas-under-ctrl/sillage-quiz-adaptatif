@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Nature de la suite.** La relation $u_{n+1}-u_n-802=0$ s'écrit $u_{n+1}=u_n+802$ pour tout $n\\in\\mathbb{N}$. La suite $(u_n)$ est donc arithmétique, de raison $r=802$ et de premier terme $u_0=2$.\n\n**Étape 2 — Terme général.** Pour une suite arithmétique, on a $u_n=u_0+nr$, d'où :\n$$u_n=2+802\\,n.$$\n\n**Étape 3 — Calcul de $u_{19}$.**\n$$u_{19}=2+19\\times 802=2+15238=15240.$$\n\n**Piège classique :** écrire $u_{19}=u_0+20r$. Pour passer de $u_0$ à $u_{19}$, on ajoute la raison 19 fois, pas 20.",
+ "option": null,
+ "reponse": "u_{19}=15240",
+ "valeur_numerique": 15240,
+ "confiance": 0.98,
+ "_jetons_sortie": 409
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Convention et forces.** On garde l'axe orienté dans le sens du mouvement de la figure : $m_1$ vers le moteur, $m_2$ vers le haut. On note $T_1$ la tension du brin horizontal et $T_2$ celle du brin vertical. Le fil ne glisse pas sur la poulie, donc l'accélération angulaire de la poulie vaut $\\ddot\\theta = \\gamma/R$.\n\n**Étape 2 – Masse $m_1$ (deuxième loi de Newton, projection horizontale).** Avec $F=0$ et sans frottement, seule la tension $T_1$ agit horizontalement. Elle tire $m_1$ vers la poulie, donc dans le sens négatif :\n$$m_1\\gamma = -T_1$$\n\n**Étape 3 – Masse $m_2$ (projection verticale, axe vers le haut).**\n$$m_2\\gamma = T_2 - m_2 g$$\n\n**Étape 4 – Poulie (théorème de l'accélération angulaire autour de $\\Delta$).**\n$$J_\\Delta\\frac{\\gamma}{R} = R\\,(T_1 - T_2) \\;\\Rightarrow\\; T_1 - T_2 = \\frac{J_\\Delta}{R^2}\\gamma$$\n\n**Étape 5 – Élimination des tensions.** Les étapes 2 et 3 donnent $T_1 = -m_1\\gamma$ et $T_2 = m_2\\gamma + m_2 g$. On les reporte dans l'étape 4 :\n$$-m_1\\gamma - m_2\\gamma - m_2 g = \\frac{J_\\Delta}{R^2}\\gamma$$\n$$\\gamma = -\\frac{m_2\\,g}{m_1 + m_2 + \\dfrac{J_\\Delta}{R^2}}$$\n\n**Étape 6 – Interprétation.** Le signe $-$ signifie que l'accélération est dirigée vers le bas pour $m_2$. Si le système montait encore, il est freiné ; il finit par s'arrêter puis $m_2$ redescend.\n\nEn norme :\n$$|\\gamma| = \\frac{m_2 g}{m_1 + m_2 + J_\\Delta/R^2}$$\n\nC'est exactement le résultat de l'expression générale de $\\gamma$ (avec $F$ et $\\mu$) dans laquelle on pose $F=0$ et $\\mu=0$.",
+ "option": null,
+ "reponse": "\\gamma = -\\dfrac{m_2 g}{m_1+m_2+\\dfrac{J_\\Delta}{R^2}}",
+ "valeur_numerique": null,
+ "confiance": 0.8,
+ "_jetons_sortie": 1266
+}

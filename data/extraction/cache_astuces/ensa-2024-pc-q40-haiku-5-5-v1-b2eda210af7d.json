@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Dosage acido-basique : volume équivalent par relation stœchiométrique",
+ "astuces": [
+  {
+   "nom": "Relation d'équivalence acido-basique",
+   "description": "À l'équivalence d'un dosage 1 : 1, la quantité de matière d'acide égale celle de base versée, soit C_a V_a = C_b V_bE.",
+   "role": "cle",
+   "etape": "Étape 2 : écriture de l'égalité des quantités de matière à l'équivalence"
+  },
+  {
+   "nom": "Calcul de quantité de matière",
+   "description": "Une quantité de matière se calcule par le produit de la concentration molaire et du volume, en convertissant les volumes en litres.",
+   "role": "routine",
+   "etape": "Étape 3 : calcul de n_a à partir de C_a et V_a"
+  },
+  {
+   "nom": "Isolement de l'inconnue dans une relation de dosage",
+   "description": "Pour trouver un volume ou une concentration inconnue, on isole la grandeur recherchée dans la relation d'équivalence puis on calcule numériquement.",
+   "role": "routine",
+   "etape": "Étape 4 : expression et calcul de V_bE"
+  },
+  {
+   "nom": "Indépendance vis-à-vis de la force de l'acide",
+   "description": "Le volume équivalent ne dépend que des quantités de matière mises en jeu, non de la force de l'acide ou de la base, dès que la réaction de dosage est totale.",
+   "role": "cle",
+   "etape": "Étape 5 : justification que l'acide faible ne modifie pas le volume équivalent"
+  }
+ ],
+ "prerequis": [
+  "Réaction acido-basique et réaction totale",
+  "Équivalence d'un dosage",
+  "Concentration molaire et quantité de matière",
+  "Stœchiométrie 1 : 1",
+  "Conversion de volumes (mL en L)"
+ ],
+ "piege": "Oublier de convertir les mL en L, ou croire qu'un acide faible (pKa élevé) change le volume équivalent alors que seules les quantités de matière comptent.",
+ "_jetons_sortie": 681
+}

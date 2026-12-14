@@ -1,0 +1,32 @@
+{
+ "type_exercice": "Circuit RL série, établissement du courant, identification de la f.é.m. par lecture graphique",
+ "astuces": [
+  {
+   "nom": "Lecture de la f.é.m. aux bornes du générateur",
+   "description": "Dans un circuit série, la tension mesurée directement aux bornes du générateur idéal donne directement sa force électromotrice, indépendamment de la dynamique du circuit.",
+   "role": "cle",
+   "etape": "Identifier que u_AM est la tension aux bornes du générateur, donc égale à E, et la lire sur la courbe horizontale"
+  },
+  {
+   "nom": "Régime permanent d'une bobine",
+   "description": "En régime permanent continu, la bobine se comporte comme une simple résistance r et le courant devient constant, ce qui permet de relier les tensions aux différentes branches.",
+   "role": "routine",
+   "etape": "Vérifier la cohérence : u_R' tend vers R'E/(R'+r) qui est inférieur à E à cause de la chute rI0 dans la bobine"
+  },
+  {
+   "nom": "Lecture graphique d'une asymptote",
+   "description": "Une grandeur constante ou atteignant un plateau se lit sur l'axe des ordonnées au niveau de la courbe horizontale, en tenant compte de l'échelle et de l'incertitude de lecture.",
+   "role": "routine",
+   "etape": "Lire la valeur du plateau de u_AM sur la figure 2"
+  }
+ ],
+ "prerequis": [
+  "Circuit RL série",
+  "Régime permanent continu",
+  "Loi d'additivité des tensions",
+  "Lecture graphique",
+  "Force électromotrice d'un générateur"
+ ],
+ "piege": "Confondre la f.é.m. E avec la tension limite u_R' (≈ 11 V) qui est inférieure à E à cause de la résistance interne de la bobine.",
+ "_jetons_sortie": 615
+}

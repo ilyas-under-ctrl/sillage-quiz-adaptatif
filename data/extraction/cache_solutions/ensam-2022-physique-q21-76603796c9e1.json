@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Phénomène.** Le cheveu est un obstacle de petite dimension. Il diffracte le faisceau laser. Pour un fil (ou une fente) de largeur $e$, la première extinction se trouve à l'écart angulaire $\\theta$ tel que $\\sin\\theta = \\dfrac{\\lambda}{e}$. Comme $\\theta$ est petit, $\\sin\\theta \\approx \\theta$ (en radian), d'où :\n$$\\theta = \\frac{\\lambda}{e}$$\n\n**Étape 2 – Lien avec la tache centrale.** Sur l'écran, le milieu de la tache centrale et la première extinction sont séparés de $L/2$. Avec l'approximation des petits angles, $\\tan\\theta \\approx \\theta$, donc :\n$$\\theta = \\frac{L}{2D}$$\nOn en déduit $L = \\dfrac{2\\lambda D}{e}$.\n\n**Étape 3 – Application numérique.**\n$$\\theta = \\frac{600\\times10^{-9}\\ \\mathrm{m}}{2{,}4\\times10^{-3}\\ \\mathrm{m}} = 2{,}5\\times10^{-4}\\ \\mathrm{rad}$$\n\n**Remarque.** Il ne faut pas confondre avec l'écart angulaire total de la tache centrale, qui vaut $2\\lambda/e$. La donnée $c$ est inutile ici.",
+ "option": null,
+ "reponse": "\\theta = \\frac{\\lambda}{e} = \\frac{L}{2D} = 2{,}5\\times10^{-4}\\ \\mathrm{rad}",
+ "valeur_numerique": 0.00025,
+ "confiance": 0.85,
+ "_jetons_sortie": 717
+}

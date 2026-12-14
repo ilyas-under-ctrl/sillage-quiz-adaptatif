@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Inégalité de base.** La fonction $\\ln$ est concave, donc sous sa tangente en $1$ : $\\ln(1+u)\\le u$ pour tout $u>-1$.\n\n**Étape 2 – Majoration.** Avec $u=\\dfrac1x>0$ :\n$$\\ln\\left(1+\\frac1x\\right)\\le\\frac1x=\\frac{1}{x+0}.$$\nDonc $c=1$, $d=0$.\n\n**Étape 3 – Minoration.** On écrit $\\ln\\left(1+\\frac1x\\right)=-\\ln\\left(1-\\frac1{x+1}\\right)$. Avec $u=-\\frac1{x+1}>-1$ dans l'étape 1 :\n$$\\ln\\left(1-\\frac1{x+1}\\right)\\le-\\frac1{x+1},$$\ndonc\n$$\\ln\\left(1+\\frac1x\\right)\\ge\\frac1{x+1}.$$\nDonc $a=1$, $b=1$.\n\n**Étape 4 – Conclusion.** Pour tout $x>0$ :\n$$\\frac{1}{x+1}\\le\\ln\\left(1+\\frac1x\\right)\\le\\frac1x.$$\n\n**Remarque – le choix n'est pas unique.**\n- Avec $f(x)=\\ln\\left(1+\\frac1x\\right)-\\frac{2}{2x+1}$, on a $f'(x)=-\\frac{1}{x(x+1)(2x+1)^2}<0$ et $f\\to0$ en $+\\infty$. Donc $f>0$ et $b=\\tfrac12$ convient aussi.\n- C'est optimal : le développement $\\ln\\left(1+\\frac1x\\right)=\\frac1x-\\frac1{2x^2}+o\\left(\\frac1{x^2}\\right)$ en $+\\infty$ impose $b\\ge\\tfrac12$.\n- Pour la majoration, il faut $d\\le0$, car $\\ln\\left(1+\\frac1x\\right)\\to+\\infty$ en $0^+$.",
+ "option": null,
+ "reponse": "a=1,\\ b=1,\\ c=1,\\ d=0 \\quad \\left(\\frac{1}{x+1}\\le\\ln\\left(1+\\frac1x\\right)\\le\\frac1x\\right)",
+ "valeur_numerique": null,
+ "confiance": 0.6,
+ "_jetons_sortie": 2556
+}

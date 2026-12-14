@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Confusion des coefficients : 5 au lieu de 1/5 dans la relation",
+   "categorie": "calcul",
+   "retour": "Refais l'étape de probabilité totale : $P_{n+1}=\\frac35P_n+\\frac25(1-P_n)$ puis divise par 5 pour isoler $P_{n+1}$. Un coefficient de $5$ devant $P_{n+1}$ ou un terme constant de $5$ ne peut pas sortir de cette formule ; vérifie que la probabilité reste entre 0 et 1.",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "Oubli de la division par 5 : multiplication des probabilités au lieu de division",
+   "categorie": "calcul",
+   "retour": "Tu as écrit $P_{n+1}$ comme $2+5P_n$, ce qui revient à multiplier par 5 au lieu de diviser. Reprends $P_{n+1}=\\frac{P_n+2}{5}$ et vérifie que $P_{n+1}$ reste inférieur à 1.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Inversion des fractions conditionnelles : 2/5 et 3/5 échangés",
+   "categorie": "lecture_enonce",
+   "retour": "Vérifie quelle boule est ajoutée dans $U_{n+1}$ selon le résultat de $E_n$ : si la boule verte est ajoutée, il y a 3 vertes sur 5, et si la boule jaune est ajoutée, il y a 2 vertes sur 5. Inverser ces deux probabilités donne une relation différente de celle attendue.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 574
+}

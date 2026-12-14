@@ -1,0 +1,56 @@
+% Diagramme de séquence : réponse à une question et choix de la suivante
+\begin{tikzpicture}[
+  part/.style={draw, fill=white, minimum width=3.1cm, minimum height=0.9cm,
+               align=center, font=\small},
+  msg/.style={-{Stealth[length=2mm]}, thin},
+  ret/.style={-{Stealth[length=2mm]}, thin, dashed},
+  lbl/.style={font=\footnotesize, above=1pt, align=center, inner sep=1.5pt, fill=white},
+  self/.style={font=\footnotesize, anchor=west, align=left, inner sep=1.5pt},
+  bar/.style={draw, fill=gray!15, minimum width=0.26cm, inner sep=0pt, anchor=north}
+]
+  \def\xui{0} \def\xapi{4.8} \def\xia{9.6} \def\xdb{14.4}
+  \def\top{-0.45} \def\bottom{-14.6}
+
+  % Participants et lignes de vie
+  \foreach \x/\t in {\xui/{Interface\\(React)}, \xapi/{API backend\\(Django REST)},
+                     \xia/{Microservice IA\\(FastAPI)}, \xdb/{PostgreSQL\\(journal et registre)}} {
+    \node[part] at (\x,0) {\t};
+    \draw[dashed, gray] (\x,\top) -- (\x,\bottom);
+  }
+
+  % Barres d'activation (dessinées avant les messages)
+  \node[bar, minimum height=11.6cm] at (\xapi,-1.7) {};
+  \node[bar, minimum height=6.3cm]  at (\xia,-4.0) {};
+
+  % 1. Envoi de la réponse
+  \draw[msg] (\xui,-2.0) -- node[lbl] {envoyer la réponse\\(ou « je ne sais pas »)} (\xapi-0.13,-2.0);
+
+  % 2. Enregistrement
+  \draw[msg] (\xapi+0.13,-3.1) -- node[lbl, pos=0.25] {enregistrer la réponse} (\xdb,-3.1);
+
+  % 3. Appel du microservice IA
+  \draw[msg] (\xapi+0.13,-4.3) -- node[lbl] {POST /next-item\\(réponses, mode, chapitre)} (\xia-0.13,-4.3);
+
+  % 4-5. Traitements internes
+  \draw[msg] (\xia+0.13,-5.3) -- ++(0.9,0) -- ++(0,-0.55) -- (\xia+0.13,-5.85);
+  \node[self] at (\xia+1.15,-5.575) {estimer $\hat\theta$ et $SE$ (EAP)};
+
+  \draw[msg] (\xia+0.13,-6.6) -- ++(0.9,0) -- ++(0,-0.55) -- (\xia+0.13,-7.15);
+  \node[self] at (\xia+1.15,-6.875) {tester l'arrêt, puis\\choisir la question};
+
+  % 6. Journalisation
+  \draw[msg] (\xia+0.13,-8.4) -- node[lbl, pos=0.55] {journaliser la décision\\($\hat\theta$, $SE$, confiance)} (\xdb,-8.4);
+
+  % 7. Retour à l'API
+  \draw[ret] (\xia-0.13,-10.0) -- node[lbl] {question\_id, $\hat\theta$, $SE$,\\confiance, fin ?} (\xapi+0.13,-10.0);
+
+  % 8. Mise à jour du profil
+  \draw[msg] (\xapi+0.13,-11.4) -- node[lbl, pos=0.25] {mettre à jour session et profil} (\xdb,-11.4);
+
+  % 9. Réponse à l'interface
+  \draw[ret] (\xapi-0.13,-12.9) -- node[lbl] {correction, explication,\\question suivante} (\xui,-12.9);
+
+  % Note
+  \node[draw, fill=yellow!10, font=\footnotesize, align=left, anchor=north west]
+       at (\xia-1.2,-12.2) {Objectif : réponse du microservice IA\\en moins de 500 ms (NF-01).};
+\end{tikzpicture}

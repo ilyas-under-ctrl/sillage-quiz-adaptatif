@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Choix des fonctions.** On intègre par parties en posant $u(x)=x$ et $v'(x)=\\dfrac{1}{\\cos^2 x}$. On a alors $u'(x)=1$ et $v(x)=\\tan x$. Ces fonctions sont de classe $C^1$ sur $[0,\\frac{\\pi}{3}]$, car $\\cos x\\neq 0$ sur cet intervalle.\n\n**Étape 2 – Formule d'intégration par parties.**\n$$I=\\Big[x\\tan x\\Big]_0^{\\pi/3}-\\int_0^{\\pi/3}\\tan x\\,dx.$$\n\n**Étape 3 – Terme entre crochets.** Comme $\\tan\\frac{\\pi}{3}=\\sqrt3$ :\n$$\\Big[x\\tan x\\Big]_0^{\\pi/3}=\\frac{\\pi}{3}\\sqrt3-0=\\frac{\\pi\\sqrt3}{3}.$$\n\n**Étape 4 – Primitive de $\\tan$.** On écrit $\\tan x=\\dfrac{\\sin x}{\\cos x}=-\\dfrac{(\\cos x)'}{\\cos x}$. Une primitive est donc $-\\ln|\\cos x|$, d'où\n$$\\int_0^{\\pi/3}\\tan x\\,dx=\\Big[-\\ln(\\cos x)\\Big]_0^{\\pi/3}=-\\ln\\tfrac12+\\ln 1=\\ln 2.$$\n\n**Étape 5 – Conclusion.**\n$$I=\\frac{\\pi\\sqrt3}{3}-\\ln 2\\approx 1{,}121.$$",
+ "option": null,
+ "reponse": "\\frac{\\pi\\sqrt{3}}{3}-\\ln 2",
+ "valeur_numerique": 1.1207,
+ "confiance": 0.98,
+ "_jetons_sortie": 826
+}

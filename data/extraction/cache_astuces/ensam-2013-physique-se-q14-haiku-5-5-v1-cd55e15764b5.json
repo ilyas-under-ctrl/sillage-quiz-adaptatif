@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Palan à poulies : équilibre statique et relation de longueur de câble",
+ "astuces": [
+  {
+   "nom": "Contrainte de longueur de câble",
+   "description": "Exprimer la longueur totale d'un câble inextensible en fonction des positions, puis écrire que sa dérivée est nulle pour relier les vitesses ou déplacements des différents points.",
+   "role": "cle",
+   "etape": "Relation x1 + 2x2 = cte entre les positions de m1 et de la poulie mobile"
+  },
+  {
+   "nom": "Équilibre des moments sur poulie fixe",
+   "description": "Pour une poulie à axe fixe sans inertie significative, le théorème du moment cinétique impose que les tensions de part et d'autre de la gorge soient égales.",
+   "role": "routine",
+   "etape": "Passage T1 = T2 = F sur la poulie d'axe fixe O3"
+  },
+  {
+   "nom": "Équilibre statique d'une poulie mobile",
+   "description": "Une poulie mobile en équilibre est soumise à la somme des tensions des brins qui la soutiennent et à son poids ; la somme des forces est nulle.",
+   "role": "cle",
+   "etape": "Écriture 2T - m2 g = 0 pour la poulie mobile O2"
+  },
+  {
+   "nom": "Conservation de l'énergie (travail)",
+   "description": "Un système sans frottement ne change pas le travail fourni : une force réduite implique un déplacement proportionnellement plus grand.",
+   "role": "routine",
+   "etape": "Vérification de l'intérêt pratique : F·2h = m2 g h"
+  }
+ ],
+ "prerequis": [
+  "Principe fondamental de la statique",
+  "Théorème du moment cinétique",
+  "Tension d'un câble inextensible",
+  "Poulie fixe et poulie mobile",
+  "Travail d'une force"
+ ],
+ "piege": "Oublier que le câble passe deux fois sur la poulie mobile (deux brins de tension T), ou oublier le facteur 2 dans la relation de longueur, ce qui donne F = m2 g au lieu de m2 g/2.",
+ "_jetons_sortie": 695
+}

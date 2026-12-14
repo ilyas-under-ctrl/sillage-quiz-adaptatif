@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Division par 5 crêtes au lieu de 4 intervalles",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as divisé la distance par le nombre de crêtes. Entre 5 crêtes consécutives, compte les intervalles : chacun vaut une longueur d'onde $\\lambda$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Division par 2 au lieu de 4 intervalles",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as probablement pris $6/2$, ce qui revient à ne compter que 2 intervalles. Dessine les 5 crêtes et compte combien de fois $\\lambda$ sépare la première de la dernière.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Division par 4/3, aucune lecture cohérente ne mène à $4{,}5$",
+   "categorie": "autre",
+   "retour": "Cette valeur ne découle d'aucune lecture cohérente de l'énoncé (elle correspondrait à 3 intervalles pour $\\lambda\\cdot 3/ \\ldots$). Refais le calcul pas à pas : combien d'intervalles $\\lambda$ y a-t-il entre la 1re et la 5e crête ?",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 906
+}

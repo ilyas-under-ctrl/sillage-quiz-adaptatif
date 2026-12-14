@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Équilibre statique piston-ressort vertical",
+ "astuces": [
+  {
+   "nom": "Bilan des forces à l'équilibre",
+   "description": "Recenser toutes les forces appliquées au solide (poids, tension ou force de rappel d'un ressort) avec leur sens par rapport à un axe orienté, puis écrire la somme vectorielle nulle.",
+   "role": "routine",
+   "etape": "Bilan des forces : poids et force du ressort sur le piston"
+  },
+  {
+   "nom": "Force de rappel élastique",
+   "description": "Une force de rappel d'un ressort de raideur K vaut K fois la variation de longueur par rapport à la longueur à vide, dirigée vers la position de repos ; une compression pousse le solide, un allongement le tire.",
+   "role": "cle",
+   "etape": "Expression de la force du ressort comprimé K(L0 - L)"
+  },
+  {
+   "nom": "Condition d'équilibre statique",
+   "description": "Un solide immobile est en équilibre lorsque la somme vectorielle des forces qui lui sont appliquées est nulle (première loi de Newton), les frottements étant nuls à vitesse nulle.",
+   "role": "cle",
+   "etape": "Écriture de -mg + K(L0 - L) = 0"
+  },
+  {
+   "nom": "Isolement de l'inconnue",
+   "description": "Résoudre la relation d'équilibre algébriquement pour exprimer la grandeur recherchée en fonction des paramètres donnés.",
+   "role": "routine",
+   "etape": "Passage à L0 - L = mg/K"
+  },
+  {
+   "nom": "Vérification de cohérence",
+   "description": "Contrôler le signe et le sens physique du résultat à partir de la figure (compression ou allongement attendu).",
+   "role": "routine",
+   "etape": "Vérification que L0 - L > 0 cohérent avec la figure 2"
+  }
+ ],
+ "prerequis": [
+  "Première loi de Newton",
+  "Poids d'un solide",
+  "Force de rappel d'un ressort (loi de Hooke)",
+  "Référentiel galiléen",
+  "Équilibre statique"
+ ],
+ "piege": "Confondre la longueur L avec la compression L0 - L, ou oublier le signe de la force du ressort (une compression pousse vers le haut, elle n'attire pas vers le bas).",
+ "_jetons_sortie": 765
+}

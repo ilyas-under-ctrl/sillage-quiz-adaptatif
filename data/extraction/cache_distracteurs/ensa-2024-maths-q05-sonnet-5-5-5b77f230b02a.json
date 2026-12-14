@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Confond le maximum 1/4 du produit avec la limite de la suite",
+   "categorie": "raisonnement",
+   "retour": "Tu as retenu la valeur $\\frac14$ qui apparaît dans l'énoncé comme si c'était la limite. Passe à la limite dans l'inégalité et utilise $x(1-x)\\le\\frac14$ : cela te dit en quel point le maximum est atteint, et c'est là que se trouve $\\ell$.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Sens de la monotonie inversé, limite 1/4 reprise de l'énoncé",
+   "categorie": "signe",
+   "retour": "Revois la comparaison de $u_{n+1}$ et $u_n$ : de $(1-u_n)u_{n+1}>\\frac14\\ge(1-u_n)u_n$, divise par $1-u_n>0$ et regarde le sens obtenu. La valeur $\\frac14$ n'est pas la limite : cherche le point où $x(1-x)=\\frac14$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Oublie que monotone et bornée implique convergente",
+   "categorie": "hypothese",
+   "retour": "Tu n'as pas exploité la monotonie ni le fait que $u_n\\in]0,1[$. Rappelle-toi le théorème de la limite monotone : une suite monotone et bornée converge toujours.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 505
+}

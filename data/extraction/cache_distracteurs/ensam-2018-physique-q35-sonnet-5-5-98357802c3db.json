@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Demi-période de l'enveloppe (maximum à minimum) prise pour la période",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as mesuré l'écart entre un maximum et un minimum de l'enveloppe, soit $50\\ \\mu\\mathrm{s}$ : c'est seulement une demi-période. Mesure l'écart entre deux maxima consécutifs avant de calculer $f=1/T$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Fréquence de la porteuse donnée à la place de celle du signal modulant",
+   "categorie": "notion",
+   "retour": "Tu as compté les oscillations rapides, qui correspondent à la porteuse. Le signal modulant est l'enveloppe lente qui relie les sommets : cherche sa période sur le chronogramme.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Fréquence de la porteuse mal estimée et confondue avec le modulant",
+   "categorie": "notion",
+   "retour": "Cette valeur est celle d'oscillations rapides, pas de l'enveloppe. Distingue porteuse (rapide) et signal modulant (enveloppe lente), puis mesure la période de l'enveloppe.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 439
+}

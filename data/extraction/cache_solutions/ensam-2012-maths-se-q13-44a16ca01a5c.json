@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Décomposition en éléments simples.** Comme $x^2-2=(x-\\sqrt2)(x+\\sqrt2)$, on a\n$$\\frac{1}{x^2-2}=\\frac{1}{2\\sqrt2}\\left(\\frac{1}{x-\\sqrt2}-\\frac{1}{x+\\sqrt2}\\right).$$\nOn le vérifie en réduisant au même dénominateur : $(x+\\sqrt2)-(x-\\sqrt2)=2\\sqrt2$.\n\n**Étape 2 – Primitive.** Sur $[-1,1]$, les fonctions $x-\\sqrt2$ et $x+\\sqrt2$ ne s'annulent pas, car $\\sqrt2>1$. Une primitive est donc\n$$F(x)=\\frac{1}{2\\sqrt2}\\ln\\left|\\frac{x-\\sqrt2}{x+\\sqrt2}\\right|.$$\n\n**Étape 3 – Valeurs aux bornes.**\n- En $x=1$ : $\\left|\\frac{1-\\sqrt2}{1+\\sqrt2}\\right|=\\frac{\\sqrt2-1}{\\sqrt2+1}$.\n- En $x=-1$ : $\\left|\\frac{-1-\\sqrt2}{-1+\\sqrt2}\\right|=\\frac{\\sqrt2+1}{\\sqrt2-1}$, qui est l'inverse de la valeur précédente.\n\n**Étape 4 – Calcul de $I$.** Comme les deux valeurs sont inverses l'une de l'autre, leurs logarithmes sont opposés :\n$$I=F(1)-F(-1)=\\frac{1}{2\\sqrt2}\\cdot 2\\ln\\frac{\\sqrt2-1}{\\sqrt2+1}=\\frac{1}{\\sqrt2}\\ln\\frac{\\sqrt2-1}{\\sqrt2+1}.$$\n\n**Étape 5 – Simplification.** On a $(\\sqrt2-1)(\\sqrt2+1)=1$, donc $\\frac{\\sqrt2-1}{\\sqrt2+1}=(\\sqrt2-1)^2$. Par conséquent :\n$$I=\\frac{2}{\\sqrt2}\\ln(\\sqrt2-1)=\\sqrt2\\,\\ln(\\sqrt2-1)\\approx -1{,}246.$$\n\n**Contrôle.** Le résultat est négatif, ce qui est cohérent : l'intégrande est strictement négatif sur $[-1,1]$, puisque $x^2-2<0$.",
+ "option": null,
+ "reponse": "\\sqrt{2}\\,\\ln(\\sqrt{2}-1)",
+ "valeur_numerique": -1.2465,
+ "confiance": 0.97,
+ "_jetons_sortie": 1309
+}

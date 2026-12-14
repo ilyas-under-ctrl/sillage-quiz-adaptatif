@@ -1,0 +1,14 @@
+{
+ "options": {
+  "A": {
+   "retour": "Ton point semble avoir une erreur de signe sur la partie imaginaire. Reprends le développement de $|w-c|^2=|w-a|^2$ et fais attention au terme croisé en $y$, puis teste ton point : $\\Omega A$ et $\\Omega C$ doivent être égales."
+  },
+  "C": {
+   "retour": "Ton point semble avoir une erreur de signe sur la partie réelle. Reprends soigneusement les développements de $(x-2)^2$ et $(x-3)^2$ dans $\\Omega A=\\Omega B$, puis teste ton point : $\\Omega A$ et $\\Omega B$ doivent être égales."
+  },
+  "D": {
+   "retour": "Ton point semble avoir des erreurs de signe sur ses deux coordonnées. Reprends la mise en équation de $\\Omega A=\\Omega B$ et $\\Omega A=\\Omega C$ en soignant les signes, puis teste ton point avec une distance aux sommets."
+  }
+ },
+ "_jetons_sortie": 354
+}

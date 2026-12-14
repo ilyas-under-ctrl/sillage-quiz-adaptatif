@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Aucune erreur typique n'y mène ; valeur de remplissage",
+   "categorie": "autre",
+   "retour": "Cette valeur ne découle d'aucun calcul courant. Refais le calcul pas à pas : pose $t=\\sin x$ après avoir écrit $(\\cos x)^7=(1-\\sin^2 x)^3\\cos x$.",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "Confond l'intégrale avec la valeur de $\\cos$ en $\\frac{\\pi}{2}$",
+   "categorie": "raisonnement",
+   "retour": "Tu as sans doute évalué $\\cos\\frac{\\pi}{2}=0$ au lieu de calculer l'aire. Sur $]0,\\frac{\\pi}{2}[$, $(\\cos x)^7>0$ : l'intégrale d'une fonction positive non nulle ne peut pas être nulle.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Facteur $\\pi$ ajouté, appliqué à tort au cas pair de Wallis",
+   "categorie": "formule",
+   "retour": "Le facteur $\\pi$ n'apparaît dans les intégrales de Wallis que pour les puissances paires, avec $\\frac{\\pi}{2}$. Ici l'exposant est impair : le résultat est un rationnel, obtenu par $W_n=\\frac{n-1}{n}W_{n-2}$ avec $W_1=1$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 529
+}

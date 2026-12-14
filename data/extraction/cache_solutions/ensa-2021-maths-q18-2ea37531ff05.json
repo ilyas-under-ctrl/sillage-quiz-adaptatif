@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : forme algébrique.** On pose $z=x+iy$ avec $x,y\\in\\mathbb{R}$. On a $z^2=x^2-y^2+2ixy$ et $\\bar z=x-iy$. L'équation devient :\n$$(x^2-y^2-2x+3)+i(2xy+2y)=0.$$\n\n**Étape 2 : partie imaginaire.** Elle doit être nulle : $2y(x+1)=0$, donc $y=0$ ou $x=-1$.\n\n**Étape 3 : cas $y=0$.** La partie réelle donne $x^2-2x+3=0$. Son discriminant vaut $\\Delta=4-12=-8<0$, donc il n'y a pas de solution réelle. Ce cas est exclu.\n\n**Étape 4 : cas $x=-1$.** La partie réelle donne $1-y^2+2+3=0$, donc $y^2=6$ et $y=\\pm\\sqrt6$. Les solutions sont :\n$$z_1=-1+i\\sqrt6,\\qquad z_2=-1-i\\sqrt6=\\bar z_1.$$\n\n**Étape 5 : calcul du quotient.** Comme $z_2=\\bar z_1$, on a $\\dfrac{z_1}{z_2}=\\dfrac{z_1^2}{z_2\\,\\bar z_2}=\\dfrac{z_1^2}{|z_1|^2}$. Avec $|z_1|^2=1+6=7$ et $z_1^2=1-6-2i\\sqrt6=-5-2i\\sqrt6$ :\n$$\\frac{z_1}{z_2}=\\frac{-5-2i\\sqrt6}{7}.$$\n\n**Étape 6 : conclusion.** On obtient $\\mathrm{Re}\\left(\\dfrac{z_1}{z_2}\\right)=-\\dfrac57$. Ce résultat ne dépend pas de l'ordre de $z_1$ et $z_2$ : échanger les deux racines remplace le quotient par son conjugué, de même partie réelle.\n\nLes options A et B donnent $\\pm\\dfrac{2\\sqrt6}{7}$, qui est (au signe près) la partie imaginaire : c'est un piège. L'option C oublie le signe.\n\n**Réponse : D**",
+ "option": 3,
+ "reponse": "-\\frac{5}{7}",
+ "valeur_numerique": -0.7142857,
+ "confiance": 0.97,
+ "_jetons_sortie": 1154
+}

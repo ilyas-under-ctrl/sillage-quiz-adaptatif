@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Vitesse acquise.** D'après la relation (1), qui traduit le théorème de l'énergie cinétique :\n$$V=\\sqrt{\\frac{2eU}{m}}$$\n\n**Étape 2 — Rayon de la trajectoire.** D'après la relation (2), qui traduit la deuxième loi de Newton avec la force de Lorentz :\n$$R=\\frac{mV}{eB}=\\frac{1}{B}\\sqrt{\\frac{2mU}{e}}$$\n\n**Étape 3 — Le champ reste constant.** Le champ des bobines de Helmholtz est proportionnel à l'intensité du courant : $B\\propto I$. Comme $I$ est fixé, $B$ est constant.\n\n**Étape 4 — Conclusion.** À $B$ constant, on a $R\\propto\\sqrt{U}$. Si $U$ diminue, $V$ diminue, donc $R$ diminue.\n\n**Réponse : D.**\n\n**Pourquoi écarter les autres options :**\n- A est fausse : $R$ deviendrait infini seulement si $B\\to 0$.\n- B est fausse : $R$ dépend de $U$.\n- C correspond à une erreur de sens de variation, par exemple en croyant $R\\propto 1/U$.",
+ "option": 3,
+ "reponse": "R=\\frac{1}{B}\\sqrt{\\frac{2mU}{e}}\\ \\text{diminue}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 560
+}

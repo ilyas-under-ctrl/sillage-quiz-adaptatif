@@ -1,0 +1,51 @@
+{
+ "type_exercice": "Argument d'un nombre complexe via la tangente et valeur remarquable",
+ "astuces": [
+  {
+   "nom": "Localisation par quadrant",
+   "description": "Déterminer le quadrant du point image à partir des signes de la partie réelle et de la partie imaginaire pour restreindre l'intervalle de l'argument.",
+   "role": "routine",
+   "etape": "Étape 1 : signes de Re(z) et Im(z), choix du premier quadrant."
+  },
+  {
+   "nom": "Tangente de l'argument",
+   "description": "Calculer la tangente de l'argument comme rapport de la partie imaginaire sur la partie réelle, puis la simplifier.",
+   "role": "routine",
+   "etape": "Étape 2 : calcul de tan θ = Im(z)/Re(z)."
+  },
+  {
+   "nom": "Rationalisation par quantité conjuguée",
+   "description": "Multiplier numérateur et dénominateur par le conjugué d'un binôme irrationnel pour éliminer la racine du dénominateur.",
+   "role": "cle",
+   "etape": "Étape 2 : passage de 1/(√2−1) à √2+1."
+  },
+  {
+   "nom": "Formule de l'angle double",
+   "description": "Utiliser tan(2a) = 2tan a / (1 − tan² a) pour obtenir une équation dont l'inconnue est la tangente d'un angle de référence.",
+   "role": "cle",
+   "etape": "Étape 3 : détermination de tan(π/8) à partir de tan(π/4)=1."
+  },
+  {
+   "nom": "Angles complémentaires",
+   "description": "Exprimer la tangente d'un angle via celle de son complémentaire, tan(π/2 − x) = 1/tan x.",
+   "role": "routine",
+   "etape": "Étape 3 : passage de tan(π/8) à tan(3π/8)."
+  },
+  {
+   "nom": "Injectivité de la tangente",
+   "description": "Conclure à l'égalité des arguments en utilisant l'injectivité de la fonction tangente sur un intervalle où l'argument est confiné.",
+   "role": "routine",
+   "etape": "Étape 4 : identification de arg(z) à 3π/8."
+  }
+ ],
+ "prerequis": [
+  "Forme algébrique d'un nombre complexe",
+  "Argument d'un nombre complexe",
+  "Tangente d'un angle et valeurs remarquables",
+  "Formule de l'angle double pour la tangente",
+  "Angles complémentaires",
+  "Rationalisation d'un dénominateur"
+ ],
+ "piege": "Confondre arg(z) avec arctan(Im/Re) sans tenir compte du quadrant, ou inverser partie réelle et partie imaginaire (ce qui donne π/8 au lieu de 3π/8).",
+ "_jetons_sortie": 905
+}

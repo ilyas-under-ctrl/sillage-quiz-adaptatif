@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Suite récurrente linéaire d'ordre 1 : étude via suite auxiliaire géométrique",
+ "astuces": [
+  {
+   "nom": "Suite auxiliaire par différence au point fixe",
+   "description": "Pour une suite définie par u_{n+1} = q u_n + c, poser v_n = u_n - ℓ où ℓ est le point fixe, afin de transformer la relation en une suite géométrique de raison q.",
+   "role": "cle",
+   "etape": "Étape 1 : écrire Y_{n+1} en fonction de Y_n en soustrayant a^2 et factorisant."
+  },
+  {
+   "nom": "Expression explicite d'une suite géométrique",
+   "description": "Une suite géométrique de premier terme v_0 et de raison q vérifie v_n = v_0 q^n.",
+   "role": "routine",
+   "etape": "Étape 2 : Y_n = -a^2 (2/3)^n à partir de Y_0."
+  },
+  {
+   "nom": "Retour à la suite initiale",
+   "description": "Exprimer la suite d'origine à partir de la suite auxiliaire en ajoutant le point fixe.",
+   "role": "routine",
+   "etape": "Étape 3 : X_n = Y_n + a^2."
+  },
+  {
+   "nom": "Limite d'une suite géométrique de raison de module inférieur à 1",
+   "description": "Si |q| < 1 alors q^n tend vers 0, ce qui donne la limite de la suite géométrique et permet de conclure.",
+   "role": "routine",
+   "etape": "Étape 4 : (2/3)^n tend vers 0, donc X_n tend vers a^2."
+  },
+  {
+   "nom": "Point fixe comme limite",
+   "description": "La limite éventuelle d'une suite convergente définie par récurrence u_{n+1} = f(u_n) avec f continue est un point fixe de f, ce qui permet de vérifier le résultat.",
+   "role": "routine",
+   "etape": "Vérification : résoudre ℓ = (2/3)ℓ + a^2/3 pour retrouver ℓ = a^2."
+  }
+ ],
+ "prerequis": [
+  "Suites arithmético-géométriques",
+  "Suites géométriques",
+  "Limite d'une suite géométrique",
+  "Point fixe d'une fonction",
+  "Calcul algébrique"
+ ],
+ "piege": "Confondre la limite avec la valeur de X_1 (ici a^2/3), ou oublier que la limite est le point fixe plutôt qu'un terme initial.",
+ "_jetons_sortie": 822
+}

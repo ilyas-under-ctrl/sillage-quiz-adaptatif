@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Intensité initiale d'un circuit RC en charge (condensateur déchargé)",
+ "astuces": [
+  {
+   "nom": "Loi des mailles",
+   "description": "Écrire que la somme des tensions aux bornes des dipôles en série est égale à la tension d'alimentation.",
+   "role": "routine",
+   "etape": "Étape 1 : écriture E = u_R + u_C"
+  },
+  {
+   "nom": "Continuité de la tension du condensateur",
+   "description": "La tension aux bornes d'un condensateur ne peut pas varier instantanément, donc sa valeur à t = 0+ est celle à t = 0-.",
+   "role": "cle",
+   "etape": "Étape 2 : u_C(0+) = u_C(0-) = 0"
+  },
+  {
+   "nom": "Évaluation en t = 0+",
+   "description": "Remplacer la tension du condensateur par sa valeur initiale dans la loi des mailles pour obtenir l'intensité juste après la fermeture.",
+   "role": "routine",
+   "etape": "Étape 3 : i(0+) = E/R"
+  },
+  {
+   "nom": "Distinction condensateur et bobine",
+   "description": "Savoir que l'intensité est continue dans une bobine alors que la tension est continue dans un condensateur, ce qui évite les erreurs de transposition.",
+   "role": "cle",
+   "etape": "Étape 4 : interprétation, i passe de 0 à E/R"
+  }
+ ],
+ "prerequis": [
+  "Loi des mailles",
+  "Charge et tension d'un condensateur",
+  "Continuité de la tension aux bornes d'un condensateur",
+  "Régime transitoire d'un circuit RC",
+  "Loi d'Ohm"
+ ],
+ "piege": "Confondre la continuité de la tension du condensateur avec celle de l'intensité, et conclure à tort que i(0+) = 0.",
+ "_jetons_sortie": 606
+}

@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nn = Symbol('n', positive=True)\nbas = (2*n+1)/(n+1)\nhaut = (2*n+1)/sqrt(n**2+1)\nl1 = limit(bas, n, oo)\nl2 = limit(haut, n, oo)\nreponse = l1 if l1 == l2 else None\nvaleurs = [0, Rational(1,2), 1, 2]\noption = valeurs.index(reponse)\n",
+ "remarque": "Encadrement par (2n+1)/(n+1) et (2n+1)/sqrt(n^2+1), les deux tendent vers 2, donc l'option 3."
+}

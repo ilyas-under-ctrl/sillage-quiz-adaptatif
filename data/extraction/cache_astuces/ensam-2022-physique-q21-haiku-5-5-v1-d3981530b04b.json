@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Diffraction par un obstacle fin (cheveu), écart angulaire de la tache centrale",
+ "astuces": [
+  {
+   "nom": "Formule de diffraction d'une fente",
+   "description": "Pour un obstacle ou une fente de largeur donnée, la première extinction de la figure de diffraction se trouve à un écart angulaire égal au rapport longueur d'onde sur largeur.",
+   "role": "cle",
+   "etape": "Étape 1 : passage de la largeur du cheveu à l'écart angulaire de la première extinction."
+  },
+  {
+   "nom": "Approximation des petits angles",
+   "description": "Pour un angle petit exprimé en radian, sin θ, tan θ et θ sont confondus à l'ordre voulu.",
+   "role": "routine",
+   "etape": "Étape 1 et étape 2 : remplacement de sin θ et tan θ par θ."
+  },
+  {
+   "nom": "Relation géométrique sur l'écran",
+   "description": "Sur un écran à distance D, un écart angulaire θ entre le centre et une tache correspond à une distance linéaire D tan θ, soit D θ dans l'approximation des petits angles.",
+   "role": "routine",
+   "etape": "Étape 2 : lien entre θ, la demi-largeur L/2 de la tache centrale et la distance D."
+  },
+  {
+   "nom": "Application numérique en notation scientifique",
+   "description": "Conversion préalable des unités en mètres puis division des puissances de dix pour obtenir le résultat avec le bon ordre de grandeur.",
+   "role": "routine",
+   "etape": "Étape 3 : calcul de θ avec λ et e en mètres."
+  }
+ ],
+ "prerequis": [
+  "Diffraction de la lumière",
+  "Condition d'extinction d'une fente ou d'un fil",
+  "Approximation des petits angles",
+  "Trigonométrie dans un triangle rectangle",
+  "Puissances de dix et conversion d'unités"
+ ],
+ "piege": "Confondre l'écart angulaire de la première extinction (λ/e) avec l'écart angulaire total de la tache centrale (2λ/e), et oublier que L/2 est seulement la demi-largeur.",
+ "_jetons_sortie": 715
+}

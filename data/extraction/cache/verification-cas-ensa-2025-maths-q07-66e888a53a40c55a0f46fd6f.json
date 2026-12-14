@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nreponse = igcd(3**123 - 5, 125)\nopts = [1, 5, 25, 125]\noption = opts.index(reponse)\n",
+ "remarque": "3^123 ≡ 2 mod 5, donc 3^123 − 5 n'est pas divisible par 5 et le PGCD vaut 1 (option 0)."
+}

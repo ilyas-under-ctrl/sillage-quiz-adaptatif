@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Applique $0^0=1$ ou garde seulement le terme $k=0$ ; confond avec $n=0$.",
+   "categorie": "hypothese",
+   "retour": "Tu as sans doute pensé que $(-1+1)^n$ vaut $1$, ou tu n'as gardé que le terme $k=0$. Cela ne vaut que pour $n=0$ ; ici l'exposant est $2016\\geq 1$, donc revois la valeur de $0^{2016}$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Oublie les signes alternés ; ou compte seulement les termes extrêmes $C_n^0+C_n^n$.",
+   "categorie": "raisonnement",
+   "retour": "Tu as probablement additionné le premier et le dernier terme, qui valent $1$ chacun, en oubliant que les termes intermédiaires se compensent par les signes alternés. Applique le binôme avec $a=-1$ et $b=1$ pour tout traiter d'un coup.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Aucune erreur typique ne mène à cette valeur.",
+   "categorie": "autre",
+   "retour": "Cette valeur ne découle d'aucune erreur courante. Reprends le binôme de Newton avec $a=-1$, $b=1$, $n=2016$ et refais le calcul pas à pas.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 485
+}

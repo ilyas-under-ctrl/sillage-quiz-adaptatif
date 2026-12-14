@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Nature de la désintégration.** Le cobalt 60 est émetteur $\\beta^-$ : un neutron du noyau se transforme en proton avec émission d'un électron $^{0}_{-1}e$ et d'un antineutrino $\\bar{\\nu}_e$.\n\n**Étape 2 — Équation générale.** On écrit :\n$$^{60}_{27}\\mathrm{Co} \\longrightarrow {}^{A}_{Z}\\mathrm{X}^* + {}^{0}_{-1}e + \\bar{\\nu}_e$$\n\n**Étape 3 — Lois de conservation de Soddy.**\n- Conservation du nombre de nucléons : $60 = A + 0$, donc $A = 60$.\n- Conservation du nombre de charge : $27 = Z - 1$, donc $Z = 28$.\n\n**Étape 4 — Identification du noyau fils.** D'après l'extrait de la classification, $Z = 28$ correspond au nickel. Le noyau fils est $^{60}_{28}\\mathrm{Ni}$, formé dans un état excité, noté $^{60}_{28}\\mathrm{Ni}^*$.\n\n**Étape 5 — Équation de désintégration.**\n$$^{60}_{27}\\mathrm{Co} \\longrightarrow {}^{60}_{28}\\mathrm{Ni}^* + {}^{0}_{-1}e + \\bar{\\nu}_e$$\n\n**Remarque.** Le noyau excité se désexcite ensuite en émettant un rayonnement $\\gamma$ :\n$$^{60}_{28}\\mathrm{Ni}^* \\longrightarrow {}^{60}_{28}\\mathrm{Ni} + \\gamma$$\nAu niveau du baccalauréat, l'antineutrino $\\bar{\\nu}_e$ est parfois omis dans l'écriture.",
+ "option": null,
+ "reponse": "^{60}_{27}\\mathrm{Co} \\longrightarrow {}^{60}_{28}\\mathrm{Ni}^* + {}^{0}_{-1}e + \\bar{\\nu}_e",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 802
+}

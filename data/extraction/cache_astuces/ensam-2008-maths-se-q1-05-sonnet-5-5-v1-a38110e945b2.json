@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Roulement sans glissement : avancée d'une planche posée sur des rondins",
+ "astuces": [
+  {
+   "nom": "Périmètre d'un cercle",
+   "description": "Calculer la longueur parcourue par un point de la circonférence en un tour grâce à la formule P = π × diamètre.",
+   "role": "routine",
+   "etape": "Calcul du périmètre du rondin à partir de sa hauteur"
+  },
+  {
+   "nom": "Roulement sans glissement",
+   "description": "Lorsqu'un objet roule sans glisser, la distance parcourue par son centre en un tour est égale à son périmètre.",
+   "role": "routine",
+   "etape": "Avancée du centre du rondin sur le sol"
+  },
+  {
+   "nom": "Centre instantané de rotation",
+   "description": "Le point de contact avec le sol est immobile, donc la vitesse d'un point est proportionnelle à sa distance à ce point de contact ; le point le plus haut va deux fois plus vite que le centre.",
+   "role": "cle",
+   "etape": "Comparaison de la vitesse du point haut et du centre"
+  },
+  {
+   "nom": "Composition des déplacements",
+   "description": "Le déplacement par rapport au sol est la somme du déplacement du support et du déplacement relatif de l'objet posé dessus, ce qui double l'avancée.",
+   "role": "cle",
+   "etape": "Avancée de la planche égale à deux fois celle du centre"
+  }
+ ],
+ "prerequis": [
+  "Périmètre d'un cercle",
+  "Roulement sans glissement",
+  "Vitesse d'un point d'un solide en rotation",
+  "Changement de référentiel"
+ ],
+ "piege": "Répondre 100 cm en oubliant que les rondins avancent eux aussi d'un périmètre par rapport au sol.",
+ "_jetons_sortie": 566
+}

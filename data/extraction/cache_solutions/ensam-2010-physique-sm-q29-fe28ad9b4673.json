@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : équation différentielle.** On applique la loi d'additivité des tensions dans le circuit série $(R, C)$. Avec $i = C\\,\\dfrac{du_C}{dt}$, on obtient :\n$$u_C + RC\\,\\frac{du_C}{dt} = 0.$$\n\n**Étape 2 : solution.** Avec la condition initiale $u_C(0) = U$, la solution est :\n$$u_C(t) = U\\,e^{-t/\\tau}, \\qquad \\tau = RC.$$\n\n**Étape 3 : constante de temps.**\n$$\\tau = RC = 100\\times 10^{3}\\ \\Omega \\times 100\\times 10^{-6}\\ \\mathrm{F} = 10\\ \\mathrm{s}.$$\n\n**Étape 4 : pente de la tangente à l'origine.** On dérive la solution et on l'évalue en $t = 0$ :\n$$\\left.\\frac{du_C}{dt}\\right|_{t=0} = -\\frac{U}{\\tau} = -\\frac{1000\\ \\mathrm{V}}{10\\ \\mathrm{s}} = -100\\ \\mathrm{V/s}.$$\n\n**Remarque.** La tangente à l'origine coupe l'axe des temps en $t = \\tau = 10\\ \\mathrm{s}$. Le signe négatif traduit la décroissance de la tension : la tension diminue initialement de $100\\ \\mathrm{V}$ par seconde.",
+ "option": null,
+ "reponse": "-100\\ \\mathrm{V/s}",
+ "valeur_numerique": -100,
+ "confiance": 0.9,
+ "_jetons_sortie": 669
+}

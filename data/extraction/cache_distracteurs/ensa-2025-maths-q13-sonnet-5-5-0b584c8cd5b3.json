@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Dénominateur pris comme √(x−a)·√a au lieu de √(x−a)·√(x+a)",
+   "categorie": "calcul",
+   "retour": "Quand $x\\to a^+$, le facteur $\\sqrt{x+a}$ tend vers $\\sqrt{2a}$ et non vers $\\sqrt{a}$ : tu as simplifié $x+a$ en $a$. Reprends la factorisation $x^2-a^2=(x-a)(x+a)$ et passe à la limite avec soin.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Même oubli de √(x+a), puis signe du terme −1/√(x+a) perdu",
+   "categorie": "signe",
+   "retour": "Tu as remplacé $\\sqrt{x+a}$ par $\\sqrt{a}$, et en plus le signe moins devant $\\sqrt{x-a}$ a disparu. Reprends la séparation de la fraction en gardant le signe $-$, et calcule la limite de $\\sqrt{x+a}$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Pas d'erreur typique identifiée : valeur de remplissage",
+   "categorie": "autre",
+   "retour": "Cette valeur ne découle d'aucune erreur courante. Refais le calcul pas à pas : factorise $x^2-a^2$, sépare la fraction, puis détermine la limite de chaque terme.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 508
+}

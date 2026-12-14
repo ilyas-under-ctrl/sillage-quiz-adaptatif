@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Régulateur de Watt, condition d'équilibre d'un pendule conique en rotation",
+ "astuces": [
+  {
+   "nom": "Référentiel tournant et force centrifuge",
+   "description": "Dans un référentiel en rotation uniforme, un point en mouvement circulaire subit une force d'inertie centrifuge dirigée radialement vers l'extérieur, de norme m\\omega^2 r.",
+   "role": "cle",
+   "etape": "Étape 1 : écriture des forces dans le référentiel lié à l'arbre"
+  },
+  {
+   "nom": "Rayon de la trajectoire circulaire",
+   "description": "Le rayon d'un mouvement circulaire lié à un bras incliné d'un angle donné avec l'axe vertical s'exprime par la longueur du bras multipliée par le sinus de cet angle.",
+   "role": "routine",
+   "etape": "Étape 1 : détermination de r = l sin φ"
+  },
+  {
+   "nom": "Équilibre des moments au pivot",
+   "description": "Pour un solide en équilibre en rotation autour d'un pivot, la somme des moments des forces par rapport à ce pivot est nulle ; la force de liaison du pivot ne contribue pas.",
+   "role": "cle",
+   "etape": "Étape 2 : égalisation des moments du poids et de la force centrifuge"
+  },
+  {
+   "nom": "Condition de fonctionnement et discussion des solutions",
+   "description": "Une équation trigonométrique d'équilibre admet des solutions triviales à écarter physiquement ; la condition cos φ < 1 fournit une borne inférieure sur la vitesse angulaire.",
+   "role": "routine",
+   "etape": "Étapes 3 et 4 : élimination de sin φ = 0 puis calcul de ω_min"
+  },
+  {
+   "nom": "Analyse dimensionnelle",
+   "description": "Vérifier qu'une expression littérale a bien la dimension physique attendue (ici une pulsation en rad/s) permet d'éliminer rapidement les propositions incohérentes.",
+   "role": "routine",
+   "etape": "Étape 5 : élimination des options A, C et D"
+  }
+ ],
+ "prerequis": [
+  "Mouvement circulaire uniforme",
+  "Référentiel non galiléen et force d'inertie d'entraînement",
+  "Moment d'une force et équilibre de rotation",
+  "Trigonométrie dans le triangle rectangle",
+  "Analyse dimensionnelle"
+ ],
+ "piege": "Oublier la force centrifuge dans le référentiel tournant ou confondre la condition d'équilibre avec la solution triviale sin φ = 0 (boules pendantes sur l'arbre).",
+ "_jetons_sortie": 885
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "1) A : en posant $t=\\frac1x\\to-\\infty$ quand $x\\to0^-$, le taux d'accroissement vaut $\\frac{f_m(x)-m}{x}=\\frac{m e^{1/x}}{x^3}=m\\,t^3e^{t}\\to0$ (croissances comparées). Donc $f_m$ est dérivable à gauche en $0$ avec $f_m'(0^-)=0$ : A est fausse.\n2) B : $f_{-m}(x)=-f_m(x)$ pour tout $x$, y compris $f_{-m}(0)=-m$. Les courbes sont donc symétriques par rapport à l'axe des abscisses, pas des ordonnées (il faudrait $f_{-m}(x)=f_m(-x)$) : B est fausse.\n3) C : pour $x<0$, on pose $t=\\frac1x<0$, d'où $\\frac{e^{1/x}}{x^2}=g(t)=t^2e^t$. On a $g'(t)=t(t+2)e^t$, positive sur $]-\\infty,-2[$ et négative sur $]-2,0[$. Le maximum est atteint en $t=-2$ ($x=-\\frac12$) et vaut $g(-2)=4e^{-2}=\\left(\\frac2e\\right)^2$. Aux bornes, $g\\to0$, ce qui correspond à $f_m\\to m$ et à $f_m(0)=m$, valeurs inférieures.\n4) Pour $m>0$, la multiplication par $m$ conserve le sens de variation, donc $\\max_{]-\\infty,0]}f_m=f_m(-\\tfrac12)=m\\left(\\left(\\frac2e\\right)^2+1\\right)$ : C est vraie, donc D est fausse.\nRéponse : C",
+ "option": 2,
+ "reponse": "\\max_{]-\\infty,0]}f_m=m\\left(\\left(\\frac{2}{e}\\right)^2+1\\right)",
+ "valeur_numerique": null,
+ "confiance": 0.93,
+ "_jetons_sortie": 2034
+}

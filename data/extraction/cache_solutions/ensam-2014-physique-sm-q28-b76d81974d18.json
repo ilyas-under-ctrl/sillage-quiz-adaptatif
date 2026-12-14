@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Circuit actif.** $K_1$ est fermé, donc le générateur débite à travers $R_1$. $K_2$ est ouvert, donc la branche du condensateur est coupée. $K_3$ et $K_4$ sont fermés, donc la bobine et $R_2$ sont en parallèle.\n\n**Étape 2 – Comportement de la bobine en régime permanent.** Le courant est constant, donc $L\\dfrac{di}{dt}=0$. La bobine se comporte alors comme sa seule résistance interne $r=10\\ \\Omega$.\n\n**Étape 3 – Association en parallèle.**\n$$R_{//}=\\frac{r\\,R_2}{r+R_2}=\\frac{10\\times 30}{10+30}=7{,}5\\ \\Omega$$\n\n**Étape 4 – Association en série avec $R_1$.**\n$$R_{eq}=R_1+R_{//}=10+7{,}5=17{,}5\\ \\Omega$$\n\n**Résultat :** la résistance équivalente vue par la source vaut $R_{eq}=17{,}5\\ \\Omega$.",
+ "option": null,
+ "reponse": "R_{eq}=R_1+\\frac{rR_2}{r+R_2}=17{,}5\\ \\Omega",
+ "valeur_numerique": 17.5,
+ "confiance": 0.93,
+ "_jetons_sortie": 613
+}

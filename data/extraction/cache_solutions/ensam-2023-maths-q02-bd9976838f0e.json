@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Réécriture.** On isole la somme géométrique :\n$$S_n = 1-\\sum_{k=1}^{n}\\frac{1}{3^k}.$$\n\n**Étape 2 — Somme géométrique.** La suite $\\left(\\frac{1}{3^k}\\right)$ est géométrique de premier terme $\\frac13$ et de raison $q=\\frac13\\neq 1$. Le nombre de termes est $n$. On obtient :\n$$\\sum_{k=1}^{n}\\frac{1}{3^k}=\\frac13\\cdot\\frac{1-\\left(\\frac13\\right)^n}{1-\\frac13}=\\frac12\\left(1-\\frac{1}{3^n}\\right).$$\n\n**Étape 3 — Expression de $S_n$.**\n$$S_n=1-\\frac12+\\frac{1}{2\\cdot 3^n}=\\frac12+\\frac{1}{2\\cdot 3^n}.$$\n\n**Vérification.** Pour $n=0$ : $S_0=1=\\frac12+\\frac12$. Pour $n=1$ : $S_1=\\frac23=\\frac12+\\frac16$.\n\n**Étape 4 — Limite.** Comme $0<\\frac13<1$, on a $\\frac{1}{3^n}\\to 0$ quand $n\\to+\\infty$. Donc :\n$$\\lim_{n\\to+\\infty} S_n=\\frac12.$$",
+ "option": null,
+ "reponse": "S_n=\\frac{1}{2}+\\frac{1}{2\\cdot 3^n},\\quad \\lim_{n\\to+\\infty}S_n=\\frac{1}{2}",
+ "valeur_numerique": 0.5,
+ "confiance": 0.97,
+ "_jetons_sortie": 803
+}

@@ -1,0 +1,22 @@
+{
+ "options": {
+  "1": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  },
+  "2": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Compte ces multiples avec $\\lfloor 100/12 \\rfloor$.",
+   "note": "Gives the exact expression whose single evaluation yields 8."
+  },
+  "3": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "le PPCM de $3$ et $4$ est leur produit ; recalcule-le puis divise $100$ par ce nombre.",
+   "note": "States that PPCM is 12 and to divide 100 by it, so one immediate evaluation gives 8."
+  }
+ },
+ "_jetons_sortie": 225
+}

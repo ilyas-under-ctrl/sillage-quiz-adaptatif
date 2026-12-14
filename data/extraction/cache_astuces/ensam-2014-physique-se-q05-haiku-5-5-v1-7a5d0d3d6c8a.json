@@ -1,0 +1,32 @@
+{
+ "type_exercice": "Accélération en coordonnées polaires (référentiel fixe, base mobile)",
+ "astuces": [
+  {
+   "nom": "Dérivée des vecteurs de base polaires",
+   "description": "Dans un référentiel fixe, la dérivée temporelle de la base polaire mobile vaut d e_r/dt = θ̇ e_θ et d e_θ/dt = -θ̇ e_r, ce qui permet de dériver les vecteurs qui dépendent de l'angle.",
+   "role": "cle",
+   "etape": "Étape 2 : calcul des dérivées de e_r et e_θ par rapport au temps"
+  },
+  {
+   "nom": "Dérivation du vecteur position polaire",
+   "description": "Écrire le vecteur position sous la forme r e_r puis le dériver deux fois en appliquant la règle du produit et la dérivée des vecteurs de base.",
+   "role": "routine",
+   "etape": "Étapes 3 et 4 : calcul de la vitesse puis de l'accélération"
+  },
+  {
+   "nom": "Regroupement des composantes radiale et orthoradiale",
+   "description": "Rassembler les termes proportionnels à e_r et ceux proportionnels à e_θ pour obtenir les deux composantes de l'accélération.",
+   "role": "routine",
+   "etape": "Étape 5 : expression finale de l'accélération"
+  }
+ ],
+ "prerequis": [
+  "Cinématique du point",
+  "Coordonnées polaires",
+  "Base polaire mobile",
+  "Dérivation vectorielle",
+  "Référentiel galiléen"
+ ],
+ "piege": "Oublier que les vecteurs e_r et e_θ dépendent du temps, ce qui fait disparaître le terme 2ṙθ̇ e_θ et le terme -rθ̇² e_r ; le signe moins devant rθ̇² est souvent oublié.",
+ "_jetons_sortie": 613
+}

@@ -1,0 +1,29 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Ajout d'une résistance de 200 Ω en trop dans la somme",
+   "categorie": "raisonnement",
+   "retour": "Ton résultat dépasse le bon d'exactement $200\\ \\Omega$ : tu as ajouté en série une résistance (par exemple $R_1$) qui n'est pas en série avec le reste. Redessine le circuit avec $K_1$ et $K_3$ ouverts et repère bien les associations série/parallèle.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Ajout d'une résistance de 100 Ω en trop dans la somme",
+   "categorie": "raisonnement",
+   "retour": "Ton résultat dépasse le bon d'exactement $100\\ \\Omega$ : tu as ajouté en série une résistance (par exemple $R_2$ ou $R_4$) à tort. Après la transformation de Kennelly, vérifie quelles branches sont en parallèle et quelle résistance seulement est en série.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Puissance de dix : facteur 10 en trop dans le calcul",
+   "categorie": "calcul",
+   "retour": "Ton résultat est dix fois trop petit, ce qui indique une erreur de puissance de dix dans une fraction ou un produit. Refais les produits $R_iR_j$ et la somme de $175\\ \\Omega$ en vérifiant les ordres de grandeur.",
+   "plausible": true
+  },
+  "4": {
+   "erreur": "Aucune erreur typique : l'option « Aucune » est un simple remplissage",
+   "categorie": "autre",
+   "retour": "Cette option n'est atteinte par aucune erreur courante. Refais le calcul pas à pas : transformation triangle-étoile sur $R_6$, $R_3$, $R_4$, puis associations série/parallèle.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 641
+}

@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Mauvaise formule, pas d'erreur typique identifiée menant à 10 m",
+   "categorie": "autre",
+   "retour": "Cette valeur ne découle d'aucune erreur courante. Refais le calcul pas à pas : deux ventres consécutifs sont séparés de $\\frac{\\lambda}{2}$, donc l'écart de fréquence entre deux maxima s'écrit $\\Delta f=\\frac{v}{2d}$ ; isole $d$ puis applique les valeurs.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Facteur 2 mal placé ou mauvaise formule de l'écart de fréquence",
+   "categorie": "formule",
+   "retour": "Vérifie la relation entre $d$, $v$ et $\\Delta f$ : la condition $d=n\\frac{\\lambda}{2}$ donne $f_n=n\\frac{v}{2d}$. Refais l'application numérique en écrivant bien chaque facteur, sans mélanger $\\Delta f$ avec $f$ ou $f'$.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Facteur 2 oublié : $d=\\frac{v}{\\Delta f}$ au lieu de $\\frac{v}{2\\Delta f}$",
+   "categorie": "formule",
+   "retour": "Tu as pris $d=\\frac{v}{\\Delta f}$, comme si les ventres étaient séparés de $\\lambda$. Entre deux ventres consécutifs la distance est $\\frac{\\lambda}{2}$, ce qui introduit un facteur 2 au dénominateur.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 579
+}

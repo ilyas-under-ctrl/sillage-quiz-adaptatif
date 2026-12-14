@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = Symbol('x')\nreponse = expand(interpolate([(-1,-2),(0,1),(1,0),(2,4)], x))\n",
+ "remarque": "Interpolation de Lagrange : P(x) = 3x^3/2 - 2x^2 - x/2 + 1, de degré 3."
+}

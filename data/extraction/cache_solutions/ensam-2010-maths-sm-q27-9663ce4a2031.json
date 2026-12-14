@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Mise en équation.** On note $a$, $b$, $c$ le nombre de chiffres $3$, $4$ et $8$ conservés, avec $0\\le a,b,c\\le 7$ entiers. On veut :\n$$a+b+c=8 \\qquad\\text{et}\\qquad 3a+4b+8c=41.$$\n\n**Étape 2 – Élimination de $a$.** On retranche $3$ fois la première équation à la seconde : $(3a+4b+8c)-3(a+b+c)=41-24$. On obtient\n$$b+5c=17.$$\n\n**Étape 3 – Recherche des solutions entières.** Comme $b=17-5c$ et $0\\le b\\le 7$, on doit avoir $10\\le 5c\\le 17$, donc $c=3$ seulement (car $c=2$ donnerait $b=7$ puis $a=-1$, impossible). D'où $c=3$, $b=2$, puis $a=8-2-3=3$. Cette solution est unique.\n\n**Étape 4 – Vérification.**\n$$3+3+3+4+4+8+8+8=9+8+24=41.$$\n\n**Conclusion.** On garde trois $3$, deux $4$ et trois $8$. On élimine donc quatre $3$, cinq $4$ et quatre $8$, soit bien $4+5+4=13$ chiffres.",
+ "option": null,
+ "reponse": "3+3+3+4+4+8+8+8=41 \\text{ (on élimine quatre 3, cinq 4 et quatre 8)}",
+ "valeur_numerique": null,
+ "confiance": 0.93,
+ "_jetons_sortie": 792
+}

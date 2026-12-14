@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Définition.** La fréquence de sortie de la face $k$ est le rapport entre son nombre de sorties $n_k$ et le nombre total de lancers $N = 200$ :\n$$f_k = \\frac{n_k}{N}.$$\n\n**Étape 2 — Vérification de l'effectif total.** $58 + 49 + 52 + 41 = 200$. On a bien $N = 200$.\n\n**Étape 3 — Calcul des fréquences.**\n$$f_1 = \\frac{58}{200} = 0{,}29 \\qquad f_2 = \\frac{49}{200} = 0{,}245$$\n$$f_3 = \\frac{52}{200} = 0{,}26 \\qquad f_4 = \\frac{41}{200} = 0{,}205$$\n\n**Étape 4 — Contrôle.** $0{,}29 + 0{,}245 + 0{,}26 + 0{,}205 = 1$. La somme des fréquences vaut bien $1$.\n\n**Remarque.** Pour un dé équilibré, on attendrait $f_k = \\frac{1}{4} = 0{,}25$ pour chaque face. Ces fréquences serviront ensuite à tester si le dé est équilibré.",
+ "option": null,
+ "reponse": "f_1=0{,}29,\\ f_2=0{,}245,\\ f_3=0{,}26,\\ f_4=0{,}205",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 569
+}

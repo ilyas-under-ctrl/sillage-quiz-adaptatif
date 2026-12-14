@@ -1,0 +1,35 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Valeur sans lien avec un calcul d'intégrale, tirée au hasard",
+   "categorie": "autre",
+   "retour": "Cette valeur ne vient d'aucun calcul courant : refais l'étude pas à pas. Regarde d'abord la parité de $f(x)=(x^3-5x)^{13}$ et la symétrie de l'intervalle $[-7,7]$.",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "Valeur de remplissage, atteinte par aucune erreur courante",
+   "categorie": "autre",
+   "retour": "Aucun calcul typique ne mène à cette valeur : reprends depuis le début. Calcule $f(-x)$ et compare à $f(x)$ avant toute primitive.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Borne de l'intervalle prise pour la valeur de l'intégrale",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as repris la borne $7$ de l'intervalle au lieu de calculer l'intégrale. Étudie la parité de $f$ : sur $[-7,7]$, elle te donne le résultat sans développer.",
+   "plausible": true
+  },
+  "4": {
+   "erreur": "Longueur de l'intervalle $[-7,7]$ prise pour le résultat",
+   "categorie": "raisonnement",
+   "retour": "Tu as pris la longueur $14$ de l'intervalle, ce qui revient à intégrer une constante. Ici $f$ n'est pas constante : regarde sa parité, car $13$ est impair.",
+   "plausible": true
+  },
+  "5": {
+   "erreur": "Conclusion « autre réponse » sans étudier la parité",
+   "categorie": "raisonnement",
+   "retour": "Une valeur de la liste convient. Calcule $f(-x)$ : avec l'exposant $13$ impair, tu verras une symétrie qui simplifie l'intégrale sur $[-7,7]$.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 673
+}

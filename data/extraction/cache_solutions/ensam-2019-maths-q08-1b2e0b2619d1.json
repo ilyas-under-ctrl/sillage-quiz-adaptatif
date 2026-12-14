@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Hypothèse.** On suppose les trois lancers indépendants. L'énoncé ne le précise pas, mais c'est l'hypothèse usuelle dans ce type d'exercice. On note $A_i$ l'événement « la cible est atteinte au $i$-ème lancer ».\n\n**Étape 2 — Passage à l'événement contraire.** L'événement « atteindre au moins une fois » a pour contraire « manquer les trois lancers » :\n$$P = 1 - P(\\overline{A_1}\\cap\\overline{A_2}\\cap\\overline{A_3}).$$\n\n**Étape 3 — Probabilités des échecs.** On utilise $P(\\overline{A}) = 1 - P(A)$ :\n- $P(\\overline{A_1}) = 1 - 0{,}4 = 0{,}6$ ;\n- $P(\\overline{A_2}) = 1 - 0{,}5 = 0{,}5$ ;\n- $P(\\overline{A_3}) = 1 - 0{,}7 = 0{,}3$.\n\n**Étape 4 — Indépendance.** Les événements contraires d'événements indépendants sont eux aussi indépendants. Donc :\n$$P(\\overline{A_1}\\cap\\overline{A_2}\\cap\\overline{A_3}) = 0{,}6\\times0{,}5\\times0{,}3 = 0{,}09.$$\n\n**Étape 5 — Conclusion.**\n$$P = 1 - 0{,}09 = 0{,}91.$$\n\n**Piège classique.** Additionner $0{,}4 + 0{,}5 + 0{,}7 = 1{,}6$ est absurde, puisqu'une probabilité ne dépasse pas 1. Les événements ne sont pas incompatibles : on ne peut pas sommer leurs probabilités.",
+ "option": null,
+ "reponse": "P = 1 - 0{,}6\\times 0{,}5\\times 0{,}3 = 0{,}91",
+ "valeur_numerique": 0.91,
+ "confiance": 0.95,
+ "_jetons_sortie": 783
+}

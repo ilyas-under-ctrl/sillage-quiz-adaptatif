@@ -1,0 +1,8 @@
+{
+ "solution": "**Lois de Soddy.** Lors d'une réaction nucléaire, le nombre de nucléons $A$ et le nombre de charge $Z$ se conservent.\n\n**Conservation de $A$ :**\n$$235+1=93+140+n\\,A \\;\\Rightarrow\\; n\\,A=3$$\n\n**Conservation de $Z$ :**\n$$92+0=36+56+n\\,Z \\;\\Rightarrow\\; n\\,Z=0$$\n\n**Identification de $X$.** On a $n\\,Z=0$ avec $n\\neq 0$, donc $Z=0$. La seule particule proposée de charge nulle et de $A\\neq 0$ est le neutron : $Z=0$, $A=1$. On en déduit $n=3$. La réaction s'écrit :\n$${}^{235}_{92}\\mathrm{U}+{}^{1}_{0}\\mathrm{n}\\rightarrow{}^{93}_{36}\\mathrm{Kr}+{}^{140}_{56}\\mathrm{Ba}+3\\,{}^{1}_{0}\\mathrm{n}$$\nC'est une fission typique, qui libère plusieurs neutrons et entretient ainsi la réaction en chaîne.\n\n**Options écartées.**\n- A ($\\mathrm{He}$) et B ($\\mathrm{H}$) : leur charge non nulle violerait la conservation de $Z$.\n- D (électron) : il imposerait $n\\,A=0$, ce qui est incompatible avec $n\\,A=3$.\n\n**Réponse : C**",
+ "option": 2,
+ "reponse": "{}^{1}_{0}\\mathrm{n}",
+ "valeur_numerique": null,
+ "confiance": 0.98,
+ "_jetons_sortie": 699
+}

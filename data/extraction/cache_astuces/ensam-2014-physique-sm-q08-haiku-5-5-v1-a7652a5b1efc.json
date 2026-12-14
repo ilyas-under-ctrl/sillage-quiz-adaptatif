@@ -1,0 +1,46 @@
+{
+ "type_exercice": "Énergie mécanique d'un satellite en orbite circulaire (gravitation newtonienne)",
+ "astuces": [
+  {
+   "nom": "Énergie potentielle gravitationnelle",
+   "description": "Pour une force centrale en 1/r², l'énergie potentielle s'obtient par primitive nulle à l'infini, soit E_p = -GMm/r.",
+   "role": "routine",
+   "etape": "Étape 1 : expression de E_p à partir de la force conservative"
+  },
+  {
+   "nom": "Énergie cinétique en coordonnées polaires",
+   "description": "La vitesse se décompose en composantes radiale et orthoradiale, d'où E_c = ½m(ṙ² + r²θ̇²).",
+   "role": "routine",
+   "etape": "Étape 2 : expression générale de E_c"
+  },
+  {
+   "nom": "Principe fondamental selon la normale",
+   "description": "Appliquer la deuxième loi de Newton selon la direction radiale, où l'accélération vaut v²/r pour un mouvement circulaire, pour relier vitesse et rayon.",
+   "role": "cle",
+   "etape": "Étape 4 : détermination de v² = GM/r"
+  },
+  {
+   "nom": "Relation énergétique du viriel circulaire",
+   "description": "Pour une orbite circulaire en champ newtonien, E_m = -E_c = E_p/2, ce qui permet de vérifier le résultat.",
+   "role": "cle",
+   "etape": "Étape 5 : combinaison E_c + E_p et contrôle du signe"
+  },
+  {
+   "nom": "Choix de la référence d'énergie potentielle",
+   "description": "Fixer E_p nulle à l'infini pour obtenir des états liés à énergie négative.",
+   "role": "routine",
+   "etape": "Étape 1 : convention de référence"
+  }
+ ],
+ "prerequis": [
+  "Force conservative et énergie potentielle",
+  "Énergie cinétique",
+  "Coordonnées polaires",
+  "Référentiel galiléen",
+  "Deuxième loi de Newton",
+  "Mouvement circulaire uniforme",
+  "Gravitation newtonienne"
+ ],
+ "piege": "Oublier que E_c = +GMm/(2r) et non -GMm/(2r), ou confondre le signe de E_m avec celui de E_p, alors qu'un état lié a E_m < 0.",
+ "_jetons_sortie": 770
+}

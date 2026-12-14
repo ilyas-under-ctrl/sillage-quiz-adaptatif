@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Forme indéterminée.** Quand $x\\to1$, on a $x-1\\to0$ et $\\frac{\\pi}{2x}\\to\\frac{\\pi}{2}$, donc $\\tan\\left(\\frac{\\pi}{2x}\\right)\\to\\pm\\infty$. On a une forme « $0\\times\\infty$ ».\n\n**Étape 2 – Changement d'angle.** On pose $u=\\frac{\\pi}{2}-\\frac{\\pi}{2x}=\\frac{\\pi(x-1)}{2x}$, et $u\\to0$ quand $x\\to1$. On utilise $\\tan\\left(\\frac{\\pi}{2}-u\\right)=\\dfrac{1}{\\tan u}$, d'où\n$$(x-1)\\tan\\left(\\frac{\\pi}{2x}\\right)=\\frac{x-1}{\\tan u}.$$\n\n**Étape 3 – Faire apparaître la limite usuelle.** Comme $x-1=\\dfrac{2xu}{\\pi}$, on obtient\n$$(x-1)\\tan\\left(\\frac{\\pi}{2x}\\right)=\\frac{2x}{\\pi}\\cdot\\frac{u}{\\tan u}.$$\n\n**Étape 4 – Passage à la limite.** On sait que $\\lim_{u\\to0}\\frac{\\tan u}{u}=1$, donc $\\frac{u}{\\tan u}\\to1$. Par ailleurs $\\frac{2x}{\\pi}\\to\\frac{2}{\\pi}$. Ainsi :\n$$L_2=\\frac{2}{\\pi}.$$\n\n**Étape 5 – Valeur numérique.** $\\dfrac{2}{\\pi}\\approx0{,}636620$, dont l'arrondi à $10^{-4}$ est $0{,}6366$.\n\n**Pièges à éviter.** L'option A ($0{,}6367$) correspond à un arrondi par excès erroné. Les options C et D sont trop éloignées de la valeur exacte.\n\n**Réponse : B**",
+ "option": 1,
+ "reponse": "L_2=\\frac{2}{\\pi}\\approx 0.6366",
+ "valeur_numerique": 0.6366,
+ "confiance": 0.97,
+ "_jetons_sortie": 1076
+}

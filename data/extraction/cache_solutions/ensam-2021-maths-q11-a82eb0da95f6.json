@@ -1,0 +1,8 @@
+{
+ "solution": "On effectue la division euclidienne de $A$ par $B=X^3-5X^2+0\\cdot X+b$.\n\n1. Premier terme du quotient : $X^3$. On a $X^3B=X^6-5X^5+bX^3$, donc le reste partiel vaut $A-X^3B=-2X^5+10X^4+(5-b)X^3-aX^2+5$.\n\n2. Terme suivant : $-2X^2$. On a $-2X^2B=-2X^5+10X^4-2bX^2$, donc le reste partiel devient $(5-b)X^3+(2b-a)X^2+5$. Le terme en $X^4$ s'est annulé : le coefficient de $X$ dans $Q$ est nul.\n\n3. Dernier terme : $(5-b)$. On a $(5-b)B=(5-b)X^3-5(5-b)X^2+b(5-b)$, d'où $R=(25-a-3b)X^2+(b^2-5b+5)$. Son degré est $2<3$, la division est terminée.\n\n4. Bilan : $$Q=X^3-2X^2+(5-b),\\qquad R=(25-a-3b)X^2+b^2-5b+5.$$\n\n5. La somme des coefficients d'un polynôme est sa valeur en $1$ : $R(1)=25-a-3b+b^2-5b+5=b^2-a-8b+30$. C'est la proposition D.\n\nLes autres sont fausses : A donne $2$ au lieu de $-2$ (erreur de signe) ; B donne $b^2+5b+5$ au lieu de $b^2-5b+5$ ; C donne $b-4$ alors que $Q(1)=1-2+5-b=4-b$.\n\nRéponse : D.",
+ "option": 3,
+ "reponse": "b^2-a-8b+30",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 1803
+}

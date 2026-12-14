@@ -1,0 +1,914 @@
+{
+  "sujet": {
+    "concours": "ENSA",
+    "annee": 2025,
+    "matiere": "physique-chimie",
+    "fichiers": [
+      "ensa-2025-image-06-att9457.jpg",
+      "ensa-2025-image-07-att9458.jpg",
+      "ensa-2025-image-08-att9459.jpg"
+    ],
+    "tache": "ensa-2025",
+    "remarque": "Transcription automatique (pipeline/extraire.py), à valider.",
+    "ignorees": [],
+    "manquantes": [
+      {
+        "question_originale": "Q34 (propositions A-D)",
+        "raison": "page suivante dans un autre lot"
+      }
+    ],
+    "annotateur": "claude:claude-sonnet-5-5"
+  },
+  "questions": [
+    {
+      "id": "ensa-2025-pc-q21",
+      "concours": "ENSA",
+      "annee": 2025,
+      "matiere": "physique",
+      "chapitre": "P09",
+      "filiere": null,
+      "origine": "annale",
+      "source": {
+        "fichier": "ensa-2025-image-06-att9457.jpg",
+        "page": 1,
+        "question_originale": "Q21"
+      },
+      "groupe": "ensa-2025-pc-ex1",
+      "contexte": "Exercice 1 : On étudie un service au tennis, on considère la balle comme un point matériel ponctuel, on néglige la résistance de l'air et on prendra $g=10\\ \\mathrm{m\\cdot s^{-2}}$. 1) Pour effectuer un service au tennis, le joueur commence par lancer la balle verticalement vers le haut à partir du point A situé à 1,6 m au-dessus du sol. La balle s'élève et atteint son altitude maximale B à 0,4 m au-dessus du point de lancement (Figure 1).",
+      "depend_de": null,
+      "enonce": "Quelle est la vitesse initiale $v_0$ avec laquelle le joueur a lancé la balle à partir du point A ?",
+      "type": "qcm",
+      "options": [
+        "$4\\sqrt2\\ \\mathrm{m\\cdot s^{-1}}$",
+        "$2\\sqrt2\\ \\mathrm{m\\cdot s^{-1}}$",
+        "$5\\sqrt2\\ \\mathrm{m\\cdot s^{-1}}$",
+        "$3\\sqrt2\\ \\mathrm{m\\cdot s^{-1}}$"
+      ],
+      "bonne_reponse": 1,
+      "reponse": null,
+      "reponse_numerique": null,
+      "tolerance": 0.01,
+      "unite": null,
+      "provenance_reponse": "modele",
+      "explication": "Au sommet $v=0$ : $v_0^2=2gh=2\\times10\\times0{,}4=8$, donc $v_0=2\\sqrt2\\ \\mathrm{m\\cdot s^{-1}}$.",
+      "difficulte_estimee": 1,
+      "figure": {
+        "page": "data/pages/ensa-2025-image-06-att9457/p01.png",
+        "bbox": [
+          0.6,
+          0.22,
+          0.94,
+          0.38
+        ],
+        "description": "Figure 1 : trajectoire de la balle, points A et B, filet de hauteur h à la distance D de l'axe Oz, adversaire à la distance L derrière le filet, hauteur H."
+      },
+      "confiance_extraction": 0.9,
+      "langue": "fr",
+      "forme": null,
+      "statut": "a_valider",
+      "annotateur": "claude:claude-sonnet-5-5",
+      "notes": ""
+    },
+    {
+      "id": "ensa-2025-pc-q22",
+      "concours": "ENSA",
+      "annee": 2025,
+      "matiere": "physique",
+      "chapitre": "P09",
+      "filiere": null,
+      "origine": "annale",
+      "source": {
+        "fichier": "ensa-2025-image-06-att9457.jpg",
+        "page": 1,
+        "question_originale": "Q22"
+      },
+      "groupe": "ensa-2025-pc-ex1",
+      "contexte": "Exercice 1 : On étudie un service au tennis, balle ponctuelle, résistance de l'air négligée, $g=10\\ \\mathrm{m\\cdot s^{-2}}$. Le point A est à 1,6 m au-dessus du sol, la balle atteint son altitude maximale B à 0,4 m au-dessus de A (donc à 2 m du sol). 2) Le joueur placé à une distance $D=12$ m du filet frappe la balle avec sa raquette quand elle atteint son sommet maximal ; celle-ci part avec une vitesse $\\vec v_1$. $\\vec v_1$ est d'abord horizontale (l'angle $\\alpha=0$). Le joueur souhaite que la balle passe juste au-dessus du filet de hauteur $h=1$ m.",
+      "depend_de": null,
+      "enonce": "Quelle est la valeur de la vitesse initiale $v_1$ pour que le service soit réussi comme le souhaite le joueur ?",
+      "type": "qcm",
+      "options": [
+        "$4\\sqrt5\\ \\mathrm{m\\cdot s^{-1}}$",
+        "$6\\sqrt5\\ \\mathrm{m\\cdot s^{-1}}$",
+        "$8\\sqrt5\\ \\mathrm{m\\cdot s^{-1}}$",
+        "$12\\sqrt5\\ \\mathrm{m\\cdot s^{-1}}$"
+      ],
+      "bonne_reponse": 3,
+      "reponse": null,
+      "reponse_numerique": null,
+      "tolerance": 0.01,
+      "unite": null,
+      "provenance_reponse": "modele",
+      "explication": "Départ à 2 m, le filet à 1 m : chute de 1 m, $1=\\frac12gt^2$ donc $t=\\frac1{\\sqrt5}$ s. Horizontalement $D=v_1t$, d'où $v_1=12\\sqrt5\\ \\mathrm{m\\cdot s^{-1}}$.",
+      "difficulte_estimee": 2,
+      "figure": {
+        "page": "data/pages/ensa-2025-image-06-att9457/p01.png",
+        "bbox": [
+          0.6,
+          0.22,
+          0.94,
+          0.38
+        ],
+        "description": "Figure 1 : trajectoire de la balle, filet, distances D et L."
+      },
+      "confiance_extraction": 0.9,
+      "langue": "fr",
+      "forme": null,
+      "statut": "a_valider",
+      "annotateur": "claude:claude-sonnet-5-5",
+      "notes": ""
+    },
+    {
+      "id": "ensa-2025-pc-q23",
+      "concours": "ENSA",
+      "annee": 2025,
+      "matiere": "physique",
+      "chapitre": "P09",
+      "filiere": null,
+      "origine": "annale",
+      "source": {
+        "fichier": "ensa-2025-image-06-att9457.jpg",
+        "page": 1,
+        "question_originale": "Q23"
+      },
+      "groupe": "ensa-2025-pc-ex1",
+      "contexte": "Exercice 1 : On étudie un service au tennis, balle ponctuelle, résistance de l'air négligée, $g=10\\ \\mathrm{m\\cdot s^{-2}}$. La balle part du sommet B situé à 2 m du sol, à la distance $D=12$ m du filet, avec une vitesse $\\vec v_1$ faisant un angle $\\alpha$ avec l'horizontale. On suppose $v_1=20\\ \\mathrm{m\\cdot s^{-1}}$.",
+      "depend_de": null,
+      "enonce": "Quelle est la plus grande valeur de l'angle $\\alpha$ pour que l'adversaire placé à une distance $L=8$ m derrière le filet reçoive la balle à la hauteur $H=2{,}6$ m ? La plus grande valeur de $\\alpha$ est plus proche de :",
+      "type": "qcm",
+      "options": [
+        "$\\tan\\alpha=0{,}5$",
+        "$\\tan\\alpha=1{,}5$",
+        "$\\tan\\alpha=2{,}5$",
+        "$\\tan\\alpha=3{,}5$"
+      ],
+      "bonne_reponse": 3,
+      "reponse": null,
+      "reponse_numerique": null,
+      "tolerance": 0.01,
+      "unite": null,
+      "provenance_reponse": "modele",
+      "explication": "Abscisse $x=D+L=20$ m, hauteur 2,6 m : $2{,}6=2+x\\tan\\alpha-\\frac{gx^2}{2v_1^2}(1+\\tan^2\\alpha)$, soit $T^2-4T+1{,}12=0$, $T=2\\pm\\sqrt{2{,}88}\\approx3{,}7$ ou $0{,}3$. La plus grande valeur est $\\approx3{,}7$, plus proche de 3,5.",
+      "difficulte_estimee": 4,
+      "figure": {
+        "page": "data/pages/ensa-2025-image-06-att9457/p01.png",
+        "bbox": [
+          0.6,
+          0.22,
+          0.94,
+          0.38
+        ],
+        "description": "Figure 1."
+      },
+      "confiance_extraction": 0.85,
+      "langue": "fr",
+      "forme": null,
+      "statut": "a_valider",
+      "annotateur": "claude:claude-sonnet-5-5",
+      "notes": "Départ supposé à x=0 (axe Oz) et z=2 m ; réponse approchée, la plus proche de 3,7 parmi les options."
+    },
+    {
+      "id": "ensa-2025-pc-q24",
+      "concours": "ENSA",
+      "annee": 2025,
+      "matiere": "physique",
+      "chapitre": "P09",
+      "filiere": null,
+      "origine": "annale",
+      "source": {
+        "fichier": "ensa-2025-image-06-att9457.jpg",
+        "page": 1,
+        "question_originale": "Q24"
+      },
+      "groupe": "ensa-2025-pc-ex1",
+      "contexte": "Exercice 1 : On étudie un service au tennis, balle ponctuelle, résistance de l'air négligée, $g=10\\ \\mathrm{m\\cdot s^{-2}}$. La balle part du point B situé à 2 m du sol (sur la verticale de O) avec une vitesse $v_1=15\\ \\mathrm{m\\cdot s^{-1}}$ faisant un angle $\\alpha=45^\\circ$ avec l'horizontale. L'adversaire placé à 3 m derrière le filet n'intervient pas pour intercepter la balle.",
+      "depend_de": null,
+      "enonce": "À quelle distance $d$ du point $O$ la balle touchera-t-elle le sol ? $d$ est plus proche de :",
+      "type": "qcm",
+      "options": [
+        "$d=22{,}50$ m",
+        "$d=23{,}00$ m",
+        "$d=23{,}50$ m",
+        "$d=24{,}00$ m"
+      ],
+      "bonne_reponse": 3,
+      "reponse": null,
+      "reponse_numerique": null,
+      "tolerance": 0.01,
+      "unite": null,
+      "provenance_reponse": "modele",
+      "explication": "$0=2+x-\\frac{x^2}{22{,}5}$, soit $x^2-22{,}5x-45=0$, $x=\\frac{22{,}5+\\sqrt{686{,}25}}{2}\\approx24{,}35$ m, plus proche de 24,00 m.",
+      "difficulte_estimee": 3,
+      "figure": {
+        "page": "data/pages/ensa-2025-image-06-att9457/p01.png",
+        "bbox": [
+          0.6,
+          0.22,
+          0.94,
+          0.38
+        ],
+        "description": "Figure 1."
+      },
+      "confiance_extraction": 0.8,
+      "langue": "fr",
+      "forme": null,
+      "statut": "a_valider",
+      "annotateur": "claude:claude-sonnet-5-5",
+      "notes": "réponse incertaine : 24,35 m calculé, la proposition la plus proche est 24,00 m."
+    },
+    {
+      "id": "ensa-2025-pc-q25",
+      "concours": "ENSA",
+      "annee": 2025,
+      "matiere": "physique",
+      "chapitre": "P12",
+      "filiere": null,
+      "origine": "annale",
+      "source": {
+        "fichier": "ensa-2025-image-07-att9458.jpg",
+        "page": 1,
+        "question_originale": "Q25"
+      },
+      "groupe": "ensa-2025-pc-ex2",
+      "contexte": "Exercice 2 : Adam et Rania jouent un jeu de plage constitué d'un lanceur à ressort. On néglige tous les frottements de l'air et on donne $g=10\\ \\mathrm{m\\cdot s^{-2}}$, la raideur du ressort $k=300\\ \\mathrm{N\\cdot m^{-1}}$ et la masse de la balle $m=5$ g. Adam comprime le ressort, dont la longueur diminue de 3 cm, puis il relâche la gâchette. À l'instant où le ressort atteint sa longueur naturelle, la balle est propulsée avec un angle $\\alpha=30^\\circ$ par rapport à l'horizontale depuis une altitude $z_1=1{,}5$ m.",
+      "depend_de": null,
+      "enonce": "En admettant que l'influence de la pesanteur peut être négligée dans cette première phase, quelle est la vitesse maximale de la balle à l'instant de la propulsion ?",
+      "type": "qcm",
+      "options": [
+        "$\\sqrt6\\ \\mathrm{m\\cdot s^{-1}}$",
+        "$3\\sqrt6\\ \\mathrm{m\\cdot s^{-1}}$",
+        "$9\\sqrt6\\ \\mathrm{m\\cdot s^{-1}}$",
+        "$12\\sqrt6\\ \\mathrm{m\\cdot s^{-1}}$"
+      ],
+      "bonne_reponse": 1,
+      "reponse": null,
+      "reponse_numerique": null,
+      "tolerance": 0.01,
+      "unite": null,
+      "provenance_reponse": "modele",
+      "explication": "Conservation de l'énergie : $\\frac12kx^2=\\frac12mv^2$, $v^2=\\frac{300\\times(0{,}03)^2}{0{,}005}=54$, $v=3\\sqrt6\\ \\mathrm{m\\cdot s^{-1}}$.",
+      "difficulte_estimee": 2,
+      "figure": null,
+      "confiance_extraction": 0.9,
+      "langue": "fr",
+      "forme": null,
+      "statut": "a_valider",
+      "annotateur": "claude:claude-sonnet-5-5",
+      "notes": ""
+    },
+    {
+      "id": "ensa-2025-pc-q26",
+      "concours": "ENSA",
+      "annee": 2025,
+      "matiere": "physique",
+      "chapitre": "P09",
+      "filiere": null,
+      "origine": "annale",
+      "source": {
+        "fichier": "ensa-2025-image-07-att9458.jpg",
+        "page": 1,
+        "question_originale": "Q26"
+      },
+      "groupe": "ensa-2025-pc-ex2",
+      "contexte": "Exercice 2 : Adam et Rania jouent un jeu de plage constitué d'un lanceur à ressort. On néglige les frottements de l'air, $g=10\\ \\mathrm{m\\cdot s^{-2}}$, $k=300\\ \\mathrm{N\\cdot m^{-1}}$, $m=5$ g. Le ressort est comprimé de 3 cm puis relâché. À l'instant où le ressort atteint sa longueur naturelle, la balle est propulsée avec un angle $\\alpha=30^\\circ$ par rapport à l'horizontale depuis une altitude $z_1=1{,}5$ m.",
+      "depend_de": "ensa-2025-pc-q25",
+      "enonce": "On admet que la balle est propulsée avec cette vitesse. Quelle est la hauteur maximale atteinte par la balle avant que Rania la rattrape (en tenant compte de la pesanteur) ? Elle est proche de :",
+      "type": "qcm",
+      "options": [
+        "$1{,}5$ m",
+        "$2{,}0$ m",
+        "$2{,}5$ m",
+        "$3{,}0$ m"
+      ],
+      "bonne_reponse": 1,
+      "reponse": null,
+      "reponse_numerique": null,
+      "tolerance": 0.01,
+      "unite": null,
+      "provenance_reponse": "modele",
+      "explication": "$v_z=v\\sin30^\\circ=\\frac{3\\sqrt6}{2}$, $v_z^2=13{,}5$. Montée $\\frac{v_z^2}{2g}=0{,}675$ m, d'où $z_{max}\\approx2{,}18$ m, plus proche de 2,0 m.",
+      "difficulte_estimee": 3,
+      "figure": null,
+      "confiance_extraction": 0.85,
+      "langue": "fr",
+      "forme": null,
+      "statut": "a_valider",
+      "annotateur": "claude:claude-sonnet-5-5",
+      "notes": "réponse incertaine : 2,175 m calculé, proche de 2,0 m."
+    },
+    {
+      "id": "ensa-2025-pc-q27",
+      "concours": "ENSA",
+      "annee": 2025,
+      "matiere": "physique",
+      "chapitre": "P09",
+      "filiere": null,
+      "origine": "annale",
+      "source": {
+        "fichier": "ensa-2025-image-07-att9458.jpg",
+        "page": 1,
+        "question_originale": "Q27"
+      },
+      "groupe": "ensa-2025-pc-ex3",
+      "contexte": "Exercice 3 : Un pendule est constitué d'une petite bille assimilée à un point matériel placée au point M. Sa masse est $m=10$ g et la longueur du fil vaut $L=50$ cm. Le pendule est écarté d'un angle $\\alpha$ par rapport à l'axe vertical $(\\Delta)$ et tourne avec une vitesse de rotation constante autour de cet axe de valeur $\\omega=10\\ \\mathrm{rad\\cdot s^{-1}}$ (Figure 2). Donnée : $g=10\\ \\mathrm{m\\cdot s^{-2}}$.",
+      "depend_de": null,
+      "enonce": "Quelles sont les valeurs de l'angle $\\alpha$ et de la tension du fil $T$ ?",
+      "type": "qcm",
+      "options": [
+        "$\\cos\\alpha=0{,}2$ ; $T=0{,}6$ N",
+        "$\\cos\\alpha=0{,}2$ ; $T=0{,}4$ N",
+        "$\\cos\\alpha=0{,}1$ ; $T=0{,}5$ N",
+        "$\\cos\\alpha=0{,}2$ ; $T=0{,}5$ N"
+      ],
+      "bonne_reponse": 3,
+      "reponse": null,
+      "reponse_numerique": null,
+      "tolerance": 0.01,
+      "unite": null,
+      "provenance_reponse": "modele",
+      "explication": "Horizontalement : $T\\sin\\alpha=m\\omega^2L\\sin\\alpha$, donc $T=m\\omega^2L=0{,}01\\times100\\times0{,}5=0{,}5$ N. Verticalement : $T\\cos\\alpha=mg$, donc $\\cos\\alpha=\\frac{0{,}1}{0{,}5}=0{,}2$.",
+      "difficulte_estimee": 3,
+      "figure": {
+        "page": "data/pages/ensa-2025-image-07-att9458/p01.png",
+        "bbox": [
+          0.71,
+          0.36,
+          0.98,
+          0.56
+        ],
+        "description": "Figure 2 : pendule conique, fil de longueur L faisant l'angle α avec l'axe vertical, rotation à la vitesse ω."
+      },
+      "confiance_extraction": 0.9,
+      "langue": "fr",
+      "forme": null,
+      "statut": "a_valider",
+      "annotateur": "claude:claude-sonnet-5-5",
+      "notes": ""
+    },
+    {
+      "id": "ensa-2025-pc-q28",
+      "concours": "ENSA",
+      "annee": 2025,
+      "matiere": "physique",
+      "chapitre": "P09",
+      "filiere": null,
+      "origine": "annale",
+      "source": {
+        "fichier": "ensa-2025-image-07-att9458.jpg",
+        "page": 1,
+        "question_originale": "Q28"
+      },
+      "groupe": "ensa-2025-pc-ex3",
+      "contexte": "Exercice 3 : Un pendule est constitué d'une petite bille assimilée à un point matériel placée au point M, de masse $m=10$ g, suspendue à un fil de longueur $L=50$ cm. Le pendule est écarté d'un angle $\\alpha$ par rapport à l'axe vertical $(\\Delta)$ et tourne avec une vitesse de rotation constante autour de cet axe (Figure 2). $g=10\\ \\mathrm{m\\cdot s^{-2}}$.",
+      "depend_de": null,
+      "enonce": "Quelle est la vitesse de rotation minimale $\\omega_{min}$ à partir de laquelle le pendule commence à s'écarter de l'axe de rotation ?",
+      "type": "qcm",
+      "options": [
+        "$\\omega_{min}=\\sqrt5\\ \\mathrm{rad\\cdot s^{-1}}$",
+        "$\\omega_{min}=3\\sqrt5\\ \\mathrm{rad\\cdot s^{-1}}$",
+        "$\\omega_{min}=2\\sqrt5\\ \\mathrm{rad\\cdot s^{-1}}$",
+        "$\\omega_{min}=\\frac{\\sqrt5}{2}\\ \\mathrm{rad\\cdot s^{-1}}$"
+      ],
+      "bonne_reponse": 2,
+      "reponse": null,
+      "reponse_numerique": null,
+      "tolerance": 0.01,
+      "unite": null,
+      "provenance_reponse": "modele",
+      "explication": "On a $\\cos\\alpha=\\frac{g}{\\omega^2L}\\le1$, donc $\\omega\\ge\\sqrt{g/L}=\\sqrt{20}=2\\sqrt5\\ \\mathrm{rad\\cdot s^{-1}}$.",
+      "difficulte_estimee": 3,
+      "figure": {
+        "page": "data/pages/ensa-2025-image-07-att9458/p01.png",
+        "bbox": [
+          0.71,
+          0.36,
+          0.98,
+          0.56
+        ],
+        "description": "Figure 2 : pendule conique."
+      },
+      "confiance_extraction": 0.9,
+      "langue": "fr",
+      "forme": null,
+      "statut": "a_valider",
+      "annotateur": "claude:claude-sonnet-5-5",
+      "notes": ""
+    },
+    {
+      "id": "ensa-2025-pc-q29",
+      "concours": "ENSA",
+      "annee": 2025,
+      "matiere": "physique",
+      "chapitre": "P06",
+      "filiere": null,
+      "origine": "annale",
+      "source": {
+        "fichier": "ensa-2025-image-08-att9459.jpg",
+        "page": 1,
+        "question_originale": "Q29"
+      },
+      "groupe": "ensa-2025-pc-ex4",
+      "contexte": "Exercice 4 : On réalise le montage de la Figure 3 qui contient : un générateur de tension de force électromotrice $E$ et de résistance interne négligeable ; deux conducteurs ohmiques de résistances $R_0=45\\ \\Omega$ et $r$ ; une bobine d'inductance $L_0$ et de résistance $r_0=5\\ \\Omega$ ; un interrupteur K. On ferme l'interrupteur K à l'instant choisi comme origine des dates ($t=0$). Un système de saisie informatique permet de tracer la courbe $(C_1)$ représentant la tension $U_{AM}$ et la courbe $(C_2)$ représentant la tension $U_{BM}$ (Figure 4).",
+      "depend_de": null,
+      "enonce": "Quelle est l'intensité de courant qui traverse le circuit en régime permanent ?",
+      "type": "qcm",
+      "options": [
+        "$I=200$ mA",
+        "$I=250$ mA",
+        "$I=300$ mA",
+        "$I=350$ mA"
+      ],
+      "bonne_reponse": 0,
+      "reponse": null,
+      "reponse_numerique": null,
+      "tolerance": 0.01,
+      "unite": null,
+      "provenance_reponse": "modele",
+      "explication": "En régime permanent $U_{BM}=R_0I$. Sur le graphe $U_{BM}\\approx9$ V, d'où $I=\\frac{9}{45}=0{,}2$ A $=200$ mA.",
+      "difficulte_estimee": 2,
+      "figure": {
+        "page": "data/pages/ensa-2025-image-07-att9458/p01.png",
+        "bbox": [
+          0.28,
+          0.72,
+          0.98,
+          0.97
+        ],
+        "description": "Figures 3 et 4 : circuit E, r, bobine (L0, r0) en série avec R0 ; courbes U_AM (C1) décroissante et U_BM (C2) croissante en fonction de t (ms)."
+      },
+      "confiance_extraction": 0.6,
+      "langue": "fr",
+      "forme": null,
+      "statut": "a_valider",
+      "annotateur": "claude:claude-sonnet-5-5",
+      "notes": "lu : U_BM en régime permanent ≈ 9 V (graphe peu lisible) ; U_AM(0)=E ≈ 12 V. réponse incertaine : cohérente avec les questions suivantes."
+    },
+    {
+      "id": "ensa-2025-pc-q30",
+      "concours": "ENSA",
+      "annee": 2025,
+      "matiere": "physique",
+      "chapitre": "P06",
+      "filiere": null,
+      "origine": "annale",
+      "source": {
+        "fichier": "ensa-2025-image-08-att9459.jpg",
+        "page": 1,
+        "question_originale": "Q30"
+      },
+      "groupe": "ensa-2025-pc-ex4",
+      "contexte": "Exercice 4 : Circuit série constitué d'un générateur idéal de f.é.m. $E$, d'un conducteur ohmique de résistance $r$, d'une bobine $(L_0,r_0=5\\ \\Omega)$, d'un conducteur ohmique $R_0=45\\ \\Omega$ et d'un interrupteur K fermé à $t=0$. La courbe $(C_1)$ représente $U_{AM}$ et $(C_2)$ représente $U_{BM}$ (Figure 4).",
+      "depend_de": "ensa-2025-pc-q29",
+      "enonce": "Quelle est la valeur de la résistance $r$ ?",
+      "type": "qcm",
+      "options": [
+        "$10\\ \\Omega$",
+        "$15\\ \\Omega$",
+        "$20\\ \\Omega$",
+        "$25\\ \\Omega$"
+      ],
+      "bonne_reponse": 0,
+      "reponse": null,
+      "reponse_numerique": null,
+      "tolerance": 0.01,
+      "unite": null,
+      "provenance_reponse": "modele",
+      "explication": "À $t=0$, $i=0$ donc $U_{AM}(0)=E\\approx12$ V. En régime permanent $E=(r+r_0+R_0)I$, donc $r+50=\\frac{12}{0{,}2}=60$ et $r=10\\ \\Omega$.",
+      "difficulte_estimee": 3,
+      "figure": {
+        "page": "data/pages/ensa-2025-image-07-att9458/p01.png",
+        "bbox": [
+          0.28,
+          0.72,
+          0.98,
+          0.97
+        ],
+        "description": "Figures 3 et 4."
+      },
+      "confiance_extraction": 0.55,
+      "langue": "fr",
+      "forme": null,
+      "statut": "a_valider",
+      "annotateur": "claude:claude-sonnet-5-5",
+      "notes": "réponse incertaine : lecture du graphe E ≈ 12 V approximative."
+    },
+    {
+      "id": "ensa-2025-pc-q31",
+      "concours": "ENSA",
+      "annee": 2025,
+      "matiere": "physique",
+      "chapitre": "P06",
+      "filiere": null,
+      "origine": "annale",
+      "source": {
+        "fichier": "ensa-2025-image-08-att9459.jpg",
+        "page": 1,
+        "question_originale": "Q31"
+      },
+      "groupe": "ensa-2025-pc-ex4",
+      "contexte": "Exercice 4 : Circuit série constitué d'un générateur idéal de f.é.m. $E$, d'un conducteur ohmique de résistance $r$, d'une bobine $(L_0,r_0=5\\ \\Omega)$, d'un conducteur ohmique $R_0=45\\ \\Omega$ et d'un interrupteur K fermé à $t=0$. Les courbes $(C_1)$ et $(C_2)$ représentent $U_{AM}$ et $U_{BM}$ (Figure 4).",
+      "depend_de": "ensa-2025-pc-q30",
+      "enonce": "Quelle est la valeur de l'inductance $L_0$ ?",
+      "type": "qcm",
+      "options": [
+        "$180$ mH",
+        "$200$ mH",
+        "$220$ mH",
+        "$240$ mH"
+      ],
+      "bonne_reponse": 0,
+      "reponse": null,
+      "reponse_numerique": null,
+      "tolerance": 0.01,
+      "unite": null,
+      "provenance_reponse": "modele",
+      "explication": "La tangente à l'origine de $U_{BM}$ coupe l'asymptote à $t=\\tau\\approx3$ ms. $\\tau=\\frac{L_0}{r+r_0+R_0}$, donc $L_0=60\\times3\\times10^{-3}=0{,}18$ H $=180$ mH.",
+      "difficulte_estimee": 3,
+      "figure": {
+        "page": "data/pages/ensa-2025-image-07-att9458/p01.png",
+        "bbox": [
+          0.28,
+          0.72,
+          0.98,
+          0.97
+        ],
+        "description": "Figures 3 et 4."
+      },
+      "confiance_extraction": 0.6,
+      "langue": "fr",
+      "forme": null,
+      "statut": "a_valider",
+      "annotateur": "claude:claude-sonnet-5-5",
+      "notes": "lu : τ ≈ 3 ms (tangente à l'origine). réponse incertaine : dépend de r = 10 Ω."
+    },
+    {
+      "id": "ensa-2025-pc-q32",
+      "concours": "ENSA",
+      "annee": 2025,
+      "matiere": "physique",
+      "chapitre": "P07",
+      "filiere": null,
+      "origine": "annale",
+      "source": {
+        "fichier": "ensa-2025-image-08-att9459.jpg",
+        "page": 1,
+        "question_originale": "Q32"
+      },
+      "groupe": "ensa-2025-pc-ex5",
+      "contexte": "Exercice 5 : On monte en série à l'instant $t=0$ un condensateur de capacité $C=15\\ \\mu\\mathrm{F}$, totalement chargé, avec une bobine et un conducteur ohmique de résistance $R=20\\ \\Omega$ (Figure 5). Un système de saisie informatique permet de tracer la tension $u_C$ aux bornes du condensateur et la tension $u_R$ aux bornes du conducteur ohmique (Figure 6). Échelles : $u_C$ : 4 V par division, $u_R$ : 0,5 V par division, 5 ms par division horizontale.",
+      "depend_de": null,
+      "enonce": "Quelle est la valeur de l'énergie totale emmagasinée dans le circuit à la date $t_2=14$ ms ? Elle est plus proche de :",
+      "type": "qcm",
+      "options": [
+        "$11{,}5\\cdot10^{-2}$ mJ",
+        "$12{,}5\\cdot10^{-2}$ mJ",
+        "$13{,}5\\cdot10^{-2}$ mJ",
+        "$14{,}5\\cdot10^{-2}$ mJ"
+      ],
+      "bonne_reponse": 1,
+      "reponse": null,
+      "reponse_numerique": null,
+      "tolerance": 0.05,
+      "unite": null,
+      "provenance_reponse": "modele",
+      "explication": "À $t=14$ ms, $u_C$ est à un extremum (courant nul) : $E=\\frac12Cu_C^2\\approx\\frac12\\times15\\times10^{-6}\\times4{,}1^2\\approx1{,}25\\times10^{-4}$ J $=12{,}5\\cdot10^{-2}$ mJ.",
+      "difficulte_estimee": 3,
+      "figure": {
+        "page": "data/pages/ensa-2025-image-08-att9459/p01.png",
+        "bbox": [
+          0.03,
+          0.4,
+          0.98,
+          0.6
+        ],
+        "description": "Figure 5 : circuit RLC série ; Figure 6 : courbes u_C(t) et u_R(t) pseudo-périodiques amorties."
+      },
+      "confiance_extraction": 0.4,
+      "langue": "fr",
+      "forme": null,
+      "statut": "a_valider",
+      "annotateur": "claude:claude-sonnet-5-5",
+      "notes": "réponse incertaine : lecture de graphe (u_C(14 ms) ≈ 4 V) ; hésitation entre A et B. lu : u_C ≈ 4 V à 14 ms."
+    },
+    {
+      "id": "ensa-2025-pc-q33",
+      "concours": "ENSA",
+      "annee": 2025,
+      "matiere": "physique",
+      "chapitre": "P07",
+      "filiere": null,
+      "origine": "annale",
+      "source": {
+        "fichier": "ensa-2025-image-08-att9459.jpg",
+        "page": 1,
+        "question_originale": "Q33"
+      },
+      "groupe": "ensa-2025-pc-ex5",
+      "contexte": "Exercice 5 : On monte en série à l'instant $t=0$ un condensateur de capacité $C=15\\ \\mu\\mathrm{F}$, totalement chargé, avec une bobine et un conducteur ohmique de résistance $R=20\\ \\Omega$ (Figure 5). Un système de saisie informatique permet de tracer la tension $u_C$ et la tension $u_R$ (Figure 6). Échelles : $u_C$ : 4 V par division, $u_R$ : 0,5 V par division, 5 ms par division horizontale.",
+      "depend_de": "ensa-2025-pc-q32",
+      "enonce": "Quelle est la valeur de l'énergie dissipée par effet Joule dans le circuit entre les instants $t_1=0$ et $t_2=14$ ms ? Elle est plus proche de :",
+      "type": "qcm",
+      "options": [
+        "$800\\ \\mu$J",
+        "$870\\ \\mu$J",
+        "$950\\ \\mu$J",
+        "$970\\ \\mu$J"
+      ],
+      "bonne_reponse": 1,
+      "reponse": null,
+      "reponse_numerique": null,
+      "tolerance": 0.05,
+      "unite": null,
+      "provenance_reponse": "modele",
+      "explication": "Énergie dissipée $=E(0)-E(14\\ \\mathrm{ms})=\\frac12CU_0^2-E(t_2)\\approx1000-125\\approx870\\ \\mu$J.",
+      "difficulte_estimee": 3,
+      "figure": {
+        "page": "data/pages/ensa-2025-image-08-att9459/p01.png",
+        "bbox": [
+          0.03,
+          0.4,
+          0.98,
+          0.6
+        ],
+        "description": "Figures 5 et 6."
+      },
+      "confiance_extraction": 0.35,
+      "langue": "fr",
+      "forme": null,
+      "statut": "a_valider",
+      "annotateur": "claude:claude-sonnet-5-5",
+      "notes": "réponse incertaine : $E(0)\\approx1000\\ \\mu$J estimée à partir du graphe peu lisible ; choix par cohérence avec Q32."
+    },
+    {
+      "id": "ensa-2025-pc-q34",
+      "concours": "ENSA",
+      "annee": 2025,
+      "matiere": "physique",
+      "chapitre": "P02",
+      "filiere": null,
+      "origine": "annale",
+      "source": {
+        "fichier": "ensa-2025-image-08-att9459.jpg",
+        "page": 1,
+        "question_originale": "Q34"
+      },
+      "groupe": "ensa-2025-pc-ex6",
+      "contexte": "Exercice 6 : On éclaire un fil d'un cheveu de diamètre $a$ par un laser rouge dans le vide qui émet une radiation monochromatique de longueur d'onde $\\lambda_{rouge}=630$ nm. On observe une figure de diffraction sur un écran situé à la distance $D=1{,}5$ m du fil (Figure 7). La largeur de la tâche centrale observée sur l'écran est $L_1=3{,}20$ cm. On remplace maintenant le laser rouge par un autre bleu dans le vide de longueur d'onde $\\lambda_{bleu}=413$ nm.",
+      "depend_de": null,
+      "enonce": "Quelle est la valeur de la nouvelle largeur $L_2$ de la tâche centrale qui sera observée ?",
+      "type": "reponse_courte",
+      "options": [],
+      "bonne_reponse": null,
+      "reponse": "$L_2\\approx2{,}10\\ \\mathrm{cm}$",
+      "reponse_numerique": 2.1,
+      "tolerance": 0.02,
+      "unite": "cm",
+      "provenance_reponse": "modele",
+      "explication": "$L=\\frac{2\\lambda D}{a}$, donc $L\\propto\\lambda$ : $L_2=L_1\\frac{\\lambda_{bleu}}{\\lambda_{rouge}}=3{,}20\\times\\frac{413}{630}\\approx2{,}10$ cm.",
+      "difficulte_estimee": 2,
+      "figure": {
+        "page": "data/pages/ensa-2025-image-08-att9459/p01.png",
+        "bbox": [
+          0.57,
+          0.77,
+          0.97,
+          0.94
+        ],
+        "description": "Figure 7 : source lumineuse, fil, écran à la distance D, tâche centrale de largeur L1."
+      },
+      "confiance_extraction": 0.6,
+      "langue": "fr",
+      "forme": null,
+      "statut": "a_valider",
+      "annotateur": "claude:claude-sonnet-5-5",
+      "notes": "Les propositions A–D ne sont pas visibles (suite sur une autre page) ; transcrite en réponse courte. À remplacer par un QCM si les options sont retrouvées."
+    },
+    {
+      "id": "ensa-2025-pc-q36",
+      "concours": "ENSA",
+      "annee": 2025,
+      "matiere": "physique",
+      "chapitre": "P03",
+      "filiere": null,
+      "origine": "annale",
+      "source": {
+        "fichier": "ensa-2025-image-09-att9460.jpg",
+        "page": 1,
+        "question_originale": "Q36"
+      },
+      "groupe": "ensa-2025-pc-ex7",
+      "contexte": "On considère deux isotopes radioactifs de l'iode utilisés en médecine : l'iode 131 de demi-vie 8,1 jours et l'iode 123 de demi-vie $13\\ \\mathrm{h}$. On dispose de deux échantillons de masse identique $m=10\\ \\mathrm{g}$ pour les deux isotopes. Données : $\\ln 2=0{,}7$, $\\ln 3=1{,}1$, $\\ln 5=1{,}6$, $\\ln 7=2$, $\\ln 10=2{,}3$ ; nombre d'Avogadro $N_A=6\\cdot10^{23}\\ \\mathrm{mol^{-1}}$.",
+      "depend_de": null,
+      "enonce": "Quelles sont les activités initiales de l'iode $A_0(I_{131})$ et $A_0'(I_{123})$ des deux isotopes ? Les activités initiales des deux isotopes de l'iode sont plus proches de :",
+      "type": "qcm",
+      "options": [
+        "$A_0(I_{131})=10^{16}$ Bq, $A_0'(I_{123})=10^{17}$ Bq",
+        "$A_0(I_{131})=10^{17}$ Bq, $A_0'(I_{123})=10^{16}$ Bq",
+        "$A_0(I_{131})=10^{17}$ Bq, $A_0'(I_{123})=10^{18}$ Bq",
+        "$A_0(I_{131})=10^{16}$ Bq, $A_0'(I_{123})=10^{18}$ Bq"
+      ],
+      "bonne_reponse": 2,
+      "reponse": null,
+      "reponse_numerique": null,
+      "tolerance": 0.01,
+      "unite": null,
+      "provenance_reponse": "modele",
+      "explication": "$A_0=\\lambda N_0$ avec $\\lambda=\\ln2/t_{1/2}$. Pour $I_{131}$ : $N_0\\approx4{,}6\\times10^{22}$, $\\lambda\\approx10^{-6}\\ \\mathrm{s^{-1}}$, donc $A_0\\approx4{,}6\\times10^{16}$ Bq. Pour $I_{123}$ : $N_0\\approx4{,}9\\times10^{22}$, $\\lambda\\approx1{,}5\\times10^{-5}\\ \\mathrm{s^{-1}}$, donc $A_0\\approx7\\times10^{17}$ Bq. La proposition la plus proche est C (ordres de grandeur $10^{17}$ et $10^{18}$).",
+      "difficulte_estimee": 3,
+      "figure": null,
+      "confiance_extraction": 0.85,
+      "langue": "fr",
+      "forme": null,
+      "statut": "a_valider",
+      "annotateur": "claude:claude-sonnet-5-5",
+      "notes": "Réponse incertaine : les valeurs calculées (4,6e16 et 7e17) sont entre deux ordres de grandeur ; C est la plus proche en rapport. Masses molaires prises à 131 et 123 g/mol."
+    },
+    {
+      "id": "ensa-2025-pc-q37",
+      "concours": "ENSA",
+      "annee": 2025,
+      "matiere": "physique",
+      "chapitre": "P03",
+      "filiere": null,
+      "origine": "annale",
+      "source": {
+        "fichier": "ensa-2025-image-09-att9460.jpg",
+        "page": 1,
+        "question_originale": "Q37"
+      },
+      "groupe": "ensa-2025-pc-ex7",
+      "contexte": "On considère deux isotopes radioactifs de l'iode utilisés en médecine : l'iode 131 de demi-vie 8,1 jours et l'iode 123 de demi-vie $13\\ \\mathrm{h}$. On dispose de deux échantillons de masse identique $m=10\\ \\mathrm{g}$ pour les deux isotopes. Données : $\\ln 2=0{,}7$, $\\ln 3=1{,}1$, $\\ln 5=1{,}6$, $\\ln 7=2$, $\\ln 10=2{,}3$ ; nombre d'Avogadro $N_A=6\\cdot10^{23}\\ \\mathrm{mol^{-1}}$.",
+      "depend_de": null,
+      "enonce": "Au bout de combien de temps les activités des deux isotopes de l'iode sont-elles égales ? Le temps au bout duquel les activités des deux isotopes sont égales est proche de :",
+      "type": "qcm",
+      "options": [
+        "Une journée et demi",
+        "Deux journées",
+        "Trois journées",
+        "Trois journées et demi"
+      ],
+      "bonne_reponse": 1,
+      "reponse": null,
+      "reponse_numerique": null,
+      "tolerance": 0.01,
+      "unite": null,
+      "provenance_reponse": "modele",
+      "explication": "$A_{0}e^{-\\lambda_1 t}=A_0'e^{-\\lambda_2 t}$ donne $t=\\ln(A_0'/A_0)/(\\lambda_2-\\lambda_1)$. Avec $A_0'/A_0\\approx16$, $\\ln16\\approx2{,}8$ et $\\lambda_2-\\lambda_1\\approx0{,}050\\ \\mathrm{h^{-1}}$, on obtient $t\\approx55\\ \\mathrm{h}\\approx2{,}3$ jours, soit environ deux journées.",
+      "difficulte_estimee": 4,
+      "figure": null,
+      "confiance_extraction": 0.85,
+      "langue": "fr",
+      "forme": null,
+      "statut": "a_valider",
+      "annotateur": "claude:claude-sonnet-5-5",
+      "notes": "Calcul : 2,3 jours, plus proche de 2."
+    },
+    {
+      "id": "ensa-2025-pc-q38",
+      "concours": "ENSA",
+      "annee": 2025,
+      "matiere": "chimie",
+      "chapitre": "C05",
+      "filiere": null,
+      "origine": "annale",
+      "source": {
+        "fichier": "ensa-2025-image-09-att9460.jpg",
+        "page": 1,
+        "question_originale": "Q38"
+      },
+      "groupe": "ensa-2025-pc-ex8",
+      "contexte": "On veut argenter une assiette métallique de surface totale $200\\ \\mathrm{cm^2}$ en couvrant sa surface avec une couche mince d'argent de masse $m$ et d'épaisseur $20\\ \\mu\\mathrm{m}$. Pour atteindre cet objectif, on réalise une électrolyse dont l'assiette constitue l'une des 2 électrodes. La deuxième électrode est une tige en platine inattaquable dans les conditions de l'expérience (Figure 8). Les deux électrodes sont reliées par un générateur. L'électrolyte utilisé est une solution aqueuse de nitrate d'argent $(\\mathrm{Ag^+_{(aq)}+NO^-_{3(aq)}})$ de volume $200\\ \\mathrm{mL}$. Seuls les couples $\\mathrm{Ag^+_{(aq)}/Ag_{(s)}}$ et $\\mathrm{O_{2(g)}/H_2O_{(l)}}$ interviennent dans cette électrolyse. Données : masse volumique de l'argent $\\rho_{Ag}=10{,}5\\ \\mathrm{g\\cdot cm^{-3}}$, masse molaire $M_{Ag}=108\\ \\mathrm{g\\cdot mol^{-1}}$, volume molaire dans les conditions de l'expérience $V_M=25\\ \\mathrm{L\\cdot mol^{-1}}$ et $1\\ \\mathrm{F}=96500\\ \\mathrm{C\\cdot mol^{-1}}$.",
+      "depend_de": null,
+      "enonce": "Quelle est la concentration molaire initiale minimale de la solution de nitrate d'argent nécessaire pour réaliser le dépôt sur la surface de l'assiette d'une couche mince de masse d'argent $m$ ? La concentration molaire initiale minimale est plus proche de :",
+      "type": "qcm",
+      "options": [
+        "$1{,}7\\cdot10^{-1}\\ \\mathrm{mol\\cdot L^{-1}}$",
+        "$1{,}9\\cdot10^{-1}\\ \\mathrm{mol\\cdot L^{-1}}$",
+        "$2{,}1\\cdot10^{-1}\\ \\mathrm{mol\\cdot L^{-1}}$",
+        "$2{,}5\\cdot10^{-1}\\ \\mathrm{mol\\cdot L^{-1}}$"
+      ],
+      "bonne_reponse": 1,
+      "reponse": null,
+      "reponse_numerique": null,
+      "tolerance": 0.01,
+      "unite": null,
+      "provenance_reponse": "modele",
+      "explication": "$V=200\\times20\\times10^{-4}=0{,}4\\ \\mathrm{cm^3}$, donc $m=10{,}5\\times0{,}4=4{,}2$ g et $n=4{,}2/108\\approx3{,}9\\times10^{-2}$ mol. Il faut au moins cette quantité d'ions $\\mathrm{Ag^+}$ : $C=n/V=0{,}0389/0{,}2\\approx1{,}9\\times10^{-1}\\ \\mathrm{mol\\cdot L^{-1}}$.",
+      "difficulte_estimee": 2,
+      "figure": {
+        "page": "data/pages/ensa-2025-image-09-att9460/p01.png",
+        "bbox": [
+          0.68,
+          0.43,
+          0.88,
+          0.7
+        ],
+        "description": "Figure 8 : schéma du montage d'électrolyse (générateur, électrode en platine, assiette dans la solution de nitrate d'argent)."
+      },
+      "confiance_extraction": 0.9,
+      "langue": "fr",
+      "forme": null,
+      "statut": "a_valider",
+      "annotateur": "claude:claude-sonnet-5-5",
+      "notes": ""
+    },
+    {
+      "id": "ensa-2025-pc-q39",
+      "concours": "ENSA",
+      "annee": 2025,
+      "matiere": "chimie",
+      "chapitre": "C05",
+      "filiere": null,
+      "origine": "annale",
+      "source": {
+        "fichier": "ensa-2025-image-09-att9460.jpg",
+        "page": 1,
+        "question_originale": "Q39"
+      },
+      "groupe": "ensa-2025-pc-ex8",
+      "contexte": "On veut argenter une assiette métallique de surface totale $200\\ \\mathrm{cm^2}$ en couvrant sa surface avec une couche mince d'argent de masse $m$ et d'épaisseur $20\\ \\mu\\mathrm{m}$. Pour atteindre cet objectif, on réalise une électrolyse dont l'assiette constitue l'une des 2 électrodes. La deuxième électrode est une tige en platine inattaquable dans les conditions de l'expérience (Figure 8). Les deux électrodes sont reliées par un générateur. L'électrolyte utilisé est une solution aqueuse de nitrate d'argent $(\\mathrm{Ag^+_{(aq)}+NO^-_{3(aq)}})$ de volume $200\\ \\mathrm{mL}$. Seuls les couples $\\mathrm{Ag^+_{(aq)}/Ag_{(s)}}$ et $\\mathrm{O_{2(g)}/H_2O_{(l)}}$ interviennent dans cette électrolyse. Données : masse volumique de l'argent $\\rho_{Ag}=10{,}5\\ \\mathrm{g\\cdot cm^{-3}}$, masse molaire $M_{Ag}=108\\ \\mathrm{g\\cdot mol^{-1}}$, volume molaire dans les conditions de l'expérience $V_M=25\\ \\mathrm{L\\cdot mol^{-1}}$ et $1\\ \\mathrm{F}=96500\\ \\mathrm{C\\cdot mol^{-1}}$.",
+      "depend_de": null,
+      "enonce": "Sachant que le générateur débite une intensité de courant constante $I=2\\ \\mathrm{A}$ pendant la durée $\\Delta t$ de fonctionnement de l'électrolyse, la durée $\\Delta t$ est plus proche de :",
+      "type": "qcm",
+      "options": [
+        "$6$ minutes",
+        "$20$ minutes",
+        "$30$ minutes",
+        "$35$ minutes"
+      ],
+      "bonne_reponse": 2,
+      "reponse": null,
+      "reponse_numerique": null,
+      "tolerance": 0.01,
+      "unite": null,
+      "provenance_reponse": "modele",
+      "explication": "$\\mathrm{Ag^++e^-\\to Ag}$ : $Q=nF=I\\Delta t$, donc $\\Delta t=\\dfrac{0{,}0389\\times96500}{2}\\approx1880\\ \\mathrm{s}\\approx31$ min.",
+      "difficulte_estimee": 2,
+      "figure": {
+        "page": "data/pages/ensa-2025-image-09-att9460/p01.png",
+        "bbox": [
+          0.68,
+          0.43,
+          0.88,
+          0.7
+        ],
+        "description": "Figure 8 : schéma du montage d'électrolyse (générateur, électrode en platine, assiette dans la solution de nitrate d'argent)."
+      },
+      "confiance_extraction": 0.9,
+      "langue": "fr",
+      "forme": null,
+      "statut": "a_valider",
+      "annotateur": "claude:claude-sonnet-5-5",
+      "notes": ""
+    },
+    {
+      "id": "ensa-2025-pc-q40",
+      "concours": "ENSA",
+      "annee": 2025,
+      "matiere": "chimie",
+      "chapitre": "C05",
+      "filiere": null,
+      "origine": "annale",
+      "source": {
+        "fichier": "ensa-2025-image-09-att9460.jpg",
+        "page": 1,
+        "question_originale": "Q40"
+      },
+      "groupe": "ensa-2025-pc-ex8",
+      "contexte": "On veut argenter une assiette métallique de surface totale $200\\ \\mathrm{cm^2}$ en couvrant sa surface avec une couche mince d'argent de masse $m$ et d'épaisseur $20\\ \\mu\\mathrm{m}$. Pour atteindre cet objectif, on réalise une électrolyse dont l'assiette constitue l'une des 2 électrodes. La deuxième électrode est une tige en platine inattaquable dans les conditions de l'expérience (Figure 8). Les deux électrodes sont reliées par un générateur. L'électrolyte utilisé est une solution aqueuse de nitrate d'argent $(\\mathrm{Ag^+_{(aq)}+NO^-_{3(aq)}})$ de volume $200\\ \\mathrm{mL}$. Seuls les couples $\\mathrm{Ag^+_{(aq)}/Ag_{(s)}}$ et $\\mathrm{O_{2(g)}/H_2O_{(l)}}$ interviennent dans cette électrolyse. Données : masse volumique de l'argent $\\rho_{Ag}=10{,}5\\ \\mathrm{g\\cdot cm^{-3}}$, masse molaire $M_{Ag}=108\\ \\mathrm{g\\cdot mol^{-1}}$, volume molaire dans les conditions de l'expérience $V_M=25\\ \\mathrm{L\\cdot mol^{-1}}$ et $1\\ \\mathrm{F}=96500\\ \\mathrm{C\\cdot mol^{-1}}$.",
+      "depend_de": null,
+      "enonce": "Quelle est le volume de dioxygène formé pendant la durée de fonctionnement de l'électrolyse ? Le volume de dioxygène formé est plus proche de :",
+      "type": "qcm",
+      "options": [
+        "$210\\ \\mathrm{mL}$",
+        "$220\\ \\mathrm{mL}$",
+        "$240\\ \\mathrm{mL}$",
+        "$250\\ \\mathrm{mL}$"
+      ],
+      "bonne_reponse": 2,
+      "reponse": null,
+      "reponse_numerique": null,
+      "tolerance": 0.01,
+      "unite": null,
+      "provenance_reponse": "modele",
+      "explication": "Bilan : $4\\mathrm{Ag^+}+2\\mathrm{H_2O}\\to4\\mathrm{Ag}+\\mathrm{O_2}+4\\mathrm{H^+}$. Donc $n(\\mathrm{O_2})=n(\\mathrm{Ag})/4\\approx9{,}7\\times10^{-3}$ mol et $V=nV_M\\approx0{,}243$ L, soit environ $240$ mL.",
+      "difficulte_estimee": 2,
+      "figure": {
+        "page": "data/pages/ensa-2025-image-09-att9460/p01.png",
+        "bbox": [
+          0.68,
+          0.43,
+          0.88,
+          0.7
+        ],
+        "description": "Figure 8 : schéma du montage d'électrolyse (générateur, électrode en platine, assiette dans la solution de nitrate d'argent)."
+      },
+      "confiance_extraction": 0.9,
+      "langue": "fr",
+      "forme": null,
+      "statut": "a_valider",
+      "annotateur": "claude:claude-sonnet-5-5",
+      "notes": ""
+    }
+  ]
+}

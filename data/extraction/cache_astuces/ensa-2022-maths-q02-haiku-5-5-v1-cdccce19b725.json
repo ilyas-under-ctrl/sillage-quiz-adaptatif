@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Nombre de diviseurs d'un entier via décomposition en facteurs premiers",
+ "astuces": [
+  {
+   "nom": "Décomposition en facteurs premiers",
+   "description": "Écrire chaque facteur comme produit de puissances de nombres premiers, en divisant successivement par les premiers.",
+   "role": "routine",
+   "etape": "Décomposition de 546 et de 840 en produits de nombres premiers"
+  },
+  {
+   "nom": "Addition des exposants",
+   "description": "Pour multiplier des puissances d'un même nombre premier, additionner leurs exposants.",
+   "role": "routine",
+   "etape": "Obtention de la décomposition de 546×840"
+  },
+  {
+   "nom": "Formule du nombre de diviseurs",
+   "description": "Si n = p1^a1 ... pk^ak, le nombre de diviseurs positifs de n est le produit des (ai+1).",
+   "role": "cle",
+   "etape": "Calcul de (4+1)(2+1)(1+1)(2+1)(1+1)=180"
+  }
+ ],
+ "prerequis": [
+  "Nombres premiers",
+  "Décomposition en facteurs premiers",
+  "Puissances",
+  "Diviseurs d'un entier"
+ ],
+ "piege": "Multiplier le nombre de diviseurs de 546 et de 840 séparément, alors que ces deux entiers partagent des facteurs premiers (2, 3, 7).",
+ "_jetons_sortie": 461
+}

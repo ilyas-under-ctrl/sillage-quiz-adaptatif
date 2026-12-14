@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Produit de fonctions monotones et de signe constant",
+ "astuces": [
+  {
+   "nom": "Décomposition par ajout et retrait",
+   "description": "Pour comparer f(x)g(x) et f(y)g(y), on ajoute et retranche un terme mixte afin de factoriser la différence en deux produits dont on connaît les signes.",
+   "role": "cle",
+   "etape": "Écriture de la différence fg(x) - fg(y) comme somme de deux termes factorisés (étape 3)"
+  },
+  {
+   "nom": "Analyse du signe des facteurs",
+   "description": "Déterminer le signe de chaque facteur d'un produit à partir des hypothèses de signe et de monotonie, puis en déduire le signe du produit.",
+   "role": "routine",
+   "etape": "Évaluation du signe de chacun des deux termes (étape 4)"
+  },
+  {
+   "nom": "Lien monotonie et signe de la différence",
+   "description": "Une fonction est croissante sur un intervalle si, pour tout x<y, la différence h(y)-h(x) est positive ; une fonction décroissante donne le signe inverse pour la différence.",
+   "role": "routine",
+   "etape": "Traduction de la différence obtenue en conclusion sur le sens de variation (étapes 1 et 5)"
+  },
+  {
+   "nom": "Changement de signe par multiplication par -1",
+   "description": "Multiplier une fonction par -1 inverse son sens de variation, et le produit de deux facteurs négatifs conserve le produit tout en inversant les deux monotonies.",
+   "role": "cle",
+   "etape": "Interprétation intuitive fg = (-f)(-g) pour valider le résultat (étape 5)"
+  }
+ ],
+ "prerequis": [
+  "Monotonie des fonctions (croissance, décroissance)",
+  "Signe d'un produit",
+  "Inégalités et ordre sur les réels",
+  "Factorisation d'une expression"
+ ],
+ "piege": "Un produit de deux fonctions décroissantes n'est pas forcément décroissant : le signe négatif des fonctions change le sens de variation du produit, il faut tenir compte du signe avant de conclure.",
+ "_jetons_sortie": 708
+}

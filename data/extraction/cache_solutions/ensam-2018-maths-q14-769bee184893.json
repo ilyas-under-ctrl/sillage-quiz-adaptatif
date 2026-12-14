@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : réécriture.** Sur $\\left]0,\\frac\\pi2\\right[$, on a $\\cos x>0$ et $\\tan x=\\dfrac{\\sin x}{\\cos x}$. L'inéquation s'écrit donc\n$$\\frac{2\\sin^2 x}{\\cos x}-3>0.$$\n\n**Étape 2 : suppression du dénominateur.** Comme $\\cos x>0$, on peut multiplier par $\\cos x$ sans changer le sens de l'inégalité. Avec $\\sin^2x=1-\\cos^2x$, on obtient\n$$2(1-\\cos^2x)-3\\cos x>0 \\iff 2\\cos^2x+3\\cos x-2<0.$$\n\n**Étape 3 : factorisation.** On pose $t=\\cos x$. Le trinôme $2t^2+3t-2$ a pour discriminant $\\Delta=9+16=25$. Ses racines sont $t=\\frac12$ et $t=-2$, d'où\n$$(2\\cos x-1)(\\cos x+2)<0.$$\n\n**Étape 4 : signe.** Le facteur $\\cos x+2$ est toujours strictement positif. L'inéquation équivaut donc à $2\\cos x-1<0$, c'est-à-dire $\\cos x<\\frac12$.\n\n**Étape 5 : conclusion.** La fonction $\\cos$ est strictement décroissante sur $\\left]0,\\frac\\pi2\\right[$ et $\\cos\\frac\\pi3=\\frac12$. On a donc $\\cos x<\\frac12 \\iff x>\\frac\\pi3$.\n\nL'ensemble des solutions est $S=\\left]\\frac\\pi3,\\frac\\pi2\\right[$.",
+ "option": null,
+ "reponse": "S=\\left]\\frac{\\pi}{3},\\frac{\\pi}{2}\\right[",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 860
+}

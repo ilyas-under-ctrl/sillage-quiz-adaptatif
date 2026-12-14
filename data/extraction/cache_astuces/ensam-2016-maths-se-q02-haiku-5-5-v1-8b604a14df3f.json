@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Suite récurrente définie par addition de vitesses (tangente hyperbolique), limite par majoration géométrique de 1 - X_n",
+ "astuces": [
+  {
+   "nom": "Récurrence sur un encadrement",
+   "description": "Démontrer par récurrence qu'une suite reste dans un intervalle donné, en vérifiant l'initialisation puis l'hérédité à partir de l'hypothèse sur le terme précédent.",
+   "role": "routine",
+   "etape": "Étape 1 : montrer 0 < X_n < 1 par récurrence"
+  },
+  {
+   "nom": "Factorisation de la différence à 1",
+   "description": "Écrire 1 moins un terme d'une suite définie par une fraction rationnelle sous forme d'un produit de termes positifs, pour faire apparaître une quantité dont le signe est connu.",
+   "role": "cle",
+   "etape": "Étape 2 : calcul de 1 - X_{n+1} sous forme factorisée"
+  },
+  {
+   "nom": "Majoration par un rapport géométrique",
+   "description": "Majorer un facteur de la forme (1 - u) et minorer le dénominateur pour obtenir une inégalité de type suite géométrique de raison strictement inférieure à 1.",
+   "role": "cle",
+   "etape": "Étape 3 : encadrement 1 - X_{n+1} < (1/2)(1 - X_n)"
+  },
+  {
+   "nom": "Encadrement par suite géométrique",
+   "description": "Déduire d'une inégalité de récurrence une majoration explicite par une suite géométrique tendant vers 0, puis conclure par le théorème des gendarmes.",
+   "role": "routine",
+   "etape": "Étape 4 : passage à la limite par encadrement"
+  }
+ ],
+ "prerequis": [
+  "Raisonnement par récurrence",
+  "Suites géométriques",
+  "Limite par encadrement (gendarmes)",
+  "Calcul algébrique sur les fractions rationnelles",
+  "Inégalités et signes"
+ ],
+ "piege": "Vouloir utiliser la convergence de (u_n) ou une limite de u_n sans justifier ; or seul l'encadrement 1/2 < u_n < 1 sert, la conclusion tient sans cette convergence.",
+ "_jetons_sortie": 741
+}

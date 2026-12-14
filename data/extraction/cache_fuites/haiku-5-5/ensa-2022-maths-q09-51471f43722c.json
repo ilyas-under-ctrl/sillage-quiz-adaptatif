@@ -1,0 +1,20 @@
+{
+ "options": {
+  "0": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  },
+  "1": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "le numérateur donne $-10x^2-2x+48$, soit $-2(5x^2+x-24)$"
+  },
+  "2": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "il reste $3$, pas $2$"
+  }
+ },
+ "_jetons_sortie": 485
+}

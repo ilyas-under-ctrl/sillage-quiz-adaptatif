@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Charge d'un condensateur dans un circuit RC, courant en régime permanent",
+ "astuces": [
+  {
+   "nom": "Relation courant-tension du condensateur",
+   "description": "Le courant traversant un condensateur est proportionnel à la dérivée de sa tension, i = C du/dt.",
+   "role": "cle",
+   "etape": "Étape 2 : exprimer le courant dans C1 en fonction de dU1/dt"
+  },
+  {
+   "nom": "Régime permanent annulant les dérivées",
+   "description": "En régime permanent continu, toute grandeur constante a une dérivée nulle, ce qui annule le courant dans un condensateur.",
+   "role": "cle",
+   "etape": "Étape 3 : écrire dU1/dt = 0 donc i = 0"
+  },
+  {
+   "nom": "Loi des mailles",
+   "description": "La somme algébrique des tensions le long d'une maille fermée est nulle ; elle relie la source aux chutes de tension aux bornes des dipôles.",
+   "role": "routine",
+   "etape": "Étape 4 : écrire E = R1 i + U1 puis en déduire U1"
+  },
+  {
+   "nom": "Condensateur chargé équivalent à un interrupteur ouvert",
+   "description": "Un condensateur complètement chargé en courant continu ne laisse plus passer de courant et se comporte comme un circuit ouvert.",
+   "role": "routine",
+   "etape": "Étape 4 : interpréter le condensateur chargé comme un circuit ouvert"
+  }
+ ],
+ "prerequis": [
+  "Circuit RC série",
+  "Condensateur : relation i = C du/dt",
+  "Loi des mailles",
+  "Régime permanent en courant continu",
+  "Loi d'Ohm"
+ ],
+ "piege": "Confondre le courant permanent avec le courant initial E/R1 présent à t=0 ; en régime permanent le courant est nul.",
+ "_jetons_sortie": 619
+}

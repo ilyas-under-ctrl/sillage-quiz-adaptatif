@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : factoriser le dénominateur.** Les racines de $x^2+3x+2$ sont $-1$ et $-2$, donc $x^2+3x+2=(x+1)(x+2)$. Ce trinôme ne s'annule pas sur $[0,1]$, donc l'intégrale est bien définie.\n\n**Étape 2 : décomposer en éléments simples.** On cherche $a$ et $b$ tels que $$\\frac{1}{(x+1)(x+2)}=\\frac{a}{x+1}+\\frac{b}{x+2}.$$ En multipliant par $(x+1)$ puis en posant $x=-1$, on obtient $a=1$. En multipliant par $(x+2)$ puis en posant $x=-2$, on obtient $b=-1$. Donc $$\\frac{1}{x^2+3x+2}=\\frac{1}{x+1}-\\frac{1}{x+2}.$$\n\n**Étape 3 : chercher une primitive.** Sur $[0,1]$, on a $x+1>0$ et $x+2>0$. Une primitive est donc $$F(x)=\\ln(x+1)-\\ln(x+2)=\\ln\\left(\\frac{x+1}{x+2}\\right).$$\n\n**Étape 4 : évaluer l'intégrale.** $$\\int_0^1\\frac{dx}{x^2+3x+2}=F(1)-F(0)=\\ln\\frac23-\\ln\\frac12=\\ln\\left(\\frac{2}{3}\\times 2\\right)=\\ln\\left(\\frac43\\right).$$\n\n**Étape 5 : contrôle de cohérence.** Sur $[0,1]$, l'intégrande décroît de $\\frac12$ à $\\frac16$. L'intégrale est donc comprise entre $\\frac16$ et $\\frac12$. On a bien $\\ln\\frac43\\approx 0{,}288$.\n\n**Options écartées.** B ($\\frac43$) et D ($\\frac53$) sont supérieures à $1$, ce qui est impossible d'après le contrôle. C ($\\ln\\frac53$) provient d'une erreur dans les bornes ou dans la décomposition.\n\n**Réponse : A**",
+ "option": 0,
+ "reponse": "\\ln\\left(\\frac43\\right)",
+ "valeur_numerique": 0.2877,
+ "confiance": 0.99,
+ "_jetons_sortie": 969
+}

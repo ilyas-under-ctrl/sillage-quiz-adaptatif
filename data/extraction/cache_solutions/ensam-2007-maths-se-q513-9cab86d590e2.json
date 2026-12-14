@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Interpréter l'énoncé.** « $n$ tirs suffisent » signifie que le ballon est crevé en au plus $n$ tirs. L'événement contraire est « le ballon est encore intact après $n$ tirs ».\n\n**Étape 2 — Probabilité de rater un tir.** À chaque tir, la probabilité de ne pas crever le ballon est $1-0{,}2=0{,}8$.\n\n**Étape 3 — Probabilité de l'événement contraire.** Le ballon reste intact après $n$ tirs si et seulement si les $n$ premiers tirs sont tous ratés. Les tirs sont indépendants, on multiplie donc les probabilités :\n$$P(\\text{ballon intact après } n \\text{ tirs}) = 0{,}8^n.$$\n\n**Étape 4 — Passage au complémentaire.**\n$$p_n = 1-0{,}8^n.$$\n\n**Vérification.** Pour $n=1$, on obtient $p_1=0{,}2$, ce qui est cohérent. Quand $n\\to+\\infty$, $p_n\\to 1$ : avec assez de tirs, le ballon finit presque sûrement par être crevé.\n\n**Piège à éviter.** Il ne faut pas répondre $0{,}8^{n-1}\\times 0{,}2$. Cette expression est la probabilité que le ballon soit crevé exactement au $n$-ième tir, et non en au plus $n$ tirs.",
+ "option": null,
+ "reponse": "p_n = 1-0{,}8^n",
+ "valeur_numerique": null,
+ "confiance": 0.85,
+ "_jetons_sortie": 712
+}

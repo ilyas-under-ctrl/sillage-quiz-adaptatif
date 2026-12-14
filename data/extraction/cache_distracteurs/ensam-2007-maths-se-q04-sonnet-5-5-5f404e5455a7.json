@@ -1,0 +1,11 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Mauvaise négation de A∪C : « x∉A ou x∉C » au lieu de « et »",
+   "categorie": "raisonnement",
+   "retour": "Tu as sans doute mal appliqué les lois de De Morgan : $x\\notin A\\cup C$ signifie $x\\notin A$ **et** $x\\notin C$. Refais l'inclusion élément par élément en partant de $x\\in A\\cup B$ et en utilisant $x\\notin A$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 187
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Univers.** La boîte contient $n+(n+1)=2n+1$ boules. Le nombre de tirages simultanés de deux boules est\n$$\\binom{2n+1}{2}=\\frac{(2n+1)\\cdot 2n}{2}=n(2n+1).$$\n\n**Étape 2 – Couples de numéros possibles.** On cherche les numéros $a,b\\geq 1$ tels que $a+b=n$. On a donc $1\\le a\\le n-1$, et ces numéros existent pour les deux couleurs. Comme $n$ est impair, on ne peut jamais avoir $a=b$.\n\n**Étape 3 – Dénombrement des cas favorables.**\n- Deux boules blanches : il y a $\\dfrac{n-1}{2}$ paires non ordonnées $\\{a,\\,n-a\\}$.\n- Deux boules noires : de même, $\\dfrac{n-1}{2}$ paires.\n- Une blanche et une noire : la blanche porte $a$ et la noire $n-a$, avec $a=1,\\dots,n-1$. Cela donne $n-1$ paires.\n\nAu total, le nombre de cas favorables est $2(n-1)$.\n\n**Étape 4 – Probabilité.**\n$$p_n=\\frac{2(n-1)}{n(2n+1)}.$$\n\n**Étape 5 – Variations.** On étudie $f(x)=\\dfrac{x-1}{2x^2+x}$. Sa dérivée a pour numérateur\n$$(2x^2+x)-(x-1)(4x+1)=-2x^2+4x+1.$$\nCe numérateur est strictement négatif pour $x\\ge 3$, car $-18+12+1=-5<0$ en $x=3$ et il décroît ensuite. Donc $f$ est strictement décroissante sur $[3,+\\infty[$.\n\n**Étape 6 – Conclusion.** La suite $(p_n)$ est décroissante pour $n\\ge 3$, donc $p$ est maximale pour le plus petit $n$ impair autorisé, $n=3$ :\n$$p_3=\\frac{4}{3\\times 7}=\\frac{4}{21}.$$\n\nVérification : $p_5=\\dfrac{8}{55}\\approx 0{,}145<\\dfrac{4}{21}\\approx 0{,}190$.",
+ "option": null,
+ "reponse": "n=3 \\quad (p=\\tfrac{4}{21})",
+ "valeur_numerique": 3,
+ "confiance": 0.88,
+ "_jetons_sortie": 2094
+}

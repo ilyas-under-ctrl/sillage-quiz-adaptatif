@@ -1,0 +1,20 @@
+{
+ "options": {
+  "0": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Écris $P_{n+1}=\\\\frac{3P_n+2(1-P_n)}{5}$"
+  },
+  "1": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Refais $\\\\frac35P_n+\\\\frac25(1-P_n)$ pas à pas en gardant le dénominateur."
+  },
+  "2": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "En réduisant $\\\\frac35P_n+\\\\frac25(1-P_n)$, tu as laissé tomber le dénominateur 5"
+  }
+ },
+ "_jetons_sortie": 584
+}

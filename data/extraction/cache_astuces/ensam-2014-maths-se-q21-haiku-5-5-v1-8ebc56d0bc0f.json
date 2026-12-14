@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Plan tangent à une sphère en un point de la sphère",
+ "astuces": [
+  {
+   "nom": "Centre de la sphère par milieu",
+   "description": "Le centre d'une sphère dont un diamètre est connu s'obtient comme milieu des extrémités de ce diamètre, et son rayon vaut la moitié de la longueur du diamètre.",
+   "role": "routine",
+   "etape": "Étape 1 : calcul de Ω et du rayon r"
+  },
+  {
+   "nom": "Vérification d'appartenance à la sphère",
+   "description": "Un point appartient à une sphère si la distance au centre, au carré, est égale au carré du rayon.",
+   "role": "routine",
+   "etape": "Étape 2 : contrôle que C est sur S"
+  },
+  {
+   "nom": "Normale par rayon en point de contact",
+   "description": "Le plan tangent à une sphère en un point est orthogonal au rayon issu du centre vers ce point ; le rayon fournit donc directement un vecteur normal au plan.",
+   "role": "cle",
+   "etape": "Étape 3 : vecteur normal du plan tangent"
+  },
+  {
+   "nom": "Équation de plan par vecteur normal",
+   "description": "Un plan de vecteur normal (a,b,c) a une équation ax+by+cz+d=0, et d se détermine en écrivant qu'un point connu du plan vérifie cette équation.",
+   "role": "routine",
+   "etape": "Étape 4 : détermination de d avec C"
+  }
+ ],
+ "prerequis": [
+  "Coordonnées du milieu de deux points",
+  "Norme d'un vecteur dans l'espace",
+  "Équation cartésienne d'une sphère",
+  "Vecteur normal et équation d'un plan",
+  "Orthogonalité rayon et plan tangent"
+ ],
+ "piege": "Confondre le vecteur normal avec un vecteur directeur, ou oublier que le rayon ΩC (et non le vecteur AB) fournit la normale au plan tangent.",
+ "_jetons_sortie": 650
+}

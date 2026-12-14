@@ -1,0 +1,8 @@
+{
+ "solution": "1) À l'instant considéré, le vibreur est au plus bas de sa course. Le point source $S$ est donc dans un creux : son élongation est $y_S = -Y_m$.\n\n2) Un point $M$ situé à la distance $l$ de $S$ reproduit le mouvement de $S$ avec un retard $\\tau = \\dfrac{l}{v}$. Pour qu'il soit sur une crête ($y_M = +Y_m$), il doit vibrer en opposition de phase avec $S$. Il faut donc $\\tau = \\left(k+\\tfrac{1}{2}\\right)T$.\n\n3) On multiplie par la célérité $v$ et on utilise $\\lambda = vT$ :\n$$l_k = \\left(k+\\tfrac{1}{2}\\right)\\lambda = (2k+1)\\frac{\\lambda}{2},\\quad k\\in\\mathbb{N}$$\n\n4) Application numérique (à titre indicatif) : $5$ crêtes consécutives délimitent $4$ intervalles, donc $4\\lambda = 6\\ \\mathrm{cm}$ et $\\lambda = 1{,}5\\ \\mathrm{cm}$. Les crêtes sont alors à $l_k = 0{,}75\\ \\mathrm{cm},\\ 2{,}25\\ \\mathrm{cm},\\ 3{,}75\\ \\mathrm{cm},\\dots$\n\n5) Options écartées :\n- A, $l_k = k\\lambda$ : ce sont les crêtes lorsque le vibreur est au plus haut de sa course.\n- B donne $(2k+1)\\lambda/4$, soit des quarts de longueur d'onde : erreur de facteur $2$.\n- D, $l_k = k\\lambda/2$, mélange crêtes et creux.\n\nRéponse : C",
+ "option": 2,
+ "reponse": "l_k=(2k+1)\\frac{\\lambda}{2}",
+ "valeur_numerique": null,
+ "confiance": 0.9,
+ "_jetons_sortie": 869
+}

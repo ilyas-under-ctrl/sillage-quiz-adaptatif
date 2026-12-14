@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Affixe d'un sommet de parallélogramme dans le plan complexe",
+ "astuces": [
+  {
+   "nom": "Relation vectorielle du parallélogramme",
+   "description": "Un quadrilatère est un parallélogramme lorsque deux côtés opposés ont le même vecteur, ce qui se traduit en complexes par l'égalité des différences d'affixes.",
+   "role": "cle",
+   "etape": "Étape 1 : écrire AB = DC, soit z_B - z_A = z_C - z_D"
+  },
+  {
+   "nom": "Isolement de l'inconnue complexe",
+   "description": "Résoudre une équation linéaire à coefficients complexes en isolant l'affixe inconnue, puis en regroupant partie réelle et partie imaginaire.",
+   "role": "routine",
+   "etape": "Étape 2 : calculer z_D = z_A + z_C - z_B"
+  },
+  {
+   "nom": "Vérification par les milieux des diagonales",
+   "description": "Vérifier un parallélogramme en comparant les milieux des deux diagonales, qui doivent coïncider.",
+   "role": "routine",
+   "etape": "Étape 3 : contrôler que les milieux de [AC] et [BD] sont égaux"
+  },
+  {
+   "nom": "Contrôle de non-alignement",
+   "description": "S'assurer que trois points ne sont pas alignés en vérifiant que le quotient des affixes de deux vecteurs issus du même sommet n'est pas réel.",
+   "role": "routine",
+   "etape": "Étape 3 : vérifier que A, B, C ne sont pas alignés"
+  }
+ ],
+ "prerequis": [
+  "Affixe d'un point et d'un vecteur",
+  "Addition et soustraction de nombres complexes",
+  "Parallélogramme et vecteurs égaux",
+  "Milieu d'un segment dans le plan complexe",
+  "Colinéarité via quotient complexe"
+ ],
+ "piege": "Confondre l'ordre des sommets et utiliser z_A + z_B - z_C ou z_B + z_C - z_A au lieu de z_A + z_C - z_B.",
+ "_jetons_sortie": 693
+}

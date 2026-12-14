@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Propriétés de la fréquence et de la longueur d'onde d'une onde lumineuse dans différents milieux (QCM)",
+ "astuces": [
+  {
+   "nom": "Fréquence imposée par la source",
+   "description": "La fréquence d'une onde est fixée par la source et reste inchangée lorsque l'onde passe d'un milieu à un autre.",
+   "role": "cle",
+   "etape": "Étape 1 : analyse de la proposition A"
+  },
+  {
+   "nom": "Nature électromagnétique de la lumière",
+   "description": "La lumière est une onde électromagnétique qui se propage dans le vide, contrairement aux ondes mécaniques qui exigent un support matériel.",
+   "role": "routine",
+   "etape": "Étape 2 : analyse de la proposition B"
+  },
+  {
+   "nom": "Vitesse des ondes mécaniques selon le milieu",
+   "description": "Une onde mécanique se propage d'autant plus vite que le milieu est peu compressible, donc généralement plus vite dans les solides et liquides que dans les gaz.",
+   "role": "routine",
+   "etape": "Étape 3 : analyse de la proposition C"
+  },
+  {
+   "nom": "Longueur d'onde et indice de réfraction",
+   "description": "Dans un milieu d'indice n, la vitesse vaut c/n et la longueur d'onde vaut λ₀/n, donc elle diminue lorsque l'indice augmente.",
+   "role": "cle",
+   "etape": "Étape 4 : analyse de la proposition D"
+  }
+ ],
+ "prerequis": [
+  "Onde progressive",
+  "Célérité et longueur d'onde",
+  "Onde mécanique et onde électromagnétique",
+  "Indice de réfraction",
+  "Relation λ = v/ν"
+ ],
+ "piege": "Croire que la couleur, donc la fréquence, change avec le milieu : seules la vitesse et la longueur d'onde changent.",
+ "_jetons_sortie": 628
+}

@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Poulie mobile et poulie fixe, câble inextensible, force motrice",
+ "astuces": [
+  {
+   "nom": "Contrainte de longueur du câble",
+   "description": "Écrire que la longueur totale d'un câble inextensible reste constante, ce qui relie les positions des solides en lien par le câble, puis dériver deux fois pour relier les accélérations.",
+   "role": "cle",
+   "etape": "Liaison cinématique entre x1 et x2 (ẍ1 = -2γ)"
+  },
+  {
+   "nom": "Non-glissement sur une poulie",
+   "description": "Pour une poulie roulant sans glisser sur le câble, la vitesse linéaire du câble est égale à R fois la vitesse angulaire, ce qui donne la relation entre accélération linéaire et angulaire.",
+   "role": "routine",
+   "etape": "Lien ẍ1 = R3·ω̇3"
+  },
+  {
+   "nom": "PFD sur une poulie mobile",
+   "description": "Appliquer le principe fondamental de la dynamique selon l'axe du mouvement à une poulie mobile sans inertie, en sommant les tensions des brins qui la soutiennent.",
+   "role": "cle",
+   "etape": "Équilibre de la poulie 2 : m2γ = m2g − 2T, d'où T"
+  },
+  {
+   "nom": "Théorème du moment cinétique",
+   "description": "Pour un solide en rotation autour d'un axe fixe, la somme des moments des forces extérieures est égale au moment d'inertie fois l'accélération angulaire.",
+   "role": "routine",
+   "etape": "Équation de rotation de la poulie 3 : I3ω̇3 = (F − T)R3"
+  },
+  {
+   "nom": "Vérification des signes et limites",
+   "description": "Contrôler le sens de l'accélération et le signe des forces en confrontant le résultat à un cas limite connu (vitesse constante, inertie nulle).",
+   "role": "routine",
+   "etape": "Vérification à γ = 0 et discussion du terme d'inertie"
+  }
+ ],
+ "prerequis": [
+  "Principe fondamental de la dynamique",
+  "Théorème du moment cinétique",
+  "Tension d'un câble inextensible",
+  "Poulie et roulement sans glissement",
+  "Cinématique : dérivation des positions"
+ ],
+ "piege": "Oublier que la poulie mobile est tirée par deux brins (facteur 2 sur la tension) et que la poulie fixe possède une inertie qui ajoute un terme à la force F ; sans valeur numérique de I3 et R3, le résultat 600 N suppose une inertie négligeable.",
+ "_jetons_sortie": 867
+}

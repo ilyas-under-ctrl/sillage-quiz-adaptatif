@@ -1,0 +1,32 @@
+{
+ "type_exercice": "Pertes par frottements sur piste, théorème de l'énergie cinétique",
+ "astuces": [
+  {
+   "nom": "Énoncé en pourcentage de l'énergie",
+   "description": "Traduire une perte relative d'énergie en une variation algébrique de l'énergie cinétique (perte de p % de E0 donne une variation de -p/100 × E0), puis en déduire la valeur finale.",
+   "role": "cle",
+   "etape": "Étape 1 : écrire ΔEc = -0,2 Ec^A puis en déduire Ec^B"
+  },
+  {
+   "nom": "Théorème de l'énergie cinétique",
+   "description": "La variation d'énergie cinétique entre deux points est égale à la somme des travaux des forces appliquées, ici le travail des frottements.",
+   "role": "cle",
+   "etape": "Étape 2 : relier la variation d'énergie au travail des frottements sur AB"
+  },
+  {
+   "nom": "Travail nul des forces normales au déplacement",
+   "description": "Une force perpendiculaire au déplacement (poids sur un parcours horizontal, réaction normale) ne travaille pas et ne modifie pas l'énergie cinétique.",
+   "role": "routine",
+   "etape": "Étape 2 : justifier que seules les frottements travaillent sur le tronçon horizontal AB"
+  }
+ ],
+ "prerequis": [
+  "Énergie cinétique",
+  "Théorème de l'énergie cinétique",
+  "Travail d'une force",
+  "Forces de frottement",
+  "Calcul de pourcentages"
+ ],
+ "piege": "Confondre l'énergie perdue (20 %) avec l'énergie restante (80 %), ou appliquer la perte en pourcentage deux fois en élevant au carré.",
+ "_jetons_sortie": 574
+}

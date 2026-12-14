@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Simplifier le dénominateur.** Pour tout réel $x$, on a $\\sqrt{x^2}=|x|$. Donc\n$$\\frac{\\sin x+\\tan x}{\\sqrt{x^2}}=\\frac{\\sin x+\\tan x}{|x|}.$$\n\n**Étape 2 — Utiliser les limites usuelles.** On sait que $\\lim_{x\\to0}\\frac{\\sin x}{x}=1$ et $\\lim_{x\\to0}\\frac{\\tan x}{x}=1$. On en déduit\n$$\\lim_{x\\to0}\\frac{\\sin x+\\tan x}{x}=1+1=2.$$\n\n**Étape 3 — Limite à droite.** Pour $x>0$, on a $|x|=x$, donc\n$$\\lim_{x\\to0^+}\\frac{\\sin x+\\tan x}{|x|}=2.$$\n\n**Étape 4 — Limite à gauche.** Pour $x<0$, on a $|x|=-x$, donc\n$$\\lim_{x\\to0^-}\\frac{\\sin x+\\tan x}{|x|}=-2.$$\n\n**Étape 5 — Conclusion.** Les limites à droite ($2$) et à gauche ($-2$) sont différentes. La limite $L$ en $0$ **n'existe donc pas**.\n\n**Piège classique :** écrire $\\sqrt{x^2}=x$ et répondre $L=2$. Ce n'est vrai que pour la limite à droite. Si l'énoncé sous-entendait $x\\to0^+$, la réponse attendue serait $2$.",
+ "option": null,
+ "reponse": "\\text{La limite n'existe pas : }\\lim_{0^+}=2,\\ \\lim_{0^-}=-2",
+ "valeur_numerique": null,
+ "confiance": 0.75,
+ "_jetons_sortie": 854
+}

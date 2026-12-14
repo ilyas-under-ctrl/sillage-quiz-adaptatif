@@ -1,0 +1,204 @@
+{
+ "rapprochements": [
+  {
+   "id": "ensa-2019-maths-q01",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 0,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Avec $u_n=\\frac{an+b}{bn+a}$, on a $bu_n-a=\\frac{b^2-a^2}{bn+a}$. Donc $v_n=\\frac{b(bn+a)}{b^2-a^2}$ est bien arithmétique, de raison $\\frac{b^2}{b^2-a^2}$.\nDe plus $u_0=\\frac{b}{a}$. Le corrigé vérifie aussi sur l'exemple $a=2$, $b=3$ : $u_1=1$, et seule la proposition A donne cette valeur.",
+   "notes": "Le corrigé conclut par test numérique ($a=2$, $b=3$). La vérification générale confirme la réponse A."
+  },
+  {
+   "id": "ensa-2019-maths-q02",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 1,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Pour $1\\le k\\le n$ : $n+2\\le 2k+n\\le 3n$, donc $\\frac{1}{3n}\\le\\frac{1}{2k+n}\\le\\frac{1}{n+2}$.\nEn sommant les $n$ termes : $\\frac13\\le u_n\\le\\frac{n}{n+2}=1-\\frac{2}{n+2}<1$.\nAinsi $u_n\\in\\left[\\frac13,1\\right[$.",
+   "notes": "Le corrigé écrit par coquille « $2+n\\le 2k+n\\le n$ » ; il faut lire $3n$ comme borne supérieure."
+  },
+  {
+   "id": "ensa-2019-maths-q03",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 2,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "On reconnaît une somme de Riemann : $u_n=\\frac1n\\sum_{k=1}^n\\frac{1}{1+2\\frac kn}$.\nElle tend vers $\\int_0^1\\frac{dx}{1+2x}=\\left[\\frac12\\ln(1+2x)\\right]_0^1=\\frac12\\ln 3=\\ln\\sqrt3$.",
+   "notes": ""
+  },
+  {
+   "id": "ensa-2019-maths-q04",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 3,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Une intégration par parties donne $A=\\sqrt5-\\int_0^1\\frac{x^2}{\\sqrt{4+x^2}}dx$.\nEn écrivant $x^2=(x^2+4)-4$, on obtient $\\sqrt5-A=A-4\\left[\\ln(x+\\sqrt{4+x^2})\\right]_0^1=A-4\\ln(1+\\sqrt5)+4\\ln2$.\nD'où $A=\\frac{\\sqrt5}{2}+2\\ln\\frac{1+\\sqrt5}{2}=\\frac{\\sqrt5}{2}+\\ln\\frac{3+\\sqrt5}{2}$.",
+   "notes": "L'ordre des options diffère entre le corrigé et la transcription. La réponse $\\ln\\frac{3+\\sqrt5}{2}+\\frac{\\sqrt5}{2}$ correspond à l'indice 3."
+  },
+  {
+   "id": "ensa-2019-maths-q05",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue dans le corrigé publié (renvoi au livre)."
+  },
+  {
+   "id": "ensa-2019-maths-q06",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue dans le corrigé publié."
+  },
+  {
+   "id": "ensa-2019-maths-q07",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue dans le corrigé publié."
+  },
+  {
+   "id": "ensa-2019-maths-q08",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue dans le corrigé publié."
+  },
+  {
+   "id": "ensa-2019-maths-q09",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue dans le corrigé publié."
+  },
+  {
+   "id": "ensa-2019-maths-q10",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue dans le corrigé publié."
+  },
+  {
+   "id": "ensa-2019-maths-q11",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue dans le corrigé publié."
+  },
+  {
+   "id": "ensa-2019-maths-q12",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue dans le corrigé publié."
+  },
+  {
+   "id": "ensa-2019-maths-q13",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue dans le corrigé publié."
+  },
+  {
+   "id": "ensa-2019-maths-q14",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue dans le corrigé publié."
+  },
+  {
+   "id": "ensa-2019-maths-q15",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue dans le corrigé publié."
+  },
+  {
+   "id": "ensa-2019-maths-q16",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue dans le corrigé publié."
+  },
+  {
+   "id": "ensa-2019-maths-q17",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue dans le corrigé publié."
+  },
+  {
+   "id": "ensa-2019-maths-q18",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue dans le corrigé publié."
+  },
+  {
+   "id": "ensa-2019-maths-q19",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue dans le corrigé publié."
+  },
+  {
+   "id": "ensa-2019-maths-q20",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue dans le corrigé publié."
+  }
+ ]
+}

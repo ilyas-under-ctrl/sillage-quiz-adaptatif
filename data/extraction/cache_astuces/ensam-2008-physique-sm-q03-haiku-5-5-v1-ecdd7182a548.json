@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Mouvement rectiligne uniformément accéléré avec frottements constants, recherche de la force motrice",
+ "astuces": [
+  {
+   "nom": "Conversion d'unités km/h en m/s",
+   "description": "Diviser une vitesse exprimée en km/h par 3,6 pour obtenir la valeur en m/s avant tout calcul dynamique.",
+   "role": "routine",
+   "etape": "Étape 1, conversion de 45 km/h en 12,5 m/s"
+  },
+  {
+   "nom": "Accélération à partir du départ sans vitesse",
+   "description": "Pour un mouvement uniformément accéléré partant du repos, l'accélération est le quotient de la vitesse finale par la durée écoulée.",
+   "role": "routine",
+   "etape": "Étape 2, calcul de l'accélération a = v/t"
+  },
+  {
+   "nom": "Deuxième loi de Newton projetée",
+   "description": "Projeter la relation fondamentale de la dynamique sur l'axe du mouvement, les forces verticales se compensant sur une route horizontale, puis isoler la force motrice.",
+   "role": "cle",
+   "etape": "Étape 3, relation F - f = m a"
+  },
+  {
+   "nom": "Signe des forces de frottement",
+   "description": "Les frottements s'opposant au mouvement, la force motrice doit compenser à la fois l'inertie et les frottements, donc on ajoute f à m a.",
+   "role": "cle",
+   "etape": "Étape 3 et 4, passage à F = m a + f"
+  }
+ ],
+ "prerequis": [
+  "Cinématique du mouvement rectiligne uniformément accéléré",
+  "Deuxième loi de Newton",
+  "Conversion d'unités",
+  "Forces de frottement",
+  "Équilibre vertical sur un plan horizontal"
+ ],
+ "piege": "Soustraire les frottements au lieu de les ajouter à m·a, ce qui donne 1000 N, valeur absente des propositions, ou oublier la conversion km/h en m/s.",
+ "_jetons_sortie": 658
+}

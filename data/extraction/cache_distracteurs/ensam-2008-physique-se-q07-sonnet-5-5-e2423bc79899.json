@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "A pris h = D, la hauteur du point A",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as remplacé la hauteur de départ par la hauteur du point $A$, c'est-à-dire $D$. Relis l'hypothèse de l'énoncé sur $h$ et utilise-la dans $E_m = mgh$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "A pris h = D/2 (le rayon) au lieu de h",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as utilisé le rayon $D/2$ comme hauteur, ce qui n'a aucun rapport avec le point de départ. L'énergie initiale est $mgh$ avec la valeur de $h$ donnée dans l'énoncé.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "A pris h = 1,5D, sans lien clair avec l'énoncé",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as utilisé une hauteur de $1{,}5D$, qui n'apparaît nulle part. Reprends $E_m=E_c+E_p$ avec $E_c=0$ au départ et la valeur exacte de $h$ donnée dans l'énoncé.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 443
+}

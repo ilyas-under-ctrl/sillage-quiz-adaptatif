@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nz = Symbol('z')\nsols = solve(I*z**2 + (2-3*I)*z + 5*I - 5, z)\nreponse = simplify(sum(abs(s)**2 for s in sols))\nreponse = nsimplify(reponse)\nvaleurs = [10, 15, 20, 30]\noption = valeurs.index(reponse) if reponse in valeurs else None",
+ "remarque": "Résolution directe de l'équation du second degré, somme des carrés des modules, puis comparaison avec les options."
+}

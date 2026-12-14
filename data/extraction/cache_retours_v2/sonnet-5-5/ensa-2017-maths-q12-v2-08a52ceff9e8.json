@@ -1,0 +1,11 @@
+{
+ "options": {
+  "C": {
+   "retour": "Ton point est bien sur $(D)$, mais il correspond à un paramètre $t$ de signe opposé à celui que donne la condition d'orthogonalité. Reprends la résolution de ton équation en $t$ en soignant le passage du terme constant à l'autre membre."
+  },
+  "D": {
+   "retour": "Ce point n'appartient pas à $(D)$ : une de ses coordonnées ne correspond pas au même paramètre que les deux autres. Reprends ta résolution pour $t$ en vérifiant le signe lors de l'isolement, puis remplace ce même $t$ dans les trois équations paramétriques."
+  }
+ },
+ "_jetons_sortie": 229
+}

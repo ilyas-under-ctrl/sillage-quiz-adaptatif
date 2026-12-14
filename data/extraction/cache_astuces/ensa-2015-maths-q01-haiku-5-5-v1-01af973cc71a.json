@@ -1,0 +1,30 @@
+{
+ "type_exercice": "Somme de coefficients binomiaux via le binôme de Newton",
+ "astuces": [
+  {
+   "nom": "Binôme de Newton avec a=b=1",
+   "description": "Pour simplifier une somme de coefficients binomiaux, on substitue des valeurs particulières (ici a=b=1) dans la formule du binôme pour obtenir une puissance de 2.",
+   "role": "cle",
+   "etape": "Étape 1 : passer de la somme à (1+1)^12 = 2^12"
+  },
+  {
+   "nom": "Calcul de puissance de 2",
+   "description": "Calculer une puissance entière de 2 et en prendre la moitié en exploitant les propriétés des puissances.",
+   "role": "routine",
+   "etape": "Étape 2 : (1/2) × 2^12 = 2^11 = 2048"
+  },
+  {
+   "nom": "Calcul numérique final",
+   "description": "Effectuer la soustraction d'une constante pour obtenir la valeur numérique finale et la comparer aux propositions.",
+   "role": "routine",
+   "etape": "Étape 3 : 2048 − 34 = 2014"
+  }
+ ],
+ "prerequis": [
+  "Formule du binôme de Newton",
+  "Coefficients binomiaux",
+  "Puissances de 2"
+ ],
+ "piege": "Oublier le facteur 1/2 et obtenir 4096 − 34 = 4062, valeur absente des propositions.",
+ "_jetons_sortie": 462
+}

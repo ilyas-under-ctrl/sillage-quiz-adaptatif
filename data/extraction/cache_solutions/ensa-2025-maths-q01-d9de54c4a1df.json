@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Forme exponentielle.**\nOn a $|-1+i\\sqrt{3}|=\\sqrt{1+3}=2$. Donc $-1+i\\sqrt{3}=2\\left(-\\tfrac12+i\\tfrac{\\sqrt3}{2}\\right)=2e^{i\\frac{2\\pi}{3}}$.\nLe second nombre est le conjugué du premier : $-1-i\\sqrt{3}=2e^{-i\\frac{2\\pi}{3}}$.\n\n**Étape 2 — Formule de Moivre.**\n$$(-1+i\\sqrt{3})^{2010}=2^{2010}e^{i\\frac{2\\pi\\times 2010}{3}}=2^{2010}e^{i\\,1340\\pi}.$$\nComme $1340\\pi=670\\times 2\\pi$, on obtient $e^{i\\,1340\\pi}=1$. Ainsi $(-1+i\\sqrt{3})^{2010}=2^{2010}$.\n\n**Étape 3 — Second terme.**\nPar conjugaison, $(-1-i\\sqrt{3})^{2010}=\\overline{2^{2010}}=2^{2010}$.\n\n**Étape 4 — Somme.**\n$$Z=2^{2010}+2^{2010}=2^{2011}.$$\n\n**Élimination des autres options.**\n- B et C sont des nombres de module au plus $2$ : ils sont beaucoup trop petits.\n- A, $2^{2009}$, correspond à une erreur de facteur sur la somme.\n\nRéponse : **D**",
+ "option": 3,
+ "reponse": "2^{2011}",
+ "valeur_numerique": null,
+ "confiance": 0.98,
+ "_jetons_sortie": 721
+}

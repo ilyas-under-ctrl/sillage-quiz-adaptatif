@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Tension aux bornes d'un conducteur ohmique alimenté par un courant triangulaire",
+ "astuces": [
+  {
+   "nom": "Loi d'Ohm en convention récepteur",
+   "description": "La tension aux bornes d'un conducteur ohmique est proportionnelle au courant qui le traverse, avec le même signe et la même forme temporelle.",
+   "role": "cle",
+   "etape": "Écrire u_BC = R i(t) puis en déduire que la courbe a la forme de i(t)"
+  },
+  {
+   "nom": "Distinguer tension de bobine et tension résistive",
+   "description": "La tension aux bornes d'une bobine est proportionnelle à la dérivée du courant, alors que celle d'une résistance est proportionnelle au courant lui-même ; ne pas confondre les deux.",
+   "role": "cle",
+   "etape": "Écarter la courbe d) en reconnaissant un créneau associé à u = L di/dt"
+  },
+  {
+   "nom": "Lecture de l'allure d'un signal linéaire par morceaux",
+   "description": "Identifier les phases de croissance, décroissance et changement de signe d'un signal triangulaire pour comparer avec les courbes proposées.",
+   "role": "routine",
+   "etape": "Comparer les allures de i(t) et des quatre courbes proposées"
+  }
+ ],
+ "prerequis": [
+  "Loi d'Ohm",
+  "Convention récepteur",
+  "Tension aux bornes d'une bobine",
+  "Signaux périodiques triangulaires"
+ ],
+ "piege": "Confondre la tension aux bornes de la bobine (proportionnelle à di/dt, donc un créneau) avec celle de la résistance, qui suit exactement la forme de i(t).",
+ "_jetons_sortie": 571
+}

@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Comportement de la charge/tension appliqué au courant",
+   "categorie": "notion",
+   "retour": "Tu décris l'allure de $q$ ou de $u_C$, qui est monotone en régime apériodique. Le courant vaut $i=\\frac{dq}{dt}$, part de 0 (continuité dans la bobine) et revient à 0 : que doit-il faire entre les deux ?",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Confusion régime apériodique et pseudo-périodique",
+   "categorie": "notion",
+   "retour": "Les oscillations amorties caractérisent le régime pseudo-périodique, obtenu pour $R<2\\sqrt{L/C}$. Ici $R>2\\sqrt{L/C}$ : les racines de l'équation caractéristique sont réelles, donc pas d'oscillation.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Oscillations divergentes, impossibles avec R positive",
+   "categorie": "raisonnement",
+   "retour": "Un circuit passif dissipe de l'énergie par effet Joule dans $R>0$ : les oscillations ne peuvent pas croître. Pense au bilan d'énergie et au signe des racines de l'équation caractéristique.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 446
+}

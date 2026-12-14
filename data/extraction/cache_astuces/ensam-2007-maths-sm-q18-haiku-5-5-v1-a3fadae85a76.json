@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Inverse d'une matrice 2×2 par la formule adjugée",
+ "astuces": [
+  {
+   "nom": "Déterminant non nul",
+   "description": "Vérifier qu'une matrice carrée est inversible en calculant son déterminant et en contrôlant qu'il est non nul.",
+   "role": "routine",
+   "etape": "Étape 1 : calcul de det P = -3 ≠ 0"
+  },
+  {
+   "nom": "Formule de l'inverse 2×2",
+   "description": "Inverser une matrice 2×2 en échangeant les coefficients diagonaux, en changeant le signe des autres, puis en divisant par le déterminant.",
+   "role": "cle",
+   "etape": "Étape 2 : application de la formule avec a, b, c, d"
+  },
+  {
+   "nom": "Vérification par produit matriciel",
+   "description": "Contrôler un inverse calculé en vérifiant que le produit de la matrice par son candidat d'inverse donne l'identité.",
+   "role": "routine",
+   "etape": "Étape 3 : calcul de P² = 3I₂ et conclusion P⁻¹ = P/3"
+  }
+ ],
+ "prerequis": [
+  "Matrices carrées",
+  "Déterminant d'une matrice 2×2",
+  "Matrice inverse",
+  "Produit matriciel"
+ ],
+ "piege": "Oublier de diviser par le déterminant, ou se tromper de signe sur les coefficients hors diagonale lors de l'échange (d, -b, -c, a).",
+ "_jetons_sortie": 489
+}

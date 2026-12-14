@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Limite d'une suite oscillante, existence via sous-suites extraites",
+ "astuces": [
+  {
+   "nom": "Mise en facteur du terme dominant",
+   "description": "Diviser numérateur et dénominateur par la puissance dominante de n pour faire apparaître des termes qui tendent vers 0 et simplifier l'écriture.",
+   "role": "routine",
+   "etape": "Étape 1 : division par n"
+  },
+  {
+   "nom": "Sous-suites extraites par parité",
+   "description": "Lorsqu'une suite contient un terme (-1)^n, étudier séparément les termes de rang pair et de rang impair pour obtenir deux sous-suites dont on calcule les limites.",
+   "role": "cle",
+   "etape": "Étapes 2 et 3 : rangs pairs et impairs"
+  },
+  {
+   "nom": "Critère des sous-suites de limites distinctes",
+   "description": "Si deux sous-suites extraites convergent vers des limites différentes, alors la suite entière n'admet pas de limite.",
+   "role": "cle",
+   "etape": "Étape 4 : conclusion"
+  }
+ ],
+ "prerequis": [
+  "Limites de suites",
+  "Suites extraites",
+  "Limites de référence (1/n, 1/√n)",
+  "Parité et (-1)^n"
+ ],
+ "piege": "Conclure à tort que la limite existe en ne regardant qu'une seule sous-suite (ou en confondant la limite du numérateur seul avec celle de la fraction).",
+ "_jetons_sortie": 488
+}

@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nz = expand((1+I)**9)\na = re(z)\nb = im(z)\nreponse = (a, b)",
+ "remarque": "(1+i)^9 = 16(1+i), donc a = b = 16."
+}

@@ -1,0 +1,14 @@
+{
+ "options": {
+  "A": {
+   "retour": "Ta relation donne $P_{n+1}>1$ dès que $P_n\\ge 0$, ce qui est impossible pour une probabilité. Reprends tes probabilités conditionnelles : chacune a un dénominateur qui doit rester dans ton calcul jusqu'au bout."
+  },
+  "B": {
+   "retour": "Ta relation fait dépasser 1 à $P_{n+1}$, signe d'une erreur de calcul. Revois ta formule des probabilités totales : les probabilités conditionnelles sont des fractions, et leur dénominateur commun doit être conservé quand tu regroupes les termes en $P_n$."
+  },
+  "C": {
+   "retour": "Une probabilité ne peut pas dépasser 1, or ta relation le permet : il y a une erreur de réduction. Reprends ta somme de fractions, mets-les au même dénominateur sans le perdre, puis regroupe soigneusement les termes en $P_n$ et les termes constants."
+  }
+ },
+ "_jetons_sortie": 344
+}

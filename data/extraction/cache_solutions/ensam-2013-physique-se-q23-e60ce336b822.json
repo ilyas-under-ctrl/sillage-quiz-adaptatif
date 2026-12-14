@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Formule.** L'énergie électrique stockée dans un condensateur de capacité $C$ soumis à une tension $u_C$ est :\n$$\\mathcal{E}_e=\\frac{1}{2}C\\,u_C^2$$\n\n**Étape 2 — Données utiles.** À l'instant $t_0$, on a $C_2=10\\ \\mu\\mathrm{F}=10\\times10^{-6}\\ \\mathrm{F}$ et $u_{C_2}(t_0)=10\\ \\mathrm{V}$.\n\n**Étape 3 — Application numérique.**\n$$\\mathcal{E}_e(t_0)=\\frac{1}{2}\\times 10\\times10^{-6}\\ \\mathrm{F}\\times(10\\ \\mathrm{V})^2=5\\times10^{-4}\\ \\mathrm{J}$$\n\n**Étape 4 — Conversion.** Comme $1\\ \\mathrm{mJ}=10^{-3}\\ \\mathrm{J}$ :\n$$\\mathcal{E}_e(t_0)=0{,}5\\ \\mathrm{mJ}$$\n\n**Piège à éviter :** ne pas confondre $C_2=10\\ \\mu\\mathrm{F}$ avec $C_3=100\\ \\mu\\mathrm{F}$. Avec $C_3$, on obtiendrait à tort $5\\ \\mathrm{mJ}$.",
+ "option": null,
+ "reponse": "0{,}5\\ \\mathrm{mJ}",
+ "valeur_numerique": 0.5,
+ "confiance": 0.97,
+ "_jetons_sortie": 638
+}

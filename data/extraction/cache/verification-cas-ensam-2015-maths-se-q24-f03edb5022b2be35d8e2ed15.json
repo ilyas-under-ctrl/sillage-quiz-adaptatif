@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = Symbol('x', positive=True)\nf = (exp(x)-1)/x + log(x)\nl = limit(f/x, x, oo)\nv = f.subs(x, Rational(1, 1000)).evalf()\nopt0 = (l == 0)\nopt1 = (l.is_finite == True)\nopt2 = bool(v > 0)\nif opt0:\n    option = 0\nelif opt1:\n    option = 1\nelif opt2:\n    option = 2\nelse:\n    option = 3\nreponse = option\n",
+ "remarque": "f(x)/x tend vers +oo (branche parabolique de direction Oy) et f est négative près de 0, donc aucune des trois affirmations n'est correcte : option 3."
+}

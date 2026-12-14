@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Lecture graphique imprécise de la pente, valeur trop faible",
+   "categorie": "approximation",
+   "retour": "Ta pente est trop faible : choisis deux points bien alignés loin l'un de l'autre sur la droite et lis soigneusement les échelles ($10^{-2}$ rad et $10^{4}\\\\ \\\\mathrm{m^{-1}}$) avant de calculer $\\\\Delta\\\\theta/\\\\Delta(1/a)$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Lecture graphique imprécise de la pente, valeur trop forte",
+   "categorie": "approximation",
+   "retour": "Ta pente est trop forte : relis les coordonnées du point choisi sur la droite et calcule $\\\\lambda=\\\\theta\\\\,a$ avec des points bien placés, sans arrondir trop tôt.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Confusion entre $\\\\theta$ et $2\\\\theta$ (ouverture angulaire)",
+   "categorie": "lecture_enonce",
+   "retour": "L'axe porte $\\\\theta$, demi-ouverture de la tache centrale, et non l'ouverture totale $2\\\\theta$ : vérifie que ta relation $\\\\theta=\\\\lambda/a$ utilise bien la grandeur tracée.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 495
+}

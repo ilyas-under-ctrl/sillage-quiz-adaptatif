@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Facteur 1/2 oublié et L pris en henrys sans carré",
+   "categorie": "formule",
+   "retour": "Tu as appliqué une formule incorrecte : avec $E=\\frac{1}{2}LI^2$, le courant intervient au carré. Reprends la formule en calculant bien $I^2$ avant de multiplier par $L$ et le facteur $\\frac{1}{2}$.",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "Courant mis au carré oublié : E = L·I",
+   "categorie": "formule",
+   "retour": "Tu as calculé $L\\times I$ au lieu de $\\frac{1}{2}LI^2$. L'énergie magnétique dépend du carré de l'intensité et contient un facteur $\\frac{1}{2}$ : reprends ton calcul avec $I^2$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Intensité prise égale à 24/6... erreur sur I ou L",
+   "categorie": "calcul",
+   "retour": "Vérifie ton calcul de l'intensité en régime permanent ($I=U/r$), puis refais $\\frac{1}{2}LI^2$ pas à pas avec $L$ en henrys.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 435
+}

@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\np = Rational(1,5)\nreponse = p + (1-p)*p",
+ "remarque": "Interprétation « au plus deux tirs » : P = 0,2 + 0,8×0,2 = 9/25 ; si l'énoncé visait « exactement au 2e tir », ce serait 4/25."
+}

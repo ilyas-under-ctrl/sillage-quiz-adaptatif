@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Théorème de l'énergie cinétique avec force constante et dénivelé sur piste circulaire",
+ "astuces": [
+  {
+   "nom": "Hauteur sur arc circulaire",
+   "description": "Pour un point d'un arc de rayon R repéré par son angle au centre à partir du point le plus bas, la dénivellation vaut R(1 − cos θ).",
+   "role": "cle",
+   "etape": "Calcul de la hauteur h_D du point D au-dessus de la piste"
+  },
+  {
+   "nom": "Condition limite d'arrêt",
+   "description": "La valeur minimale d'une force motrice qui permet d'atteindre un point avec vitesse nulle correspond à l'égalité entre le travail moteur et la variation d'énergie potentielle.",
+   "role": "cle",
+   "etape": "Écriture de v_D = 0 comme cas limite"
+  },
+  {
+   "nom": "Théorème de l'énergie cinétique",
+   "description": "La variation d'énergie cinétique entre deux points est égale à la somme des travaux des forces appliquées ; les réactions normales ne travaillent pas.",
+   "role": "routine",
+   "etape": "Bilan 0 = F·AB − m g h_D entre A et D"
+  },
+  {
+   "nom": "Vérification d'homogénéité des unités",
+   "description": "Convertir toutes les grandeurs dans le SI avant application numérique et contrôler la cohérence des unités des données.",
+   "role": "routine",
+   "etape": "Application numérique avec m = 0,5 kg"
+  }
+ ],
+ "prerequis": [
+  "Théorème de l'énergie cinétique",
+  "Travail d'une force constante",
+  "Travail du poids et énergie potentielle de pesanteur",
+  "Réaction normale d'une piste sans frottement",
+  "Trigonométrie du cosinus dans un secteur circulaire"
+ ],
+ "piege": "Oublier le facteur (1 − cos α) et prendre la hauteur égale au rayon, ou confondre g·m avec m en grammes ; la masse de 0,5 g de l'énoncé est incohérente avec les propositions.",
+ "_jetons_sortie": 689
+}

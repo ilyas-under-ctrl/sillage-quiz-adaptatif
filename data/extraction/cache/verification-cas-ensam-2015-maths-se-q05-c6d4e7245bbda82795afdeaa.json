@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\na = 2\nb = -1 + I*sqrt(3)\nc = -1 - I*sqrt(3)\nz = simplify(expand_complex((c - a)/(b - a)))\nr = simplify(Abs(z))\nth = simplify(arg(z))\nreponse = (r, th)\n",
+ "remarque": "z = cos(pi/3) + i sin(pi/3), module 1, angle de la rotation pi/3 (mod 2pi)."
+}

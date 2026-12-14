@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Projection de la vitesse sur un axe, trajectoire rectiligne inclinée",
+ "astuces": [
+  {
+   "nom": "Vecteur directeur unitaire de la trajectoire",
+   "description": "Écrire le vecteur unitaire porté par une droite inclinée d'un angle donné par rapport à un axe, à l'aide de sinus et cosinus de cet angle.",
+   "role": "routine",
+   "etape": "Construction du vecteur unitaire u porté par la trajectoire"
+  },
+  {
+   "nom": "Orientation du vecteur vitesse selon le mouvement",
+   "description": "Déduire le sens du vecteur vitesse à partir du sens réel du déplacement (vers l'extérieur ou vers l'origine) et écrire la vitesse comme norme multipliée par le vecteur unitaire orienté.",
+   "role": "cle",
+   "etape": "Passage de la vitesse vers -u car le vaisseau se rapproche de O"
+  },
+  {
+   "nom": "Projection d'un vecteur sur un axe",
+   "description": "La coordonnée d'un vecteur sur un axe de base s'obtient par son produit scalaire avec le vecteur unitaire de cet axe, ce qui donne la dérivée de la coordonnée par rapport au temps.",
+   "role": "routine",
+   "etape": "Calcul de dz/dt = V·e_z"
+  },
+  {
+   "nom": "Contrôle du signe par cohérence physique",
+   "description": "Vérifier que le signe de la dérivée d'une coordonnée est compatible avec le sens du mouvement (coordonnée croissante ou décroissante).",
+   "role": "routine",
+   "etape": "Vérification que dz/dt < 0 pour une descente"
+  }
+ ],
+ "prerequis": [
+  "Vecteur vitesse d'un mouvement rectiligne",
+  "Produit scalaire et projection orthogonale",
+  "Trigonométrie dans un triangle rectangle",
+  "Coordonnées cartésiennes et base orthonormée"
+ ],
+ "piege": "Oublier que le vaisseau descend et écrire dz/dt = +V cos ψ, alors que l'altitude diminue, donc dz/dt est négatif.",
+ "_jetons_sortie": 723
+}

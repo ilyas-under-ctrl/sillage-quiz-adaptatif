@@ -1,0 +1,53 @@
+{
+ "type_exercice": "Point d'inflexion d'une fonction logarithme (étude de la dérivée seconde)",
+ "astuces": [
+  {
+   "nom": "Domaine de définition du logarithme",
+   "description": "Pour une fonction logarithme, imposer que l'argument soit strictement positif et en déduire le domaine.",
+   "role": "routine",
+   "etape": "Détermination de D_g = ]0, +∞[ par positivité de l'argument"
+  },
+  {
+   "nom": "Propriétés algébriques du logarithme",
+   "description": "Transformer le logarithme d'un quotient ou d'un produit en somme ou différence de logarithmes pour simplifier la dérivation.",
+   "role": "routine",
+   "etape": "Écriture de g(x) sous forme de somme de logarithmes"
+  },
+  {
+   "nom": "Dérivation de ln(u)",
+   "description": "La dérivée de ln(u) est u'/u, à utiliser sur le domaine où u est strictement positive.",
+   "role": "routine",
+   "etape": "Calcul de la dérivée première g'(x)"
+  },
+  {
+   "nom": "Dérivation par la règle du quotient",
+   "description": "Dériver une fraction u/v par la formule (u'v - uv')/v² puis réduire au même dénominateur.",
+   "role": "routine",
+   "etape": "Calcul de la dérivée seconde g''(x)"
+  },
+  {
+   "nom": "Signe d'un polynôme bicarré",
+   "description": "Poser X = x² pour ramener un polynôme bicarré à un trinôme du second degré, résoudre par le discriminant, puis ne garder que les racines compatibles avec le domaine.",
+   "role": "cle",
+   "etape": "Résolution de x⁴ - 4x² - 1 = 0 pour trouver le signe de g''"
+  },
+  {
+   "nom": "Point d'inflexion par changement de signe",
+   "description": "Un point d'inflexion correspond à un changement de signe de la dérivée seconde en un point du domaine où elle s'annule.",
+   "role": "cle",
+   "etape": "Conclusion : g'' change de signe en x₀, donc inflexion en x₀"
+  }
+ ],
+ "prerequis": [
+  "Domaine de définition d'une fonction logarithme",
+  "Propriétés du logarithme népérien",
+  "Dérivée de ln(u)",
+  "Règle du quotient",
+  "Convexité et concavité",
+  "Point d'inflexion",
+  "Équation du second degré",
+  "Signe d'un trinôme"
+ ],
+ "piege": "Oublier de vérifier que la racine retenue appartient bien au domaine (ici X = 2 - √5 < 0 est rejeté) et conclure à tort à l'absence d'inflexion faute de changement de signe justifié.",
+ "_jetons_sortie": 889
+}

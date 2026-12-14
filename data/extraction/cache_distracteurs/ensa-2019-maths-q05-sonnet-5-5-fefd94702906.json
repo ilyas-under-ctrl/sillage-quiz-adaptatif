@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Une seule valeur testée, solution particulière prise pour toutes les solutions",
+   "categorie": "raisonnement",
+   "retour": "Tu as trouvé une solution particulière, mais l'équation équivaut à $\\sin(6x)=0$, qui a bien plus de solutions que cette famille. Ici $x=\\frac{\\pi}{2}$ donne $3x=\\frac{3\\pi}{2}$ : vérifie, puis cherche l'ensemble complet des solutions.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Solution particulière prise pour l'ensemble des solutions, période 2π",
+   "categorie": "raisonnement",
+   "retour": "Cette famille ne donne qu'une partie des solutions : une valeur qui vérifie l'équation ne suffit pas à décrire tout l'ensemble. Ramène l'équation à $\\sin(6x)=0$ et résous-la par équivalences, sans oublier de solutions.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Seul le cas cos(3x)=±1 retenu, cas sin(3x)=±1 oublié",
+   "categorie": "raisonnement",
+   "retour": "Tu n'as gardé que $\\sin(3x)=0$, soit $3x=k\\pi$, et oublié le cas $\\cos(3x)=0$, qui convient aussi. Passe par $1-\\frac{1}{2}\\sin^2(6x)=1$ pour obtenir toutes les solutions d'un coup.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 539
+}

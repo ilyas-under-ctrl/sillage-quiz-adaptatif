@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = Symbol('x')\np = Poly(9*x**5-12*x**4+6*x-5, x)\ncands = [d for d in range(-20, 21)]\nsols = [c for c in cands if p.eval(c) == 0]\nn = len(sols)\nreponse = n\nif n == 1:\n    option = 0\nelif n == 3:\n    option = 1\nelif n == 5:\n    option = 2\nelse:\n    option = 3\n",
+ "remarque": "Les candidats entiers (diviseurs de 5) ne sont pas racines, donc aucune solution entière : option 3."
+}

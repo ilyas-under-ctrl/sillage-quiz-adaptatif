@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nb, c = symbols('b c')\nsol = solve([Eq(b + c, 1000), Eq(b, c - 900)], [b, c])\nreponse = sol[b]\n",
+ "remarque": "Système b+c=1000 et b=c-900, d'où b=50 g."
+}

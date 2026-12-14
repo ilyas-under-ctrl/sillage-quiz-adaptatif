@@ -1,0 +1,32 @@
+{
+ "type_exercice": "Intégrale d'une fonction partie entière sur un intervalle entier",
+ "astuces": [
+  {
+   "nom": "Découpage en intervalles de constance",
+   "description": "Découper l'intervalle d'intégration en sous-intervalles sur lesquels la fonction est constante, puis appliquer Chasles.",
+   "role": "cle",
+   "etape": "Étape 1 : écriture de l'intégrale comme somme sur les intervalles [k, k+1["
+  },
+  {
+   "nom": "Intégrale d'une constante",
+   "description": "L'intégrale d'une constante c sur [a, b] vaut c(b − a) ; les valeurs en un nombre fini de points sont sans effet.",
+   "role": "routine",
+   "etape": "Étape 2 : calcul de l'intégrale sur chaque [k, k+1["
+  },
+  {
+   "nom": "Somme des premiers entiers",
+   "description": "Utiliser la formule de la somme des n premiers entiers, n(n+1)/2, après bon ajustement des bornes.",
+   "role": "routine",
+   "etape": "Étape 3 : calcul de la somme de k pour k de 0 à 99"
+  }
+ ],
+ "prerequis": [
+  "Partie entière",
+  "Relation de Chasles",
+  "Intégrale d'une fonction constante",
+  "Somme arithmétique",
+  "Sommes et bornes d'indices"
+ ],
+ "piege": "Confondre les bornes de la somme : sur le dernier intervalle [99, 100[, la valeur de E est 99, donc sommer jusqu'à 99 et non 100 (sinon on trouve 5050 au lieu de 4950).",
+ "_jetons_sortie": 534
+}

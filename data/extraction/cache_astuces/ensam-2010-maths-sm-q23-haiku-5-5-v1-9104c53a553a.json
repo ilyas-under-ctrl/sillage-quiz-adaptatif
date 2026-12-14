@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Dérivabilité d'une fonction recollée par morceaux (raccord en un point)",
+ "astuces": [
+  {
+   "nom": "Dérivabilité hors du point de raccord",
+   "description": "Sur chaque morceau ouvert, une fonction obtenue par composition de fonctions dérivables est dérivable, et sa dérivée s'obtient par la règle de la chaîne.",
+   "role": "routine",
+   "etape": "Étape 1 : étude de g sur [0,1/2[ et ]1/2,1]"
+  },
+  {
+   "nom": "Continuité au point de raccord",
+   "description": "Pour qu'une fonction définie par morceaux soit continue en un point de raccord, il faut que les limites à gauche et à droite coïncident avec la valeur en ce point.",
+   "role": "routine",
+   "etape": "Étape 2 : vérification de la continuité en 1/2"
+  },
+  {
+   "nom": "Dérivées à gauche et à droite",
+   "description": "Une fonction est dérivable en un point si et seulement si ses taux d'accroissement à gauche et à droite admettent la même limite finie.",
+   "role": "cle",
+   "etape": "Étapes 3 et 4 : calcul des dérivées à gauche et à droite en 1/2"
+  },
+  {
+   "nom": "Changement de variable affine dans le taux d'accroissement",
+   "description": "Dans un taux d'accroissement, poser h égal à une fonction affine de la variable fait apparaître un taux d'accroissement de f en un bord de son intervalle de définition, et le facteur d'échelle se simplifie.",
+   "role": "routine",
+   "etape": "Étapes 3 et 4 : substitution h = 2x - 1"
+  },
+  {
+   "nom": "Comparaison des dérivées de part et d'autre",
+   "description": "Pour obtenir la condition de dérivabilité, on égalise les deux dérivées latérales obtenues et on en déduit la relation nécessaire entre les valeurs de la dérivée aux bornes.",
+   "role": "cle",
+   "etape": "Étape 5 : égalité 2f'(1) = 2f'(0)"
+  }
+ ],
+ "prerequis": [
+  "dérivabilité",
+  "dérivée d'une fonction composée",
+  "continuité en un point",
+  "dérivées à gauche et à droite",
+  "taux d'accroissement",
+  "dérivabilité sur un intervalle fermé"
+ ],
+ "piege": "Oublier que la dérivée en 1/2 se compare à une dérivée à droite en 0 et à une dérivée à gauche en 1 : il ne faut pas supposer que f' est la même en 0 et en 1 sans préciser le sens des limites, ni confondre la condition de continuité (f(0)=f(1)) avec celle de dérivabilité.",
+ "_jetons_sortie": 907
+}

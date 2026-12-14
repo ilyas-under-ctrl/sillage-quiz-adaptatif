@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Équivalence de formules logiques (implications imbriquées)",
+ "astuces": [
+  {
+   "nom": "Élimination de l'implication",
+   "description": "Remplacer a ⇒ b par (non a) ou b pour transformer une implication en disjonction.",
+   "role": "cle",
+   "etape": "Étapes 1 à 3 : transformation de l'implication intérieure puis extérieure"
+  },
+  {
+   "nom": "Commutativité et associativité du ou",
+   "description": "Réordonner et regrouper les disjonctions sans changer la valeur de vérité de la formule.",
+   "role": "routine",
+   "etape": "Étape 4 : réordonnancement des termes pour obtenir (**)"
+  },
+  {
+   "nom": "Vérification par table de vérité ou contre-exemple",
+   "description": "Contrôler l'équivalence en cherchant les seules configurations où chaque formule est fausse et en vérifiant qu'elles coïncident.",
+   "role": "routine",
+   "etape": "Étape 5 : vérification par l'absurde"
+  }
+ ],
+ "prerequis": [
+  "Logique propositionnelle",
+  "Équivalence de l'implication avec la disjonction",
+  "Lois de De Morgan et propriétés du ou",
+  "Tables de vérité"
+ ],
+ "piege": "Confondre p ⇒ (q ⇒ r) avec (p ⇒ q) ⇒ r, qui ne sont pas équivalentes ; bien traiter l'implication intérieure en premier.",
+ "_jetons_sortie": 486
+}

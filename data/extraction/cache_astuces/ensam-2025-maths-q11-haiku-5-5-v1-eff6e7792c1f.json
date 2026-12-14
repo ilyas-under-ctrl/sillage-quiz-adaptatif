@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Limite d'une suite définie par conditions de discriminant",
+ "astuces": [
+  {
+   "nom": "Discriminant et racines réelles",
+   "description": "Une équation du second degré admet une racine réelle si et seulement si son discriminant est positif ou nul ; elle n'en admet pas si le discriminant est strictement négatif.",
+   "role": "cle",
+   "etape": "Traduire que la courbe de f_n coupe l'axe des abscisses (Δ ≥ 0) et que celle de g_n ne le coupe pas (Δ < 0)."
+  },
+  {
+   "nom": "Encadrement par deux inégalités",
+   "description": "Regrouper des conditions portant sur un même paramètre pour obtenir un double encadrement de la quantité étudiée, puis diviser par la puissance de n adéquate.",
+   "role": "cle",
+   "etape": "Combiner b_n ≤ (n+1)²/4 et b_n > n²/4, puis diviser par n²."
+  },
+  {
+   "nom": "Théorème des gendarmes",
+   "description": "Si une suite est comprise entre deux suites de même limite, elle converge vers cette limite commune.",
+   "role": "routine",
+   "etape": "Passer à la limite dans l'encadrement pour conclure que b_n/n² tend vers 1/4."
+  },
+  {
+   "nom": "Limite de fraction rationnelle en l'infini",
+   "description": "Pour une expression de la forme (1 + a/n)² avec a constant, la limite quand n tend vers l'infini s'obtient en remplaçant a/n par 0.",
+   "role": "routine",
+   "etape": "Calculer la limite de (1/4)(1 + 1/n)² quand n tend vers +∞."
+  }
+ ],
+ "prerequis": [
+  "Équation du second degré",
+  "Discriminant",
+  "Inégalités et encadrement",
+  "Limite de suites",
+  "Théorème des gendarmes"
+ ],
+ "piege": "Confondre le sens des inégalités lorsqu'on passe du discriminant négatif ou positif à la condition sur b_n, ou oublier que la condition Δ_g < 0 est stricte alors que Δ_f ≥ 0 est large.",
+ "_jetons_sortie": 713
+}

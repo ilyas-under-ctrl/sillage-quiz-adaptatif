@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Période d'un oscillateur mécanique ressort-masse vertical",
+ "astuces": [
+  {
+   "nom": "Bilan des forces et équilibre",
+   "description": "Recenser les forces appliquées au solide (poids, tension ou rappel élastique) et écrire la condition d'équilibre statique pour éliminer la force constante.",
+   "role": "routine",
+   "etape": "Bilan des forces et relation mg = k Δℓ0 à l'équilibre"
+  },
+  {
+   "nom": "Repérage par écart à l'équilibre",
+   "description": "Repérer le mouvement par l'écart x à la position d'équilibre, ce qui annule les termes constants dans la deuxième loi de Newton.",
+   "role": "cle",
+   "etape": "Choix de l'axe x et écriture de m x'' = mg - k(Δℓ0 + x)"
+  },
+  {
+   "nom": "Identification de l'oscillateur harmonique",
+   "description": "Mettre l'équation du mouvement sous la forme x'' + ω0² x = 0 pour reconnaître un oscillateur harmonique et en déduire la pulsation propre.",
+   "role": "cle",
+   "etape": "Obtention de x'' + (k/m) x = 0 et de ω0 = √(k/m)"
+  },
+  {
+   "nom": "Relation pulsation-période",
+   "description": "Calculer la période à partir de la pulsation propre par la relation T = 2π/ω0.",
+   "role": "routine",
+   "etape": "Passage de ω0 à T = 2π√(m/k)"
+  },
+  {
+   "nom": "Conversion des unités et application numérique",
+   "description": "Convertir les grandeurs dans le Système International avant d'effectuer l'application numérique.",
+   "role": "routine",
+   "etape": "Conversion de 50 g en 0,050 kg puis calcul numérique"
+  }
+ ],
+ "prerequis": [
+  "Deuxième loi de Newton",
+  "Force de rappel élastique",
+  "Équilibre d'un solide",
+  "Oscillateur harmonique",
+  "Pulsation propre et période",
+  "Isochronisme des oscillations"
+ ],
+ "piege": "Oublier de convertir la masse de grammes en kilogrammes avant l'application numérique.",
+ "_jetons_sortie": 722
+}

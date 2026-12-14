@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Système et condition d'équilibre.** On étudie l'ensemble des deux poulies solidaires, qui peut tourner autour de l'axe fixe $(\\Delta)$. À l'équilibre, ce solide est immobile. Le théorème de l'accélération angulaire, $\\sum \\mathcal{M}_\\Delta = J_\\Delta \\ddot\\theta$ avec $\\ddot\\theta = 0$, donne la condition d'équilibre : $\\sum \\mathcal{M}_\\Delta(\\vec F)=0$.\n\n**Étape 2 – Moments des forces extérieures.**\n- Le poids des poulies et la réaction de l'axe passent par $(\\Delta)$ : leur moment est nul.\n- La tension $\\vec T_1$ du fil enroulé sur la petite poulie a pour bras de levier $R_1$. Elle tend à faire tourner dans le sens positif : $\\mathcal{M}_\\Delta(\\vec T_1)=+T_1R_1$.\n- La tension $\\vec T_2$ du fil enroulé sur la grande poulie a pour bras de levier $R_2$. Elle tend à faire tourner dans le sens opposé : $\\mathcal{M}_\\Delta(\\vec T_2)=-T_2R_2$.\n\n**Étape 3 – Relation générale.** La somme des moments étant nulle :\n$$T_1R_1 - T_2R_2 = 0 \\;\\Rightarrow\\; T_1R_1 = T_2R_2$$\n\n**Étape 4 – Application avec $R_1=R$ et $R_2=2R$.**\n$$T_1R = 2R\\,T_2 \\;\\Rightarrow\\; T_1 = 2T_2$$\n\n**Vérification.** L'équilibre de (A) donne $T_1=m_1g=2mg$, donc $T_2=mg$.",
+ "option": null,
+ "reponse": "T_1R_1=T_2R_2 \\iff T_1=2T_2",
+ "valeur_numerique": null,
+ "confiance": 0.93,
+ "_jetons_sortie": 865
+}

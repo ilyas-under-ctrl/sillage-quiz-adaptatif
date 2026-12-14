@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = Symbol('x')\n# symétrie x -> pi/2 - x : 2J = pi/2\nreponse = pi/4\n# vérification numérique\nv = Integral(sqrt(sin(x))/(sqrt(sin(x))+sqrt(cos(x))), (x, 0, pi/2)).evalf(20)\nreponse = pi/4 if abs(v - (pi/4).evalf(20)) < 1e-10 else None\n",
+ "remarque": "Par symétrie x -> pi/2 - x, J = pi/4, confirmé numériquement."
+}

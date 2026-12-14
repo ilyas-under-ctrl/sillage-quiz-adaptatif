@@ -1,0 +1,30 @@
+{
+ "type_exercice": "Association de condensateurs série-parallèle",
+ "astuces": [
+  {
+   "nom": "Capacités en parallèle",
+   "description": "Des condensateurs en dérivation (même tension à leurs bornes) ont des capacités qui s'ajoutent.",
+   "role": "routine",
+   "etape": "Remplacer les deux condensateurs du bas par une capacité équivalente 2C."
+  },
+  {
+   "nom": "Capacités en série",
+   "description": "Des condensateurs en série (même charge) ont des inverses de capacités qui s'ajoutent.",
+   "role": "cle",
+   "etape": "Combiner le condensateur du haut avec l'ensemble parallèle pour obtenir 2C/3."
+  },
+  {
+   "nom": "Identification série-parallèle",
+   "description": "Repérer quels condensateurs partagent la même tension (parallèle) ou la même charge (série) en suivant le schéma depuis les bornes.",
+   "role": "cle",
+   "etape": "Reconnaître que le condensateur du haut est en série avec le groupe parallèle du bas."
+  }
+ ],
+ "prerequis": [
+  "Condensateur et capacité",
+  "Association de condensateurs en parallèle",
+  "Association de condensateurs en série"
+ ],
+ "piege": "Confondre les associations : écrire 3C (tout en parallèle) ou C/3 (tout en série) au lieu de 2C/3.",
+ "_jetons_sortie": 452
+}

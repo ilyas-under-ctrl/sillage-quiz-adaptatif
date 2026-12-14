@@ -1,0 +1,50 @@
+{
+ "type_exercice": "Équation diophantienne quadratique à deux inconnues se factorisant",
+ "astuces": [
+  {
+   "nom": "Factorisation d'une forme quadratique",
+   "description": "Factoriser un polynôme homogène de degré 2 en deux facteurs linéaires en cherchant ses racines.",
+   "role": "cle",
+   "etape": "Étape 1 : factorisation de x^2+xy-2y^2 en (x-y)(x+2y)"
+  },
+  {
+   "nom": "Changement de variables entières",
+   "description": "Poser de nouvelles inconnues entières (sommes ou différences des anciennes) pour transformer l'équation en produit égal à une constante.",
+   "role": "cle",
+   "etape": "Étape 2 : posage a=x-y et b=x+2y avec ab=-2"
+  },
+  {
+   "nom": "Énumération des diviseurs entiers",
+   "description": "Lister tous les couples de diviseurs entiers (positifs et négatifs) d'un entier non nul donné.",
+   "role": "routine",
+   "etape": "Étape 3 : couples (a,b) tels que ab=-2"
+  },
+  {
+   "nom": "Retour aux inconnues initiales",
+   "description": "Exprimer les anciennes inconnues en fonction des nouvelles et vérifier qu'elles sont entières.",
+   "role": "routine",
+   "etape": "Étape 3 : calcul de x et y à partir de a et b"
+  },
+  {
+   "nom": "Condition de congruence",
+   "description": "Utiliser la relation entre les nouvelles variables pour imposer une condition de divisibilité qui élimine les couples non valables.",
+   "role": "routine",
+   "etape": "Étape 2 et 3 : contrainte b ≡ a mod 3 pour que x et y soient entiers"
+  },
+  {
+   "nom": "Vérification directe des solutions",
+   "description": "Substituer chaque solution candidate dans l'équation de départ pour confirmer qu'elle est bien solution.",
+   "role": "routine",
+   "etape": "Étape 4 : vérification numérique"
+  }
+ ],
+ "prerequis": [
+  "Factorisation de polynômes du second degré",
+  "Divisibilité dans Z",
+  "Diviseurs d'un entier",
+  "Congruences modulo n",
+  "Résolution de systèmes linéaires 2x2"
+ ],
+ "piege": "Oublier les diviseurs négatifs de -2 (ne tester que les couples positifs) ou ne pas vérifier la condition de congruence qui impose que x et y soient bien entiers.",
+ "_jetons_sortie": 820
+}

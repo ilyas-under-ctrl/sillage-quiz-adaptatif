@@ -1,0 +1,29 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Oubli de la racine supplémentaire issue du zéro x=0 de xP",
+   "categorie": "raisonnement",
+   "retour": "Tu as compté $(n-1)$ racines pour chaque facteur, soit $2(n-1)$, mais tu as oublié un cas. Regarde les zéros de $g(x)=xP(x)$ : il y a aussi $x=0$, qui apporte une racine de $g'$ en plus.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Rolle appliqué avec n intervalles au lieu de n-1 par facteur",
+   "categorie": "raisonnement",
+   "retour": "Avec $n$ racines de $P$, il n'y a que $n-1$ intervalles entre racines consécutives, donc $n-1$ zéros de dérivée par facteur. Recompte soigneusement les points d'annulation de $f$ et $g$ avant d'appliquer Rolle.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Nombre de racines surestimé, aucun argument de Rolle n'y mène",
+   "categorie": "raisonnement",
+   "retour": "Ce nombre dépasse ce que le théorème de Rolle garantit. Compte les zéros de $f$ et de $g$, puis les racines de $f'$ et $g'$, et vérifie qu'elles sont distinctes.",
+   "plausible": false
+  },
+  "4": {
+   "erreur": "Rejet de la factorisation de Q en deux facteurs",
+   "categorie": "raisonnement",
+   "retour": "Une des propositions précédentes est bien juste. Développe $(xP+P')(P+xP')$ pour retrouver $Q$, puis traite chaque facteur comme une dérivée.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 599
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "1) $17$ est premier. Par le petit théorème de Fermat, pour tout entier $k$ : $k^{17}\\equiv k \\pmod{17}$.\n\n2) On en déduit :\n$$\\sum_{k=1}^{15} k^{17} \\equiv \\sum_{k=1}^{15} k \\pmod{17}.$$\n\n3) On calcule la somme des entiers : $\\displaystyle\\sum_{k=1}^{15} k = \\frac{15\\times 16}{2} = 120$.\n\n4) On divise par $17$ : $120 = 7\\times 17 + 1$. On a donc $120 \\equiv 1 \\pmod{17}$.\n\n5) Le reste vaut $r=1$, qui vérifie bien $0\\le r<17$.\n\nRemarque : les options C et E sont exclues d'emblée, car un reste de division euclidienne n'est jamais négatif. L'option B correspondrait à une somme allant jusqu'à $16^{17}$ : $\\frac{16\\times 17}{2}=136\\equiv 0$. Ici la somme s'arrête à $15$, et l'on a d'ailleurs $16\\equiv -1 \\pmod{17}$.\n\nRéponse : D",
+ "option": 3,
+ "reponse": "r = 1",
+ "valeur_numerique": 1,
+ "confiance": 0.97,
+ "_jetons_sortie": 547
+}

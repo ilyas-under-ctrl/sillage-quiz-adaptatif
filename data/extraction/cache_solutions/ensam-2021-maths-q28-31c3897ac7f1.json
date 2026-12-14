@@ -1,0 +1,8 @@
+{
+ "solution": "1. On écrit chaque nombre en base 10 :\n$$\\overline{ABCD}=1000A+100B+10C+D,\\quad \\overline{ABC}=100A+10B+C,\\quad \\overline{AB}=10A+B.$$\n2. On additionne :\n$$\\overline{ABCD}+\\overline{ABC}+\\overline{AB}=1110A+111B+11C+D=2021.$$\n3. Recherche de $A$ : $1110A\\le 2021$ impose $A=1$. Il reste donc $111B+11C+D=911$.\n4. Recherche de $B$ : on a $11C+D\\le 11\\times9+9=108$, donc $111B\\ge 911-108=803$, soit $B\\ge 8$. De plus $111\\times 9=999>911$, donc $B=8$. Il reste $11C+D=911-888=23$.\n5. Recherche de $C$ et $D$ : comme $0\\le D\\le 9$, la seule possibilité est $C=2$ et $D=1$.\n6. Vérification : $1821+182+18=2021$. L'année cherchée est donc $1821$.\n\nÉlimination des autres propositions : A donne $1542+154+15=1711$, B donne $1731+173+17=1921$, C donne $1641+164+16=1821$. D est fausse car une solution existe. « Chiffre unique » signifie ici que chaque lettre représente un seul chiffre : les propositions B et C répètent elles-mêmes le chiffre 1, donc l'énoncé n'exige pas des chiffres distincts.\n\nRéponse : E (l'année est $1821$).",
+ "option": 4,
+ "reponse": "1821",
+ "valeur_numerique": 1821,
+ "confiance": 0.88,
+ "_jetons_sortie": 1566
+}

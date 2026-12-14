@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Définitions.** En régime sinusoïdal, pour un dipôle traversé par un courant d'intensité efficace $I$ sous une tension efficace $U$, avec un déphasage $\\varphi$ entre $u$ et $i$ :\n- la puissance apparente vaut $S = UI$ (en V·A) ;\n- la puissance active vaut $P = UI\\cos\\varphi$ (en W).\n\n**Étape 2 — Relation entre les deux.** On a donc $P = S\\cos\\varphi$. Comme $|\\cos\\varphi| \\le 1$, il vient :\n$$P \\le S.$$\n\n**Étape 3 — Cas d'égalité.** L'égalité $P = S$ n'a lieu que si $\\cos\\varphi = 1$, c'est-à-dire pour un dipôle purement résistif. Pour un dipôle comportant une bobine ou un condensateur, on a $P < S$. La puissance active n'est donc jamais supérieure à la puissance apparente.\n\n**Conclusion.** L'affirmation est fausse.\n\n**Piège classique :** inverser les rôles. C'est la puissance apparente qui majore la puissance active, et non l'inverse. Le facteur de puissance $\\cos\\varphi = P/S$ est toujours inférieur ou égal à 1.\n\nRéponse : **B**",
+ "option": 1,
+ "reponse": "\\text{Faux}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 537
+}

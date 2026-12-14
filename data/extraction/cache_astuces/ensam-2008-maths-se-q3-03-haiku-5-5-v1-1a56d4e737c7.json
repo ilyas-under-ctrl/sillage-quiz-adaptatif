@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Fractions successives, proportion de population et capacité",
+ "astuces": [
+  {
+   "nom": "Fractions successives",
+   "description": "Appliquer successivement plusieurs proportions à une quantité en multipliant par les fractions restantes ou retirées, sans confondre la part retirée et la part restante.",
+   "role": "routine",
+   "etape": "Calcul des touristes restants après descente, puis des trois quarts de ces restants"
+  },
+  {
+   "nom": "Comparaison de capacités",
+   "description": "Comparer une quantité à une capacité totale en mettre les deux membres sur un même dénominateur pour conclure.",
+   "role": "cle",
+   "etape": "Comparaison de 21/8 C à 3C = 24/8 C pour conclure que les touristes tiennent dans trois cars"
+  },
+  {
+   "nom": "Lecture rigoureuse de l'énoncé",
+   "description": "Identifier précisément à quelle quantité porte chaque proportion afin de choisir la bonne interprétation d'une affirmation ambiguë.",
+   "role": "cle",
+   "etape": "Distinguer « les trois quarts des restants » de « tous les restants » pour trancher entre vrai et faux"
+  }
+ ],
+ "prerequis": [
+  "Fractions et opérations sur les fractions",
+  "Proportions et pourcentages",
+  "Comparaison de nombres rationnels",
+  "Raisonnement logique vrai ou faux"
+ ],
+ "piege": "Confondre « les trois quarts des touristes restants » avec « tous les touristes restants » : avec la seconde lecture, 7C/2 > 3C et l'affirmation devient fausse.",
+ "_jetons_sortie": 536
+}

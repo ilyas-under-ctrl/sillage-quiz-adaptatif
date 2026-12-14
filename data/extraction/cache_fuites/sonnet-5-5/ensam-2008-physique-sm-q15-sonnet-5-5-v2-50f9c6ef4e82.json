@@ -1,0 +1,20 @@
+{
+ "options": {
+  "0": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Refais la division $10/40$ et garde l'unité A."
+  },
+  "1": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Tu as bien calculé $10/40$ mais tu as exprimé ce résultat en mA alors qu'il est en ampères."
+  },
+  "2": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Vérifie que $R=40\\ \\Omega$ et refais $10/40$ ; un courant de plusieurs ampères est irréaliste ici."
+  }
+ },
+ "_jetons_sortie": 202
+}

@@ -1,0 +1,1948 @@
+{
+ "ensa-2019-pc-q40": {
+  "type_exercice": "Pile électrochimique : équation bilan et quotient de réaction initial",
+  "astuces": [
+   {
+    "nom": "Sens du courant et pôles",
+    "description": "À l'extérieur de la pile, le courant circule du pôle + vers le pôle − ; on en déduit quelle électrode est la cathode (réduction, pôle +) et laquelle est l'anode (oxydation, pôle −).",
+    "role": "cle",
+    "etape": "Identifier les pôles de la pile à partir du sens du courant"
+   },
+   {
+    "nom": "Écriture des demi-équations redox",
+    "description": "On écrit la réduction pour le couple de la cathode et l'oxydation pour le couple de l'anode, avec les électrons échangés.",
+    "role": "routine",
+    "etape": "Écrire les demi-équations aux deux électrodes"
+   },
+   {
+    "nom": "Équilibrage des électrons échangés",
+    "description": "On multiplie chaque demi-équation par un coefficient pour que le nombre d'électrons cédés égale celui capté (plus petit multiple commun), puis on additionne.",
+    "role": "cle",
+    "etape": "Obtenir l'équation bilan avec 6 électrons échangés"
+   },
+   {
+    "nom": "Quotient de réaction sans les solides",
+    "description": "Le quotient s'écrit produits sur réactifs, chaque concentration élevée à son coefficient stœchiométrique, les solides (activité 1) étant exclus.",
+    "role": "routine",
+    "etape": "Exprimer Q_i à partir de l'équation bilan"
+   }
+  ],
+  "prerequis": [
+   "Pile électrochimique",
+   "Oxydation et réduction",
+   "Cathode et anode",
+   "Quotient de réaction",
+   "Coefficients stœchiométriques"
+  ],
+  "piege": "Oublier d'équilibrer les électrons et intervertir les exposants 2 et 3, ou écrire le quotient pour la réaction dans le sens inverse."
+ },
+ "ensa-2025-pc-q38": {
+  "type_exercice": "Électrolyse à anode inattaquable : dépôt métallique et concentration minimale de l'électrolyte",
+  "astuces": [
+   {
+    "nom": "Conversion d'unités d'épaisseur",
+    "description": "Convertir les micromètres en centimètres (ou toutes les longueurs dans la même unité) avant de calculer un volume.",
+    "role": "routine",
+    "etape": "Convertir 20 µm en cm"
+   },
+   {
+    "nom": "Volume d'une couche mince",
+    "description": "Le volume d'un dépôt en couche mince s'obtient en multipliant la surface recouverte par l'épaisseur.",
+    "role": "routine",
+    "etape": "Calcul du volume d'argent déposé"
+   },
+   {
+    "nom": "Masse à partir de la masse volumique",
+    "description": "Déduire la masse d'un dépôt du produit de la masse volumique par le volume.",
+    "role": "routine",
+    "etape": "Calcul de la masse d'argent"
+   },
+   {
+    "nom": "Quantité de matière par la masse molaire",
+    "description": "Calculer la quantité de matière d'un solide en divisant sa masse par sa masse molaire.",
+    "role": "routine",
+    "etape": "Calcul de n(Ag)"
+   },
+   {
+    "nom": "Bilan matière à l'électrode inattaquable",
+    "description": "Quand l'anode est inattaquable, elle ne régénère pas le cation métallique : tout le métal déposé provient des ions initialement en solution, d'où n0(ion) = n(métal déposé) au minimum.",
+    "role": "cle",
+    "etape": "Relier n(Ag) à n0(Ag+) puis C = n/V"
+   }
+  ],
+  "prerequis": [
+   "Demi-équation de réduction Ag+ + e- → Ag",
+   "Masse volumique",
+   "Masse molaire",
+   "Concentration molaire",
+   "Électrolyse : anode et cathode"
+  ],
+  "piege": "Oublier de convertir l'épaisseur de µm en cm, ou croire que l'anode en platine régénère les ions Ag+."
+ },
+ "ensa-2015-maths-q17": {
+  "type_exercice": "Centre du cercle circonscrit à un triangle dans le plan complexe",
+  "astuces": [
+   {
+    "nom": "Équidistance des sommets",
+    "description": "Le centre du cercle circonscrit est le point équidistant des trois sommets, ce qui se traduit par l'égalité de modules |w-a|=|w-b|=|w-c|.",
+    "role": "cle",
+    "etape": "Caractérisation du centre par |w-a|=|w-b|=|w-c|"
+   },
+   {
+    "nom": "Passage aux coordonnées cartésiennes",
+    "description": "Écrire l'affixe inconnue sous forme x+iy et traduire les modules en distances au carré dans le repère.",
+    "role": "routine",
+    "etape": "Pose de w=x+iy et lecture des coordonnées de A, B, C"
+   },
+   {
+    "nom": "Égaler les carrés des distances",
+    "description": "Égaler les carrés des distances pour éliminer les termes x² et y², ce qui donne des équations linéaires (médiatrices).",
+    "role": "cle",
+    "etape": "Développement de ΩA²=ΩB² et ΩA²=ΩC²"
+   },
+   {
+    "nom": "Résolution d'un système linéaire",
+    "description": "Résoudre le système de deux équations à deux inconnues par addition ou substitution.",
+    "role": "routine",
+    "etape": "Addition des deux équations puis report pour trouver x et y"
+   },
+   {
+    "nom": "Vérification par les distances",
+    "description": "Contrôler le résultat en calculant les trois modules et en vérifiant qu'ils sont égaux.",
+    "role": "routine",
+    "etape": "Calcul de |w-a|, |w-b|, |w-c| égaux à 2"
+   }
+  ],
+  "prerequis": [
+   "Module d'un nombre complexe",
+   "Affixe et coordonnées d'un point",
+   "Cercle circonscrit et médiatrices",
+   "Système linéaire 2x2"
+  ],
+  "piege": "Les erreurs de signe en développant les carrés, notamment avec les termes en √3, mènent aux propositions fausses."
+ },
+ "ensa-2022-maths-q09": {
+  "type_exercice": "Dérivée d'un quotient de radicaux par dérivée logarithmique",
+  "astuces": [
+   {
+    "nom": "Dérivée logarithmique",
+    "description": "Pour un produit ou quotient de puissances, on passe au logarithme népérien (fonction strictement positive) puis on dérive : f'/f = (ln f)', ce qui transforme produits, quotients et racines en sommes de termes simples.",
+    "role": "cle",
+    "etape": "Étape 1 : écrire ln f puis dériver pour obtenir f'/f"
+   },
+   {
+    "nom": "Racines en exposants fractionnaires",
+    "description": "Réécrire racines n-ièmes et puissances sous la forme (u)^(p/q) pour appliquer ln(u^a)=a ln u et dériver facilement.",
+    "role": "routine",
+    "etape": "Étape 1 : écrire ln f = 1/2 ln(x-1) - 2/3 ln(x+2) - 3/2 ln(x+3)"
+   },
+   {
+    "nom": "Réduction au même dénominateur",
+    "description": "Additionner des fractions rationnelles en les mettant sur un dénominateur commun, développer le numérateur puis le factoriser.",
+    "role": "routine",
+    "etape": "Étape 2 : dénominateur 6(x-1)(x+2)(x+3), numérateur -2(5x²+x-24)"
+   },
+   {
+    "nom": "Simplification des radicaux",
+    "description": "Recomposer f' = f × (f'/f) en regroupant les puissances de même base : u × u^(a) = u^(a+1), ce qui donne les exposants 5/3 et 5/2 attendus.",
+    "role": "routine",
+    "etape": "Étape 3 : obtenir les radicaux au cube et à la puissance 5"
+   },
+   {
+    "nom": "Contrôle du signe asymptotique",
+    "description": "Vérifier le résultat par un équivalent en l'infini (f ~ x^α) qui donne le sens de variation et donc le signe de f'.",
+    "role": "routine",
+    "etape": "Étape 4 : f ~ x^(-5/3) donc f' < 0 à l'infini"
+   }
+  ],
+  "prerequis": [
+   "Dérivée de ln u",
+   "Propriétés du logarithme népérien",
+   "Puissances fractionnaires et racines",
+   "Développement et factorisation d'un trinôme",
+   "Équivalents en l'infini"
+  ],
+  "piege": "Oublier le signe moins global (ou se tromper dans le numérateur) : les options proposées ressemblent beaucoup au bon résultat, et l'option D est l'option retenue malgré le signe manquant."
+ },
+ "ensa-2023-maths-q13": {
+  "type_exercice": "Équation du second degré complexe, somme des racines et partie imaginaire",
+  "astuces": [
+   {
+    "nom": "Relations coefficients-racines",
+    "description": "Pour une équation az²+bz+c=0, la somme des racines vaut -b/a, sans avoir à calculer les racines elles-mêmes.",
+    "role": "cle",
+    "etape": "Étape 1 : z1+z2 = 4i"
+   },
+   {
+    "nom": "Linéarité de la partie imaginaire",
+    "description": "La partie imaginaire est additive : la somme des parties imaginaires est la partie imaginaire de la somme.",
+    "role": "cle",
+    "etape": "Étape 2 : Im(z1)+Im(z2)=Im(4i)=4"
+   },
+   {
+    "nom": "Racine carrée d'un complexe",
+    "description": "Pour trouver δ tel que δ²=Δ, on cherche δ sous forme algébrique (ou trigonométrique) et on identifie, ou on devine une forme proportionnelle à (1+i).",
+    "role": "routine",
+    "etape": "Étape 3 : δ = 2√2(1+i) pour Δ = 16i"
+   },
+   {
+    "nom": "Calcul du discriminant complexe",
+    "description": "On calcule Δ=b²-4ac en développant soigneusement les puissances de i (i²=-1).",
+    "role": "routine",
+    "etape": "Étape 3 : Δ = 16i"
+   }
+  ],
+  "prerequis": [
+   "Relations coefficients-racines (Viète)",
+   "Équation du second degré dans C",
+   "Partie réelle et partie imaginaire",
+   "Racines carrées d'un nombre complexe"
+  ],
+  "piege": "Se tromper de signe dans -b/a (en obtenant -4i, soit -4) ou confondre somme et produit des racines."
+ },
+ "ensa-2016-maths-q09": {
+  "type_exercice": "Dénombrement : nombre de grilles de réponses d'un QCM (p-listes)",
+  "astuces": [
+   {
+    "nom": "Modélisation par p-liste",
+    "description": "Traduire une configuration où chaque position reçoit un choix parmi un même ensemble par un p-uplet d'éléments de cet ensemble (arrangements avec répétition).",
+    "role": "cle",
+    "etape": "Modéliser une grille comme une 20-liste d'un ensemble à 4 éléments"
+   },
+   {
+    "nom": "Principe multiplicatif",
+    "description": "Lorsque les choix successifs sont indépendants, le nombre total de possibilités est le produit du nombre de possibilités à chaque choix.",
+    "role": "routine",
+    "etape": "Multiplier 4 possibilités pour chacune des 20 questions"
+   },
+   {
+    "nom": "Identifier base et exposant",
+    "description": "Dans un dénombrement de p-listes parmi n éléments, la base est le nombre de choix par position et l'exposant le nombre de positions.",
+    "role": "routine",
+    "etape": "Écrire le résultat sous la forme 4^20 et non 20^4"
+   }
+  ],
+  "prerequis": [
+   "Principe multiplicatif",
+   "p-listes (arrangements avec répétition)",
+   "Puissances"
+  ],
+  "piege": "Inverser la base et l'exposant (20^4 au lieu de 4^20) ou additionner les choix au lieu de les multiplier."
+ },
+ "ensam-2010-maths-sm-q15": {
+  "type_exercice": "Traduction d'une proposition en quantificateurs et étude de sa véracité",
+  "astuces": [
+   {
+    "nom": "Traduction en quantificateurs",
+    "description": "Traduire une phrase en langage courant (certains, aucun, tous) par les quantificateurs ∃ et ∀ avec la propriété correspondante.",
+    "role": "routine",
+    "etape": "Écriture de la proposition avec ∃ x ∈ ℝ"
+   },
+   {
+    "nom": "Factorisation d'une inéquation",
+    "description": "Passer tous les termes d'un côté et factoriser pour se ramener à l'étude du signe d'un produit.",
+    "role": "routine",
+    "etape": "x > x² ⇔ x(1−x) > 0"
+   },
+   {
+    "nom": "Signe d'un trinôme",
+    "description": "Utiliser les racines et le signe du coefficient dominant pour déterminer où un trinôme est positif ou négatif.",
+    "role": "routine",
+    "etape": "Résolution de x(1−x) > 0 sur ]0;1["
+   },
+   {
+    "nom": "Exemple pour prouver ∃",
+    "description": "Une proposition existentielle se démontre en exhibant un seul élément qui vérifie la propriété.",
+    "role": "cle",
+    "etape": "Choix de x = 1/2 comme contre-exemple valide"
+   }
+  ],
+  "prerequis": [
+   "Quantificateurs ∃ et ∀",
+   "Signe d'un trinôme du second degré",
+   "Inéquations"
+  ],
+  "piege": "Croire que x² ≥ x pour tout réel, alors que sur ]0;1[ le carré est plus petit que le nombre."
+ },
+ "ensam-2008-maths-se-q3-07": {
+  "type_exercice": "Ensemble de définition d'une composée de fonctions (ln et fonction homographique)",
+  "astuces": [
+   {
+    "nom": "Domaine d'une composée",
+    "description": "Pour f∘g, on exige que x soit dans le domaine de g, puis que g(x) soit dans le domaine de f.",
+    "role": "cle",
+    "etape": "Écrire les conditions pour u∘v puis pour v∘u"
+   },
+   {
+    "nom": "Condition d'existence du logarithme",
+    "description": "Un logarithme n'est défini que si son argument est strictement positif.",
+    "role": "routine",
+    "etape": "Imposer (x+1)/(x-1)>0 et x>0"
+   },
+   {
+    "nom": "Tableau de signes d'un quotient",
+    "description": "Étudier le signe du numérateur et du dénominateur pour déterminer où le quotient est strictement positif, en excluant les valeurs annulant le dénominateur.",
+    "role": "routine",
+    "etape": "Obtenir ]-∞,-1[ ∪ ]1,+∞["
+   },
+   {
+    "nom": "Exclusion des valeurs interdites",
+    "description": "Exclure les valeurs qui annulent le dénominateur, en résolvant l'équation correspondante.",
+    "role": "routine",
+    "etape": "Résoudre ln x = 1, soit x ≠ e"
+   },
+   {
+    "nom": "Contre-exemple pour réfuter l'égalité",
+    "description": "Pour montrer que deux ensembles sont différents, exhiber un élément appartenant à l'un mais pas à l'autre.",
+    "role": "routine",
+    "etape": "Choisir x=-2 pour conclure que les domaines diffèrent"
+   }
+  ],
+  "prerequis": [
+   "Ensemble de définition",
+   "Composition de fonctions",
+   "Fonction logarithme népérien",
+   "Signe d'un quotient",
+   "Résolution d'équations avec ln"
+  ],
+  "piege": "Oublier que le domaine de v∘u impose d'abord x>0 (domaine de ln) avant d'étudier le dénominateur, ou croire que les deux composées ont le même domaine."
+ },
+ "ensa-2019-maths-q03": {
+  "type_exercice": "Limite d'une suite définie par une somme, somme de Riemann",
+  "astuces": [
+   {
+    "nom": "Factorisation par n",
+    "description": "Factoriser n au dénominateur pour mettre chaque terme de la somme sous la forme (1/n) f(k/n).",
+    "role": "cle",
+    "etape": "Écrire u_n = (1/n) Σ f(k/n) avec f(x) = 1/(1+2x)"
+   },
+   {
+    "nom": "Somme de Riemann",
+    "description": "Reconnaître une somme de Riemann associée à une fonction continue sur [0,1] et passer à la limite vers l'intégrale correspondante.",
+    "role": "cle",
+    "etape": "Conclure que u_n tend vers l'intégrale de f sur [0,1]"
+   },
+   {
+    "nom": "Primitive de type 1/(ax+b)",
+    "description": "Intégrer une fraction du type 1/(ax+b) à l'aide du logarithme, sans oublier le facteur 1/a.",
+    "role": "routine",
+    "etape": "Calculer l'intégrale de 1/(1+2x) entre 0 et 1"
+   },
+   {
+    "nom": "Propriété du logarithme",
+    "description": "Transformer un multiple de ln en ln d'une racine pour retrouver la forme d'une proposition.",
+    "role": "routine",
+    "etape": "Écrire (1/2) ln 3 = ln √3"
+   }
+  ],
+  "prerequis": [
+   "Sommes de Riemann",
+   "Intégrale d'une fonction continue",
+   "Primitives usuelles",
+   "Fonction logarithme"
+  ],
+  "piege": "Oublier le facteur 1/2 dans la primitive (réponse ln 3), ou conclure que la limite est 0 parce que chaque terme tend vers 0."
+ },
+ "ensa-2017-maths-q06": {
+  "type_exercice": "Limite en un point d'un quotient de polynômes, forme indéterminée 0/0",
+  "astuces": [
+   {
+    "nom": "Test de la forme indéterminée",
+    "description": "Évaluer numérateur et dénominateur au point limite pour détecter une forme 0/0 avant toute manipulation.",
+    "role": "routine",
+    "etape": "Étape 1 : substitution x = -1 dans numérateur et dénominateur"
+   },
+   {
+    "nom": "Factorisation par regroupement",
+    "description": "Regrouper les termes d'un polynôme deux à deux pour faire apparaître un facteur commun et factoriser sans division.",
+    "role": "cle",
+    "etape": "Étape 2 : factorisation du numérateur en (x+1)^2(x-1)"
+   },
+   {
+    "nom": "Factorisation par racine évidente",
+    "description": "Utiliser une racine connue pour factoriser un polynôme de degré 3 par (x - a), puis vérifier en développant.",
+    "role": "cle",
+    "etape": "Étape 3 : factorisation du dénominateur en (x+1)^2(x-2)"
+   },
+   {
+    "nom": "Simplification du facteur nul",
+    "description": "Simplifier le facteur commun qui s'annule au point limite (valable pour x différent de ce point), puis lever l'indétermination.",
+    "role": "routine",
+    "etape": "Étape 4 : simplification par (x+1)^2"
+   },
+   {
+    "nom": "Substitution après simplification",
+    "description": "Une fois l'indétermination levée, calculer la limite de la fraction rationnelle simplifiée par simple substitution.",
+    "role": "routine",
+    "etape": "Étape 5 : calcul de (x-1)/(x-2) en x = -1"
+   }
+  ],
+  "prerequis": [
+   "Limite d'une fonction rationnelle",
+   "Formes indéterminées",
+   "Factorisation de polynômes",
+   "Racine d'un polynôme",
+   "Identité remarquable a²-b²"
+  ],
+  "piege": "Inverser numérateur et dénominateur et choisir 3/2 au lieu de 2/3."
+ },
+ "ensam-2015-maths-se-q25": {
+  "type_exercice": "Étude de convexité et point d'inflexion d'une fonction produit (polynôme × exponentielle)",
+  "astuces": [
+   {
+    "nom": "Dérivée d'un produit",
+    "description": "Appliquer (uv)' = u'v + uv' pour dériver un produit de deux fonctions, puis factoriser par l'exponentielle.",
+    "role": "routine",
+    "etape": "Calcul de f' puis de f''"
+   },
+   {
+    "nom": "Signe de la dérivée seconde",
+    "description": "Étudier le signe de f'' pour déterminer les intervalles où la courbe est convexe (f'' > 0) ou concave (f'' < 0).",
+    "role": "cle",
+    "etape": "Étude de la convexité sur R"
+   },
+   {
+    "nom": "Factorisation par l'exponentielle",
+    "description": "Mettre e^x en facteur et utiliser e^x > 0 pour ramener le signe d'une dérivée à celui d'un facteur affine.",
+    "role": "routine",
+    "etape": "Signe de f'' = (x+1)e^x"
+   },
+   {
+    "nom": "Changement de signe de f''",
+    "description": "Un point d'inflexion correspond à une annulation de f'' avec changement de signe ; on calcule ensuite l'image du point pour obtenir ses coordonnées.",
+    "role": "cle",
+    "etape": "Identification du point d'inflexion A"
+   },
+   {
+    "nom": "Nature d'un extremum par le signe de f'",
+    "description": "Quand f' s'annule, regarder le signe de f' de part et d'autre pour distinguer minimum et maximum local.",
+    "role": "routine",
+    "etape": "Élimination de la proposition C"
+   }
+  ],
+  "prerequis": [
+   "Dérivée d'un produit",
+   "Dérivée de l'exponentielle",
+   "Convexité et concavité",
+   "Point d'inflexion",
+   "Extremum local"
+  ],
+  "piege": "Confondre minimum et maximum en 0 : f' s'annule bien en 0 mais passe du négatif au positif, c'est donc un minimum."
+ },
+ "ensa-2015-maths-q04": {
+  "type_exercice": "Limite d'une suite avec terme trigonométrique borné élevé à la puissance n",
+  "astuces": [
+   {
+    "nom": "Majoration par valeur absolue",
+    "description": "Utiliser le fait qu'un sinus ou cosinus est borné par 1 pour majorer la valeur absolue du terme général par une expression plus simple.",
+    "role": "cle",
+    "etape": "Encadrement de |(sin(n)/3)^n| par (1/3)^n"
+   },
+   {
+    "nom": "Limite d'une suite géométrique",
+    "description": "Une suite q^n avec |q|<1 tend vers 0 quand n tend vers l'infini.",
+    "role": "routine",
+    "etape": "Limite du majorant (1/3)^n"
+   },
+   {
+    "nom": "Théorème des gendarmes",
+    "description": "Si 0 ≤ |u_n| ≤ v_n et v_n tend vers 0, alors u_n tend vers 0 ; on passe de la valeur absolue à la suite elle-même.",
+    "role": "cle",
+    "etape": "Conclusion sur la limite de la suite"
+   }
+  ],
+  "prerequis": [
+   "Suite géométrique",
+   "Théorème des gendarmes",
+   "Encadrement du sinus",
+   "Valeur absolue"
+  ],
+  "piege": "Croire que, parce que sin(n) n'a pas de limite, la suite (sin(n)/3)^n n'en a pas non plus, ou conclure vers une valeur non nulle."
+ },
+ "ensam-2021-maths-q20": {
+  "type_exercice": "Limite d'une puissance variable contenant une intégrale à borne variable (forme 1^∞ ou ∞^0)",
+  "astuces": [
+   {
+    "nom": "Passage au logarithme",
+    "description": "Pour une expression de la forme u(x)^{v(x)}, on l'écrit exp(v(x) ln u(x)) et on étudie la limite de l'exposant ln u(x)/x^2 pour lever l'indétermination.",
+    "role": "cle",
+    "etape": "Écriture de F(x)^{1/x^2} sous forme exponentielle"
+   },
+   {
+    "nom": "Majoration d'une intégrale",
+    "description": "On majore la fonction intégrée par son maximum sur l'intervalle (fonction croissante), puis on utilise l'inégalité ∫ f ≤ longueur × maximum.",
+    "role": "routine",
+    "etape": "Majoration F(x) ≤ x e^{x^2}"
+   },
+   {
+    "nom": "Minoration par restriction d'intervalle",
+    "description": "Pour une fonction positive, on restreint l'intégrale à un petit intervalle proche de la borne où la fonction est minorée par une valeur explicite, ce qui donne une minoration exploitable.",
+    "role": "cle",
+    "etape": "Minoration sur [x-1/x, x]"
+   },
+   {
+    "nom": "Théorème des gendarmes",
+    "description": "On encadre la quantité étudiée par deux expressions de même limite pour conclure sans calcul direct.",
+    "role": "routine",
+    "etape": "Encadrement de ln F(x)/x^2 entre deux bornes tendant vers 1"
+   },
+   {
+    "nom": "Croissances comparées",
+    "description": "On utilise que ln x est négligeable devant toute puissance de x en +∞ pour annuler les termes résiduels.",
+    "role": "routine",
+    "etape": "Limite de (ln x)/x^2 égale à 0"
+   },
+   {
+    "nom": "Continuité de l'exponentielle",
+    "description": "On repasse à l'expression initiale en composant la limite de l'exposant par la fonction exponentielle continue.",
+    "role": "routine",
+    "etape": "Conclusion : limite égale à e"
+   }
+  ],
+  "prerequis": [
+   "Propriétés du logarithme et de l'exponentielle",
+   "Intégrale d'une fonction positive et croissance de l'intégrale",
+   "Théorème des gendarmes",
+   "Croissances comparées",
+   "Limite d'une composée"
+  ],
+  "piege": "Croire que l'exposant 1/x^2 tendant vers 0 impose une limite égale à 1, alors que l'intégrale croît comme e^{x^2}/(2x) et compense exactement l'exposant."
+ },
+ "ensa-2023-maths-q06": {
+  "type_exercice": "Limite en +∞ d'une forme indéterminée ∞×0 avec exponentielle et sinus",
+  "astuces": [
+   {
+    "nom": "Changement de variable",
+    "description": "Remplacer l'expression qui tend vers une valeur finie (ici la quantité qui tend vers 0) par une nouvelle variable pour se ramener à une limite en un point fini.",
+    "role": "cle",
+    "etape": "Poser t = e^{-x} avec t → 0⁺ quand x → +∞"
+   },
+   {
+    "nom": "Réécriture en quotient",
+    "description": "Exprimer le facteur qui diverge comme l'inverse de la nouvelle variable afin de transformer le produit ∞×0 en un quotient usuel.",
+    "role": "routine",
+    "etape": "Écrire e^x = 1/t pour obtenir sin t / t"
+   },
+   {
+    "nom": "Limite usuelle sin t / t",
+    "description": "Reconnaître la limite de référence sin t / t en 0, égale au nombre dérivé du sinus en 0.",
+    "role": "cle",
+    "etape": "Appliquer lim sin t / t = 1 quand t → 0"
+   }
+  ],
+  "prerequis": [
+   "Limite de l'exponentielle en +∞",
+   "Limite usuelle sin t / t en 0",
+   "Nombre dérivé",
+   "Composition de limites"
+  ],
+  "piege": "Conclure que la limite vaut 0 parce que sin(e^{-x}) tend vers 0, en oubliant que e^x tend vers +∞ (forme indéterminée ∞×0)."
+ },
+ "ensa-2015-maths-q14": {
+  "type_exercice": "Probabilités totales : relation de récurrence entre tirages successifs dans des urnes",
+  "astuces": [
+   {
+    "nom": "Composition de l'urne après ajout",
+    "description": "Déterminer le contenu exact de l'urne (nombre de boules de chaque couleur et total) au moment du tirage, en tenant compte de la boule ajoutée.",
+    "role": "routine",
+    "etape": "Composition de U_{n+1} au moment du tirage (5 boules)"
+   },
+   {
+    "nom": "Probabilités conditionnelles selon le tirage précédent",
+    "description": "Distinguer les cas selon le résultat de l'étape précédente et calculer la probabilité conditionnelle de l'événement dans chaque cas.",
+    "role": "routine",
+    "etape": "Calcul de P(E_{n+1}|E_n)=3/5 et P(E_{n+1}|non E_n)=2/5"
+   },
+   {
+    "nom": "Formule des probabilités totales",
+    "description": "Décomposer la probabilité d'un événement sur un système complet (E_n, non E_n) pour obtenir une relation de récurrence entre P_{n+1} et P_n.",
+    "role": "cle",
+    "etape": "P_{n+1}=3/5 P_n+2/5 (1-P_n)"
+   },
+   {
+    "nom": "Contrôle de cohérence d'une probabilité",
+    "description": "Écarter les propositions qui donneraient une probabilité supérieure à 1 ou incohérente avec les valeurs possibles.",
+    "role": "routine",
+    "etape": "Élimination des options A, B, C"
+   }
+  ],
+  "prerequis": [
+   "Probabilités conditionnelles",
+   "Formule des probabilités totales",
+   "Système complet d'événements",
+   "Tirages dans une urne"
+  ],
+  "piege": "Oublier que l'urne U_{n+1} contient 5 boules (et non 4) après l'ajout de la boule tirée, ce qui fausse le dénominateur."
+ },
+ "ensa-2018-maths-q12": {
+  "type_exercice": "Représentation paramétrique d'une droite dans l'espace (cube, repère orthonormé)",
+  "astuces": [
+   {
+    "nom": "Lecture des coordonnées dans le repère",
+    "description": "Exprimer chaque sommet par une combinaison des vecteurs de base du repère, puis en déduire ses coordonnées.",
+    "role": "cle",
+    "etape": "Déterminer D(0,1,0) et F(1,0,1) à partir de la figure"
+   },
+   {
+    "nom": "Vecteur directeur par différence de points",
+    "description": "Le vecteur directeur d'une droite passant par deux points s'obtient en soustrayant leurs coordonnées.",
+    "role": "routine",
+    "etape": "Calcul de FD = (-1,1,-1)"
+   },
+   {
+    "nom": "Écriture paramétrique de la droite",
+    "description": "Une droite passant par un point M0 et de vecteur directeur u s'écrit M0 + t·u, composante par composante.",
+    "role": "routine",
+    "etape": "Écrire x=-t, y=t+1, z=-t"
+   },
+   {
+    "nom": "Vérification par substitution de points",
+    "description": "Tester des valeurs du paramètre pour retrouver les points connus, ou comparer la colinéarité des vecteurs directeurs pour éliminer les propositions.",
+    "role": "routine",
+    "etape": "Contrôle avec t=0 et t=-1, élimination de A, B, D"
+   }
+  ],
+  "prerequis": [
+   "Repère orthonormé de l'espace",
+   "Coordonnées d'un vecteur",
+   "Équations paramétriques d'une droite",
+   "Colinéarité de vecteurs"
+  ],
+  "piege": "Se tromper de signe dans le vecteur directeur (par exemple sur y) ou mal situer F dans le repère."
+ },
+ "ensam-2012-maths-se-q09": {
+  "type_exercice": "Angle géométrique entre deux vecteurs dans le plan (produit scalaire)",
+  "astuces": [
+   {
+    "nom": "Coordonnées d'un vecteur",
+    "description": "Obtenir les composantes d'un vecteur en soustrayant les coordonnées de l'origine à celles de l'extrémité.",
+    "role": "routine",
+    "etape": "Calcul de AB et AC"
+   },
+   {
+    "nom": "Produit scalaire en coordonnées",
+    "description": "Calculer le produit scalaire de deux vecteurs en additionnant les produits de leurs composantes respectives.",
+    "role": "cle",
+    "etape": "Calcul de AB·AC = 1"
+   },
+   {
+    "nom": "Formule du cosinus de l'angle",
+    "description": "Exprimer le cosinus de l'angle entre deux vecteurs comme le quotient du produit scalaire par le produit des normes.",
+    "role": "cle",
+    "etape": "Obtention de cos(BAC) = √2/10"
+   },
+   {
+    "nom": "Norme d'un vecteur",
+    "description": "Calculer la longueur d'un vecteur par la racine de la somme des carrés de ses composantes.",
+    "role": "routine",
+    "etape": "Calcul de AB et AC"
+   },
+   {
+    "nom": "Déterminant pour le sinus",
+    "description": "Utiliser le déterminant de deux vecteurs pour obtenir le sinus de l'angle, puis la tangente par quotient avec le produit scalaire.",
+    "role": "routine",
+    "etape": "Vérification par la tangente"
+   },
+   {
+    "nom": "Arc cosinus ou arc tangente",
+    "description": "Exprimer un angle non remarquable à l'aide d'une fonction trigonométrique réciproque, en tenant compte du signe du cosinus.",
+    "role": "routine",
+    "etape": "Conclusion arccos / arctan"
+   }
+  ],
+  "prerequis": [
+   "Produit scalaire",
+   "Norme d'un vecteur",
+   "Déterminant de deux vecteurs",
+   "Fonctions arccos et arctan"
+  ],
+  "piege": "Oublier que le déterminant donne un signe (angle orienté) : l'angle géométrique se prend en valeur absolue du sinus, et il faut vérifier que le cosinus positif donne bien un angle aigu."
+ },
+ "ensam-2023-maths-q20": {
+  "type_exercice": "Limite en un point, forme indéterminée 0/0 avec exponentielle et logarithme",
+  "astuces": [
+   {
+    "nom": "Changement de variable",
+    "description": "Remplacer l'expression en x par une variable t liée (ici t = ln x) pour ramener la limite en un point à une limite usuelle en 0.",
+    "role": "routine",
+    "etape": "Poser t = ln x, x = e^t, t → 0⁻"
+   },
+   {
+    "nom": "Limite usuelle de l'exponentielle",
+    "description": "Utiliser (e^u − 1)/u → 1 quand u → 0 pour remplacer un dénominateur de la forme e^u − 1 par son équivalent u.",
+    "role": "routine",
+    "etape": "Équivalent du dénominateur e^{t/2} − 1 ~ t/2"
+   },
+   {
+    "nom": "Factorisation en produit de facteurs",
+    "description": "Réécrire le quotient comme un produit d'un facteur dont la limite est usuelle (égale à 1) et d'un facteur à étudier séparément.",
+    "role": "routine",
+    "etape": "Écriture f = (2/t)e^{2/t} · (t/2)/(e^{t/2} − 1)"
+   },
+   {
+    "nom": "Croissances comparées",
+    "description": "Pour u → −∞, le produit u·e^{au} (a > 0) tend vers 0 car l'exponentielle l'emporte sur la puissance.",
+    "role": "cle",
+    "etape": "Étude de 2u e^{2u} avec u = 1/t → −∞"
+   },
+   {
+    "nom": "Inversion de variable",
+    "description": "Poser u = 1/t pour transformer une limite en 0 avec exponentielle de 1/t en une limite à l'infini de type croissances comparées.",
+    "role": "cle",
+    "etape": "Passage de t → 0⁻ à u → −∞"
+   }
+  ],
+  "prerequis": [
+   "Limites usuelles de l'exponentielle",
+   "Croissances comparées",
+   "Limites de ln en 1",
+   "Formes indéterminées",
+   "Composition de limites"
+  ],
+  "piege": "Conclure trop vite à une forme 0/0 sans issue, ou oublier que e^{2/ln x} tend vers 0 car 2/ln x → −∞ (et non +∞) quand x → 1⁻."
+ },
+ "ensam-2018-maths-q06": {
+  "type_exercice": "Limite en un point, forme indéterminée 0/0 avec racine cubique",
+  "astuces": [
+   {
+    "nom": "Taux d'accroissement et nombre dérivé",
+    "description": "Reconnaître dans le quotient la forme (f(x)-f(a))/(x-a) pour en déduire que la limite vaut f'(a), à condition que f soit dérivable en a.",
+    "role": "cle",
+    "etape": "Identifier f(x)=(x+8)^{1/3} et la limite comme f'(0)"
+   },
+   {
+    "nom": "Dérivée d'une puissance composée",
+    "description": "Dériver une expression de la forme (u(x))^α par la formule α·u'·u^{α-1}, puis évaluer au point voulu.",
+    "role": "routine",
+    "etape": "Calcul de f'(x) puis de f'(0)"
+   },
+   {
+    "nom": "Identité a³-b³ (quantité conjuguée)",
+    "description": "Multiplier numérateur et dénominateur par a²+ab+b² pour éliminer une racine cubique grâce à a³-b³=(a-b)(a²+ab+b²).",
+    "role": "routine",
+    "etape": "Vérification par la méthode algébrique alternative"
+   },
+   {
+    "nom": "Calcul de puissance fractionnaire",
+    "description": "Évaluer une puissance rationnelle d'un cube parfait, par exemple 8^{-2/3}=1/4.",
+    "role": "routine",
+    "etape": "Évaluation de 8^{-2/3}"
+   }
+  ],
+  "prerequis": [
+   "Définition du nombre dérivé",
+   "Dérivée de (u)^α",
+   "Racine cubique",
+   "Identité remarquable a³-b³",
+   "Limites et formes indéterminées"
+  ],
+  "piege": "Substituer directement x=0 et conclure sur la forme 0/0, ou se tromper dans l'exposant -2/3 lors de la dérivation."
+ },
+ "ensam-2016-maths-sm-q15": {
+  "type_exercice": "Divisibilité d'une expression polynomiale par k+3 dans Z (valeurs entières d'une fraction)",
+  "astuces": [
+   {
+    "nom": "Réduction modulo le diviseur",
+    "description": "Pour tester si un entier d = k+a divise un polynôme P(k), on remplace k par -a (congruence k ≡ -a mod d) afin d'obtenir le reste constant de P modulo d.",
+    "role": "cle",
+    "etape": "Remplacer k par -3 dans chaque facteur du produit"
+   },
+   {
+    "nom": "Compatibilité des congruences avec le produit",
+    "description": "Les congruences se multiplient : le reste d'un produit est le produit des restes modulo le même entier.",
+    "role": "routine",
+    "etape": "Obtenir P(k) ≡ 1×7 = 7 mod (k+3)"
+   },
+   {
+    "nom": "Ramener à un diviseur d'une constante",
+    "description": "La divisibilité de P(k) par k+3 équivaut à la divisibilité de la constante restante par k+3, ce qui limite k à un ensemble fini.",
+    "role": "cle",
+    "etape": "Conclure que k+3 divise 7"
+   },
+   {
+    "nom": "Liste des diviseurs relatifs",
+    "description": "On énumère tous les diviseurs d'un entier, positifs et négatifs, puis on résout l'équation linéaire correspondante pour chacun.",
+    "role": "routine",
+    "etape": "Résoudre k+3 ∈ {±1, ±7}"
+   },
+   {
+    "nom": "Vérification des valeurs exclues",
+    "description": "On contrôle que les solutions trouvées respectent la condition d'existence du dénominateur et on teste une valeur.",
+    "role": "routine",
+    "etape": "Vérifier k ≠ -3 et tester k=4"
+   }
+  ],
+  "prerequis": [
+   "Divisibilité dans Z",
+   "Congruences",
+   "Diviseurs d'un entier",
+   "Fractions et valeurs entières"
+  ],
+  "piege": "Oublier les diviseurs négatifs de 7 (donc les solutions -4 et -10) ou développer le produit au lieu de réduire modulo k+3."
+ },
+ "ensam-2023-maths-q23": {
+  "type_exercice": "Plan tangent à une sphère en un point donné",
+  "astuces": [
+   {
+    "nom": "Complétion des carrés",
+    "description": "Mettre l'équation d'une sphère sous la forme (x-a)^2+(y-b)^2+(z-c)^2=R^2 pour lire directement son centre et son rayon.",
+    "role": "routine",
+    "etape": "Étape 1 : obtenir le centre et le rayon de S"
+   },
+   {
+    "nom": "Vérification d'appartenance d'un point",
+    "description": "Remplacer les coordonnées du point dans l'équation de la surface pour s'assurer qu'il lui appartient avant de parler de plan tangent en ce point.",
+    "role": "routine",
+    "etape": "Étape 2 : vérifier que O appartient à S"
+   },
+   {
+    "nom": "Plan tangent orthogonal au rayon",
+    "description": "Le plan tangent à une sphère en un point est orthogonal au rayon issu du centre vers ce point, donc le vecteur centre-point est un vecteur normal du plan.",
+    "role": "cle",
+    "etape": "Étape 3 : prendre ΩO comme vecteur normal"
+   },
+   {
+    "nom": "Équation de plan par produit scalaire",
+    "description": "Écrire qu'un point M est dans le plan si et seulement si le produit scalaire du vecteur joignant le point donné à M avec le vecteur normal est nul.",
+    "role": "routine",
+    "etape": "Étape 4 : obtenir l'équation y+z=0"
+   },
+   {
+    "nom": "Distance centre-plan égale au rayon",
+    "description": "Un plan est tangent à une sphère si et seulement si la distance du centre au plan est égale au rayon ; cela permet de contrôler le résultat.",
+    "role": "routine",
+    "etape": "Vérification finale"
+   }
+  ],
+  "prerequis": [
+   "Équation cartésienne d'une sphère",
+   "Produit scalaire dans l'espace",
+   "Vecteur normal à un plan",
+   "Distance d'un point à un plan"
+  ],
+  "piege": "Oublier de vérifier que O appartient à S, ou mal lire le centre en confondant les signes lors de la complétion des carrés."
+ },
+ "ensam-2008-maths-sm-q14": {
+  "type_exercice": "Négation d'une implication (logique propositionnelle)",
+  "astuces": [
+   {
+    "nom": "Formalisation par propositions",
+    "description": "Remplacer les phrases du langage courant par des propositions notées par des lettres pour manipuler la structure logique de l'énoncé.",
+    "role": "routine",
+    "etape": "Poser V et M et écrire P : V ⇒ M"
+   },
+   {
+    "nom": "Réécriture de l'implication",
+    "description": "Transformer une implication (A ⇒ B) en disjonction (non A ou B) afin de pouvoir appliquer les règles de négation.",
+    "role": "cle",
+    "etape": "Utiliser (V ⇒ M) ≡ (non V ou M)"
+   },
+   {
+    "nom": "Lois de De Morgan",
+    "description": "La négation d'une disjonction est la conjonction des négations (et réciproquement), avec double négation éliminée.",
+    "role": "cle",
+    "etape": "Nier (non V ou M) pour obtenir V et non M"
+   },
+   {
+    "nom": "Traduction en langage courant",
+    "description": "Reformuler le résultat symbolique en une phrase française correspondant aux propositions initiales.",
+    "role": "routine",
+    "etape": "Écrire « le carreau est vert et il n'est pas en marbre »"
+   }
+  ],
+  "prerequis": [
+   "Implication logique",
+   "Négation",
+   "Lois de De Morgan",
+   "Équivalence logique"
+  ],
+  "piege": "Croire que la négation d'une implication est une implication (par exemple « si V alors non M ») au lieu d'une conjonction « V et non M »."
+ },
+ "ensam-2008-maths-se-q1-01": {
+  "type_exercice": "Somme géométrique : produit par (1-q) et factorisation de 1-q^{n+1}",
+  "astuces": [
+   {
+    "nom": "Distributivité sur une somme",
+    "description": "Multiplier chaque terme d'une somme par le facteur extérieur pour écrire le produit comme différence de deux sommes décalées.",
+    "role": "routine",
+    "etape": "Développer le produit en deux sommes"
+   },
+   {
+    "nom": "Télescopage",
+    "description": "Aligner deux sommes décalées d'un rang afin que les termes intermédiaires s'annulent deux à deux et qu'il ne reste que les termes extrêmes.",
+    "role": "cle",
+    "etape": "Simplifier les termes q à q^n qui s'annulent"
+   },
+   {
+    "nom": "Formule de la somme géométrique",
+    "description": "Déduire la somme des termes consécutifs d'une suite géométrique en divisant par (1-q) lorsque la raison est différente de 1.",
+    "role": "routine",
+    "etape": "Remarque finale : expression de 1+q+...+q^n"
+   }
+  ],
+  "prerequis": [
+   "Distributivité",
+   "Notation des sommes",
+   "Suites géométriques",
+   "Puissances"
+  ],
+  "piege": "Se tromper sur l'exposant final : on obtient q^{n+1} et non q^n."
+ },
+ "ensam-2014-maths-se-q03": {
+  "type_exercice": "Puissance d'un nombre complexe, forme algébrique via Moivre",
+  "astuces": [
+   {
+    "nom": "Calcul du module",
+    "description": "Calculer le module d'un complexe à partir de la somme des carrés de ses parties réelle et imaginaire, en exploitant les simplifications entre radicaux.",
+    "role": "routine",
+    "etape": "Module de w égal à 2"
+   },
+   {
+    "nom": "Reconnaître cosinus et sinus remarquables",
+    "description": "Identifier les racines imbriquées comme des valeurs de cosinus et sinus d'angles remarquables (15°, 75°), en vérifiant que leur carré redonne l'expression sous la racine.",
+    "role": "cle",
+    "etape": "Écrire les racines comme 2 sin(π/12) et 2 cos(π/12)"
+   },
+   {
+    "nom": "Passage en forme exponentielle",
+    "description": "Mettre le complexe sous la forme r e^{iθ} en factorisant le module et en identifiant cosinus et sinus de l'argument.",
+    "role": "routine",
+    "etape": "w = 2 e^{-i5π/12}"
+   },
+   {
+    "nom": "Formule de Moivre",
+    "description": "Élever à une puissance n en élevant le module à la puissance n et en multipliant l'argument par n.",
+    "role": "cle",
+    "etape": "Calcul de w^42"
+   },
+   {
+    "nom": "Réduction modulo 2π",
+    "description": "Ramener un grand argument à un angle de référence en retirant des multiples de 2π pour lire la forme algébrique.",
+    "role": "routine",
+    "etape": "-35π/2 congru à π/2 modulo 2π"
+   }
+  ],
+  "prerequis": [
+   "Module d'un nombre complexe",
+   "Forme trigonométrique et exponentielle",
+   "Formule de Moivre",
+   "Valeurs de cos et sin de π/12",
+   "Congruences d'angles modulo 2π"
+  ],
+  "piege": "Oublier le signe moins de la partie imaginaire (argument -5π/12) ou se tromper dans la réduction de l'argument modulo 2π."
+ },
+ "ensam-2015-maths-se-q01": {
+  "type_exercice": "Négation d'une proposition quantifiée et valeur de vérité d'une inégalité",
+  "astuces": [
+   {
+    "nom": "Négation d'une proposition quantifiée",
+    "description": "Pour nier une proposition quantifiée, on échange les quantificateurs (∀ devient ∃ et inversement) et on remplace la propriété par sa négation, sans toucher au domaine.",
+    "role": "cle",
+    "etape": "Écriture de la négation de P"
+   },
+   {
+    "nom": "Négation d'une inégalité",
+    "description": "La négation d'une inégalité large est l'inégalité stricte de sens contraire (non(≥) devient <).",
+    "role": "routine",
+    "etape": "Remplacement de ≥ 2 par < 2"
+   },
+   {
+    "nom": "Réduction au même dénominateur",
+    "description": "On étudie le signe d'une différence en la ramenant à une seule fraction pour faire apparaître une forme factorisée.",
+    "role": "routine",
+    "etape": "Calcul de a + 1/a − 2"
+   },
+   {
+    "nom": "Identité remarquable et signe d'un carré",
+    "description": "On reconnaît un carré parfait dans le numérateur ; un carré étant positif, le signe du quotient se déduit de celui du dénominateur.",
+    "role": "cle",
+    "etape": "Écriture de (a−1)²/a et conclusion sur le signe"
+   }
+  ],
+  "prerequis": [
+   "Quantificateurs ∀ et ∃",
+   "Négation d'une proposition",
+   "Identités remarquables",
+   "Signe d'un quotient"
+  ],
+  "piege": "Écrire ≤ 2 au lieu de < 2 dans la négation : la négation de ≥ est la inégalité stricte <."
+ },
+ "ensam-2019-maths-q06": {
+  "type_exercice": "Équation différentielle non linéaire y' + a y² = 0 (variables séparables) avec condition initiale",
+  "astuces": [
+   {
+    "nom": "Changement de fonction inverse",
+    "description": "Pour une équation de type y' = k y² avec y non nulle, diviser par y² et poser z = 1/y pour se ramener à une équation z' = constante.",
+    "role": "cle",
+    "etape": "Division par y² et passage à (1/y)' = 3"
+   },
+   {
+    "nom": "Intégration directe",
+    "description": "Intégrer une dérivée constante pour obtenir une fonction affine avec une constante d'intégration, puis revenir à la fonction initiale par inversion.",
+    "role": "routine",
+    "etape": "Obtention de 1/y = 3x + c puis y = 1/(3x+c)"
+   },
+   {
+    "nom": "Détermination de la constante par condition",
+    "description": "Traduire une condition géométrique (intersection avec la droite y = x) en condition sur la fonction, puis résoudre l'équation en la constante.",
+    "role": "routine",
+    "etape": "Utilisation de y0(1) = 1 pour trouver c = -2"
+   },
+   {
+    "nom": "Prolongement par continuité en borne",
+    "description": "Quand la condition porte sur une borne exclue de l'intervalle, on l'interprète par la limite ou le prolongement par continuité de la solution.",
+    "role": "cle",
+    "etape": "Interprétation de y0(1)=1 sur l'intervalle ouvert ]1,+∞["
+   },
+   {
+    "nom": "Vérification de la solution",
+    "description": "Contrôler que la fonction trouvée est définie, ne s'annule pas sur l'intervalle et vérifie l'équation en la dérivant.",
+    "role": "routine",
+    "etape": "Vérification du signe de 3x-2 et de y0' = -3y0²"
+   }
+  ],
+  "prerequis": [
+   "Équations différentielles du premier ordre",
+   "Dérivée de la fonction inverse",
+   "Primitives usuelles",
+   "Continuité et prolongement par continuité"
+  ],
+  "piege": "Oublier que la condition est en x = 1, borne exclue de l'intervalle, et ne pas l'interpréter comme valeur de prolongement par continuité."
+ },
+ "ensam-2010-maths-sm-q27": {
+  "type_exercice": "Système d'équations en nombres entiers (dénombrement sous contraintes de somme)",
+  "astuces": [
+   {
+    "nom": "Modélisation par inconnues entières",
+    "description": "Traduire un problème de choix d'objets par des inconnues entières (effectifs de chaque type) soumises à des équations sur le nombre total et sur la somme.",
+    "role": "routine",
+    "etape": "Mise en équation avec a, b, c"
+   },
+   {
+    "nom": "Élimination d'une inconnue",
+    "description": "Combiner linéairement deux équations pour supprimer une inconnue et se ramener à une équation à deux inconnues.",
+    "role": "cle",
+    "etape": "Retrancher 3 fois la première équation pour obtenir b+5c=17"
+   },
+   {
+    "nom": "Encadrement des inconnues entières",
+    "description": "Utiliser les bornes sur les entiers (positivité, maximum disponible) pour limiter les valeurs possibles et conclure à une solution unique.",
+    "role": "cle",
+    "etape": "Déduire c=3 de 0≤b≤7 puis b et a"
+   },
+   {
+    "nom": "Vérification de la solution",
+    "description": "Remplacer la solution trouvée dans les conditions de départ pour confirmer le résultat.",
+    "role": "routine",
+    "etape": "Contrôle de la somme 41 et du nombre 13 éliminés"
+   }
+  ],
+  "prerequis": [
+   "Systèmes d'équations linéaires",
+   "Équations en nombres entiers",
+   "Inégalités et encadrements"
+  ],
+  "piege": "Oublier que a, b, c sont bornés par 7 et positifs, ce qui élimine les solutions comme c=2 (qui donne a=-1)."
+ },
+ "ensam-2014-maths-sm-q13": {
+  "type_exercice": "Intégrale définie par symétrie des bornes (changement de variable t = a − x)",
+  "astuces": [
+   {
+    "nom": "Changement de variable symétrique",
+    "description": "Poser t = a + b − x pour échanger les bornes et faire apparaître la même intégrale avec les rôles de deux fonctions permutés.",
+    "role": "cle",
+    "etape": "Poser t = π/2 − x, échange de sin et cos"
+   },
+   {
+    "nom": "Relations de cofonction",
+    "description": "Utiliser sin(π/2 − t) = cos t et cos(π/2 − t) = sin t pour transformer l'intégrande.",
+    "role": "routine",
+    "etape": "Réécriture de l'intégrande après changement de variable"
+   },
+   {
+    "nom": "Variable d'intégration muette",
+    "description": "Le nom de la variable d'intégration n'influe pas sur la valeur de l'intégrale, ce qui permet d'identifier deux intégrales écrites avec des lettres différentes.",
+    "role": "routine",
+    "etape": "Identification de L avec M"
+   },
+   {
+    "nom": "Intégrale associée complémentaire",
+    "description": "Introduire une intégrale jumelle dont la somme avec l'intégrale cherchée simplifie le numérateur et le dénominateur, donnant une intégrale triviale.",
+    "role": "cle",
+    "etape": "Calcul de L + M = ∫ 1 dx"
+   },
+   {
+    "nom": "Résolution par égalité L = M",
+    "description": "Combiner L = M et L + M = valeur connue pour en déduire 2L et conclure.",
+    "role": "routine",
+    "etape": "Conclusion 2L = π/2"
+   }
+  ],
+  "prerequis": [
+   "Changement de variable dans une intégrale",
+   "Linéarité de l'intégrale",
+   "Formules de trigonométrie (angles complémentaires)",
+   "Continuité et intégrabilité sur un segment"
+  ],
+  "piege": "Oublier d'échanger les bornes (ou le signe de dx) lors du changement de variable, ou ne pas vérifier que le dénominateur ne s'annule pas."
+ },
+ "ensam-2008-maths-se-q1-05": {
+  "type_exercice": "Roulement sans glissement : avancée d'une planche posée sur des rondins",
+  "astuces": [
+   {
+    "nom": "Périmètre d'un cercle",
+    "description": "Calculer la longueur parcourue par un point de la circonférence en un tour grâce à la formule P = π × diamètre.",
+    "role": "routine",
+    "etape": "Calcul du périmètre du rondin à partir de sa hauteur"
+   },
+   {
+    "nom": "Roulement sans glissement",
+    "description": "Lorsqu'un objet roule sans glisser, la distance parcourue par son centre en un tour est égale à son périmètre.",
+    "role": "routine",
+    "etape": "Avancée du centre du rondin sur le sol"
+   },
+   {
+    "nom": "Centre instantané de rotation",
+    "description": "Le point de contact avec le sol est immobile, donc la vitesse d'un point est proportionnelle à sa distance à ce point de contact ; le point le plus haut va deux fois plus vite que le centre.",
+    "role": "cle",
+    "etape": "Comparaison de la vitesse du point haut et du centre"
+   },
+   {
+    "nom": "Composition des déplacements",
+    "description": "Le déplacement par rapport au sol est la somme du déplacement du support et du déplacement relatif de l'objet posé dessus, ce qui double l'avancée.",
+    "role": "cle",
+    "etape": "Avancée de la planche égale à deux fois celle du centre"
+   }
+  ],
+  "prerequis": [
+   "Périmètre d'un cercle",
+   "Roulement sans glissement",
+   "Vitesse d'un point d'un solide en rotation",
+   "Changement de référentiel"
+  ],
+  "piege": "Répondre 100 cm en oubliant que les rondins avancent eux aussi d'un périmètre par rapport au sol."
+ },
+ "ensam-2015-physique-sm-q21": {
+  "type_exercice": "Cinématique plane : direction du vecteur vitesse à partir des équations horaires",
+  "astuces": [
+   {
+    "nom": "Dérivation des coordonnées",
+    "description": "Le vecteur vitesse s'obtient en dérivant par rapport au temps chaque coordonnée de la position.",
+    "role": "routine",
+    "etape": "Calcul de v_x et v_y à partir de x(t) et y(t)"
+   },
+   {
+    "nom": "Repérage du quadrant",
+    "description": "Les signes des composantes d'un vecteur indiquent dans quel quadrant se situe son angle, ce qui fixe l'intervalle de l'angle recherché.",
+    "role": "cle",
+    "etape": "Constat que v_x<0 et v_y>0, donc angle dans ]π/2, π["
+   },
+   {
+    "nom": "Arctangente corrigée du quadrant",
+    "description": "L'angle d'un vecteur se déduit de arctan(v_y/v_x) en ajoutant π lorsque la composante en x est négative, l'arctangente seule ne donnant que des angles dans ]-π/2, π/2[.",
+    "role": "cle",
+    "etape": "Passage de tan θ = -9/4 à θ = π − arctan(9/4)"
+   },
+   {
+    "nom": "Relation arctan(a)+arctan(1/a)",
+    "description": "Pour a>0, arctan(a)+arctan(1/a)=π/2, ce qui permet de réécrire un angle sous la forme proposée.",
+    "role": "routine",
+    "etape": "Transformation de arctan(9/4) en π/2 − arctan(4/9)"
+   }
+  ],
+  "prerequis": [
+   "Dérivation de polynômes",
+   "Vecteur vitesse et ses composantes",
+   "Fonction arctangente",
+   "Angle d'un vecteur dans le plan"
+  ],
+  "piege": "Oublier le signe négatif de v_x et prendre directement arctan(v_y/v_x) ou l'angle du premier quadrant, ce qui mène à la proposition D."
+ },
+ "ensam-2012-physique-se-vf-q04": {
+  "type_exercice": "Circuit RLC série libre : influence de la résistance sur la pseudo-période",
+  "astuces": [
+   {
+    "nom": "Équation différentielle du circuit RLC",
+    "description": "Appliquer la loi des mailles au circuit série libre pour obtenir une équation différentielle linéaire du second ordre à coefficients constants.",
+    "role": "routine",
+    "etape": "Écriture de l'équation avec la résistance interne r"
+   },
+   {
+    "nom": "Pseudo-période en régime pseudo-périodique",
+    "description": "Identifier le régime faiblement amorti et exprimer la pseudo-période à partir de la pulsation propre et du coefficient d'amortissement.",
+    "role": "cle",
+    "etape": "Expression de T en fonction de r, L et C"
+   },
+   {
+    "nom": "Approximation du faible amortissement",
+    "description": "Négliger le terme d'amortissement devant la pulsation propre pour retrouver la période propre : l'amortissement agit surtout sur l'amplitude.",
+    "role": "cle",
+    "etape": "Conclusion T ≈ T0 lorsque r/(2L) ≪ ω0"
+   },
+   {
+    "nom": "Interprétation de la formulation de l'énoncé",
+    "description": "Repérer que des tournures comme « on peut considérer » appellent une réponse fondée sur l'approximation usuelle du cours plutôt que sur une lecture stricte.",
+    "role": "routine",
+    "etape": "Choix entre Vrai (approximation) et Faux (lecture stricte)"
+   }
+  ],
+  "prerequis": [
+   "Circuit RLC série libre",
+   "Régimes pseudo-périodique, critique et apériodique",
+   "Période propre d'un circuit LC",
+   "Amortissement des oscillations électriques"
+  ],
+  "piege": "Répondre Faux en lisant strictement l'énoncé alors que la pseudo-période dépend légèrement de r, au lieu de reconnaître l'approximation du faible amortissement."
+ },
+ "ensa-2022-pc-q26": {
+  "type_exercice": "QCM de cours sur les propriétés des ondes lumineuses (fréquence, longueur d'onde, milieu de propagation)",
+  "astuces": [
+   {
+    "nom": "Fréquence imposée par la source",
+    "description": "La fréquence d'une onde est fixée par la source et reste inchangée lors d'un changement de milieu, contrairement à la célérité et à la longueur d'onde.",
+    "role": "cle",
+    "etape": "Validation de la proposition A"
+   },
+   {
+    "nom": "Relation λ = v/ν avec indice",
+    "description": "Dans un milieu d'indice n, la célérité vaut c/n et la longueur d'onde vaut λ0/n : elle varie avec le milieu à fréquence constante.",
+    "role": "cle",
+    "etape": "Réfutation de la proposition D"
+   },
+   {
+    "nom": "Phénomènes prouvant le caractère ondulatoire",
+    "description": "Les interférences et la diffraction sont toutes deux des manifestations de la nature ondulatoire ; aucune n'est exclusive.",
+    "role": "routine",
+    "etape": "Réfutation de la proposition B"
+   },
+   {
+    "nom": "Distinction onde mécanique / électromagnétique",
+    "description": "Une onde mécanique nécessite un milieu matériel, alors qu'une onde électromagnétique se propage aussi dans le vide.",
+    "role": "routine",
+    "etape": "Réfutation de la proposition C"
+   },
+   {
+    "nom": "Élimination des propositions fausses",
+    "description": "Examiner chaque proposition d'un QCM et écarter celles qui contredisent le cours jusqu'à ne garder que la bonne.",
+    "role": "routine",
+    "etape": "Choix final de la réponse"
+   }
+  ],
+  "prerequis": [
+   "Fréquence et période d'une onde",
+   "Célérité et indice de réfraction",
+   "Longueur d'onde",
+   "Diffraction et interférences",
+   "Ondes mécaniques et ondes lumineuses"
+  ],
+  "piege": "Confondre la fréquence (invariante) avec la longueur d'onde (qui dépend de l'indice du milieu)."
+ },
+ "ensam-2008-physique-sm-q03": {
+  "type_exercice": "Dynamique d'un véhicule sur route horizontale avec force motrice et frottements constants (RFD)",
+  "astuces": [
+   {
+    "nom": "Conversion km/h en m/s",
+    "description": "Diviser une vitesse exprimée en km/h par 3,6 pour obtenir des m/s avant tout calcul dans le système international.",
+    "role": "routine",
+    "etape": "Conversion de 45 km/h en 12,5 m/s"
+   },
+   {
+    "nom": "Mouvement rectiligne uniformément accéléré",
+    "description": "Quand la somme des forces est constante, l'accélération est constante ; avec une vitesse initiale nulle, on a v = a t, d'où a = v/t.",
+    "role": "cle",
+    "etape": "Calcul de l'accélération à partir de v et de la durée"
+   },
+   {
+    "nom": "Deuxième loi de Newton projetée",
+    "description": "Appliquer la relation fondamentale de la dynamique en projection sur l'axe du mouvement, en comptant positivement les forces dans le sens du mouvement et négativement celles qui s'y opposent.",
+    "role": "cle",
+    "etape": "Écriture de F - f = m a"
+   },
+   {
+    "nom": "Compensation poids et réaction normale",
+    "description": "Sur un plan horizontal, le poids et la réaction normale s'annulent et n'interviennent pas dans l'équation du mouvement.",
+    "role": "routine",
+    "etape": "Simplification du bilan des forces"
+   }
+  ],
+  "prerequis": [
+   "Deuxième loi de Newton",
+   "Mouvement rectiligne uniformément accéléré",
+   "Bilan des forces",
+   "Conversion d'unités"
+  ],
+  "piege": "Oublier de convertir les km/h en m/s ou soustraire les frottements au lieu de les ajouter à m a."
+ },
+ "ensam-2016-physique-se-q16": {
+  "type_exercice": "Champ gravitationnel à l'altitude z : détermination du rayon d'une planète à partir de deux mesures",
+  "astuces": [
+   {
+    "nom": "Champ gravitationnel à symétrie sphérique",
+    "description": "Le champ créé par un corps à symétrie sphérique à une distance r de son centre vaut G = 𝒢M/r², avec r = rayon + altitude (et non l'altitude seule).",
+    "role": "cle",
+    "etape": "Écrire G(z) = 𝒢M/(R+z)²"
+   },
+   {
+    "nom": "Élimination d'une inconnue par rapport",
+    "description": "Le rapport de deux mesures de la même grandeur fait disparaître les constantes inconnues (masse, constante de gravitation) et ne laisse que les paramètres cherchés.",
+    "role": "cle",
+    "etape": "Former G1/G2 pour éliminer M"
+   },
+   {
+    "nom": "Passage à la racine carrée",
+    "description": "Pour ramener un rapport de carrés à un rapport linéaire, on prend la racine carrée des deux membres (grandeurs positives).",
+    "role": "routine",
+    "etape": "Poser k = √(G1/G2) = (R+z2)/(R+z1)"
+   },
+   {
+    "nom": "Isolation de l'inconnue par factorisation",
+    "description": "On résout l'équation linéaire en l'inconnue en regroupant les termes, puis on réécrit le numérateur pour faire apparaître la différence des données et obtenir la forme attendue.",
+    "role": "routine",
+    "etape": "Résoudre R(k-1) = z2 - k z1 et réécrire z2 - k z1 = (z2 - z1) - (k-1) z1"
+   },
+   {
+    "nom": "Symétrie des indices",
+    "description": "Échanger les rôles des deux mesures donne une écriture équivalente du résultat, ce qui permet de reconnaître plusieurs propositions correctes.",
+    "role": "routine",
+    "etape": "Remarque sur l'équivalence de C et D"
+   }
+  ],
+  "prerequis": [
+   "Loi de gravitation de Newton",
+   "Champ gravitationnel d'un corps sphérique",
+   "Altitude et distance au centre",
+   "Résolution d'équations littérales"
+  ],
+  "piege": "Oublier la racine carrée (champ en 1/(R+z)²) ou prendre z comme distance au centre au lieu de R+z ; de plus C et D sont équivalentes."
+ },
+ "ensa-2018-pc-q29": {
+  "type_exercice": "Nombre de photons émis par seconde par un laser (puissance et énergie du photon)",
+  "astuces": [
+   {
+    "nom": "Relation de Planck-Einstein",
+    "description": "L'énergie d'un photon se calcule par E = hc/λ à partir de la longueur d'onde de la radiation dans le vide.",
+    "role": "cle",
+    "etape": "Calcul de l'énergie d'un photon"
+   },
+   {
+    "nom": "Puissance comme énergie par seconde",
+    "description": "La puissance d'une source est l'énergie émise par unité de temps, donc P = N·E où N est le nombre de photons émis par seconde.",
+    "role": "cle",
+    "etape": "Bilan d'énergie sur une seconde"
+   },
+   {
+    "nom": "Conversion des préfixes en puissances de dix",
+    "description": "Convertir milli, nano et les expressions du type « million de milliards » en puissances de dix pour effectuer l'application numérique.",
+    "role": "routine",
+    "etape": "Application numérique et conversion dans l'unité des propositions"
+   },
+   {
+    "nom": "Estimation par ordres de grandeur",
+    "description": "Comparer le résultat aux propositions séparées par des facteurs 10 pour repérer une erreur de puissance de dix.",
+    "role": "routine",
+    "etape": "Élimination des autres options"
+   }
+  ],
+  "prerequis": [
+   "Énergie d'un photon",
+   "Relation E = hc/λ",
+   "Puissance et énergie",
+   "Puissances de dix et préfixes SI"
+  ],
+  "piege": "Oublier de convertir nm en m ou mW en W, ce qui décale le résultat d'une ou plusieurs puissances de dix."
+ },
+ "ensa-2021-pc-q29": {
+  "type_exercice": "Mesure de la distance entre deux récepteurs d'une onde sonore progressive à partir d'un oscillogramme (retard entre les deux voies)",
+  "astuces": [
+   {
+    "nom": "Lecture de la période",
+    "description": "Déterminer la période d'un signal sinusoïdal en comptant le nombre de divisions entre deux maxima successifs et en multipliant par la sensibilité horizontale (balayage).",
+    "role": "routine",
+    "etape": "Lire T = 5 div × 1 ms/div = 5 ms"
+   },
+   {
+    "nom": "Lecture du retard temporel",
+    "description": "Mesurer le décalage horizontal entre deux courbes homologues (maxima ou passages par zéro) pour obtenir le retard τ en unités de temps, et identifier quelle voie est en retard.",
+    "role": "cle",
+    "etape": "Lire τ = 1 div × 1 ms/div = 1 ms entre les deux maxima"
+   },
+   {
+    "nom": "Relation distance, célérité et retard",
+    "description": "Relier la distance parcourue par l'onde à sa célérité et au retard : d = v(τ + kT), la distance minimale correspondant à k = 0, soit d = v·τ.",
+    "role": "cle",
+    "etape": "Poser d_min = v·τ avec k = 0"
+   },
+   {
+    "nom": "Célérité usuelle du son",
+    "description": "Utiliser la valeur usuelle de la célérité du son dans l'air (340 m/s) lorsque l'énoncé ne la donne pas.",
+    "role": "routine",
+    "etape": "Prendre v = 340 m/s"
+   },
+   {
+    "nom": "Conversion d'unités",
+    "description": "Convertir soigneusement ms en s et m en cm pour éviter les erreurs d'un facteur 10 ou 100.",
+    "role": "routine",
+    "etape": "Calculer 340 × 10⁻³ = 0,34 m = 34 cm"
+   }
+  ],
+  "prerequis": [
+   "Onde progressive sinusoïdale",
+   "Période et fréquence",
+   "Célérité d'une onde",
+   "Retard temporel entre deux points",
+   "Lecture d'un oscillogramme (sensibilité, balayage)"
+  ],
+  "piege": "Lire un décalage d'une demi-division au lieu d'une division, ou se tromper d'un facteur 10 dans la conversion des unités."
+ },
+ "ensa-2025-pc-q29": {
+  "type_exercice": "Circuit RL : intensité en régime permanent par lecture graphique",
+  "astuces": [
+   {
+    "nom": "Identifier la tension mesurée",
+    "description": "Repérer, à partir du schéma et des voies de l'oscilloscope, quel dipôle correspond à chaque courbe pour savoir quelle tension on lit.",
+    "role": "cle",
+    "etape": "Associer la courbe (C2) à la tension aux bornes de R0"
+   },
+   {
+    "nom": "Loi d'Ohm",
+    "description": "Relier la tension aux bornes d'un conducteur ohmique à l'intensité du courant qui le traverse par u = R i.",
+    "role": "routine",
+    "etape": "Calcul de I = U_BM / R0"
+   },
+   {
+    "nom": "Lecture de l'asymptote",
+    "description": "En régime permanent, la courbe de réponse atteint une valeur constante, que l'on lit graphiquement en tenant compte de l'échelle.",
+    "role": "cle",
+    "etape": "Lire U_BM ≈ 9 V sur l'asymptote de (C2)"
+   },
+   {
+    "nom": "Bobine en régime permanent",
+    "description": "En régime permanent, di/dt = 0 : la bobine se comporte comme sa seule résistance interne.",
+    "role": "routine",
+    "etape": "Vérification de l'asymptote de (C1) avec (R0 + r0) I"
+   },
+   {
+    "nom": "Élimination par vérification",
+    "description": "Tester les propositions en calculant la valeur de tension qu'elles impliqueraient et en les comparant au graphe.",
+    "role": "routine",
+    "etape": "Rejet des options B, C et D"
+   }
+  ],
+  "prerequis": [
+   "Loi d'Ohm",
+   "Réponse d'un dipôle RL à un échelon de tension",
+   "Comportement d'une bobine en régime permanent",
+   "Lecture de courbes à l'oscilloscope"
+  ],
+  "piege": "Confondre les voies : prendre U_AM (qui inclut r0) au lieu de U_BM pour calculer I avec R0, ou lire l'asymptote avec une mauvaise échelle."
+ },
+ "ensam-2008-physique-sm-q10": {
+  "type_exercice": "Pendule de torsion : vitesse angulaire maximale au passage par la position d'équilibre",
+  "astuces": [
+   {
+    "nom": "Équation différentielle du pendule de torsion",
+    "description": "Appliquer la relation fondamentale de la dynamique en rotation avec le couple de rappel de torsion pour obtenir une équation d'oscillateur harmonique, de solution sinusoïdale.",
+    "role": "routine",
+    "etape": "Établir J\\ddot\\theta + C\\theta = 0 et la solution sinusoïdale"
+   },
+   {
+    "nom": "Vitesse maximale d'un oscillateur harmonique",
+    "description": "Dériver l'élongation sinusoïdale : la vitesse est maximale au passage par la position d'équilibre et vaut amplitude × pulsation.",
+    "role": "cle",
+    "etape": "Dériver θ(t) et prendre le sinus égal à ±1 en θ=0"
+   },
+   {
+    "nom": "Choix de la période adaptée",
+    "description": "Identifier parmi les données la période correspondant au système étudié (avec ou sans surcharges) pour calculer la pulsation.",
+    "role": "cle",
+    "etape": "Retenir T2 car la barre porte les surcharges"
+   },
+   {
+    "nom": "Conversion degrés en radians",
+    "description": "Convertir l'amplitude angulaire en radians avant toute application numérique.",
+    "role": "routine",
+    "etape": "90° = π/2 rad puis calcul de π²/T2"
+   }
+  ],
+  "prerequis": [
+   "Pendule de torsion",
+   "Relation fondamentale de la dynamique en rotation",
+   "Oscillateur harmonique : période et pulsation",
+   "Dérivation de fonctions sinusoïdales"
+  ],
+  "piege": "Utiliser T1 (barre seule) au lieu de T2, ou laisser l'amplitude en degrés."
+ },
+ "ensa-2021-pc-q21": {
+  "type_exercice": "Chute libre avec vitesse initiale horizontale (tir horizontal, passage au-dessus d'un obstacle)",
+  "astuces": [
+   {
+    "nom": "Deuxième loi de Newton",
+    "description": "Appliquer la deuxième loi de Newton à un système soumis au seul poids pour obtenir l'accélération constante égale à g.",
+    "role": "routine",
+    "etape": "Établir les équations horaires du mouvement"
+   },
+   {
+    "nom": "Équations horaires par intégration",
+    "description": "Intégrer l'accélération en tenant compte des conditions initiales (position et vitesse) pour obtenir x(t) et y(t).",
+    "role": "routine",
+    "etape": "Écrire y(t)=v0 t et x(t)=H-½gt²"
+   },
+   {
+    "nom": "Élimination du temps",
+    "description": "Éliminer le paramètre t entre les équations horaires pour obtenir l'équation cartésienne de la trajectoire.",
+    "role": "cle",
+    "etape": "Obtenir x = H - g y²/(2v0²)"
+   },
+   {
+    "nom": "Traduction géométrique d'une condition",
+    "description": "Convertir une condition de passage (hauteur au-dessus d'un obstacle à une distance donnée) en valeurs de coordonnées sur la trajectoire.",
+    "role": "cle",
+    "etape": "Poser x=h+0,35=1,25 m en y=D"
+   },
+   {
+    "nom": "Résolution de l'équation pour v0",
+    "description": "Isoler la vitesse initiale dans l'équation de la trajectoire et simplifier le radical.",
+    "role": "routine",
+    "etape": "Calculer v0²=500 donc v0=10√5"
+   }
+  ],
+  "prerequis": [
+   "Deuxième loi de Newton",
+   "Mouvement dans le champ de pesanteur uniforme",
+   "Équations horaires et trajectoire parabolique",
+   "Conditions initiales"
+  ],
+  "piege": "Oublier d'ajouter la hauteur du filet aux 35 cm (ou mal calculer la descente H-x), ce qui fausse la valeur de v0."
+ },
+ "ensa-2017-pc-q27": {
+  "type_exercice": "Théorème de l'énergie cinétique sur une piste sans frottement avec force motrice sur un tronçon",
+  "astuces": [
+   {
+    "nom": "Théorème de l'énergie cinétique",
+    "description": "Appliquer la variation d'énergie cinétique égale à la somme des travaux des forces entre le point de départ et le point d'arrivée, sans détailler la trajectoire intermédiaire.",
+    "role": "cle",
+    "etape": "Bilan énergétique entre A et D"
+   },
+   {
+    "nom": "Travaux nuls des forces perpendiculaires",
+    "description": "Identifier les forces qui ne travaillent pas : la réaction normale d'un support sans frottement et le poids sur un déplacement horizontal sont perpendiculaires au mouvement.",
+    "role": "routine",
+    "etape": "Tri des forces qui travaillent sur AB et CD"
+   },
+   {
+    "nom": "Travail du poids et altitude",
+    "description": "Calculer le travail du poids à partir de la variation d'altitude, obtenue par la géométrie de l'arc de cercle : h = a(1 − cos α).",
+    "role": "cle",
+    "etape": "Calcul de l'altitude de D et du travail résistant du poids"
+   },
+   {
+    "nom": "Contrôle de cohérence des unités",
+    "description": "Vérifier que l'ordre de grandeur du résultat correspond aux propositions et repérer une incohérence d'unités dans les données pour la corriger.",
+    "role": "routine",
+    "etape": "Détection de l'incohérence m en g, F en N"
+   },
+   {
+    "nom": "Application numérique et comparaison",
+    "description": "Calculer la valeur numérique puis choisir la proposition la plus proche.",
+    "role": "routine",
+    "etape": "Calcul de V_D ≈ 24,3 m/s et choix de la proposition"
+   }
+  ],
+  "prerequis": [
+   "Travail d'une force constante",
+   "Théorème de l'énergie cinétique",
+   "Travail du poids",
+   "Réaction normale d'un support sans frottement",
+   "Trigonométrie dans le triangle"
+  ],
+  "piege": "L'énoncé donne m = 0,5 g avec F = 150 N, ce qui conduit à environ 775 m/s ; il faut repérer l'incohérence d'unités (F/m = 300 m/s²) pour retrouver la valeur proche de 25 m/s."
+ },
+ "ensam-2015-physique-sm-q34": {
+  "type_exercice": "Mesure du courant dans un circuit RC série à l'oscilloscope à deux voies",
+  "astuces": [
+   {
+    "nom": "Repérer la masse commune",
+    "description": "Identifier le point relié à la masse de l'oscilloscope pour savoir que chaque voie mesure la tension entre sa borne et ce point.",
+    "role": "cle",
+    "etape": "Interpréter ce que mesure chaque voie à partir de la masse au point commun"
+   },
+   {
+    "nom": "Loi d'Ohm",
+    "description": "Relier la tension aux bornes d'un conducteur ohmique au courant qui le traverse par u = R i, pour déduire le courant d'une tension mesurée.",
+    "role": "cle",
+    "etape": "Exprimer I = u1/R à partir de la voie 1"
+   },
+   {
+    "nom": "Relation charge-courant du condensateur",
+    "description": "Utiliser q = C u et i = dq/dt pour montrer que la tension aux bornes d'un condensateur n'est pas proportionnelle au courant mais à la charge.",
+    "role": "routine",
+    "etape": "Écarter la voie 2 car u_C est proportionnelle à q et non à I"
+   },
+   {
+    "nom": "Élimination des propositions",
+    "description": "Confronter chaque proposition au résultat établi pour écarter celles qui sont incompatibles.",
+    "role": "routine",
+    "etape": "Éliminer A, C et D"
+   }
+  ],
+  "prerequis": [
+   "Loi d'Ohm",
+   "Relation q = C u et i = dq/dt",
+   "Fonctionnement d'un oscilloscope (masse, voies)",
+   "Dipôles R et C en série"
+  ],
+  "piege": "Croire que la voie 2 donne aussi le courant, alors que la tension aux bornes du condensateur est proportionnelle à la charge, pas au courant."
+ },
+ "ensam-2019-physique-q03": {
+  "type_exercice": "Travail d'une force motrice constante par le théorème de l'énergie cinétique (mouvement rectiligne horizontal)",
+  "astuces": [
+   {
+    "nom": "Conversion d'unités km/h en m/s",
+    "description": "Diviser une vitesse exprimée en km/h par 3,6 pour obtenir des m/s avant tout calcul d'énergie.",
+    "role": "routine",
+    "etape": "Conversion de 72 km/h en 20 m/s"
+   },
+   {
+    "nom": "Bilan des forces",
+    "description": "Recenser toutes les forces appliquées au système et identifier celles dont le travail est nul (forces perpendiculaires au déplacement ou frottements négligés).",
+    "role": "routine",
+    "etape": "Poids, réaction normale et force motrice, travaux du poids et de la réaction nuls"
+   },
+   {
+    "nom": "Théorème de l'énergie cinétique",
+    "description": "La variation d'énergie cinétique est égale à la somme des travaux des forces extérieures ; on en déduit directement le travail d'une force inconnue sans connaître la distance.",
+    "role": "cle",
+    "etape": "W(F) = ΔEc = ½mv² − 0"
+   },
+   {
+    "nom": "Vérification par le principe fondamental de la dynamique",
+    "description": "Recalculer le résultat via a, F = ma, la distance d = ½at² puis W = F·d pour contrôler le résultat.",
+    "role": "routine",
+    "etape": "Vérification avec a = 0,5 m/s², F = 7500 N, d = 400 m"
+   }
+  ],
+  "prerequis": [
+   "Énergie cinétique",
+   "Travail d'une force constante",
+   "Théorème de l'énergie cinétique",
+   "Principe fondamental de la dynamique",
+   "Mouvement rectiligne uniformément accéléré"
+  ],
+  "piege": "Garder la vitesse en km/h dans ½mv² donne un résultat faux ; il faut la convertir en m/s."
+ },
+ "ensam-2012-physique-sm-q18": {
+  "type_exercice": "Charge d'un condensateur dans un circuit RC série : tension finale en régime permanent",
+  "astuces": [
+   {
+    "nom": "Réduction du circuit selon les interrupteurs",
+    "description": "Identifier, à partir de l'état ouvert ou fermé des interrupteurs, les branches actives pour se ramener à un circuit simple (ici série).",
+    "role": "routine",
+    "etape": "Étape 1 : réduction au circuit série E, R1, C"
+   },
+   {
+    "nom": "Loi des mailles",
+    "description": "Écrire l'additivité des tensions dans la maille en exprimant chaque dipôle par sa relation courant-tension.",
+    "role": "routine",
+    "etape": "Étape 2 : E = R1 i + uC avec i = C duC/dt"
+   },
+   {
+    "nom": "Condensateur en régime permanent",
+    "description": "En régime continu établi, la tension aux bornes du condensateur est constante, donc le courant est nul : il se comporte comme un interrupteur ouvert.",
+    "role": "cle",
+    "etape": "Étape 3 : duC/dt = 0 donc i = 0 et uR1 = 0"
+   },
+   {
+    "nom": "Annulation de la chute ohmique",
+    "description": "Un courant nul implique une tension nulle aux bornes de la résistance, donc la tension du condensateur égale celle du générateur.",
+    "role": "routine",
+    "etape": "Étape 4 : uC = E = 10 V"
+   }
+  ],
+  "prerequis": [
+   "Loi des mailles",
+   "Relation i = C duC/dt",
+   "Loi d'Ohm",
+   "Régime permanent d'un dipôle RC"
+  ],
+  "piege": "Oublier qu'en régime permanent le courant est nul et donc que la résistance n'intervient pas dans la valeur finale de uC."
+ },
+ "ensam-2010-physique-sm-q39": {
+  "type_exercice": "Relation entre demi-vie et constante radioactive (décroissance radioactive)",
+  "astuces": [
+   {
+    "nom": "Loi de décroissance exponentielle",
+    "description": "Partir de l'expression du nombre de noyaux restants en fonction du temps, N(t)=N_0 e^{-\\lambda t}, comme base de tout calcul en radioactivité.",
+    "role": "routine",
+    "etape": "Étape 1 : écrire N(t)"
+   },
+   {
+    "nom": "Traduction de la définition de la demi-vie",
+    "description": "Convertir une définition en condition mathématique : à t = t_{1/2}, le nombre de noyaux vaut la moitié du nombre initial.",
+    "role": "cle",
+    "etape": "Étape 2 : poser N(t_{1/2}) = N_0/2"
+   },
+   {
+    "nom": "Passage au logarithme népérien",
+    "description": "Isoler l'exponentielle puis appliquer ln aux deux membres pour faire descendre l'exposant et résoudre l'équation.",
+    "role": "routine",
+    "etape": "Étapes 3 et 4 : simplifier N_0, prendre ln, isoler t_{1/2}"
+   }
+  ],
+  "prerequis": [
+   "Loi de décroissance radioactive",
+   "Définition de la demi-vie",
+   "Fonctions exponentielle et logarithme népérien"
+  ],
+  "piege": "Oublier le signe : ln(1/2) = -ln 2, d'où une demi-vie positive ; ou confondre t_{1/2} avec la durée de vie moyenne 1/\\lambda."
+ },
+ "ensam-2019-physique-q36": {
+  "type_exercice": "Équation de désintégration nucléaire, filiation radioactive α et β⁻ (lois de Soddy)",
+  "astuces": [
+   {
+    "nom": "Lois de conservation de Soddy",
+    "description": "Dans toute réaction nucléaire, le nombre de masse A et le nombre de charge Z totaux se conservent entre les deux membres de l'équation.",
+    "role": "cle",
+    "etape": "Étape 1 : écrire les deux bilans A et Z"
+   },
+   {
+    "nom": "Bilan du nombre de masse",
+    "description": "Écrire la conservation de A en ignorant les particules de nombre de masse nul (électrons) pour isoler le nombre de particules α.",
+    "role": "routine",
+    "etape": "Étape 2 : 238 = 206 + 4x, donc x = 8"
+   },
+   {
+    "nom": "Bilan du nombre de charge",
+    "description": "Écrire la conservation de Z en comptant +2 par particule α et −1 par électron, puis résoudre l'équation en la deuxième inconnue.",
+    "role": "routine",
+    "etape": "Étape 3 : 92 = 82 + 2x − y, donc y = 6"
+   },
+   {
+    "nom": "Vérification par substitution",
+    "description": "Reporter les valeurs trouvées dans les deux bilans pour contrôler la cohérence du résultat.",
+    "role": "routine",
+    "etape": "Étape 4 : vérification de A et de Z"
+   }
+  ],
+  "prerequis": [
+   "Lois de Soddy",
+   "Radioactivité α et β⁻",
+   "Notation ZAX des noyaux",
+   "Résolution d'un système d'équations linéaires"
+  ],
+  "piege": "Oublier que la charge de l'électron est −1 (Z = −1), ce qui donne un nombre y négatif absurde."
+ },
+ "ensam-2023-physique-q09": {
+  "type_exercice": "Circuit RC série alimenté par une source de courant : identification de la résistance série à partir du saut de tension",
+  "astuces": [
+   {
+    "nom": "Loi d'additivité des tensions",
+    "description": "Exprimer la tension totale aux bornes d'une association série comme la somme des tensions de chaque dipôle, en utilisant la loi d'Ohm pour le résistor.",
+    "role": "routine",
+    "etape": "Écrire u_C = R_S·I + u_CS"
+   },
+   {
+    "nom": "Continuité de la tension du condensateur",
+    "description": "La tension aux bornes d'un condensateur ne peut pas varier brutalement, contrairement à l'intensité du courant ; elle reste égale à sa valeur initiale juste après la commutation.",
+    "role": "cle",
+    "etape": "Affirmer u_CS(0+) = u_0"
+   },
+   {
+    "nom": "Lecture d'un saut sur graphe",
+    "description": "Interpréter une discontinuité verticale d'une courbe à l'instant initial comme la chute de tension ohmique apparue lorsque le courant s'établit brusquement.",
+    "role": "cle",
+    "etape": "Relier u_C(0+) = u_1 au saut observé sur la figure"
+   },
+   {
+    "nom": "Comparaison avant/après l'instant initial",
+    "description": "Écrire les conditions juste avant et juste après la commutation, puis soustraire pour isoler le terme dépendant du courant.",
+    "role": "routine",
+    "etape": "Déduire R_S = (u_1 − u_0)/I"
+   }
+  ],
+  "prerequis": [
+   "Loi d'Ohm",
+   "Additivité des tensions",
+   "Relation courant-tension du condensateur",
+   "Continuité de la tension aux bornes d'un condensateur",
+   "Lecture de graphe"
+  ],
+  "piege": "Utiliser la pente de la droite (qui vaut I/C_S) pour déterminer R_S au lieu du saut de tension à t = 0."
+ },
+ "ensam-2013-physique-se-q17": {
+  "type_exercice": "Énergie stockée dans un circuit RC série à l'instant initial de la charge",
+  "astuces": [
+   {
+    "nom": "Identification du circuit utile",
+    "description": "Repérer, selon la position des interrupteurs, quels dipôles sont réellement parcourus par le courant et ramener le montage à un circuit simple.",
+    "role": "routine",
+    "etape": "Lecture du schéma : générateur, R1 et condensateurs en parallèle"
+   },
+   {
+    "nom": "Condensateurs en parallèle",
+    "description": "La capacité équivalente de condensateurs associés en parallèle est la somme de leurs capacités.",
+    "role": "routine",
+    "etape": "Calcul de C = C1 + C2 = 20 µF"
+   },
+   {
+    "nom": "Énergie d'un condensateur",
+    "description": "L'énergie stockée dans un condensateur s'exprime par (1/2)·C·u², elle ne dépend que de la tension à ses bornes.",
+    "role": "routine",
+    "etape": "Écriture de E_e = (1/2) C u_C²"
+   },
+   {
+    "nom": "Continuité de la tension capacitive",
+    "description": "La tension aux bornes d'un condensateur est continue, donc sa valeur à l'instant initial est celle imposée par les conditions initiales (ici déchargé).",
+    "role": "cle",
+    "etape": "u_C(t0) = 0 donc énergie nulle"
+   },
+   {
+    "nom": "Énergie nulle des bobines hors circuit",
+    "description": "Une bobine non parcourue par un courant ne stocke aucune énergie magnétique (1/2)·L·i².",
+    "role": "routine",
+    "etape": "Bobines non traversées par le courant donc énergie nulle"
+   }
+  ],
+  "prerequis": [
+   "Circuit RC série",
+   "Association de condensateurs",
+   "Énergie d'un condensateur",
+   "Énergie d'une bobine",
+   "Condition initiale de charge"
+  ],
+  "piege": "Calculer (1/2)CE² = 1 mJ, qui est l'énergie en régime permanent, au lieu de l'énergie à l'instant initial où les condensateurs sont déchargés."
+ },
+ "ensam-2016-physique-sm-q08": {
+  "type_exercice": "Longueur d'arc d'une courbe paramétrée (cycloïde), abscisse curviligne",
+  "astuces": [
+   {
+    "nom": "Dérivation des équations paramétriques",
+    "description": "On dérive x(θ) et y(θ) par rapport au paramètre pour obtenir dx et dy.",
+    "role": "routine",
+    "etape": "Calcul de dx et dy"
+   },
+   {
+    "nom": "Élément d'arc ds²=dx²+dy²",
+    "description": "L'élément de longueur d'une courbe plane se calcule par le théorème de Pythagore sur les accroissements dx et dy.",
+    "role": "routine",
+    "etape": "Calcul de ds² en fonction de dθ"
+   },
+   {
+    "nom": "Formule de l'angle moitié",
+    "description": "On transforme 1+cosθ en 2cos²(θ/2) pour faire apparaître un carré parfait et simplifier la racine.",
+    "role": "cle",
+    "etape": "Simplification de ds² en 4b²cos²(θ/2)dθ²"
+   },
+   {
+    "nom": "Racine carrée avec choix du signe",
+    "description": "Pour passer de ds² à ds, on choisit le signe de la racine en fonction de l'intervalle du paramètre et du sens d'orientation.",
+    "role": "cle",
+    "etape": "Obtention de ds = 2b cos(θ/2) dθ"
+   },
+   {
+    "nom": "Intégration depuis l'origine",
+    "description": "On intègre ds entre le point de départ (S=0) et le point courant pour obtenir l'abscisse curviligne.",
+    "role": "routine",
+    "etape": "Intégration de 2b cos(θ'/2) de 0 à θ"
+   },
+   {
+    "nom": "Vérification par cas particulier",
+    "description": "On contrôle le résultat sur une valeur remarquable du paramètre dont la longueur est connue.",
+    "role": "routine",
+    "etape": "Test à θ=π, S=4b"
+   }
+  ],
+  "prerequis": [
+   "Dérivation de fonctions trigonométriques",
+   "Longueur d'un arc de courbe paramétrée",
+   "Formules de trigonométrie (angle moitié)",
+   "Primitive de cos(ax)",
+   "Cycloïde"
+  ],
+  "piege": "Écrire √(cos²(θ/2)) = cos(θ/2) sans vérifier le signe : l'intervalle [0,2π] de l'énoncé donnerait un signe négatif pour θ>π, il faut raisonner sur θ∈[-π,π]."
+ },
+ "ensam-2023-physique-q12": {
+  "type_exercice": "Capacité équivalente d'une association mixte de condensateurs (série et parallèle)",
+  "astuces": [
+   {
+    "nom": "Condensateurs en parallèle",
+    "description": "Des condensateurs montés en parallèle sont soumis à la même tension et leurs capacités s'additionnent.",
+    "role": "routine",
+    "etape": "Regrouper les deux condensateurs du bas : C + C = 2C"
+   },
+   {
+    "nom": "Condensateurs en série",
+    "description": "Pour des condensateurs en série, l'inverse de la capacité équivalente est la somme des inverses des capacités.",
+    "role": "cle",
+    "etape": "Associer 2C en série avec C : 1/Ceq = 1/C + 1/(2C)"
+   },
+   {
+    "nom": "Réduction progressive d'association mixte",
+    "description": "On remplace successivement chaque sous-groupe série ou parallèle par son équivalent, en partant des branches les plus internes, jusqu'à un dipôle unique.",
+    "role": "cle",
+    "etape": "Identifier l'ordre de simplification du schéma"
+   },
+   {
+    "nom": "Vérification par constante de temps",
+    "description": "On identifie τ = R·Ceq dans la charge exponentielle du circuit RC pour contrôler numériquement la valeur de Ceq.",
+    "role": "routine",
+    "etape": "Contrôle numérique : τ = 5 ms, R = 20 Ω, Ceq = 250 µF"
+   }
+  ],
+  "prerequis": [
+   "Association de condensateurs en série",
+   "Association de condensateurs en parallèle",
+   "Charge d'un condensateur dans un circuit RC",
+   "Constante de temps τ = RC",
+   "Loi des mailles"
+  ],
+  "piege": "Confondre les montages : écrire 3C (tout en parallèle) ou C/3 (tout en série) au lieu de traiter l'association mixte."
+ },
+ "ensam-2015-physique-se-q01": {
+  "type_exercice": "Mouvement rectiligne uniformément accéléré entre deux portes optiques (cinématique)",
+  "astuces": [
+   {
+    "nom": "Équations horaires du MRUA",
+    "description": "Écrire la vitesse et la position d'un mouvement à accélération constante en choisissant l'origine des dates et de l'espace là où la vitesse est connue.",
+    "role": "routine",
+    "etape": "Étape 1 : poser v(t) et x(t) avec origine au passage devant PO1"
+   },
+   {
+    "nom": "Changement d'origine des temps",
+    "description": "Prendre comme origine des dates l'instant du premier passage permet d'avoir une vitesse initiale inconnue mais d'éviter la phase de départ (d0 inutile).",
+    "role": "cle",
+    "etape": "Étapes 1-3 : origine des dates en PO1, donc d0 non nécessaire"
+   },
+   {
+    "nom": "Système de deux équations à deux inconnues",
+    "description": "Traduire les deux conditions (vitesse finale et distance parcourue) en un système portant sur les deux inconnues.",
+    "role": "routine",
+    "etape": "Étapes 2-3 : équations (1) et (2)"
+   },
+   {
+    "nom": "Substitution de γT",
+    "description": "Isoler le produit γT dans une équation et le reporter dans l'autre pour éliminer l'accélération.",
+    "role": "cle",
+    "etape": "Étape 4 : remplacer γT = v2 − v1 dans l'expression de d"
+   },
+   {
+    "nom": "Vitesse moyenne du MRUA",
+    "description": "Dans un mouvement uniformément varié, la distance parcourue vaut la moyenne des vitesses extrêmes multipliée par la durée.",
+    "role": "cle",
+    "etape": "Étape 4 : d = (v1+v2)T/2"
+   },
+   {
+    "nom": "Vérification par inversion du temps",
+    "description": "Contrôler le résultat en repartant de l'état final et en remontant le temps avec une autre relation équivalente.",
+    "role": "routine",
+    "etape": "Vérification : d = v2T − ½γT²"
+   }
+  ],
+  "prerequis": [
+   "Mouvement rectiligne uniformément varié",
+   "Équations horaires v(t) et x(t)",
+   "Résolution d'un système linéaire",
+   "Vitesse moyenne"
+  ],
+  "piege": "Chercher à utiliser d0 (distance de lâcher) alors qu'il est inutile : la vitesse initiale en PO1 est inconnue et non nulle."
+ }
+}

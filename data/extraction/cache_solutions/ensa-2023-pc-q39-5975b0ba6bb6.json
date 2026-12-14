@@ -1,0 +1,8 @@
+{
+ "solution": "1. Pour une intensité constante, la quantité d'électricité vaut $Q = I\\,\\Delta t$.\n2. On convertit en unités SI : $I = 500\\ \\mathrm{mA} = 0{,}500\\ \\mathrm{A}$ et $\\Delta t = \\frac{1}{4}\\ \\mathrm{h} = 15\\ \\mathrm{min} = 900\\ \\mathrm{s}$.\n3. Application numérique : $$Q = 0{,}500\\ \\mathrm{A} \\times 900\\ \\mathrm{s} = 450\\ \\mathrm{C}.$$\n4. Vérification : la quantité d'électrons échangés est $n(e^-) = \\frac{Q}{\\mathcal{F}} = \\frac{450}{96500} \\approx 4{,}66\\times10^{-3}\\ \\mathrm{mol}$. Elle reste inférieure à la quantité d'ions fer (III) disponibles, $n(\\mathrm{Fe^{3+}}) = C\\,V = 2{,}00\\times10^{-2}\\ \\mathrm{mol\\cdot L^{-1}} \\times 0{,}250\\ \\mathrm{L} = 5{,}00\\times10^{-3}\\ \\mathrm{mol}$. Le courant peut donc bien être maintenu pendant toute la durée de l'électrolyse.\n5. Pièges des autres options : B ($225$) correspond à une durée divisée par 2. D ($0{,}125$) correspond à $0{,}5 \\times 0{,}25$, c'est-à-dire une durée laissée en heures. C ($125$) correspond à $500 \\times 0{,}25$, c'est-à-dire l'intensité laissée en mA et la durée en heures.\n\nRéponse : A",
+ "option": 0,
+ "reponse": "Q = 450\\ \\mathrm{C}",
+ "valeur_numerique": 450,
+ "confiance": 0.98,
+ "_jetons_sortie": 782
+}

@@ -1,0 +1,11 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Confusion avec la bobine, dont l'impédance est nulle en continu",
+   "categorie": "notion",
+   "retour": "Tu as sans doute attribué au condensateur le comportement de la bobine ($Z_L = L\\omega \\to 0$). Pour le condensateur, $Z_C = \\frac{1}{C\\omega}$ : regarde ce que devient cette expression quand $\\omega \\to 0$, et rappelle-toi que $i = C\\frac{du_C}{dt} = 0$ en continu.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 204
+}

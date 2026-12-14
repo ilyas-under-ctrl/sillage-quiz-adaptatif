@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : décrire une partie.** Une partie $X$ de $E$ est entièrement déterminée par la réponse, pour chacun des $n$ éléments $x$ de $E$, à la question « $x\\in X$ ou $x\\notin X$ ? ». On a donc 2 choix possibles par élément.\n\n**Étape 2 : dénombrer.** Les choix pour les $n$ éléments sont indépendants. Par le principe multiplicatif, le nombre de parties est :\n$$\\underbrace{2\\times 2\\times\\cdots\\times 2}_{n\\text{ fois}}=2^n.$$\n\n**Vérification par le binôme.** On compte les parties selon leur nombre $k$ d'éléments :\n$$\\sum_{k=0}^{n}\\binom{n}{k}=(1+1)^n=2^n.$$\n\n**Exemple.** Si $E=\\{a,b\\}$, ses parties sont $\\emptyset,\\{a\\},\\{b\\},\\{a,b\\}$, soit $4=2^2$ parties.\n\n**Options écartées.**\n- $n^n$ (C) est le nombre d'applications de $E$ dans $E$.\n- $n!$ (D) est le nombre de permutations de $E$.\n- $n^2$ (A) est le nombre de couples d'éléments de $E$.\n\n**Réponse : B**",
+ "option": 1,
+ "reponse": "2^n",
+ "valeur_numerique": null,
+ "confiance": 0.99,
+ "_jetons_sortie": 543
+}

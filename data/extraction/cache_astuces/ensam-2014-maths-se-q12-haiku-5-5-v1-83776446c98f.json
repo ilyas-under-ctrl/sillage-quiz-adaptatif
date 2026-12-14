@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Intégrale impropre sur [1,+∞[ par intégration par parties et décomposition en éléments simples",
+ "astuces": [
+  {
+   "nom": "Intégration par parties",
+   "description": "Choisir u dérivable dont la dérivée est simple (typiquement un logarithme) et v' dont on connaît une primitive explicite, puis intégrer par parties pour transformer l'intégrale en une intégrale plus simple.",
+   "role": "cle",
+   "etape": "Étape 1 : passage de l'intégrale du produit t ln t / (1+t²)² à un terme entre crochets plus une intégrale de 1/(t(1+t²))"
+  },
+  {
+   "nom": "Décomposition en éléments simples",
+   "description": "Écrire une fraction rationnelle comme somme de fractions plus simples dont les primitives sont connues (logarithmes, arctangente).",
+   "role": "routine",
+   "etape": "Étape 3 : décomposition de 1/(t(1+t²)) en 1/t − t/(1+t²)"
+  },
+  {
+   "nom": "Primitive logarithmique usuelle",
+   "description": "Reconnaître que t/(1+t²) est de la forme u'/u et s'intègre en un demi-logarithme du polynôme au dénominateur.",
+   "role": "routine",
+   "etape": "Étape 3 : calcul de la primitive de −t/(1+t²)"
+  },
+  {
+   "nom": "Croissances comparées",
+   "description": "Déterminer la limite d'un quotient où un logarithme est divisé par un polynôme, en utilisant que la puissance l'emporte sur le logarithme.",
+   "role": "routine",
+   "etape": "Étape 2 : limite de −ln x / (2(1+x²)) quand x tend vers +∞"
+  },
+  {
+   "nom": "Passage à la limite d'un logarithme",
+   "description": "Quand l'argument d'un logarithme tend vers 1, le logarithme tend vers 0 ; on utilise la continuité du logarithme.",
+   "role": "routine",
+   "etape": "Étape 4 : ln(x/√(1+x²)) tend vers 0"
+  }
+ ],
+ "prerequis": [
+  "Intégration par parties",
+  "Primitives usuelles",
+  "Décomposition en éléments simples",
+  "Intégrales impropres",
+  "Croissances comparées",
+  "Propriétés du logarithme"
+ ],
+ "piege": "Oublier le facteur 1/2 issu de la primitive de v' (v = −1/(2(1+t²))) ou confondre la limite de la borne supérieure avec la valeur en 1 du terme entre crochets.",
+ "_jetons_sortie": 852
+}

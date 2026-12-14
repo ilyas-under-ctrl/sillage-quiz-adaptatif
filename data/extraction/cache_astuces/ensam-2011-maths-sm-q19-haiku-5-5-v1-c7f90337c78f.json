@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Distance d'un point à une droite dans le plan",
+ "astuces": [
+  {
+   "nom": "Vecteur directeur à partir de deux points",
+   "description": "Le vecteur joignant deux points d'une droite en est un vecteur directeur ; on peut le simplifier par un facteur commun.",
+   "role": "routine",
+   "etape": "Étape 1 : calcul de BC et simplification en (3,1)"
+  },
+  {
+   "nom": "Vecteur normal et équation cartésienne",
+   "description": "Un vecteur normal (-b,a) s'obtient à partir d'un vecteur directeur (a,b) ; l'équation ax+by+c=0 se fixe en écrivant qu'un point connu de la droite la vérifie.",
+   "role": "routine",
+   "etape": "Étape 2 : détermination de l'équation de (BC) avec le point B puis vérification avec C"
+  },
+  {
+   "nom": "Formule de la distance point-droite",
+   "description": "La distance d'un point à une droite d'équation ax+by+c=0 vaut |ax_0+by_0+c| divisé par la racine de a²+b².",
+   "role": "cle",
+   "etape": "Étape 3 : application de la formule au point A"
+  },
+  {
+   "nom": "Rationalisation et simplification de radicaux",
+   "description": "Mettre une fraction de la forme k/√m sous la forme k√m/m pour obtenir une écriture sans radical au dénominateur.",
+   "role": "routine",
+   "etape": "Étape 4 : passage de 5/√10 à √10/2"
+  }
+ ],
+ "prerequis": [
+  "Vecteurs du plan et coordonnées",
+  "Vecteur directeur et vecteur normal d'une droite",
+  "Équation cartésienne d'une droite",
+  "Distance d'un point à une droite",
+  "Calcul avec les radicaux"
+ ],
+ "piege": "Oublier la valeur absolue au numérateur ou ne pas simplifier 5/√10 en √10/2 ; confondre le vecteur normal avec le vecteur directeur lors de l'écriture de l'équation.",
+ "_jetons_sortie": 680
+}

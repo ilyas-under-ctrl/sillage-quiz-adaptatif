@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Ajoute 6 cas faux, probablement en comptant des couples impossibles ou en doublant.",
+   "categorie": "raisonnement",
+   "retour": "Tu comptes trop de cas favorables : vérifie que $a$ et $c$ restent dans $\\{1,\\dots,6\\}$ et que chaque couple n'est compté qu'une fois. Refais le dénombrement pour $b=2$, $b=4$ et $b=6$ en listant les couples $(a,c)$ de produit $\\left(\\frac{b}{2}\\right)^2$.",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "Compte 7 cas : ajoute $(9,1)$ et $(1,9)$ pour $b=6$, hors des faces du dé.",
+   "categorie": "hypothese",
+   "retour": "Pour $b=6$, tu as sans doute accepté $ac=9$ avec les couples $(9,1)$ et $(1,9)$. Or $a$ et $c$ sont des résultats d'un dé, donc inférieurs ou égaux à 6.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Compte 9 cas : produits $ac=b^2/4$ comptés avec des couples hors dé ou doublons.",
+   "categorie": "raisonnement",
+   "retour": "Tu comptes trop de cas favorables. Pour chaque $b$ pair, liste tous les couples $(a,c)$ avec $ac=\\left(\\frac{b}{2}\\right)^2$ et élimine ceux dont une valeur dépasse 6, sans doublon. Recompte ensuite pas à pas.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 565
+}

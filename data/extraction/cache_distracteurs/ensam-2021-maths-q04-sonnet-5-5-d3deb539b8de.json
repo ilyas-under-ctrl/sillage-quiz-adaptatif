@@ -1,0 +1,29 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Conjugué utilisé à tort pour le coefficient de c",
+   "categorie": "formule",
+   "retour": "Tu as pris $1-i\\sqrt3$ aussi devant $c$. Reprends $a-b=e^{i\\pi/3}(c-b)$ : le coefficient de $c$ est $e^{i\\pi/3}$ et celui de $b$ est $1-e^{i\\pi/3}$, ils ne sont pas égaux.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Signe de c inversé : $a-b=-e^{i\\pi/3}(c-b)$ ou signe mal reporté",
+   "categorie": "signe",
+   "retour": "Le signe devant $c$ est faux : tu as probablement changé le signe de la rotation ou fait une erreur en isolant $a$. Reprends $a=b+e^{i\\pi/3}(c-b)$ et développe soigneusement.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Coefficients échangés et signe erroné en isolant a",
+   "categorie": "calcul",
+   "retour": "Les rôles de $b$ et $c$ sont mélangés et un signe a sauté. Écris $a=(1-e^{i\\pi/3})b+e^{i\\pi/3}c$ avec $e^{i\\pi/3}=\\frac{1+i\\sqrt3}{2}$, puis vérifie que la somme des coefficients vaut 1 (2 après multiplication par 2).",
+   "plausible": true
+  },
+  "4": {
+   "erreur": "Rejette la relation correcte faute de vérification",
+   "categorie": "raisonnement",
+   "retour": "Une des propositions découle directement de $a-b=e^{i\\pi/3}(c-b)$. Refais ce calcul pas à pas avant de conclure qu'aucune ne convient.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 645
+}

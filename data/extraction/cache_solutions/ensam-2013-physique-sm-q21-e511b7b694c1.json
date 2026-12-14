@@ -1,0 +1,8 @@
+{
+ "solution": "1) Quand $k_2$ est en position (2), le condensateur $C_2$ est relié au seul conducteur ohmique $R_2$. Le circuit est fermé et sans générateur : $C_2$ se décharge dans $R_2$.\n\n2) Loi des mailles dans le circuit {$C_2$, $R_2$} : $u_{C_2}=u_{R_2}$. D'après la loi d'Ohm, $u_{R_2}=R_2\\,i_2$, en convention récepteur avec $i_2$ orienté comme sur le schéma.\n\n3) Avec cette orientation, $i_2$ sort de l'armature supérieure de $C_2$, d'où $i_2=-C_2\\dfrac{du_{C_2}}{dt}$.\n\n4) On obtient l'équation différentielle $$\\frac{du_{C_2}}{dt}+\\frac{1}{R_2C_2}\\,u_{C_2}=0.$$ On pose $\\tau=R_2C_2$, la constante de temps.\n\n5) La solution est de la forme $u_{C_2}(t)=A\\,e^{-(t-t_0)/\\tau}$. La tension aux bornes d'un condensateur est continue, donc la condition initiale $u_{C_2}(t_0)$ impose $A=u_{C_2}(t_0)$ :\n$$u_{C_2}(t)=u_{C_2}(t_0)\\,e^{-\\frac{t-t_0}{R_2C_2}}\\quad (t\\ge t_0).$$\n\n6) La valeur numérique de $u_{C_2}(t_0)$ est illisible dans l'énoncé fourni. L'expression reste donc littérale, en volts. On la complète en remplaçant $u_{C_2}(t_0)$ par la valeur obtenue à l'étape précédente du sujet.",
+ "option": null,
+ "reponse": "u_{C_2}(t)=u_{C_2}(t_0)\\,e^{-\\frac{t-t_0}{R_2C_2}}",
+ "valeur_numerique": null,
+ "confiance": 0.8,
+ "_jetons_sortie": 1073
+}

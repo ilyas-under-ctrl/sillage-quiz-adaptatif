@@ -1,0 +1,8 @@
+{
+ "solution": "**1. Loi de décroissance.** La masse restante suit $m(t)=m_0\\,e^{-\\lambda t}$, avec la constante radioactive $\\lambda=\\dfrac{\\ln 2}{t_{1/2}}$.\n\n**2. Condition à atteindre.** Si $99{,}9\\ \\%$ de la masse a disparu, il reste $0{,}1\\ \\%$ de $m_0$ :\n$$\\frac{m(t_d)}{m_0}=10^{-3}.$$\n\n**3. Expression de $t_d$.** On écrit $e^{-\\lambda t_d}=10^{-3}$, donc $\\lambda t_d=3\\ln 10$. On en déduit\n$$t_d=\\frac{3\\ln 10}{\\ln 2}\\,t_{1/2}.$$\n\n**4. Application numérique avec les données de l'énoncé.**\n$$t_d=\\frac{3\\times 2{,}3}{0{,}7}\\times 28\\ \\text{ans}=6{,}9\\times 40\\ \\text{ans}=276\\ \\text{ans}.$$\n\n**5. Choix de l'option.** La valeur la plus proche de $276$ ans est $275$ ans.\n\n**Remarque sur le piège.** Avec les valeurs exactes des logarithmes, on trouverait environ $279$ ans, ce qui ferait pencher vers D. Le concours impose cependant $\\ln 2=0{,}7$ et $\\ln 10=2{,}3$ : il faut calculer avec ces valeurs.\n\n**Réponse : C**",
+ "option": 2,
+ "reponse": "t_d \\approx 276\\ \\text{ans} \\approx 275\\ \\text{ans}",
+ "valeur_numerique": 276,
+ "confiance": 0.85,
+ "_jetons_sortie": 759
+}

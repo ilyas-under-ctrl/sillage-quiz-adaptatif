@@ -1,0 +1,51 @@
+{
+ "type_exercice": "Limites de fonctions, contre-exemples et composition de limites",
+ "astuces": [
+  {
+   "nom": "Composition de limites",
+   "description": "Si g tend vers une limite en un point et que f a une limite en cette valeur, alors f∘g tend vers cette limite, sous réserve que g ne prenne pas la valeur limite au voisinage du point.",
+   "role": "cle",
+   "etape": "Passage de f(x) à f(sin x) dans la proposition A, dans les deux sens"
+  },
+  {
+   "nom": "Réciproque par composition inverse",
+   "description": "Pour établir une équivalence, on réécrit la fonction de départ comme composée d'une fonction de la nouvelle variable et d'une bijection continue, puis on applique la composition de limites.",
+   "role": "routine",
+   "etape": "Preuve de la réciproque dans la proposition A avec arcsin"
+  },
+  {
+   "nom": "Contre-exemple par fonction oscillante",
+   "description": "Pour montrer qu'une limite n'existe pas, on construit une fonction dont la valeur alterne entre deux valeurs distinctes à chaque échelle logarithmique, par exemple via la partie entière de log.",
+   "role": "cle",
+   "etape": "Construction des contre-exemples dans les propositions B et D"
+  },
+  {
+   "nom": "Inégalité t + 1/t ≥ 2",
+   "description": "Pour t > 0, la somme t + 1/t est minorée par 2, ce qui permet de contrôler le signe d'une expression dont la limite est nulle.",
+   "role": "routine",
+   "etape": "Détermination du signe de f dans la proposition C"
+  },
+  {
+   "nom": "Bijection par étude de monotonie",
+   "description": "Une fonction dérivée strictement positive est une bijection croissante de son intervalle sur son image, dont la réciproque est continue, ce qui permet d'inverser une limite.",
+   "role": "routine",
+   "etape": "Étude de h(t) = t - 1/t sur ]-∞,0[ dans la proposition C"
+  },
+  {
+   "nom": "Recherche de la proposition fausse",
+   "description": "Dans un QCM de type « choisir la mauvaise réponse », il faut vérifier chaque proposition et conclure que l'option « autre réponse » est correcte si toutes les propositions sont vraies.",
+   "role": "routine",
+   "etape": "Conclusion finale retenant E"
+  }
+ ],
+ "prerequis": [
+  "Limite d'une fonction en un point",
+  "Composition des limites",
+  "Continuité et bijection réciproque",
+  "Fonction partie entière et logarithme en base 2",
+  "Étude de fonctions et monotonie",
+  "Inégalités usuelles"
+ ],
+ "piege": "Ne pas croire qu'une fonction sans limite est forcément non bornée : les contre-exemples B et D sont bornés mais oscillent entre deux valeurs.",
+ "_jetons_sortie": 947
+}

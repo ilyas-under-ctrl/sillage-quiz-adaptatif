@@ -1,0 +1,32 @@
+{
+ "type_exercice": "Oscillateur harmonique non amorti, équation horaire, conditions initiales",
+ "astuces": [
+  {
+   "nom": "Amplitude à partir de l'écart initial",
+   "description": "Lorsqu'un oscillateur est lâché sans vitesse initiale, l'élongation initiale est égale à l'amplitude maximale.",
+   "role": "routine",
+   "etape": "Détermination de z_m à partir de l'écart de 5 cm lâché sans vitesse"
+  },
+  {
+   "nom": "Phase initiale par conditions initiales",
+   "description": "La position initiale impose cos φ, et le signe de la vitesse initiale lève l'ambiguïté entre deux valeurs de la phase en imposant le signe de sin φ.",
+   "role": "cle",
+   "etape": "Choix de φ = π/2 à partir de z(0)=0 et de la vitesse négative à t=0"
+  },
+  {
+   "nom": "Lien vitesse maximale et pulsation",
+   "description": "Pour un mouvement sinusoïdal, la vitesse maximale est égale au produit de l'amplitude par la pulsation, ce qui permet de vérifier la cohérence des résultats.",
+   "role": "routine",
+   "etape": "Vérification de ω0 = 5 rad/s via V_m = z_m ω0"
+  }
+ ],
+ "prerequis": [
+  "Équation horaire d'un oscillateur harmonique",
+  "Vitesse et élongation d'un mouvement sinusoïdal",
+  "Conditions initiales",
+  "Repère et orientation d'un axe",
+  "Pulsation propre"
+ ],
+ "piege": "Oublier que l'axe z est orienté vers le haut et prendre φ = -π/2 : une descente correspond à une vitesse négative.",
+ "_jetons_sortie": 575
+}

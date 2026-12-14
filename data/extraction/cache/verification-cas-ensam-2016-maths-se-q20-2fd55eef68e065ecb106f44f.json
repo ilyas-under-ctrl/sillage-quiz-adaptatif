@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\ntotal = binomial(14,5)\nfav = binomial(5,2)*binomial(2,1)\np = Rational(fav, total)\nreponse = p**3\noption = 0",
+ "remarque": "p = 20/2002 = 10/1001, donc P(Y=3) = 1000/1001^3, option 0."
+}

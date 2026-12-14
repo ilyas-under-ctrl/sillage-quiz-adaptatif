@@ -1,0 +1,4 @@
+{
+ "programme": "r = sum(pow(k, 2019, 7) for k in range(1, 7)) % 7\nreponse = Integer(r)",
+ "remarque": "Calcul direct de la somme modulo 7 par exponentiation modulaire ; le résultat est 0 car 2019 est impair, donc k^2019 + (7-k)^2019 est divisible par 7."
+}

@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Cas Δ = 0 (racine double) exclu des cas favorables",
+   "categorie": "hypothese",
+   "retour": "Tu as compté seulement les cas où $\\Delta>0$ strictement. Une racine double est bien une racine réelle : la condition est $\\Delta\\geq 0$, revois le cas $(a,c)=(1,1)$.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Seul un cas favorable retenu sur quatre",
+   "categorie": "raisonnement",
+   "retour": "Tu n'as retenu qu'un seul couple $(a,c)$. Reprends les quatre couples un par un, calcule $\\Delta=4-4ac$ pour chacun et compte ceux où $\\Delta\\geq 0$, y compris quand $c=0$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Condition de racines réelles jugée toujours vérifiée",
+   "categorie": "raisonnement",
+   "retour": "Tu as conclu que tous les tirages conviennent sans tester chaque couple. Calcule $\\Delta=4-4ac$ pour chaque couple $(a,c)$ : le signe de $\\Delta$ change quand $ac$ est grand.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 437
+}

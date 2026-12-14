@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "terme inductif $L\\frac{di}{dt}$ oublié, tension prise égale à $Ri$",
+   "categorie": "formule",
+   "retour": "Tu as oublié la force électromotrice d'auto-induction : la tension de la bobine est $u_B=Ri+L\\frac{di}{dt}$, et non $Ri$ seul. Avec $\\frac{di}{dt}=-b\\neq 0$, la tension à $t=0$ n'est pas nulle. Refais le calcul en incluant ce terme.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "terme inductif $L\\frac{di}{dt}$ oublié ; $t_1$ confondu avec l'annulation du courant",
+   "categorie": "formule",
+   "retour": "Tu obtiens $Ra$ en ne gardant que la résistance : il manque $L\\frac{di}{dt}=-bL$ dans $u_B$. De plus, $\\frac{a}{b}$ est la date où le courant s'annule, alors qu'on cherche celle où la tension s'annule. Reprends $u_B(t)=R(a-bt)-bL$ et résous $u_B(t_1)=0$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "signe de $L\\frac{di}{dt}$ inversé (terme $+bL$ au lieu de $-bL$)",
+   "categorie": "signe",
+   "retour": "Attention au signe : comme $i(t)=a-bt$ décroît, $\\frac{di}{dt}=-b$ est négatif, donc $L\\frac{di}{dt}=-bL$. Avec $+bL$ tu obtiens $Ra+bL$ au lieu de $Ra-bL$. Vérifie la dérivée de $i$ et reporte-la proprement dans $u_B$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 639
+}

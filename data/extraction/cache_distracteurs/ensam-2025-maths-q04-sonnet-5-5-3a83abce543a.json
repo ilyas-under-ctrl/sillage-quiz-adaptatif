@@ -1,0 +1,29 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Ne retient que r = 0 et oublie q = 1",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as bien trouvé que la suite est constante, donc $r=0$, mais tu as oublié que la raison géométrique $q$ vaut elle aussi une valeur non nulle. Calcule $q$ avec $(q-1)^2=0$, puis additionne bien $q$ et $r$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Aucune erreur typique ne mène à \\sqrt{2}",
+   "categorie": "autre",
+   "retour": "Cette valeur ne découle d'aucun raisonnement courant ici. Refais le calcul pas à pas : $v_n=v_0q^n$, puis $v_1-v_0=v_2-v_1$ pour trouver $q$ et $r$.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Confond q avec le facteur 1/2 de v_n = u_n/2",
+   "categorie": "lecture_enonce",
+   "retour": "Le facteur $\\frac12$ dans $v_n=\\frac{u_n}{2}$ ne change pas la raison géométrique : $v_n=v_0q^n$ a la même raison $q$ que $(u_n)$. Écris $v_1-v_0=v_2-v_1$ pour déterminer $q$ et $r$.",
+   "plausible": true
+  },
+  "4": {
+   "erreur": "Option AR : aucune erreur de calcul n'y mène",
+   "categorie": "raisonnement",
+   "retour": "Cette option ne correspond à aucune erreur courante. Les conditions « géométrique » et « arithmétique » donnent $(q-1)^2v_0=0$ : en supposant la suite non nulle, $q$ et $r$ sont bien déterminés.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 631
+}

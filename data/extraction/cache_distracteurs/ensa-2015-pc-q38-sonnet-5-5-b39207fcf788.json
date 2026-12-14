@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Temps pris en minutes ou division par 6 : 30 min mal converties",
+   "categorie": "unite",
+   "retour": "Vérifie la conversion du temps : dans $Q = I\\,\\Delta t$ avec $I$ en ampères, $\\Delta t$ doit être en secondes. Refais le calcul de $Q$ puis de $x$ en gardant le bon facteur entre $Q$ et $x$.",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "Facteur 2 oublié : x pris égal à n(e⁻)",
+   "categorie": "formule",
+   "retour": "Tu as calculé la quantité d'électrons $Q/F$ et l'as prise pour l'avancement. Regarde l'équation bilan : chaque unité d'avancement échange $2$ électrons, donc $n(e^-)=2x$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Aucune erreur courante ne mène à cette valeur",
+   "categorie": "autre",
+   "retour": "Cette valeur ne découle d'aucune erreur typique. Refais le calcul pas à pas : $Q=I\\,\\Delta t$ avec $\\Delta t$ en secondes, puis $n(e^-)=Q/F$, puis $x$ à partir de $n(e^-)=2x$.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 466
+}

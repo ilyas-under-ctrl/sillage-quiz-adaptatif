@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Probabilité d'un événement par partition en effectifs (probabilités totales, équiprobabilité)",
+ "astuces": [
+  {
+   "nom": "Calcul d'un pourcentage d'effectif",
+   "description": "Appliquer un pourcentage à un effectif pour obtenir le nombre d'individus concernés par une catégorie.",
+   "role": "routine",
+   "etape": "Étape 1 : nombre de filles dans chaque club"
+  },
+  {
+   "nom": "Dénombrement par somme de parties disjointes",
+   "description": "Lorsque les groupes sont disjoints, le total d'un critère s'obtient en additionnant les effectifs partiels.",
+   "role": "routine",
+   "etape": "Étape 2 : nombre total de filles"
+  },
+  {
+   "nom": "Probabilité uniforme",
+   "description": "Dans une situation d'équiprobabilité, la probabilité d'un événement est le rapport entre le nombre de cas favorables et le nombre de cas possibles.",
+   "role": "cle",
+   "etape": "Étape 3 : calcul de P(F) = 180/300"
+  },
+  {
+   "nom": "Formule des probabilités totales",
+   "description": "Décomposer un événement selon une partition de l'univers et sommer les probabilités conditionnelles pondérées par les probabilités des parties.",
+   "role": "cle",
+   "etape": "Vérification par probabilités totales"
+  }
+ ],
+ "prerequis": [
+  "Probabilités sur un univers fini",
+  "Équiprobabilité",
+  "Probabilités conditionnelles",
+  "Formule des probabilités totales",
+  "Pourcentages"
+ ],
+ "piege": "Faire la moyenne simple des pourcentages (54 %) au lieu de pondérer par les effectifs des clubs.",
+ "_jetons_sortie": 572
+}

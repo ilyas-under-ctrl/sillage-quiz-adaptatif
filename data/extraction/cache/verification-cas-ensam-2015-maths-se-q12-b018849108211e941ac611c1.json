@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx,y,z=symbols('x y z')\nF=x**2+y**2+z**2-2*x-2*y\ng=[diff(F,v).subs({x:0,y:0,z:0}) for v in (x,y,z)]\nplan=g[0]*(x-0)+g[1]*(y-0)+g[2]*(z-0)\nreponse=Eq(simplify(plan/g[0]),0)\n",
+ "remarque": "Plan tangent en O : x+y=0 (gradient (-2,-2,0))."
+}

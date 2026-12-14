@@ -1,0 +1,32 @@
+{
+ "type_exercice": "Monotonie d'une suite de solutions d'équations f_n(x)=0 (comparaison de f_{n+1} et f_n)",
+ "astuces": [
+  {
+   "nom": "Unicité de la racine par monotonie",
+   "description": "Montrer qu'une fonction est strictement monotone et change de signe sur un intervalle pour justifier l'existence et l'unicité d'une solution de l'équation f(x)=0.",
+   "role": "routine",
+   "etape": "Étape 1 : étude de f_n' et valeurs aux bornes"
+  },
+  {
+   "nom": "Comparaison au point de racine",
+   "description": "Évaluer la fonction suivante (ou la différence entre deux fonctions successives) au point racine de la précédente pour en déduire son signe.",
+   "role": "cle",
+   "etape": "Étape 2 : calcul de f_{n+1}(u_n)"
+  },
+  {
+   "nom": "Conclusion par monotonie de la fonction",
+   "description": "Utiliser le signe d'une fonction strictement croissante en deux points pour comparer les antécédents correspondants et en déduire le sens de variation de la suite.",
+   "role": "cle",
+   "etape": "Étape 3 : passage du signe à u_{n+1} < u_n"
+  }
+ ],
+ "prerequis": [
+  "Dérivée et sens de variation d'une fonction",
+  "Théorème des valeurs intermédiaires",
+  "Bijection et monotonie",
+  "Suites monotones",
+  "Fonction exponentielle"
+ ],
+ "piege": "Confondre la monotonie de la suite (u_n) avec celle des fonctions f_n, ou croire que le terme nx^2 fait augmenter la racine alors qu'il la fait diminuer.",
+ "_jetons_sortie": 564
+}

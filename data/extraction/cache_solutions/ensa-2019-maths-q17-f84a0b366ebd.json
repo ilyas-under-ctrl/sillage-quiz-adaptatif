@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Se ramener à $3^{2019}$.** Le chiffre des unités de $23^{2019}$ est le reste de sa division par $10$. Comme $23 \\equiv 3 \\pmod{10}$, on a $23^{2019} \\equiv 3^{2019} \\pmod{10}$.\n\n**Étape 2 — Trouver le cycle des puissances de 3 modulo 10.**\n- $3^1 \\equiv 3$\n- $3^2 \\equiv 9$\n- $3^3 = 27 \\equiv 7$\n- $3^4 = 81 \\equiv 1 \\pmod{10}$\n\nLes chiffres des unités se répètent donc avec une période de $4$.\n\n**Étape 3 — Réduire l'exposant modulo 4.** La division euclidienne donne $2019 = 4 \\times 504 + 3$.\n\n**Étape 4 — Conclure.** Par compatibilité des congruences avec les puissances :\n$$3^{2019} = (3^4)^{504} \\times 3^3 \\equiv 1^{504} \\times 27 \\equiv 7 \\pmod{10}.$$\nLe chiffre des unités de $23^{2019}$ est donc $7$.\n\n**Pièges à éviter.** On obtient $3$ (A) si l'on prend un reste égal à 1, $9$ (B) pour un reste égal à 2, et $1$ (C) pour un reste nul. Ici le reste vaut $3$.\n\n**Réponse : D**",
+ "option": 3,
+ "reponse": "7",
+ "valeur_numerique": 7,
+ "confiance": 0.99,
+ "_jetons_sortie": 650
+}

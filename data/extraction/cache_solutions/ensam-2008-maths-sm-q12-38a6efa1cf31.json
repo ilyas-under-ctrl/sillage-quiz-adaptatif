@@ -1,0 +1,8 @@
+{
+ "solution": "**Résultat :** $B=C$.\n\n**Étape 1 — idée.** On exprime $B$ à l'aide des deux hypothèses, puis on fait apparaître $C$. On utilise l'absorption $X\\cap(X\\cup Y)=X$ et la distributivité de $\\cap$ sur $\\cup$.\n\n**Étape 2.** Comme $B\\subset A\\cup B$, on a $B=B\\cap(A\\cup B)$. L'hypothèse $A\\cup B=A\\cup C$ donne :\n$$B=B\\cap(A\\cup C).$$\n\n**Étape 3 — distributivité.**\n$$B\\cap(A\\cup C)=(B\\cap A)\\cup(B\\cap C).$$\n\n**Étape 4.** L'hypothèse $A\\cap B=A\\cap C$ donne :\n$$B=(A\\cap C)\\cup(B\\cap C).$$\nOn factorise $C$ : $B=C\\cap(A\\cup B)$.\n\n**Étape 5.** On utilise de nouveau $A\\cup B=A\\cup C$, puis l'absorption :\n$$B=C\\cap(A\\cup C)=C.$$\n\n**Conclusion :** les deux hypothèses réunies imposent $B=C$. Une seule ne suffit pas. Par exemple, avec $A=\\{1\\}$, $B=\\{1,2\\}$, $C=\\{2\\}$, on a $A\\cup B=A\\cup C$ mais $B\\neq C$.",
+ "option": null,
+ "reponse": "B=C",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 772
+}

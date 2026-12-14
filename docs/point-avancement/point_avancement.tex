@@ -1,0 +1,224 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage{iftex}
+\ifXeTeX
+  \usepackage{fontspec}
+\else
+  \usepackage[utf8]{inputenc}
+  \usepackage[T1]{fontenc}
+  \usepackage{lmodern}
+\fi
+\usepackage[french]{babel}
+\usepackage[margin=2.3cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs,tabularx,array}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+\setlist{itemsep=2pt}
+\newcommand{\encadre}[1]{\par\smallskip\noindent\fcolorbox{blue!50!black}{blue!4}{\parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule}{#1}}\par\smallskip}
+
+\title{Projet n\textsuperscript{o}30 --- Point d'avancement\\[2pt]\large Pour préparer le compte rendu à Pr. Hosni}
+\author{Djibril SALL, pour Ilyas BENSAID}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\encadre{\textbf{En une phrase.} Le moteur adaptatif est codé, testé et évalué par simulation ; le cahier des charges est passé en version 1.1 avec les diagrammes UML ; les annales ENSA et ENSAM sont téléchargées. La prochaine grosse étape est la constitution de la banque de questions, puis la plateforme web.}
+
+\tableofcontents
+
+% =====================================================================
+\section{Rappel : ce qu'on construit}
+Une plateforme web de préparation aux concours d'accès en 1\textsuperscript{re} année des \textbf{ENSA} et \textbf{ENSAM}, avec :
+\begin{itemize}
+  \item une banque de questions tirées des annales, classées par matière et chapitre ;
+  \item des quiz \textbf{adaptatifs} : la question suivante dépend des réponses précédentes ;
+  \item un tableau de bord (progression, points forts, points faibles) ;
+  \item une validation humaine des décisions du modèle (Human-in-the-Loop) et un registre d'erreurs.
+\end{itemize}
+La métrique à optimiser est le \textbf{gain de score entre deux tests diagnostiques}, et le moteur doit être comparé à des \textbf{baselines} (tirage aléatoire et règle « staircase »).
+
+% =====================================================================
+\section{L'idée scientifique, simplement}
+C'est la partie à bien maîtriser pour la soutenance.
+
+\subsection{La théorie de réponse à l'item (IRT)}
+Un score brut ne suffit pas : 7/10 sur des questions faciles ne vaut pas 7/10 sur des questions difficiles. L'IRT place \textbf{les candidats et les questions sur la même échelle} :
+\begin{itemize}
+  \item chaque candidat a un \textbf{niveau} $\theta$ (0 = moyen, $+2$ = très fort, $-2$ = très faible) ;
+  \item chaque question a une \textbf{difficulté} $b$ sur la même échelle ;
+  \item une formule donne la probabilité de répondre juste : proche de 100 \% si $\theta \gg b$, et égale au hasard (25 \% pour un QCM à 4 choix, c'est le paramètre $c$) si $\theta \ll b$ :
+  \[ P(\text{juste}) = c + \frac{1-c}{1 + e^{-(\theta - b)}} \]
+\end{itemize}
+Le \textbf{modèle de Rasch} n'estime que la difficulté $b$. Le \textbf{2PL} ajoute la discrimination $a$ (la question sépare-t-elle bien forts et faibles ?) et le \textbf{3PL} estime aussi $c$.
+
+\subsection{Ce que fait le moteur}
+\begin{enumerate}
+  \item \textbf{Estimer le niveau.} On part de $\theta = 0$ avec une grande incertitude. Chaque bonne réponse fait monter $\theta$, chaque erreur le fait baisser, et l'incertitude (erreur standard $SE$) diminue. Méthode : \textbf{EAP} (estimation bayésienne), qui fonctionne même si le candidat a tout juste ou tout faux.
+  \item \textbf{Choisir la question suivante.} Une question trop facile ou trop dure n'apprend rien. Le moteur prend la plus \textbf{informative} au niveau actuel (information de Fisher).
+  \item \textbf{S'arrêter} quand $SE \leq 0{,}5$ ou après 30 questions.
+  \item \textbf{Calibrer.} Au départ, la difficulté d'une question est celle qu'on annote à la main. Quand des réponses arrivent, l'algorithme EM la corrige, et un \textbf{score de confiance} (0 à 1) indique à quel point les données ont confirmé la difficulté. Les questions à faible confiance vont au validateur humain.
+\end{enumerate}
+Un mode \textbf{entraînement} complète l'évaluation : il vise le chapitre le plus faible, avec des questions réussies environ 70 \% du temps.
+
+\subsection{Pourquoi un simulateur ?}
+On n'a pas encore d'élèves. Le simulateur crée des \textbf{candidats virtuels dont on fixe le vrai niveau}, et les fait répondre selon la formule. On peut alors vérifier si le moteur retrouve ce niveau, ce qui est impossible avec de vrais élèves (on ne connaît jamais leur « vrai » niveau).
+
+% =====================================================================
+\section{Ce qui est fait}
+
+\subsection{Moteur IRT et simulateur}
+Code Python (NumPy) dans \texttt{services/ia}, 23 tests automatiques (couverture 98 \%). Résultat principal de la simulation, avec des difficultés annotées imparfaitement :
+
+\medskip
+\noindent\begin{tabularx}{\linewidth}{Lccc}
+\toprule
+\textbf{Politique} (banque de 100 questions) & \textbf{10 q.} & \textbf{20 q.} & \textbf{30 q.} \\
+\midrule
+Aléatoire (baseline 1) & 0,71 & 0,60 & 0,52 \\
+Staircase (baseline 2) & 0,71 & 0,58 & 0,51 \\
+Moteur adaptatif, Rasch & 0,66 & 0,54 & 0,47 \\
+Moteur adaptatif, discriminations connues (2PL) & 0,56 & 0,46 & 0,41 \\
+\bottomrule
+\end{tabularx}
+
+\smallskip
+\noindent\textit{Erreur typique (RMSE) sur le niveau estimé : plus c'est bas, mieux c'est.}
+
+\medskip
+\textbf{À retenir :}
+\begin{itemize}
+  \item le moteur est plus précis que les deux baselines, de 8 à 10 \% en Rasch ; 20 questions adaptatives valent presque 30 aléatoires ;
+  \item le staircase est presque aussi bon : il faut le dire franchement ;
+  \item si les difficultés annotées sont très fausses, le moteur devient \emph{pire} que le hasard : c'est ce qui justifie la validation humaine et le recalibrage ;
+  \item 100 questions par matière suffisent ; 300 n'apportent presque rien ;
+  \item limite : on prouve que le moteur \emph{mesure} bien, pas que l'élève \emph{progresse}. Ça, seule l'expérience avec de vrais candidats peut le montrer.
+\end{itemize}
+
+\subsection{Cahier des charges v1.1}
+Fichier \texttt{docs/cdc/cahier\_des\_charges\_v1.1.pdf}. L'\textbf{annexe B} liste toutes les modifications : c'est la page à montrer en premier. Les décisions principales :
+
+\medskip
+\noindent\begin{tabularx}{\linewidth}{lL}
+\toprule
+\textbf{Décision} & \textbf{Pourquoi} \\
+\midrule
+ENSA et ENSAM, maths et physique-chimie, web seul & Périmètre tenable à deux ; extension possible ensuite. \\
+Rasch d'abord, 2PL ensuite & Le 3PL demande beaucoup plus de réponses par question qu'on n'en aura. \\
+Mesure et entraînement séparés & L'information de Fisher optimise la précision de la mesure, pas l'apprentissage. \\
+Tests diagnostiques à formes fixes A et B & Pour que le gain soit comparable entre candidats et que le gain de Hake soit défini. \\
+Arrêt à $SE \leq 0{,}5$ ou 30 questions & Valeur fixée grâce à la simulation (99 \% des candidats l'atteignent, médiane 23 questions). \\
+Validation humaine en deux niveaux & Les décisions sur les questions sont validées ; les choix en temps réel ($<$ 500 ms) sont journalisés puis contrôlés après coup. \\
+Expérience réelle présentée comme étude pilote & Il faudrait environ 64 candidats par groupe pour conclure statistiquement. \\
+\bottomrule
+\end{tabularx}
+
+\medskip
+Le CDC contient aussi quatre diagrammes UML : cas d'utilisation, activités, séquence et classes (chapitre 9).
+
+\subsection{Format des concours (vérifié)}
+\noindent\begin{tabularx}{\linewidth}{lLL}
+\toprule
+ & \textbf{ENSA} & \textbf{ENSAM} \\
+\midrule
+Épreuves & Maths, Physique-Chimie & Maths, Physique \\
+Questions & 20 + 20 & 30 + 30 \\
+Durée & 3 h & 3 h 30 \\
+Barème & +2 / $-1$ / 0 & +2 / $-1$ / 0 \\
+\bottomrule
+\end{tabularx}
+
+\smallskip
+Les QCM ENSA ont 4 options (donc $c = 0{,}25$). Le barème négatif impose une option « je ne sais pas ».
+
+\subsection{Collecte des annales}
+\begin{itemize}
+  \item \textbf{ENSAM :} 50 fichiers, maths et physique 2007--2016, sujets et une vingtaine de corrigés.
+  \item \textbf{ENSA :} 47 fichiers, 2015--2019 (PDF) et 2022--2025 (pages scannées) ; \textbf{pas de corrigés}.
+  \item Les fichiers sont dans \texttt{data/raw} mais \textbf{pas sur GitHub} (droits de réutilisation non vérifiés) ; seuls les registres de sources y sont.
+  \item Format d'une question défini, avec un validateur automatique et deux exemples saisis (ENSA 2025).
+\end{itemize}
+
+% =====================================================================
+\section{Ce qu'il reste à faire}
+
+\noindent\begin{tabularx}{\linewidth}{lLl}
+\toprule
+\textbf{Phase} & \textbf{Contenu} & \textbf{État} \\
+\midrule
+Cadrage & CDC v1.1, état de l'art, UML & Fait, à faire valider \\
+Moteur et simulation & Moteur IRT, baselines, simulateur & Fait \\
+Données & Extraction des annales, annotation, variantes, formes A/B & En cours \\
+Plateforme & API Django, microservice FastAPI, PostgreSQL, React, Docker & À faire \\
+HITL & Interface validateur, journal des décisions, registre d'erreurs & À faire \\
+Pilote et évaluation & Test avec des volontaires, analyse & À faire \\
+Finalisation & Tests, documentation, rapport, soutenance & À faire \\
+\bottomrule
+\end{tabularx}
+
+\subsection{La banque de questions, en détail}
+C'est l'étape la plus longue et la plus importante : la simulation montre que le moteur dépend de la qualité des difficultés annotées.
+\begin{enumerate}
+  \item Transcrire les questions en LaTeX dans le format défini (en commençant par ENSA 2022--2025, déjà en QCM).
+  \item Pour chaque question : \textbf{vérifier la bonne réponse} (les sujets ENSA n'ont pas de corrigé), le chapitre, et noter la difficulté de 1 à 5.
+  \item Exclure ou reformuler les questions qui dépendent d'une question précédente (l'IRT suppose des réponses indépendantes).
+  \item Réserver deux séries d'environ 20 vraies annales par matière pour les formes A et B.
+  \item Compléter avec des variantes rédigées par nous, marquées « non-annale ».
+\end{enumerate}
+Objectif : environ \textbf{100 questions validées par matière}. Ce travail d'annotation est à partager entre nous deux.
+
+% =====================================================================
+\section{Pour le compte rendu de demain}
+
+\subsection{Points à faire valider par Pr. Hosni}
+\begin{enumerate}
+  \item Le \textbf{CDC v1.1} dans son ensemble (montrer l'annexe B).
+  \item Le passage du \textbf{3PL au Rasch} comme modèle de départ.
+  \item Le \textbf{périmètre} ENSA/ENSAM seulement.
+  \item L'interprétation de la \textbf{validation humaine} : on ne peut pas faire valider chaque choix de question en temps réel, on journalise et on contrôle après coup.
+  \item L'expérience réelle présentée comme \textbf{étude pilote}, avec la simulation comme preuve principale de la qualité de mesure.
+  \item L'usage des annales dans le dépôt (droits non précisés par les sites sources).
+\end{enumerate}
+
+\subsection{Questions probables et réponses}
+\begin{description}[style=nextline, leftmargin=0.6cm]
+  \item[Pourquoi Rasch et pas le 3PL ?] Le 3PL demande beaucoup de réponses par question ; on n'en aura que peu au départ. Rasch est robuste avec peu de données, et on passera au 2PL quand les données le permettront.
+  \item[Pourquoi simuler ?] Pour tester le moteur sans utilisateurs, et parce que seul un candidat simulé a un vrai niveau connu.
+  \item[Le gain sur le staircase est faible, à quoi bon ?] Le moteur reste meilleur, il fournit un niveau chiffré et une incertitude, et le gain grandit nettement en 2PL (0,41 contre 0,52 pour l'aléatoire).
+  \item[Comment démarrer sans données ?] La difficulté annotée sert de point de départ ; la calibration la corrige au fur et à mesure, et le score de confiance dit quand on peut s'y fier.
+  \item[Comment mesurer la progression ?] Avec deux tests fixes A et B, identiques pour tous et d'ordre contrebalancé, et le gain normalisé de Hake.
+\end{description}
+
+% =====================================================================
+\section{Pour s'y retrouver dans le dépôt}
+Dépôt privé (je t'ajoute comme collaborateur) :\\ \url{https://github.com/djibrilsall1624/projet-kdd-quiz-adaptatif}
+
+\medskip
+\noindent\begin{tabularx}{\linewidth}{lL}
+\toprule
+\textbf{Dossier} & \textbf{Contenu} \\
+\midrule
+\texttt{services/ia/irt\_engine} & Le moteur : modèle, estimation, sélection, calibration. \\
+\texttt{services/ia/simulation} & Le simulateur et le script d'expériences. \\
+\texttt{services/ia/results} & Les résultats de simulation (CSV). \\
+\texttt{services/ia/tests} & Les 23 tests automatiques. \\
+\texttt{docs/cdc} & Le CDC v1.1 (LaTeX, PDF) et les diagrammes UML. \\
+\texttt{data/referentiel} & La liste des chapitres par matière (à vérifier). \\
+\texttt{data/questions} & La banque de questions au format JSON. \\
+\texttt{data/outils} & Le validateur de questions. \\
+\bottomrule
+\end{tabularx}
+
+\medskip
+Commandes utiles. Installation, depuis la racine du dépôt : \url{python3 -m venv .venv}, puis \url{.venv/bin/pip install numpy pytest}.
+\begin{itemize}
+  \item tests du moteur, depuis \texttt{services/ia} :\\ \url{../../.venv/bin/python -m pytest}
+  \item simulation, depuis \texttt{services/ia} :\\ \url{../../.venv/bin/python -m simulation.run_experiments}
+  \item validation des questions :\\ \url{python3 data/outils/valider_questions.py data/questions}
+\end{itemize}
+
+\end{document}

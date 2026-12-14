@@ -1,0 +1,4 @@
+{
+ "programme": "x = Symbol('x', real=True)\nf = sin(x/2) + cos(x)\nT = 4*pi\nok = simplify(f.subs(x, x+T) - f) == 0\nnon2pi = simplify(f.subs(x, x+2*pi) - f) != 0\n# période de sin(x/2): 2pi/(1/2)=4pi ; de cos: 2pi ; PPCM = 4pi\nreponse = T if (ok and non2pi) else None",
+ "remarque": "La période de la somme est le PPCM de 4π et 2π, soit 4π, vérifié symboliquement."
+}

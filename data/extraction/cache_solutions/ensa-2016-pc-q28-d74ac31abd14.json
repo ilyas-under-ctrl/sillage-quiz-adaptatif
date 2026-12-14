@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Loi utilisée.** Dans un référentiel galiléen, la deuxième loi de Newton s'écrit $\\sum \\vec F = m\\,\\vec a_G = m\\dfrac{d\\vec v_G}{dt}$.\n\n**Étape 2 — Conséquence.** Ici $\\sum \\vec F = \\vec 0$, donc $\\dfrac{d\\vec v_G}{dt} = \\vec 0$. Le vecteur vitesse est constant : sa norme, sa direction et son sens ne changent pas.\n\n**Étape 3 — Interprétation.** C'est le principe d'inertie (première loi de Newton). Le point matériel est soit au repos, soit en mouvement rectiligne uniforme.\n\n**Étape 4 — Élimination des autres propositions.**\n- A : un changement de la norme de la vitesse implique une accélération non nulle.\n- B : un mouvement circulaire uniforme possède une accélération centripète $v^2/R \\neq 0$. Il exige donc une force non nulle.\n- C : un changement de direction implique lui aussi une accélération non nulle.\n\n**Réponse : D**",
+ "option": 3,
+ "reponse": "\\vec v = \\overrightarrow{\\text{cste}}",
+ "valeur_numerique": null,
+ "confiance": 0.98,
+ "_jetons_sortie": 495
+}

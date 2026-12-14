@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Conservation de l'énergie.** Les frottements sont négligeables. Le champ dérive de l'énergie potentielle $E_p(z)=-\\dfrac{m g_0 R^2}{R+z}$. Avec $v=0$ en $z=h$ :\n$$\\frac12 v^2=g_0R^2\\left(\\frac{1}{R+z}-\\frac{1}{R+h}\\right)=\\frac{g_0R^2(h-z)}{(R+z)(R+h)}$$\n\n**Étape 2 – Vitesse de descente.** $M$ descend, donc $\\dfrac{dz}{dt}=-v$ avec\n$$v=\\sqrt{2g_0(h-z)}\\;\\frac{1}{\\sqrt{\\left(1+\\frac zR\\right)\\left(1+\\frac hR\\right)}}$$\n\n**Étape 3 – Séparation des variables.** De $dt=-\\dfrac{dz}{v}$, en intégrant de $z=h$ à $z=0$ :\n$$T=\\int_0^h\\frac{\\sqrt{\\left(1+\\frac zR\\right)\\left(1+\\frac hR\\right)}\\,dz}{\\sqrt{2g_0(h-z)}}$$\n\n**Étape 4 – Comparaison avec les propositions.** Aucune proposition n'est rigoureusement égale à cette expression exacte.\n- La proposition C a exactement la forme attendue : intégrale de $dz/v$ avec le facteur correctif $1+\\frac zR$ dû à la variation de $g$. C'est vraisemblablement la réponse visée par l'énoncé.\n- Elle diffère du résultat exact par le facteur sous la racine, $\\sqrt{(1+z/R)(1+h/R)}$ au lieu de $1+z/R$. Les deux coïncident seulement à l'ordre zéro en $h/R$.\n\n**Étape 5 – Écarter les autres options.**\n- B et D correspondent au champ uniforme $g=g_0$. En effet, $D=\\int_0^h\\frac{dz}{\\sqrt{2g_0(h-z)}}=\\sqrt{\\frac{2h}{g_0}}=B$. Elles ignorent la variation de $g$ avec l'altitude.\n- A dépend de $z$, ce qui n'a pas de sens pour une durée totale.\n\n**Conclusion :** l'énoncé est imprécis, car aucune option n'est exacte. La réponse attendue est **C**.",
+ "option": 2,
+ "reponse": "\\int_0^h\\frac{\\left(1+\\frac{z}{R}\\right)dz}{\\sqrt{2g_0(h-z)}}",
+ "valeur_numerique": null,
+ "confiance": 0.6,
+ "_jetons_sortie": 1516
+}

@@ -1,0 +1,432 @@
+{
+ "fichiers": [
+  {
+   "sortie": "data/questions/ensam/ensam-2022-maths.json",
+   "sujet": {
+    "concours": "ENSAM",
+    "annee": 2022,
+    "matiere": "mathematiques",
+    "fichiers": [
+     "ensam-2022-image-02-att6172.jpg"
+    ],
+    "tache": "ensam-2022",
+    "remarque": "Transcription par agent, à valider. Lot 3/6 : seule la page 1 du sujet de mathématiques (photo 02, doublon du PDF ensam-maths-2022) contient des énoncés. Les pages 5 et 6 de ensam-physique-2022 sont la feuille de réponses : elles ne contiennent aucun énoncé, donc aucune question de physique n'est transcrite dans ce lot. La photo 01 est une page de couverture.",
+    "ignorees": [],
+    "manquantes": [
+     {
+      "question_originale": "Q01",
+      "raison": "QCM dont les propositions sont sur la feuille de réponses de mathématiques, absente de ce lot ; à transcrire depuis le PDF ensam-maths-2022"
+     },
+     {
+      "question_originale": "Q02",
+      "raison": "propositions du QCM absentes de ce lot (feuille de réponses)"
+     },
+     {
+      "question_originale": "Q03",
+      "raison": "propositions du QCM absentes de ce lot (feuille de réponses)"
+     },
+     {
+      "question_originale": "Q04",
+      "raison": "propositions du QCM absentes de ce lot (feuille de réponses)"
+     },
+     {
+      "question_originale": "Q05",
+      "raison": "propositions du QCM absentes de ce lot (feuille de réponses)"
+     },
+     {
+      "question_originale": "Q06",
+      "raison": "propositions du QCM absentes de ce lot (feuille de réponses)"
+     },
+     {
+      "question_originale": "Q07",
+      "raison": "propositions du QCM absentes de ce lot (feuille de réponses)"
+     },
+     {
+      "question_originale": "Q08",
+      "raison": "propositions du QCM absentes de ce lot (feuille de réponses)"
+     },
+     {
+      "question_originale": "Q09",
+      "raison": "propositions du QCM absentes de ce lot (feuille de réponses)"
+     },
+     {
+      "question_originale": "Q10",
+      "raison": "propositions du QCM absentes de ce lot (feuille de réponses)"
+     },
+     {
+      "question_originale": "Q11",
+      "raison": "propositions du QCM absentes de ce lot (feuille de réponses)"
+     },
+     {
+      "question_originale": "Q12",
+      "raison": "propositions du QCM absentes de ce lot (feuille de réponses)"
+     },
+     {
+      "question_originale": "Q13",
+      "raison": "propositions du QCM absentes de ce lot (feuille de réponses)"
+     },
+     {
+      "question_originale": "Q14",
+      "raison": "propositions du QCM absentes de ce lot (feuille de réponses)"
+     },
+     {
+      "question_originale": "Q15",
+      "raison": "propositions du QCM absentes de ce lot (feuille de réponses)"
+     }
+    ]
+   },
+   "questions": [
+    {
+     "id": "ensam-2022-maths-q16",
+     "concours": "ENSAM",
+     "annee": 2022,
+     "matiere": "mathematiques",
+     "chapitre": "M11",
+     "filiere": null,
+     "origine": "annale",
+     "source": {
+      "fichier": "ensam-2022-image-02-att6172.jpg",
+      "page": 1,
+      "question_originale": "Q16"
+     },
+     "groupe": null,
+     "contexte": null,
+     "depend_de": null,
+     "enonce": "La porte d'un parking est munie d'une serrure à digicode portant les touches : les lettres du mot ENSAM et les chiffres non nuls. La porte s'ouvre lorsqu'on frappe dans l'ordre trois lettres et quatre chiffres qui forment un code. Les chiffres sont nécessairement distincts deux à deux, les lettres non. Quel est le nombre $N$ des codes possibles qui portent exactement deux lettres identiques ?",
+     "type": "reponse_courte",
+     "options": [],
+     "bonne_reponse": null,
+     "reponse": "$N=60\\times 3024=181440$",
+     "reponse_numerique": 181440,
+     "tolerance": 0.01,
+     "unite": null,
+     "provenance_reponse": "modele",
+     "explication": "Lettres : on choisit la lettre répétée (5 choix), l'autre lettre (4 choix) et la position de la lettre différente (3 choix), soit $60$ possibilités.\nChiffres : arrangements de 4 chiffres distincts parmi 9, soit $9\\times8\\times7\\times6=3024$.\nDonc $N=60\\times3024=181440$.",
+     "difficulte_estimee": 2,
+     "figure": null,
+     "confiance_extraction": 0.85,
+     "langue": "fr",
+     "forme": null,
+     "statut": "a_valider",
+     "annotateur": "agent-claude",
+     "notes": ""
+    },
+    {
+     "id": "ensam-2022-maths-q17",
+     "concours": "ENSAM",
+     "annee": 2022,
+     "matiere": "mathematiques",
+     "chapitre": "M11",
+     "filiere": null,
+     "origine": "annale",
+     "source": {
+      "fichier": "ensam-2022-image-02-att6172.jpg",
+      "page": 1,
+      "question_originale": "Q17"
+     },
+     "groupe": null,
+     "contexte": null,
+     "depend_de": null,
+     "enonce": "Le tiers d'une population a été vacciné contre une maladie. Au cours d'une épidémie, on constate que $20\\,\\%$ de la population est victime de l'épidémie et que, sur 15 malades, il y a deux personnes vaccinées. Calculer la probabilité $P$ d'avoir une personne victime de la maladie sachant qu'elle a été vaccinée.",
+     "type": "reponse_courte",
+     "options": [],
+     "bonne_reponse": null,
+     "reponse": "$P=\\dfrac{2}{25}=0{,}08$",
+     "reponse_numerique": 0.08,
+     "tolerance": 0.01,
+     "unite": null,
+     "provenance_reponse": "modele",
+     "explication": "On a $P(V)=\\frac13$, $P(M)=\\frac15$ et $P_M(V)=\\frac{2}{15}$.\nPar la formule de Bayes : $P_V(M)=\\dfrac{P_M(V)\\,P(M)}{P(V)}=\\dfrac{\\frac{2}{15}\\times\\frac15}{\\frac13}=\\dfrac{2}{25}$.",
+     "difficulte_estimee": 2,
+     "figure": null,
+     "confiance_extraction": 0.85,
+     "langue": "fr",
+     "forme": null,
+     "statut": "a_valider",
+     "annotateur": "agent-claude",
+     "notes": ""
+    },
+    {
+     "id": "ensam-2022-maths-q18",
+     "concours": "ENSAM",
+     "annee": 2022,
+     "matiere": "mathematiques",
+     "chapitre": "M09",
+     "filiere": null,
+     "origine": "annale",
+     "source": {
+      "fichier": "ensam-2022-image-02-att6172.jpg",
+      "page": 1,
+      "question_originale": "Q18"
+     },
+     "groupe": null,
+     "contexte": null,
+     "depend_de": null,
+     "enonce": "Soit les nombres complexes $\\alpha=e^{\\frac{2i\\pi}{5}}$, $a=\\alpha+\\alpha^4$ et $b=\\alpha^2+\\alpha^3$. Sachant que $\\alpha$ est une racine du polynôme $P(z)=1+z+z^2+z^3+z^4$, calculer $a+b$ et $ab$, et en déduire la valeur de $\\cos\\left(\\frac{2\\pi}{5}\\right)$.",
+     "type": "reponse_courte",
+     "options": [],
+     "bonne_reponse": null,
+     "reponse": "$a+b=-1$, $ab=-1$, $\\cos\\left(\\frac{2\\pi}{5}\\right)=\\dfrac{\\sqrt5-1}{4}$",
+     "reponse_numerique": 0.309017,
+     "tolerance": 0.01,
+     "unite": null,
+     "provenance_reponse": "modele",
+     "explication": "Comme $P(\\alpha)=0$, on a $a+b=\\alpha+\\alpha^2+\\alpha^3+\\alpha^4=-1$.\nAvec $\\alpha^5=1$ : $ab=\\alpha^3+\\alpha^4+\\alpha^6+\\alpha^7=\\alpha^3+\\alpha^4+\\alpha+\\alpha^2=-1$.\n$a$ et $b$ sont donc les racines de $x^2+x-1=0$. Or $a=2\\cos\\frac{2\\pi}{5}>0$, donc $a=\\frac{-1+\\sqrt5}{2}$ et $\\cos\\frac{2\\pi}{5}=\\frac{\\sqrt5-1}{4}$.",
+     "difficulte_estimee": 3,
+     "figure": null,
+     "confiance_extraction": 0.85,
+     "langue": "fr",
+     "forme": null,
+     "statut": "a_valider",
+     "annotateur": "agent-claude",
+     "notes": "La valeur numérique porte sur $\\cos(2\\pi/5)$."
+    },
+    {
+     "id": "ensam-2022-maths-q19",
+     "concours": "ENSAM",
+     "annee": 2022,
+     "matiere": "mathematiques",
+     "chapitre": "M01",
+     "filiere": null,
+     "origine": "annale",
+     "source": {
+      "fichier": "ensam-2022-image-02-att6172.jpg",
+      "page": 1,
+      "question_originale": "Q19"
+     },
+     "groupe": null,
+     "contexte": null,
+     "depend_de": null,
+     "enonce": "Calculer la limite $\\lim_{x\\to0^+} f(x)$, où $f(x)=\\dfrac{e^x-\\cos(\\sqrt{x})}{x}$.",
+     "type": "reponse_courte",
+     "options": [],
+     "bonne_reponse": null,
+     "reponse": "$\\dfrac{3}{2}$",
+     "reponse_numerique": 1.5,
+     "tolerance": 0.01,
+     "unite": null,
+     "provenance_reponse": "modele",
+     "explication": "On écrit $f(x)=\\dfrac{e^x-1}{x}+\\dfrac{1-\\cos\\sqrt x}{(\\sqrt x)^2}$.\nLe premier terme tend vers $1$ et le second vers $\\frac12$, d'où la limite $\\frac32$.",
+     "difficulte_estimee": 2,
+     "figure": null,
+     "confiance_extraction": 0.85,
+     "langue": "fr",
+     "forme": null,
+     "statut": "a_valider",
+     "annotateur": "agent-claude",
+     "notes": ""
+    },
+    {
+     "id": "ensam-2022-maths-q20",
+     "concours": "ENSAM",
+     "annee": 2022,
+     "matiere": "mathematiques",
+     "chapitre": "M07",
+     "filiere": null,
+     "origine": "annale",
+     "source": {
+      "fichier": "ensam-2022-image-02-att6172.jpg",
+      "page": 1,
+      "question_originale": "Q20"
+     },
+     "groupe": null,
+     "contexte": null,
+     "depend_de": null,
+     "enonce": "En utilisant une intégration par parties, calculer l'intégrale $I=\\displaystyle\\int_0^{\\frac{\\pi}{3}}\\frac{x}{\\cos^2(x)}\\,dx$.",
+     "type": "reponse_courte",
+     "options": [],
+     "bonne_reponse": null,
+     "reponse": "$I=\\dfrac{\\pi\\sqrt3}{3}-\\ln 2$",
+     "reponse_numerique": 1.1207,
+     "tolerance": 0.01,
+     "unite": null,
+     "provenance_reponse": "modele",
+     "explication": "On pose $u=x$ et $v'=\\frac{1}{\\cos^2x}$, d'où $v=\\tan x$.\n$I=[x\\tan x]_0^{\\pi/3}-\\int_0^{\\pi/3}\\tan x\\,dx=\\frac{\\pi\\sqrt3}{3}+[\\ln\\cos x]_0^{\\pi/3}=\\frac{\\pi\\sqrt3}{3}-\\ln2$.",
+     "difficulte_estimee": 2,
+     "figure": null,
+     "confiance_extraction": 0.7,
+     "langue": "fr",
+     "forme": null,
+     "statut": "a_valider",
+     "annotateur": "agent-claude",
+     "notes": "Borne supérieure lue $\\pi/3$ sur la photo (petite) : à vérifier sur le PDF. Si la borne est $\\pi/4$, alors $I=\\frac{\\pi}{4}-\\frac{\\ln2}{2}$."
+    },
+    {
+     "id": "ensam-2022-maths-q21",
+     "concours": "ENSAM",
+     "annee": 2022,
+     "matiere": "mathematiques",
+     "chapitre": "M07",
+     "filiere": null,
+     "origine": "annale",
+     "source": {
+      "fichier": "ensam-2022-image-02-att6172.jpg",
+      "page": 1,
+      "question_originale": "Q21"
+     },
+     "groupe": null,
+     "contexte": null,
+     "depend_de": null,
+     "enonce": "Soit $f$ la fonction définie sur $[0,\\sqrt2]$ par $f(x)=\\dfrac{\\ln(x+\\sqrt2)}{\\sqrt{x+\\sqrt2}}$ et soit $\\mathcal{C}_f$ sa courbe représentative dans un repère orthonormé $(O,\\vec i,\\vec j)$ tel que $\\|\\vec i\\|=\\|\\vec j\\|=2\\ \\mathrm{cm}$. Calculer le volume $V$ du solide engendré par la rotation de $\\mathcal{C}_f$ autour de l'axe des abscisses.",
+     "type": "reponse_courte",
+     "options": [],
+     "bonne_reponse": null,
+     "reponse": "$V=\\dfrac{26\\pi(\\ln2)^3}{3}\\ \\mathrm{cm^3}$",
+     "reponse_numerique": 9.067,
+     "tolerance": 0.01,
+     "unite": "cm^3",
+     "provenance_reponse": "modele",
+     "explication": "$V=\\pi\\int_0^{\\sqrt2}\\frac{\\ln^2(x+\\sqrt2)}{x+\\sqrt2}dx\\times 8\\ \\mathrm{cm^3}$, car l'unité de volume vaut $2^3=8\\ \\mathrm{cm^3}$.\nUne primitive de l'intégrande est $\\frac{\\ln^3(x+\\sqrt2)}{3}$.\nL'intégrale vaut donc $\\frac{(\\frac32\\ln2)^3-(\\frac12\\ln2)^3}{3}=\\frac{13(\\ln2)^3}{12}$.\nD'où $V=\\frac{26\\pi(\\ln2)^3}{3}\\approx9{,}07\\ \\mathrm{cm^3}$.",
+     "difficulte_estimee": 3,
+     "figure": null,
+     "confiance_extraction": 0.85,
+     "langue": "fr",
+     "forme": null,
+     "statut": "a_valider",
+     "annotateur": "agent-claude",
+     "notes": ""
+    },
+    {
+     "id": "ensam-2022-maths-q22",
+     "concours": "ENSAM",
+     "annee": 2022,
+     "matiere": "mathematiques",
+     "chapitre": "M09",
+     "filiere": null,
+     "origine": "annale",
+     "source": {
+      "fichier": "ensam-2022-image-02-att6172.jpg",
+      "page": 1,
+      "question_originale": "Q22"
+     },
+     "groupe": null,
+     "contexte": null,
+     "depend_de": null,
+     "enonce": "Dans le plan complexe muni d'un repère orthonormé direct $(O,\\vec u,\\vec v)$, on considère les points $A$ et $B$ d'affixes respectivement $a=-\\sqrt3+i$ et $b=i\\bar a$. Soit $C$ l'image de $A$ par la rotation de centre $O$ et d'angle $\\frac{\\pi}{3}$ et soit $c$ l'affixe du point $C$. Donner la forme trigonométrique du nombre complexe $Z=\\frac{b}{c}$ et déduire la nature du triangle $OBC$.",
+     "type": "reponse_courte",
+     "options": [],
+     "bonne_reponse": null,
+     "reponse": "$Z=\\cos\\frac{\\pi}{2}+i\\sin\\frac{\\pi}{2}=i$ ; le triangle $OBC$ est rectangle isocèle en $O$",
+     "reponse_numerique": null,
+     "tolerance": 0.01,
+     "unite": null,
+     "provenance_reponse": "modele",
+     "explication": "On a $a=2e^{i5\\pi/6}$, donc $c=ae^{i\\pi/3}=2e^{i7\\pi/6}$.\nPar ailleurs $b=i\\bar a=1-i\\sqrt3=2e^{-i\\pi/3}$.\n$Z=\\frac bc=e^{-i3\\pi/2}=e^{i\\pi/2}=i$, donc $OB=OC$ et $(\\overrightarrow{OC},\\overrightarrow{OB})=\\frac{\\pi}{2}$ : le triangle $OBC$ est rectangle isocèle en $O$.",
+     "difficulte_estimee": 2,
+     "figure": null,
+     "confiance_extraction": 0.7,
+     "langue": "fr",
+     "forme": null,
+     "statut": "a_valider",
+     "annotateur": "agent-claude",
+     "notes": "Lecture de $b=i\\bar a$ (barre) peu nette sur la photo, à vérifier sur le PDF. Si $b=ia$, on obtient $Z=e^{i\\pi/6}$ et un triangle seulement isocèle en $O$."
+    },
+    {
+     "id": "ensam-2022-maths-q23",
+     "concours": "ENSAM",
+     "annee": 2022,
+     "matiere": "mathematiques",
+     "chapitre": "M10",
+     "filiere": null,
+     "origine": "annale",
+     "source": {
+      "fichier": "ensam-2022-image-02-att6172.jpg",
+      "page": 1,
+      "question_originale": "Q23"
+     },
+     "groupe": null,
+     "contexte": null,
+     "depend_de": null,
+     "enonce": "Dans l'espace muni d'un repère orthonormé, on considère les points $A(\\sqrt2,-1,2)$, $B(3,-\\sqrt3,1)$, $C(1,-2,-1)$ et la sphère $\\mathcal{S}$ d'équation cartésienne : $x^2+y^2+z^2-2x+4y+2z+1=0$. Déterminer l'intersection de la sphère $\\mathcal{S}$ et le plan $(ABC)$.",
+     "type": "reponse_courte",
+     "options": [],
+     "bonne_reponse": null,
+     "reponse": "Le cercle de centre $C(1,-2,-1)$ et de rayon $\\sqrt5$",
+     "reponse_numerique": null,
+     "tolerance": 0.01,
+     "unite": null,
+     "provenance_reponse": "modele",
+     "explication": "On écrit $(x-1)^2+(y+2)^2+(z+1)^2=5$ : la sphère $\\mathcal{S}$ a pour centre $\\Omega(1,-2,-1)=C$ et pour rayon $\\sqrt5$.\nLe centre appartient au plan $(ABC)$, donc l'intersection est le grand cercle de centre $C$ et de rayon $\\sqrt5$.",
+     "difficulte_estimee": 2,
+     "figure": null,
+     "confiance_extraction": 0.85,
+     "langue": "fr",
+     "forme": null,
+     "statut": "a_valider",
+     "annotateur": "agent-claude",
+     "notes": ""
+    },
+    {
+     "id": "ensam-2022-maths-q24",
+     "concours": "ENSAM",
+     "annee": 2022,
+     "matiere": "mathematiques",
+     "chapitre": "M08",
+     "filiere": null,
+     "origine": "annale",
+     "source": {
+      "fichier": "ensam-2022-image-02-att6172.jpg",
+      "page": 1,
+      "question_originale": "Q24"
+     },
+     "groupe": null,
+     "contexte": null,
+     "depend_de": null,
+     "enonce": "On considère l'équation différentielle $(E) : y''-4y'+4y=(x-2)e^x$. Sachant que la fonction $x\\mapsto xe^x$ est une solution de $(E)$, déterminer la solution particulière $y_0$ de $(E)$ telle que sa courbe représentative passe par le point $A(0,-2)$ et ayant une tangente en $A$ parallèle à l'axe des abscisses.",
+     "type": "reponse_courte",
+     "options": [],
+     "bonne_reponse": null,
+     "reponse": "$y_0(x)=(3x-2)e^{2x}+xe^x$",
+     "reponse_numerique": null,
+     "tolerance": 0.01,
+     "unite": null,
+     "provenance_reponse": "modele",
+     "explication": "Les solutions de l'équation homogène sont $(\\alpha x+\\beta)e^{2x}$ (racine double $2$). La solution générale de $(E)$ est donc $y=(\\alpha x+\\beta)e^{2x}+xe^x$.\nLa condition $y(0)=-2$ donne $\\beta=-2$.\nLa condition $y'(0)=\\alpha+2\\beta+1=0$ donne $\\alpha=3$.",
+     "difficulte_estimee": 3,
+     "figure": null,
+     "confiance_extraction": 0.85,
+     "langue": "fr",
+     "forme": null,
+     "statut": "a_valider",
+     "annotateur": "agent-claude",
+     "notes": ""
+    },
+    {
+     "id": "ensam-2022-maths-q25",
+     "concours": "ENSAM",
+     "annee": 2022,
+     "matiere": "mathematiques",
+     "chapitre": "M02",
+     "filiere": null,
+     "origine": "annale",
+     "source": {
+      "fichier": "ensam-2022-image-02-att6172.jpg",
+      "page": 1,
+      "question_originale": "Q25"
+     },
+     "groupe": null,
+     "contexte": null,
+     "depend_de": null,
+     "enonce": "On considère un demi-cercle $\\mathcal{C}$ de diamètre $2\\ \\mathrm{cm}$. Déterminer la valeur maximale $S_m$ de la surface d'un rectangle inscrit dans le demi-cercle $\\mathcal{C}$.",
+     "type": "reponse_courte",
+     "options": [],
+     "bonne_reponse": null,
+     "reponse": "$S_m=1\\ \\mathrm{cm^2}$",
+     "reponse_numerique": 1,
+     "tolerance": 0.01,
+     "unite": "cm^2",
+     "provenance_reponse": "modele",
+     "explication": "Le rayon vaut $1$. Un rectangle inscrit, de base portée par le diamètre, a pour demi-largeur $x$ et pour hauteur $\\sqrt{1-x^2}$.\nSon aire est $S(x)=2x\\sqrt{1-x^2}=\\sin2\\theta$ en posant $x=\\cos\\theta$.\nLe maximum vaut $1$, atteint pour $x=\\frac{\\sqrt2}{2}$.",
+     "difficulte_estimee": 2,
+     "figure": null,
+     "confiance_extraction": 0.85,
+     "langue": "fr",
+     "forme": null,
+     "statut": "a_valider",
+     "annotateur": "agent-claude",
+     "notes": ""
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "1) Avec $k_1$ et $k_2$ en position (1), $R_1$ est en série avec $C_1$ et $C_2$ montés en parallèle, le tout alimenté par $E$. La capacité équivalente est $C = C_1 + C_2 = 20\\ \\mu\\mathrm{F}$.\n\n2) D'après la loi d'additivité des tensions : $E = u_{R_1} + u_C = R_1 i_1 + u_C$.\n\n3) Le condensateur est en convention récepteur, donc $i_1 = C\\,\\dfrac{du_C}{dt}$. On en déduit l'équation différentielle :\n$$R_1C\\,\\frac{du_C}{dt} + u_C = E.$$\n\n4) Avec $u_C(t_0)=0$, la solution est :\n$$u_C(t) = E\\left(1 - e^{-(t-t_0)/(R_1C)}\\right).$$\n\n5) En dérivant, $i_1 = C\\,\\dfrac{du_C}{dt}$, ce qui donne :\n$$i_1(t) = \\frac{E}{R_1}\\,e^{-\\frac{t-t_0}{R_1C}} \\quad (t \\ge t_0).$$\n\n6) Application numérique : $\\dfrac{E}{R_1} = \\dfrac{10\\ \\mathrm{V}}{100\\ \\Omega} = 0{,}1\\ \\mathrm{A}$ et $\\tau = R_1C = 100\\ \\Omega \\times 20\\times10^{-6}\\ \\mathrm{F} = 2\\ \\mathrm{ms}$.\n\nSi l'on prend l'origine des temps en $t_0$ ($t_0 = 0$), on obtient $i_1(t) = \\dfrac{E}{R_1}e^{-t/(R_1C)}$.",
+ "option": null,
+ "reponse": "i_1(t)=\\frac{E}{R_1}\\,e^{-\\frac{t-t_0}{R_1C}}",
+ "valeur_numerique": null,
+ "confiance": 0.9,
+ "_jetons_sortie": 961
+}

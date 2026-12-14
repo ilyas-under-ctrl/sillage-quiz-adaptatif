@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Équations horaires.** Le ballon n'est soumis qu'à son poids. La deuxième loi de Newton donne $\\vec a=\\vec g$. Avec l'origine en $O$ et $A(0,h_A)$, on obtient :\n$$x(t)=v_0\\cos\\alpha\\,t,\\qquad y(t)=-\\tfrac12 g t^2+v_0\\sin\\alpha\\,t+h_A$$\n\n**Étape 2 – Équation de la trajectoire.** On élimine $t=\\dfrac{x}{v_0\\cos\\alpha}$ :\n$$y=-\\frac{g}{2v_0^2\\cos^2\\alpha}\\,x^2+x\\tan\\alpha+h_A$$\n\n**Étape 3 – Application numérique.** $v_0^2=72\\ \\mathrm{m^2\\cdot s^{-2}}$ et $\\cos^2 45^\\circ=\\tfrac12$, donc $2v_0^2\\cos^2\\alpha=72\\ \\mathrm{m^2\\cdot s^{-2}}$. Comme $\\tan 45^\\circ=1$ :\n$$y=-\\frac{10}{72}x^2+x+h_A=-\\frac{5}{36}x^2+x+h_A$$\n\n**Étape 4 – Passage par C.** Le centre $C$ du cerceau a pour coordonnées $(d,h_C)=(6{,}00\\ \\mathrm{m};\\ 3{,}00\\ \\mathrm{m})$. On écrit que la trajectoire passe par ce point :\n$$3{,}00=-\\frac{5}{36}\\times 36+6{,}00+h_A=1{,}00+h_A$$\n\n**Étape 5 – Résultat.** On en déduit $h_A=2{,}00\\ \\mathrm{m}$.\n\nLes options B, C et D placeraient le ballon au-dessus de $C$ à l'abscisse $x=d$ : le ballon passerait trop haut.\n\nRéponse : **A**.",
+ "option": 0,
+ "reponse": "h_A=2{,}00\\ \\mathrm{m}",
+ "valeur_numerique": 2.0,
+ "confiance": 0.85,
+ "_jetons_sortie": 1093
+}

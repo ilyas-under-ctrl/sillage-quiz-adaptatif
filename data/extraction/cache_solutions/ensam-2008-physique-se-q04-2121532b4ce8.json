@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Phase accélérée.** Le coureur part du repos avec une accélération constante $a$. On note $t_1$ la durée de cette phase et $v$ la vitesse atteinte. Sur $d_1 = 50\\ \\mathrm{m}$, on a $d_1 = \\frac{1}{2}a t_1^2$ et $v = a t_1$. On en déduit $d_1 = \\frac{v\\,t_1}{2}$ (vitesse moyenne $\\frac{v}{2}$). Donc $v = \\frac{2d_1}{t_1} = \\frac{100}{t_1}$.\n\n**Étape 2 – Phase uniforme.** Les $d_2 = 50\\ \\mathrm{m}$ restants sont parcourus à la vitesse constante $v$ : $$t_2 = \\frac{d_2}{v} = \\frac{50\\,t_1}{100} = \\frac{t_1}{2}.$$\n\n**Étape 3 – Durée totale.** $t_1 + t_2 = \\frac{3}{2}t_1 = 10\\ \\mathrm{s}$, d'où $$t_1 = \\frac{20}{3} \\approx 6{,}666\\ \\mathrm{s}.$$\n\n**Vérification.** $v = \\frac{100}{6{,}667} \\approx 15\\ \\mathrm{m/s}$ et $t_2 = \\frac{50}{15} \\approx 3{,}333\\ \\mathrm{s}$. On retrouve bien $6{,}667 + 3{,}333 = 10\\ \\mathrm{s}$.\n\n**Piège.** La valeur $3{,}333\\ \\mathrm{s}$ (D) est la durée de la seconde phase, pas celle de la première.\n\n**Réponse : A**",
+ "option": 0,
+ "reponse": "t_1=\\frac{20}{3}\\ \\mathrm{s}\\approx 6{,}666\\ \\mathrm{s}",
+ "valeur_numerique": 6.666,
+ "confiance": 0.97,
+ "_jetons_sortie": 841
+}

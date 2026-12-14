@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Valeur de AM² (ou r²) prise pour une autre grandeur, sans lien clair",
+   "categorie": "autre",
+   "retour": "Refais le calcul pas à pas : détermine le centre et le rayon, puis $A\\Omega^2$, et applique Pythagore dans le triangle $AM\\Omega$ rectangle en $M$. Vérifie ensuite avec la puissance de $A$.",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "Rayon mal calculé (signes/constante) ou AM² mal obtenu",
+   "categorie": "calcul",
+   "retour": "Vérifie ta complétion des carrés : $r^2=\\tfrac14+\\tfrac94+3$ et non une autre combinaison. Refais ensuite $AM^2=A\\Omega^2-r^2$ avec soin.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Confusion entre AM² et AM : racine carrée oubliée",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as obtenu la puissance de $A$, c'est-à-dire $AM^2$, mais la question demande la longueur $AM$. N'oublie pas de prendre la racine carrée.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 434
+}

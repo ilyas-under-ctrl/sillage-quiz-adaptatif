@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Exposants pris égaux aux nombres d'électrons de l'autre couple",
+   "categorie": "formule",
+   "retour": "Tu as pris les exposants dans le mauvais sens : ils viennent des coefficients stœchiométriques de l'équation bilan, pas des électrons échangés par l'autre couple. Écris l'équation équilibrée en électrons et lis les coefficients de $Cu^{2+}$ et $Au^{3+}$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Équation bilan non équilibrée, coefficients stœchiométriques oubliés",
+   "categorie": "formule",
+   "retour": "Tu as écrit le quotient sans exposants, comme si $Au^{3+}$ et $Cu^{2+}$ étaient échangés mole à mole. Équilibre d'abord les électrons échangés (3 et 2), puis utilise les coefficients comme exposants.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Quotient inversé : réactifs et produits intervertis, sens de réaction inversé",
+   "categorie": "signe",
+   "retour": "Tu as mis les produits au dénominateur : tu as raisonné sur la réaction dans le sens inverse. Le courant va de l'or vers le cuivre, ce qui fixe le sens ; $Q_i$ = produits sur réactifs dans ce sens.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 486
+}

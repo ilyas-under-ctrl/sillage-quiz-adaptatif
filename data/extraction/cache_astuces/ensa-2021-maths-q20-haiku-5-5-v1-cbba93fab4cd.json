@@ -1,0 +1,46 @@
+{
+ "type_exercice": "Linéarisation de cos(nθ) par la formule de Moivre et le binôme de Newton",
+ "astuces": [
+  {
+   "nom": "Formule de Moivre",
+   "description": "Écrire cos(nθ) comme la partie réelle de (cos θ + i sin θ)^n pour transformer une fonction trigonométrique d'un multiple d'angle en puissance d'un nombre complexe.",
+   "role": "cle",
+   "etape": "Étape 1 : passage de cos 5θ à la partie réelle de (cos θ + i sin θ)^5"
+  },
+  {
+   "nom": "Développement par binôme de Newton",
+   "description": "Développer une puissance (a+b)^n à l'aide des coefficients binomiaux pour expliciter chaque terme.",
+   "role": "routine",
+   "etape": "Étape 2 : développement de (c + is)^5"
+  },
+  {
+   "nom": "Puissances successives de i",
+   "description": "Réduire i^k modulo 4 (i^0=1, i^2=-1, i^4=1) pour identifier les termes réels et leurs signes.",
+   "role": "cle",
+   "etape": "Étape 3 : isolement des termes réels d'indices pairs avec leurs signes"
+  },
+  {
+   "nom": "Coefficients binomiaux",
+   "description": "Calculer les coefficients binomiaux C(n,k) correspondant aux indices retenus.",
+   "role": "routine",
+   "etape": "Étape 4 : calcul de C(5,0), C(5,2) et C(5,4)"
+  },
+  {
+   "nom": "Vérification sur valeur particulière",
+   "description": "Tester l'identité obtenue pour une valeur remarquable de l'angle afin de contrôler signes et coefficients.",
+   "role": "routine",
+   "etape": "Étape 5 : contrôle pour θ = π/2"
+  }
+ ],
+ "prerequis": [
+  "nombres complexes",
+  "forme trigonométrique",
+  "formule de Moivre",
+  "binôme de Newton",
+  "coefficients binomiaux",
+  "puissances de i",
+  "partie réelle d'un complexe"
+ ],
+ "piege": "Oublier le signe négatif issu de i^2 = -1 (ou le coefficient de la puissance i^4), ce qui fait confondre les options A, C et D.",
+ "_jetons_sortie": 740
+}

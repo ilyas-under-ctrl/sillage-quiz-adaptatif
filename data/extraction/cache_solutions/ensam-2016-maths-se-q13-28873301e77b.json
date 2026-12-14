@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Changement de variable.** On note $u$ la variable d'intégration et on pose $t=\\tan\\frac{u}{2}$. Les formules de l'angle moitié donnent\n$$\\sin u=\\frac{2t}{1+t^2},\\quad \\cos u=\\frac{1-t^2}{1+t^2},\\quad du=\\frac{2\\,dt}{1+t^2}.$$\nCe changement est valable sur $[\\frac{\\pi}{2},\\pi[$, où $\\tan\\frac{u}{2}$ est définie, continue et croissante.\n\n**Étape 2 – Simplification de l'intégrande.** On calcule le dénominateur :\n$$1+\\sin u-\\cos u=\\frac{1+t^2+2t-1+t^2}{1+t^2}=\\frac{2t(t+1)}{1+t^2}.$$\nDonc\n$$\\frac{du}{1+\\sin u-\\cos u}=\\frac{1+t^2}{2t(t+1)}\\cdot\\frac{2\\,dt}{1+t^2}=\\frac{dt}{t(t+1)}.$$\n\n**Étape 3 – Primitive.** On décompose en éléments simples : $\\frac{1}{t(t+1)}=\\frac{1}{t}-\\frac{1}{t+1}$. Une primitive est donc $\\ln\\left|\\frac{t}{t+1}\\right|$.\n\n**Étape 4 – Bornes.** Pour $u=\\frac{\\pi}{2}$, on a $t=1$. Lorsque $x\\to\\pi^-$, on a $t=\\tan\\frac{x}{2}\\to+\\infty$. On obtient\n$$\\int_{\\pi/2}^{x}\\frac{du}{1+\\sin u-\\cos u}=\\ln\\frac{\\tan\\frac{x}{2}}{\\tan\\frac{x}{2}+1}-\\ln\\frac12.$$\n\n**Étape 5 – Passage à la limite.** Quand $t\\to+\\infty$, $\\frac{t}{t+1}\\to1$, donc $\\ln\\frac{t}{t+1}\\to0$. Par conséquent\n$$Q_{13}=0-\\ln\\frac12=\\ln 2\\approx0{,}693.$$\n\n**Vérification de cohérence.** En $\\pi$, le dénominateur vaut $1+0+1=2$ : l'intégrande est continue sur $[\\frac{\\pi}{2},\\pi]$. La limite est donc simplement l'intégrale jusqu'à $\\pi$, ce qui est cohérent avec le résultat fini.",
+ "option": null,
+ "reponse": "\\ln 2",
+ "valeur_numerique": 0.6931,
+ "confiance": 0.95,
+ "_jetons_sortie": 1253
+}

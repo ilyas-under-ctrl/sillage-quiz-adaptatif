@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Impédance d'un condensateur en régime sinusoïdal, variation avec la fréquence",
+ "astuces": [
+  {
+   "nom": "Impédance complexe des dipôles",
+   "description": "Exprimer l'impédance d'un dipôle passif linéaire (résistance, bobine, condensateur) en régime sinusoïdal en fonction de sa pulsation.",
+   "role": "cle",
+   "etape": "Écrire Z_C = 1/(Cω) à partir de la capacité et de la pulsation"
+  },
+  {
+   "nom": "Relation pulsation-fréquence",
+   "description": "Relier la pulsation angulaire à la fréquence par ω = 2πf pour exprimer une grandeur en fonction de la fréquence.",
+   "role": "routine",
+   "etape": "Remplacer ω par 2πf dans l'expression de Z_C"
+  },
+  {
+   "nom": "Analyse de variation par proportionnalité",
+   "description": "Déterminer le sens de variation d'une grandeur en identifiant si elle est proportionnelle, inversement proportionnelle ou indépendante de la variable, les autres paramètres restant constants.",
+   "role": "cle",
+   "etape": "Constater que Z_C est inversement proportionnelle à f, donc diminue quand f augmente"
+  },
+  {
+   "nom": "Comportement limite aux fréquences extrêmes",
+   "description": "Vérifier la cohérence d'une conclusion en examinant le comportement du dipôle aux basses fréquences (ou en continu) et aux hautes fréquences.",
+   "role": "routine",
+   "etape": "Comparer le comportement en basse fréquence (interrupteur ouvert) et en haute fréquence (quasi-fil)"
+  }
+ ],
+ "prerequis": [
+  "Régime sinusoïdal forcé",
+  "Impédance d'un condensateur",
+  "Pulsation et fréquence",
+  "Impédance d'une bobine",
+  "Proportionnalité inverse"
+ ],
+ "piege": "Confondre le comportement du condensateur avec celui de la bobine, dont l'impédance Z_L = Lω augmente avec la fréquence.",
+ "_jetons_sortie": 697
+}

@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nn = symbols('n', positive=True)\n# encadrement : 2n+2 termes entre n/(n^2+2n+1) et n/n^2\nbas = limit((2*n+2)*n/(n**2+2*n+1), n, oo)\nhaut = limit((2*n+2)*n/n**2, n, oo)\nreponse = bas if bas == haut else None\noption = 2",
+ "remarque": "Les 2n+2 termes sont encadrés, les deux bornes tendent vers 2, donc la limite vaut 2 (option 2)."
+}

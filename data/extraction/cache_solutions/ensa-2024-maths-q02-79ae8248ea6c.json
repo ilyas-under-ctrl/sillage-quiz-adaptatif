@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Identité utile.** Pour tout réel $n$, on regroupe les facteurs extrêmes et les facteurs du milieu :\n$$n(n+3)=n^2+3n,\\qquad (n+1)(n+2)=n^2+3n+2.$$\nOn pose $u=n^2+3n$. Alors\n$$n(n+1)(n+2)(n+3)+1=u(u+2)+1=u^2+2u+1=(u+1)^2.$$\nOn obtient donc $(n^2+3n+1)^2$.\n\n**Étape 2 – Application avec $n=101$.**\n$$n^2+3n+1=10201+303+1=10505.$$\nComme $10505>0$, on a $\\sqrt{101\\times102\\times103\\times104+1}=10505$.\n\n**Étape 3 – Division par 5.**\n$$\\frac{10505}{5}=2101.$$\n\n**Conclusion :** la bonne réponse est **A**.\n\nRemarque : les autres options sont des valeurs voisines. Le calcul exact du produit n'est pas nécessaire grâce à l'identité de l'étape 1.",
+ "option": 0,
+ "reponse": "2101",
+ "valeur_numerique": 2101,
+ "confiance": 0.99,
+ "_jetons_sortie": 515
+}

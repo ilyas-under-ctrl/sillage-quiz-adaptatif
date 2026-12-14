@@ -1,0 +1,40 @@
+{
+ "type_exercice": "Circuit RC : constante de temps après basculement d'interrupteur",
+ "astuces": [
+  {
+   "nom": "Circuit équivalent après basculement",
+   "description": "Identifier, pour la position de l'interrupteur considérée, la maille réellement parcourue par un courant et ignorer les branches ouvertes ou sans courant.",
+   "role": "cle",
+   "etape": "Étape 1-2 : repérer la maille fermée et écarter la branche de droite"
+  },
+  {
+   "nom": "Loi des mailles avec condensateur",
+   "description": "Écrire l'additivité des tensions dans une maille série contenant une source, des résistances et un condensateur, en exprimant la tension aux bornes du condensateur par q/C et le courant par dq/dt.",
+   "role": "routine",
+   "etape": "Étape 3 : écriture de l'équation différentielle"
+  },
+  {
+   "nom": "Identification d'une solution exponentielle",
+   "description": "Reporter la forme générale d'une solution A + B e^{-t/τ} dans l'équation différentielle et identifier les coefficients pour en déduire la constante de temps et la valeur de la constante asymptotique.",
+   "role": "cle",
+   "etape": "Étape 4 : détermination de τ et de A"
+  },
+  {
+   "nom": "Constante de temps d'un dipôle RC",
+   "description": "Reconnaître que la constante de temps d'un circuit RC série vaut la résistance totale multipliée par la capacité, et vérifier son homogénéité en secondes.",
+   "role": "routine",
+   "etape": "Étape 5 : nom et unité de τ"
+  }
+ ],
+ "prerequis": [
+  "Dipôle RC",
+  "Loi des mailles",
+  "Condensateur (q = Cu)",
+  "Intensité i = dq/dt",
+  "Équation différentielle du premier ordre",
+  "Résistance interne d'un générateur",
+  "Analyse dimensionnelle"
+ ],
+ "piege": "Oublier la résistance interne r du générateur 3E ou compter à tort les deux résistances R alors que la branche de droite ne porte aucun courant.",
+ "_jetons_sortie": 685
+}

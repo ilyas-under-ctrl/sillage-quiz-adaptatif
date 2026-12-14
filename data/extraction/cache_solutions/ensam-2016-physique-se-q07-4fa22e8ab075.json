@@ -1,0 +1,8 @@
+{
+ "solution": "**1. Vitesse en $M$ (conservation de l'énergie mécanique).**\nLes frottements sont négligés et la réaction est perpendiculaire à la piste, donc elle ne travaille pas. L'énergie mécanique se conserve.\n- De $A$ à $B$, le skieur descend de $l\\sin\\alpha$.\n- $B$ et $M$ sont à des hauteurs $r\\sin\\theta_0$ et $r\\sin\\theta$ au-dessus de $O$ (angles mesurés depuis l'horizontale $OC$). De $B$ à $M$, il descend donc de $r(\\sin\\theta_0-\\sin\\theta)$.\n\nAvec $v_A=0$ :\n$$v_M^2=2g\\left[l\\sin\\alpha+r(\\sin\\theta_0-\\sin\\theta)\\right]$$\n\n**2. Deuxième loi de Newton en projection sur la normale.**\nLe skieur est à l'extérieur de l'arc. On projette sur l'axe dirigé de $M$ vers $O$ :\n- la composante du poids est $+mg\\sin\\theta$ ;\n- la réaction $\\vec R$ est dirigée vers l'extérieur, d'où $-R$.\n\nL'accélération normale vaut $v_M^2/r$ (mouvement circulaire), donc :\n$$mg\\sin\\theta-R=m\\frac{v_M^2}{r}$$\n\n**3. Expression de $R$.**\nEn remplaçant $v_M^2$ :\n$$R=mg\\sin\\theta-\\frac{2mg}{r}\\left[l\\sin\\alpha+r(\\sin\\theta_0-\\sin\\theta)\\right]$$\nsoit\n$$R=mg\\left(3\\sin\\theta-2\\sin\\theta_0-\\frac{2l}{r}\\sin\\alpha\\right)$$\n\n**Remarque :** le skieur décolle lorsque $R$ s'annule.",
+ "option": null,
+ "reponse": "R=mg\\left(3\\sin\\theta-2\\sin\\theta_0-\\dfrac{2l\\sin\\alpha}{r}\\right)",
+ "valeur_numerique": null,
+ "confiance": 0.8,
+ "_jetons_sortie": 1304
+}

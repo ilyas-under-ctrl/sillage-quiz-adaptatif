@@ -1,0 +1,40 @@
+{
+ "type_exercice": "Image d'un intervalle ouvert par une fonction rationnelle monotone",
+ "astuces": [
+  {
+   "nom": "Étude de monotonie par dérivée",
+   "description": "Calculer la dérivée d'une fonction sur l'intervalle étudié et en déduire son sens de variation à partir de son signe.",
+   "role": "routine",
+   "etape": "Étape 1 : calcul de f'(x) et signe sur ]0,1["
+  },
+  {
+   "nom": "Image d'un intervalle par fonction monotone continue",
+   "description": "Une fonction continue et strictement monotone transforme un intervalle ouvert en l'intervalle ouvert délimité par ses limites aux bornes, dans le sens de variation.",
+   "role": "cle",
+   "etape": "Étape 3 : conclusion f(I) = ]lim 1^-, lim 0^+["
+  },
+  {
+   "nom": "Calcul de limite par signe du dénominateur",
+   "description": "Pour une limite infinie en un point où le dénominateur tend vers 0, déterminer le signe de ce dénominateur de part et d'autre du point pour conclure sur l'infini.",
+   "role": "cle",
+   "etape": "Étape 2 : lim en 1^- de 1/(x^2-1) = -infini"
+  },
+  {
+   "nom": "Encadrement par passage à l'inverse",
+   "description": "Encadrer une expression sur un intervalle puis appliquer la fonction inverse, qui inverse le sens des inégalités lorsque le numérateur est positif et le dénominateur négatif.",
+   "role": "routine",
+   "etape": "Vérification : x^2-1 dans ]-1,0[ donc 1/(x^2-1) dans ]-infini,-1["
+  }
+ ],
+ "prerequis": [
+  "Dérivation et signe de la dérivée",
+  "Monotonie",
+  "Continuité",
+  "Théorème des valeurs intermédiaires",
+  "Limites infinies et limites à gauche/droite",
+  "Image d'un intervalle par une fonction",
+  "Inégalités et passage à l'inverse"
+ ],
+ "piege": "Oublier que l'image d'un intervalle ouvert est ouverte et prendre les bornes fermées, ou se tromper dans l'ordre des limites en 1^- (négatif) et en 0^+ pour un intervalle décroissant.",
+ "_jetons_sortie": 766
+}

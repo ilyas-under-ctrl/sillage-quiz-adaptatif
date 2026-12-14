@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Numérateur.** On utilise $e^{t} = 1 + t + o(t)$ et $e^{-t} = 1 - t + o(t)$ au voisinage de $0$. Donc\n$$e^t - e^{-t} = 2t + o(t), \\quad \\text{soit } e^t - e^{-t} \\sim 2t \\text{ quand } t \\to 0^+.$$\n\n**Étape 2 — Dénominateur.** Quand $t \\to 0^+$, on a $u = \\sqrt{t} \\to 0^+$. L'équivalent usuel $\\sin u \\sim u$ donne $\\sin(\\sqrt{t}) \\sim \\sqrt{t}$, et cette quantité est positive pour $t$ petit.\n\n**Étape 3 — Passage à la racine.** Un équivalent est compatible avec les puissances, donc\n$$\\sqrt{\\sin(\\sqrt{t})} \\sim \\sqrt{\\sqrt{t}} = t^{1/4},$$\nd'où $2\\sqrt{\\sin(\\sqrt{t})} \\sim 2t^{1/4}$.\n\n**Étape 4 — Quotient.** Les équivalents se conservent par quotient :\n$$\\frac{e^t - e^{-t}}{2\\sqrt{\\sin(\\sqrt{t})}} \\sim \\frac{2t}{2t^{1/4}} = t^{3/4}.$$\n\n**Étape 5 — Conclusion.** Comme $t^{3/4} \\to 0$ quand $t \\to 0^+$, on obtient\n$$l = 0.$$\n\n**Piège à éviter :** ne pas confondre $\\sqrt{\\sin\\sqrt{t}}$ avec $\\sin\\sqrt{t}$. Avec cette confusion, le quotient vaudrait $\\sim \\sqrt{t}$ ; la limite serait encore $0$, mais la vitesse de convergence serait fausse.",
+ "option": null,
+ "reponse": "0",
+ "valeur_numerique": 0,
+ "confiance": 0.97,
+ "_jetons_sortie": 846
+}

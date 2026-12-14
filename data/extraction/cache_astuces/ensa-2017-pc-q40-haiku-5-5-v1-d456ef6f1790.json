@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Concentration à partir du degré chlorométrique (volume de gaz, volume molaire, stœchiométrie)",
+ "astuces": [
+  {
+   "nom": "Définition du degré chlorométrique",
+   "description": "Convertir une grandeur de concentration définie par un volume de gaz rapporté à un volume de solution en volume de gaz pour un volume donné de solution.",
+   "role": "cle",
+   "etape": "1) volume de dichlore dans le berlingot de 250 mL"
+  },
+  {
+   "nom": "Quantité de matière à partir d'un volume de gaz",
+   "description": "Calculer une quantité de matière de gaz en divisant son volume par le volume molaire dans les conditions de l'énoncé.",
+   "role": "routine",
+   "etape": "2) calcul de n(Cl2) avec Vm = 22,4 L/mol"
+  },
+  {
+   "nom": "Rapport stœchiométrique de l'équation bilan",
+   "description": "Déduire les quantités de produits formés à partir de la quantité de réactif en lisant les coefficients stœchiométriques de l'équation bilan.",
+   "role": "routine",
+   "etape": "3) n(ClO-) = n(Cl-) = n(Cl2)"
+  },
+  {
+   "nom": "Concentration molaire d'une solution",
+   "description": "Calculer une concentration molaire en divisant la quantité de matière dissoute par le volume de la solution, en veillant à convertir les mL en L.",
+   "role": "routine",
+   "etape": "4) calcul de [ClO-] et [Cl-] dans 0,250 L"
+  },
+  {
+   "nom": "Indépendance de la concentration vis-à-vis du volume",
+   "description": "Une concentration ne dépend pas du volume prélevé d'une même solution homogène ; on peut donc la déterminer directement à partir de la définition de la grandeur.",
+   "role": "cle",
+   "etape": "4) vérification directe c = 48/22,4"
+  }
+ ],
+ "prerequis": [
+  "Volume molaire des gaz",
+  "Quantité de matière",
+  "Équation bilan et stœchiométrie",
+  "Concentration molaire",
+  "Conversion mL en L",
+  "Degré chlorométrique (définition)"
+ ],
+ "piege": "Diviser la quantité de matière de dichlore (0,536 mol) par 1 L au lieu de 0,250 L, ce qui donne une concentration deux fois trop faible (0,536 mol/L).",
+ "_jetons_sortie": 795
+}

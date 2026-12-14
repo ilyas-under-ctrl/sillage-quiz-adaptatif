@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Limite bilatérale en 0 avec valeur absolue (limite inexistante)",
+ "astuces": [
+  {
+   "nom": "Simplification de la racine carrée",
+   "description": "Réécrire la racine carrée d'un carré comme la valeur absolue avant de traiter la limite.",
+   "role": "cle",
+   "etape": "Étape 1 : remplacer sqrt(x²) par |x|"
+  },
+  {
+   "nom": "Limites usuelles en zéro",
+   "description": "Utiliser les limites classiques sin(x)/x et tan(x)/x tendant vers 1 en 0 pour lever l'indétermination.",
+   "role": "routine",
+   "etape": "Étape 2 : limite de (sin x + tan x)/x égale à 2"
+  },
+  {
+   "nom": "Étude par limites latérales",
+   "description": "Séparer le calcul en limite à droite et limite à gauche lorsque la fonction contient une valeur absolue ou un comportement différent de part et d'autre du point.",
+   "role": "cle",
+   "etape": "Étapes 3 et 4 : traitement de x>0 puis de x<0"
+  },
+  {
+   "nom": "Conclusion sur l'existence de la limite",
+   "description": "Une limite bilatérale existe si et seulement si les limites à droite et à gauche existent et sont égales.",
+   "role": "routine",
+   "etape": "Étape 5 : constat que 2 et -2 diffèrent, donc pas de limite"
+  }
+ ],
+ "prerequis": [
+  "Limites usuelles de sin(x)/x et tan(x)/x en 0",
+  "Valeur absolue et racine carrée",
+  "Limites latérales",
+  "Existence d'une limite par limites à gauche et à droite"
+ ],
+ "piege": "Remplacer sqrt(x²) par x sans précaution, ce qui donne à tort L = 2 au lieu de constater que la limite n'existe pas.",
+ "_jetons_sortie": 620
+}

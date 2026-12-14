@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Bijection réciproque d'une fonction définie avec valeur absolue",
+ "astuces": [
+  {
+   "nom": "Signe de la fonction",
+   "description": "Déterminer le signe de l'image par rapport à celui de l'antécédent pour lever la valeur absolue.",
+   "role": "routine",
+   "etape": "Étape 1 : f(x) a le signe de x car le dénominateur est positif."
+  },
+  {
+   "nom": "Résolution en valeur absolue",
+   "description": "Passer à la valeur absolue de l'équation pour obtenir une relation linéaire sur |x| puis isoler la quantité inconnue.",
+   "role": "cle",
+   "etape": "Étape 2 : de |y|(1+|x|)=|x| on tire |x|(1-|y|)=|y|."
+  },
+  {
+   "nom": "Réciproque par la règle des signes",
+   "description": "Reconstituer la variable à partir de sa valeur absolue en utilisant le signe connu de l'image.",
+   "role": "routine",
+   "etape": "Étape 3 : x a le signe de y, donc x = y/(1-|y|)."
+  },
+  {
+   "nom": "Vérification par composition",
+   "description": "Vérifier que la fonction candidate composée avec f redonne l'identité sur chaque cas de signe.",
+   "role": "routine",
+   "etape": "Étapes 4 et 5 : contrôle de f(f^{-1}(y))=y pour x≥0 puis x<0."
+  }
+ ],
+ "prerequis": [
+  "Valeur absolue",
+  "Fonction réciproque",
+  "Bijection",
+  "Étude de signe",
+  "Composition de fonctions"
+ ],
+ "piege": "Oublier de traiter séparément les cas x≥0 et x<0 ou de négliger la condition |y|<1 qui garantit 1-|y|≠0.",
+ "_jetons_sortie": 593
+}

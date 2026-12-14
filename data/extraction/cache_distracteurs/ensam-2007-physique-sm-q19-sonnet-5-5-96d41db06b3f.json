@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Division par √2 au lieu de multiplication",
+   "categorie": "formule",
+   "retour": "Tu as divisé par $\\sqrt{2}$ : $10/\\sqrt{2}\\approx 7{,}07$. L'amplitude est toujours supérieure à la valeur efficace, donc il faut multiplier par $\\sqrt{2}$ et non diviser.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Valeur efficace prise pour la valeur maximale",
+   "categorie": "notion",
+   "retour": "Tu as confondu valeur efficace et valeur maximale (amplitude). La donnée de $10\\ \\mathrm V$ est efficace ; la valeur maximale s'obtient avec la relation $U_m = U\\sqrt{2}$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Aucune erreur typique ; division par 2 probable",
+   "categorie": "formule",
+   "retour": "Cette valeur ne vient pas d'une relation connue : le facteur entre valeur efficace et maximale est $\\sqrt{2}$, pas $2$. Reprends le calcul pas à pas avec $U_m = U\\sqrt{2}$.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 429
+}

@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Travail de forces sur une piste circulaire lisse (théorème de l'énergie cinétique)",
+ "astuces": [
+  {
+   "nom": "Travail d'une force constante",
+   "description": "Le travail d'une force constante vaut le produit scalaire de la force par le vecteur déplacement, soit F multiplié par la projection du déplacement sur la direction de la force.",
+   "role": "routine",
+   "etape": "Calcul du travail de la force horizontale F1 sur le déplacement horizontal de 6 m"
+  },
+  {
+   "nom": "Travail du poids par variation d'altitude",
+   "description": "Le travail du poids ne dépend que de la différence d'altitude entre début et fin de trajectoire : il vaut moins le poids multiplié par la hausse d'altitude, quel que soit le chemin suivi.",
+   "role": "cle",
+   "etape": "Calcul du travail résistant du poids lors de la montée de 6 m"
+  },
+  {
+   "nom": "Réaction normale d'une piste lisse",
+   "description": "Sur une piste sans frottement, la réaction est normale au déplacement et ne travaille donc pas.",
+   "role": "cle",
+   "etape": "Affirmation que le travail de la réaction de la piste est nul"
+  },
+  {
+   "nom": "Somme algébrique des travaux",
+   "description": "La somme des travaux de toutes les forces appliquées est la somme algébrique des travaux individuels, en respectant le signe de chacun (moteur positif, résistant négatif).",
+   "role": "routine",
+   "etape": "Addition 47 - 24 + 0 pour obtenir 23 J"
+  }
+ ],
+ "prerequis": [
+  "Travail d'une force constante",
+  "Travail du poids et variation d'altitude",
+  "Réaction normale et liaison parfaite",
+  "Théorème de l'énergie cinétique",
+  "Produit scalaire"
+ ],
+ "piege": "Oublier que le poids est résistant à la montée (signe négatif) ou confondre le déplacement horizontal de 6 m avec la longueur de la corde P1P2.",
+ "_jetons_sortie": 673
+}

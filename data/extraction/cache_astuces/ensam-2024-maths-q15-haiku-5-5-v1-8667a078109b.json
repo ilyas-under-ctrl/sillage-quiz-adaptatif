@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Intégrale sur intervalle symétrique d'une fonction impaire",
+ "astuces": [
+  {
+   "nom": "Étude de parité",
+   "description": "Calculer f(-x) et le comparer à f(x) pour déterminer si la fonction est paire ou impaire, en utilisant la parité de l'exposant d'une puissance.",
+   "role": "cle",
+   "etape": "Étape 2 : calcul de f(-x) et conclusion que f est impaire"
+  },
+  {
+   "nom": "Intégrale d'une fonction impaire",
+   "description": "Sur un intervalle symétrique [-a, a], l'intégrale d'une fonction continue impaire est nulle, par le changement de variable x = -t.",
+   "role": "cle",
+   "etape": "Étape 3 : application de la propriété sur [-7, 7] et conclusion I = 0"
+  },
+  {
+   "nom": "Changement de variable x = -t",
+   "description": "Substituer x = -t dans une intégrale sur un intervalle symétrique pour relier la partie négative à la partie positive.",
+   "role": "routine",
+   "etape": "Étape 3 : justification de la propriété par le changement de variable"
+  }
+ ],
+ "prerequis": [
+  "Parité des fonctions",
+  "Intégrale définie",
+  "Changement de variable",
+  "Continuité"
+ ],
+ "piege": "Vouloir développer (x^3-5x)^13 au lieu de remarquer la parité ; oublier que l'exposant 13 impair conserve le signe lors de la transformation x -> -x.",
+ "_jetons_sortie": 498
+}

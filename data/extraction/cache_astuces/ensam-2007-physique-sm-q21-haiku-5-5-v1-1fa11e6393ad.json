@@ -1,0 +1,40 @@
+{
+ "type_exercice": "Puissance moyenne dissipée dans un circuit RLC série en régime sinusoïdal",
+ "astuces": [
+  {
+   "nom": "Puissance moyenne par effet Joule",
+   "description": "La puissance moyenne dissipée par un dipôle résistif parcouru par un courant sinusoïdal vaut R fois le carré du courant efficace.",
+   "role": "cle",
+   "etape": "Calcul de P = R I_eff² pour la résistance"
+  },
+  {
+   "nom": "Courant efficace commun en série",
+   "description": "Dans un montage série, tous les dipôles sont parcourus par le même courant, donc on compare leurs puissances moyennes à courant efficace identique.",
+   "role": "routine",
+   "etape": "Utilisation du même I_eff pour les trois composants"
+  },
+  {
+   "nom": "Puissance moyenne nulle d'un dipôle réactif",
+   "description": "Un condensateur idéal ou une bobine sans résistance interne stocke puis restitue l'énergie sur chaque période, donc sa puissance moyenne est nulle.",
+   "role": "cle",
+   "etape": "Justification que C et L ne chauffent pas"
+  },
+  {
+   "nom": "Élimination par analyse des propositions",
+   "description": "On écarte chaque proposition fausse en vérifiant pour chaque composant si la puissance moyenne dissipée est nulle ou non.",
+   "role": "routine",
+   "etape": "Rejet de A, B et D"
+  }
+ ],
+ "prerequis": [
+  "Régime sinusoïdal",
+  "Valeur efficace",
+  "Effet Joule",
+  "Puissance moyenne",
+  "Condensateur idéal",
+  "Bobine (résistance interne)",
+  "Circuit RLC série"
+ ],
+ "piege": "Croire que le condensateur ou la bobine chauffent parce qu'ils sont parcourus par un courant ; seule la partie résistive dissipe de l'énergie.",
+ "_jetons_sortie": 628
+}

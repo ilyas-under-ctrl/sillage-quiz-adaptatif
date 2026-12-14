@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Énergie potentielle de pesanteur sur un plan incliné",
+ "astuces": [
+  {
+   "nom": "Projection de la position sur la verticale",
+   "description": "Exprimer l'altitude d'un point repéré sur une droite inclinée en projetant sa distance le long de la pente sur l'axe vertical, avec le sinus de l'angle que fait la pente avec l'horizontale.",
+   "role": "cle",
+   "etape": "Étape 2 : calcul de z = x' sin α"
+  },
+  {
+   "nom": "Choix de l'état de référence",
+   "description": "Fixer le niveau où l'énergie potentielle de pesanteur est nulle afin de déterminer la constante additive de l'expression E_p = mgz + C.",
+   "role": "routine",
+   "etape": "Étape 3 : détermination de C = 0 avec le plan passant par O"
+  },
+  {
+   "nom": "Expression générale de l'énergie potentielle de pesanteur",
+   "description": "Utiliser la forme E_p = mgz + C, où z est l'altitude du centre d'inertie sur un axe vertical orienté vers le haut.",
+   "role": "routine",
+   "etape": "Étape 3 : application de la formule E_p = mgz + C"
+  }
+ ],
+ "prerequis": [
+  "Énergie potentielle de pesanteur",
+  "Trigonométrie dans le triangle rectangle",
+  "Repérage d'un point sur un axe",
+  "État de référence de l'énergie potentielle"
+ ],
+ "piege": "Confondre sin α et cos α : α étant mesuré par rapport à l'horizontale, la hauteur correspond au côté opposé à α, donc à x' sin α.",
+ "_jetons_sortie": 547
+}

@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Dérivée d'une fonction réciproque en un point, avec logarithmes de base variable",
+ "astuces": [
+  {
+   "nom": "Changement de base logarithmique",
+   "description": "Réécrire un logarithme de base quelconque comme un quotient de logarithmes népériens afin de manipuler les expressions avec ln.",
+   "role": "routine",
+   "etape": "Étape 1 : écriture de h(x) avec ln x et ln a"
+  },
+  {
+   "nom": "Monotonie pour bijectivité",
+   "description": "Établir le signe de la dérivée sur l'intervalle pour justifier qu'une fonction est bijective et que sa réciproque est dérivable.",
+   "role": "cle",
+   "etape": "Étape 2 : signe strict de h' sur ]1,+∞["
+  },
+  {
+   "nom": "Résolution d'équation par antécédent",
+   "description": "Déterminer l'antécédent d'une valeur donnée en résolvant l'équation f(x)=y, puis en retenant la solution compatible avec le domaine et les signes.",
+   "role": "routine",
+   "etape": "Étape 3 : recherche de h^{-1}(0)=1/a"
+  },
+  {
+   "nom": "Formule de dérivée de la réciproque",
+   "description": "Utiliser (f^{-1})'(y) = 1/f'(f^{-1}(y)) en évaluant la dérivée de f au point image de y par la réciproque.",
+   "role": "cle",
+   "etape": "Étape 5 : passage de h'(1/a) à (h^{-1})'(0)"
+  },
+  {
+   "nom": "Dérivation de fonctions composées avec ln",
+   "description": "Dériver des expressions contenant ln x et leurs inverses en appliquant la règle de dérivation de quotient et de composée.",
+   "role": "routine",
+   "etape": "Étape 2 : calcul de h'(x)"
+  }
+ ],
+ "prerequis": [
+  "Logarithme népérien et logarithme de base a",
+  "Domaine de définition des logarithmes",
+  "Dérivation et monotonie",
+  "Bijection et fonction réciproque",
+  "Dérivée de la fonction réciproque"
+ ],
+ "piege": "Oublier que a<1 impose ln a<0 et donc de rejeter la solution ln x = ln a (hors domaine x>1) au profit de ln x = -ln a.",
+ "_jetons_sortie": 768
+}

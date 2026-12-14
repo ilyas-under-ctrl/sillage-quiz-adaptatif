@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\npc = Rational(3,10)\ninf_c = Rational(1,10)\ninf_a = Rational(1,5)\nreponse = pc*(1-inf_c) + (1-pc)*(1-inf_a)",
+ "remarque": "Formule des probabilités totales : P(sain) = 0,3*0,9 + 0,7*0,8 = 83/100."
+}

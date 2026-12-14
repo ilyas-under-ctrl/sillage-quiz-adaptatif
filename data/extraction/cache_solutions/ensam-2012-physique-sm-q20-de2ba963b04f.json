@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Régime permanent.** Avec $K_1$ et $K_3$ fermés, le générateur alimente le dipôle $R_2L$ : c'est l'établissement du courant. Le courant tend vers une asymptote horizontale à 4 divisions :\n$$I_0 = 4 \\times 0{,}1 = 0{,}4\\ \\mathrm{A}.$$\n\n**Étape 2 — Méthode de la tangente.** On a $i_L(t)=I_0\\left(1-e^{-t/\\tau}\\right)$, donc la pente à l'origine vaut $\\dfrac{di_L}{dt}(0)=\\dfrac{I_0}{\\tau}$. La tangente à l'origine coupe donc l'asymptote $i=I_0$ à l'instant $t=\\tau$.\n\n**Étape 3 — Lecture graphique.** La tangente tracée rejoint le niveau 4 divisions à environ 2 divisions horizontales. Le point d'intersection se lit vers 1,9 division, ce qui reste cohérent avec 2 divisions compte tenu de la précision du tracé :\n$$\\tau \\approx 2 \\times 10\\ \\mathrm{ms} = 20\\ \\mathrm{ms} = 0{,}02\\ \\mathrm{s}.$$\n\n**Étape 4 — Vérification.** À $t=\\tau$, on attend $i=0{,}63\\,I_0\\approx 0{,}25\\ \\mathrm{A}$. Le tracé donne une valeur un peu supérieure vers 20 ms. Cela confirme seulement l'ordre de grandeur de quelques dizaines de millisecondes.",
+ "option": null,
+ "reponse": "\\tau = 2\\times10^{-2}\\ \\mathrm{s}",
+ "valeur_numerique": 0.02,
+ "confiance": 0.6,
+ "_jetons_sortie": 1788
+}

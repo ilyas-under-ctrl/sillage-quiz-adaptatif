@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Regrouper par valeur du maximum.** Pour $k\\in\\{0,\\dots,n\\}$, on compte les couples $(i,j)\\in\\{0,\\dots,n\\}^2$ tels que $\\max(i,j)=k$.\n- Les couples avec $\\max(i,j)\\le k$ forment le carré $\\{0,\\dots,k\\}^2$ : il y en a $(k+1)^2$.\n- Les couples avec $\\max(i,j)\\le k-1$ sont au nombre de $k^2$.\n\nDonc exactement $(k+1)^2-k^2=2k+1$ couples ont pour maximum $k$.\n\n**Étape 2 — Réécrire la somme double.** Chaque couple de maximum $k$ contribue $k$, d'où\n$$A_n=\\sum_{k=0}^{n}k(2k+1)=2\\sum_{k=0}^{n}k^2+\\sum_{k=0}^{n}k.$$\n\n**Étape 3 — Utiliser les formules données.**\n$$A_n=\\frac{2n(n+1)(2n+1)}{6}+\\frac{n(n+1)}{2}=n(n+1)\\left(\\frac{2n+1}{3}+\\frac12\\right).$$\n\n**Étape 4 — Simplifier.** On réduit au même dénominateur :\n$$\\frac{2n+1}{3}+\\frac12=\\frac{2(2n+1)+3}{6}=\\frac{4n+5}{6}.$$\nD'où\n$$A_n=\\frac{n(n+1)(4n+5)}{6}.$$\n\n**Vérification pour $n=1$.** Les couples donnent $\\max(0,0)+\\max(0,1)+\\max(1,0)+\\max(1,1)=0+1+1+1=3$. La formule donne $\\dfrac{1\\cdot 2\\cdot 9}{6}=3$. Le résultat est cohérent.",
+ "option": null,
+ "reponse": "A_n=\\frac{n(n+1)(4n+5)}{6}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 989
+}

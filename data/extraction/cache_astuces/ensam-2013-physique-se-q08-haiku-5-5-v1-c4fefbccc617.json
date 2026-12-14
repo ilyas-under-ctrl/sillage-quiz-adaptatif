@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Énergie potentielle de pesanteur, axe orienté vers le bas",
+ "astuces": [
+  {
+   "nom": "Choix du repère et signe du poids",
+   "description": "Orienter l'axe puis écrire le poids avec le signe correspondant à l'orientation de l'axe par rapport à la pesanteur.",
+   "role": "routine",
+   "etape": "Étape 1 : écriture de P = m g u_x avec l'axe vers le bas"
+  },
+  {
+   "nom": "Énergie potentielle par travail du poids",
+   "description": "Relier l'énergie potentielle au travail du poids via dE_p = -δW, puis intégrer entre une position de référence et la position courante.",
+   "role": "cle",
+   "etape": "Étape 2 : obtention de E_p(x) = -m g (x - x_0)"
+  },
+  {
+   "nom": "Fixation de la référence d'énergie",
+   "description": "Choisir la position où l'énergie potentielle est nulle et exprimer tous les termes par rapport à cette référence.",
+   "role": "routine",
+   "etape": "Étapes 3 et 4 : application aux masses m1 et m2 avec références x01 et x02"
+  }
+ ],
+ "prerequis": [
+  "Énergie potentielle de pesanteur",
+  "Travail du poids",
+  "Repère orienté et signe des grandeurs",
+  "Intégration d'une différentielle"
+ ],
+ "piege": "Écrire E_p = +m g x, qui n'est valable que pour un axe orienté vers le haut ; ici l'axe est orienté vers le bas, d'où le signe moins.",
+ "_jetons_sortie": 517
+}

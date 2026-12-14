@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Lancer vertical, vitesse initiale déduite de la hauteur atteinte (énergie cinétique)",
+ "astuces": [
+  {
+   "nom": "Théorème de l'énergie cinétique",
+   "description": "La variation d'énergie cinétique entre deux positions est égale au travail des forces appliquées ; si seul le poids agit, le travail vaut -mg·Δh pour une montée.",
+   "role": "cle",
+   "etape": "Étape 2 : relier v0 et la montée AB via le travail du poids"
+  },
+  {
+   "nom": "Conservation de l'énergie mécanique",
+   "description": "En l'absence de frottements et si seul le poids travaille, l'énergie mécanique se conserve et permet de relier vitesses et altitudes entre deux points.",
+   "role": "routine",
+   "etape": "Étape 2 : justification de l'égalité énergétique entre A et B"
+  },
+  {
+   "nom": "Vitesse nulle au sommet",
+   "description": "Au point le plus haut d'une trajectoire verticale, la composante verticale de la vitesse s'annule.",
+   "role": "routine",
+   "etape": "Étape 2 : fixer v_B = 0"
+  },
+  {
+   "nom": "Hauteur de chute relative",
+   "description": "Dans les formules énergétiques, la hauteur à utiliser est la dénivellation entre les deux points considérés, et non l'altitude absolue par rapport au sol.",
+   "role": "routine",
+   "etape": "Étape 4 : utiliser AB = 0,4 m et non 2 m"
+  }
+ ],
+ "prerequis": [
+  "Théorème de l'énergie cinétique",
+  "Travail du poids",
+  "Conservation de l'énergie mécanique",
+  "Mouvement vertical sous pesanteur",
+  "Calcul de racines carrées"
+ ],
+ "piege": "Prendre l'altitude absolue de B (2 m) au lieu de la montée AB (0,4 m) comme hauteur dans la formule de l'énergie.",
+ "_jetons_sortie": 650
+}

@@ -1,0 +1,11 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Confond condensateur et bobine : avance de la tension sur le courant",
+   "categorie": "notion",
+   "retour": "Tu as attribué au condensateur le comportement de la bobine idéale. Pars de $i = C\\dfrac{du_C}{dt}$ et dérive $u_C = U_m\\cos(\\omega t)$ : regarde qui, du courant ou de la tension, est en avance.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 162
+}

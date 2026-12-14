@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Facteur 2 oublié : v = √(gr) au lieu de √(2gr)",
+   "categorie": "formule",
+   "retour": "Tu as appliqué $\\sqrt{gr}$ : le facteur 2 manque. Le théorème de l'énergie cinétique donne $\\tfrac12 mv_B^2 = mgr$, donc $v_B^2 = 2gr$.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Hauteur de chute prise égale à r + BC (0,40 m)",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as ajouté la longueur BC à la dénivellation, mais BC est horizontale et ne change pas l'altitude. Seule la hauteur entre A et B compte pour le travail du poids.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Fausse formule : v = √(2gr/ ...) ou valeur sans calcul menant à 2,15",
+   "categorie": "calcul",
+   "retour": "Ce résultat ne vient d'aucune erreur courante. Reprends le théorème de l'énergie cinétique entre A et B, isole $v_B^2$ et refais l'application numérique pas à pas en mètres.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 433
+}

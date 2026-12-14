@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Étude asymptotique et demi-tangentes en un point de raccordement (fonction avec exponentielle de logarithme)",
+ "astuces": [
+  {
+   "nom": "Limite par substitution du logarithme",
+   "description": "Pour étudier une fonction composée avec ln x, faire tendre ln x vers sa limite (±∞ ou une constante) puis en déduire la limite de l'expression rationnelle en ln x.",
+   "role": "routine",
+   "etape": "Étape 1 et 2 : passage à la limite en 0+ et +∞ avec ln x → -∞"
+  },
+  {
+   "nom": "Changement de variable de voisinage",
+   "description": "Poser une nouvelle variable t qui tend vers 0 pour se ramener à une limite simple en t, en exprimant x en fonction de t.",
+   "role": "cle",
+   "etape": "Étape 4 et 5 : poser t = 1 - ln x pour étudier x → e"
+  },
+  {
+   "nom": "Équivalent au voisinage d'un point",
+   "description": "Remplacer une expression par un équivalent simple (par exemple e^h - 1 ~ h, ou x - a ~ linéaire) pour simplifier le calcul d'une limite de taux d'accroissement.",
+   "role": "routine",
+   "etape": "Étape 5 : x - e ~ -e t lorsque t → 0"
+  },
+  {
+   "nom": "Croissances comparées",
+   "description": "Déterminer la limite d'un produit puissance-exponentielle en comparant la vitesse de croissance de la puissance et de l'exponentielle.",
+   "role": "cle",
+   "etape": "Étape 5 : limite de u e^{-2u} en +∞ égale à 0"
+  },
+  {
+   "nom": "Lecture des demi-tangentes via taux d'accroissement",
+   "description": "Déterminer la nature d'une demi-tangente en un point en calculant la limite à droite ou à gauche du taux d'accroissement, puis en interprétant le résultat (finie, infinie, nulle).",
+   "role": "cle",
+   "etape": "Étape 5 : calcul de la dérivée à droite en e, qui vaut 0"
+  }
+ ],
+ "prerequis": [
+  "Limites et croissances comparées",
+  "Logarithme népérien et exponentielle",
+  "Asymptotes horizontales, obliques et verticales",
+  "Continuité à droite et à gauche",
+  "Taux d'accroissement et dérivée à droite et à gauche",
+  "Interprétation géométrique des demi-tangentes"
+ ],
+ "piege": "Confondre l'asymptote horizontale en +∞ avec une asymptote oblique, ou déduire une tangente verticale du seul fait que f tend vers +∞ d'un côté (alors que la dérivée à droite peut être finie, ici nulle).",
+ "_jetons_sortie": 918
+}

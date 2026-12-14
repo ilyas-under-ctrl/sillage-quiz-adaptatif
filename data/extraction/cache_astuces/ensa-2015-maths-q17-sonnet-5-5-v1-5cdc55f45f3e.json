@@ -1,0 +1,43 @@
+{
+ "type_exercice": "Centre du cercle circonscrit à un triangle dans le plan complexe",
+ "astuces": [
+  {
+   "nom": "Équidistance des sommets",
+   "description": "Le centre du cercle circonscrit est le point équidistant des trois sommets, ce qui se traduit par l'égalité de modules |w-a|=|w-b|=|w-c|.",
+   "role": "cle",
+   "etape": "Caractérisation du centre par |w-a|=|w-b|=|w-c|"
+  },
+  {
+   "nom": "Passage aux coordonnées cartésiennes",
+   "description": "Écrire l'affixe inconnue sous forme x+iy et traduire les modules en distances au carré dans le repère.",
+   "role": "routine",
+   "etape": "Pose de w=x+iy et lecture des coordonnées de A, B, C"
+  },
+  {
+   "nom": "Égaler les carrés des distances",
+   "description": "Égaler les carrés des distances pour éliminer les termes x² et y², ce qui donne des équations linéaires (médiatrices).",
+   "role": "cle",
+   "etape": "Développement de ΩA²=ΩB² et ΩA²=ΩC²"
+  },
+  {
+   "nom": "Résolution d'un système linéaire",
+   "description": "Résoudre le système de deux équations à deux inconnues par addition ou substitution.",
+   "role": "routine",
+   "etape": "Addition des deux équations puis report pour trouver x et y"
+  },
+  {
+   "nom": "Vérification par les distances",
+   "description": "Contrôler le résultat en calculant les trois modules et en vérifiant qu'ils sont égaux.",
+   "role": "routine",
+   "etape": "Calcul de |w-a|, |w-b|, |w-c| égaux à 2"
+  }
+ ],
+ "prerequis": [
+  "Module d'un nombre complexe",
+  "Affixe et coordonnées d'un point",
+  "Cercle circonscrit et médiatrices",
+  "Système linéaire 2x2"
+ ],
+ "piege": "Les erreurs de signe en développant les carrés, notamment avec les termes en √3, mènent aux propositions fausses.",
+ "_jetons_sortie": 685
+}

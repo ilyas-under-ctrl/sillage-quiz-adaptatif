@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Signe de ln(x+1) mal évalué ; croit f négative",
+   "categorie": "signe",
+   "retour": "Tu as sans doute pensé que $\\ln$ donne des valeurs négatives. Or pour $x\\ge 0$, on a $x+1\\ge 1$, donc $\\ln(x+1)\\ge 0$ ; étudie le signe de chaque terme de la somme.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Confond le signe de ln(x+1) avec celui de ln x sur ]0,1[",
+   "categorie": "notion",
+   "retour": "Tu as transposé le changement de signe de $\\ln$ en $1$ à $\\ln(x+1)$. Ici l'argument est $x+1\\ge 1$ dès que $x\\ge 0$, donc $\\ln(x+1)$ ne change pas de signe sur $[0,+\\infty[$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Pense que le logarithme finit par dominer négativement",
+   "categorie": "raisonnement",
+   "retour": "Tu as imaginé un changement de signe, sans le justifier. Compare les croissances et regarde $f'(x)=1+\\frac{1}{x+1}$ : que peux-tu dire de sa signe et du comportement de $f$ depuis $f(0)$ ?",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 481
+}

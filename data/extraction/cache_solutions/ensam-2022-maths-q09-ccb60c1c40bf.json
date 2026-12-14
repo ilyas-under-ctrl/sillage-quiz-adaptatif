@@ -1,0 +1,8 @@
+{
+ "solution": "**Remarque :** l'énoncé est tronqué, car les propositions manquent. On établit donc la propriété attendue, qui est classique : $1$ est racine double de $P$.\n\n**Étape 1 – Racine 1.** $P(1)=n-(n+1)+1=0$, donc $1$ est racine de $P$.\n\n**Étape 2 – Dérivée première.** $$P'(X)=n(n+1)X^n-n(n+1)X^{n-1}=n(n+1)X^{n-1}(X-1).$$ Donc $P'(1)=0$ et $1$ est au moins racine double.\n\n**Étape 3 – Dérivée seconde.** $$P''(X)=n(n+1)\\left(nX^{n-1}-(n-1)X^{n-2}\\right),$$ donc $P''(1)=n(n+1)\\neq 0$. Ainsi $1$ est racine d'ordre exactement $2$.\n\n**Étape 4 – Conclusion.** $(X-1)^2$ divise $P$, mais $(X-1)^3$ ne divise pas $P$.\n\nPlus précisément, on a la factorisation $$P=(X-1)^2\\sum_{k=0}^{n-1}(k+1)X^k=(X-1)^2\\left(nX^{n-1}+(n-1)X^{n-2}+\\dots+2X+1\\right).$$ Le quotient vaut $1$ en $X=1$, ce qui confirme la multiplicité exacte $2$.\n\n**Vérification :** pour $n=2$, $(X-1)^2(2X+1)=2X^3-3X^2+1=P$.",
+ "option": null,
+ "reponse": "P=(X-1)^2\\sum_{k=0}^{n-1}(k+1)X^k \\text{ : 1 est racine double de } P \\text{ (divisible par }(X-1)^2\\text{, pas par }(X-1)^3)",
+ "valeur_numerique": null,
+ "confiance": 0.75,
+ "_jetons_sortie": 1080
+}

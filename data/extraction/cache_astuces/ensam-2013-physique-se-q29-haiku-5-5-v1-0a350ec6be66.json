@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Circuit LC idéal, conservation de l'énergie, courant maximal",
+ "astuces": [
+  {
+   "nom": "Association de condensateurs en parallèle",
+   "description": "Des condensateurs en dérivation s'additionnent en capacité équivalente.",
+   "role": "routine",
+   "etape": "calcul de C = C1 + C2 = 20 µF"
+  },
+  {
+   "nom": "Association de bobines en série",
+   "description": "Des bobines en série s'additionnent en inductance équivalente, sans couplage.",
+   "role": "routine",
+   "etape": "calcul de L = L1 + L2 = 100 mH"
+  },
+  {
+   "nom": "Conservation de l'énergie dans un circuit LC",
+   "description": "Dans un circuit LC sans résistance, l'énergie électrique du condensateur et l'énergie magnétique de la bobine se transforment l'une en l'autre en se conservant ; l'égalité des maxima donne le courant maximal.",
+   "role": "cle",
+   "etape": "égalisation de l'énergie ½CU0² à l'énergie ½LImax²"
+  },
+  {
+   "nom": "Identification du circuit équivalent",
+   "description": "Repérer, d'après la position des interrupteurs, quels éléments sont effectivement reliés entre eux pour former le circuit étudié.",
+   "role": "cle",
+   "etape": "lecture des positions de k1, k2, k3 pour former le circuit LC"
+  }
+ ],
+ "prerequis": [
+  "Condensateur et énergie électrostatique",
+  "Bobine et énergie magnétique",
+  "Association de condensateurs en parallèle",
+  "Association de bobines en série",
+  "Oscillations libres d'un circuit LC",
+  "Conservation de l'énergie"
+ ],
+ "piege": "Supposer que C2 est aussi chargé à 5 V en t0 alors que l'énoncé ne le précise pas ; si C2 est déchargé, la tension se partage et le courant maximal chute à environ 35,4 mA.",
+ "_jetons_sortie": 650
+}

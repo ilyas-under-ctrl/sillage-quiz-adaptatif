@@ -1,0 +1,29 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Inertie du corps S0 soustraite au lieu d'être ajoutée",
+   "categorie": "signe",
+   "retour": "Le terme $mr_2^2$ vient de l'inertie de $(S_0)$ (terme $m\\ddot y$ avec $y=r_2\\theta$) ; il s'ajoute aux autres inerties. Revois le signe dans la RFD de $(S_0)$ puis dans le théorème du moment cinétique.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Signe de l'inertie de S inversé",
+   "categorie": "signe",
+   "retour": "Toutes les inerties ramenées (tige, $(S)$, $(S_0)$) s'additionnent dans le coefficient de $\\ddot\\theta$. Un signe « $-$ » devant $M(r_1/r_2)^2$ viendrait d'une mauvaise orientation de $T_1$ ; reprends les signes avec l'axe orienté.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Masse M mise dans le moment d'inertie de la tige",
+   "categorie": "lecture_enonce",
+   "retour": "Regarde la figure : les deux masses au bout de la tige valent $m$, pas $M$. Le moment d'inertie de la poulie vaut donc $2ml^2$ ($M$ est la masse de $(S)$ suspendu).",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Réponse « aucune » choisie malgré une proposition correcte",
+   "categorie": "raisonnement",
+   "retour": "Refais le calcul pas à pas : liaisons cinématiques, RFD de $(S)$ et de $(S_0)$, puis théorème du moment cinétique pour la poulie, en simplifiant avec la condition d'équilibre. Compare soigneusement ton résultat avec chaque proposition.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 650
+}

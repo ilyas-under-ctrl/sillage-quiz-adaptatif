@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : conditions d'existence.** Il faut $x-1\\ge 0$. Il faut aussi que les deux radicandes soient positifs : $10-x-6\\sqrt{x-1}\\ge 0$ et $5-x-4\\sqrt{x-1}\\ge 0$.\n\n**Étape 2 : changement de variable.** On pose $t=\\sqrt{x-1}\\ge 0$, donc $x=t^2+1$.\n\n**Étape 3 : premier radical.**\n$$10-x-6\\sqrt{x-1}=9-6t-t^2\\ge 0 \\iff t^2+6t-9\\le 0.$$\nLes racines du trinôme sont $-3\\pm 3\\sqrt2$. Comme $t\\ge 0$, la condition devient $t\\le 3\\sqrt2-3\\approx 1{,}24$.\n\n**Étape 4 : second radical.**\n$$5-x-4\\sqrt{x-1}=4-4t-t^2\\ge 0 \\iff t^2+4t-4\\le 0.$$\nLes racines sont $-2\\pm 2\\sqrt2$. Comme $t\\ge 0$, la condition devient $t\\le 2\\sqrt2-2\\approx 0{,}83$.\n\n**Étape 5 : intersection.** Puisque $2\\sqrt2-2<3\\sqrt2-3$, il faut $0\\le t\\le 2\\sqrt2-2$. En élevant au carré (fonction croissante sur $\\mathbb{R}_+$) :\n$$0\\le x-1\\le (2\\sqrt2-2)^2=12-8\\sqrt2.$$\nDonc $1\\le x\\le 13-8\\sqrt2\\approx 1{,}69$.\n\n**Conclusion :** $D_f=[1\\,;\\,13-8\\sqrt2]$.",
+ "option": null,
+ "reponse": "D_f=[1\\,;\\,13-8\\sqrt{2}]",
+ "valeur_numerique": null,
+ "confiance": 0.88,
+ "_jetons_sortie": 1002
+}

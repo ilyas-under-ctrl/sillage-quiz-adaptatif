@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Équation différentielle.** La loi d'additivité des tensions dans le circuit série donne :\n$$E = u_{R'} + L\\frac{di}{dt} + r\\,i.$$\nAvec $i = \\dfrac{u_{R'}}{R'}$, on obtient :\n$$\\frac{L}{R'+r}\\frac{du_{R'}}{dt} + u_{R'} = \\frac{R'E}{R'+r},$$\nde la forme $\\tau\\dfrac{du_{R'}}{dt} + u_{R'} = U_0'$, avec $\\tau = \\dfrac{L}{R'+r}$.\n\n**Étape 2 – Régime permanent ($t \\to \\infty$).** L'exponentielle tend vers 0, donc $u_{R'} \\to A$. Par définition de $U_0'$, on a $A = U_0' = \\dfrac{R'E}{R'+r}$.\n\n**Étape 3 – Condition initiale.** La bobine s'oppose à la variation brusque du courant : $i$ est continu. Comme $i(0^-) = 0$, on a $i(0^+) = 0$, donc $u_{R'}(0) = R'\\,i(0) = 0$. Cela donne $A + B = 0$, soit $B = -U_0'$.\n\n**Étape 4 – Conclusion.** On obtient $u_{R'}(t) = U_0'\\left(1 - e^{-t/\\tau}\\right)$, donc $(A,B) = (U_0', -U_0')$.\n\n**Options écartées.** L'option D donnerait $u_{R'}(0) = 2U_0'$, ce qui est incompatible avec la continuité du courant dans la bobine. Les options A et B donneraient une valeur finale négative.\n\nRéponse : **C**",
+ "option": 2,
+ "reponse": "(U_0',-U_0')",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 694
+}

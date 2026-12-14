@@ -1,0 +1,8 @@
+{
+ "solution": "**Caractérisation complexe.** Le triangle $ABC$ est équilatéral si et seulement si $A$ est l'image de $C$ par une rotation de centre $B$ et d'angle $\\pm\\frac{\\pi}{3}$. Il suffit donc d'avoir :\n$$a-b=e^{i\\pi/3}(c-b).$$\nEn effet, on obtient alors $BA=BC$ et $(\\overrightarrow{BC},\\overrightarrow{BA})=\\frac{\\pi}{3}$. Un triangle isocèle dont l'angle au sommet vaut $60^\\circ$ est équilatéral.\n\n**Calcul.** On a $e^{i\\pi/3}=\\frac{1+i\\sqrt3}{2}$, donc $1-e^{i\\pi/3}=\\frac{1-i\\sqrt3}{2}$.\n\nOn isole $a$ :\n$$a=\\left(1-e^{i\\pi/3}\\right)b+e^{i\\pi/3}c=\\frac{1-i\\sqrt3}{2}\\,b+\\frac{1+i\\sqrt3}{2}\\,c.$$\n\nEn multipliant par 2 :\n$$2a=(1-i\\sqrt3)b+(1+i\\sqrt3)c.$$\nC'est exactement la proposition A.\n\n**Options écartées.**\n- B : la somme des coefficients vaut $2-2i\\sqrt3\\neq 2$. La relation n'est donc pas une relation barycentrique, donc pas une rotation de $C$ autour de $B$.\n- C et D : les erreurs de signe donnent une somme des coefficients égale à $-2i\\sqrt3$ pour C et à $2i\\sqrt3$ pour D, différente de 2 dans les deux cas.\n\n**Réponse : A**",
+ "option": 0,
+ "reponse": "2a=(1-i\\sqrt3)b+(1+i\\sqrt3)c",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 874
+}

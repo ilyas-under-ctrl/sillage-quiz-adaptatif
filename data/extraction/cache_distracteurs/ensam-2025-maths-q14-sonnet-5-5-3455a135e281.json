@@ -1,0 +1,29 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Exposant 2025 réduit à 0 modulo 6, puis 2^0=1",
+   "categorie": "calcul",
+   "retour": "Tu as pris $2025\\equiv 0 \\pmod 6$ : mais $2025$ est impair, donc pas multiple de $6$. Refais la division de $2025$ par $6$ et utilise le reste comme exposant de $2$.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Période des puissances de 2 mal identifiée, mauvais reste d'exposant",
+   "categorie": "raisonnement",
+   "retour": "Dresse la liste de $2^k \\bmod 9$ pour $k=1,\\dots,6$ pour trouver la vraie période, puis réduis l'exposant $2025$ avec cette période, pas une autre.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Aucune erreur typique : 6 n'est pas une puissance de 2 modulo 9",
+   "categorie": "autre",
+   "retour": "Les puissances de $2$ modulo $9$ ne valent jamais $6$ : refais le calcul pas à pas, en réduisant $11^{2025}$ puis $2025^{11}$ séparément modulo $9$.",
+   "plausible": false
+  },
+  "4": {
+   "erreur": "Calcul faux ne donnant aucune option, conclusion « aucune réponse »",
+   "categorie": "raisonnement",
+   "retour": "Une des propositions est correcte : si ton résultat n'y figure pas, c'est que ton calcul contient une erreur. Revérifie la période de $2$ modulo $9$ et la valeur de $2025 \\bmod 9$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 1301
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Méthode.** On réécrit chaque proposition avec l'équivalence $(X\\Rightarrow Y)\\equiv(\\neg X\\vee Y)$ et les lois de De Morgan.\n\n**Étape 2 — Proposition B.**\n$$B\\equiv \\neg(P\\wedge Q)\\vee R\\equiv \\neg P\\vee\\neg Q\\vee R.$$\n\n**Étape 3 — Proposition C.**\n$$C\\equiv \\neg P\\vee(\\neg Q\\vee R)\\equiv \\neg P\\vee\\neg Q\\vee R.$$\nDonc $B\\equiv C$.\n\n**Étape 4 — Proposition A.**\n$$A\\equiv \\neg(\\neg P\\vee Q)\\vee R\\equiv (P\\wedge\\neg Q)\\vee R.$$\n\n**Étape 5 — Proposition D.** Par distributivité :\n$$D\\equiv(\\neg P\\vee R)\\wedge(\\neg Q\\vee R)\\equiv(\\neg P\\wedge\\neg Q)\\vee R.$$\n\n**Étape 6 — Contre-exemples.**\n- Avec $P$, $Q$, $R$ toutes fausses : $B$ et $C$ sont vraies, mais $A$ est fausse (car $P\\wedge\\neg Q$ est fausse) et $D$ est vraie. Donc $A$ n'équivaut ni à $B$, ni à $C$, ni à $D$.\n- Avec $P$ vraie, $Q$ fausse, $R$ fausse : $B$ est vraie (car $\\neg Q$ est vraie), mais $D$ est fausse (car $P\\Rightarrow R$ est fausse). Donc $D$ n'équivaut pas à $B$.\n\n**Étape 7 — Conclusion.** Seules $B$ et $C$ sont équivalentes. C'est l'exportation : $(P\\wedge Q)\\Rightarrow R\\equiv P\\Rightarrow(Q\\Rightarrow R)$.\n\n**Piège classique :** croire que $D$ équivaut à $B$. En réalité, $D$ équivaut à $(P\\vee Q)\\Rightarrow R$, et non à $(P\\wedge Q)\\Rightarrow R$.",
+ "option": null,
+ "reponse": "B \\Leftrightarrow C",
+ "valeur_numerique": null,
+ "confiance": 0.93,
+ "_jetons_sortie": 1098
+}

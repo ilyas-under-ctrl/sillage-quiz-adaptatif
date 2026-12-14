@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Dipôles RL en parallèle, courants efficaces en régime sinusoïdal",
+ "astuces": [
+  {
+   "nom": "Tension commune en parallèle",
+   "description": "Des dipôles montés en parallèle ont la même tension à leurs bornes, ce qui permet de comparer leurs courants.",
+   "role": "routine",
+   "etape": "Étape 1 : identifier la tension U commune à la résistance et à la bobine."
+  },
+  {
+   "nom": "Loi d'Ohm en valeurs efficaces",
+   "description": "En régime sinusoïdal, le courant efficace dans un dipôle vaut la tension efficace divisée par le module de son impédance.",
+   "role": "routine",
+   "etape": "Étapes 2 et 3 : exprimer I_R = U/R et I_L = U/(Lω)."
+  },
+  {
+   "nom": "Impédance d'une bobine idéale",
+   "description": "L'impédance d'une bobine idéale d'inductance L en régime sinusoïdal de pulsation ω a pour module Lω.",
+   "role": "routine",
+   "etape": "Étape 3 : calculer Z_L = Lω."
+  },
+  {
+   "nom": "Mise en équation du rapport de courants",
+   "description": "Traduire une condition de rapport entre courants en égalité algébrique, puis simplifier la tension commune pour isoler l'inconnue.",
+   "role": "cle",
+   "etape": "Étape 4 : écrire U/R = 2U/(Lω) et simplifier par U pour obtenir R."
+  },
+  {
+   "nom": "Vérification par cohérence physique",
+   "description": "Contrôler le résultat en vérifiant que la branche la plus parcourue est bien celle de plus faible impédance.",
+   "role": "routine",
+   "etape": "Étape 5 : comparer R à Lω pour valider le signe et l'ordre de grandeur."
+  }
+ ],
+ "prerequis": [
+  "Régime sinusoïdal forcé",
+  "Valeurs efficaces",
+  "Loi d'Ohm en régime sinusoïdal",
+  "Impédance d'une bobine idéale",
+  "Association de dipôles en parallèle"
+ ],
+ "piege": "Confondre le rapport des courants avec celui des impédances en oubliant que le courant est inversement proportionnel à l'impédance, ce qui conduit à l'option C (2Lω) au lieu de Lω/2.",
+ "_jetons_sortie": 780
+}

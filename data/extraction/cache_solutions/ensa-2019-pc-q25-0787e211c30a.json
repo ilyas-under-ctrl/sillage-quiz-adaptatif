@@ -1,0 +1,8 @@
+{
+ "solution": "Le contexte ne précise pas toutes les données. On suppose, comme le suggèrent les propositions, que les deux ressorts ont la même longueur à vide $l_0$, que la distance entre les deux supports fixes est $d$ et que le mobile est ponctuel. Ces hypothèses ne sont pas dans l'énoncé fourni.\n\n1) Géométrie : le mobile est entre les deux ressorts, donc $l_1+l_2=d$, soit $l_2=d-l_1$.\n\n2) Bilan des forces à l'équilibre, selon l'horizontale (pas de frottement ; le poids et la réaction normale se compensent) : les tensions des deux ressorts s'opposent, donc\n$$k_1(l_1-l_0)=k_2(l_2-l_0).$$\n\n3) On remplace $l_2$ par $d-l_1$ :\n$$k_1l_1-k_1l_0=k_2d-k_2l_1-k_2l_0.$$\n\n4) On isole $l_1$ :\n$$(k_1+k_2)\\,l_1=(k_1-k_2)\\,l_0+k_2d \\;\\Rightarrow\\; l_1=\\dfrac{(k_1-k_2)l_0+k_2d}{k_1+k_2}.$$\n\n5) Vérification : si $k_1=k_2$, on obtient $l_1=d/2$, ce qui est cohérent par symétrie.\n\nAutres options : B n'est pas homogène (on divise une longueur fois une raideur par un produit de raideurs). A ne fait pas intervenir $d$. D a des signes inversés et diverge pour $k_1=k_2$.\n\nRéponse : C",
+ "option": 2,
+ "reponse": "l_1=\\dfrac{(k_1-k_2)l_0+k_2d}{k_1+k_2}",
+ "valeur_numerique": null,
+ "confiance": 0.9,
+ "_jetons_sortie": 843
+}

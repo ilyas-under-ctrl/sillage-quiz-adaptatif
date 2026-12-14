@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Primitive.** Une primitive de $x\\mapsto e^{x/n}$ est $x\\mapsto n\\,e^{x/n}$. Donc\n$$u_n=\\Big[n\\,e^{x/n}\\Big]_n^{n+1}=n\\left(e^{1+\\frac1n}-e\\right)=e\\cdot\\frac{e^{1/n}-1}{1/n}.$$\n\n**Étape 2 — Limite usuelle.** On pose $h=\\frac1n\\to0$. On utilise la limite usuelle $\\lim_{h\\to0}\\frac{e^h-1}{h}=1$. On obtient donc $\\lim_{n\\to+\\infty}u_n=e\\times1=e$.\n\n**Étape 3 — Vérification par encadrement.** Pour $x\\in[n,n+1]$, on a $1\\le \\frac{x}{n}\\le 1+\\frac1n$. La fonction exponentielle est croissante et l'intervalle d'intégration est de longueur $1$. Par croissance de l'intégrale :\n$$e\\le u_n\\le e^{1+\\frac1n}.$$\nCette borne supérieure tend vers $e$. Le théorème des gendarmes confirme que $u_n\\to e$.\n\n**Étape 4 — Élimination des autres options.** L'intégrande tend vers $e^1$ sur un intervalle de longueur $1$. La limite n'est donc ni infinie (A), ni nulle (B), ni égale à $1$ (C). Le piège serait de confondre avec $e^0=1$.\n\n**Réponse : D**",
+ "option": 3,
+ "reponse": "\\lim_{n\\to+\\infty}u_n=e",
+ "valeur_numerique": 2.718281828,
+ "confiance": 0.99,
+ "_jetons_sortie": 749
+}

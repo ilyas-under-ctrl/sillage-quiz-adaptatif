@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Traduire l'hypothèse.** $f$ est dérivable en 0 et $f(0)=0$. Par définition du nombre dérivé :\n$$\\lim_{t\\to0}\\frac{f(t)}{t}=\\lim_{t\\to0}\\frac{f(t)-f(0)}{t-0}=f'(0)=\\frac12.$$\n\n**Étape 2 — Étudier chaque terme du dénominateur.** Pour $k\\in\\{1,\\dots,n\\}$ et $x\\neq0$ :\n$$\\frac{k\\,f\\left(\\frac{x}{k}\\right)}{x}=\\frac{f\\left(\\frac{x}{k}\\right)}{\\frac{x}{k}}.$$\nOn pose $t=\\frac{x}{k}$. Quand $x\\to0$, on a $t\\to0$, donc ce quotient tend vers $f'(0)=\\frac12$.\n\n**Étape 3 — Sommer les $n$ limites.** Chacun des $n$ termes tend vers $\\frac12$, donc :\n$$\\lim_{x\\to0}\\frac{1}{x}\\sum_{k=1}^{n}k\\,f\\left(\\frac{x}{k}\\right)=n\\cdot\\frac12=\\frac n2.$$\n\n**Étape 4 — Conclure par passage à l'inverse.** La limite $\\frac n2$ est non nulle, on peut donc inverser :\n$$\\ell=\\lim_{x\\to0}\\frac{x}{\\sum_{k=1}^{n}k\\,f\\left(\\frac{x}{k}\\right)}=\\frac{1}{\\frac n2}=\\frac{2}{n}.$$\n\n**Réponse :** $\\ell=\\dfrac{2}{n}$.",
+ "option": null,
+ "reponse": "\\frac{2}{n}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 824
+}

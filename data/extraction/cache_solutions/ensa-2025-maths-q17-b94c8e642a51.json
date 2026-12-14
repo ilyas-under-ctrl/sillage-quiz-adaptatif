@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Distance du centre au plan.** On utilise la formule de la distance d'un point à un plan :\n$$d(\\Omega,(P))=\\frac{|2x_\\Omega-5y_\\Omega-6z_\\Omega+4|}{\\sqrt{2^2+(-5)^2+(-6)^2}}=\\frac{|4+10-18+4|}{\\sqrt{65}}=\\frac{0}{\\sqrt{65}}=0.$$\n\n**Étape 2 — Position du centre.** On a $d=0$, donc $\\Omega\\in(P)$ : le plan passe par le centre de la sphère.\n\n**Étape 3 — Nature de l'intersection.** Comme $d=0<R=3$, le plan coupe la sphère suivant un cercle. Son centre est le projeté orthogonal de $\\Omega$ sur $(P)$, c'est-à-dire $\\Omega$ lui-même. Son rayon vaut $r=\\sqrt{R^2-d^2}=\\sqrt{9-0}=3$. C'est un grand cercle de la sphère.\n\n**Étape 4 — Élimination des autres options.**\n- B est fausse : le point $(2;2;3)$ vérifie $4-10-18+4=-20\\neq0$, il n'appartient pas à $(P)$, donc il ne peut pas être le centre du cercle.\n- C et D sont fausses : un plan tangent est à la distance $d=R=3$ du centre, or ici $d=0$.\n\n**Conclusion :** la réponse est **A**.",
+ "option": 0,
+ "reponse": "(P)\\cap(S)\\text{ est le cercle de centre }\\Omega(2;-2;3)\\text{ et de rayon }3",
+ "valeur_numerique": 3,
+ "confiance": 0.97,
+ "_jetons_sortie": 730
+}

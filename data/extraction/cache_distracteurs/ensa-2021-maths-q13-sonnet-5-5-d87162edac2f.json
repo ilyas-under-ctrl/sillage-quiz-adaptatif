@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Facteur 1/2 oublié et signe de F mal géré aux bornes",
+   "categorie": "signe",
+   "retour": "Tu as perdu le facteur $\\frac12$ de la primitive et inversé un signe en évaluant aux bornes. Recalcule $F(e^{\\pi})-F(e^{\\pi/2})$ avec $F(x)=\\frac{x}{2}(\\cos(\\ln x)+\\sin(\\ln x))$, en gardant bien les $\\frac12$ et les signes.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Facteur 1/2 oublié dans la primitive, F=x(cos+sin)",
+   "categorie": "formule",
+   "retour": "Ta primitive n'a pas le facteur $\\frac12$ : dérive $x(\\cos(\\ln x)+\\sin(\\ln x))$ et tu verras que l'on obtient $2\\cos(\\ln x)$. Corrige la primitive puis recalcule l'intégrale en tenant compte du signe de la fonction.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Aucune erreur typique ; seule la borne supérieure retenue",
+   "categorie": "autre",
+   "retour": "Cette valeur ne s'obtient pas naturellement : refais le calcul pas à pas. Cherche une primitive de $\\cos(\\ln x)$, évalue-la aux deux bornes, puis tiens compte du signe de la fonction sur l'intervalle.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 534
+}

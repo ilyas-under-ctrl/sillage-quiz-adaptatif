@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Puissance de dix perdue : 6,3×10^14 au lieu de 6,3×10^15",
+   "categorie": "unite",
+   "retour": "Ton résultat est dix fois trop petit : vérifie les puissances de dix, par exemple $P=2\\times10^{-3}$ W et $\\lambda_0=630\\times10^{-9}$ m. Refais $N=P\\lambda_0/(hc)$ en gardant les exposants à part.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Puissance de dix en trop : 6,3×10^16 au lieu de 6,3×10^15",
+   "categorie": "unite",
+   "retour": "Ton résultat est dix fois trop grand : une conversion est fausse, par exemple 2 mW pris pour $2\\times10^{-2}$ W ou nm mal converti. Recompte les exposants dans $N=P\\lambda_0/(hc)$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Facteur 100 en trop : 6,3×10^17 au lieu de 6,3×10^15",
+   "categorie": "unite",
+   "retour": "Ton résultat est cent fois trop grand : tu as sans doute oublié un préfixe, par exemple milli ($10^{-3}$) pour la puissance, ou mal converti les nanomètres. Reprends chaque conversion en mètres et en watts avant de calculer $N=P/E$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 502
+}

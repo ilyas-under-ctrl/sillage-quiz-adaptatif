@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : établir l'équation différentielle.** En régime libre (pas de générateur), la loi d'additivité des tensions dans le circuit RLC série donne :\n$$LC\\,\\frac{d^2u_C}{dt^2}+RC\\,\\frac{du_C}{dt}+u_C=0$$\n\n**Étape 2 : écrire l'équation caractéristique.** Elle s'écrit $LCr^2+RCr+1=0$, de discriminant $\\Delta=R^2C^2-4LC$. On définit la résistance critique $R_c=2\\sqrt{\\dfrac{L}{C}}$.\n\n**Étape 3 : distinguer les régimes selon la valeur de $R$.**\n- Si $R<R_c$ : $\\Delta<0$, le régime est **pseudopériodique** (oscillations amorties).\n- Si $R=R_c$ : $\\Delta=0$, le régime est **critique**, sans oscillation.\n- Si $R>R_c$ : $\\Delta>0$, le régime est **apériodique**, sans oscillation.\n- Si $R=0$ (cas idéal LC) : le régime est **périodique** (oscillations non amorties).\n\n**Étape 4 : conclure.** La tension $u_C$ n'est donc pseudopériodique que si $R<2\\sqrt{L/C}$. Elle ne l'est pas « toujours » : l'affirmation est fausse.\n\nLe piège est le mot « toujours ». Le régime pseudopériodique est le cas le plus souvent étudié en classe, mais ce n'est qu'un cas particulier.\n\nRéponse : **B** (Faux).",
+ "option": 1,
+ "reponse": "\\text{Faux}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 638
+}

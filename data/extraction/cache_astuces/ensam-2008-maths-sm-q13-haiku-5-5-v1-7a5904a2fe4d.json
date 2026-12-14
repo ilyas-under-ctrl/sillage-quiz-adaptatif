@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Aire d'un triangle défini par les coordonnées de ses sommets",
+ "astuces": [
+  {
+   "nom": "Vecteurs issus d'un sommet",
+   "description": "Exprimer deux côtés du triangle comme vecteurs issus d'un même sommet, en soustrayant les coordonnées de l'extrémité moins celles de l'origine.",
+   "role": "routine",
+   "etape": "Étape 1 : calcul de AB et AC"
+  },
+  {
+   "nom": "Déterminant de deux vecteurs",
+   "description": "Calculer le déterminant 2x2 des coordonnées de deux vecteurs du plan, qui mesure le parallélogramme qu'ils engendrent.",
+   "role": "cle",
+   "etape": "Étape 2 : calcul de det(AB, AC)"
+  },
+  {
+   "nom": "Aire du triangle par déterminant",
+   "description": "L'aire d'un triangle vaut la moitié de la valeur absolue du déterminant de deux vecteurs issus d'un même sommet.",
+   "role": "cle",
+   "etape": "Étape 3 : passage du déterminant à l'aire"
+  },
+  {
+   "nom": "Vérification par distances",
+   "description": "Contrôler un résultat d'aire en recalculant les longueurs des côtés et une hauteur, puis en appliquant la formule base fois hauteur sur deux.",
+   "role": "routine",
+   "etape": "Vérification finale"
+  }
+ ],
+ "prerequis": [
+  "Coordonnées d'un vecteur",
+  "Déterminant d'ordre 2",
+  "Aire d'un triangle",
+  "Distance entre deux points",
+  "Repère orthogonal et orthonormé"
+ ],
+ "piege": "Dans un repère seulement orthogonal (et non orthonormé), la formule du déterminant donne une aire en unités du repère, qui ne correspond pas à une aire en cm² ou m² ; oublier la valeur absolue ou le facteur 1/2 est aussi fréquent.",
+ "_jetons_sortie": 650
+}

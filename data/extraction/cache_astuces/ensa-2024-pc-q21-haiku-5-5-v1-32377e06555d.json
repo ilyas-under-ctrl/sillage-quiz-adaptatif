@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Photon : fréquence, énergie et domaine spectral à partir de la longueur d'onde",
+ "astuces": [
+  {
+   "nom": "Relation longueur d'onde-fréquence",
+   "description": "La fréquence d'une onde électromagnétique se déduit de sa longueur d'onde dans le vide par nu = c / lambda, en prenant soin des unités SI.",
+   "role": "cle",
+   "etape": "Étape 1 : calcul de la fréquence à partir de λ"
+  },
+  {
+   "nom": "Conversion des préfixes SI",
+   "description": "Convertir les grandeurs dans les préfixes demandés (nm en m, Hz en GHz, eV en keV) en tenant compte des puissances de dix.",
+   "role": "routine",
+   "etape": "Étape 2 : conversion de la fréquence en GHz ; étape 4 : vérification du préfixe de l'énergie"
+  },
+  {
+   "nom": "Énergie d'un photon",
+   "description": "L'énergie d'un photon vaut E = h nu, à convertir en électronvolts en divisant par 1 eV = 1,6e-19 J.",
+   "role": "routine",
+   "etape": "Étape 3 : calcul de l'énergie du photon en joules puis en eV"
+  },
+  {
+   "nom": "Repérage dans le spectre électromagnétique",
+   "description": "Situer une longueur d'onde par rapport aux bornes des domaines (ultraviolet, visible, infrarouge) pour identifier le domaine spectral.",
+   "role": "routine",
+   "etape": "Étape 5 : identification du domaine visible"
+  },
+  {
+   "nom": "Comparaison au seuil d'ionisation",
+   "description": "Comparer l'énergie d'un photon au seuil d'ionisation de l'atome pour savoir si la radiation est ionisante.",
+   "role": "routine",
+   "etape": "Étape 6 : comparaison à 13,6 eV"
+  }
+ ],
+ "prerequis": [
+  "Onde électromagnétique et célérité de la lumière",
+  "Quantification de l'énergie : relation de Planck-Einstein",
+  "Spectre électromagnétique et domaine visible",
+  "Conversion d'unités et notation scientifique",
+  "Niveaux d'énergie de l'atome d'hydrogène"
+ ],
+ "piege": "Confondre le préfixe kilo et électronvolt (1,74 eV n'est pas 1,74 keV) et oublier que 648 nm est dans le visible, non dans l'infrarouge.",
+ "_jetons_sortie": 818
+}

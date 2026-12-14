@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Intégrale d'une fraction rationnelle à numérateur de degré supérieur ou égal au dénominateur",
+ "astuces": [
+  {
+   "nom": "Division euclidienne de polynômes",
+   "description": "Lorsque le degré du numérateur est supérieur ou égal à celui du dénominateur, effectuer la division euclidienne pour écrire la fraction comme polynôme plus reste sur dénominateur.",
+   "role": "cle",
+   "etape": "Étape 1 : écriture x^2 = (x+1)(x-1) + 1, puis décomposition de la fraction"
+  },
+  {
+   "nom": "Primitive logarithmique",
+   "description": "Reconnaître que l'intégrale de 1/(x+a) sur un intervalle où x+a ne s'annule pas est ln|x+a|.",
+   "role": "routine",
+   "etape": "Étape 2 : primitive de 1/(x+1) égale à ln(x+1)"
+  },
+  {
+   "nom": "Calcul d'intégrale par primitive et crochet",
+   "description": "Trouver une primitive de la fonction intégrée puis calculer la différence des valeurs aux bornes.",
+   "role": "routine",
+   "etape": "Étape 3 : évaluation du crochet entre 0 et 1"
+  },
+  {
+   "nom": "Contrôle de cohérence par encadrement",
+   "description": "Vérifier le signe du résultat et le comparer à des bornes simples obtenues par majoration ou minoration de l'intégrande.",
+   "role": "routine",
+   "etape": "Étape 4 : positivité et comparaison avec 1/3"
+  }
+ ],
+ "prerequis": [
+  "Division euclidienne de polynômes",
+  "Primitives usuelles",
+  "Primitive de 1/(x+a)",
+  "Intégrale définie et formule de Newton-Leibniz",
+  "Linéarité de l'intégrale"
+ ],
+ "piege": "Oublier la division euclidienne et tenter d'intégrer directement x^2/(x+1), ou oublier le terme constant 1 du reste dans la décomposition.",
+ "_jetons_sortie": 677
+}

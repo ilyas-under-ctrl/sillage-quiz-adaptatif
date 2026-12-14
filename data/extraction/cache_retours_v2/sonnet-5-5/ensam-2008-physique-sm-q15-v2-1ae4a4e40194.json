@@ -1,0 +1,14 @@
+{
+ "options": {
+  "A": {
+   "retour": "Ton résultat est donné en milliampères alors que le quotient d'une tension en volts par une résistance en ohms s'exprime en ampères. Vérifie l'unité à chaque étape, et ne convertis que si l'énoncé l'exige."
+  },
+  "B": {
+   "retour": "Tu as converti en mA un résultat qui n'avait pas à l'être : volts divisés par ohms donnent des ampères. Contrôle l'unité avant d'écrire la réponse, et demande-toi si un facteur $10^{-3}$ est justifié."
+  },
+  "C": {
+   "retour": "Ta valeur est dix fois trop grande, ce qui trahit une erreur dans la division. Reprends le calcul en relisant bien la valeur de $R$, puis juge si l'ordre de grandeur de ton courant est raisonnable pour ce circuit."
+  }
+ },
+ "_jetons_sortie": 302
+}

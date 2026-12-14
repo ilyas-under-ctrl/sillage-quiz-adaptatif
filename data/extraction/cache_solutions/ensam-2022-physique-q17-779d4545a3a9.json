@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – La fréquence se conserve.** Quand l'onde passe du vide au diamant, sa fréquence $\\nu$ ne change pas. Elle est imposée par la source : $\\nu = \\dfrac{c}{\\lambda_0}$.\n\n**Étape 2 – La vitesse change.** Dans le diamant, la lumière se propage à la vitesse $v = \\dfrac{c}{n}$, par définition de l'indice de réfraction.\n\n**Étape 3 – Expression de la longueur d'onde dans le milieu.**\n$$\\lambda = \\frac{v}{\\nu} = \\frac{c/n}{c/\\lambda_0} = \\frac{\\lambda_0}{n}$$\n\n**Étape 4 – Application numérique.**\n$$\\lambda = \\frac{624\\ \\mathrm{nm}}{2{,}418} \\approx 258\\ \\mathrm{nm}$$\n\n**Remarque.** La longueur d'onde diminue car $n>1$. L'erreur classique consiste à multiplier par $n$, ce qui donnerait $\\approx 1509\\ \\mathrm{nm}$, ou à garder $\\lambda_0$ en supposant que la longueur d'onde se conserve. C'est la fréquence qui se conserve, pas la longueur d'onde. La donnée en THz sert à calculer la fréquence, $\\nu \\approx 481\\ \\mathrm{THz}$, mais elle n'est pas nécessaire ici.",
+ "option": null,
+ "reponse": "\\lambda=\\frac{\\lambda_0}{n}\\approx 258\\ \\mathrm{nm}",
+ "valeur_numerique": 258.06,
+ "confiance": 0.97,
+ "_jetons_sortie": 689
+}

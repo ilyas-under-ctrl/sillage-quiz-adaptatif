@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Calcul de 6·10^-3 − 5,04·10^-3 : mauvaise soustraction ou concentration finale oubliée",
+   "categorie": "calcul",
+   "retour": "Ton résultat est trop petit : il ne correspond pas à $n_0 - x_f$ avec $x_f=[H_3O^+]V$. Refais le calcul de $n_0=cV$, puis celui de $x_f$, et soustrais soigneusement.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Confusion avec la quantité d'ions formés, ou erreur de calcul sur n0",
+   "categorie": "calcul",
+   "retour": "Cette valeur dépasse la quantité initiale $n_0=cV$ d'acide, ce qui est impossible pour une quantité restante. Vérifie ton calcul de $n_0$ et le sens de la soustraction.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Mauvais calcul de x_f (10^-3,4 mal évalué ou V mal utilisé)",
+   "categorie": "calcul",
+   "retour": "Ton $x_f$ semble trop grand : revois $[H_3O^+]=10^{-pH}$ puis $x_f=[H_3O^+]\\times V$ avec $V$ en litres. Refais chaque étape pas à pas.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 470
+}

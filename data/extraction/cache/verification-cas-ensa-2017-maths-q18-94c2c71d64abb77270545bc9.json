@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nz1 = sqrt(2) + I*sqrt(6)\nz2 = 2 + 2*I\nZ = z1/z2\nreponse = simplify(Abs(Z))\nvaleurs = [4, 2, 3, 1]\noption = None\nfor k in range(4):\n    if simplify(reponse - valeurs[k]) == 0:\n        option = k\n",
+ "remarque": "|z1| = sqrt(8) = 2√2 et |z2| = 2√2, donc |Z| = 1 (option 3)."
+}

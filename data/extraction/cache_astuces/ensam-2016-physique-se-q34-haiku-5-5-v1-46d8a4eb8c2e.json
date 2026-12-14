@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Régime critique d'un circuit RLC parallèle",
+ "astuces": [
+  {
+   "nom": "Loi des nœuds et relation de la bobine",
+   "description": "Écrire la loi des nœuds sur un circuit parallèle en exprimant chaque branche en fonction de la tension, puis relier la tension aux bornes d'une bobine à la dérivée du courant.",
+   "role": "routine",
+   "etape": "Mise en équation différentielle de i"
+  },
+  {
+   "nom": "Équation caractéristique et discriminant",
+   "description": "Associer à l'équation différentielle linéaire du second ordre son équation caractéristique, puis analyser le signe de son discriminant réduit pour distinguer les régimes.",
+   "role": "cle",
+   "etape": "Étude du discriminant pour trouver le régime critique"
+  },
+  {
+   "nom": "Identification du régime critique",
+   "description": "Le régime critique correspond au discriminant nul, soit une racine double, ce qui impose la valeur seuil du paramètre d'amortissement.",
+   "role": "cle",
+   "etape": "Imposer λ = 1 pour obtenir R"
+  },
+  {
+   "nom": "Vérification dimensionnelle",
+   "description": "Contrôler l'homogénéité de l'expression trouvée en vérifiant que son unité correspond à celle attendue (ohm pour une résistance) afin d'éliminer les mauvaises propositions.",
+   "role": "routine",
+   "etape": "Élimination des options B et D"
+  }
+ ],
+ "prerequis": [
+  "Circuit RLC parallèle",
+  "Équation différentielle linéaire du second ordre à coefficients constants",
+  "Équation caractéristique et discriminant",
+  "Régimes libres (pseudo-périodique, critique, apériodique)",
+  "Loi des nœuds",
+  "Analyse dimensionnelle"
+ ],
+ "piege": "Confondre la résistance critique du circuit parallèle (R = ½√(L/C)) avec celle du circuit série (2√(L/C)), en inversant le rôle de R dans l'amortissement.",
+ "_jetons_sortie": 676
+}

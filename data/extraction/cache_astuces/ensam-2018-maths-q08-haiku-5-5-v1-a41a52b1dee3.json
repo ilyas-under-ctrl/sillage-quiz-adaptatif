@@ -1,0 +1,51 @@
+{
+ "type_exercice": "Suite géométrique de nombres complexes, détermination d'un terme par forme exponentielle",
+ "astuces": [
+  {
+   "nom": "Condition de suite géométrique",
+   "description": "Trois termes non nuls x, y, z sont consécutifs d'une suite géométrique si et seulement si y/x = z/y, soit y² = xz.",
+   "role": "cle",
+   "etape": "Étape 1 : traduire la condition géométrique en λ² = ab"
+  },
+  {
+   "nom": "Forme exponentielle d'un complexe",
+   "description": "Écrire un complexe de module r et d'argument θ sous la forme r·e^{iθ}, en repérant les valeurs remarquables (cos et sin usuels) pour identifier module et argument.",
+   "role": "routine",
+   "etape": "Étape 2 : écrire a et b sous forme exponentielle"
+  },
+  {
+   "nom": "Produit et puissance en forme exponentielle",
+   "description": "Multiplier des complexes en multipliant les modules et en additionnant les arguments ; élever à une puissance en élevant le module à la puissance et en multipliant l'argument.",
+   "role": "routine",
+   "etape": "Étape 3 : calcul de ab, et étape 4 : développement de λ²"
+  },
+  {
+   "nom": "Égalité de nombres complexes sous forme exponentielle",
+   "description": "Deux nombres complexes non nuls sont égaux si et seulement si leurs modules sont égaux et leurs arguments sont congrus modulo 2π ; le module étant positif, il est déterminé de façon unique.",
+   "role": "cle",
+   "etape": "Étape 4 : identification du module r et de l'argument 2θ"
+  },
+  {
+   "nom": "Résolution d'une équation trigonométrique modulo",
+   "description": "Résoudre 2θ ≡ φ [2π] en divisant par 2, ce qui donne deux solutions modulo 2π pour θ, espacées de π.",
+   "role": "routine",
+   "etape": "Étape 4 : passage de 2θ ≡ 5π/6 à θ ≡ 5π/12 [π]"
+  },
+  {
+   "nom": "Respect de l'intervalle imposé",
+   "description": "Parmi les solutions d'un angle défini modulo π ou 2π, ne retenir que celle qui appartient à l'intervalle donné par l'énoncé.",
+   "role": "routine",
+   "etape": "Étape 5 : sélection de θ dans ]0, π["
+  }
+ ],
+ "prerequis": [
+  "Nombres complexes",
+  "Module et argument",
+  "Forme exponentielle",
+  "Suites géométriques",
+  "Angles remarquables",
+  "Équations modulo 2π"
+ ],
+ "piege": "Oublier que l'argument de λ² vaut 2θ et ne donner que la solution principale sans vérifier la condition θ ∈ ]0,π[, ou oublier que θ n'est déterminé que modulo π.",
+ "_jetons_sortie": 958
+}

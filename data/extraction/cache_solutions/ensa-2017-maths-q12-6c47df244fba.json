@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Point courant de $(D)$.** On note $M(t)=(-1+2t,\\;2-2t,\\;3+3t)$. Un vecteur directeur de $(D)$ est $\\vec u=(2,-2,3)$.\n\n**Étape 2 — Vecteur $\\overrightarrow{AM}$.** Avec $A(-1,3,1)$ :\n$$\\overrightarrow{AM}=(2t,\\;-1-2t,\\;2+3t).$$\n\n**Étape 3 — Condition d'orthogonalité.** $M$ est le projeté orthogonal de $A$ sur $(D)$ si et seulement si $\\overrightarrow{AM}\\cdot\\vec u=0$. On calcule :\n$$2(2t)-2(-1-2t)+3(2+3t)=4t+2+4t+6+9t=17t+8.$$\nOn résout $17t+8=0$, d'où $t=-\\dfrac{8}{17}$.\n\n**Étape 4 — Coordonnées du projeté.** On remplace $t$ dans la représentation paramétrique :\n- $x=-1-\\dfrac{16}{17}=-\\dfrac{33}{17}$ ;\n- $y=2+\\dfrac{16}{17}=\\dfrac{50}{17}$ ;\n- $z=3-\\dfrac{24}{17}=\\dfrac{27}{17}$.\n\nLe projeté est donc $H\\left(-\\dfrac{33}{17},\\dfrac{50}{17},\\dfrac{27}{17}\\right)$.\n\n**Étape 5 — Élimination des autres options.**\n- B : l'abscisse $\\dfrac{1}{13}$ correspondrait à $t=\\dfrac{7}{13}$. Mais alors $y=2-\\dfrac{14}{13}=\\dfrac{12}{13}$ et $z=3+\\dfrac{21}{13}=\\dfrac{60}{13}$ : le point est bien sur $(D)$, mais avec le mauvais paramètre.\n- C : l'abscisse $-\\dfrac{1}{17}$ donne $t=\\dfrac{8}{17}$. Le point est sur $(D)$, mais c'est l'erreur de signe classique sur $t$.\n- D : avec le même $t=\\dfrac{8}{17}$, la cote devrait valoir $\\dfrac{75}{17}$ et non $-\\dfrac{75}{17}$. Ce point n'appartient même pas à $(D)$.\n\n**Réponse : A**",
+ "option": 0,
+ "reponse": "\\left(-\\frac{33}{17},\\frac{50}{17},\\frac{27}{17}\\right)",
+ "valeur_numerique": null,
+ "confiance": 0.98,
+ "_jetons_sortie": 1140
+}

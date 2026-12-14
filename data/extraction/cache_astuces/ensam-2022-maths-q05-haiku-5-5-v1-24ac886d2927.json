@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Asymptote oblique en +∞ (fonction avec logarithme et exponentielle)",
+ "astuces": [
+  {
+   "nom": "Réécriture par soustraction de 1",
+   "description": "Écrire un quotient de la forme x e^x/(1+e^x) en faisant apparaître le numérateur (1+e^x)-1 pour séparer la partie polynomiale du reste.",
+   "role": "cle",
+   "etape": "Étape 1 : réécriture du second terme en x - x/(1+e^x)"
+  },
+  {
+   "nom": "Calcul de f(x) - (ax+b)",
+   "description": "Pour trouver une asymptote oblique y=ax+b, étudier la limite de la différence f(x)-(ax+b) en +∞ et vérifier qu'elle vaut 0.",
+   "role": "routine",
+   "etape": "Étape 2 : calcul de f(x)+x"
+  },
+  {
+   "nom": "Croissances comparées",
+   "description": "Utiliser que ln(x)/√x tend vers 0 en +∞ et que x^n e^{-x} tend vers 0.",
+   "role": "routine",
+   "etape": "Étape 3 : limite de ln(x)/√x"
+  },
+  {
+   "nom": "Encadrement par une fonction de référence",
+   "description": "Majorer une fraction positive par une expression plus simple dont la limite est connue, puis conclure par le théorème des gendarmes.",
+   "role": "routine",
+   "etape": "Étape 3 : encadrement de x/(1+e^x) par xe^{-x}"
+  },
+  {
+   "nom": "Position relative courbe-asymptote",
+   "description": "Déterminer le signe de f(x)-(ax+b) au voisinage de +∞ pour savoir si la courbe est au-dessus ou en dessous de l'asymptote.",
+   "role": "routine",
+   "etape": "Remarque finale sur la position relative"
+  }
+ ],
+ "prerequis": [
+  "Asymptote oblique",
+  "Limites et croissances comparées",
+  "Fonction logarithme népérien",
+  "Fonction exponentielle",
+  "Théorème des gendarmes (encadrement)"
+ ],
+ "piege": "Ne pas se contenter de l'équation de l'asymptote sans vérifier que f(x)-(ax+b) tend bien vers 0 : il faut d'abord réécrire le second terme pour voir que la partie x/(1+e^x) disparaît à l'infini.",
+ "_jetons_sortie": 791
+}

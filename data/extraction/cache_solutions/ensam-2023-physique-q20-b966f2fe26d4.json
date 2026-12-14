@@ -1,0 +1,8 @@
+{
+ "solution": "**1) Capacité équivalente.** Les deux condensateurs en parallèle équivalent à $2C$. Ce bloc est en série avec $C$ :\n$$C_{eq}=\\frac{C\\cdot 2C}{C+2C}=\\frac{2C}{3}$$\n\n**2) Équation du circuit (K en position 0).** La loi d'additivité des tensions donne $E=Ri_1+U$, avec $i_1=C_{eq}\\dfrac{dU}{dt}$. On obtient\n$$RC_{eq}\\frac{dU}{dt}+U=E$$\nLa constante de temps est donc $\\tau=RC_{eq}=\\dfrac{2RC}{3}$.\n\n**3) Valeur initiale du courant.** À $t=0$ : $U(0)=u_1(0)+u_2(0)=10\\ \\mathrm{V}$. Comme $i_1=\\dfrac{E-U}{R}$, on a\n$$I_0=\\frac{E-U(0)}{R}=\\frac{E-2u_1(0)}{R}=\\frac{40\\ \\mathrm{V}}{R}$$\nPour $t>0$ : $U(t)=E-(E-U(0))e^{-t/\\tau}$, d'où $i_1(t)=I_0e^{-t/\\tau}$.\n\n**4) Vérification numérique.** À $t=5\\ \\mathrm{ms}$ :\n$$35{,}28=50-40e^{-5/\\tau}\\ \\Rightarrow\\ e^{-5/\\tau}=0{,}368\\ \\Rightarrow\\ \\tau=5\\ \\mathrm{ms}$$\nPuis $0{,}736=\\dfrac{40}{R}\\times 0{,}368$, donc $\\dfrac{40}{R}=2\\ \\mathrm{A}$. On en déduit $R=20\\ \\Omega$ et $I_0=2\\ \\mathrm{A}$.\n\n**5) Résultat.**\n$$(I_0,\\tau)=\\left(\\frac{E-U(0)}{R},\\ \\frac{2RC}{3}\\right)$$\nNumériquement : $(2\\ \\mathrm{A},\\ 5\\ \\mathrm{ms})$.",
+ "option": null,
+ "reponse": "(I_0,\\tau)=\\left(\\frac{E-(u_1(0)+u_2(0))}{R},\\ \\frac{2RC}{3}\\right)=\\left(\\frac{40}{R},\\ \\frac{2RC}{3}\\right)\\ (\\text{soit } 2\\ \\mathrm{A},\\ 5\\ \\mathrm{ms})",
+ "valeur_numerique": null,
+ "confiance": 0.85,
+ "_jetons_sortie": 1406
+}

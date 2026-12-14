@@ -1,0 +1,8 @@
+{
+ "solution": "1) Avec $K_1$ et $K_2$ fermés, $K_3$ et $K_4$ ouverts, le générateur $E$ alimente un circuit série formé de $R_1$ et du condensateur $C$ : c'est un dipôle RC.\n\n2) La constante de temps d'un dipôle RC est $\\tau = R_1 C$. On en déduit $$C = \\frac{\\tau}{R_1}.$$\n\n3) Application numérique : $$C = \\frac{0{,}4\\times10^{-3}\\ \\mathrm{s}}{20\\ \\Omega} = 2\\times10^{-5}\\ \\mathrm{F} = 20\\ \\mu\\mathrm{F}.$$\n\nPiège classique : oublier de convertir les millisecondes en secondes. On trouverait alors $0{,}02\\ \\mathrm{F}$ au lieu de $2\\times10^{-5}\\ \\mathrm{F}$.",
+ "option": null,
+ "reponse": "C=\\frac{\\tau}{R_1}=2\\times10^{-5}\\ \\mathrm{F}",
+ "valeur_numerique": 2e-05,
+ "confiance": 0.95,
+ "_jetons_sortie": 430
+}

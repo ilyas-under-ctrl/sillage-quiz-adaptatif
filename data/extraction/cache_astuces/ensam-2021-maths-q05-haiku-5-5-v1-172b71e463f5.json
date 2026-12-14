@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Résolution d'équation cubique par factorisation (identité x³+y³+w³−3xyw)",
+ "astuces": [
+  {
+   "nom": "Identité de factorisation x³+y³+w³−3xyw",
+   "description": "Reconnaître une somme de cubes moins trois fois le produit des termes, et la factoriser en produit d'une somme et de deux facteurs faisant intervenir les racines cubiques de l'unité.",
+   "role": "cle",
+   "etape": "Factorisation du polynôme z³−3abz+a³+b³ en (z+a+b)(z+ja+j²b)(z+j²a+jb)"
+  },
+  {
+   "nom": "Propriétés des racines cubiques de l'unité",
+   "description": "Utiliser j³=1 et 1+j+j²=0 pour simplifier les produits de facteurs et vérifier les coefficients.",
+   "role": "routine",
+   "etape": "Vérification de l'identité et développement des facteurs"
+  },
+  {
+   "nom": "Produit nul et facteurs",
+   "description": "Un produit de facteurs est nul si et seulement si l'un des facteurs est nul, ce qui donne directement les racines.",
+   "role": "routine",
+   "etape": "Lecture des trois solutions à partir des facteurs"
+  },
+  {
+   "nom": "Contrôle par somme des racines",
+   "description": "La somme des racines d'une équation de degré 3 sans terme en z² doit être nulle, ce qui permet de vérifier le résultat.",
+   "role": "routine",
+   "etape": "Vérification que la somme des solutions vaut 0"
+  }
+ ],
+ "prerequis": [
+  "Nombres complexes",
+  "Racines cubiques de l'unité",
+  "Factorisation de polynômes",
+  "Relations coefficients-racines",
+  "Produit nul"
+ ],
+ "piege": "Confondre les signes de a et b dans les racines (par exemple écrire +aj au lieu de −aj ou inverser j et j²) ; bien vérifier chaque facteur par développement.",
+ "_jetons_sortie": 655
+}

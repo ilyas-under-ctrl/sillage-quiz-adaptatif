@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx,y,z=symbols('x y z')\nA=Matrix([1,-1,2])\nB=Matrix([3,5,4])\nC=Matrix([1,5,4])\nM=(A+B)/2\nn=C-M\nplan=n[0]*(x-C[0])+n[1]*(y-C[1])+n[2]*(z-C[2])\nopts=[2*x-3*y+3*z+1,x-3*y+2*z+6,-x+3*y+z-18,-3*x+2*y+2*z-15]\noption=None\nfor i in range(4):\n    o=opts[i]\n    r=Matrix([o.coeff(x),o.coeff(y),o.coeff(z)])\n    if r.cross(n).norm()==0 and expand(o.subs({x:C[0],y:C[1],z:C[2]}))==0:\n        option=i\nreponse=expand(plan)\n",
+ "remarque": "Le centre est le milieu de AB, la normale est CΩ, ce qui donne -x+3y+z-18=0 (option 2)."
+}

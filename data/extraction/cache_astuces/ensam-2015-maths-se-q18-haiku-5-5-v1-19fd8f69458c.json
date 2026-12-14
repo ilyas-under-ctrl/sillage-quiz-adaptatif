@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Produit cartésien et disque, négation d'une existence par l'absurde",
+ "astuces": [
+  {
+   "nom": "Raisonnement par l'absurde",
+   "description": "Pour montrer qu'une existence est impossible, supposer qu'elle est réalisée et chercher une contradiction.",
+   "role": "cle",
+   "etape": "Étape 2 : supposer qu'il existe A et B tels que D = A×B"
+  },
+  {
+   "nom": "Appartenance à un produit cartésien",
+   "description": "Un couple (x,y) appartient à A×B si et seulement si x∈A et y∈B ; cette équivalence permet de lire les appartenances composante par composante.",
+   "role": "routine",
+   "etape": "Étape 3 : déduire 1∈A, 0∈B, 0∈A, 1∈B"
+  },
+  {
+   "nom": "Stabilité par produit cartésien",
+   "description": "Si deux éléments d'un ensemble de la forme A×B ont leurs composantes respectives dans A et dans B, le couple formé par ces composantes appartient aussi à A×B.",
+   "role": "cle",
+   "etape": "Étape 4 : former (1,1) à partir de 1∈A et 1∈B"
+  },
+  {
+   "nom": "Test d'appartenance à une région du plan",
+   "description": "Vérifier si un point appartient à une région définie par une inégalité en remplaçant ses coordonnées dans l'inégalité.",
+   "role": "routine",
+   "etape": "Étape 1 et étape 4 : vérifier x²+y²≤1 pour (1,0), (0,1), (1,1)"
+  },
+  {
+   "nom": "Élimination des options d'un QCM",
+   "description": "Une option contenant une affirmation fausse est éliminée ; si une option est incompatible avec la bonne réponse, elle ne peut être retenue.",
+   "role": "routine",
+   "etape": "Options écartées : A, B et D"
+  }
+ ],
+ "prerequis": [
+  "Produit cartésien d'ensembles",
+  "Disque unité et inégalités",
+  "Raisonnement par l'absurde",
+  "Quantificateurs et négation",
+  "Logique des QCM"
+ ],
+ "piege": "Vérifier que (1,0) et (0,1) appartiennent bien à D ne suffit pas : il faut aller jusqu'à la contradiction avec (1,1), sinon on risque de conclure à tort que P est vraie (option A ou B).",
+ "_jetons_sortie": 793
+}

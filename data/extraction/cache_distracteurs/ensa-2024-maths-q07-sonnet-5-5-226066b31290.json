@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Discriminant négatif confondu avec existence de solutions (ou racines complexes ignorées)",
+   "categorie": "hypothese",
+   "retour": "Pour $m\\in]-1,1[$, calcule $\\Delta=4(m^2-1)$ : son signe te dit si l'équation en $t=e^x$ a des racines réelles. Sans racine réelle, il n'y a aucune solution $x$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "A oublié que t=e^x doit être strictement positif ; racines négatives converties en solutions négatives",
+   "categorie": "hypothese",
+   "retour": "Tu confonds le signe de $t=e^x$ avec celui de $x$. Comme $e^x>0$ pour tout $x$, une racine $t<0$ ne donne aucune solution ; regarde le signe de la somme et du produit des racines.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Cas m=1 (racine double) ignoré et racines t>0 prises pour des x>0",
+   "categorie": "raisonnement",
+   "retour": "Tu assimiles « $t>0$ » à « $x>0$ » : or $x=\\ln t$ est négatif si $t<1$. Utilise $t_1t_2=1$ pour situer les racines par rapport à 1, et vérifie aussi le cas $m=1$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 480
+}

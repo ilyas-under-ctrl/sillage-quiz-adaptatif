@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Ajoute 2 au lieu de soustraire 4 (alternance mal comprise)",
+   "categorie": "raisonnement",
+   "plausible": true,
+   "retour": "Tu as additionné alors que la règle alterne soustraction et multiplication. Regarde l'opération qui a suivi chaque multiplication : le nombre soustrait augmente d'une unité à chaque cycle."
+  },
+  "1": {
+   "erreur": "Ajoute 5 à 15 en supposant une croissance continue",
+   "categorie": "raisonnement",
+   "plausible": true,
+   "retour": "Tu supposes que la suite continue de monter. Écris l'opération reliant chaque terme au suivant : elles alternent entre soustraction et multiplication, donc après $\\times 3$ vient une soustraction."
+  },
+  "3": {
+   "erreur": "Multiplie par 4 après ×3 au lieu de soustraire 4",
+   "categorie": "raisonnement",
+   "plausible": true,
+   "retour": "Tu as enchaîné deux multiplications, mais les opérations alternent. Après un $\\times 3$, l'étape suivante est une soustraction, pas une multiplication."
+  }
+ },
+ "_jetons_sortie": 399
+}

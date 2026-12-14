@@ -1,0 +1,8 @@
+{
+ "solution": "1. Chaque photon transporte l'énergie $E = h\\nu = \\dfrac{hc}{\\lambda_0}$.\n2. Application numérique : $$E = \\frac{6{,}62\\times10^{-34}\\times 3\\times10^{8}}{630\\times10^{-9}} = \\frac{1{,}986\\times10^{-25}}{6{,}3\\times10^{-7}} \\approx 3{,}15\\times10^{-19}\\ \\mathrm{J}$$\n3. En une seconde, le laser émet l'énergie $P\\,\\Delta t = 2\\times10^{-3}\\ \\mathrm{J}$. Le nombre de photons émis par seconde vaut donc $$N = \\frac{P}{E} = \\frac{P\\lambda_0}{hc}.$$\n4. Application numérique : $$N = \\frac{2\\times10^{-3}\\ \\mathrm{W}}{3{,}15\\times10^{-19}\\ \\mathrm{J}} \\approx 6{,}3\\times10^{15}\\ \\mathrm{photons\\cdot s^{-1}}$$\n5. Conversion : un million de milliards vaut $10^{6}\\times10^{9} = 10^{15}$. On a donc $N \\approx 6$ millions de milliards de photons par seconde.\n6. Les options B, C et D sont décalées d'un facteur 10 ou 100. Ce sont des erreurs typiques de conversion des nanomètres ou des milliwatts.\n\nRéponse : A",
+ "option": 0,
+ "reponse": "N=\\frac{P\\lambda_0}{hc}\\approx 6{,}3\\times10^{15}\\ \\mathrm{photons/s}",
+ "valeur_numerique": 6300000000000000.0,
+ "confiance": 0.97,
+ "_jetons_sortie": 740
+}

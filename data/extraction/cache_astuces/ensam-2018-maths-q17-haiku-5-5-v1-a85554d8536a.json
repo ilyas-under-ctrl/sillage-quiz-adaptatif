@@ -1,0 +1,51 @@
+{
+ "type_exercice": "Équation exponentielle diophantienne (puissances de 7 et 2)",
+ "astuces": [
+  {
+   "nom": "Exclusion des cas limites",
+   "description": "Tester d'abord les valeurs extrêmes (exposant nul ou minimal) pour éliminer des cas avant toute factorisation.",
+   "role": "routine",
+   "etape": "Étape 1 : cas a = 0 impossible"
+  },
+  {
+   "nom": "Factorisation par somme géométrique",
+   "description": "Écrire une différence de puissances x^n - 1 comme (x-1) multiplié par une somme géométrique, pour faire apparaître un facteur de la forme 2^k.",
+   "role": "cle",
+   "etape": "Étape 2 : 7^a - 1 = 6 somme de 7^k"
+  },
+  {
+   "nom": "Simplification par la plus grande puissance de 2",
+   "description": "Diviser l'équation par le facteur commun pour réduire la forme à une égalité entre une somme et une puissance de 2.",
+   "role": "routine",
+   "etape": "Étape 2 : simplification par 2"
+  },
+  {
+   "nom": "Analyse modulo 2 d'une somme d'impairs",
+   "description": "Une somme de n nombres impairs a la parité de n ; cela contraint la parité de l'exposant.",
+   "role": "cle",
+   "etape": "Étape 3 : S ≡ a (mod 2), donc a pair si b ≥ 2"
+  },
+  {
+   "nom": "Regroupement par paquets de deux termes",
+   "description": "Regrouper les termes d'une somme géométrique deux par deux pour faire apparaître un facteur 1 + x^2 et itérer la descente.",
+   "role": "routine",
+   "etape": "Étape 4 : S = (1+7) somme de 49^j"
+  },
+  {
+   "nom": "Raisonnement par contradiction via un facteur premier",
+   "description": "Si une quantité doit être une puissance de 2, montrer qu'un facteur impair (premier distinct de 2) la divise et conclure à une contradiction.",
+   "role": "cle",
+   "etape": "Étape 4 : 5 divise S', contradiction"
+  }
+ ],
+ "prerequis": [
+  "Somme géométrique",
+  "Factorisation de x^n - 1",
+  "Congruences et parité",
+  "Divisibilité",
+  "Nombres premiers",
+  "Raisonnement par l'absurde"
+ ],
+ "piege": "Oublier le cas a = 0 ou les cas où la somme vaut 1 (b = 1 ou S' = 1), et ne pas vérifier les couples trouvés dans l'équation d'origine.",
+ "_jetons_sortie": 853
+}

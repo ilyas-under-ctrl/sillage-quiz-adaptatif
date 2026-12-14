@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Circuit RL en régime permanent, lecture graphique de la tension aux bornes d'un conducteur ohmique",
+ "astuces": [
+  {
+   "nom": "Lecture de l'asymptote",
+   "description": "Relever sur la courbe la valeur vers laquelle la tension tend quand le temps tend vers l'infini, qui correspond au régime permanent.",
+   "role": "cle",
+   "etape": "Lecture de l'asymptote de (C2) à environ 9 V"
+  },
+  {
+   "nom": "Loi d'Ohm aux bornes d'un conducteur",
+   "description": "Relier la tension mesurée aux bornes d'une résistance à l'intensité du courant qui la traverse par U = R·I.",
+   "role": "routine",
+   "etape": "Calcul de I = U_BM / R0"
+  },
+  {
+   "nom": "Bobine en régime permanent continu",
+   "description": "En régime permanent continu, la dérivée du courant est nulle, donc la bobine se comporte comme sa seule résistance interne et n'introduit pas de chute inductive.",
+   "role": "cle",
+   "etape": "Vérification avec U_AM = (R0 + r0)·I"
+  },
+  {
+   "nom": "Vérification croisée par deux courbes",
+   "description": "Contrôler un résultat obtenu sur une courbe en le confrontant à une autre mesure du même circuit pour s'assurer de la cohérence.",
+   "role": "routine",
+   "etape": "Comparaison de U_AM = 10 V avec l'asymptote de (C1)"
+  }
+ ],
+ "prerequis": [
+  "Loi d'Ohm",
+  "Régime permanent d'un circuit RL",
+  "Association de résistances en série",
+  "Lecture graphique d'une tension",
+  "Bobine réelle (inductance et résistance interne)"
+ ],
+ "piege": "Oublier que la bobine possède une résistance interne r0 : la tension U_AM n'est pas égale à U_BM, et l'intensité se calcule avec R0 seule à partir de U_BM.",
+ "_jetons_sortie": 662
+}

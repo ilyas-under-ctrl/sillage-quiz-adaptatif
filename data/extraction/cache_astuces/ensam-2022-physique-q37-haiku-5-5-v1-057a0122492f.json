@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Mouvement parabolique après sortie d'une piste, avec force de frottement verticale constante",
+ "astuces": [
+  {
+   "nom": "Bilan des forces et 2e loi de Newton",
+   "description": "Faire le bilan des forces appliquées au solide (poids, forces de contact ou de frottement) puis projeter la relation fondamentale de la dynamique sur les axes pour obtenir les accélérations.",
+   "role": "routine",
+   "etape": "Détermination de l'accélération selon y après C"
+  },
+  {
+   "nom": "Séparation des mouvements horizontal et vertical",
+   "description": "Lorsqu'un solide est lancé avec une vitesse initiale horizontale sous une accélération constante, traiter indépendamment le mouvement uniforme selon l'horizontale et le mouvement uniformément accéléré selon la verticale.",
+   "role": "cle",
+   "etape": "Écriture du système horizontal/vertical entre C et D"
+  },
+  {
+   "nom": "Lecture géométrique du trajet",
+   "description": "Relever sur la figure les déplacements horizontal et vertical entre deux points remarquables (sommets, centres, points alignés) pour en déduire les distances parcourues selon chaque axe.",
+   "role": "routine",
+   "etape": "Identification de la descente R et du déplacement horizontal 2R de C à D"
+  },
+  {
+   "nom": "Calcul de la durée puis de la vitesse",
+   "description": "Déterminer le temps de chute à partir de la distance verticale et de l'accélération, puis en déduire la vitesse initiale à partir de la distance horizontale parcourue pendant ce temps.",
+   "role": "routine",
+   "etape": "Calcul de t puis de v_C"
+  }
+ ],
+ "prerequis": [
+  "Deuxième loi de Newton",
+  "Poids et forces de frottement",
+  "Mouvement uniforme",
+  "Mouvement uniformément accéléré",
+  "Chute libre et mouvement parabolique",
+  "Cinématique à deux dimensions"
+ ],
+ "piege": "Oublier la force de frottement verticale f·y après C, ce qui fausse l'accélération verticale (on obtiendrait g au lieu de g − f/m).",
+ "_jetons_sortie": 722
+}

@@ -1,0 +1,14 @@
+{
+ "options": {
+  "B": {
+   "retour": "Ton coefficient $a$ est positif, ce qui donnerait une parabole tournée vers le haut. Reprends la projection du poids sur l'axe $OZ$ orienté vers le haut et garde ce signe à chaque intégration."
+  },
+  "C": {
+   "retour": "Ton $a$ et ton $b$ ne sont pas homogènes : $a$ s'exprime en $\\mathrm{m^{-1}}$ et $b$ est sans dimension. Reprends le report de $t=\\dfrac{x}{v_{0x}}$ dans $z(t)$ en traitant séparément le terme en $t^2$ (attention au carré et au facteur $\\tfrac12$) et le terme en $t$."
+  },
+  "E": {
+   "retour": "Aucune erreur de calcul ne conduit à « aucune réponse correcte ». Refais la démarche pas à pas : deuxième loi de Newton, deux intégrations, élimination de $t$, puis identification avec $z=ax^2+bx$."
+  }
+ },
+ "_jetons_sortie": 357
+}

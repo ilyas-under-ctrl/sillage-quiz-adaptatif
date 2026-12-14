@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Équation différentielle de la décharge.** Pour $t \\ge t_0$, le condensateur est branché seul sur $R$ (position 1). La loi des mailles s'écrit $u_C + u_R = 0$. En convention récepteur pour $R$, on a $u_R = Ri$ avec $i = C\\dfrac{du_C}{dt}$. On obtient :\n$$\\tau\\frac{du_C}{dt} + u_C = 0, \\quad \\tau = RC.$$\n\n**Étape 2 – Solution générale.** La solution est de la forme $u_C(t) = A\\,e^{-(t-t_0)/\\tau}$.\n\n**Étape 3 – Condition initiale.** La tension aux bornes d'un condensateur est continue. Donc $u_C(t_0) = U_0$, ce qui donne $A = U_0$ et :\n$$u_C(t) = U_0\\,e^{-\\frac{t-t_0}{\\tau}}.$$\n\n**Étape 4 – Valeur de $C$.** Pendant la charge à courant constant, $q = It = Cu_C$. À $t_0$ :\n$$C = \\frac{It_0}{U_0} = \\frac{100 \\times 52}{2} = 2600\\ \\mathrm{F}.$$\n\n**Étape 5 – Constante de temps.**\n$$\\tau = RC = 9 \\times 2600 = 2{,}34\\times10^{4}\\ \\mathrm{s}.$$\n\n**Résultat.**\n$$u_C(t) = U_0\\,e^{-(t-t_0)/\\tau} = 2\\,e^{-(t-52)/23400}\\ \\mathrm{(V)}, \\quad t_0 \\le t \\le t_1.$$\n\n**Piège à éviter :** écrire $U_0 e^{-t/\\tau}$. La décharge commence à $t_0$, pas à $0$ ; l'origine des temps doit donc être décalée.",
+ "option": null,
+ "reponse": "u_C(t)=U_0\\,e^{-\\frac{t-t_0}{\\tau}}=2\\,e^{-\\frac{t-52}{23400}}",
+ "valeur_numerique": null,
+ "confiance": 0.8,
+ "_jetons_sortie": 1009
+}

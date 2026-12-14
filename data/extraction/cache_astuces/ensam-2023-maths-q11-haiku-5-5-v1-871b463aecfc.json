@@ -1,0 +1,43 @@
+{
+ "type_exercice": "Équation fonctionnelle de Cauchy exponentielle sur R",
+ "astuces": [
+  {
+   "nom": "Substitution de valeurs particulières",
+   "description": "Remplacer les variables par des valeurs simples (0, égales entre elles) pour obtenir des relations sur des valeurs ponctuelles de la fonction.",
+   "role": "cle",
+   "etape": "Étape 1 : x=y=0 donne f(0)=f(0)^2"
+  },
+  {
+   "nom": "Exclusion du zéro par hypothèse",
+   "description": "Utiliser la condition de non-nullité (codomaine R*) pour simplifier une égalité par un facteur non nul.",
+   "role": "routine",
+   "etape": "Étape 1 : f(0)≠0 permet de conclure f(0)=1"
+  },
+  {
+   "nom": "Parité par substitution",
+   "description": "Poser une variable égale à 0 dans l'équation pour établir une relation de symétrie entre f(x) et f(-x).",
+   "role": "routine",
+   "etape": "Étape 2 : x=0 donne f(-y)=f(y)"
+  },
+  {
+   "nom": "Décomposition astucieuse de l'argument",
+   "description": "Écrire un réel comme combinaison de deux arguments (par exemple t = 2·(t/2)) pour appliquer l'équation et transférer une propriété connue de f(2x) à f(t).",
+   "role": "cle",
+   "etape": "Étape 3 : x=2x-x donne f(x)=f(2x)f(x), puis f(t)=1 pour tout t"
+  },
+  {
+   "nom": "Vérification de la solution trouvée",
+   "description": "Injecter la fonction candidate dans l'équation initiale pour confirmer qu'elle la satisfait.",
+   "role": "routine",
+   "etape": "Étape 4 : f ≡ 1 vérifie l'équation"
+  }
+ ],
+ "prerequis": [
+  "Équations fonctionnelles",
+  "Fonctions constantes",
+  "Propriétés des réels non nuls",
+  "Parité d'une fonction"
+ ],
+ "piege": "Oublier que f ne prend jamais la valeur 0 : sans cette hypothèse on ne peut pas simplifier f(x)=f(2x)f(x) par f(x), et on pourrait croire à tort à d'autres solutions.",
+ "_jetons_sortie": 761
+}

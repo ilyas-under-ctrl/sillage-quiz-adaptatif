@@ -1,0 +1,4 @@
+{
+ "programme": "# |sin(n)/3| <= 1/3, donc |u_n| <= (1/3)^n -> 0 (théorème des gendarmes)\nn = Symbol('n', positive=True)\nborne = limit((Rational(1,3))**n, n, oo)\nreponse = borne\noption = 3",
+ "remarque": "On encadre |sin(n)/3|^n par (1/3)^n, qui tend vers 0, donc la limite vaut 0 (option 3)."
+}

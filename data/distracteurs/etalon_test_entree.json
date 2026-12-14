@@ -1,0 +1,840 @@
+[
+ {
+  "cle": "ensa-2019-maths-q16",
+  "enonce": "L'expression simplifiée de $$u_n=\\prod_{k=0}^{n}\\frac{k^2+5k+6}{k^2+5k+4}$$ est :",
+  "contexte": "",
+  "options": [
+   "$\\frac{6n+3}{n+4}$",
+   "$\\frac{n+4}{3n+6}$",
+   "$\\frac{n+4}{6n+3}$",
+   "$\\frac{3n+6}{n+4}$"
+  ],
+  "bonne_reponse": 3,
+  "retours": {
+   "0": "Tu as bien trouvé le télescopage, mais en développant $3(n+2)$ tu n'as pas multiplié les deux termes par 3. Redéveloppe puis teste ta formule avec $n=0$.",
+   "1": "Ton résultat est l'inverse de $u_n$ : tu as sans doute inversé numérateur et dénominateur en factorisant. Vérifie avec $n=0$ : $u_0=\\frac{6}{4}$ est supérieur à 1.",
+   "2": "Tu cumules deux fautes : le facteur 3 n'est pas distribué sur $n+2$, et la fraction est à l'envers. Reprends le télescopage et contrôle avec $n=0$."
+  }
+ },
+ {
+  "cle": "ensam-2008-physique-se-q08",
+  "enonce": "Quelle est la vitesse de la bille en $O$ ?",
+  "contexte": "On donne $g=10\\ \\mathrm{m/s^2}$. On considère un chemin constitué d'une portion rectiligne inclinée et d'une circonférence de diamètre $OA=D$ ($O$ point le plus bas, $A$ point le plus haut). On lâche, sans vitesse initiale, une bille ponctuelle de masse $m$ à partir d'une hauteur $h$ mesurée par rapport au plan horizontal passant par $O$. On néglige les frottements. Dans la suite, on suppose que $h=2D$ ; la bille est toujours lâchée sans vitesse initiale.",
+  "options": [
+   "$\\sqrt{2gD}$",
+   "$2\\sqrt{gD}$",
+   "$1{,}5\\sqrt{gD}$",
+   "$\\sqrt{gD}$"
+  ],
+  "bonne_reponse": 1,
+  "retours": {
+   "0": "Tu as calculé $\\sqrt{2gh}$ en remplaçant $h$ par $D$ : relis l'énoncé, la hauteur de départ est $h=2D$. Refais la substitution dans $v_O=\\sqrt{2gh}$.",
+   "2": "Cette valeur ne découle d'aucune étape naturelle du calcul. Refais pas à pas : conservation de l'énergie mécanique, puis remplace $h$ par $2D$ et simplifie la racine.",
+   "3": "$\\sqrt{gD}$ est un ordre de grandeur lié au passage en $A$, pas la vitesse en $O$. Ici, applique la conservation de l'énergie entre le départ (hauteur $h=2D$) et $O$."
+  }
+ },
+ {
+  "cle": "ensam-2021-maths-q27",
+  "enonce": "Donner le déterminant du système $(S)$ : $$(S):\\begin{cases}X+3Y+2mZ=-1\\\\-X+(1-2m)Y+2Z=2\\\\2X+3Y+mZ=3\\end{cases}$$",
+  "contexte": "",
+  "options": [
+   "$-6m^2+6m+6$",
+   "$-6m^2+6m-6$",
+   "$-6m^2-6m+6$",
+   "$6m^2-6m+6$",
+   "Autre réponse"
+  ],
+  "bonne_reponse": 3,
+  "retours": {
+   "0": "Le résultat est exactement l'opposé du bon polynôme. Reprends chaque mineur et le signe alterné $+,-,+$ du développement ; une erreur de signe globale vient souvent d'un mineur inversé.",
+   "1": "Ton polynôme est l'opposé du bon à un terme près : un signe a dû basculer dans le développement. Vérifie le mineur $\\begin{vmatrix}-1&1-2m\\\\2&3\\end{vmatrix}$ et le signe du terme central.",
+   "2": "Le deuxième terme du développement est $-3\\times(-m-4)$ : n'oublie pas le signe alterné ni celui du mineur. Recalcule chaque terme avec son signe avant de les additionner.",
+   "4": "Cette option n'est pas atteinte par une erreur courante : refais le calcul pas à pas avec la règle des signes $+,-,+$ du développement."
+  }
+ },
+ {
+  "cle": "ensam-2021-physique-q62",
+  "enonce": "Exprimer $E_c^B$ en fonction de $E_c^A$.",
+  "contexte": "Un corps ponctuel (S) de masse $m$ arrive au point $A$ avec l'énergie cinétique $E_c^A=\\frac12mv_A^2$. Il parcourt une piste $(AC)$ formée d'un tronçon horizontal $(AB)$ suivi d'un quart de cercle $(BC)$ de rayon $r$ (C est à la hauteur $r$ au-dessus de B).\n\nÀ cause des frottements, (S) arrive en $B$ après avoir perdu $20\\%$ de son énergie cinétique initiale $E_c^A$. Il perd ensuite $80\\%$ de son énergie cinétique $E_c^B$ en arrivant au point $C$. $g$ est l'intensité de la pesanteur, supposée constante.",
+  "options": [
+   "$E_c^B=0{,}2E_c^A$",
+   "$E_c^B=0{,}8E_c^A$",
+   "$E_c^B=(0{,}2)^2E_c^A$",
+   "$E_c^B=(0{,}8)^2E_c^A$",
+   "Aucune réponse"
+  ],
+  "bonne_reponse": 1,
+  "retours": {
+   "0": "Tu as donné la part d'énergie perdue au lieu de celle qui reste en B. L'énoncé dit que $E_c^A$ diminue de $20\\%$ : écris $E_c^B=E_c^A-\\text{perte}$.",
+   "2": "Tu as élevé au carré, comme si la perte de $20\\%$ s'appliquait deux fois entre A et B. Il n'y a qu'une seule perte sur AB, et elle porte sur $E_c^A$ : ne confonds pas ce qui est perdu avec ce qui reste.",
+   "3": "Tu as appliqué deux fois le facteur $0{,}8$, peut-être en mêlant la seconde perte (entre B et C) à celle de AB. Entre A et B, il n'y a qu'une seule perte de $20\\%$ de $E_c^A$ : un seul facteur suffit.",
+   "4": "Une des propositions est correcte. Traduis « perd $20\\%$ de $E_c^A$ » par $E_c^B=E_c^A-0{,}2E_c^A$ et simplifie."
+  }
+ },
+ {
+  "cle": "ensa-2018-pc-q31",
+  "enonce": "Le satellite Météosat est placé en orbite autour de la Terre à $h=33620\\ \\mathrm{km}$ d'altitude. En appliquant la deuxième loi de Newton au mouvement circulaire uniforme du satellite, on détermine la vitesse $v_S$ du satellite par rapport au repère géocentrique. Données : $g_0=10\\ \\mathrm{m\\cdot s^{-2}}$, intensité de la pesanteur à la surface de la Terre ; $R=6380\\ \\mathrm{km}$, rayon de la Terre. La vitesse $v_S$ du satellite vaut :",
+  "contexte": "",
+  "options": [
+   "$v_S=3010\\ \\mathrm{m\\cdot s^{-1}}$",
+   "$v_S=3050\\ \\mathrm{m\\cdot s^{-1}}$",
+   "$v_S=3120\\ \\mathrm{m\\cdot s^{-1}}$",
+   "$v_S=3190\\ \\mathrm{m\\cdot s^{-1}}$"
+  ],
+  "bonne_reponse": 3,
+  "retours": {
+   "0": "Cette valeur ne découle d'aucune erreur courante : refais le calcul pas à pas avec $v_S=R\\sqrt{\\frac{g_0}{R+h}}$ en convertissant bien les kilomètres en mètres.",
+   "1": "Ce résultat n'est atteint par aucune erreur courante : reprends l'application numérique, calcule d'abord $R+h$ en mètres puis la racine, sans arrondir trop tôt.",
+   "2": "Cette valeur ressemble à un arrondi ou un calcul approché mal mené : refais l'application numérique avec $R+h=4{,}0\\times10^{7}$ m et garde les chiffres exacts jusqu'au bout."
+  }
+ },
+ {
+  "cle": "ensa-2023-pc-q37",
+  "enonce": "Les lentilles de contact doivent être décontaminées et nettoyées après usage. Une solution d'eau oxygénée peut être utilisée à cet effet. Afin de déterminer le titre massique en peroxyde d'hydrogène de cette solution, on réalise un dosage d'un échantillon de volume $V=10\\ \\mathrm{mL}$ par une solution de permanganate de potassium de concentration $C=0{,}200\\ \\mathrm{mol\\cdot L^{-1}}$. Le volume versé à l'équivalence vaut $17{,}6\\ \\mathrm{mL}$.\n\nLa concentration massique en $\\mathrm{g\\cdot L^{-1}}$ de la solution de peroxyde d'hydrogène est approximativement :\n\nDonnées : couples oxydant-réducteur mis en jeu : $\\mathrm{MnO_4^-/Mn^{2+}}$ ; $\\mathrm{O_2/H_2O_2}$ ; $M(\\mathrm{O})=16\\ \\mathrm{g\\cdot mol^{-1}}$ ; $M(\\mathrm{H})=1\\ \\mathrm{g\\cdot mol^{-1}}$.",
+  "contexte": "",
+  "options": [
+   "$15$",
+   "$12$",
+   "$30$",
+   "$5$"
+  ],
+  "bonne_reponse": 2,
+  "retours": {
+   "0": "Ton résultat vaut la moitié du bon : tu as sans doute divisé par 2 en trop (par exemple en prenant 5/4 au lieu de 5/2). Reprends l'équation-bilan $2\\,\\mathrm{MnO_4^-}+5\\,\\mathrm{H_2O_2}$ et écris $n(\\mathrm{H_2O_2})/5=n(\\mathrm{MnO_4^-})/2$ avec soin.",
+   "1": "Tu as traité la réaction comme si $n(\\mathrm{H_2O_2})=n(\\mathrm{MnO_4^-})$. Équilibre les électrons échangés (5 pour $\\mathrm{MnO_4^-}$, 2 pour $\\mathrm{H_2O_2}$) pour trouver le bon rapport entre les quantités de matière.",
+   "3": "Tu as appliqué $2/5$ au lieu de $5/2$. À l'équivalence, $n(\\mathrm{H_2O_2})/5=n(\\mathrm{MnO_4^-})/2$ : il y a plus de moles de $\\mathrm{H_2O_2}$ que de $\\mathrm{MnO_4^-}$, vérifie le sens de ton rapport avec l'équation-bilan."
+  }
+ },
+ {
+  "cle": "ensam-2015-maths-se-q22",
+  "enonce": "La courbe représentative de la fonction $P$ définie sur $[0,1]$ par $P(x)=x^5+3x^3+4x-5$ coupe l'axe des abscisses en :",
+  "contexte": "",
+  "options": [
+   "un unique point",
+   "deux points",
+   "aucun point",
+   "aucune des trois réponses"
+  ],
+  "bonne_reponse": 0,
+  "retours": {
+   "1": "Une fonction strictement croissante ne peut prendre la valeur $0$ qu'une seule fois. Étudie le signe de $P'(x)=5x^4+9x^2+4$ pour voir si $P$ peut revenir sur l'axe.",
+   "2": "Calcule $P(0)$ et $P(1)$ et compare leurs signes : $P$ étant continue, un changement de signe impose qu'elle s'annule. Ne conclus pas sans cette vérification.",
+   "3": "Une des trois réponses proposées est correcte. Utilise la continuité, la stricte monotonie et le signe de $P$ aux bornes de l'intervalle pour décider."
+  }
+ },
+ {
+  "cle": "ensam-2021-maths-q13",
+  "enonce": "Soit $f$ la fonction définie par $f(x)=\\ln(\\varepsilon x+\\sqrt{2x^2+4})$ où $\\varepsilon$ est paramètre réel. Le point $\\Omega(0,\\ln2)$ est un centre de symétrie de la courbe de $f$ si et seulement si :",
+  "contexte": "",
+  "options": [
+   "$\\exists!\\,\\varepsilon\\in\\,]2,+\\infty[$",
+   "$\\exists!\\,\\varepsilon\\in\\,]-\\infty,-2[$",
+   "Il existe deux valeurs de $\\varepsilon$ dans $[-1,1]$",
+   "$\\varepsilon^3+3\\varepsilon^2-2\\varepsilon-6=0$",
+   "Autre réponse"
+  ],
+  "bonne_reponse": 4,
+  "retours": {
+   "0": "Tu as sans doute confondu $\\varepsilon^2=2$ avec une condition sur $\\varepsilon$ lui-même. Résous $\\varepsilon^2=2$ puis compare soigneusement les valeurs obtenues à $2$ et à $-2$.",
+   "1": "L'équation $\\varepsilon^2=2$ donne deux solutions, pas une seule. Compare $-\\sqrt2$ à $-2$ : appartient-il vraiment à $]-\\infty,-2[$ ?",
+   "2": "Le nombre de solutions (deux) est bon, mais vérifie leur position : $\\sqrt2\\approx1{,}414$ est-il dans $[-1,1]$ ? Garde en tête que $\\varepsilon^2=2$ n'est pas $|\\varepsilon|\\le1$.",
+   "3": "Factorise ce polynôme : il contient bien $\\varepsilon^2-2$, mais aussi un autre facteur. Une équivalence exige qu'aucune autre solution ne convienne ; teste la racine supplémentaire dans la condition de symétrie."
+  }
+ },
+ {
+  "cle": "ensam-2016-maths-se-q17",
+  "enonce": "Pour quelles valeurs de $m$ la matrice $$\\begin{pmatrix}1-m&-3&4\\\\4&-7-m&8\\\\6&-7&7-m\\end{pmatrix}$$ n'est pas inversible ?",
+  "contexte": "",
+  "options": [
+   "$-1$ et $2$",
+   "Uniquement $-1$",
+   "$-1$ et $-3$",
+   "Aucunes des trois réponses"
+  ],
+  "bonne_reponse": 3,
+  "retours": {
+   "0": "Tu as trouvé $-1$ mais ta seconde valeur est fausse. Refais la factorisation de $\\lambda^3-\\lambda^2-5\\lambda-3$ après avoir mis $(\\lambda+1)$ en facteur, puis vérifie ta racine en la remplaçant dans le polynôme.",
+   "1": "Tu as bien repéré $-1$, mais ton polynôme caractéristique a une autre racine. Après avoir factorisé par $(\\lambda+1)$, résous complètement le quotient du second degré.",
+   "2": "Tu as la bonne racine double $-1$, mais l'autre racine a un signe erroné. Après factorisation, $\\lambda^2-2\\lambda-3=0$ se résout avec $\\Delta$ ; vérifie ta valeur en l'injectant dans le polynôme caractéristique."
+  }
+ },
+ {
+  "cle": "ensa-2024-maths-q16",
+  "enonce": "Soit le nombre complexe $Z=\\frac{1}{2}\\left[(1+i)^4+(i-1)^4\\right]$. Alors $\\arg(Z)\\equiv$",
+  "contexte": "",
+  "options": [
+   "$0\\ [2\\pi]$",
+   "$\\frac{\\pi}{4}\\ [2\\pi]$",
+   "$\\frac{\\pi}{2}\\ [2\\pi]$",
+   "$\\pi\\ [2\\pi]$"
+  ],
+  "bonne_reponse": 3,
+  "retours": {
+   "0": "Tu as perdu le signe en calculant $(2i)^2$ : rappelle-toi que $i^2=-1$, donc $(2i)^2=-4$ et non $4$. Refais le calcul de $(1+i)^4$ et de $(i-1)^4$ pas à pas avant de conclure sur le signe de $Z$.",
+   "1": "$\\frac{\\pi}{4}$ est l'argument de $1+i$, mais $Z$ contient des puissances 4 : l'argument se multiplie par 4 pour $(1+i)^4$. Calcule d'abord $Z$ complètement, puis cherche son argument.",
+   "2": "Tu as sans doute gardé un facteur $i$ après avoir développé : or $(1+i)^2=2i$ et $(2i)^2=-4$ est bien réel. Vérifie la partie imaginaire de $Z$ : si elle est nulle, l'argument ne peut pas valoir $\\frac{\\pi}{2}$."
+  }
+ },
+ {
+  "cle": "ensa-2015-maths-q03",
+  "enonce": "Soit le réel $$\\lambda=\\sqrt[3]{3+\\sqrt{9+\\frac{125}{27}}}-\\sqrt[3]{-3+\\sqrt{9+\\frac{125}{27}}}$$ En calculant $\\lambda^3$, montrer que :",
+  "contexte": "",
+  "options": [
+   "$\\lambda=0$",
+   "$\\lambda=1$",
+   "$\\lambda=2$",
+   "$\\lambda=3$"
+  ],
+  "bonne_reponse": 1,
+  "retours": {
+   "0": "Compare les deux radicandes : $3+s>-3+s$, donc les deux racines cubiques ne sont pas égales et leur différence n'est pas nulle. Passe par $\\lambda^3$ et l'équation en $\\lambda$.",
+   "2": "Dans $(a-b)^3$ il y a un terme croisé $-3ab(a-b)$ que tu as oublié, ce qui donne $\\lambda^3=6$ et une valeur non entière. Reprends l'identité $(a-b)^3=a^3-b^3-3ab(a-b)$.",
+   "3": "Vérifie le calcul de $ab=\\sqrt[3]{s^2-9}$ : sans la bonne valeur de $ab$, l'équation en $\\lambda$ est fausse. Teste ensuite ta valeur dans $\\lambda^3+5\\lambda-6=0$ pour voir si elle convient."
+  }
+ },
+ {
+  "cle": "ensa-2018-maths-q01",
+  "enonce": "$(u_n)$ une suite réelle. Si $\\lim\\limits_{n\\to+\\infty}(u_{n+1}-u_n)=2$, alors $\\lim\\limits_{n\\to+\\infty}\\dfrac{u_n}{n}=$",
+  "contexte": "",
+  "options": [
+   "$0$",
+   "$1$",
+   "$+\\infty$",
+   "$2$"
+  ],
+  "bonne_reponse": 3,
+  "retours": {
+   "0": "Tu as sans doute pensé que $u_n$ est négligeable devant $n$. Écris $u_n$ comme somme télescopique de $u_0$ et des différences $u_{k+1}-u_k$, puis divise par $n$ : la moyenne de ces différences ne tend pas vers $0$.",
+   "1": "Tu as retenu que $u_n$ croît comme $n$ sans tenir compte du coefficient. Teste avec $u_n=2n$ : ici $u_{n+1}-u_n=2$, donc calcule $\\frac{u_n}{n}$ et vois ce que devient la limite.",
+   "2": "Il est vrai que $u_n\\to+\\infty$, mais on te demande la limite du quotient $\\frac{u_n}{n}$. Pense au lemme de Cesàro : $u_n$ se comporte comme $n$ fois une constante, donc le quotient reste fini."
+  }
+ },
+ {
+  "cle": "ensa-2019-maths-q04",
+  "enonce": "Sachant que $\\left(\\ln\\left(x+\\sqrt{4+x^2}\\right)\\right)'=\\dfrac{1}{\\sqrt{4+x^2}}$, la valeur de l'intégrale $$\\int_0^1\\sqrt{4+x^2}\\,dx$$ est :",
+  "contexte": "",
+  "options": [
+   "$\\ln\\left(\\frac{3+\\sqrt5}{2}\\right)-\\frac{\\sqrt5}{2}$",
+   "$\\ln\\left(\\frac{3+\\sqrt5}{2}\\right)-\\ln\\left(\\frac{\\sqrt5}{2}\\right)$",
+   "$\\ln\\left(\\frac{3+\\sqrt5}{2}\\right)-\\frac52$",
+   "$\\ln\\left(\\frac{3+\\sqrt5}{2}\\right)+\\frac{\\sqrt5}{2}$"
+  ],
+  "bonne_reponse": 3,
+  "retours": {
+   "0": "En isolant $I$ dans $I=\\sqrt5-(I-4J)$, fais attention au signe : $I$ passe à gauche avec le signe $+$, donc $2I=\\sqrt5+4J$. Reprends ce passage terme par terme.",
+   "1": "Le terme $\\frac{\\sqrt5}{2}$ vient du crochet $x\\sqrt{4+x^2}$ de l'intégration par parties, ce n'est pas un logarithme. Refais le calcul en séparant bien la partie algébrique de la partie $\\ln$.",
+   "2": "Évalue soigneusement $\\big[x\\sqrt{4+x^2}\\big]_0^1=\\sqrt5$ puis divise par $2$ : tu obtiens $\\frac{\\sqrt5}{2}$, pas $\\frac52$. Contrôle aussi le signe de ce terme dans $2I=\\ldots$."
+  }
+ },
+ {
+  "cle": "ensam-2007-physique-sm-q12",
+  "enonce": "Parmi les schémas ci-dessous, quel est celui qui donne la bonne orientation du champ magnétique $\\vec B$ qui dévie les électrons comme il est indiqué sur la figure (suivant le sens de la flèche) ?",
+  "contexte": "Pour déterminer le rapport $e/m$ de la charge d'un électron à sa masse, on utilise un dispositif dans lequel des électrons émis par un canon à électrons sont accélérés par un champ électrique $\\vec E$, créé par une tension accélératrice $U$. Ils acquièrent une vitesse $V$ puis pénètrent dans un champ magnétique $\\vec B$ uniforme créé par des bobines de Helmholtz parcourues par un courant d'intensité $I$. Ils y décrivent une trajectoire circulaire de rayon $R$ et de diamètre $D=2R$. On rappelle les relations caractéristiques :\n$$\\tfrac12 mV^2=eU\\quad(1)\\qquad mV=eRB\\quad(2)$$",
+  "options": [
+   "$\\vec B$ dans le plan, dirigé vers la droite",
+   "$\\vec B$ dans le plan, dirigé vers la gauche",
+   "$\\vec B$ perpendiculaire au plan, entrant ($\\otimes$)",
+   "$\\vec B$ perpendiculaire au plan, sortant ($\\odot$)"
+  ],
+  "bonne_reponse": 3,
+  "retours": {
+   "0": "Pour une trajectoire circulaire dans le plan, la force $-e\\vec V\\wedge\\vec B$ doit rester dans ce plan. Avec $\\vec B$ dans le plan, elle en sortirait : revois quelle direction de $\\vec B$ est nécessaire.",
+   "1": "Si $\\vec B$ est dans le plan, la force de Lorentz $\\vec F=-e\\vec V\\wedge\\vec B$ est perpendiculaire à ce plan et ne peut pas courber la trajectoire dans le plan. Demande-toi d'abord quelle direction de $\\vec B$ est compatible avec un cercle.",
+   "2": "Tu as oublié que l'électron a une charge $q=-e$ : la force $-e\\vec V\\wedge\\vec B$ est opposée à celle d'une charge positive. Reprends le produit vectoriel au point le plus bas du cercle avec le bon signe."
+  }
+ },
+ {
+  "cle": "ensa-2018-maths-q19",
+  "enonce": "La probabilité de donner exactement $n$ bonnes réponses correctes est $P(A_n)=$",
+  "contexte": "Le QCM du concours ENSA comporte 20 questions, pour chacune desquelles 4 réponses sont proposées et une seule est correcte. Un étudiant décide de remplir la grille-réponses en cochant au hasard une réponse pour chacune des 20 questions. Pour $n\\in\\mathbb{N}$ et $0\\le n\\le 20$, on note $A_n$ « répondre au hasard exactement $n$ fois correctement » ; l'évènement $A_n$ est réalisé si $n$ réponses sont correctes et $20-n$ sont incorrectes. $\\binom{n}{p}$ désigne le nombre de combinaisons de $p$ parmi $n$.",
+  "options": [
+   "$\\dfrac{\\binom{20}{n}3^{n}}{4^{20}}$",
+   "$\\dfrac{\\binom{20}{n}3^{20-n}}{4^{20}}$",
+   "$\\dfrac{\\binom{20}{3}3^{20-n}}{20^{4}}$",
+   "$\\dfrac{\\binom{20}{3}3^{n}}{80}$"
+  ],
+  "bonne_reponse": 1,
+  "retours": {
+   "0": "Le facteur $3$ correspond aux 3 mauvaises réponses possibles, donc aux $20-n$ questions ratées, pas aux $n$ réussies. Reprends $\\binom{20}{n}p^{n}q^{20-n}$ et vérifie à quelle issue chaque puissance se rapporte.",
+   "2": "Le coefficient binomial compte les façons de choisir les $n$ bonnes réponses parmi 20 : il doit donc contenir $n$. Le dénominateur vient de $4^n\\cdot 4^{20-n}$, pas de $20^4$ ; reprends la loi binomiale.",
+   "3": "Cette expression ne ressemble à aucune loi de probabilité cohérente : le coefficient ne dépend pas de $n$ et le dénominateur $80$ n'a pas de sens ici. Refais pas à pas : $p=\\frac14$, $q=\\frac34$, puis $\\binom{20}{n}p^{n}q^{20-n}$."
+  }
+ },
+ {
+  "cle": "ensam-2016-physique-se-q11",
+  "enonce": "Un point matériel se déplaçant dans le plan $(xoy)$ est repéré par $\\begin{cases}x=2t\\\\y=t^2\\end{cases}$. Le rayon de courbure de sa trajectoire est :",
+  "contexte": "",
+  "options": [
+   "$R_c=2\\sqrt{1+t^2}$",
+   "$R_c=2/\\sqrt{1+t^2}$",
+   "$R_c=2(1+t^2)^{3/2}$",
+   "$R_c=2(1+t^2)^{-3/2}$"
+  ],
+  "bonne_reponse": 2,
+  "retours": {
+   "0": "Tu as probablement confondu le rayon de courbure avec la norme de la vitesse $v=2\\sqrt{1+t^2}$. Utilise $R_c=v^2/a_n$ avec $a_n=\\dfrac{2}{\\sqrt{1+t^2}}$ et regarde l'exposant final.",
+   "1": "Cette expression est celle de l'accélération normale $a_n$, pas celle du rayon de courbure. Le rayon s'obtient par $R_c=v^2/a_n$ : n'oublie pas la division par $a_n$ et le facteur $v^2$.",
+   "3": "Tu as inversé la relation : avec $R_c=a_n/v^2$ on trouve $\\dfrac{2}{\\sqrt{1+t^2}}\\cdot\\dfrac{1}{4(1+t^2)}$, qui est de l'ordre de $(1+t^2)^{-3/2}$. Revois $a_n=v^2/R_c$, d'où $R_c=v^2/a_n$ : une courbure plus faible donne un rayon plus grand."
+  }
+ },
+ {
+  "cle": "ensa-2015-maths-q16",
+  "enonce": "La mesure de l'angle $\\widehat{ABC}$ vaut",
+  "contexte": "Le plan complexe P est rapporté au repère orthonormal direct $(O,\\vec{i},\\vec{j})$ ; unité graphique 1 cm. Soient A, B et C les points d'affixes respectives $a=2$, $b=3+i\\sqrt3$ et $c=2i\\sqrt3$.",
+  "options": [
+   "$90^\\circ$",
+   "$95^\\circ$",
+   "$85^\\circ$",
+   "$180^\\circ$"
+  ],
+  "bonne_reponse": 0,
+  "retours": {
+   "1": "Cette valeur ne découle d'aucun calcul exact sur les affixes. Refais le calcul pas à pas : affixes de $\\vec{BA}$ et $\\vec{BC}$, puis leur quotient ou leur produit scalaire.",
+   "2": "Cette valeur ne s'obtient par aucun calcul exact ici. Calcule $\\frac{c-b}{a-b}$ ou le produit scalaire $\\vec{BA}\\cdot\\vec{BC}$ pour déterminer l'angle.",
+   "3": "Un angle de $180^\\circ$ exigerait que $\\frac{c-b}{a-b}$ soit un réel négatif. Calcule ce quotient avec soin : sa nature (réel ou imaginaire pur) te donne l'angle."
+  }
+ },
+ {
+  "cle": "ensam-2008-maths-sm-q308",
+  "enonce": "On note $F$ l'ensemble des applications $f$ continues de $\\mathbb{R}$ dans $\\mathbb{R}$ vérifiant $\\forall(x,y)\\in\\mathbb{R}^2,\\ f(x+y)f(x-y)=(f(x)f(y))^2$ et $f(0)\\ge0$. La fonction $x\\mapsto2^{-x^2}$ appartient à $F$.",
+  "contexte": "Exercice III (QCM) : les propositions suivantes sont-elles vraies ou fausses ? (Notation pénalisant les réponses fausses.)",
+  "options": [
+   "Vrai",
+   "Faux"
+  ],
+  "bonne_reponse": 0,
+  "retours": {
+   "1": "Tu as sans doute cru que $(x+y)^2+(x-y)^2$ ne se simplifie pas, ou que les deux membres diffèrent. Développe soigneusement : les termes en $2xy$ s'annulent, puis compare avec $(f(x)f(y))^2$."
+  }
+ },
+ {
+  "cle": "ensa-2023-maths-q17",
+  "enonce": "La solution $f(x)$ de l'équation différentielle $y''-7y'+12y=0$ vérifiant $f(0)=0,\\ f'(0)=1$ est :",
+  "contexte": "",
+  "options": [
+   "$e^{-4x}-e^{3x}$",
+   "$e^{5x}-e^{3x}$",
+   "$e^{4x}-e^{3x}$",
+   "$e^{5x}-e^{4x}$"
+  ],
+  "bonne_reponse": 2,
+  "retours": {
+   "0": "Tu as pris $-4$ comme racine au lieu de $4$ : revois le signe dans $r=\\dfrac{-b\\pm\\sqrt{\\Delta}}{2a}$ avec $b=-7$. Vérifie ensuite que $e^{-4x}$ annule bien l'équation en le remplaçant dans $r^2-7r+12$.",
+   "1": "L'exposant $5$ ne vérifie pas $r^2-7r+12=0$ : $25-35+12\\neq 0$. Recalcule le discriminant $\\Delta$ et les racines, puis teste chaque racine dans l'équation caractéristique.",
+   "3": "Teste $r=5$ dans $r^2-7r+12$ : cela ne s'annule pas. Recalcule les deux racines avec $\\Delta$, puis écris la solution générale $a\\,e^{r_1x}+b\\,e^{r_2x}$ avant d'appliquer $f(0)=0$ et $f'(0)=1$."
+  }
+ },
+ {
+  "cle": "ensam-2014-maths-sm-q23",
+  "enonce": "Soit $E$ l'espace vectoriel défini par : $E=\\{(x,y,z,t)\\in\\mathbb{R}^4,\\ x+y+z+t=0\\ \\text{et}\\ 2x+y=0\\}$. Quelle est la dimension de $E$ ?",
+  "contexte": "",
+  "options": [
+   "$1$",
+   "$2$",
+   "$3$",
+   "aucunes des trois réponses"
+  ],
+  "bonne_reponse": 1,
+  "retours": {
+   "0": "Tu as compté trop de contraintes indépendantes. Ici il n'y a que deux équations ; paramètre les solutions et compte les paramètres libres, puis vérifie que la famille obtenue est libre.",
+   "2": "Tu n'as retenu qu'une des deux équations, par exemple $x+y+z+t=0$. Les deux conditions doivent être vérifiées en même temps : combine-les et compte les paramètres libres restants.",
+   "3": "Refais le calcul pas à pas : résous le système, exprime $y$ puis $t$ en fonction de deux paramètres et détermine une base de $E$ ; compare ensuite avec les propositions."
+  }
+ },
+ {
+  "cle": "ensa-2025-maths-q01",
+  "enonce": "Le nombre complexe $$Z = (-1+i\\sqrt{3})^{2010} + (-1-i\\sqrt{3})^{2010}.$$ La valeur de $Z$ est :",
+  "contexte": "",
+  "options": [
+   "$2^{2009}$",
+   "$2i\\sin\\left(\\dfrac{2\\pi}{3}\\right)\\exp\\left(\\dfrac{i4\\pi}{3}\\right)$",
+   "$2\\cos\\left(\\dfrac{4\\pi}{3}\\right)\\exp\\left(\\dfrac{i2\\pi}{3}\\right)$",
+   "$2^{2011}$"
+  ],
+  "bonne_reponse": 3,
+  "retours": {
+   "0": "Tu as bien trouvé que chaque terme vaut $2^{2010}$, mais la somme de deux termes identiques vaut $2\\times 2^{2010}$, pas la moitié. Vérifie l'addition des deux puissances.",
+   "1": "Cette expression est de module au plus 2 : elle ne peut pas être la somme de deux puissances 2010-ièmes de nombres de module 2. Écris chaque nombre sous forme exponentielle, puis applique Moivre avec l'exposant 2010.",
+   "2": "Ce résultat est de module au plus 2 : tu n'as pas élevé le module $2$ à la puissance 2010. Utilise $z^n=r^n e^{in\\theta}$ pour chaque terme, puis additionne."
+  }
+ },
+ {
+  "cle": "ensam-2011-physique-se-q33",
+  "enonce": "La valeur efficace d'une tension sinusoïdale de valeur maximale $5\\ \\mathrm{V}$ est égale à $3{,}53\\ \\mathrm{V}$.",
+  "contexte": "Répondre par vrai ou faux.",
+  "options": [
+   "Vrai",
+   "Faux"
+  ],
+  "bonne_reponse": 0,
+  "retours": {
+   "1": "Tu as probablement trouvé $5/\\sqrt{2}\\approx 3{,}535$ et jugé l'énoncé faux à cause de la dernière décimale. Un écart d'arrondi (troncature) ne change pas la physique : la relation $U_{\\text{eff}}=U_{\\max}/\\sqrt{2}$ est bien vérifiée à l'arrondi près."
+  }
+ },
+ {
+  "cle": "ensam-2012-physique-se-vf-q06",
+  "enonce": "Répondre par Vrai ou Faux : dans un circuit LC parfait, la tension aux bornes du condensateur tend vers zéro en régime permanent.",
+  "contexte": "",
+  "options": [
+   "Vrai",
+   "Faux"
+  ],
+  "bonne_reponse": 1,
+  "retours": {
+   "0": "Tu appliques à un circuit sans résistance le comportement d'un circuit $RLC$ amorti. Sans effet Joule, que devient l'énergie totale $\\frac{1}{2}Cu_C^2+\\frac{1}{2}Li^2$ ? Que peux-tu en déduire sur l'amplitude des oscillations ?"
+  }
+ },
+ {
+  "cle": "ensam-2012-physique-sm-q36",
+  "enonce": "La valeur efficace d'une tension sinusoïdale peut être négative.",
+  "contexte": "Exercice : répondre par Vrai ou Faux.",
+  "options": [
+   "Vrai",
+   "Faux"
+  ],
+  "bonne_reponse": 1,
+  "retours": {
+   "0": "Tu as confondu la tension instantanée $u(t)$, qui change de signe, avec la valeur efficace. Rappelle-toi que $U_{\\text{eff}}$ est une racine carrée de moyenne de carrés : que peux-tu en conclure sur son signe ?"
+  }
+ },
+ {
+  "cle": "ensam-2024-maths-q01",
+  "enonce": "On propose à un candidat un QCM de 30 questions. Pour chaque question, il y a 5 réponses possibles dont une seule est correcte. Quelle est la probabilité $P$ pour que toutes ses réponses soient justes, sachant qu'il va répondre au hasard à ce questionnaire ? La probabilité $P$ est égale à :",
+  "contexte": "",
+  "options": [
+   "$\\dfrac{1}{30^5}$",
+   "$\\dfrac{5!}{(30-5)!}$",
+   "$\\dfrac{(30-5)!}{30!}$",
+   "$\\dfrac{1}{5}$",
+   "$\\dfrac{1}{5^{30}}$",
+   "autre réponse"
+  ],
+  "bonne_reponse": 4,
+  "retours": {
+   "0": "Tu as permuté la base et l'exposant. Chaque question offre 5 choix et il y a 30 questions : le nombre d'issues est une puissance de 5, pas de 30.",
+   "1": "Les réponses aux différentes questions sont indépendantes et peuvent se répéter : ce n'est pas un arrangement. Compte les 30-uplets de réponses possibles, puis les cas favorables.",
+   "2": "Les factorielles n'ont pas lieu d'être ici : rien n'est tiré sans remise. Utilise l'indépendance des 30 réponses et multiplie les probabilités.",
+   "3": "Tu as donné la probabilité de réussir une seule question. L'énoncé demande que les 30 réponses soient justes : combine ces événements indépendants.",
+   "5": "Reprends le calcul : modélise une question (1 chance sur 5), puis traduis « les 30 réponses justes » par un produit de probabilités indépendantes."
+  }
+ },
+ {
+  "cle": "ensa-2017-pc-q37",
+  "enonce": "On considère la pile plomb-zinc, qui débite dans le sens spontané :\n$$\\text{borne } - \\quad \\mathrm{Zn_{(s)}/Zn^{2+}_{sol}}\\ \\|\\ \\mathrm{Pb^{2+}_{sol}/Pb_{(s)}} \\quad \\text{borne } +$$\nChaque électrode a une masse $m=100\\ \\mathrm{g}$. Les solutions de chaque demi-pile ont une concentration en cations métalliques $C=0{,}2\\ \\mathrm{mol\\cdot L^{-1}}$ et un volume $V=200\\ \\mathrm{mL}$. Pendant combien de temps la pile peut-elle débiter un courant électrique d'intensité constante $I=0{,}8\\ \\mathrm{A}$ ?\n\nDonnées : $1\\ F=96500\\ \\mathrm{C\\cdot mol^{-1}}$ (un faraday équivaut à 96500 coulombs par mole d'électrons) ; $M_{Pb}=207\\ \\mathrm{g\\cdot mol^{-1}}$ et $M_{Zn}=65{,}4\\ \\mathrm{g\\cdot mol^{-1}}$.\n\nLa pile peut débiter ce courant pendant environ :",
+  "contexte": "",
+  "options": [
+   "$2{,}65\\ \\mathrm{h}$",
+   "$2{,}70\\ \\mathrm{h}$",
+   "$2{,}75\\ \\mathrm{h}$",
+   "$2{,}60\\ \\mathrm{h}$"
+  ],
+  "bonne_reponse": 1,
+  "retours": {
+   "0": "Tu as bien trouvé une durée voisine de $2{,}68\\ \\mathrm{h}$, mais tu l'as arrondie trop bas. Compare les écarts avec chaque proposition avant de choisir la valeur la plus proche.",
+   "2": "Ta durée est proche de $2{,}68\\ \\mathrm{h}$, mais tu l'as arrondie trop haut. Calcule précisément $\\Delta t = Q/I$ puis compare les écarts avec chaque proposition.",
+   "3": "Cette valeur ne découle d'aucune erreur courante. Refais le calcul pas à pas : réactif limitant, $Q = 2xF$, puis $\\Delta t = Q/I$ converti en heures."
+  }
+ },
+ {
+  "cle": "ensam-2011-maths-se-q01",
+  "enonce": "(a) La somme de deux fonctions monotones est monotone.",
+  "contexte": "Les propositions suivantes sont-elles vraies ou fausses ?",
+  "options": [
+   "Vrai",
+   "Faux"
+  ],
+  "bonne_reponse": 1,
+  "retours": {
+   "0": "Tu appliques une propriété qui n'est vraie que pour deux fonctions de même sens de variation. Teste le cas d'une fonction croissante et d'une décroissante, par exemple $e^x$ et $-x$, et regarde la somme."
+  }
+ },
+ {
+  "cle": "ensa-2018-maths-q10",
+  "enonce": "$$\\int_0^{\\sqrt3}x^2\\ln(x^2+1)\\,dx=$$",
+  "contexte": "",
+  "options": [
+   "$\\sqrt3\\ln2-\\frac\\pi9$",
+   "$\\sqrt3\\ln2+\\frac\\pi9$",
+   "$2\\left(\\sqrt3\\ln2-\\frac\\pi9\\right)$",
+   "$\\sqrt3\\ln2$"
+  ],
+  "bonne_reponse": 2,
+  "retours": {
+   "0": "Attention : $\\ln 4=\\ln(2^2)=2\\ln 2$ et non $\\ln 2$. Le crochet vaut donc deux fois ce que tu as écrit ; reprends aussi le facteur $\\frac23$ devant l'intégrale restante.",
+   "1": "L'intégration par parties donne $-\\int v\\,u'\\,dx$ : le signe moins s'applique à toute l'intégrale restante. Revérifie aussi la valeur de $\\ln 4$ et le facteur $\\frac23$.",
+   "3": "Après l'intégration par parties, il reste $-\\frac23\\int_0^{\\sqrt3}\\frac{x^4}{x^2+1}dx$, qui n'est pas nulle : divise $x^4$ par $x^2+1$ pour la calculer. Vérifie aussi que $\\ln 4=2\\ln 2$."
+  }
+ },
+ {
+  "cle": "ensam-2025-maths-q13",
+  "enonce": "Soit $z\\in\\mathbb{C}$ tel que $\\left|\\frac{z-i}{z+2i}\\right|=1$ et $|z|=\\frac{5}{2}$. Quelle est la valeur de $|z+3i|$ ?",
+  "contexte": "",
+  "options": [
+   "$\\sqrt{10}$",
+   "$\\frac{7}{2}$",
+   "$\\frac{15}{4}$",
+   "$2\\sqrt{3}$",
+   "AR"
+  ],
+  "bonne_reponse": 1,
+  "retours": {
+   "0": "Tu as oublié de mettre la partie imaginaire au carré : $z+3i=x+\\frac52 i$, donc le module est $\\sqrt{x^2+\\left(\\frac52\\right)^2}$. Refais ce carré avec soin.",
+   "2": "Vérifie ton calcul final : $x^2+\\frac{25}{4}$ se réduit à une seule fraction, puis il faut en prendre la racine carrée. Une fraction à dénominateur 4 ne se confond pas avec son module.",
+   "3": "Refais le calcul pas à pas : détermine d'abord $\\operatorname{Im}(z)$ à partir du milieu de $[AB]$, puis déduis $x^2$ de $|z|^2$, enfin calcule $|x+\\frac52 i|$.",
+   "4": "Cette option n'est pas un résultat de calcul. Refais le calcul pas à pas : médiatrice, partie imaginaire, valeur de $x^2$, puis le module demandé."
+  }
+ },
+ {
+  "cle": "ensam-2007-physique-sm-q17",
+  "enonce": "Quelle est l'expression du rapport $e/m$ en fonction des grandeurs $U$, $B$ et $D$ ?",
+  "contexte": "Pour déterminer le rapport $e/m$ de la charge d'un électron à sa masse, on utilise un dispositif dans lequel des électrons émis par un canon à électrons sont accélérés par un champ électrique $\\vec E$, créé par une tension accélératrice $U$. Ils acquièrent une vitesse $V$ puis pénètrent dans un champ magnétique $\\vec B$ uniforme créé par des bobines de Helmholtz parcourues par un courant d'intensité $I$. Ils y décrivent une trajectoire circulaire de rayon $R$ et de diamètre $D=2R$. On rappelle les relations caractéristiques :\n$$\\tfrac12 mV^2=eU\\quad(1)\\qquad mV=eRB\\quad(2)$$",
+  "options": [
+   "$\\dfrac{8U}{D^2B^2}$",
+   "$\\dfrac{4U}{D^2B^2}$",
+   "$\\dfrac{8U}{DB}$",
+   "$\\dfrac{8U}{D^2B}$"
+  ],
+  "bonne_reponse": 0,
+  "retours": {
+   "1": "Quand tu passes de $R$ à $D$, rappelle-toi que $R^2=\\frac{D^2}{4}$ et non $\\frac{D^2}{2}$ ; refais la substitution dans $\\frac{2U}{R^2B^2}$ en gardant le facteur 2 du départ.",
+   "2": "En remplaçant $V=\\frac{eRB}{m}$ dans $\\frac12 mV^2$, $R$ et $B$ sont élevés au carré, donc $D$ et $B$ aussi dans le résultat. Vérifie l'homogénéité de ton expression.",
+   "3": "Dans $V^2=\\left(\\frac{eRB}{m}\\right)^2$, le facteur $B$ est lui aussi au carré. Tu as élevé $R$ au carré mais pas $B$ ; reprends le développement."
+  }
+ },
+ {
+  "cle": "ensam-2016-physique-se-q34",
+  "enonce": "Déterminer la valeur de $R$ pour avoir le régime critique (régime qui correspond au retour le plus rapide de $i$ vers zéro sans oscillations), sachant que $i(t=0)=i_0\\neq0$ et $u(t=0)=0$.",
+  "contexte": "Dans un circuit RLC parallèle ($R$, $L$ et $C$ en parallèle entre $A$ et $B$), l'équation différentielle vérifiée par $i$, avec $\\omega_0=\\frac{1}{\\sqrt{LC}}$ et $\\lambda=\\frac{1}{2RC\\omega_0}$, est :\n$$\\frac{d^2i}{dt^2}+2\\lambda\\omega_0\\frac{di}{dt}+\\omega_0^2i=0.$$",
+  "options": [
+   "$\\frac{1}{2}\\sqrt{\\frac{L}{C}}$",
+   "$\\frac{1}{2}\\sqrt{\\frac{C}{L}}$",
+   "$2\\sqrt{\\frac{L}{C}}$",
+   "$2\\sqrt{\\frac{C}{L}}$"
+  ],
+  "bonne_reponse": 0,
+  "retours": {
+   "1": "Ta valeur a la dimension d'une conductance (siemens), pas d'une résistance. Vérifie l'unité de $\\sqrt{C/L}$, puis isole $R$ et non $1/R$ dans $\\lambda=1$.",
+   "2": "Tu as repris la formule du RLC série. En parallèle, $\\lambda=\\frac{1}{2RC\\omega_0}$ : $R$ est au dénominateur, donc résous $\\lambda=1$ pour cette expression.",
+   "3": "Tu cumules la confusion avec le cas série et une inversion de $L$ et $C$. Résous $\\frac{1}{2RC\\omega_0}=1$ en remplaçant $\\omega_0$, puis contrôle l'homogénéité du résultat."
+  }
+ },
+ {
+  "cle": "ensa-2021-maths-q04",
+  "enonce": "Soient $x$ et $y$ deux réels non nuls, inverses l'un de l'autre, tels que la somme du carré de leur somme avec la somme de leurs carrés est égale à 10. Le carré du nombre $x$ vaut :",
+  "contexte": "",
+  "options": [
+   "$2-\\sqrt3$ ou $2+\\sqrt3$",
+   "$1-\\sqrt5$ ou $1+\\sqrt5$",
+   "$1-\\sqrt3$ ou $1+\\sqrt3$",
+   "$2-\\sqrt5$ ou $2+\\sqrt5$"
+  ],
+  "bonne_reponse": 0,
+  "retours": {
+   "1": "Vérifie ton équation en $t=x^2$ : après avoir multiplié par $t$, quel est le coefficient de $t$ et quel est le discriminant ? Des racines en $1\\pm\\sqrt5$ viennent d'un autre polynôme ; reprends le calcul pas à pas.",
+   "2": "Vérifie le développement de $(x+y)^2$ : le terme $2xy$ vaut ici $2$, et il faut bien le retrancher avant de résoudre. Une erreur à cette étape donne des racines en $1\\pm\\sqrt3$ ; refais le calcul.",
+   "3": "Pour $t^2-4t+1=0$, le discriminant est $b^2-4ac$ avec $c=1$ : fais attention au signe de $-4ac$. Recalcule $\\Delta$ puis les racines."
+  }
+ },
+ {
+  "cle": "ensam-2008-maths-se-q3-10",
+  "enonce": "Vrai ou faux : On considère $I_1=\\displaystyle\\int_{\\pi/6}^{\\pi/3}\\frac{\\cos x}{\\sin x}dx$ et $I_2=\\displaystyle\\int_{\\pi/6}^{\\pi/3}\\frac{\\sin x}{\\cos x}dx$, on a $I_1=I_2$.",
+  "contexte": "",
+  "options": [
+   "Vrai",
+   "Faux"
+  ],
+  "bonne_reponse": 0,
+  "retours": {
+   "1": "Vérifie la primitive de $\\dfrac{\\sin x}{\\cos x}$ : en posant $u=\\cos x$, on a $u'=-\\sin x$, donc il apparaît un signe moins. Avec la bonne primitive, calcule $I_2$ en soignant l'ordre des bornes : le signe moins et l'inversion des bornes se compensent."
+  }
+ },
+ {
+  "cle": "ensa-2015-pc-q40",
+  "enonce": "On électrolyse une solution aqueuse de sulfate de nickel II $(Ni^{2+}+SO_4^{2-})$. Les réactions aux électrodes sont : $Ni^{2+}+2e^-\\to Ni_{(s)}$ et $6H_2O\\to O_{2(g\\ \\text{ou}\\ aq)}+4H_3O^++4e^-$. On observe un dépôt de nickel solide d'une masse $m_{Ni}=2{,}0\\ \\mathrm{g}$. Le volume d'oxygène qu'on recueille est plus proche de :\n\nLes données : $V_M=22{,}4\\ \\mathrm{L\\cdot mol^{-1}}$ (C.N.T.P.) et $M_{Ni}=58{,}7\\ \\mathrm{g\\cdot mol^{-1}}$. C.N.T.P. = conditions normales de température et de pression.",
+  "contexte": "",
+  "options": [
+   "$224\\ \\mathrm{mL}$",
+   "$380\\ \\mathrm{mL}$",
+   "$480\\ \\mathrm{mL}$",
+   "$760\\ \\mathrm{mL}$"
+  ],
+  "bonne_reponse": 1,
+  "retours": {
+   "0": "Ce résultat ne vient pas d'une relation de stœchiométrie correcte. Refais le calcul pas à pas : $n_{Ni}$, puis $n_{e^-}$, puis $n_{O_2}$, et seulement à la fin multiplie par $V_M$.",
+   "2": "Cette valeur ne correspond à aucun rapport simple entre $n_{Ni}$ et $n_{O_2}$. Refais le calcul pas à pas, en comptant les électrons échangés à chaque électrode.",
+   "3": "Tu as égalé les quantités de matière de $O_2$ et de $Ni$ sans compter les électrons. $Ni$ en échange 2 par atome, $O_2$ en libère 4 par molécule : écris $n_{e^-}$ des deux côtés, puis déduis $n_{O_2}$."
+  }
+ },
+ {
+  "cle": "ensam-2012-physique-se-vf-q19",
+  "enonce": "Répondre par Vrai ou Faux : la tension aux bornes du condensateur, dans un circuit RC, est toujours apériodique.",
+  "contexte": "",
+  "options": [
+   "Vrai",
+   "Faux"
+  ],
+  "bonne_reponse": 0,
+  "retours": {
+   "1": "Tu as sans doute pensé à un circuit RC alimenté par un GBF, où $u_C$ devient périodique. Ici, c'est la réponse libre ou à un échelon qui est visée : l'équation $RC\\\\,\\\\dfrac{du_C}{dt}+u_C=E$ est du premier ordre. Regarde si sa solution peut osciller."
+  }
+ },
+ {
+  "cle": "ensam-2012-physique-se-vf-q14",
+  "enonce": "Répondre par Vrai ou Faux : la tension aux bornes d'un condensateur est en avance de phase par rapport au courant le traversant.",
+  "contexte": "",
+  "options": [
+   "Vrai",
+   "Faux"
+  ],
+  "bonne_reponse": 1,
+  "retours": {
+   "0": "Tu as probablement appliqué à ce dipôle le comportement de la bobine, pour laquelle $u_L = L\\,\\dfrac{di}{dt}$ met la tension en avance. Pars de $i = C\\,\\dfrac{du_C}{dt}$, dérive $u_C(t)=U_m\\cos(\\omega t)$ et compare les phases pour savoir qui est en avance."
+  }
+ },
+ {
+  "cle": "ensam-2017-physique-q26",
+  "enonce": "La valeur de la force électromotrice $E$ est :",
+  "contexte": "On réalise le montage de la figure 1. Il comprend, en série, un générateur idéal de f.é.m. $E$, un conducteur ohmique de résistance $R'$ réglable, une bobine d'inductance $L$ et de résistance $r$, un ampèremètre de résistance négligeable et un interrupteur $K$. Un système d'acquisition permet d'enregistrer la tension $u_{AM}$ et la tension $u_{BM}=u_{R'}$ aux bornes du conducteur ohmique. À $t=0$, on ferme $K$ et on enregistre $u_{AM}$ et $u_{BM}$ en fonction du temps (figure 2).",
+  "options": [
+   "$11\\ \\mathrm{V}$",
+   "$11{,}5\\ \\mathrm{V}$",
+   "$12\\ \\mathrm{V}$",
+   "$12{,}5\\ \\mathrm{V}$"
+  ],
+  "bonne_reponse": 2,
+  "retours": {
+   "0": "Tu as lu la valeur limite de $u_{R'}$ (courbe qui monte), pas la tension aux bornes du générateur. La f.é.m. correspond à $u_{AM}$, qui est constante : relis-la sur le graphe.",
+   "1": "Tu as lu un niveau situé entre les deux traits horizontaux voisins. Identifie bien la courbe de $u_{AM}$, constante dès $t=0$, et lis sa graduation précisément.",
+   "3": "Tu as lu une valeur trop haute sur l'axe vertical. Repère la graduation exacte du trait horizontal de $u_{AM}$ et vérifie qu'elle reste supérieure à la limite de $u_{R'}$ sans la dépasser trop."
+  }
+ },
+ {
+  "cle": "ensam-2015-maths-se-q24",
+  "enonce": "Soit $f(x)=\\frac{e^x-1}{x}+\\ln(x)$. La courbe représentative $\\mathcal{C}_f$ de $f$ :",
+  "contexte": "",
+  "options": [
+   "admet en $+\\infty$ une branche parabolique de direction asymptotique la droite $y=0$",
+   "admet une asymptote oblique en $+\\infty$",
+   "est au-dessus de la droite $y=0$",
+   "aucune des trois réponses"
+  ],
+  "bonne_reponse": 3,
+  "retours": {
+   "0": "Calcule bien $\\frac{f(x)}{x}=\\frac{e^x-1}{x^2}+\\frac{\\ln x}{x}$ et sa limite en $+\\infty$ avec les croissances comparées. Si cette limite est infinie, la direction est celle de l'axe $(Oy)$, pas celle de $y=0$.",
+   "1": "Une asymptote oblique exige que $\\frac{f(x)}{x}$ tende vers un réel non nul. Ici, que vaut cette limite ? Si elle est infinie, il n'y a pas d'asymptote oblique.",
+   "2": "Tu as sans doute regardé seulement $\\frac{e^x-1}{x}>0$ en oubliant $\\ln x$, qui est négatif sur $]0,1[$. Étudie la limite de $f$ en $0^+$ : $\\frac{e^x-1}{x}\\to 1$ et $\\ln x\\to-\\infty$."
+  }
+ },
+ {
+  "cle": "ensa-2018-maths-q11",
+  "enonce": "Les coordonnées du vecteur $\\overrightarrow{FD}$ sont",
+  "contexte": "On considère le cube $ABCDEFGH$ et on note $(A,\\overrightarrow{AB},\\overrightarrow{AD},\\overrightarrow{AE})$ un repère orthonormé de l'espace (figure : face $ABCD$ en bas, $F$ au-dessus de $B$, $G$ au-dessus de $C$, $H$ au-dessus de $D$, $E$ au-dessus de $A$). On note $I$ le milieu du segment $[AB]$, $J$ le milieu du segment $[EH]$ et $K$ le milieu du segment $[BC]$.",
+  "options": [
+   "$(1,1,1)$",
+   "$(-1,1,1)$",
+   "$(-1,1,-1)$",
+   "$(1,1,0)$"
+  ],
+  "bonne_reponse": 2,
+  "retours": {
+   "0": "Tu as donné les coordonnées d'une autre diagonale du cube (celle partant de $A$). Calcule bien « extrémité moins origine » avec $F$ et $D$ : $D-F$.",
+   "1": "Tu as bien trouvé les deux premières coordonnées, mais $F$ est en haut et $D$ en bas : la cote est $z_D-z_F$, avec $z_F=1$. Regarde le sens du déplacement vertical.",
+   "3": "Ce résultat revient à placer $F$ à l'origine, alors que $F$ est au-dessus de $B$ : $\\overrightarrow{AF}=\\overrightarrow{AB}+\\overrightarrow{AE}$. Reprends les coordonnées de $F$ et de $D$ avant de soustraire."
+  }
+ },
+ {
+  "cle": "ensam-2014-physique-se-q31",
+  "enonce": "La vitesse initiale de la balle B est :",
+  "contexte": "Une balle A est lancée, sans vitesse initiale, à partir du toit d'un immeuble de hauteur $H$. En même temps, une balle B est lancée avec une vitesse initiale $v_0$ du bas vers le haut du bâtiment. Quand A et B entrent en collision, on a $v_a=2v_b$. La collision se produit à une hauteur $h$ et à l'instant $t_c$.",
+  "options": [
+   "$v_0=\\sqrt{g\\left(H+\\dfrac{3gh}{2}\\right)}$",
+   "$v_0=\\sqrt{\\dfrac{gH+3gh}{2}}$",
+   "$v_0=\\sqrt{H-\\dfrac{3gh}{2}}$",
+   "$v_0=\\sqrt{gH+\\dfrac{2h}{H}}$"
+  ],
+  "bonne_reponse": 1,
+  "retours": {
+   "0": "Ici $g\\left(H+\\dfrac{3gh}{2}\\right)$ additionne une longueur et le produit $gh$, de dimensions différentes. Reprends $H=v_0t_c$ et $gt_c=2(v_0-gt_c)$, puis exprime $h$ avec $t_c$ et vérifie l'homogénéité de ton résultat.",
+   "2": "Ton $v_0^2$ s'exprime en mètres alors qu'il doit s'exprimer en m²/s² : un facteur $g$ a disparu. Reprends l'égalité $\\dfrac{H}{v_0}=\\dfrac{2v_0}{3g}$ et isole $v_0^2$ sans perdre $g$.",
+   "3": "Le terme $\\dfrac{2h}{H}$ est sans dimension alors que $gH$ est en m²/s² : on ne peut pas les additionner. Refais le calcul pas à pas : $t_c=\\dfrac{H}{v_0}$, puis $gt_c=2(v_0-gt_c)$, puis $v_0^2$, et traduis le résultat avec $h$."
+  }
+ },
+ {
+  "cle": "ensam-2021-maths-q22",
+  "enonce": "Le nombre de solutions de l'équation $\\sin(3x)\\cos^3(x)+\\sin^3(x)\\cos(3x)=\\frac34$ sur l'intervalle $[-3,2]$ est",
+  "contexte": "",
+  "options": [
+   "$4$",
+   "$3$",
+   "$2$",
+   "$1$",
+   "Autre réponse"
+  ],
+  "bonne_reponse": 0,
+  "retours": {
+   "1": "Tu as oublié un cas : $x=\\frac{\\pi}{8}+\\frac{\\pi}{2}\\approx1{,}96$ appartient bien à $[-3,2]$. Teste méthodiquement chaque entier $k$ jusqu'à sortir de l'intervalle, en gardant des valeurs approchées précises.",
+   "2": "Tu perds des solutions : les solutions de $\\sin 4x=1$ sont espacées de $\\frac{\\pi}{2}\\approx1{,}57$, et l'intervalle $[-3,2]$ a une longueur de $5$. Refais le décompte en listant les valeurs de $k$.",
+   "3": "Tu t'es probablement arrêté à une solution principale, sans tenir compte de la périodicité sur l'intervalle. Écris toutes les solutions $x=\\frac{\\pi}{8}+\\frac{k\\pi}{2}$ puis garde celles qui sont dans $[-3,2]$.",
+   "4": "Cette option n'est atteinte par aucune erreur courante. Refais le calcul pas à pas : linéarise, simplifie en $\\sin 4x$, résous, puis compte les solutions dans l'intervalle."
+  }
+ },
+ {
+  "cle": "ensa-2019-maths-q13",
+  "enonce": "En calculant $a\\sin\\left(\\frac\\pi5\\right)$, la valeur de $a$ est :",
+  "contexte": "Soit $a=\\cos\\left(\\frac\\pi5\\right)\\cos\\left(\\frac{2\\pi}5\\right)$.",
+  "options": [
+   "$\\frac12$",
+   "$\\frac13$",
+   "$\\frac14$",
+   "$\\frac15$"
+  ],
+  "bonne_reponse": 2,
+  "retours": {
+   "0": "Tu t'es arrêté après une seule duplication : il reste un produit $\\sin\\cos$ avec l'angle $\\frac{2\\pi}{5}$. Applique la formule $\\sin 2x=2\\sin x\\cos x$ une seconde fois, puis utilise $\\sin(\\pi-x)=\\sin x$.",
+   "1": "Cette valeur ne découle d'aucune étape naturelle du calcul. Refais-le pas à pas : deux duplications successives, puis $\\sin\\left(\\frac{4\\pi}{5}\\right)=\\sin\\left(\\frac{\\pi}{5}\\right)$, et simplifie.",
+   "3": "Le $5$ de l'angle $\\frac{\\pi}{5}$ n'apparaît pas dans le résultat : les angles disparaissent à la simplification. Compte plutôt les facteurs $\\frac12$ introduits par chaque duplication."
+  }
+ },
+ {
+  "cle": "ensam-2015-maths-sm-q25",
+  "enonce": "Soient $a$ et $b$ deux entiers naturels non nuls. Alors le nombre $N=a^4+4b^4$ vérifie :",
+  "contexte": "",
+  "options": [
+   "$N<(a-b)^2+b^2$",
+   "$N<(a+b)^2+b^2$",
+   "$N$ est premier",
+   "$N$ n'est pas premier"
+  ],
+  "bonne_reponse": 3,
+  "retours": {
+   "0": "Tu compares N à un seul facteur alors que N est le produit des deux : $N=\\big[(a-b)^2+b^2\\big]\\big[(a+b)^2+b^2\\big]$. Comme l'autre facteur est $\\ge 1$, l'inégalité stricte ne peut pas tenir ; teste avec $a=b=1$.",
+   "1": "Tu as bien repéré un facteur de la factorisation de Sophie Germain, mais N est le produit des deux facteurs, pas un facteur seul. L'autre facteur étant $\\ge 1$, on a $N\\ge (a+b)^2+b^2$ ; vérifie avec $a=b=1$.",
+   "2": "Tu as conclu à partir d'un cas particulier comme $a=b=1$ qui donne un nombre premier. Complète le carré : $a^4+4b^4=(a^2+2b^2)^2-(2ab)^2$, puis factorise et regarde si les deux facteurs peuvent être $\\ge 2$."
+  }
+ },
+ {
+  "cle": "ensam-2021-physique-q38",
+  "enonce": "Calculer $i(0)$, l'intensité du courant $i$ qui traverse la bobine à $t=0^+$.",
+  "contexte": "Partie B. On considère le circuit de la figure 3, équivalent à celui de la figure 2 lorsque $K_1$ et $K_3$ sont fermés et $K_2$ ouvert, avec $R_1=2R_2=4R_3=2R_4=2R=200\\ \\Omega$ et $E=15\\ \\mathrm{V}$ (on a trouvé $E_{th}=V_1-V_3$ et $R_{th}$ entre A et B). Partie C. On remplace $R$ par une bobine d'inductance $L=10\\ \\mathrm{mH}$ et de résistance $R_L=100\\ \\Omega$. On ferme $K_1$ et $K_3$ et on ouvre $K_2$. Soit $t=0$ l'instant où les interrupteurs basculent pour la première fois vers leurs positions respectives.",
+  "options": [
+   "$i(0)=100\\ \\mathrm{mA}$",
+   "$i(0)=50\\ \\mathrm{mA}$",
+   "$i(0)=25\\ \\mathrm{mA}$",
+   "$i(0)=0\\ \\mathrm{mA}$",
+   "Aucune"
+  ],
+  "bonne_reponse": 3,
+  "retours": {
+   "0": "Tu as traité la bobine comme un simple fil au moment de la fermeture. À $t=0^+$, la continuité de $i$ dans une bobine impose de regarder le courant juste avant la fermeture, pas la valeur finale.",
+   "1": "Tu as calculé $E_{th}/(R_{th}+R_L)$, qui est le courant final, pas celui de l'instant initial. Pour une bobine, $i(0^+)=i(0^-)$ par continuité ; que valait $i$ avant que $K_3$ ne se ferme ?",
+   "2": "Tu as appliqué la loi d'Ohm comme si la bobine se comportait en résistor pur, dont le courant peut sauter. Une bobine s'oppose aux variations brusques : $u_L=L\\,\\dfrac{di}{dt}$ interdit toute discontinuité de $i$.",
+   "4": "Une des propositions est correcte : tu n'as pas conclu sur la continuité du courant dans la bobine. Détermine $i(0^-)$ (interrupteur $K_3$ ouvert) puis applique $i(0^+)=i(0^-)$."
+  }
+ },
+ {
+  "cle": "ensam-2014-physique-se-q13",
+  "enonce": "Identifier la grandeur $y_1$.",
+  "contexte": "Le circuit comporte un générateur de tension continue $E$, une bobine d'inductance $L$ et de résistance interne $r$, deux conducteurs ohmiques $R_1=10\\ \\Omega$ et $R_2=10\\ \\Omega$, et trois interrupteurs $K_1$, $K_2$, $K_3$. $K_1$ et $R_1$ sont en série avec le générateur ; la branche ($K_2$, bobine) et la branche ($K_3$, $R_2$) sont en parallèle. $u_1$ est la tension aux bornes de $R_1$, $u_2$ celle aux bornes de la bobine.\nPartie A : $K_1$ et $K_2$ sont fermés, $K_3$ est ouvert. À $t=0$, les interrupteurs basculent. On enregistre la tension aux bornes de $R_1$ et celle aux bornes de la bobine, ce qui donne les courbes $y_1=f(t)$ et $y_2=g(t)$.\nLa courbe $y_1$ décroît de $10\\ \\mathrm{V}$ (à $t=0$) vers $2\\ \\mathrm{V}$. La courbe $y_2$ croît de $0$ vers $8\\ \\mathrm{V}$ ; sa tangente à l'origine atteint $8\\ \\mathrm{V}$ à $t\\approx1\\ \\mathrm{ms}$. Le temps est en ms.\nPour un circuit $(R,L)$, on pose $\\tau=\\dfrac{L}{R}$.",
+  "options": [
+   "la tension aux bornes de la résistance $R_1$",
+   "la tension aux bornes de la bobine"
+  ],
+  "bonne_reponse": 1,
+  "retours": {
+   "0": "Tu as associé $y_1$ à $R_1$ parce que l'énoncé cite $R_1$ en premier, mais l'ordre ne prouve rien. Regarde la valeur à $t=0$ : à cet instant $i=0$ (continuité du courant dans la bobine), donc $u_{R_1}=R_1 i$ vaut $0$ ; compare avec la courbe $y_1$."
+  }
+ },
+ {
+  "cle": "ensam-2024-maths-q13",
+  "enonce": "Déterminer la limite $\\ell=\\lim_{x\\to1}\\frac{\\sqrt[4]{20x^2-4}-2}{2x^2+x-3}$. La limite $\\ell$ est égale à :",
+  "contexte": "",
+  "options": [
+   "$\\ell=\\frac12$",
+   "$\\ell=0$",
+   "$\\ell=1$",
+   "$\\ell=\\frac14$",
+   "$\\ell=\\frac18$",
+   "autre réponse"
+  ],
+  "bonne_reponse": 3,
+  "retours": {
+   "0": "Tu as dérivé $(20x^2-4)^{1/4}$ sans le coefficient $\\frac14$ de l'exposant, ce qui double le résultat. Reprends la dérivée de $u^{1/4}$ : $\\frac14 u^{-3/4}u'$, puis refais le quotient $f'(1)/g'(1)$.",
+   "1": "Le numérateur et le dénominateur tendent tous deux vers $0$ : c'est une forme indéterminée $\\frac00$, pas une limite nulle. Compare leurs vitesses avec les nombres dérivés ou factorise $2x^2+x-3$.",
+   "2": "Tu sembles avoir dérivé en ne gardant que $40x$ et le coefficient $\\frac14$ ou la puissance $-\\frac34$ ont disparu. Dérive proprement $u^{1/4}$ en $\\frac14u^{-3/4}u'$ et évalue $16^{3/4}$.",
+   "4": "Avec $f'(1)=\\frac14\\cdot\\frac{40}{8}$ tu dois obtenir $\\frac54$ ; il semble que tu aies mal évalué $16^{3/4}$ ou une fraction. Refais ce calcul pas à pas, puis divise par $g'(1)$.",
+   "5": "Une des valeurs proposées est atteignable, donc refais le calcul pas à pas : dérive $f$, évalue en $1$, dérive $g$, puis divise."
+  }
+ },
+ {
+  "cle": "ensa-2025-maths-q10",
+  "enonce": "Pour $n \\in \\mathbb{N}^*$, on définit $$u_n = \\sqrt{n + \\sqrt{n-1+\\sqrt{\\cdots+\\sqrt{1}}}}.$$ La limite $L$ de la suite $(u_n)$ est :",
+  "contexte": "",
+  "options": [
+   "$L = 1$",
+   "$L = \\dfrac{\\pi}{2}$",
+   "$L = +\\infty$",
+   "$L = 0$"
+  ],
+  "bonne_reponse": 2,
+  "retours": {
+   "0": "Tu as retenu la valeur du premier terme $u_1=1$ comme limite. Compare plutôt $u_n$ à $\\sqrt{n}$ et regarde ce que devient le terme extérieur $n$ quand $n$ grandit.",
+   "1": "Une limite comme $\\frac{\\pi}{2}$ n'apparaît ici par aucun calcul. Minore $u_n$ par $\\sqrt{n}$ et applique le théorème de comparaison au lieu de deviner une constante.",
+   "3": "Tu as cru que les racines successives font tendre l'expression vers 0. Or $u_n\\geq 1$ pour tout $n$ puisque $u_n=\\sqrt{n+\\dots}\\geq\\sqrt{n}$, ce qui exclut cette limite."
+  }
+ },
+ {
+  "cle": "ensam-2018-physique-q35",
+  "enonce": "Quelle est la fréquence du signal modulant ?",
+  "contexte": "On donne le chronogramme d'un signal modulé en amplitude (axe des temps gradué de 0 à 200 µs, amplitude de −1,5 à 1,5 V).",
+  "options": [
+   "$10\\ \\mathrm{kHz}$",
+   "$20\\ \\mathrm{kHz}$",
+   "$200\\ \\mathrm{kHz}$",
+   "$400\\ \\mathrm{kHz}$"
+  ],
+  "bonne_reponse": 0,
+  "retours": {
+   "1": "Tu as mesuré l'écart entre un maximum et un minimum de l'enveloppe, soit $50\\ \\mu\\mathrm{s}$ : c'est seulement une demi-période. Mesure l'écart entre deux maxima consécutifs avant de calculer $f=1/T$.",
+   "2": "Tu as compté les oscillations rapides, qui correspondent à la porteuse. Le signal modulant est l'enveloppe lente qui relie les sommets : cherche sa période sur le chronogramme.",
+   "3": "Cette valeur est celle d'oscillations rapides, pas de l'enveloppe. Distingue porteuse (rapide) et signal modulant (enveloppe lente), puis mesure la période de l'enveloppe."
+  }
+ },
+ {
+  "cle": "ensam-2024-maths-q06",
+  "enonce": "Dans le plan complexe, on considère les points $A$, $B$ et $C$ d'affixes respectives $1+4i$, $2-i$ et $-3-5i$. Déterminer l'affixe $z_D$ du point $D$ tel que le quadrilatère $ABCD$ soit un parallélogramme. Le point $D$ a pour affixe :",
+  "contexte": "",
+  "options": [
+   "$z_D=2+10i$",
+   "$z_D=-2+10i$",
+   "$z_D=2-10i$",
+   "$z_D=-2-10i$",
+   "$z_D=-1-10i$",
+   "autre réponse"
+  ],
+  "bonne_reponse": 5,
+  "retours": {
+   "0": "Tu as soustrait $z_C$ au lieu de l'ajouter. Écris $z_B-z_A=z_C-z_D$ et isole $z_D$ en surveillant chaque signe.",
+   "1": "Ce résultat ne correspond à aucune combinaison cohérente des affixes. Refais le calcul en traitant séparément partie réelle et partie imaginaire.",
+   "2": "Cette valeur n'est pas atteinte par une formule cohérente. Refais le calcul pas à pas, partie réelle puis partie imaginaire.",
+   "3": "Tu as calculé comme si $A$ était le sommet opposé à $D$. Dans $ABCD$, $\\overrightarrow{AB}=\\overrightarrow{DC}$ : revois quels sommets sont opposés.",
+   "4": "Cette valeur ne découle d'aucun calcul courant. Reprends $z_D=z_A+z_C-z_B$ et développe soigneusement."
+  }
+ },
+ {
+  "cle": "ensa-2023-pc-q39",
+  "enonce": "Quelle est en coulomb la quantité d'électricité mise en jeu ?",
+  "contexte": "On réalise l'électrolyse de $250\\ \\mathrm{mL}$ d'une solution de chlorure de fer (III), $(\\mathrm{Fe^{3+}},3\\mathrm{Cl^-})$, de concentration $C=2{,}00\\times10^{-2}\\ \\mathrm{mol\\cdot L^{-1}}$ dans un tube en U avec des électrodes de graphite. On obtient un dégagement du dichlore à une électrode et des ions fer (II) $\\mathrm{Fe^{2+}}$ à l'autre. L'électrolyse dure un quart d'heure, l'intensité du courant électrique qui traverse l'électrolyseur est maintenue constante et égale à $500\\ \\mathrm{mA}$. La température est égale à $27^\\circ\\mathrm{C}$ et la pression vaut $P=1{,}00\\times10^5\\ \\mathrm{Pa}$. L'équation de la réaction d'électrolyse est : $2\\mathrm{Fe^{3+}}+2\\mathrm{Cl^-}\\to2\\mathrm{Fe^{2+}}+\\mathrm{Cl_{2(g)}}$.\n\nDonnées : constante de Faraday $\\mathcal{F}=96500\\ \\mathrm{C\\cdot mol^{-1}}$ ; constante des GP $R=8{,}32\\ \\mathrm{J\\cdot mol^{-1}\\cdot K^{-1}}$ ; $T(\\mathrm{K})=t(^\\circ\\mathrm{C})+273$.",
+  "options": [
+   "$450$",
+   "$225$",
+   "$125$",
+   "$0{,}125$"
+  ],
+  "bonne_reponse": 0,
+  "retours": {
+   "1": "Tu obtiens $0{,}5\\times450$ : la moitié de la durée attendue. Un quart d'heure vaut $15\\times60$ s ; reconvertis soigneusement en secondes avant de multiplier par $I$.",
+   "2": "Tu as calculé $500\\times0{,}25$ : $I$ est restée en mA et $\\Delta t$ en heures. Dans $Q=I\\Delta t$, il faut des ampères et des secondes pour obtenir des coulombs.",
+   "3": "Tu as calculé $0{,}5\\times0{,}25$ : seule l'intensité est convertie, la durée reste en heures. Convertis aussi le quart d'heure en secondes pour que $Q$ soit en coulombs."
+  }
+ }
+]

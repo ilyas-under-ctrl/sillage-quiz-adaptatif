@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Vérifier la solution donnée.** Pour $y_1(x)=xe^x$ on a $y_1'=(x+1)e^x$ et $y_1''=(x+2)e^x$. Donc\n$$y_1''-4y_1'+4y_1=\\big[(x+2)-4(x+1)+4x\\big]e^x=(x-2)e^x.$$\nAinsi $y_1$ est bien une solution particulière de $(E)$.\n\n**Étape 2 — Résoudre l'équation homogène.** L'équation caractéristique est $r^2-4r+4=0$, c'est-à-dire $(r-2)^2=0$. Elle admet la racine double $r=2$. Les solutions de l'équation homogène sont donc $x\\mapsto (a+bx)e^{2x}$, avec $a,b\\in\\mathbb{R}$.\n\n**Étape 3 — Solution générale de $(E)$.** On ajoute la solution particulière à la solution homogène :\n$$y(x)=(a+bx)e^{2x}+xe^x.$$\n\n**Étape 4 — Condition de passage par $A(0,-2)$.** On a $y(0)=a$, donc $a=-2$.\n\n**Étape 5 — Condition de tangente horizontale en $A$.** La dérivée est\n$$y'(x)=(2a+b+2bx)e^{2x}+(x+1)e^x.$$\nOn impose $y'(0)=0$, soit $2a+b+1=0$. Avec $a=-2$, on obtient $-4+b+1=0$, donc $b=3$.\n\n**Conclusion.**\n$$y_0(x)=(3x-2)e^{2x}+xe^x.$$\n**Vérification :** $y_0(0)=-2$ et $y_0'(0)=(-4+3)+1=0$.",
+ "option": null,
+ "reponse": "y_0(x)=(3x-2)e^{2x}+xe^{x}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 951
+}

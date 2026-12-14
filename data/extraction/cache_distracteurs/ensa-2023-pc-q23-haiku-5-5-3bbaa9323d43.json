@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Masse placée côté générateur, donc voie 1 mesure correctement; confusion sur la référence de masse",
+   "categorie": "lecture_enonce",
+   "retour": "Vérifie quelle borne du condensateur est reliée à la masse : la voie 1 mesure la tension entre le point commun $R$–$C$ et la masse, ce qui donne bien $u_C$ ici. Refais le repérage des bornes sur la figure avant de conclure.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Équation différentielle écrite avec $u_R$ au lieu de $u_C$, mais l'équation pour $u_R$ est en réalité correcte",
+   "categorie": "formule",
+   "retour": "Repars de $u_R + u_C = E$ et de $i = C\\dfrac{du_C}{dt}$ : tu dois obtenir $\\dfrac{du_R}{dt}+\\dfrac{u_R}{RC}=0$. Vérifie le signe de la dérivée de $u_R$ après dérivation de la loi des mailles.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Croire qu'un courant persiste ou que le condensateur se décharge instantanément à l'ouverture",
+   "categorie": "raisonnement",
+   "retour": "Quand l'interrupteur est ouvert, le circuit n'est plus fermé : le courant s'annule. Pense à ce qui se passe dans une boucle ouverte, et à l'état du condensateur après $5\\tau$ pour la question du régime permanent.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 543
+}

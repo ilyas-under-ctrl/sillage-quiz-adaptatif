@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Repère de Frenet.** Dans le repère de Frenet $(\\vec{u}_t,\\vec{u}_n)$, l'accélération s'écrit :\n$$\\vec a = \\frac{dv}{dt}\\,\\vec u_t + \\frac{v^2}{R}\\,\\vec u_n$$\n\n**Étape 2 – Mouvement uniforme.** La vitesse $v$ est constante, donc $\\dfrac{dv}{dt}=0$. Il reste :\n$$\\vec a = \\frac{v^2}{R}\\,\\vec u_n$$\nL'accélération est centripète, c'est-à-dire dirigée vers le centre du cercle.\n\n**Étape 3 – Valeur de l'accélération.** Sa norme $a=\\dfrac{v^2}{R}$ est constante, car $v$ et $R$ sont constants. Elle n'est pas nulle, car $v\\neq 0$.\n\n**Étape 4 – Élimination des autres propositions.**\n- A est fausse : le vecteur vitesse garde la même norme mais change de direction à chaque instant (il reste tangent au cercle). Il n'est donc pas constant.\n- B et C sont fausses : $a=\\dfrac{v^2}{R}\\neq 0$. Le piège classique est de confondre « uniforme » avec « accélération nulle ». C'est vrai seulement pour un mouvement rectiligne uniforme.\n\n**Conclusion :** la valeur de l'accélération est constante. Réponse **D**.",
+ "option": 3,
+ "reponse": "a=\\frac{v^2}{R}=\\text{constante}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 615
+}

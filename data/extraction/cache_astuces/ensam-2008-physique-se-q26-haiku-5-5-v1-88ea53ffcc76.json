@@ -1,0 +1,40 @@
+{
+ "type_exercice": "Décharge d'un condensateur dans une résistance (circuit RC série, constante de temps)",
+ "astuces": [
+  {
+   "nom": "Équation différentielle par loi des mailles",
+   "description": "Écrire la loi des mailles dans le circuit RC en fonction de la charge q, en remplaçant l'intensité par la dérivée de q, pour obtenir une équation différentielle du premier ordre.",
+   "role": "routine",
+   "etape": "Étape 1 : établir dq/dt' + q/(RC) = 0"
+  },
+  {
+   "nom": "Solution exponentielle avec condition initiale",
+   "description": "Résoudre une équation différentielle homogène du premier ordre de la forme y' + y/τ = 0 et déterminer la constante grâce à la valeur initiale connue.",
+   "role": "routine",
+   "etape": "Étape 2 : q(t') = Q_max exp(-t'/τ) avec q(0) = Q_max"
+  },
+  {
+   "nom": "Constante de temps et seuil de 37 %",
+   "description": "Pour une décroissance exponentielle, la valeur à l'instant τ vaut 1/e, soit environ 37 % de la valeur initiale, ce qui permet de lire directement la constante de temps.",
+   "role": "cle",
+   "etape": "Étape 3 : exp(-t'_2/τ) = 0,37 implique t'_2 = τ"
+  },
+  {
+   "nom": "Application numérique avec unités",
+   "description": "Calculer la constante de temps en convertissant les préfixes (kΩ, µF) en unités SI avant le produit.",
+   "role": "routine",
+   "etape": "Étape 4 : τ = 10^4 × 10^-5 = 0,1 s"
+  }
+ ],
+ "prerequis": [
+  "Circuit RC série",
+  "Loi des mailles",
+  "Intensité et dérivée de la charge",
+  "Équation différentielle du premier ordre",
+  "Constante de temps",
+  "Fonction exponentielle",
+  "Changement de repère temporel"
+ ],
+ "piege": "Confondre la décharge (où q vaut 37 % de Q_max à t = τ) avec la charge (où q vaut 63 % de Q_max à t = τ).",
+ "_jetons_sortie": 719
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Linéarité de l'intégrale.** Les deux intégrales portent sur le même intervalle $[0,1]$, on peut donc les regrouper :\n$$I_n+J_n=\\int_0^1\\frac{x^n}{1+x^n}\\,dx+\\int_0^1\\frac{1}{1+x^n}\\,dx=\\int_0^1\\frac{x^n+1}{1+x^n}\\,dx.$$\n\n**Étape 2 — Simplification.** Pour $x\\in[0,1]$, on a $x^n\\geq 0$, donc $1+x^n\\geq 1>0$. Le dénominateur ne s'annule pas et l'on peut simplifier :\n$$\\frac{1+x^n}{1+x^n}=1.$$\n\n**Étape 3 — Calcul.**\n$$I_n+J_n=\\int_0^1 1\\,dx=1.$$\n\n**Remarque (cas $n=0$).** Avec la convention $x^0=1$, on obtient $I_0=J_0=\\tfrac12$, et la somme vaut bien $1$.\n\n**Conclusion :** $I_n+J_n=1$ pour tout $n\\in\\mathbb{N}$.",
+ "option": null,
+ "reponse": "I_n+J_n=1",
+ "valeur_numerique": 1,
+ "confiance": 0.99,
+ "_jetons_sortie": 496
+}

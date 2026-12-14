@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Intégrale de carré de logarithme sur un intervalle, intégration par parties double",
+ "astuces": [
+  {
+   "nom": "Intégration par parties",
+   "description": "Écrire l'intégrale d'un produit de deux fonctions comme [u v] moins l'intégrale de u' v, en choisissant u dérivée simple et v primitive simple.",
+   "role": "cle",
+   "etape": "Étape 1 : passage de (ln x)^2 / x^2 à -(ln x)^2 / x plus 2 fois une intégrale plus simple."
+  },
+  {
+   "nom": "Réduction par parties successives",
+   "description": "Lorsque la dérivée de u fait baisser la puissance d'un logarithme, appliquer l'intégration par parties une seconde fois sur l'intégrale restante.",
+   "role": "cle",
+   "etape": "Étape 2 : calcul de J = intégrale de ln x / x^2 par une seconde intégration par parties."
+  },
+  {
+   "nom": "Primitive de puissance inverse",
+   "description": "Utiliser la primitive de x^(-n) pour n différent de 1, ici -1/x pour 1/x^2, et évaluer aux bornes.",
+   "role": "routine",
+   "etape": "Étape 2 : intégrale de 1/x^2 entre 1 et e."
+  },
+  {
+   "nom": "Évaluation aux bornes",
+   "description": "Remplacer la borne supérieure puis soustraire la valeur à la borne inférieure, en simplifiant ln e = 1 et ln 1 = 0.",
+   "role": "routine",
+   "etape": "Étapes 1 et 2 : crochets évalués en e et en 1."
+  },
+  {
+   "nom": "Contrôle par le signe et l'encadrement",
+   "description": "Vérifier qu'une intégrale de fonction positive sur des bornes croissantes est positive, puis encadrer l'intégrale par majoration de l'intégrande pour éliminer les propositions trop grandes.",
+   "role": "routine",
+   "etape": "Étape 4 : élimination de A (négative), puis de B et C (trop grandes)."
+  }
+ ],
+ "prerequis": [
+  "Intégration par parties",
+  "Primitives usuelles",
+  "Logarithme népérien et ses limites",
+  "Positivité et encadrement de l'intégrale",
+  "Calcul de primitives de x^n"
+ ],
+ "piege": "Oublier le facteur 2 issu de la dérivée de (ln x)^2, ou se tromper de signe lors de l'évaluation des crochets en 1 et en e.",
+ "_jetons_sortie": 835
+}

@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Seule la composante Vx = -4 est retenue, Vy oubliée",
+   "categorie": "lecture_enonce",
+   "retour": "Tu n'as gardé que la composante selon $x$. Le module de la vitesse dans le plan fait intervenir $V_x$ et $V_y$ : calcule aussi $V_y=\\dfrac{dy}{dt}$ en $t=2$ s.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Dérivée de y mal faite : terme t³ oublié, Vy=-3 gardé",
+   "categorie": "calcul",
+   "retour": "Tu as dérivé $-3t$ mais oublié le terme $t^3$ dont la dérivée est $3t^2$. Redérive $y(t)$ en entier, puis remplace $t$ par 2 s.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Vy calculée avec 3t au lieu de 3t² : Vy=3 ; 16+9 ≠ 13",
+   "categorie": "calcul",
+   "retour": "Ton résultat vient d'une composante $V_y$ fausse : la dérivée de $t^3$ est $3t^2$ et non $3t$. Reprends $V_y=-3+3t^2$ en $t=2$ s, puis $\\sqrt{V_x^2+V_y^2}$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 476
+}

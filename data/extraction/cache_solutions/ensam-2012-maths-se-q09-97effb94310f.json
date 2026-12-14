@@ -1,0 +1,8 @@
+{
+ "solution": "**1. Coordonnées des vecteurs.**\n$\\overrightarrow{AB}=B-A=(-3,-1)$ et $\\overrightarrow{AC}=C-A=(-1,2)$.\n\n**2. Produit scalaire.**\n$$\\overrightarrow{AB}\\cdot\\overrightarrow{AC}=(-3)(-1)+(-1)(2)=1$$\n\n**3. Normes.**\n$AB=\\sqrt{9+1}=\\sqrt{10}$ et $AC=\\sqrt{1+4}=\\sqrt5$.\n\n**4. Cosinus de l'angle.**\n$$\\cos\\widehat{BAC}=\\frac{\\overrightarrow{AB}\\cdot\\overrightarrow{AC}}{AB\\cdot AC}=\\frac{1}{\\sqrt{50}}=\\frac{\\sqrt2}{10}$$\n\n**5. Vérification par le déterminant.**\n$$\\det(\\overrightarrow{AB},\\overrightarrow{AC})=(-3)(2)-(-1)(-1)=-7$$\nDonc $\\sin\\widehat{BAC}=\\dfrac{7}{\\sqrt{50}}$, ce qui donne $\\tan\\widehat{BAC}=\\dfrac{7}{1}=7$.\n\n**6. Conclusion.**\nLe cosinus est positif, donc l'angle est aigu :\n$$\\widehat{BAC}=\\arccos\\frac{\\sqrt2}{10}=\\arctan 7\\approx 1{,}429\\ \\text{rad}$$\n\nL'angle n'est pas une valeur remarquable comme $\\pi/4$ ou $\\pi/3$ : il faut l'exprimer avec $\\arccos$ ou $\\arctan$.",
+ "option": null,
+ "reponse": "\\widehat{BAC}=\\arccos\\frac{\\sqrt{2}}{10}=\\arctan 7\\approx 1{,}429\\ \\text{rad}",
+ "valeur_numerique": 1.4289,
+ "confiance": 0.88,
+ "_jetons_sortie": 1106
+}

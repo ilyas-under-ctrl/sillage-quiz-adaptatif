@@ -1,0 +1,4 @@
+{
+ "programme": "reponse = sum(1 for k in range(1, 101) if k % 3 == 0 and k % 4 == 0)\noption = 0 if reponse == 8 else (1 if reponse == 10 else (2 if reponse == 12 else 3))",
+ "remarque": "Les feuilles jaunes sont les multiples de 3, celles avec logo les multiples de 4 : on compte les multiples de 12 jusqu'à 100, soit 8."
+}

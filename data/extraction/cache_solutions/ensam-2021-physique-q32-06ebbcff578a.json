@@ -1,0 +1,8 @@
+{
+ "solution": "1. Valeurs : $R_1 = 200\\ \\Omega$. Comme $R_1 = 2R_2$, on a $R_2 = 100\\ \\Omega$. Comme $R_1 = 2R$, on a $R = 100\\ \\Omega$.\n\n2. Avec $K_1$ ouvert, le générateur $E$ est déconnecté : c'est l'extinction de la source, comme l'exige le théorème de Thévenin. Avec $K_3$ ouvert, la charge $R$ est débranchée.\n\n3. $K_2$ fermé relie le fil du haut, où se trouve l'extrémité supérieure de $R_2$, au fil du bas, qui est le nœud D. Entre A et D, on trouve donc deux chemins :\n- $R_1$ directement ;\n- $R_2$ suivi de $K_2$.\n\n$R_1$ et $R_2$ sont donc en parallèle entre A et D.\n\n4. Résistance équivalente de deux résistances en parallèle :\n$$R_{th} = \\frac{R_1 R_2}{R_1 + R_2} = \\frac{200 \\times 100}{300} \\approx 66{,}7\\ \\Omega$$\n\n5. Cette valeur ne figure pas parmi les propositions A, B, C et D. On retient donc **E**.\n\nPièges : $300\\ \\Omega$ (proposition A) correspond à $R_1$ et $R_2$ mis en série. Les propositions B et D ($200\\ \\Omega$ et $100\\ \\Omega$) correspondent à l'une des résistances prise seule.",
+ "option": 4,
+ "reponse": "R_{th}=\\frac{R_1R_2}{R_1+R_2}\\approx 66{,}7\\ \\Omega",
+ "valeur_numerique": 66.7,
+ "confiance": 0.8,
+ "_jetons_sortie": 874
+}

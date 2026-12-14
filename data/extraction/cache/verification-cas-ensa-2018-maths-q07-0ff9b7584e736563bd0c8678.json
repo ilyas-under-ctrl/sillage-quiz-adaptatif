@@ -1,0 +1,4 @@
+{
+ "programme": "n = Symbol('n', positive=True)\nx = Symbol('x', real=True)\nlim = limit(x/2**n, n, oo)\n# si la limite vaut 0, f(x)=f(0) pour tout x : f est constante\noption = 0 if lim == 0 else None\nreponse = option",
+ "remarque": "Par f(x)=f(x/2^n) et la continuité en 0, f(x)=f(0) : f est constante (option 0)."
+}

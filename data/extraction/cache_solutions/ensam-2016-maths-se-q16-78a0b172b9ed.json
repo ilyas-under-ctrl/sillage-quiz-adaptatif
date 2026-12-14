@@ -1,0 +1,8 @@
+{
+ "solution": "Ici $E$ désigne la partie entière. Pour $n\\ge 2$, on encadre la fraction puis on conclut.\n\n**Étape 1 – Signe de la fraction.** On a $\\ln n>0$. De plus, $n-\\ln n>0$, car $\\ln x<x$ pour tout $x>0$. Donc $\\dfrac{\\ln n}{n-\\ln n}>0$.\n\n**Étape 2 – Majoration par 1.** On a $\\dfrac{\\ln n}{n-\\ln n}<1 \\iff \\ln n<n-\\ln n \\iff 2\\ln n<n$.\nSoit $g(x)=x-2\\ln x$. On a $g'(x)=1-\\dfrac{2}{x}$, donc $g$ atteint son minimum en $x=2$. Ce minimum vaut $g(2)=2-2\\ln 2\\approx 0{,}61>0$. Ainsi $2\\ln n<n$ pour tout $n\\ge 2$.\n\n**Étape 3 – Partie entière.** Pour tout $n\\ge 2$, on a $0<\\dfrac{\\ln n}{n-\\ln n}<1$. Donc $E\\left(\\dfrac{\\ln n}{n-\\ln n}\\right)=0$.\n\n**Étape 4 – Limite.** La suite est nulle pour $n\\ge 2$ :\n$$Q_{16}=\\lim_{n\\to+\\infty}\\frac{1}{n}\\cdot 0=0.$$",
+ "option": null,
+ "reponse": "0",
+ "valeur_numerique": 0,
+ "confiance": 0.95,
+ "_jetons_sortie": 756
+}

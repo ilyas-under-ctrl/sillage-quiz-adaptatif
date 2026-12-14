@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Phase accélérée ($0\\le t\\le 4\\ \\mathrm{s}$).** On a un mouvement rectiligne uniformément varié avec $x_0=10\\ \\mathrm{m}$, $v_0=0$ et $a=-2\\ \\mathrm{m/s^2}$. On applique $v=v_0+at$ et $x=x_0+v_0t+\\tfrac12at^2$ :\n$$v(4)=-2\\times4=-8\\ \\mathrm{m/s}$$\n$$x(4)=10+\\tfrac12(-2)(4)^2=10-16=-6\\ \\mathrm{m}$$\n\n**Étape 2 – Phase uniforme ($4\\le t\\le 7\\ \\mathrm{s}$).** L'accélération est nulle, donc la vitesse reste constante et vaut $-8\\ \\mathrm{m/s}$ :\n$$x(7)=x(4)+v\\,\\Delta t=-6+(-8)\\times 3=-30\\ \\mathrm{m}$$\n\n**Étape 3 – Conclusion.** La particule se trouve à $-30\\ \\mathrm{m}$, ce qui correspond à la proposition A.\n\n**Pièges à éviter.**\n- Oublier la position initiale $x_0=10\\ \\mathrm{m}$ donne $-40\\ \\mathrm{m}$ (proposition C).\n- Prolonger l'accélération jusqu'à $t=7\\ \\mathrm{s}$ donne $10-49=-39\\ \\mathrm{m}$, valeur absente des propositions.\n\nRéponse : **A**",
+ "option": 0,
+ "reponse": "-30\\ \\mathrm{m}",
+ "valeur_numerique": -30,
+ "confiance": 0.97,
+ "_jetons_sortie": 703
+}

@@ -1,0 +1,43 @@
+{
+ "type_exercice": "Association de condensateurs en série et parallèle avec conditions initiales",
+ "astuces": [
+  {
+   "nom": "Additivité des tensions en série",
+   "description": "Les tensions aux bornes de dipôles montés en série s'additionnent pour donner la tension globale de l'association.",
+   "role": "routine",
+   "etape": "Étape 1 : écrire U = u1 + u2"
+  },
+  {
+   "nom": "Conservation de la charge en série",
+   "description": "Deux branches traversées par le même courant voient leurs charges varier de la même quantité depuis l'instant initial, car i = dq/dt.",
+   "role": "cle",
+   "etape": "Étape 2 : égalité des variations de charge q1 et q2"
+  },
+  {
+   "nom": "Capacité équivalente en parallèle",
+   "description": "Des condensateurs en parallèle s'additionnent en capacité, et la charge d'un condensateur vaut q = C·u.",
+   "role": "routine",
+   "etape": "Étape 3 : q2 = 2C·u2"
+  },
+  {
+   "nom": "Prise en compte des conditions initiales",
+   "description": "Lorsque les condensateurs sont chargés initialement, les variations de charge sont relatives à la valeur à t = 0, ce qui introduit des constantes dans la relation entre tensions.",
+   "role": "cle",
+   "etape": "Étape 3 : fait apparaître le terme -5 dans u1 = 2u2 - 5"
+  },
+  {
+   "nom": "Élimination par substitution",
+   "description": "Remplacer une tension intermédiaire dans la relation de tensions pour exprimer l'inconnue recherchée en fonction de la grandeur mesurée.",
+   "role": "routine",
+   "etape": "Étape 4 : substitution de u1 dans U = u1 + u2"
+  }
+ ],
+ "prerequis": [
+  "Charge et tension d'un condensateur (q = Cu)",
+  "Association de condensateurs en parallèle et en série",
+  "Intensité et dérivée de la charge",
+  "Loi d'additivité des tensions dans un circuit série"
+ ],
+ "piege": "Supposer que les charges initiales sont égales et écrire u2 = U/3 alors que q1(0) = 5C et q2(0) = 10C sont différentes.",
+ "_jetons_sortie": 736
+}

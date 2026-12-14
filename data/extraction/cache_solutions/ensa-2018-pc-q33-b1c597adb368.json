@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Lecture de la pseudo-période.** Sur l'oscillogramme, on repère deux maxima successifs de la tension $u_C(t)$. Le premier est vers la 1ʳᵉ division, le suivant vers la 3ᵉ, puis vers la 5ᵉ, la 7ᵉ, etc. Deux maxima consécutifs sont donc séparés d'environ $2$ divisions. Cette lecture se fait sur la figure ; pour plus de précision, on peut mesurer plusieurs pseudo-périodes et diviser.\n\n**Étape 2 – Conversion avec la sensibilité horizontale.**\n$$T = 2\\ \\text{div} \\times 0{,}1\\ \\mathrm{ms/div} = 0{,}2\\ \\mathrm{ms} = 2\\times10^{-4}\\ \\mathrm{s}$$\n\n**Étape 3 – Calcul de la fréquence.**\n$$f = \\frac{1}{T} = \\frac{1}{2\\times10^{-4}\\ \\mathrm{s}} = 5000\\ \\mathrm{Hz}$$\n\n**Étape 4 – Élimination des autres options.**\n- C ($2500\\ \\mathrm{Hz}$) correspondrait à $T = 4$ divisions. C'est le piège qui consiste à mesurer entre deux maxima non consécutifs.\n- A et B résultent d'erreurs de conversion des ms (facteur 10 ou 100).\n\nRéponse : **D**.",
+ "option": 3,
+ "reponse": "f=5000\\ \\mathrm{Hz}",
+ "valeur_numerique": 5000,
+ "confiance": 0.8,
+ "_jetons_sortie": 736
+}

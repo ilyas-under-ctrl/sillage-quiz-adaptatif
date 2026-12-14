@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx, a = symbols('x a')\nf = tan(a*x)\nq = simplify(diff(f, x)/(1+f**2))\n# f'(0) = a pour cette famille de solutions\nreponse = q\noption = 0\n",
+ "remarque": "En dérivant en y à y=0, on obtient f'(x)=f'(0)(1+f(x)^2), donc le quotient vaut f'(0) (option 0)."
+}

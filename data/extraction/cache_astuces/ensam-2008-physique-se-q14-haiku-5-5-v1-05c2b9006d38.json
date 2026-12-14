@@ -1,0 +1,30 @@
+{
+ "type_exercice": "Association de condensateurs en série, capacité équivalente",
+ "astuces": [
+  {
+   "nom": "Capacité équivalente en série",
+   "description": "Pour des condensateurs montés en série, l'inverse de la capacité équivalente est la somme des inverses des capacités.",
+   "role": "cle",
+   "etape": "Calcul de C_eq = C1C2/(C1+C2) pour chaque proposition"
+  },
+  {
+   "nom": "Majorant de la capacité série",
+   "description": "La capacité équivalente en série est inférieure à la plus petite des capacités associées, ce qui permet d'éliminer des propositions sans calcul complet.",
+   "role": "cle",
+   "etape": "Élimination des propositions dont les capacités sont trop petites"
+  },
+  {
+   "nom": "Vérification numérique par substitution",
+   "description": "Remplacer chaque couple de valeurs dans la formule et comparer le résultat à la valeur cible.",
+   "role": "routine",
+   "etape": "Test des propositions A, B, C et D"
+  }
+ ],
+ "prerequis": [
+  "Condensateur et capacité",
+  "Association de condensateurs en série",
+  "Association de condensateurs en parallèle"
+ ],
+ "piege": "Confondre l'association en série (1/C = 1/C1 + 1/C2) avec l'association en parallèle (C = C1 + C2), ce qui conduit à choisir la proposition C.",
+ "_jetons_sortie": 456
+}

@@ -1,0 +1,11 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Quantificateur ∀z confondu avec ∃z : y=x, z=1 suffit",
+   "categorie": "raisonnement",
+   "retour": "Tu as sans doute pris $y=x$ et $z=1$, ce qui ne marche que pour un $z$ particulier. Or la propriété doit tenir pour tout $z$ : teste une valeur de $z$ qui casse l'égalité, par exemple $z=0$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 170
+}

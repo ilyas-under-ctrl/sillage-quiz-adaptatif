@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Équation trigonométrique avec puissances de cos et sin, factorisation par identité remarquable",
+ "astuces": [
+  {
+   "nom": "Factorisation par identité remarquable",
+   "description": "Reconnaître une différence de carrés a^2 - b^2 et la factoriser en (a-b)(a+b) lorsque les termes sont des puissances de fonctions trigonométriques.",
+   "role": "cle",
+   "etape": "Étape 1 : factorisation de cos^4 x - sin^4 x avec a = cos^2 x et b = sin^2 x"
+  },
+  {
+   "nom": "Identité de Pythagore",
+   "description": "Remplacer la somme cos^2 + sin^2 par 1 pour simplifier une expression trigonométrique.",
+   "role": "routine",
+   "etape": "Étape 2 : simplification du facteur cos^2 x + sin^2 x en 1"
+  },
+  {
+   "nom": "Formule de duplication du cosinus",
+   "description": "Exprimer cos^2 x - sin^2 x sous la forme cos(2x) pour ramener l'équation à une équation trigonométrique de base.",
+   "role": "cle",
+   "etape": "Étape 2 : cos^2 x - sin^2 x = cos(2x)"
+  },
+  {
+   "nom": "Résolution de cos θ = 1",
+   "description": "Utiliser le fait que cos θ = 1 équivaut à θ = 2kπ avec k entier, puis diviser par le coefficient de l'inconnue.",
+   "role": "routine",
+   "etape": "Étape 3 : résolution de cos(2x) = 1 puis x = kπ"
+  },
+  {
+   "nom": "Vérification des solutions",
+   "description": "Contrôler dans l'équation d'origine que les valeurs trouvées vérifient bien l'égalité, en évaluant les puissances paires de cos et sin.",
+   "role": "routine",
+   "etape": "Étape 4 : vérification pour x = kπ"
+  }
+ ],
+ "prerequis": [
+  "Identités remarquables",
+  "Identité de Pythagore",
+  "Formules de duplication",
+  "Équations trigonométriques élémentaires",
+  "Périodicité du cosinus"
+ ],
+ "piege": "Oublier que la factorisation fait apparaître cos(2x) et se contenter de cos^2 x - sin^2 x sans le ramener à une équation de base, ou confondre les solutions de cos(2x)=1 (x = kπ) avec celles de cos x = 1 (x = 2kπ).",
+ "_jetons_sortie": 821
+}

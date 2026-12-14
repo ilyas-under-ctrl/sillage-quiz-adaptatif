@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Voltmètre supposé idéal : courant qu'il dérive ignoré.",
+   "categorie": "hypothese",
+   "retour": "Tu as supposé les appareils parfaits, mais le voltmètre a une résistance interne finie et dérive un courant. Regarde ce que mesure réellement l'ampèremètre en appliquant la loi des nœuds.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Erreur supposée sur U et I, sans analyser chaque mesure.",
+   "categorie": "raisonnement",
+   "retour": "Examine chaque appareil séparément : le voltmètre est directement aux bornes de $R$, donc que vaut vraiment $U$ ? Ne retiens que la grandeur réellement faussée.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Confusion avec le montage longue dérivation : erreur sur U.",
+   "categorie": "notion",
+   "retour": "Tu as confondu les deux montages. Ici le voltmètre est branché directement aux bornes de $R$ : vérifie quelle mesure est exacte et laquelle inclut le courant dérivé dans le voltmètre.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 409
+}

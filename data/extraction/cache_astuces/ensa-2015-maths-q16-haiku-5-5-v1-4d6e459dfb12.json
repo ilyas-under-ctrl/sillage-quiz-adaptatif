@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Angle géométrique par quotient d'affixes complexes",
+ "astuces": [
+  {
+   "nom": "Affixes de vecteurs",
+   "description": "Calculer l'affixe d'un vecteur défini par deux points comme différence des affixes de l'extrémité et de l'origine.",
+   "role": "routine",
+   "etape": "Étape 1 : calcul de z_BA et z_BC"
+  },
+  {
+   "nom": "Quotient d'affixes et argument",
+   "description": "Le quotient des affixes de deux vecteurs issus d'un même sommet donne, par son argument, la mesure orientée de l'angle qu'ils forment.",
+   "role": "cle",
+   "etape": "Étape 2 : calcul de (c-b)/(a-b) puis lecture de l'argument"
+  },
+  {
+   "nom": "Multiplication par le conjugué",
+   "description": "Pour simplifier un quotient de nombres complexes, multiplier numérateur et dénominateur par le conjugué du dénominateur afin d'obtenir un dénominateur réel.",
+   "role": "routine",
+   "etape": "Étape 2 : suppression de i au dénominateur"
+  },
+  {
+   "nom": "Orthogonalité par imaginaire pur",
+   "description": "Un quotient d'affixes imaginaire pur non nul traduit deux vecteurs orthogonaux ; un quotient réel traduit un alignement.",
+   "role": "cle",
+   "etape": "Étape 3 : interprétation du quotient en angle droit"
+  },
+  {
+   "nom": "Vérification par produit scalaire",
+   "description": "Contrôler un angle droit en vérifiant que le produit scalaire des coordonnées des deux vecteurs est nul.",
+   "role": "routine",
+   "etape": "Vérification finale"
+  }
+ ],
+ "prerequis": [
+  "Affixe d'un point et d'un vecteur",
+  "Conjugué et division de nombres complexes",
+  "Argument d'un nombre complexe",
+  "Produit scalaire dans le plan",
+  "Interprétation géométrique du quotient d'affixes"
+ ],
+ "piege": "Confondre l'angle géométrique non orienté avec l'argument du quotient, qui est orienté et peut valoir -π/2 au lieu de π/2 ; retenir la mesure positive.",
+ "_jetons_sortie": 742
+}

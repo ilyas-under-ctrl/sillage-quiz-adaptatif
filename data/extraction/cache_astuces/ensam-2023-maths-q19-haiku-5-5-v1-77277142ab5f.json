@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Nature d'un quadrilatère à partir de relations complexes sur les affixes",
+ "astuces": [
+  {
+   "nom": "Milieux des diagonales communs",
+   "description": "Une égalité de sommes d'affixes a+c=b+d traduit que deux segments opposés ont même milieu, ce qui caractérise un parallélogramme.",
+   "role": "cle",
+   "etape": "Étape 1 : déduire que ABCD est un parallélogramme"
+  },
+  {
+   "nom": "Module pour égalité des longueurs",
+   "description": "Passer au module d'un quotient d'affixes donne le rapport des longueurs des segments correspondants.",
+   "role": "cle",
+   "etape": "Étape 3 : obtenir AC = BD"
+  },
+  {
+   "nom": "Argument pour orthogonalité",
+   "description": "Un quotient d'affixes de module quelconque et d'argument π/2 modulo 2π signifie que les deux vecteurs sont orthogonaux.",
+   "role": "cle",
+   "etape": "Étape 4 : obtenir les diagonales perpendiculaires"
+  },
+  {
+   "nom": "Vérification de non-dégénérescence",
+   "description": "S'assurer que le quotient est défini et non nul pour écarter les points confondus ou alignés avant de conclure.",
+   "role": "routine",
+   "etape": "Étape 2 : vérifier b≠d et c≠a"
+  },
+  {
+   "nom": "Caractérisation par parallélogramme particulier",
+   "description": "Un parallélogramme ayant des diagonales de même longueur et perpendiculaires (rectangle et losange) est un carré.",
+   "role": "routine",
+   "etape": "Conclusion : combiner rectangle et losange en carré"
+  }
+ ],
+ "prerequis": [
+  "Affixes et vecteurs",
+  "Milieu d'un segment dans le plan complexe",
+  "Module d'un nombre complexe et distance",
+  "Argument et orthogonalité",
+  "Caractérisations du parallélogramme, du rectangle, du losange et du carré"
+ ],
+ "piege": "Confondre l'égalité des diagonales et leur perpendicularité : il faut les deux pour obtenir un carré, et oublier l'argument ou le module conduit à conclure seulement à un rectangle ou un losange.",
+ "_jetons_sortie": 744
+}

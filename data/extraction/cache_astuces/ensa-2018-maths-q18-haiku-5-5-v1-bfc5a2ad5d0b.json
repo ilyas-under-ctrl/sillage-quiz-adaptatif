@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Loi binomiale : probabilité d'un nombre donné de succès",
+ "astuces": [
+  {
+   "nom": "Modélisation par loi binomiale",
+   "description": "Identifier une répétition de n épreuves indépendantes à deux issues de probabilités constantes, et reconnaître la loi binomiale B(n, p) associée.",
+   "role": "cle",
+   "etape": "Étape 1 : reconnaître X ~ B(20, 1/4) à partir des choix indépendants à 4 options dont une seule correcte."
+  },
+  {
+   "nom": "Formule de la loi binomiale",
+   "description": "Calculer P(X = k) = C(n, k) p^k (1-p)^(n-k) pour une variable suivant une loi binomiale.",
+   "role": "routine",
+   "etape": "Étape 2 : appliquer la formule pour n = 0, où le coefficient binomial vaut 1."
+  },
+  {
+   "nom": "Vérification par dénombrement",
+   "description": "Contrôler une probabilité d'équiprobabilité en comptant les cas favorables sur le total des issues possibles.",
+   "role": "routine",
+   "etape": "Étape 3 : comparer 3^20 grilles fausses sur 4^20 grilles totales."
+  }
+ ],
+ "prerequis": [
+  "Probabilités conditionnelles et indépendance",
+  "Loi binomiale",
+  "Coefficients binomiaux",
+  "Dénombrement"
+ ],
+ "piege": "Confondre la probabilité de bonne réponse (1/4) avec celle de mauvaise réponse (3/4) en élevant le mauvais terme à la puissance, ou oublier que chaque question a 3 mauvaises réponses possibles.",
+ "_jetons_sortie": 556
+}

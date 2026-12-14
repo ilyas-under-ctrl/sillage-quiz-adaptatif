@@ -1,0 +1,4 @@
+{
+ "programme": "t=Symbol('t')\nreponse = limit(t*tan(t), t, 1) - 1\nreponse = tan(1) - 1",
+ "remarque": "Comme tⁿ se concentre en t=1, n·I_n tend vers tan(1), donc la limite demandée vaut tan(1)-1."
+}

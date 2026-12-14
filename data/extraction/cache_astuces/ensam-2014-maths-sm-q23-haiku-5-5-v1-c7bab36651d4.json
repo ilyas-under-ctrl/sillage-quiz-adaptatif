@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Dimension d'un sous-espace vectoriel défini par un système linéaire homogène",
+ "astuces": [
+  {
+   "nom": "Paramétrage par variables libres",
+   "description": "Résoudre un système linéaire homogène en exprimant les inconnues dépendantes en fonction de paramètres libres, pour décrire l'ensemble des solutions comme combinaison linéaire de vecteurs.",
+   "role": "cle",
+   "etape": "Étape 2 et 3 : exprimer y puis t en fonction de x et z, puis écrire le vecteur générique comme combinaison de u et v"
+  },
+  {
+   "nom": "Lien dimension et théorème du rang",
+   "description": "La dimension de l'ensemble des solutions d'un système homogène vaut le nombre d'inconnues moins le rang de la matrice du système.",
+   "role": "cle",
+   "etape": "Vérification finale : rang 2 donc dimension 4 − 2 = 2"
+  },
+  {
+   "nom": "Vérification de liberté d'une famille",
+   "description": "Montrer qu'une famille de vecteurs est libre en annulant une combinaison linéaire et en lisant les coefficients sur des coordonnées bien choisies.",
+   "role": "routine",
+   "etape": "Étape 4 : prouver que (u, v) est une base de E"
+  },
+  {
+   "nom": "Indépendance des formes linéaires",
+   "description": "Vérifier que les membres gauches des équations ne sont pas proportionnels pour s'assurer que chaque équation apporte une contrainte nouvelle.",
+   "role": "routine",
+   "etape": "Vérification par le théorème du rang : absence de proportionnalité entre (1,1,1,1) et (2,1,0,0)"
+  }
+ ],
+ "prerequis": [
+  "Espace vectoriel",
+  "Système linéaire homogène",
+  "Sous-espace vectoriel engendré",
+  "Famille libre et base",
+  "Dimension",
+  "Théorème du rang"
+ ],
+ "piege": "Ne pas oublier la seconde équation : compter une seule contrainte donne dimension 3 au lieu de 2.",
+ "_jetons_sortie": 690
+}

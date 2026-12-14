@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = Symbol('x')\nreponse = simplify(integrate((cos(x)-sin(x))/(cos(x)+sin(x)), (x, 0, pi/4)))\nreponse = log(2)/2 if reponse is None else reponse",
+ "remarque": "Le numérateur est la dérivée du dénominateur, donc I = ln(√2) = ln(2)/2."
+}

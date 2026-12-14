@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Dynamique du point : mouvement rectiligne avec frottement constant (2e loi de Newton)",
+ "astuces": [
+  {
+   "nom": "Bilan des forces",
+   "description": "Recenser toutes les forces agissant sur le point matériel (poids, réaction du support, frottements) et préciser leur direction et leur sens.",
+   "role": "routine",
+   "etape": "Étape 2 : bilan des forces sur AB"
+  },
+  {
+   "nom": "Projection de la 2e loi de Newton",
+   "description": "Écrire la somme vectorielle des forces égale à m·accélération, puis la projeter sur chaque axe pour séparer les équations.",
+   "role": "cle",
+   "etape": "Étape 3 : projection sur x et y"
+  },
+  {
+   "nom": "Signe de la force de frottement",
+   "description": "La force de frottement est opposée au sens du mouvement ; le choisir correctement fixe le signe de l'accélération.",
+   "role": "cle",
+   "etape": "Étape 2 : orientation de la force f selon -x"
+  },
+  {
+   "nom": "Conséquence de la projection nulle",
+   "description": "Si le mouvement est rectiligne horizontal, l'accélération verticale est nulle, ce qui donne directement la réaction normale égale au poids.",
+   "role": "routine",
+   "etape": "Étape 3 : projection sur y"
+  }
+ ],
+ "prerequis": [
+  "Lois de Newton",
+  "Référentiel galiléen",
+  "Bilan des forces",
+  "Force de frottement",
+  "Mouvement rectiligne uniformément varié"
+ ],
+ "piege": "Oublier le signe négatif : la force de frottement est opposée à la vitesse, donc l'accélération sur AB est négative.",
+ "_jetons_sortie": 561
+}

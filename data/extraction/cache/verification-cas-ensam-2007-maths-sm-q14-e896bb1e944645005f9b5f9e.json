@@ -1,0 +1,3 @@
+{
+ "programme": "from sympy import *\np = Symbol('p')\nvals = set()\nfor k in range(1, 40):\n    n = 2*k+1\n    S = lambda m: (m*(m+1)//2)**2\n    vals.add(gcd(gcd(S(n), S(n+1)), S(n+2)))\nreponse = Integer(list(vals)[0]) if len(vals) == 1 else None\n"
+}

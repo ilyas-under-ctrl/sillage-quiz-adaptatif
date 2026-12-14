@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Étudier $g$.**\n- Sur $]-\\infty,0[$, $g(t)=e^t$ est strictement croissante, à valeurs dans $]0,1[$.\n- Sur $[0,+\\infty[$, $g(t)=\\sqrt{t+1}$ est strictement croissante, à valeurs dans $[1,+\\infty[$.\n\nLes deux images sont disjointes et se raccordent en $1$. Donc $g$ est une bijection de $\\mathbb{R}$ sur $]0,+\\infty[$.\n\n**Étape 2 – Bijection réciproque.**\n- Si $0<y<1$ : $e^t=y \\iff t=\\ln y$.\n- Si $y\\ge 1$ : $\\sqrt{t+1}=y \\iff t=y^2-1$.\n\nAinsi $g^{-1}(y)=\\ln y$ pour $0<y<1$, et $g^{-1}(y)=y^2-1$ pour $y\\ge1$.\n\n**Étape 3 – Condition d'existence.**\n$g\\circ f(x)=2|x|$ impose $2|x|\\in\\,]0,+\\infty[$, c'est-à-dire $x\\neq 0$. En $x=0$, il faudrait $g(f(0))=0$, ce qui est impossible car $g>0$. Donc $f$ est définie sur $\\mathbb{R}^*$.\n\n**Étape 4 – Expression de $f$.**\nComme $g$ est bijective, $f(x)=g^{-1}(2|x|)$ :\n- si $0<2|x|<1$, soit $0<|x|<\\tfrac12$ : $f(x)=\\ln(2|x|)$ ;\n- si $2|x|\\ge1$, soit $|x|\\ge\\tfrac12$ : $f(x)=(2|x|)^2-1=4x^2-1$.\n\n**Vérification.**\n- Pour $|x|\\ge\\tfrac12$ : $f(x)=4x^2-1\\ge0$, donc $g(f(x))=\\sqrt{4x^2}=2|x|$.\n- Pour $0<|x|<\\tfrac12$ : $\\ln(2|x|)<0$, donc $g(f(x))=e^{\\ln(2|x|)}=2|x|$.\n\nLe résultat est bien vérifié dans les deux cas.",
+ "option": null,
+ "reponse": "f(x)=\\begin{cases}\\ln(2|x|) & \\text{si } 0<|x|<\\frac12\\\\ 4x^2-1 & \\text{si } |x|\\ge\\frac12\\end{cases}\\quad (x\\in\\mathbb{R}^*)",
+ "valeur_numerique": null,
+ "confiance": 0.88,
+ "_jetons_sortie": 1256
+}

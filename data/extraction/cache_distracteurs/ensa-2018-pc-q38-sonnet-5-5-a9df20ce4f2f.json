@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Volume molaire mal utilisé ou arrondi grossier du nombre de moles",
+   "categorie": "calcul",
+   "retour": "Refais le calcul pas à pas : $n=\\dfrac{20000}{95{,}3}$ puis $V=n\\times 24$ L, sans arrondir trop tôt. Ton résultat est trop faible, vérifie tes divisions et la conversion des litres en $\\mathrm{m^3}$.",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "Diviser par la masse molaire 95,3 avec une erreur de calcul ou d'arrondi",
+   "categorie": "calcul",
+   "retour": "Tu es proche, mais ton résultat est un peu trop faible. Reprends la division $20000/95{,}3$ avec soin, puis multiplie par $24$ L$\\cdot$mol$^{-1}$ avant de convertir en $\\mathrm{m^3}$.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Mauvais arrondi de n ou de V_M (ex. 22,4 remplacé, ou n surestimé)",
+   "categorie": "approximation",
+   "retour": "Ton résultat est un peu trop grand : refais $n=m/M$ avec $M(\\mathrm{MgCl_2})=95{,}3$ g$\\cdot$mol$^{-1}$, puis $V=n\\,V_M$ avec $V_M=24$ L$\\cdot$mol$^{-1}$. Vérifie ton arrondi de $n$ et la conversion $1\\ \\mathrm{m^3}=1000$ L.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 571
+}

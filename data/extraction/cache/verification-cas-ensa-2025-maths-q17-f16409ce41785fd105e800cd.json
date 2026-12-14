@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\na,b,c,d=2,-5,-6,4\nO=(2,-2,3)\nr=3\ndist=Abs(a*O[0]+b*O[1]+c*O[2]+d)/sqrt(a**2+b**2+c**2)\nt=-(a*O[0]+b*O[1]+c*O[2]+d)/Integer(a**2+b**2+c**2)\ncentre=(O[0]+a*t,O[1]+b*t,O[2]+c*t)\nif dist==0 and centre==O:\n    option=0\nelif dist<r and centre==(2,2,3):\n    option=1\nelif dist==r and centre==(2,2,3):\n    option=2\nelif dist==r and centre==(2,0,-3):\n    option=3\nelse:\n    option=None\nreponse=option\n",
+ "remarque": "La distance de Omega au plan est 0, donc le plan coupe la sphère selon un grand cercle de rayon 3 centré en Omega (option 0)."
+}

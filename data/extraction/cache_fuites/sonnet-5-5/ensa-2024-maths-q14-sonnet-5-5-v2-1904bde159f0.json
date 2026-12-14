@@ -1,0 +1,20 @@
+{
+ "options": {
+  "1": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "écris $123 = 10\\times 12+3$ et $121 = 5\\times 24+1$, puis recompte $2^3$ et $3^1$ modulo 11"
+  },
+  "2": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  },
+  "3": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  }
+ },
+ "_jetons_sortie": 417
+}

@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Limite d'une somme de n termes par encadrement (théorème des gendarmes)",
+ "astuces": [
+  {
+   "nom": "Encadrement par termes extrêmes",
+   "description": "Pour une somme de termes dépendant d'un indice k, borner chaque terme par le plus petit et le plus grand terme obtenus en faisant varier k dans son intervalle, la monotonie de la fonction utilisée donnant ces extrêmes.",
+   "role": "cle",
+   "etape": "Étape 2 : encadrement de n/(n²+k) entre n/(n²+n) et n/(n²+1)"
+  },
+  {
+   "nom": "Sommation d'inégalités",
+   "description": "Additionner membre à membre les encadrements de chaque terme d'une somme de N termes pour obtenir un encadrement de la somme, en multipliant les bornes par le nombre de termes.",
+   "role": "routine",
+   "etape": "Étape 3 : passage de n inégalités à l'encadrement de S_n"
+  },
+  {
+   "nom": "Limite de fraction rationnelle à l'infini",
+   "description": "Pour trouver la limite d'une fraction rationnelle en l'infini, diviser numérateur et dénominateur par la plus haute puissance présente afin de faire apparaître des termes tendant vers zéro.",
+   "role": "routine",
+   "etape": "Étape 4 : limites des bornes n²/(n²+n) et n²/(n²+1)"
+  },
+  {
+   "nom": "Théorème des gendarmes",
+   "description": "Si une suite est comprise entre deux suites convergeant vers la même limite finie, elle converge vers cette limite commune.",
+   "role": "cle",
+   "etape": "Étape 5 : conclusion sur la limite de S_n"
+  }
+ ],
+ "prerequis": [
+  "Suites et sommes finies (sigma)",
+  "Monotonie de la fonction inverse",
+  "Limites de suites rationnelles",
+  "Théorème des gendarmes (encadrement)"
+ ],
+ "piege": "Encadrer chaque terme en oubliant que la somme comporte n termes : il faut multiplier les bornes par n, et ne pas encadrer seulement le terme général sans sommer.",
+ "_jetons_sortie": 719
+}

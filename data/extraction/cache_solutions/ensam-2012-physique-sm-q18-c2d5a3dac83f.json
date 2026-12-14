@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Circuit étudié.** Avec $K_1$ et $K_2$ fermés, et $K_3$, $K_4$ ouverts, le circuit se réduit à un circuit série : générateur $E$, conducteur ohmique $R_1$ et condensateur $C$. On suppose, comme dans un montage de charge classique, que la branche $R_1$–$C$ est branchée directement aux bornes du générateur.\n\n**Étape 2 – Loi d'additivité des tensions.** Dans la maille :\n$$E = R_1 i + u_C, \\quad \\text{avec } i = C\\frac{du_C}{dt}.$$\n\n**Étape 3 – Régime permanent.** Quand le condensateur est totalement chargé, $u_C$ ne varie plus, donc $\\frac{du_C}{dt}=0$. Le courant est alors nul : $i=0$, et la tension aux bornes de $R_1$ s'annule aussi : $u_{R_1}=R_1 i=0$.\n\n**Étape 4 – Résultat.** La loi des mailles donne :\n$$u_C = E = 10\\ \\mathrm{V}.$$",
+ "option": null,
+ "reponse": "u_C = E = 10\\ \\mathrm{V}",
+ "valeur_numerique": 10,
+ "confiance": 0.93,
+ "_jetons_sortie": 472
+}

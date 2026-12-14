@@ -1,0 +1,13 @@
+{
+ "options": {
+  "B": {
+   "retour": "Ton erreur porte sur le signe du terme $\\ln(x+1)$, que tu sembles croire négatif. Rappelle-toi où $\\ln$ s'annule, puis regarde dans quel intervalle se trouve $x+1$ quand $x\\ge 0$, avant d'étudier chaque terme de la somme séparément.",
+   "retour_note": ""
+  },
+  "C": {
+   "retour": "Tu as sans doute reporté sur $\\ln(x+1)$ le changement de signe que $\\ln x$ présente en $1$. Ici l'argument du logarithme n'est pas $x$ : compare plutôt $x+1$ à la valeur où $\\ln$ s'annule, pour les $x$ de l'intervalle étudié.",
+   "retour_note": ""
+  }
+ },
+ "_jetons_sortie": 281
+}

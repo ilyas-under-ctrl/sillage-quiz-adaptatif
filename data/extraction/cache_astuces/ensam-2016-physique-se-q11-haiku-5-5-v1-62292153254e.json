@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Rayon de courbure d'une trajectoire paramétrée (mouvement plan)",
+ "astuces": [
+  {
+   "nom": "Dérivation des coordonnées (vitesse et accélération)",
+   "description": "Obtenir le vecteur vitesse et le vecteur accélération en dérivant une ou deux fois les coordonnées par rapport au temps.",
+   "role": "routine",
+   "etape": "Étapes 1 et 2 : calcul de v et de a"
+  },
+  {
+   "nom": "Décomposition de l'accélération (tangentielle et normale)",
+   "description": "Écrire l'accélération comme somme d'une composante tangentielle dv/dt et d'une composante normale, orthogonales, avec a² = a_t² + a_n².",
+   "role": "cle",
+   "etape": "Étapes 3 et 4 : extraction de a_n à partir de a et a_t"
+  },
+  {
+   "nom": "Produit vectoriel pour l'accélération normale",
+   "description": "Utiliser |ẋÿ − ẏẍ| = v·a_n pour retrouver directement la composante normale de l'accélération, sans passer par la norme.",
+   "role": "routine",
+   "etape": "Étape 4 : vérification de a_n"
+  },
+  {
+   "nom": "Relation rayon de courbure et accélération normale",
+   "description": "Exprimer le rayon de courbure par R_c = v² / a_n, le carré de la vitesse divisé par la composante normale.",
+   "role": "cle",
+   "etape": "Étape 5 : calcul de R_c"
+  }
+ ],
+ "prerequis": [
+  "Dérivées temporelles de position, vitesse, accélération",
+  "Norme d'un vecteur",
+  "Repère de Frenet (composantes tangentielle et normale)",
+  "Rayon de courbure",
+  "Produit vectoriel en dimension 2"
+ ],
+ "piege": "Oublier le carré de la vitesse dans R_c = v²/a_n (ou inverser la fraction), ce qui conduit aux exposants ±1/2 au lieu de ±3/2.",
+ "_jetons_sortie": 673
+}

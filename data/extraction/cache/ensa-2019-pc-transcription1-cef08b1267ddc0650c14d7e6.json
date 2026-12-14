@@ -1,0 +1,947 @@
+{
+ "fichiers": [
+  {
+   "sortie": "data/questions/ensa/ensa-2019-pc.json",
+   "sujet": {
+    "concours": "ENSA",
+    "annee": 2019,
+    "matiere": "physique-chimie",
+    "fichiers": [
+     "ensa-physique-chimie-2019.pdf"
+    ],
+    "tache": "ensa-2019-pc",
+    "remarque": "Transcription par agent, à valider. Épreuve de physique-chimie, QCM Q21 à Q40, sans corrigé : toutes les réponses ont été résolues par le modèle.",
+    "ignorees": [],
+    "manquantes": []
+   },
+   "questions": [
+    {
+     "id": "ensa-2019-pc-q21",
+     "concours": "ENSA",
+     "annee": 2019,
+     "matiere": "physique",
+     "chapitre": "P09",
+     "filiere": null,
+     "origine": "annale",
+     "source": {
+      "fichier": "ensa-physique-chimie-2019.pdf",
+      "page": 1,
+      "question_originale": "Q21"
+     },
+     "groupe": null,
+     "contexte": null,
+     "depend_de": null,
+     "enonce": "On présente les trajectoires, le vecteur-vitesse $\\vec{v}$ et le vecteur-accélération $\\vec{a}$ du centre d'inertie $G$ d'une balle, où $\\sum\\vec{F}$ est le vecteur représentant la résultante des forces exercées sur la balle en mouvement (situations N°1, N°2 et N°3 de la figure). Choisir la proposition correcte parmi les propositions suivantes :",
+     "type": "qcm",
+     "options": [
+      "Le mouvement de la représentation N°1 est circulaire et uniforme.",
+      "La trajectoire de la situation N°2 ne peut pas être rectiligne.",
+      "Au sommet de la trajectoire de la situation N°3, $\\vec{v}$ est un vecteur nul.",
+      "Le vecteur $\\vec{a}$ de la balle est dirigé vers le haut lors de la montée dans la situation N°3."
+     ],
+     "bonne_reponse": 1,
+     "reponse": null,
+     "reponse_numerique": null,
+     "tolerance": null,
+     "unite": null,
+     "provenance_reponse": "modele",
+     "explication": "Dans la situation N°2, $\\sum\\vec{F}$ (donc $\\vec{a}$) est perpendiculaire à $\\vec{v}$ : la direction de la vitesse change, la trajectoire s'incurve et ne peut donc pas être rectiligne. En N°1, $\\vec{a}$ possède une composante tangentielle : le mouvement n'est pas uniforme. En N°3, au sommet, la vitesse est horizontale et non nulle. Pendant la montée, $\\vec{a}$ est dirigé vers le bas.",
+     "difficulte_estimee": 2,
+     "figure": {
+      "page": "data/pages/ensa-physique-chimie-2019/p01.png",
+      "bbox": [
+       0.18,
+       0.27,
+       0.86,
+       0.4
+      ],
+      "description": "Trois trajectoires N°1, N°2, N°3 avec les vecteurs v, a et somme des forces"
+     },
+     "confiance_extraction": 0.9,
+     "langue": "fr",
+     "forme": null,
+     "statut": "a_valider",
+     "annotateur": "agent-claude",
+     "notes": ""
+    },
+    {
+     "id": "ensa-2019-pc-q22",
+     "concours": "ENSA",
+     "annee": 2019,
+     "matiere": "physique",
+     "chapitre": "P09",
+     "filiere": null,
+     "origine": "annale",
+     "source": {
+      "fichier": "ensa-physique-chimie-2019.pdf",
+      "page": 1,
+      "question_originale": "Q22"
+     },
+     "groupe": "ensa-2019-pc-ex2",
+     "contexte": "On dispose sur un plan horizontal trois corps $M_1$, $M_2$ et $M_3$ de masses respectivement $2$, $5$ et $8\\ \\mathrm{kg}$, reliés par des ficelles inextensibles et de masse négligeable. Le corps $M_3$ de $8\\ \\mathrm{kg}$ est entraîné par une force $F=60\\ \\mathrm{N}$. Lors du mouvement des trois corps, les forces de frottement sont supposées négligeables. La ficelle entre $M_1$ et $M_2$ exerce la tension $\\vec{T_1}$, celle entre $M_2$ et $M_3$ la tension $\\vec{T_2}$.",
+     "depend_de": null,
+     "enonce": "Les accélérations en ($\\mathrm{m\\cdot s^{-2}}$) de $M_1$, $M_2$ et $M_3$, dans cet ordre, sont :",
+     "type": "qcm",
+     "options": [
+      "$(10,\\ 5,\\ 4)$",
+      "$(4,\\ 5,\\ 10)$",
+      "$(4,\\ 4,\\ 4)$",
+      "$(4,\\ 10,\\ 5)$"
+     ],
+     "bonne_reponse": 2,
+     "reponse": null,
+     "reponse_numerique": null,
+     "tolerance": null,
+     "unite": null,
+     "provenance_reponse": "modele",
+     "explication": "Les ficelles sont inextensibles : les trois corps ont la même accélération. On applique la deuxième loi de Newton au système entier : $a=\\dfrac{F}{m_1+m_2+m_3}=\\dfrac{60}{15}=4\\ \\mathrm{m\\cdot s^{-2}}$.",
+     "difficulte_estimee": 1,
+     "figure": {
+      "page": "data/pages/ensa-physique-chimie-2019/p01.png",
+      "bbox": [
+       0.26,
+       0.59,
+       0.74,
+       0.66
+      ],
+      "description": "Trois corps M1, M2, M3 reliés par des ficelles, tirés par la force F"
+     },
+     "confiance_extraction": 0.95,
+     "langue": "fr",
+     "forme": null,
+     "statut": "a_valider",
+     "annotateur": "agent-claude",
+     "notes": ""
+    },
+    {
+     "id": "ensa-2019-pc-q23",
+     "concours": "ENSA",
+     "annee": 2019,
+     "matiere": "physique",
+     "chapitre": "P09",
+     "filiere": null,
+     "origine": "annale",
+     "source": {
+      "fichier": "ensa-physique-chimie-2019.pdf",
+      "page": 1,
+      "question_originale": "Q23"
+     },
+     "groupe": "ensa-2019-pc-ex2",
+     "contexte": "On dispose sur un plan horizontal trois corps $M_1$, $M_2$ et $M_3$ de masses respectivement $2$, $5$ et $8\\ \\mathrm{kg}$, reliés par des ficelles inextensibles et de masse négligeable. Le corps $M_3$ de $8\\ \\mathrm{kg}$ est entraîné par une force $F=60\\ \\mathrm{N}$. Lors du mouvement des trois corps, les forces de frottement sont supposées négligeables. La ficelle entre $M_1$ et $M_2$ exerce la tension $\\vec{T_1}$, celle entre $M_2$ et $M_3$ la tension $\\vec{T_2}$.",
+     "depend_de": "ensa-2019-pc-q22",
+     "enonce": "Les tensions $T_1$ et $T_2$ en (N) des ficelles, dans cet ordre, sont :",
+     "type": "qcm",
+     "options": [
+      "$(10,\\ 8)$",
+      "$(28,\\ 28)$",
+      "$(20,\\ 10)$",
+      "$(8,\\ 28)$"
+     ],
+     "bonne_reponse": 3,
+     "reponse": null,
+     "reponse_numerique": null,
+     "tolerance": null,
+     "unite": null,
+     "provenance_reponse": "modele",
+     "explication": "On prend $a=4\\ \\mathrm{m\\cdot s^{-2}}$. Pour $M_1$ seul : $T_1=m_1a=8\\ \\mathrm{N}$. Pour le système $\\{M_1,M_2\\}$ : $T_2=(m_1+m_2)a=28\\ \\mathrm{N}$.",
+     "difficulte_estimee": 2,
+     "figure": {
+      "page": "data/pages/ensa-physique-chimie-2019/p01.png",
+      "bbox": [
+       0.26,
+       0.59,
+       0.74,
+       0.66
+      ],
+      "description": "Trois corps M1, M2, M3 reliés par des ficelles, tirés par la force F"
+     },
+     "confiance_extraction": 0.95,
+     "langue": "fr",
+     "forme": null,
+     "statut": "a_valider",
+     "annotateur": "agent-claude",
+     "notes": ""
+    },
+    {
+     "id": "ensa-2019-pc-q24",
+     "concours": "ENSA",
+     "annee": 2019,
+     "matiere": "physique",
+     "chapitre": "P11",
+     "filiere": null,
+     "origine": "annale",
+     "source": {
+      "fichier": "ensa-physique-chimie-2019.pdf",
+      "page": 1,
+      "question_originale": "Q24"
+     },
+     "groupe": "ensa-2019-pc-ex3",
+     "contexte": "On considère un mobile de masse $m$ relié à deux ressorts idéaux $R_1$ et $R_2$ de raideurs $k_1$ et $k_2$, situés de part et d'autre du mobile, et pouvant se déplacer sans frottement suivant un plan horizontal.",
+     "depend_de": null,
+     "enonce": "Quelle formule vérifie la fréquence des oscillations du mobile ?",
+     "type": "qcm",
+     "options": [
+      "$f=\\dfrac{1}{2\\pi}\\sqrt{\\dfrac{k_1+k_2}{m}}$",
+      "$f=\\dfrac{1}{2\\pi}\\sqrt{\\dfrac{k_1k_2}{m(k_1+k_2)}}$",
+      "$f=\\dfrac{1}{2\\pi}\\sqrt{\\dfrac{k_1k_2}{m|k_1-k_2|}}$",
+      "$f=\\dfrac{1}{2\\pi}\\sqrt{\\dfrac{|k_1-k_2|}{m}}$"
+     ],
+     "bonne_reponse": 0,
+     "reponse": null,
+     "reponse_numerique": null,
+     "tolerance": null,
+     "unite": null,
+     "provenance_reponse": "modele",
+     "explication": "Un déplacement $x$ du mobile allonge un ressort et comprime l'autre de $x$. La force de rappel vaut donc $-(k_1+k_2)x$. On obtient $m\\ddot{x}+(k_1+k_2)x=0$, d'où $f=\\dfrac{1}{2\\pi}\\sqrt{\\dfrac{k_1+k_2}{m}}$.",
+     "difficulte_estimee": 2,
+     "figure": {
+      "page": "data/pages/ensa-physique-chimie-2019/p01.png",
+      "bbox": [
+       0.68,
+       0.79,
+       0.93,
+       0.87
+      ],
+      "description": "Mobile m entre deux ressorts k1 et k2 sur un plan horizontal"
+     },
+     "confiance_extraction": 0.9,
+     "langue": "fr",
+     "forme": null,
+     "statut": "a_valider",
+     "annotateur": "agent-claude",
+     "notes": ""
+    },
+    {
+     "id": "ensa-2019-pc-q25",
+     "concours": "ENSA",
+     "annee": 2019,
+     "matiere": "physique",
+     "chapitre": "P11",
+     "filiere": null,
+     "origine": "annale",
+     "source": {
+      "fichier": "ensa-physique-chimie-2019.pdf",
+      "page": 2,
+      "question_originale": "Q25"
+     },
+     "groupe": "ensa-2019-pc-ex3",
+     "contexte": "On considère un mobile de masse $m$ relié à deux ressorts idéaux $R_1$ et $R_2$ de raideurs $k_1$ et $k_2$, situés de part et d'autre du mobile, et pouvant se déplacer sans frottement suivant un plan horizontal.",
+     "depend_de": null,
+     "enonce": "La longueur $l_1$ du ressort $R_1$ à l'équilibre du mobile est donnée par :",
+     "type": "qcm",
+     "options": [
+      "$l_1=\\dfrac{k_1}{k_2}l_0$",
+      "$l_1=\\dfrac{k_1l_0+k_2d}{k_1k_2}$",
+      "$l_1=\\dfrac{(k_1-k_2)l_0+k_2d}{k_1+k_2}$",
+      "$l_1=\\dfrac{(k_1+k_2)l_0+k_2d}{k_1-k_2}$"
+     ],
+     "bonne_reponse": 2,
+     "reponse": null,
+     "reponse_numerique": null,
+     "tolerance": null,
+     "unite": null,
+     "provenance_reponse": "modele",
+     "explication": "On note $l_0$ la longueur à vide commune et $d$ la distance totale $l_1+l_2$. À l'équilibre, $k_1(l_1-l_0)=k_2(l_2-l_0)$ avec $l_2=d-l_1$. On en déduit $(k_1+k_2)l_1=(k_1-k_2)l_0+k_2d$, d'où la réponse C.",
+     "difficulte_estimee": 3,
+     "figure": {
+      "page": "data/pages/ensa-physique-chimie-2019/p01.png",
+      "bbox": [
+       0.68,
+       0.79,
+       0.93,
+       0.87
+      ],
+      "description": "Mobile m entre deux ressorts k1 et k2 sur un plan horizontal"
+     },
+     "confiance_extraction": 0.75,
+     "langue": "fr",
+     "forme": null,
+     "statut": "a_valider",
+     "annotateur": "agent-claude",
+     "notes": "Le sujet ne définit ni $l_0$ ni $d$. On a supposé que $l_0$ est la longueur à vide commune aux deux ressorts et que $d=l_1+l_2$ (distance entre les attaches, taille du mobile négligée). Chapitre approché : équilibre de ressorts."
+    },
+    {
+     "id": "ensa-2019-pc-q26",
+     "concours": "ENSA",
+     "annee": 2019,
+     "matiere": "physique",
+     "chapitre": "P09",
+     "filiere": null,
+     "origine": "annale",
+     "source": {
+      "fichier": "ensa-physique-chimie-2019.pdf",
+      "page": 2,
+      "question_originale": "Q26"
+     },
+     "groupe": null,
+     "contexte": null,
+     "depend_de": null,
+     "enonce": "On considère le dispositif représenté ci-contre : deux ressorts verticaux en série, le ressort du haut fixé au plafond portant $M_1$, et le ressort du bas accroché à $M_1$ portant $M_2$. Les deux ressorts sont de masse négligeable et présentent la même raideur égale à $100\\ \\mathrm{N\\cdot m^{-1}}$. Les masses $M_1$ et $M_2$ ont la même valeur, égale à $1\\ \\mathrm{kg}$. Choisir la proposition correcte parmi les propositions suivantes :",
+     "type": "qcm",
+     "options": [
+      "Le ressort du haut s'allonge de $20\\ \\mathrm{cm}$",
+      "Les deux ressorts s'allongent de $20\\ \\mathrm{cm}$",
+      "Le ressort du bas ne s'allonge pas",
+      "Les deux ressorts s'allongent de $10\\ \\mathrm{cm}$"
+     ],
+     "bonne_reponse": 0,
+     "reponse": null,
+     "reponse_numerique": null,
+     "tolerance": null,
+     "unite": null,
+     "provenance_reponse": "modele",
+     "explication": "Le ressort du haut supporte les deux masses : $\\Delta l_1=\\dfrac{2mg}{k}=\\dfrac{20}{100}=0{,}20\\ \\mathrm{m}$. Le ressort du bas ne supporte que $M_2$ : $\\Delta l_2=\\dfrac{mg}{k}=0{,}10\\ \\mathrm{m}$ (avec $g=10\\ \\mathrm{m\\cdot s^{-2}}$).",
+     "difficulte_estimee": 2,
+     "figure": {
+      "page": "data/pages/ensa-physique-chimie-2019/p02.png",
+      "bbox": [
+       0.85,
+       0.16,
+       0.94,
+       0.27
+      ],
+      "description": "Deux ressorts verticaux en série avec les masses M1 et M2"
+     },
+     "confiance_extraction": 0.9,
+     "langue": "fr",
+     "forme": null,
+     "statut": "a_valider",
+     "annotateur": "agent-claude",
+     "notes": "On a pris $g=10\\ \\mathrm{m\\cdot s^{-2}}$. Chapitre approché : équilibre statique de ressorts."
+    },
+    {
+     "id": "ensa-2019-pc-q27",
+     "concours": "ENSA",
+     "annee": 2019,
+     "matiere": "physique",
+     "chapitre": "P01",
+     "filiere": null,
+     "origine": "annale",
+     "source": {
+      "fichier": "ensa-physique-chimie-2019.pdf",
+      "page": 2,
+      "question_originale": "Q27"
+     },
+     "groupe": "ensa-2019-pc-ex5",
+     "contexte": "Une corde, comme le montre la figure, subit une perturbation qui se propage de gauche à droite avec une célérité $v=5\\ \\mathrm{m\\cdot s^{-1}}$. La source $S$ est en $x=0$ ; le front avant de la perturbation $M_1$ est en $x=30\\ \\mathrm{cm}$, le maximum $M_2$ en $x=40\\ \\mathrm{cm}$ et la queue $M_3$ en $x=60\\ \\mathrm{cm}$.",
+     "depend_de": null,
+     "enonce": "La valeur du retard temporel $\\tau$ du point $M_1$ par rapport à la source de l'onde $S$ est :",
+     "type": "qcm",
+     "options": [
+      "$\\tau=6{,}0\\ \\mathrm{ms}$",
+      "$\\tau=0{,}60\\ \\mathrm{ms}$",
+      "$\\tau=60\\ \\mathrm{ms}$",
+      "$\\tau=12\\ \\mathrm{ms}$"
+     ],
+     "bonne_reponse": 2,
+     "reponse": null,
+     "reponse_numerique": null,
+     "tolerance": null,
+     "unite": null,
+     "provenance_reponse": "modele",
+     "explication": "Le retard vaut $\\tau=\\dfrac{SM_1}{v}=\\dfrac{0{,}30}{5}=0{,}060\\ \\mathrm{s}=60\\ \\mathrm{ms}$.",
+     "difficulte_estimee": 1,
+     "figure": {
+      "page": "data/pages/ensa-physique-chimie-2019/p02.png",
+      "bbox": [
+       0.2,
+       0.33,
+       0.84,
+       0.44
+      ],
+      "description": "Aspect de la corde avec S, M1, M2, M3 ; axe x en cm de 0 à 100"
+     },
+     "confiance_extraction": 0.85,
+     "langue": "fr",
+     "forme": null,
+     "statut": "a_valider",
+     "annotateur": "agent-claude",
+     "notes": "Lu sur la figure : M1 ≈ 30 cm, M2 ≈ 40 cm, M3 ≈ 60 cm."
+    },
+    {
+     "id": "ensa-2019-pc-q28",
+     "concours": "ENSA",
+     "annee": 2019,
+     "matiere": "physique",
+     "chapitre": "P01",
+     "filiere": null,
+     "origine": "annale",
+     "source": {
+      "fichier": "ensa-physique-chimie-2019.pdf",
+      "page": 2,
+      "question_originale": "Q28"
+     },
+     "groupe": "ensa-2019-pc-ex5",
+     "contexte": "Une corde, comme le montre la figure, subit une perturbation qui se propage de gauche à droite avec une célérité $v=5\\ \\mathrm{m\\cdot s^{-1}}$. La source $S$ est en $x=0$ ; le front avant de la perturbation $M_1$ est en $x=30\\ \\mathrm{cm}$, le maximum $M_2$ en $x=40\\ \\mathrm{cm}$ et la queue $M_3$ en $x=60\\ \\mathrm{cm}$.",
+     "depend_de": null,
+     "enonce": "La photo de la corde a été prise à une date choisie comme origine du temps ($t_0=0$). La distance séparant le maximum d'amplitude de l'onde et la source à la date $t_1=0{,}20\\ \\mathrm{s}$ sera de :",
+     "type": "qcm",
+     "options": [
+      "$1{,}40\\ \\mathrm{m}$",
+      "$0{,}4\\ \\mathrm{m}$",
+      "$1{,}2\\ \\mathrm{m}$",
+      "$2{,}4\\ \\mathrm{m}$"
+     ],
+     "bonne_reponse": 0,
+     "reponse": null,
+     "reponse_numerique": null,
+     "tolerance": null,
+     "unite": null,
+     "provenance_reponse": "modele",
+     "explication": "Le maximum est en $x=0{,}40\\ \\mathrm{m}$ à $t_0=0$. En $0{,}20\\ \\mathrm{s}$, il parcourt $5\\times0{,}20=1{,}0\\ \\mathrm{m}$. Sa distance à la source vaut donc $1{,}40\\ \\mathrm{m}$.",
+     "difficulte_estimee": 2,
+     "figure": {
+      "page": "data/pages/ensa-physique-chimie-2019/p02.png",
+      "bbox": [
+       0.2,
+       0.33,
+       0.84,
+       0.44
+      ],
+      "description": "Aspect de la corde avec S, M1, M2, M3 ; axe x en cm de 0 à 100"
+     },
+     "confiance_extraction": 0.85,
+     "langue": "fr",
+     "forme": null,
+     "statut": "a_valider",
+     "annotateur": "agent-claude",
+     "notes": "Lu sur la figure : maximum M2 ≈ 40 cm."
+    },
+    {
+     "id": "ensa-2019-pc-q29",
+     "concours": "ENSA",
+     "annee": 2019,
+     "matiere": "physique",
+     "chapitre": "P01",
+     "filiere": null,
+     "origine": "annale",
+     "source": {
+      "fichier": "ensa-physique-chimie-2019.pdf",
+      "page": 2,
+      "question_originale": "Q29"
+     },
+     "groupe": "ensa-2019-pc-ex6",
+     "contexte": "On considère deux objets $A$ et $B$ flottant sur la surface de la mer. Ils sont séparés d'une distance $d=51\\ \\mathrm{m}$. Ils subissent une houle (une série de vagues) d'amplitude $2{,}0\\ \\mathrm{m}$, considérée comme une onde sinusoïdale de période $T=9{,}1\\ \\mathrm{s}$. La distance qui sépare $A$ et $B$ est la distance minimale pour laquelle les deux objets vibrent en phase. À la date $t=0$, l'objet $A$ est au sommet d'une vague.",
+     "depend_de": null,
+     "enonce": "Choisir parmi les quatre représentations $y(t)$ celle qui correspond au mouvement de l'objet $A$ en fonction du temps.",
+     "type": "qcm",
+     "options": [
+      "représentation 2",
+      "représentation 1",
+      "représentation 3",
+      "représentation 4"
+     ],
+     "bonne_reponse": 2,
+     "reponse": null,
+     "reponse_numerique": null,
+     "tolerance": null,
+     "unite": null,
+     "provenance_reponse": "modele",
+     "explication": "Le mouvement de $A$ doit avoir une amplitude de $2\\ \\mathrm{m}$, une période d'environ $9\\ \\mathrm{s}$ et partir d'un sommet ($y=2\\ \\mathrm{m}$) à $t=0$. La représentation 3 réunit ces trois conditions. La représentation 2 a une amplitude de $1\\ \\mathrm{m}$, la représentation 4 une période trop courte, et la représentation 1 ne commence pas au sommet.",
+     "difficulte_estimee": 2,
+     "figure": {
+      "page": "data/pages/ensa-physique-chimie-2019/p02.png",
+      "bbox": [
+       0.43,
+       0.69,
+       0.94,
+       0.89
+      ],
+      "description": "Quatre graphes y(t) (représentations 1 à 4), y en m de -2 à 2, t en s de 0 à 20"
+     },
+     "confiance_extraction": 0.6,
+     "langue": "fr",
+     "forme": null,
+     "statut": "a_valider",
+     "annotateur": "agent-claude",
+     "notes": "Lu : représentation 3 avec amplitude 2 m, y(0) ≈ 2, période ≈ 9 s ; représentation 1 avec amplitude 2 mais premier maximum décalé (≈ 1 s). Réponse incertaine : la distinction entre les représentations 1 et 3 dépend de la lecture du graphe."
+    },
+    {
+     "id": "ensa-2019-pc-q30",
+     "concours": "ENSA",
+     "annee": 2019,
+     "matiere": "physique",
+     "chapitre": "P01",
+     "filiere": null,
+     "origine": "annale",
+     "source": {
+      "fichier": "ensa-physique-chimie-2019.pdf",
+      "page": 2,
+      "question_originale": "Q30"
+     },
+     "groupe": "ensa-2019-pc-ex6",
+     "contexte": "On considère deux objets $A$ et $B$ flottant sur la surface de la mer. Ils sont séparés d'une distance $d=51\\ \\mathrm{m}$. Ils subissent une houle (une série de vagues) d'amplitude $2{,}0\\ \\mathrm{m}$, considérée comme une onde sinusoïdale de période $T=9{,}1\\ \\mathrm{s}$. La distance qui sépare $A$ et $B$ est la distance minimale pour laquelle les deux objets vibrent en phase. À la date $t=0$, l'objet $A$ est au sommet d'une vague.",
+     "depend_de": null,
+     "enonce": "L'objet $B$ à $t=0$ se trouve :",
+     "type": "qcm",
+     "options": [
+      "au sommet",
+      "au creux",
+      "en position nulle",
+      "on ne peut rien dire"
+     ],
+     "bonne_reponse": 0,
+     "reponse": null,
+     "reponse_numerique": null,
+     "tolerance": null,
+     "unite": null,
+     "provenance_reponse": "modele",
+     "explication": "$A$ et $B$ vibrent en phase ($d=\\lambda$). À chaque instant, $B$ est donc dans le même état que $A$ : au sommet à $t=0$.",
+     "difficulte_estimee": 1,
+     "figure": null,
+     "confiance_extraction": 0.95,
+     "langue": "fr",
+     "forme": null,
+     "statut": "a_valider",
+     "annotateur": "agent-claude",
+     "notes": ""
+    },
+    {
+     "id": "ensa-2019-pc-q31",
+     "concours": "ENSA",
+     "annee": 2019,
+     "matiere": "physique",
+     "chapitre": "P01",
+     "filiere": null,
+     "origine": "annale",
+     "source": {
+      "fichier": "ensa-physique-chimie-2019.pdf",
+      "page": 3,
+      "question_originale": "Q31"
+     },
+     "groupe": "ensa-2019-pc-ex6",
+     "contexte": "On considère deux objets $A$ et $B$ flottant sur la surface de la mer. Ils sont séparés d'une distance $d=51\\ \\mathrm{m}$. Ils subissent une houle (une série de vagues) d'amplitude $2{,}0\\ \\mathrm{m}$, considérée comme une onde sinusoïdale de période $T=9{,}1\\ \\mathrm{s}$. La distance qui sépare $A$ et $B$ est la distance minimale pour laquelle les deux objets vibrent en phase. À la date $t=0$, l'objet $A$ est au sommet d'une vague.",
+     "depend_de": null,
+     "enonce": "Les dates pour lesquelles l'objet $A$ se trouve au creux d'une vague s'expriment par ($n$ entier naturel) :",
+     "type": "qcm",
+     "options": [
+      "$t=nT$",
+      "$t=\\left(\\dfrac{n}{2}\\right)T$",
+      "$t=(n+1)T$",
+      "$t=\\left(n+\\dfrac{1}{2}\\right)T$"
+     ],
+     "bonne_reponse": 3,
+     "reponse": null,
+     "reponse_numerique": null,
+     "tolerance": null,
+     "unite": null,
+     "provenance_reponse": "modele",
+     "explication": "$y_A(t)=2\\cos\\left(\\dfrac{2\\pi t}{T}\\right)$ est minimal quand $\\dfrac{2\\pi t}{T}=\\pi+2n\\pi$, soit $t=\\left(n+\\dfrac12\\right)T$.",
+     "difficulte_estimee": 1,
+     "figure": null,
+     "confiance_extraction": 0.95,
+     "langue": "fr",
+     "forme": null,
+     "statut": "a_valider",
+     "annotateur": "agent-claude",
+     "notes": ""
+    },
+    {
+     "id": "ensa-2019-pc-q32",
+     "concours": "ENSA",
+     "annee": 2019,
+     "matiere": "physique",
+     "chapitre": "P03",
+     "filiere": null,
+     "origine": "annale",
+     "source": {
+      "fichier": "ensa-physique-chimie-2019.pdf",
+      "page": 3,
+      "question_originale": "Q32"
+     },
+     "groupe": null,
+     "contexte": null,
+     "depend_de": null,
+     "enonce": "Soit $N_0$ le nombre de noyaux radioactifs présents à un instant considéré « initial » d'une population de noyaux radioactifs. Soit $t_{1/2}$ le temps de demi-vie des noyaux constituant cette population. Le nombre de noyaux $N(nt_{1/2})$ qui restent au bout de la durée $nt_{1/2}$ est :",
+     "type": "qcm",
+     "options": [
+      "$N(nt_{1/2})=(N_0)^{1/n}$",
+      "$N(nt_{1/2})=\\dfrac{N_0}{2^n}$",
+      "$N(nt_{1/2})=N_0e^{-2n}$",
+      "$N(nt_{1/2})=\\dfrac{N_0}{2n}$"
+     ],
+     "bonne_reponse": 1,
+     "reponse": null,
+     "reponse_numerique": null,
+     "tolerance": null,
+     "unite": null,
+     "provenance_reponse": "modele",
+     "explication": "Chaque demi-vie divise le nombre de noyaux par 2. Au bout de $n$ demi-vies, il reste $N_0/2^n$.",
+     "difficulte_estimee": 1,
+     "figure": null,
+     "confiance_extraction": 0.95,
+     "langue": "fr",
+     "forme": null,
+     "statut": "a_valider",
+     "annotateur": "agent-claude",
+     "notes": ""
+    },
+    {
+     "id": "ensa-2019-pc-q33",
+     "concours": "ENSA",
+     "annee": 2019,
+     "matiere": "physique",
+     "chapitre": "P05",
+     "filiere": null,
+     "origine": "annale",
+     "source": {
+      "fichier": "ensa-physique-chimie-2019.pdf",
+      "page": 3,
+      "question_originale": "Q33"
+     },
+     "groupe": "ensa-2019-pc-ex8",
+     "contexte": "On considère quatre circuits électriques (a), (b), (c) et (d). Les quatre circuits sont alimentés à travers un interrupteur $K$ par un générateur parfait de force électromotrice $E$. La bobine est supposée idéale, d'inductance $L$.\n(a) : $R$ et $C$ en série avec le générateur.\n(b) : $R$ et $C$ en parallèle, branchés directement sur le générateur.\n(c) : $R$ et $L$ en parallèle, branchés directement sur le générateur.\n(d) : $R_1$ en parallèle avec $C$, ce dipôle étant en série avec l'ensemble $R_2$ en parallèle avec $L$.\nOn ferme l'interrupteur $K$ à l'instant $t=0$. Soit $i(t)$ le courant débité par le générateur.",
+     "depend_de": null,
+     "enonce": "Circuit (a) : vers quelle valeur tend la tension $u_R$ aux bornes de la résistance $R$ lorsque $t\\to\\infty$ ?",
+     "type": "qcm",
+     "options": [
+      "$u_R=0$",
+      "$u_R=E$",
+      "$u_R=E/2$",
+      "$u_R=-E$"
+     ],
+     "bonne_reponse": 0,
+     "reponse": null,
+     "reponse_numerique": null,
+     "tolerance": null,
+     "unite": null,
+     "provenance_reponse": "modele",
+     "explication": "En régime permanent, le condensateur est chargé ($u_C=E$) et le courant s'annule. On a donc $u_R=Ri=0$.",
+     "difficulte_estimee": 1,
+     "figure": {
+      "page": "data/pages/ensa-physique-chimie-2019/p03.png",
+      "bbox": [
+       0.22,
+       0.36,
+       0.88,
+       0.6
+      ],
+      "description": "Quatre circuits (a), (b), (c), (d) avec générateur E, interrupteur K, R, C, L"
+     },
+     "confiance_extraction": 0.9,
+     "langue": "fr",
+     "forme": null,
+     "statut": "a_valider",
+     "annotateur": "agent-claude",
+     "notes": ""
+    },
+    {
+     "id": "ensa-2019-pc-q34",
+     "concours": "ENSA",
+     "annee": 2019,
+     "matiere": "physique",
+     "chapitre": "P05",
+     "filiere": null,
+     "origine": "annale",
+     "source": {
+      "fichier": "ensa-physique-chimie-2019.pdf",
+      "page": 3,
+      "question_originale": "Q34"
+     },
+     "groupe": "ensa-2019-pc-ex8",
+     "contexte": "On considère quatre circuits électriques (a), (b), (c) et (d). Les quatre circuits sont alimentés à travers un interrupteur $K$ par un générateur parfait de force électromotrice $E$. La bobine est supposée idéale, d'inductance $L$.\n(a) : $R$ et $C$ en série avec le générateur.\n(b) : $R$ et $C$ en parallèle, branchés directement sur le générateur.\n(c) : $R$ et $L$ en parallèle, branchés directement sur le générateur.\n(d) : $R_1$ en parallèle avec $C$, ce dipôle étant en série avec l'ensemble $R_2$ en parallèle avec $L$.\nOn ferme l'interrupteur $K$ à l'instant $t=0$. Soit $i(t)$ le courant débité par le générateur.",
+     "depend_de": null,
+     "enonce": "Circuit (b) : dès la fermeture de l'interrupteur $K$, quelle valeur prend $i(t)$ ?",
+     "type": "qcm",
+     "options": [
+      "$i(t)=0$",
+      "$i(t)=\\dfrac{E}{R}$",
+      "$i(t)=\\dfrac{E}{R}e^{-t/\\tau}$ avec $\\tau=RC$",
+      "$i(t)\\to\\infty$"
+     ],
+     "bonne_reponse": 3,
+     "reponse": null,
+     "reponse_numerique": null,
+     "tolerance": null,
+     "unite": null,
+     "provenance_reponse": "modele",
+     "explication": "Le condensateur est branché directement aux bornes du générateur parfait, sans résistance en série. Sa tension doit passer instantanément de $0$ à $E$, ce qui exige un courant de charge infini à la fermeture : $i(t)\\to\\infty$.",
+     "difficulte_estimee": 3,
+     "figure": {
+      "page": "data/pages/ensa-physique-chimie-2019/p03.png",
+      "bbox": [
+       0.22,
+       0.36,
+       0.88,
+       0.6
+      ],
+      "description": "Quatre circuits (a), (b), (c), (d) avec générateur E, interrupteur K, R, C, L"
+     },
+     "confiance_extraction": 0.8,
+     "langue": "fr",
+     "forme": null,
+     "statut": "a_valider",
+     "annotateur": "agent-claude",
+     "notes": "Raisonnement idéalisé : générateur parfait sans résistance interne."
+    },
+    {
+     "id": "ensa-2019-pc-q35",
+     "concours": "ENSA",
+     "annee": 2019,
+     "matiere": "physique",
+     "chapitre": "P06",
+     "filiere": null,
+     "origine": "annale",
+     "source": {
+      "fichier": "ensa-physique-chimie-2019.pdf",
+      "page": 3,
+      "question_originale": "Q35"
+     },
+     "groupe": "ensa-2019-pc-ex8",
+     "contexte": "On considère quatre circuits électriques (a), (b), (c) et (d). Les quatre circuits sont alimentés à travers un interrupteur $K$ par un générateur parfait de force électromotrice $E$. La bobine est supposée idéale, d'inductance $L$.\n(a) : $R$ et $C$ en série avec le générateur.\n(b) : $R$ et $C$ en parallèle, branchés directement sur le générateur.\n(c) : $R$ et $L$ en parallèle, branchés directement sur le générateur.\n(d) : $R_1$ en parallèle avec $C$, ce dipôle étant en série avec l'ensemble $R_2$ en parallèle avec $L$.\nOn ferme l'interrupteur $K$ à l'instant $t=0$. Soit $i(t)$ le courant débité par le générateur.",
+     "depend_de": null,
+     "enonce": "Circuit (c) : dès la fermeture de l'interrupteur $K$, quelle valeur prend $i(t)$ ?",
+     "type": "qcm",
+     "options": [
+      "$i(t)=0$",
+      "$i(t)=\\dfrac{E}{R}$",
+      "$i(t)=\\dfrac{E}{R}e^{-t/\\tau}$ avec $\\tau=\\dfrac{L}{R}$",
+      "$i(t)\\to\\infty$"
+     ],
+     "bonne_reponse": 1,
+     "reponse": null,
+     "reponse_numerique": null,
+     "tolerance": null,
+     "unite": null,
+     "provenance_reponse": "modele",
+     "explication": "À la fermeture, le courant dans la bobine est continu et vaut donc $0$. La résistance, soumise à $E$, est traversée par $E/R$. Le générateur débite donc $i=E/R$ dès la fermeture.",
+     "difficulte_estimee": 2,
+     "figure": {
+      "page": "data/pages/ensa-physique-chimie-2019/p03.png",
+      "bbox": [
+       0.22,
+       0.36,
+       0.88,
+       0.6
+      ],
+      "description": "Quatre circuits (a), (b), (c), (d) avec générateur E, interrupteur K, R, C, L"
+     },
+     "confiance_extraction": 0.85,
+     "langue": "fr",
+     "forme": null,
+     "statut": "a_valider",
+     "annotateur": "agent-claude",
+     "notes": "On interprète « dès la fermeture » comme l'instant $t=0^+$."
+    },
+    {
+     "id": "ensa-2019-pc-q36",
+     "concours": "ENSA",
+     "annee": 2019,
+     "matiere": "physique",
+     "chapitre": "P13",
+     "filiere": null,
+     "origine": "annale",
+     "source": {
+      "fichier": "ensa-physique-chimie-2019.pdf",
+      "page": 3,
+      "question_originale": "Q36"
+     },
+     "groupe": "ensa-2019-pc-ex8",
+     "contexte": "On considère quatre circuits électriques (a), (b), (c) et (d). Les quatre circuits sont alimentés à travers un interrupteur $K$ par un générateur parfait de force électromotrice $E$. La bobine est supposée idéale, d'inductance $L$.\n(a) : $R$ et $C$ en série avec le générateur.\n(b) : $R$ et $C$ en parallèle, branchés directement sur le générateur.\n(c) : $R$ et $L$ en parallèle, branchés directement sur le générateur.\n(d) : $R_1$ en parallèle avec $C$, ce dipôle étant en série avec l'ensemble $R_2$ en parallèle avec $L$.\nOn ferme l'interrupteur $K$ à l'instant $t=0$. Soit $i(t)$ le courant débité par le générateur.",
+     "depend_de": null,
+     "enonce": "Circuit (d) : en régime stationnaire établi (ou permanent), la tension aux bornes de $R_1$ est :",
+     "type": "qcm",
+     "options": [
+      "$u_{R_1}=0$",
+      "$u_{R_1}=E\\dfrac{R_1}{R_1+R_2}$",
+      "$u_{R_1}=E$",
+      "$u_{R_1}=E\\dfrac{R_1R_2C}{L}$"
+     ],
+     "bonne_reponse": 2,
+     "reponse": null,
+     "reponse_numerique": null,
+     "tolerance": null,
+     "unite": null,
+     "provenance_reponse": "modele",
+     "explication": "En régime permanent, la bobine idéale se comporte comme un fil : elle court-circuite $R_2$, et la tension à ses bornes est nulle. Le condensateur se comporte comme un interrupteur ouvert. Toute la tension $E$ se retrouve donc aux bornes de $R_1$ : $u_{R_1}=E$.",
+     "difficulte_estimee": 3,
+     "figure": {
+      "page": "data/pages/ensa-physique-chimie-2019/p03.png",
+      "bbox": [
+       0.22,
+       0.36,
+       0.88,
+       0.6
+      ],
+      "description": "Quatre circuits (a), (b), (c), (d) avec générateur E, interrupteur K, R, C, L"
+     },
+     "confiance_extraction": 0.85,
+     "langue": "fr",
+     "forme": null,
+     "statut": "a_valider",
+     "annotateur": "agent-claude",
+     "notes": "Chapitre approché : circuit mixte RC/RL en régime permanent."
+    },
+    {
+     "id": "ensa-2019-pc-q37",
+     "concours": "ENSA",
+     "annee": 2019,
+     "matiere": "physique",
+     "chapitre": "P05",
+     "filiere": null,
+     "origine": "annale",
+     "source": {
+      "fichier": "ensa-physique-chimie-2019.pdf",
+      "page": 4,
+      "question_originale": "Q37"
+     },
+     "groupe": null,
+     "contexte": null,
+     "depend_de": null,
+     "enonce": "Dans le circuit électrique représenté (générateur $E$, résistance $R_1$, commutateur ; branche commune constituée de $R_2$ en série avec $C$ ; en position (2), une seconde résistance $R_2$), le commutateur est placé dans un premier temps sur la position (1), de telle sorte qu'un régime permanent est atteint. À l'instant $t=0$, il est placé en position (2). On s'intéresse à l'évolution du courant $i(t)$ en fonction du temps. Parmi les quatre évolutions représentées sur le graphique, choisir la représentation qui traduit correctement l'évolution du courant $i(t)$ en fonction du temps.",
+     "type": "qcm",
+     "options": [
+      "Évolution (a)",
+      "Évolution (b)",
+      "Évolution (c)",
+      "Évolution (d)"
+     ],
+     "bonne_reponse": 3,
+     "reponse": null,
+     "reponse_numerique": null,
+     "tolerance": null,
+     "unite": null,
+     "provenance_reponse": "modele",
+     "explication": "En position (1), le régime permanent est atteint : $u_C=E$. En position (2), le condensateur se décharge à travers $R_2+R_2=2R_2$. Le courant vaut $i(0)=\\dfrac{E}{2R_2}$ puis décroît exponentiellement vers 0 : c'est la courbe (d).",
+     "difficulte_estimee": 3,
+     "figure": {
+      "page": "data/pages/ensa-physique-chimie-2019/p04.png",
+      "bbox": [
+       0.14,
+       0.08,
+       0.87,
+       0.24
+      ],
+      "description": "Circuit à commutateur (E, R1, R2, C, R2) et graphe i(t) des évolutions (a), (b), (c), (d) avec les valeurs E/(2R2) et E/(2R2+R1)"
+     },
+     "confiance_extraction": 0.85,
+     "langue": "fr",
+     "forme": null,
+     "statut": "a_valider",
+     "annotateur": "agent-claude",
+     "notes": "Lu sur le graphe : la courbe (d) part de $E/(2R_2)$ et décroît ; la courbe (b) part de $E/(2R_2+R_1)$."
+    },
+    {
+     "id": "ensa-2019-pc-q38",
+     "concours": "ENSA",
+     "annee": 2019,
+     "matiere": "physique",
+     "chapitre": "P02",
+     "filiere": null,
+     "origine": "annale",
+     "source": {
+      "fichier": "ensa-physique-chimie-2019.pdf",
+      "page": 4,
+      "question_originale": "Q38"
+     },
+     "groupe": null,
+     "contexte": null,
+     "depend_de": null,
+     "enonce": "Une onde plane monochromatique visible de longueur d'onde $\\lambda$ éclaire une fente fine de largeur $l$ pratiquée dans un écran opaque. La figure de diffraction observée sur un écran de projection situé à la distance $D$ derrière la fente présente une frange centrale brillante limitée par deux franges sombres. L'expression de la largeur de la frange centrale brillante de cette figure de diffraction est :",
+     "type": "qcm",
+     "options": [
+      "$2\\dfrac{\\lambda D}{l}$",
+      "$2\\dfrac{\\lambda l}{D}$",
+      "$2\\dfrac{lD}{\\lambda}$",
+      "$2\\dfrac{D}{\\lambda l}$"
+     ],
+     "bonne_reponse": 0,
+     "reponse": null,
+     "reponse_numerique": null,
+     "tolerance": null,
+     "unite": null,
+     "provenance_reponse": "modele",
+     "explication": "Le demi-écart angulaire vaut $\\theta=\\dfrac{\\lambda}{l}$. Aux petits angles, $\\tan\\theta\\approx\\theta=\\dfrac{L/2}{D}$, d'où $L=\\dfrac{2\\lambda D}{l}$.",
+     "difficulte_estimee": 1,
+     "figure": null,
+     "confiance_extraction": 0.95,
+     "langue": "fr",
+     "forme": null,
+     "statut": "a_valider",
+     "annotateur": "agent-claude",
+     "notes": ""
+    },
+    {
+     "id": "ensa-2019-pc-q39",
+     "concours": "ENSA",
+     "annee": 2019,
+     "matiere": "chimie",
+     "chapitre": "C04",
+     "filiere": null,
+     "origine": "annale",
+     "source": {
+      "fichier": "ensa-physique-chimie-2019.pdf",
+      "page": 4,
+      "question_originale": "Q39"
+     },
+     "groupe": "ensa-2019-pc-ex11",
+     "contexte": "On réalise une pile avec les couples $Au^{3+}_{(aq)}/Au_{(s)}$ et $Cu^{2+}_{(aq)}/Cu_{(s)}$. $[Cu^{2+}]_i$ et $[Au^{3+}]_i$ sont respectivement les concentrations initiales des ions du cuivre et de l'or. Un ampèremètre indique que le courant électrique circule de la demi-pile à l'or vers la demi-pile au cuivre.",
+     "depend_de": null,
+     "enonce": "Choisir la proposition correcte parmi les quatre suivantes :",
+     "type": "qcm",
+     "options": [
+      "les électrons circulent de la demi-pile au cuivre vers la demi-pile à l'or",
+      "il y a réduction sur l'électrode de cuivre",
+      "dans la pile, les cations vont de la demi-pile à l'or vers la demi-pile au cuivre",
+      "la cathode est l'électrode du cuivre"
+     ],
+     "bonne_reponse": 0,
+     "reponse": null,
+     "reponse_numerique": null,
+     "tolerance": null,
+     "unite": null,
+     "provenance_reponse": "modele",
+     "explication": "À l'extérieur de la pile, le courant va de l'or (pôle $+$, cathode, siège de la réduction de $Au^{3+}$) vers le cuivre (pôle $-$, anode, siège de l'oxydation). Les électrons circulent dans le sens inverse du courant, donc du cuivre vers l'or. Dans le pont salin, les cations migrent vers la cathode, c'est-à-dire vers l'or.",
+     "difficulte_estimee": 2,
+     "figure": null,
+     "confiance_extraction": 0.95,
+     "langue": "fr",
+     "forme": null,
+     "statut": "a_valider",
+     "annotateur": "agent-claude",
+     "notes": ""
+    },
+    {
+     "id": "ensa-2019-pc-q40",
+     "concours": "ENSA",
+     "annee": 2019,
+     "matiere": "chimie",
+     "chapitre": "C04",
+     "filiere": null,
+     "origine": "annale",
+     "source": {
+      "fichier": "ensa-physique-chimie-2019.pdf",
+      "page": 4,
+      "question_originale": "Q40"
+     },
+     "groupe": "ensa-2019-pc-ex11",
+     "contexte": "On réalise une pile avec les couples $Au^{3+}_{(aq)}/Au_{(s)}$ et $Cu^{2+}_{(aq)}/Cu_{(s)}$. $[Cu^{2+}]_i$ et $[Au^{3+}]_i$ sont respectivement les concentrations initiales des ions du cuivre et de l'or. Un ampèremètre indique que le courant électrique circule de la demi-pile à l'or vers la demi-pile au cuivre.",
+     "depend_de": null,
+     "enonce": "Le quotient de réaction initial $Q_i$ s'exprime par :",
+     "type": "qcm",
+     "options": [
+      "$Q_i=\\dfrac{[Cu^{2+}]_i^3}{[Au^{3+}]_i^2}$",
+      "$Q_i=\\dfrac{[Cu^{2+}]_i^2}{[Au^{3+}]_i^3}$",
+      "$Q_i=\\dfrac{[Cu^{2+}]_i}{[Au^{3+}]_i}$",
+      "$Q_i=\\dfrac{[Au^{3+}]_i^2}{[Cu^{2+}]_i^3}$"
+     ],
+     "bonne_reponse": 0,
+     "reponse": null,
+     "reponse_numerique": null,
+     "tolerance": null,
+     "unite": null,
+     "provenance_reponse": "modele",
+     "explication": "La réaction spontanée est $3Cu_{(s)}+2Au^{3+}_{(aq)}\\rightleftharpoons 3Cu^{2+}_{(aq)}+2Au_{(s)}$. Les solides n'interviennent pas dans le quotient, d'où $Q_i=\\dfrac{[Cu^{2+}]_i^3}{[Au^{3+}]_i^2}$.",
+     "difficulte_estimee": 2,
+     "figure": null,
+     "confiance_extraction": 0.95,
+     "langue": "fr",
+     "forme": null,
+     "statut": "a_valider",
+     "annotateur": "agent-claude",
+     "notes": ""
+    }
+   ]
+  }
+ ]
+}

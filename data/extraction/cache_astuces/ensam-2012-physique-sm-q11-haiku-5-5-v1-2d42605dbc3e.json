@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Point de raccordement de deux régimes linéaires (couple moteur à palier puis décroissance)",
+ "astuces": [
+  {
+   "nom": "Continuité au point de raccordement",
+   "description": "Au point où une courbe passe d'un régime constant à un régime affine, les deux expressions prennent la même valeur ; on écrit l'égalité en ce point pour trouver l'abscisse de raccordement.",
+   "role": "cle",
+   "etape": "Écrire T_e(ω_c) = T_max car la courbe est continue en ω_c"
+  },
+  {
+   "nom": "Lecture graphique des régimes",
+   "description": "Repérer sur la courbe le domaine où la grandeur reste constante et le domaine où elle varie linéairement, pour choisir la bonne expression à utiliser.",
+   "role": "routine",
+   "etape": "Identifier sur la figure 5 le palier T_max pour ω ≤ ω_c, puis la décroissance linéaire"
+  },
+  {
+   "nom": "Résolution d'équation du premier degré",
+   "description": "Isoler l'inconnue dans une équation affine en la faisant passer dans un membre puis en divisant par son coefficient.",
+   "role": "routine",
+   "etape": "Calculer ω_c = (153 − 34)/1,16"
+  },
+  {
+   "nom": "Conversion d'unités de vitesse angulaire",
+   "description": "Convertir une vitesse angulaire en rad/s vers des tours par minute en multipliant par 60 et en divisant par 2π.",
+   "role": "routine",
+   "etape": "Convertir ω_c en tr/min pour vérification"
+  }
+ ],
+ "prerequis": [
+  "Fonctions affines",
+  "Continuité d'une fonction en un point",
+  "Lecture graphique",
+  "Résolution d'équations du premier degré",
+  "Conversion d'unités angulaires"
+ ],
+ "piege": "Confondre le point de raccordement avec l'ordonnée à l'origine 153, ou oublier que le couple vaut T_max (et non 0) à ω_c, ce qui conduit à poser 153 − 1,16ω_c = 0.",
+ "_jetons_sortie": 691
+}

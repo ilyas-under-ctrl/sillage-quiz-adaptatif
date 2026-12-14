@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx=Symbol('x')\nf=1/(x*log(2))-1/(2**x-1)\ns=series(f,x,0,4).removeO()\nd1=diff(s,x).subs(x,0)\nd2=diff(s,x,2).subs(x,0)\nreponse=simplify(d1)\noption=1 if simplify(d1+log(2)/12)==0 and d2!=1 else 4",
+ "remarque": "Développement en série : f = 1/2 - x ln2/12 + ..., donc f'(0) = -ln2/12 et f''(0)=0 ; option 1."
+}

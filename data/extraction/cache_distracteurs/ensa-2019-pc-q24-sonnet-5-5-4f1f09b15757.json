@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Raideur équivalente en série utilisée au lieu du parallèle",
+   "categorie": "notion",
+   "retour": "Tu as appliqué $k_{eq}=\\dfrac{k_1k_2}{k_1+k_2}$, valable pour des ressorts bout à bout. Ici les deux ressorts agissent sur le même point : fais le bilan des forces de rappel sur le mobile.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Raideur en série et différence de raideurs mélangées",
+   "categorie": "formule",
+   "retour": "Cette expression ne correspond à aucune association de ressorts. Écris la deuxième loi de Newton sur $x$ en additionnant les deux forces de rappel, puis identifie $\\omega_0^2$.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Forces de rappel soustraites au lieu d'être additionnées",
+   "categorie": "signe",
+   "retour": "Tu as soustrait les raideurs, comme si les deux forces s'opposaient. Quand le mobile se déplace, un ressort s'allonge et l'autre se raccourcit : les deux rappels pointent vers $O$ et s'additionnent.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 425
+}

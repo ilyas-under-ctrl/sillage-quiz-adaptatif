@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Dérivée d'un quotient de radicaux par dérivée logarithmique",
+ "astuces": [
+  {
+   "nom": "Dérivée logarithmique",
+   "description": "Pour un produit ou quotient de puissances, on passe au logarithme népérien (fonction strictement positive) puis on dérive : f'/f = (ln f)', ce qui transforme produits, quotients et racines en sommes de termes simples.",
+   "role": "cle",
+   "etape": "Étape 1 : écrire ln f puis dériver pour obtenir f'/f"
+  },
+  {
+   "nom": "Racines en exposants fractionnaires",
+   "description": "Réécrire racines n-ièmes et puissances sous la forme (u)^(p/q) pour appliquer ln(u^a)=a ln u et dériver facilement.",
+   "role": "routine",
+   "etape": "Étape 1 : écrire ln f = 1/2 ln(x-1) - 2/3 ln(x+2) - 3/2 ln(x+3)"
+  },
+  {
+   "nom": "Réduction au même dénominateur",
+   "description": "Additionner des fractions rationnelles en les mettant sur un dénominateur commun, développer le numérateur puis le factoriser.",
+   "role": "routine",
+   "etape": "Étape 2 : dénominateur 6(x-1)(x+2)(x+3), numérateur -2(5x²+x-24)"
+  },
+  {
+   "nom": "Simplification des radicaux",
+   "description": "Recomposer f' = f × (f'/f) en regroupant les puissances de même base : u × u^(a) = u^(a+1), ce qui donne les exposants 5/3 et 5/2 attendus.",
+   "role": "routine",
+   "etape": "Étape 3 : obtenir les radicaux au cube et à la puissance 5"
+  },
+  {
+   "nom": "Contrôle du signe asymptotique",
+   "description": "Vérifier le résultat par un équivalent en l'infini (f ~ x^α) qui donne le sens de variation et donc le signe de f'.",
+   "role": "routine",
+   "etape": "Étape 4 : f ~ x^(-5/3) donc f' < 0 à l'infini"
+  }
+ ],
+ "prerequis": [
+  "Dérivée de ln u",
+  "Propriétés du logarithme népérien",
+  "Puissances fractionnaires et racines",
+  "Développement et factorisation d'un trinôme",
+  "Équivalents en l'infini"
+ ],
+ "piege": "Oublier le signe moins global (ou se tromper dans le numérateur) : les options proposées ressemblent beaucoup au bon résultat, et l'option D est l'option retenue malgré le signe manquant.",
+ "_jetons_sortie": 872
+}

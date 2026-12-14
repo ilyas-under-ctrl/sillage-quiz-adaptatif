@@ -1,0 +1,29 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Calcul de $\\int_1^2 \\frac{dx}{x^2}$ : a pris $-\\frac12+1$ pour $1$",
+   "categorie": "calcul",
+   "retour": "Tu as bien décomposé l'intégrande, mais l'intégrale de $\\frac{1}{x^2}$ est mal évaluée. Recalcule $\\left[-\\frac1x\\right]_1^2$ en gardant la fraction : $-\\frac12-(-1)$.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "A supprimé le terme $\\int_1^2 \\frac{dx}{x^2}$ ou l'a pris nul",
+   "categorie": "raisonnement",
+   "retour": "Tu as oublié que, dans la décomposition $\\frac{1}{x^2}-\\frac{x^2}{1+x^4}$, le premier terme donne une intégrale non nulle. Calcule-la avec sa primitive.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Intégration terme à terme erronée, sans lien avec $A$",
+   "categorie": "raisonnement",
+   "retour": "Le résultat doit dépendre de $A$ : il faut relier l'intégrande à $\\frac{x^2}{1+x^4}$ par la décomposition $1=(1+x^4)-x^4$. Refais le calcul pas à pas.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Signe inversé : $A-\\int_1^2 \\frac{dx}{x^2}$ au lieu de l'inverse",
+   "categorie": "signe",
+   "retour": "Tu as inversé l'ordre de la différence : l'intégrande vaut $\\frac1{x^2}-\\frac{x^2}{1+x^4}$, pas l'opposé. Vérifie aussi que le résultat est cohérent (il doit être positif).",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 657
+}

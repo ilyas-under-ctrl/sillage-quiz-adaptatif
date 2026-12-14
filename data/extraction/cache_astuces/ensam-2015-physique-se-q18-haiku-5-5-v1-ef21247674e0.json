@@ -1,0 +1,32 @@
+{
+ "type_exercice": "Vitesse d'une particule à partir de ses coordonnées paramétriques (module de la vitesse)",
+ "astuces": [
+  {
+   "nom": "Dérivation des coordonnées",
+   "description": "La composante de la vitesse suivant un axe est la dérivée par rapport au temps de la coordonnée correspondante.",
+   "role": "cle",
+   "etape": "Calcul de V_x = dx/dt et V_y = dy/dt"
+  },
+  {
+   "nom": "Évaluation à un instant donné",
+   "description": "Remplacer le temps par la valeur demandée dans les expressions des composantes de la vitesse pour obtenir sa valeur à cet instant.",
+   "role": "routine",
+   "etape": "Calcul de V_x et V_y à t = 2 s"
+  },
+  {
+   "nom": "Module par Pythagore",
+   "description": "Le module d'un vecteur du plan est la racine carrée de la somme des carrés de ses composantes orthogonales.",
+   "role": "routine",
+   "etape": "Calcul de ||V|| = racine de (V_x² + V_y²)"
+  }
+ ],
+ "prerequis": [
+  "Cinématique du point",
+  "Vitesse comme dérivée du vecteur position",
+  "Composantes d'un vecteur dans un repère orthonormé",
+  "Norme euclidienne d'un vecteur",
+  "Dérivation des polynômes"
+ ],
+ "piege": "Oublier de dériver le terme en t³ (ou une constante) de y(t), ou ne prendre qu'une composante de la vitesse dans le module.",
+ "_jetons_sortie": 506
+}

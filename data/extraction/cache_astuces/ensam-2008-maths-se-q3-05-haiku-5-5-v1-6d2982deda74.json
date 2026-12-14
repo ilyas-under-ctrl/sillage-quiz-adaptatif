@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Limite en +∞ d'une fonction monotone (contre-exemple)",
+ "astuces": [
+  {
+   "nom": "Contre-exemple pour réfuter",
+   "description": "Pour réfuter une affirmation générale, exhiber une fonction satisfaisant toutes les hypothèses mais contredisant la conclusion.",
+   "role": "cle",
+   "etape": "Choix de f(x)=1/x sur ]0,+∞[ comme contre-exemple"
+  },
+  {
+   "nom": "Vérification de la monotonie par dérivée",
+   "description": "Établir la stricte décroissance d'une fonction en calculant sa dérivée et en étudiant son signe.",
+   "role": "routine",
+   "etape": "Calcul de f'(x)=-1/x² < 0 pour montrer la stricte décroissance"
+  },
+  {
+   "nom": "Limite de fonction de référence",
+   "description": "Reconnaître et utiliser la limite usuelle d'une fonction inverse ou puissance négative en +∞.",
+   "role": "routine",
+   "etape": "Calcul de la limite de 1/x en +∞ égale à 0"
+  },
+  {
+   "nom": "Théorème de la limite monotone",
+   "description": "Une fonction monotone sur un intervalle ouvert admet une limite en chaque borne ; cette limite est finie si la fonction est bornée dans le sens correspondant, infinie sinon.",
+   "role": "routine",
+   "etape": "Rappel de la caractérisation de la limite par minoration"
+  }
+ ],
+ "prerequis": [
+  "Limites de fonctions",
+  "Monotonie et dérivée",
+  "Théorème de la limite monotone",
+  "Fonctions de référence (inverse)",
+  "Logique : négation d'une affirmation générale"
+ ],
+ "piege": "Confondre « fonction strictement décroissante » avec « fonction tendant vers −∞ » : une décroissance peut aussi bien converger vers une limite finie.",
+ "_jetons_sortie": 633
+}

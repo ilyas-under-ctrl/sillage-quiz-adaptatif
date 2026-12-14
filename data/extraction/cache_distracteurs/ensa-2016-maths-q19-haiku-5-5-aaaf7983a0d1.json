@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "signe de cos(π) mal pris, +1 au lieu de -1",
+   "categorie": "signe",
+   "retour": "Tu as pris $\\cos\\pi=+1$ au lieu de $\\cos\\pi=-1$ dans le crochet de la première intégration par parties. Refais l'évaluation de $-\\frac{x^2\\cos(\\pi x)}{\\pi}$ en $x=1$ et en $x=0$ en gardant le signe exact.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "terme 1/π du crochet oublié, seul 2/π·(-2/π²) gardé",
+   "categorie": "formule",
+   "retour": "Le crochet $\\left[-\\frac{x^2\\cos(\\pi x)}{\\pi}\\right]_0^1$ ne vaut pas zéro : il contribue $\\frac{1}{\\pi}$ à l'intégrale. Ne l'oublie pas dans la somme finale.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "signe global inversé, -(π²-4)/π³ obtenu par confusion de signes",
+   "categorie": "signe",
+   "retour": "Le résultat final doit être positif puisque $x^2\\sin(\\pi x)\\ge 0$ sur $[0,1]$. Vérifie le signe de chaque terme de $\\frac{1}{\\pi}-\\frac{4}{\\pi^3}$ et l'ordre de la soustraction.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 524
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "1. Système : l'ion de masse $m$ et de charge $q>0$, dans le référentiel du laboratoire supposé galiléen. Son poids est négligeable, donc seule la force électrique $\\vec F = q\\vec E$ agit entre $P_1$ et $P_2$.\n\n2. Le travail de la force électrique entre $P_1$ et $P_2$ vaut $W_{P_1\\to P_2}(\\vec F) = q\\,(V_{P_1}-V_{P_2}) = q\\,(U_1-U_2)$.\n\n3. Théorème de l'énergie cinétique, avec une vitesse initiale nulle :\n$$\\tfrac12 m v^2 - 0 = q\\,(U_1-U_2).$$\n\n4. On en déduit :\n$$v=\\sqrt{\\dfrac{2q(U_1-U_2)}{m}}.$$\nL'expression est bien définie car l'ion positif est accéléré, ce qui impose $U_1>U_2$.\n\n5. Options écartées :\n- B : erreur de signe, la racine porterait sur une quantité négative.\n- C : il manque le facteur $2$, et le signe est faux.\n- D : c'est l'expression de $v^2$, pas de $v$ (et elle n'est pas homogène à une vitesse).\n\nRéponse : A",
+ "option": 0,
+ "reponse": "v=\\sqrt{\\dfrac{2q(U_1-U_2)}{m}}",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 623
+}

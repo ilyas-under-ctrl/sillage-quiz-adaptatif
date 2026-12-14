@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Fréquence de l'enveloppe prise pour celle de la porteuse",
+   "categorie": "notion",
+   "retour": "Tu as lu la période de l'enveloppe lente (environ $100\\ \\mu s$), qui correspond au signal modulant. La porteuse est l'oscillation rapide : compte ses oscillations pour trouver sa période.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Mauvais comptage des oscillations rapides, période surestimée",
+   "categorie": "lecture_enonce",
+   "retour": "Cette valeur correspond à une période de $50\\ \\mu s$, bien trop longue pour les oscillations rapides. Recompte les pics sur $20\\ \\mu s$ puis calcule $T$ et $f=1/T$ avec soin.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Oscillations comptées en double (pics et creux) ou période de $2{,}5\\ \\mu s$",
+   "categorie": "lecture_enonce",
+   "retour": "Cette fréquence correspond à une période de $2{,}5\\ \\mu s$, soit deux fois trop courte : tu as sans doute compté pics et creux. Une période correspond à un seul pic, recompte.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 429
+}

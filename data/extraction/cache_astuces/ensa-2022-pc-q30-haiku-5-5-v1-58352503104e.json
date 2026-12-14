@@ -1,0 +1,43 @@
+{
+ "type_exercice": "Rendement d'une conversion d'énergie (panneau photovoltaïque), puissance puis énergie journalière",
+ "astuces": [
+  {
+   "nom": "Conversion d'unités de puissance surfacique",
+   "description": "Ramener un flux surfacique donné en énergie par unité de temps et de surface (kJ/m²/s) en puissance par unité de surface (W/m²) pour pouvoir le multiplier par une aire.",
+   "role": "routine",
+   "etape": "Étape 1 : passage de 1 kJ/m²/s à 1000 W/m²"
+  },
+  {
+   "nom": "Puissance reçue par une surface",
+   "description": "La puissance reçue par un capteur est le produit du flux surfacique incident par l'aire de la surface captrice.",
+   "role": "routine",
+   "etape": "Étape 1 : 1000 W/m² × 4 m² = 4000 W"
+  },
+  {
+   "nom": "Rendement comme rapport de puissances",
+   "description": "Le rendement de conversion est le rapport entre la puissance utile en sortie et la puissance incidente en entrée, ce qui permet de passer de l'une à l'autre par multiplication.",
+   "role": "cle",
+   "etape": "Étape 2 : P_él = 0,12 × 4000 W = 480 W"
+  },
+  {
+   "nom": "Énergie par puissance et durée",
+   "description": "L'énergie fournie pendant une durée donnée est le produit de la puissance constante par cette durée, exprimée en secondes dans le système international.",
+   "role": "routine",
+   "etape": "Étape 4 : E = 480 W × 43 200 s ≈ 20,7 MJ"
+  },
+  {
+   "nom": "Vérification par élimination des distracteurs",
+   "description": "Confronter le résultat aux valeurs proposées en testant les erreurs classiques : oubli du rendement, erreur sur les puissances de dix.",
+   "role": "routine",
+   "etape": "Étape 5 : élimination de A et B"
+  }
+ ],
+ "prerequis": [
+  "Puissance et énergie",
+  "Rendement d'un convertisseur",
+  "Conversion d'unités (heure, kJ, MJ)",
+  "Flux surfacique d'énergie"
+ ],
+ "piege": "Oublier d'appliquer le rendement de 12 % à la puissance solaire reçue, ou diviser par 100 par erreur de puissance de dix.",
+ "_jetons_sortie": 781
+}

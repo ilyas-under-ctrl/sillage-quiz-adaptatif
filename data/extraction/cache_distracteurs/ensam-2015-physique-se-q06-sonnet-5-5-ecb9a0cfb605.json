@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Courant ignoré : C = t/U = 5/10... ou t divisé autrement",
+   "categorie": "formule",
+   "retour": "Ta valeur ne tient pas compte de $I = 2\\ \\mathrm{mA}$ comme il faut : ici $q = I\\,t$ puis $C = q/U$. Reprends ce calcul en gardant bien les $2\\times10^{-3}$ A.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Facteur 1/2 ajouté, formule de l'énergie confondue",
+   "categorie": "formule",
+   "retour": "Tu as divisé par 2 de trop, comme si tu utilisais $E=\\frac{1}{2}CU^2$. Ici, la relation à utiliser est simplement $q = C\\,U$ avec $q = I\\,t$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Erreur de puissance de 10 en convertissant mA ou en calculant",
+   "categorie": "unite",
+   "retour": "Tu as un facteur 10 de trop dans ton résultat : vérifie la conversion $2\\ \\mathrm{mA}=2\\times10^{-3}\\ \\mathrm{A}$ et le calcul de $\\dfrac{q}{U}$ avec les puissances de dix.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 464
+}

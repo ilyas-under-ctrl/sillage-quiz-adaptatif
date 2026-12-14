@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Point et vecteur directeur de $(D)$.**\nOn pose $\\dfrac{x-1}{2}=y+1=z=t$. On obtient $x=1+2t$, $y=-1+t$, $z=t$.\n$(D)$ passe donc par $B(1,-1,0)$ et est dirigée par $\\vec u(2,1,1)$.\n\n**Étape 2 – Vecteur $\\overrightarrow{BA}$.**\n$$\\overrightarrow{BA}=(1-1,\\,-2+1,\\,-1-0)=(0,-1,-1).$$\n\n**Étape 3 – Produit vectoriel.**\n$$\\overrightarrow{BA}\\wedge\\vec u=\\big((-1)(1)-(-1)(1),\\;(-1)(2)-(0)(1),\\;(0)(1)-(-1)(2)\\big)=(0,-2,2).$$\nSa norme vaut $\\|\\overrightarrow{BA}\\wedge\\vec u\\|=\\sqrt{0+4+4}=2\\sqrt2$.\n\n**Étape 4 – Norme du vecteur directeur.**\n$\\|\\vec u\\|=\\sqrt{4+1+1}=\\sqrt6$.\n\n**Étape 5 – Formule de la distance d'un point à une droite.**\n$$d(A,(D))=\\frac{\\|\\overrightarrow{BA}\\wedge\\vec u\\|}{\\|\\vec u\\|}=\\frac{2\\sqrt2}{\\sqrt6}=\\frac{2}{\\sqrt3}=\\frac{2\\sqrt3}{3}\\ \\text{cm}\\approx 1{,}15\\ \\text{cm}.$$\n\n**Étape 6 – Vérification par le projeté orthogonal.**\nOn cherche le point $H(1+2t,-1+t,t)$ de $(D)$ tel que $\\overrightarrow{AH}\\cdot\\vec u=0$.\nOn a $\\overrightarrow{AH}=(2t,\\,1+t,\\,1+t)$.\nLa condition s'écrit $4t+1+t+1+t=0$, d'où $t=-\\tfrac13$.\nAlors $\\overrightarrow{AH}=\\left(-\\tfrac23,\\tfrac23,\\tfrac23\\right)$ et $AH=\\tfrac{2}{3}\\sqrt3$.\nOn retrouve le même résultat.",
+ "option": null,
+ "reponse": "\\dfrac{2\\sqrt{3}}{3}\\ \\text{cm}",
+ "valeur_numerique": 1.1547,
+ "confiance": 0.97,
+ "_jetons_sortie": 1109
+}

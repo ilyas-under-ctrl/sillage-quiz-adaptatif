@@ -1,0 +1,25 @@
+{
+ "options": {
+  "1": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "il faut soustraire le premier nombre du deuxième"
+  },
+  "2": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Vérifie la règle sur la ligne 1 : $2(275-218)=114$."
+  },
+  "3": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  },
+  "4": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  }
+ },
+ "_jetons_sortie": 164
+}

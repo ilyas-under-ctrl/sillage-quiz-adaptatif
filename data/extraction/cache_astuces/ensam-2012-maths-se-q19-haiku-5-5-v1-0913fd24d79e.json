@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Dénombrement de solutions entières d'une équation linéaire (pièces de monnaie)",
+ "astuces": [
+  {
+   "nom": "Mise en équation linéaire",
+   "description": "Traduire une condition de paiement ou de somme par une équation à inconnues entières en associant une variable à chaque type d'objet.",
+   "role": "routine",
+   "etape": "Étape 2 : écrire 10a + 20b = 1000 avec a, b entiers naturels"
+  },
+  {
+   "nom": "Simplification par pgcd",
+   "description": "Diviser tous les coefficients et le second membre d'une équation par leur pgcd pour obtenir une forme plus simple.",
+   "role": "routine",
+   "etape": "Étape 2 : passer de 10a + 20b = 1000 à a + 2b = 100"
+  },
+  {
+   "nom": "Paramétrage par une variable libre",
+   "description": "Exprimer une inconnue en fonction de l'autre, puis traduire les contraintes de positivité en un intervalle d'entiers pour la variable libre.",
+   "role": "cle",
+   "etape": "Étape 3 : a = 100 - 2b et b ∈ {0, …, 50}"
+  },
+  {
+   "nom": "Dénombrement d'un intervalle d'entiers",
+   "description": "Compter les entiers d'un intervalle [m, n] en calculant n - m + 1, en vérifiant que les bornes sont incluses.",
+   "role": "routine",
+   "etape": "Étape 4 : 50 - 0 + 1 = 51"
+  }
+ ],
+ "prerequis": [
+  "Équations à coefficients entiers",
+  "Ensembles de nombres entiers naturels",
+  "Inéquations linéaires",
+  "Dénombrement d'intervalles d'entiers",
+  "Conversion d'unités"
+ ],
+ "piege": "Oublier les cas extrêmes b = 0 et b = 50 (bornes incluses) lors du dénombrement, ou oublier de convertir les dirhams en centimes.",
+ "_jetons_sortie": 649
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : réécrire l'expression.** D'après $\\ln\\sqrt{x}=\\tfrac12\\ln x$ et $\\ln\\dfrac{a}{b}=\\ln a-\\ln b$, pour $n\\ge 2$ :\n$$n\\ln\\sqrt{\\frac{n+1}{n-1}}=\\frac{n}{2}\\left[\\ln\\left(1+\\frac1n\\right)-\\ln\\left(1-\\frac1n\\right)\\right].$$\n\n**Étape 2 : poser $h=\\dfrac1n$.** Quand $n\\to+\\infty$, on a $h\\to0^+$, d'où\n$$A=\\lim_{h\\to0^+}\\frac{1}{2}\\left[\\frac{\\ln(1+h)}{h}+\\frac{\\ln(1-h)}{-h}\\right].$$\n\n**Étape 3 : limite usuelle.** On sait que $\\displaystyle\\lim_{u\\to0}\\frac{\\ln(1+u)}{u}=1$. On l'applique avec $u=h$ puis avec $u=-h$ : chacun des deux quotients tend vers $1$.\n\n**Étape 4 : conclusion.**\n$$A=\\frac12(1+1)=1.$$",
+ "option": null,
+ "reponse": "1",
+ "valeur_numerique": 1,
+ "confiance": 0.98,
+ "_jetons_sortie": 581
+}

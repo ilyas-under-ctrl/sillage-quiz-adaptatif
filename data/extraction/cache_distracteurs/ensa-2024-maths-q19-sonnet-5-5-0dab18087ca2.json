@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "A pris P(S1)=1/3 au lieu de 2/3 : 1/3 × 0,03",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as calculé $\\frac{1}{3}\\times 0{,}03=0{,}01$, donc tu as inversé les proportions. « Deux fois plus » signifie que le site 1 représente $\\frac{2}{3}$ de la production, pas $\\frac{1}{3}$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "A confondu P(D sachant S1) avec P(S1 et D)",
+   "categorie": "notion",
+   "retour": "Le taux de $3\\%$ est une probabilité conditionnelle, « défectueux sachant site 1 ». Pour avoir « site 1 et défectueux », il faut le multiplier par $P(S_1)$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "A pris le taux du site 2 (4%) au lieu de l'intersection",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as repris le taux de défauts du site 2, alors que la question porte sur les capteurs du site 1 qui sont défectueux. Reviens à la formule $P(S_1\\cap D)=P(S_1)\\times P_{S_1}(D)$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 464
+}

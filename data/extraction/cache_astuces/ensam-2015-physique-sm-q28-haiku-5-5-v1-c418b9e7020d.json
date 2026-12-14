@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Condensateurs en série, régime permanent et diviseur capacitif",
+ "astuces": [
+  {
+   "nom": "Régime permanent du condensateur",
+   "description": "En régime permanent continu, le courant s'annule, donc la chute de tension aux bornes des résistances est nulle et les tensions se répartissent entre les condensateurs.",
+   "role": "routine",
+   "etape": "Étape 1 : annulation du courant et de la tension aux bornes de R1"
+  },
+  {
+   "nom": "Loi des mailles",
+   "description": "La somme des tensions aux bornes des éléments d'une maille fermée est égale à la force électromotrice du générateur.",
+   "role": "routine",
+   "etape": "Étape 2 : écriture U1 + U2 = E"
+  },
+  {
+   "nom": "Conservation de la charge en série",
+   "description": "Des condensateurs placés en série et initialement déchargés portent la même charge, car le même courant les traverse.",
+   "role": "cle",
+   "etape": "Étape 3 : égalité q = C1 U1 = C2 U2"
+  },
+  {
+   "nom": "Diviseur de tension capacitif",
+   "description": "Dans un montage de condensateurs en série, la tension se répartit en raison inverse des capacités : le plus petit condensateur porte la plus grande tension.",
+   "role": "cle",
+   "etape": "Étape 4 : résolution et expression de U1 en fonction de C1, C2 et E"
+  }
+ ],
+ "prerequis": [
+  "Régime permanent d'un circuit RC",
+  "Condensateur et charge q = CU",
+  "Association de condensateurs en série",
+  "Loi des mailles",
+  "Charge initiale nulle"
+ ],
+ "piege": "Écrire U1 = E en oubliant C2 : la tension se répartit entre les deux condensateurs en raison inverse de leurs capacités.",
+ "_jetons_sortie": 598
+}

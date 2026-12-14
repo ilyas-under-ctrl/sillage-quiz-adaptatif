@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Théorème des valeurs intermédiaires, condition suffisante de continuité",
+ "astuces": [
+  {
+   "nom": "Barycentre entre deux valeurs",
+   "description": "Une combinaison convexe à coefficients strictement positifs de deux réels distincts est strictement comprise entre eux, ce que l'on vérifie en calculant les écarts à chacune des deux valeurs.",
+   "role": "cle",
+   "etape": "Étape 1 : position de la valeur cible m entre f(0) et f(1)"
+  },
+  {
+   "nom": "Théorème des valeurs intermédiaires",
+   "description": "Une fonction continue sur un intervalle prend toute valeur comprise entre ses valeurs aux bornes, ce qui fournit l'existence d'un antécédent.",
+   "role": "cle",
+   "etape": "Étape 2 : existence de x_alpha par continuité de f"
+  },
+  {
+   "nom": "Exclusion des bornes par stricte inégalité",
+   "description": "Si la valeur cible diffère strictement des images des bornes, l'antécédent obtenu ne peut pas être une borne de l'intervalle.",
+   "role": "routine",
+   "etape": "Étape 3 : passage de [0,1] à ]0,1["
+  }
+ ],
+ "prerequis": [
+  "Théorème des valeurs intermédiaires",
+  "Continuité d'une fonction sur un intervalle",
+  "Barycentre et combinaison convexe",
+  "Théorème de Darboux (remarque)"
+ ],
+ "piege": "Confondre condition suffisante et condition nécessaire : la continuité suffit, mais n'est pas requise, car la dérivabilité (théorème de Darboux) suffit aussi pour la propriété des valeurs intermédiaires.",
+ "_jetons_sortie": 575
+}

@@ -1,0 +1,20 @@
+{
+ "options": {
+  "0": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "la limite vaut $0-0$ plus la constante de l'énoncé, avec son signe $+$"
+  },
+  "1": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  },
+  "3": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "$\\frac{x\\ln x}{x+1}\\to 0$ et $\\ln(x+1)\\to 0$, mais tu as oublié le terme constant $+1$ de $f(x)$. Il reste dans la limite finale : ajoute-le."
+  }
+ },
+ "_jetons_sortie": 531
+}

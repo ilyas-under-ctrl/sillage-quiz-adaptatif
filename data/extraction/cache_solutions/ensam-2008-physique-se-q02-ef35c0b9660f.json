@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Système et bilan des forces.** On étudie le projectile dans le référentiel terrestre, supposé galiléen. Les frottements sont négligés, donc le projectile n'est soumis qu'à son poids $\\vec P = m\\vec g$.\n\n**Étape 2 – Accélération.** D'après la deuxième loi de Newton, $m\\vec a = m\\vec g$, donc $\\vec a = \\vec g$. Sur un axe $Oz$ vertical orienté vers le haut : $a_z = -g$.\n\n**Étape 3 – Vitesse.** On intègre avec la condition initiale $v_z(0) = v_0 = 50\\ \\mathrm{m/s}$ :\n$$v_z(t) = v_0 - g\\,t$$\n\n**Étape 4 – Condition de hauteur maximale.** Au sommet de la trajectoire, le projectile s'arrête avant de redescendre, donc $v_z(t_m) = 0$ :\n$$t_m = \\frac{v_0}{g} = \\frac{50\\ \\mathrm{m/s}}{10\\ \\mathrm{m/s^2}} = 5\\ \\mathrm{s}$$\n\n**Étape 5 – Pièges à éviter.**\n- A ($10\\ \\mathrm{s}$) est la durée totale de vol : montée puis retour au sol, soit $2v_0/g$.\n- B ($2{,}5\\ \\mathrm{s}$) correspond à $v_0/(2g)$, ce qui ne correspond à aucune grandeur physique du mouvement.\n- C ($15\\ \\mathrm{s}$) ne correspond à aucune grandeur du mouvement.\n\n**Réponse : D**",
+ "option": 3,
+ "reponse": "t_m = 5\\ \\mathrm{s}",
+ "valeur_numerique": 5,
+ "confiance": 0.98,
+ "_jetons_sortie": 684
+}

@@ -1,0 +1,4 @@
+{
+ "programme": "a = Symbol('a', real=True)\nL = Symbol('L')\nsol = solve(Eq(L, Rational(2,3)*L + a**2/3), L)\nreponse = sol[0]\n# Y_n = X_n - a^2 est géométrique de raison 2/3, donc converge vers 0 ; X_n tend vers a^2\noption = 3",
+ "remarque": "La limite est le point fixe a^2, ce qui correspond à l'option d'indice 3."
+}

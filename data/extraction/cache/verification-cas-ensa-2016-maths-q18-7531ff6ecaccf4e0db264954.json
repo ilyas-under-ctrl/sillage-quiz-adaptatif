@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = symbols('x', positive=True)\nreponse = simplify(integrate((1+log(x))/(x*log(x)), (x, E, E**2)))\nopts = [1-log(2), 1+log(2), log(2), Integer(1)]\noption = 0\nfor i in range(4):\n    if simplify(reponse - opts[i]) == 0:\n        option = i\n",
+ "remarque": "L'intégrale vaut 1+ln2, soit l'option 1."
+}

@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = Symbol('x')\nsol = solveset(sin(x)**2 + sqrt(3)/2*sin(x), x, Interval.Ropen(0, 2*pi))\nreponse = FiniteSet(*list(sol))",
+ "remarque": "Factorisation sin x (sin x + √3/2)=0 donnant S={0, π, 4π/3, 5π/3}."
+}

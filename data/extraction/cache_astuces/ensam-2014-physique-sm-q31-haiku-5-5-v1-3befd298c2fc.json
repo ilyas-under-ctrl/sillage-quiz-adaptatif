@@ -1,0 +1,32 @@
+{
+ "type_exercice": "Mouvement rectiligne à accélération constante puis uniforme (position à un instant donné)",
+ "astuces": [
+  {
+   "nom": "Équations horaires MRUV",
+   "description": "Pour un mouvement à accélération constante, la vitesse et la position s'expriment en fonction du temps à partir des conditions initiales.",
+   "role": "routine",
+   "etape": "Étape 1 : calcul de v(4) et x(4) pendant la phase accélérée"
+  },
+  {
+   "nom": "Changement de phase du mouvement",
+   "description": "Lorsque l'accélération change (ici devient nulle) à un instant donné, on découpe le mouvement en intervalles de temps et on prend comme nouvelles conditions initiales l'état atteint à la fin de l'intervalle précédent.",
+   "role": "cle",
+   "etape": "Passage de la phase accélérée à la phase uniforme à t = 4 s"
+  },
+  {
+   "nom": "Mouvement rectiligne uniforme",
+   "description": "En l'absence d'accélération, la vitesse reste constante et la position varie linéairement avec le temps.",
+   "role": "routine",
+   "etape": "Étape 2 : calcul de x(7) à partir de x(4) avec v = -8 m/s"
+  }
+ ],
+ "prerequis": [
+  "Cinématique du point",
+  "MRUV : v = v0 + at",
+  "MRUV : x = x0 + v0 t + at²/2",
+  "MRU : x = x0 + vt",
+  "Signe de la vitesse et de l'accélération sur un axe"
+ ],
+ "piege": "Oublier la position initiale de 10 m (donne -40 m) ou prolonger l'accélération jusqu'à t = 7 s au lieu de la passer à zéro à t = 4 s.",
+ "_jetons_sortie": 578
+}

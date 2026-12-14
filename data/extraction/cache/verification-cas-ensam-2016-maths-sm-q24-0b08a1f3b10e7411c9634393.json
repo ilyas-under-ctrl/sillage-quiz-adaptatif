@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = Symbol('x')\ns = Symbol('s')\n# sin x = 1 - 2 sin^2 x\nvals = solve(Eq(2*s**2 + s - 1, 0), s)\nsols = set()\nfor v in vals:\n    for k in [0, 1]:\n        pass\n    # solutions de sin x = v dans [0, 2pi]\n    a = asin(v)\n    cands = [a, pi - a, a + 2*pi, pi - a + 2*pi, a - 2*pi, pi - a - 2*pi]\n    for c in cands:\n        c = simplify(c)\n        if c >= 0 and c <= 2*pi:\n            sols.add(c)\nreponse = len(sols)\nif reponse == 1:\n    option = 0\nelif reponse == 2:\n    option = 1\nelif reponse == 3:\n    option = 2\nelse:\n    option = 3\n",
+ "remarque": "Les solutions sont π/6, 5π/6 et 3π/2, soit trois solutions (option 2)."
+}

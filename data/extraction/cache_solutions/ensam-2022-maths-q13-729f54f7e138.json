@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Factorisation.** On utilise l'identité remarquable $x^2-y^2=(x-y)(x+y)$. L'équation devient :\n$$(x-y)(x+y)=21.$$\n\n**Étape 2 – Signes.** Avec $x,y\\in\\mathbb{N}$, on a $x+y\\ge 0$. Comme le produit vaut $21>0$, on a forcément $x+y>0$ puis $x-y>0$. De plus $x-y\\le x+y$.\n\n**Étape 3 – Diviseurs.** $x-y$ et $x+y$ sont donc deux diviseurs positifs de $21$, de produit $21$, avec $x-y\\le x+y$. Les seules possibilités sont $1\\times 21$ et $3\\times 7$. Elles ont toutes deux la même parité, ce qui garantit que $x$ et $y$ sont entiers.\n\n**Étape 4 – Résolution des deux systèmes.**\n- Si $x-y=1$ et $x+y=21$ : $x=\\frac{1+21}{2}=11$ et $y=\\frac{21-1}{2}=10$.\n- Si $x-y=3$ et $x+y=7$ : $x=\\frac{3+7}{2}=5$ et $y=\\frac{7-3}{2}=2$.\n\n**Étape 5 – Vérification.** On a $121-100=21$ et $25-4=21$.\n\n**Conclusion.** L'équation admet exactement deux solutions dans $\\mathbb{N}^2$ : $(11,10)$ et $(5,2)$.",
+ "option": null,
+ "reponse": "\\text{deux solutions : } (11,10) \\text{ et } (5,2)",
+ "valeur_numerique": 2,
+ "confiance": 0.88,
+ "_jetons_sortie": 725
+}

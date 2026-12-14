@@ -1,0 +1,29 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Raison 2 choisie en lisant le coefficient 2 de la formule",
+   "categorie": "notion",
+   "retour": "Une suite géométrique vérifie $u_{n+1}=q\\,u_n$ ; ici $u_{n+1}=\\frac{u_n-2}{2u_n-1}$ n'est pas de cette forme. Calcule $u_{n+2}$ en fonction de $u_n$ : que remarques-tu ?",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Confusion entre suite homographique et suite arithmétique ; le 2 est pris pour la raison",
+   "categorie": "notion",
+   "retour": "Une suite arithmétique s'écrit $u_{n+1}=u_n+r$, ce qui n'est pas le cas ici. Teste avec une valeur de $u_0$ et calcule $u_1$, $u_2$ pour voir le comportement réel.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Confusion entre stationnaire et périodique ; point fixe non vérifié",
+   "categorie": "raisonnement",
+   "retour": "Une suite stationnaire exige $u_{n+1}=u_n$, donc un point fixe de $f$. Résous $f(x)=x$ et regarde si le discriminant autorise une solution réelle.",
+   "plausible": true
+  },
+  "4": {
+   "erreur": "Aucune erreur typique ; option de remplissage",
+   "categorie": "autre",
+   "retour": "Refais le calcul pas à pas : calcule $u_2$ en fonction de $u_0$ en réduisant au même dénominateur, puis compare avec $u_0$.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 573
+}

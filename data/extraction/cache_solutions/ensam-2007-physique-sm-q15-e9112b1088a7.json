@@ -1,0 +1,8 @@
+{
+ "solution": "1. D'après (1), la vitesse ne dépend que de la tension accélératrice : $V=\\sqrt{\\dfrac{2eU}{m}}$. Comme $U$ est fixée, $V$ reste constante.\n2. D'après (2), le rayon de la trajectoire vaut $R=\\dfrac{mV}{eB}$.\n3. Dans les bobines de Helmholtz, le champ est proportionnel au courant : $B=kI$, où $k$ est une constante géométrique. En combinant (1) et (2) :\n$$R=\\frac{1}{B}\\sqrt{\\frac{2mU}{e}}=\\frac{1}{kI}\\sqrt{\\frac{2mU}{e}}$$\n4. À $U$ constante, $R$ est inversement proportionnel à $I$. Si $I$ augmente, $B$ augmente et la force magnétique $eVB$ courbe davantage la trajectoire : $R$ diminue.\n5. B est le contre-sens de cette proportionnalité inverse. C oublie que $B$ dépend de $I$. D correspondrait au cas $B\\to 0$, c'est-à-dire $I\\to 0$.\n\nRéponse : A.",
+ "option": 0,
+ "reponse": "R \\text{ diminue } \\left(R=\\frac{1}{kI}\\sqrt{\\frac{2mU}{e}}\\right)",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 554
+}

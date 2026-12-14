@@ -1,0 +1,8 @@
+{
+ "solution": "**1. Circuit étudié.** Avec $k_1$ en (1) et $k_2$ en (1), le générateur $E$ charge, à travers $R_1$, les condensateurs $C_1$ et $C_2$ montés en parallèle. Ils ont la même tension $u_{C_1}=u_{C_2}$. Ils sont équivalents à un condensateur unique de capacité $C=C_1+C_2=20\\ \\mu\\mathrm{F}$.\n\n**2. Loi d'additivité des tensions.**\n$$E=u_{R_1}+u_{C_1}=R_1 i_1+u_{C_1}$$\nOn a $i_1=C\\dfrac{du_{C_1}}{dt}$, donc :\n$$R_1C\\,\\frac{du_{C_1}}{dt}+u_{C_1}=E$$\n\n**3. Report de la solution proposée.** Avec $u_{C_1}=A(1-e^{-Bt})$, on a $\\dfrac{du_{C_1}}{dt}=ABe^{-Bt}$. En reportant dans l'équation :\n$$A+A\\,e^{-Bt}\\,(R_1CB-1)=E$$\n\n**4. Identification.** Cette égalité doit être vraie pour tout $t$. Le terme en $e^{-Bt}$ doit donc s'annuler et le terme constant doit valoir $E$ :\n- $R_1CB-1=0$, d'où $B=\\dfrac{1}{R_1C}$ ;\n- $A=E$.\n\nOn retrouve que $1/B=\\tau=R_1C$ est la constante de temps du circuit.\n\n**5. Application numérique.**\n- $A=E=10\\ \\mathrm{V}$ ;\n- $B=\\dfrac{1}{100\\times 20\\times10^{-6}}=500\\ \\mathrm{s^{-1}}$, ce qui correspond à $\\tau=2\\ \\mathrm{ms}$.\n\n**Piège à éviter :** utiliser $C_1$ seul au lieu de $C=C_1+C_2$ dans la constante de temps donnerait une valeur de $B$ deux fois trop grande.",
+ "option": null,
+ "reponse": "A=E=10\\ \\mathrm{V},\\quad B=\\dfrac{1}{R_1C}=500\\ \\mathrm{s^{-1}}",
+ "valeur_numerique": null,
+ "confiance": 0.9,
+ "_jetons_sortie": 1013
+}

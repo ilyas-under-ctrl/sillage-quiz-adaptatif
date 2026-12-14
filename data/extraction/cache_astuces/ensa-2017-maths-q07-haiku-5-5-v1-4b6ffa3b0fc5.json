@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Dérivabilité en un point, valeur absolue",
+ "astuces": [
+  {
+   "nom": "Taux d'accroissement en un point",
+   "description": "Pour étudier la dérivabilité de f en a, écrire le quotient (f(x)-f(a))/(x-a) et chercher sa limite quand x tend vers a.",
+   "role": "routine",
+   "etape": "Étape 1 : écriture du taux d'accroissement en 0"
+  },
+  {
+   "nom": "Dérivées à gauche et à droite",
+   "description": "Calculer séparément les limites du taux d'accroissement par valeurs supérieures et inférieures, en levant la valeur absolue selon le signe de x.",
+   "role": "cle",
+   "etape": "Étapes 2 et 3 : calcul des dérivées à droite et à gauche"
+  },
+  {
+   "nom": "Condition de dérivabilité en un point",
+   "description": "Une fonction est dérivable en un point si et seulement si ses dérivées à gauche et à droite existent et sont égales.",
+   "role": "cle",
+   "etape": "Étape 4 : comparaison des deux demi-dérivées et conclusion"
+  },
+  {
+   "nom": "Interprétation graphique du point anguleux",
+   "description": "Une différence entre dérivées à gauche et à droite correspond géométriquement à un point anguleux avec deux demi-tangentes.",
+   "role": "routine",
+   "etape": "Étape 4 : interprétation graphique"
+  }
+ ],
+ "prerequis": [
+  "Dérivée en un point",
+  "Taux d'accroissement",
+  "Limite à gauche et à droite",
+  "Valeur absolue",
+  "Dérivées à gauche et à droite",
+  "Interprétation géométrique de la dérivée"
+ ],
+ "piege": "Confondre les demi-dérivées (1 et -1) avec la dérivée elle-même : f'(0) n'existe pas, donc les propositions B, C et D sont fausses.",
+ "_jetons_sortie": 630
+}

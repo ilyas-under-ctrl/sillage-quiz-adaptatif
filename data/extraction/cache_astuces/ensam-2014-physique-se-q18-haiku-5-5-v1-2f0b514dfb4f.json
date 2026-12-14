@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Régime permanent d'un circuit RL, détermination d'une résistance interne de bobine",
+ "astuces": [
+  {
+   "nom": "Conditions initiales d'un circuit RL",
+   "description": "À l'instant de fermeture, le courant dans une bobine est nul, donc la bobine se comporte comme un générateur de tension égal à la tension d'alimentation.",
+   "role": "cle",
+   "etape": "Étape 1 : déduire E de la tension aux bornes de la bobine à t=0"
+  },
+  {
+   "nom": "Régime permanent d'une bobine",
+   "description": "En régime permanent continu, la tension aux bornes d'une bobine vaut celle de sa résistance interne (dérivée du courant nulle), donc u = r·I.",
+   "role": "cle",
+   "etape": "Étape 3 : tension aux bornes de la bobine en régime permanent"
+  },
+  {
+   "nom": "Loi d'Ohm en régime permanent",
+   "description": "Le courant permanent se calcule par la loi d'Ohm appliquée à la résistance dont on connaît la tension.",
+   "role": "routine",
+   "etape": "Étape 2 : calcul du courant I0 par u_R1/R1"
+  },
+  {
+   "nom": "Vérification par la loi des mailles",
+   "description": "Vérifier qu'à régime permanent la somme des chutes de tension dans la maille égale la force électromotrice.",
+   "role": "routine",
+   "etape": "Vérification finale : (R1+r)I0 = E"
+  },
+  {
+   "nom": "Lecture graphique des asymptotes",
+   "description": "Lire les tensions asymptotiques sur les courbes enregistrées pour en déduire les grandeurs en régime permanent.",
+   "role": "routine",
+   "etape": "Étapes 2 et 3 : lecture de 8 V et 2 V"
+  }
+ ],
+ "prerequis": [
+  "Circuit RL",
+  "Loi d'Ohm",
+  "Loi des mailles",
+  "Régime permanent",
+  "Inductance et résistance interne d'une bobine"
+ ],
+ "piege": "Les courbes sont inversées par rapport à leurs étiquettes : la tension aux bornes de R1 part de 0 et celle de la bobine part de E, il faut donc identifier chaque courbe avant de lire les valeurs.",
+ "_jetons_sortie": 751
+}

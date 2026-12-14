@@ -1,0 +1,954 @@
+{
+ "juge": "claude-haiku-5-5",
+ "consigne_juge": "v1",
+ "auteur": "claude-sonnet-5-5",
+ "diagnostic": "v1",
+ "etalons": {
+  "etalon_fuites_sonnet.json": {
+   "items": 144,
+   "evalues": 144,
+   "manquants": [],
+   "juge": {
+    "n": 144,
+    "vp": 41,
+    "fp": 19,
+    "fn": 19,
+    "vn": 65,
+    "precision": 0.683,
+    "rappel": 0.683,
+    "f1": 0.683,
+    "kappa": 0.457,
+    "taux_fuite_etalon": 0.417,
+    "taux_fuite_predit": 0.417
+   },
+   "juge_et_heuristique": {
+    "n": 144,
+    "vp": 41,
+    "fp": 19,
+    "fn": 19,
+    "vn": 65,
+    "precision": 0.683,
+    "rappel": 0.683,
+    "f1": 0.683,
+    "kappa": 0.457,
+    "taux_fuite_etalon": 0.417,
+    "taux_fuite_predit": 0.417
+   },
+   "desaccords": [
+    {
+     "cle": "ensa-2015-maths-q04|1",
+     "etalon": true,
+     "juge": false,
+     "type": "aucune",
+     "extrait": "",
+     "retour": "Tu as confondu la base majorée par $\\frac13$ avec la limite de la suite. La puissance $n$ change tout : que devient $q^n$ quand $|q|<1$ ?"
+    },
+    {
+     "cle": "ensa-2015-maths-q13|0",
+     "etalon": false,
+     "juge": true,
+     "type": "etape",
+     "extrait": "une verte ajoutée donne plus de vertes dans $U_2$. Associe bien chaque cas à la bonne composition",
+     "retour": "Vérifie quelle boule est ajoutée dans $U_2$ selon le résultat du premier tirage : une verte ajoutée donne plus de vertes dans $U_2$. Associe bien chaque cas à la bonne composition, puis refais la formule des probabilités totales."
+    },
+    {
+     "cle": "ensa-2015-maths-q13|1",
+     "etalon": false,
+     "juge": true,
+     "type": "etape",
+     "extrait": "Écris les deux termes $P(E_1)P_{E_1}(E_2)$ et $P(\\overline{E_1})P_{\\overline{E_1}}(E_2)$, puis additionne-les.",
+     "retour": "Aucune erreur classique ne mène à cette valeur : refais le calcul pas à pas. Écris les deux termes $P(E_1)P_{E_1}(E_2)$ et $P(\\overline{E_1})P_{\\overline{E_1}}(E_2)$, puis additionne-les."
+    },
+    {
+     "cle": "ensa-2015-maths-q13|3",
+     "etalon": false,
+     "juge": true,
+     "type": "etape",
+     "extrait": "Calcule chaque produit en fractions sur 25, puis additionne les deux termes.",
+     "retour": "Aucune erreur typique ne mène à $0{,}45$ : refais le calcul pas à pas. Calcule chaque produit en fractions sur 25, puis additionne les deux termes."
+    },
+    {
+     "cle": "ensa-2015-maths-q14|0",
+     "etalon": true,
+     "juge": false,
+     "type": "aucune",
+     "extrait": "",
+     "retour": "Tu as oublié de diviser par 5, le nombre de boules de l'urne $U_{n+1}$. Écris $P_{n+1}=\\frac{3P_n+2(1-P_n)}{5}$ puis ne perds pas le dénominateur ; une probabilité reste toujours $\\le 1$."
+    },
+    {
+     "cle": "ensa-2015-maths-q14|1",
+     "etalon": true,
+     "juge": false,
+     "type": "aucune",
+     "extrait": "",
+     "retour": "Après la formule des probabilités totales, tu as perdu le facteur $\\frac15$ et mal regroupé les termes en $P_n$. Refais $\\frac35P_n+\\frac25(1-P_n)$ pas à pas en gardant le dénominateur."
+    },
+    {
+     "cle": "ensa-2017-maths-q02|0",
+     "etalon": false,
+     "juge": true,
+     "type": "etape",
+     "extrait": "calcule $X^3$ avec $(a-b)^3=a^3-b^3-3ab(a-b)$",
+     "retour": "Tu as conclu trop vite que les deux racines cubiques se compensent. Comme $\\sqrt5+2>\\sqrt5-2$, on a $a>b$ donc $X>0$ ; calcule $X^3$ avec $(a-b)^3=a^3-b^3-3ab(a-b)$."
+    },
+    {
+     "cle": "ensa-2017-maths-q02|2",
+     "etalon": false,
+     "juge": true,
+     "type": "etape",
+     "extrait": "utilise $ab=1$ et vérifie ta valeur dans l'équation obtenue",
+     "retour": "Tu as sans doute confondu $a^3-b^3=4$ avec $X$, ou oublié le terme $-3ab(a-b)$ dans $(a-b)^3$. Écris l'identité complète, utilise $ab=1$ et vérifie ta valeur dans l'équation obtenue."
+    },
+    {
+     "cle": "ensa-2019-maths-q03|3",
+     "etalon": false,
+     "juge": true,
+     "type": "etape",
+     "extrait": "Écris $u_n$ sous la forme $\\frac1n\\sum f(k/n)$ et reconnais une somme de Riemann.",
+     "retour": "Tu conclus que la somme tend vers $0$ parce que chaque terme tend vers $0$, mais il y a $n$ termes. Écris $u_n$ sous la forme $\\frac1n\\sum f(k/n)$ et reconnais une somme de Riemann."
+    },
+    {
+     "cle": "ensa-2019-pc-q40|1",
+     "etalon": true,
+     "juge": false,
+     "type": "aucune",
+     "extrait": "",
+     "retour": "Tu as pris les exposants dans le mauvais sens : ils viennent des coefficients stœchiométriques de l'équation bilan, pas des électrons échangés par l'autre couple. Écris l'équation équilibrée en électrons et lis les coefficients de $Cu^{2+}$ et $Au^{3+}$."
+    },
+    {
+     "cle": "ensa-2021-pc-q21|0",
+     "etalon": true,
+     "juge": false,
+     "type": "aucune",
+     "extrait": "",
+     "retour": "Tu as une vitesse deux fois trop grande : avec $v_0^2=\\frac{gD^2}{2\\,(H-x)}$, cela correspond à une descente de $0{,}25$ m, soit seulement l'écart $H-x$ mal évalué. Recalcule la hauteur du centre de la balle au niveau du filet ($h$ plus $35$ cm) puis la chute $H-x$."
+    },
+    {
+     "cle": "ensa-2021-pc-q25|1",
+     "etalon": true,
+     "juge": false,
+     "type": "aucune",
+     "extrait": "",
+     "retour": "Tu as écrit $u=Ri$, donc $Ra$ à $t=0$ et annulation en même temps que le courant. Une bobine a aussi une inductance : ajoute $L\\frac{di}{dt}$ avec $\\frac{di}{dt}=-b$, puis résous $u(t_1)=0$."
+    },
+    {
+     "cle": "ensa-2021-pc-q25|2",
+     "etalon": true,
+     "juge": false,
+     "type": "aucune",
+     "extrait": "",
+     "retour": "Ton résultat n'est pas cohérent : la dérivée de $a-bt$ est $-b$, donc le terme inductif vaut $-bL$ aussi bien à $t=0$ que dans l'équation $u(t_1)=0$. Refais le calcul en gardant ce signe partout, et en ne négligeant pas $L\\frac{di}{dt}$ à $t=0$."
+    },
+    {
+     "cle": "ensa-2022-maths-q09|1",
+     "etalon": false,
+     "juge": true,
+     "type": "etape",
+     "extrait": "Vérifie les coefficients $\\frac12,\\ -\\frac23,\\ -\\frac32$ de ta dérivée logarithmique, puis le développement des produits au numérateur.",
+     "retour": "Vérifie les coefficients $\\frac12,\\ -\\frac23,\\ -\\frac32$ de ta dérivée logarithmique, puis le développement des produits au numérateur. Pense aussi à simplifier la fraction finale par le facteur commun."
+    },
+    {
+     "cle": "ensa-2022-maths-q09|2",
+     "etalon": false,
+     "juge": true,
+     "type": "etape",
+     "extrait": "Ton numérateur et ton coefficient au dénominateur sont incohérents avec la mise au même dénominateur $6(x-1)(x+2)(x+3)$.",
+     "retour": "Ton numérateur et ton coefficient au dénominateur sont incohérents avec la mise au même dénominateur $6(x-1)(x+2)(x+3)$. Refais chaque développement et regarde ce qui se factorise."
+    },
+    {
+     "cle": "ensa-2022-pc-q26|2",
+     "etalon": false,
+     "juge": true,
+     "type": "option",
+     "extrait": "Distingue onde mécanique et onde électromagnétique : le son est une vibration de la matière, la lumière n'en a pas besoin.",
+     "retour": "Distingue onde mécanique et onde électromagnétique : le son est une vibration de la matière, la lumière n'en a pas besoin. Demande-toi qui a besoin d'un milieu matériel pour se propager."
+    },
+    {
+     "cle": "ensa-2022-pc-q26|3",
+     "etalon": false,
+     "juge": true,
+     "type": "etape",
+     "extrait": "exprime $\\lambda$ en fonction de $n$",
+     "retour": "Avec $\\lambda = \\dfrac{v}{\\nu}$ et $v = \\dfrac{c}{n}$, regarde ce qui change quand le milieu change. Le laser ne fait pas exception : exprime $\\lambda$ en fonction de $n$."
+    },
+    {
+     "cle": "ensa-2023-maths-q06|3",
+     "etalon": false,
+     "juge": true,
+     "type": "etape",
+     "extrait": "Avec $t=e^{-x}$, ramène-toi à une limite usuelle en $0$.",
+     "retour": "Le sinus oscille quand son argument tend vers l'infini, mais ici l'argument $e^{-x}$ tend vers $0$ : aucune oscillation. Avec $t=e^{-x}$, ramène-toi à une limite usuelle en $0$."
+    },
+    {
+     "cle": "ensa-2023-maths-q09|2",
+     "etalon": true,
+     "juge": false,
+     "type": "aucune",
+     "extrait": "",
+     "retour": "Vérifie ton résultat en $x=0$ avec $f(0)=0$ : une constante ajoutée à $f'(0)$ est incompatible. Reprends la dérivation par rapport à $y$ puis pose $y=0$."
+    },
+    {
+     "cle": "ensa-2023-maths-q13|0",
+     "etalon": true,
+     "juge": false,
+     "type": "aucune",
+     "extrait": "",
+     "retour": "Tu as sans doute supposé que les racines sont opposées ou conjuguées, donc de parties imaginaires qui s'annulent. Ce n'est vrai que pour des coefficients réels ; ici $b=-4i$ n'est pas réel. Utilise $z_1+z_2=-\\dfrac{b}{a}$ puis prends la partie imaginaire."
+    },
+    {
+     "cle": "ensa-2023-maths-q13|2",
+     "etalon": true,
+     "juge": false,
+     "type": "aucune",
+     "extrait": "",
+     "retour": "Tu as probablement pris la demi-somme des racines, $-\\dfrac{b}{2a}$, au lieu de la somme $-\\dfrac{b}{a}$. Reviens aux relations de Viète et recalcule la somme complète avant d'en prendre la partie imaginaire."
+    },
+    {
+     "cle": "ensa-2023-pc-q27|0",
+     "etalon": true,
+     "juge": false,
+     "type": "aucune",
+     "extrait": "",
+     "retour": "Revois ta conversion : $5\\ \\mathrm{mA}=5\\times10^{-3}\\ \\mathrm{A}$. Refais $R=U/I_0$ en travaillant en ampères et exprime bien le résultat en ohms avant de le passer en $\\mathrm{k\\Omega}$."
+    },
+    {
+     "cle": "ensa-2023-pc-q27|3",
+     "etalon": true,
+     "juge": false,
+     "type": "aucune",
+     "extrait": "",
+     "retour": "Ta valeur est dix fois trop faible : vérifie la puissance de dix de $I_0$ en ampères ($5\\ \\mathrm{mA}=5\\times10^{-3}\\ \\mathrm{A}$). Refais $R=U/I_0$ pas à pas avec cette valeur."
+    },
+    {
+     "cle": "ensa-2025-pc-q29|1",
+     "etalon": false,
+     "juge": true,
+     "type": "etape",
+     "extrait": "Une valeur d'environ $11\\ \\mathrm{V}$ n'est pas compatible avec l'échelle de la figure",
+     "retour": "Relis l'échelle : $I = U_{BM}/R_0$ avec $U_{BM}$ l'asymptote de (C_2). Une valeur d'environ $11\\ \\mathrm{V}$ n'est pas compatible avec l'échelle de la figure ; relis l'asymptote graduation par graduation."
+    },
+    {
+     "cle": "ensam-2008-physique-sm-q03|3",
+     "etalon": false,
+     "juge": true,
+     "type": "etape",
+     "extrait": "$F=ma+f$",
+     "retour": "Refais le calcul pas à pas : $v$ en m/s, $a=v/t$ avec $t=60\\ \\mathrm{s}$, puis $F=ma+f$. Vérifie chaque conversion et chaque produit."
+    },
+    {
+     "cle": "ensam-2008-physique-sm-q10|0",
+     "etalon": true,
+     "juge": false,
+     "type": "aucune",
+     "extrait": "",
+     "retour": "Tu as pris une amplitude de $0{,}5$ rad au lieu de $\\pi/2$ rad pour $90^\\circ$. Convertis correctement l'angle en radians avant de calculer $\\theta_m\\frac{2\\pi}{T_2}$."
+    },
+    {
+     "cle": "ensam-2008-physique-sm-q10|1",
+     "etalon": true,
+     "juge": false,
+     "type": "aucune",
+     "extrait": "",
+     "retour": "Tu as pris $\\theta_m=\\pi$ rad, soit le double de la bonne valeur : $90^\\circ$ correspond à un quart de tour, pas à un demi-tour. Reconvertis l'amplitude puis refais $\\theta_m\\frac{2\\pi}{T_2}$."
+    },
+    {
+     "cle": "ensam-2011-physique-se-q35|1",
+     "etalon": true,
+     "juge": false,
+     "type": "aucune",
+     "extrait": "",
+     "retour": "Tu as sans doute appliqué la loi du parallèle, $C_{eq}=C_1+C_2$, à l'association en série. En série, ce sont les inverses qui s'additionnent : $\\frac{1}{C_{eq}}=\\frac{1}{C_1}+\\frac{1}{C_2}$. Compare ensuite $\\frac{1}{C_{eq}}$ à $\\frac{1}{C_1}$ puis à $\\frac{1}{C_2}$."
+    },
+    {
+     "cle": "ensam-2015-maths-se-q25|1",
+     "etalon": true,
+     "juge": false,
+     "type": "aucune",
+     "extrait": "",
+     "retour": "Tu généralises une concavité observée sur un intervalle à tout $\\mathbb{R}$. Étudie le signe de $f''(x)=(x+1)e^x$ : change-t-il ?"
+    },
+    {
+     "cle": "ensam-2015-physique-sm-q21|3",
+     "etalon": true,
+     "juge": false,
+     "type": "aucune",
+     "extrait": "",
+     "retour": "Tu as calculé $\\arctan(9/4)=\\pi/2-\\arctan(4/9)$ avec des valeurs absolues, donc un vecteur du premier quadrant. Mais $v_x=-4<0$ : l'arctangente seule ne suffit pas, il faut corriger selon le quadrant du vecteur."
+    },
+    {
+     "cle": "ensam-2015-physique-sm-q34|2",
+     "etalon": false,
+     "juge": true,
+     "type": "etape",
+     "extrait": "Rappelle-toi que $I = \\dfrac{dq}{dt} = C\\dfrac{du_C}{dt}$ : le courant correspond à la dérivée de cette tension.",
+     "retour": "La voie 2 donne la tension du condensateur, proportionnelle à la charge $q$ et non à $I$. Rappelle-toi que $I = \\dfrac{dq}{dt} = C\\dfrac{du_C}{dt}$ : le courant correspond à la dérivée de cette tension."
+    },
+    {
+     "cle": "ensam-2021-maths-q20|4",
+     "etalon": true,
+     "juge": false,
+     "type": "aucune",
+     "extrait": "",
+     "retour": "Refais le calcul pas à pas : passe au logarithme, encadre $F(x)$ entre deux quantités de type $e^{x^2}$ multipliées par un facteur polynomial, puis fais tendre $x$ vers $+\\infty$."
+    },
+    {
+     "cle": "ensam-2021-maths-q29|2",
+     "etalon": false,
+     "juge": true,
+     "type": "etape",
+     "extrait": "Il manque un facteur.",
+     "retour": "Tu as bien repéré qu'une différence intervient, mais ta règle est incomplète. Vérifie sur la ligne 1 : l'écart 275-218 donne-t-il directement 114 ? Il manque un facteur."
+    },
+    {
+     "cle": "ensam-2021-maths-q29|4",
+     "etalon": false,
+     "juge": true,
+     "type": "option",
+     "extrait": "Une des propositions vérifie bien la règle valable sur les trois premières lignes.",
+     "retour": "Une des propositions vérifie bien la règle valable sur les trois premières lignes. Cherche la relation entre $a$, $b$ et $c$ (différence, puis multiplication) et applique-la à la dernière ligne."
+    },
+    {
+     "cle": "ensam-2021-physique-q55|3",
+     "etalon": false,
+     "juge": true,
+     "type": "etape",
+     "extrait": "$3\\pi/2$ équivaut à $-\\pi/2$ à $2\\pi$ près et donne $\\dot z(0)>0$ (descente). Reprends le sens du mouvement à $t=0$ par rapport à l'axe $z$ orienté vers le bas.",
+     "retour": "$3\\pi/2$ équivaut à $-\\pi/2$ à $2\\pi$ près et donne $\\dot z(0)>0$ (descente). Reprends le sens du mouvement à $t=0$ par rapport à l'axe $z$ orienté vers le bas."
+    },
+    {
+     "cle": "ensam-2025-physique-q37|4",
+     "etalon": false,
+     "juge": true,
+     "type": "option",
+     "extrait": "Une des propositions précédentes est vraie.",
+     "retour": "Une des propositions précédentes est vraie. Compare $v_{0r}$ et $v_0$ avec le théorème de l'énergie cinétique, sachant que $W(\\vec f)<0$, avant de conclure."
+    },
+    {
+     "cle": "ensam-2025-physique-q54|1",
+     "etalon": true,
+     "juge": false,
+     "type": "aucune",
+     "extrait": "",
+     "retour": "Tu confonds les deux réactions nucléaires productrices d'énergie. Regarde le sens : ici un noyau lourd est frappé par un neutron et donne deux noyaux plus légers, alors que dans une fusion deux noyaux légers s'unissent."
+    },
+    {
+     "cle": "ensam-2025-physique-q54|4",
+     "etalon": false,
+     "juge": true,
+     "type": "option",
+     "extrait": "Une des propositions correspond exactement.",
+     "retour": "Avant d'écarter les propositions, identifie la particule X avec les lois de Soddy, puis compare la réaction aux définitions. Une des propositions correspond exactement."
+    }
+   ]
+  },
+  "etalon_fuites_sonnet_test.json": {
+   "items": 144,
+   "evalues": 0,
+   "manquants": [
+    {
+     "cle": "ensa-2015-maths-q03|0",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensa-2015-maths-q03|2",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensa-2015-maths-q03|3",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensa-2015-maths-q16|1",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensa-2015-maths-q16|2",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensa-2015-maths-q16|3",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensa-2015-pc-q40|0",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensa-2015-pc-q40|2",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensa-2015-pc-q40|3",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensa-2017-pc-q37|0",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensa-2017-pc-q37|2",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensa-2017-pc-q37|3",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensa-2018-maths-q01|0",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensa-2018-maths-q01|1",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensa-2018-maths-q01|2",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensa-2018-maths-q10|0",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensa-2018-maths-q10|1",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensa-2018-maths-q10|3",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensa-2018-maths-q11|0",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensa-2018-maths-q11|1",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensa-2018-maths-q11|3",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensa-2018-maths-q19|0",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensa-2018-maths-q19|2",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensa-2018-maths-q19|3",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensa-2018-pc-q31|0",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensa-2018-pc-q31|1",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensa-2018-pc-q31|2",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensa-2019-maths-q04|0",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensa-2019-maths-q04|1",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensa-2019-maths-q04|2",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensa-2019-maths-q13|0",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensa-2019-maths-q13|1",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensa-2019-maths-q13|3",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensa-2019-maths-q16|0",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensa-2019-maths-q16|1",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensa-2019-maths-q16|2",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensa-2021-maths-q04|1",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensa-2021-maths-q04|2",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensa-2021-maths-q04|3",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensa-2023-maths-q17|0",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensa-2023-maths-q17|1",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensa-2023-maths-q17|3",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensa-2023-pc-q37|0",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensa-2023-pc-q37|1",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensa-2023-pc-q37|3",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensa-2023-pc-q39|1",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensa-2023-pc-q39|2",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensa-2023-pc-q39|3",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensa-2024-maths-q16|0",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensa-2024-maths-q16|1",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensa-2024-maths-q16|2",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensa-2025-maths-q01|0",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensa-2025-maths-q01|1",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensa-2025-maths-q01|2",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensa-2025-maths-q10|0",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensa-2025-maths-q10|1",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensa-2025-maths-q10|3",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2007-physique-sm-q12|0",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2007-physique-sm-q12|1",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2007-physique-sm-q12|2",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2007-physique-sm-q17|1",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2007-physique-sm-q17|2",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2007-physique-sm-q17|3",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2008-maths-se-q3-10|1",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2008-maths-sm-q308|1",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2008-physique-se-q08|0",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2008-physique-se-q08|2",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2008-physique-se-q08|3",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2011-maths-se-q01|0",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2011-physique-se-q33|1",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2012-physique-se-vf-q06|0",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2012-physique-se-vf-q14|0",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2012-physique-se-vf-q19|1",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2012-physique-sm-q36|0",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2014-maths-sm-q23|0",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2014-maths-sm-q23|2",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2014-maths-sm-q23|3",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2014-physique-se-q13|0",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2014-physique-se-q31|0",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2014-physique-se-q31|2",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2014-physique-se-q31|3",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2015-maths-se-q22|1",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2015-maths-se-q22|2",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2015-maths-se-q22|3",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2015-maths-se-q24|0",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2015-maths-se-q24|1",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2015-maths-se-q24|2",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2015-maths-sm-q25|0",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2015-maths-sm-q25|1",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2015-maths-sm-q25|2",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2016-maths-se-q17|0",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2016-maths-se-q17|1",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2016-maths-se-q17|2",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2016-physique-se-q11|0",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2016-physique-se-q11|1",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2016-physique-se-q11|3",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2016-physique-se-q34|1",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2016-physique-se-q34|2",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2016-physique-se-q34|3",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2017-physique-q26|0",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2017-physique-q26|1",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2017-physique-q26|3",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2018-physique-q35|1",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2018-physique-q35|2",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2018-physique-q35|3",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2021-maths-q13|0",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2021-maths-q13|1",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2021-maths-q13|2",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2021-maths-q13|3",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2021-maths-q22|1",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2021-maths-q22|2",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2021-maths-q22|3",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2021-maths-q22|4",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2021-maths-q27|0",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2021-maths-q27|1",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2021-maths-q27|2",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2021-maths-q27|4",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2021-physique-q38|0",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2021-physique-q38|1",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2021-physique-q38|2",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2021-physique-q38|4",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2021-physique-q62|0",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2021-physique-q62|2",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2021-physique-q62|3",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2021-physique-q62|4",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2024-maths-q01|0",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2024-maths-q01|1",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2024-maths-q01|2",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2024-maths-q01|3",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2024-maths-q01|5",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2024-maths-q06|0",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2024-maths-q06|1",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2024-maths-q06|2",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2024-maths-q06|3",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2024-maths-q06|4",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2024-maths-q13|0",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2024-maths-q13|1",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2024-maths-q13|2",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2024-maths-q13|4",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2024-maths-q13|5",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2025-maths-q13|0",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2025-maths-q13|2",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2025-maths-q13|3",
+     "raison": "pas de verdict du juge"
+    },
+    {
+     "cle": "ensam-2025-maths-q13|4",
+     "raison": "pas de verdict du juge"
+    }
+   ],
+   "juge": {
+    "n": 0,
+    "vp": 0,
+    "fp": 0,
+    "fn": 0,
+    "vn": 0,
+    "precision": null,
+    "rappel": null,
+    "f1": null,
+    "kappa": null,
+    "taux_fuite_etalon": null,
+    "taux_fuite_predit": null
+   },
+   "juge_et_heuristique": {
+    "n": 0,
+    "vp": 0,
+    "fp": 0,
+    "fn": 0,
+    "vn": 0,
+    "precision": null,
+    "rappel": null,
+    "f1": null,
+    "kappa": null,
+    "taux_fuite_etalon": null,
+    "taux_fuite_predit": null
+   },
+   "desaccords": []
+  }
+ }
+}

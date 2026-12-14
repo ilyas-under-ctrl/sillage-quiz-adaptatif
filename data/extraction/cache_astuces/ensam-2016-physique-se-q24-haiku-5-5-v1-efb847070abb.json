@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Régime transitoire d'un circuit RL soumis à un échelon de tension",
+ "astuces": [
+  {
+   "nom": "Indépendance des branches en parallèle",
+   "description": "Dans un montage en dérivation alimenté par un générateur idéal, chaque branche est soumise à la même tension et s'étudie séparément des autres.",
+   "role": "routine",
+   "etape": "Étape 1 : isolement de la branche R1-L"
+  },
+  {
+   "nom": "Équation différentielle par loi des mailles",
+   "description": "Écrire la loi des tensions (additivité des tensions) dans une maille, en exprimant chaque tension aux bornes des dipôles en fonction du courant.",
+   "role": "routine",
+   "etape": "Étape 2 : mise en équation E = R1 i1 + L di1/dt"
+  },
+  {
+   "nom": "Continuité du courant dans une bobine",
+   "description": "Le courant traversant une bobine ne peut pas subir de discontinuité ; sa valeur juste après la fermeture est celle juste avant.",
+   "role": "cle",
+   "etape": "Étape 3 : détermination de i1(0) = 0"
+  },
+  {
+   "nom": "Solution d'une équation différentielle du premier ordre",
+   "description": "Résoudre une équation linéaire du premier ordre à second membre constant en cherchant une solution somme d'un régime permanent constant et d'une exponentielle décroissante, puis fixer la constante avec la condition initiale.",
+   "role": "cle",
+   "etape": "Étape 4 : détermination de A, tau1 et B"
+  },
+  {
+   "nom": "Constante de temps d'un circuit RL",
+   "description": "Identifier la constante de temps tau = L/R d'un circuit RL série, qui caractérise la rapidité d'établissement du régime permanent.",
+   "role": "routine",
+   "etape": "Étape 4 : calcul de tau1 = L/R1"
+  }
+ ],
+ "prerequis": [
+  "Loi des mailles",
+  "Loi d'Ohm aux bornes d'une résistance",
+  "Tension aux bornes d'une bobine (uL = L di/dt)",
+  "Équations différentielles linéaires du premier ordre",
+  "Régime permanent et constante de temps d'un circuit RL",
+  "Continuité de l'intensité dans une bobine"
+ ],
+ "piege": "Oublier que la bobine impose la continuité de i1 (et non celle de la tension) et écrire i1(0) = E/R1 au lieu de 0.",
+ "_jetons_sortie": 813
+}

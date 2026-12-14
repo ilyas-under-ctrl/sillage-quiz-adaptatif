@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Loi d'évolution.** Pendant la charge, la tension aux bornes du condensateur vaut $u_C(t)=E\\left(1-e^{-t/RC}\\right)$. La tension en régime permanent est $E=20\\ \\mathrm{V}$.\n\n**Étape 2 – Tension aux bornes de la résistance.** D'après la loi d'additivité des tensions, $u_R=E-u_C$, donc :\n$$u_R(t)=E\\,e^{-t/RC}$$\n\n**Étape 3 – Condition cherchée.** On veut $u_R(t)=7{,}4\\ \\mathrm{V}$ :\n$$e^{-t/RC}=\\frac{7{,}4\\ \\mathrm{V}}{20\\ \\mathrm{V}}=0{,}37\\approx e^{-1}$$\n\n**Étape 4 – Résolution.** On en déduit $\\dfrac{t}{RC}=1$, soit $t=RC=\\tau$.\n\n**Pourquoi les autres options sont fausses.**\n- Le piège classique serait d'appliquer la formule de $u_C$ au lieu de celle de $u_R$. En effet, à $t=\\tau$, c'est $u_C$ qui vaut $0{,}63\\,E=12{,}6\\ \\mathrm{V}$.\n- B : à $t=3RC/2$, on aurait $u_R=E\\,e^{-1{,}5}\\approx4{,}5\\ \\mathrm{V}$.\n- C : à $t=3RC$, on aurait $u_R\\approx1\\ \\mathrm{V}$.\n- D : à $t=0{,}5\\,RC$, on aurait $u_R\\approx12{,}1\\ \\mathrm{V}$.\n\n**Réponse : A**",
+ "option": 0,
+ "reponse": "t = RC",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 750
+}

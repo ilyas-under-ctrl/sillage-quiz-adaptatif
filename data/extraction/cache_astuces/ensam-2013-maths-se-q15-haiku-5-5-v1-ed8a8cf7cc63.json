@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Composition de fonctions définies par morceaux",
+ "astuces": [
+  {
+   "nom": "Composition par étude de cas",
+   "description": "Pour calculer g∘f avec des fonctions définies par morceaux, on détermine selon le domaine de x la valeur de f(x), puis on sélectionne la formule de g correspondant à l'intervalle contenant f(x).",
+   "role": "cle",
+   "etape": "Découpage en cas selon la position de f(x) par rapport à 3 (étapes 2 à 4)"
+  },
+  {
+   "nom": "Traitement des points frontières",
+   "description": "Les valeurs de la variable situées à la frontière d'un intervalle de définition doivent être vérifiées séparément, car elles peuvent appartenir à un autre cas que les intervalles voisins.",
+   "role": "cle",
+   "etape": "Étude du cas x=0 où f(0)=3 relève du cas t≤3 (étape 3)"
+  },
+  {
+   "nom": "Résolution d'inéquation quadratique",
+   "description": "Pour déterminer le signe ou la position d'une expression quadratique par rapport à une constante, on résout l'inégalité en prenant les racines carrées sur l'intervalle concerné.",
+   "role": "routine",
+   "etape": "Comparaison de x² à 3 pour obtenir les seuils ±√3 (étape 4)"
+  },
+  {
+   "nom": "Lecture des intervalles de définition",
+   "description": "Avant de composer, on identifie le signe de la variable et le signe de la valeur intermédiaire pour choisir la branche correcte de chaque fonction.",
+   "role": "routine",
+   "etape": "Distinction des cas x>0, x=0 et x<0 (étapes 2 à 4)"
+  }
+ ],
+ "prerequis": [
+  "Composition de fonctions",
+  "Fonctions définies par morceaux",
+  "Inéquations du second degré",
+  "Racine carrée"
+ ],
+ "piege": "Écrire g(f(x)) = x+3 pour tout x ≥ 0 est faux : en x=0, f(0)=3 relève du cas t≤3 de g, donc la valeur est 7.",
+ "_jetons_sortie": 701
+}

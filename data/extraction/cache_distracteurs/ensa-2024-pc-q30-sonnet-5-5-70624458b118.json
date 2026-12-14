@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Facteur $10^3$ sur la conversion de $\\mu s$ ou $\\mu F$",
+   "categorie": "unite",
+   "retour": "Ton calcul de $R=\\tau/C$ est juste dans sa forme, mais une puissance de dix est fausse. Convertis $\\tau$ en secondes et $C$ en farads avant de diviser.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Prend $\\tau=500\\ \\mu s$ (fin de charge) et se trompe de puissance de dix",
+   "categorie": "lecture_enonce",
+   "retour": "$500\\ \\mu s$ est la durée de charge complète, pas la constante de temps. Lis $\\tau$ à l'intersection de la tangente à l'origine avec l'asymptote, puis soigne les puissances de dix.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Confond la durée de charge ($\\approx 5\\tau$) avec $\\tau$",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as lu $500\\ \\mu s$, durée où $u$ atteint son régime permanent, au lieu de $\\tau$. Utilise la tangente à l'origine, qui coupe l'asymptote à $t=\\tau$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 457
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : encadrer le facteur oscillant.** Pour tout $x>0$, on a $0\\le \\sin^2\\left(\\frac1x\\right)\\le 1$. Donc $1\\le 1+\\sin^2\\left(\\frac1x\\right)\\le 2$. Ce facteur n'a pas de limite en $0^+$, mais il est borné et minoré par $1$.\n\n**Étape 2 : signe de $\\ln x$.** Pour $0<x<1$, on a $\\ln x<0$. En multipliant l'inégalité $1+\\sin^2\\left(\\frac1x\\right)\\ge 1$ par $\\ln x<0$, le sens de l'inégalité s'inverse :\n$$\\left(1+\\sin^2\\left(\\frac1x\\right)\\right)\\ln x\\le \\ln x.$$\n\n**Étape 3 : théorème de comparaison.** Comme $\\lim_{x\\to0^+}\\ln x=-\\infty$, une fonction majorée par $\\ln x$ au voisinage de $0^+$ tend aussi vers $-\\infty$. Donc\n$$\\lim_{x\\to0^+}\\left(1+\\sin^2\\left(\\frac1x\\right)\\right)\\ln x=-\\infty.$$\n\n**Pièges à éviter.**\n- B : invoquer « borné × quelque chose » donne $0$ seulement si l'autre facteur tend vers $0$, ce qui n'est pas le cas ici.\n- D : c'est une erreur de signe, car $\\ln x<0$ près de $0^+$.\n\n**Réponse : C**",
+ "option": 2,
+ "reponse": "-\\infty",
+ "valeur_numerique": null,
+ "confiance": 0.98,
+ "_jetons_sortie": 702
+}

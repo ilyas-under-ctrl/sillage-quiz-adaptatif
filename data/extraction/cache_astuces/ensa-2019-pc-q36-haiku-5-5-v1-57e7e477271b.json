@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Régime permanent continu d'un circuit RLC (condensateur ouvert, bobine court-circuit)",
+ "astuces": [
+  {
+   "nom": "Condensateur en régime permanent",
+   "description": "En régime continu établi, un condensateur se comporte comme un interrupteur ouvert car son courant i = C du/dt s'annule.",
+   "role": "cle",
+   "etape": "Étape 1 : remplacer C par un circuit ouvert, donc le courant ne traverse pas le dipôle R1 // C en tant que branche capacitive."
+  },
+  {
+   "nom": "Bobine idéale en régime permanent",
+   "description": "En régime continu établi, une bobine idéale se comporte comme un fil (court-circuit) car sa tension u = L di/dt s'annule.",
+   "role": "cle",
+   "etape": "Étape 2 : la bobine court-circuite R2, donc u_R2 = u_L = 0."
+  },
+  {
+   "nom": "Loi des mailles",
+   "description": "La somme algébrique des tensions le long d'une maille fermée est nulle, ce qui permet de relier la tension du générateur aux tensions des dipôles en série.",
+   "role": "routine",
+   "etape": "Étape 3 : écrire E = u_R1 + u_L et en déduire u_R1."
+  },
+  {
+   "nom": "Vérification par la loi d'Ohm",
+   "description": "Calculer le courant en régime permanent dans la branche résistive puis retrouver la tension par u = R I pour contrôler le résultat.",
+   "role": "routine",
+   "etape": "Étape 4 : I = E/R1 puis u_R1 = R1 I = E."
+  }
+ ],
+ "prerequis": [
+  "Régime permanent continu",
+  "Condensateur (i = C du/dt)",
+  "Bobine idéale (u = L di/dt)",
+  "Association de dipôles en parallèle et en série",
+  "Loi des mailles",
+  "Loi d'Ohm"
+ ],
+ "piege": "Ne pas confondre les rôles : la bobine court-circuite R2 (donc u_R2 = 0), et le condensateur bloque le courant, il ne court-circuite pas R1.",
+ "_jetons_sortie": 704
+}

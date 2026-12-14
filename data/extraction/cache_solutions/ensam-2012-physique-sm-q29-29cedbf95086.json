@@ -1,0 +1,8 @@
+{
+ "solution": "1. Un circuit LC réel est un circuit RLC série, car la bobine a une résistance interne $r$. L'équation différentielle de la charge s'écrit :\n$$\\ddot q+\\frac{r}{L}\\dot q+\\frac{1}{LC}q=0$$\n\n2. En régime pseudo-périodique (amortissement faible), la pseudo-période vaut :\n$$T=\\frac{2\\pi}{\\sqrt{\\dfrac{1}{LC}-\\dfrac{r^2}{4L^2}}}$$\nElle est légèrement supérieure à la période propre $T_0=2\\pi\\sqrt{LC}$.\n\n3. Au programme du baccalauréat marocain, la résistance interne $r$ est faible. On a alors $\\dfrac{r^2}{4L^2}\\ll\\dfrac{1}{LC}$, d'où $T\\approx T_0=2\\pi\\sqrt{LC}$.\n\n4. La résistance agit essentiellement sur l'amplitude des oscillations, qui décroît. Son effet sur la période est négligeable.\n\n5. Interprétation retenue : la formule « on peut considérer » renvoie à cette approximation de cours. On retient donc A (Vrai).\n\nRéserve : strictement, $r$ allonge légèrement la pseudo-période. Si $r$ est grande, il n'y a même plus d'oscillations (régime apériodique). Une lecture stricte de l'énoncé conduirait donc à B (Faux), ce qui rend la question ambiguë.\n\nRéponse : A",
+ "option": 0,
+ "reponse": "\\text{Vrai}",
+ "valeur_numerique": null,
+ "confiance": 0.6,
+ "_jetons_sortie": 912
+}

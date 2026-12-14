@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Confusion condition nécessaire et suffisante (A est trop forte)",
+   "categorie": "raisonnement",
+   "retour": "Tu confonds condition nécessaire et condition suffisante. Demande-toi si un candidat admis pourrait ne pas avoir répondu correctement à toutes les questions : si oui, cette condition n'est pas nécessaire, puisque l'admission dépend du classement.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Seuil de 25 % d'erreurs supposé fixé par le règlement",
+   "categorie": "hypothese",
+   "retour": "Aucun seuil d'erreurs n'est imposé par le règlement : l'admission dépend du rang et du nombre de places. Une condition qui n'est pas imposée ne peut pas être nécessaire ; vérifie ce que l'énoncé impose réellement.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Seuil de 50 % de bonnes réponses supposé fixé par le règlement",
+   "categorie": "hypothese",
+   "retour": "Il n'existe pas de seuil de 50 % de bonnes réponses imposé pour réussir. Un candidat classé parmi les admis peut avoir moins de la moitié des réponses correctes si le concours est très sélectif. Une condition nécessaire doit être impliquée par la réussite elle-même.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 480
+}

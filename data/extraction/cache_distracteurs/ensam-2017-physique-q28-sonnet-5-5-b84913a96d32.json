@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Signe de E et de U0' inversés dans le numérateur",
+   "categorie": "signe",
+   "retour": "En isolant $r$ dans $E=(R'+r)I_0'$, tu as mal géré les signes : le numérateur donne une quantité négative, donc une résistance négative, ce qui est absurde. Revérifie le passage de $E/I_0'$ à $r$ en soustrayant $R'$.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Additionné U0' à E au lieu de le soustraire",
+   "categorie": "signe",
+   "retour": "Tu as écrit $E+U_0'$ au lieu de $E-U_0'$. Dans la loi des mailles $E=U_{R'}+u_L$, la tension aux bornes de la bobine vaut $E-U_0'$ : c'est une soustraction.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Mauvais dénominateur U0 et signe + dans le numérateur",
+   "categorie": "lecture_enonce",
+   "retour": "Tu mélanges $U_0$ et $U_0'$, et le signe du numérateur est faux. Reprends $I_0'=U_0'/R'$ : c'est $U_0'$, tension aux bornes de $R'$, qui doit apparaître au dénominateur, et $E-U_0'$ au numérateur.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 478
+}

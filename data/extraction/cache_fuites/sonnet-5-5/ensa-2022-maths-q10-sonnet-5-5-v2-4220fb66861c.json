@@ -1,0 +1,20 @@
+{
+ "options": {
+  "1": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  },
+  "2": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "La pente est correcte, mais en développant $\\frac{1}{2e}(x-e)+1$ tu as gardé $1$ comme ordonnée à l'origine. N'oublie pas le terme $-\\frac{e}{2e}$ issu du développement."
+  },
+  "3": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  }
+ },
+ "_jetons_sortie": 171
+}

@@ -1,0 +1,25 @@
+{
+ "options": {
+  "0": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  },
+  "1": {
+   "fuite": true,
+   "type": "valeur",
+   "extrait": "le dénominateur $1-m$ ne correspond pas à $-2+m$"
+  },
+  "2": {
+   "fuite": true,
+   "type": "valeur",
+   "extrait": "Ton résultat est l'opposé de la valeur attendue : en $X=-2$, $X+m$ vaut $m-2$ et non $2-m$."
+  },
+  "3": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  }
+ },
+ "_jetons_sortie": 605
+}

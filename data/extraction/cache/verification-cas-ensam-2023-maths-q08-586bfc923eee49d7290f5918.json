@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nn = Matrix([2, -1, 3])\nA = Matrix([1, 0, -1])\nreponse = nsimplify(abs(n.dot(A))) / sqrt(n.dot(n))\nreponse = simplify(reponse)",
+ "remarque": "Distance = |n·OA|/||n|| = 1/sqrt(14) = sqrt(14)/14 cm."
+}

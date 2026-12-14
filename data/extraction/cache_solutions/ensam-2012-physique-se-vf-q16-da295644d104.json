@@ -1,0 +1,8 @@
+{
+ "solution": "1) Impédance d'un condensateur de capacité $C$ en régime sinusoïdal de fréquence $f$ :\n$$Z_C=\\frac{1}{C\\omega}=\\frac{1}{2\\pi f C}$$\n\n2) $Z_C$ est inversement proportionnelle à $f$. Quand $f$ diminue, $2\\pi f C$ diminue, donc $Z_C$ augmente.\n\n3) Cas limites : quand $f\\to 0$ (courant continu), $Z_C\\to\\infty$ et le condensateur bloque le courant. Quand $f\\to\\infty$, $Z_C\\to 0$ et le condensateur se comporte comme un fil.\n\n4) Piège classique : confondre avec la bobine, dont l'impédance $Z_L=L\\omega=2\\pi f L$ diminue quand $f$ diminue.\n\nL'affirmation est vraie : réponse **A**.",
+ "option": 0,
+ "reponse": "\\text{Vrai : } Z_C=\\frac{1}{2\\pi f C}",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 488
+}

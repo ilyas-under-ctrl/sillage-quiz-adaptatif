@@ -1,0 +1,36 @@
+{
+ "type_exercice": "Suite de cercles reliés par des flèches (fonctions de liaison à deviner)",
+ "astuces": [
+  {
+   "nom": "Déduire une flèche par comparaison de couples",
+   "description": "Repérer deux couples de nombres reliés par la même flèche et identifier l'opération constante qui transforme le premier nombre en le second.",
+   "role": "routine",
+   "etape": "Étape 1 et 2 : identifier la flèche vers le bas (−4) et celle vers la droite (+3)"
+  },
+  {
+   "nom": "Tester plusieurs lectures d'une flèche",
+   "description": "Quand une flèche peut correspondre à plusieurs opérations (soustraction ou division), tester chaque hypothèse sur tout le chemin concerné et rejeter celle qui ne donne pas la valeur attendue.",
+   "role": "cle",
+   "etape": "Étape 3 : rejet de la division, validation de la soustraction −2"
+  },
+  {
+   "nom": "Résolution d'une valeur manquante par opération inverse",
+   "description": "Pour trouver un nombre manquant relié par une opération connue à une valeur donnée, appliquer l'opération inverse.",
+   "role": "routine",
+   "etape": "Étape 4 : 18 + 3 = 21, donc la case vaut 18"
+  },
+  {
+   "nom": "Vérification par les flèches dans l'autre sens",
+   "description": "Contrôler la cohérence des valeurs trouvées en vérifiant qu'une autre flèche relie les mêmes nombres avec une règle identique.",
+   "role": "routine",
+   "etape": "Étape 5 : contrôle 4→8 et 9→18 par la règle ×2"
+  }
+ ],
+ "prerequis": [
+  "Opérations sur les entiers (addition, soustraction, multiplication, division)",
+  "Opération inverse",
+  "Raisonnement par cohérence de règles"
+ ],
+ "piege": "Lire la flèche vers la gauche comme une division (÷2) au lieu d'une soustraction (−2), ou se tromper d'arithmétique (17 au lieu de 18 donne 17+3=20 et non 21).",
+ "_jetons_sortie": 700
+}

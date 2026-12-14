@@ -1,0 +1,40 @@
+{
+ "type_exercice": "Décroissance radioactive, calcul d'activité après un temps donné",
+ "astuces": [
+  {
+   "nom": "Loi de décroissance exponentielle",
+   "description": "Une grandeur qui décroît proportionnellement à elle-même suit une loi exponentielle décroissante, dont la constante est liée à la période par λ = ln2 / T.",
+   "role": "routine",
+   "etape": "Écriture de A(t) = A0 e^(-λt) avec λ = ln2 / t1/2"
+  },
+  {
+   "nom": "Passage à la base 2 avec la demi-vie",
+   "description": "Réécrire e^(-λt) sous la forme 2^(-t/T) en utilisant λ = ln2 / T, ce qui fait apparaître directement le nombre de périodes écoulées.",
+   "role": "cle",
+   "etape": "Transformation de e^(-λt) en 2^(-t/t1/2) pour obtenir A(t) = A0 / 2^(t/t1/2)"
+  },
+  {
+   "nom": "Comptage des demi-vies écoulées",
+   "description": "Calculer le rapport entre la durée écoulée et la période pour obtenir le nombre entier de périodes, qui sert d'exposant de 2.",
+   "role": "routine",
+   "etape": "Calcul de t / t1/2 = 45 / 15 = 3"
+  },
+  {
+   "nom": "Application numérique de la division par une puissance de 2",
+   "description": "Diviser la valeur initiale par 2 élevé au nombre de périodes écoulées, puis mettre le résultat en notation scientifique.",
+   "role": "routine",
+   "etape": "Calcul de 3×10^8 / 2^3 = 3,75×10^7 Bq"
+  }
+ ],
+ "prerequis": [
+  "Radioactivité",
+  "Loi de décroissance radioactive",
+  "Demi-vie",
+  "Constante radioactive",
+  "Fonction exponentielle",
+  "Logarithme népérien",
+  "Puissances et notation scientifique"
+ ],
+ "piege": "Diviser l'activité initiale par le nombre de demi-vies (3) au lieu de par 2 élevé à cette puissance (2^3 = 8).",
+ "_jetons_sortie": 711
+}

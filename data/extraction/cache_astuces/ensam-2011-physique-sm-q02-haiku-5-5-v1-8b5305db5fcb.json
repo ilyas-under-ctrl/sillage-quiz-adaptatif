@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Puissance d'un moteur, ascenseur à accélération constante avec frottement",
+ "astuces": [
+  {
+   "nom": "Système isolé et bilan des forces",
+   "description": "Isoler le système en mouvement, recenser les forces qui s'exercent sur lui (poids, traction, frottement) et noter leur sens par rapport au mouvement.",
+   "role": "routine",
+   "etape": "Étape 1 : choix du système {ascenseur + charge} et bilan des forces"
+  },
+  {
+   "nom": "Deuxième loi de Newton projetée",
+   "description": "Appliquer la deuxième loi de Newton sur un axe orienté, en égalant la somme algébrique des forces à la masse multipliée par l'accélération.",
+   "role": "cle",
+   "etape": "Étape 2 : projection sur l'axe vertical pour obtenir la traction T"
+  },
+  {
+   "nom": "Puissance d'une force colinéaire à la vitesse",
+   "description": "Lorsqu'une force est colinéaire et de même sens que la vitesse, sa puissance vaut le produit de l'intensité de la force par la vitesse.",
+   "role": "cle",
+   "etape": "Étape 3 : expression de P = T·v"
+  },
+  {
+   "nom": "Vitesse en mouvement uniformément accéléré",
+   "description": "Pour un départ à vitesse nulle et une accélération constante, la vitesse à l'instant t vaut gamma fois t.",
+   "role": "routine",
+   "etape": "Étape 4 : calcul de la vitesse à t = 2 s"
+  },
+  {
+   "nom": "Application numérique et unités",
+   "description": "Substituer les valeurs numériques dans l'expression littérale puis vérifier que le résultat est en watts.",
+   "role": "routine",
+   "etape": "Étapes 5 et 6 : calcul de T puis de P2"
+  }
+ ],
+ "prerequis": [
+  "Deuxième loi de Newton",
+  "Poids et force de frottement",
+  "Puissance d'une force",
+  "Mouvement rectiligne uniformément accéléré",
+  "Conversion d'unités (kW)"
+ ],
+ "piege": "Oublier que le frottement s'oppose à la montée et doit donc être ajouté à la traction côté résistant, ou confondre la masse de la charge seule avec la masse totale M+m.",
+ "_jetons_sortie": 757
+}

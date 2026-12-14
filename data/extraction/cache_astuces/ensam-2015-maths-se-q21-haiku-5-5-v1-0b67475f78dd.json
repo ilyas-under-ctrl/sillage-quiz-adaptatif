@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Continuité en un point avec prolongement par continuité, forme indéterminée en 0 faisant intervenir ln",
+ "astuces": [
+  {
+   "nom": "Propriété du logarithme du quotient",
+   "description": "Transformer le logarithme d'un quotient en différence de logarithmes pour isoler les termes à étudier.",
+   "role": "routine",
+   "etape": "Développement de ln(x/(x+1)) en ln x − ln(x+1)"
+  },
+  {
+   "nom": "Factorisation pour lever une indétermination",
+   "description": "Mettre en facteur la quantité divergente commune à plusieurs termes pour regrouper l'expression et faire apparaître une forme maîtrisable.",
+   "role": "cle",
+   "etape": "Factorisation de ln x pour obtenir x ln x / (x+1)"
+  },
+  {
+   "nom": "Croissance comparée",
+   "description": "Utiliser la limite classique x ln x tendant vers 0 quand x tend vers 0 par valeurs positives.",
+   "role": "cle",
+   "etape": "Calcul de la limite de x ln x / (x+1) en 0+"
+  },
+  {
+   "nom": "Continuité de la fonction ln en un point",
+   "description": "Remplacer la variable par sa valeur limite dans un logarithme dont l'argument tend vers un nombre strictement positif.",
+   "role": "routine",
+   "etape": "Calcul de la limite de ln(x+1) en 0+"
+  },
+  {
+   "nom": "Condition de prolongement par continuité",
+   "description": "Une fonction définie en un point est continue en ce point si sa valeur égale la limite de la fonction en ce point.",
+   "role": "routine",
+   "etape": "Identification de a à la limite trouvée"
+  }
+ ],
+ "prerequis": [
+  "Logarithme népérien",
+  "Propriétés algébriques du logarithme",
+  "Limites usuelles et croissance comparée",
+  "Continuité en un point",
+  "Forme indéterminée"
+ ],
+ "piege": "Traiter séparément les termes en ln x, qui tendent chacun vers −∞, et conclure à une limite infinie ou se tromper de signe au lieu de factoriser.",
+ "_jetons_sortie": 703
+}

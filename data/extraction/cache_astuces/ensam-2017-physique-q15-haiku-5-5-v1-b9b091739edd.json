@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Accélération sur plan incliné sans frottement",
+ "astuces": [
+  {
+   "nom": "Bilan des forces",
+   "description": "Recenser toutes les forces appliquées au système (poids, réaction, tension, etc.) et écarter celles qui sont supprimées par l'énoncé.",
+   "role": "routine",
+   "etape": "Recensement du poids et de la réaction de la piste, le fil étant coupé"
+  },
+  {
+   "nom": "Deuxième loi de Newton",
+   "description": "Appliquer la relation fondamentale de la dynamique au système dans un référentiel galiléen pour relier la somme des forces à la masse fois l'accélération.",
+   "role": "cle",
+   "etape": "Écriture de m a = P + N"
+  },
+  {
+   "nom": "Projection sur l'axe de la pente",
+   "description": "Projeter la relation vectorielle sur l'axe adapté à la trajectoire, en prenant la décomposition du poids parallèle et perpendiculaire à la surface inclinée.",
+   "role": "cle",
+   "etape": "Projection sur (Ox') : composante du poids égale à -mg sin α"
+  },
+  {
+   "nom": "Orientation par le signe",
+   "description": "Traduire le sens d'une force par le signe de sa projection en tenant compte de l'orientation choisie pour l'axe.",
+   "role": "routine",
+   "etape": "Signe négatif car le poids est dirigé vers O, sens opposé à i'"
+  }
+ ],
+ "prerequis": [
+  "Deuxième loi de Newton",
+  "Référentiel galiléen",
+  "Forces : poids et réaction normale",
+  "Projection vectorielle",
+  "Trigonométrie dans le triangle rectangle"
+ ],
+ "piege": "Oublier le signe négatif de la projection : le poids pousse vers le bas de la pente, donc dans le sens contraire de l'axe orienté vers A.",
+ "_jetons_sortie": 615
+}

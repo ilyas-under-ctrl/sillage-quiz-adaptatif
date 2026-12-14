@@ -1,0 +1,25 @@
+{
+ "options": {
+  "1": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Ton coefficient $a$ a le mauvais signe : avec $OZ$ vers le haut, l'accélération vaut $-g\\,\\vec{e_z}$, donc la parabole est tournée vers le bas."
+  },
+  "2": {
+   "fuite": true,
+   "type": "valeur",
+   "extrait": "le terme en $t^2$ donne $v_{0x}^2$ au dénominateur, avec le facteur $\\tfrac12$ conservé. Pour $b$, le terme $v_{0z}t$ devient $\\dfrac{v_{0z}}{v_{0x}}x$"
+  },
+  "3": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  },
+  "4": {
+   "fuite": true,
+   "type": "option",
+   "extrait": "Tu devrais trouver un couple $(a,b)$ qui figure dans la liste."
+  }
+ },
+ "_jetons_sortie": 317
+}

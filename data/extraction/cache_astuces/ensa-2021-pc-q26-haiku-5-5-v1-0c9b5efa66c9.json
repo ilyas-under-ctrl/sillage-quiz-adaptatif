@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Équation différentielle d'un circuit LC idéal",
+ "astuces": [
+  {
+   "nom": "Loi d'additivité des tensions",
+   "description": "Écrire que la somme algébrique des tensions aux bornes des dipôles d'une maille fermée est nulle, en utilisant la relation tension-charge du condensateur et la relation tension-courant de la bobine.",
+   "role": "routine",
+   "etape": "Étape 1 : écriture de u_C + u_L = 0"
+  },
+  {
+   "nom": "Dérivation pour obtenir une équation en courant",
+   "description": "Dériver une équation portant sur la charge par rapport au temps en exploitant i = dq/dt, afin d'obtenir une équation différentielle en l'intensité du courant.",
+   "role": "cle",
+   "etape": "Étape 2 : dérivation par rapport au temps"
+  },
+  {
+   "nom": "Mise sous forme canonique d'oscillateur",
+   "description": "Diviser l'équation par le coefficient du terme de dérivée seconde pour la ramener à la forme d'un oscillateur harmonique, et identifier la pulsation propre.",
+   "role": "routine",
+   "etape": "Étape 3 : forme canonique d'ordre 2"
+  },
+  {
+   "nom": "Analyse dimensionnelle et signe",
+   "description": "Vérifier l'homogénéité du coefficient de i(t) et le signe de l'équation pour distinguer une solution oscillante d'une solution exponentielle.",
+   "role": "routine",
+   "etape": "Étape 4 : élimination des autres options"
+  }
+ ],
+ "prerequis": [
+  "Circuit LC",
+  "Condensateur et relation q = Cu",
+  "Bobine et relation u = L di/dt",
+  "Intensité i = dq/dt",
+  "Oscillateur harmonique",
+  "Analyse dimensionnelle"
+ ],
+ "piege": "Confondre la pulsation propre ω0 = 1/√(LC) avec son carré ω0² = 1/(LC) : l'équation fait intervenir 1/(LC), pas 1/√(LC).",
+ "_jetons_sortie": 683
+}

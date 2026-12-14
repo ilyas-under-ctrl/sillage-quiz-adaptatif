@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Domaine.** Le logarithme impose $x>0$ et $y>0$.\n\n**Étape 2 — Seconde équation.** On utilise $\\ln a-\\ln b=\\ln\\frac{a}{b}$, puis l'injectivité de $\\ln$ sur $]0,+\\infty[$ :\n$$\\ln\\frac{x}{y}=\\ln 2 \\iff \\frac{x}{y}=2 \\iff x=2y.$$\n\n**Étape 3 — Substitution.** On reporte $x=2y$ dans la première équation :\n$$4y^2-y^2=12 \\iff 3y^2=12 \\iff y^2=4.$$\n\n**Étape 4 — Condition de signe.** Comme $y>0$, on retient $y=2$ et on écarte $y=-2$. On en déduit $x=2y=4$.\n\n**Étape 5 — Vérification.** On a $16-4=12$ et $\\ln 4-\\ln 2=\\ln 2$ : les deux équations sont satisfaites.\n\n**Conclusion :** $S=\\{(4\\,;\\,2)\\}$.\n\nPiège classique : garder aussi le couple $(-4\\,;\\,-2)$, qui vérifie la première équation mais est hors du domaine du logarithme.",
+ "option": null,
+ "reponse": "S=\\{(4\\,;\\,2)\\}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 580
+}

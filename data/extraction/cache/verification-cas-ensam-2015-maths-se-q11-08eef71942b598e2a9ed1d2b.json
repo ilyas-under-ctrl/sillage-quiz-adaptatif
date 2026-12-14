@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = Symbol('x', positive=True)\nn = Symbol('n', positive=True, integer=True)\n# Encadrement : 0 <= I_n <= ln2/(n+1) -> 0 ; on verifie avec des valeurs exactes\nval = [integrate(x**k*log(1+x), (x, 0, 1)) for k in range(1, 6)]\nreponse = limit(log(2)/(n+1), n, oo)",
+ "remarque": "Comme 0 ≤ I_n ≤ ln2/(n+1), la limite vaut 0 (théorème des gendarmes)."
+}

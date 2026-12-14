@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Loi de décroissance.** $m(t)=m_0e^{-\\lambda t}$ avec $\\lambda=\\dfrac{\\ln2}{t_{1/2}}$.\n\n**Étape 2 – Expression de $t_1$.** $m(t_1)=m_1$ donne $t_1=\\dfrac{t_{1/2}}{\\ln2}\\ln\\left(\\dfrac{m_0}{m_1}\\right)$.\n\n**Étape 3 – Rapport des masses.** $\\dfrac{m_0}{m_1}=\\dfrac{10^{-6}\\ \\mathrm{g}}{10^{-9}\\ \\mathrm{g}}=10^3$, donc $\\ln(10^3)=3\\ln10=6{,}9$.\n\n**Étape 4 – Application numérique.** $t_1=\\dfrac{18\\ \\text{jours}\\times 6{,}9}{0{,}7}\\approx 177\\ \\text{jours}$.\n\n**Étape 5 – Vérification.** Avec des logarithmes plus précis, $\\dfrac{\\ln10^3}{\\ln2}\\approx 9{,}97$, soit environ 10 demi-vies ($2^{10}\\approx1000$). On obtient $t_1\\approx 179\\ \\text{jours}$.\n\n**Conclusion.** La valeur la plus proche est 180 jours. Les options A, B et C (195, 190, 185 jours) correspondent à plus de 10 demi-vies, ce qui est trop.\n\n**Réponse : D**",
+ "option": 3,
+ "reponse": "t_1 \\approx 180\\ \\text{jours}",
+ "valeur_numerique": 180,
+ "confiance": 0.88,
+ "_jetons_sortie": 1549
+}

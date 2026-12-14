@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Injectivité, surjectivité et bijectivité d'une application d'un ensemble dans lui-même",
+ "astuces": [
+  {
+   "nom": "Contre-exemple sur un ensemble infini",
+   "description": "Pour réfuter une affirmation universelle, il suffit de construire un cas particulier qui la contredit, souvent en choisissant un ensemble infini.",
+   "role": "cle",
+   "etape": "Étape 2 : choix de f(n)=n+1 sur ℕ"
+  },
+  {
+   "nom": "Preuve d'injectivité par égalité des images",
+   "description": "Pour montrer qu'une application est injective, on suppose f(x)=f(y) et on en déduit x=y par calcul algébrique.",
+   "role": "routine",
+   "etape": "Étape 3 : de n+1=m+1 on tire n=m"
+  },
+  {
+   "nom": "Recherche d'un antécédent manquant",
+   "description": "Pour montrer qu'une application n'est pas surjective, on exhibe un élément de l'ensemble d'arrivée qui n'a aucun antécédent, par exemple en étudiant l'image minimale.",
+   "role": "routine",
+   "etape": "Étape 4 : l'entier 0 n'a pas d'antécédent"
+  },
+  {
+   "nom": "Finitude et cardinal des injections",
+   "description": "Une injection d'un ensemble fini dans lui-même a une image de même cardinal, donc est surjective ; ce résultat n'est plus valable pour les ensembles infinis.",
+   "role": "cle",
+   "etape": "Étape 5 : limite de validité de la propriété"
+  }
+ ],
+ "prerequis": [
+  "Applications injectives, surjectives, bijectives",
+  "Antécédent et image d'un élément",
+  "Ensembles finis et infinis, cardinal",
+  "Ensembles de nombres entiers naturels"
+ ],
+ "piege": "Généraliser à tous les ensembles le résultat valable seulement pour les ensembles finis : une injection d'un ensemble infini dans lui-même n'est pas forcément surjective.",
+ "_jetons_sortie": 678
+}

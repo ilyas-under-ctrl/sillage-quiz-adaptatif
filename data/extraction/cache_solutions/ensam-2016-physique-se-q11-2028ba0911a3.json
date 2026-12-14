@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Vitesse.** On dérive les coordonnées par rapport au temps :\n$$\\vec v=\\begin{pmatrix}\\dot x\\\\ \\dot y\\end{pmatrix}=\\begin{pmatrix}2\\\\ 2t\\end{pmatrix},\\qquad v=\\sqrt{4+4t^2}=2\\sqrt{1+t^2}.$$\n\n**Étape 2 — Accélération.** On dérive une seconde fois :\n$$\\vec a=\\begin{pmatrix}0\\\\ 2\\end{pmatrix},\\qquad a=2.$$\n\n**Étape 3 — Accélération tangentielle.** Elle vaut $a_t=\\dfrac{dv}{dt}=\\dfrac{2t}{\\sqrt{1+t^2}}$.\n\n**Étape 4 — Accélération normale.** On utilise $a^2=a_t^2+a_n^2$ :\n$$a_n^2=4-\\frac{4t^2}{1+t^2}=\\frac{4}{1+t^2},\\qquad a_n=\\frac{2}{\\sqrt{1+t^2}}.$$\nOn peut vérifier ce résultat avec le produit vectoriel : $|\\dot x\\ddot y-\\dot y\\ddot x|=|2\\times 2-2t\\times 0|=4=v\\,a_n$.\n\n**Étape 5 — Rayon de courbure.** On utilise la relation $a_n=\\dfrac{v^2}{R_c}$ :\n$$R_c=\\frac{v^2}{a_n}=\\frac{4(1+t^2)}{2/\\sqrt{1+t^2}}=2(1+t^2)^{3/2}.$$\n\n**Conclusion.** La bonne réponse est la **C**.\n\nLes autres propositions correspondent à des erreurs classiques : les exposants $\\pm 1/2$ (A et B) oublient le facteur $v^2$, et l'option D inverse la relation $R_c=v^2/a_n$.",
+ "option": 2,
+ "reponse": "R_c=2(1+t^2)^{3/2}",
+ "valeur_numerique": null,
+ "confiance": 0.98,
+ "_jetons_sortie": 899
+}

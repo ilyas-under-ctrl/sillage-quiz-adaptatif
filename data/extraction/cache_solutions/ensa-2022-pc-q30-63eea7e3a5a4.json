@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Puissance solaire reçue.** Le rayonnement apporte $1\\ \\mathrm{kJ}$ par $\\mathrm{m^2}$ et par seconde, soit $1\\ \\mathrm{kW/m^2}$. Pour toute la surface :\n$$P_{\\text{reçue}} = 1000\\ \\mathrm{W/m^2} \\times 4\\ \\mathrm{m^2} = 4000\\ \\mathrm{W}.$$\n\n**Étape 2 – Puissance électrique.** Le rendement est le rapport de la puissance électrique à la puissance reçue :\n$$P_{\\text{él}} = \\eta\\, P_{\\text{reçue}} = 0{,}12 \\times 4000\\ \\mathrm{W} = 480\\ \\mathrm{W}.$$\n\n**Étape 3 – Durée d'éclairement en secondes.**\n$$\\Delta t = 12 \\times 3600\\ \\mathrm{s} = 43\\,200\\ \\mathrm{s}.$$\n\n**Étape 4 – Énergie électrique journalière.** L'énergie est le produit de la puissance par la durée :\n$$E = P_{\\text{él}}\\,\\Delta t = 480\\ \\mathrm{W} \\times 43\\,200\\ \\mathrm{s} \\approx 2{,}07\\times10^{7}\\ \\mathrm{J} = 20{,}7\\ \\mathrm{MJ}.$$\n\n**Étape 5 – Choix de l'option.** Le résultat correspond à la proposition C.\n\nLes autres valeurs ne conviennent pas :\n- A ($172\\ \\mathrm{MJ}$) correspond à l'énergie solaire reçue sans appliquer le rendement de $12\\%$.\n- B ($1{,}72\\ \\mathrm{MJ}$) est cette même énergie reçue divisée par $100$, ce qui relève d'une erreur de puissance de dix.\n\n**Réponse : C**",
+ "option": 2,
+ "reponse": "E \\approx 20{,}7\\ \\mathrm{MJ}",
+ "valeur_numerique": 20.7,
+ "confiance": 0.97,
+ "_jetons_sortie": 896
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Somme des entiers.** On pose $n=E\\left(\\frac{1}{|x|}\\right)$. On reconnaît la somme des $n$ premiers entiers :\n$$1+2+\\cdots+n=\\frac{n(n+1)}{2}.$$\nL'expression étudiée vaut donc $x^2\\,\\dfrac{n(n+1)}{2}$.\n\n**Étape 2 — Encadrement de la partie entière.** Par définition de la partie entière :\n$$\\frac{1}{|x|}-1<n\\le\\frac{1}{|x|}.$$\nOn multiplie par $|x|>0$ :\n$$1-|x|<|x|\\,n\\le 1.$$\nPar le théorème des gendarmes, $|x|\\,n\\to1$ quand $x\\to0$.\n\n**Étape 3 — Développement de l'expression.** On écrit\n$$x^2\\,\\frac{n(n+1)}{2}=\\frac{(|x|n)^2+|x|\\cdot(|x|n)}{2}.$$\n\n**Étape 4 — Passage à la limite.** Le premier terme vérifie $(|x|n)^2\\to1$. Le second vérifie $|x|\\cdot(|x|n)\\to0\\times1=0$.\n\n**Conclusion :**\n$$\\ell=\\frac{1+0}{2}=\\frac12.$$",
+ "option": null,
+ "reponse": "\\frac{1}{2}",
+ "valeur_numerique": 0.5,
+ "confiance": 0.98,
+ "_jetons_sortie": 671
+}

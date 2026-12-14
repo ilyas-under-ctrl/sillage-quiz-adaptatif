@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Relation de récurrence par intégration par parties.** On écrit $I_n=\\int_{-1}^{1}1\\cdot(x^2-1)^n\\,dx$. On pose $u=(x^2-1)^n$ et $v'=1$, d'où $u'=2nx(x^2-1)^{n-1}$ et $v=x$. Le crochet $[x(x^2-1)^n]_{-1}^{1}$ est nul, donc\n$$I_n=-2n\\int_{-1}^{1}x^2(x^2-1)^{n-1}\\,dx.$$\n\n**Étape 2 – Simplification.** On écrit $x^2=(x^2-1)+1$, ce qui donne\n$$I_n=-2n\\,(I_n+I_{n-1}).$$\nOn en déduit $(2n+1)I_n=-2nI_{n-1}$, c'est-à-dire $I_n=-\\dfrac{2n}{2n+1}I_{n-1}$.\n\n**Étape 3 – Calcul des premiers termes.**\n- $I_0=\\int_{-1}^{1}dx=2$.\n- $I_1=-\\frac{2}{3}\\cdot 2=-\\frac{4}{3}$.\n- $I_2=-\\frac{4}{5}\\cdot\\left(-\\frac{4}{3}\\right)=\\frac{16}{15}$.\n- $I_3=-\\frac{6}{7}\\cdot\\frac{16}{15}=-\\frac{32}{35}$.\n\n**Étape 4 – Valeur de $I_4$.**\n$$I_4=-\\frac{8}{9}\\cdot\\left(-\\frac{32}{35}\\right)=\\frac{256}{315}.$$\n\n**Vérification.** Le résultat est positif, ce qui est cohérent : $(x^2-1)^4\\ge 0$ sur $[-1,1]$.\n\nLes options A, B et C diffèrent de D d'une erreur de calcul au numérateur. Un bon repère : on attend une puissance de 2, ici $256=2^8$.\n\n**Réponse : D**",
+ "option": 3,
+ "reponse": "\\frac{256}{315}",
+ "valeur_numerique": 0.8126984127,
+ "confiance": 0.98,
+ "_jetons_sortie": 1021
+}

@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Oscillations libres d'un circuit LC, détermination d'une capacité à partir de la période",
+ "astuces": [
+  {
+   "nom": "Lecture de la période sur un graphe",
+   "description": "Mesurer la pseudo-période en repérant deux maxima (ou minima) successifs sur la courbe temporelle et en lisant l'abscisse de chacun.",
+   "role": "routine",
+   "etape": "lecture de T sur la figure 6 (environ 5 ms)"
+  },
+  {
+   "nom": "Assimilation de la pseudo-période à la période propre",
+   "description": "Lorsque la résistance est faible et ne modifie pas la période, on identifie la pseudo-période T à la période propre T0 du circuit LC.",
+   "role": "cle",
+   "etape": "identification T ≈ T0 = 2π√(LC2)"
+  },
+  {
+   "nom": "Isolement d'une grandeur dans la formule de Thomson",
+   "description": "Élever la relation de période au carré puis isoler la capacité : C = T² / (4π² L).",
+   "role": "routine",
+   "etape": "expression de C2 en fonction de T0 et L"
+  },
+  {
+   "nom": "Conversion d'unités et puissances de dix",
+   "description": "Convertir les durées en secondes avant tout calcul numérique et exprimer le résultat avec le préfixe adapté (mF, µF, nF).",
+   "role": "routine",
+   "etape": "conversion 5 ms = 5×10⁻³ s puis écriture de C2 en µF"
+  }
+ ],
+ "prerequis": [
+  "Oscillations libres d'un circuit LC",
+  "Période propre et formule de Thomson",
+  "Pseudo-période d'un oscillateur amorti",
+  "Lecture graphique d'une période",
+  "Préfixes des unités (m, µ, n)"
+ ],
+ "piege": "Oublier de convertir les millisecondes en secondes ou se tromper de préfixe (mF, µF, nF), ce qui fait apparaître une réponse de même mantisse mais de puissance de 10 fausse.",
+ "_jetons_sortie": 670
+}

@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Limite en +∞ d'un quotient de parties entières et de polynômes (équivalents)",
+ "astuces": [
+  {
+   "nom": "Encadrement de la partie entière",
+   "description": "Utiliser t − 1 < E(t) ≤ t pour montrer qu'un quotient E(u)/u tend vers 1 lorsque u tend vers +∞.",
+   "role": "cle",
+   "etape": "Étape 1 : étude de E(P(x))/P(x) par encadrement"
+  },
+  {
+   "nom": "Équivalent de la partie entière",
+   "description": "Déduire de l'encadrement de la partie entière que E(x) ~ x en +∞.",
+   "role": "routine",
+   "etape": "Étape 2 : équivalent de E(x) en +∞"
+  },
+  {
+   "nom": "Équivalent d'un polynôme en +∞",
+   "description": "Un polynôme non nul est équivalent à son terme de plus haut degré en +∞, et la composition par un équivalent préserve l'équivalence pour les puissances.",
+   "role": "cle",
+   "etape": "Étape 2 : passage de P(E(x)) à P(x)"
+  },
+  {
+   "nom": "Décomposition en produit de limites",
+   "description": "Écrire un quotient de deux expressions comme produit de deux facteurs dont chacun a une limite connue, puis conclure par produit de limites.",
+   "role": "routine",
+   "etape": "Étape 3 : écriture du produit et conclusion"
+  }
+ ],
+ "prerequis": [
+  "Partie entière",
+  "Limites en +∞",
+  "Encadrement (théorème des gendarmes)",
+  "Équivalents",
+  "Polynômes et degré",
+  "Comportement à l'infini d'un polynôme"
+ ],
+ "piege": "Oublier que P doit être non constant : pour P constant égal à c non entier, la limite vaut E(c)/c et non 1, il faut donc supposer deg P ≥ 1.",
+ "_jetons_sortie": 630
+}

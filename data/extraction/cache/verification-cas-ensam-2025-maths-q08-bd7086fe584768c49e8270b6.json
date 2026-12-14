@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = Symbol('x')\np = Poly((((x**2-1)**2-2)**2-3)**2-4, x)\nreponse = Poly(sqf_part(p.as_expr()), x).count_roots()\nliste = [5, 6, 7, 8, 9]\noption = liste.index(reponse)\n",
+ "remarque": "Compte les racines réelles distinctes du polynôme de degré 16 via la partie sans carré et count_roots."
+}

@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Signe de la constante inversé : 2arctan x + x au lieu de 2arctan x − x",
+   "categorie": "signe",
+   "retour": "En écrivant $\\frac{2}{1+x^2}-1$, tu as perdu le signe moins devant le $1$ lors de l'intégration. Une primitive de $-1$ est $-x$, donc revois le signe de ce terme.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Facteur 2 oublié devant arctan : primitive arctan x − x",
+   "categorie": "formule",
+   "retour": "Tu as intégré $\\frac{2}{1+x^2}$ comme si c'était $\\frac{1}{1+x^2}$. Le coefficient $2$ reste devant $\\arctan x$ : vérifie ton calcul avec $\\arctan 1=\\frac{\\pi}{4}$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Oubli du facteur 2 et signe inversé : −arctan x − x",
+   "categorie": "signe",
+   "retour": "Deux erreurs se cumulent : le coefficient $2$ devant $\\arctan x$ et le signe du terme en $\\arctan$. Après décomposition, $\\frac{2}{1+x^2}$ est positif, donc sa primitive est $+2\\arctan x$. Vérifie aussi que l'intégrande est positif sur $[0,1]$.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 503
+}

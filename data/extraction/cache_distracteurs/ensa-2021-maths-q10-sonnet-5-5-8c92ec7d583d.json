@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Croissance déduite de l'existence d'une limite finie non nulle",
+   "categorie": "raisonnement",
+   "retour": "Avoir une limite finie en $+\\infty$ n'implique pas la monotonie. Utilise la périodicité : $f(x)=f(x+nT)$ pour tout $n$, puis passe à la limite pour voir ce que vaut $f(x)$.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Décroissance supposée car f converge vers une limite finie",
+   "categorie": "raisonnement",
+   "retour": "Une fonction qui tend vers une limite finie n'est pas forcément monotone, et une fonction périodique monotone est nécessairement constante. Écris $f(x)=f(x+nT)$ et fais tendre $n$ vers $+\\infty$ pour conclure sur $f$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Limite non nulle ignorée : confusion avec $\\mathbb{R}$ au lieu de $\\mathbb{R}^*$",
+   "categorie": "lecture_enonce",
+   "retour": "Relis l'hypothèse : la limite appartient à $\\mathbb{R}^*$, donc elle est différente de $0$. Tu as retenu que $f$ est constante, mais la valeur de cette constante est imposée par la limite, qui n'est pas nulle.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 486
+}

@@ -1,0 +1,40 @@
+{
+ "type_exercice": "Suite d'intégrales, monotonie par changement de variable",
+ "astuces": [
+  {
+   "nom": "Changement de variable logarithmique",
+   "description": "Poser x égal au logarithme de la variable pour transformer une intégrale en intégrale d'une puissance simple, en adaptant les bornes et le différentiel.",
+   "role": "cle",
+   "etape": "Étape 1 : calcul de u_n par la substitution x = ln t"
+  },
+  {
+   "nom": "Calcul d'intégrale de puissance",
+   "description": "Primitiver une puissance x^n en x^(n+1)/(n+1) puis évaluer aux bornes.",
+   "role": "routine",
+   "etape": "Étape 1 : intégration de x^n entre 0 et ln 2"
+  },
+  {
+   "nom": "Étude de monotonie par quotient",
+   "description": "Comparer deux termes consécutifs d'une suite strictement positive en étudiant le quotient u_(n+1)/u_n et sa position par rapport à 1.",
+   "role": "routine",
+   "etape": "Étape 2 : calcul du quotient u_(n+1)/u_n"
+  },
+  {
+   "nom": "Comparaison d'intégrales par inégalité",
+   "description": "Majorer ou minorer un intégrande par encadrement sur l'intervalle d'intégration pour comparer deux intégrales, en tenant compte de la stricte positivité.",
+   "role": "cle",
+   "etape": "Autre méthode : encadrement de (ln t)^n sur [1,2] puis intégration"
+  }
+ ],
+ "prerequis": [
+  "Intégrale définie",
+  "Changement de variable",
+  "Primitives usuelles",
+  "Suites numériques",
+  "Monotonie d'une suite",
+  "Fonction logarithme népérien",
+  "Inégalités et intégrale"
+ ],
+ "piege": "Oublier que (ln t)^n change de signe selon n ou que ln 2 doit être inférieur à 1 pour que la comparaison des puissances aille dans le bon sens.",
+ "_jetons_sortie": 656
+}

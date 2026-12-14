@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Écrire la proposition avec des quantificateurs.** « $f$ est la fonction nulle » signifie :\n$$P :\\ \\forall x\\in\\mathbb{R},\\ f(x)=0.$$\n\n**Étape 2 — Appliquer la règle de négation.** La négation de $\\forall x,\\ Q(x)$ est $\\exists x,\\ \\text{non }Q(x)$. De plus, la négation de $f(x)=0$ est $f(x)\\neq 0$.\n\n**Étape 3 — Conclure.** On obtient :\n$$\\text{non }P :\\ \\exists x\\in\\mathbb{R},\\ f(x)\\neq 0.$$\nAutrement dit, $f$ n'est pas nulle dès qu'elle prend au moins une valeur non nulle.\n\n**Étape 4 — Écarter les autres options.**\n- L'option 1, « $f$ ne s'annule jamais », est un piège classique : on a nié la propriété mais oublié de changer le quantificateur. Par exemple, $f(x)=x$ n'est pas nulle, et pourtant $f(0)=0$.\n- L'option 0 est encore plus forte que l'option 1 ($f$ strictement positive partout) : ce n'est pas une négation.\n- L'option 2 est la proposition elle-même.\n\n**Réponse : option 3.**",
+ "option": 3,
+ "reponse": "\\exists x\\in\\mathbb{R},\\ f(x)\\neq0",
+ "valeur_numerique": null,
+ "confiance": 0.99,
+ "_jetons_sortie": 570
+}

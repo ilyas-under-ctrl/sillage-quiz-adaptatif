@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Loi d'additivité des tensions.** Le circuit est en série, donc pour $t \\ge 0$ :\n$$E = u_{bobine} + u_R.$$\n\n**Étape 2 – Expression des tensions.**\n- Pour la bobine, en convention récepteur : $u_{bobine} = L\\dfrac{di}{dt} + r\\,i$.\n- Pour le conducteur ohmique (loi d'Ohm) : $u_R = R\\,i$.\n\n**Étape 3 – Équation obtenue.** En remplaçant :\n$$L\\frac{di}{dt} + (r+R)\\,i = E.$$\n\n**Étape 4 – Forme normalisée.** On divise par $L$ :\n$$\\frac{di}{dt} + \\frac{(r+R)}{L}\\,i = \\frac{E}{L}.$$\nOn reconnaît la forme $\\dfrac{di}{dt} + \\dfrac{1}{\\tau}\\,i = \\dfrac{E}{L}$, avec $\\tau = \\dfrac{L}{r+R}$.\n\n**Étape 5 – Contrôle par l'homogénéité.**\n- A et B ne sont pas homogènes : le terme $(r+R)\\,i$ est une tension (en V), alors que $\\dfrac{di}{dt}$ s'exprime en $\\mathrm{A\\cdot s^{-1}}$.\n- C est le piège classique : on a divisé le premier membre par $L$ mais oublié de diviser $E$.\n\n**Réponse : D**",
+ "option": 3,
+ "reponse": "\\dfrac{di}{dt}+\\dfrac{(r+R)\\,i}{L}=\\dfrac{E}{L}",
+ "valeur_numerique": null,
+ "confiance": 0.98,
+ "_jetons_sortie": 653
+}

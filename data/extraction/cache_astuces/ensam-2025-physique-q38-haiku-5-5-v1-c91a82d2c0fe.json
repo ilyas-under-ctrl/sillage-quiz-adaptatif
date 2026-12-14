@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Mouvement sur plan incliné sans frottement, projection de la 2e loi de Newton",
+ "astuces": [
+  {
+   "nom": "Bilan des forces",
+   "description": "Recenser toutes les forces agissant sur le système (poids, réactions de contact, tensions) avant d'appliquer la 2e loi de Newton.",
+   "role": "routine",
+   "etape": "Étape 1 : identifier le poids et la réaction de la piste"
+  },
+  {
+   "nom": "Projection de la 2e loi de Newton",
+   "description": "Écrire la relation vectorielle m·a = somme des forces puis la projeter sur les axes d'un repère bien choisi pour obtenir les composantes de l'accélération.",
+   "role": "cle",
+   "etape": "Étapes 2 à 4 : projections sur Ax puis Ay"
+  },
+  {
+   "nom": "Composante d'un poids sur un plan incliné",
+   "description": "Sur une pente d'angle θ, la composante du poids parallèle à la pente vaut mg sin θ et la composante perpendiculaire mg cos θ.",
+   "role": "cle",
+   "etape": "Étape 3 : calcul de P_x = mg sin β"
+  },
+  {
+   "nom": "Réaction normale sans frottement",
+   "description": "En l'absence de frottement, la réaction de contact est perpendiculaire à la surface, donc sa composante parallèle est nulle.",
+   "role": "routine",
+   "etape": "Étape 3 : R_x = 0"
+  },
+  {
+   "nom": "Mouvement rectiligne et composante nulle",
+   "description": "Si le mouvement est rectiligne suivant un axe, la coordonnée perpendiculaire ne varie pas et son accélération est nulle.",
+   "role": "routine",
+   "etape": "Étape 4 : a_y = 0"
+  }
+ ],
+ "prerequis": [
+  "Deuxième loi de Newton",
+  "Poids et réaction d'un support",
+  "Projection de vecteurs",
+  "Trigonométrie dans le triangle rectangle",
+  "Mouvement rectiligne"
+ ],
+ "piege": "Confondre sin β et cos β lors de la projection du poids, ou oublier que la réaction est perpendiculaire à la piste.",
+ "_jetons_sortie": 724
+}

@@ -1,0 +1,4 @@
+{
+ "programme": "x, y = symbols('x y', positive=True)\nsol = solve([x**2 - y**2 - 12, x - 2*y], [x, y], dict=True)\nreponse = tuple((s[x], s[y]) for s in sol)[0]",
+ "remarque": "Avec x,y>0, ln(x/y)=ln 2 donne x=2y, d'où (x,y)=(4,2)."
+}

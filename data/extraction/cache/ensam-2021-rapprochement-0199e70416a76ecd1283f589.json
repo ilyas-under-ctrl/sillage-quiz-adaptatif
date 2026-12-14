@@ -1,0 +1,704 @@
+{
+ "rapprochements": [
+  {
+   "id": "ensam-2021-maths-q01",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 3,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "On a $Y_{n+1}=X_{n+1}-a^2=\\frac23X_n+\\frac13a^2-a^2=\\frac23(X_n-a^2)=\\frac23Y_n$. $(Y_n)$ est donc géométrique de raison $\\frac23$ et de premier terme $Y_0=-a^2$. Ainsi $X_n=a^2-a^2\\left(\\frac23\\right)^n$. Comme $\\left|\\frac23\\right|<1$, on obtient $\\lim X_n=a^2$.",
+   "notes": "Le corrigé publié résout cette question : réponse (D)."
+  },
+  {
+   "id": "ensam-2021-maths-q02",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 2,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "$u_{n+2}=\\dfrac{\\frac{u_n-2}{2u_n-1}-2}{\\frac{2u_n-4}{2u_n-1}-1}=\\dfrac{u_n-2-4u_n+2}{2u_n-4-2u_n+1}=\\dfrac{-3u_n}{-3}=u_n$. La suite est donc périodique de période 2.",
+   "notes": "Le corrigé publié résout cette question : réponse (C)."
+  },
+  {
+   "id": "ensam-2021-maths-q03",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé publié : seules Q1 et Q2 sont corrigées, la suite renvoie à un livre payant."
+  },
+  {
+   "id": "ensam-2021-maths-q04",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé publié."
+  },
+  {
+   "id": "ensam-2021-maths-q05",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé publié."
+  },
+  {
+   "id": "ensam-2021-maths-q06",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé publié."
+  },
+  {
+   "id": "ensam-2021-maths-q07",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé publié."
+  },
+  {
+   "id": "ensam-2021-maths-q08",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé publié."
+  },
+  {
+   "id": "ensam-2021-maths-q09",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé publié."
+  },
+  {
+   "id": "ensam-2021-maths-q10",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé publié."
+  },
+  {
+   "id": "ensam-2021-maths-q11",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé publié."
+  },
+  {
+   "id": "ensam-2021-maths-q12",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé publié."
+  },
+  {
+   "id": "ensam-2021-maths-q13",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé publié."
+  },
+  {
+   "id": "ensam-2021-maths-q14",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé publié."
+  },
+  {
+   "id": "ensam-2021-maths-q15",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé publié."
+  },
+  {
+   "id": "ensam-2021-maths-q16",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé publié."
+  },
+  {
+   "id": "ensam-2021-maths-q17",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé publié."
+  },
+  {
+   "id": "ensam-2021-maths-q18",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé publié."
+  },
+  {
+   "id": "ensam-2021-maths-q19",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé publié."
+  },
+  {
+   "id": "ensam-2021-maths-q20",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé publié."
+  },
+  {
+   "id": "ensam-2021-maths-q21",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé publié."
+  },
+  {
+   "id": "ensam-2021-maths-q22",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé publié."
+  },
+  {
+   "id": "ensam-2021-maths-q23",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé publié."
+  },
+  {
+   "id": "ensam-2021-maths-q24",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé publié."
+  },
+  {
+   "id": "ensam-2021-maths-q25",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé publié."
+  },
+  {
+   "id": "ensam-2021-maths-q26",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé publié."
+  },
+  {
+   "id": "ensam-2021-maths-q27",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé publié."
+  },
+  {
+   "id": "ensam-2021-maths-q28",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé publié."
+  },
+  {
+   "id": "ensam-2021-maths-q29",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé publié. Dans l'énoncé recopié par le corrigé, l'option B vaut 542 et non 524 : à vérifier sur le sujet."
+  },
+  {
+   "id": "ensam-2021-maths-q30",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé publié."
+  },
+  {
+   "id": "ensam-2021-physique-q31",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Hors du corrigé : ce document ne corrige que l'épreuve de mathématiques."
+  },
+  {
+   "id": "ensam-2021-physique-q32",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Hors du corrigé (épreuve de mathématiques uniquement)."
+  },
+  {
+   "id": "ensam-2021-physique-q33",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Hors du corrigé (épreuve de mathématiques uniquement)."
+  },
+  {
+   "id": "ensam-2021-physique-q34",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Hors du corrigé (épreuve de mathématiques uniquement)."
+  },
+  {
+   "id": "ensam-2021-physique-q35",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Hors du corrigé (épreuve de mathématiques uniquement)."
+  },
+  {
+   "id": "ensam-2021-physique-q36",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Hors du corrigé (épreuve de mathématiques uniquement)."
+  },
+  {
+   "id": "ensam-2021-physique-q37",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Hors du corrigé (épreuve de mathématiques uniquement)."
+  },
+  {
+   "id": "ensam-2021-physique-q38",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Hors du corrigé (épreuve de mathématiques uniquement)."
+  },
+  {
+   "id": "ensam-2021-physique-q39",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Hors du corrigé (épreuve de mathématiques uniquement)."
+  },
+  {
+   "id": "ensam-2021-physique-q40",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Hors du corrigé (épreuve de mathématiques uniquement)."
+  },
+  {
+   "id": "ensam-2021-physique-q41",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Hors du corrigé (épreuve de mathématiques uniquement)."
+  },
+  {
+   "id": "ensam-2021-physique-q42",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Hors du corrigé (épreuve de mathématiques uniquement)."
+  },
+  {
+   "id": "ensam-2021-physique-q43",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Hors du corrigé (épreuve de mathématiques uniquement)."
+  },
+  {
+   "id": "ensam-2021-physique-q44",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Hors du corrigé (épreuve de mathématiques uniquement)."
+  },
+  {
+   "id": "ensam-2021-physique-q45",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Hors du corrigé (épreuve de mathématiques uniquement)."
+  },
+  {
+   "id": "ensam-2021-physique-q46",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Hors du corrigé (épreuve de mathématiques uniquement)."
+  },
+  {
+   "id": "ensam-2021-physique-q47",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Hors du corrigé (épreuve de mathématiques uniquement)."
+  },
+  {
+   "id": "ensam-2021-physique-q48",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Hors du corrigé (épreuve de mathématiques uniquement)."
+  },
+  {
+   "id": "ensam-2021-physique-q49",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Hors du corrigé (épreuve de mathématiques uniquement)."
+  },
+  {
+   "id": "ensam-2021-physique-q50",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Hors du corrigé (épreuve de mathématiques uniquement)."
+  },
+  {
+   "id": "ensam-2021-physique-q51",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Hors du corrigé (épreuve de mathématiques uniquement)."
+  },
+  {
+   "id": "ensam-2021-physique-q52",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Hors du corrigé (épreuve de mathématiques uniquement)."
+  },
+  {
+   "id": "ensam-2021-physique-q53",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Hors du corrigé (épreuve de mathématiques uniquement)."
+  },
+  {
+   "id": "ensam-2021-physique-q54",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Hors du corrigé (épreuve de mathématiques uniquement)."
+  },
+  {
+   "id": "ensam-2021-physique-q55",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Hors du corrigé (épreuve de mathématiques uniquement)."
+  },
+  {
+   "id": "ensam-2021-physique-q56",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Hors du corrigé (épreuve de mathématiques uniquement)."
+  },
+  {
+   "id": "ensam-2021-physique-q57",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Hors du corrigé (épreuve de mathématiques uniquement)."
+  },
+  {
+   "id": "ensam-2021-physique-q58",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Hors du corrigé (épreuve de mathématiques uniquement)."
+  },
+  {
+   "id": "ensam-2021-physique-q59",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Hors du corrigé (épreuve de mathématiques uniquement)."
+  },
+  {
+   "id": "ensam-2021-physique-q60",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Hors du corrigé (épreuve de mathématiques uniquement)."
+  },
+  {
+   "id": "ensam-2021-physique-q61",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Hors du corrigé (épreuve de mathématiques uniquement)."
+  },
+  {
+   "id": "ensam-2021-physique-q62",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Hors du corrigé (épreuve de mathématiques uniquement)."
+  },
+  {
+   "id": "ensam-2021-physique-q63",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Hors du corrigé (épreuve de mathématiques uniquement)."
+  },
+  {
+   "id": "ensam-2021-physique-q64",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Hors du corrigé (épreuve de mathématiques uniquement)."
+  },
+  {
+   "id": "ensam-2021-physique-q65",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Hors du corrigé (épreuve de mathématiques uniquement)."
+  },
+  {
+   "id": "ensam-2021-physique-q66",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Hors du corrigé (épreuve de mathématiques uniquement)."
+  },
+  {
+   "id": "ensam-2021-physique-q67",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Hors du corrigé (épreuve de mathématiques uniquement)."
+  },
+  {
+   "id": "ensam-2021-physique-q68",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Hors du corrigé (épreuve de mathématiques uniquement)."
+  },
+  {
+   "id": "ensam-2021-physique-q69",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Hors du corrigé (épreuve de mathématiques uniquement)."
+  },
+  {
+   "id": "ensam-2021-physique-q70",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Hors du corrigé (épreuve de mathématiques uniquement)."
+  }
+ ]
+}

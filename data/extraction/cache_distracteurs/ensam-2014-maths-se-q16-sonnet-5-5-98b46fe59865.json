@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Racine $\\frac13$ prise pour une valeur négative (signe de $3m-1$ mal lu)",
+   "categorie": "signe",
+   "retour": "Résous $3m-1=0$ avec soin : le signe de la seconde racine de $-3m^2-2m+1$ est à revérifier. Factorise puis lis chaque racine séparément.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Seule la racine évidente $m=-1$ retenue, l'autre oubliée",
+   "categorie": "raisonnement",
+   "retour": "Un trinôme du second degré peut avoir deux racines : après avoir trouvé $m=-1$, factorise complètement $-3m^2-2m+1$ pour voir s'il y en a une autre.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Mauvaise racine : $3m-1=0$ résolu en $m=\\frac12$",
+   "categorie": "calcul",
+   "retour": "Vérifie la résolution de $3m-1=0$ : isole $m$ en divisant par le bon coefficient. Teste ta valeur dans $-3m^2-2m+1$ pour voir si elle annule bien le déterminant.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 422
+}

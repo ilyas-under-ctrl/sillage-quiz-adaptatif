@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "A reconnu le taux d'accroissement sans traiter le terme f(a)",
+   "categorie": "raisonnement",
+   "retour": "Tu as reconnu un taux d'accroissement, mais le numérateur $xf(a)-af(x)$ n'est pas $f(x)-f(a)$. Ajoute et retranche $af(a)$ pour séparer proprement un terme en $f(a)$ et un terme en $a\\,(f(x)-f(a))$.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Signe faux devant le terme a(f(x)-f(a))",
+   "categorie": "signe",
+   "retour": "Tu as fait une erreur de signe en factorisant : $-af(x)+af(a)=-a\\big(f(x)-f(a)\\big)$. Refais la décomposition en surveillant le signe moins devant $a$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Facteur a oublié devant f'(a)",
+   "categorie": "formule",
+   "retour": "En séparant le quotient, le terme $-a\\,\\frac{f(x)-f(a)}{x-a}$ garde son facteur $a$ à la limite. Ne le perds pas en passant au nombre dérivé.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 438
+}

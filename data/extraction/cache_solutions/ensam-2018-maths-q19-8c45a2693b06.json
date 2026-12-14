@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Formule.** Le volume du tétraèdre $DABC$ vaut\n$$V=\\frac16\\left|\\det\\left(\\vec{DA},\\vec{DB},\\vec{DC}\\right)\\right|=\\frac16\\left|\\vec{DA}\\cdot\\left(\\vec{DB}\\wedge\\vec{DC}\\right)\\right|.$$\nEn effet, il représente $\\frac16$ du volume du parallélépipède construit sur ces trois vecteurs.\n\n**Étape 2 – Coordonnées des vecteurs.**\n$\\vec{DA}=(3,-3,-2)$, $\\vec{DB}=(4,-2,3)$ et $\\vec{DC}=(2,1,1)$.\n\n**Étape 3 – Produit vectoriel.**\n$$\\vec{DB}\\wedge\\vec{DC}=\\big((-2)(1)-(3)(1),\\ (3)(2)-(4)(1),\\ (4)(1)-(-2)(2)\\big)=(-5,\\,2,\\,8).$$\n\n**Étape 4 – Produit mixte.**\n$$\\vec{DA}\\cdot(\\vec{DB}\\wedge\\vec{DC})=3(-5)+(-3)(2)+(-2)(8)=-15-6-16=-37.$$\n\n**Étape 5 – Volume.**\n$$V=\\frac{|-37|}{6}=\\frac{37}{6}\\ \\text{u.v.}$$\n\n**Piège classique :** oublier la valeur absolue (on obtiendrait un volume négatif) ou oublier le facteur $\\frac16$ (on obtiendrait 37, le volume du parallélépipède).",
+ "option": null,
+ "reponse": "\\frac{37}{6}",
+ "valeur_numerique": 6.1667,
+ "confiance": 0.95,
+ "_jetons_sortie": 906
+}

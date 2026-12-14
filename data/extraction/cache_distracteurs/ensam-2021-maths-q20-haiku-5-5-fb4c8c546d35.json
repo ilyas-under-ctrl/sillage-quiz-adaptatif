@@ -1,0 +1,29 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Puissance $1/x^2 \\to 0$ pris pour un facteur neutralisant tout",
+   "categorie": "raisonnement",
+   "retour": "Tu conclus que $F(x)^{1/x^2}\\to 1$ parce que l'exposant tend vers $0$, mais la base $F(x)$ tend vers $+\\infty$ très vite. Il faut comparer $\\ln F(x)$ à $x^2$ : $F(x)\\sim \\dfrac{e^{x^2}}{2x}$ donne $\\ln F(x)\\sim x^2$, ce qui ne se réduit pas à $0$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Exposant $x^2$ oublié dans l'équivalent de $\\ln F(x)$ (écrit $2x^2$)",
+   "categorie": "calcul",
+   "retour": "Refais l'équivalent : si $F(x)\\sim \\dfrac{e^{x^2}}{2x}$, alors $\\ln F(x)=x^2-\\ln(2x)+o(1)$. Divise par $x^2$ et regarde le terme dominant ; un facteur $2$ parasite n'apparaît pas si tu gardes bien le $e^{x^2}$ seul.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Majoration $e^{t^2}\\le e^{x^2}$ prise pour une minoration de l'intégrale qui explose",
+   "categorie": "signe",
+   "retour": "La majoration $F(x)\\le x e^{x^2}$ est une borne supérieure : elle ne montre pas que $F(x)^{1/x^2}$ diverge. Compare $\\ln F(x)/x^2$ à $1$ avec l'encadrement complet, les deux bornes ont la même limite finie.",
+   "plausible": true
+  },
+  "4": {
+   "erreur": "Conclusion qu'aucune limite finie n'existe, sans encadrement précis",
+   "categorie": "raisonnement",
+   "retour": "Tu n'as pas encadré $\\dfrac{\\ln F(x)}{x^2}$ entre deux fonctions de même limite. Encadre-le par une majoration et une minoration (restreindre l'intégrale à $[x-\\tfrac1x,x]$ pour la minoration), puis applique le théorème des gendarmes.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 820
+}

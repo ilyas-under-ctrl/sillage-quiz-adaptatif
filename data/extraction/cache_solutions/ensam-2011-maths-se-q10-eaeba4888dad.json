@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Sens de la phrase.** « $y$ est une racine carrée de $x$ » signifie $y^2 = x$. La phrase dit donc : pour chaque réel $x$, il existe au moins un réel $y$ tel que $y^2 = x$.\n\n**Étape 2 — Choix des quantificateurs.**\n- « Tout réel » se traduit par le quantificateur universel : $\\forall x \\in \\mathbb{R}$.\n- « possède une racine carrée dans $\\mathbb{R}$ » se traduit par le quantificateur existentiel : $\\exists y \\in \\mathbb{R}$.\n\n**Étape 3 — Ordre des quantificateurs.** Le réel $y$ dépend de $x$. Il faut donc écrire $\\forall$ avant $\\exists$ :\n$$\\forall x \\in \\mathbb{R},\\ \\exists y \\in \\mathbb{R},\\ y^2 = x.$$\nSi l'on inverse l'ordre ($\\exists y,\\ \\forall x$), on affirme qu'un même $y$ convient pour tous les $x$. Ce n'est pas le sens de la phrase : c'est le piège classique.\n\n**Remarque.** La proposition traduite est **fausse**. Sa négation s'écrit $\\exists x \\in \\mathbb{R},\\ \\forall y \\in \\mathbb{R},\\ y^2 \\neq x$. Elle est vraie, par exemple avec $x = -1$, car $y^2 \\geq 0$ pour tout réel $y$.",
+ "option": null,
+ "reponse": "\\forall x \\in \\mathbb{R},\\ \\exists y \\in \\mathbb{R},\\ y^2 = x",
+ "valeur_numerique": null,
+ "confiance": 0.93,
+ "_jetons_sortie": 693
+}

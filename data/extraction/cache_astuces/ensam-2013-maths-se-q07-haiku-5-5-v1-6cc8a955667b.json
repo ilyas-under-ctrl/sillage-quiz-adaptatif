@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Équation trigonométrique composée, sinus de sinus, image bornée",
+ "astuces": [
+  {
+   "nom": "Changement de variable",
+   "description": "Poser t égal à la fonction intérieure pour ramener l'équation à une équation plus simple en t, en tenant compte de l'ensemble image de cette fonction.",
+   "role": "routine",
+   "etape": "Poser t = sin x et en déduire t dans [-1, 1]"
+  },
+  {
+   "nom": "Résolution de sin t = a",
+   "description": "Résoudre une équation sinus égale à une valeur donnée en donnant toutes les solutions générales modulo 2π.",
+   "role": "routine",
+   "etape": "Écrire les solutions de sin t = 1 sous la forme π/2 + 2kπ"
+  },
+  {
+   "nom": "Confrontation avec l'intervalle image",
+   "description": "Vérifier quelles solutions générales appartiennent à l'intervalle imposé par le changement de variable, pour ne garder que les solutions admissibles.",
+   "role": "cle",
+   "etape": "Montrer qu'aucun π/2 + 2kπ ne tombe dans [-1, 1]"
+  },
+  {
+   "nom": "Monotonie et majoration du sinus",
+   "description": "Utiliser la croissance stricte de la fonction sinus sur un intervalle pour majorer une valeur et conclure à l'impossibilité d'une égalité.",
+   "role": "cle",
+   "etape": "Sur [-1,1], sin(sin x) ≤ sin 1 < 1"
+  }
+ ],
+ "prerequis": [
+  "fonction sinus et périodicité",
+  "résolution d'équations trigonométriques",
+  "intervalles et ensemble image",
+  "monotonie de la fonction sinus",
+  "valeur approchée de π"
+ ],
+ "piege": "Oublier que sin x ne prend que les valeurs de [-1,1], et chercher les solutions de sin t = 1 sans les confronter à cet intervalle, ce qui conduit à une fausse solution t = π/2 + 2kπ.",
+ "_jetons_sortie": 673
+}

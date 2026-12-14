@@ -1,0 +1,32 @@
+{
+ "type_exercice": "Engrenage : rapport de transmission entre roues dentées en série",
+ "astuces": [
+  {
+   "nom": "Conservation du nombre de dents",
+   "description": "Lors d'un engrènement, le nombre de dents qui défilent au point de contact est le même pour les deux roues ; on en déduit le nombre de tours de la roue finale à partir du nombre de dents parcourues par la roue motrice.",
+   "role": "cle",
+   "etape": "Passage de A à C : nombre de dents défilant égal pour toute la chaîne"
+  },
+  {
+   "nom": "Roue intermédiaire sans effet sur le rapport",
+   "description": "Une roue placée entre deux autres ne modifie pas le rapport de transmission ; elle change seulement le sens de rotation, et son nombre de dents n'intervient pas dans le calcul.",
+   "role": "cle",
+   "etape": "Justification de l'élimination du nombre de dents de B"
+  },
+  {
+   "nom": "Produit tours par dents",
+   "description": "Le nombre total de dents parcourues est égal au nombre de tours multiplié par le nombre de dents de la roue ; il suffit ensuite de diviser par le nombre de dents de la roue cible.",
+   "role": "routine",
+   "etape": "Calcul de 18 × 39 puis division par 26"
+  }
+ ],
+ "prerequis": [
+  "Rapport de transmission",
+  "Engrenage",
+  "Roues dentées",
+  "Proportionnalité",
+  "Multiplication et division"
+ ],
+ "piege": "Inverser le rapport de transmission (on obtient 12 au lieu de 27) ou faire intervenir le nombre de dents de la roue intermédiaire B.",
+ "_jetons_sortie": 548
+}

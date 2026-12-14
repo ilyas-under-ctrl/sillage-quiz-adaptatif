@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Repérer l'alternance.** On examine le passage d'un terme au suivant :\n$$6 \\xrightarrow{-2} 4 \\xrightarrow{\\times 2} 8 \\xrightarrow{-3} 5 \\xrightarrow{\\times 3} 15$$\nLes opérations alternent : une soustraction, puis une multiplication par le même entier.\n\n**Étape 2 — Dégager la règle.** À chaque cycle, l'entier augmente de 1 : on fait $-n$ puis $\\times n$, avec $n = 2, 3, 4, \\dots$\n\n**Étape 3 — Appliquer la règle.** Après $\\times 3$, le cycle suivant commence par une soustraction de $4$ :\n$$15 - 4 = 11$$\n\n**Étape 4 — Vérifier.** Le terme d'après serait $11 \\times 4 = 44$, ce qui prolonge bien la même logique.\n\n**Étape 5 — Écarter les autres options.** A ($17$) et B ($20$) supposent que la suite continue de croître. Or l'opération suivante est une soustraction. D ($40$) est un piège : elle multiplie au lieu de soustraire.\n\n**Réponse : C.**",
+ "option": 2,
+ "reponse": "11",
+ "valeur_numerique": 11,
+ "confiance": 0.93,
+ "_jetons_sortie": 565
+}

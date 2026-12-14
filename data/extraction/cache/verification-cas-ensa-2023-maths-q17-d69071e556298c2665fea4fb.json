@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = Symbol('x')\nf = Function('f')\nsol = dsolve(Derivative(f(x), x, 2) - 7*Derivative(f(x), x) + 12*f(x), f(x), ics={f(0): 0, Derivative(f(x), x).subs(x, 0): 1})\nreponse = simplify(sol.rhs)\nopts = [exp(-4*x)-exp(3*x), exp(5*x)-exp(3*x), exp(4*x)-exp(3*x), exp(5*x)-exp(4*x)]\noption = 0\nfor i in range(4):\n    if simplify(opts[i] - reponse) == 0:\n        option = i",
+ "remarque": "Équation caractéristique r²-7r+12=0, racines 3 et 4, donc f = e^{4x} - e^{3x}, option 2."
+}

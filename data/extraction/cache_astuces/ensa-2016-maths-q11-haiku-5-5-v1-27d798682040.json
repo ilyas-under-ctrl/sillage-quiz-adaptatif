@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Somme alternée de coefficients binomiaux",
+ "astuces": [
+  {
+   "nom": "Formule du binôme de Newton",
+   "description": "Reconnaître une somme de la forme somme C_n^k a^k b^(n-k) et la remplacer par (a+b)^n.",
+   "role": "cle",
+   "etape": "Étape 1-2 : identifier la somme comme développement de (a+b)^n"
+  },
+  {
+   "nom": "Choix de valeurs particulières",
+   "description": "Substituer à a et b des valeurs simples (par exemple 1 ou -1) pour faire apparaître le signe alterné et simplifier la puissance.",
+   "role": "cle",
+   "etape": "Étape 2 : prendre a = -1 et b = 1"
+  },
+  {
+   "nom": "Calcul de puissance d'un nul",
+   "description": "Évaluer une base nulle élevée à un exposant strictement positif, qui donne zéro.",
+   "role": "routine",
+   "etape": "Étape 3 : (-1+1)^2016 = 0"
+  },
+  {
+   "nom": "Somme des coefficients binomiaux",
+   "description": "Savoir que la somme des C_n^k vaut 2^n et que les sommes d'indices pairs et impairs sont égales pour n non nul.",
+   "role": "routine",
+   "etape": "Étape 4 : interprétation et distinction avec le cas a = b = 1"
+  }
+ ],
+ "prerequis": [
+  "Formule du binôme de Newton",
+  "Coefficients binomiaux",
+  "Puissances et signes",
+  "Sommes finies"
+ ],
+ "piege": "Confondre avec la somme sans signe égale à 2^n (valeur a=b=1) et oublier que la base (-1+1) est nulle.",
+ "_jetons_sortie": 565
+}

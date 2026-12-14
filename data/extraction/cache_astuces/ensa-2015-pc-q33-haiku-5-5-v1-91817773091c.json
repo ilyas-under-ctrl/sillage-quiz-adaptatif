@@ -1,0 +1,43 @@
+{
+ "type_exercice": "Oscillations libres d'un circuit LC, lecture de la pseudo-période sur oscillogramme",
+ "astuces": [
+  {
+   "nom": "Lecture de calibres",
+   "description": "Identifier la sensibilité verticale et la base de temps d'un oscilloscope, puis convertir les divisions en grandeurs physiques.",
+   "role": "routine",
+   "etape": "Lecture des calibres (2 V/div et 100 µs/div)"
+  },
+  {
+   "nom": "Vérification de la tension initiale",
+   "description": "Contrôler la lecture des calibres en vérifiant qu'un point connu de la courbe (valeur initiale) correspond à la grandeur attendue.",
+   "role": "routine",
+   "etape": "Contrôle : 3 div × 2 V/div = 6 V"
+  },
+  {
+   "nom": "Mesure sur plusieurs périodes",
+   "description": "Mesurer la durée de plusieurs pseudo-périodes consécutives puis diviser, pour réduire l'erreur de lecture sur une courbe amortie.",
+   "role": "cle",
+   "etape": "Mesure de deux pseudo-périodes sur 6,4 div, puis division par 2"
+  },
+  {
+   "nom": "Conversion divisions vers durée",
+   "description": "Multiplier le nombre de divisions mesuré par la base de temps pour obtenir une durée réelle.",
+   "role": "routine",
+   "etape": "T ≈ 3,2 div × 100 µs/div = 320 µs"
+  },
+  {
+   "nom": "Choix de la réponse la plus proche",
+   "description": "Comparer la valeur calculée aux propositions et retenir la plus proche, compte tenu de l'incertitude de lecture.",
+   "role": "routine",
+   "etape": "Sélection de l'option B"
+  }
+ ],
+ "prerequis": [
+  "Pseudo-période d'un oscillateur amorti",
+  "Oscillations libres d'un circuit LC",
+  "Oscilloscope : sensibilité et base de temps",
+  "Tension aux bornes d'un condensateur"
+ ],
+ "piege": "Lire la durée entre un maximum et le minimum suivant, qui vaut T/2, et non la pseudo-période T.",
+ "_jetons_sortie": 718
+}

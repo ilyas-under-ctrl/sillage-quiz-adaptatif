@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Simplifier le membre de gauche.** On pose $a=\\cos(3x)$ et $b=\\sin(3x)$, avec $a^2+b^2=1$. On utilise l'identité $a^4+b^4=(a^2+b^2)^2-2a^2b^2$ :\n$$\\cos^4(3x)+\\sin^4(3x)=1-2\\sin^2(3x)\\cos^2(3x).$$\n\n**Étape 2 – Faire apparaître l'angle double.** Comme $\\sin(6x)=2\\sin(3x)\\cos(3x)$, on a $2\\sin^2(3x)\\cos^2(3x)=\\frac{1}{2}\\sin^2(6x)$. Donc :\n$$\\cos^4(3x)+\\sin^4(3x)=1-\\frac{1}{2}\\sin^2(6x).$$\n\n**Étape 3 – Résoudre.**\n$$(E)\\iff 1-\\frac{1}{2}\\sin^2(6x)=1\\iff \\sin(6x)=0\\iff 6x=k\\pi\\iff x=\\frac{k\\pi}{6},\\ k\\in\\mathbb{Z}.$$\n\n**Étape 4 – Vérification.** Pour $x=\\frac{\\pi}{6}$, on a $3x=\\frac{\\pi}{2}$, d'où $0^4+1^4=1$ : l'équation est vérifiée. Ce $x$ n'est pas de la forme $\\frac{k\\pi}{3}$, ce qui écarte C.\n\n**Pourquoi écarter les autres options.** A et B donnent bien des solutions, et C aussi. Mais ce ne sont que des sous-ensembles de l'ensemble des solutions. Le piège classique est de ne retenir que le cas $\\cos(3x)=\\pm1$, ce qui conduit à C.\n\n**Réponse : D.**",
+ "option": 3,
+ "reponse": "x=\\frac{k\\pi}{6},\\ k\\in\\mathbb{Z}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 913
+}

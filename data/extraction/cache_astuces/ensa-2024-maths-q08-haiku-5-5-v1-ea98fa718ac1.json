@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Fonction vérifiant une inégalité différentielle f' ≤ a f, étude par fonction auxiliaire",
+ "astuces": [
+  {
+   "nom": "Fonction auxiliaire exponentielle",
+   "description": "Multiplier la fonction par un facteur exponentiel bien choisi pour transformer une inégalité différentielle linéaire en une inégalité sur la dérivée d'un produit dont le signe est connu.",
+   "role": "cle",
+   "etape": "Étape 1 : poser g(x)=e^{-ax}f(x) et calculer g'(x)"
+  },
+  {
+   "nom": "Signe de la dérivée et monotonie",
+   "description": "Déduire la monotonie d'une fonction du signe de sa dérivée, le facteur exponentiel étant strictement positif.",
+   "role": "routine",
+   "etape": "Étape 2 : g' ≤ 0 donc g décroissante"
+  },
+  {
+   "nom": "Encadrement par conditions initiales et positivité",
+   "description": "Combiner la monotonie avec la valeur en 0 et un minorant (positivité) pour encadrer la fonction et forcer l'égalité à une valeur précise.",
+   "role": "cle",
+   "etape": "Étape 3 : 0 ≤ g(x) ≤ g(0)=0"
+  },
+  {
+   "nom": "Simplification par facteur non nul",
+   "description": "Dans une égalité de produit, diviser par un facteur qui ne s'annule jamais pour conclure sur le second facteur.",
+   "role": "routine",
+   "etape": "Étape 4 : e^{-ax}≠0 donc f(x)=0"
+  }
+ ],
+ "prerequis": [
+  "Dérivée d'un produit",
+  "Dérivée de l'exponentielle",
+  "Signe de la dérivée et monotonie",
+  "Fonction exponentielle strictement positive",
+  "Relation d'ordre et encadrement"
+ ],
+ "piege": "Croire qu'une fonction vérifiant f' ≤ a f doit être strictement monotone ou non nulle ; sans la fonction auxiliaire, l'inégalité différentielle ne donne pas directement f = 0.",
+ "_jetons_sortie": 707
+}

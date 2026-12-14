@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Modèle.** Un taux annuel constant de $2{,}5\\%$ signifie que chaque année la population est multipliée par $1{,}025$. Si $P_0$ est la population initiale, alors après $n$ années :\n$$P_n = P_0\\,(1{,}025)^n.$$\nLa suite $(P_n)$ est géométrique de raison $q = 1{,}025$.\n\n**Étape 2 – Condition de doublement.** On cherche $N$ tel que $P_N = 2P_0$, soit $(1{,}025)^N = 2$.\n\n**Étape 3 – Résolution.** On applique le logarithme népérien, fonction strictement croissante :\n$$N\\ln(1{,}025) = \\ln 2 \\quad\\Longrightarrow\\quad N = \\frac{\\ln 2}{\\ln(1{,}025)}.$$\n\n**Étape 4 – Application numérique.**\n- $\\ln 2 \\approx 0{,}6931$.\n- Par le développement $\\ln(1+x) \\approx x - \\dfrac{x^2}{2} + \\dfrac{x^3}{3}$ avec $x = 0{,}025$ : $\\ln(1{,}025) \\approx 0{,}02469$.\n- Donc $N \\approx \\dfrac{0{,}6931}{0{,}02469} \\approx 28{,}07$ ans.\n\n**Étape 5 – Interprétation.** La population double donc en un peu plus de $28$ ans : $28 < N < 29$.\n\n**Remarque (piège classique).** Avec un modèle continu $e^{0{,}025N} = 2$, on obtiendrait $N = \\dfrac{\\ln 2}{0{,}025} \\approx 27{,}7$ ans. Ce résultat ne correspond pas à un taux *annuel* composé chaque année.\n\n**Réserve.** L'énoncé reçu ne contient pas les propositions de réponse. Je donne donc la valeur exacte et sa valeur approchée, sans pouvoir désigner une lettre.",
+ "option": null,
+ "reponse": "N=\\frac{\\ln 2}{\\ln(1{,}025)}\\approx 28{,}07\\text{ ans}",
+ "valeur_numerique": 28.07,
+ "confiance": 0.85,
+ "_jetons_sortie": 1032
+}

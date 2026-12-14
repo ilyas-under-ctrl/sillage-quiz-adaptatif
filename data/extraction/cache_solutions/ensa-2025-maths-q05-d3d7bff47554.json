@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : écrire le produit des distances comme un seul module.** Si $M$ a pour affixe $z$, alors $MA=|z-1|$, $MB=|z+1|$, $MC=|z-i|$ et $MD=|z+i|$. Le module d'un produit est le produit des modules, donc\n$$p(M)=|(z-1)(z+1)(z-i)(z+i)|.$$\n\n**Étape 2 : simplifier le polynôme.** On a $(z-1)(z+1)=z^2-1$ et $(z-i)(z+i)=z^2+1$. Leur produit vaut $(z^2-1)(z^2+1)=z^4-1$. Donc\n$$p(M)=|z^4-1|.$$\n\n**Étape 3 : majorer.** Si $|z|=1$, alors $|z^4|=|z|^4=1$. Par l'inégalité triangulaire :\n$$|z^4-1|\\le |z^4|+1=2.$$\n\n**Étape 4 : la borne est atteinte.** Il y a égalité lorsque $z^4=-1$, par exemple pour $z=e^{i\\pi/4}$. On a alors $p(M)=|-1-1|=2$.\n\n**Conclusion :** $m=\\max_{M\\in\\mathbb{U}} p(M)=2$.\n\n**Pourquoi écarter les autres options :**\n- D est fausse : $\\mathbb{U}$ est borné et $p$ est continue, donc $p$ ne peut pas tendre vers $+\\infty$.\n- A est fausse : $1$ n'est pas un majorant, puisque la valeur $2$ est atteinte.\n- C est fausse : $3$ n'est jamais atteint, car $p(M)\\le 2$.\n\n**Réponse : B**",
+ "option": 1,
+ "reponse": "m = 2",
+ "valeur_numerique": 2,
+ "confiance": 0.98,
+ "_jetons_sortie": 762
+}

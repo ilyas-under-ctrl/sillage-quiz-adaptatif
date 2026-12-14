@@ -1,0 +1,28 @@
+{
+ "options": {
+  "2": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "vérifie les bornes de l'indice dans $f'(0)=\\sum k$ en comptant combien de facteurs $(1+kx)$ composent $f$ et quelle est la valeur extrême de $k$",
+   "note": "Donne f'(0)=\\sum k avec k allant de 1 à n ; l'évaluation de la somme est immédiate."
+  },
+  "3": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "le terme en $x$ du produit se construit en prenant $kx$ dans un seul facteur et $1$ dans tous les autres",
+   "note": "Donne f'(0)=\\sum k ; la somme se calcule en une étape."
+  },
+  "4": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  },
+  "5": {
+   "fuite": true,
+   "type": "option",
+   "extrait": "Une des propositions convient",
+   "note": "Indique que la réponse est parmi A-E, éliminant F ; ce n'est pas un indice sur laquelle."
+  }
+ },
+ "_jetons_sortie": 361
+}

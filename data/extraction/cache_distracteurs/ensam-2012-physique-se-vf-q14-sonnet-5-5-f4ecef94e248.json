@@ -1,0 +1,11 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Confusion entre condensateur et bobine pour le déphasage tension-courant",
+   "categorie": "notion",
+   "retour": "Tu as probablement appliqué à ce dipôle le comportement de la bobine, pour laquelle $u_L = L\\,\\dfrac{di}{dt}$ met la tension en avance. Pars de $i = C\\,\\dfrac{du_C}{dt}$, dérive $u_C(t)=U_m\\cos(\\omega t)$ et compare les phases pour savoir qui est en avance.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 207
+}

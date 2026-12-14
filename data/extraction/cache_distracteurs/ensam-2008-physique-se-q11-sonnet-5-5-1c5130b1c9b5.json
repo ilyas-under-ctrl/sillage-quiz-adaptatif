@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Relation u_C = q/C mal interprétée : proportionnalité inversée",
+   "categorie": "formule",
+   "retour": "Reviens à la relation $u_C = \\dfrac{q}{C}$ avec $C$ fixe et positif : regarde comment $u_C$ varie quand $|q|$ augmente. Proportionnel ou inversement proportionnel ?",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Second membre E au lieu de CE ; homogénéité non vérifiée",
+   "categorie": "formule",
+   "retour": "Pars de $u_R+u_C=E$ avec $u_R=Ri=R\\dfrac{dq}{dt}$ et $u_C=\\dfrac{q}{C}$, puis multiplie par $C$. Vérifie ensuite l'homogénéité : $q$ en coulombs, $E$ en volts.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Confusion entre capacité et charge/tension, qui peuvent être signées",
+   "categorie": "notion",
+   "retour": "Ne confonds pas la charge d'une armature, qui peut être négative, avec la capacité. Pour un condensateur plan, $C=\\dfrac{\\varepsilon S}{e}$ : regarde le signe de chaque grandeur.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 462
+}

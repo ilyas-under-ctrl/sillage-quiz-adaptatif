@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Nature d'un triangle dans le plan complexe via le quotient d'affixes",
+ "astuces": [
+  {
+   "nom": "Module d'un quotient d'affixes",
+   "description": "Le module du quotient de deux affixes vaut le rapport des distances correspondantes, ce qui donne une égalité de longueurs.",
+   "role": "routine",
+   "etape": "Étape 1 : passage du module du quotient à l'égalité CA = CB"
+  },
+  {
+   "nom": "Argument d'un quotient d'affixes",
+   "description": "L'argument du quotient de deux affixes est la mesure de l'angle orienté formé par les vecteurs correspondants.",
+   "role": "cle",
+   "etape": "Étape 2 : lecture de l'angle orienté (CA, CB) = π/3"
+  },
+  {
+   "nom": "Identification d'un triangle particulier",
+   "description": "Un triangle isocèle dont l'angle au sommet vaut π/3 est équilatéral.",
+   "role": "routine",
+   "etape": "Étape 3 : conclusion sur la nature équilatérale du triangle"
+  },
+  {
+   "nom": "Centre de gravité et cercle circonscrit",
+   "description": "Dans un triangle équilatéral, le centre du cercle circonscrit coïncide avec le centre de gravité, dont l'affixe est la moyenne des affixes des sommets.",
+   "role": "cle",
+   "etape": "Étape 4 : calcul de l'affixe de Ω par la moyenne (a+b+2i)/3"
+  },
+  {
+   "nom": "Rayon comme distance au sommet",
+   "description": "Le rayon du cercle circonscrit est la distance du centre à un sommet du triangle.",
+   "role": "routine",
+   "etape": "Étape 5 : calcul de R = |2i| = 2"
+  }
+ ],
+ "prerequis": [
+  "Affixe d'un point et d'un vecteur",
+  "Module et argument d'un nombre complexe",
+  "Angles orientés et nombres complexes",
+  "Triangle isocèle et équilatéral",
+  "Centre de gravité d'un triangle",
+  "Cercle circonscrit"
+ ],
+ "piege": "Confondre l'argument du quotient (CA, CB) avec l'angle (AB, AC) ou oublier que l'égalité des modules donne CA = CB, pas l'équilatéralité directement.",
+ "_jetons_sortie": 766
+}

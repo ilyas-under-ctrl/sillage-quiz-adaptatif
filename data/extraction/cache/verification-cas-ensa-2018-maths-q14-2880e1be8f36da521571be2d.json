@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx,y,z=symbols('x y z')\nI=Matrix([Rational(1,2),0,0])\nJ=Matrix([0,Rational(1,2),1])\nK=Matrix([1,Rational(1,2),0])\nn=(J-I).cross(K-I)\nd=-(n.dot(I))\n# normalisation a=1\nn2=n/n[0]\nd2=d/n[0]\nreponse=(n2[0],n2[1],n2[2],d2)\nopts=[(-1,-1,1,Rational(-1,2)),(1,-1,1,Rational(-1,2)),(-1,-1,1,Rational(1,2)),(1,1,-1,Rational(-1,2))]\noption=None\nfor i in range(4):\n    o=opts[i]\n    if Matrix([o[0],o[1],o[2]]).cross(n).norm()==0:\n        k=o[0]/n[0]\n        if o[3]==d*k:\n            option=i\n",
+ "remarque": "Plan par I, J, K : normale (1,-1,1), équation x-y+z-1/2=0, option 1."
+}

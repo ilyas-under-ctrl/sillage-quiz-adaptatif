@@ -1,0 +1,8 @@
+{
+ "solution": "On cherche une relation entre les nombres de chaque ligne. On remarque que le troisième nombre est le double de la différence entre le deuxième et le premier : $c = 2(b-a)$.\n\nLigne 1 : $275-218=57$ et $2\\times57=114$. \nLigne 2 : $160-111=49$ et $2\\times49=98$. \nLigne 3 : $372-220=152$ et $2\\times152=304$. \n\nLa règle est vérifiée sur les trois lignes connues. Pour la dernière ligne : $578-400=178$, donc $?=2\\times178=356$.\n\nLes options B, C et D ne vérifient pas la relation $c=2(b-a)$.\n\nRéponse : A",
+ "option": 0,
+ "reponse": "356",
+ "valeur_numerique": 356,
+ "confiance": 0.95,
+ "_jetons_sortie": 851
+}

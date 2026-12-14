@@ -1,0 +1,8 @@
+{
+ "solution": "**1. Loi de décharge.** Dans le circuit RC, la tension aux bornes du condensateur suit l'équation $RC\\,\\dfrac{du_{AB}}{dt}+u_{AB}=0$. Avec $u_{AB}(0)=U_0$, la solution est :\n$$u_{AB}(t)=U_0\\,e^{-t/\\tau},\\qquad \\tau=RC_1$$\n\n**2. Linéarisation.** En prenant le logarithme :\n$$\\ln\\left(\\frac{U_0}{u_{AB}}\\right)=\\frac{t}{\\tau}$$\nLa courbe est donc une droite passant par l'origine, de pente $k=\\dfrac{1}{\\tau}$.\n\n**3. Lecture de la pente.** La droite passe par les points $(5\\ \\mathrm{s}\\,;\\,1)$ et $(10\\ \\mathrm{s}\\,;\\,2)$ :\n$$k=\\frac{2-1}{10-5}=0{,}2\\ \\mathrm{s^{-1}}\\quad\\Rightarrow\\quad \\tau=\\frac{1}{k}=5\\ \\mathrm{s}$$\n\n**4. Calcul de la capacité.**\n$$C_1=\\frac{\\tau}{R}=\\frac{5}{1\\times10^{3}}=5\\times10^{-3}\\ \\mathrm{F}=5\\ \\mathrm{mF}$$\n\n**Piège à éviter.** Les options B, C et D proviennent d'une erreur de puissance de 10, par exemple en oubliant de convertir $R=1\\ \\mathrm{k\\Omega}$ en $10^3\\ \\Omega$.\n\n**Réponse : A**",
+ "option": 0,
+ "reponse": "C_1=5\\ \\mathrm{mF}",
+ "valeur_numerique": 0.005,
+ "confiance": 0.93,
+ "_jetons_sortie": 839
+}

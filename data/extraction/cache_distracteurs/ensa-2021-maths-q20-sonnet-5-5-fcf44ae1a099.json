@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Signe $i^2=-1$ oublié : tous les termes pris positifs",
+   "categorie": "signe",
+   "retour": "Tu as développé $(c+is)^5$ avec les bons coefficients mais tu as oublié que $i^2=-1$. Le terme en $\\sin^2\\theta$ porte un signe moins ; vérifie le signe de chaque terme réel.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Coefficients 10 et 5 permutés et signe de $i^2$ oublié",
+   "categorie": "formule",
+   "retour": "Les coefficients du binôme pour $k=2$ et $k=4$ ne sont pas ceux-là : $\\binom{5}{2}$ et $\\binom{5}{4}$ ne se valent pas dans cet ordre. Pense aussi à $i^2=-1$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Coefficient $\\binom{5}{4}=5$ oublié (mis à 1)",
+   "categorie": "formule",
+   "retour": "Le dernier terme réel vient de $k=4$ : n'oublie pas son coefficient binomial $\\binom{5}{4}$, qui n'est pas égal à 1. Recalcule-le avec la ligne du triangle de Pascal.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 458
+}

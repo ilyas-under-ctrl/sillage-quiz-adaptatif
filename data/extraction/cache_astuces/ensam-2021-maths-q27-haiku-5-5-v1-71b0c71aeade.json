@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Déterminant d'un système linéaire 3×3 à paramètre",
+ "astuces": [
+  {
+   "nom": "Matrice des coefficients",
+   "description": "Le déterminant d'un système linéaire carré est celui de la matrice formée par les coefficients des inconnues, sans le second membre.",
+   "role": "routine",
+   "etape": "Étape 1 : écriture de la matrice A"
+  },
+  {
+   "nom": "Développement selon une ligne",
+   "description": "Un déterminant d'ordre 3 se calcule en somme alternée des éléments d'une ligne multipliés par leurs mineurs d'ordre 2, en respectant les signes (+, -, +).",
+   "role": "cle",
+   "etape": "Étape 2 : développement selon la première ligne"
+  },
+  {
+   "nom": "Calcul de mineurs d'ordre 2",
+   "description": "Un mineur d'ordre 2 se calcule par la formule ad - bc, en gardant le paramètre comme une lettre et en développant soigneusement les produits.",
+   "role": "routine",
+   "etape": "Étape 3 : calcul des trois mineurs"
+  },
+  {
+   "nom": "Assemblage des termes et réduction",
+   "description": "Après avoir pondéré chaque mineur par son coefficient et son signe, on regroupe les termes de même degré en le paramètre pour obtenir un polynôme.",
+   "role": "routine",
+   "etape": "Étape 4 : assemblage et réduction du polynôme"
+  }
+ ],
+ "prerequis": [
+  "Déterminant d'une matrice carrée",
+  "Développement d'un déterminant selon une ligne ou une colonne",
+  "Mineurs et cofacteurs",
+  "Système linéaire de Cramer",
+  "Calcul littéral et polynômes"
+ ],
+ "piege": "Oublier le signe moins devant le deuxième terme du développement, ou se tromper dans le calcul du mineur 4m-5 (erreur de signe sur le produit 2(1-2m)).",
+ "_jetons_sortie": 648
+}

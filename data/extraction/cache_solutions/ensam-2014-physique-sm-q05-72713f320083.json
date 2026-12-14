@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Théorème du moment cinétique.** Le référentiel $\\mathcal{R}$ est galiléen et le point O y est fixe. On peut donc écrire :\n$$\\left.\\frac{d\\vec{\\mathcal{M}}_O}{dt}\\right|_{\\mathcal{R}} = \\overrightarrow{OA}\\wedge \\vec F.$$\n\n**Étape 2 – Expression des vecteurs.** En coordonnées polaires, $\\overrightarrow{OA} = r\\,\\vec e_r$. La seule force est $\\vec F = -\\dfrac{GMm}{r^2}\\vec e_r$.\n\n**Étape 3 – Calcul du moment.**\n$$\\overrightarrow{OA}\\wedge\\vec F = r\\,\\vec e_r\\wedge\\left(-\\frac{GMm}{r^2}\\vec e_r\\right) = -\\frac{GMm}{r}\\,(\\vec e_r\\wedge\\vec e_r) = \\vec 0,$$\ncar le produit vectoriel de deux vecteurs colinéaires est nul.\n\nOn peut aussi le voir directement : la force est centrale, sa droite d'action passe par O.\n\n**Étape 4 – Conclusion.**\n$$\\left.\\frac{d\\vec{\\mathcal{M}}_O}{dt}\\right|_{\\mathcal{R}} = \\vec 0.$$\nLe moment cinétique se conserve. On en déduit que le mouvement est plan et que la loi des aires s'applique.",
+ "option": null,
+ "reponse": "\\left.\\frac{d\\vec{\\mathcal{M}}_O}{dt}\\right|_{\\mathcal{R}}=\\vec 0",
+ "valeur_numerique": 0,
+ "confiance": 0.97,
+ "_jetons_sortie": 667
+}

@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Régime transitoire d'un circuit RC (nature de la réponse)",
+ "astuces": [
+  {
+   "nom": "Équation différentielle du premier ordre",
+   "description": "Appliquer la loi d'additivité des tensions dans la maille et exprimer la tension du condensateur en fonction de sa dérivée pour obtenir une équation différentielle linéaire.",
+   "role": "cle",
+   "etape": "Étape 1 : écriture de RC du_C/dt + u_C = E"
+  },
+  {
+   "nom": "Solution exponentielle monotone",
+   "description": "Résoudre une équation linéaire du premier ordre à coefficients constants : solution de la forme valeur finale plus terme exponentiel décroissant de constante de temps τ.",
+   "role": "routine",
+   "etape": "Étape 2 : expression de u_C(t) avec τ = RC"
+  },
+  {
+   "nom": "Ordre d'une équation et nombre de réservoirs d'énergie",
+   "description": "Relier la nature du régime (apériodique ou oscillant) à l'ordre de l'équation différentielle, c'est-à-dire au nombre d'éléments de stockage d'énergie du circuit.",
+   "role": "cle",
+   "etape": "Étape 3 : justification de l'absence d'oscillation"
+  },
+  {
+   "nom": "Distinguer régime libre et forcé",
+   "description": "Vérifier si l'affirmation porte sur la réponse propre du circuit ou sur sa réponse à un signal périodique, avant de conclure.",
+   "role": "routine",
+   "etape": "Remarque finale sur le signal périodique"
+  }
+ ],
+ "prerequis": [
+  "Circuit RC série",
+  "Loi d'additivité des tensions",
+  "Équation différentielle du premier ordre",
+  "Constante de temps",
+  "Régime apériodique et oscillant",
+  "Circuit RLC"
+ ],
+ "piege": "Le mot « toujours » : en régime forcé par un signal périodique, u_C est périodique, ce qui peut faire hésiter ; l'énoncé vise la réponse à un échelon, non oscillante.",
+ "_jetons_sortie": 687
+}

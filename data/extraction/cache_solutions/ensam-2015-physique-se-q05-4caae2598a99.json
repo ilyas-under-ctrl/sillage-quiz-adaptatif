@@ -1,0 +1,8 @@
+{
+ "solution": "1) En parallèle, la résistance et la bobine ont à leurs bornes la même tension, de valeur efficace $U$.\n\n2) Loi d'Ohm en valeurs efficaces pour la résistance : $I_R = \\dfrac{U}{R}$.\n\n3) Pour la bobine idéale, l'impédance vaut $Z_L = L\\omega$, d'où $I_L = \\dfrac{U}{L\\omega}$.\n\n4) La condition $I_R = 2 I_L$ s'écrit $\\dfrac{U}{R} = \\dfrac{2U}{L\\omega}$, donc $R = \\dfrac{L\\omega}{2}$.\n\n5) Vérification : $R$ est plus petite que $L\\omega$, ce qui est cohérent, puisque le courant le plus fort passe par la branche de plus faible impédance.\n\nRéponse : **A**.\n\nPiège : C ($2L\\omega$) correspond à $I_R = I_L/2$. Il faut se rappeler que le courant est inversement proportionnel à l'impédance.",
+ "option": 0,
+ "reponse": "R = \\frac{L\\omega}{2}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 509
+}

@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = Symbol('x')\nreponse = integrate(cos(x)**1445*sin(x), (x, 0, pi/2))\nreponse = simplify(reponse)\nvaleurs = [Rational(1,1445), Rational(1,1446)-pi/2, Rational(1,1446), Rational(1,1447)+pi/2]\noption = 0\nfor i in range(4):\n    if simplify(valeurs[i]-reponse) == 0:\n        option = i",
+ "remarque": "On intègre cos^1445 x sin x par substitution u = cos x, ce qui donne 1/1446, soit l'option 2."
+}

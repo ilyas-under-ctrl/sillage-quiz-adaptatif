@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Comportement en 0.** On a $\\operatorname{Arctan}(x)\\sim x$ quand $x\\to0$, donc $\\dfrac{\\operatorname{Arctan}(x)}{x^2}\\sim\\dfrac{1}{x}$ au voisinage de $0^+$. L'intégrale de $\\frac1x$ diverge en $0$, ce qui laisse prévoir $K=+\\infty$. Le calcul exact le confirme.\n\n**Étape 2 – Intégration par parties.** On pose $u=\\operatorname{Arctan}x$ et $v'=\\frac{1}{x^2}$, donc $u'=\\frac{1}{1+x^2}$ et $v=-\\frac1x$ :\n$$\\int_a^1\\frac{\\operatorname{Arctan}x}{x^2}dx=\\Big[-\\frac{\\operatorname{Arctan}x}{x}\\Big]_a^1+\\int_a^1\\frac{dx}{x(1+x^2)}.$$\n\n**Étape 3 – Décomposition en éléments simples.** On a $\\dfrac{1}{x(1+x^2)}=\\dfrac1x-\\dfrac{x}{1+x^2}$. Une primitive est donc $\\ln x-\\frac12\\ln(1+x^2)$.\n\n**Étape 4 – Évaluation entre $a$ et $1$.**\n$$I(a)=-\\frac{\\pi}{4}-\\frac12\\ln2+\\frac{\\operatorname{Arctan}a}{a}-\\ln a+\\frac12\\ln(1+a^2).$$\n\n**Étape 5 – Passage à la limite.** Quand $a\\to0^+$ :\n- $\\frac{\\operatorname{Arctan}a}{a}\\to1$ ;\n- $\\frac12\\ln(1+a^2)\\to0$ ;\n- $-\\ln a\\to+\\infty$.\n\nOn obtient donc $K=+\\infty$ : l'intégrale diverge.\n\n**Remarque.** Le résultat ne dépend pas du sens d'approche de $0$. Si $a\\to0^-$, l'intervalle d'intégration contient $0^+$, où l'intégrande se comporte comme $\\frac1x$ (non intégrable), donc l'intégrale diverge aussi.\n\n**Piège classique.** Écrire $K=1-\\frac{\\pi}{4}-\\frac12\\ln 2$ en oubliant le terme $-\\ln a$.",
+ "option": null,
+ "reponse": "+\\infty",
+ "valeur_numerique": null,
+ "confiance": 0.8,
+ "_jetons_sortie": 1202
+}

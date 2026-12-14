@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\np = Rational(1,1000)*Rational(9,10) + Rational(999,1000)*Rational(1,100)\nreponse = p*100\noption = 1 if p*100 == Rational(1089,1000) else None\n",
+ "remarque": "p = 0,001·0,9 + 0,999·0,01 = 0,01089, soit 1,089 % (option 1)."
+}

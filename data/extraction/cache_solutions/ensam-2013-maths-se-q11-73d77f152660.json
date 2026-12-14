@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Factoriser.** On écrit $k^2-1=(k-1)(k+1)$. Le trinôme $k^2+k-6$ a pour racines $2$ et $-3$, donc $k^2+k-6=(k-2)(k+3)$. Pour $k\\ge 3$, aucun facteur n'est nul. D'où\n$$B_n=\\prod_{k=3}^{n}\\frac{k-1}{k-2}\\cdot\\prod_{k=3}^{n}\\frac{k+1}{k+3}.$$\n\n**Étape 2 — Premier produit télescopique.**\n$$\\prod_{k=3}^{n}\\frac{k-1}{k-2}=\\frac{2}{1}\\cdot\\frac{3}{2}\\cdots\\frac{n-1}{n-2}=n-1.$$\n\n**Étape 3 — Second produit (décalage de 2).**\n$$\\prod_{k=3}^{n}\\frac{k+1}{k+3}=\\frac{4\\cdot5\\cdots(n+1)}{6\\cdot7\\cdots(n+3)}.$$\nLes facteurs de $6$ à $n+1$ se simplifient. Il reste au numérateur $4\\cdot 5=20$ et au dénominateur $(n+2)(n+3)$. Le produit vaut donc $\\dfrac{20}{(n+2)(n+3)}$.\n\n**Étape 4 — Conclusion.**\n$$B_n=\\frac{20(n-1)}{(n+2)(n+3)}.$$\n\n**Vérification pour $n=3$.** Directement, $B_3=\\dfrac{8}{6}=\\dfrac43$. Avec la formule, $\\dfrac{20\\cdot 2}{5\\cdot 6}=\\dfrac{40}{30}=\\dfrac43$. Les deux valeurs concordent.",
+ "option": null,
+ "reponse": "B_n=\\frac{20(n-1)}{(n+2)(n+3)}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 973
+}

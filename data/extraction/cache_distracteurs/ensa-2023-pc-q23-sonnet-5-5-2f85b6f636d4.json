@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Confusion entre u_C et u_R selon le branchement de l'oscilloscope",
+   "categorie": "lecture_enonce",
+   "retour": "Repère les deux points reliés à la voie 1 et à la masse sur le schéma : entre quelles bornes mesure-t-on alors la tension ? Cette proposition est en fait correcte, vérifie ton raisonnement sur ce branchement.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Doute sur la dérivation de u_R + u_C = E ; équation prise pour fausse",
+   "categorie": "raisonnement",
+   "retour": "Pars de $u_R+u_C=E$, dérive par rapport au temps (E est constante) et utilise $i=C\\dfrac{du_C}{dt}$ avec $u_R=Ri$. Tu retrouveras l'équation homogène donnée.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Croire qu'un condensateur chargé laisse passer un courant à l'ouverture",
+   "categorie": "notion",
+   "retour": "Quand l'interrupteur est ouvert, le circuit est coupé : que vaut le courant dans une branche ouverte ? Cette proposition est correcte, réfléchis à la notion de circuit ouvert.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 450
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Transformer l'équation.**\nOn a $1-2\\sin^2x=\\cos 2x$. L'équation s'écrit donc $\\sin 9x+\\sin 5x=\\cos 2x$.\nLa formule $\\sin p+\\sin q=2\\sin\\frac{p+q}{2}\\cos\\frac{p-q}{2}$ donne $\\sin 9x+\\sin 5x=2\\sin 7x\\cos 2x$.\n\n**Étape 2 – Factoriser.**\n$$2\\sin 7x\\cos 2x-\\cos 2x=0\\iff \\cos 2x\\,(2\\sin 7x-1)=0.$$\n\n**Étape 3 – Cas $\\cos 2x=0$.**\nOn a $x=\\frac{\\pi}{4}+\\frac{k\\pi}{2}$ avec $k\\in\\mathbb{Z}$. Dans $]-\\pi,0[$, on obtient $x=-\\frac{\\pi}{4}$ et $x=-\\frac{3\\pi}{4}$, soit **2 solutions**.\n\n**Étape 4 – Cas $\\sin 7x=\\frac12$.**\nOn a $7x=\\frac{\\pi}{6}+2k\\pi$ ou $7x=\\frac{5\\pi}{6}+2k\\pi$, avec la condition $7x\\in]-7\\pi,0[$.\n- Première famille : $7x\\in\\{-\\frac{11\\pi}{6},-\\frac{23\\pi}{6},-\\frac{35\\pi}{6}\\}$. La valeur suivante, $-\\frac{47\\pi}{6}$, est inférieure à $-7\\pi$. Cela fait 3 solutions.\n- Seconde famille : $7x\\in\\{-\\frac{7\\pi}{6},-\\frac{19\\pi}{6},-\\frac{31\\pi}{6}\\}$. La valeur suivante, $-\\frac{43\\pi}{6}$, est inférieure à $-7\\pi$. Cela fait 3 solutions.\n\nOn obtient **6 solutions**.\n\n**Étape 5 – Vérifier qu'il n'y a pas de doublons.**\n- Pour $x=-\\frac{\\pi}{4}$ : $\\sin 7x=\\sin\\left(-\\frac{7\\pi}{4}\\right)=\\frac{\\sqrt2}{2}\\neq\\frac12$.\n- Pour $x=-\\frac{3\\pi}{4}$ : $\\sin\\left(-\\frac{21\\pi}{4}\\right)=\\frac{\\sqrt2}{2}\\neq\\frac12$.\n\nLes deux familles de solutions sont donc disjointes.\n\n**Conclusion :** $\\operatorname{card}(S\\cap]-\\pi,0[)=2+6=8$.",
+ "option": null,
+ "reponse": "8",
+ "valeur_numerique": 8,
+ "confiance": 0.93,
+ "_jetons_sortie": 1528
+}

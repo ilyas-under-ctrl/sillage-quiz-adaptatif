@@ -1,0 +1,30 @@
+{
+ "type_exercice": "Suite arithmétique définie par récurrence, calcul d'un terme",
+ "astuces": [
+  {
+   "nom": "Reconnaître une suite arithmétique",
+   "description": "Une relation de la forme u_{n+1} = u_n + r avec r constant caractérise une suite arithmétique de raison r.",
+   "role": "cle",
+   "etape": "Étape 1 : réécrire la relation sous la forme u_{n+1} = u_n + 802 et identifier la nature de la suite."
+  },
+  {
+   "nom": "Formule du terme général arithmétique",
+   "description": "Pour une suite arithmétique de premier terme u_0 et de raison r, le terme d'indice n vaut u_0 + n·r.",
+   "role": "routine",
+   "etape": "Étape 2 : écrire u_n = 2 + 802n."
+  },
+  {
+   "nom": "Substitution numérique de l'indice",
+   "description": "Remplacer l'indice par la valeur demandée dans la formule générale puis effectuer le calcul numérique.",
+   "role": "routine",
+   "etape": "Étape 3 : calculer u_19 = 2 + 19 × 802 = 15240."
+  }
+ ],
+ "prerequis": [
+  "Suites arithmétiques",
+  "Relation de récurrence",
+  "Terme général d'une suite arithmétique"
+ ],
+ "piege": "Confondre l'indice avec le nombre de termes et écrire u_19 = u_0 + 20r au lieu de u_0 + 19r.",
+ "_jetons_sortie": 483
+}

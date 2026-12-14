@@ -1,0 +1,43 @@
+{
+ "type_exercice": "Polynôme solution d'une équation fonctionnelle polynomiale",
+ "astuces": [
+  {
+   "nom": "Comparaison des degrés",
+   "description": "Comparer le degré des deux membres d'une égalité de polynômes pour contraindre le degré de l'inconnue.",
+   "role": "cle",
+   "etape": "Étape 2 : égalité des degrés 2n = n+2, donc n = 2"
+  },
+  {
+   "nom": "Forme générale à coefficients inconnus",
+   "description": "Écrire le polynôme recherché avec des coefficients indéterminés de degré connu, puis substituer dans l'équation.",
+   "role": "routine",
+   "etape": "Étape 3 : écriture de P(x) = ax^2 + bx + c"
+  },
+  {
+   "nom": "Identification des coefficients",
+   "description": "Deux polynômes sont égaux si et seulement si leurs coefficients de même degré sont égaux, ce qui fournit un système d'équations.",
+   "role": "cle",
+   "etape": "Étape 4 : égalisation des coefficients de x^3, x et x^2"
+  },
+  {
+   "nom": "Vérification de la solution",
+   "description": "Reporter la forme trouvée dans l'équation initiale pour confirmer qu'elle est bien solution.",
+   "role": "routine",
+   "etape": "Étape 5 : contrôle de a(x^4-1) = (x^2+1)a(x^2-1)"
+  },
+  {
+   "nom": "Traitement du polynôme nul",
+   "description": "Examiner séparément le polynôme nul, qui vérifie toujours une équation homogène, avant de supposer P non nul.",
+   "role": "routine",
+   "etape": "Étape 1 : cas P = 0"
+  }
+ ],
+ "prerequis": [
+  "Degré d'un polynôme",
+  "Degré d'une composée de polynômes",
+  "Égalité de polynômes et identification des coefficients",
+  "Factorisation de x^4 - 1 (différence de carrés)"
+ ],
+ "piege": "Oublier le cas du polynôme nul, ou penser que P(x^2) et (x^2+1)P(x) ont le même degré alors qu'il faut comparer 2n et n+2.",
+ "_jetons_sortie": 713
+}

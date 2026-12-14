@@ -1,0 +1,11 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Confusion avec la bobine : impédance proportionnelle à la fréquence",
+   "categorie": "notion",
+   "retour": "Tu as sans doute appliqué à la capacité la loi de la bobine, $Z_L=L\\omega$, qui varie dans le même sens que $f$. Pour un condensateur, rappelle-toi $Z_C=\\frac{1}{C\\omega}$ et regarde comment cette fraction évolue quand $\\omega$ diminue.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 187
+}

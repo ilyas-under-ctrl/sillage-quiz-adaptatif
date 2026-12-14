@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Identifier les courbes.** Avec $K_1$ et $K_2$ fermés et $K_3$ ouvert, le circuit est un circuit série $(E, R_1, \\text{bobine})$. On a $i_1(t)=A(1-e^{-t/\\tau})$, donc $i_1(0)=0$.\n- La tension $u_{R_1}=R_1 i_1$ part de $0$ et croît : c'est la courbe $y_2$, de $0$ à $8\\ \\mathrm{V}$.\n- La tension aux bornes de la bobine vaut $E$ à $t=0$, puis décroît vers $r\\,I_0$ : c'est la courbe $y_1$, de $10\\ \\mathrm{V}$ à $2\\ \\mathrm{V}$.\n\nL'énoncé associe $y_1$ à $R_1$, mais une tension aux bornes de $R_1$ qui décroît est incompatible avec $i_1(0)=0$. Les étiquettes sont donc inversées.\n\n**Étape 2 – Valeur de $E$.** À $t=0$, $i_1=0$, donc la loi des mailles donne $u_{bobine}(0)=E$. On lit $E=10\\ \\mathrm{V}$.\n\n**Étape 3 – Régime permanent.** Quand $t\\to\\infty$, $i_1\\to A$. On lit $u_{R_1}=R_1A=8\\ \\mathrm{V}$, d'où :\n$$A=\\frac{8}{10}=0{,}8\\ \\mathrm{A}$$\n\n**Étape 4 – Vérification.** En régime permanent, $u_{bobine}=rA=2\\ \\mathrm{V}$, donc $r=2{,}5\\ \\Omega$. On retrouve bien :\n$$A=\\frac{E}{R_1+r}=\\frac{10}{12{,}5}=0{,}8\\ \\mathrm{A}$$\n\n**Résultat :** $A=0{,}8\\ \\mathrm{A}$.",
+ "option": null,
+ "reponse": "A=\\frac{E}{R_1+r}=0{,}8\\ \\mathrm{A}",
+ "valeur_numerique": 0.8,
+ "confiance": 0.88,
+ "_jetons_sortie": 1116
+}

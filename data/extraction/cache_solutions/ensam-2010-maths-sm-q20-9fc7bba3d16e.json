@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Réduire au même dénominateur.** Pour $x\\neq -1$ :\n$$ax+b+\\frac{c}{x+1}=\\frac{(ax+b)(x+1)+c}{x+1}=\\frac{ax^2+(a+b)x+(b+c)}{x+1}.$$\n\n**Étape 2 — Identifier les coefficients.** L'égalité vaut pour une infinité de réels. Les deux numérateurs sont donc des polynômes égaux, et on identifie les coefficients de $x^2$, de $x$ et le terme constant :\n$$\\begin{cases} a=1\\\\ a+b=0\\\\ b+c=0\\end{cases}\\quad\\Longrightarrow\\quad a=1,\\ b=-1,\\ c=1.$$\n\n**Étape 3 — Vérification par l'identité remarquable.** On a $x^2-1=(x-1)(x+1)$, donc :\n$$\\frac{x^2}{x+1}=\\frac{(x^2-1)+1}{x+1}=x-1+\\frac{1}{x+1}.$$\nOn retrouve bien les mêmes valeurs.\n\n**Conclusion :** $a=1$, $b=-1$, $c=1$.",
+ "option": null,
+ "reponse": "a=1,\\ b=-1,\\ c=1",
+ "valeur_numerique": null,
+ "confiance": 0.99,
+ "_jetons_sortie": 540
+}

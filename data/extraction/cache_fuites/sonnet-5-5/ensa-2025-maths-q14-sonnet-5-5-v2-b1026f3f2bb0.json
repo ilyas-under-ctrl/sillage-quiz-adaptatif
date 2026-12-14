@@ -1,0 +1,20 @@
+{
+ "options": {
+  "1": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "$I_n\\le\\int_0^1 x\\,dx$. Fais ce calcul d'intégrale et compare avec ta valeur : elle ne peut pas être aussi grande."
+  },
+  "2": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "l'intégrande tend vers $x$. Seul le point $x=1$ se comporte autrement, et il ne compte pas dans l'intégrale."
+  },
+  "3": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  }
+ },
+ "_jetons_sortie": 195
+}

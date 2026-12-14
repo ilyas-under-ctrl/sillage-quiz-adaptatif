@@ -1,0 +1,4 @@
+{
+ "programme": "a = pow(2025, 2025, 7)\nreponse = a\noptions = [3, 2, 5, 1]\noption = options.index(a)",
+ "remarque": "2025 ≡ 2 mod 7 et 2^3 ≡ 1 mod 7 avec 2025 multiple de 3, donc a = 1 (option 3)."
+}

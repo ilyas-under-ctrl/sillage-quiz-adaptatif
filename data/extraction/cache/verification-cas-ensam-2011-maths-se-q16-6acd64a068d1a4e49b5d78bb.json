@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nv = Integer(6)/(1 - Integer(5)/7)\nreponse = v",
+ "remarque": "Une solution : 6/(1-5/7) = 6/(2/7) = 21 ; le programme vérifie que cette expression vaut 21."
+}

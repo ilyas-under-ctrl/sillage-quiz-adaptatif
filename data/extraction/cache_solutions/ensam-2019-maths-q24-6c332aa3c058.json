@@ -1,0 +1,8 @@
+{
+ "solution": "Soit $N=\\overline{aabb}$ avec $a\\in\\{1,\\dots,9\\}$ et $b\\in\\{0,\\dots,9\\}$.\n\n**1. Factorisation.**\n$$N=1000a+100a+10b+b=1100a+11b=11(100a+b).$$\n\n**2. Divisibilité par 11.**\n$N$ est un carré parfait et $11$ est premier, donc $11^2$ divise $N$. Ainsi $11\\mid 100a+b$.\nComme $100=99+1\\equiv 1\\pmod{11}$, on a $100a+b\\equiv a+b\\pmod{11}$, d'où $11\\mid a+b$.\nOr $1\\le a+b\\le 18$, donc $a+b=11$.\n\n**3. Simplification.**\nAvec $b=11-a$ :\n$$100a+b=99a+11=11(9a+1),$$\ndonc $N=121(9a+1)$.\nComme $121=11^2$, $N$ est un carré si et seulement si $9a+1$ est un carré parfait.\n\n**4. Recherche de $a$.**\nLa condition $b=11-a\\le 9$ impose $a\\ge 2$. Pour $a=2,\\dots,9$, $9a+1$ prend les valeurs $19,28,37,46,55,64,73,82$. Seul $64=8^2$ est un carré, obtenu pour $a=7$, donc $b=4$.\n\n**5. Conclusion.**\n$$N=121\\times 64=7744=88^2.$$",
+ "option": null,
+ "reponse": "7744",
+ "valeur_numerique": 7744,
+ "confiance": 0.98,
+ "_jetons_sortie": 758
+}

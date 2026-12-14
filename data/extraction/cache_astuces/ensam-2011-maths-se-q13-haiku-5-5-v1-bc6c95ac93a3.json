@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Cardinal d'une réunion de trois ensembles finis (formule du crible)",
+ "astuces": [
+  {
+   "nom": "Formule de réunion de deux ensembles",
+   "description": "Le cardinal de la réunion de deux ensembles finis vaut la somme de leurs cardinaux moins le cardinal de leur intersection, pour éviter de compter deux fois les éléments communs.",
+   "role": "routine",
+   "etape": "Étapes 1 et 3 : calcul de card(E∪F) puis cas de base"
+  },
+  {
+   "nom": "Regroupement en deux ensembles",
+   "description": "Pour une réunion de trois ensembles, on regroupe deux d'entre eux en un seul ensemble auxiliaire et on applique la formule à deux ensembles.",
+   "role": "cle",
+   "etape": "Étape 2 : poser A = E∪F et B = G"
+  },
+  {
+   "nom": "Distributivité de l'intersection sur la réunion",
+   "description": "L'intersection d'une réunion avec un ensemble se redistribue sur chaque terme de la réunion, ce qui ramène le calcul à des intersections deux à deux.",
+   "role": "cle",
+   "etape": "Étape 4 : écrire (E∪F)∩G = (E∩G)∪(F∩G)"
+  },
+  {
+   "nom": "Substitution et réduction des termes",
+   "description": "On remplace les cardinaux intermédiaires dans la formule de regroupement et on regroupe les termes de même nature en surveillant les signes.",
+   "role": "routine",
+   "etape": "Étape 5 : assemblage de la formule finale"
+  }
+ ],
+ "prerequis": [
+  "Cardinal d'un ensemble fini",
+  "Réunion et intersection d'ensembles",
+  "Distributivité de l'intersection sur la réunion",
+  "Formule du cardinal de la réunion de deux ensembles",
+  "Principe d'inclusion-exclusion"
+ ],
+ "piege": "Oublier le terme +card(E∩F∩G) : un élément commun aux trois ensembles est compté trois fois puis retiré trois fois, il faut donc le rajouter une fois.",
+ "_jetons_sortie": 703
+}

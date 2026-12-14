@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Formule de Moivre.** Pour tout réel $\\theta$ :\n$$\\cos 5\\theta + i\\sin 5\\theta = (\\cos\\theta + i\\sin\\theta)^5.$$\nOn a donc $\\cos 5\\theta = \\mathrm{Re}\\big((\\cos\\theta+i\\sin\\theta)^5\\big)$.\n\n**Étape 2 — Binôme de Newton.** On pose $c=\\cos\\theta$ et $s=\\sin\\theta$ :\n$$(c+is)^5=\\sum_{k=0}^{5}\\binom{5}{k}c^{5-k}(is)^k.$$\n\n**Étape 3 — Puissances de $i$.** On a $i^0=1$, $i^2=-1$ et $i^4=1$. Les termes réels correspondent donc aux indices pairs $k=0,2,4$, avec les signes respectifs $+$, $-$, $+$.\n\n**Étape 4 — Coefficients.** $\\binom{5}{0}=1$, $\\binom{5}{2}=10$ et $\\binom{5}{4}=5$. D'où :\n$$\\cos 5\\theta=\\cos^5\\theta-10\\cos^3\\theta\\sin^2\\theta+5\\cos\\theta\\sin^4\\theta.$$\n\n**Étape 5 — Vérification pour $\\theta=\\frac{\\pi}{2}$.** On a $\\cos\\theta=0$, donc l'expression vaut $0$. C'est bien $\\cos\\frac{5\\pi}{2}=0$.\n\n**Pourquoi écarter les autres options :**\n- A oublie le facteur $i^2=-1$ (piège de signe).\n- B inverse les coefficients et oublie le signe.\n- C oublie le coefficient $\\binom{5}{4}=5$.\n\n**Réponse : D**",
+ "option": 3,
+ "reponse": "\\cos^5\\theta-10\\cos^3\\theta\\sin^2\\theta+5\\cos\\theta\\sin^4\\theta",
+ "valeur_numerique": null,
+ "confiance": 0.98,
+ "_jetons_sortie": 790
+}

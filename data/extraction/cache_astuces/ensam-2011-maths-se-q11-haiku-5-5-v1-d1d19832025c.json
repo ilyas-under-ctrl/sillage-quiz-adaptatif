@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Coordonnées d'un point partageant un segment dans un rapport donné",
+ "astuces": [
+  {
+   "nom": "Traduction vectorielle du partage",
+   "description": "Un point situé à une fraction donnée d'un segment à partir d'une extrémité vérifie que le vecteur reliant cette extrémité au point est cette fraction du vecteur du segment.",
+   "role": "routine",
+   "etape": "Étape 1 : écrire P1P = (2/3) P1P2"
+  },
+  {
+   "nom": "Coordonnées d'un vecteur",
+   "description": "Les coordonnées d'un vecteur s'obtiennent en soustrayant les coordonnées de son origine à celles de son extrémité, composante par composante.",
+   "role": "routine",
+   "etape": "Étape 2 : calculer le vecteur P1P2 = (14, 6)"
+  },
+  {
+   "nom": "Point à partir d'un vecteur",
+   "description": "Les coordonnées d'un point obtenu en ajoutant une fraction d'un vecteur à un point de départ s'obtiennent en ajoutant cette fraction multipliée par chaque composante du vecteur.",
+   "role": "routine",
+   "etape": "Étapes 3 et 4 : calcul de x puis de y"
+  },
+  {
+   "nom": "Pondération barycentrique",
+   "description": "Un point partageant un segment selon un rapport donné est le barycentre des extrémités affectées de poids proportionnels aux distances complémentaires, ce qui permet de vérifier le résultat.",
+   "role": "cle",
+   "etape": "Étape 5 : vérification par le barycentre P = (P1 + 2P2)/3"
+  },
+  {
+   "nom": "Ordre des poids barycentriques",
+   "description": "Le poids affecté à une extrémité est la fraction complémentaire de celle qui mesure la distance depuis cette extrémité ; inverser les poids donne le mauvais point.",
+   "role": "cle",
+   "etape": "Choix des poids (1,2) et non (2,1) pour un point aux deux tiers depuis P1"
+  }
+ ],
+ "prerequis": [
+  "Coordonnées d'un vecteur",
+  "Relation de Chasles",
+  "Colinéarité et multiplication d'un vecteur par un réel",
+  "Barycentre de deux points pondérés",
+  "Coordonnées du milieu et d'un point d'un segment"
+ ],
+ "piege": "Inverser les poids du barycentre (2,1) au lieu de (1,2) donne le point au tiers depuis P1 et non aux deux tiers.",
+ "_jetons_sortie": 835
+}

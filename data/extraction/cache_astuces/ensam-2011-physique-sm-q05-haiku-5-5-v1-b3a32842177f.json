@@ -1,0 +1,32 @@
+{
+ "type_exercice": "Chute libre sans vitesse initiale, intégration de l'équation du mouvement",
+ "astuces": [
+  {
+   "nom": "Bilan des forces",
+   "description": "Lister les forces agissant sur le système dans le référentiel galiléen, puis éliminer celles qui sont négligées dans l'énoncé.",
+   "role": "routine",
+   "etape": "Étape 1 : seul le poids subsiste"
+  },
+  {
+   "nom": "Application du principe fondamental de la dynamique",
+   "description": "Écrire la somme des forces égale à la masse multipliée par l'accélération, puis projeter sur l'axe choisi en tenant compte de son orientation.",
+   "role": "cle",
+   "etape": "Étape 2 : γ = g, projeté donne γ = -g sur l'axe ascendant"
+  },
+  {
+   "nom": "Intégration à partir des conditions initiales",
+   "description": "Intégrer l'accélération deux fois en fixant les constantes avec la vitesse et la position à l'instant initial.",
+   "role": "cle",
+   "etape": "Étapes 3 et 4 : v0 = 0 et z0 = h"
+  }
+ ],
+ "prerequis": [
+  "Principe fondamental de la dynamique",
+  "Projection d'un vecteur sur un axe",
+  "Chute libre",
+  "Équations horaires du mouvement uniformément accéléré",
+  "Conditions initiales"
+ ],
+ "piege": "L'axe (Oz) étant ascendant, l'accélération vaut -g et non +g, et la cote z décroît au cours du temps.",
+ "_jetons_sortie": 507
+}

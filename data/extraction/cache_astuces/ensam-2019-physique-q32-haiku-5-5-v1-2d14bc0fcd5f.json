@@ -1,0 +1,51 @@
+{
+ "type_exercice": "Oscillations libres d'un circuit RLC série, équation différentielle de la tension aux bornes d'une résistance",
+ "astuces": [
+  {
+   "nom": "Circuit équivalent après commutation",
+   "description": "Identifier, après ouverture ou fermeture d'interrupteurs, les seules branches encore parcourues par le courant et les dipôles qui forment la boucle série.",
+   "role": "cle",
+   "etape": "Étape 1 : repérer que la branche des résistances R en parallèle est coupée et que la boucle est formée de C_eq, (L,r) et R"
+  },
+  {
+   "nom": "Association de condensateurs en parallèle",
+   "description": "Des condensateurs montés en parallèle s'additionnent en capacité équivalente, C_eq = somme des capacités.",
+   "role": "routine",
+   "etape": "Étape 1 : remplacer les deux condensateurs C par C_eq = 2C"
+  },
+  {
+   "nom": "Loi des mailles en régime libre",
+   "description": "Écrire la loi d'additivité des tensions dans une maille RLC série, avec la tension du condensateur exprimée en fonction de la charge et le courant comme dérivée de la charge.",
+   "role": "routine",
+   "etape": "Étape 2 : écrire L di/dt + (R+r) i + q/(2C) = 0"
+  },
+  {
+   "nom": "Dérivation pour obtenir une équation du second ordre",
+   "description": "Dériver la loi des mailles par rapport au temps pour obtenir une équation différentielle du second ordre en le courant.",
+   "role": "routine",
+   "etape": "Étape 3 : dériver par rapport au temps pour obtenir l'équation en i"
+  },
+  {
+   "nom": "Changement de grandeur par loi d'Ohm",
+   "description": "Remplacer le courant par la tension aux bornes d'une résistance grâce à la loi d'Ohm, puis normaliser le coefficient de la dérivée première pour identifier la forme canonique.",
+   "role": "cle",
+   "etape": "Étape 4 : passer de i à U_R = R i et diviser pour faire apparaître le coefficient de dU_R/dt"
+  },
+  {
+   "nom": "Identification à la forme canonique",
+   "description": "Comparer l'équation obtenue à la forme canonique d'un oscillateur amorti pour lire le facteur d'amortissement 2λ et la pulsation propre.",
+   "role": "routine",
+   "etape": "Étape 5 : identifier 2λ = (R+r)/L"
+  }
+ ],
+ "prerequis": [
+  "Circuit RLC série",
+  "Loi d'additivité des tensions",
+  "Loi d'Ohm",
+  "Association de condensateurs en parallèle",
+  "Équation différentielle du second ordre",
+  "Forme canonique d'un oscillateur amorti"
+ ],
+ "piege": "Une fois K1 ouvert, les résistances R en parallèle ne sont parcourues par aucun courant et n'interviennent pas dans l'amortissement ; il ne faut donc pas inclure qu'une seule des deux R ou les deux dans λ.",
+ "_jetons_sortie": 1016
+}

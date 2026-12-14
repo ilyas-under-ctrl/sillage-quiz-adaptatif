@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Centre et rayon mal calculés (signe sur z, Pythagore faux)",
+   "categorie": "calcul",
+   "retour": "Vérifie que le centre du cercle appartient bien à $(H)$ : ses coordonnées doivent satisfaire $x-z=0$. Recalcule aussi le rayon avec $r^2=R^2-d^2$ : il ne peut pas dépasser le rayon de la sphère.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Confond « plan passant par A » avec « plan passant par le centre B »",
+   "categorie": "raisonnement",
+   "retour": "Un plan coupe la sphère selon un grand cercle seulement s'il passe par le centre $B$. Calcule la distance de $B$ à $(H)$ et regarde si elle est nulle.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Compare mal d et R, ou croit que A n'est pas dans (H)",
+   "categorie": "raisonnement",
+   "retour": "Le plan $(H)$ passe par $A$, qui est sur la sphère : l'intersection contient donc au moins ce point. Compare la distance de $B$ à $(H)$ au rayon $R$ pour conclure.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 433
+}

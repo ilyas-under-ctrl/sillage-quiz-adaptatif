@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = Symbol('x')\nreponse = simplify(integrate(tan(x), (x, 0, pi/4)))",
+ "remarque": "L'aire vaut l'intégrale de tan x entre 0 et π/4, soit ln(2)/2 cm²."
+}

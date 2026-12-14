@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Probabilité de tirage simultané de deux boules, maximisation d'une probabilité en fonction d'un paramètre entier",
+ "astuces": [
+  {
+   "nom": "Dénombrement par combinaisons",
+   "description": "Le nombre de tirages simultanés de k objets parmi N est le coefficient binomial C(N, k), qui sert d'univers équiprobable.",
+   "role": "routine",
+   "etape": "Étape 1 : calcul du nombre total de tirages de deux boules parmi 2n+1"
+  },
+  {
+   "nom": "Dénombrement des paires non ordonnées",
+   "description": "Pour compter les paires {a, b} de somme fixée, on exploite la symétrie a et b=S-a, en comptant les valeurs de a puis en divisant par deux, avec attention au cas a=b.",
+   "role": "cle",
+   "etape": "Étape 2 et 3 : comptage des couples de numéros de somme n dans chaque configuration de couleurs"
+  },
+  {
+   "nom": "Probabilité par cas favorables sur univers équiprobable",
+   "description": "Une probabilité d'événement se calcule comme le rapport entre le nombre de cas favorables et le nombre total de cas équiprobables.",
+   "role": "routine",
+   "etape": "Étape 4 : écriture de p_n comme quotient"
+  },
+  {
+   "nom": "Étude de monotonie d'une suite rationnelle",
+   "description": "Pour déterminer le maximum d'une suite définie par une fraction rationnelle, on étudie le signe de la dérivée de la fonction associée sur un intervalle réel, puis on conclut sur les entiers.",
+   "role": "cle",
+   "etape": "Étape 5 : étude du signe de la dérivée de f(x) = (x-1)/(2x^2+x)"
+  },
+  {
+   "nom": "Conclusion sur les entiers par monotonie",
+   "description": "Si une suite est décroissante à partir d'un rang, son maximum est atteint au premier terme admissible, à vérifier ensuite par comparaison numérique de quelques valeurs.",
+   "role": "routine",
+   "etape": "Étape 6 : choix de n=3 et comparaison avec p_5"
+  }
+ ],
+ "prerequis": [
+  "Coefficients binomiaux",
+  "Probabilités sur univers équiprobable",
+  "Dénombrement des couples",
+  "Dérivation d'une fonction rationnelle",
+  "Variations d'une fonction et d'une suite"
+ ],
+ "piege": "Oublier que la paire {a, n-a} est non ordonnée et compter deux fois chaque configuration, ou oublier que les boules blanches et noires étant distinctes, les paires mixtes sont comptées sans symétrie.",
+ "_jetons_sortie": 892
+}

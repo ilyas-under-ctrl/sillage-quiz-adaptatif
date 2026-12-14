@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = Symbol('x')\n# f(x)/x = x + x^2 cos(1/x); le second terme est borné par x^2 -> 0\nd = limit(x, x, 0) + limit(x**2, x, 0)\nreponse = d\noption = 1 if d == 0 else (0 if d == 1 else (2 if d == 2 else 3))\n",
+ "remarque": "Le taux d'accroissement f(x)/x = x + x^2 cos(1/x) tend vers 0 (gendarmes), donc f'(0)=0, option 1."
+}

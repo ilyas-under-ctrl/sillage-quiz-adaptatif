@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Association série de deux condensateurs, régime permanent après charge",
+ "astuces": [
+  {
+   "nom": "Même charge dans les condensateurs en série",
+   "description": "Des condensateurs placés en série sont traversés par le même courant, donc portent la même variation de charge pendant un transitoire.",
+   "role": "cle",
+   "etape": "Étape 1 : écriture de la charge q commune à C1 et C2"
+  },
+  {
+   "nom": "Variation de tension par charge",
+   "description": "La variation de tension aux bornes d'un condensateur vaut la variation de charge divisée par sa capacité, à partir de la condition initiale.",
+   "role": "routine",
+   "etape": "Étape 2 : expressions de U1 et U2 en fonction de q"
+  },
+  {
+   "nom": "Régime permanent et courant nul",
+   "description": "En régime permanent continu, le courant s'annule, donc la chute de tension aux bornes de la résistance est nulle et la loi des mailles réduit le circuit à la somme des tensions aux condensateurs.",
+   "role": "cle",
+   "etape": "Étape 3 : loi des mailles en régime permanent"
+  },
+  {
+   "nom": "Loi des mailles",
+   "description": "La somme des tensions le long d'une maille fermée est nulle, en tenant compte des signes des générateurs et des récepteurs.",
+   "role": "routine",
+   "etape": "Étape 3 : écriture U1 + U2 = E"
+  },
+  {
+   "nom": "Association de capacités en série",
+   "description": "La combinaison de deux capacités en série s'obtient par la relation des inverses, ce qui permet d'exprimer la charge finale.",
+   "role": "routine",
+   "etape": "Étape 4 : calcul de q en fonction de C1, C2 et E - U20"
+  }
+ ],
+ "prerequis": [
+  "Condensateur et charge",
+  "Tension aux bornes d'un condensateur",
+  "Association de condensateurs en série",
+  "Régime permanent en continu",
+  "Loi des mailles",
+  "Loi d'Ohm"
+ ],
+ "piege": "Ne pas écrire U2 = E : le courant nul impose seulement U1 + U2 = E, et la condition initiale U20 non nulle intervient dans le résultat.",
+ "_jetons_sortie": 727
+}

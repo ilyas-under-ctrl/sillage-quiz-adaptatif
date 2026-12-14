@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Factoriser $z$.**\n$$z=\\cos\\theta\\,(\\cos\\theta+i\\sin\\theta)=\\cos\\theta\\,e^{i\\theta}.$$\nPour que $z^{-3}$ existe, il faut $z\\neq 0$, donc $\\cos\\theta\\neq 0$.\n\n**Étape 2 — Calculer $z^{-3}$.**\nOn utilise la formule de Moivre :\n$$z^{-3}=\\frac{1}{\\cos^3\\theta}\\,e^{-3i\\theta}=\\frac{\\cos 3\\theta-i\\sin 3\\theta}{\\cos^3\\theta}.$$\n\n**Étape 3 — Lire la partie réelle.**\n$$\\mathrm{Re}(z^{-3})=\\frac{\\cos 3\\theta}{\\cos^3\\theta}.$$\n\n**Étape 4 — Écarter les autres options.**\n- A et D font apparaître $\\sin^3\\theta$ ou $\\sin\\theta$ sans terme en $3\\theta$ : elles sont incompatibles avec la formule de Moivre.\n- B donne $\\frac{\\sin 3\\theta}{\\sin^3\\theta}$ : ce n'est pas la partie imaginaire non plus, qui vaut $-\\frac{\\sin 3\\theta}{\\cos^3\\theta}$.\n\nRéponse : **C**",
+ "option": 2,
+ "reponse": "\\frac{\\cos 3\\theta}{\\cos^3\\theta}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 696
+}

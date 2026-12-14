@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Lois de conservation (lois de Soddy).** Au cours d'une désintégration nucléaire, il y a conservation du nombre de masse $A$ et du nombre de charge $Z$.\n\n**Étape 2 — Conservation du nombre de masse.** Les électrons ont $A=0$, ils n'interviennent donc pas :\n$$238 = 206 + 4x + 0\\cdot y \\;\\Rightarrow\\; 4x = 32 \\;\\Rightarrow\\; x = 8$$\n\n**Étape 3 — Conservation du nombre de charge.** Chaque électron $^{0}_{-1}e$ apporte $-1$ :\n$$92 = 82 + 2x - y = 82 + 16 - y \\;\\Rightarrow\\; y = 98 - 92 = 6$$\n\n**Étape 4 — Vérification.** Pour $A$ : $206 + 8\\times 4 = 238$. Pour $Z$ : $82 + 8\\times 2 - 6 = 92$. Les deux bilans sont corrects.\n\n**Conclusion :** $(x,y) = (8,6)$.\n\n**Piège classique :** oublier le signe $-1$ de la charge de l'électron, ce qui donnerait $y=-6$, valeur absurde.",
+ "option": null,
+ "reponse": "(x,y)=(8,6)",
+ "valeur_numerique": null,
+ "confiance": 0.99,
+ "_jetons_sortie": 563
+}

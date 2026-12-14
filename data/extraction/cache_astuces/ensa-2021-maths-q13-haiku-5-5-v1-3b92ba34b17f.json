@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Aire entre une courbe et l'axe des abscisses par intégrale, primitive par produit (x·cos·sin)",
+ "astuces": [
+  {
+   "nom": "Signe de la fonction sur l'intervalle",
+   "description": "Déterminer sur quel intervalle la fonction est positive ou négative pour savoir si l'aire est l'intégrale ou son opposée.",
+   "role": "cle",
+   "etape": "Étape 2 : cos(ln x) ≤ 0 sur l'intervalle, d'où le signe moins devant l'intégrale."
+  },
+  {
+   "nom": "Primitive par produit",
+   "description": "Chercher une primitive de la forme x fois une combinaison de fonctions trigonométriques de ln x, puis vérifier en dérivant par la règle du produit.",
+   "role": "cle",
+   "etape": "Étape 3 : F(x) = x/2 (cos(ln x) + sin(ln x)) est une primitive de cos(ln x)."
+  },
+  {
+   "nom": "Intégrale par différence des valeurs de primitive",
+   "description": "Calculer F en la borne supérieure moins F en la borne inférieure pour obtenir la valeur de l'intégrale.",
+   "role": "routine",
+   "etape": "Étape 4 : évaluation de F en e^π et en e^(π/2), puis différence."
+  },
+  {
+   "nom": "Aire en valeur absolue",
+   "description": "Une aire est toujours positive : on prend l'opposé de l'intégrale lorsque la fonction est négative sur l'intervalle.",
+   "role": "routine",
+   "etape": "Étape 5 : conclusion sur la valeur positive de l'aire."
+  }
+ ],
+ "prerequis": [
+  "Intégrale définie et aire",
+  "Primitives usuelles",
+  "Intégration par parties ou règle du produit",
+  "Dérivée de ln et de fonctions trigonométriques",
+  "Signe du cosinus"
+ ],
+ "piege": "Oublier le signe négatif de la fonction sur l'intervalle, ou l'erreur de facteur 1/2 dans la primitive, conduit aux propositions B ou C.",
+ "_jetons_sortie": 697
+}

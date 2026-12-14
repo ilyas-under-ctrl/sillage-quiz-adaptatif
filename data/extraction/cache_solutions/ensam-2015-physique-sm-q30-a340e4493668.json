@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Le circuit étudié.** $K_4$ est fermé et $K_5$ est ouvert. Le condensateur $C_2$, initialement chargé sous $U_2=10\\ \\mathrm{V}$, se décharge dans la résistance $R_3$ et la bobine idéale $L$, montées en série. On obtient un circuit $RLC$ série libre, sans générateur.\n\n**Étape 2 – Orientation.** On oriente le courant $i=I_3$ de l'armature supérieure de $C_2$ vers $R_3$ puis $L$. Soit $q$ la charge de l'armature supérieure : $U_2=\\dfrac{q}{C_2}$. Comme le condensateur se décharge dans le sens choisi, $i=-\\dfrac{dq}{dt}$, donc $\\dfrac{dU_2}{dt}=-\\dfrac{i}{C_2}$.\n\n**Étape 3 – Loi des mailles.** La bobine est idéale, sa tension est $L\\dfrac{di}{dt}$. La loi des mailles donne :\n$$U_2=R_3\\,i+L\\frac{di}{dt}.$$\n\n**Étape 4 – Dérivation par rapport au temps.** On dérive la relation précédente et on remplace $\\dfrac{dU_2}{dt}$ par $-\\dfrac{i}{C_2}$ :\n$$-\\frac{i}{C_2}=R_3\\frac{di}{dt}+L\\frac{d^2i}{dt^2}.$$\n\n**Résultat.**\n$$L\\frac{d^2I_3}{dt^2}+R_3\\frac{dI_3}{dt}+\\frac{1}{C_2}I_3=0$$\n\nForme canonique équivalente : $\\dfrac{d^2I_3}{dt^2}+\\dfrac{R_3}{L}\\dfrac{dI_3}{dt}+\\dfrac{1}{LC_2}I_3=0$. C'est l'équation d'oscillations libres amorties : le terme d'amortissement est dû à $R_3$.",
+ "option": null,
+ "reponse": "L\\frac{d^2I_3}{dt^2}+R_3\\frac{dI_3}{dt}+\\frac{I_3}{C_2}=0",
+ "valeur_numerique": null,
+ "confiance": 0.88,
+ "_jetons_sortie": 1084
+}

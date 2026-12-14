@@ -1,0 +1,29 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Aller-retour oublié : division par 2 omise",
+   "categorie": "formule",
+   "retour": "Tu as calculé $v\\,\\Delta t = 1500\\times1{,}5\\times10^{-3}$ sans diviser par 2. Le son fait l'aller et le retour, donc la distance parcourue vaut le double de la profondeur.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Cas non applicable : bonne réponse, pas de diagnostic",
+   "categorie": "autre",
+   "retour": "Cette option est la bonne, aucun diagnostic d'erreur n'est nécessaire.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Seulement 0,5 ms utilisée ; durée d'impulsion oubliée",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as pris $\\Delta t=0{,}5$ ms, soit $h=\\frac{1500\\times0{,}5\\times10^{-3}}{2}$. Mais le temps est compté depuis le début de l'émission : ajoute la durée de l'impulsion.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Conversion ms en s fausse (facteur 100)",
+   "categorie": "unite",
+   "retour": "Ton résultat est 100 fois trop grand : revois la conversion des millisecondes en secondes ($1\\ \\mathrm{ms}=10^{-3}\\ \\mathrm{s}$) et refais l'application numérique pas à pas.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 532
+}

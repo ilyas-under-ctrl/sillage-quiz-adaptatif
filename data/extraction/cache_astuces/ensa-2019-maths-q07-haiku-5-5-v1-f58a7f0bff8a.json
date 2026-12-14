@@ -1,0 +1,46 @@
+{
+ "type_exercice": "Intégrale définie de racine de la forme a²−x² (aire d'un quart de disque)",
+ "astuces": [
+  {
+   "nom": "Changement de variable trigonométrique",
+   "description": "Poser x = a sin t pour simplifier une racine de la forme a² − x² en utilisant l'identité sin² + cos² = 1, puis convertir les bornes et le différentiel.",
+   "role": "cle",
+   "etape": "Étape 1 : substitution x = a sin t, calcul de dx et de la racine"
+  },
+  {
+   "nom": "Vérification du signe de la racine",
+   "description": "Avant de simplifier une racine carrée, s'assurer que la quantité obtenue est positive sur l'intervalle d'intégration pour retenir la bonne expression.",
+   "role": "routine",
+   "etape": "Étape 1 : justification de √(a² − x²) = a cos t car cos t ≥ 0"
+  },
+  {
+   "nom": "Linéarisation de cos²",
+   "description": "Remplacer le carré d'un cosinus par (1 + cos 2t)/2 pour pouvoir primitiver directement.",
+   "role": "cle",
+   "etape": "Étape 3 : écriture de cos² t sous forme linéarisée"
+  },
+  {
+   "nom": "Primitive de fonction trigonométrique usuelle",
+   "description": "Primitiver t et sin 2t/2 puis évaluer aux bornes du segment d'intégration.",
+   "role": "routine",
+   "etape": "Étape 3 : calcul de la primitive et évaluation entre 0 et π/2"
+  },
+  {
+   "nom": "Interprétation géométrique de l'intégrale",
+   "description": "Reconnaître qu'une intégrale d'une fonction positive représente une aire et la comparer à une aire connue (disque, quart de disque) pour valider le résultat.",
+   "role": "routine",
+   "etape": "Étape 4 : identification de l'aire d'un quart de disque"
+  }
+ ],
+ "prerequis": [
+  "Intégrale définie",
+  "Changement de variable",
+  "Primitives trigonométriques",
+  "Linéarisation de cos²",
+  "Identité sin² + cos² = 1",
+  "Aire d'un disque et d'un quart de disque",
+  "Analyse dimensionnelle"
+ ],
+ "piege": "Oublier que l'intégrale représente une aire (homogène à a²) et que l'aire d'un quart de disque est πa²/4, non πa² (disque entier) ni πa/4 (mauvaise homogénéité).",
+ "_jetons_sortie": 819
+}

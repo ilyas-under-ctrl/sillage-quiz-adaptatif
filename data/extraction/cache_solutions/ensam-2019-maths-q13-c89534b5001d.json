@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Mise en équation.** On pose $z=x+iy$ avec $(x,y)\\in\\mathbb{R}^2$. On a $z+\\bar z=2\\,\\mathrm{Re}(z)=2x$ et $|z|=\\sqrt{x^2+y^2}$. La condition devient :\n$$\\sqrt{x^2+y^2}=2x.$$\n\n**Étape 2 – Condition de signe.** Un module est positif ou nul, donc nécessairement $x\\ge 0$.\n\n**Étape 3 – Élévation au carré.** Pour $x\\ge 0$, l'équation équivaut à $x^2+y^2=4x^2$. On obtient donc $y^2=3x^2$, c'est-à-dire $y=\\sqrt3\\,x$ ou $y=-\\sqrt3\\,x$.\n\n**Étape 4 – Conclusion.** L'ensemble $A$ est la réunion de deux demi-droites d'origine $O$, contenues dans le demi-plan $x\\ge 0$ :\n- la demi-droite $y=\\sqrt3\\,x$, qui fait l'angle $\\frac{\\pi}{3}$ avec l'axe réel ;\n- la demi-droite $y=-\\sqrt3\\,x$, qui fait l'angle $-\\frac{\\pi}{3}$ avec l'axe réel.\n\nEn écriture exponentielle : $A=\\{O\\}\\cup\\{M(re^{\\pm i\\pi/3}) : r>0\\}$.\n\n**Piège à éviter :** oublier la condition $x\\ge 0$ conduit à répondre « deux droites » au lieu de « deux demi-droites ».",
+ "option": null,
+ "reponse": "A=\\{M(x+iy):\\ x\\ge 0,\\ y=\\pm\\sqrt{3}\\,x\\},\\ \\text{réunion des deux demi-droites d'origine } O \\text{ d'angles polaires } \\pm\\frac{\\pi}{3}",
+ "valeur_numerique": null,
+ "confiance": 0.9,
+ "_jetons_sortie": 849
+}

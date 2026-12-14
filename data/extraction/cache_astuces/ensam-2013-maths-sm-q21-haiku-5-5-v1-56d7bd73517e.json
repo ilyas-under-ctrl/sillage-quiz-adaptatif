@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Encadrement d'un logarithme par des fractions rationnelles (inégalité de concavité)",
+ "astuces": [
+  {
+   "nom": "Inégalité de concavité du logarithme",
+   "description": "Utiliser que la fonction ln est concave, donc majorée par sa tangente en 1 : ln(1+u) ≤ u pour tout u > -1.",
+   "role": "cle",
+   "etape": "Étape 1 : établir l'inégalité de base ln(1+u) ≤ u."
+  },
+  {
+   "nom": "Substitution pour la majoration",
+   "description": "Poser u égal à l'inverse de la variable pour obtenir directement la majoration recherchée sous forme de fraction.",
+   "role": "routine",
+   "etape": "Étape 2 : avec u = 1/x, obtenir la majoration par 1/x."
+  },
+  {
+   "nom": "Passage au logarithme de l'inverse",
+   "description": "Réécrire ln(1+1/x) comme l'opposé du logarithme d'un terme de la forme 1 - 1/(x+1), afin de pouvoir appliquer l'inégalité de base dans l'autre sens.",
+   "role": "cle",
+   "etape": "Étape 3 : écrire ln(1+1/x) = -ln(1 - 1/(x+1)) pour la minoration."
+  },
+  {
+   "nom": "Substitution pour la minoration",
+   "description": "Choisir u négatif, avec u > -1, dans l'inégalité de base, puis changer le sens de l'inégalité par multiplication par -1.",
+   "role": "routine",
+   "etape": "Étape 3 : appliquer ln(1+u) ≤ u avec u = -1/(x+1) et retourner l'inégalité."
+  }
+ ],
+ "prerequis": [
+  "Fonction logarithme népérien",
+  "Concavité et tangente d'une fonction",
+  "Inégalités et changement de signe",
+  "Domaine de définition d'une fonction composée"
+ ],
+ "piege": "Oublier que la majoration n'est valable que si d ≤ 0 (ln(1+1/x) tend vers +∞ en 0+), et croire que les coefficients (a, b, c, d) sont uniques alors que b = 1/2 convient aussi.",
+ "_jetons_sortie": 730
+}

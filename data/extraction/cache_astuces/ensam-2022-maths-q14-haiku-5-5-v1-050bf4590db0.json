@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Congruences modulo 3, somme de cubes",
+ "astuces": [
+  {
+   "nom": "Factorisation de n^3-n",
+   "description": "Factoriser n^3-n en produit de trois entiers consécutifs pour exploiter la présence d'un multiple du module parmi eux.",
+   "role": "cle",
+   "etape": "Étape 1 : démonstration de n^3 ≡ n (mod 3)"
+  },
+  {
+   "nom": "Réduction des puissances modulo p",
+   "description": "Remplacer une puissance d'un entier par l'entier lui-même modulo un nombre premier p, grâce au résultat x^p ≡ x (mod p) ou à une factorisation équivalente.",
+   "role": "cle",
+   "etape": "Étape 2 : passage de a^3, b^3, c^3 à a, b, c"
+  },
+  {
+   "nom": "Addition de congruences",
+   "description": "Additionner membre à membre des congruences de même module pour obtenir une congruence de la somme.",
+   "role": "routine",
+   "etape": "Étape 3 : somme des trois congruences"
+  },
+  {
+   "nom": "Conclusion par équivalence de divisibilité",
+   "description": "Traduire une congruence en équivalence de divisibilité par le module, puis conclure sur la divisibilité d'une somme.",
+   "role": "routine",
+   "etape": "Étape 4 : conséquence 3 | a^3+b^3+c^3 ⇔ 3 | S"
+  }
+ ],
+ "prerequis": [
+  "Congruences modulo n",
+  "Divisibilité dans Z",
+  "Produit de trois entiers consécutifs",
+  "Propriétés de compatibilité des congruences avec l'addition"
+ ],
+ "piege": "Ne pas confondre la congruence a^3+b^3+c^3 ≡ S (mod 3), toujours vraie, avec une équivalence de type a^3+b^3+c^3 = S, qui est fausse en général.",
+ "_jetons_sortie": 632
+}

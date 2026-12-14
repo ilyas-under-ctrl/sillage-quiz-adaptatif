@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Minoration.** La quantité $\\sqrt{n-1+\\sqrt{\\cdots+\\sqrt{1}}}$ est positive ou nulle. La fonction racine carrée est croissante, donc :\n$$u_n=\\sqrt{n+\\sqrt{n-1+\\cdots+\\sqrt{1}}}\\ \\geq\\ \\sqrt{n}.$$\n\n**Étape 2 — Limite.** On a $\\lim_{n\\to+\\infty}\\sqrt{n}=+\\infty$. Par le théorème de comparaison (minoration par une suite qui tend vers $+\\infty$), on obtient $\\lim_{n\\to+\\infty}u_n=+\\infty$.\n\n**Remarque.** On peut préciser le comportement. On montre par récurrence que $u_n\\leq n$ pour $n\\geq 1$ : $u_1=1$, et si $u_{n-1}\\leq n-1$ alors $u_n=\\sqrt{n+u_{n-1}}\\leq\\sqrt{2n-1}\\leq n$. On en déduit l'encadrement $\\sqrt{n}\\leq u_n\\leq\\sqrt{2n}$, donc $u_n\\sim\\sqrt{n}$.\n\n**Pièges à éviter.** La suite $v_{k+1}=\\sqrt{c+v_k}$ avec $c$ fixe converge, ce qui peut faire penser à une limite finie. Ici, le terme « extérieur » $n$ croît sans borne, donc aucune limite finie n'est possible : les options A, B et D sont exclues.\n\n**Réponse : C**",
+ "option": 2,
+ "reponse": "L = +\\infty",
+ "valeur_numerique": null,
+ "confiance": 0.98,
+ "_jetons_sortie": 672
+}

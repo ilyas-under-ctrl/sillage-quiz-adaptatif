@@ -1,0 +1,20 @@
+{
+ "options": {
+  "1": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "« Au moins 6 » signifie $n\\ge 6$"
+  },
+  "2": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Le nombre total de grilles est $4^{20}$ (4 choix pour chacune des 20 questions), pas $20^4$."
+  },
+  "3": {
+   "fuite": true,
+   "type": "option",
+   "extrait": "« au moins 6 » donne $n\\ge 6$ et non $n\\le 6$, et le nombre de grilles possibles est $4^{20}$ et non $20^4$."
+  }
+ },
+ "_jetons_sortie": 211
+}

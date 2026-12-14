@@ -1,0 +1,11 @@
+{
+ "options": {
+  "0": {
+   "erreur": "A cru l'affirmation vraie en ne trouvant qu'un seul cas valide",
+   "categorie": "raisonnement",
+   "retour": "Tu t'es arrêté après avoir trouvé un cas vrai et tu as conclu qu'il n'y en avait qu'un. Il faut examiner les $8$ choix de quantificateurs : par exemple $x=y=z=0$ rend vrais plusieurs cas où des $\\exists$ portent sur $x$, $y$ ou $z$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 195
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "1. Inventaire des 14 lettres de « SAHARA MAROCAIN » : S:1, A:5, H:1, R:2, M:1, O:1, C:1, I:1, N:1.\n2. Univers d'un tirage simultané de 5 jetons parmi 14 : $\\binom{14}{5}=2002$.\n3. Pour former « SMARA », il faut un S, un M, deux A et un R : $\\binom{1}{1}\\binom{1}{1}\\binom{5}{2}\\binom{2}{1}=1\\times1\\times10\\times2=20$ cas favorables. D'où $p=\\frac{20}{2002}=\\frac{10}{1001}$.\n4. Les 3 tirages sont identiques et indépendants (remise), donc $Y\\sim\\mathcal{B}\\left(3,\\frac{10}{1001}\\right)$.\n5. $$P(Y=3)=p^3=\\left(\\frac{10}{1001}\\right)^3=\\frac{1000}{(1001)^3}.$$\nRéponse : A. Piège : oublier qu'il y a 5 A et 2 R dans le nom.",
+ "option": 0,
+ "reponse": "\\frac{1000}{(1001)^3}",
+ "valeur_numerique": 9.97e-07,
+ "confiance": 0.95,
+ "_jetons_sortie": 1278
+}

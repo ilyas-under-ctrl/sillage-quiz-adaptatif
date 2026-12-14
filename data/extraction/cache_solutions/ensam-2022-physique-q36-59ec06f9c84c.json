@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Système et forces.** On étudie la bille dans le référentiel terrestre, supposé galiléen. Sur le trajet $AB$, elle subit trois forces :\n- son poids $\\vec P$, vertical ;\n- la réaction normale $\\vec R_N$ du support, verticale (le trajet est horizontal) ;\n- la force de frottement $\\vec f$, horizontale, constante, opposée au mouvement.\n\n**Étape 2 – Travaux des forces.** Le déplacement $AB$ est horizontal, de longueur $L$.\n- $W(\\vec P)=0$ et $W(\\vec R_N)=0$, car ces forces sont perpendiculaires au déplacement.\n- La force $\\vec f$ est constante et opposée au déplacement : $W_{A\\to B}(\\vec f)=-fL$.\n\n**Étape 3 – Théorème de l'énergie cinétique entre $A$ et $B$.**\n$$\\frac12 m v_B^2-\\frac12 m v_0^2=-fL$$\n\n**Étape 4 – Expression de $v_B$.** On isole $v_B^2$ :\n$$v_B^2=v_0^2-\\frac{2fL}{m}$$\nd'où\n$$v_B=\\sqrt{v_0^2-\\frac{2fL}{m}}$$\n\n**Étape 5 – Application numérique et condition.** Avec $f=2\\ \\mathrm{N}$, $L=3\\ \\mathrm{m}$ et $m=0{,}5\\ \\mathrm{kg}$ :\n$$\\frac{2fL}{m}=24\\ \\mathrm{m^2/s^2}, \\quad v_B=\\sqrt{v_0^2-24}\\ \\ (\\mathrm{m/s})$$\nLa bille n'atteint $B$ que si $v_0^2>24\\ \\mathrm{m^2/s^2}$.\n\n**Piège à éviter :** le travail du frottement est négatif. Écrire $+fL$ donnerait une vitesse en $B$ plus grande qu'en $A$, ce qui est absurde.",
+ "option": null,
+ "reponse": "v_B=\\sqrt{v_0^2-\\dfrac{2fL}{m}}",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 836
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Réécrire l'angle.** On a $\\dfrac{\\pi x}{2x+1}=\\dfrac{\\pi}{2}-\\dfrac{\\pi}{2(2x+1)}$. Quand $x\\to+\\infty$, l'angle tend vers $\\dfrac{\\pi}{2}$ par valeurs inférieures. Donc la tangente est positive et tend vers $+\\infty$.\n\n**Étape 2 – Utiliser la cotangente.** D'après $\\tan\\left(\\dfrac{\\pi}{2}-u\\right)=\\dfrac{1}{\\tan u}$, on obtient :\n$$\\tan\\frac{\\pi x}{2x+1}=\\frac{1}{\\tan\\left(\\frac{\\pi}{2(2x+1)}\\right)}.$$\n\n**Étape 3 – Équivalent.** On pose $u=\\dfrac{\\pi}{2(2x+1)}\\to 0$. Comme $\\tan u\\sim u$, on a :\n$$\\tan\\frac{\\pi x}{2x+1}\\sim\\frac{2(2x+1)}{\\pi}\\sim\\frac{4x}{\\pi}.$$\n\n**Étape 4 – Passer à l'exponentielle.** On écrit :\n$$\\left(\\tan\\frac{\\pi x}{2x+1}\\right)^{1/x}=\\exp\\left(\\frac{1}{x}\\ln\\tan\\frac{\\pi x}{2x+1}\\right).$$\nOn a $\\ln\\tan\\dfrac{\\pi x}{2x+1}=\\ln\\dfrac{4x}{\\pi}+o(1)$, car si $f\\sim g$ avec $f/g\\to 1$, alors $\\ln f-\\ln g\\to 0$.\n\n**Étape 5 – Croissances comparées.** On a $\\dfrac{\\ln x}{x}\\to 0$, donc $\\dfrac{1}{x}\\left(\\ln\\dfrac{4x}{\\pi}+o(1)\\right)\\to 0$.\n\n**Conclusion.** Par continuité de l'exponentielle, $Q_9=e^0=1$.",
+ "option": null,
+ "reponse": "1",
+ "valeur_numerique": 1,
+ "confiance": 0.97,
+ "_jetons_sortie": 1006
+}

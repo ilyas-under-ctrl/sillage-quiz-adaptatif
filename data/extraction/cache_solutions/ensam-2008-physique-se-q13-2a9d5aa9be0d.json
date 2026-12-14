@@ -1,0 +1,8 @@
+{
+ "solution": "1. Pendant la charge, la tension aux bornes du condensateur vaut $u_C(t)=E\\left(1-e^{-t/RC}\\right)$. Elle tend vers sa valeur maximale $u_{C,\\max}=E$ (régime permanent, courant nul).\n\n2. L'énergie emmagasinée par un condensateur est $\\mathcal{E}=\\frac{1}{2}C\\,u_C^2$. Elle est donc maximale quand $u_C=E$ :\n$$\\mathcal{E}_{\\max}=\\frac{1}{2}C E^2$$\n\n3. Application numérique :\n$$\\mathcal{E}_{\\max}=\\frac{1}{2}\\times 1\\times10^{-6}\\ \\mathrm{F}\\times(5\\ \\mathrm{V})^2=12{,}5\\times10^{-6}\\ \\mathrm{J}=12{,}5\\ \\mu\\mathrm{J}$$\n\n4. La résistance $R$ n'intervient pas dans cette énergie finale. Elle fixe seulement la durée de la charge, $\\tau=RC=10\\ \\mathrm{ms}$.\n\n5. Les options B, C et D résultent d'un oubli de la puissance $10^{-6}$ du microfarad ou d'une mauvaise conversion d'unité.\n\nRéponse : A",
+ "option": 0,
+ "reponse": "12{,}5\\ \\mu\\mathrm{J}",
+ "valeur_numerique": 1.25e-05,
+ "confiance": 0.98,
+ "_jetons_sortie": 613
+}

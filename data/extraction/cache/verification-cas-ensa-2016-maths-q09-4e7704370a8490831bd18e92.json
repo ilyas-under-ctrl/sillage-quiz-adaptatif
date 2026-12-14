@@ -1,0 +1,4 @@
+{
+ "programme": "# Chaque question a 4 choix possibles, 20 questions : 4^20 grilles\nreponse = Integer(4)**20\nvaleurs = [Integer(4)**20, Integer(20)**4, Integer(800), Integer(80)]\noption = valeurs.index(reponse)",
+ "remarque": "Le nombre de grilles est 4^20 (une réponse parmi 4 pour chacune des 20 questions), soit l'option 0."
+}

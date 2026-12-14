@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx=Symbol('x')\ng=cos(x)*sqrt(1-cos(x))\nh=simplify(diff(g,x)/g)\nreponse=h*Symbol('g(x)')\n",
+ "remarque": "g'(x)=g(x)*sin(x)(3cos x-2)/(2cos x(1-cos x)), valable aussi sur ]pi/2,pi[ par dérivée logarithmique."
+}

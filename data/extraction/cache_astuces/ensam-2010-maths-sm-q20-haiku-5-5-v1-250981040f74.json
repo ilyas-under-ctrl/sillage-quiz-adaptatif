@@ -1,0 +1,33 @@
+{
+ "type_exercice": "Décomposition d'une fraction rationnelle en partie polynomiale et élément simple",
+ "astuces": [
+  {
+   "nom": "Réduction au même dénominateur",
+   "description": "Mettre une expression de la forme polynôme plus fraction simple sur un dénominateur commun afin de comparer les numérateurs.",
+   "role": "routine",
+   "etape": "Étape 1 : réduction de ax+b+c/(x+1) au dénominateur x+1"
+  },
+  {
+   "nom": "Identification des coefficients polynomiaux",
+   "description": "Deux polynômes égaux sur un ensemble infini ont les mêmes coefficients ; on en déduit un système linéaire sur les paramètres inconnus.",
+   "role": "cle",
+   "etape": "Étape 2 : égalisation des coefficients de x², x et du terme constant"
+  },
+  {
+   "nom": "Division euclidienne par un binôme",
+   "description": "Écrire le numérateur sous la forme (quotient)×(diviseur)+reste, en s'appuyant sur une identité remarquable pour faire apparaître le diviseur.",
+   "role": "routine",
+   "etape": "Étape 3 : écriture de x² = (x²−1)+1 puis factorisation par x+1"
+  }
+ ],
+ "prerequis": [
+  "Fractions rationnelles",
+  "Polynômes et égalité de polynômes",
+  "Identification des coefficients",
+  "Résolution de systèmes linéaires",
+  "Identités remarquables",
+  "Division euclidienne de polynômes"
+ ],
+ "piege": "Oublier que l'égalité n'est valable que pour x différent de -1, ou se tromper de signe lors de l'identification (par exemple b = -a au lieu de a + b = 0 correctement traduit).",
+ "_jetons_sortie": 575
+}

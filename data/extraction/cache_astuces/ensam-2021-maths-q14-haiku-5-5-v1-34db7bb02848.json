@@ -1,0 +1,47 @@
+{
+ "type_exercice": "Étude de fonction : prolongement par continuité, convexité et point d'inflexion",
+ "astuces": [
+  {
+   "nom": "Croissance comparée",
+   "description": "Un produit x·ln|x| tend vers 0 quand x tend vers 0 par valeurs non nulles, par croissance comparée.",
+   "role": "routine",
+   "etape": "Étape 2 : limite de x ln|x| en 0"
+  },
+  {
+   "nom": "Équivalent et limite du logarithme",
+   "description": "Si un quotient tend vers 1, son logarithme tend vers 0, ce qui permet de lever une forme indéterminée en séparant le produit en deux termes.",
+   "role": "cle",
+   "etape": "Étape 2 : écriture de f(x) = x ln|x| + x ln|(e^x-1)/x|"
+  },
+  {
+   "nom": "Dérivation d'un produit et d'un logarithme",
+   "description": "Dériver une fonction de la forme u·ln(v) en appliquant la formule du produit puis la dérivée du logarithme d'une valeur absolue.",
+   "role": "routine",
+   "etape": "Étape 3 : calcul de f'"
+  },
+  {
+   "nom": "Dérivée seconde et signe par encadrement",
+   "description": "Pour étudier le signe de f'' sur un intervalle, on ramène le numérateur à une fonction de signe connu, en utilisant une inégalité classique comme e^x - 1 > x pour x > 0.",
+   "role": "cle",
+   "etape": "Étape 5 : signe de f'' sur ]0,+∞[ et tests de B et D"
+  },
+  {
+   "nom": "Point d'inflexion par changement de signe",
+   "description": "Un point d'inflexion correspond à un changement de signe de la dérivée seconde ; on le démontre par étude de la fonction auxiliaire et le théorème des valeurs intermédiaires.",
+   "role": "routine",
+   "etape": "Étape 6 : existence d'un point d'inflexion"
+  }
+ ],
+ "prerequis": [
+  "Limites et croissance comparée",
+  "Prolongement par continuité",
+  "Dérivée d'un produit et d'un quotient",
+  "Dérivée de ln|u|",
+  "Convexité et concavité via f''",
+  "Point d'inflexion",
+  "Théorème des valeurs intermédiaires",
+  "Inégalité e^x > 1 + x"
+ ],
+ "piege": "Confondre concave et convexe : sur ]0,+∞[, f'' > 0 donc f est convexe, et non concave.",
+ "_jetons_sortie": 825
+}

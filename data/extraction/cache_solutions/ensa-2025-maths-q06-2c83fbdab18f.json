@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : réduire la base modulo 7.**\nOn a $2025 = 7\\times 289 + 2$, donc $2025 \\equiv 2 \\pmod 7$.\nPar compatibilité des congruences avec les puissances : $2025^{2025} \\equiv 2^{2025} \\pmod 7$.\n\n**Étape 2 : chercher une puissance de 2 congrue à 1.**\n$2^3 = 8 = 7+1$, donc $2^3 \\equiv 1 \\pmod 7$.\n\n**Étape 3 : écrire l'exposant à l'aide de 3.**\nLa division euclidienne donne $2025 = 3\\times 675$, de reste nul.\n\n**Étape 4 : conclure.**\n$$2^{2025} = \\left(2^3\\right)^{675} \\equiv 1^{675} = 1 \\pmod 7.$$\nDonc $a = 1$ (en prenant pour $a$ le reste dans $\\{0,\\dots,6\\}$).\n\n**Pourquoi les autres options sont fausses.** L'option B ($a=2$) vient d'une erreur classique : on réduit la base, mais on oublie de traiter l'exposant.\n\n**Réponse : D**",
+ "option": 3,
+ "reponse": "a = 1",
+ "valeur_numerique": 1,
+ "confiance": 0.98,
+ "_jetons_sortie": 565
+}

@@ -1,0 +1,20 @@
+{
+ "options": {
+  "0": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Reprends $\\ln(1+x)=x-\\frac{x^2}{2}+o(x^2)$, remplace dans le numérateur et simplifie par $x^2$ pas à pas."
+  },
+  "1": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "le terme en $x^2$ est $-\\frac{x^2}{2}$, pas $x^2$. De plus, $a$ n'intervient pas dans la continuité en $0$"
+  },
+  "2": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "le terme restant est $-\\frac{x^2}{2}$ : surveille le signe de la limite. Et la continuité ne fixe pas $a$"
+  }
+ },
+ "_jetons_sortie": 259
+}

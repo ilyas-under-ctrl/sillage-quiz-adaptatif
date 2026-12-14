@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Roulement sans glissement, vitesse du point haut d'un cylindre",
+ "astuces": [
+  {
+   "nom": "Périmètre du cercle",
+   "description": "Le périmètre d'un cercle de diamètre d est égal à π fois d, et correspond à la distance parcourue par un cylindre qui roule sans glisser pendant un tour.",
+   "role": "routine",
+   "etape": "Calcul du périmètre du rondin à l'étape 1"
+  },
+  {
+   "nom": "Roulement sans glissement",
+   "description": "Un solide qui roule sans glisser sur une surface avance, pendant un tour, d'une longueur égale à son périmètre, et le point de contact est instantanément immobile.",
+   "role": "cle",
+   "etape": "Avancée du centre du rondin à l'étape 2"
+  },
+  {
+   "nom": "Centre instantané de rotation",
+   "description": "Le point de contact entre un solide roulant et son support est immobile ; la vitesse d'un point est proportionnelle à sa distance à ce point, ce qui donne la vitesse du point le plus haut égale au double de celle du centre.",
+   "role": "cle",
+   "etape": "Vitesse du point haut à l'étape 3"
+  },
+  {
+   "nom": "Composition des déplacements",
+   "description": "Le déplacement absolu d'un objet porté par un support qui se déplace est la somme du déplacement du support et du déplacement relatif de l'objet par rapport à ce support.",
+   "role": "routine",
+   "etape": "Avancée de la planche par rapport au sol à l'étape 4"
+  }
+ ],
+ "prerequis": [
+  "Périmètre du cercle",
+  "Roulement sans glissement",
+  "Vitesse d'un point d'un solide en rotation",
+  "Composition des vitesses et des déplacements"
+ ],
+ "piege": "Oublier que les rondins avancent eux-mêmes d'un périmètre par rapport au sol et ne compter que le déplacement relatif de la planche par rapport aux rondins (100 cm au lieu de 200 cm).",
+ "_jetons_sortie": 668
+}

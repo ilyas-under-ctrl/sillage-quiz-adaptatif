@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Coordonnées des points.** Dans le repère $(A,\\overrightarrow{AB},\\overrightarrow{AD},\\overrightarrow{AE})$ :\n$A(0,0,0)$, $B(1,0,0)$, $C(1,1,0)$, $E(0,0,1)$, $H(0,1,1)$.\nAvec la formule du milieu :\n$$I\\left(\\tfrac12,0,0\\right),\\quad J\\left(0,\\tfrac12,1\\right),\\quad K\\left(1,\\tfrac12,0\\right).$$\n\n**Étape 2 – Deux vecteurs directeurs du plan.**\n$$\\overrightarrow{IJ}\\left(-\\tfrac12,\\tfrac12,1\\right),\\qquad \\overrightarrow{IK}\\left(\\tfrac12,\\tfrac12,0\\right).$$\nIls ne sont pas colinéaires, donc $I$, $J$ et $K$ définissent bien un plan.\n\n**Étape 3 – Vecteur normal (produit vectoriel).**\n$$\\overrightarrow{IJ}\\wedge\\overrightarrow{IK}=\\left(-\\tfrac12,\\ \\tfrac12,\\ -\\tfrac12\\right).$$\nOn prend le vecteur colinéaire $\\vec n(1,-1,1)$.\n\n**Étape 4 – Équation du plan.** Le plan a une équation de la forme $x-y+z+d=0$.\nComme $I$ appartient au plan : $\\tfrac12+d=0$, donc $d=-\\tfrac12$.\nOn obtient $(IJK) : x-y+z-\\tfrac12=0$.\n\n**Étape 5 – Vérification.**\n- Pour $J$ : $0-\\tfrac12+1-\\tfrac12=0$.\n- Pour $K$ : $1-\\tfrac12+0-\\tfrac12=0$.\n\nL'équation est donc correcte.\n\n**Pourquoi écarter les autres options.** Les coefficients de A, C et D, soit $(-1,-1,1)$ ou $(1,1,-1)$, donnent un vecteur normal non orthogonal à $\\overrightarrow{IK}$. En effet, $(1,1,-1)\\cdot\\left(\\tfrac12,\\tfrac12,0\\right)=1\\neq0$. C'est une erreur de signe classique sur la composante en $y$.\n\n**Réponse : B**",
+ "option": 1,
+ "reponse": "x-y+z-\\frac{1}{2}=0",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 1264
+}

@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Somme des racines n-ièmes de l'unité",
+ "astuces": [
+  {
+   "nom": "Reconnaître une suite géométrique",
+   "description": "Identifier dans une somme de termes complexes une progression géométrique de raison q, en écrivant chaque terme comme puissance d'un même nombre.",
+   "role": "cle",
+   "etape": "Écriture de la somme sous la forme 1+ω+ω²+ω³+ω⁴ avec ω = e^{i2π/5}"
+  },
+  {
+   "nom": "Racine n-ième de l'unité",
+   "description": "Un complexe ω vérifiant ω^n = 1 et ω ≠ 1 est racine n-ième de l'unité ; ses puissances successives permettent de simplifier les sommes.",
+   "role": "routine",
+   "etape": "Vérification que ω^5 = 1 et ω ≠ 1"
+  },
+  {
+   "nom": "Somme géométrique finie",
+   "description": "Pour une raison q différente de 1, la somme des n+1 premiers termes d'une suite géométrique vaut (1−q^{n+1})/(1−q).",
+   "role": "cle",
+   "etape": "Calcul de S = (1−ω⁵)/(1−ω) = 0"
+  },
+  {
+   "nom": "Élévation à une puissance",
+   "description": "Une puissance entière d'un nombre nul est nulle ; on conclut en élevant le résultat intermédiaire à la puissance demandée.",
+   "role": "routine",
+   "etape": "Calcul de S^1000 = 0^1000 = 0"
+  }
+ ],
+ "prerequis": [
+  "Nombres complexes, forme exponentielle",
+  "Racines n-ièmes de l'unité",
+  "Somme géométrique",
+  "Puissances entières"
+ ],
+ "piege": "Confondre la somme des racines de l'unité (nulle) avec leur produit, ou croire que ω^1000 = 1 suffit à conclure et choisir B.",
+ "_jetons_sortie": 637
+}

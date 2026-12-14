@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Modélisation.** Pour chaque question, l'étudiant coche une réponse au hasard parmi 4, et une seule est correcte :\n$$p=P(\\text{succès})=\\frac{1}{4}, \\qquad q=1-p=\\frac{3}{4}.$$\nLes 20 réponses sont indépendantes. Le nombre $X$ de bonnes réponses suit donc la loi binomiale $\\mathcal{B}\\left(20,\\tfrac14\\right)$.\n\n**Étape 2 — Formule binomiale.**\n$$P(A_n)=P(X=n)=\\binom{20}{n}\\left(\\frac14\\right)^{n}\\left(\\frac34\\right)^{20-n}.$$\nLe coefficient $\\binom{20}{n}$ compte le nombre de façons de choisir les $n$ questions réussies parmi les 20.\n\n**Étape 3 — Simplification.** On regroupe les puissances de 4 :\n$$P(A_n)=\\binom{20}{n}\\frac{3^{20-n}}{4^{n}\\cdot 4^{20-n}}=\\frac{\\binom{20}{n}\\,3^{20-n}}{4^{20}}.$$\n\n**Étape 4 — Choix de l'option.** Cette expression correspond à la proposition B.\n\n**Pourquoi écarter les autres options :**\n- A est le piège classique : l'exposant $3^n$ est attaché aux bonnes réponses, alors que le facteur 3 provient des $20-n$ réponses fausses.\n- C et D utilisent le coefficient $\\binom{20}{3}$, qui ne dépend pas de $n$, et des dénominateurs ($20^4$, $80$) sans justification.\n\n**Réponse : B**",
+ "option": 1,
+ "reponse": "P(A_n)=\\dfrac{\\binom{20}{n}3^{20-n}}{4^{20}}",
+ "valeur_numerique": null,
+ "confiance": 0.98,
+ "_jetons_sortie": 720
+}

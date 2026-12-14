@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Décharge d'un condensateur dans un circuit RLC série, identification de la grandeur par ses conditions initiales",
+ "astuces": [
+  {
+   "nom": "Continuité du courant dans la bobine",
+   "description": "L'intensité traversant une bobine ne peut pas subir de discontinuité ; elle reste égale à sa valeur juste avant la commutation.",
+   "role": "cle",
+   "etape": "Passage de la position 1 à la position 2 : i(0+) = i(0-) = 0"
+  },
+  {
+   "nom": "Conditions initiales d'un circuit du second ordre",
+   "description": "Déterminer, à l'instant de commutation, la valeur de chaque grandeur (tension aux bornes du condensateur, intensité, tensions et énergies) pour la comparer à l'allure observée.",
+   "role": "cle",
+   "etape": "Calcul de u_C(0), i(0), u_R(0) et E_L(0)"
+  },
+  {
+   "nom": "Lecture graphique de l'oscillogramme",
+   "description": "Associer une courbe expérimentale à la grandeur physique qu'elle représente en comparant sa valeur initiale, son signe et son allure amortie.",
+   "role": "routine",
+   "etape": "Comparaison de la courbe partant d'un maximum non nul avec les grandeurs calculées"
+  },
+  {
+   "nom": "Équation différentielle d'un circuit RLC",
+   "description": "Écrire la loi des mailles dans un circuit RLC série sans générateur pour en déduire la nature des solutions (pseudo-périodiques amorties).",
+   "role": "routine",
+   "etape": "Vérification que u_C satisfait LC u_C'' + RC u_C' + u_C = 0"
+  },
+  {
+   "nom": "Élimination par signe et valeur initiale",
+   "description": "Écarter une proposition en montrant que sa valeur initiale ou son signe est incompatible avec l'oscillogramme.",
+   "role": "routine",
+   "etape": "Rejet de A, B et D"
+  }
+ ],
+ "prerequis": [
+  "Condensateur et charge",
+  "Bobine d'induction et continuité du courant",
+  "Circuit RLC série libre",
+  "Régime pseudo-périodique",
+  "Loi des mailles",
+  "Énergie d'une bobine et d'un condensateur"
+ ],
+ "piege": "Croire que la courbe est celle du courant, qui part de 0 à cause de la continuité de l'intensité dans la bobine, alors que la tension du condensateur part de E.",
+ "_jetons_sortie": 818
+}

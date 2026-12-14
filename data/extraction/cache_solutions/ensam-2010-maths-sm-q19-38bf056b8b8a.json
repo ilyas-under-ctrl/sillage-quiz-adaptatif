@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 (signe).** $f(x)$ a le signe de $x$, car $1+|x|>0$. Donc $x$ et $y=f(x)$ ont même signe, et $|y|=\\dfrac{|x|}{1+|x|}$.\n\n**Étape 2 (on isole $|x|$).** Soit $y\\in\\,]-1,1[$. De $|y|(1+|x|)=|x|$ on tire $|x|(1-|y|)=|y|$. Comme $|y|<1$, on a $1-|y|\\neq 0$, d'où $$|x|=\\frac{|y|}{1-|y|}.$$\n\n**Étape 3 (on retrouve $x$).** $x$ a le signe de $y$, donc $x=\\dfrac{y}{1-|y|}$.\n\n**Étape 4 (vérification, cas $x\\ge 0$).** On pose $x=\\dfrac{y}{1-y}$ avec $y\\ge0$. On a $1+x=\\dfrac{1}{1-y}$, donc $f(x)=\\dfrac{y}{1-y}\\cdot(1-y)=y$.\n\n**Étape 5 (vérification, cas $x<0$).** On pose $x=\\dfrac{y}{1+y}$ avec $y<0$. On a $1+|x|=1-x=\\dfrac{1}{1+y}$, donc $f(x)=y$.\n\n**Conclusion.** Pour tout $y\\in\\,]-1,1[$ :\n$$f^{-1}(y)=\\frac{y}{1-|y|}.$$",
+ "option": null,
+ "reponse": "f^{-1}(x)=\\dfrac{x}{1-|x|},\\quad x\\in]-1,1[",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 751
+}

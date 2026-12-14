@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Numérateur 10 pris sans le cube : 10³ remplacé par 1001.",
+   "categorie": "calcul",
+   "retour": "Tu as bien trouvé $p=\\frac{10}{1001}$, mais tu as oublié d'élever le numérateur au cube. Dans $p^3$, numérateur et dénominateur sont tous deux élevés à la puissance 3.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Aucune erreur typique n'aboutit à ce numérateur ; option de remplissage.",
+   "categorie": "autre",
+   "retour": "Cette valeur ne vient pas d'une erreur classique. Refais le calcul pas à pas : compte les lettres, trouve $p$, puis utilise la loi binomiale pour $Y=3$.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Aucune erreur typique n'aboutit à ce numérateur ; option de remplissage.",
+   "categorie": "autre",
+   "retour": "Cette valeur ne vient pas d'une erreur classique. Refais le calcul pas à pas : dénombre les cas favorables, calcule $p$, puis $P(Y=3)=p^3$.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 422
+}

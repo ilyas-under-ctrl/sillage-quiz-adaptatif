@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Sens de variation inversé : conclusion $u_{n+1}>u_n$ à partir de $f_{n+1}(u_n)>0$",
+   "categorie": "signe",
+   "retour": "Tu as vu que $f_{n+1}(u_n)>0$ mais tu as conclu dans le mauvais sens. Comme $f_{n+1}$ est croissante et s'annule en $u_{n+1}$, une valeur positive en $u_n$ signifie que $u_n$ est situé après $u_{n+1}$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Confond la suite avec sa limite ou une suite constante",
+   "categorie": "notion",
+   "retour": "Une suite stationnaire est constante à partir d'un certain rang. Ici $f_{n+1}(u_n)=u_n^2\\neq 0$ avec $u_n>0$, donc $u_n$ n'annule pas $f_{n+1}$ et la suite change à chaque rang.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Confond périodicité d'une fonction et monotonie d'une suite",
+   "categorie": "notion",
+   "retour": "Une suite périodique répète ses valeurs. Ici $f_n$ est strictement croissante et chaque terme $u_n$ est fixé par $n$ sans retour en arrière ; étudie plutôt le signe de $f_{n+1}(u_n)$.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 500
+}

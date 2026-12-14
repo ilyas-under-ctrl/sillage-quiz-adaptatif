@@ -1,0 +1,49 @@
+{
+ "type_exercice": "Mouvement rectiligne uniformément accéléré entre deux portes optiques (cinématique)",
+ "astuces": [
+  {
+   "nom": "Équations horaires du MRUA",
+   "description": "Écrire la vitesse et la position d'un mouvement à accélération constante en choisissant l'origine des dates et de l'espace là où la vitesse est connue.",
+   "role": "routine",
+   "etape": "Étape 1 : poser v(t) et x(t) avec origine au passage devant PO1"
+  },
+  {
+   "nom": "Changement d'origine des temps",
+   "description": "Prendre comme origine des dates l'instant du premier passage permet d'avoir une vitesse initiale inconnue mais d'éviter la phase de départ (d0 inutile).",
+   "role": "cle",
+   "etape": "Étapes 1-3 : origine des dates en PO1, donc d0 non nécessaire"
+  },
+  {
+   "nom": "Système de deux équations à deux inconnues",
+   "description": "Traduire les deux conditions (vitesse finale et distance parcourue) en un système portant sur les deux inconnues.",
+   "role": "routine",
+   "etape": "Étapes 2-3 : équations (1) et (2)"
+  },
+  {
+   "nom": "Substitution de γT",
+   "description": "Isoler le produit γT dans une équation et le reporter dans l'autre pour éliminer l'accélération.",
+   "role": "cle",
+   "etape": "Étape 4 : remplacer γT = v2 − v1 dans l'expression de d"
+  },
+  {
+   "nom": "Vitesse moyenne du MRUA",
+   "description": "Dans un mouvement uniformément varié, la distance parcourue vaut la moyenne des vitesses extrêmes multipliée par la durée.",
+   "role": "cle",
+   "etape": "Étape 4 : d = (v1+v2)T/2"
+  },
+  {
+   "nom": "Vérification par inversion du temps",
+   "description": "Contrôler le résultat en repartant de l'état final et en remontant le temps avec une autre relation équivalente.",
+   "role": "routine",
+   "etape": "Vérification : d = v2T − ½γT²"
+  }
+ ],
+ "prerequis": [
+  "Mouvement rectiligne uniformément varié",
+  "Équations horaires v(t) et x(t)",
+  "Résolution d'un système linéaire",
+  "Vitesse moyenne"
+ ],
+ "piege": "Chercher à utiliser d0 (distance de lâcher) alors qu'il est inutile : la vitesse initiale en PO1 est inconnue et non nulle.",
+ "_jetons_sortie": 832
+}

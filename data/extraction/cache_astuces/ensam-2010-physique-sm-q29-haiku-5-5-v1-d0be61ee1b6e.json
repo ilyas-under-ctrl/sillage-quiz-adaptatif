@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Décharge d'un condensateur dans une résistance (circuit RC), pente à l'origine",
+ "astuces": [
+  {
+   "nom": "Équation différentielle par additivité des tensions",
+   "description": "Écrire la loi des mailles dans un circuit série et remplacer l'intensité par C·du/dt pour obtenir une équation différentielle du premier ordre en la tension du condensateur.",
+   "role": "routine",
+   "etape": "Étape 1 : mise en équation du circuit RC"
+  },
+  {
+   "nom": "Solution exponentielle avec condition initiale",
+   "description": "Résoudre une équation différentielle linéaire du premier ordre homogène en la forme exponentielle décroissante, puis fixer la constante avec la valeur initiale.",
+   "role": "routine",
+   "etape": "Étape 2 : expression de u_C(t)"
+  },
+  {
+   "nom": "Constante de temps d'un circuit RC",
+   "description": "Calculer τ = RC en convertissant correctement les unités (kΩ, μF) en unités SI pour obtenir une durée en secondes.",
+   "role": "routine",
+   "etape": "Étape 3 : calcul de τ = 10 s"
+  },
+  {
+   "nom": "Pente à l'origine par dérivation",
+   "description": "Dériver la solution temporelle et l'évaluer à t = 0 ; la pente initiale vaut −U₀/τ, ce qui permet de lire directement la vitesse de décroissance initiale.",
+   "role": "cle",
+   "etape": "Étape 4 : calcul de (du_C/dt) en t = 0"
+  }
+ ],
+ "prerequis": [
+  "Loi des mailles (additivité des tensions)",
+  "Relation courant-tension du condensateur",
+  "Équations différentielles du premier ordre",
+  "Constante de temps d'un circuit RC",
+  "Dérivation de fonctions exponentielles",
+  "Conversion d'unités (préfixes SI)"
+ ],
+ "piege": "Oublier le signe négatif (la tension décroît) ou ne pas convertir kΩ et μF en unités SI avant de calculer τ.",
+ "_jetons_sortie": 688
+}

@@ -1,0 +1,11 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Confusion avec l'impédance du condensateur, inversement proportionnelle à la fréquence",
+   "categorie": "notion",
+   "retour": "Tu as appliqué à la bobine le comportement du condensateur, dont l'impédance est $\\frac{1}{C\\omega}$. Pour la bobine, $Z=\\sqrt{r^2+(L\\omega)^2}$ : regarde comment $Z$ varie quand $\\omega$ diminue.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 183
+}

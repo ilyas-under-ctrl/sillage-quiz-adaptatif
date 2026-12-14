@@ -1,0 +1,32 @@
+{
+ "type_exercice": "Négation d'une proposition, parité des entiers naturels",
+ "astuces": [
+  {
+   "nom": "Négation d'une proposition",
+   "description": "La négation d'une proposition p est la proposition non p, vraie exactement quand p est fausse ; on la reconnaît en identifiant la condition contraire.",
+   "role": "cle",
+   "etape": "Étape 1 : rappel de la définition de la négation et identification de ¬p"
+  },
+  {
+   "nom": "Division euclidienne par 2",
+   "description": "Tout entier naturel s'écrit de façon unique 2k ou 2k+1, ce qui justifie qu'il est soit pair, soit impair, et jamais les deux.",
+   "role": "cle",
+   "etape": "Étape 2 : dichotomie pair/impair des entiers naturels"
+  },
+  {
+   "nom": "Équivalence entre propositions",
+   "description": "Deux propositions sont équivalentes lorsque chacune implique l'autre ; on vérifie ainsi que la proposition proposée équivaut à la négation de la première.",
+   "role": "routine",
+   "etape": "Étape 3 : établissement de q ⇔ non p"
+  }
+ ],
+ "prerequis": [
+  "Logique propositionnelle",
+  "Négation d'une proposition",
+  "Ensemble des entiers naturels",
+  "Division euclidienne",
+  "Parité"
+ ],
+ "piege": "Ne pas oublier le cadre n ∈ ℕ : la négation formelle de « n ∈ ℕ et n pair » contient aussi « n ∉ ℕ », ce qui rend la question ambiguë sans précision du domaine.",
+ "_jetons_sortie": 530
+}

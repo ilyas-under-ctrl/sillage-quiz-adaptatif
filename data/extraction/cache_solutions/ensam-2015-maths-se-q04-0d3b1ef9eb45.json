@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Exprimer $S$ avec $a$.** Par la formule d'Euler, $z^k=e^{\\frac{2k\\pi}{7}i}$, donc $\\operatorname{Re}(z^k)=\\cos\\left(\\frac{2k\\pi}{7}\\right)$. Ainsi :\n$$\\operatorname{Re}(a)=\\operatorname{Re}(z)+\\operatorname{Re}(z^2)+\\operatorname{Re}(z^4)=\\cos\\frac{2\\pi}{7}+\\cos\\frac{4\\pi}{7}+\\cos\\frac{8\\pi}{7}=S.$$\n\n**Étape 2 — Utiliser $\\overline{b}=a$.** Pour tout complexe $u$, on a $u+\\overline{u}=2\\operatorname{Re}(u)$. Comme $b=\\overline{a}$ :\n$$a+b=a+\\overline{a}=2\\operatorname{Re}(a)=2S.$$\n\n**Étape 3 — Conclure.** On sait que $a+b=-1$. Donc $2S=-1$, d'où :\n$$S=-\\frac{1}{2}.$$\n\n**Remarque.** Le résultat $a+b=-1$ vient de $1+z+z^2+\\dots+z^6=\\frac{z^7-1}{z-1}=0$, car $z^7=1$ et $z\\neq 1$.",
+ "option": null,
+ "reponse": "-\\frac{1}{2}",
+ "valeur_numerique": -0.5,
+ "confiance": 0.98,
+ "_jetons_sortie": 651
+}

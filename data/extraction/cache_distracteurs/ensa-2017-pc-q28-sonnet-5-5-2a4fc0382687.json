@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Aucune erreur typique n'y mène (valeur de remplissage)",
+   "categorie": "autre",
+   "retour": "Cette valeur ne découle d'aucun calcul courant. Refais le calcul pas à pas : quelle force fournit de l'énergie, et sur quelle distance ?",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Aucune erreur typique n'y mène (valeur de remplissage)",
+   "categorie": "autre",
+   "retour": "Cette valeur ne découle d'aucun calcul courant. Refais le calcul pas à pas : l'énergie mécanique n'est modifiée que par $\\vec F$ entre $A$ et $B$.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Facteur 1/3 ou travail mal calculé sur AB",
+   "categorie": "formule",
+   "retour": "Le travail de $\\vec F$ vaut simplement $F\\cdot AB$ pour une force constante colinéaire au déplacement. Reprends la formule sans coefficient parasite et vérifie les données ($F$, $AB$).",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 857
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Séparer le logarithme.** Sur $[2,3]$, on a $x+1>0$ et $x-1>0$. On peut donc écrire :\n$$I=\\int_2^3 \\ln(x+1)\\,dx-\\int_2^3 \\ln(x-1)\\,dx.$$\n\n**Étape 2 — Primitive utile.** Une primitive de $u\\mapsto\\ln u$ sur $]0,+\\infty[$ est $u\\mapsto u\\ln u-u$. On l'obtient par intégration par parties avec $u'=1$ et $v=\\ln u$.\n\n**Étape 3 — Première intégrale.** On pose $u=x+1$ ; $u$ varie de $3$ à $4$ :\n$$\\int_2^3\\ln(x+1)\\,dx=\\big[u\\ln u-u\\big]_3^4=(4\\ln4-4)-(3\\ln3-3)=8\\ln2-3\\ln3-1.$$\n\n**Étape 4 — Seconde intégrale.** On pose $u=x-1$ ; $u$ varie de $1$ à $2$ :\n$$\\int_2^3\\ln(x-1)\\,dx=\\big[u\\ln u-u\\big]_1^2=(2\\ln2-2)-(0-1)=2\\ln2-1.$$\n\n**Étape 5 — Conclusion.** On soustrait :\n$$I=(8\\ln2-3\\ln3-1)-(2\\ln2-1)=6\\ln2-3\\ln3=3\\ln\\frac43.$$\nNumériquement, $I\\approx0{,}863$.",
+ "option": null,
+ "reponse": "3\\ln\\frac{4}{3}",
+ "valeur_numerique": 0.863046,
+ "confiance": 0.98,
+ "_jetons_sortie": 926
+}

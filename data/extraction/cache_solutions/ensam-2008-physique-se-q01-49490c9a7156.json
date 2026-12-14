@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Bilan des forces.** En négligeant les frottements de l'air, le projectile n'est soumis qu'à son poids. Il est en chute libre, d'accélération $\\vec a = \\vec g$ dirigée vers le bas.\n\n**Étape 2 – Conservation de l'énergie mécanique.** Le poids est une force conservative, donc l'énergie mécanique se conserve entre le lancement ($v_0 = 50\\ \\mathrm{m/s}$, $z=0$) et le point le plus haut ($v=0$, $z=h$) :\n$$\\frac{1}{2}mv_0^2 = mgh$$\n\n**Étape 3 – Expression de la hauteur.**\n$$h = \\frac{v_0^2}{2g}$$\n\n**Étape 4 – Application numérique.**\n$$h = \\frac{50^2}{2\\times 10} = \\frac{2500}{20} = 125\\ \\mathrm{m}$$\n\n**Vérification par la cinématique.** La vitesse s'annule à $t = v_0/g = 5\\ \\mathrm{s}$. On obtient alors $h = v_0 t - \\frac{1}{2}gt^2 = 250 - 125 = 125\\ \\mathrm{m}$.\n\n**Piège à éviter.** Oublier le facteur $2$ au dénominateur donne $250\\ \\mathrm{m}$, valeur absente des propositions. Les options A, C et D ne correspondent à aucun calcul correct.\n\n**Réponse : B**",
+ "option": 1,
+ "reponse": "h = 125\\ \\mathrm{m}",
+ "valeur_numerique": 125,
+ "confiance": 0.99,
+ "_jetons_sortie": 612
+}

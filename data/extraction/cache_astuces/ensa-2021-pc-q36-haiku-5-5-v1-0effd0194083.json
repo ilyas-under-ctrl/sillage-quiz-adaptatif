@@ -1,0 +1,33 @@
+{
+ "type_exercice": "Dosage acido-basique et préparation d'une solution (masse dissoute)",
+ "astuces": [
+  {
+   "nom": "Relation d'équivalence au dosage",
+   "description": "À l'équivalence, les quantités de matière des réactifs sont dans les proportions stœchiométriques, ce qui donne C_b V_b = C_a V_aE pour une réaction 1:1.",
+   "role": "cle",
+   "etape": "Étape 1 : détermination de la concentration de la base à partir du volume équivalent"
+  },
+  {
+   "nom": "Quantité de matière à partir de la concentration",
+   "description": "La quantité de matière d'un soluté se calcule par n = C × V, en exprimant le volume en litres.",
+   "role": "routine",
+   "etape": "Étape 3 : quantité de KOH dans 250 mL de solution"
+  },
+  {
+   "nom": "Conversion quantité de matière en masse",
+   "description": "La masse d'un solide se déduit de la quantité de matière par m = n × M, à partir de la masse molaire.",
+   "role": "routine",
+   "etape": "Étape 4 : masse de KOH dissoute"
+  }
+ ],
+ "prerequis": [
+  "Réaction de neutralisation acide-base",
+  "Équivalence d'un dosage",
+  "Concentration molaire",
+  "Quantité de matière",
+  "Masse molaire",
+  "Conversion des unités de volume"
+ ],
+ "piege": "Oublier de convertir les mL en L (250 mL = 0,250 L) ou confondre g et mg dans le résultat, ce qui conduit aux propositions B, C ou D.",
+ "_jetons_sortie": 518
+}

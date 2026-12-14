@@ -1,0 +1,8 @@
+{
+ "solution": "**1. Incohérence de l'énoncé.** En $x=0$, l'équation $y'\\tan x=y\\ln y$ impose $y(0)\\ln y(0)=0$, incompatible avec $y(0)=\\pi$ (ses solutions $y=e^{k\\sin x}$ vérifient toutes $y(0)=1$). On retient la lecture compatible avec $y(0)=\\pi$ : $y'=\\tan x\\, y\\ln y$ (hypothèse, pas certitude).\n\n**2. Séparation des variables.** Avec $y>0$, $y\\neq1$ : $$\\frac{y'}{y\\ln y}=\\tan x=\\frac{\\sin x}{\\cos x}.$$ Primitives : $\\ln|\\ln y|$ à gauche, $-\\ln|\\cos x|$ à droite.\n\n**3. Forme générale.** $\\ln|\\ln y|=-\\ln|\\cos x|+C$, donc $\\ln y=\\dfrac{k}{\\cos x}$, soit $y=e^{k/\\cos x}$.\n\n**4. Condition initiale.** $y(0)=e^{k}=\\pi$ donne $k=\\ln\\pi$, d'où $y(x)=\\pi^{1/\\cos x}$ sur $\\left]-\\frac{\\pi}{2},\\frac{\\pi}{2}\\right[$.\n\n**5. Limite.** Sur cet intervalle, $x\\to\\frac{\\pi}{2}^-$, donc $\\cos x\\to0^+$ et $\\frac{1}{\\cos x}\\to+\\infty$. Comme $\\pi>1$, $\\pi^{1/\\cos x}\\to+\\infty$.\n\n**Conclusion :** $Q10=+\\infty$ (dans la lecture $y'=\\tan x\\,y\\ln y$ ; avec l'équation telle qu'écrite, le problème n'a pas de solution).",
+ "option": null,
+ "reponse": "+\\infty",
+ "valeur_numerique": null,
+ "confiance": 0.45,
+ "_jetons_sortie": 2283
+}

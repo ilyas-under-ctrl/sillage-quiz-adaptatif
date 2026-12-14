@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Facteur 1/2 inversé : multiplication par 2 à chaque choc",
+   "categorie": "signe",
+   "retour": "Tu as appliqué le facteur 2 dans le mauvais sens : une perte d'énergie fait diminuer la hauteur, donc $z_n < z_{n-1}$. Écris $mgz_1=\\frac{1}{2}mgz_0$ et itère.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Raison 2 appliquée à l'exposant de $z_0$ : confusion suite géométrique/puissance",
+   "categorie": "raisonnement",
+   "retour": "Tu as mis l'exposant $n$ sur $z_0$ au lieu de répéter le facteur de perte. À chaque rebond, $z_n$ est multiplié par $\\frac{1}{2}$, ce qui donne une suite géométrique de raison $\\frac{1}{2}$.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Confusion entre division de la hauteur et inverse de $z_0^n$",
+   "categorie": "raisonnement",
+   "retour": "Cette expression n'est pas homogène à une longueur : vérifie la dimension. Reprends la conservation de l'énergie : $z_n$ est $z_{n-1}$ divisé par 2, donc $z_0$ divisé par une puissance de 2.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 485
+}

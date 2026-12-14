@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nreponse = simplify(sqrt(Rational(98,10))*Rational(147,375)**Rational(-4,8))\noptions = [4,5,6,7]\noption = options.index(reponse)",
+ "remarque": "Le calcul donne 5, ce qui correspond à l'option d'indice 1."
+}

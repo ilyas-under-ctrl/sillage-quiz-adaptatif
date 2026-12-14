@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Modélisation.** Le candidat répond au hasard. Pour chaque question, il choisit une réponse parmi 5 de façon équiprobable. Une seule réponse est correcte, donc la probabilité de bien répondre à une question est $p = \\dfrac{1}{5}$.\n\n**Étape 2 — Indépendance.** Les choix faits aux 30 questions sont indépendants les uns des autres. La probabilité de l'intersection « toutes les réponses sont justes » est donc le produit des probabilités :\n$$P = \\left(\\dfrac{1}{5}\\right)^{30} = \\dfrac{1}{5^{30}}.$$\n\n**Étape 3 — Vérification par dénombrement.** L'univers est formé des 30-uplets de réponses, soit $5^{30}$ issues équiprobables. Un seul 30-uplet est entièrement correct, donc $P = \\dfrac{1}{5^{30}}$.\n\n**Pourquoi écarter les autres options.**\n- A inverse les rôles de 5 et de 30. On compte $5^{30}$ issues, et non $30^5$.\n- B et C font intervenir des arrangements et des factorielles, qui ne correspondent pas à cette situation.\n- D est la probabilité de réussir une seule question, pas les 30.\n\n**Réponse : E**",
+ "option": 4,
+ "reponse": "\\dfrac{1}{5^{30}}",
+ "valeur_numerique": 1.0737e-21,
+ "confiance": 0.98,
+ "_jetons_sortie": 546
+}

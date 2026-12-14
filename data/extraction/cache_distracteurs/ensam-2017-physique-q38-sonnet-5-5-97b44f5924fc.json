@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Confusion entre période et pulsation, 2π placé au numérateur",
+   "categorie": "notion",
+   "retour": "Tu as écrit l'inverse de la période propre : $\\frac{1}{\\sqrt{LC}}$ est la pulsation $\\omega_0$, et $T_0=\\frac{2\\pi}{\\omega_0}$. Vérifie l'unité de ton expression : est-ce bien une durée ?",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Confusion avec l'impédance caractéristique $\\sqrt{L/C}$ (en ohms)",
+   "categorie": "formule",
+   "retour": "Le rapport $\\sqrt{L/C}$ est homogène à une résistance, pas à un temps. Reprends l'équation différentielle $\\ddot{u}_C+\\frac{1}{LC}u_C=0$ pour retrouver $\\omega_0$, puis $T_0$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Facteur $2\\pi$ mis au dénominateur au lieu du numérateur",
+   "categorie": "formule",
+   "retour": "Tu as bien $\\sqrt{LC}$, mais $2\\pi$ est mal placé : $T_0=\\frac{2\\pi}{\\omega_0}$ avec $\\omega_0=\\frac{1}{\\sqrt{LC}}$. Reprends cette relation entre période et pulsation.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 516
+}

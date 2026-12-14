@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Lecture de la proposition.** L'intention est : pour tout réel $x$, si $x<0$ alors $\\sqrt{x^2}=-x$, soit $\\forall x\\in\\mathbb{R},\\ (x<0\\Rightarrow \\sqrt{x^2}=-x)$.\n\n**Étape 2 – Propriété utilisée.** Pour tout réel $x$, $\\sqrt{x^2}=|x|$. En effet, $|x|\\ge 0$ et $|x|^2=x^2$.\n\n**Étape 3 – Cas $x<0$.** Si $x<0$, alors $|x|=-x$, donc $\\sqrt{x^2}=-x$. Par exemple, pour $x=-3$ : $\\sqrt{9}=3=-(-3)$.\n\n**Étape 4 – Lecture littérale.** Avec le parenthésage écrit, la prémisse « $\\forall x\\in\\mathbb{R},\\ x<0$ » est fausse (par exemple $x=1$). Une implication dont la prémisse est fausse est vraie, mais dans cette lecture le $x$ de la conclusion n'est plus lié par le quantificateur : l'écriture de l'énoncé est maladroite. Les deux lectures concluent néanmoins que la proposition est vraie.\n\n**Piège à éviter :** écrire $\\sqrt{x^2}=x$, ce qui est faux pour $x<0$.\n\n**Réponse : A**",
+ "option": 0,
+ "reponse": "\\text{Vraie}",
+ "valeur_numerique": null,
+ "confiance": 0.93,
+ "_jetons_sortie": 707
+}

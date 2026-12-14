@@ -1,0 +1,8 @@
+{
+ "solution": "1. On passe au complémentaire. Par la loi de De Morgan, $\\overline{A\\cup\\overline{B}}=\\overline{A}\\cap B$. Donc :\n$$P(\\overline{A}\\cap B)=1-P(A\\cup\\overline{B})=1-\\frac78=\\frac18.$$\n\n2. $B$ est la réunion disjointe de $A\\cap B$ et de $\\overline{A}\\cap B$, d'où $P(B)=P(A\\cap B)+P(\\overline{A}\\cap B)$. On en tire :\n$$P(A\\cap B)=\\frac38-\\frac18=\\frac14.$$\n\n3. Vérification par une autre voie : $P(A\\cup\\overline{B})=P(A)+P(\\overline{B})-P(A\\cap\\overline{B})$. Cela donne $\\frac78=\\frac34+\\frac58-P(A\\cap\\overline{B})$, soit $P(A\\cap\\overline{B})=\\frac12$. Alors $P(A\\cap B)=\\frac34-\\frac12=\\frac14$, ce qui confirme le résultat.\n\n4. Par définition de la probabilité conditionnelle :\n$$P_B(A)=\\frac{P(A\\cap B)}{P(B)}=\\frac{1/4}{3/8}=\\frac{8}{12}=\\frac23.$$\n\n5. La valeur $\\frac23$ ne figure pas parmi les propositions A, B, C et D.\n- $\\frac45$ et $\\frac78$ ne correspondent à aucun calcul cohérent.\n- $\\frac37$ et $\\frac57$ proviennent d'erreurs de dénominateur, par exemple diviser par $\\frac78$ au lieu de $P(B)$.\n\nRéponse : E.",
+ "option": 4,
+ "reponse": "\\frac{2}{3}",
+ "valeur_numerique": 0.6667,
+ "confiance": 0.93,
+ "_jetons_sortie": 925
+}

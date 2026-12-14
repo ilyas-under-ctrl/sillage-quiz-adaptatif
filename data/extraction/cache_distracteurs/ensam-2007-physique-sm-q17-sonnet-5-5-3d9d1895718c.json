@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Facteur 2 perdu : e/m = 2U/(R²B²) puis R² remplacé par D²/2",
+   "categorie": "calcul",
+   "retour": "Quand tu passes de $R$ à $D$, rappelle-toi que $R^2=\\frac{D^2}{4}$ et non $\\frac{D^2}{2}$ ; refais la substitution dans $\\frac{2U}{R^2B^2}$ en gardant le facteur 2 du départ.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "B et D non mis au carré, vitesse non éliminée correctement",
+   "categorie": "calcul",
+   "retour": "En remplaçant $V=\\frac{eRB}{m}$ dans $\\frac12 mV^2$, $R$ et $B$ sont élevés au carré, donc $D$ et $B$ aussi dans le résultat. Vérifie l'homogénéité de ton expression.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "B non mis au carré : V élevé au carré mais pas B",
+   "categorie": "calcul",
+   "retour": "Dans $V^2=\\left(\\frac{eRB}{m}\\right)^2$, le facteur $B$ est lui aussi au carré. Tu as élevé $R$ au carré mais pas $B$ ; reprends le développement.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 474
+}

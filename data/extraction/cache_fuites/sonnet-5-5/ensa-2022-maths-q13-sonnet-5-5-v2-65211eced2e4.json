@@ -1,0 +1,20 @@
+{
+ "options": {
+  "0": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Refais la demi-angle deux fois : $\\cos(\\pi/8)=\\frac12\\sqrt{2+\\sqrt2}$, puis réinjecte cette valeur avec son signe $+$ dans $\\frac{1+\\cos 2x}{2}$."
+  },
+  "1": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  },
+  "2": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Simplifie $\\sqrt{\\frac{2+\\sqrt{2+\\sqrt2}}{4}}$ : le dénominateur $4$ sort de la racine en $2$."
+  }
+ },
+ "_jetons_sortie": 250
+}

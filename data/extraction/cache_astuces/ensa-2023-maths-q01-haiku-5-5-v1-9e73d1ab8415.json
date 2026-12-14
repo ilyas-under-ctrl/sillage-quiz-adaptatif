@@ -1,0 +1,42 @@
+{
+ "type_exercice": "Suite logique à règle alternée (opérations en cycles)",
+ "astuces": [
+  {
+   "nom": "Repérage d'une alternance d'opérations",
+   "description": "Calculer le passage d'un terme au suivant pour identifier si les opérations (addition, soustraction, multiplication) suivent un motif répété.",
+   "role": "cle",
+   "etape": "Étape 1 : repérer que l'on alterne soustraction et multiplication."
+  },
+  {
+   "nom": "Dégager la règle par récurrence de l'indice",
+   "description": "Exprimer l'entier utilisé dans chaque opération en fonction du rang du cycle pour obtenir la loi générale de la suite.",
+   "role": "cle",
+   "etape": "Étape 2 : constater que l'entier n augmente de 1 à chaque cycle."
+  },
+  {
+   "nom": "Application de la règle au terme demandé",
+   "description": "Appliquer l'opération correspondant au rang suivant à partir du dernier terme connu.",
+   "role": "routine",
+   "etape": "Étape 3 : calculer 15 − 4 = 11."
+  },
+  {
+   "nom": "Vérification par prolongement",
+   "description": "Poursuivre la suite d'un terme supplémentaire pour confirmer que la règle reste cohérente.",
+   "role": "routine",
+   "etape": "Étape 4 : vérifier que 11 × 4 = 44 suit la même logique."
+  },
+  {
+   "nom": "Élimination des distracteurs",
+   "description": "Contrôler chaque proposition au regard de la règle dégagée pour écarter les réponses qui ne respectent pas le type d'opération attendu.",
+   "role": "routine",
+   "etape": "Étape 5 : écarter 17, 20 (croissance) et 40 (multiplication au lieu de soustraction)."
+  }
+ ],
+ "prerequis": [
+  "Suites numériques",
+  "Raisonnement par motif",
+  "Opérations sur les entiers"
+ ],
+ "piege": "Supposer que la suite continue de croître ou que l'opération reste une multiplication, alors que le cycle impose une soustraction à ce rang.",
+ "_jetons_sortie": 687
+}

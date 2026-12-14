@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Équation de Bernoulli-Riccati particulière, résolution par inversion de la fonction et condition initiale géométrique",
+ "astuces": [
+  {
+   "nom": "Division par la puissance de la fonction",
+   "description": "Diviser une équation différentielle non linéaire par y^n lorsque y ne s'annule pas, pour faire apparaître la dérivée d'une puissance de y.",
+   "role": "cle",
+   "etape": "Étape 1 : division de l'équation par y^2"
+  },
+  {
+   "nom": "Reconnaissance de la dérivée de l'inverse",
+   "description": "Identifier que -y'/y^2 est la dérivée de 1/y, ce qui transforme l'équation en une équation à variables séparées simple à intégrer.",
+   "role": "cle",
+   "etape": "Étape 1 : réécriture en (1/y)' = 3"
+  },
+  {
+   "nom": "Intégration à constante près",
+   "description": "Primitiver une fonction constante sur un intervalle pour obtenir la famille de solutions à une constante d'intégration près.",
+   "role": "routine",
+   "etape": "Étape 2 : obtention de 1/y = 3x + c"
+  },
+  {
+   "nom": "Traduction géométrique en condition initiale",
+   "description": "Traduire une condition graphique (intersection avec une droite donnée en un point d'abscisse connue) en une égalité sur la valeur de la fonction en ce point.",
+   "role": "cle",
+   "etape": "Étape 3 : y_0(1)=1 donne c=-2"
+  },
+  {
+   "nom": "Vérification de la solution",
+   "description": "Contrôler que la solution obtenue est définie sur l'intervalle imposé, ne s'annule pas et satisfait l'équation de départ.",
+   "role": "routine",
+   "etape": "Étape 4 : vérification de y_0' = -3 y_0^2"
+  }
+ ],
+ "prerequis": [
+  "Équations différentielles non linéaires",
+  "Dérivation de fonctions composées et de l'inverse",
+  "Primitives et intégration",
+  "Équations de la première bissectrice",
+  "Prolongement par continuité"
+ ],
+ "piege": "Ne pas oublier que la condition y_0(1)=1 concerne un point au bord de l'intervalle ouvert ]1,+\\infty[, donc elle s'interprète par prolongement par continuité, et vérifier que la solution reste définie et non nulle sur tout l'intervalle.",
+ "_jetons_sortie": 798
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Simplifier $\\dfrac{1+i}{2-i}$.** On multiplie par le conjugué du dénominateur, $2+i$ :\n$$\\frac{1+i}{2-i}=\\frac{(1+i)(2+i)}{(2-i)(2+i)}=\\frac{2+i+2i+i^2}{4+1}=\\frac{1+3i}{5}.$$\n\n**Étape 2 — Élever au carré.** On utilise $(a+b)^2=a^2+2ab+b^2$ avec $i^2=-1$ :\n$$\\left(\\frac{1+3i}{5}\\right)^2=\\frac{1+6i+9i^2}{25}=\\frac{-8+6i}{25}.$$\n\n**Étape 3 — Simplifier $\\dfrac{3+6i}{3-4i}$.** On multiplie par le conjugué $3+4i$ :\n$$\\frac{(3+6i)(3+4i)}{9+16}=\\frac{9+12i+18i+24i^2}{25}=\\frac{-15+30i}{25}.$$\n\n**Étape 4 — Additionner.** Les deux fractions ont le même dénominateur :\n$$z=\\frac{-8+6i-15+30i}{25}=\\frac{-23+36i}{25}.$$\n\n**Résultat :**\n$$z=-\\frac{23}{25}+\\frac{36}{25}\\,i.$$",
+ "option": null,
+ "reponse": "z=-\\dfrac{23}{25}+\\dfrac{36}{25}i",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 747
+}

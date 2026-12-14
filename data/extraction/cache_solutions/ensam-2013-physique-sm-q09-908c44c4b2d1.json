@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Bilan des forces.** On étudie le piston de masse $m_p$, l'axe $\\vec{i}$ étant dirigé vers le haut. Il est soumis à :\n- son poids $-m_p g\\,\\vec{i}$ ;\n- la force de rappel du ressort ;\n- le frottement $-\\lambda\\dot{x}\\,\\vec{i}$.\n\n**Étape 2 – Équilibre statique.** À l'équilibre ($x=0$), le ressort est comprimé de $\\Delta L_{eq}$ et pousse le piston vers le haut : $K\\Delta L_{eq} = m_p g$.\n\n**Étape 3 – Force du ressort hors équilibre.** Quand le piston monte de $x$, la compression devient $\\Delta L_{eq} - x$. La force du ressort vaut donc $K(\\Delta L_{eq} - x)\\,\\vec{i}$.\n\n**Étape 4 – PFD projeté sur $\\vec{i}$.**\n$$m_p\\ddot{x} = -m_p g + K(\\Delta L_{eq} - x) - \\lambda\\dot{x}$$\nGrâce à la condition d'équilibre, le poids et la force statique du ressort se compensent :\n$$m_p\\ddot{x} = -Kx - \\lambda\\dot{x}$$\n\n**Étape 5 – Forme canonique.** En divisant par $m_p$ :\n$$\\ddot{x} + \\frac{\\lambda}{m_p}\\dot{x} + \\frac{K}{m_p}x = 0$$\n\n**Étape 6 – Identification.** Avec $\\ddot{x} + 2\\mu\\dot{x} + \\omega_0^2 x = 0$, on obtient :\n- $2\\mu = \\dfrac{\\lambda}{m_p}$, donc $\\mu = \\dfrac{\\lambda}{2m_p}$ ;\n- $\\omega_0^2 = \\dfrac{K}{m_p}$, donc $\\omega_0 = \\sqrt{\\dfrac{K}{m_p}}$.\n\nPiège classique : oublier le facteur 2 et écrire $\\mu = \\lambda/m_p$.",
+ "option": null,
+ "reponse": "\\mu=\\dfrac{\\lambda}{2m_p},\\quad \\omega_0=\\sqrt{\\dfrac{K}{m_p}}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 903
+}

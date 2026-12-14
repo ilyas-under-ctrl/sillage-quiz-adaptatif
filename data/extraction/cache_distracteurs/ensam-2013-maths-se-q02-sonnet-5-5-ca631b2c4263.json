@@ -1,0 +1,11 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Confond « impaire » avec « non paire » (contraire et négation)",
+   "categorie": "raisonnement",
+   "retour": "Tu as pris « impaire » pour le contraire de « paire ». Écris la négation avec les quantificateurs : nier $\\forall x,\\ f(-x)=f(x)$ donne $\\exists x,\\ f(-x)\\neq f(x)$. Teste ensuite $f(x)=0$ et $f(x)=x+1$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 186
+}

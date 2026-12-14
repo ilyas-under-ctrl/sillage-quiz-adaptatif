@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nn = Symbol('n', integer=True)\nm = n + 1\n# m > n pour tout n entier : m - n = 1 > 0\nverif = simplify(m - n) > 0\nif verif:\n    option = 0\nelse:\n    option = 1\nreponse = option\n",
+ "remarque": "Pour tout entier n, n+1 > n, donc aucun entier n'est supérieur à tous les autres : la proposition est vraie (option 0)."
+}

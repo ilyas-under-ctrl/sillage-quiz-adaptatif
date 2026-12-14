@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Circuit RC en charge, détermination de E et C par linéarisation ln(E−uC)",
+ "astuces": [
+  {
+   "nom": "Linéarisation par logarithme",
+   "description": "Transformer une loi exponentielle en relation affine en prenant le logarithme, afin de lire les paramètres sur une droite.",
+   "role": "cle",
+   "etape": "Passage de u_C(t) à ln(E−u_C) = ln E − t/τ"
+  },
+  {
+   "nom": "Lecture de l'ordonnée à l'origine",
+   "description": "Interpréter l'ordonnée à l'origine d'une droite linéarisée comme le logarithme d'un paramètre, puis revenir à sa valeur par exponentielle.",
+   "role": "routine",
+   "etape": "ln E = 1,5 donc E = e^1,5 V"
+  },
+  {
+   "nom": "Calcul de la pente et identification de la constante de temps",
+   "description": "Déterminer la pente d'une droite à partir de deux points lus sur le graphe et l'identifier à l'opposé de l'inverse d'une constante de temps.",
+   "role": "cle",
+   "etape": "Pente −1000 s⁻¹, donc τ = 1 ms"
+  },
+  {
+   "nom": "Déduction d'une capacité à partir de la constante de temps",
+   "description": "Utiliser la relation τ = RC pour exprimer une capacité à partir de la constante de temps et de la résistance, en veillant aux unités.",
+   "role": "routine",
+   "etape": "C = τ/R = 10⁻⁵ F = 10 μF"
+  }
+ ],
+ "prerequis": [
+  "Circuit RC série",
+  "Constante de temps τ = RC",
+  "Équation différentielle du premier ordre",
+  "Fonction logarithme népérien et exponentielle",
+  "Lecture graphique d'une pente",
+  "Conversion d'unités (ms, μF)"
+ ],
+ "piege": "Confondre l'ordonnée à l'origine ln E avec E lui-même (E = e^1,5 V et non 1,5 V ou 0,15 V), et mal convertir l'unité de la constante de temps (ms) lors du calcul de C.",
+ "_jetons_sortie": 710
+}

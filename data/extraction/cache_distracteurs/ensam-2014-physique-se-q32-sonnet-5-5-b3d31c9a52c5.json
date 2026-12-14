@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Résultat non homogène : v₀ disparu, g au numérateur",
+   "categorie": "unite",
+   "retour": "Vérifie l'homogénéité de ton résultat : un temps s'exprime en s, or ici $g$ est au numérateur et $v_0$ a disparu. Refais la résolution de $gt=2(v_0-gt)$ en isolant $t$ proprement.",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "Mauvaise isolation de t : v₀ et g multipliés",
+   "categorie": "calcul",
+   "retour": "En isolant $t$ dans $3gt=2v_0$, il faut diviser par $g$, pas multiplier. Contrôle l'unité de ton résultat : on doit obtenir des secondes.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Relation inversée : v_b = 2v_a au lieu de v_a = 2v_b",
+   "categorie": "lecture_enonce",
+   "retour": "Relis la condition de l'énoncé : c'est la balle A qui va deux fois plus vite que B. Écris $gt=2(v_0-gt)$ et non l'inverse, puis résous.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 414
+}

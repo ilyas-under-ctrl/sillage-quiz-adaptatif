@@ -1,0 +1,42 @@
+{
+ "type_exercice": "Pavage d'un rectangle par des carrés, dimensions à partir d'une échelle",
+ "astuces": [
+  {
+   "nom": "Reconnaître un pavage classique",
+   "description": "Identifier qu'un rectangle découpé en carrés tous différents correspond à un pavage connu, dont les côtés entiers sont connus à l'avance.",
+   "role": "cle",
+   "etape": "Étape 1 : reconnaître le rectangle parfait de 9 carrés et ses côtés en unités"
+  },
+  {
+   "nom": "Contrôle par les aires",
+   "description": "Vérifier qu'un pavage est correct en comparant la somme des aires des carrés à l'aire du rectangle englobant.",
+   "role": "routine",
+   "etape": "Étape 2 : somme des aires égale au produit des dimensions"
+  },
+  {
+   "nom": "Détermination de l'échelle par un carré de référence",
+   "description": "Utiliser un carré dont la mesure réelle est connue pour fixer le rapport entre l'unité du pavage et la longueur réelle en centimètres.",
+   "role": "routine",
+   "etape": "Étape 3 : le petit carré de côté 1 unité vaut 1,5 cm"
+  },
+  {
+   "nom": "Contrôle de cohérence par rapport de côtés",
+   "description": "Vérifier que le rapport entre deux côtés mesurés correspond à un côté présent dans la liste des côtés du pavage.",
+   "role": "routine",
+   "etape": "Étape 4 : le rapport 15/1,5 = 10 correspond à un carré du pavage"
+  },
+  {
+   "nom": "Conversion en dimensions réelles",
+   "description": "Multiplier les dimensions exprimées en unités du pavage par le facteur d'échelle pour obtenir les longueurs réelles.",
+   "role": "routine",
+   "etape": "Étape 5 : L et l en multipliant 33 et 32 par 1,5"
+  }
+ ],
+ "prerequis": [
+  "Aire d'un carré et d'un rectangle",
+  "Proportionnalité et échelle",
+  "Calcul avec des nombres décimaux"
+ ],
+ "piege": "Confondre les dimensions en unités du pavage avec les dimensions réelles, sans appliquer le facteur d'échelle de 1,5 cm par unité.",
+ "_jetons_sortie": 753
+}

@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Fonctions croissantes et périodiques sur R",
+ "astuces": [
+  {
+   "nom": "Encadrement par monotonie",
+   "description": "Si une fonction est croissante et que l'on encadre un point entre deux points dont les images sont égales, alors l'image du point intermédiaire est forcée égale à cette valeur commune.",
+   "role": "cle",
+   "etape": "Étape 2 : encadrer f(x+t) entre f(x) et f(x+T)"
+  },
+  {
+   "nom": "Ramener par périodicité",
+   "description": "Pour une fonction périodique de période T, on peut translater un point de multiples de T pour le ramener dans un intervalle de longueur T de référence.",
+   "role": "routine",
+   "etape": "Étape 3 : écrire b-nT dans [a,a+T]"
+  },
+  {
+   "nom": "Réciproque par vérification",
+   "description": "Pour conclure qu'une famille de fonctions trouvée est solution, vérifier directement que chacune satisfait les deux propriétés demandées.",
+   "role": "routine",
+   "etape": "Étape 4 : vérifier que les constantes conviennent"
+  },
+  {
+   "nom": "Étude d'un cas limite au sens strict",
+   "description": "Examiner si la conclusion change lorsque la monotonie est prise au sens strict, en testant la condition f(x) < f(x+T) incompatible avec la périodicité.",
+   "role": "routine",
+   "etape": "Remarque finale sur la croissance stricte"
+  }
+ ],
+ "prerequis": [
+  "Fonctions monotones",
+  "Fonctions périodiques",
+  "Inégalités et ordre sur R",
+  "Partie entière"
+ ],
+ "piege": "Croire qu'une fonction croissante et périodique peut être non constante, par exemple en pensant aux fonctions en escalier ou à la partie fractionnaire ; la monotonie croissante impose en fait la constance.",
+ "_jetons_sortie": 622
+}

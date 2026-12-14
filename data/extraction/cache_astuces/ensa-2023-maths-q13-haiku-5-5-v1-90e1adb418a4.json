@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Équation du second degré à coefficients complexes, somme des racines et partie imaginaire",
+ "astuces": [
+  {
+   "nom": "Somme des racines (relations coefficients-racines)",
+   "description": "Pour une équation du second degré à coefficients complexes, la somme des racines vaut l'opposé du coefficient de z divisé par le coefficient de z², sans calculer les racines.",
+   "role": "cle",
+   "etape": "Étape 1 : calcul de z_1 + z_2 = -b/a = 4i"
+  },
+  {
+   "nom": "Linéarité de la partie imaginaire",
+   "description": "La partie imaginaire est additive : la partie imaginaire d'une somme est la somme des parties imaginaires.",
+   "role": "routine",
+   "etape": "Étape 2 : Im(z_1) + Im(z_2) = Im(z_1 + z_2) = Im(4i) = 4"
+  },
+  {
+   "nom": "Calcul du discriminant complexe",
+   "description": "Calculer le discriminant Δ = b² - 4ac en complexes, puis trouver une racine carrée de Δ sous forme algébrique a + ib pour obtenir les racines.",
+   "role": "routine",
+   "etape": "Étape 3 : Δ = 16i, racine carrée 2√2(1+i), racines 2i ± √2(1+i)"
+  },
+  {
+   "nom": "Vérification par calcul explicite des racines",
+   "description": "Déterminer explicitement les racines pour vérifier un résultat obtenu par les relations coefficients-racines et contrôler les erreurs de signe.",
+   "role": "routine",
+   "etape": "Étape 3 : vérification que les parties imaginaires 2+√2 et 2-√2 ont pour somme 4"
+  }
+ ],
+ "prerequis": [
+  "Équation du second degré à coefficients complexes",
+  "Relations coefficients-racines (somme et produit)",
+  "Nombres complexes sous forme algébrique",
+  "Partie imaginaire et linéarité",
+  "Racines carrées d'un nombre complexe"
+ ],
+ "piege": "Confondre la somme des racines (-b/a) avec le produit (c/a), ou se tromper de signe dans -b/a, ce qui conduit à la réponse A : 0.",
+ "_jetons_sortie": 739
+}

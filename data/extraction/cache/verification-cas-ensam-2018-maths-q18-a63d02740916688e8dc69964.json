@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nt,x,y,z=symbols('t x y z')\nA=Matrix([1,0,1]);B=Matrix([0,1,0]);C=Matrix([0,1,1]);D=Matrix([1,1,0]);u=Matrix([1,1,-1])\nn=(B-A).cross(C-A)\nP=D+t*u\neq=n.dot(P-A)\nsol=solve(eq,t)\nt0=sol[0]\npt=D+t0*u\nreponse=(pt[0],pt[1],pt[2])\n",
+ "remarque": "Le plan ABC a pour équation x+y=1 ; l'intersection avec la droite est le point (1/2,1/2,1/2)."
+}

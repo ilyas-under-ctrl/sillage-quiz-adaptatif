@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Oscillateur mécanique amorti : identification de μ et ω0 par le PFD",
+ "astuces": [
+  {
+   "nom": "Équilibre statique et compensation du poids",
+   "description": "Écrire la condition d'équilibre statique qui relie le poids à la force de rappel, afin d'éliminer les termes constants de l'équation du mouvement.",
+   "role": "cle",
+   "etape": "Étape 2 : K ΔL_eq = m_p g, puis disparition des termes constants à l'étape 4"
+  },
+  {
+   "nom": "Force de rappel en position écartée",
+   "description": "Exprimer la force élastique d'un ressort en fonction du déplacement repéré depuis la position d'équilibre (loi de Hooke avec compression variable).",
+   "role": "routine",
+   "etape": "Étape 3 : force du ressort K(ΔL_eq − x)"
+  },
+  {
+   "nom": "PFD projeté sur un axe",
+   "description": "Appliquer le principe fondamental de la dynamique en projetant toutes les forces sur l'axe du mouvement, avec le signe correct de chaque force.",
+   "role": "routine",
+   "etape": "Étape 4 : projection sur l'axe i"
+  },
+  {
+   "nom": "Mise sous forme canonique",
+   "description": "Diviser l'équation par la masse pour faire apparaître le coefficient du terme en x'' égal à 1, puis identifier aux formes standard de l'oscillateur amorti.",
+   "role": "routine",
+   "etape": "Étape 5 : division par m_p"
+  },
+  {
+   "nom": "Identification des constantes de l'oscillateur",
+   "description": "Identifier le coefficient de la dérivée première à 2μ et celui de x à ω0², puis en déduire μ et ω0 avec les racines carrées.",
+   "role": "cle",
+   "etape": "Étape 6 : μ = λ/(2m_p) et ω0 = √(K/m_p)"
+  }
+ ],
+ "prerequis": [
+  "Principe fondamental de la dynamique",
+  "Forces (poids, rappel élastique, frottement fluide)",
+  "Position d'équilibre statique",
+  "Loi de Hooke",
+  "Équation différentielle de l'oscillateur amorti",
+  "Identification de coefficients"
+ ],
+ "piege": "Oublier le facteur 2 dans la forme canonique et écrire μ = λ/m_p au lieu de μ = λ/(2m_p).",
+ "_jetons_sortie": 795
+}

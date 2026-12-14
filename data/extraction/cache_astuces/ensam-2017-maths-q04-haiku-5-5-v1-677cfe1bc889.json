@@ -1,0 +1,57 @@
+{
+ "type_exercice": "Équation complexe en (z-a)^n = (z̄-b)^n, résolution par module et conjugaison",
+ "astuces": [
+  {
+   "nom": "Égalité des modules",
+   "description": "Pour une égalité de puissances de deux complexes, prendre les modules afin d'obtenir une condition géométrique sur le point d'affixe z (distances à deux points fixes).",
+   "role": "cle",
+   "etape": "Étape 1 : |z-2|^n = |z̄+2|^n, donc |z-2| = |z+2|, ce qui donne Re(z)=0"
+  },
+  {
+   "nom": "Interprétation géométrique par médiatrice",
+   "description": "Un point équidistant de deux points fixes appartient à la médiatrice du segment qui les joint, ce qui permet de localiser les solutions sur une droite.",
+   "role": "routine",
+   "etape": "Étape 1 : la médiatrice de [AB] est l'axe imaginaire"
+  },
+  {
+   "nom": "Propriété du conjugué de la somme",
+   "description": "Le module du conjugué d'un complexe est égal au module de ce complexe, ce qui permet de transformer |z̄+a| en |z+a|.",
+   "role": "routine",
+   "etape": "Étape 1 : |z̄+2| = |z+2|"
+  },
+  {
+   "nom": "Mise en forme z = iy",
+   "description": "Une fois la partie réelle nulle, poser z = iy avec y réel pour ramener l'équation à une équation dans un paramètre réel.",
+   "role": "routine",
+   "etape": "Étape 2 : substitution z = iy, z̄ = -iy"
+  },
+  {
+   "nom": "Factorisation par la puissance commune",
+   "description": "Dans une équation de la forme A^n - B^n = 0 où B est un multiple connu de A, factoriser A^n puis annuler le facteur restant selon la parité de n.",
+   "role": "cle",
+   "etape": "Étape 3 : (iy-2)^n (1-(-1)^n) = 0"
+  },
+  {
+   "nom": "Discussion selon la parité",
+   "description": "Étudier séparément le cas où n est pair et celui où n est impair, car le signe (-1)^n conditionne l'existence des solutions.",
+   "role": "routine",
+   "etape": "Étape 4 : n pair donne tout i R, n impair donne vide"
+  },
+  {
+   "nom": "Vérification des cas limites",
+   "description": "Tester le cas z = 0 (argument non défini) et les valeurs particulières de n, comme n = 0, pour compléter la discussion.",
+   "role": "routine",
+   "etape": "Étape 5 : remarques sur z=0 et n=0"
+  }
+ ],
+ "prerequis": [
+  "Module d'un nombre complexe",
+  "Conjugué d'un nombre complexe",
+  "Argument d'un nombre complexe",
+  "Médiatrice d'un segment",
+  "Équations polynomiales et factorisation",
+  "Parité des entiers et (-1)^n"
+ ],
+ "piege": "Oublier que l'égalité des modules donne seulement une condition nécessaire, puis ne pas revenir à l'équation complète pour vérifier, notamment en oubliant le cas n impair ou le complexe z = 0.",
+ "_jetons_sortie": 1053
+}

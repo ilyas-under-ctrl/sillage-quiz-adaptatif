@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Définition du retard.** L'onde part de la source $S$ et se propage à vitesse constante $v$ dans un milieu homogène. Le point $M$, situé à la distance horizontale $x$ de $S$, reproduit le mouvement de $S$ avec un retard $\\tau$. Ce retard est la durée que met l'onde pour parcourir la distance $SM = x$.\n\n**Étape 2 — Expression du retard.** Pour un mouvement uniforme de vitesse $v$, on a $x = v\\,\\tau$. On en déduit :\n$$\\tau = \\frac{x}{v}$$\n\n**Étape 3 — Application numérique.** Avec $v = 4\\ \\mathrm{m\\cdot s^{-1}}$, on obtient $\\tau = \\dfrac{x}{4}$, avec $x$ en mètres et $\\tau$ en secondes.\n\n**Étape 4 — Équation de l'onde au point $M$.** La période vaut $T = \\dfrac{1}{f} = 0{,}25\\ \\mathrm{s}$. L'élongation de $M$ s'écrit donc :\n$$z(t) = A\\cos\\left(\\frac{2\\pi}{T}\\left(t - \\frac{x}{v}\\right)\\right)$$\n\n**Piège à éviter :** ne pas écrire $\\tau = v\\,x$ ni $\\tau = \\dfrac{x}{\\lambda}$. Cette dernière expression est sans dimension et n'est pas un temps. On peut aussi écrire $\\tau = \\dfrac{x\\,T}{\\lambda}$, car $\\lambda = vT$.",
+ "option": null,
+ "reponse": "\\tau = \\frac{x}{v}",
+ "valeur_numerique": null,
+ "confiance": 0.93,
+ "_jetons_sortie": 762
+}

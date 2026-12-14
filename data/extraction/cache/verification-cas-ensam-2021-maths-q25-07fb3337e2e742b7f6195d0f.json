@@ -1,0 +1,4 @@
+{
+ "programme": "x = Symbol('x')\nL = limit((x-1)*tan(pi/(2*x)), x, 1)\nreponse = simplify(L)\nvals = [0.6367, 0.6366, 0.6365, 0.6364]\nv = float(L)\nd = [abs(v-t) for t in vals]\nm = min(d)\noption = d.index(m)\n",
+ "remarque": "La limite vaut 2/π ≈ 0.63662, donc la meilleure approximation est 0.6366 (indice 1)."
+}

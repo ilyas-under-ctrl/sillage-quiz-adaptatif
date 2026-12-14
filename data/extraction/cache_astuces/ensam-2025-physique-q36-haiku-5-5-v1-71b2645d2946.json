@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Tir parabolique : détermination de la vitesse initiale à partir de deux points de passage",
+ "astuces": [
+  {
+   "nom": "Équation de trajectoire parabolique",
+   "description": "Intégrer la deuxième loi de Newton sous le seul poids pour obtenir z(x) sous la forme d'un polynôme du second degré en x, en éliminant le temps.",
+   "role": "routine",
+   "etape": "Étape 1 : établir z = -a x² + b x avec a et b en fonction de g, v0x et v0z."
+  },
+  {
+   "nom": "Système linéaire par passage en deux points",
+   "description": "Écrire la trajectoire passant par deux points imposés, ce qui donne un système linéaire en les coefficients inconnus, puis vérifier que son déterminant est non nul pour conclure à l'unicité.",
+   "role": "cle",
+   "etape": "Étape 2-3 : résoudre le système en (a, b) à partir des points (d1, h1) et (d2, h2)."
+  },
+  {
+   "nom": "Contrainte de signe sur le coefficient quadratique",
+   "description": "Vérifier que le coefficient a est strictement positif, condition physique assurant une trajectoire concave vers le bas compatible avec le tir.",
+   "role": "routine",
+   "etape": "Étape 4 : contrôler a > 0 à partir de h1/d1 > h2/d2."
+  },
+  {
+   "nom": "Remontée aux composantes de la vitesse",
+   "description": "Exprimer v0x² à partir du coefficient quadratique, puis v0z à partir de la pente, et en déduire la norme de la vitesse initiale par Pythagore.",
+   "role": "routine",
+   "etape": "Étape 5 : calcul de v0x, v0z puis v0."
+  },
+  {
+   "nom": "Unicité par signe de la composante horizontale",
+   "description": "Imposer le sens du mouvement (composante horizontale positive) pour lever l'ambiguïté éventuelle sur le signe de la vitesse et conclure à l'unicité de la solution.",
+   "role": "cle",
+   "etape": "Étape 5 : choix v0x > 0 et conclusion sur l'unicité de v0."
+  }
+ ],
+ "prerequis": [
+  "Deuxième loi de Newton",
+  "Mouvement dans le champ de pesanteur uniforme",
+  "Équations horaires du mouvement parabolique",
+  "Systèmes linéaires de deux équations à deux inconnues",
+  "Norme d'un vecteur"
+ ],
+ "piege": "Croire que deux points de passage donnent deux solutions (tir tendu et tir en cloche) alors que le passage au-dessus du mur fixe l'angle, ce qui rend la vitesse unique ; la condition pertinente est h1/d1 > h2/d2, non h1 < h2.",
+ "_jetons_sortie": 924
+}

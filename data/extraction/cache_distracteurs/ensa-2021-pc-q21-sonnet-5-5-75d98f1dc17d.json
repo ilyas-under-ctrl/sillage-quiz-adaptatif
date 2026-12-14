@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Rapport v0² = 4·500 : descente prise égale à 0,25 m",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as une vitesse deux fois trop grande : avec $v_0^2=\\frac{gD^2}{2\\,(H-x)}$, cela correspond à une descente de $0{,}25$ m, soit seulement l'écart $H-x$ mal évalué. Recalcule la hauteur du centre de la balle au niveau du filet ($h$ plus $35$ cm) puis la chute $H-x$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Descente de 0,444 m, valeur sans origine claire",
+   "categorie": "calcul",
+   "retour": "Ce résultat suppose $v_0^2=1125$, soit une chute d'environ $0{,}44$ m, qu'on n'obtient pas naturellement. Refais le calcul pas à pas : position $x$ du centre de la balle en $y=D$, puis chute $H-x$, puis $v_0^2=\\frac{gD^2}{2(H-x)}$.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Descente de 0,111 m, valeur sans origine claire",
+   "categorie": "calcul",
+   "retour": "Ce résultat suppose $v_0^2=4500$, soit une chute d'environ $0{,}11$ m, incompatible avec les données. Refais le calcul pas à pas : détermine d'abord la hauteur du centre de la balle au passage du filet, puis la chute depuis $H$, puis $v_0$.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 557
+}

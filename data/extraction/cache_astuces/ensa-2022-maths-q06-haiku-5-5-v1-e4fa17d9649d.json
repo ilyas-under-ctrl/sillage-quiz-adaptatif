@@ -1,0 +1,32 @@
+{
+ "type_exercice": "Limite d'une racine n-ième d'une suite polynomiale (forme indéterminée ∞^0)",
+ "astuces": [
+  {
+   "nom": "Écriture exponentielle",
+   "description": "Réécrire une puissance ou une racine sous la forme e^{u} pour ramener la limite à celle d'un exposant.",
+   "role": "cle",
+   "etape": "Écrire n^{2/n} = e^{(2 ln n)/n}"
+  },
+  {
+   "nom": "Croissances comparées",
+   "description": "Utiliser que le logarithme est négligeable devant toute puissance positive de la variable, donc ln(n)/n tend vers 0 en +∞.",
+   "role": "routine",
+   "etape": "Affirmer que (2 ln n)/n tend vers 0"
+  },
+  {
+   "nom": "Continuité de l'exponentielle",
+   "description": "Passer la limite à travers la fonction exponentielle, continue, pour évaluer la limite de l'exposant.",
+   "role": "routine",
+   "etape": "Calculer e^0 = 1"
+  }
+ ],
+ "prerequis": [
+  "Fonction exponentielle et logarithme",
+  "Racine n-ième et puissances à exposant réel",
+  "Croissances comparées",
+  "Continuité et limites de fonctions composées",
+  "Formes indéterminées"
+ ],
+ "piege": "Conclure hâtivement que n^{2/n} tend vers +∞ car la base tend vers +∞ alors que l'exposant tend vers 0 (forme indéterminée ∞^0).",
+ "_jetons_sortie": 501
+}

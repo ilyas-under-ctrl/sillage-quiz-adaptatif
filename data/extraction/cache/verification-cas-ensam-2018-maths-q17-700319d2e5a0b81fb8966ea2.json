@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nsols = []\nfor a in range(0, 60):\n    for b in range(0, 200):\n        if 7**a - 3*2**b == 1:\n            sols.append((a, b))\nreponse = FiniteSet(*sols)",
+ "remarque": "Les solutions sont (1,1) et (2,4) ; la recherche bornée les trouve, et l'argument de valuation 2-adique justifie qu'il n'y en a pas d'autres."
+}

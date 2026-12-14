@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Aucune erreur typique identifiée ; valeur de remplissage",
+   "categorie": "autre",
+   "retour": "Refais le calcul pas à pas : projette la deuxième loi de Newton sur l'axe de la pente, avec $mg\\sin\\alpha$ et la force de frottement, puis divise par $m$.",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "Aucune erreur typique identifiée ; valeur de remplissage",
+   "categorie": "autre",
+   "retour": "Refais le calcul pas à pas : écris $ma=-mg\\sin\\alpha-f$ sur l'axe de la pente et vérifie l'ordre de grandeur de $g\\sin 10^\\circ$ avant d'ajouter $f/m$.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Aucune erreur typique identifiée ; valeur de remplissage",
+   "categorie": "autre",
+   "retour": "Refais le calcul pas à pas : calcule $g\\sin 10^\\circ$ puis ajoute $f/m$ ; la vitesse de $45\\ \\mathrm{km/h}$ n'intervient pas dans l'accélération.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 1091
+}

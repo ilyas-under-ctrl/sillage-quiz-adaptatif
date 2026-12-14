@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Accélération d'une charge négative par champ électrique, orientation de E",
+ "astuces": [
+  {
+   "nom": "Force électrique sur charge négative",
+   "description": "La force électrique est F = qE ; pour une charge négative, la force est de sens opposé au champ.",
+   "role": "cle",
+   "etape": "Étape 1 : passage de la force au champ pour l'électron de charge -e"
+  },
+  {
+   "nom": "Sens du mouvement accéléré",
+   "description": "Pour accélérer une particule dans un sens donné, la force doit être orientée dans le sens du mouvement.",
+   "role": "routine",
+   "etape": "Étape 2 : la force doit pointer vers la sortie du faisceau"
+  },
+  {
+   "nom": "Inversion du sens du champ",
+   "description": "Le champ se déduit de la force par E = -F/q lorsque la charge est négative.",
+   "role": "routine",
+   "etape": "Étape 3 : détermination de l'orientation de E, dirigé vers le bas"
+  },
+  {
+   "nom": "Vérification par le potentiel",
+   "description": "Le champ électrique pointe vers les potentiels décroissants ; une particule chargée négativement se dirige vers les potentiels croissants.",
+   "role": "routine",
+   "etape": "Étape 4 : contrôle de cohérence avec la relation énergétique eU"
+  }
+ ],
+ "prerequis": [
+  "Force électrique F = qE",
+  "Charge de l'électron négative",
+  "Potentiel et champ électrique",
+  "Travail de la force électrique",
+  "Énergie cinétique"
+ ],
+ "piege": "Oublier que l'électron est chargé négativement et choisir le champ dans le sens de la force au lieu de son sens opposé.",
+ "_jetons_sortie": 558
+}

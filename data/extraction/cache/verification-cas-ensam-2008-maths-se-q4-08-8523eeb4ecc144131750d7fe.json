@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx0, y0 = 1, -2\na, b, c = 3, 4, -1\nreponse = Rational(abs(a*x0 + b*y0 + c)) / sqrt(a**2 + b**2)\nreponse = nsimplify(reponse)",
+ "remarque": "Formule de la distance d'un point à une droite : |ax0+by0+c|/sqrt(a²+b²) = 6/5."
+}

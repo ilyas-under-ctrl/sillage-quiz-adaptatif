@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Théorème du moment cinétique, force centrale et conservation du moment cinétique",
+ "astuces": [
+  {
+   "nom": "Théorème du moment cinétique",
+   "description": "Dans un référentiel galiléen, la dérivée par rapport au temps du moment cinétique en un point fixe est égale au moment de la résultante des forces appliquées en ce même point.",
+   "role": "cle",
+   "etape": "Étape 1 : écriture de la dérivée du moment cinétique égale à OA ∧ F"
+  },
+  {
+   "nom": "Moment d'une force centrale",
+   "description": "Une force dirigée vers un centre fixe, ou dont la droite d'action passe par ce centre, a un moment nul par rapport à ce centre.",
+   "role": "cle",
+   "etape": "Étape 3 : OA et F sont colinéaires (both selon e_r), donc le produit vectoriel est nul"
+  },
+  {
+   "nom": "Expression vectorielle en coordonnées polaires",
+   "description": "En coordonnées polaires, le vecteur position d'un point situé à distance r du centre s'écrit r e_r, et la force radiale s'exprime selon e_r.",
+   "role": "routine",
+   "etape": "Étape 2 : écriture de OA = r e_r et de F selon e_r"
+  },
+  {
+   "nom": "Produit vectoriel de vecteurs colinéaires",
+   "description": "Le produit vectoriel de deux vecteurs colinéaires est le vecteur nul.",
+   "role": "routine",
+   "etape": "Étape 3 : e_r ∧ e_r = 0"
+  }
+ ],
+ "prerequis": [
+  "Moment cinétique",
+  "Théorème du moment cinétique",
+  "Référentiel galiléen",
+  "Force centrale",
+  "Coordonnées polaires",
+  "Produit vectoriel"
+ ],
+ "piege": "Oublier que la force est centrale : on peut être tenté de calculer un moment non nul en confondant l'accélération radiale avec une composante orthoradiale.",
+ "_jetons_sortie": 655
+}

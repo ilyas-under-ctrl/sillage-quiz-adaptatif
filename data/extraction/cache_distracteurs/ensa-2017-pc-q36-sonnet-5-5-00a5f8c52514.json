@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Puissance de dix mal gérée : 0,7 mol/L au lieu de 0,07",
+   "categorie": "unite",
+   "retour": "Tu as le bon rapport $70/30$ mais pas le bon ordre de grandeur : la somme $[\\mathrm{Sn^{2+}}]+[\\mathrm{Pb^{2+}}]$ doit valoir $C = 0{,}1\\ \\mathrm{mol\\cdot L^{-1}}$. Vérifie cette conservation avant de conclure.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Concentrations supérieures à C et rapport 60/40 incohérent avec K",
+   "categorie": "unite",
+   "retour": "La somme des deux concentrations dépasse $C = 0{,}1\\ \\mathrm{mol\\cdot L^{-1}}$, ce qui est impossible. De plus $60/40 = 1{,}5 \\neq K$ : résous $x/(C-x)=K$ pas à pas.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Équilibre pris à moitié d'avancement, ce qui revient à K = 1",
+   "categorie": "raisonnement",
+   "retour": "Tu as réparti $C$ en deux parts égales, ce qui donne un quotient égal à $1$ et ignore la valeur de $K$. Écris $K=\\dfrac{x}{C-x}$ et résous pour $x$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 513
+}

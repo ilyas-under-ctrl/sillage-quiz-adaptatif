@@ -1,0 +1,20 @@
+{
+ "options": {
+  "0": {
+   "fuite": true,
+   "type": "valeur",
+   "extrait": "Refais $R=U/I_0$ en travaillant en ampères et exprime bien le résultat en ohms avant de le passer en $\\mathrm{k\\Omega}$."
+  },
+  "2": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Convertis $I_0$ en ampères avant de calculer $R=U/I_0$."
+  },
+  "3": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "vérifie la puissance de dix de $I_0$ en ampères ($5\\ \\mathrm{mA}=5\\times10^{-3}\\ \\mathrm{A}$). Refais $R=U/I_0$ pas à pas avec cette valeur."
+  }
+ },
+ "_jetons_sortie": 266
+}

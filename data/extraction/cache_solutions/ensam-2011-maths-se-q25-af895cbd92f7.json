@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Intégration par parties.** Pour $n\\geq 2$, on pose $u(x)=x^n$ et $v'(x)=e^{2x}$. Alors $u'(x)=n x^{n-1}$ et $v(x)=\\dfrac{e^{2x}}{2}$. Ces fonctions sont de classe $C^1$ sur $[0,1]$.\n\n**Étape 2 – Application de la formule.**\n$$I_n=\\left[\\frac{x^n e^{2x}}{2}\\right]_0^1-\\int_0^1 \\frac{n x^{n-1}e^{2x}}{2}\\,dx .$$\n\n**Étape 3 – Calcul du crochet.** En $x=1$, il vaut $\\dfrac{e^2}{2}$. En $x=0$, il vaut $0$, car $0^n=0$ pour $n\\geq 1$.\n\n**Étape 4 – Résultat.** L'intégrale restante vaut $\\dfrac{n}{2}I_{n-1}$, d'où\n$$I_n=\\frac{e^2}{2}-\\frac{n}{2}I_{n-1},$$\nce qui s'écrit aussi $2I_n+nI_{n-1}=e^2$.",
+ "option": null,
+ "reponse": "I_n=\\frac{e^2}{2}-\\frac{n}{2}I_{n-1}",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 637
+}

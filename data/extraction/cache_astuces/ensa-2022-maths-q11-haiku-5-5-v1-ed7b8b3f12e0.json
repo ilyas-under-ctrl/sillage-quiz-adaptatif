@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Intégrale de fraction rationnelle se ramenant à arctan",
+ "astuces": [
+  {
+   "nom": "Décomposition en éléments simples par division",
+   "description": "Réécrire le numérateur en faisant apparaître le dénominateur pour séparer la fraction en une somme de termes simples dont les primitives sont connues.",
+   "role": "cle",
+   "etape": "Étape 1 : écrire 1-x² = 2-(1+x²) pour obtenir 2/(1+x²) - 1"
+  },
+  {
+   "nom": "Primitive de l'arctangente",
+   "description": "Reconnaître la forme 1/(1+u²) dont une primitive est arctan(u), et appliquer la linéarité de l'intégrale.",
+   "role": "routine",
+   "etape": "Étape 2 : primitive 2arctan x - x"
+  },
+  {
+   "nom": "Calcul d'intégrale par évaluation aux bornes",
+   "description": "Évaluer la primitive aux bornes de l'intervalle et calculer la différence F(b)-F(a), en utilisant les valeurs remarquables de arctan.",
+   "role": "routine",
+   "etape": "Étape 3 : évaluation entre 0 et 1, arctan 1 = π/4"
+  },
+  {
+   "nom": "Contrôle de signe et d'ordre de grandeur",
+   "description": "Vérifier que le résultat est cohérent avec le signe de la fonction intégrée et la longueur de l'intervalle, pour éliminer les propositions absurdes.",
+   "role": "routine",
+   "etape": "Étape 4 : positivité et majoration par 1 sur [0,1]"
+  }
+ ],
+ "prerequis": [
+  "Primitives usuelles",
+  "Fonction arctan et ses valeurs remarquables",
+  "Linéarité de l'intégrale",
+  "Théorème fondamental de l'analyse",
+  "Encadrement d'une intégrale"
+ ],
+ "piege": "Oublier le facteur 2 devant arctan x, ce qui donne π/4 - 1 au lieu de π/2 - 1.",
+ "_jetons_sortie": 676
+}

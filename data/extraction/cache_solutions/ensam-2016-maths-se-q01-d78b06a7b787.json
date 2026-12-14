@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Reconnaître une somme de Riemann.**\nOn pose $f(x)=(a+x)^2$, fonction continue sur $[0,1]$. Alors\n$$\\frac1n\\sum_{k=1}^{n-1}\\left(a+\\frac kn\\right)^2=\\frac1n\\sum_{k=1}^{n-1} f\\!\\left(\\frac kn\\right).$$\n\n**Étape 2 — Traiter le terme manquant ($k=n$).**\nLa somme de Riemann complète va de $k=1$ à $k=n$. Le terme absent vaut $\\frac1n f(1)=\\frac{(a+1)^2}{n}$, qui tend vers $0$. Il ne change donc pas la limite.\n\n**Étape 3 — Appliquer le théorème des sommes de Riemann.**\nComme $f$ est continue sur $[0,1]$,\n$$Le=\\int_0^1 (a+x)^2\\,dx.$$\n\n**Étape 4 — Calculer l'intégrale.**\nUne primitive de $(a+x)^2$ est $\\frac{(a+x)^3}{3}$, d'où\n$$Le=\\left[\\frac{(a+x)^3}{3}\\right]_0^1=\\frac{(a+1)^3-a^3}{3}.$$\nOn développe $(a+1)^3=a^3+3a^2+3a+1$, ce qui donne $\\frac{3a^2+3a+1}{3}$.\n\n**Résultat :**\n$$Le=a^2+a+\\frac13.$$\n\n**Vérification par le calcul direct.**\nOn développe le carré et on utilise $\\sum_{k=1}^{n-1}k=\\frac{n(n-1)}{2}$ et $\\sum_{k=1}^{n-1} k^2=\\frac{(n-1)n(2n-1)}{6}$ :\n$$\\frac1n\\sum_{k=1}^{n-1}\\left(a^2+\\frac{2ak}{n}+\\frac{k^2}{n^2}\\right)=\\frac{n-1}{n}a^2+\\frac{a(n-1)}{n}+\\frac{(n-1)(2n-1)}{6n^2}.$$\nQuand $n\\to+\\infty$, cette expression tend vers $a^2+a+\\frac13$, ce qui confirme le résultat.",
+ "option": null,
+ "reponse": "a^2+a+\\frac{1}{3}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 970
+}

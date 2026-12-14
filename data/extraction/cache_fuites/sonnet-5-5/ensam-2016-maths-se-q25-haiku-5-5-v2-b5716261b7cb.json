@@ -1,0 +1,20 @@
+{
+ "options": {
+  "1": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  },
+  "2": {
+   "fuite": true,
+   "type": "valeur",
+   "extrait": "Pour 17, tu as probablement utilisé « $+4$ » (comme la flèche du bas) au lieu de « $+3$ ». Vérifie avec $8 \\to 11$ et $4 \\to 7$ : la flèche vers la droite ajoute $3$, et $17+3 \\neq 21$."
+  },
+  "3": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  }
+ },
+ "_jetons_sortie": 198
+}

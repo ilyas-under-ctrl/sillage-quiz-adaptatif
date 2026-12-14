@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Paramétrage.** On repère la tige par l'angle $\\theta$ qu'elle fait avec la verticale ascendante. La masse $m$ est à la distance $l$ de l'axe O, au-dessus de O : c'est un pendule inversé. On suppose que la masse est fixée à l'extrémité de la tige et que le fil est enroulé sur le disque de rayon $r$. Le schéma est seulement décrit, cette géométrie en est déduite.\n\n**Étape 2 – Énergie potentielle de pesanteur.** On prend l'origine des altitudes au niveau de l'axe O, axe vertical ascendant. L'altitude de la masse est $z_m = l\\cos\\theta$. Donc :\n$$E_{pp} = m g\\, l\\cos\\theta$$\nLe disque, homogène et centré sur O, a une énergie de pesanteur constante. La tige est sans masse.\n\n**Étape 3 – Énergie potentielle élastique.** Le fil est inextensible et ne glisse pas sur le disque. Quand le disque tourne de $\\theta$, le point d'attache se déplace de l'arc $r\\theta$. L'allongement du ressort est donc $\\Delta \\ell = r\\theta$, nul en $\\theta=0$ où le ressort est au repos. D'où :\n$$E_{pe} = \\tfrac12 k (r\\theta)^2 = \\tfrac12 k r^2\\theta^2$$\n\n**Étape 4 – Énergie potentielle totale.**\n$$E_p(\\theta) = \\tfrac12 k r^2\\theta^2 + m g l\\cos\\theta \\quad (+\\text{cte})$$\n\n**Remarque.** Pour $\\theta$ petit, $\\cos\\theta \\approx 1-\\theta^2/2$, d'où $E_p \\approx \\text{cte} + \\tfrac12(k r^2 - m g l)\\theta^2$. L'équilibre $\\theta=0$ est stable si $k r^2 > m g l$. On en déduit $r_{min}=\\sqrt{mgl/k}$, résultat utile pour la question suivante.",
+ "option": null,
+ "reponse": "E_p=\\frac{1}{2}k r^2\\theta^2+m g l\\cos\\theta+\\text{cte}",
+ "valeur_numerique": null,
+ "confiance": 0.8,
+ "_jetons_sortie": 1277
+}

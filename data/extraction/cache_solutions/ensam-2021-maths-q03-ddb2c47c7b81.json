@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Décomposition du terme général.** Pour $k\\ge1$, on cherche à écrire le terme comme une différence télescopique :\n$$\\frac{1}{k(k+1)}-\\frac{1}{(k+1)(k+2)}=\\frac{(k+2)-k}{k(k+1)(k+2)}=\\frac{2}{k(k+1)(k+2)}.$$\nOn en déduit :\n$$\\frac{1}{k(k+1)(k+2)}=\\frac12\\left(\\frac{1}{k(k+1)}-\\frac{1}{(k+1)(k+2)}\\right).$$\n\n**Étape 2 – Somme télescopique.** On pose $u_k=\\frac{1}{k(k+1)}$. Le terme général vaut $\\frac12(u_k-u_{k+1})$, donc les termes intermédiaires s'annulent :\n$$S_n=\\sum_{k=1}^{n}\\frac{1}{k(k+1)(k+2)}=\\frac12\\left(u_1-u_{n+1}\\right)=\\frac12\\left(\\frac12-\\frac{1}{(n+1)(n+2)}\\right).$$\n\n**Étape 3 – Passage à la limite.** Quand $n\\to+\\infty$, on a $\\frac{1}{(n+1)(n+2)}\\to0$. Donc :\n$$\\lim_{n\\to+\\infty}S_n=\\frac12\\times\\frac12=\\frac14.$$\n\n**Vérification rapide.** Pour $n=1$, la formule donne $S_1=\\frac12\\left(\\frac12-\\frac16\\right)=\\frac16$, ce qui est bien égal à $\\frac{1}{1\\times2\\times3}$.\n\n**Pièges à éviter.**\n- La valeur $\\frac16$ (C) n'est que le premier terme de la somme.\n- La limite ne vaut pas $+\\infty$ (D) : les termes sont en $\\frac{1}{n^3}$, donc la série converge.\n- Elle ne vaut pas $0$ (A) : la somme est croissante et vaut déjà $\\frac16$ dès $n=1$.\n\n**Réponse : B**",
+ "option": 1,
+ "reponse": "\\frac14",
+ "valeur_numerique": 0.25,
+ "confiance": 0.98,
+ "_jetons_sortie": 942
+}

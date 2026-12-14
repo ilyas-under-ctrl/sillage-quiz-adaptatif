@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : forme exponentielle.** Pour $0<x<\\frac{1}{3}$, on a $\\ln(3x)<0$, donc l'expression est bien définie. On écrit :\n$$x^{\\frac{1}{\\ln 3x}}=\\exp\\left(\\frac{\\ln x}{\\ln(3x)}\\right)=\\exp\\left(\\frac{\\ln x}{\\ln 3+\\ln x}\\right).$$\n\n**Étape 2 : limite de l'exposant.** En factorisant par $\\ln x$ :\n$$\\frac{\\ln x}{\\ln 3+\\ln x}=\\frac{1}{\\frac{\\ln 3}{\\ln x}+1}.$$\nComme $\\ln x\\to-\\infty$ quand $x\\to0^+$, on a $\\frac{\\ln 3}{\\ln x}\\to0$. L'exposant tend donc vers $1$.\n\n**Étape 3 : conclusion.** La fonction exponentielle est continue, donc la limite cherchée vaut $e^1=e$.\n\n**Pourquoi pas les autres options.**\n- B ($0$) est le piège classique : on croit qu'une base qui tend vers $0$ donne $0$. Or l'exposant tend vers $0^-$, et on est face à une forme indéterminée du type $0^0$.\n- C et D ne correspondent à aucune étape du calcul.\n\nRéponse : **A**",
+ "option": 0,
+ "reponse": "e",
+ "valeur_numerique": 2.718281828,
+ "confiance": 0.97,
+ "_jetons_sortie": 627
+}

@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Équation de fission nucléaire, conservation de Z et A",
+ "astuces": [
+  {
+   "nom": "Conservation du nombre de charge",
+   "description": "Dans une réaction nucléaire, la somme des numéros atomiques Z est la même avant et après la réaction (lois de Soddy).",
+   "role": "routine",
+   "etape": "Étape 2 : vérifier 92 = 38 + 54 + 0"
+  },
+  {
+   "nom": "Conservation du nombre de masse",
+   "description": "Dans une réaction nucléaire, la somme des nombres de masse A est conservée ; on en déduit le nombre de particules inconnues émises.",
+   "role": "cle",
+   "etape": "Étape 3 : 1 + 235 = 94 + 140 + x, d'où x = 2"
+  },
+  {
+   "nom": "Équilibrage par particule inconnue",
+   "description": "Pour une particule émise dont on ignore le nombre, on pose une inconnue x puis on résout les bilans de Z et A.",
+   "role": "routine",
+   "etape": "Étapes 1 et 4 : écriture de la forme générale puis de l'équation finale"
+  }
+ ],
+ "prerequis": [
+  "Noyau atomique, notation A/Z",
+  "Lois de Soddy (conservation de Z et A)",
+  "Fission nucléaire",
+  "Réaction en chaîne"
+ ],
+ "piege": "Oublier d'équilibrer les neutrons émis, ou ne pas vérifier que la charge Z est conservée (le neutron ayant Z = 0).",
+ "_jetons_sortie": 504
+}

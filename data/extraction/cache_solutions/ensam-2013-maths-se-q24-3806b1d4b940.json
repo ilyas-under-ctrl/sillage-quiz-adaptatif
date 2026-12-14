@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Aire d'un mouchoir.** Le côté vaut $25\\ \\mathrm{cm} = 0{,}25\\ \\mathrm{m}$. Pour un carré, $\\mathcal{A} = c^2$, donc :\n$$\\mathcal{A} = (0{,}25\\ \\mathrm{m})^2 = 0{,}0625\\ \\mathrm{m^2}.$$\n\n**Étape 2 — Nombre total de mouchoirs.** On divise l'aire totale de tissu par l'aire d'un mouchoir :\n$$N = \\frac{6\\ \\mathrm{m^2}}{0{,}0625\\ \\mathrm{m^2}} = 96 \\text{ mouchoirs}.$$\n\n**Étape 3 — Moyenne par jour.** On répartit ce total sur les 8 jours :\n$$\\frac{96}{8} = 12 \\text{ mouchoirs/jour}.$$\n\n**Piège classique :** il faut convertir avant de calculer. Si l'on mélange les unités, on obtient $\\frac{6}{25^2}$, ce qui est absurde. Il faut écrire $6\\ \\mathrm{m^2} = 60\\,000\\ \\mathrm{cm^2}$, ou bien $25\\ \\mathrm{cm} = 0{,}25\\ \\mathrm{m}$.",
+ "option": null,
+ "reponse": "12",
+ "valeur_numerique": 12,
+ "confiance": 0.98,
+ "_jetons_sortie": 581
+}

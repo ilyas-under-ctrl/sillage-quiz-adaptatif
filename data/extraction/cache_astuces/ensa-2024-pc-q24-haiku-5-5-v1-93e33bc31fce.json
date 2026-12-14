@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Projectile sans frottement, condition de passage par un point (sommet d'obstacle)",
+ "astuces": [
+  {
+   "nom": "Équation cartésienne de la trajectoire",
+   "description": "Éliminer le temps entre les équations horaires du mouvement parabolique pour obtenir z en fonction de x.",
+   "role": "cle",
+   "etape": "Étape 2 : obtention de z = -g x²/(2v²cos²α) + x tanα"
+  },
+  {
+   "nom": "Équations horaires par PFD",
+   "description": "Appliquer le principe fondamental de la dynamique sans frottement (a = g) puis projeter sur les axes pour obtenir x(t) et z(t).",
+   "role": "routine",
+   "etape": "Étape 1 : écriture de x(t) et z(t)"
+  },
+  {
+   "nom": "Valeurs remarquables des angles",
+   "description": "Utiliser cos²(45°)=1/2 et tan(45°)=1 pour simplifier l'équation de la trajectoire.",
+   "role": "routine",
+   "etape": "Étape 2 : simplification pour α = 45°"
+  },
+  {
+   "nom": "Prise en compte du rayon de l'objet",
+   "description": "Lorsqu'un objet de taille non nulle doit franchir un obstacle, la condition porte sur le centre de l'objet, décalé du rayon par rapport au point de contact.",
+   "role": "cle",
+   "etape": "Étape 3 : passage de h à z_G = h + r"
+  },
+  {
+   "nom": "Résolution de la condition de passage",
+   "description": "Imposer que la trajectoire passe par le point cible à l'abscisse donnée, puis résoudre l'équation en v0 pour obtenir la vitesse minimale.",
+   "role": "routine",
+   "etape": "Étape 4 : résolution de 10 = 15 - 10×15²/v0'²"
+  }
+ ],
+ "prerequis": [
+  "Principe fondamental de la dynamique",
+  "Mouvement dans un champ de pesanteur uniforme",
+  "Projection de vecteurs",
+  "Trajectoire parabolique",
+  "Trigonométrie des angles remarquables",
+  "Résolution d'équations du second degré simples"
+ ],
+ "piege": "Oublier le rayon de la balle et prendre z = h au lieu de z = h + r, ce qui ne donne pas la valeur exacte attendue.",
+ "_jetons_sortie": 775
+}

@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Probabilité d'une condition sur les racines d'un trinôme à coefficients aléatoires",
+ "astuces": [
+  {
+   "nom": "Univers par tirages indépendants",
+   "description": "Dénombrer l'ensemble des issues en multipliant le nombre de choix de chaque tirage indépendant, puis affecter à chaque issue la probabilité uniforme.",
+   "role": "routine",
+   "etape": "Étape 1 : construction de l'univers des couples (a,c) et probabilité 1/4 par issue"
+  },
+  {
+   "nom": "Discriminant d'un trinôme",
+   "description": "Pour une équation du second degré ax²+bx+c=0 avec a non nul, les racines réelles existent si et seulement si le discriminant b²-4ac est positif ou nul.",
+   "role": "cle",
+   "etape": "Étape 2 : traduction de la condition d'existence de racines réelles en Δ ≥ 0"
+  },
+  {
+   "nom": "Vérification du degré du polynôme",
+   "description": "S'assurer que le coefficient du terme de plus haut degré est non nul avant d'appliquer le critère du discriminant.",
+   "role": "routine",
+   "etape": "Étape 2 : justification que l'équation est bien du second degré puisque a ≠ 0"
+  },
+  {
+   "nom": "Énumération exhaustive des cas",
+   "description": "Examiner une à une toutes les issues de l'univers fini en calculant la quantité pertinente pour chacune, puis compter les cas favorables.",
+   "role": "routine",
+   "etape": "Étape 3 : évaluation du signe de Δ pour chacun des 4 couples"
+  },
+  {
+   "nom": "Probabilité par comptage de cas favorables",
+   "description": "Calculer la probabilité d'un événement en divisant le nombre d'issues favorables par le nombre total d'issues équiprobables.",
+   "role": "routine",
+   "etape": "Étape 4 : calcul de 3/4 = 0,75"
+  }
+ ],
+ "prerequis": [
+  "Équation du second degré",
+  "Discriminant",
+  "Probabilités sur univers fini",
+  "Équiprobabilité",
+  "Indépendance de tirages"
+ ],
+ "piege": "Exclure le cas Δ = 0 (racine double réelle) en ne retenant que Δ > 0 conduit à 0,5 au lieu de 0,75.",
+ "_jetons_sortie": 773
+}

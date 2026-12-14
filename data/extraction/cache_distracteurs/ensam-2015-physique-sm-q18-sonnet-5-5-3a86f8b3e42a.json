@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Seule la composante $V_x$ est prise en compte.",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as oublié la composante selon $y$ : le module est $\\sqrt{V_x^2+V_y^2}$, pas $|V_x|$. Calcule aussi $V_y=\\dfrac{dy}{dt}$ à $t=2$ s et combine les deux composantes.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "$V_y$ évaluée à $t=0$ au lieu de $t=2$ s.",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as pris $|V_y|$ à $t=0$, donc $|-3|=3$, sans utiliser l'instant demandé, et tu as ignoré $V_x$. Remplace $t$ par $2$ dans $V_y=-3+3t^2$, puis calcule $\\sqrt{V_x^2+V_y^2}$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "$V_y$ mal dérivée ou module fautif : $\\sqrt{16+(-3)^2}$ donnerait 5.",
+   "categorie": "calcul",
+   "retour": "Cette valeur ne s'obtient pas avec la dérivée correcte. Refais pas à pas : dérive $y(t)=-3t+t^3$, évalue en $t=2$, puis applique $\\sqrt{V_x^2+V_y^2}$. Attention à la dérivée de $t^3$ et à l'arithmétique sous la racine.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 549
+}

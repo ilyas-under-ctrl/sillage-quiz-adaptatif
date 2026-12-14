@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\na,b,c,d=symbols('a b c d')\nx=Symbol('x')\nP=a*x**3+b*x**2+c*x+d\ndiff=expand(P.subs(x,2015)-P.subs(x,1))\n# diff = 2014*(a*(2015**2+2015+1)+b*(2015+1)+c), multiple de 2014\nq=cancel(diff/2014)\n# on exige diff = 1 : 1 doit etre multiple de 2014\nreste=1 % 2014\nreponse=(reste==0)\n",
+ "remarque": "P(2015)-P(1) est divisible par 2014 mais vaut 1, donc A est fausse (reponse False)."
+}

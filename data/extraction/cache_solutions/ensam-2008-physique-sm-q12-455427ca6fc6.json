@@ -1,0 +1,8 @@
+{
+ "solution": "1. Courbe 1 : tension constante égale à $12\\ \\mathrm{V}$ dès $t=0$. C'est la tension aux bornes du générateur, $u_{AC}=E=12\\ \\mathrm{V}$.\n\n2. La tension aux bornes du conducteur ohmique est $u_{BC}=R\\,i(t)$ (loi d'Ohm). Elle est donc proportionnelle au courant.\n\n3. La bobine s'oppose à l'établissement du courant : à la fermeture de $K$, $i(0)=0$. Le courant croît ensuite vers $I_0=\\dfrac{E}{R+r}$. Donc $u_{BC}$ part de $0$ et tend vers $RI_0$ : c'est exactement l'allure de la courbe 2.\n\n4. Vérification : en régime permanent, $u_{BC}=10\\ \\mathrm{V}$, d'où $I_0=\\dfrac{10}{40}=0{,}25\\ \\mathrm{A}$. Alors $r=\\dfrac{E}{I_0}-R=\\dfrac{12}{0{,}25}-40=8\\ \\Omega$, valeur cohérente.\n\n5. On écarte les autres options :\n- B : $u_{AB}=E-Ri$ vaut $12\\ \\mathrm{V}$ à $t=0$ puis décroît vers $2\\ \\mathrm{V}$ ; elle n'est pas croissante.\n- C : $u_{AC}=E$ est la courbe 1.\n- D : $E+u_{BC}$ partirait de $12\\ \\mathrm{V}$, pas de $0$.\n\nRéponse : A.",
+ "option": 0,
+ "reponse": "u_{BC}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 643
+}

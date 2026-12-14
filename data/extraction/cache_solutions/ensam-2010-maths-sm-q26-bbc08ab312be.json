@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : traduire les deux conditions.** On impose que $p$ et $q$ soient racines de (*).\n- $p$ est solution : $p^2+p\\cdot p+q=0$, donc $q=-2p^2$.\n- $q$ est solution : $q^2+pq+q=0$, soit $q(q+p+1)=0$.\n\n**Étape 2 : simplifier la seconde condition.** Comme $q\\neq 0$, on peut diviser par $q$ : $q=-p-1$.\n\n**Étape 3 : éliminer $q$.** En égalant les deux expressions de $q$ : $-2p^2=-p-1$, soit $2p^2-p-1=0$. Cette équation se factorise en $(p-1)(2p+1)=0$. Donc $p=1$ ou $p=-\\tfrac12$.\n\n**Étape 4 : calculer $q$ dans chaque cas.**\n- Si $p=1$, alors $q=-2$. L'équation devient $x^2+x-2=(x-1)(x+2)=0$, de racines $1$ et $-2$ : cela convient.\n- Si $p=-\\tfrac12$, alors $q=-\\tfrac12$. L'équation devient $x^2-\\tfrac12x-\\tfrac12=0$, de racines $1$ et $-\\tfrac12$ : $p=q=-\\tfrac12$ est bien solution.\n\n**Remarque sur une méthode piège.** Utiliser les relations somme-produit ($p+q=-p$ et $pq=q$) suppose que $p$ et $q$ sont deux racines distinctes. Cette méthode ne donne que $(1,-2)$ et fait perdre le cas $p=q$.\n\n**Conclusion :** $(p,q)=(1,-2)$ ou $(p,q)=\\left(-\\tfrac12,-\\tfrac12\\right)$. Si l'on exige $p\\neq q$, seule la réponse $(p,q)=(1,-2)$ est retenue, et c'est probablement la réponse attendue au concours.",
+ "option": null,
+ "reponse": "(p,q)=(1,-2)\\ \\text{ou}\\ (p,q)=\\left(-\\tfrac12,-\\tfrac12\\right)",
+ "valeur_numerique": null,
+ "confiance": 0.8,
+ "_jetons_sortie": 1167
+}

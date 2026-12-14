@@ -1,0 +1,32 @@
+{
+ "type_exercice": "Onde progressive : déphasage entre deux points et position d'un point à une date donnée",
+ "astuces": [
+  {
+   "nom": "Déphasage spatial et distance",
+   "description": "Deux points séparés d'une distance d sur une onde progressive sont en phase si d est un multiple entier de la longueur d'onde, en opposition de phase si d est un multiple impair de la demi-longueur d'onde.",
+   "role": "cle",
+   "etape": "Identifier que d = λ, donc les points vibrent en phase."
+  },
+  {
+   "nom": "Retard temporel et périodicité",
+   "description": "Le retard temporel d'un point sur un autre vaut la distance divisée par la célérité, et une onde décalée d'une période T est identique à elle-même.",
+   "role": "routine",
+   "etape": "Calcul du retard τ = d/v = T, puis y_B(t) = y_A(t)."
+  },
+  {
+   "nom": "Lecture de l'élongation à une date donnée",
+   "description": "Pour une onde sinusoïdale, l'élongation d'un point à un instant donné se déduit de sa position relative au sommet, au creux ou à la position d'équilibre.",
+   "role": "routine",
+   "etape": "Conclure que y_B(0) = +2,0 m, donc B est au sommet."
+  }
+ ],
+ "prerequis": [
+  "Onde progressive sinusoïdale",
+  "Longueur d'onde et célérité",
+  "Période et fréquence",
+  "Déphasage entre deux points d'un milieu de propagation",
+  "Élongation d'un point"
+ ],
+ "piege": "Confondre la distance d = λ (vibration en phase) avec d = λ/2 (opposition de phase), ce qui conduirait à répondre « au creux ».",
+ "_jetons_sortie": 567
+}

@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Prolongement par continuité en 0, forme indéterminée logarithmique",
+ "astuces": [
+  {
+   "nom": "Continuité sur un intervalle ouvert",
+   "description": "Une fonction construite par sommes, quotients et compositions de fonctions continues est continue là où elle est définie ; seul le point de raccord demande une vérification.",
+   "role": "routine",
+   "etape": "Étape 1 : réduire la question à la continuité en 0"
+  },
+  {
+   "nom": "Passage par la limite à droite",
+   "description": "Pour prolonger une fonction en un point, la valeur à donner est la limite de la fonction en ce point, calculée à droite si le domaine est un intervalle commençant en ce point.",
+   "role": "cle",
+   "etape": "Étape 1 : a = limite de g quand x tend vers 0 par valeurs supérieures"
+  },
+  {
+   "nom": "Réécriture par propriétés du logarithme",
+   "description": "Transformer un logarithme de quotient en différence de logarithmes, puis regrouper les termes semblables, pour faire apparaître des expressions dont on connaît la limite.",
+   "role": "cle",
+   "etape": "Étape 2 : écrire ln(x/(x+1)) = ln x − ln(x+1) et regrouper les ln x"
+  },
+  {
+   "nom": "Croissance comparée x ln x",
+   "description": "Le produit d'une puissance positive de x par le logarithme de x tend vers 0 quand x tend vers 0 par valeurs supérieures.",
+   "role": "routine",
+   "etape": "Étape 3 : limite de x ln x / (x+1) en 0+"
+  },
+  {
+   "nom": "Continuité du logarithme en 1",
+   "description": "Par continuité de la fonction logarithme népérien en 1, la limite de ln(u(x)) est ln(l) lorsque u(x) tend vers l > 0.",
+   "role": "routine",
+   "etape": "Étape 3 : limite de ln(x+1) en 0+"
+  }
+ ],
+ "prerequis": [
+  "Continuité d'une fonction en un point",
+  "Prolongement par continuité",
+  "Limite à droite",
+  "Propriétés algébriques du logarithme népérien",
+  "Croissance comparée",
+  "Limite d'une composée"
+ ],
+ "piege": "Ne pas conclure à partir de la forme initiale ln(x/(x+1)) − ln(x)/(x+1), où les deux termes divergent en sens opposés : il faut d'abord simplifier l'expression pour lever l'indétermination.",
+ "_jetons_sortie": 826
+}

@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nfav = binomial(1,1)*binomial(1,1)*binomial(5,2)*binomial(2,1)\ntot = binomial(14,5)\nreponse = Rational(fav, tot)\noption = 1\n",
+ "remarque": "Les 14 lettres comptent S=1, M=1, A=5, R=2 ; on a 10*2=20 tirages favorables sur C(14,5)=2002, soit 10/1001."
+}

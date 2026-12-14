@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Cosinus d'un angle par la formule de duplication (demi-angle)",
+ "astuces": [
+  {
+   "nom": "Formule de duplication du cosinus",
+   "description": "Exprimer cos²x à partir de cos 2x via cos²x = (1 + cos 2x)/2, puis en déduire cos x par extraction de racine carrée lorsque cos x est positif.",
+   "role": "cle",
+   "etape": "Étape 1 : écriture de cos x comme racine de (1 + cos 2x)/2"
+  },
+  {
+   "nom": "Itération de la formule du demi-angle",
+   "description": "Réappliquer la formule du demi-angle à partir d'une valeur connue (cos π/4) pour descendre pas à pas vers un angle plus petit, en emboîtant les radicaux.",
+   "role": "cle",
+   "etape": "Étapes 2 et 3 : calcul de cos π/8 puis cos π/16"
+  },
+  {
+   "nom": "Simplification de radicaux emboîtés",
+   "description": "Mettre les quantités sous un même dénominateur et simplifier la racine d'un quotient en séparant numérateur et dénominateur.",
+   "role": "routine",
+   "etape": "Étapes 2 et 3 : simplification de sqrt((2+sqrt2)/4) en (1/2)sqrt(2+sqrt2)"
+  },
+  {
+   "nom": "Vérification numérique par approximation",
+   "description": "Comparer la valeur obtenue par une formule à une estimation numérique de la fonction pour éliminer les propositions incohérentes.",
+   "role": "routine",
+   "etape": "Étape 4 : comparaison avec cos(π/16) ≈ 0,9808"
+  }
+ ],
+ "prerequis": [
+  "Formules de duplication (cos 2x)",
+  "Valeurs remarquables du cosinus",
+  "Signe du cosinus sur [0, π/2]",
+  "Racines carrées et simplification de radicaux",
+  "Équation trigonométrique et valeur approchée"
+ ],
+ "piege": "Oublier que cos x = sqrt((1+cos 2x)/2) n'est valable que si cos x ≥ 0 (ici x = π/16 ∈ [0, π/2]) et confondre sous-radical intérieur (signe + ou −) lors des itérations.",
+ "_jetons_sortie": 755
+}

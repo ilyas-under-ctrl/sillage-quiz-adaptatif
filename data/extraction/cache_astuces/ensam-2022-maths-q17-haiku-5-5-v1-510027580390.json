@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Probabilité conditionnelle inverse, formule des probabilités composées et définition de la probabilité conditionnelle",
+ "astuces": [
+  {
+   "nom": "Traduction des données en probabilités",
+   "description": "Transformer les pourcentages et les effectifs de l'énoncé en probabilités d'événements et en probabilités conditionnelles, en identifiant précisément quel événement est conditionné.",
+   "role": "routine",
+   "etape": "Étape 1 : écriture de P(V), P(M) et P_M(V)"
+  },
+  {
+   "nom": "Formule des probabilités composées",
+   "description": "Exprimer la probabilité d'une intersection comme le produit de la probabilité d'un événement par la probabilité conditionnelle de l'autre sachant le premier.",
+   "role": "cle",
+   "etape": "Étape 2 : calcul de P(V ∩ M)"
+  },
+  {
+   "nom": "Probabilité conditionnelle par définition",
+   "description": "Calculer une probabilité conditionnelle en divisant la probabilité de l'intersection par la probabilité de l'événement conditionnant.",
+   "role": "cle",
+   "etape": "Étape 3 : calcul de P_V(M)"
+  },
+  {
+   "nom": "Interprétation du résultat",
+   "description": "Comparer la probabilité conditionnelle obtenue à la probabilité globale pour en tirer un sens concret dans le contexte de l'énoncé.",
+   "role": "routine",
+   "etape": "Étape 4 : comparaison 8 % et 20 %"
+  }
+ ],
+ "prerequis": [
+  "Probabilités conditionnelles",
+  "Formule des probabilités composées",
+  "Événements contraires et intersection",
+  "Calcul de fractions"
+ ],
+ "piege": "Confondre P_M(V), donnée par l'énoncé, avec P_V(M), la probabilité demandée, qui sont deux quantités différentes.",
+ "_jetons_sortie": 622
+}

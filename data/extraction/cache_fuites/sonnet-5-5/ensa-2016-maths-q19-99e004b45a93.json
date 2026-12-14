@@ -1,0 +1,20 @@
+{
+ "options": {
+  "1": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Tu obtiens $\\frac{1}{\\pi}+\\frac{4}{\\pi^3}$"
+  },
+  "2": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Tu as gardé seulement le terme en $\\frac{1}{\\pi^3}$ et perdu le crochet $\\left[-\\frac{x^2\\cos(\\pi x)}{\\pi}\\right]_0^1$ ainsi que le signe de $J$"
+  },
+  "3": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "l'intégrande est positive sur $[0,1]$ : le résultat ne peut pas être négatif"
+  }
+ },
+ "_jetons_sortie": 255
+}

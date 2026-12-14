@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Confond ondes lumineuses et ondes mécaniques (son).",
+   "categorie": "notion",
+   "retour": "Tu appliques aux ondes lumineuses une propriété des ondes mécaniques. La lumière est une onde électromagnétique : pense à la lumière du Soleil qui traverse l'espace avant d'atteindre la Terre.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Croit que le son va plus vite dans le milieu le moins dense.",
+   "categorie": "notion",
+   "retour": "Tu prends la lumière pour modèle : elle est plus rapide dans l'air que dans l'eau. Pour le son, c'est la compressibilité et la rigidité du milieu qui comptent ; compare les célérités typiques dans l'air et dans l'eau.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Inverse la relation entre indice et longueur d'onde.",
+   "categorie": "signe",
+   "retour": "Tu as inversé le sens de l'inégalité. Utilise $\\lambda = \\lambda_0/n$ : dans un milieu d'indice plus grand, la vitesse diminue, et la longueur d'onde aussi. Compare alors $n_{verre}$ et $n_{air}$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 446
+}

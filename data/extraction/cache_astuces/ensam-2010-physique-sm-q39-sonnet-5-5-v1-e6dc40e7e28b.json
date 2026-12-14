@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Relation entre demi-vie et constante radioactive (décroissance radioactive)",
+ "astuces": [
+  {
+   "nom": "Loi de décroissance exponentielle",
+   "description": "Partir de l'expression du nombre de noyaux restants en fonction du temps, N(t)=N_0 e^{-\\lambda t}, comme base de tout calcul en radioactivité.",
+   "role": "routine",
+   "etape": "Étape 1 : écrire N(t)"
+  },
+  {
+   "name": "Traduire la définition en équation",
+   "nom": "Traduction de la définition de la demi-vie",
+   "description": "Convertir une définition en condition mathématique : à t = t_{1/2}, le nombre de noyaux vaut la moitié du nombre initial.",
+   "role": "cle",
+   "etape": "Étape 2 : poser N(t_{1/2}) = N_0/2"
+  },
+  {
+   "nom": "Passage au logarithme népérien",
+   "description": "Isoler l'exponentielle puis appliquer ln aux deux membres pour faire descendre l'exposant et résoudre l'équation.",
+   "role": "routine",
+   "etape": "Étapes 3 et 4 : simplifier N_0, prendre ln, isoler t_{1/2}"
+  }
+ ],
+ "prerequis": [
+  "Loi de décroissance radioactive",
+  "Définition de la demi-vie",
+  "Fonctions exponentielle et logarithme népérien"
+ ],
+ "piege": "Oublier le signe : ln(1/2) = -ln 2, d'où une demi-vie positive ; ou confondre t_{1/2} avec la durée de vie moyenne 1/\\lambda.",
+ "_jetons_sortie": 543
+}

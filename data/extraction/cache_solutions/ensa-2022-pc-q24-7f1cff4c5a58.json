@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Système et forces.** On étudie le solide S dans un référentiel terrestre supposé galiléen. On néglige les frottements. S subit trois forces :\n- son poids $\\vec P$ ;\n- la réaction $\\vec R$ de la planche, perpendiculaire à celle-ci ;\n- la tension $\\vec T$ du ressort, dirigée vers le clou, donc vers le haut de la pente.\n\n**Étape 2 – Condition d'équilibre.** S étant immobile, $\\vec P+\\vec R+\\vec T=\\vec 0$.\n\n**Étape 3 – Projection sur la pente.** On choisit un axe parallèle à la planche, orienté vers le bas de la pente.\n- La composante du poids vaut $mg\\sin\\alpha$.\n- La réaction a une composante nulle, car elle est perpendiculaire à l'axe.\n- La tension a pour composante $-T$.\n\nOn obtient donc $mg\\sin\\alpha - T = 0$.\n\n**Étape 4 – Tension du ressort.** Le solide pend vers le bas de la pente, donc le ressort est allongé : $l_e>l_0$. D'après la loi de Hooke, $T=k(l_e-l_0)$.\n\n**Étape 5 – Résultat.** On en déduit $mg\\sin\\alpha=k(l_e-l_0)$, soit :\n$$\\sin\\alpha=\\frac{k}{mg}(l_e-l_0)$$\nC'est la proposition C.\n\n**Pourquoi écarter les autres propositions :**\n- A est l'erreur de signe classique : elle donnerait $\\sin\\alpha<0$, puisque $l_e>l_0$.\n- B emploie $\\tan\\alpha$, ce qui serait le cas d'une force horizontale, pas d'une projection le long de la pente.\n- D confond l'allongement $l_e-l_0$ avec la longueur $l_e$.\n\n**Réponse : C**",
+ "option": 2,
+ "reponse": "\\sin\\alpha=\\frac{k}{mg}(l_e-l_0)",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 824
+}

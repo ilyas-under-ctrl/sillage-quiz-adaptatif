@@ -1,0 +1,8 @@
+{
+ "solution": "1) L'impédance d'un condensateur idéal de capacité $C$ en régime sinusoïdal de pulsation $\\omega$ est :\n$$Z_C = \\frac{1}{C\\omega}$$\n\n2) Un régime continu correspond à une fréquence nulle, donc $\\omega = 0$. Alors :\n$$Z_C = \\frac{1}{C\\omega} \\xrightarrow[\\omega \\to 0]{} +\\infty$$\n\n3) Interprétation physique : en régime permanent continu, le condensateur est chargé. On a $u_C = \\text{cste}$, donc $i = C\\dfrac{du_C}{dt} = 0$. Le condensateur se comporte comme un interrupteur ouvert : son impédance est infinie, et non très faible.\n\n4) Piège classique : c'est la bobine idéale qui a une impédance nulle en continu, car $Z_L = L\\omega = 0$. Elle se comporte alors comme un fil.\n\nL'affirmation est donc fausse : réponse « Faux ».",
+ "option": 1,
+ "reponse": "\\text{Faux}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 424
+}

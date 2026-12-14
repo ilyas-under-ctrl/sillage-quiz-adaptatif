@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = Symbol('x', positive=True)\nf = log(x)/sqrt(x) - x*exp(x)/(1+exp(x))\nm = limit(f/x, x, oo)\np = limit(f - m*x, x, oo)\nreponse = (m, p)\n",
+ "remarque": "Asymptote oblique attendue y = -x (pente -1, ordonnée à l'origine 0), car f(x)+x tend vers 0."
+}

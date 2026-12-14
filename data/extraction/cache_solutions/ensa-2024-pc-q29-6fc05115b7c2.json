@@ -1,0 +1,8 @@
+{
+ "solution": "1. L'énergie du circuit est entièrement électrique aux instants où $u_C$ est maximale, car alors $i=C\\,\\dfrac{du_C}{dt}=0$. Elle vaut $E=\\dfrac12 C\\,U_{max}^2$.\n\n2. Lecture de l'oscillogramme (estimée, la figure étant peu nette) :\n- premier maximum : environ $4$ divisions, soit $U_1 = 4\\times 2 = 8\\ \\mathrm{V}$ ;\n- second maximum : environ $2$ divisions, soit $U_2 \\approx 2\\times2 = 4\\ \\mathrm{V}$.\n\n3. Énergie aux deux maxima :\n$$E_1=\\tfrac12\\times10\\times10^{-9}\\times 8^2=3{,}2\\times10^{-7}\\ \\mathrm{J}$$\n$$E_2=\\tfrac12\\times10\\times10^{-9}\\times 4^2=0{,}8\\times10^{-7}\\ \\mathrm{J}$$\n\n4. L'énergie dissipée par effet Joule est la diminution de l'énergie totale :\n$$E_J=E_1-E_2\\approx2{,}4\\times10^{-7}\\ \\mathrm{J}$$\nLa proposition la plus proche est A, $2{,}45\\times10^{-7}\\ \\mathrm{J}$. Elle correspond à $U_1^2-U_2^2=49\\ \\mathrm{V^2}$, soit $U_2\\approx3{,}9\\ \\mathrm{V}$ si $U_1=8\\ \\mathrm{V}$, ce qui reste compatible avec la lecture.\n\n5. Les options C et D sont $100$ fois trop grandes : c'est l'erreur classique sur la conversion $1\\ \\mathrm{nF}=10^{-9}\\ \\mathrm{F}$. L'option B supposerait une amplitude initiale nettement plus grande que celle lue sur la figure.\n\nRéponse : A",
+ "option": 0,
+ "reponse": "E_J \\approx 2{,}45\\times10^{-7}\\ \\mathrm{J}",
+ "valeur_numerique": 2.45e-07,
+ "confiance": 0.6,
+ "_jetons_sortie": 1470
+}

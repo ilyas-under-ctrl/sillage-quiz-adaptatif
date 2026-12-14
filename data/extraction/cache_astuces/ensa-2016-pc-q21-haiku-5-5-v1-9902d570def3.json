@@ -1,0 +1,32 @@
+{
+ "type_exercice": "Vitesse d'une onde mesurée par décalage temporel sur oscilloscope",
+ "astuces": [
+  {
+   "nom": "Lecture du retard à l'oscilloscope",
+   "description": "Convertir un décalage horizontal mesuré en divisions en durée, en multipliant le nombre de divisions par le coefficient de balayage.",
+   "role": "routine",
+   "etape": "Étape 1 : calcul de τ = n·b"
+  },
+  {
+   "nom": "Vitesse par distance sur retard",
+   "description": "Quand une onde parcourt une distance connue pendant une durée mesurée, sa vitesse est le quotient de la distance par la durée.",
+   "role": "cle",
+   "etape": "Étape 2 : relation v = d/τ, identifiée à partir de la distance entre récepteurs"
+  },
+  {
+   "nom": "Application numérique et ordre de grandeur",
+   "description": "Effectuer le quotient avec les unités du SI puis comparer le résultat aux propositions en retenant la plus proche.",
+   "role": "routine",
+   "etape": "Étape 3 et 4 : calcul de v et choix de la proposition"
+  }
+ ],
+ "prerequis": [
+  "Ondes mécaniques progressives",
+  "Célérité d'une onde",
+  "Oscilloscope : coefficient de balayage",
+  "Conversion d'unités (ms en s)",
+  "Ultrasons"
+ ],
+ "piege": "Choisir la proposition 340 m/s, valeur usuelle de la vitesse du son, au lieu de la valeur issue de la mesure (≈ 333 m/s, donc 335 m/s).",
+ "_jetons_sortie": 529
+}

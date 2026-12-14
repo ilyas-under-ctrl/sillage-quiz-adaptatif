@@ -1,0 +1,32 @@
+{
+ "type_exercice": "Limite d'une suite avec terme oscillant borné",
+ "astuces": [
+  {
+   "nom": "Factorisation par le terme dominant",
+   "description": "Factoriser numérateur et dénominateur par le terme de plus haut degré pour faire apparaître des quotients tendant vers 0.",
+   "role": "cle",
+   "etape": "Étape 1 : factorisation par n au numérateur et au dénominateur"
+  },
+  {
+   "nom": "Encadrement d'un terme borné",
+   "description": "Un terme borné multiplié ou divisé par une quantité tendant vers l'infini tend vers 0, par encadrement (théorème des gendarmes).",
+   "role": "cle",
+   "etape": "Étape 2 : limite de (-1)^n / n égale à 0"
+  },
+  {
+   "nom": "Opérations sur les limites",
+   "description": "La limite d'un quotient est le quotient des limites, à condition que la limite du dénominateur soit non nulle.",
+   "role": "routine",
+   "etape": "Étape 3 : passage à la limite dans le quotient"
+  }
+ ],
+ "prerequis": [
+  "Limite de suite",
+  "Théorème des gendarmes",
+  "Suites bornées",
+  "Opérations sur les limites",
+  "Limite de 1/n"
+ ],
+ "piege": "Le terme (-1)^n n'a pas de limite, mais divisé par n il tend vers 0 : ne pas conclure à une divergence.",
+ "_jetons_sortie": 464
+}

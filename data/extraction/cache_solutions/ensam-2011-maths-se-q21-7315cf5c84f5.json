@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Reformulation.** On pose $f(x)=x^2+\\sqrt{x}$ sur $[0,1]$. L'équation équivaut à $f(x)=\\beta$.\n\n**Étape 2 — Monotonie.** $f$ est continue sur $[0,1]$. Elle est strictement croissante, comme somme de deux fonctions strictement croissantes sur $[0,1]$ : $x\\mapsto x^2$ et $x\\mapsto\\sqrt{x}$. On peut aussi le voir par la dérivée : $f'(x)=2x+\\dfrac{1}{2\\sqrt{x}}>0$ pour $x\\in]0,1]$.\n\n**Étape 3 — Image de l'intervalle.** On calcule $f(0)=0$ et $f(1)=1+1=2$. D'après le théorème des valeurs intermédiaires, l'image de $[0,1]$ par $f$ est $[0,2]$.\n\n**Étape 4 — Bijection.** $f$ est continue et strictement monotone, donc elle réalise une bijection de $[0,1]$ sur $[0,2]$.\n\n**Étape 5 — Conclusion.**\n- Si $\\beta\\in[0,2]$, l'équation admet exactement une racine dans $[0,1]$.\n- Si $\\beta<0$ ou $\\beta>2$, elle n'en admet aucune.\n\nLa condition cherchée est donc $\\beta\\in[0,2]$.",
+ "option": null,
+ "reponse": "\\beta\\in[0,2]",
+ "valeur_numerique": null,
+ "confiance": 0.9,
+ "_jetons_sortie": 639
+}

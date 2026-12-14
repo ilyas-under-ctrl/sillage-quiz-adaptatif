@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : poser $u$.** On pose $u(x) = 1+(\\ln x)^2$, fonction dérivable sur $]0,+\\infty[$.\n\n**Étape 2 : calculer $u'$.** Par dérivation d'une composée :\n$$u'(x) = 2\\ln x \\cdot \\frac{1}{x} = \\frac{2\\ln x}{x}.$$\n\n**Étape 3 : reconnaître la forme $\\dfrac{u'}{u}$.** On a alors\n$$f(x) = \\frac{u'(x)}{u(x)}.$$\nDe plus, $u(x) \\geq 1 > 0$ pour tout $x > 0$.\n\n**Étape 4 : primitives de $f$.** Une primitive de $\\dfrac{u'}{u}$ avec $u > 0$ est $\\ln(u)$. Les primitives de $f$ sur $]0,+\\infty[$ sont donc\n$$F(x) = \\ln\\left(1+(\\ln x)^2\\right) + C, \\quad C \\in \\mathbb{R}.$$\n\n**Étape 5 : condition $F(1) = 0$.** Comme $\\ln 1 = 0$, on obtient $F(1) = \\ln(1) + C = C$. La condition impose donc $C = 0$.\n\n**Étape 6 : vérification rapide.** On a $F'(x) = \\dfrac{2\\ln x / x}{1+(\\ln x)^2} = f(x)$, ce qui confirme le résultat.\n\n**Pourquoi écarter les autres options :**\n- B : $(\\ln x)^2$ a pour dérivée $\\dfrac{2\\ln x}{x}$. Il manque le dénominateur $1+(\\ln x)^2$.\n- C : sa dérivée vaut $2f$, à cause du facteur 2 en trop.\n- D : ce n'est pas une primitive de $f$.\n\n**Réponse : A.**",
+ "option": 0,
+ "reponse": "\\ln\\left(1+(\\ln x)^2\\right)",
+ "valeur_numerique": null,
+ "confiance": 0.98,
+ "_jetons_sortie": 775
+}

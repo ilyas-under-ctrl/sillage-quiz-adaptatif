@@ -1,0 +1,30 @@
+{
+ "type_exercice": "Dénombrement : nombre de grilles de réponses d'un QCM (p-listes)",
+ "astuces": [
+  {
+   "nom": "Modélisation par p-liste",
+   "description": "Traduire une configuration où chaque position reçoit un choix parmi un même ensemble par un p-uplet d'éléments de cet ensemble (arrangements avec répétition).",
+   "role": "cle",
+   "etape": "Modéliser une grille comme une 20-liste d'un ensemble à 4 éléments"
+  },
+  {
+   "nom": "Principe multiplicatif",
+   "description": "Lorsque les choix successifs sont indépendants, le nombre total de possibilités est le produit du nombre de possibilités à chaque choix.",
+   "role": "routine",
+   "etape": "Multiplier 4 possibilités pour chacune des 20 questions"
+  },
+  {
+   "nom": "Identifier base et exposant",
+   "description": "Dans un dénombrement de p-listes parmi n éléments, la base est le nombre de choix par position et l'exposant le nombre de positions.",
+   "role": "routine",
+   "etape": "Écrire le résultat sous la forme 4^20 et non 20^4"
+  }
+ ],
+ "prerequis": [
+  "Principe multiplicatif",
+  "p-listes (arrangements avec répétition)",
+  "Puissances"
+ ],
+ "piege": "Inverser la base et l'exposant (20^4 au lieu de 4^20) ou additionner les choix au lieu de les multiplier.",
+ "_jetons_sortie": 483
+}

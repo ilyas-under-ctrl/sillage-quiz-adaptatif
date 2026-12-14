@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Domaine.** La fonction $f(x)=\\dfrac{\\sin(\\sqrt x)}{\\sqrt x}$ est définie et continue sur $]0,+\\infty[$. Elle admet donc des primitives sur cet intervalle.\n\n**Étape 2 — Reconnaître une forme $u'\\,\\sin(u)$.** On pose $u(x)=\\sqrt x$. Alors $u'(x)=\\dfrac{1}{2\\sqrt x}$. On peut donc écrire :\n$$f(x)=2\\cdot\\frac{1}{2\\sqrt x}\\,\\sin(\\sqrt x)=2\\,u'(x)\\sin(u(x)).$$\n\n**Étape 3 — Primitive.** Par la dérivée d'une composée, $\\big(-\\cos(u)\\big)'=u'\\sin(u)$. Une primitive de $f$ est donc :\n$$F(x)=-2\\cos(\\sqrt x).$$\n\n**Étape 4 — Vérification.** On dérive :\n$$F'(x)=-2\\cdot\\left(-\\sin(\\sqrt x)\\right)\\cdot\\frac{1}{2\\sqrt x}=\\frac{\\sin(\\sqrt x)}{\\sqrt x}.$$\nOn retrouve bien $f(x)$.\n\n**Étape 5 — Ensemble des primitives.** Sur l'intervalle $]0,+\\infty[$, deux primitives diffèrent d'une constante. D'où :\n$$P=\\left\\{\\,x\\mapsto -2\\cos(\\sqrt x)+C,\\ C\\in\\mathbb{R}\\,\\right\\}.$$\n\n**Piège à éviter :** oublier le facteur $2$ qui provient de la dérivée $\\dfrac{1}{2\\sqrt x}$ de $\\sqrt x$.",
+ "option": null,
+ "reponse": "P=\\left\\{x\\mapsto -2\\cos(\\sqrt{x})+C,\\ C\\in\\mathbb{R}\\right\\} \\text{ sur } ]0,+\\infty[",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 863
+}

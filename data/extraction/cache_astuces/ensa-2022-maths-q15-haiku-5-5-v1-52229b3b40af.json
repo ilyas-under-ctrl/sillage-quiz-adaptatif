@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Puissance d'un complexe par forme exponentielle (formule de Moivre)",
+ "astuces": [
+  {
+   "nom": "Module et argument",
+   "description": "Écrire un nombre complexe sous forme exponentielle en calculant son module et son argument à partir de sa partie réelle et de sa partie imaginaire.",
+   "role": "cle",
+   "etape": "Étape 1 : passage de z = √3 + i à 2e^{iπ/6}"
+  },
+  {
+   "nom": "Formule de Moivre",
+   "description": "Élever un complexe sous forme exponentielle à une puissance entière en élevant son module à cette puissance et en multipliant son argument par le même exposant.",
+   "role": "cle",
+   "etape": "Étape 2 : calcul de z^5 = 32 e^{i5π/6}"
+  },
+  {
+   "nom": "Forme algébrique depuis l'exponentielle",
+   "description": "Revenir à la forme algébrique a + ib en utilisant les valeurs remarquables du cosinus et du sinus.",
+   "role": "routine",
+   "etape": "Étape 2 : passage à −16√3 + 16i"
+  },
+  {
+   "nom": "Comparaison avec le conjugué",
+   "description": "Exprimer le conjugué d'un complexe puis identifier un multiple réel de ce conjugué en comparant parties réelle et imaginaire.",
+   "role": "routine",
+   "etape": "Étape 3 : identification de z^5 à −16 z̄"
+  },
+  {
+   "nom": "Vérification par modules et arguments",
+   "description": "Contrôler un résultat en comparant les modules et les arguments des deux membres d'une égalité complexe.",
+   "role": "routine",
+   "etape": "Vérification finale"
+  }
+ ],
+ "prerequis": [
+  "Forme trigonométrique et exponentielle d'un complexe",
+  "Module et argument",
+  "Formule de Moivre",
+  "Conjugué d'un complexe",
+  "Valeurs remarquables de cos et sin"
+ ],
+ "piege": "Oublier que l'argument de −16 z̄ n'est pas celui de z̄ (il faut ajouter π), et confondre module et puissance lors de la comparaison des options.",
+ "_jetons_sortie": 710
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Critère de divisibilité par 9.** Un entier est congru modulo 9 à la somme de ses chiffres, car $10 \\equiv 1 \\pmod 9$, donc $10^k \\equiv 1 \\pmod 9$ pour tout $k$.\n\n**Étape 2 — Écriture de $x$.** Notons $x = \\overline{abcdef}$, avec $a \\neq 0$. On a alors $x \\equiv a+b+c+d+e+f \\pmod 9$.\n\n**Étape 3 — Écriture de $y$.** En déplaçant le premier chiffre à la fin, on obtient $y = \\overline{bcdefa}$. Ses chiffres sont les mêmes que ceux de $x$, seul l'ordre change. Si $b=0$, $y$ a moins de chiffres, mais la somme des chiffres reste identique. Donc $y \\equiv a+b+c+d+e+f \\equiv x \\pmod 9$.\n\n**Étape 4 — Conclusion.** Comme $9 \\mid x$, on a $x \\equiv 0 \\pmod 9$, donc $y \\equiv 0 \\pmod 9$. Le reste de la division de $y$ par 9 est $0$.\n\n**Vérification sur un exemple :** $x = 123453$ a pour somme des chiffres $18$, donc $9 \\mid x$. On obtient $y = 234531$, de somme des chiffres $18$, et en effet $9 \\mid y$.\n\nLes propositions B, C et D sont à écarter : une permutation des chiffres ne modifie jamais le reste modulo 9.\n\n**Réponse : A**",
+ "option": 0,
+ "reponse": "0",
+ "valeur_numerique": 0,
+ "confiance": 0.98,
+ "_jetons_sortie": 688
+}

@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx=Symbol('x',positive=True)\ng=log(2*sqrt(2)*x/(1+x**2))\nsol=solve(Eq(diff(g,x,2),0),x)\nreponse=simplify(sol[0])",
+ "remarque": "g''=(x^4-4x^2-1)/(x^2(1+x^2)^2) change de signe en x=sqrt(2+sqrt5), donc il y a un point d'inflexion."
+}

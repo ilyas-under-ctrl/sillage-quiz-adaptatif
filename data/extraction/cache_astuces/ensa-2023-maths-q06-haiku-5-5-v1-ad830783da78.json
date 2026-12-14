@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Limite en +∞ avec exponentielle et sinus, forme indéterminée ∞×0",
+ "astuces": [
+  {
+   "nom": "Changement de variable vers 0",
+   "description": "Poser une nouvelle variable qui tend vers 0 pour ramener une limite en l'infini à une limite en un point fini.",
+   "role": "cle",
+   "etape": "Étape 1 : poser t = e^{-x}, avec t → 0⁺ quand x → +∞"
+  },
+  {
+   "nom": "Réécriture en quotient",
+   "description": "Exprimer un facteur comme l'inverse d'une variable pour transformer un produit en quotient dont le numérateur et le dénominateur sont liés à la même variable.",
+   "role": "routine",
+   "etape": "Étape 2 : remplacer e^x par 1/t pour obtenir sin t / t"
+  },
+  {
+   "nom": "Limite usuelle du sinus cardinal",
+   "description": "Utiliser la limite de sin(t)/t en 0, égale à 1, qui se justifie comme nombre dérivé de sin en 0.",
+   "role": "cle",
+   "etape": "Étape 3 : appliquer lim sin t / t = 1 quand t → 0"
+  },
+  {
+   "nom": "Reconnaissance de forme indéterminée",
+   "description": "Identifier qu'un produit d'un facteur tendant vers l'infini par un facteur tendant vers 0 est une forme indéterminée qui ne peut pas être conclue directement.",
+   "role": "routine",
+   "etape": "Justification du rejet de la proposition A"
+  }
+ ],
+ "prerequis": [
+  "Limites usuelles",
+  "Limite de sin(t)/t en 0",
+  "Nombre dérivé",
+  "Fonction exponentielle",
+  "Changement de variable dans une limite",
+  "Formes indéterminées"
+ ],
+ "piege": "Croire que sin(e^{-x}) → 0 domine et conclure 0, alors que le produit e^x × sin(e^{-x}) est une forme indéterminée ∞×0.",
+ "_jetons_sortie": 668
+}

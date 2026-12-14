@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Raie spectrale de l'atome d'hydrogène, longueur d'onde d'émission entre deux niveaux",
+ "astuces": [
+  {
+   "nom": "Conservation de l'énergie du photon",
+   "description": "L'énergie du photon émis lors d'une transition est égale à la différence entre les niveaux d'énergie initial et final.",
+   "role": "cle",
+   "etape": "Étape 1 : écrire ΔE = E_n − E_1 pour la désexcitation vers le fondamental"
+  },
+  {
+   "nom": "Relation de Planck-Einstein",
+   "description": "L'énergie d'un photon est liée à sa longueur d'onde par E = hc/λ.",
+   "role": "cle",
+   "etape": "Étape 3 : relier ΔE à la longueur d'onde λ"
+  },
+  {
+   "nom": "Simplification d'expression algébrique",
+   "description": "Mettre une somme de fractions au même dénominateur pour obtenir une expression factorisée.",
+   "role": "routine",
+   "etape": "Étape 2 : écrire −E_0/n² + E_0 = E_0(n²−1)/n²"
+  },
+  {
+   "nom": "Isolement de la variable",
+   "description": "Égaler deux expressions équivalentes d'une même grandeur puis isoler l'inconnue en inversant la relation.",
+   "role": "routine",
+   "etape": "Étape 4 : égaler les deux expressions de ΔE et isoler λ"
+  },
+  {
+   "nom": "Vérification numérique par cas particulier",
+   "description": "Tester la formule littérale avec une valeur entière simple et convertir les unités pour contrôler l'ordre de grandeur.",
+   "role": "routine",
+   "etape": "Étape 5 : calcul pour n = 2 en joules, résultat ≈ 121 nm"
+  }
+ ],
+ "prerequis": [
+  "Niveaux d'énergie de l'atome d'hydrogène (modèle de Bohr)",
+  "Conservation de l'énergie",
+  "Relation de Planck-Einstein",
+  "Célérité et longueur d'onde",
+  "Conversion d'unités (eV en J)",
+  "Séries spectrales (Lyman, Balmer)"
+ ],
+ "piege": "Oublier que l'état fondamental correspond à n = 1 et non à n = 0, ou confondre le signe de ΔE et ainsi obtenir une longueur d'onde négative.",
+ "_jetons_sortie": 782
+}

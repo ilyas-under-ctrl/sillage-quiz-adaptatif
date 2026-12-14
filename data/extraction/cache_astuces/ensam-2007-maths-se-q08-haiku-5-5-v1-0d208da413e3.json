@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Équation fonctionnelle avec continuité, racines itérées",
+ "astuces": [
+  {
+   "nom": "Itération par racines carrées",
+   "description": "Pour une relation f(x²)=f(x), remplacer x par sa racine carrée puis itérer afin de rapprocher l'argument de 1 (ou de 0 par puissances).",
+   "role": "cle",
+   "etape": "Étape 1 : f(x)=f(x^{1/2^n}) pour x>0"
+  },
+  {
+   "nom": "Passage à la limite par continuité",
+   "description": "Utiliser la continuité de f en un point pour transformer f(suite qui tend vers ce point) en la valeur de f en ce point.",
+   "role": "cle",
+   "etape": "Étapes 2 et 3 : limites en 1 puis en 0"
+  },
+  {
+   "nom": "Puissances itérées vers 0",
+   "description": "Pour 0<x<1, les puissances x^{2^n} tendent vers 0, ce qui permet d'exploiter la continuité en 0.",
+   "role": "routine",
+   "etape": "Étape 3 : raccord f(0)=f(1)"
+  },
+  {
+   "nom": "Exploitation de la relation pour x négatif",
+   "description": "Si x<0, son carré est strictement positif, donc la relation ramène la valeur de f en x à celle en un réel positif déjà traité.",
+   "role": "routine",
+   "etape": "Étape 4 : cas x<0"
+  }
+ ],
+ "prerequis": [
+  "Continuité en un point",
+  "Limites de suites",
+  "Fonctions puissances et logarithme",
+  "Équations fonctionnelles",
+  "Récurrence"
+ ],
+ "piege": "Oublier le cas x<0 ou ne pas utiliser la continuité en 0 pour raccorder f(0) : sans elle, f pourrait prendre une valeur différente en 0.",
+ "_jetons_sortie": 607
+}

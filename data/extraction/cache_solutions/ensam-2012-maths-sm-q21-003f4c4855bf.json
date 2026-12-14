@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Le rayon.** Les droites $D_1 : 2x-y+1=0$ et $D_2 : 2x-y+7=0$ sont parallèles. Un cercle tangent aux deux a pour diamètre la distance qui les sépare :\n$$d(D_1,D_2)=\\frac{|7-1|}{\\sqrt{2^2+1^2}}=\\frac{6}{\\sqrt5}\\quad\\Longrightarrow\\quad R=\\frac{3}{\\sqrt5}=\\frac{3\\sqrt5}{5}.$$\n\n**Étape 2 – Position du centre entre les parallèles.** Le centre $\\Omega$ est équidistant de $D_1$ et $D_2$. Il est donc sur la droite médiane $y=2x+4$. On note $\\Omega(a,\\,2a+4)$.\n\n**Étape 3 – Tangence à la troisième droite.** La troisième droite s'écrit $D_3 : x+2y=0$. On impose $d(\\Omega,D_3)=R$ :\n$$\\frac{|a+2(2a+4)|}{\\sqrt5}=\\frac{3}{\\sqrt5}\\iff|5a+8|=3\\iff a=-1\\ \\text{ou}\\ a=-\\frac{11}{5}.$$\n\n**Étape 4 – Les deux centres.**\n- Pour $a=-1$ : $\\Omega_1(-1,\\,2)$.\n- Pour $a=-\\frac{11}{5}$ : $2a+4=-\\frac{2}{5}$, d'où $\\Omega_2\\left(-\\frac{11}{5},\\,-\\frac25\\right)$.\n\n**Étape 5 – Vérification pour $\\Omega_1$.** On trouve $|2(-1)-2+1|=3$, $|-2-2+7|=3$ et $|-1+4|=3$. Les trois distances valent bien $\\frac{3}{\\sqrt5}$.\n\n**Étape 6 – Conclusion.** Il y a deux cercles solutions, symétriques par rapport à $D_3$, qui est perpendiculaire aux deux parallèles :\n- $\\mathcal C_1$ : centre $\\Omega(-1,2)$, rayon $R=\\frac{3\\sqrt5}{5}$, d'équation $(x+1)^2+(y-2)^2=\\frac95$ ;\n- $\\mathcal C_2$ : centre $\\Omega\\left(-\\frac{11}{5},-\\frac25\\right)$, même rayon.",
+ "option": null,
+ "reponse": "\\Omega(-1,2),\\ R=\\frac{3\\sqrt5}{5}\\ :\\ (x+1)^2+(y-2)^2=\\frac95\\quad(\\text{ou }\\Omega(-\\tfrac{11}{5},-\\tfrac25),\\ R=\\tfrac{3\\sqrt5}{5})",
+ "valeur_numerique": null,
+ "confiance": 0.88,
+ "_jetons_sortie": 1452
+}

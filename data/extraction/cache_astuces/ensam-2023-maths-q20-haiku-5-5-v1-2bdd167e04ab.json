@@ -1,0 +1,47 @@
+{
+ "type_exercice": "Limite en 1 avec logarithme et racine, forme indéterminée 0/0 par changement de variable",
+ "astuces": [
+  {
+   "nom": "Forme indéterminée 0/0",
+   "description": "Identifier la forme indéterminée en étudiant séparément le comportement du numérateur et du dénominateur au voisinage du point considéré.",
+   "role": "routine",
+   "etape": "Étape 1 : détermination de la forme 0/0"
+  },
+  {
+   "nom": "Changement de variable",
+   "description": "Poser une nouvelle variable t égale à une fonction de x (ici le logarithme) pour ramener la limite à un point plus simple, en vérifiant le sens de la convergence.",
+   "role": "cle",
+   "etape": "Étape 2 : passage à t = ln x"
+  },
+  {
+   "nom": "Limite usuelle de l'exponentielle",
+   "description": "Utiliser la limite de (e^u − 1)/u en 0 pour remplacer une expression exponentielle proche de 1 par un équivalent simple.",
+   "role": "cle",
+   "etape": "Étape 3 : équivalent du dénominateur e^{t/2} − 1"
+  },
+  {
+   "nom": "Croissances comparées",
+   "description": "Déterminer la limite d'un produit de la forme u·e^{au} quand u tend vers l'infini, grâce aux croissances comparées de l'exponentielle et des puissances.",
+   "role": "routine",
+   "etape": "Étape 4 : limite de u e^{2u} quand u tend vers moins l'infini"
+  },
+  {
+   "nom": "Écriture par produit de facteurs",
+   "description": "Réécrire la fonction comme produit d'un facteur dont on connaît la limite et d'un facteur dont la limite se calcule séparément, afin de conclure par produit de limites.",
+   "role": "routine",
+   "etape": "Étape 3 : factorisation de f(x)"
+  }
+ ],
+ "prerequis": [
+  "Logarithme népérien",
+  "Exponentielle",
+  "Racine carrée",
+  "Changement de variable dans une limite",
+  "Limites usuelles",
+  "Croissances comparées",
+  "Limites à gauche",
+  "Forme indéterminée"
+ ],
+ "piege": "Oublier que t = ln x tend vers 0 par valeurs négatives, donc que 2/t tend vers moins l'infini et que le signe de la limite n'est pas évident à première vue.",
+ "_jetons_sortie": 783
+}

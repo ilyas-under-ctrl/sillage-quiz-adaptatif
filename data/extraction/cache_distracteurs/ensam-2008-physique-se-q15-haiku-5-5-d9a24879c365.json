@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "confusion entre variation de courant et de tension",
+   "categorie": "notion",
+   "retour": "Tu confonds la grandeur que la bobine empêche de varier brusquement : c'est l'intensité $i$, qui vérifie $u_L = L\\dfrac{di}{dt} + r\\,i$, et non la tension. Reprends la relation qui relie la tension aux bornes de la bobine à $\\dfrac{di}{dt}$ pour voir ce qui est réellement continu.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "lecture de la voie A prise pour la tension aux bornes de la bobine",
+   "categorie": "lecture_enonce",
+   "retour": "Vérifie quels points le circuit relie à la voie A : elle est branchée entre le point commun à la résistance et à la bobine et la masse. La tension qu'elle mesure est donc celle aux bornes de $R$, soit $u_R = R\\,i$, et non celle de la bobine.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "énergie magnétique prise proportionnelle à $\\sqrt{i}$ au lieu de $i^2$",
+   "categorie": "formule",
+   "retour": "Rappelle l'expression de l'énergie stockée dans une bobine, $\\mathcal{E} = \\dfrac{1}{2} L i^2$. L'intensité intervient au carré, pas sous une racine : refais la comparaison de dépendance en $i$ avec cette formule.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 522
+}

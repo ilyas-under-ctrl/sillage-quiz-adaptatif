@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Cardinaux.** $E=\\{a,b,c,d,e,f,g\\}$ a $\\operatorname{card}(E)=7$ éléments. $A=\\{a,b,d,f\\}$ a $\\operatorname{card}(A)=4$ éléments.\n\n**Étape 2 — Principe de dénombrement.** Définir une application $\\varphi : E \\to A$, c'est associer à chacun des 7 éléments de $E$ une image dans $A$. Pour chaque élément, il y a 4 choix possibles, indépendants des autres.\n\n**Étape 3 — Principe multiplicatif.** Le nombre d'applications est donc\n$$\\operatorname{card}(A)^{\\operatorname{card}(E)} = 4^7.$$\n\n**Étape 4 — Calcul.**\n$$4^7 = 2^{14} = 16384.$$\n\n**Remarque :** il ne faut pas confondre avec le nombre d'applications de $A$ dans $E$, qui vaut $7^4 = 2401$. C'est le cardinal de l'ensemble d'arrivée qui est élevé à la puissance du cardinal de l'ensemble de départ.",
+ "option": null,
+ "reponse": "4^7=16384",
+ "valeur_numerique": 16384,
+ "confiance": 0.97,
+ "_jetons_sortie": 502
+}

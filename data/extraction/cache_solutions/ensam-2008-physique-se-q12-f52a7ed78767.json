@@ -1,0 +1,8 @@
+{
+ "solution": "**1. Équation différentielle.** On applique la loi d'additivité des tensions dans le circuit série : $E = u_R + u_C$. Avec $u_R = Ri$ et $i = C\\dfrac{du_C}{dt}$, on obtient :\n$$RC\\frac{du_C}{dt} + u_C = E.$$\n\n**2. Solution.** Le condensateur est initialement déchargé, donc $u_C(0)=0$. La solution est :\n$$u_C(t) = E\\left(1-e^{-t/\\tau}\\right), \\quad \\tau = RC.$$\nLa charge vaut $q = Cu_C$. Elle s'écrit donc $q(t) = Q_{max}\\left(1-e^{-t/\\tau}\\right)$, avec $Q_{max} = CE$.\n\n**3. Instant cherché.** On cherche $t$ tel que $q = 0{,}63\\,Q_{max}$, soit $e^{-t/\\tau} = 0{,}37$. Comme $1-e^{-1} \\approx 0{,}63$, on obtient $t = \\tau$.\n\n**4. Application numérique.**\n$$\\tau = RC = 10\\times10^{3}\\ \\Omega \\times 1\\times10^{-6}\\ \\mathrm{F} = 10^{-2}\\ \\mathrm{s} = 10\\ \\mathrm{ms}.$$\n\n**5. Options écartées.** A ($1\\ \\mathrm{ms}$) et C ($100\\ \\mathrm{ms}$) correspondent à une erreur d'un facteur 10 sur la conversion des préfixes k ou µ. D ($1000\\ \\mathrm{ms}$) correspond à une erreur d'un facteur 100.\n\n**Réponse : B**",
+ "option": 1,
+ "reponse": "t=\\tau=RC=10\\ \\mathrm{ms}",
+ "valeur_numerique": 0.01,
+ "confiance": 0.97,
+ "_jetons_sortie": 780
+}

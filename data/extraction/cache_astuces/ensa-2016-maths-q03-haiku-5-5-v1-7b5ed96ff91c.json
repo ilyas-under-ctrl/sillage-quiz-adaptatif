@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Triangle rectangle et argument d'un quotient complexe",
+ "astuces": [
+  {
+   "nom": "Quotient complexe et géométrie du plan",
+   "description": "Interpréter le quotient de deux différences d'affixes comme un rapport de longueurs (module) et un angle orienté (argument) entre deux vecteurs du plan.",
+   "role": "cle",
+   "etape": "Étape 1 : identifier |t| = AC/AB et arg(t) = (AB, AC)"
+  },
+  {
+   "nom": "Angle droit via argument modulo pi",
+   "description": "Un angle orienté de deux vecteurs vaut pi/2 modulo pi si et seulement si ces vecteurs sont orthogonaux, ce qui ne fixe pas le sens de l'orientation.",
+   "role": "cle",
+   "etape": "Étape 2 : traduire l'angle droit par arg(t) ≡ ±pi/2 [2pi]"
+  },
+  {
+   "nom": "Caractérisation des imaginaires purs",
+   "description": "Un complexe non nul est imaginaire pur si et seulement si son argument vaut ±pi/2 modulo 2pi.",
+   "role": "routine",
+   "etape": "Étape 3 : conclure que t est un imaginaire pur"
+  },
+  {
+   "nom": "Distinction alignement et perpendicularité",
+   "description": "Un quotient réel correspond à un alignement de trois points, tandis qu'un quotient imaginaire pur correspond à une perpendicularité.",
+   "role": "routine",
+   "etape": "Écarter B et D qui traduisent l'alignement"
+  }
+ ],
+ "prerequis": [
+  "Affixe d'un vecteur et d'un point",
+  "Module et argument d'un nombre complexe",
+  "Angle orienté de vecteurs",
+  "Imaginaires purs",
+  "Interprétation géométrique du quotient complexe"
+ ],
+ "piege": "Choisir C (t dans iR+) en oubliant le cas d'orientation négative : un angle droit peut valoir -pi/2, donc t peut être n'importe quel imaginaire pur non nul.",
+ "_jetons_sortie": 690
+}

@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "épaisseur non convertie correctement (µm lues comme cm ou mm)",
+   "categorie": "unite",
+   "retour": "Vérifie la conversion de $20\\ \\mu\\mathrm{m}$ en centimètres : $1\\ \\mu\\mathrm{m}=10^{-4}\\ \\mathrm{cm}$. Refais $V=S\\cdot e$ avec cette valeur ; un facteur 10 d'écart modifie fortement la concentration obtenue.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "volume de solution pris égal à 190 mL ou masse mal arrondie",
+   "categorie": "approximation",
+   "retour": "Reprends le calcul sans arrondi intermédiaire : $n(\\mathrm{Ag})=\\dfrac{4{,}2}{108}$, puis divise par $0{,}200\\ \\mathrm{L}$ exactement. Un arrondi trop tôt décale le résultat vers $2{,}1\\times10^{-1}$.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "volume de la solution confondu avec la moitié de la quantité d'argent, ou facteur 2 de l'électrolyse oublié",
+   "categorie": "formule",
+   "retour": "Tu as probablement introduit un facteur 2 ou 1/2 qui n'a pas lieu d'être : la réduction $\\mathrm{Ag^+ + e^- \\rightarrow Ag}$ fait intervenir un seul électron par ion, donc $n(\\mathrm{Ag^+})=n(\\mathrm{Ag})$. Reprends la relation stœchiométrique entre ions consommés et argent déposé.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 601
+}

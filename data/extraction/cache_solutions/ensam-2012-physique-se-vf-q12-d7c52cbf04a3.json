@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Impédance d'une bobine.** Une bobine réelle d'inductance $L$ et de résistance interne $r$, alimentée par un courant sinusoïdal de fréquence $N$ (pulsation $\\omega = 2\\pi N$), a pour impédance :\n$$Z = \\sqrt{r^2 + (L\\omega)^2} = \\sqrt{r^2 + (2\\pi N L)^2}$$\n\n**Étape 2 — Variation avec la fréquence.** Le terme $(2\\pi N L)^2$ est une fonction croissante de $N$. Donc $Z$ est une fonction croissante de $N$ : quand $N$ diminue, $Z$ diminue.\n\n**Étape 3 — Cas limites.**\n- Si $N \\to 0$ (courant continu), $Z \\to r$ : la bobine se comporte comme un simple conducteur ohmique.\n- Si $N$ augmente, $Z$ augmente : la bobine s'oppose de plus en plus au passage du courant.\n\n**Étape 4 — Conclusion.** L'affirmation est fausse. Le piège classique est de confondre avec le condensateur. Son impédance $Z_C = \\dfrac{1}{C\\omega}$ augmente bien quand la fréquence diminue.\n\n**Réponse : B (Faux).**",
+ "option": 1,
+ "reponse": "\\text{Faux}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 579
+}

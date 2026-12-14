@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Accélération calculée comme F/m pour chaque corps, sans les lier",
+   "categorie": "raisonnement",
+   "retour": "Tu as l'air d'avoir traité chaque corps comme s'il était libre. Les ficelles inextensibles tendues imposent la même vitesse, donc la même accélération, à $M_1$, $M_2$ et $M_3$ : applique la 2e loi au système entier.",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "Accélérations différentes attribuées, ordre inversé, ficelles inextensibles ignorées",
+   "categorie": "raisonnement",
+   "retour": "Une accélération qui varie d'un corps à l'autre est incompatible avec des ficelles inextensibles et tendues. Écris la 2e loi pour le système $\\{M_1,M_2,M_3\\}$ : les tensions sont des forces intérieures.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Accélérations différentes attribuées, ficelles inextensibles ignorées",
+   "categorie": "raisonnement",
+   "retour": "Les trois corps liés par des ficelles inextensibles ont la même accélération. Refais le calcul pas à pas avec la 2e loi appliquée au système entier, où seule $\\vec F$ est une force extérieure horizontale.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 465
+}

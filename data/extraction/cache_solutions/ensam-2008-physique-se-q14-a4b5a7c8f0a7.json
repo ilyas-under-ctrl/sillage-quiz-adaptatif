@@ -1,0 +1,8 @@
+{
+ "solution": "**1) Loi d'association en série.** Deux condensateurs en série portent la même charge $q$, et leurs tensions s'ajoutent : $u = u_1 + u_2$. On en déduit :\n$$\\frac{1}{C_{eq}}=\\frac{1}{C_1}+\\frac{1}{C_2}\\quad\\Longleftrightarrow\\quad C_{eq}=\\frac{C_1C_2}{C_1+C_2}$$\nOn cherche le couple $(C_1, C_2)$ qui donne $C_{eq}=1\\ \\mu\\mathrm{F}$.\n\n**2) Test de chaque proposition.**\n- A : $C_{eq}=\\dfrac{0{,}5\\times0{,}5}{0{,}5+0{,}5}=0{,}25\\ \\mu\\mathrm{F}$.\n- B : $C_{eq}=\\dfrac{2\\times1}{2+1}\\approx0{,}67\\ \\mu\\mathrm{F}$.\n- C : $C_{eq}=\\dfrac{1\\times1}{1+1}=0{,}5\\ \\mu\\mathrm{F}$.\n- D : $C_{eq}=\\dfrac{2\\times2}{2+2}=1\\ \\mu\\mathrm{F}$. Cela convient.\n\n**3) Remarque utile.** En série, la capacité équivalente est toujours plus petite que la plus petite des capacités. Il faut donc $C_1>1\\ \\mu\\mathrm{F}$ et $C_2>1\\ \\mu\\mathrm{F}$. Ce seul critère élimine A, B et C.\n\n**Piège classique :** la proposition A (et C, qui donnerait $2\\ \\mu\\mathrm{F}$) correspond à la règle de l'association en parallèle, $C_{eq}=C_1+C_2$, et non à celle de l'association en série.\n\nRéponse : **D**",
+ "option": 3,
+ "reponse": "(C_1,C_2)=(2\\ \\mu\\mathrm{F},\\ 2\\ \\mu\\mathrm{F})",
+ "valeur_numerique": null,
+ "confiance": 0.98,
+ "_jetons_sortie": 825
+}

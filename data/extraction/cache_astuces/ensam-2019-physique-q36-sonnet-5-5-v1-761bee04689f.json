@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Équation de désintégration nucléaire, filiation radioactive α et β⁻ (lois de Soddy)",
+ "astuces": [
+  {
+   "nom": "Lois de conservation de Soddy",
+   "description": "Dans toute réaction nucléaire, le nombre de masse A et le nombre de charge Z totaux se conservent entre les deux membres de l'équation.",
+   "role": "cle",
+   "etape": "Étape 1 : écrire les deux bilans A et Z"
+  },
+  {
+   "nom": "Bilan du nombre de masse",
+   "description": "Écrire la conservation de A en ignorant les particules de nombre de masse nul (électrons) pour isoler le nombre de particules α.",
+   "role": "routine",
+   "etape": "Étape 2 : 238 = 206 + 4x, donc x = 8"
+  },
+  {
+   "nom": "Bilan du nombre de charge",
+   "description": "Écrire la conservation de Z en comptant +2 par particule α et −1 par électron, puis résoudre l'équation en la deuxième inconnue.",
+   "role": "routine",
+   "etape": "Étape 3 : 92 = 82 + 2x − y, donc y = 6"
+  },
+  {
+   "nom": "Vérification par substitution",
+   "description": "Reporter les valeurs trouvées dans les deux bilans pour contrôler la cohérence du résultat.",
+   "role": "routine",
+   "etape": "Étape 4 : vérification de A et de Z"
+  }
+ ],
+ "prerequis": [
+  "Lois de Soddy",
+  "Radioactivité α et β⁻",
+  "Notation ZAX des noyaux",
+  "Résolution d'un système d'équations linéaires"
+ ],
+ "piege": "Oublier que la charge de l'électron est −1 (Z = −1), ce qui donne un nombre y négatif absurde.",
+ "_jetons_sortie": 591
+}

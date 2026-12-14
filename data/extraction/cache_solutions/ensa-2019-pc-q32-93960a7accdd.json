@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Loi de décroissance radioactive.**\n$$N(t)=N_0\\,e^{-\\lambda t}$$\navec $\\lambda=\\dfrac{\\ln 2}{t_{1/2}}$ (car $N(t_{1/2})=\\dfrac{N_0}{2}$).\n\n**Étape 2 — On remplace $t$ par $n\\,t_{1/2}$.**\n$$N(n t_{1/2})=N_0\\,e^{-\\frac{\\ln 2}{t_{1/2}}\\,n t_{1/2}}=N_0\\,e^{-n\\ln 2}$$\n\n**Étape 3 — On simplifie l'exponentielle.**\n$$e^{-n\\ln 2}=\\left(e^{\\ln 2}\\right)^{-n}=2^{-n}$$\nd'où\n$$N(n t_{1/2})=\\dfrac{N_0}{2^n}$$\n\n**Interprétation :** à chaque demi-vie, le nombre de noyaux est divisé par 2. Après $n$ demi-vies, il est donc divisé par $2^n$.\n\n**Pièges :**\n- D ($N_0/2n$) confond « divisé $n$ fois par 2 » avec « divisé par $2n$ ».\n- C oublie le facteur $\\ln 2$ et met un 2 à la place.\n- A n'a pas de sens physique.\n\n**Réponse : B**",
+ "option": 1,
+ "reponse": "N(nt_{1/2})=\\dfrac{N_0}{2^n}",
+ "valeur_numerique": null,
+ "confiance": 0.99,
+ "_jetons_sortie": 595
+}

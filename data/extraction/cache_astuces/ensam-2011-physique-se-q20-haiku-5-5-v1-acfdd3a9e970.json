@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Charge d'un condensateur en série sur générateur (régime permanent)",
+ "astuces": [
+  {
+   "nom": "Charge commune en série",
+   "description": "Des condensateurs montés en série portent la même charge, car le même courant les traverse pendant leur charge.",
+   "role": "cle",
+   "etape": "Étape 1 : établir Q1 = Q2 = Q"
+  },
+  {
+   "nom": "Additivité des tensions",
+   "description": "La somme des tensions aux bornes des éléments placés en série est égale à la tension du générateur.",
+   "role": "routine",
+   "etape": "Étape 2 : écrire E = u1 + u2"
+  },
+  {
+   "nom": "Capacité équivalente série",
+   "description": "Pour des condensateurs en série, l'inverse de la capacité équivalente est la somme des inverses des capacités, ce qui permet d'exprimer la charge Q = Ceq·E.",
+   "role": "cle",
+   "etape": "Étapes 3 et 4 : calcul de Ceq puis de Q2"
+  },
+  {
+   "nom": "Application numérique avec préfixes",
+   "description": "Convertir correctement les unités (µF, V, C) lors du calcul numérique final de la charge.",
+   "role": "routine",
+   "etape": "Étape 4 : 9,375 µF × 24 V = 225 µC"
+  }
+ ],
+ "prerequis": [
+  "Condensateur et charge Q = CU",
+  "Association de condensateurs en série",
+  "Régime permanent d'un circuit RC/condensateur",
+  "Loi des mailles"
+ ],
+ "piege": "Ne pas additionner les capacités en série (Ceq n'est pas C1 + C2) et ne pas oublier que les deux condensateurs portent la même charge.",
+ "_jetons_sortie": 565
+}

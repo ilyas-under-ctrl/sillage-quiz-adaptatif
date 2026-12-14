@@ -1,0 +1,11 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Oublie la résistance interne de la bobine, ne garde que $L\\,di/dt$",
+   "categorie": "hypothese",
+   "retour": "Tu as raisonné avec une bobine idéale : si $i$ est constant, $L\\frac{di}{dt}=0$, mais une bobine réelle a aussi une résistance interne $r$. Écris la tension complète $u = r\\,i + L\\frac{di}{dt}$ et regarde ce qu'il reste en régime permanent.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 192
+}

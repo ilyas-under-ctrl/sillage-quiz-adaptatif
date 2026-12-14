@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Équation trigonométrique se ramenant à un polynôme du second degré en cos x",
+ "astuces": [
+  {
+   "nom": "Formule de duplication du cosinus",
+   "description": "Exprimer cos(2x) en fonction de cos x (par exemple cos(2x) = 2cos²x − 1) pour ramener l'équation à une seule fonction trigonométrique.",
+   "role": "cle",
+   "etape": "Étape 1 : réécriture de cos(2x) en 2cos²x − 1"
+  },
+  {
+   "nom": "Changement de variable trigonométrique",
+   "description": "Poser c = cos x pour transformer l'équation trigonométrique en équation algébrique, en notant la contrainte c ∈ [−1, 1].",
+   "role": "cle",
+   "etape": "Étape 2 : passage à l'équation 2c² + c − 3 = 0"
+  },
+  {
+   "nom": "Résolution d'un trinôme du second degré",
+   "description": "Calculer le discriminant puis les racines d'un trinôme du second degré.",
+   "role": "routine",
+   "etape": "Étape 3 : calcul de Δ = 25 et des racines 1 et −3/2"
+  },
+  {
+   "nom": "Rejet des racines hors de l'intervalle",
+   "description": "Éliminer les solutions du changement de variable qui n'appartiennent pas à l'intervalle [−1, 1] imposé par le cosinus.",
+   "role": "cle",
+   "etape": "Étape 4 : rejet de c = −3/2"
+  },
+  {
+   "nom": "Équation élémentaire du cosinus",
+   "description": "Résoudre cos x = a en utilisant la période 2π et la parité, en particulier cos x = 1 ⇔ x = 2kπ.",
+   "role": "routine",
+   "etape": "Étape 5 : cos x = 1 ⇔ x = 2kπ"
+  }
+ ],
+ "prerequis": [
+  "formules de duplication trigonométriques",
+  "cosinus et intervalle [−1, 1]",
+  "équations du second degré et discriminant",
+  "équations trigonométriques élémentaires",
+  "périodicité du cosinus"
+ ],
+ "piege": "Oublier de rejeter la racine c = −3/2, qui n'est pas un cosinus possible, ou oublier la périodicité et ne donner qu'une seule solution au lieu de la famille 2kπ.",
+ "_jetons_sortie": 773
+}

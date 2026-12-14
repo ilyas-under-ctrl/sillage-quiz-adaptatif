@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : image réciproque de $e$.**\nOn a $f(1)=1\\cdot e^1=e$, donc $f^{-1}(e)=1$.\n\n**Étape 2 : dérivée de $f$ en $1$.**\nPar la formule du produit, $f'(x)=e^x+xe^x=(1+x)e^x$. Donc $f'(1)=2e\\neq 0$.\n\n**Étape 3 : dérivée de $f^{-1}$ en $e$.**\n$f$ est continue et strictement croissante sur $[0,+\\infty[$, et $f'(1)\\neq0$. La formule de dérivation de la réciproque donne :\n$$(f^{-1})'(e)=\\frac{1}{f'(f^{-1}(e))}=\\frac{1}{f'(1)}=\\frac{1}{2e}.$$\n\n**Étape 4 : équation de la tangente.**\nLa tangente au point d'abscisse $e$ a pour équation $y=(f^{-1})'(e)(x-e)+f^{-1}(e)$, soit :\n$$y=\\frac{1}{2e}(x-e)+1=\\frac{1}{2e}x+\\frac12.$$\n\n**Élimination des autres options.**\n- B (pente $\\frac1e$) oublie le facteur $(1+x)$ dans $f'(x)$.\n- C oublie de développer le terme $-\\frac{e}{2e}$, donc garde l'ordonnée à l'origine $1$.\n- D a une pente fausse et une constante fausse.\n\n**Réponse : A**",
+ "option": 0,
+ "reponse": "y=\\frac{1}{2e}x+\\frac12",
+ "valeur_numerique": null,
+ "confiance": 0.98,
+ "_jetons_sortie": 729
+}

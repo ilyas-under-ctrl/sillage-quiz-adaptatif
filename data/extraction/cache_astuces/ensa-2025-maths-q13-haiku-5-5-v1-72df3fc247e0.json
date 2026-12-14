@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Limite en un point, forme indéterminée 0/0 avec racines carrées",
+ "astuces": [
+  {
+   "nom": "Factorisation de la différence de carrés",
+   "description": "Écrire une différence de carrés a^2 - b^2 sous forme (a-b)(a+b) pour faire apparaître un facteur commun au numérateur et au dénominateur.",
+   "role": "routine",
+   "etape": "Étape 1 : factoriser x^2 - a^2 = (x-a)(x+a) dans le dénominateur"
+  },
+  {
+   "nom": "Séparation d'une fraction en somme",
+   "description": "Décomposer une fraction dont le numérateur est une somme ou différence en une somme de fractions plus simples, pour traiter séparément chaque terme.",
+   "role": "routine",
+   "etape": "Étape 2 : séparer la fraction en deux termes"
+  },
+  {
+   "nom": "Expression conjuguée",
+   "description": "Multiplier numérateur et dénominateur par la quantité conjuguée d'une différence de racines carrées pour transformer le numérateur en un polynôme sans racine et lever l'indétermination.",
+   "role": "cle",
+   "etape": "Étape 3 : réécrire sqrt(x) - sqrt(a) = (x-a)/(sqrt(x)+sqrt(a)) et simplifier"
+  },
+  {
+   "nom": "Limite par continuité",
+   "description": "Si une fonction est continue en un point et que son dénominateur ne s'annule pas, sa limite en ce point s'obtient en remplaçant la variable par cette valeur.",
+   "role": "routine",
+   "etape": "Étape 4 : évaluer 1/sqrt(x+a) quand x tend vers a"
+  }
+ ],
+ "prerequis": [
+  "Limites de fonctions",
+  "Forme indéterminée 0/0",
+  "Racine carrée et ses propriétés",
+  "Identité remarquable a^2 - b^2",
+  "Quantité conjuguée",
+  "Continuité de la racine carrée"
+ ],
+ "piege": "Oublier que sqrt(x+a) tend vers sqrt(2a) et non vers sqrt(a), ce qui conduit aux mauvaises propositions B, C ou D.",
+ "_jetons_sortie": 728
+}

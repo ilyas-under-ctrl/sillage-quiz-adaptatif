@@ -1,0 +1,8 @@
+{
+ "solution": "1. On pose $z=x+iy$. Les deux membres étant positifs, on élève au carré : $2|z-3|^2=|z-5|^2$.\n2. Avec $|a+ib|^2=a^2+b^2$ : $$2[(x-3)^2+y^2]=(x-5)^2+y^2.$$\n3. En développant : $2x^2-12x+18+2y^2=x^2-10x+25+y^2$, soit $x^2+y^2-2x-7=0$.\n4. Forme canonique : $$(x-1)^2+y^2=8=(2\\sqrt2)^2.$$\n5. $S$ est le cercle de centre $(1,0)$ et de rayon $2\\sqrt2$ (cercle d'Apollonius, car le rapport $\\frac{\\sqrt2}{2}\\neq1$). Vérification : pour $z=1-2\\sqrt2\\approx-1{,}83$, on a $|z-3|\\approx4{,}83$ et $\\frac{\\sqrt2}{2}|z-5|\\approx4{,}83$.\nA et B sont exclues (l'ensemble n'est ni vide ni le plan entier) ; D ne correspond pas au calcul.\nRéponse : C",
+ "option": 2,
+ "reponse": "S=\\mathcal{C}\\big((1,0),\\,2\\sqrt{2}\\big)",
+ "valeur_numerique": null,
+ "confiance": 0.98,
+ "_jetons_sortie": 1269
+}

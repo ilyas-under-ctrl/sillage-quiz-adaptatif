@@ -1,0 +1,8 @@
+{
+ "solution": "1) Situation avant $t=0$ : $K_2$ fermé et $K_1$ ouvert, en régime permanent. Le condensateur se comporte comme un interrupteur ouvert. On a donc $i_L=\\dfrac{E}{r+R}=\\dfrac{12}{6}=2\\ \\mathrm A$ et $u_R=Ri_L=10\\ \\mathrm V$. C'est cohérent avec les données $i_L(0)=2\\ \\mathrm A$ et $u_R(0)=10\\ \\mathrm V$.\n\n2) À $t=0$, on ferme $K_1$ et on ouvre $K_2$. Le dipôle $C\\parallel R$ est isolé du reste du circuit. Le condensateur, chargé sous $u_C=u_R$, se décharge alors dans $R$.\n\n3) La tension aux bornes d'un condensateur est continue, donc $u_R(0)=u_C(0)=10\\ \\mathrm V$. D'après la loi d'Ohm :\n$$i_R(0)=\\frac{u_R(0)}{R}=\\frac{10}{5}=2\\ \\mathrm A$$\n\n4) Quand $t\\to\\infty$, le condensateur est totalement déchargé : $u_R(\\infty)=0$. On en déduit :\n$$i_R(\\infty)=\\frac{u_R(\\infty)}{R}=0\\ \\mathrm A$$\n\n5) Remarque : le courant $i_L$, lui, tend vers $E/r=12\\ \\mathrm A$ dans la maille $E$, $(L,r)$, $K_1$. Ce courant ne traverse pas $R$, il ne faut donc pas le confondre avec $i_R$.",
+ "option": null,
+ "reponse": "i_R(0)=2\\ \\mathrm{A},\\quad i_R(\\infty)=0\\ \\mathrm{A}",
+ "valeur_numerique": null,
+ "confiance": 0.85,
+ "_jetons_sortie": 1016
+}

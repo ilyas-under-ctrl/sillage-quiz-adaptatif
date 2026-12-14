@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Datation par décroissance radioactive (carbone 14)",
+ "astuces": [
+  {
+   "nom": "Loi de décroissance exponentielle",
+   "description": "L'activité d'un échantillon radioactif décroît exponentiellement avec le temps, A(t)=A0 e^(-λt).",
+   "role": "routine",
+   "etape": "Étape 1 : écrire la loi de décroissance"
+  },
+  {
+   "nom": "Constante radioactive via demi-vie",
+   "description": "La constante radioactive se déduit de la demi-vie par λ = ln2 / t1/2.",
+   "role": "routine",
+   "etape": "Étape 1 : expression de λ"
+  },
+  {
+   "nom": "Linéarisation par logarithme",
+   "description": "Passer au logarithme népérien d'un rapport d'activités transforme la loi exponentielle en relation linéaire en t, permettant d'isoler la durée.",
+   "role": "cle",
+   "etape": "Étape 2 : isoler t"
+  },
+  {
+   "nom": "Estimation d'ordre de grandeur par demi-vies",
+   "description": "Un rapport A0/A compris entre 2^n et 2^(n+1) impose un âge compris entre n et n+1 demi-vies, ce qui permet de vérifier la cohérence du résultat.",
+   "role": "routine",
+   "etape": "Étape 5 : vérification de cohérence"
+  }
+ ],
+ "prerequis": [
+  "Loi de décroissance radioactive",
+  "Demi-vie",
+  "Constante radioactive",
+  "Fonctions exponentielle et logarithme népérien",
+  "Activité d'un échantillon"
+ ],
+ "piege": "Oublier le facteur ln2 dans la conversion demi-vie → constante radioactive, ou inverser le rapport A0/A dans le logarithme.",
+ "_jetons_sortie": 586
+}

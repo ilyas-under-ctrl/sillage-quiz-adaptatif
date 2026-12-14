@@ -1,0 +1,4 @@
+{
+ "programme": "sols = [n for n in range(1000, 10000) if n + n//10 + n//100 == 2021]\nreponse = tuple(sols)\nopts = [1542, 1731, 1641]\nif len(sols) == 0:\n    option = 3\nelif sols[0] in opts:\n    option = opts.index(sols[0])\nelse:\n    option = 4\n",
+ "remarque": "Énumération de tous les nombres à 4 chiffres vérifiant N + N//10 + N//100 = 2021, puis choix de l'option correspondante."
+}

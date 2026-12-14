@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Définition.** Le moment cinétique du vaisseau $A$ par rapport au point $O$, dans le référentiel $\\mathcal{R}$, est\n$$\\vec{\\mathcal{M}}_O=\\overrightarrow{OA}\\wedge m\\vec v(A/\\mathcal{R}).$$\n\n**Étape 2 – Position.** En coordonnées polaires, $\\overrightarrow{OA}=r\\,\\vec e_r$.\n\n**Étape 3 – Vitesse.** En dérivant, $\\vec v=\\dot r\\,\\vec e_r+r\\dot\\theta\\,\\vec e_\\theta$. L'orbite est circulaire, donc $\\dot r=0$ et $\\vec v=r\\dot\\theta\\,\\vec e_\\theta$.\n\n**Étape 4 – Produit vectoriel.** La base $(\\vec e_r,\\vec e_\\theta,\\vec e_z)$ est directe, donc $\\vec e_r\\wedge\\vec e_\\theta=\\vec e_z$. On obtient\n$$\\vec{\\mathcal{M}}_O=r\\,\\vec e_r\\wedge m r\\dot\\theta\\,\\vec e_\\theta=m r^2\\dot\\theta\\,\\vec e_z.$$\n\n**Étape 5 – Remarque.** Le terme radial $\\dot r\\,\\vec e_r$ donnerait de toute façon une contribution nulle, car $\\vec e_r\\wedge\\vec e_r=\\vec 0$. Le résultat est donc valable même hors orbite circulaire.\n\n**Résultat :** $\\vec{\\mathcal{M}}_O=m r^2\\dot\\theta\\,\\vec e_z$.",
+ "option": null,
+ "reponse": "\\vec{\\mathcal{M}}_O=m r^2\\dot\\theta\\,\\vec e_z",
+ "valeur_numerique": null,
+ "confiance": 0.93,
+ "_jetons_sortie": 819
+}

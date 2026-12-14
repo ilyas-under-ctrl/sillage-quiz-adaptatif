@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Descente prise égale à 0,5 m, résultat doublé",
+   "categorie": "calcul",
+   "retour": "Refais le calcul de la descente : $H-x=2{,}25-1{,}25=1{,}00\\ \\mathrm{m}$. Avec $v_0^2=\\dfrac{gD^2}{2h'}$ où $h'$ est cette descente, vérifie bien le facteur 2 et la valeur de $h'$ dans la formule.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Facteur 2 oublié dans $v_0^2=gD^2/2$, ou $D^2$ mal évalué",
+   "categorie": "formule",
+   "retour": "Vérifie la formule $x=H-\\dfrac{g\\,y^2}{2v_0^2}$ : le $\\tfrac12$ provient de $\\tfrac12 g t^2$. Ne l'oublie pas en isolant $v_0^2$, puis refais la racine carrée.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Vitesse calculée au carré en confondant $v_0^2$ et $v_0$ (valeur 900 au lieu de 500)",
+   "categorie": "calcul",
+   "retour": "Attention au calcul de $v_0^2=\\dfrac{gD^2}{2}$ : avec $g=10$ et $D=10$, le numérateur vaut $1000$ et non $1800$. Refais la division puis la racine.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 517
+}

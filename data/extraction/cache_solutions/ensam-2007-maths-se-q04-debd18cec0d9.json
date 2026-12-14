@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Traduire l'appartenance au membre de gauche.** Soit $x\\in (A\\cup B)\\setminus(A\\cup C)$. Par définition de la différence, $x\\in A\\cup B$ et $x\\notin A\\cup C$.\n\n**Étape 2 — Exploiter la non-appartenance.** D'après les lois de De Morgan, $x\\notin A\\cup C$ équivaut à $x\\notin A$ et $x\\notin C$.\n\n**Étape 3 — En déduire que $x\\in B$.** On a $x\\in A\\cup B$ et $x\\notin A$, donc $x\\in B$.\n\n**Étape 4 — Conclure pour $x$.** Comme $x\\in B$ et $x\\notin C$, on obtient $x\\in B\\setminus C$. Or $B\\setminus C\\subset A\\cup(B\\setminus C)$, donc $x\\in A\\cup(B\\setminus C)$.\n\n**Étape 5 — Résultat plus précis.** On a en fait l'égalité $(A\\cup B)\\setminus(A\\cup C)=(B\\setminus C)\\setminus A$, qui est incluse dans $A\\cup(B\\setminus C)$. L'inclusion est donc toujours vraie.\n\nRéponse : **A**",
+ "option": 0,
+ "reponse": "\\text{Vrai}",
+ "valeur_numerique": null,
+ "confiance": 0.98,
+ "_jetons_sortie": 595
+}

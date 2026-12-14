@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Période estimée sans calculer 1/f, ou 1/f mal calculé",
+   "categorie": "calcul",
+   "retour": "Calcule la période avec $T=\\frac{1}{f}$ en convertissant bien les kHz en Hz : $f=20\\times10^{3}$ Hz. Refais la division et compare le résultat aux bornes proposées.",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "Erreur d'un facteur 10 sur la puissance de dix",
+   "categorie": "unite",
+   "retour": "Tu as une longueur d'onde dix fois trop grande : vérifie la conversion $20\\ \\mathrm{kHz}=20\\times10^{3}$ Hz et refais $\\lambda=\\frac{v}{f}$ en soignant les puissances de dix.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Ultrason confondu avec une onde électromagnétique (infrarouge)",
+   "categorie": "notion",
+   "retour": "Distingue onde mécanique et onde électromagnétique : le sonar émet des ultrasons dans l'eau, qui ont besoin d'un milieu matériel, alors que l'infrarouge est une onde lumineuse.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 433
+}

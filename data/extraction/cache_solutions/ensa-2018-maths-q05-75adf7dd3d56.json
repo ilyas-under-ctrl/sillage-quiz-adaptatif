@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Minorer $u_{2n}-u_n$.**\nOn a $u_{2n}-u_n=\\sum_{k=n+1}^{2n}\\frac1k$. Cette somme contient $n$ termes, et chacun vérifie $\\frac1k\\ge\\frac1{2n}$. Donc\n$$u_{2n}-u_n\\ge n\\cdot\\frac1{2n}=\\frac12.$$\n\n**Étape 2 – Appliquer l'inégalité pour $n=2^j$.**\nEn remplaçant $n$ par $2^j$, on obtient $u_{2^{j+1}}-u_{2^j}\\ge\\frac12$ pour tout $j\\ge 0$.\n\n**Étape 3 – Sommer (somme télescopique).**\nOn somme ces inégalités pour $j=0,\\dots,9$. Les termes intermédiaires se simplifient :\n$$u_{2^{10}}-u_1=\\sum_{j=0}^{9}\\left(u_{2^{j+1}}-u_{2^j}\\right)\\ge 10\\cdot\\frac12=5.$$\n\n**Étape 4 – Conclure.**\nComme $u_1=1$, on obtient $u_{2^{10}}\\ge 6$. Plus généralement, $u_{2^n}\\ge 1+\\frac n2$.\n\n**Contrôle numérique.**\nOn a $u_n\\approx\\ln n+\\gamma$ avec $\\gamma\\approx 0{,}577$. Ainsi $u_{1024}\\approx 6{,}93+0{,}58\\approx 7{,}51$, ce qui confirme $u_{2^{10}}\\ge 6$.\n\n**Options écartées.**\nB et D sont fausses puisque $u_{2^{10}}\\ge 6$. C est absurde : $u_{2^{10}}=3$ contredit cette même minoration.\n\n**Réponse : A**",
+ "option": 0,
+ "reponse": "u_{2^{10}}\\ge 6",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 887
+}

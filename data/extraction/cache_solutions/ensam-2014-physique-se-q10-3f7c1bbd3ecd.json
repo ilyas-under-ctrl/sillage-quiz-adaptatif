@@ -1,0 +1,8 @@
+{
+ "solution": "**1. Bilan des forces sur $M$ à l'équilibre** (axe $\\vec j$ vers le haut)\n- Le poids vaut $-mg\\,\\vec j$.\n- Le ressort du haut $OM$ exerce $k(r_1-l_0)\\,\\vec j$. S'il est allongé, il tire $M$ vers $O$, donc vers le haut.\n- Le ressort du bas $O'M$ exerce $-k(r_2-l_0)\\,\\vec j$. S'il est allongé, il tire $M$ vers $O'$, donc vers le bas.\n\nCes expressions sont algébriques : elles restent valables même si un ressort est comprimé.\n\n**2. Condition d'équilibre**\n$$\\sum \\vec F=\\vec 0 \\;\\Rightarrow\\; k(r_1-l_0)-k(r_2-l_0)-mg=0 \\;\\Rightarrow\\; r_1-r_2=\\frac{mg}{k}$$\n\n**3. Condition géométrique**\nLes points fixes $O$ et $O'$ sont distants de $2a$, donc :\n$$r_1+r_2=2a$$\n\n**4. Résolution du système**\nEn additionnant puis en soustrayant les deux relations :\n$$r_1=a+\\frac{mg}{2k},\\qquad r_2=a-\\frac{mg}{2k}$$\n\n**5. Vérification**\nOn trouve $r_1>r_2$ : le ressort du haut est plus long, puisqu'il porte davantage le poids. C'est cohérent.",
+ "option": null,
+ "reponse": "r_1=a+\\dfrac{mg}{2k},\\quad r_2=a-\\dfrac{mg}{2k}",
+ "valeur_numerique": null,
+ "confiance": 0.93,
+ "_jetons_sortie": 839
+}

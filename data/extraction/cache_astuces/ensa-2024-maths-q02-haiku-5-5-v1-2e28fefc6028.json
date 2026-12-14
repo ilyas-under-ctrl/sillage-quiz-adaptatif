@@ -1,0 +1,43 @@
+{
+ "type_exercice": "Racine carrée d'un produit de quatre entiers consécutifs plus un",
+ "astuces": [
+  {
+   "nom": "Regroupement des facteurs extrêmes",
+   "description": "Regrouper le premier avec le dernier facteur et les deux facteurs centraux pour faire apparaître deux expressions de même forme polynomiale qui ne diffèrent que d'une constante.",
+   "role": "cle",
+   "etape": "Étape 1 : écriture de n(n+3) et (n+1)(n+2) sous forme n²+3n et n²+3n+2"
+  },
+  {
+   "nom": "Substitution par une variable auxiliaire",
+   "description": "Poser une nouvelle variable égale à l'expression répétée pour transformer le produit en un polynôme de degré 2 plus simple à manipuler.",
+   "role": "routine",
+   "etape": "Étape 1 : posage de u = n²+3n"
+  },
+  {
+   "nom": "Reconnaissance d'un carré parfait",
+   "description": "Reconnaître dans un trinôme de la forme u²+2u+1 l'identité remarquable (u+1)², ce qui permet d'extraire une racine carrée exacte.",
+   "role": "cle",
+   "etape": "Étape 1 : passage de u(u+2)+1 à (u+1)²"
+  },
+  {
+   "nom": "Évaluation numérique d'un polynôme",
+   "description": "Remplacer la variable par la valeur numérique donnée et calculer le résultat polynomial.",
+   "role": "routine",
+   "etape": "Étape 2 : calcul de n²+3n+1 pour n = 101"
+  },
+  {
+   "nom": "Division exacte finale",
+   "description": "Diviser le résultat entier par la constante multiplicative pour obtenir la valeur finale.",
+   "role": "routine",
+   "etape": "Étape 3 : calcul de 10505 / 5"
+  }
+ ],
+ "prerequis": [
+  "Identités remarquables",
+  "Développement et factorisation d'un polynôme",
+  "Racine carrée d'un carré",
+  "Calcul algébrique sur les entiers"
+ ],
+ "piege": "Vouloir calculer directement le produit 101×102×103×104 puis sa racine, au lieu de repérer l'identité qui donne un carré parfait et évite les grands calculs.",
+ "_jetons_sortie": 747
+}

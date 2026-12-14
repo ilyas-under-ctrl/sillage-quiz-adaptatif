@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Décomposer $10!$ en facteurs premiers (formule de Legendre).** L'exposant d'un nombre premier $p$ dans $n!$ vaut $\\sum_{k\\ge1}\\left\\lfloor \\frac{n}{p^k}\\right\\rfloor$.\n- Pour $p=2$ : $\\lfloor 10/2\\rfloor+\\lfloor 10/4\\rfloor+\\lfloor 10/8\\rfloor = 5+2+1 = 8$.\n- Pour $p=3$ : $\\lfloor 10/3\\rfloor+\\lfloor 10/9\\rfloor = 3+1 = 4$.\n- Pour $p=5$ : $\\lfloor 10/5\\rfloor = 2$.\n- Pour $p=7$ : $\\lfloor 10/7\\rfloor = 1$.\n\nDonc $$10! = 2^8\\times 3^4\\times 5^2\\times 7.$$\n\n**Étape 2 – Vérifier.** $2^8\\times3^4\\times5^2\\times7 = 256\\times81\\times25\\times7 = 3\\,628\\,800 = 10!$. La décomposition est correcte.\n\n**Étape 3 – Compter les diviseurs.** Si $n=\\prod p_i^{\\alpha_i}$, alors $n$ a $\\prod(\\alpha_i+1)$ diviseurs positifs. En effet, chaque exposant d'un diviseur se choisit indépendamment entre $0$ et $\\alpha_i$. On obtient :\n$$(8+1)(4+1)(2+1)(1+1) = 9\\times5\\times3\\times2 = 270.$$\n\n**Étape 4 – Conclusion.** Le nombre $10!$ possède $270$ diviseurs positifs. La bonne réponse est **C**.\n\n**Pièges à écarter :**\n- La proposition B ($207$) est une permutation des chiffres de $270$.\n- La proposition D ($10$) confond la factorielle avec le nombre $10$.\n- La proposition A ($20$) ne correspond à aucun calcul cohérent.",
+ "option": 2,
+ "reponse": "270",
+ "valeur_numerique": 270,
+ "confiance": 0.98,
+ "_jetons_sortie": 904
+}

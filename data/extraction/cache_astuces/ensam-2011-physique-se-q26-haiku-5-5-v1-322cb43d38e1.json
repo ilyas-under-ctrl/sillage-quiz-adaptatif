@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Circuit RC en charge, détermination d'une résistance à partir de la constante de temps",
+ "astuces": [
+  {
+   "nom": "Identification du circuit RC",
+   "description": "Repérer, selon la position de l'interrupteur, quelles résistances et quel condensateur forment le circuit de charge ou de décharge, en ignorant les branches isolées.",
+   "role": "cle",
+   "etape": "Étape 1 : en position (1), seule R1 est en série avec C"
+  },
+  {
+   "nom": "Constante de temps RC",
+   "description": "Pour un circuit RC série, la constante de temps vaut le produit de la résistance par la capacité : tau = R C.",
+   "role": "cle",
+   "etape": "Étape 1 : écriture de tau = R1 C"
+  },
+  {
+   "nom": "Isolement d'une grandeur",
+   "description": "Exprimer la grandeur recherchée en fonction des autres données par une division directe de l'équation littérale.",
+   "role": "routine",
+   "etape": "Étape 2 : R1 = tau / C"
+  },
+  {
+   "nom": "Conversion en unités SI",
+   "description": "Ramener toutes les données aux unités du Système International (ms vers s, µF vers F) avant le calcul numérique.",
+   "role": "routine",
+   "etape": "Étape 3 : passage de 0,9 ms et 42 µF en SI"
+  },
+  {
+   "nom": "Vérification d'homogénéité",
+   "description": "Contrôler l'unité du résultat par analyse dimensionnelle (ohm·farad = seconde) pour valider la formule.",
+   "role": "routine",
+   "etape": "Étape 4 : vérification que s/F = Ω"
+  }
+ ],
+ "prerequis": [
+  "Circuit RC série",
+  "Constante de temps",
+  "Charge d'un condensateur",
+  "Analyse dimensionnelle",
+  "Conversion d'unités SI"
+ ],
+ "piege": "Oublier de convertir ms et µF en unités SI, ce qui fausse le résultat d'un facteur 10^3.",
+ "_jetons_sortie": 658
+}

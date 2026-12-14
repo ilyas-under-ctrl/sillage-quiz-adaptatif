@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = Symbol('x')\nreponse = integrate((x**2-1)**4, (x, -1, 1))\nopts = [Rational(252,315), Rational(254,315), Rational(258,315), Rational(256,315)]\noption = opts.index(reponse)",
+ "remarque": "I_4 = 256/315, ce qui correspond à l'option d'indice 3."
+}

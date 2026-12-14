@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 (signe de $u_n$).** Pour que $v_n=\\ln\\left(\\frac{u_n}{4}\\right)$ soit défini, il faut $u_n>0$ pour tout $n$. L'énoncé suppose donc implicitement $u_n>0$. Comme $u_{n+1}>0$, la relation $(u_{n+1})^2=4u_n$ donne $u_{n+1}=\\sqrt{4u_n}=2\\sqrt{u_n}$.\n\n**Étape 2 (expression de $v_{n+1}$).**\n$$v_{n+1}=\\ln\\left(\\frac{2\\sqrt{u_n}}{4}\\right)=\\ln\\left(\\frac{\\sqrt{u_n}}{2}\\right)=\\ln\\left(\\sqrt{\\frac{u_n}{4}}\\right).$$\n\n**Étape 3 (propriété du logarithme).** On utilise $\\ln\\sqrt{x}=\\frac12\\ln x$ pour $x>0$ :\n$$v_{n+1}=\\frac12\\ln\\left(\\frac{u_n}{4}\\right)=\\frac12\\,v_n.$$\nLa suite $(v_n)$ est donc géométrique de raison $\\frac12$.\n\n**Étape 4 (premier terme).** $v_1=\\ln\\left(\\frac14\\right)=-2\\ln 2\\neq 0$. Ainsi $v_n=-2\\ln 2\\left(\\frac12\\right)^{n-1}$.\n\n**Élimination des autres options.** Comme $v_1\\neq0$, la suite n'est pas constante : $v_2=-\\ln 2\\neq v_1$, ce qui écarte C. Elle n'est pas non plus arithmétique : $v_2-v_1=\\ln 2$ alors que $v_3-v_2=\\frac{\\ln 2}{2}$, ce qui écarte A. La proposition D est fausse puisque B convient.\n\n**Réponse : B**",
+ "option": 1,
+ "reponse": "v_{n+1}=\\frac12 v_n \\text{ : suite géométrique de raison } \\frac12",
+ "valeur_numerique": 0.5,
+ "confiance": 0.95,
+ "_jetons_sortie": 998
+}

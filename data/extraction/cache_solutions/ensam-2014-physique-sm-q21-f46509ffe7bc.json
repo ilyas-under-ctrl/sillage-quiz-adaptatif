@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Circuit étudié.** $K_1$ et $K_3$ sont fermés, $K_2$ et $K_4$ ouverts. Le condensateur et $R_2$ sont donc hors circuit. Il reste un circuit série RL : générateur $E$, résistance $R_1$ et bobine $(L, r)$. On suppose le générateur idéal, c'est-à-dire sans résistance interne.\n\n**Étape 2 – Équation différentielle.** La loi d'additivité des tensions donne :\n$$E = (R_1 + r)\\,i + L\\frac{di}{dt}$$\nque l'on peut écrire\n$$\\frac{L}{R_1+r}\\frac{di}{dt} + i = \\frac{E}{R_1+r}.$$\n\n**Étape 3 – Constante de temps.** Par identification avec la forme $\\tau\\frac{di}{dt}+i=I_0$, on obtient :\n$$\\tau = \\frac{L}{R_1 + r}.$$\n\n**Étape 4 – Expression de $L$.**\n$$L = \\tau\\,(R_1 + r).$$\n\n**Étape 5 – Application numérique.**\n$$L = 1\\times10^{-3}\\ \\mathrm{s} \\times (10 + 10)\\ \\Omega = 2\\times10^{-2}\\ \\mathrm{H} = 20\\ \\mathrm{mH}.$$\n\n**Piège classique :** oublier la résistance interne $r$ de la bobine. On utiliserait alors $\\tau = L/R_1$, ce qui donnerait à tort $L = 10\\ \\mathrm{mH}$.",
+ "option": null,
+ "reponse": "L = \\tau (R_1 + r) = 0{,}02\\ \\mathrm{H}",
+ "valeur_numerique": 0.02,
+ "confiance": 0.9,
+ "_jetons_sortie": 771
+}

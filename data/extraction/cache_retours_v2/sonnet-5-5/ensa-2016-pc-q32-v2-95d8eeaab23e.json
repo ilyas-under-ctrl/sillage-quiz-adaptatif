@@ -1,0 +1,14 @@
+{
+ "options": {
+  "A": {
+   "retour": "Ton résultat est trop grand : le rapport $m_0/m_1$ ou le calcul de $\\ln$ de ce rapport est mal évalué. Reprends la conversion des deux masses dans la même unité, puis refais l'application numérique avec $\\ln 10 = 2{,}3$ et $\\ln 2 = 0{,}7$."
+  },
+  "B": {
+   "retour": "Ton résultat est trop grand : vérifie la conversion des masses en une même unité et la puissance de dix du rapport $m_0/m_1$. Refais ensuite $\\ln$ de ce rapport pas à pas avec les données de l'énoncé."
+  },
+  "C": {
+   "retour": "Ton résultat est décalé de quelques jours : regarde comment tu as utilisé $\\ln 10 = 2{,}3$ dans $\\ln\\left(\\dfrac{m_0}{m_1}\\right)$, par exemple une puissance mal traitée ou un arrondi mal placé. Refais le calcul en gardant les valeurs de l'énoncé jusqu'à la fin."
+  }
+ },
+ "_jetons_sortie": 385
+}

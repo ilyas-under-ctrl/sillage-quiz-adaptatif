@@ -1,0 +1,11 @@
+{
+ "options": {
+  "A": {
+   "retour": "Ton décompte $2(n-1)$ suppose que chaque facteur de $Q$ ne donne que $n-1$ racines par Rolle. Pour le second facteur, $P+xP'$ est la dérivée de $xP(x)$ : recense soigneusement tous les zéros de cette fonction avant d'appliquer Rolle."
+  },
+  "E": {
+   "retour": "Écarter les quatre premières propositions demande de savoir ce que vaut vraiment le nombre minimal de racines garanties. Développe $(xP+P')(P+xP')$ pour retrouver $Q$, puis traite chaque facteur comme la dérivée d'une fonction bien choisie et applique Rolle en comptant précisément les zéros de chacune."
+  }
+ },
+ "_jetons_sortie": 268
+}

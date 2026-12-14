@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Numérateur nul en π/6, conclu directement que la limite est 0",
+   "categorie": "raisonnement",
+   "retour": "Le numérateur tend vers $0$, mais le dénominateur aussi : c'est une forme indéterminée $\\frac{0}{0}$. Reconnais ici un taux d'accroissement et calcule la dérivée en $\\frac{\\pi}{6}$.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Appliqué sin h / h → 1 en oubliant le facteur 2 de la factorisation",
+   "categorie": "calcul",
+   "retour": "Tu as sans doute utilisé $\\lim \\frac{\\sin h}{h}=1$, mais en factorisant $\\sqrt3\\sin x-\\cos x$ tu dois garder le coefficient devant le sinus. Revois la factorisation en $R\\sin(x-\\varphi)$ avec $R=\\sqrt{(\\sqrt3)^2+1}$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Dénominateur nul, conclu à une limite infinie sans voir le numérateur nul",
+   "categorie": "hypothese",
+   "retour": "Le dénominateur tend vers $0$, mais le numérateur aussi : on ne peut pas conclure à l'infini. Vérifie la valeur du numérateur en $\\frac{\\pi}{6}$, puis lève l'indétermination avec le nombre dérivé.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 523
+}

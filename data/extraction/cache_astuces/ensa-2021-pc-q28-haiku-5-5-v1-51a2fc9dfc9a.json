@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Longueur d'onde à partir de la période lue sur oscillogramme",
+ "astuces": [
+  {
+   "nom": "Lecture de la période à l'oscilloscope",
+   "description": "Mesurer la durée entre deux maxima consécutifs d'un signal périodique en multipliant le nombre de divisions par la base de temps.",
+   "role": "routine",
+   "etape": "Étape 1 : lecture de T = 5 ms sur la voie 1"
+  },
+  {
+   "nom": "Relation fréquence-période",
+   "description": "Passer de la période à la fréquence par f = 1/T pour caractériser le signal sinusoïdal.",
+   "role": "routine",
+   "etape": "Étape 1 : calcul de f = 200 Hz"
+  },
+  {
+   "nom": "Longueur d'onde par vitesse et période",
+   "description": "La longueur d'onde est la distance parcourue par l'onde pendant une période, soit λ = v·T.",
+   "role": "cle",
+   "etape": "Étape 2-3 : λ = v·T = 340 × 5×10⁻³ = 1,7 m"
+  },
+  {
+   "nom": "Conversion des unités temporelles",
+   "description": "Convertir correctement les millisecondes en secondes avant d'appliquer une relation physique avec une vitesse en m·s⁻¹.",
+   "role": "routine",
+   "etape": "Étape 3 : passage de 5 ms à 5×10⁻³ s"
+  }
+ ],
+ "prerequis": [
+  "Ondes sonores",
+  "Période et fréquence",
+  "Longueur d'onde et célérité",
+  "Lecture d'oscillogramme",
+  "Conversion d'unités"
+ ],
+ "piege": "Confondre la base de temps en ms avec des secondes, ce qui conduit à un facteur 1000 d'erreur sur la longueur d'onde.",
+ "_jetons_sortie": 595
+}

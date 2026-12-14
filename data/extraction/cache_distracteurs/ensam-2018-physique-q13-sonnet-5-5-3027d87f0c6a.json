@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Ordonnée à l'origine b oubliée : droite supposée passer par l'origine",
+   "categorie": "raisonnement",
+   "retour": "Tu as trouvé la bonne pente, mais $v=2t$ suppose $v(0)=0$ à $t=0$. Vérifie ton équation avec le point $v(20)=10$ m/s : elle ne donne pas cette valeur.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Ordonnée à l'origine prise égale à 10, valeur du palier",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as repris $10$ m/s (vitesse du palier) comme ordonnée à l'origine $b$. Or $b$ est la valeur de $v$ en $t=0$ pour cette droite : détermine-la avec $v(20)=10$ en résolvant $2\\times 20+b=10$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Signe de b inversé en résolvant 40 + b = 10",
+   "categorie": "signe",
+   "retour": "Tu as la bonne pente, mais en résolvant $2\\times 20+b=10$ tu as fait une erreur de signe sur $b$. Refais le passage de $40$ de l'autre côté de l'égalité, puis vérifie avec $v(25)=20$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 469
+}

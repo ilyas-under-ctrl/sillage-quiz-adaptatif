@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Système masses-poulie : accélération par Newton et théorème du moment cinétique",
+ "astuces": [
+  {
+   "nom": "Condition de non-glissement",
+   "description": "Le fil ne glissant pas sur la poulie, l'accélération angulaire de la poulie est reliée à l'accélération linéaire du fil par la relation γ = Rθ̈.",
+   "role": "cle",
+   "etape": "Étape 1 : relation entre accélération angulaire de la poulie et γ"
+  },
+  {
+   "nom": "Projection des lois de Newton",
+   "description": "Appliquer la deuxième loi de Newton à chaque masse en projetant sur l'axe orienté du mouvement, en tenant compte du signe des tensions.",
+   "role": "routine",
+   "etape": "Étapes 2 et 3 : équations sur m1 et m2"
+  },
+  {
+   "nom": "Théorème du moment cinétique",
+   "description": "Appliquer le théorème de l'accélération angulaire à une poulie en rotation autour d'un axe fixe : somme des moments des forces = J_Δ × accélération angulaire.",
+   "role": "cle",
+   "etape": "Étape 4 : équation de rotation de la poulie"
+  },
+  {
+   "nom": "Élimination des tensions",
+   "description": "Exprimer les tensions en fonction de l'accélération à partir des équations de translation puis les reporter dans l'équation de rotation pour isoler l'accélération.",
+   "role": "routine",
+   "etape": "Étape 5 : calcul de γ"
+  },
+  {
+   "nom": "Interprétation du signe",
+   "description": "Interpréter le signe de l'accélération algébrique obtenue pour déterminer le sens réel du mouvement.",
+   "role": "routine",
+   "etape": "Étape 6 : interprétation physique"
+  }
+ ],
+ "prerequis": [
+  "Deuxième loi de Newton",
+  "Tension d'un fil inextensible",
+  "Théorème de l'accélération angulaire (moment d'inertie)",
+  "Relation entre vitesse linéaire et angulaire pour un fil sans glissement",
+  "Poids et réaction normale"
+ ],
+ "piege": "Bien orienter les tensions T1 et T2 : la tension du brin horizontal s'oppose au sens positif choisi, et oublier le signe négatif conduit à une mauvaise expression de γ.",
+ "_jetons_sortie": 767
+}

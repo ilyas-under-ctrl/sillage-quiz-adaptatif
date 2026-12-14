@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Rapport inversé, R_T mal placé, expressions non homogènes",
+   "categorie": "formule",
+   "retour": "Ton expression de $v$ n'a pas la dimension d'une vitesse : vérifie l'homogénéité. Reprends $\\frac{v^2}{R_T+h}=\\frac{g_0R_T^2}{(R_T+h)^2}$ et isole $v^2$ sans inverser le rapport.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Carré de (R_T+h) gardé sous la racine pour v",
+   "categorie": "calcul",
+   "retour": "Après avoir simplifié par $(R_T+h)$ dans $v^2=\\frac{g_0R_T^2}{R_T+h}$, tu as gardé un carré sous la racine. Refais la simplification : l'accélération centripète contient déjà un facteur $\\frac{1}{R_T+h}$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Exposants faux dans T, troisième loi de Kepler ignorée",
+   "categorie": "formule",
+   "retour": "Ton expression de $T$ n'est pas homogène à un temps et contredit $T^2\\propto r^3$. Remplace $v$ dans $T=\\frac{2\\pi(R_T+h)}{v}$ et regroupe soigneusement les puissances de $R_T$ et de $(R_T+h)$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 503
+}

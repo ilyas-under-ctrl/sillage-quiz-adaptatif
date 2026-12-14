@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Urnes en chaîne, relation de récurrence par probabilités totales",
+ "astuces": [
+  {
+   "nom": "Composition de l'urne au tirage",
+   "description": "Repérer ce que contient l'urne au moment du tirage en tenant compte de la boule ajoutée par le tirage précédent.",
+   "role": "routine",
+   "etape": "Étape 1 : composition de U_{n+1} (5 boules)"
+  },
+  {
+   "nom": "Probabilités conditionnelles par cas",
+   "description": "Traduire chaque cas du tirage précédent par une probabilité conditionnelle, en comptant les boules favorables sur le total de l'urne.",
+   "role": "routine",
+   "etape": "Étape 2 : P(E_{n+1}|E_n) et P(E_{n+1}|non E_n)"
+  },
+  {
+   "nom": "Formule des probabilités totales",
+   "description": "Décomposer un événement selon un système complet d'événements et sommer les produits probabilité conditionnelle fois probabilité.",
+   "role": "cle",
+   "etape": "Étape 3 : écriture de P_{n+1} en fonction de P_n"
+  },
+  {
+   "nom": "Vérification par encadrement",
+   "description": "Contrôler la cohérence d'une relation trouvée en vérifiant qu'elle donne une valeur comprise entre 0 et 1.",
+   "role": "routine",
+   "etape": "Écarter A, B, C car elles donneraient P_{n+1} > 1"
+  }
+ ],
+ "prerequis": [
+  "Probabilités conditionnelles",
+  "Formule des probabilités totales",
+  "Système complet d'événements",
+  "Événement contraire",
+  "Suites récurrentes"
+ ],
+ "piege": "Oublier que l'urne U_{n+1} compte 5 boules au moment du tirage (et non 4) et confondre P(E_{n+1}|E_n) avec P(E_{n+1}|non E_n).",
+ "_jetons_sortie": 629
+}

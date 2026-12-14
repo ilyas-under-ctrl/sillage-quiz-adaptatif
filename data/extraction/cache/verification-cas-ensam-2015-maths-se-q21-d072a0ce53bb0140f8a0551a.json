@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx=Symbol('x', positive=True)\nf=log(x/(x+1))-log(x)/(x+1)+1\nreponse=limit(f,x,0,'+')\noption=2 if reponse==1 else None",
+ "remarque": "La limite en 0+ vaut 1 car x ln x tend vers 0 et ln(x+1) tend vers 0, donc a=1 (option 2)."
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Intégration par parties.**\nOn écrit l'intégrale sous la forme $I=\\int_1^e \\frac{(\\ln x)^2}{x^2}\\,dx$.\nOn pose $u=(\\ln x)^2$, d'où $u'=\\frac{2\\ln x}{x}$, et $v'=\\frac{1}{x^2}$, d'où $v=-\\frac1x$.\n$$I=\\Big[-\\frac{(\\ln x)^2}{x}\\Big]_1^e+2\\int_1^e\\frac{\\ln x}{x^2}dx=-\\frac1e+2J.$$\n\n**Étape 2 — Calcul de $J$ par une seconde intégration par parties.**\nOn pose $J=\\int_1^e\\frac{\\ln x}{x^2}dx$, avec $u=\\ln x$ et $v=-\\frac1x$.\n$$J=\\Big[-\\frac{\\ln x}{x}\\Big]_1^e+\\int_1^e\\frac{1}{x^2}dx=-\\frac1e+\\Big[-\\frac1x\\Big]_1^e=-\\frac1e-\\frac1e+1=1-\\frac2e.$$\n\n**Étape 3 — Résultat.**\n$$I=-\\frac1e+2\\left(1-\\frac2e\\right)=2-\\frac5e\\approx0{,}161.$$\n\n**Étape 4 — Contrôle par le signe.**\nL'intégrande est un carré, donc positif sur $[1,e]$, et les bornes sont dans l'ordre croissant : on doit avoir $I\\ge 0$.\n- A est négative, donc impossible.\n- C vaut $\\frac5e\\approx1{,}84$. Or sur $[1,e]$ on a $0\\le\\frac{\\ln x}{x}\\le\\frac1e$, donc $I\\le\\frac{(e-1)}{e^2}\\approx0{,}23$. C est donc trop grande, et B l'est encore plus.\n\nRéponse : **D**.",
+ "option": 3,
+ "reponse": "2-\\frac{5}{e}",
+ "valeur_numerique": 0.1606,
+ "confiance": 0.98,
+ "_jetons_sortie": 914
+}

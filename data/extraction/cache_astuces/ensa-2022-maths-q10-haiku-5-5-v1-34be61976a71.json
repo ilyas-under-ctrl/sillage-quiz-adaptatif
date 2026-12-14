@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Tangente à la courbe d'une fonction réciproque",
+ "astuces": [
+  {
+   "nom": "Image réciproque par évaluation",
+   "description": "Pour trouver f^{-1}(a), chercher le antécédent b de a par f, souvent en testant une valeur simple.",
+   "role": "routine",
+   "etape": "Étape 1 : f(1)=e donc f^{-1}(e)=1"
+  },
+  {
+   "nom": "Dérivée de la réciproque",
+   "description": "La dérivée de f^{-1} en a vaut 1/f'(f^{-1}(a)), à condition que f soit dérivable et que f' ne s'annule pas en ce point.",
+   "role": "cle",
+   "etape": "Étape 3 : (f^{-1})'(e)=1/f'(1)=1/(2e)"
+  },
+  {
+   "nom": "Dérivée d'un produit",
+   "description": "Dériver un produit de deux fonctions u·v en utilisant (uv)'=u'v+uv'.",
+   "role": "routine",
+   "etape": "Étape 2 : calcul de f'(x)=(1+x)e^x"
+  },
+  {
+   "nom": "Équation de la tangente en un point",
+   "description": "La tangente en x0 a pour équation y=g'(x0)(x-x0)+g(x0), où g(x0) est l'ordonnée du point.",
+   "role": "routine",
+   "etape": "Étape 4 : écriture de y=(1/(2e))(x-e)+1 puis développement"
+  }
+ ],
+ "prerequis": [
+  "Fonction réciproque",
+  "Dérivée de la réciproque",
+  "Dérivée d'un produit",
+  "Fonction exponentielle",
+  "Équation de la tangente"
+ ],
+ "piege": "Oublier le facteur (1+x) dans f' ou ne pas développer -e/(2e) = -1/2 dans l'équation de la tangente.",
+ "_jetons_sortie": 613
+}

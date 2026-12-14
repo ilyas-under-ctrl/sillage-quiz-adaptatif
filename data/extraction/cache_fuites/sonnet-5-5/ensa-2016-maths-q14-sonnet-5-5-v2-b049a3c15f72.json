@@ -1,0 +1,22 @@
+{
+ "options": {
+  "1": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  },
+  "2": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "tu as oublié le terme $-\\cos\\left(\\frac1x\\right)$ qui oscille. Teste deux suites tendant vers 0, comme $\\frac1{2n\\pi}$ et $\\frac1{(2n+1)\\pi}$, et compare les limites de $f'$.",
+   "note": "Le retour dit que le terme cos(1/x) oscille, donc f' n'a pas de limite en 0 : l'élève en déduit immédiatement que f' n'est pas continue en 0 (A)."
+  },
+  "3": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "reste bornée près de 0, elle oscille sans tendre vers l'infini.",
+   "note": "Il donne f'(x)=2x sin(1/x) - cos(1/x) et dit qu'elle oscille sans limite : l'élève en déduit immédiatement que f' n'est pas continue en 0 (A)."
+  }
+ },
+ "_jetons_sortie": 371
+}

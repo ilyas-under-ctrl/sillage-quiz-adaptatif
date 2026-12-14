@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Valeur sans origine claire, calcul faux dans la résolution",
+   "categorie": "calcul",
+   "retour": "Cette valeur ne découle d'aucune étape naturelle de la résolution. Après avoir regroupé les logarithmes, écris $2x^2-2=2x-1$, ramène tout à gauche et recalcule soigneusement $\\Delta$ puis les racines.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Racine négative non rejetée, domaine de définition oublié",
+   "categorie": "hypothese",
+   "retour": "Tu as résolu correctement le trinôme, mais tu as oublié de vérifier le domaine : il faut $x^2-1>0$ et $2x-1>0$. Compare chaque racine à ces conditions avant de conclure.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Coefficient 3 devant la racine, calcul faux",
+   "categorie": "calcul",
+   "retour": "Ton résultat ne correspond pas aux racines de l'équation obtenue. Recalcule $\\Delta=b^2-4ac$ pour $2x^2-2x-1=0$, puis simplifie $\\frac{2\\pm\\sqrt{\\Delta}}{4}$ en écrivant $\\sqrt{12}=2\\sqrt3$.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 982
+}

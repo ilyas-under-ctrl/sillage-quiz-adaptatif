@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Somme télescopique avec logarithmes, limite d'une suite de sommes partielles",
+ "astuces": [
+  {
+   "nom": "Transformation du logarithme d'un quotient",
+   "description": "Écrire le logarithme d'un quotient comme la différence des logarithmes du numérateur et du dénominateur, afin de faire apparaître une différence de termes consécutifs.",
+   "role": "cle",
+   "etape": "Étape 1 : réécriture de v_k en ln(k+2) − ln(k+3)"
+  },
+  {
+   "nom": "Télescopage de somme",
+   "description": "Dans une somme dont le terme général est de la forme u_k − u_{k+1}, les termes intermédiaires s'annulent deux à deux et il ne reste que le premier et le dernier terme.",
+   "role": "cle",
+   "etape": "Étape 2 : simplification de S_n en ln(2/(n+3))"
+  },
+  {
+   "nom": "Passage à la limite d'un logarithme",
+   "description": "Déterminer la limite d'une expression ln(u_n) en étudiant la limite de u_n, puis en appliquant la limite de la fonction logarithme (ln tend vers +∞ en +∞ et vers −∞ en 0⁺).",
+   "role": "routine",
+   "etape": "Étape 3 : limite de ln(2/(n+3)) quand n tend vers +∞"
+  }
+ ],
+ "prerequis": [
+  "Propriétés algébriques du logarithme népérien",
+  "Sommes télescopiques",
+  "Limites de la fonction logarithme",
+  "Limite d'une suite de sommes partielles"
+ ],
+ "piege": "Croire qu'une suite (v_n) tendant vers 0 implique que la somme des v_n converge ; ici la somme diverge vers −∞ malgré v_n → 0.",
+ "_jetons_sortie": 595
+}

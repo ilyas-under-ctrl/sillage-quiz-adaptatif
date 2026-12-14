@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "A calculé l'aire sous la parabole seule",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as intégré seulement $\\dfrac{x^2}{2}$ sur $[-1,1]$ : $2\\int_0^1 \\dfrac{x^2}{2}dx=\\dfrac13$. L'aire demandée est comprise entre la cloche et la parabole : il faut intégrer la différence des deux fonctions.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "A oublié de retirer l'aire sous la parabole",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as calculé l'aire sous la cloche seule : $2\\int_0^1 \\dfrac{1}{1+x^2}dx=\\dfrac{\\pi}{2}$. Or on cherche l'aire au-dessus de la parabole : il faut soustraire $\\int_{-1}^{1}\\dfrac{x^2}{2}dx$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "A additionné les aires au lieu de soustraire",
+   "categorie": "signe",
+   "retour": "Tu as calculé $\\int (f+g)$ au lieu de $\\int (f-g)$. L'aire entre deux courbes s'obtient en intégrant (courbe du haut) $-$ (courbe du bas), donc $\\dfrac{1}{1+x^2}-\\dfrac{x^2}{2}$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 522
+}

@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Amplitude 90° convertie sans le facteur π : θm = 1/2 rad",
+   "categorie": "unite",
+   "retour": "Tu as pris une amplitude de $0{,}5$ rad au lieu de $\\pi/2$ rad pour $90^\\circ$. Convertis correctement l'angle en radians avant de calculer $\\theta_m\\frac{2\\pi}{T_2}$.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Amplitude 90° prise comme π rad au lieu de π/2",
+   "categorie": "unite",
+   "retour": "Tu as pris $\\theta_m=\\pi$ rad, soit le double de la bonne valeur : $90^\\circ$ correspond à un quart de tour, pas à un demi-tour. Reconvertis l'amplitude puis refais $\\theta_m\\frac{2\\pi}{T_2}$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Amplitude 90° prise comme π/2 mais pulsation calculée avec 2π/T2 sans amplitude",
+   "categorie": "formule",
+   "retour": "Tu as pris $\\theta_m=1$ rad, donc $\\dot\\theta_{max}=2\\pi/T_2$ sans l'amplitude. La vitesse maximale vaut $\\theta_m\\omega$, où $\\theta_m$ est l'amplitude convertie en radians ($90^\\circ$ pour cet énoncé).",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 514
+}

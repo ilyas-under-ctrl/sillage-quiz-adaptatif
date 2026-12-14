@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Distance d'un point à une droite",
+ "astuces": [
+  {
+   "nom": "Formule de la distance point-droite",
+   "description": "Pour un point et une droite d'équation ax+by+c=0, la distance s'obtient en substituant les coordonnées du point dans ax+by+c, en prenant la valeur absolue, et en divisant par la racine de a²+b².",
+   "role": "cle",
+   "etape": "Étape 1 : application de la formule à A(1,-2) et à la droite 3x+4y-1=0"
+  },
+  {
+   "nom": "Substitution des coordonnées",
+   "description": "Remplacer x et y par les coordonnées du point dans l'expression linéaire de la droite et calculer avec les signes.",
+   "role": "routine",
+   "etape": "Étape 2 : calcul de 3×1+4×(-2)-1 = -6"
+  },
+  {
+   "nom": "Norme du vecteur normal",
+   "description": "Le dénominateur est la norme du vecteur normal (a,b) de la droite, calculée comme racine de la somme des carrés.",
+   "role": "routine",
+   "etape": "Étape 3 : calcul de √(3²+4²) = 5"
+  }
+ ],
+ "prerequis": [
+  "Équation cartésienne de droite",
+  "Vecteur normal à une droite",
+  "Valeur absolue",
+  "Racine carrée"
+ ],
+ "piege": "Oublier la valeur absolue au numérateur, ce qui donnerait une distance négative.",
+ "_jetons_sortie": 477
+}

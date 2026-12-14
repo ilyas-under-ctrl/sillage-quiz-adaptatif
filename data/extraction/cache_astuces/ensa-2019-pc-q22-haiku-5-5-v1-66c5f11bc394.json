@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Dynamique d'un système de solides liés par des fils inextensibles (accélération commune)",
+ "astuces": [
+  {
+   "nom": "Liaison par fil inextensible",
+   "description": "Des solides reliés par un fil inextensible et tendu ont la même accélération que le fil, donc la même vitesse à chaque instant.",
+   "role": "cle",
+   "etape": "Étape 1 : justifier que les trois corps ont une accélération commune a"
+  },
+  {
+   "nom": "Système global et forces intérieures",
+   "description": "Étudier un ensemble de solides comme un seul système ; les tensions de liaison entre ses éléments sont des forces intérieures qui n'interviennent pas dans le bilan global.",
+   "role": "cle",
+   "etape": "Étape 2 : isoler le système {M1, M2, M3} et ne garder que la force extérieure F horizontale"
+  },
+  {
+   "nom": "Deuxième loi de Newton projetée",
+   "description": "Appliquer la deuxième loi de Newton à un système de masse totale m, projetée sur l'axe du mouvement, pour exprimer l'accélération comme somme des forces extérieures divisée par la masse totale.",
+   "role": "routine",
+   "etape": "Étape 3 : écrire F = (m1+m2+m3)a et en déduire a"
+  },
+  {
+   "nom": "Application numérique et vérification de cohérence",
+   "description": "Calculer l'accélération numériquement puis vérifier qu'elle est cohérente avec la contrainte de liaison imposée aux différents solides.",
+   "role": "routine",
+   "etape": "Étape 4-5 : a = 60/15 = 4 m/s² et élimination des options à accélérations différentes"
+  }
+ ],
+ "prerequis": [
+  "Deuxième loi de Newton",
+  "Fils inextensibles et tendus",
+  "Forces intérieures et extérieures",
+  "Système isolé mécanique",
+  "Référentiel galiléen"
+ ],
+ "piege": "Vouloir calculer les tensions T1 et T2 corps par corps ; il suffit ici d'étudier le système global, les tensions étant intérieures.",
+ "_jetons_sortie": 696
+}

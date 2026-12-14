@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Factorisation.** On réécrit l'équation :\n$$3x^2+xy=11 \\iff x(3x+y)=11.$$\n\n**Étape 2 – Condition de divisibilité.** Comme $x$ et $3x+y$ sont des entiers, $x$ divise $11$. Or $11$ est premier, donc\n$$x\\in\\{-11,-1,1,11\\}.$$\nDe plus, $3x+y=\\dfrac{11}{x}$, d'où $y=\\dfrac{11}{x}-3x$.\n\n**Étape 3 – Calcul de $y$ pour chaque valeur de $x$.**\n- $x=1$ : $y=11-3=8$.\n- $x=-1$ : $y=-11+3=-8$.\n- $x=11$ : $y=1-33=-32$.\n- $x=-11$ : $y=-1+33=32$.\n\n**Étape 4 – Vérification.** Pour $(11,-32)$ : $3\\cdot121+11\\cdot(-32)-11=363-352-11=0$. Les autres couples se vérifient de la même manière.\n\n**Conclusion.**\n$$S=\\{(1,8),(-1,-8),(11,-32),(-11,32)\\}.$$",
+ "option": null,
+ "reponse": "S=\\{(1,8),\\,(-1,-8),\\,(11,-32),\\,(-11,32)\\}",
+ "valeur_numerique": null,
+ "confiance": 0.98,
+ "_jetons_sortie": 669
+}

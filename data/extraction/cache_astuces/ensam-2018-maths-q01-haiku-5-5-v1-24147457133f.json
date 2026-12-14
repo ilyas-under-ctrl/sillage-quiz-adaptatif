@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Limite d'une somme de fractions, encadrement par les gendarmes",
+ "astuces": [
+  {
+   "nom": "Encadrement du terme général",
+   "description": "Remplacer, dans chaque terme d'une somme, le paramètre variable par ses valeurs extrêmes pour obtenir des bornes inférieure et supérieure du dénominateur, puis du terme.",
+   "role": "cle",
+   "etape": "Étape 1 : encadrer kn/(n^3+k) entre kn/(n^3+n) et kn/(n^3+1)"
+  },
+  {
+   "nom": "Somme des entiers consécutifs",
+   "description": "Utiliser la formule classique de la somme des k premiers entiers pour calculer une somme de termes polynomiaux en k.",
+   "role": "routine",
+   "etape": "Étape 2 : sommer les bornes avec la formule de somme de 1 à n"
+  },
+  {
+   "nom": "Limite par comparaison des degrés",
+   "description": "Pour une fraction rationnelle, la limite à l'infini est le quotient des coefficients des termes de plus haut degré.",
+   "role": "routine",
+   "etape": "Étape 3 : calculer les limites des bornes"
+  },
+  {
+   "nom": "Théorème des gendarmes",
+   "description": "Si une suite est encadrée par deux suites de même limite, elle admet cette même limite.",
+   "role": "cle",
+   "etape": "Étape 4 : conclure que la limite vaut 1/2"
+  }
+ ],
+ "prerequis": [
+  "Suites numériques",
+  "Limites de fractions rationnelles",
+  "Somme des entiers consécutifs",
+  "Théorème des gendarmes",
+  "Encadrement de fractions"
+ ],
+ "piege": "Vouloir sommer directement sans encadrer, ou remplacer k par n dans le numérateur et le dénominateur pour obtenir une limite fausse ; il faut encadrer le dénominateur par ses valeurs extrêmes en k.",
+ "_jetons_sortie": 642
+}

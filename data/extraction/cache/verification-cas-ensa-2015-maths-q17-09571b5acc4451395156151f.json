@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx,y=symbols('x y', real=True)\nA=(2,0)\nB=(3,sqrt(3))\nC=(0,2*sqrt(3))\ndef d(P):\n    return (x-P[0])**2+(y-P[1])**2\ns=solve([d(A)-d(B),d(A)-d(C)],[x,y],dict=True)[0]\nreponse=simplify(s[x]+I*s[y])\nopts=[1-I*sqrt(3),1+I*sqrt(3),-1+I*sqrt(3),-1-I*sqrt(3)]\noption=[i for i in range(4) if simplify(opts[i]-reponse)==0][0]",
+ "remarque": "Le centre est 1+i√3, ce qui correspond à l'option d'indice 1."
+}

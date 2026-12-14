@@ -1,0 +1,49 @@
+{
+ "type_exercice": "Somme d'une suite arithmétique (sommes de termes affines en k)",
+ "astuces": [
+  {
+   "nom": "Linéarité de la somme",
+   "description": "Décomposer une somme de termes affines en somme de termes élémentaires en séparant les constantes et les multiples de k.",
+   "role": "routine",
+   "etape": "Étape 1 : séparer 2k et 7 en deux sommes"
+  },
+  {
+   "nom": "Formule de la somme des entiers",
+   "description": "Utiliser la somme des premiers entiers, égale à n(n+1)/2, pour évaluer une somme de k de 1 à n.",
+   "role": "cle",
+   "etape": "Étape 2 : calcul de la somme de k de 1 à n"
+  },
+  {
+   "nom": "Somme d'une constante",
+   "description": "Une somme de n termes égaux à une constante c vaut n fois c ; penser à compter correctement le nombre de termes.",
+   "role": "routine",
+   "etape": "Étape 3 : somme de 7 sur n termes"
+  },
+  {
+   "nom": "Factorisation du résultat",
+   "description": "Mettre en facteur la variable commune pour obtenir une forme compacte et facile à vérifier.",
+   "role": "routine",
+   "etape": "Étape 4 : regroupement en n(n+8)"
+  },
+  {
+   "nom": "Vérification sur un cas simple",
+   "description": "Contrôler la formule obtenue en l'évaluant sur une petite valeur de n, par exemple n=1, en recalculant directement la somme.",
+   "role": "routine",
+   "etape": "Vérification pour n=1"
+  },
+  {
+   "nom": "Somme d'une suite arithmétique",
+   "description": "Une suite arithmétique de n termes se somme par (nombre de termes) × (premier terme + dernier terme) / 2.",
+   "role": "cle",
+   "etape": "Variante : premier terme 9, dernier terme 2n+7"
+  }
+ ],
+ "prerequis": [
+  "Sommes finies et linéarité",
+  "Somme des premiers entiers",
+  "Suites arithmétiques",
+  "Factorisation algébrique"
+ ],
+ "piege": "Oublier que la somme de la constante 7 compte n termes (et non n+1 ou n-1), ou se tromper sur l'indice de départ de la somme.",
+ "_jetons_sortie": 743
+}

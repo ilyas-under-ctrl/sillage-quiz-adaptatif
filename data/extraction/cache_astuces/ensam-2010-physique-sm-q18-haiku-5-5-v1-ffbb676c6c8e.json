@@ -1,0 +1,33 @@
+{
+ "type_exercice": "Réseau par transmission, position d'une frange de diffraction dans le plan focal d'une lentille",
+ "astuces": [
+  {
+   "nom": "Rayon passant par le centre optique",
+   "description": "Pour localiser le foyer secondaire d'une famille de rayons parallèles inclinés, on utilise le rayon qui passe par le centre optique de la lentille, car il n'est pas dévié.",
+   "role": "cle",
+   "etape": "Étape 1 : choix du rayon de référence passant par O_L"
+  },
+  {
+   "nom": "Trigonométrie du triangle rectangle",
+   "description": "Dans un triangle rectangle, la tangente d'un angle est le rapport du côté opposé sur le côté adjacent ; on l'exprime pour relier une position sur l'écran à un angle.",
+   "role": "routine",
+   "etape": "Étape 3 : tan θ = x/f, donc x = f tan θ"
+  },
+  {
+   "nom": "Foyer secondaire d'une lentille",
+   "description": "Des rayons parallèles inclinés sur l'axe optique convergent en un point du plan focal image de la lentille, situé sur l'écran.",
+   "role": "routine",
+   "etape": "Étape 1 : identification du point M comme foyer secondaire dans le plan focal"
+  }
+ ],
+ "prerequis": [
+  "Lentille convergente",
+  "Plan focal image et foyer secondaire",
+  "Centre optique",
+  "Réseau par transmission, relation des réseaux",
+  "Trigonométrie du triangle rectangle",
+  "Approximation des petits angles"
+ ],
+ "piege": "Utiliser l'approximation x ≈ fθ alors que θ n'est pas petit ici (sinθ = 0,4) ; il faut garder x = f tan θ.",
+ "_jetons_sortie": 579
+}

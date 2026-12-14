@@ -1,0 +1,8 @@
+{
+ "solution": "1. Lorsque $K$ est en position (2), la borne $A$ du condensateur est reliée à $P$. La branche de droite ($E$, $R$) n'est plus reliée à $A$ : aucun courant ne la traverse.\n\n2. Il reste une seule maille en série : générateur $(3E, r)$, conducteur ohmique $R$ et condensateur $C$.\n\n3. En régime permanent, le condensateur est complètement chargé et se comporte comme un interrupteur ouvert : $i = \\dfrac{dq}{dt} = 0$.\n\n4. Les tensions aux bornes de $r$ et de $R$ sont donc nulles : $u_r = r\\,i = 0$ et $u_R = R\\,i = 0$.\n\n5. La loi d'additivité des tensions dans la maille donne alors $u_C(\\infty) = 3E$.\n\n6. On en déduit la charge finale : $q(\\infty) = C\\,u_C(\\infty) = 3CE$. Elle correspond à la constante $A$ de la solution $q(t) = A + Be^{-t/\\tau}$.\n\nRemarque : ce résultat suppose que les deux générateurs ont leur borne $+$ du même côté (en haut sur la figure), ce qu'on ne peut pas vérifier avec certitude. Avec cette hypothèse, la charge passe de $CE$ à $3CE$.",
+ "option": null,
+ "reponse": "q(\\infty)=3CE",
+ "valeur_numerique": null,
+ "confiance": 0.85,
+ "_jetons_sortie": 857
+}

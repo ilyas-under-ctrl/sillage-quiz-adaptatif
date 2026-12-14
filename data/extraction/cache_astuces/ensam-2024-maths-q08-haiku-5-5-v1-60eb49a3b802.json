@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Divisibilité d'une somme de puissances modulo un premier",
+ "astuces": [
+  {
+   "nom": "Ordre multiplicatif modulo p",
+   "description": "Calculer les premières puissances d'une base modulo un nombre premier pour déterminer sa période et ramener l'exposant à son reste modulo cette période.",
+   "role": "cle",
+   "etape": "Étape 1 : 5^2 ≡ -1 puis 5^4 ≡ 1 modulo 13, donc le reste dépend de n modulo 4"
+  },
+  {
+   "nom": "Factorisation par somme géométrique",
+   "description": "Reconnaître une somme géométrique finie et la factoriser en produit de facteurs plus simples, par exemple 1+x+x^2+x^3 = (1+x)(1+x^2).",
+   "role": "cle",
+   "etape": "Étape 2 : poser x = 5^n et factoriser A_n = (1+x)(1+x^2)"
+  },
+  {
+   "nom": "Étude par disjonction des cas modulo",
+   "description": "Partitionner les entiers selon leur reste modulo la période et examiner séparément chaque classe pour conclure sur la divisibilité.",
+   "role": "routine",
+   "etape": "Étapes 3 à 6 : examen des cas n ≡ 0, 1, 2, 3 modulo 4"
+  },
+  {
+   "nom": "Calcul de restes modulo un entier",
+   "description": "Réduire les puissances et les produits modulo un entier donné en utilisant les congruences pour simplifier les calculs.",
+   "role": "routine",
+   "etape": "Étapes 3 à 6 : calcul de 125 ≡ 8, 64 ≡ -1, 26 ≡ 0 modulo 13"
+  }
+ ],
+ "prerequis": [
+  "Congruences",
+  "Arithmétique modulaire",
+  "Divisibilité",
+  "Somme géométrique",
+  "Factorisation",
+  "Restes de division euclidienne"
+ ],
+ "piege": "Confondre la condition sur n avec une condition sur 5 (options A et D) ou prendre le cas n multiple de 4 (option C) comme réponse, alors que c'est précisément le cas où A_n n'est pas divisible par 13.",
+ "_jetons_sortie": 730
+}

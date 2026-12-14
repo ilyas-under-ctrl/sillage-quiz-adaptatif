@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Étude de convexité et point d'inflexion d'une fonction produit (polynôme × exponentielle)",
+ "astuces": [
+  {
+   "nom": "Dérivée d'un produit",
+   "description": "Appliquer (uv)' = u'v + uv' pour dériver un produit de deux fonctions, puis factoriser par l'exponentielle.",
+   "role": "routine",
+   "etape": "Calcul de f' puis de f''"
+  },
+  {
+   "nom": "Signe de la dérivée seconde",
+   "description": "Étudier le signe de f'' pour déterminer les intervalles où la courbe est convexe (f'' > 0) ou concave (f'' < 0).",
+   "role": "cle",
+   "etape": "Étude de la convexité sur R"
+  },
+  {
+   "nom": "Factorisation par l'exponentielle",
+   "description": "Mettre e^x en facteur et utiliser e^x > 0 pour ramener le signe d'une dérivée à celui d'un facteur affine.",
+   "role": "routine",
+   "etape": "Signe de f'' = (x+1)e^x"
+  },
+  {
+   "nom": "Changement de signe de f''",
+   "description": "Un point d'inflexion correspond à une annulation de f'' avec changement de signe ; on calcule ensuite l'image du point pour obtenir ses coordonnées.",
+   "role": "cle",
+   "etape": "Identification du point d'inflexion A"
+  },
+  {
+   "nom": "Nature d'un extremum par le signe de f'",
+   "description": "Quand f' s'annule, regarder le signe de f' de part et d'autre pour distinguer minimum et maximum local.",
+   "role": "routine",
+   "etape": "Élimination de la proposition C"
+  }
+ ],
+ "prerequis": [
+  "Dérivée d'un produit",
+  "Dérivée de l'exponentielle",
+  "Convexité et concavité",
+  "Point d'inflexion",
+  "Extremum local"
+ ],
+ "piege": "Confondre minimum et maximum en 0 : f' s'annule bien en 0 mais passe du négatif au positif, c'est donc un minimum.",
+ "_jetons_sortie": 675
+}

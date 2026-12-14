@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "A pris l'angle de la tangente sans tenir compte du signe de v_x",
+   "categorie": "signe",
+   "retour": "Tu as calculé un angle aigu à partir de rapports de valeurs absolues. Ici $v_x<0$ et $v_y>0$ : place le vecteur dans le bon quadrant avant de donner l'angle par rapport à $(Ox)$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Angle négatif : confusion sur le signe de v_y ou de l'orientation",
+   "categorie": "signe",
+   "retour": "Un angle négatif correspond à une vitesse orientée vers le bas, ce qui suppose $v_y<0$. Recalcule $v_y=-3+3t^2$ en $t=2$ et vérifie son signe.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Inversion du rapport (4/9 au lieu de 9/4), signe de v_x ignoré",
+   "categorie": "formule",
+   "retour": "L'angle avec $(Ox)$ vérifie $\\tan\\alpha = v_y/v_x$. Tu as ensuite mal reporté l'angle : ici $v_x<0$, donc l'angle dépasse $\\pi/2$. Fais un schéma du vecteur $(v_x\\,;v_y)$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 470
+}

@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Maximisation d'aire d'un triangle isocèle à périmètre fixé",
+ "astuces": [
+  {
+   "nom": "Paramétrage par contrainte de périmètre",
+   "description": "Exprimer une variable en fonction de l'autre à partir de la contrainte de périmètre fixé, puis en déduire le domaine de variation imposé par l'inégalité triangulaire.",
+   "role": "routine",
+   "etape": "Étape 1 : écriture de x en fonction de b et domaine de b"
+  },
+  {
+   "nom": "Calcul de hauteur par Pythagore",
+   "description": "Dans un triangle isocèle, la hauteur issue du sommet principal coupe la base en son milieu ; le théorème de Pythagore donne la hauteur en fonction des côtés.",
+   "role": "routine",
+   "etape": "Étape 2 : expression de h²"
+  },
+  {
+   "nom": "Réduction à une fonction polynomiale",
+   "description": "Remplacer l'aire par son carré (ou une fonction de même monotonie) pour se ramener à l'étude d'un polynôme plus simple à dériver.",
+   "role": "cle",
+   "etape": "Étape 3 : passage de A(b) à f(b)=b²(1-2b)"
+  },
+  {
+   "nom": "Étude de variations par dérivée",
+   "description": "Calculer la dérivée, factoriser, chercher ses zéros dans l'intervalle admissible et étudier son signe pour identifier le maximum.",
+   "role": "cle",
+   "etape": "Étape 4 : étude de f' et détermination du maximum en b=1/3"
+  },
+  {
+   "nom": "Identification de la forme optimale",
+   "description": "Constater que la valeur optimale rend tous les côtés égaux, ce qui identifie le triangle équilatéral, puis calculer la valeur de l'extremum.",
+   "role": "routine",
+   "etape": "Étapes 5 et 6 : dimensions et aire maximale"
+  }
+ ],
+ "prerequis": [
+  "Périmètre et inégalité triangulaire",
+  "Théorème de Pythagore",
+  "Aire d'un triangle",
+  "Dérivation et étude de fonctions",
+  "Signe d'un polynôme et extremums",
+  "Triangle équilatéral"
+ ],
+ "piege": "Oublier la condition d'existence du triangle (inégalité triangulaire b<2x, donc b<1/2) ou se contenter d'un point critique sans vérifier qu'il est dans l'intervalle admissible et qu'il s'agit bien d'un maximum.",
+ "_jetons_sortie": 832
+}

@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Limite avec partie entière, existence de la limite par limites latérales",
+ "astuces": [
+  {
+   "nom": "Partie entière au voisinage",
+   "description": "Déterminer la valeur constante de la partie entière d'une fonction au voisinage d'un point, en encadrant son argument entre deux entiers consécutifs.",
+   "role": "cle",
+   "etape": "Étape 1 : écrire [x^2]=0 pour x dans ]-1,1[ car 0 ≤ x^2 < 1."
+  },
+  {
+   "nom": "Limites latérales",
+   "description": "Pour étudier une limite en un point, calculer séparément la limite à droite et la limite à gauche, puis comparer leurs valeurs pour conclure à l'existence.",
+   "role": "cle",
+   "etape": "Étapes 2 et 3 : calcul de la limite à droite puis de la limite à gauche en 0."
+  },
+  {
+   "nom": "Calcul direct sur intervalle",
+   "description": "Sur un intervalle où les parties entières sont constantes, remplacer chaque partie entière par sa valeur et simplifier l'expression.",
+   "role": "routine",
+   "etape": "Étapes 2 et 3 : substitution [x]=0 à droite, [x]=-1 à gauche."
+  }
+ ],
+ "prerequis": [
+  "Partie entière",
+  "Limite d'une fonction en un point",
+  "Limites à droite et à gauche",
+  "Encadrement de x^2 sur un intervalle"
+ ],
+ "piege": "Oublier que la partie entière de x vaut -1 pour x légèrement négatif (et non 0), ce qui conduit à conclure à tort que la limite vaut 0.",
+ "_jetons_sortie": 549
+}

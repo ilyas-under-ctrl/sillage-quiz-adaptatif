@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Confond vitesse constante en norme et vecteur vitesse constant",
+   "categorie": "notion",
+   "retour": "« Uniforme » signifie que la norme $v$ est constante, pas le vecteur $\\vec v$. Sur un cercle, la direction de $\\vec v$ change à chaque instant puisqu'il reste tangent à la trajectoire.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Pense que vitesse constante implique accélération de norme nulle",
+   "categorie": "notion",
+   "retour": "Ne confonds pas « uniforme » avec « accélération nulle » : seule la composante tangentielle $\\frac{dv}{dt}$ s'annule. Il reste la composante normale $\\frac{v^2}{R}$, qui n'est pas nulle.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Pense que vitesse constante implique vecteur accélération nul",
+   "categorie": "notion",
+   "retour": "Le vecteur accélération est nul seulement si le vecteur vitesse est constant, ce qui n'est pas le cas ici. Sa direction change : écris $\\vec a$ dans le repère de Frenet et regarde la composante normale.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 429
+}

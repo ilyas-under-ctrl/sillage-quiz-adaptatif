@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Décharge d'un condensateur dans un résistor, équation différentielle du premier ordre",
+ "astuces": [
+  {
+   "nom": "Relation courant-tension du condensateur",
+   "description": "Exprimer l'intensité du courant traversant un condensateur à partir de la dérivée temporelle de sa tension, via la charge q = Cu et i = dq/dt, en choisissant une orientation cohérente.",
+   "role": "routine",
+   "etape": "Écrire i = C₁ dU_AB/dt dans la maille"
+  },
+  {
+   "nom": "Loi d'Ohm pour un résistor",
+   "description": "Relier la tension aux bornes d'un résistor au courant qui le traverse par u = Ri, avec la même orientation que pour les autres composants.",
+   "role": "routine",
+   "etape": "Écrire u_R = R i dans la maille"
+  },
+  {
+   "nom": "Additivité des tensions dans une maille",
+   "description": "Dans une maille fermée sans générateur, la somme algébrique des tensions est nulle ; on en déduit l'équation liant la tension et sa dérivée.",
+   "role": "cle",
+   "etape": "Écrire u_R + U_AB = 0 et substituer"
+  },
+  {
+   "nom": "Vérification d'homogénéité et du sens physique",
+   "description": "Contrôler que chaque terme de l'équation différentielle a la même dimension (RC a la dimension d'un temps) et que la solution décroît bien dans le cas d'une décharge.",
+   "role": "routine",
+   "etape": "Éliminer A, B et D par homogénéité et signe de la solution"
+  }
+ ],
+ "prerequis": [
+  "Condensateur : charge et tension",
+  "Intensité du courant et dérivée de la charge",
+  "Loi d'Ohm",
+  "Loi d'additivité des tensions",
+  "Équation différentielle du premier ordre et constante de temps"
+ ],
+ "piege": "Oublier le signe ou l'orientation du courant, ce qui donne un signe « − » erroné (proposition A) ; ou ne pas vérifier l'homogénéité, car RC₁ doit multiplier la dérivée.",
+ "_jetons_sortie": 700
+}

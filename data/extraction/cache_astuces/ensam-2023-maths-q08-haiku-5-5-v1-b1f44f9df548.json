@@ -1,0 +1,33 @@
+{
+ "type_exercice": "Distance d'un point à un plan dans l'espace",
+ "astuces": [
+  {
+   "nom": "Équation cartésienne depuis un vecteur normal",
+   "description": "Un plan de vecteur normal (a,b,c) a une équation de la forme ax+by+cz+d'=0 ; on détermine d' en écrivant qu'un point connu du plan vérifie l'équation.",
+   "role": "routine",
+   "etape": "Étape 1 : écriture de l'équation de (P) à partir de n et de O"
+  },
+  {
+   "nom": "Formule de la distance point-plan",
+   "description": "La distance d'un point à un plan d'équation ax+by+cz+d'=0 vaut |ax_A+by_A+cz_A+d'| divisé par la racine de a²+b²+c².",
+   "role": "cle",
+   "etape": "Étapes 2 à 5 : application de la formule puis simplification du résultat"
+  },
+  {
+   "nom": "Rationalisation du dénominateur",
+   "description": "Pour écrire une fraction de la forme 1/√n sous une forme standard, on multiplie numérateur et dénominateur par √n.",
+   "role": "routine",
+   "etape": "Étape 5 : passage de 1/√14 à √14/14"
+  }
+ ],
+ "prerequis": [
+  "Vecteur normal à un plan",
+  "Équation cartésienne d'un plan",
+  "Distance d'un point à un plan",
+  "Norme d'un vecteur",
+  "Valeur absolue",
+  "Rationalisation de dénominateur"
+ ],
+ "piege": "Oublier que le plan passe par O, donc d' = 0, ou oublier la valeur absolue au numérateur, ce qui peut donner un résultat négatif.",
+ "_jetons_sortie": 558
+}

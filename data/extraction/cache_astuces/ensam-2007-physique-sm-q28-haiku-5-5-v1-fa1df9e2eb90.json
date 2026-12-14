@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Mouvement rectiligne uniformément accéléré à partir du repos, distance parcourue",
+ "astuces": [
+  {
+   "nom": "Conversion d'unités de vitesse",
+   "description": "Convertir une vitesse exprimée en km/h en m/s en la divisant par 3,6, et les durées en secondes.",
+   "role": "routine",
+   "etape": "Étape 2 : conversions de 36 km/h en 10 m/s et de 10 min en 600 s"
+  },
+  {
+   "nom": "Accélération constante par la deuxième loi de Newton",
+   "description": "Si la somme des forces est constante, l'accélération est constante et le mouvement est uniformément accéléré.",
+   "role": "cle",
+   "etape": "Étape 1 : justifier que le mouvement est uniformément accéléré"
+  },
+  {
+   "nom": "Accélération à partir de la vitesse finale",
+   "description": "Pour un mouvement partant du repos, l'accélération vaut la vitesse atteinte divisée par la durée.",
+   "role": "routine",
+   "etape": "Étape 3 : calcul de a = v/t"
+  },
+  {
+   "nom": "Distance d'un mouvement uniformément accéléré",
+   "description": "Pour un mouvement uniformément accéléré partant du repos, la distance parcourue vaut la moitié de l'accélération multipliée par le carré de la durée, soit la moitié du produit vitesse finale par durée.",
+   "role": "cle",
+   "etape": "Étape 4 : calcul de d = v t / 2 = 3000 m"
+  }
+ ],
+ "prerequis": [
+  "Deuxième loi de Newton",
+  "Mouvement rectiligne uniformément accéléré",
+  "Conversion d'unités",
+  "Équations horaires du mouvement uniformément accéléré"
+ ],
+ "piege": "Oublier le facteur 1/2 dans la formule de la distance, ou mal convertir les km/h en m/s (diviser par 3,6, et non multiplier).",
+ "_jetons_sortie": 646
+}

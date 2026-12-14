@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Simplifier l'intégrande.** Pour $x>0$ :\n$$\\ln(1+x)-\\ln x=\\ln\\left(1+\\frac1x\\right),$$\ndonc\n$$I=\\int_1^2 \\frac{1}{x^2}\\ln\\left(1+\\frac1x\\right)dx.$$\n\n**Étape 2 — Changement de variable.** On pose $t=\\frac1x$, d'où $dt=-\\frac{dx}{x^2}$. Les bornes deviennent : $x=1 \\Rightarrow t=1$ et $x=2 \\Rightarrow t=\\frac12$. Le signe $-$ de $dt$ permet d'inverser les bornes :\n$$I=\\int_{1/2}^{1}\\ln(1+t)\\,dt.$$\n\n**Étape 3 — Primitive.** On intègre par parties, ou on dérive pour vérifier :\n$$\\big((1+t)\\ln(1+t)-t\\big)'=\\ln(1+t)+1-1=\\ln(1+t).$$\nUne primitive de $\\ln(1+t)$ est donc $(1+t)\\ln(1+t)-t$.\n\n**Étape 4 — Calcul.**\n$$I=\\big(2\\ln2-1\\big)-\\left(\\tfrac32\\ln\\tfrac32-\\tfrac12\\right).$$\nAvec $\\ln\\frac32=\\ln3-\\ln2$ :\n$$I=2\\ln2-1-\\tfrac32\\ln3+\\tfrac32\\ln2+\\tfrac12=\\tfrac72\\ln2-\\tfrac32\\ln3-\\tfrac12.$$\n\n**Étape 5 — Vérification numérique.** $I\\approx 2{,}426-1{,}648-0{,}5\\approx 0{,}278>0$. C'est cohérent, car l'intégrande est positive et vaut au plus $\\ln2$ sur $[1,2]$.\n\n**Options écartées.** A et B valent plus de $2$, ce qui est impossible puisque $I<\\ln2$. D oublie les termes $-\\frac32\\ln3-\\frac12$.\n\n**Réponse : C**",
+ "option": 2,
+ "reponse": "\\frac72\\ln2-\\frac32\\ln3-\\frac12",
+ "valeur_numerique": 0.278,
+ "confiance": 0.97,
+ "_jetons_sortie": 1141
+}

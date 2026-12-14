@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Limite de chaque terme prise pour limite de la somme",
+   "categorie": "raisonnement",
+   "retour": "Chaque terme tend bien vers $0$, mais tu en additionnes $2n+2$, un nombre qui croît avec $n$. Une somme de $0$ « infinis » est une forme indéterminée : encadre chaque terme puis utilise les gendarmes.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Nombre de termes compté $n+1$ au lieu de $2n+2$",
+   "categorie": "lecture_enonce",
+   "retour": "Regarde la borne supérieure de la somme : $k$ va de $0$ à $2n+1$, donc il y a $2n+2$ termes, pas $n+1$. Recompte les termes avant de multiplier par la borne de l'encadrement.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Indice muet $k$ pris pour une limite possible",
+   "categorie": "notion",
+   "retour": "L'indice $k$ est une variable muette de sommation : il disparaît du résultat, qui ne dépend que de $n$ puis de sa limite. Une limite quand $n\\to+\\infty$ est un nombre (ou $\\pm\\infty$), jamais une expression en $k$.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 452
+}

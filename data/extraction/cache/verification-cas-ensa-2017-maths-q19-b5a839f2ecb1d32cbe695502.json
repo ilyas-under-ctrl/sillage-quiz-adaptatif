@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nz1 = sqrt(2) + I*sqrt(6)\nz2 = 2 + 2*I\nZ = simplify(z1/z2)\nreponse = simplify(arg(Z))\nopts = [pi/12, pi/3, pi/6, pi/2]\noption = 0\nfor k in range(4):\n    if simplify(opts[k] - reponse) == 0:\n        option = k\n",
+ "remarque": "arg Z = π/3 − π/4 = π/12, soit l'option 0."
+}

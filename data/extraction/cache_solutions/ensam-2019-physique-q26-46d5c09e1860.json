@@ -1,0 +1,8 @@
+{
+ "solution": "**1. Loi d'additivité des tensions.** Avec $K_1$ et $K_3$ fermés, le générateur alimente la bobine $(L, r)$ en série avec une résistance équivalente $R_{eq}$. La figure 1 n'étant pas fournie, on ne connaît pas $R_{eq}$, mais elle n'intervient pas dans le calcul de $L$. On écrit :\n$$E = L\\frac{di}{dt} + (R_{eq}+r)\\,i$$\n\n**2. Équation de la droite.** On isole la dérivée :\n$$\\frac{di}{dt} = \\frac{E}{L} - \\frac{R_{eq}+r}{L}\\,i$$\nC'est une droite décroissante, ce qui est cohérent avec la figure 2.\n\n**3. Ordonnée à l'origine.** Pour $i=0$, on lit $\\frac{di}{dt} = \\frac{E}{L} = 6{,}25\\ \\mathrm{A\\cdot s^{-1}}$.\n\n**4. Application numérique.**\n$$L = \\frac{E}{6{,}25} = \\frac{5\\ \\mathrm{V}}{6{,}25\\ \\mathrm{A\\cdot s^{-1}}} = 0{,}8\\ \\mathrm{H}$$\n\n**5. Remarque.** L'intersection avec l'axe des abscisses donne le courant en régime permanent, $I_0 = \\frac{E}{R_{eq}+r} = 0{,}125\\ \\mathrm{A}$. Cette valeur sert à la question suivante, qui porte sur $r$.",
+ "option": null,
+ "reponse": "L = 0{,}8\\ \\mathrm{H}",
+ "valeur_numerique": 0.8,
+ "confiance": 0.93,
+ "_jetons_sortie": 850
+}

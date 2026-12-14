@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Univers.** Les trois lancers sont indépendants et équiprobables. L'univers $\\Omega=\\{1,\\dots,6\\}^3$ contient donc $6^3=216$ issues équiprobables.\n\n**Étape 2 — Condition de racine double.** Comme $a\\neq 0$, $Q$ est un trinôme du second degré. Il admet une racine double si et seulement si son discriminant est nul :\n$$\\Delta=b^2-4ac=0 \\iff b^2=4ac.$$\n\n**Étape 3 — Parité de $b$.** On a $b^2=4ac$, donc $b^2$ est pair, donc $b$ est pair. Ainsi $b\\in\\{2,4,6\\}$, et la condition devient $ac=\\left(\\frac{b}{2}\\right)^2$.\n\n**Étape 4 — Dénombrement (avec $a,c\\in\\{1,\\dots,6\\}$).**\n- $b=2$ : $ac=1$, seul le couple $(1,1)$ convient, soit 1 cas.\n- $b=4$ : $ac=4$, les couples $(1,4)$, $(4,1)$ et $(2,2)$ conviennent, soit 3 cas.\n- $b=6$ : $ac=9$, seul $(3,3)$ convient, car $9\\times1$ est exclu ($9>6$), soit 1 cas.\n\nAu total, on obtient $1+3+1=5$ cas favorables.\n\n**Étape 5 — Probabilité.**\n$$P=\\frac{5}{216}.$$\n\n**Piège à éviter.** Les couples $(9,1)$ et $(1,9)$ sont impossibles, car les faces du dé vont de 1 à 6. Pour $b=4$, il ne faut pas oublier l'ordre : $(1,4)$ et $(4,1)$ sont deux issues distinctes.\n\n**Réponse : C**",
+ "option": 2,
+ "reponse": "\\frac{5}{216}",
+ "valeur_numerique": 0.023148,
+ "confiance": 0.97,
+ "_jetons_sortie": 872
+}

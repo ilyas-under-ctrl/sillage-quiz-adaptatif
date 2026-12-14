@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nks = [k for k in range(-50, 51) if abs(N(pi/2 + 2*k*pi)) <= 1]\nif len(ks) == 0:\n    reponse = EmptySet\nelse:\n    reponse = FiniteSet(*ks)\n",
+ "remarque": "sin(sin x)=1 impose sin x = pi/2+2k*pi, impossible car |sin x|<=1 : l'ensemble est vide."
+}

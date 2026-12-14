@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Liaison cinématique.** Le câble est inextensible : $x_1+2x_2=L-C=\\text{cte}$. En dérivant, $\\dot x_1=-2\\dot x_2$ et $\\ddot x_1=-2\\ddot x_2$. On pose $\\gamma=\\ddot x_2$, l'accélération de la poulie mobile, comptée positivement vers le bas.\n\n**Étape 2 – Rotation de la poulie fixe.** Le brin qui descend vers $m_1$ s'enroule sur la poulie $O_3$ sans glisser. Sa vitesse est $\\dot x_1$, donc $\\omega_3=\\dfrac{|\\dot x_1|}{R_3}=\\dfrac{2|\\dot x_2|}{R_3}$.\n\n**Étape 3 – Énergie cinétique du système.** Le moment d'inertie de la poulie mobile est négligé :\n$$E_c=\\tfrac12 m_1\\dot x_1^2+\\tfrac12 m_2\\dot x_2^2+\\tfrac12 I_3\\omega_3^2=\\tfrac12\\left(4m_1+m_2+\\frac{4I_3}{R_3^2}\\right)\\dot x_2^2$$\n\n**Étape 4 – Puissance des forces extérieures.** Seuls les poids travaillent. Les réactions des axes fixes et du support ne travaillent pas, et le câble inextensible sans glissement ne dissipe pas d'énergie :\n$$\\mathcal P=m_1g\\dot x_1+m_2g\\dot x_2=(m_2-2m_1)g\\,\\dot x_2$$\n\n**Étape 5 – Théorème de l'énergie cinétique.** On écrit $\\dfrac{dE_c}{dt}=\\mathcal P$ :\n$$\\left(4m_1+m_2+\\frac{4I_3}{R_3^2}\\right)\\dot x_2\\,\\ddot x_2=(m_2-2m_1)g\\,\\dot x_2$$\nOn simplifie par $\\dot x_2\\neq0$ :\n$$\\gamma=\\frac{(m_2-2m_1)\\,g}{m_2+4m_1+\\dfrac{4I_3}{R_3^2}}$$\n\n**Étape 6 – Interprétation.** Si $m_2>2m_1$, la poulie mobile descend en accélérant. Sinon, $\\gamma<0$ et elle monte.",
+ "option": null,
+ "reponse": "\\gamma=\\dfrac{(m_2-2m_1)\\,g}{m_2+4m_1+\\dfrac{4I_3}{R_3^2}}",
+ "valeur_numerique": null,
+ "confiance": 0.85,
+ "_jetons_sortie": 1263
+}

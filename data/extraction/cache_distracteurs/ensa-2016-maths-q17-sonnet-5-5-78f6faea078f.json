@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Somme des produits des racines doubles (-58 et -4 au lieu de leur produit)",
+   "categorie": "autre",
+   "retour": "Refais le calcul pas à pas : après avoir résolu en $y$, tu obtiens deux équations du second degré en $x$, puis tu appliques Viète à chacune. Vérifie bien comment on combine les deux produits obtenus.",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "Second membre pris pour le terme constant du polynôme",
+   "categorie": "raisonnement",
+   "retour": "Le produit des racines est donné par le terme constant du polynôme développé (unitaire, degré 4), pas par le second membre. Ramène d'abord l'équation à la forme $P(x)=0$ avant d'appliquer Viète.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Oubli de retrancher 608 ; terme constant 42×20 gardé",
+   "categorie": "calcul",
+   "retour": "En développant $(y-42)(y-20)=608$, tu as oublié de passer le $608$ dans le membre de gauche : le terme constant devient $840-608$. Pense à tout ramener à $=0$ avant d'utiliser Viète.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 430
+}

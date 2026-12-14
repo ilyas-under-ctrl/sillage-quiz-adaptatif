@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Existence de solution d'une équation par le théorème des valeurs intermédiaires",
+ "astuces": [
+  {
+   "nom": "Théorème des valeurs intermédiaires",
+   "description": "Si une fonction continue sur un intervalle prend des valeurs de signes opposés aux bornes, elle s'annule au moins une fois dans cet intervalle.",
+   "role": "cle",
+   "etape": "Conclusion de l'existence de la solution à partir de f(0)<0 et f(1)>0"
+  },
+  {
+   "nom": "Continuité des polynômes",
+   "description": "Un polynôme est continu sur R, ce qui permet d'appliquer le TVI sur tout intervalle fermé borné.",
+   "role": "routine",
+   "etape": "Justification de la continuité de f sur [0,1]"
+  },
+  {
+   "nom": "Évaluation aux bornes",
+   "description": "Calculer la valeur de la fonction aux extrémités de l'intervalle pour déterminer les signes de part et d'autre.",
+   "role": "routine",
+   "etape": "Calcul de f(0) et f(1)"
+  },
+  {
+   "nom": "Étude de monotonie par la dérivée",
+   "description": "Le signe de la dérivée permet de montrer qu'une fonction est strictement monotone, donc que la solution obtenue est unique.",
+   "role": "routine",
+   "etape": "Calcul de f'(x) et conclusion sur l'unicité"
+  }
+ ],
+ "prerequis": [
+  "Continuité des fonctions",
+  "Théorème des valeurs intermédiaires",
+  "Dérivabilité et sens de variation",
+  "Fonctions polynômes"
+ ],
+ "piege": "Oublier de vérifier la continuité de la fonction sur l'intervalle avant d'appliquer le théorème des valeurs intermédiaires, ou confondre existence (TVI) et unicité (stricte monotonie).",
+ "_jetons_sortie": 616
+}

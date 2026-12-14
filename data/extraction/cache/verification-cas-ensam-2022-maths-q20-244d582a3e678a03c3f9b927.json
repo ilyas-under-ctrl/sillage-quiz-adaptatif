@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = Symbol('x')\nreponse = simplify(integrate(x/cos(x)**2, (x, 0, pi/3)))\n",
+ "remarque": "Résultat attendu : pi*sqrt(3)/3 - ln(2)."
+}

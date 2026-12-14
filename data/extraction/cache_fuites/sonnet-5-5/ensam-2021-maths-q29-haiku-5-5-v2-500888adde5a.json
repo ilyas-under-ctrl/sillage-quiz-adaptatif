@@ -1,0 +1,25 @@
+{
+ "options": {
+  "1": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  },
+  "2": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Vérifie sur la ligne 1 : l'écart 275-218 donne-t-il directement 114 ? Il manque un facteur."
+  },
+  "3": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  },
+  "4": {
+   "fuite": true,
+   "type": "option",
+   "extrait": "Une des propositions vérifie bien la règle valable sur les trois premières lignes."
+  }
+ },
+ "_jetons_sortie": 189
+}

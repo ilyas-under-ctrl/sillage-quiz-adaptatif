@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Énergie électrique stockée dans un condensateur chargé",
+ "astuces": [
+  {
+   "nom": "Énergie d'un condensateur",
+   "description": "L'énergie électrique stockée dans un condensateur de capacité C sous la tension U vaut la moitié du produit de C par le carré de U.",
+   "role": "cle",
+   "etape": "Application de la formule de l'énergie électrique à l'étape 1"
+  },
+  {
+   "nom": "Conversion des unités",
+   "description": "Convertir les grandeurs données dans le Système international (microfarads en farads) avant d'effectuer le calcul numérique.",
+   "role": "routine",
+   "etape": "Passage de 10 µF à 10^-5 F à l'étape 2"
+  },
+  {
+   "nom": "Tri des données utiles",
+   "description": "Identifier parmi les données de l'énoncé celles qui servent à la question posée et écarter les autres.",
+   "role": "routine",
+   "etape": "Constat à l'étape 3 que les fréquences ne servent pas ici"
+  }
+ ],
+ "prerequis": [
+  "Condensateur et capacité",
+  "Énergie électrique d'un condensateur",
+  "Puissances de 10 et écriture scientifique",
+  "Unités du SI"
+ ],
+ "piege": "Oublier le facteur 1/2 ou le carré de la tension, et ne pas convertir les microfarads en farads.",
+ "_jetons_sortie": 448
+}

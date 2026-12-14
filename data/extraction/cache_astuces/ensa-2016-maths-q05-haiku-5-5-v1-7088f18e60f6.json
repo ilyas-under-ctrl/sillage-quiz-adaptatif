@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Dénombrement de parties avec contrainte sur l'intersection avec un sous-ensemble",
+ "astuces": [
+  {
+   "nom": "Décomposition en intersection et complémentaire",
+   "description": "Décomposer une partie X en la somme disjointe de X∩A et X∩complémentaire(A) pour séparer la contrainte des choix libres.",
+   "role": "cle",
+   "etape": "Étape 1 : structure de la partie X"
+  },
+  {
+   "nom": "Choix d'un singleton",
+   "description": "Compter les singletons d'un ensemble de taille p, soit p façons de choisir un élément.",
+   "role": "routine",
+   "etape": "Étape 2 : choix de l'élément de A"
+  },
+  {
+   "nom": "Nombre de parties d'un ensemble fini",
+   "description": "Un ensemble à m éléments possède 2^m parties, chaque élément étant présent ou absent indépendamment.",
+   "role": "routine",
+   "etape": "Étape 3 : choix de la partie hors de A"
+  },
+  {
+   "nom": "Principe multiplicatif",
+   "description": "Lorsque deux choix successifs sont indépendants, le nombre total de configurations est le produit des nombres de choix.",
+   "role": "routine",
+   "etape": "Étape 4 : combinaison des deux choix"
+  }
+ ],
+ "prerequis": [
+  "Parties d'un ensemble fini",
+  "Cardinal d'un ensemble",
+  "Coefficients binomiaux",
+  "Principe multiplicatif",
+  "Complémentaire d'un ensemble"
+ ],
+ "piege": "Choisir l'élément unique dans E (n possibilités) au lieu de A (p possibilités), ce qui fait apparaître n à la place de p.",
+ "_jetons_sortie": 561
+}

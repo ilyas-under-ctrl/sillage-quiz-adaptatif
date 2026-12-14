@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Aire d'un triangle dans l'espace à l'aide du produit vectoriel",
+ "astuces": [
+  {
+   "nom": "Vecteurs côtés depuis un sommet",
+   "description": "Exprimer deux côtés issus d'un même sommet comme différences de coordonnées de points.",
+   "role": "routine",
+   "etape": "Étape 1 : calcul de AB et AC"
+  },
+  {
+   "nom": "Produit vectoriel par déterminant",
+   "description": "Calculer le produit vectoriel de deux vecteurs de l'espace composante par composante, par la règle des mineurs.",
+   "role": "cle",
+   "etape": "Étape 2 : calcul de AB ∧ AC"
+  },
+  {
+   "nom": "Aire par demi-norme du produit vectoriel",
+   "description": "L'aire d'un triangle est la moitié de la norme du produit vectoriel de deux côtés issus d'un même sommet.",
+   "role": "cle",
+   "etape": "Étape 4 : passage de la norme à l'aire"
+  },
+  {
+   "nom": "Norme euclidienne d'un vecteur",
+   "description": "Calculer la norme d'un vecteur de l'espace comme racine carrée de la somme des carrés de ses composantes.",
+   "role": "routine",
+   "etape": "Étape 3 : calcul de la norme"
+  },
+  {
+   "nom": "Vérification par nature du triangle",
+   "description": "Contrôler un résultat d'aire en calculant les longueurs des côtés et en identifiant une figure connue (triangle équilatéral).",
+   "role": "routine",
+   "etape": "Vérification finale"
+  }
+ ],
+ "prerequis": [
+  "Vecteurs de l'espace",
+  "Produit vectoriel",
+  "Norme d'un vecteur",
+  "Aire d'un triangle",
+  "Triangle équilatéral"
+ ],
+ "piege": "Oublier le facteur 1/2 et donner l'aire comme la norme du produit vectoriel, qui est en fait l'aire du parallélogramme.",
+ "_jetons_sortie": 653
+}

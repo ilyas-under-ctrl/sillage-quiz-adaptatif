@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Mouvement circulaire sur piste, équation différentielle de l'angle (poids seul, sans frottement)",
+ "astuces": [
+  {
+   "nom": "Base polaire du mouvement circulaire",
+   "description": "Exprimer la position, la vitesse et l'accélération d'un point en mouvement circulaire dans la base polaire, avec v = r θ̇ e_θ et a = −r θ̇² e_r + r θ̈ e_θ.",
+   "role": "routine",
+   "etape": "Étape 2 : calcul de l'accélération"
+  },
+  {
+   "nom": "Projection de Newton sur la tangente",
+   "description": "Projeter la deuxième loi de Newton sur la direction tangentielle pour éliminer les réactions normales, qui n'ont pas de composante tangentielle.",
+   "role": "cle",
+   "etape": "Étape 4 : projection sur e_θ"
+  },
+  {
+   "nom": "Composante tangentielle du poids",
+   "description": "Calculer la projection du poids sur la tangente au cercle à partir de l'angle repérant la position sur le cercle.",
+   "role": "routine",
+   "etape": "Étape 4 : P·e_θ = −mg cos θ"
+  },
+  {
+   "nom": "Conservation de l'énergie mécanique",
+   "description": "Écrire la conservation de l'énergie mécanique entre deux points pour obtenir une intégrale première du mouvement, utilisable comme contrôle du résultat.",
+   "role": "routine",
+   "etape": "Étape 5 : intégrale première et vérification"
+  }
+ ],
+ "prerequis": [
+  "Deuxième loi de Newton",
+  "Base polaire et mouvement circulaire",
+  "Projection d'un vecteur",
+  "Conservation de l'énergie mécanique",
+  "Trigonométrie (altitude d'un point du cercle)"
+ ],
+ "piege": "Oublier que la réaction normale du cercle est radiale et ne se projette pas sur la tangente, ou confondre l'angle θ mesuré depuis OC avec l'angle θ₀ mesuré depuis OB.",
+ "_jetons_sortie": 681
+}

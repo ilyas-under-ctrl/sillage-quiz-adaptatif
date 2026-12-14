@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Définition de l'injectivité.** $g$ est injective sur $E$ si deux éléments distincts de $E$ ont toujours des images distinctes :\n$$\\forall (x,y)\\in E^2,\\ \\big(g(x)=g(y)\\Rightarrow x=y\\big).$$\n\n**Étape 2 — Négation des quantificateurs.** La négation de « $\\forall\\,(x,y)$, $P(x,y)$ » est « $\\exists\\,(x,y)$, non $P(x,y)$ ».\n\n**Étape 3 — Négation de l'implication.** La négation de « $A\\Rightarrow B$ » est « $A$ et non $B$ ». Ici, cela donne : $g(x)=g(y)$ et $x\\neq y$.\n\n**Conclusion.** $g$ n'est pas injective sur $E$ s'il existe deux éléments distincts de $E$ qui ont la même image :\n$$\\exists (x,y)\\in E^2,\\ \\big(x\\neq y \\ \\text{ et } \\ g(x)=g(y)\\big).$$\n\n**Piège classique :** il ne faut pas écrire « $x\\neq y \\Rightarrow g(x)=g(y)$ ». La négation d'une implication est une conjonction (« et »), pas une autre implication.",
+ "option": null,
+ "reponse": "\\exists (x,y)\\in E^2,\\ \\left(x\\neq y \\ \\text{et}\\ g(x)=g(y)\\right)",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 604
+}

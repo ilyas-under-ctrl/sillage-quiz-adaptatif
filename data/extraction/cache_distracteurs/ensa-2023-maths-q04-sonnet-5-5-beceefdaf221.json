@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Racine entière supposée sans tester les diviseurs de -5",
+   "categorie": "hypothese",
+   "retour": "Tu as supposé une racine entière sans la vérifier. Une racine entière divise le terme constant $-5$ : teste $\\pm1$ et $\\pm5$ dans $f$, ou regarde $f(x)$ modulo $3$.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Confond degré 5 et nombre de racines entières, sans test",
+   "categorie": "raisonnement",
+   "retour": "Le nombre de racines réelles n'a rien à voir avec le nombre de racines entières, et le degré donne seulement un maximum. Vérifie si $x\\in\\{\\pm1,\\pm5\\}$ annule réellement le polynôme.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Degré 5 pris pour cinq racines, toutes supposées entières",
+   "categorie": "raisonnement",
+   "retour": "Un polynôme de degré $5$ a au plus $5$ racines, qui ne sont ni toutes réelles ni toutes entières. Teste les diviseurs de $-5$ : aucune racine entière ne s'impose.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 429
+}

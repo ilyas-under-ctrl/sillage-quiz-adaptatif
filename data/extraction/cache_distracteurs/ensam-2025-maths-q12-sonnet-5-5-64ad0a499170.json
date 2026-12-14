@@ -1,0 +1,29 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Aucune erreur typique ne mène à cette valeur ; remplissage.",
+   "categorie": "autre",
+   "retour": "Refais le calcul pas à pas : intégration par parties, puis parité de $h$ pour simplifier le crochet et l'intégrale restante. Vérifie ta valeur dans l'égalité de départ.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Mauvaise simplification du crochet : 6h(3) au lieu de 10h(3).",
+   "categorie": "signe",
+   "retour": "Attention au signe : $h$ est impaire donc $h(-3)=-h(3)$, et le crochet vaut $8h(3)-2h(-3)=8h(3)+2h(3)$. Recalcule le coefficient devant $h(3)$.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Aucune erreur typique ne mène à cette valeur ; remplissage.",
+   "categorie": "autre",
+   "retour": "Refais le calcul pas à pas : intégration par parties, puis parité de $h$ pour simplifier le crochet et l'intégrale restante. Vérifie ta valeur dans l'égalité de départ.",
+   "plausible": false
+  },
+  "4": {
+   "erreur": "Hypothèse sur l'intégrale ou confusion entre h et h' faussent le résultat.",
+   "categorie": "raisonnement",
+   "retour": "Pense à la parité de $h$ pour calculer l'intégrale $\\int_{-3}^{3}h(x)\\,dx$ et le crochet $\\big[(x+5)h(x)\\big]_{-3}^{3}$. Recompose l'équation et résous pour $h(3)$.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 589
+}

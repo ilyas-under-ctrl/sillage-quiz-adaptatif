@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Choix de la méthode.** Les frottements sont négligés. La réaction du support est perpendiculaire à la trajectoire, donc elle ne travaille pas. L'énergie mécanique de la bille se conserve.\n\n**Étape 2 – Conservation de l'énergie.** On prend l'origine des énergies potentielles de pesanteur au plan horizontal passant par $O$. Au départ, l'altitude est $h$ et la vitesse est nulle. En $A$, l'altitude est $D$ :\n$$mgh = \\frac{1}{2}mv_A^2 + mgD$$\n\n**Étape 3 – Expression littérale.** On isole la vitesse :\n$$v_A^2 = 2g(h-D)$$\nAvec $h=2D$ :\n$$v_A^2 = 2gD \\Rightarrow v_A=\\sqrt{2gD}$$\n\n**Étape 4 – Vérification que la bille atteint bien $A$.** En $A$, le rayon vaut $R=D/2$. La deuxième loi de Newton selon la normale s'écrit :\n$$mg+N=\\frac{mv_A^2}{R}$$\nOn en déduit :\n$$N=m\\frac{2gD}{D/2}-mg=3mg>0$$\nLa réaction reste positive : la bille reste en contact avec la piste et passe effectivement en $A$.\n\n**Étape 5 – Les autres propositions.**\n- $2\\sqrt{gD}$ donnerait $v_A^2=4gD$, ce qui correspond à $2gh$ : on aurait oublié l'énergie potentielle en $A$.\n- $3\\sqrt{gD}$ et $1{,}5\\sqrt{gD}$ ne vérifient pas le bilan d'énergie.\n\n**Réponse :** option 3, $v_A=\\sqrt{2gD}$.",
+ "option": 3,
+ "reponse": "v_A=\\sqrt{2gD}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 798
+}

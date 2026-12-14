@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Primitive.** On a $\\dfrac{d}{dx}\\left(e^{-nx^2}\\right)=-2nx\\,e^{-nx^2}$. Une primitive de $x e^{-nx^2}$ est donc $-\\dfrac{1}{2n}e^{-nx^2}$.\n\n**Étape 2 – Calcul de $I_n$ (attention aux bornes de 1 à 0).**\n$$I_n=\\left[-\\frac{1}{2n}e^{-nx^2}\\right]_1^0=-\\frac{1}{2n}+\\frac{1}{2n}e^{-n}=-\\frac{1}{2n}\\left(1-\\frac{1}{e^n}\\right).$$\n\n**Étape 3 – Proposition A.** L'expression proposée est positive et ne contient pas le facteur $\\frac1n$. Elle ne correspond pas à $I_n$, donc A est fausse.\n\n**Étape 4 – Limite.** On a $0<1-e^{-n}<1$, d'où $|I_n|\\le \\dfrac{1}{2n}\\xrightarrow[n\\to+\\infty]{}0$. Par encadrement, $(I_n)$ converge vers $0$ : C est vraie.\n\n**Étape 5 – Remarque sur B.** On a aussi $I_n\\ge -\\dfrac{1}{2n}\\ge -\\dfrac12$, donc B est également vraie au sens strict. L'énoncé est donc ambigu : deux propositions sont exactes. La propriété attendue est vraisemblablement la convergence vers $0$, qui est la plus forte.\n\n**Étape 6 – Pièges.** D est fausse, puisque C (et B) est vraie. Le piège classique est d'oublier que les bornes sont inversées ($\\int_1^0=-\\int_0^1$), ce qui change le signe de $I_n$.\n\nRéponse retenue : **C**.",
+ "option": 2,
+ "reponse": "\\lim_{n\\to+\\infty} I_n = 0",
+ "valeur_numerique": 0,
+ "confiance": 0.7,
+ "_jetons_sortie": 1059
+}

@@ -1,0 +1,14 @@
+{
+ "options": {
+  "B": {
+   "retour": "Ton coefficient de $x'^2$ perd le facteur issu de l'intégration de $a_{y'}=-g$, et ta pente $b'$ ne vient pas des bonnes composantes de $\\vec{v_0}$. Reprends les équations horaires en relisant dans l'énoncé par rapport à quelle direction l'angle $\\alpha$ est mesuré."
+  },
+  "C": {
+   "retour": "Tu as visiblement repéré l'angle $\\alpha$ par rapport à une autre direction que celle de l'énoncé, et le signe de ton coefficient de $x'^2$ ne correspond pas au mouvement d'un corps soumis à son seul poids. Relis l'énoncé pour la définition de $\\alpha$, puis écris $a_{y'}$ avec ton axe $(Oy')$ orienté vers le haut."
+  },
+  "D": {
+   "retour": "Le signe de ton coefficient de $x'^2$ est à revoir : demande-toi ce que vaut $a_{y'}$ avec $(Oy')$ vers le haut, puis intègre deux fois. Vérifie aussi tes composantes de $\\vec{v_0}$ d'après la façon dont l'énoncé définit $\\alpha$."
+  }
+ },
+ "_jetons_sortie": 440
+}

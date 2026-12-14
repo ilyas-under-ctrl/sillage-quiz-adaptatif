@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Anagrammes avec lettres répétées",
+ "astuces": [
+  {
+   "nom": "Formule des anagrammes",
+   "description": "Le nombre de mots formés en utilisant toutes les lettres d'un mot donné vaut la factorielle du nombre total de lettres, divisée par le produit des factorielles des effectifs de chaque lettre répétée.",
+   "role": "cle",
+   "etape": "Étape 2 : choix du modèle et calcul de n = 9!/(2!·2!)"
+  },
+  {
+   "nom": "Dénombrement des lettres répétées",
+   "description": "Repérer, avant tout calcul, les lettres apparaissant plusieurs fois et leur nombre d'occurrences dans le mot donné.",
+   "role": "routine",
+   "etape": "Étape 1 : identifier M et E répétées deux fois"
+  },
+  {
+   "nom": "Simplification de factorielles",
+   "description": "Effectuer le quotient de la factorielle par le produit des factorielles des répétitions en simplifiant numériquement.",
+   "role": "routine",
+   "etape": "Étape 3 : calcul de 362880/4 = 90720"
+  }
+ ],
+ "prerequis": [
+  "Permutations",
+  "Factorielle",
+  "Coefficient multinomial",
+  "Dénombrement"
+ ],
+ "piege": "Oublier de diviser par les factorielles des lettres répétées et répondre 9! = 362880, en comptant comme distincts des mots identiques.",
+ "_jetons_sortie": 475
+}

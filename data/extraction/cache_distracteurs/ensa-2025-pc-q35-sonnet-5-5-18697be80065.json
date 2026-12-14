@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Puissance de dix fausse : 10^-2 pris à la place de 10^-3 ou conversion ratée",
+   "categorie": "unite",
+   "retour": "Ton résultat est environ 8 fois trop grand : revois tes conversions. Convertis $\\lambda$ en mètres et $L_1$ en mètres avant de calculer, puis exprime $a$ en µm.",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "Puissance de dix fausse sur L1 ou lambda",
+   "categorie": "unite",
+   "retour": "Ton résultat est presque 10 fois trop grand. Vérifie les puissances de dix : $630\\ \\mathrm{nm}=630\\times10^{-9}\\ \\mathrm{m}$ et $3{,}20\\ \\mathrm{cm}=3{,}20\\times10^{-2}\\ \\mathrm{m}$. Refais le calcul pas à pas.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Longueur d'onde du bleu utilisée au lieu du rouge ; ou arrondi",
+   "categorie": "lecture_enonce",
+   "retour": "La tache de $3{,}20\\ \\mathrm{cm}$ a été mesurée avec le laser rouge. Reprends la longueur d'onde donnée pour cette mesure, puis refais le calcul de $a=\\dfrac{2\\lambda D}{L_1}$ et compare avec soin.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 517
+}

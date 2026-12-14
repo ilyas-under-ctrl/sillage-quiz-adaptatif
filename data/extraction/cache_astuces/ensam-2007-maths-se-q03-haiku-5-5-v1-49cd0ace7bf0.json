@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Quantificateurs imbriqués, valeur de vérité d'une formule à trois quantificateurs",
+ "astuces": [
+  {
+   "nom": "Énumération systématique des quantificateurs",
+   "description": "Pour une formule à n quantificateurs alternés ou non, examiner méthodiquement les 2^n combinaisons de quantificateurs universels et existentiels pour ne rien omettre.",
+   "role": "cle",
+   "etape": "Examen des 8 choix possibles de (Q1,Q2,Q3)"
+  },
+  {
+   "nom": "Contre-exemple pour un universel",
+   "description": "Pour réfuter une proposition de la forme « pour tout », il suffit d'exhiber une valeur particulière qui rend la propriété fausse.",
+   "role": "routine",
+   "etape": "Réfutation des cas 1, 2, 3 et 5 par contre-exemple"
+  },
+  {
+   "nom": "Témoin pour un existentiel",
+   "description": "Pour établir une proposition de la forme « il existe », il suffit d'exhiber un objet satisfaisant la propriété, en tenant compte des quantificateurs qui le précèdent.",
+   "role": "routine",
+   "etape": "Choix de x, y, z témoins dans les cas vrais 4, 6, 7, 8"
+  },
+  {
+   "nom": "Dépendance des variables liées",
+   "description": "Une variable quantifiée après une autre peut dépendre de celle-ci, alors qu'une variable quantifiée avant ne peut pas en dépendre ; l'ordre des quantificateurs compte.",
+   "role": "cle",
+   "etape": "Cas 4 et 6 : z ou y choisi en fonction de x"
+  }
+ ],
+ "prerequis": [
+  "Quantificateurs universel et existentiel",
+  "Ordre des quantificateurs",
+  "Négation d'une proposition quantifiée",
+  "Arithmétique dans N (produit, zéro)"
+ ],
+ "piege": "Croire que la formule n'est vraie que pour une seule combinaison de quantificateurs, alors que plusieurs choix (notamment ceux où z ou y peut dépendre des variables précédentes, ou où tout est existentiel) la rendent vraie.",
+ "_jetons_sortie": 726
+}

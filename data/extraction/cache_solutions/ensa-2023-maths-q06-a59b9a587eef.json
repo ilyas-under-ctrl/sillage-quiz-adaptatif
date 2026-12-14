@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Changement de variable.** On pose $t = e^{-x}$. Quand $x \\to +\\infty$, on a $t \\to 0^+$.\n\n**Étape 2 — Réécriture de l'expression.** Comme $e^{x} = \\dfrac{1}{t}$, on obtient :\n$$e^{x}\\sin(e^{-x}) = \\frac{\\sin t}{t}.$$\n\n**Étape 3 — Limite usuelle.** On utilise $\\displaystyle\\lim_{t\\to 0}\\frac{\\sin t}{t} = 1$. Cette limite est le nombre dérivé de $\\sin$ en $0$, qui vaut $\\cos 0 = 1$.\n\n**Étape 4 — Conclusion.**\n$$\\lim_{x\\to+\\infty} e^{x}\\sin(e^{-x}) = 1.$$\n\n**Pourquoi écarter les autres propositions.**\n- **A** est le piège classique : on croit à tort que $\\sin(e^{-x}) \\to 0$ « l'emporte ». En réalité, on a une forme indéterminée $\\infty \\times 0$.\n- **C** est une erreur de signe : ici $t > 0$, donc $\\sin t > 0$ pour $t$ proche de $0$.\n- **D** est fausse : la limite existe bien.\n\n**Réponse : B**",
+ "option": 1,
+ "reponse": "1",
+ "valeur_numerique": 1,
+ "confiance": 0.99,
+ "_jetons_sortie": 550
+}

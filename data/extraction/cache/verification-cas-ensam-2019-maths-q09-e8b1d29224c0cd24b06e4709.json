@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = Symbol('x')\nf = (1 - exp(x - 1)) / (x * cos(pi * x / 2))\nreponse = limit(f, x, 1)\n",
+ "remarque": "Limite en 1 de type 0/0 ; calcul à la main : 2/π, vérifié par limit de SymPy."
+}

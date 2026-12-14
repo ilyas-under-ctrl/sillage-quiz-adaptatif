@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Diffraction d'une fente, mesure de la largeur de fente à partir de la figure",
+ "astuces": [
+  {
+   "nom": "Formule de position des minima",
+   "description": "Pour une fente de largeur a éclairée par une onde monochromatique, la position des minima d'intensité sur un écran placé à distance L est donnée par x_k = k λL/a, en approximation des petits angles.",
+   "role": "routine",
+   "etape": "Rappel de la relation entre position des minima, longueur d'onde, distance à l'écran et largeur de fente"
+  },
+  {
+   "nom": "Symétrie des minima de part et d'autre",
+   "description": "La figure de diffraction étant symétrique par rapport à l'axe central, une cote mesurée relie deux minima symétriques d'ordres opposés, de sorte que sa longueur vaut 2k λL/a pour l'ordre k.",
+   "role": "routine",
+   "etape": "Identification des cotes comme écarts entre minima d'ordres ±k"
+  },
+  {
+   "nom": "Exploitation de la plus grande distance",
+   "description": "Pour minimiser l'incertitude de lecture, on utilise la plus grande distance mesurée, qui couvre le plus grand nombre d'interfranges, afin d'en déduire l'interfrange λL/a.",
+   "role": "cle",
+   "etape": "Calcul de l'interfrange à partir de la cote de 10,10 cm couvrant 6 interfranges"
+  },
+  {
+   "nom": "Passage en unités SI",
+   "description": "Convertir toutes les grandeurs (longueur d'onde, distances) en mètres avant de calculer la largeur, puis convertir le résultat dans l'unité proposée par les choix de réponse.",
+   "role": "routine",
+   "etape": "Conversion de 633 nm, 3,40 m et 1,68 cm en unités cohérentes et du résultat en mm"
+  },
+  {
+   "nom": "Vérification par une autre cote",
+   "description": "Recalculer la grandeur recherchée avec une autre mesure du même motif pour s'assurer de la cohérence du résultat.",
+   "role": "routine",
+   "etape": "Contrôle avec la tache centrale de 3,40 cm"
+  }
+ ],
+ "prerequis": [
+  "Diffraction de Fraunhofer par une fente",
+  "Position des minima de diffraction",
+  "Approximation des petits angles",
+  "Interfrange",
+  "Conversion d'unités"
+ ],
+ "piege": "Confondre les distances mesurées entre minima (qui couvrent 2k interfranges) avec un seul interfrange, ou oublier de convertir cm et nm en mètres, ce qui conduit aux mauvaises options de réponse.",
+ "_jetons_sortie": 883
+}

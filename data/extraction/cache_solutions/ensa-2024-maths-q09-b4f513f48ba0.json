@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Dérivée pour $x<0$.** Sur $]-\\infty,0[$, $f$ est constante (nulle), donc $f'(x)=0$. Ainsi $\\lim_{x\\to0^-}f'(x)=0$.\n\n**Étape 2 — Dérivée pour $x>0$.** On utilise $(e^u)'=u'e^u$ avec $u(x)=-\\dfrac{1}{x^2}$. Comme $u'(x)=\\dfrac{2}{x^3}$, on obtient :\n$$f'(x)=\\frac{2}{x^3}\\,e^{-\\frac{1}{x^2}}.$$\n\n**Étape 3 — Changement de variable.** On pose $t=\\dfrac{1}{x}$. Quand $x\\to0^+$, on a $t\\to+\\infty$. Alors :\n$$f'(x)=2t^3e^{-t^2}=\\frac{2t^3}{e^{t^2}}.$$\n\n**Étape 4 — Croissances comparées.** L'exponentielle l'emporte sur toute puissance : $\\lim_{t\\to+\\infty}\\dfrac{t^3}{e^{t^2}}=0$. Donc $\\lim_{x\\to0^+}f'(x)=0$.\n\n**Étape 5 — Conclusion.** Les limites à gauche et à droite sont égales à $0$, donc $\\lim_{x\\to0}f'(x)=0$.\n\nRemarque : $f'(0)$ existe aussi et vaut $0$, car $\\dfrac{f(x)}{x}=\\dfrac{e^{-1/x^2}}{x}\\to0$ quand $x\\to0^+$, et ce rapport est nul pour $x<0$.\n\n**Piège à éviter :** le facteur $\\dfrac{2}{x^3}\\to+\\infty$ peut faire croire à la réponse D. C'est une forme indéterminée, que l'exponentielle tranche en faveur de $0$.\n\n**Réponse : A**",
+ "option": 0,
+ "reponse": "0",
+ "valeur_numerique": 0,
+ "confiance": 0.98,
+ "_jetons_sortie": 824
+}

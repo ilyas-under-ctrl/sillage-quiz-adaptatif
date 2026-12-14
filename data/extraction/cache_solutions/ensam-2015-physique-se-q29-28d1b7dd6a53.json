@@ -1,0 +1,8 @@
+{
+ "solution": "1. Lorsque $K_4$ est fermé et $K_5$ ouvert, le condensateur $C_2$, préalablement chargé, est relié en série avec $R_3$ et la bobine idéale $L$. On obtient un circuit RLC série libre, sans générateur.\n\n2. On applique la loi d'additivité des tensions dans la maille : $$U_2 = R_3\\,i + L\\frac{di}{dt}.$$\n\n3. On établit l'équation d'évolution. Le condensateur se décharge dans la branche, donc $i=-C_2\\dfrac{dU_2}{dt}$. En remplaçant dans la loi des mailles : $$L C_2\\frac{d^2U_2}{dt^2}+R_3C_2\\frac{dU_2}{dt}+U_2=0.$$ C'est l'équation d'oscillations amorties, en régime pseudo-périodique ou apériodique selon la valeur de $R_3$.\n\n4. On fait un bilan d'énergie. L'énergie totale $\\mathcal{E}=\\frac12 C_2U_2^2+\\frac12 L i^2$ vérifie $\\dfrac{d\\mathcal{E}}{dt}=-R_3 i^2\\le 0$. Elle est dissipée par effet Joule dans $R_3$ jusqu'à s'annuler.\n\n5. En régime permanent, toutes les dérivées sont nulles. L'équation se réduit alors à $U_2=0$. Le courant est également nul, donc $u_{R_3}=0$ et $u_L=0$.\n\n6. Conclusion : la valeur permanente de la tension est $U_2=0\\ \\mathrm{V}$. Le condensateur $C_2$ est complètement déchargé.",
+ "option": null,
+ "reponse": "U_2 = 0\\ \\mathrm{V}",
+ "valeur_numerique": 0,
+ "confiance": 0.85,
+ "_jetons_sortie": 858
+}

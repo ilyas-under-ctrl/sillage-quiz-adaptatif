@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nX,a,b=symbols('X a b')\nA=X**6-7*X**5+10*X**4+5*X**3-a*X**2+5\nB=X**3-5*X**2+b\nQ,R=div(A,B,X)\ns3=expand(R.subs(X,1)-(b**2-a-8*b+30))==0\ns2=expand(Q.subs(X,1)-(b-4))==0\ns1=expand(R.subs(X,0)-(b**2+5*b+5))==0\ns0=expand(Poly(Q,X).coeff_monomial(X**2)-2)==0\nopts=[s0,s1,s2,s3]\noption=4\nfor i in range(4):\n    if opts[i]:\n        option=i\nreponse=option",
+ "remarque": "Q=X^3-2X^2+5-b, R=(25-3b-a)X^2+b^2-5b+5; la somme des coefficients de R vaut b^2-8b-a+30, donc option 3."
+}

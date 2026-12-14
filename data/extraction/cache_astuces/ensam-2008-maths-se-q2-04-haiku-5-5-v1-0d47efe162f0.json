@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Inéquation irrationnelle avec racine carrée et second membre variable",
+ "astuces": [
+  {
+   "nom": "Condition d'existence de la racine",
+   "description": "Déterminer l'ensemble des réels pour lesquels l'expression sous le radical est positive ou nulle, avant toute résolution.",
+   "role": "routine",
+   "etape": "Étape 1 : domaine x ≥ -1"
+  },
+  {
+   "nom": "Étude par cas selon le signe du second membre",
+   "description": "Si un membre est négatif et l'autre positif ou nul, l'inégalité est immédiate ; sinon, on se ramène à des membres de même signe avant d'élever au carré.",
+   "role": "cle",
+   "etape": "Étape 2 : cas x < 0, inégalité toujours vraie ; étape 3 : cas x ≥ 0"
+  },
+  {
+   "nom": "Élévation au carré d'inégalités positives",
+   "description": "Pour deux membres positifs, a < b équivaut à a² < b², la fonction carré étant strictement croissante sur ℝ+.",
+   "role": "routine",
+   "etape": "Étape 3 : passage à 2x+2 > x²"
+  },
+  {
+   "nom": "Signe d'un trinôme du second degré",
+   "description": "Calculer le discriminant et les racines, puis utiliser le signe du coefficient dominant pour déduire le signe du trinôme entre et hors des racines.",
+   "role": "routine",
+   "etape": "Étape 4 : résolution de x² - 2x - 2 < 0"
+  },
+  {
+   "nom": "Réunion d'ensembles solutions",
+   "description": "Combiner les solutions obtenues dans chaque cas disjoint pour former l'ensemble solution final.",
+   "role": "routine",
+   "etape": "Étape 5 : réunion des intervalles"
+  }
+ ],
+ "prerequis": [
+  "Racine carrée et domaine de définition",
+  "Inéquations irrationnelles",
+  "Fonction carré et monotonie",
+  "Trinôme du second degré et discriminant",
+  "Intervalles et réunion d'ensembles"
+ ],
+ "piege": "Élever au carré sans distinguer le signe de x, ce qui fait perdre l'intervalle [-1, 1-√3] pourtant solution.",
+ "_jetons_sortie": 741
+}

@@ -1,0 +1,51 @@
+{
+ "type_exercice": "Équation trigonométrique factorisable, comptage de solutions dans un intervalle",
+ "astuces": [
+  {
+   "nom": "Linéarisation du carré de sinus",
+   "description": "Remplacer sin²x par (1 − cos 2x)/2 (ou 1 − 2sin²x = cos 2x) pour ramener l'équation à des termes en sinus et cosinus d'angles multiples.",
+   "role": "routine",
+   "etape": "Étape 1 : transformer 2sin²x en cos 2x"
+  },
+  {
+   "nom": "Somme de sinus en produit",
+   "description": "Utiliser sin p + sin q = 2 sin((p+q)/2) cos((p−q)/2) pour faire apparaître un facteur commun.",
+   "role": "cle",
+   "etape": "Étape 1 : écrire sin 9x + sin 5x = 2 sin 7x cos 2x"
+  },
+  {
+   "nom": "Factorisation par facteur commun",
+   "description": "Mettre en facteur le terme commun pour obtenir un produit nul, puis traiter chaque facteur séparément (produit nul).",
+   "role": "cle",
+   "etape": "Étape 2 : factoriser par cos 2x"
+  },
+  {
+   "nom": "Résolution de cos et sin élémentaires",
+   "description": "Résoudre cos u = 0 et sin u = a en donnant les familles de solutions générales modulo 2π ou π.",
+   "role": "routine",
+   "etape": "Étapes 3 et 4 : résoudre cos 2x = 0 et sin 7x = 1/2"
+  },
+  {
+   "nom": "Dénombrement dans un intervalle",
+   "description": "Pour une famille de solutions périodiques, déterminer les valeurs entières de k telles que la solution tombe dans l'intervalle ouvert imposé, puis compter.",
+   "role": "routine",
+   "etape": "Étapes 3 et 4 : compter les solutions dans ]−π,0[ ou dans ]−7π,0["
+  },
+  {
+   "nom": "Vérification de l'absence de doublons",
+   "description": "Lorsque deux familles de solutions sont obtenues, vérifier qu'elles sont disjointes avant d'additionner les cardinaux.",
+   "role": "routine",
+   "etape": "Étape 5 : contrôler l'intersection des deux familles"
+  }
+ ],
+ "prerequis": [
+  "Formules de transformation somme-produit",
+  "Formule de duplication et linéarisation",
+  "Équations trigonométriques élémentaires",
+  "Produit nul",
+  "Périodicité des fonctions sinus et cosinus",
+  "Dénombrement de solutions dans un intervalle"
+ ],
+ "piege": "Oublier de vérifier l'intersection des deux familles de solutions (doublons) ou se tromper sur la borne du changement d'échelle, en prenant l'intervalle pour 7x au lieu de ]−7π,0[.",
+ "_jetons_sortie": 952
+}

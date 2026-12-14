@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\na = Symbol('a', positive=True)\nx = Symbol('x', real=True)\nreponse = simplify(integrate(sqrt(a**2 - x**2), (x, 0, a)))\n# options : pi*a/4, 4*pi*a, pi*a**2, pi*a**2/4\nopts = [pi*a/4, 4*pi*a, pi*a**2, pi*a**2/4]\noption = [i for i in range(4) if simplify(opts[i] - reponse) == 0][0]",
+ "remarque": "L'intégrale est l'aire d'un quart de disque de rayon a, soit pi a^2/4 (option 3)."
+}

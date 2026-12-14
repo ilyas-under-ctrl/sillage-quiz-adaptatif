@@ -1,0 +1,8 @@
+{
+ "solution": "**Réponse : A (Vrai).** Il suffit d'exhiber une fonction bijective, ni continue ni monotone.\n\n**Étape 1 – Contre-exemple.** On définit $f:\\mathbb{R}\\to\\mathbb{R}$ par $$f(x)=\\begin{cases} \\dfrac{1}{x} & \\text{si } x\\neq 0\\\\ 0 & \\text{si } x=0\\end{cases}$$\n\n**Étape 2 – Bijectivité.** Pour $x\\neq0$, $f(f(x))=\\dfrac{1}{1/x}=x$. De plus $f(f(0))=f(0)=0$. Donc $f\\circ f=\\mathrm{Id}_{\\mathbb{R}}$, et $f$ est une bijection, réciproque d'elle-même.\n\n**Étape 3 – Non continuité.** On a $\\lim_{x\\to0^+}f(x)=+\\infty$, donc $f$ n'est pas continue en $0$.\n\n**Étape 4 – Non monotonie.** D'une part $f(-1)=-1<f(1)=1$, ce qui exclut que $f$ soit décroissante. D'autre part $f(1)=1>f(2)=\\tfrac12$, ce qui exclut que $f$ soit croissante.\n\n**Conclusion.** Une fonction ni continue ni monotone peut être bijective.\n\n**Piège à éviter.** Le théorème « continue et strictement monotone sur un intervalle $\\Rightarrow$ bijective sur son image » donne une condition suffisante, pas une condition nécessaire. Sans la continuité, la bijectivité n'impose pas la monotonie. Le Faux (B) est donc à écarter.",
+ "option": 0,
+ "reponse": "\\text{Vrai}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 814
+}

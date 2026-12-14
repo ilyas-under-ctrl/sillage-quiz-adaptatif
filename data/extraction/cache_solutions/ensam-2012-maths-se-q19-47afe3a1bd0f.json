@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Conversion.** On a $10\\text{ DH} = 10 \\times 100 = 1000$ centimes.\n\n**Étape 2 – Mise en équation.** On note $a$ le nombre de pièces de 10 centimes et $b$ le nombre de pièces de 20 centimes, avec $a, b \\in \\mathbb{N}$. Il faut que $10a + 20b = 1000$, c'est-à-dire $a + 2b = 100$.\n\n**Étape 3 – Paramétrage des solutions.** Pour chaque entier $b$, on obtient $a = 100 - 2b$. La condition $a \\geq 0$ impose $b \\leq 50$, donc $b \\in \\{0, 1, \\dots, 50\\}$. Chaque valeur de $b$ donne un unique couple $(a, b)$.\n\n**Étape 4 – Dénombrement.** Le nombre de valeurs possibles de $b$ est $50 - 0 + 1 = 51$.\n\n**Remarque :** attention au piège classique, qui consiste à oublier les cas extrêmes $b = 0$ (100 pièces de 10 centimes) et $b = 50$ (50 pièces de 20 centimes). On répondrait alors à tort 49 ou 50.\n\n**Réponse : 51 façons.**",
+ "option": null,
+ "reponse": "51",
+ "valeur_numerique": 51,
+ "confiance": 0.93,
+ "_jetons_sortie": 550
+}

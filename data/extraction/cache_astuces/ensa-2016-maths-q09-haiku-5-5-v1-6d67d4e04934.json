@@ -1,0 +1,25 @@
+{
+ "type_exercice": "Dénombrement de grilles de réponses (p-listes avec répétition)",
+ "astuces": [
+  {
+   "nom": "Principe multiplicatif",
+   "description": "Lorsque des choix successifs et indépendants sont effectués, le nombre total de résultats est le produit des nombres de choix à chaque étape.",
+   "role": "cle",
+   "etape": "Étape 2 : multiplier les 4 choix possibles pour chacune des 20 questions"
+  },
+  {
+   "nom": "Modélisation par p-listes",
+   "description": "Traduire un remplissage de n emplacements à k choix possibles (avec répétition autorisée) par une n-liste d'un ensemble à k éléments, dont le cardinal est k^n.",
+   "role": "cle",
+   "etape": "Étape 1 : identifier la grille comme un 20-uplet d'éléments d'un ensemble à 4 réponses"
+  }
+ ],
+ "prerequis": [
+  "Dénombrement",
+  "Principe multiplicatif",
+  "p-listes avec répétition",
+  "Puissances"
+ ],
+ "piege": "Confondre la base et l'exposant (écrire 20^4 au lieu de 4^20) ou additionner les choix au lieu de les multiplier (80).",
+ "_jetons_sortie": 404
+}

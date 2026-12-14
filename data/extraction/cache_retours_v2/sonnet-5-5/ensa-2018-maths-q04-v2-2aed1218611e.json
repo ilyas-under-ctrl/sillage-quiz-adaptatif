@@ -1,0 +1,13 @@
+{
+ "options": {
+  "C": {
+   "retour": "Une inégalité annoncée pour tout $n$ doit en particulier tenir pour $n=1$ : teste ta proposition sur ce cas simple avant de la retenir. Ensuite, demande-toi dans quel sens il faut encadrer chaque terme de $\\sum_{k=n+1}^{2n}\\frac1k$ pour obtenir une borne valable pour tout $n$.",
+   "type": "raisonnement"
+  },
+  "D": {
+   "retour": "Tu proposes une majoration stricte, mais rien ne la justifie : calcule $u_2-u_1$ pour voir si elle tient dans ce cas limite. Puis compare le dénominateur de chaque terme de $\\sum_{k=n+1}^{2n}\\frac1k$ à $2n$ pour décider du sens de l'inégalité.",
+   "type": "hypothese"
+  }
+ },
+ "_jetons_sortie": 306
+}

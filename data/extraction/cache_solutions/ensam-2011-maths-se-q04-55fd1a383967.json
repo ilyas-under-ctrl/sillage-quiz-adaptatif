@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Rappel logique.** L'implication $P \\Longrightarrow Q$ n'est fausse que lorsque $P$ est vraie et $Q$ est fausse. Si $P$ est fausse, l'implication est vraie, quelle que soit $Q$.\n\n**Étape 2 — Étude de l'hypothèse.** Pour tout réel $x$, un carré est positif : $x^2 \\geq 0$. L'hypothèse $x^2<0$ est donc fausse pour tout $x\\in\\mathbb{R}$.\n\n**Étape 3 — Conclusion.** Pour chaque $x$, l'implication $x^2<0 \\Longrightarrow x<0$ a une hypothèse fausse. Elle est donc vraie pour chaque $x$, et la proposition quantifiée $\\forall x$ est vraie.\n\n**Piège classique.** Il ne faut pas juger la conclusion $x<0$, qui est parfois fausse (par exemple pour $x=1$). Une implication dont l'hypothèse est toujours fausse est toujours vraie : la réponse B est donc à écarter.\n\nRéponse : **A**",
+ "option": 0,
+ "reponse": "\\text{Vrai}",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 484
+}

@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Fréquence d'une onde lumineuse à partir de sa longueur d'onde dans le vide",
+ "astuces": [
+  {
+   "nom": "Relation célérité-longueur d'onde-fréquence",
+   "description": "Dans un milieu donné, la célérité d'une onde est égale au produit de sa longueur d'onde par sa fréquence, ce qui permet d'en déduire l'une à partir des deux autres.",
+   "role": "cle",
+   "etape": "Étape 1 : écriture de f = c / λ₀"
+  },
+  {
+   "nom": "Conversion des unités de préfixe",
+   "description": "Ramener toutes les grandeurs dans le Système international (mètre, seconde, hertz) avant le calcul, en traduisant correctement les préfixes (nano, téra, etc.).",
+   "role": "routine",
+   "etape": "Étape 2 : passage de 624 nm en mètres ; étape 4 : passage de Hz en THz"
+  },
+  {
+   "nom": "Calcul en notation scientifique",
+   "description": "Effectuer le quotient de deux nombres exprimés en puissances de dix en divisant séparément les mantisses et en soustrayant les exposants.",
+   "role": "routine",
+   "etape": "Étape 3 : application numérique 3·10⁸ / 624·10⁻⁹"
+  }
+ ],
+ "prerequis": [
+  "Célérité de la lumière dans le vide",
+  "Relation λ = c / f",
+  "Préfixes des unités (nano, téra)",
+  "Notation scientifique"
+ ],
+ "piege": "Oublier de convertir les nanomètres en mètres (facteur 10⁻⁹), ce qui fausse le résultat de plusieurs ordres de grandeur.",
+ "_jetons_sortie": 563
+}

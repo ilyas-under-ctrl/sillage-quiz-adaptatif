@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Résistance équivalente avec fils de court-circuit (nœuds confondus)",
+ "astuces": [
+  {
+   "nom": "Confondre les nœuds reliés par un fil",
+   "description": "Un fil sans résistance relie des nœuds au même potentiel, qu'on peut considérer comme un seul nœud pour redessiner le circuit.",
+   "role": "cle",
+   "etape": "Étape 2 : lecture des fils du haut et du bas, notés X et Y"
+  },
+  {
+   "nom": "Identifier les résistances en parallèle",
+   "description": "Des résistances branchées entre les mêmes deux nœuds après simplification sont en parallèle.",
+   "role": "cle",
+   "etape": "Étape 3 : les trois résistances 3R sont toutes entre X et Y"
+  },
+  {
+   "nom": "Formule des résistances en parallèle",
+   "description": "Pour n résistances en parallèle, l'inverse de la résistance équivalente est la somme des inverses.",
+   "role": "routine",
+   "etape": "Étape 4 : calcul de R_p à partir de trois résistances 3R"
+  },
+  {
+   "nom": "Association de résistances en série",
+   "description": "Des résistances traversées par le même courant s'additionnent pour donner la résistance équivalente.",
+   "role": "routine",
+   "etape": "Étape 5 : addition R + R_p + R"
+  }
+ ],
+ "prerequis": [
+  "Association de résistances en série",
+  "Association de résistances en parallèle",
+  "Nœuds et potentiel électrique",
+  "Fil de court-circuit"
+ ],
+ "piege": "Oublier que les fils de court-circuit annulent des résistances en les mettant en parallèle, et additionner toutes les résistances en série (donne 11R au lieu de 3R).",
+ "_jetons_sortie": 574
+}

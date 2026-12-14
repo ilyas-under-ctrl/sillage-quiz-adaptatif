@@ -1,0 +1,11 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Parenthèses déplacées comme si ∪ et ∩ étaient associatifs entre eux",
+   "categorie": "formule",
+   "retour": "Tu as traité $\\cup$ et $\\cap$ comme s'ils se déplaçaient librement sous les parenthèses, alors que l'associativité ne vaut que pour un même symbole. Utilise plutôt la distributivité, ou teste avec $A=\\{1\\}$ et $B=C=\\emptyset$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 188
+}

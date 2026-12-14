@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Nombre fixé par un chiffre répété avec opérations imposées",
+ "astuces": [
+  {
+   "nom": "Juxtaposition de chiffres",
+   "description": "Accoler plusieurs exemplaires d'un même chiffre pour former un nombre à plusieurs chiffres, ce qui économise des chiffres dans l'écriture.",
+   "role": "cle",
+   "etape": "Former 99 à partir de deux 9"
+  },
+  {
+   "nom": "Décomposition par nombre proche",
+   "description": "Écrire le nombre visé comme une valeur voisine obtenue par juxtaposition, plus ou moins une petite quantité que l'on construit ensuite.",
+   "role": "cle",
+   "etape": "Écrire 100 = 99 + 1"
+  },
+  {
+   "nom": "Quotient d'un nombre par lui-même",
+   "description": "Obtenir 1 en divisant un nombre formé de chiffres identiques par lui-même, ce qui fournit l'unité avec le même chiffre.",
+   "role": "routine",
+   "etape": "Écrire 1 = 99/99"
+  },
+  {
+   "nom": "Vérification des contraintes de l'énoncé",
+   "description": "Contrôler à la fin le nombre total d'occurrences du chiffre imposé et le nombre d'opérations utilisées pour valider la solution.",
+   "role": "routine",
+   "etape": "Compter 6 chiffres 9 et 2 opérations"
+  }
+ ],
+ "prerequis": [
+  "Opérations sur les entiers naturels",
+  "Écriture décimale d'un entier",
+  "Quotient et division",
+  "Priorité des opérations"
+ ],
+ "piege": "Proposer une écriture correcte mais qui viole une contrainte, par exemple 111 − 11 = 100 qui utilise une seule opération et cinq chiffres au lieu de deux opérations et six chiffres.",
+ "_jetons_sortie": 611
+}

@@ -1,0 +1,4 @@
+{
+ "programme": "n = Symbol('n', positive=True)\nb = 3 - sqrt(5)\n# a^n = 2k - b^n, donc sin(a^n pi) = -sin(b^n pi)\nreponse = limit(-sin(b**n*pi), n, oo)\noption = 2\n",
+ "remarque": "Comme (3+√5)^n = 2k − (3−√5)^n et 0<3−√5<1, le sinus vaut −sin(b^n π) → 0."
+}

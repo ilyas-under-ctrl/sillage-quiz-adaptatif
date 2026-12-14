@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = Symbol('x')\nreponse = limit((exp(10*x) - exp(7*x))/x, x, 0)\noption = [1, 2, 3, 4].index(reponse)",
+ "remarque": "La limite vaut 10-7=3, soit l'option d'indice 2."
+}

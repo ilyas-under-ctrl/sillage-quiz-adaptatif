@@ -1,0 +1,11 @@
+{
+ "options": {
+  "C": {
+   "retour": "Tu as relié le courant à la tension du condensateur, mais la loi $I = C\\,\\dfrac{dV_C}{dt}$ fait intervenir une dérivée, pas une simple proportionnalité. Regarde quel dipôle a une loi tension-courant sans dérivation, puis à quelle voie il est relié."
+  },
+  "D": {
+   "retour": "Tu supposes que les deux voies donnent chacune une grandeur proportionnelle à $I$. Reprends séparément la loi qui lie la tension au courant pour chacun des deux dipôles : une seule des deux relations est une proportionnalité simple."
+  }
+ },
+ "_jetons_sortie": 228
+}

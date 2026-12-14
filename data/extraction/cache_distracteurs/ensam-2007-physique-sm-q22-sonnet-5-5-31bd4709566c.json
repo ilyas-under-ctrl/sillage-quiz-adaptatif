@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Produit LC faux : L divisé par 10 au lieu de L=1/(4π²f²C)",
+   "categorie": "calcul",
+   "retour": "Avec $L=0{,}01$ H et $C=10^{-6}$ F, on trouve $f_0=1/(2\\pi\\sqrt{LC})\\approx 1590$ Hz, pas $503$ Hz. Vérifie la puissance de dix en calculant $L=1/(4\\pi^2 f_1^2 C)$ pas à pas.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "C pris 10 fois trop grand ; rapport C₁/C ignoré",
+   "categorie": "calcul",
+   "retour": "Ce couple donne $f_0\\approx159$ Hz, incompatible avec $f_1$. Utilise le rapport $(f_1/f_2)^2=1+C_1/C$ pour trouver $C$ et vérifie l'ordre de grandeur (le rapport vaut environ 6).",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "L trop grand d'un facteur 10 : puissance de dix mal gérée",
+   "categorie": "calcul",
+   "retour": "Avec $L=1$ H et $C=10^{-6}$ F, on obtient $f_0\\approx159$ Hz, pas $503$ Hz. Recalcule $L=1/(4\\pi^2 f_1^2 C)$ en soignant les puissances de dix de $f_1^2$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 525
+}

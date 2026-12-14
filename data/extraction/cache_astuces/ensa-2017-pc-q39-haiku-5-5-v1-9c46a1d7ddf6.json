@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Stœchiométrie d'une réaction métal-acide avec gaz recueilli (volume molaire)",
+ "astuces": [
+  {
+   "nom": "Conversion volume gazeux en quantité de matière",
+   "description": "Diviser le volume gazeux (converti en litres) par le volume molaire dans les conditions de mesure pour obtenir la quantité de matière de gaz.",
+   "role": "routine",
+   "etape": "calcul de n(H2) à partir du volume recueilli dans les C.N.T.P."
+  },
+  {
+   "nom": "Lecture des coefficients stœchiométriques",
+   "description": "Utiliser les coefficients de l'équation bilan pour relier la quantité de matière d'un réactif ou produit à celle d'un autre.",
+   "role": "cle",
+   "etape": "relation 1 mol de Zn pour 1 mol de H2, sans confondre avec le coefficient des ions H+"
+  },
+  {
+   "nom": "Conversion quantité de matière en masse",
+   "description": "Multiplier une quantité de matière par la masse molaire de l'espèce pour obtenir sa masse.",
+   "role": "routine",
+   "etape": "calcul de la masse de zinc consommé"
+  },
+  {
+   "nom": "Bilan de matière par soustraction",
+   "description": "La masse restante est égale à la masse initiale diminuée de la masse ayant réagi.",
+   "role": "routine",
+   "etape": "calcul de la masse de zinc restant"
+  }
+ ],
+ "prerequis": [
+  "Équation bilan et stœchiométrie",
+  "Volume molaire des gaz",
+  "Quantité de matière, masse molaire",
+  "Réaction d'oxydoréduction métal-acide",
+  "Conversions d'unités (mL, cm3, L, mg, g)"
+ ],
+ "piege": "Appliquer le coefficient 2 des ions H+ au zinc alors que la stœchiométrie Zn/H2 est de 1 pour 1.",
+ "_jetons_sortie": 634
+}

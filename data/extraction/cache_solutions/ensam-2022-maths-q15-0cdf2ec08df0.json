@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Divisibilité par 5.** L'exposant $2021$ est impair. Pour $n$ impair, $a^n+b^n$ est divisible par $a+b$. Donc $5 \\mid 1^{2021}+4^{2021}$ et $5 \\mid 2^{2021}+3^{2021}$. La somme $S$ est donc divisible par $5$.\n\n**Étape 2 – Parité.** $1^{2021}$ et $3^{2021}$ sont impairs, $2^{2021}$ et $4^{2021}$ sont pairs. La somme de deux impairs et de deux pairs est paire, donc $2 \\mid S$. Comme $2$ et $5$ sont premiers entre eux, $10 \\mid S$.\n\n**Étape 3 – Vérification par les chiffres des unités.** On a $2021 \\equiv 1 \\pmod 4$. Les chiffres des unités sont donc :\n- $1^{2021}$ se termine par $1$ ;\n- $2^{2021}$ se termine par $2$ (cycle $2,4,8,6$) ;\n- $3^{2021}$ se termine par $3$ (cycle $3,9,7,1$) ;\n- $4^{2021}$ se termine par $4$ (exposant impair).\n\nLa somme des unités vaut $1+2+3+4=10$, donc $S$ se termine par $0$.\n\n**Étape 4 – Ce que $S$ n'est pas.**\n- Modulo $25$ : par Euler, $\\varphi(25)=20$ et $2021\\equiv 1 \\pmod{20}$, donc $a^{2021}\\equiv a \\pmod{25}$ pour $a=1,2,3,4$. Ainsi $S\\equiv 10 \\pmod{25}$ : $S$ n'est pas divisible par $25$, donc pas par $100$.\n- Modulo $3$ : $S\\equiv 1+2+0+1 = 4 \\equiv 1 \\pmod 3$, donc $S$ n'est pas divisible par $3$.\n\n**Conclusion.** $S$ est divisible par $10$ : son chiffre des unités est $0$. Il est même divisible par $20$, car $S\\equiv 0 \\pmod 4$. L'énoncé ne fournit pas les propositions du QCM ; la réponse donnée est la propriété attendue la plus probable.",
+ "option": null,
+ "reponse": "1^{2021}+2^{2021}+3^{2021}+4^{2021}\\ \\text{est divisible par } 10 \\text{ (chiffre des unités } 0)",
+ "valeur_numerique": null,
+ "confiance": 0.75,
+ "_jetons_sortie": 1471
+}

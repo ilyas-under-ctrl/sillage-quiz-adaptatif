@@ -1,0 +1,20 @@
+{
+ "options": {
+  "0": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  },
+  "1": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "$-af(x)+af(a)=-a\\big(f(x)-f(a)\\big)$"
+  },
+  "2": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "le terme $-a\\,\\frac{f(x)-f(a)}{x-a}$ garde son facteur $a$ à la limite"
+  }
+ },
+ "_jetons_sortie": 161
+}

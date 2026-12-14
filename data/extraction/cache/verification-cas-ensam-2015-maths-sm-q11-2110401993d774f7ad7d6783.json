@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = Symbol('x')\nf = x/(1+x**2) - atan(x)\nI = integrate(f, (x, 0, 1))\nreponse = simplify(-I)",
+ "remarque": "f est négative sur [0,1], donc l'aire vaut -∫f = π/4 - ln 2 cm²."
+}

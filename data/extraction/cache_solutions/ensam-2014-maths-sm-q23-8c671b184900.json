@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Écrire les équations.** $E$ est l'ensemble des solutions d'un système linéaire homogène de deux équations dans $\\mathbb{R}^4$ :\n$$\\begin{cases} x+y+z+t=0\\\\ 2x+y=0\\end{cases}$$\n\n**Étape 2 — Exprimer les inconnues en fonction de deux paramètres.** La deuxième équation donne $y=-2x$. En reportant dans la première : $z+t=-x-y=x$, donc $t=x-z$.\n\n**Étape 3 — Paramétrer $E$.** Tout vecteur de $E$ s'écrit\n$$(x,-2x,z,x-z)=x\\,(1,-2,0,1)+z\\,(0,0,1,-1),\\quad x,z\\in\\mathbb{R}.$$\nAinsi $E=\\mathrm{Vect}(u,v)$ avec $u=(1,-2,0,1)$ et $v=(0,0,1,-1)$.\n\n**Étape 4 — Vérifier que $(u,v)$ est libre.** Si $\\alpha u+\\beta v=0$, la première coordonnée donne $\\alpha=0$, puis la troisième donne $\\beta=0$. La famille est donc libre : c'est une base de $E$.\n\n**Étape 5 — Conclure.** $\\dim E=2$.\n\n**Vérification par le théorème du rang.** Les deux formes linéaires $(1,1,1,1)$ et $(2,1,0,0)$ ne sont pas proportionnelles : la matrice du système est de rang $2$. On retrouve $\\dim E=4-2=2$.\n\n**Pièges à écarter.** Répondre $3$ (option C) revient à ne compter qu'une seule équation. Répondre $1$ (option A) revient à retrancher une contrainte de trop.\n\n**Réponse : B**",
+ "option": 1,
+ "reponse": "\\dim E = 2",
+ "valeur_numerique": 2,
+ "confiance": 0.99,
+ "_jetons_sortie": 853
+}

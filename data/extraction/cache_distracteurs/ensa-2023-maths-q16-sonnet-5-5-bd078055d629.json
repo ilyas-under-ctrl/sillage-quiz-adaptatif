@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Remplace la somme par 1 en croyant que la puissance 1000 donne 1",
+   "categorie": "raisonnement",
+   "retour": "Tu as sans doute utilisé $\\omega^{1000}=1$ ou le fait que $\\omega^5=1$ sans calculer la somme elle-même. Commence par évaluer $1+\\omega+\\dots+\\omega^4$ avec la formule de la somme géométrique, puis élève le résultat à la puissance 1000.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Aucune erreur typique ne mène à $i$",
+   "categorie": "autre",
+   "retour": "Cette valeur n'apparaît pas naturellement dans ce calcul. Refais-le pas à pas : pose $\\omega=e^{i2\\pi/5}$, calcule la somme géométrique, puis la puissance.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Aucune erreur typique ne mène à $-i$",
+   "categorie": "autre",
+   "retour": "Cette valeur n'est atteinte par aucune erreur courante ici. Refais le calcul pas à pas : somme géométrique de raison $\\omega\\neq 1$, puis puissance 1000.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 438
+}

@@ -1,0 +1,11 @@
+{
+ "options": {
+  "A": {
+   "retour": "Ta valeur $-1$ vient d'un problème de signe quelque part dans l'assemblage de la limite. Reprends $f(x)$ terme par terme, calcule la limite de chaque terme en $0^+$ en recopiant les signes de l'énoncé, puis recombine sans en modifier aucun."
+  },
+  "D": {
+   "retour": "Ta valeur $0$ suggère que tu as oublié un terme de $f(x)$ dans la limite finale. Relis l'expression complète de $f$ et vérifie que chacun de ses termes figure bien dans ta somme de limites."
+  }
+ },
+ "_jetons_sortie": 216
+}

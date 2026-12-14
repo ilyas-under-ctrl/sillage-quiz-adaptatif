@@ -1,0 +1,8 @@
+{
+ "solution": "**Idée :** on peut juxtaposer les chiffres pour former des nombres à plusieurs chiffres, par exemple $99$. Il faut ensuite écrire $100$ comme un nombre proche, corrigé par une petite quantité.\n\n**Étape 1.** On part de $100 = 99 + 1$. Le nombre $99$ utilise deux fois le chiffre $9$.\n\n**Étape 2.** Il faut écrire $1$ avec le même chiffre. On peut prendre $1 = \\dfrac{99}{99}$, ce qui utilise quatre fois le chiffre $9$ et une division.\n\n**Étape 3.** On regroupe :\n$$99 + \\frac{99}{99} = 99 + 1 = 100.$$\n\n**Étape 4 (vérification des contraintes).**\n- Le chiffre $9$ apparaît $2 + 4 = 6$ fois.\n- On utilise exactement $2$ opérations : $+$ et $\\div$.\n\n**Remarque :** $111 - 11 = 100$ marche aussi, mais avec seulement $5$ chiffres et une seule opération. Cette écriture ne respecte donc pas l'énoncé.",
+ "option": null,
+ "reponse": "99 + \\frac{99}{99} = 100",
+ "valeur_numerique": 100,
+ "confiance": 0.85,
+ "_jetons_sortie": 579
+}

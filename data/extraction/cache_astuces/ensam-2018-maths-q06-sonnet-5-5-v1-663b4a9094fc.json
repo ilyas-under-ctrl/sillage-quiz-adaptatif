@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Limite en un point, forme indéterminée 0/0 avec racine cubique",
+ "astuces": [
+  {
+   "nom": "Taux d'accroissement et nombre dérivé",
+   "description": "Reconnaître dans le quotient la forme (f(x)-f(a))/(x-a) pour en déduire que la limite vaut f'(a), à condition que f soit dérivable en a.",
+   "role": "cle",
+   "etape": "Identifier f(x)=(x+8)^{1/3} et la limite comme f'(0)"
+  },
+  {
+   "nom": "Dérivée d'une puissance composée",
+   "description": "Dériver une expression de la forme (u(x))^α par la formule α·u'·u^{α-1}, puis évaluer au point voulu.",
+   "role": "routine",
+   "etape": "Calcul de f'(x) puis de f'(0)"
+  },
+  {
+   "nom": "Identité a³-b³ (quantité conjuguée)",
+   "description": "Multiplier numérateur et dénominateur par a²+ab+b² pour éliminer une racine cubique grâce à a³-b³=(a-b)(a²+ab+b²).",
+   "role": "routine",
+   "etape": "Vérification par la méthode algébrique alternative"
+  },
+  {
+   "nom": "Calcul de puissance fractionnaire",
+   "description": "Évaluer une puissance rationnelle d'un cube parfait, par exemple 8^{-2/3}=1/4.",
+   "role": "routine",
+   "etape": "Évaluation de 8^{-2/3}"
+  }
+ ],
+ "prerequis": [
+  "Définition du nombre dérivé",
+  "Dérivée de (u)^α",
+  "Racine cubique",
+  "Identité remarquable a³-b³",
+  "Limites et formes indéterminées"
+ ],
+ "piege": "Substituer directement x=0 et conclure sur la forme 0/0, ou se tromper dans l'exposant -2/3 lors de la dérivation.",
+ "_jetons_sortie": 633
+}

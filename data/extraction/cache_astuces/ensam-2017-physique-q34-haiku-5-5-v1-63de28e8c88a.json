@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Décharge d'un condensateur dans un conducteur ohmique : détermination des constantes de la solution",
+ "astuces": [
+  {
+   "nom": "Équation différentielle du circuit RC",
+   "description": "Écrire la loi d'additivité des tensions dans le circuit, remplacer l'intensité par C du/dt pour obtenir une équation différentielle du premier ordre en la tension aux bornes du condensateur.",
+   "role": "routine",
+   "etape": "Passage de la loi des mailles à l'équation RC dU/dt + U = 0"
+  },
+  {
+   "nom": "Substitution dans l'équation différentielle",
+   "description": "Injecter la forme proposée de la solution dans l'équation différentielle pour identifier les conditions sur les constantes.",
+   "role": "routine",
+   "etape": "Injection de U = A + B e^{-t/RC} dans l'équation"
+  },
+  {
+   "nom": "Continuité de la tension du condensateur",
+   "description": "La tension aux bornes d'un condensateur ne peut pas subir de discontinuité ; la valeur à t=0+ est donc celle de la tension avant la commutation.",
+   "role": "cle",
+   "etape": "Détermination de B à partir de U(0) = U_0"
+  },
+  {
+   "nom": "Vérification par la limite en régime permanent",
+   "description": "Examiner le comportement de la solution quand t tend vers l'infini pour valider la constante associée au régime permanent.",
+   "role": "routine",
+   "etape": "Justification de A = 0 par la décharge complète"
+  }
+ ],
+ "prerequis": [
+  "Condensateur et relation i = C du/dt",
+  "Loi d'additivité des tensions",
+  "Équation différentielle du premier ordre",
+  "Constante de temps d'un circuit RC",
+  "Continuité de la tension aux bornes d'un condensateur"
+ ],
+ "piege": "Confondre le signe ou la valeur de la constante A (régime permanent) avec celle de B en oubliant que la décharge tend vers zéro, ce qui impose A = 0 et non A = U_0.",
+ "_jetons_sortie": 674
+}

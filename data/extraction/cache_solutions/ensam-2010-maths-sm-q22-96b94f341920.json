@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Différence entre la courbe et la droite.**\nPour $x > -\\frac{1}{2}$, on calcule :\n$$f(x) - (-x+7) = 6\\ln(2x+1) - 6\\ln(2x+2) = 6\\ln\\left(\\frac{2x+1}{2x+2}\\right).$$\nOn a utilisé $\\ln a - \\ln b = \\ln\\frac{a}{b}$, valable pour $a>0$ et $b>0$.\n\n**Étape 2 — Encadrement du quotient.**\nPour $x > -\\frac{1}{2}$, on a $0 < 2x+1 < 2x+2$. Donc :\n$$0 < \\frac{2x+1}{2x+2} < 1.$$\n\n**Étape 3 — Signe du logarithme.**\nLa fonction $\\ln$ est strictement négative sur $]0,1[$. Ainsi $\\ln\\left(\\frac{2x+1}{2x+2}\\right) < 0$, et par conséquent :\n$$f(x) - (-x+7) < 0 \\quad \\text{pour tout } x > -\\tfrac{1}{2}.$$\n\n**Conclusion.**\nLa courbe $(C_f)$ est strictement en dessous de la droite $(\\Delta)$ sur $\\left]-\\frac{1}{2},+\\infty\\right[$. Elles n'ont aucun point commun.\n\n**Remarque.**\nOn a aussi $\\lim_{x\\to+\\infty} 6\\ln\\frac{2x+1}{2x+2} = 6\\ln 1 = 0$. La droite $(\\Delta)$ est donc asymptote oblique à $(C_f)$ en $+\\infty$, et la courbe l'approche par en dessous.",
+ "option": null,
+ "reponse": "f(x)-(-x+7)=6\\ln\\left(\\frac{2x+1}{2x+2}\\right)<0 : (C_f) \\text{ est strictement en dessous de } (\\Delta) \\text{ sur } \\left]-\\tfrac{1}{2},+\\infty\\right[",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 868
+}

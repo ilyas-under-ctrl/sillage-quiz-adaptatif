@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Propagation d'une onde lumineuse : invariance de la fréquence et dépendance de la longueur d'onde",
+ "astuces": [
+  {
+   "nom": "Fréquence imposée par la source",
+   "description": "La fréquence d'une onde est fixée par la source émettrice et reste inchangée lors du passage d'un milieu à un autre.",
+   "role": "cle",
+   "etape": "Justification de la proposition A"
+  },
+  {
+   "nom": "Relation célérité-indice optique",
+   "description": "Dans un milieu d'indice n, la célérité de la lumière vaut c/n, ce qui permet de relier les vitesses dans les différents milieux.",
+   "role": "routine",
+   "etape": "Calcul de la vitesse et de la longueur d'onde dans le milieu (étape 2)"
+  },
+  {
+   "nom": "Relation longueur d'onde-célérité-fréquence",
+   "description": "La longueur d'onde est égale à la célérité divisée par la fréquence, ce qui montre qu'elle varie avec le milieu quand la fréquence reste constante.",
+   "role": "routine",
+   "etape": "Passage de v à λ = λ₀/n (étape 2)"
+  },
+  {
+   "nom": "Manifestations de la nature ondulatoire",
+   "description": "Plusieurs phénomènes, comme les interférences et la diffraction, mettent en évidence le caractère ondulatoire de la lumière.",
+   "role": "routine",
+   "etape": "Vérification de la proposition B (étape 3)"
+  },
+  {
+   "nom": "Nature mécanique ou électromagnétique",
+   "description": "Une onde mécanique (comme le son) nécessite un milieu matériel, alors qu'une onde électromagnétique (comme la lumière) se propage dans le vide.",
+   "role": "routine",
+   "etape": "Vérification de la proposition C (étape 4)"
+  }
+ ],
+ "prerequis": [
+  "Ondes mécaniques et électromagnétiques",
+  "Fréquence et longueur d'onde",
+  "Indice optique",
+  "Célérité de la lumière",
+  "Interférences et diffraction",
+  "Ondes sonores"
+ ],
+ "piege": "Confondre fréquence (invariante lors du changement de milieu) et longueur d'onde (qui dépend de l'indice n).",
+ "_jetons_sortie": 744
+}

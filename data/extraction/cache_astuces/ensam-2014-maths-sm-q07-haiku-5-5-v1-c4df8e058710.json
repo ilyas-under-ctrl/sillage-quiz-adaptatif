@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Limite avec partie entière et somme d'entiers",
+ "astuces": [
+  {
+   "nom": "Somme des entiers consécutifs",
+   "description": "Reconnaître une somme de termes consécutifs 1+2+…+n et la remplacer par sa formule fermée n(n+1)/2.",
+   "role": "routine",
+   "etape": "Étape 1 : réécriture de la somme en fonction de n = E(1/|x|)"
+  },
+  {
+   "nom": "Encadrement de la partie entière",
+   "description": "Utiliser la définition de la partie entière E(y) ≤ y < E(y)+1 pour encadrer la partie entière par des expressions simples de y.",
+   "role": "cle",
+   "etape": "Étape 2 : encadrement de n entre 1/|x| - 1 et 1/|x|"
+  },
+  {
+   "nom": "Théorème des gendarmes",
+   "description": "Déduire la limite d'une quantité encadrée entre deux expressions de même limite.",
+   "role": "routine",
+   "etape": "Étape 2 : passage à la limite de |x|n vers 1"
+  },
+  {
+   "nom": "Passage au produit x fois partie entière",
+   "description": "Faire apparaître le produit |x|·n, dont la limite est connue, en multipliant la partie entière par la variable pour réduire la forme à une quantité bornée non nulle.",
+   "role": "cle",
+   "etape": "Étapes 3 et 4 : réécriture de x²n(n+1)/2 en fonction de (|x|n)²"
+  },
+  {
+   "nom": "Opérations sur les limites",
+   "description": "Appliquer la limite d'un produit, d'une somme et d'une puissance à partir des limites des facteurs.",
+   "role": "routine",
+   "etape": "Étape 4 : calcul de la limite de chaque terme puis de la somme"
+  }
+ ],
+ "prerequis": [
+  "Partie entière",
+  "Somme des entiers consécutifs",
+  "Encadrement et théorème des gendarmes",
+  "Opérations sur les limites",
+  "Valeur absolue"
+ ],
+ "piege": "Ne pas confondre E(1/|x|) avec 1/|x| : la partie entière introduit une erreur d'au plus 1, négligeable seulement après multiplication par x, d'où la nécessité d'encadrer avant de passer à la limite.",
+ "_jetons_sortie": 758
+}

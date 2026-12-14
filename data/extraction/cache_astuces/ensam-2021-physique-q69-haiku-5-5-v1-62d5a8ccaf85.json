@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Équation différentielle d'une chute verticale avec frottement quadratique",
+ "astuces": [
+  {
+   "nom": "Projection de la deuxième loi de Newton",
+   "description": "Projeter la relation fondamentale de la dynamique sur l'axe imposé en tenant compte du signe de chaque force par rapport à cet axe.",
+   "role": "cle",
+   "etape": "Écriture de m dv/dt = -mg + αv² sur l'axe vertical orienté vers le haut"
+  },
+  {
+   "nom": "Signe de la force de frottement",
+   "description": "La force de frottement est opposée au sens du mouvement ; son signe algébrique dépend de l'orientation choisie pour l'axe.",
+   "role": "cle",
+   "etape": "Le corps descend, donc la force de frottement pointe vers le haut, soit +αv² sur e_z"
+  },
+  {
+   "nom": "Division par la masse et réarrangement",
+   "description": "Diviser l'équation par la masse puis regrouper les termes pour obtenir la forme canonique de l'équation différentielle.",
+   "role": "routine",
+   "etape": "Passage à dv/dt − (α/m)v² = −g"
+  },
+  {
+   "nom": "Vérification par la vitesse limite",
+   "description": "Contrôler l'équation obtenue en cherchant la solution stationnaire où l'accélération s'annule.",
+   "role": "routine",
+   "etape": "Vérification de v² = mg/α à la vitesse limite"
+  }
+ ],
+ "prerequis": [
+  "Deuxième loi de Newton",
+  "Référentiel galiléen",
+  "Poids",
+  "Frottements fluides quadratiques",
+  "Équations différentielles du premier ordre",
+  "Projection sur un axe"
+ ],
+ "piege": "Ne pas confondre la norme de la vitesse avec sa coordonnée algébrique sur un axe orienté vers le haut : le signe de v et celui de la force de frottement doivent être cohérents avec e_z.",
+ "_jetons_sortie": 642
+}

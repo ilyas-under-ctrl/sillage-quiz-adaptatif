@@ -1,0 +1,32 @@
+{
+ "type_exercice": "Deuxième loi de Newton appliquée à une masse suspendue (tension d'un câble)",
+ "astuces": [
+  {
+   "nom": "Choix d'un axe orienté selon le mouvement",
+   "description": "Orienter l'axe de projection dans le sens du mouvement pour que l'accélération soit comptée positivement et que les signes des forces soient cohérents.",
+   "role": "routine",
+   "etape": "Étape 1 : axe vertical orienté vers le haut, sens du mouvement de m2"
+  },
+  {
+   "nom": "Bilan des forces agissant sur un solide",
+   "description": "Recenser toutes les forces extérieures (poids, tensions, réactions) et leur direction avant d'appliquer la loi de Newton.",
+   "role": "routine",
+   "etape": "Étape 2 : poids et tension du câble sur m2"
+  },
+  {
+   "nom": "Projection de la deuxième loi de Newton",
+   "description": "Écrire la somme vectorielle des forces égale à la masse fois l'accélération, puis la projeter sur l'axe choisi en affectant chaque force de son signe.",
+   "role": "cle",
+   "etape": "Étape 3 : T2 - m2 g = m2 γ"
+  }
+ ],
+ "prerequis": [
+  "Deuxième loi de Newton",
+  "Référentiel galiléen",
+  "Poids d'un corps",
+  "Projection de vecteurs",
+  "Tension d'un câble"
+ ],
+ "piege": "Se tromper de signe sur l'accélération et écrire T2 = m2(g - γ) alors que la masse monte en accélérant, ce qui donne une tension supérieure au poids.",
+ "_jetons_sortie": 537
+}

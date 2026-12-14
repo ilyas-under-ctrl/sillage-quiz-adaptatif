@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Système {ascenseur + charge}.** Il est soumis à son poids $(M+m)\\vec g$, à la tension $\\vec T$ du câble (vers le haut) et au frottement $\\vec f$. Le mouvement se fait maintenant vers le bas, donc $\\vec f$ est dirigé vers le haut. Sur un axe vertical orienté vers le bas, la deuxième loi de Newton donne :\n$$(M+m)\\gamma = (M+m)g - T - f$$\n\n**Étape 2 – Tambour.** Le tambour est libre, sans couple moteur. Seule la tension du câble exerce un moment, égal à $TR$. On néglige les frottements sur l'axe, l'énoncé ne les mentionnant pas. Le principe fondamental de la dynamique en rotation donne :\n$$J\\ddot\\theta = TR$$\n\n**Étape 3 – Condition de roulement.** Le câble est inextensible et ne glisse pas sur le tambour, donc $\\gamma = R\\ddot\\theta$. On en déduit :\n$$T = \\dfrac{J\\gamma}{R^2}$$\n\n**Étape 4 – Élimination de $T$.** En reportant dans l'équation de l'étape 1 :\n$$(M+m)\\gamma + \\frac{J}{R^2}\\gamma = (M+m)g - f$$\n\n**Résultat :**\n$$\\gamma = \\frac{(M+m)g - f}{M+m+\\dfrac{J}{R^2}}$$\n\n**Remarque.** Avec les données, $\\gamma = \\dfrac{14000}{1800 + J/R^2}$ en $\\mathrm{m/s^2}$. Comme $J$ et $R$ ne sont pas donnés numériquement, on garde l'expression littérale. Le système ne tombe donc pas avec l'accélération $g$, même s'il est dit « en chute libre » : le frottement et l'inertie du tambour le freinent. Le piège classique est d'oublier que $\\vec f$ change de sens avec le mouvement.",
+ "option": null,
+ "reponse": "\\gamma = \\dfrac{(M+m)g - f}{M+m+\\dfrac{J}{R^2}}",
+ "valeur_numerique": null,
+ "confiance": 0.85,
+ "_jetons_sortie": 945
+}

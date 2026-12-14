@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Tir balistique dans le champ de pesanteur uniforme : coordonnées du sommet de la trajectoire",
+ "astuces": [
+  {
+   "nom": "Bilan des forces et Newton",
+   "description": "Appliquer la deuxième loi de Newton dans un référentiel galiléen en négligeant les frottements, pour en déduire les accélérations selon chaque axe.",
+   "role": "routine",
+   "etape": "Étape 1 : système, bilan du poids seul et accélérations a_x = 0 et a_z = -g"
+  },
+  {
+   "nom": "Équations horaires par intégration",
+   "description": "Intégrer les accélérations en tenant compte des conditions initiales de position et de vitesse pour obtenir x(t) et z(t).",
+   "role": "routine",
+   "etape": "Étape 2 : expressions de x(t) et z(t) avec décomposition de V0 selon les axes"
+  },
+  {
+   "nom": "Décomposition de la vitesse initiale",
+   "description": "Projeter le vecteur vitesse initiale sur les axes du repère à l'aide de l'angle qu'il forme avec l'horizontale.",
+   "role": "routine",
+   "etape": "Étape 2 : calcul de V0x = V0 cos α et V0z = V0 sin α"
+  },
+  {
+   "nom": "Condition d'annulation de la vitesse verticale",
+   "description": "Au sommet de la trajectoire, la composante verticale de la vitesse est nulle, ce qui fournit l'instant du sommet.",
+   "role": "cle",
+   "etape": "Étape 3 : résolution de V_z = 0 pour obtenir t_S"
+  },
+  {
+   "nom": "Substitution dans les équations horaires",
+   "description": "Reporter l'instant trouvé dans les équations horaires pour obtenir les coordonnées du point recherché, et simplifier avec les identités trigonométriques.",
+   "role": "routine",
+   "etape": "Étapes 4 et 5 : calcul de X_S et Z_S"
+  }
+ ],
+ "prerequis": [
+  "Deuxième loi de Newton",
+  "Référentiel galiléen",
+  "Chute libre et mouvement parabolique",
+  "Intégration des accélérations",
+  "Projection de vecteurs et trigonométrie",
+  "Vitesse nulle au sommet"
+ ],
+ "piege": "Oublier que la vitesse horizontale est constante et que seule la composante verticale s'annule au sommet, ou confondre la décomposition de V0 (cos pour l'horizontale, sin pour la verticale).",
+ "_jetons_sortie": 830
+}

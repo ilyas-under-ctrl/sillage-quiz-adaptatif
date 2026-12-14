@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Circuit RLC série libre, équation différentielle du courant",
+ "astuces": [
+  {
+   "nom": "Circuit RLC série libre",
+   "description": "Identifier un condensateur chargé se déchargeant dans une résistance et une bobine en série, sans générateur, pour écrire l'équation du circuit.",
+   "role": "routine",
+   "etape": "Étape 1 : identification du circuit étudié après ouverture de K5 et fermeture de K4"
+  },
+  {
+   "nom": "Orientation du courant et relation charge-courant",
+   "description": "Choisir le sens du courant, relier la charge du condensateur au courant par i = -dq/dt, puis en déduire dU/dt = -i/C.",
+   "role": "cle",
+   "etape": "Étape 2 : orientation de I3 et lien entre dU2/dt et I3"
+  },
+  {
+   "nom": "Loi des mailles avec bobine idéale",
+   "description": "Écrire l'égalité des tensions aux bornes du dipôle (tension du condensateur = somme des tensions résistance et bobine, avec u_L = L di/dt).",
+   "role": "routine",
+   "etape": "Étape 3 : écriture de U2 = R3 i + L di/dt"
+  },
+  {
+   "nom": "Dérivation pour obtenir une équation du second ordre",
+   "description": "Dériver la loi des mailles par rapport au temps puis substituer la relation courant-tension du condensateur pour éliminer la tension et obtenir une équation en i seul.",
+   "role": "cle",
+   "etape": "Étape 4 : dérivation et substitution de dU2/dt"
+  },
+  {
+   "nom": "Forme canonique de l'équation d'oscillateur",
+   "description": "Diviser par L pour faire apparaître le coefficient d'amortissement R/L et la pulsation propre 1/(LC) dans l'équation.",
+   "role": "routine",
+   "etape": "Résultat : mise sous forme canonique"
+  }
+ ],
+ "prerequis": [
+  "Condensateur et charge",
+  "Bobine idéale, tension u = L di/dt",
+  "Loi des mailles",
+  "Équations différentielles du second ordre",
+  "Oscillations libres amorties (RLC)"
+ ],
+ "piege": "Mal orienter le courant par rapport à la décharge du condensateur, ce qui inverse le signe de dU2/dt et donc celui du terme en I3.",
+ "_jetons_sortie": 777
+}

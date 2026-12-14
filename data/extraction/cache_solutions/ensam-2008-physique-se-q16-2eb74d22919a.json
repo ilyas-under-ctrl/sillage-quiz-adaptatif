@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : choisir la bonne loi.** En régime permanent, le courant est constant, donc $\\frac{di}{dt}=0$. La tension $u_R$ aux bornes du conducteur ohmique obéit à la loi d'Ohm : $u_R=R\\,i$.\n\n**Étape 2 : lire la valeur sur l'oscillogramme.** La voie A donne $u_R$. En régime permanent, elle tend vers $U_R=9\\ \\mathrm{V}$.\n\n**Étape 3 : calculer l'intensité.**\n$$I_\\infty=\\frac{U_R}{R}=\\frac{9\\ \\mathrm{V}}{270\\ \\Omega}\\approx 3{,}33\\times10^{-2}\\ \\mathrm{A}=33{,}3\\ \\mathrm{mA}$$\n\n**Étape 4 : contrôle de cohérence.** On a aussi $I_\\infty=\\frac{E}{R+r}$. Avec $I_\\infty=33{,}3\\ \\mathrm{mA}$, on obtient $R+r=\\frac{10}{0{,}0333}=300\\ \\Omega$, donc $r=30\\ \\Omega$. Cette valeur positive et raisonnable confirme le résultat.\n\n**Pièges à éviter.**\n- Les options B ($3{,}33\\ \\mathrm{mA}$) et D ($333{,}3\\ \\mathrm{mA}$) correspondent à une erreur de puissance de 10 lors de la conversion en mA.\n- Utiliser $E/R=37\\ \\mathrm{mA}$ est faux, car cela néglige la résistance $r$ de la bobine.\n\n**Réponse : C**",
+ "option": 2,
+ "reponse": "I_\\infty = \\frac{9}{270} \\approx 33{,}3\\ \\mathrm{mA}",
+ "valeur_numerique": 0.0333,
+ "confiance": 0.96,
+ "_jetons_sortie": 742
+}

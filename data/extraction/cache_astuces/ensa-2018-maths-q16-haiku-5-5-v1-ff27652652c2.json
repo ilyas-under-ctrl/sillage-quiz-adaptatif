@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Nature d'un triangle dans un repère orthonormé de l'espace (produit scalaire des vecteurs issus d'un sommet)",
+ "astuces": [
+  {
+   "nom": "Repérage des sommets dans un repère",
+   "description": "Lire dans le repère orthonormé les coordonnées des sommets d'un solide en exploitant la longueur de l'arête unité et les alignements.",
+   "role": "routine",
+   "etape": "Détermination des coordonnées de A, B, C, D, E, H"
+  },
+  {
+   "nom": "Coordonnées du milieu",
+   "description": "Les coordonnées du milieu d'un segment sont les demi-sommes des coordonnées de ses extrémités.",
+   "role": "routine",
+   "etape": "Calcul des coordonnées de I, J et K"
+  },
+  {
+   "nom": "Produit scalaire en base orthonormée",
+   "description": "Dans un repère orthonormé, le produit scalaire de deux vecteurs est la somme des produits de leurs coordonnées correspondantes ; il est nul si et seulement si les vecteurs sont orthogonaux.",
+   "role": "cle",
+   "etape": "Calcul de IJ·IK = 0 pour conclure à l'angle droit en I"
+  },
+  {
+   "nom": "Vérification par la réciproque de Pythagore",
+   "description": "Calculer les trois carrés des longueurs et vérifier l'égalité de Pythagore pour confirmer la nature du triangle et localiser l'angle droit.",
+   "role": "routine",
+   "etape": "Contrôle IJ² + IK² = JK² et élimination des propositions A, B, C"
+  }
+ ],
+ "prerequis": [
+  "Repère orthonormé de l'espace",
+  "Coordonnées d'un point et d'un vecteur",
+  "Coordonnées du milieu d'un segment",
+  "Produit scalaire et orthogonalité",
+  "Norme d'un vecteur et distance",
+  "Réciproque du théorème de Pythagore"
+ ],
+ "piege": "Ne pas se fier à l'aspect visuel de la perspective : le triangle IJK paraît souvent équilatéral ou rectangle en un autre sommet, il faut vérifier par le calcul des vecteurs et des longueurs.",
+ "_jetons_sortie": 735
+}

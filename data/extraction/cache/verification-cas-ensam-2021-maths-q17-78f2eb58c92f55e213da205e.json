@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = Symbol('x', positive=True)\nreponse = limit(exp(log(sin(x)/x)/x**2), x, 0, '+')\ncandidats = [exp(Rational(-1, 7)), exp(Rational(-1, 6)), exp(Rational(-1, 5)), exp(Rational(-1, 4))]\noption = 4\nfor i in range(4):\n    if simplify(reponse - candidats[i]) == 0:\n        option = i",
+ "remarque": "Le développement donne ln(sin x/x) ~ -x^2/6, donc la limite vaut e^(-1/6), soit l'option 1."
+}

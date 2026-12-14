@@ -1,0 +1,8 @@
+{
+ "solution": "1. Avec $K_0$ et $K_2$ fermés, on a un circuit série : générateur $E$, résistance $R_1$ et condensateur $C_1$. Le même courant $i$ traverse donc $R_1$ et $C_1$.\n2. Le courant dans le condensateur est $i = C_1\\dfrac{dU_1}{dt}$.\n3. En régime permanent, $U_1$ ne varie plus, donc $\\dfrac{dU_1}{dt}=0$. On en déduit $i=0$.\n4. Loi des mailles : $E = R_1 i + U_1$. Avec $i=0$, on obtient $U_1 = E = 10\\ \\mathrm{V}$. Le condensateur, complètement chargé, se comporte comme un interrupteur ouvert.\n5. Le courant permanent qui traverse $R_1$ est donc nul : $I = 0\\ \\mathrm{A}$. Le piège serait de répondre $E/R_1$, qui est le courant initial à $t=0$ et non le courant permanent.",
+ "option": null,
+ "reponse": "I = 0\\ \\mathrm{A}",
+ "valeur_numerique": 0,
+ "confiance": 0.95,
+ "_jetons_sortie": 444
+}

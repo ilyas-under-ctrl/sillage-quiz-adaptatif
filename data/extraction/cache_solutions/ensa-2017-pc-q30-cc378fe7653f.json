@@ -1,0 +1,8 @@
+{
+ "solution": "1) Le ballon n'est soumis qu'à son poids. La deuxième loi de Newton donne $\\vec a = \\vec g$. On prend le repère $(O,x,y)$ avec $O$ au sol à la verticale de $A$, et les conditions initiales $x_0 = 0$, $y_0 = H$.\n$$x = V_0\\cos\\alpha\\, t,\\qquad y = -\\tfrac12 g t^2 + V_0\\sin\\alpha\\, t + H$$\n\n2) On élimine $t$ pour obtenir l'équation de la trajectoire :\n$$y = -\\frac{g}{2V_0^2\\cos^2\\alpha}x^2 + x\\tan\\alpha + H$$\n\n3) Avec $\\alpha = 45^\\circ$, on a $\\cos^2\\alpha = \\tfrac12$ et $\\tan\\alpha = 1$ :\n$$y = -\\frac{10}{2\\times 100\\times 0{,}5}x^2 + x + 2{,}8 = -0{,}1\\,x^2 + x + 2{,}8 \\quad (\\mathrm{m})$$\n\n4) Au niveau du filet, $x = 10\\ \\mathrm{m}$ :\n$$y = -0{,}1\\times 100 + 10 + 2{,}8 = 2{,}80\\ \\mathrm{m}$$\n\n5) Le centre d'inertie passe donc au-dessus du filet de :\n$$h' = y - h = 2{,}80 - 2{,}50 = 0{,}30\\ \\mathrm{m} = 30\\ \\mathrm{cm}$$\n\n6) Vérification du point de chute ($y = 0$) : $x^2 - 10x - 28 = 0$, d'où $x = 5 + \\sqrt{53} \\approx 12{,}3\\ \\mathrm{m}$. Ce point est bien compris entre $10$ et $19\\ \\mathrm{m}$, donc le service est réussi.\n\nPiège : retrancher le rayon $a = 10\\ \\mathrm{cm}$ donnerait $20\\ \\mathrm{cm}$ (option C). Ce serait l'écart du bas du ballon, alors que l'énoncé porte sur le centre d'inertie.\n\nRéponse : D",
+ "option": 3,
+ "reponse": "h' = 30\\ \\mathrm{cm}",
+ "valeur_numerique": 0.3,
+ "confiance": 0.88,
+ "_jetons_sortie": 1222
+}

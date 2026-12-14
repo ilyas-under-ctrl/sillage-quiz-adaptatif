@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nt=Symbol('t')\nP=Matrix([-1+2*t,2-2*t,3+3*t])\nA=Matrix([-1,3,1])\nu=Matrix([2,-2,3])\ns=solve((P-A).dot(u),t)[0]\nQ=P.subs(t,s)\nreponse=tuple(Q)\nopts=[(Rational(-33,17),Rational(50,17),Rational(27,17)),(Rational(1,13),Rational(12,13),Rational(60,13)),(Rational(-1,17),Rational(18,17),Rational(75,17)),(Rational(-1,17),Rational(18,17),Rational(-75,17))]\noption=opts.index(reponse)\n",
+ "remarque": "Projeté en t=-8/17, soit (-33/17, 50/17, 27/17), option 0."
+}

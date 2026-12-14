@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Système et hypothèses.** On étudie la balle pendant la détente du ressort. On néglige le poids, comme l'énoncé l'autorise, ainsi que les frottements. Seule la force élastique travaille, donc l'énergie mécanique (élastique + cinétique) se conserve.\n\n**Étape 2 – Énergie initiale.** Le ressort est comprimé de $x = 3\\ \\mathrm{cm} = 0{,}03\\ \\mathrm{m}$ et la balle est au repos :\n$$E_i = \\tfrac{1}{2}k x^2$$\n\n**Étape 3 – Énergie finale.** Le ressort a retrouvé sa longueur naturelle, donc son énergie élastique est nulle :\n$$E_f = \\tfrac{1}{2} m v^2$$\nC'est à cet instant que la vitesse est maximale.\n\n**Étape 4 – Conservation de l'énergie.**\n$$\\tfrac{1}{2}k x^2 = \\tfrac{1}{2} m v^2 \\;\\Rightarrow\\; v = x\\sqrt{\\frac{k}{m}}$$\n\n**Étape 5 – Application numérique** (avec $m = 5\\ \\mathrm{g} = 5\\times10^{-3}\\ \\mathrm{kg}$) :\n$$v = 0{,}03\\times\\sqrt{\\frac{300}{5\\times10^{-3}}} = 0{,}03\\times\\sqrt{6\\times10^{4}} = 0{,}03\\times100\\sqrt{6}$$\n$$v = 3\\sqrt{6}\\ \\mathrm{m\\cdot s^{-1}} \\approx 7{,}3\\ \\mathrm{m\\cdot s^{-1}}$$\n\n**Étape 6 – Les autres options.** Elles proviennent d'erreurs de conversion, notamment en oubliant de passer les grammes en kilogrammes ou les centimètres en mètres.\n\n**Réponse : B**",
+ "option": 1,
+ "reponse": "3\\sqrt{6}\\ \\mathrm{m\\cdot s^{-1}}",
+ "valeur_numerique": 7.35,
+ "confiance": 0.97,
+ "_jetons_sortie": 913
+}

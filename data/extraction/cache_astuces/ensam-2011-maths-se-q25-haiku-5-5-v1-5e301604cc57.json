@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Intégrale récurrente par intégration par parties",
+ "astuces": [
+  {
+   "nom": "Intégration par parties",
+   "description": "Pour intégrer un produit d'une fonction polynomiale et d'une exponentielle, poser u la partie dont la dérivée se simplifie et v' la partie facilement primitivable, puis appliquer la formule du crochet moins l'intégrale du produit u' v.",
+   "role": "cle",
+   "etape": "Étape 1 et 2 : choix de u = x^n et v' = e^{2x}, puis application de la formule"
+  },
+  {
+   "nom": "Calcul du crochet aux bornes",
+   "description": "Évaluer le terme entre crochets aux bornes de l'intervalle, en tenant compte des cas où une puissance s'annule.",
+   "role": "routine",
+   "etape": "Étape 3 : évaluation en x=1 et x=0"
+  },
+  {
+   "nom": "Reconnaissance d'une relation de récurrence",
+   "description": "Identifier dans l'intégrale restante une expression proportionnelle à l'intégrale de rang inférieur, ce qui donne une relation entre termes successifs d'une suite d'intégrales.",
+   "role": "cle",
+   "etape": "Étape 4 : reconnaître que l'intégrale restante vaut (n/2) I_{n-1}"
+  },
+  {
+   "nom": "Primitive d'une exponentielle affine",
+   "description": "Une primitive de e^{ax} est e^{ax}/a pour a non nul, ce qui permet de primitiver la partie exponentielle lors d'une intégration par parties.",
+   "role": "routine",
+   "etape": "Étape 1 : calcul de v(x) = e^{2x}/2"
+  }
+ ],
+ "prerequis": [
+  "Intégration par parties",
+  "Primitives usuelles",
+  "Fonctions exponentielles",
+  "Calcul intégral sur un segment",
+  "Suites d'intégrales"
+ ],
+ "piege": "Oublier que le terme en x=0 s'annule seulement si n >= 1, et bien passer de x^n à x^{n-1} dans l'intégrale restante en dérivant u.",
+ "_jetons_sortie": 702
+}

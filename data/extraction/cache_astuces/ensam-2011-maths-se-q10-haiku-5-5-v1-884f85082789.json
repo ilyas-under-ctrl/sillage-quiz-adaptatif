@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Traduction d'une phrase en quantificateurs (existence de racine carrée réelle)",
+ "astuces": [
+  {
+   "nom": "Traduction du langage courant en quantificateurs",
+   "description": "Associer « tout » ou « pour chaque » au quantificateur universel, et « il existe » ou « possède au moins un » au quantificateur existentiel, en explicitant la relation mathématique attendue entre les variables.",
+   "role": "cle",
+   "etape": "Étape 2 : choix des quantificateurs pour « tout réel » et « possède une racine carrée »"
+  },
+  {
+   "nom": "Ordre des quantificateurs selon la dépendance",
+   "description": "Lorsqu'une variable existentielle dépend d'une variable universelle, écrire d'abord le quantificateur universel puis l'existentiel ; inverser l'ordre change le sens de la proposition.",
+   "role": "cle",
+   "etape": "Étape 3 : écriture $\\forall x,\\ \\exists y$ et non l'inverse"
+  },
+  {
+   "nom": "Traduction d'une notion en équation",
+   "description": "Remplacer la notion décrite par le langage (ici la racine carrée) par la relation algébrique qui la définit.",
+   "role": "routine",
+   "etape": "Étape 1 : « y est racine carrée de x » devient y² = x"
+  },
+  {
+   "nom": "Négation d'une proposition quantifiée",
+   "description": "Nier une proposition en échangeant les quantificateurs et en niant la propriété ; permet de vérifier la fausseté d'un énoncé par un contre-exemple.",
+   "role": "routine",
+   "etape": "Remarque : négation et contre-exemple x = -1"
+  }
+ ],
+ "prerequis": [
+  "Quantificateurs universel et existentiel",
+  "Ordre des quantificateurs",
+  "Carré d'un réel et signe",
+  "Négation d'une proposition quantifiée",
+  "Racine carrée dans R"
+ ],
+ "piege": "Inverser l'ordre des quantificateurs (∃y ∀x) ce qui affirme qu'un seul y convient pour tous les x, alors que y dépend de x.",
+ "_jetons_sortie": 706
+}

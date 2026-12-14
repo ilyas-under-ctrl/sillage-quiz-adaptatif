@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Loi d'association en série.** Deux condensateurs en série portent la même charge $q$, et leurs tensions s'additionnent : $u = u_1 + u_2$. On en déduit :\n$$\\frac{1}{C_{eq}} = \\frac{1}{C_1} + \\frac{1}{C_2}.$$\n\n**Étape 2 — Comparaison avec chaque capacité.** On a $C_1 > 0$ et $C_2 > 0$, donc $\\frac{1}{C_2} > 0$. Il vient :\n$$\\frac{1}{C_{eq}} > \\frac{1}{C_1}, \\quad \\text{soit} \\quad C_{eq} < C_1.$$\nLe même raisonnement donne $C_{eq} < C_2$.\n\n**Étape 3 — Conclusion.** $C_{eq}$ est strictement inférieure à chacune des deux capacités, donc à la plus petite : $C_{eq} < \\min(C_1, C_2)$.\n\n**Exemple.** Avec $C_1 = C_2 = C$, on obtient $C_{eq} = \\frac{C}{2} < C$.\n\n**Piège classique.** Il ne faut pas confondre avec l'association en parallèle, où $C_{eq} = C_1 + C_2$ est supérieure à la plus grande des deux capacités.\n\nL'affirmation est vraie : **A**.",
+ "option": 0,
+ "reponse": "\\text{Vrai : } C_{eq} < \\min(C_1, C_2)",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 628
+}

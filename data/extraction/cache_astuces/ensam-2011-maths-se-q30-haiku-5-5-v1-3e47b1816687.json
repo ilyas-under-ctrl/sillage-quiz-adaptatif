@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Équation trigonométrique du second degré en sin x, factorisation",
+ "astuces": [
+  {
+   "nom": "Factorisation par mise en facteur commun",
+   "description": "Mettre en facteur la fonction trigonométrique commune pour transformer une équation en produit de facteurs nuls.",
+   "role": "cle",
+   "etape": "Étape 1 : factorisation de sin x"
+  },
+  {
+   "nom": "Annulation d'un produit",
+   "description": "Un produit de facteurs est nul si et seulement si l'un de ses facteurs est nul, ce qui scinde l'équation en cas distincts.",
+   "role": "routine",
+   "etape": "Étape 1 : passage aux deux cas"
+  },
+  {
+   "nom": "Résolution de sin x = a à partir d'un angle remarquable",
+   "description": "Reconnaître une valeur remarquable du sinus, écrire le sinus comme sinus d'un angle connu, puis utiliser les solutions générales de sin x = sin α.",
+   "role": "routine",
+   "etape": "Étape 3 : résolution de sin x = -√3/2"
+  },
+  {
+   "nom": "Recherche des solutions dans un intervalle",
+   "description": "Donner la forme générale des solutions en ajoutant 2kπ, puis sélectionner celles qui tombent dans l'intervalle imposé.",
+   "role": "routine",
+   "etape": "Étapes 2 et 3 : sélection dans [0, 2π["
+  },
+  {
+   "nom": "Vérification par signe de la fonction",
+   "description": "Contrôler la cohérence des solutions trouvées en vérifiant le signe de la fonction sur l'intervalle concerné.",
+   "role": "routine",
+   "etape": "Étape 4 : vérification du signe du sinus"
+  }
+ ],
+ "prerequis": [
+  "Fonctions trigonométriques sinus",
+  "Angles remarquables",
+  "Équations trigonométriques élémentaires",
+  "Résolution de produits nuls",
+  "Intervalles ouverts et fermés"
+ ],
+ "piege": "Oublier la solution x = 0 (incluse dans l'intervalle fermé en 0) ou inclure à tort 2π, exclu de l'intervalle ouvert.",
+ "_jetons_sortie": 721
+}

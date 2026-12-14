@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Intégrale définie par symétrie x ↦ π/2 − x",
+ "astuces": [
+  {
+   "nom": "Intégrale complémentaire",
+   "description": "Pour calculer une intégrale définie dont l'intégrande fait intervenir une fonction et son complémentaire, on introduit l'intégrale de l'autre fonction et on additionne les deux pour simplifier l'intégrande.",
+   "role": "cle",
+   "etape": "Étape 1 : définition de K et Étape 2 : calcul de J+K"
+  },
+  {
+   "nom": "Changement de variable par symétrie",
+   "description": "Un changement de variable affine de type x = a − t, appliqué à une intégrale sur un intervalle symétrique, permet d'échanger les rôles de deux fonctions et de comparer les intégrales.",
+   "role": "cle",
+   "etape": "Étape 3 : x = π/2 − t montrant que J = K"
+  },
+  {
+   "nom": "Formules de réduction trigonométriques",
+   "description": "Les relations sin(π/2 − t) = cos t et cos(π/2 − t) = sin t permettent de transformer une expression trigonométrique après changement de variable complémentaire.",
+   "role": "routine",
+   "etape": "Étape 3 : transformation de l'intégrande"
+  },
+  {
+   "nom": "Inversion des bornes d'intégration",
+   "description": "Lors d'un changement de variable décroissant, on échange les bornes et le signe de dt s'annule avec le changement d'ordre des bornes.",
+   "role": "routine",
+   "etape": "Étape 3 : passage des bornes π/2 → 0 en 0 → π/2"
+  },
+  {
+   "nom": "Linéarité de l'intégrale",
+   "description": "L'intégrale d'une somme est la somme des intégrales, ce qui permet de regrouper deux intégrales de même intervalle en une seule.",
+   "role": "routine",
+   "etape": "Étape 2 : regroupement J + K"
+  }
+ ],
+ "prerequis": [
+  "Intégrale définie",
+  "Linéarité de l'intégrale",
+  "Changement de variable",
+  "Formules de réduction trigonométriques",
+  "Continuité d'une fonction sur un intervalle",
+  "Intégrale d'une constante"
+ ],
+ "piege": "Oublier le signe moins de dx = −dt et ne pas inverser les bornes, ce qui donne J = −K au lieu de J = K.",
+ "_jetons_sortie": 787
+}

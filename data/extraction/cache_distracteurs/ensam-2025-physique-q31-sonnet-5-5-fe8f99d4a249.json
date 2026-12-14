@@ -1,0 +1,29 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Signe de g oublié : axe vertical orienté vers le haut ignoré",
+   "categorie": "signe",
+   "retour": "Ton coefficient $a$ a le mauvais signe : avec $OZ$ vers le haut, l'accélération vaut $-g\\,\\vec{e_z}$, donc la parabole est tournée vers le bas. Reprends l'intégration en gardant le signe de $a_z$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Élimination de t faite à moitié : v0x au lieu de v0x² ; b = v0z",
+   "categorie": "calcul",
+   "retour": "En remplaçant $t=\\dfrac{x}{v_{0x}}$ dans $z(t)$, le terme en $t^2$ donne $v_{0x}^2$ au dénominateur, avec le facteur $\\tfrac12$ conservé. Pour $b$, le terme $v_{0z}t$ devient $\\dfrac{v_{0z}}{v_{0x}}x$ : vérifie aussi l'homogénéité de $a$ ($\\mathrm{m^{-1}}$) et de $b$ (sans dimension).",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Coefficients pris sans éliminer t : g/2 et v0x recopiés",
+   "categorie": "raisonnement",
+   "retour": "Tu as lu les coefficients dans les équations horaires sans éliminer $t$ pour obtenir $z(x)$. Exprime $t$ en fonction de $x$ via $x=v_{0x}t$, puis reporte dans $z(t)$ ; contrôle ensuite les dimensions de $a$ et $b$.",
+   "plausible": true
+  },
+  "4": {
+   "erreur": "Option AR : aucune erreur de calcul ne mène à elle",
+   "categorie": "autre",
+   "retour": "Refais la démonstration pas à pas : $\\vec a=-g\\,\\vec{e_z}$, intégration deux fois, puis élimination de $t$. Tu devrais trouver un couple $(a,b)$ qui figure dans la liste.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 735
+}

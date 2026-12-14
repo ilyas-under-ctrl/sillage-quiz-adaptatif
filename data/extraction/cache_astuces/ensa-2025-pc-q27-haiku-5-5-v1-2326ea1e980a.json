@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Pendule conique, équilibre en mouvement circulaire uniforme",
+ "astuces": [
+  {
+   "nom": "Accélération centripète",
+   "description": "Un point en mouvement circulaire uniforme subit une accélération dirigée vers le centre de sa trajectoire, de valeur ω² fois le rayon du cercle.",
+   "role": "routine",
+   "etape": "Étape 1 : expression de l'accélération a_n = ω²·r avec r = L sin α"
+  },
+  {
+   "nom": "Projection radiale et verticale",
+   "description": "Projeter la deuxième loi de Newton sur un axe radial (vers le centre du cercle) et sur un axe vertical pour séparer les composantes de la résultante.",
+   "role": "cle",
+   "etape": "Étape 2 : écriture des deux équations scalaires"
+  },
+  {
+   "nom": "Simplification par sin α non nul",
+   "description": "Lorsqu'un facteur commun non nul apparaît dans les deux membres d'une équation, on peut le simplifier pour isoler directement l'inconnue.",
+   "role": "routine",
+   "etape": "Étape 3 : obtention de T = m ω² L"
+  },
+  {
+   "nom": "Équilibre vertical de la composante du poids",
+   "description": "Pour un mobile dont le mouvement est dans un plan horizontal, la composante verticale de la tension équilibre exactement le poids.",
+   "role": "cle",
+   "etape": "Étape 4 : relation T cos α = mg, puis cos α = g/(ω² L)"
+  },
+  {
+   "nom": "Vérification par élimination des options",
+   "description": "Contrôler chaque proposition en vérifiant d'abord la grandeur calculée en premier, puis la seconde, pour éliminer les réponses incohérentes.",
+   "role": "routine",
+   "etape": "Étape 5 : comparaison avec les propositions A, B, C, D"
+  }
+ ],
+ "prerequis": [
+  "Deuxième loi de Newton",
+  "Référentiel galiléen",
+  "Mouvement circulaire uniforme",
+  "Accélération centripète",
+  "Projection de vecteurs",
+  "Pendule conique"
+ ],
+ "piege": "Oublier que la tension a une composante verticale qui compense le poids, et confondre la tension avec la composante radiale ; ou appliquer mal la formule de cos α en inversant g et ω²L.",
+ "_jetons_sortie": 773
+}

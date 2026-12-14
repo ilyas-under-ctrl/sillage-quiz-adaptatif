@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Formule du binôme de Newton.** Pour tous réels $a$, $b$ et tout entier $n \\geq 0$ :\n$$(a+b)^n=\\sum_{k=0}^{n} C_n^k\\, a^k\\, b^{n-k}.$$\n\n**Étape 2 — Choix des valeurs.** On prend $a=-1$, $b=1$ et $n=2016$. Comme $1^{2016-k}=1$, on obtient :\n$$\\sum_{k=0}^{2016}(-1)^k C_{2016}^k=\\sum_{k=0}^{2016} C_{2016}^k\\,(-1)^k\\,1^{2016-k}=(-1+1)^{2016}.$$\n\n**Étape 3 — Calcul.** Puisque $2016 \\geq 1$ :\n$$(-1+1)^{2016}=0^{2016}=0.$$\n\n**Étape 4 — Interprétation.** La somme des coefficients binomiaux d'indice pair est égale à celle des coefficients d'indice impair (chacune vaut $2^{2015}$). Leur différence est donc nulle.\n\n**Piège à éviter.** Ne pas confondre avec $\\sum_{k=0}^{n} C_n^k = 2^n$, qui correspond à $a=b=1$. La réponse $1$ serait juste uniquement pour $n=0$.\n\n**Réponse : A**",
+ "option": 0,
+ "reponse": "0",
+ "valeur_numerique": 0,
+ "confiance": 0.99,
+ "_jetons_sortie": 552
+}

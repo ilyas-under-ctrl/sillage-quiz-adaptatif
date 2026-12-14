@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = symbols('x', positive=True)\nP = 2*(x + 100/x)\nsol = solve(diff(P, x), x)\nreponse = simplify(P.subs(x, sol[0]))",
+ "remarque": "Périmètre P = 2(x + 100/x), minimal pour x = 10 (carré), donc P_m = 40."
+}

@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nn = Symbol('n')\nseuil = log(Rational(1,100))/log(Rational(4,5))\nreponse = floor(seuil) + 1\n",
+ "remarque": "p_n = 1 - 0,8^n > 0,99 équivaut à n ≥ 21 ; la réponse donnée est le plus petit entier n, soit 21."
+}

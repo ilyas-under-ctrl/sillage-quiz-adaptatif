@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nn = Symbol('n', positive=True)\n# encadrement: n^2/4 < b_n <= (n+1)^2/4\nbas = limit((n**2/4)/n**2, n, oo)\nhaut = limit(((n+1)**2/4)/n**2, n, oo)\nreponse = bas if bas == haut else None\noption = 0\n",
+ "remarque": "Les conditions de discriminant donnent n^2/4 < b_n <= (n+1)^2/4, donc la limite de b_n/n^2 vaut 1/4."
+}

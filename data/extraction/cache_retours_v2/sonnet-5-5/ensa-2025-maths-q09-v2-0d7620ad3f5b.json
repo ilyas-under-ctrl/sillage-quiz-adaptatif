@@ -1,0 +1,17 @@
+{
+ "options": {
+  "A": {
+   "retour": "Tu as conclu $nu_n\\to0$ parce que $u_n\\to0$, mais $n\\to+\\infty$ et $u_n\\to0$ donnent une forme indéterminée $\\infty\\times0$. Passe par $v_n=\\frac{1}{u_n}$ pour comparer précisément la vitesse de $u_n$ vers $0$ à celle de $\\frac{1}{n}$.",
+   "titre": ""
+  },
+  "B": {
+   "retour": "Ton résultat vient d'une suite $(v_n)$ qui avance trop lentement : recalcule $v_{n+1}=\\frac{1+2u_n}{u_n}$ en séparant les deux termes et regarde ce qui s'ajoute réellement à chaque étape. Refais ensuite $u_n$ puis la limite.",
+   "titre": ""
+  },
+  "D": {
+   "retour": "Ton résultat vient d'une raison trop grande pour $(v_n)$ : développe soigneusement $\\frac{1+2u_n}{u_n}$ en deux fractions et simplifie la seconde. Reprends ensuite la forme de $v_n$, puis $u_n$ et la limite.",
+   "titre": ""
+  }
+ },
+ "_jetons_sortie": 423
+}

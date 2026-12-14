@@ -1,0 +1,8 @@
+{
+ "solution": "1. La bobine est idéale ($r = 0$), donc la tension à ses bornes est $u_{AB} = L\\,\\dfrac{di}{dt}$.\n2. Le courant est triangulaire, donc affine par morceaux. Sur chaque morceau, $\\dfrac{di}{dt}$ est constante et $u_{AB}$ est constante : on obtient des créneaux.\n3. Phase de montée (de $0$ à $I_0$, puis de $-I_0$ à $I_0$) : la pente vaut $+a$ avec $a > 0$, d'où $u_{AB} = +La > 0$.\n4. Phase de descente (de $I_0$ à $-I_0$) : la pente vaut $-a$, avec la même valeur absolue (signal triangulaire symétrique), d'où $u_{AB} = -La < 0$.\n5. $u_{AB}$ est donc un créneau symétrique alternant entre $+La$ et $-La$. La première phase haute est courte, car le courant monte seulement de $0$ à $I_0$. Cela correspond à la courbe a).\n6. La courbe b) ne prend jamais de valeur négative : elle est impossible ici. Les courbes c) et d) sont triangulaires : elles ont l'allure de $u_{BC} = Ri$, pas celle de $L\\,\\dfrac{di}{dt}$.\n\nRéponse : A",
+ "option": 0,
+ "reponse": "\\text{Courbe a) : créneau symétrique}",
+ "valeur_numerique": null,
+ "confiance": 0.93,
+ "_jetons_sortie": 735
+}

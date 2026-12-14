@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Simplifier.** On part de $\\cos^2x+\\sin^2x=1$, que l'on élève au carré :\n$$\\cos^4x+\\sin^4x=(\\cos^2x+\\sin^2x)^2-2\\sin^2x\\cos^2x=1-\\frac{1}{2}\\sin^2(2x),$$\ncar $\\sin(2x)=2\\sin x\\cos x$.\n\n**Étape 2 – Résoudre.** L'équation devient $1-\\frac12\\sin^2(2x)=1$, soit $\\sin(2x)=0$. On obtient $2x=k\\pi$, donc $x=\\dfrac{k\\pi}{2}$ avec $k\\in\\mathbb{Z}$.\n\n**Étape 3 – Compter dans l'intervalle.** Les valeurs dans $[-\\pi,\\pi]$ sont $-\\pi,\\ -\\frac{\\pi}{2},\\ 0,\\ \\frac{\\pi}{2},\\ \\pi$. Il y a donc **5 solutions** sur l'intervalle fermé.\n\n**Étape 4 – Confronter aux options.** Aucune proposition ne donne 5 : l'énoncé semble mal calibré. Le chiffre 4 correspond à un intervalle semi-ouvert, $]-\\pi,\\pi]$ ou $[-\\pi,\\pi[$, qui exclut l'une des deux bornes. C'est vraisemblablement ce qui était attendu.\n\n**Étape 5 – Écarter les autres options.**\n- A : l'intervalle est borné et les solutions sont isolées, il n'y en a donc pas une infinité.\n- D : $x=0$ est solution, donc l'ensemble n'est pas vide.\n- B : 8 solutions correspondrait à une erreur de période.\n\nOn retient **C**, avec cette réserve : sur $[-\\pi,\\pi]$ fermé, la réponse exacte est 5.",
+ "option": 2,
+ "reponse": "x=\\frac{k\\pi}{2}\\ (5\\text{ solutions sur }[-\\pi,\\pi],\\ 4\\text{ sur }]-\\pi,\\pi])",
+ "valeur_numerique": 4,
+ "confiance": 0.55,
+ "_jetons_sortie": 1147
+}

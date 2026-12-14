@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Situation après le premier tirage.** On sait que la première boule tirée est jaune. Le tirage se fait sans remise, donc il reste $10-1=9$ boules dans l'urne : 3 jaunes, 3 rouges et 3 bleues.\n\n**Étape 2 – Probabilité conditionnelle.** Les boules sont indiscernables au toucher, donc les 9 boules restantes ont la même probabilité d'être tirées (équiprobabilité). On obtient :\n$$P(R_2\\mid J_1)=\\frac{\\text{nombre de boules rouges restantes}}{\\text{nombre de boules restantes}}=\\frac{3}{9}=\\frac{1}{3}.$$\n\n**Étape 3 – Vérification par la définition.** On a $P(J_1\\cap R_2)=\\frac{4}{10}\\times\\frac{3}{9}=\\frac{12}{90}$ et $P(J_1)=\\frac{4}{10}=\\frac{36}{90}$. Donc :\n$$P(R_2\\mid J_1)=\\frac{P(J_1\\cap R_2)}{P(J_1)}=\\frac{12/90}{36/90}=\\frac{12}{36}=\\frac{1}{3}.$$\n\n**Conclusion.** Aucune des propositions A ($\\frac{4}{17}$), B ($\\frac{5}{17}$), C ($\\frac{8}{17}$) ou D ($\\frac{9}{17}$) ne vaut $\\frac{1}{3}$. Avec l'énoncé tel qu'il est donné, la bonne réponse est $\\frac{1}{3}$. L'énoncé ou les propositions comportent probablement une erreur de transcription.",
+ "option": null,
+ "reponse": "\\frac{1}{3}",
+ "valeur_numerique": 0.3333,
+ "confiance": 0.8,
+ "_jetons_sortie": 1335
+}

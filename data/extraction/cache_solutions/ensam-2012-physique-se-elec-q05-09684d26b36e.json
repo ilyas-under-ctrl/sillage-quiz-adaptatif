@@ -1,0 +1,8 @@
+{
+ "solution": "**1. Modèle.** À la fermeture de $K_1$ et $K_3$, le courant dans le dipôle RL s'établit selon :\n$$i_L(t)=I_0\\left(1-e^{-t/\\tau}\\right),\\qquad \\tau=\\frac{L}{R}$$\n\n**2. Régime permanent.** L'asymptote horizontale est à $4$ divisions. On en déduit $I_0 = 4\\times 0{,}1 = 0{,}4\\ \\mathrm{A}$.\n\n**3. Méthode de la tangente à l'origine.** La tangente à l'origine coupe l'asymptote $i=I_0$ à l'instant $t=\\tau$. En effet, $\\left(\\frac{di}{dt}\\right)_0=\\frac{I_0}{\\tau}$.\n\n**4. Lecture.** Sur la figure, la tangente atteint $4$ divisions à l'abscisse $2$ divisions. Donc :\n$$\\tau = 2\\times 10\\ \\mathrm{ms}=20\\ \\mathrm{ms}=0{,}02\\ \\mathrm{s}$$\n\n**5. Vérification et réserve.** À $t=\\tau$, on attend $i=0{,}63\\,I_0\\approx 0{,}25\\ \\mathrm{A}$, soit environ $2{,}5$ divisions. Or la courbe tracée lit plutôt environ $2{,}9$ divisions à $t=20\\ \\mathrm{ms}$. Le tracé de l'énoncé n'est donc pas parfaitement cohérent ; on retient la valeur donnée par la tangente, qui correspond à la construction prévue par l'énoncé.\n\n**Résultat :** $\\tau = 0{,}02\\ \\mathrm{s}$.",
+ "option": null,
+ "reponse": "\\tau = 2\\times10^{-2}\\ \\mathrm{s}",
+ "valeur_numerique": 0.02,
+ "confiance": 0.82,
+ "_jetons_sortie": 998
+}

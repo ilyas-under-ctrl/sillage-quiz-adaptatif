@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Puissance de dix perdue en convertissant kΩ ou µF",
+   "categorie": "unite",
+   "retour": "Ton résultat est dix fois trop petit : revois la conversion de $\\mathrm{k\\Omega}$ ou de $\\mu\\mathrm{F}$ en unités SI. Écris $R=10\\times10^{3}\\ \\Omega$ et $C=1\\times10^{-6}\\ \\mathrm{F}$ avant de calculer $\\tau=RC$.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Puissance de dix perdue en convertissant kΩ ou µF",
+   "categorie": "unite",
+   "retour": "Ton résultat est dix fois trop grand : revois la conversion de $\\mathrm{k\\Omega}$ ou de $\\mu\\mathrm{F}$ en unités SI. Écris $R=10\\times10^{3}\\ \\Omega$ et $C=1\\times10^{-6}\\ \\mathrm{F}$ avant de calculer $\\tau=RC$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Deux erreurs de conversion cumulées (facteur 100)",
+   "categorie": "unite",
+   "retour": "Ton résultat est cent fois trop grand : tu as sans doute mal converti à la fois $\\mathrm{k\\Omega}$ et $\\mu\\mathrm{F}$, ou confondu secondes et millisecondes. Reprends $\\tau=RC$ en unités SI, puis convertis en ms.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 555
+}

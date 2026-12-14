@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Aucune erreur typique ne mène à cette valeur",
+   "categorie": "autre",
+   "retour": "Refais le calcul pas à pas : écris $x(t_1)$ avec la hauteur du centre de la balle au-dessus du filet, puis isole $t_1^2$ et vérifie la chute de hauteur utilisée.",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "Aucune erreur typique ne mène à cette valeur",
+   "categorie": "autre",
+   "retour": "Refais le calcul pas à pas : détermine d'abord la hauteur du centre de la balle à $t_1$, puis la chute $H-x(t_1)$, et résous $\\frac12 g t_1^2$ égal à cette chute.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Racine mal simplifiée : durée divisée par 2 après la racine",
+   "categorie": "calcul",
+   "retour": "Vérifie la résolution de $\\frac12 g t_1^2=$ chute : après avoir trouvé $t_1^2$, prends bien la racine carrée du résultat entier, sans facteur supplémentaire.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 1003
+}

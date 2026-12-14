@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Dénombrement : mots avec répétitions et arrangements combinés (principe multiplicatif)",
+ "astuces": [
+  {
+   "nom": "Choix de la lettre répétée",
+   "description": "Pour un mot avec exactement deux lettres identiques, on choisit d'abord la lettre qui se répète, puis une lettre différente pour l'autre position.",
+   "role": "cle",
+   "etape": "Étape 1 : partie lettres, choix de la lettre répétée puis de la lettre isolée"
+  },
+  {
+   "nom": "Placement par ordre des positions",
+   "description": "Lorsque l'ordre compte, on multiplie par le nombre de positions possibles pour l'élément qui diffère des autres.",
+   "role": "cle",
+   "etape": "Étape 1 : choix de la position de la lettre isolée parmi 3"
+  },
+  {
+   "nom": "Vérification par complémentaire",
+   "description": "On compte le total des mots avec répétitions, on retranche les cas à lettres toutes distinctes et toutes identiques pour contrôler le résultat.",
+   "role": "routine",
+   "etape": "Vérification par complémentaire de la partie lettres"
+  },
+  {
+   "nom": "Arrangement de p éléments distincts",
+   "description": "Le nombre de suites ordonnées de p éléments deux à deux distincts pris parmi n vaut n(n-1)...(n-p+1).",
+   "role": "routine",
+   "etape": "Étape 2 : arrangement de 4 chiffres parmi 9"
+  },
+  {
+   "nom": "Principe multiplicatif pour choix indépendants",
+   "description": "Si deux choix successifs sont indépendants, le nombre total de configurations est le produit des nombres de choix.",
+   "role": "routine",
+   "etape": "Étape 3 : produit des cas lettres et chiffres"
+  }
+ ],
+ "prerequis": [
+  "Principe multiplicatif",
+  "Arrangements",
+  "Combinaisons",
+  "Dénombrement avec répétitions",
+  "Complémentaire"
+ ],
+ "piege": "Compter les lettres avec une combinaison C(3,2) sans tenir compte de l'ordre ou oublier le choix de la lettre isolée et sa position.",
+ "_jetons_sortie": 717
+}

@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Limite devinée : valeur « raisonnable » sans passer à la limite",
+   "categorie": "raisonnement",
+   "retour": "Aucun calcul usuel ne mène à cette valeur : tu as sans doute deviné. Pars de $f_n(u_n)=0$, c'est-à-dire $nu_n^2=3-e^{u_n}$, et majore le second membre pour encadrer $u_n$ en fonction de $n$.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Limite prise égale à la solution de $e^x=3-x^2$ en posant $n=1$",
+   "categorie": "raisonnement",
+   "retour": "Tu ne peux pas fixer $n$ : $u_n$ dépend de $n$ et $n$ tend vers $+\\infty$. Écris $nu_n^2=3-e^{u_n}\\le 2$ et regarde ce que devient $u_n$ quand $n$ grandit.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Majoration $nu_n^2\\le 2$ mal exploitée ; racine de $1/2$ retenue",
+   "categorie": "raisonnement",
+   "retour": "De $nu_n^2\\le 2$ on tire $u_n\\le\\sqrt{2/n}$, qui dépend de $n$ : ce n'est pas une constante. Fais tendre $\\sqrt{2/n}$ vers sa limite puis applique le théorème des gendarmes.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 519
+}

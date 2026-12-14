@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Rebonds successifs, suite géométrique issue de la conservation de l'énergie mécanique",
+ "astuces": [
+  {
+   "nom": "Conservation de l'énergie mécanique",
+   "description": "En chute libre sans frottement, l'énergie mécanique se conserve : l'énergie cinétique acquise à la descente se retrouve en énergie potentielle à la remontée, ce qui relie vitesse et hauteur.",
+   "role": "cle",
+   "etape": "Étapes 1 et 3 : relier énergie cinétique avant choc et hauteur atteinte après remontée"
+  },
+  {
+   "nom": "Effet multiplicatif d'un choc",
+   "description": "Une perte fractionnaire de l'énergie cinétique à chaque choc se traduit par un facteur multiplicatif constant sur la grandeur qui en dépend.",
+   "role": "cle",
+   "etape": "Étape 2 : passage de l'énergie cinétique avant choc à celle après choc"
+  },
+  {
+   "nom": "Reconnaissance d'une suite géométrique",
+   "description": "Une relation de récurrence du type terme suivant égal à un facteur constant fois le terme précédent définit une suite géométrique, dont le terme général s'écrit directement.",
+   "role": "routine",
+   "etape": "Étape 4 : passage de la récurrence à la formule explicite de z_n"
+  },
+  {
+   "nom": "Analyse dimensionnelle",
+   "description": "Une expression littérale doit être homogène : on élimine les propositions qui ne sont pas des longueurs ou qui ne respectent pas le comportement attendu.",
+   "role": "routine",
+   "etape": "Élimination des options A, C et D"
+  }
+ ],
+ "prerequis": [
+  "Énergie cinétique et énergie potentielle de pesanteur",
+  "Conservation de l'énergie mécanique",
+  "Chute libre",
+  "Suites géométriques",
+  "Analyse dimensionnelle"
+ ],
+ "piege": "Confondre la perte de moitié de l'énergie cinétique avec une division de la hauteur par deux à chaque étape, ou oublier que la hauteur se mesure à partir du point de contact (ou du centre de la balle, d'où le remplacement de z par z−r).",
+ "_jetons_sortie": 735
+}

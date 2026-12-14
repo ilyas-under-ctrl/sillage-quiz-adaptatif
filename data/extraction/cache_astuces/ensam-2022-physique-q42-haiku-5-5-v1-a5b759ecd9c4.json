@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Monte-charge à poulie mobile : distance parcourue par une charge à partir de la rotation du moteur",
+ "astuces": [
+  {
+   "nom": "Aire sous la courbe ω(t)",
+   "description": "L'angle total parcouru par un solide en rotation est l'intégrale de sa vitesse angulaire, c'est-à-dire l'aire sous la courbe ω(t), calculée géométriquement (aire d'un trapèze ou de figures usuelles).",
+   "role": "cle",
+   "etape": "Étape 2 : calcul de l'angle total φ comme aire du trapèze"
+  },
+  {
+   "nom": "Roulement sans glissement du câble",
+   "description": "Si un câble s'enroule sans glisser sur une poulie de rayon R, le déplacement linéaire du câble vaut R fois l'angle de rotation de la poulie (x = R·φ).",
+   "role": "cle",
+   "etape": "Étape 1 et 3 : passage de l'angle φ au déplacement x du point M"
+  },
+  {
+   "nom": "Relation de poulie mobile",
+   "description": "Dans un montage où une poulie est mobile et supporte la charge, le déplacement de la charge est la moitié du déplacement du brin de câble tiré (y = x/2).",
+   "role": "routine",
+   "etape": "Étape 4 : passage de x à la hauteur h de montée de la masse"
+  },
+  {
+   "nom": "Lecture des intervalles d'un graphe",
+   "description": "Découper la courbe ω(t) en phases élémentaires (rampes, plateaux) et utiliser la durée de chaque phase pour les aires partielles.",
+   "role": "routine",
+   "etape": "Étape 2 : décomposition de l'aire en triangle, rectangle et triangle"
+  }
+ ],
+ "prerequis": [
+  "Mouvement de rotation : vitesse angulaire et angle parcouru",
+  "Intégrale comme aire sous une courbe",
+  "Roulement sans glissement",
+  "Poulies et câbles inextensibles",
+  "Relation entre vitesse linéaire et vitesse angulaire"
+ ],
+ "piege": "Oublier le facteur 2 de la poulie mobile (relation x = 2y) et donner h = x = 17,6 m au lieu de h = 8,80 m.",
+ "_jetons_sortie": 750
+}

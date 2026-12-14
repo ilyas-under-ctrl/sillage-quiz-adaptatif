@@ -1,0 +1,14 @@
+{
+ "options": {
+  "B": {
+   "retour": "Ton résultat, $12{,}5\\ \\mathrm{J}$, correspond à $C=1\\ \\mathrm{F}$ : la conversion du microfarad en farad a été oubliée. Repère le préfixe $\\mu$ dans l'énoncé et convertis $C$ en unité SI avant d'appliquer $\\frac12 C E^2$."
+  },
+  "C": {
+   "retour": "Ton résultat, $1{,}25\\ \\mathrm{mJ}$, vient d'une conversion erronée du préfixe de $C$ : tu es parti d'une puissance de 10 trop grande. Rappelle-toi la valeur du préfixe $\\mu$ et refais la conversion de $C$ en farads avant le calcul."
+  },
+  "D": {
+   "retour": "Ton résultat, $12{,}5\\ \\mathrm{mJ}$, correspond à une capacité de l'ordre du millifarad : tu as confondu les préfixes $\\mu$ et $m$. Reprends la conversion de $C$ en farads, puis refais l'application numérique de $\\frac12 C E^2$."
+  }
+ },
+ "_jetons_sortie": 397
+}

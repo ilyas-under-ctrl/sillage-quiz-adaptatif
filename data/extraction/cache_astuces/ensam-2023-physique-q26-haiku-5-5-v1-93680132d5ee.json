@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Chute libre verticale avec vitesse initiale (hauteur maximale)",
+ "astuces": [
+  {
+   "nom": "Théorème de l'énergie cinétique",
+   "description": "La variation d'énergie cinétique entre deux positions est égale au travail de la résultante des forces appliquées, ici le poids dont le travail vaut -mgΔz.",
+   "role": "cle",
+   "etape": "Écriture de l'égalité entre variation d'énergie cinétique et travail du poids entre O et A"
+  },
+  {
+   "nom": "Condition de vitesse nulle au sommet",
+   "description": "Au point le plus haut d'une trajectoire verticale ascendante, la vitesse verticale s'annule, ce qui fournit une condition explicite pour résoudre le problème.",
+   "role": "routine",
+   "etape": "Remplacement de V_A par 0 au sommet A"
+  },
+  {
+   "nom": "Simplification par la masse",
+   "description": "Lorsque seul le poids travaille, la masse apparaît dans tous les termes et se simplifie, ce qui rend la hauteur indépendante de la masse.",
+   "role": "routine",
+   "etape": "Simplification de m dans l'expression littérale de h"
+  },
+  {
+   "nom": "Vérification par la cinématique",
+   "description": "Résoudre l'équation horaire d'un mouvement uniformément décéléré pour retrouver la date d'arrêt puis la position associée, afin de recouper le résultat énergétique.",
+   "role": "routine",
+   "etape": "Contrôle du résultat par calcul de t_A puis z_A"
+  }
+ ],
+ "prerequis": [
+  "Théorème de l'énergie cinétique",
+  "Travail du poids",
+  "Mouvement rectiligne uniformément varié",
+  "Chute libre",
+  "Référentiel galiléen"
+ ],
+ "piege": "Oublier que le travail du poids est résistant pendant la montée (négatif) et confondre le signe de la variation d'énergie cinétique ; ne pas penser à annuler la vitesse au sommet.",
+ "_jetons_sortie": 667
+}

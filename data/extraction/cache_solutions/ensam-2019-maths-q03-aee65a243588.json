@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Isoler $c-a$.** De $(c-a)+i(b-a)=0$, on tire :\n$$c-a=-i\\,(b-a).$$\n\n**Étape 2 — Reconnaître une rotation.** On écrit $-i=e^{-i\\pi/2}$, ce qui donne $c-a=e^{-i\\pi/2}(b-a)$.\nL'écriture complexe d'une rotation de centre $\\Omega(\\omega)$ et d'angle $\\theta$ est $z'-\\omega=e^{i\\theta}(z-\\omega)$. Ici $\\omega=a$, $z=b$ et $z'=c$.\n\n**Étape 3 — Conclure.** $C$ est l'image de $B$ par la rotation de centre $\\Omega=A$ et d'angle $\\theta=-\\dfrac{\\pi}{2}$.\n\n**Étape 4 — Rotation réciproque.** En multipliant l'égalité de l'étape 1 par $i$, on obtient $b-a=i\\,(c-a)=e^{i\\pi/2}(c-a)$. La rotation de centre $A$ et d'angle $\\dfrac{\\pi}{2}$ transforme donc $C$ en $B$.\n\n**Remarque.** L'énoncé est ambigu : les deux rotations conviennent. On retient $\\Omega=A$, $\\theta=-\\dfrac{\\pi}{2}$ (de $B$ vers $C$). On en déduit aussi que le triangle $ABC$ est rectangle isocèle en $A$.",
+ "option": null,
+ "reponse": "\\Omega=A,\\ \\theta=-\\frac{\\pi}{2}\\ (B\\mapsto C)",
+ "valeur_numerique": null,
+ "confiance": 0.8,
+ "_jetons_sortie": 1457
+}

@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Intégrale confondue avec une primitive de ln x ; réponse devinée",
+   "categorie": "raisonnement",
+   "retour": "Cette valeur ne vient d'aucun calcul sérieux : $\\ln\\alpha$ n'est pas une primitive de $\\frac{\\ln x}{1+x^2}$. Teste $\\alpha=1$ puis essaie le changement de variable $x=\\frac{1}{t}$.",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "Mauvais sens de la symétrie : $I=I$ au lieu de $I=-I$, puis doublement",
+   "categorie": "signe",
+   "retour": "Avec $x=\\frac1t$, le signe de $\\ln x=-\\ln t$ et l'échange des bornes jouent : surveille-les, car ils changent la conclusion. Refais le calcul pas à pas, en vérifiant aussi le cas $\\alpha=1$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Confusion avec $\\arctan$ : prise de $\\frac{\\pi}{2}$ comme valeur de l'intégrale",
+   "categorie": "notion",
+   "retour": "Tu as reconnu la dérivée de $\\arctan$ au dénominateur, mais le numérateur $\\ln x$ empêche d'appliquer cette primitive directement. Pour $\\alpha=1$, les bornes sont égales : que vaut alors l'intégrale ?",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 522
+}

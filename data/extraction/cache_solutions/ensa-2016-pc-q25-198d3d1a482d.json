@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Coordonnées de C.** Dans le repère $(O,x,y)$, avec $A$ à la verticale de $O$ : $x_C = AB = 20\\ \\mathrm{m}$ et $y_C = BC - OA = 6 - 3 = 3\\ \\mathrm{m}$.\n\n**Étape 2 – Équations horaires.** Le système n'est soumis qu'à son poids. La deuxième loi de Newton donne $\\vec a = \\vec g$. On en déduit :\n$$x(t) = v_0\\cos\\alpha\\, t, \\qquad y(t) = -\\tfrac{1}{2}g_0 t^2 + v_0\\sin\\alpha\\, t$$\n\n**Étape 3 – Condition au point C.** La vitesse en $C$ est horizontale, donc $v_y = 0$ : $C$ est le sommet de la trajectoire. Cela se produit à l'instant $t_S = \\dfrac{v_0\\sin\\alpha}{g_0}$.\n\n**Étape 4 – Coordonnées du sommet.** En reportant $t_S$ dans les équations horaires :\n$$x_S = \\frac{v_0^2\\sin\\alpha\\cos\\alpha}{g_0}, \\qquad y_S = \\frac{v_0^2\\sin^2\\alpha}{2g_0}$$\n\n**Étape 5 – Rapport des coordonnées.** On a $\\dfrac{y_S}{x_S} = \\dfrac{\\tan\\alpha}{2}$. Avec $S = C$ :\n$$\\tan\\alpha = \\frac{2y_C}{x_C} = \\frac{2\\times 3}{20} = \\frac{3}{10}$$\n\n**Pièges à éviter :** l'option C ($\\tfrac{3}{20}$) oublie le facteur 2. L'option A ($\\tfrac{3}{5}$) utilise par erreur $y_C = BC = 6\\ \\mathrm{m}$ avec le facteur 2.\n\n**Réponse : B**",
+ "option": 1,
+ "reponse": "\\tan\\alpha = \\frac{3}{10}",
+ "valeur_numerique": 0.3,
+ "confiance": 0.93,
+ "_jetons_sortie": 942
+}

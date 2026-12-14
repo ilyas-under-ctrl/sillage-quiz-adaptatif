@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Force de rappel d'un ressort, géométrie vectorielle dans un repère",
+ "astuces": [
+  {
+   "nom": "Repérage géométrique des points",
+   "description": "Placer l'origine et les axes d'un repère adapté au problème, puis exprimer les coordonnées des points extrémités du ressort.",
+   "role": "routine",
+   "etape": "Étape 1 : coordonnées de A et M, calcul de AM"
+  },
+  {
+   "nom": "Vecteur unitaire le long de l'axe",
+   "description": "Obtenir le vecteur unitaire d'un segment en divisant le vecteur liant deux points par sa norme.",
+   "role": "routine",
+   "etape": "Étape 2 : direction de la force, vecteur unitaire u"
+  },
+  {
+   "nom": "Loi de Hooke vectorielle",
+   "description": "La force élastique est proportionnelle à l'allongement (longueur moins longueur à vide) et dirigée selon l'axe du ressort, en sens opposé à l'allongement.",
+   "role": "cle",
+   "etape": "Étape 2 : écriture T = -k (l - l0) u"
+  },
+  {
+   "nom": "Projection sur un axe",
+   "description": "Décomposer un vecteur force selon les axes du repère pour isoler la composante qui agit sur le mouvement.",
+   "role": "routine",
+   "etape": "Étape 4 : composante selon la tige"
+  }
+ ],
+ "prerequis": [
+  "Repérage et vecteurs dans le plan",
+  "Norme d'un vecteur (théorème de Pythagore)",
+  "Loi de Hooke",
+  "Vecteur unitaire",
+  "Projection d'un vecteur"
+ ],
+ "piege": "Oublier le signe moins ou confondre longueur du ressort l et longueur à vide l0 dans l'allongement (l - l0), et ne pas tenir compte du sens de la force (rappel vers A).",
+ "_jetons_sortie": 621
+}

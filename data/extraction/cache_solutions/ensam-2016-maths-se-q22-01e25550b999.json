@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Équation de $(H)$.** Les vecteurs normaux sont $\\vec n_P=(1,1,1)$ et $\\vec n_Q=(1,-1,1)$. $(H)$ est perpendiculaire à $(P)$ et à $(Q)$, donc son vecteur normal est orthogonal à $\\vec n_P$ et à $\\vec n_Q$. On le calcule par le produit vectoriel : $\\vec n_P\\wedge\\vec n_Q=(2,0,-2)$, colinéaire à $(1,0,-1)$. Comme $(H)$ passe par $A(1,1,1)$ : $$(H):\\ x-z=0.$$\n\n**Étape 2 – Rayon de $S$.** $R^2=AB^2=\\left(\\tfrac32\\right)^2+\\left(\\tfrac12\\right)^2+1^2=\\tfrac72$.\n\n**Étape 3 – Distance de $B$ à $(H)$.** $$d=\\frac{|x_B-z_B|}{\\sqrt{1^2+0^2+(-1)^2}}=\\frac{1/2}{\\sqrt2}=\\frac{1}{2\\sqrt2},\\qquad d^2=\\frac18.$$ On a $d<R$ et $d\\neq0$. L'intersection est donc un cercle qui n'est pas un grand cercle, ce qui écarte B et C.\n\n**Étape 4 – Rayon du cercle (Pythagore).** $$r^2=R^2-d^2=\\frac72-\\frac18=\\frac{27}{8},\\qquad r=\\sqrt{\\frac{27}{8}}.$$\n\n**Étape 5 – Centre du cercle.** C'est le projeté orthogonal de $B$ sur $(H)$ : $\\Omega=B+t(1,0,-1)$. La condition $x-z=0$ donne $-\\tfrac12+2t=0$, soit $t=\\tfrac14$. D'où $$\\Omega\\left(-\\tfrac14,\\ \\tfrac32,\\ -\\tfrac14\\right).$$\n\n**Conclusion.** L'option A est fausse : son centre $\\left(-\\tfrac14,\\tfrac32,\\tfrac14\\right)$ n'appartient pas à $(H)$, puisque $x\\neq z$, et son rayon $\\sqrt{55/8}$ dépasse même $R=\\sqrt{7/2}$. Aucune des trois premières réponses ne convient. Réponse : **D**.",
+ "option": 3,
+ "reponse": "\\text{Cercle de centre }\\left(-\\tfrac14,\\tfrac32,-\\tfrac14\\right)\\text{ et de rayon }\\sqrt{\\tfrac{27}{8}}\\text{ : aucune des trois réponses}",
+ "valeur_numerique": null,
+ "confiance": 0.93,
+ "_jetons_sortie": 1421
+}

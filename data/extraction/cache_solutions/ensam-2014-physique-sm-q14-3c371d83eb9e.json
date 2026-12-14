@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Circuit étudié.** Avec $K_1$ et $K_2$ fermés et $K_3$, $K_4$ ouverts, seule la branche du condensateur est alimentée. On obtient un circuit série $E$ – $R_1$ – $C$ : c'est la charge d'un condensateur (dipôle RC).\n\n**Étape 2 – Loi des mailles.**\n$$E = u_{R1} + u_C = R_1 i_2 + u_C, \\quad \\text{avec } i_2 = C\\frac{du_C}{dt}.$$\nD'où l'équation différentielle :\n$$R_1 C\\frac{du_C}{dt} + u_C = E.$$\n\n**Étape 3 – Régime permanent.** En régime permanent, $u_C$ est constante, donc $\\frac{du_C}{dt}=0$. Le courant est alors nul : $i_2 = 0$, et par conséquent $u_{R1}=R_1 i_2 = 0$.\n\n**Étape 4 – Résultat.** L'équation donne $u_C = E = 10\\ \\mathrm{V}$.\n\nOn atteint ce régime au bout d'environ $5\\tau$, avec $\\tau = R_1C = 10 \\times 200\\times10^{-9} = 2\\ \\mu\\mathrm{s}$.",
+ "option": null,
+ "reponse": "u_C = E = 10\\ \\mathrm{V}",
+ "valeur_numerique": 10,
+ "confiance": 0.97,
+ "_jetons_sortie": 561
+}

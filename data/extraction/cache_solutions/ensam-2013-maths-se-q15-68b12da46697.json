@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Méthode.** On a $(g\\circ f)(x)=g(f(x))$. Il faut donc savoir, selon $x$, si $f(x)\\le 3$ ou $f(x)>3$.\n\n**Étape 2 — Cas $x>0$.** On a $f(x)=x+3$, donc $f(x)>3$. On applique la seconde formule de $g$ : $g(f(x))=x+3$.\n\n**Étape 3 — Cas $x=0$.** On a $f(0)=3$, donc $f(0)\\le 3$. On applique $g(t)=2t+1$ : $g(3)=2\\times 3+1=7$. Le point $x=0$ doit donc être traité à part.\n\n**Étape 4 — Cas $x<0$.** On a $f(x)=x^2>0$. On compare $x^2$ à $3$ :\n- si $-\\sqrt3\\le x<0$, alors $x^2\\le 3$, donc $g(x^2)=2x^2+1$ ;\n- si $x<-\\sqrt3$, alors $x^2>3$, donc $g(x^2)=x^2$.\n\n**Étape 5 — Conclusion.**\n$$(g\\circ f)(x)=\\begin{cases} x^2 & \\text{si } x<-\\sqrt3\\\\ 2x^2+1 & \\text{si } -\\sqrt3\\le x<0\\\\ 7 & \\text{si } x=0\\\\ x+3 & \\text{si } x>0\\end{cases}$$\n\n**Piège classique.** Écrire $g(f(x))=x+3$ pour tout $x\\ge 0$ est faux : en $x=0$, $f(0)=3$ relève du cas $t\\le 3$ de $g$, d'où la valeur $7$.",
+ "option": null,
+ "reponse": "(g\\circ f)(x)=\\begin{cases} x^2 & \\text{si } x<-\\sqrt3\\\\ 2x^2+1 & \\text{si } -\\sqrt3\\le x<0\\\\ 7 & \\text{si } x=0\\\\ x+3 & \\text{si } x>0\\end{cases}",
+ "valeur_numerique": null,
+ "confiance": 0.85,
+ "_jetons_sortie": 975
+}

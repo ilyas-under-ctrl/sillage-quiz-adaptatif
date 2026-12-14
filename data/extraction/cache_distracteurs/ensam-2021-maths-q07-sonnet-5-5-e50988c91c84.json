@@ -1,0 +1,29 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Confond tautologie (toujours vraie) et contradiction (toujours fausse)",
+   "categorie": "lecture_enonce",
+   "retour": "On te demande une assertion toujours fausse, pas toujours vraie. Développe $P\\Rightarrow Q$ en $\\text{non}P\\text{ ou }Q$ et repère le morceau $Q\\text{ ou non}Q$ : que vaut-il ?",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Prend $P$ et non$Q$ pour une contradiction, sans voir la négation",
+   "categorie": "raisonnement",
+   "retour": "La présence de « et non » ne rend pas l'assertion fausse. Remarque que $P$ et non$(Q)$ est la négation de $P\\Rightarrow Q$, puis regarde la forme $R$ ou non$R$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Croit que non$P\\Leftrightarrow$ non$Q$ contredit $P\\Leftrightarrow Q$",
+   "categorie": "notion",
+   "retour": "Les équivalences $P\\Leftrightarrow Q$ et non$P\\Leftrightarrow$ non$Q$ sont équivalentes, pas contradictoires. Fais la table de vérité : l'assertion est vraie quand $P$ et $Q$ ont la même valeur.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Pense que « P ou (P⇒Q) » est impossible faute de lien entre P et Q",
+   "categorie": "raisonnement",
+   "retour": "Remplace $P\\Rightarrow Q$ par $\\text{non}P\\text{ ou }Q$ : tu obtiens $P\\text{ ou non}P\\text{ ou }Q$. Cette assertion peut-elle jamais être fausse ?",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 649
+}

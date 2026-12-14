@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Position.** Dans la base polaire mobile, $\\overrightarrow{OM} = r\\,\\vec e_r$, avec $\\vec e_r = \\cos\\theta\\,\\vec i + \\sin\\theta\\,\\vec j$ et $\\vec e_\\theta = -\\sin\\theta\\,\\vec i + \\cos\\theta\\,\\vec j$.\n\n**Étape 2 – Dérivées des vecteurs de base dans $\\mathcal{R}$.** Comme $\\vec i$ et $\\vec j$ sont fixes dans $\\mathcal{R}$ :\n$$\\frac{d\\vec e_r}{dt} = \\dot\\theta\\,\\vec e_\\theta, \\qquad \\frac{d\\vec e_\\theta}{dt} = -\\dot\\theta\\,\\vec e_r$$\n\n**Étape 3 – Vitesse.** On dérive $\\overrightarrow{OM}$ par rapport au temps dans $\\mathcal{R}$ :\n$$\\vec v(M/\\mathcal{R}) = \\dot r\\,\\vec e_r + r\\dot\\theta\\,\\vec e_\\theta$$\n\n**Étape 4 – Accélération.** On dérive à nouveau, en utilisant les relations de l'étape 2 :\n$$\\vec\\gamma = \\ddot r\\,\\vec e_r + \\dot r\\dot\\theta\\,\\vec e_\\theta + (\\dot r\\dot\\theta + r\\ddot\\theta)\\,\\vec e_\\theta - r\\dot\\theta^2\\,\\vec e_r$$\n\n**Étape 5 – Regroupement des termes.**\n$$\\vec\\gamma(M/\\mathcal{R}) = (\\ddot r - r\\dot\\theta^2)\\,\\vec e_r + (2\\dot r\\dot\\theta + r\\ddot\\theta)\\,\\vec e_\\theta$$\n\n**Remarque.** La fonction mesurée $f(\\theta) = r\\dot\\theta^2 - \\ddot r$ est exactement l'opposé de la composante radiale de l'accélération.",
+ "option": null,
+ "reponse": "\\vec\\gamma(M/\\mathcal{R})=(\\ddot r-r\\dot\\theta^2)\\,\\vec e_r+(2\\dot r\\dot\\theta+r\\ddot\\theta)\\,\\vec e_\\theta",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 937
+}

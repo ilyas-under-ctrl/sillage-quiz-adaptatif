@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Associativité.** Les deux parenthésages donnent le même résultat :\n$$((x,y)*(x',y'))*(x'',y'')=\\left(x+x'+x'',\\ ye^{x'+x''}+y'e^{x''-x}+y''e^{-x-x'}\\right)$$\n$$(x,y)*((x',y')*(x'',y''))=\\left(x+x'+x'',\\ ye^{x'+x''}+y'e^{x''-x}+y''e^{-x-x'}\\right)$$\nLa loi $*$ est donc associative.\n\n**Étape 2 – Élément neutre.** On a $(x,y)*(0,0)=(x,\\,ye^{0}+0)=(x,y)$ et $(0,0)*(x,y)=(x,\\,0+ye^{0})=(x,y)$. Donc $(0,0)$ est l'élément neutre.\n\n**Étape 3 – Symétrique.** On cherche le symétrique sous la forme $(-x,y')$. La condition $ye^{-x}+y'e^{-x}=0$ donne $y'=-y$.\nVérification de l'autre côté : $(-x,-y)*(x,y)=(0,\\,-ye^{x}+ye^{x})=(0,0)$.\nTout élément est donc symétrisable et $(\\mathbb{R}^2,*)$ est un groupe.\n\n**Étape 4 – Sous-groupe.** $\\mathbb{R}\\times\\{0\\}$ contient le neutre $(0,0)$. De plus $(x,0)*(x',0)=(x+x',0)$ et le symétrique de $(x,0)$ est $(-x,0)$. C'est donc un sous-groupe, et la proposition A est vraie.\n\n**Étape 5 – Élimination des autres propositions.**\n- C est fausse : $(0,1)*(1,0)=(1,e)$ alors que $(1,0)*(0,1)=(1,e^{-1})$, donc la loi n'est pas commutative.\n- B est fausse : si $x,x',y,y'\\le 0$, alors $x+x'\\le 0$ et $ye^{x'}+y'e^{-x}\\le 0$ (les exponentielles sont strictement positives). $\\mathbb{R}_-^2$ est donc stable.\n- D est fausse : le même argument avec des signes positifs montre que $\\mathbb{R}_+^2$ est stable.\n\n**Réponse : A**",
+ "option": 0,
+ "reponse": "(\\mathbb{R}^2,*)\\text{ est un groupe et }\\mathbb{R}\\times\\{0\\}\\text{ en est un sous-groupe}",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 1516
+}

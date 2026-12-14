@@ -1,0 +1,8 @@
+{
+ "solution": "Soit $k$ le nombre de bonnes réponses, avec $0 \\le k \\le 30$. Le candidat répond aux 30 questions, donc il a $30-k$ mauvaises réponses.\n\nSa note est alors :\n$$N = 2k - (30-k) = 3k - 30.$$\n\nOn cherche $N = 25$ :\n$$3k - 30 = 25 \\iff 3k = 55 \\iff k = \\frac{55}{3}.$$\n\nOr $\\frac{55}{3} \\approx 18{,}33$ n'est pas un entier. On peut aussi le voir ainsi : la note $N = 3(k-10)$ est toujours un multiple de 3, et 25 n'en est pas un.\n\nL'événement « obtenir exactement 25 points » est donc impossible, et sa probabilité vaut $0$. Ce résultat ne dépend pas du nombre de choix proposés par question.\n\nPourquoi écarter les autres options :\n- A et B proviennent d'un modèle binomial à 60 essais, sans rapport avec les 30 questions.\n- D correspondrait à un événement certain.\n\nRéponse : C.",
+ "option": 2,
+ "reponse": "0",
+ "valeur_numerique": 0,
+ "confiance": 0.95,
+ "_jetons_sortie": 522
+}

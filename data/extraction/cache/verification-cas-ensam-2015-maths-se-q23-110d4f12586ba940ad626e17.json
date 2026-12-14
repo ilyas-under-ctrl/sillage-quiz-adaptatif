@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = Symbol('x', positive=True)\nf = exp(x) - 2*sqrt(exp(x)-1)\nt = (f - 1)/x\nL = limit(t, x, 0, '+')\n# L = -oo : demi-tangente verticale vers le bas\nif L == -oo:\n    option = 3\nelif L == oo:\n    option = 2\nelse:\n    option = 1\nreponse = option\n",
+ "remarque": "Domaine x>=0, taux d'accroissement en 0+ tend vers -oo, donc demi-tangente verticale vers le bas (option 3)."
+}

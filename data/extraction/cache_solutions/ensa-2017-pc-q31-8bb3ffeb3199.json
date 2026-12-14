@@ -1,0 +1,8 @@
+{
+ "solution": "**1. Équations horaires.** On prend l'origine en $O$, l'axe $Ox$ horizontal vers le filet et $Oy$ vertical vers le haut. Le ballon n'est soumis qu'à son poids. La deuxième loi de Newton donne $\\vec a = \\vec g$, d'où :\n$$x(t) = V_0\\cos\\alpha\\, t, \\qquad y(t) = -\\tfrac12 g t^2 + V_0\\sin\\alpha\\, t + H$$\n\n**2. Abscisse du point de réception.** Le joueur adverse est à $2\\ \\mathrm{m}$ derrière le filet, donc à $x_2 = 10 + 2 = 12\\ \\mathrm{m}$ de $O$.\n\n**3. Instant de réception.** On a $V_0\\cos 45^\\circ = 10\\times\\frac{\\sqrt2}{2} \\approx 7{,}07\\ \\mathrm{m\\cdot s^{-1}}$. Donc :\n$$t_2 = \\frac{x_2}{V_0\\cos\\alpha} = \\frac{12}{7{,}07} \\approx 1{,}70\\ \\mathrm{s}$$\nCette valeur est proche de $1{,}68\\ \\mathrm{s}$.\n\n**4. Hauteur de réception.** On utilise l'équation de la trajectoire :\n$$y = -\\frac{g x^2}{2V_0^2\\cos^2\\alpha} + x\\tan\\alpha + H$$\nAvec $x = 12\\ \\mathrm{m}$ :\n$$h_2 = -\\frac{10\\times 144}{2\\times 100\\times 0{,}5} + 12\\times 1 + 2{,}80 = -14{,}4 + 12 + 2{,}8 = 0{,}40\\ \\mathrm{m}$$\n\n**5. Conclusion.** On obtient $h_2 = 40\\ \\mathrm{cm}$ et $t_2 \\approx 1{,}7\\ \\mathrm{s}$, ce qui correspond à l'option **C**.\n\n**Options écartées.**\n- A et D : $t_2 = 0{,}84\\ \\mathrm{s}$ correspond à $x \\approx 6\\ \\mathrm{m}$, donc avant le filet, et non à $12\\ \\mathrm{m}$.\n- B : la hauteur $80\\ \\mathrm{cm}$ est erronée.\n\nRéponse : **C**",
+ "option": 2,
+ "reponse": "h_2 = 40\\ \\mathrm{cm},\\ t_2 \\approx 1{,}7\\ \\mathrm{s}",
+ "valeur_numerique": 0.4,
+ "confiance": 0.93,
+ "_jetons_sortie": 1267
+}

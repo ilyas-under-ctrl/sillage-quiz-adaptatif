@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = symbols('x')\nf = sqrt(sin(x))/(sqrt(sin(x))+sqrt(cos(x)))\nval = Integral(f, (x, 0, pi/2)).evalf(20)\n# symetrie x -> pi/2 - x : 2L = pi/2\nreponse = pi/4\n",
+ "remarque": "Par la symétrie x -> pi/2 - x, L + L = pi/2, donc L = pi/4."
+}

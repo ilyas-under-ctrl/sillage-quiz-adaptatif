@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Glissement sans frottement sur plan incliné, détermination de l'angle",
+ "astuces": [
+  {
+   "nom": "Bilan des forces et réaction normale",
+   "description": "Recenser les forces appliquées au solide (poids, réaction du support) et noter que, sans frottement, la réaction est perpendiculaire au support.",
+   "role": "routine",
+   "etape": "Étape 1 : système et forces"
+  },
+  {
+   "nom": "Projection du poids sur la pente",
+   "description": "Décomposer le poids selon la direction de la ligne de plus grande pente et la direction normale au plan ; la composante motrice sur la pente vaut mg sin(angle d'inclinaison).",
+   "role": "cle",
+   "etape": "Étape 2 : deuxième loi de Newton projetée"
+  },
+  {
+   "nom": "Équation horaire d'un mouvement uniformément accéléré",
+   "description": "Lorsque l'accélération est constante et que les conditions initiales sont nulles, la position s'obtient par double intégration : x(t) = a t²/2.",
+   "role": "routine",
+   "etape": "Étape 3 : nature du mouvement et intégration"
+  },
+  {
+   "nom": "Inversion de la fonction trigonométrique",
+   "description": "Isoler le sinus de l'angle à partir d'une relation algébrique puis appliquer la fonction arcsinus pour obtenir l'angle, en vérifiant que l'argument reste dans [-1, 1].",
+   "role": "routine",
+   "etape": "Étape 5 : résultat final"
+  }
+ ],
+ "prerequis": [
+  "Deuxième loi de Newton",
+  "Bilan des forces",
+  "Projection d'un vecteur sur un axe",
+  "Mouvement rectiligne uniformément accéléré",
+  "Fonctions trigonométriques inverses"
+ ],
+ "piege": "Projeter le poids avec cos α au lieu de sin α sur la ligne de plus grande pente.",
+ "_jetons_sortie": 634
+}

@@ -1,0 +1,35 @@
+{
+ "options": {
+  "0": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  },
+  "1": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  },
+  "2": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  },
+  "3": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Tu as sans doute trouvé le facteur $2x+3$ et oublié l'autre facteur. Étudie aussi les racines du trinôme restant avec son discriminant."
+  },
+  "4": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Vérifie les trois intervalles de Rolle entre les zéros de $f$, puis compte toutes les racines de $f'$ : le facteur linéaire et les deux racines du trinôme."
+  },
+  "5": {
+   "fuite": true,
+   "type": "valeur",
+   "extrait": "compte les racines distinctes de $f'$, polynôme de degré 3"
+  }
+ },
+ "_jetons_sortie": 321
+}

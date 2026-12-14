@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Limite en $0$.** On utilise trois limites :\n- $\\sqrt{x^4+1}\\to 1$ ;\n- $ax^2+b\\to b$ ;\n- $\\dfrac{1-\\cos(cx)}{x^2}=c^2\\,\\dfrac{1-\\cos(cx)}{(cx)^2}\\to \\dfrac{c^2}{2}$, car $\\dfrac{1-\\cos u}{u^2}\\to\\dfrac12$ quand $u\\to 0$ (si $c=0$, le terme est nul et la formule reste vraie).\n\nDonc $\\lim\\limits_{x\\to0}f(x)=1-b+\\dfrac{c^2}{2}$.\n\n**Étape 2 — Continuité en $0$.** Il faut $\\lim\\limits_{x\\to0}f(x)=f(0)=0$, soit $1-b+\\dfrac{c^2}{2}=0$.\n\n**Étape 3 — Le terme en cosinus en $+\\infty$.** On a $0\\le \\dfrac{1-\\cos(cx)}{x^2}\\le \\dfrac{2}{x^2}$. Par encadrement, ce terme tend vers $0$.\n\n**Étape 4 — La partie racine en $+\\infty$.** On écrit $\\sqrt{x^4+1}-ax^2=x^2\\left(\\sqrt{1+\\frac1{x^4}}-a\\right)$.\n- Si $a\\neq1$, cette expression tend vers $\\pm\\infty$, ce qui est exclu. Donc $a=1$.\n- Avec $a=1$, la quantité conjuguée donne $\\sqrt{x^4+1}-x^2=\\dfrac{1}{\\sqrt{x^4+1}+x^2}\\to0$.\n\n**Étape 5 — Valeur de $b$.** On obtient $\\lim\\limits_{x\\to+\\infty}f(x)=-b$. La condition $-b=-3$ donne $b=3$.\n\n**Étape 6 — Valeur de $c$.** En reportant dans l'étape 2 : $\\dfrac{c^2}{2}=b-1=2$, donc $c^2=4$, soit $c=2$ ou $c=-2$.\n\n**Conclusion :** $a=1$, $b=3$, $c=\\pm2$.",
+ "option": null,
+ "reponse": "a=1,\\ b=3,\\ c=\\pm 2",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 1124
+}

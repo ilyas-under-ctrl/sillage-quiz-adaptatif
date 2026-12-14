@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Oscillateur horizontal à deux ressorts en parallèle, fréquence propre",
+ "astuces": [
+  {
+   "nom": "Repérage et axe de l'équilibre",
+   "description": "Repérer la position du mobile par son écart à la position d'équilibre et orienter l'axe pour projeter la deuxième loi de Newton.",
+   "role": "routine",
+   "etape": "Étape 1 : choix du repère et de l'origine O à l'équilibre"
+  },
+  {
+   "nom": "Allongement et raccourcissement des ressorts",
+   "description": "Pour un déplacement donné, un ressort s'allonge ou se raccourcit d'autant, et chaque ressort exerce une force de rappel vers la position d'équilibre.",
+   "role": "cle",
+   "etape": "Étape 2 : expression de la force de rappel de chaque ressort"
+  },
+  {
+   "nom": "Association de ressorts en parallèle",
+   "description": "Deux ressorts agissant sur le même point s'ajoutent en raideur équivalente (k_eq = k1 + k2), tandis que des ressorts bout à bout suivent une loi inverse.",
+   "role": "cle",
+   "etape": "Étape 3 : identification de la raideur équivalente"
+  },
+  {
+   "nom": "Identification à un oscillateur harmonique",
+   "description": "Mettre l'équation du mouvement sous la forme x'' + ω0² x = 0 et en déduire la pulsation propre puis la fréquence f = ω0/(2π).",
+   "role": "routine",
+   "etape": "Étape 4 : calcul de la pulsation et de la fréquence"
+  }
+ ],
+ "prerequis": [
+  "Deuxième loi de Newton",
+  "Force de rappel d'un ressort (loi de Hooke)",
+  "Association de ressorts en parallèle et en série",
+  "Oscillateur harmonique, pulsation propre et fréquence"
+ ],
+ "piege": "Confondre l'association en parallèle (raideurs qui s'ajoutent) avec l'association en série (inverse des raideurs), ou faire intervenir une différence k1 − k2 au lieu d'une somme.",
+ "_jetons_sortie": 699
+}

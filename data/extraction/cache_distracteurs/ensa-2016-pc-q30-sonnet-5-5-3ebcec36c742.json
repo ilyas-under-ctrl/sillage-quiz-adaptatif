@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Aucune erreur typique n'aboutit à cette valeur ; simple remplissage",
+   "categorie": "autre",
+   "retour": "Refais le calcul pas à pas : $E = 20\\times10^{6}\\times4{,}18\\times10^{9}$ puis $\\Delta m = E/c^{2}$ avec $c^{2}=9\\times10^{16}$. Vérifie ta division finale.",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "Aucune erreur typique n'aboutit à cette valeur ; simple remplissage",
+   "categorie": "autre",
+   "retour": "Refais le calcul pas à pas : calcule d'abord l'énergie en joules, puis divise par $c^{2}=9\\times10^{16}\\ \\mathrm{m^2/s^2}$. Contrôle bien tes puissances de dix.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Aucune erreur typique n'aboutit à cette valeur ; simple remplissage",
+   "categorie": "autre",
+   "retour": "Refais le calcul pas à pas : $E = 8{,}36\\times10^{16}\\ \\mathrm{J}$ puis $\\Delta m = E/c^{2}$. Compare ton résultat à l'ordre de grandeur attendu (de l'ordre du kilogramme).",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 476
+}

@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Mauvais calcul de l'équation en t : 13t = 7 au lieu de 17t = -8",
+   "categorie": "calcul",
+   "retour": "Ton point est bien sur $(D)$, mais le paramètre $t$ est faux. Reprends $\\overrightarrow{AM}\\cdot\\vec u=0$ : développe chaque produit avec soin et regroupe les termes en $t$ et les constantes.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Signe de t inversé : t = 8/17 au lieu de -8/17",
+   "categorie": "signe",
+   "retour": "Après avoir trouvé $17t+8=0$, tu as perdu le signe en isolant $t$. Vérifie que $t$ est négatif avant de remplacer dans la représentation paramétrique.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Signe de t inversé, puis signe de la cote mal recopié",
+   "categorie": "signe",
+   "retour": "Ce point n'appartient même pas à $(D)$ : une coordonnée est incohérente avec le paramètre. De plus, le signe de $t$ dans $17t+8=0$ est à revoir ; remplace $t$ dans les trois équations avec le même signe.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 442
+}

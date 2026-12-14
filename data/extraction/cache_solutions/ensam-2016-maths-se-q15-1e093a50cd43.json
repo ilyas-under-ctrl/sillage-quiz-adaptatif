@@ -1,0 +1,8 @@
+{
+ "solution": "**1. Domaine.** Il faut $\\sin x\\neq 0$ pour que $\\ln|\\sin x|$ existe. Il faut $\\cos x\\neq 0$ pour que $\\tan x$ et $\\ln|\\cos x|$ existent. Ces deux conditions donnent aussi $\\tan x\\neq 0$. On travaille donc sur $D=\\mathbb{R}\\setminus\\left\\{\\dfrac{k\\pi}{2},\\ k\\in\\mathbb{Z}\\right\\}$.\n\n**2. Regroupement.** Sur $D$, on utilise $\\ln a+\\ln b=\\ln(ab)$ et l'injectivité de $\\ln$ :\n$$|\\sin x|\\,|\\tan x|=|\\cos x|.$$\n\n**3. Simplification.** Comme $|\\tan x|=\\dfrac{|\\sin x|}{|\\cos x|}$, on obtient $\\dfrac{\\sin^2 x}{|\\cos x|}=|\\cos x|$. On multiplie par $|\\cos x|\\neq 0$ :\n$$\\sin^2 x=\\cos^2 x.$$\n\n**4. Résolution.** L'égalité équivaut à $\\cos^2x-\\sin^2x=0$, c'est-à-dire $\\cos 2x=0$. On en déduit $2x=\\dfrac{\\pi}{2}+k\\pi$, soit\n$$x=\\dfrac{\\pi}{4}+\\dfrac{k\\pi}{2},\\quad k\\in\\mathbb{Z}.$$\n\n**5. Vérification.** Ces valeurs appartiennent bien à $D$, car $|\\sin x|=|\\cos x|=\\dfrac{\\sqrt2}{2}\\neq0$.\n\n**Conclusion :**\n$$S=\\left\\{\\dfrac{\\pi}{4}+\\dfrac{k\\pi}{2},\\ k\\in\\mathbb{Z}\\right\\}.$$",
+ "option": null,
+ "reponse": "S=\\left\\{\\frac{\\pi}{4}+\\frac{k\\pi}{2},\\ k\\in\\mathbb{Z}\\right\\}",
+ "valeur_numerique": null,
+ "confiance": 0.93,
+ "_jetons_sortie": 967
+}

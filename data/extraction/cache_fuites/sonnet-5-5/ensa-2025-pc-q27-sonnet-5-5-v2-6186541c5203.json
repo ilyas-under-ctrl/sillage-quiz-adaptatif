@@ -1,0 +1,20 @@
+{
+ "options": {
+  "0": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Projette la 2e loi de Newton sur l'axe radial : $T\\sin\\alpha = m\\omega^2 L\\sin\\alpha$, puis simplifie par $\\sin\\alpha$"
+  },
+  "1": {
+   "fuite": true,
+   "type": "option",
+   "extrait": "Ton angle est bon, mais $T$ n'est pas correct."
+  },
+  "2": {
+   "fuite": true,
+   "type": "option",
+   "extrait": "Tu as bien trouvé $T$, mais ton $\\cos\\alpha$ est faux."
+  }
+ },
+ "_jetons_sortie": 214
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Principe.** On effectue la division euclidienne de $A=X^5-7X^4+0X^3-X^2-9X+9$ par $B=X^2-5X+4$. On divise chaque fois le terme dominant du reste partiel par $X^2$.\n\n**Étape 2 — Premier terme du quotient : $X^3$.**\n$$A-X^3B=-2X^4-4X^3-X^2-9X+9$$\n\n**Étape 3 — Deuxième terme : $-2X^2$.**\n$$-2X^4-4X^3-X^2-9X+9-(-2X^2)B=-14X^3+7X^2-9X+9$$\n\n**Étape 4 — Troisième terme : $-14X$.**\n$$-14X^3+7X^2-9X+9-(-14X)B=-63X^2+47X+9$$\n\n**Étape 5 — Quatrième terme : $-63$.**\n$$-63X^2+47X+9-(-63)B=-268X+261$$\nCe reste est de degré $1<2=\\deg B$, donc la division s'arrête.\n\n**Étape 6 — Vérification.** On a $B=(X-1)(X-4)$. Le reste $R$ doit donc vérifier $R(1)=A(1)$ et $R(4)=A(4)$.\n- En $X=1$ : $A(1)=1-7-1-9+9=-7$ et $R(1)=-268+261=-7$. ✓\n- En $X=4$ : $A(4)=1024-1792-16-36+9=-811$ et $R(4)=-1072+261=-811$. ✓\n\n**Conclusion.**\n$$X^5-7X^4-X^2-9X+9=(X^2-5X+4)(X^3-2X^2-14X-63)-268X+261$$\nLe quotient est $Q=X^3-2X^2-14X-63$ et le reste est $R=-268X+261$.",
+ "option": null,
+ "reponse": "Q=X^3-2X^2-14X-63,\\quad R=-268X+261",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 1027
+}

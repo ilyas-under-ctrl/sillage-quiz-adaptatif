@@ -1,0 +1,43 @@
+{
+ "type_exercice": "Champ gravitationnel à l'altitude z : détermination du rayon d'une planète à partir de deux mesures",
+ "astuces": [
+  {
+   "nom": "Champ gravitationnel à symétrie sphérique",
+   "description": "Le champ créé par un corps à symétrie sphérique à une distance r de son centre vaut G = 𝒢M/r², avec r = rayon + altitude (et non l'altitude seule).",
+   "role": "cle",
+   "etape": "Écrire G(z) = 𝒢M/(R+z)²"
+  },
+  {
+   "nom": "Élimination d'une inconnue par rapport",
+   "description": "Le rapport de deux mesures de la même grandeur fait disparaître les constantes inconnues (masse, constante de gravitation) et ne laisse que les paramètres cherchés.",
+   "role": "cle",
+   "etape": "Former G1/G2 pour éliminer M"
+  },
+  {
+   "nom": "Passage à la racine carrée",
+   "description": "Pour ramener un rapport de carrés à un rapport linéaire, on prend la racine carrée des deux membres (grandeurs positives).",
+   "role": "routine",
+   "etape": "Poser k = √(G1/G2) = (R+z2)/(R+z1)"
+  },
+  {
+   "nom": "Isolation de l'inconnue par factorisation",
+   "description": "On résout l'équation linéaire en l'inconnue en regroupant les termes, puis on réécrit le numérateur pour faire apparaître la différence des données et obtenir la forme attendue.",
+   "role": "routine",
+   "etape": "Résoudre R(k-1) = z2 - k z1 et réécrire z2 - k z1 = (z2 - z1) - (k-1) z1"
+  },
+  {
+   "nom": "Symétrie des indices",
+   "description": "Échanger les rôles des deux mesures donne une écriture équivalente du résultat, ce qui permet de reconnaître plusieurs propositions correctes.",
+   "role": "routine",
+   "etape": "Remarque sur l'équivalence de C et D"
+  }
+ ],
+ "prerequis": [
+  "Loi de gravitation de Newton",
+  "Champ gravitationnel d'un corps sphérique",
+  "Altitude et distance au centre",
+  "Résolution d'équations littérales"
+ ],
+ "piege": "Oublier la racine carrée (champ en 1/(R+z)²) ou prendre z comme distance au centre au lieu de R+z ; de plus C et D sont équivalentes.",
+ "_jetons_sortie": 787
+}

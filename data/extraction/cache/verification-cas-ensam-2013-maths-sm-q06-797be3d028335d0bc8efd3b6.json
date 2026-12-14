@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nb,d=symbols('b d')\nsols=solve([3*b-9,(b-d)**3+b**3+(b+d)**3-153],[b,d],dict=True)\nreponse=FiniteSet(*[(s[b]-s[d],s[b],s[b]+s[d]) for s in sols])",
+ "remarque": "On pose a=b-d, c=b+d, ce qui donne b=3 et d=±2, soit les triplets (1,3,5) et (5,3,1)."
+}

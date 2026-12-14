@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Numérateur 3r+3R au lieu de 2r+R : série mal composée",
+   "categorie": "formule",
+   "retour": "Ta branche série comporte deux résistances $r$ et la résistance du reste du réseau, sans coefficient 3 devant $R_{n-1}$. Recompte les résistances en série puis écris $\\frac{r\\,R'}{r+R'}$ avec $R'$ correct.",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "Terme r/3 inventé au numérateur, résistance série fausse",
+   "categorie": "calcul",
+   "retour": "Le terme $r/3$ ne provient d'aucune association de résistances ici. Additionne les résistances en série de la branche (haut, bas, reste du réseau), puis applique le produit sur la somme avec $r$.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Une seule résistance r comptée dans la branche série",
+   "categorie": "lecture_enonce",
+   "retour": "Tu n'as compté qu'une résistance $r$ en série avec le reste du réseau, et tu as multiplié $R_{n-1}$ par 3. Relis la figure : la ligne du haut et celle du bas portent chacune une résistance, et $R_{n-1}$ n'a pas de coefficient.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 458
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : premier niveau.** On pose $u=\\left((x^2-1)^2-2\\right)^2$. L'équation s'écrit $(u-3)^2=4$, donc $u-3=\\pm 2$, c'est-à-dire $u=5$ ou $u=1$.\n\n**Étape 2 : cas $u=5$.** On a $(x^2-1)^2-2=\\pm\\sqrt5$, donc $(x^2-1)^2=2+\\sqrt5$ ou $(x^2-1)^2=2-\\sqrt5$.\n- La seconde égalité est impossible, car $2-\\sqrt5<0$ alors qu'un carré est positif.\n- La première donne $x^2-1=\\pm\\sqrt{2+\\sqrt5}$.\n- On a $\\sqrt{2+\\sqrt5}\\approx 2{,}06>1$, donc $x^2=1-\\sqrt{2+\\sqrt5}<0$ est impossible.\n- Il reste $x^2=1+\\sqrt{2+\\sqrt5}\\approx 3{,}06$, qui donne **2 solutions**.\n\n**Étape 3 : cas $u=1$.** On a $(x^2-1)^2-2=\\pm1$, donc $(x^2-1)^2=3$ ou $(x^2-1)^2=1$.\n- Si $(x^2-1)^2=3$ : $x^2=1+\\sqrt3$ donne **2 solutions**. En revanche $x^2=1-\\sqrt3<0$ est impossible.\n- Si $(x^2-1)^2=1$ : $x^2-1=\\pm1$, d'où $x^2=2$ (**2 solutions**) ou $x^2=0$ (**1 solution**, $x=0$).\n\n**Étape 4 : bilan.** Les valeurs de $x^2$ obtenues sont $1+\\sqrt{2+\\sqrt5}$, $1+\\sqrt3$, $2$ et $0$. Elles sont deux à deux distinctes, donc les solutions sont toutes distinctes. Leur nombre est $2+2+2+1=7$.\n\n**Piège à éviter :** $x^2=0$ ne fournit qu'une seule solution, et non deux. C'est ce qui ferait choisir à tort $8$ (réponse D).\n\n**Réponse : C**",
+ "option": 2,
+ "reponse": "7",
+ "valeur_numerique": 7,
+ "confiance": 0.97,
+ "_jetons_sortie": 1250
+}

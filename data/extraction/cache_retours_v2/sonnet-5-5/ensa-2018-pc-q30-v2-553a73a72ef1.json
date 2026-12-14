@@ -1,0 +1,14 @@
+{
+ "options": {
+  "A": {
+   "retour": "Une puissance de dix a disparu quelque part dans ta chaîne de calcul. Reprends $N=\\frac{m}{M}N_A$, puis $\\lambda=A/N$, puis la conversion des secondes en années, en suivant les exposants à chaque étape."
+  },
+  "B": {
+   "retour": "Il y a une erreur de puissance de dix dans ton calcul. Vérifie les exposants dans $N$, puis dans $\\lambda=A/N$, puis dans $t_{1/2}=\\ln 2/\\lambda$ et la conversion secondes-années."
+  },
+  "C": {
+   "retour": "Ton ordre de grandeur est faux. Vérifie que tu as bien utilisé la masse molaire de l'uranium 238 pour obtenir $N$, puis contrôle ta conversion des secondes en années."
+  }
+ },
+ "_jetons_sortie": 299
+}

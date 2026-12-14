@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Continuité en un point d'une fonction définie par morceaux, avec limite à droite par développement limité",
+ "astuces": [
+  {
+   "nom": "Continuité par égalité des limites latérales",
+   "description": "Une fonction est continue en un point si ses limites à gauche et à droite existent et sont égales à la valeur de la fonction en ce point.",
+   "role": "cle",
+   "etape": "Étape 1 : écriture de la condition de continuité en 0"
+  },
+  {
+   "nom": "Limite par valeur en un point pour un morceau affine",
+   "description": "Sur un morceau défini par une expression polynomiale de degré 1, la limite en un point est simplement l'évaluation de l'expression en ce point, sans dépendre des coefficients qui n'interviennent pas à ce point.",
+   "role": "routine",
+   "etape": "Étape 2 : calcul de f(0) et de la limite à gauche"
+  },
+  {
+   "nom": "Développement limité du logarithme",
+   "description": "Utiliser le développement limité classique d'une fonction usuelle au voisinage de 0 pour lever une forme indéterminée de type 0/0.",
+   "role": "cle",
+   "etape": "Étape 3 : développement de ln(1+x) à l'ordre 2"
+  },
+  {
+   "nom": "Lever une indétermination par développement limité",
+   "description": "Écrire le numérateur sous forme d'un terme d'ordre le plus bas suivi d'un reste négligeable, puis diviser par le terme au dénominateur pour obtenir la limite.",
+   "role": "routine",
+   "etape": "Étape 3 : division par x² et passage à la limite"
+  }
+ ],
+ "prerequis": [
+  "Continuité en un point",
+  "Limites latérales",
+  "Développement limité du logarithme népérien",
+  "Fonctions définies par morceaux",
+  "Forme indéterminée 0/0"
+ ],
+ "piege": "Confondre continuité et dérivabilité : le paramètre a n'intervient pas dans la continuité en 0, il ne faut pas chercher à l'imposer.",
+ "_jetons_sortie": 669
+}

@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx, n = symbols('x n', positive=True)\nk = symbols('k', integer=True, positive=True)\nS = summation(k*x, (k, 1, n))\nreponse = limit(S/n**2, n, oo)\n",
+ "remarque": "Par encadrement kx-1 < E(kx) <= kx, la limite est celle de x n(n+1)/(2n^2), soit x/2 ; le symbole x est déclaré positif, mais le résultat x/2 vaut pour tout réel."
+}

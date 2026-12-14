@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Équation différentielle d'un circuit RLC série libre (décharge d'un condensateur dans R et L)",
+ "astuces": [
+  {
+   "nom": "Loi des mailles",
+   "description": "Écrire que la tension aux bornes du condensateur est égale à la somme des tensions aux bornes des dipôles de la branche série.",
+   "role": "cle",
+   "etape": "Étape 2 : U2 = R3 I3 + L dI3/dt"
+  },
+  {
+   "nom": "Relation courant-charge",
+   "description": "Relier le courant de décharge d'un condensateur à la dérivée de sa charge (I = -dq/dt) puis à la dérivée de sa tension (dU/dt = -I/C).",
+   "role": "routine",
+   "etape": "Étape 3 : dU2/dt = -I3/C2"
+  },
+  {
+   "nom": "Dérivation de l'équation de maille",
+   "description": "Dériver la loi des mailles par rapport au temps pour faire apparaître une équation du second ordre en le courant, en éliminant la tension du condensateur.",
+   "role": "cle",
+   "etape": "Étape 4 : dérivation de la loi des mailles"
+  },
+  {
+   "nom": "Mise sous forme canonique",
+   "description": "Diviser l'équation par le coefficient de la dérivée seconde pour la ramener à la forme d'un oscillateur amorti normalisé et identifier les coefficients.",
+   "role": "routine",
+   "etape": "Étapes 5 et 6 : division par L puis identification de α et β"
+  }
+ ],
+ "prerequis": [
+  "Circuit RLC série",
+  "Décharge d'un condensateur",
+  "Bobine idéale (tension L di/dt)",
+  "Loi des mailles",
+  "Équation différentielle du second ordre linéaire à coefficients constants",
+  "Pulsation propre"
+ ],
+ "piege": "Oublier le signe moins dans I3 = -dq/dt, ce qui change le signe de la dérivée de la tension aux bornes du condensateur et donc le signe de la équation obtenue.",
+ "_jetons_sortie": 669
+}

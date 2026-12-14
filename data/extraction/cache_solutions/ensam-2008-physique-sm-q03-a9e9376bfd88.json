@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Conversion de la vitesse.** On convertit la vitesse atteinte en m/s : $v = 45\\ \\mathrm{km/h} = \\dfrac{45}{3{,}6} = 12{,}5\\ \\mathrm{m/s}$.\n\n**Étape 2 – Accélération.** La force motrice et les frottements sont constants, donc le mouvement est rectiligne uniformément accéléré. Le véhicule part du repos, donc $v = a\\,t$, d'où :\n$$a = \\frac{v}{t} = \\frac{12{,}5}{60} \\approx 0{,}208\\ \\mathrm{m/s^2}$$\n\n**Étape 3 – Deuxième loi de Newton.** On projette la relation fondamentale sur l'axe du mouvement. Le poids et la réaction normale se compensent car la route est horizontale. On obtient :\n$$F - f = m\\,a \\;\\Rightarrow\\; F = m\\,a + f$$\n\n**Étape 4 – Application numérique.**\n$$F = 6000 \\times \\frac{12{,}5}{60} + 250 = 1250 + 250 = 1500\\ \\mathrm{N}$$\n\n**Conclusion :** la force motrice vaut $1500\\ \\mathrm{N}$, ce qui correspond à la réponse **A**.\n\n**Remarque :** oublier de convertir les km/h en m/s, ou soustraire les frottements au lieu de les ajouter ($1250 - 250 = 1000\\ \\mathrm{N}$), mène à des valeurs qui ne figurent pas parmi les propositions B, C et D.",
+ "option": 0,
+ "reponse": "F = 1500\\ \\mathrm{N}",
+ "valeur_numerique": 1500,
+ "confiance": 0.97,
+ "_jetons_sortie": 724
+}

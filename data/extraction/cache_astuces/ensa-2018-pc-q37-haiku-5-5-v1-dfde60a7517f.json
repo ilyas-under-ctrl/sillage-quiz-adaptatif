@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Électrolyse : masse de produit formé par la loi de Faraday",
+ "astuces": [
+  {
+   "nom": "Quantité d'électricité par la loi I·t",
+   "description": "Calculer la charge électrique traversant un circuit à partir de l'intensité du courant constante et de la durée, en convertissant la durée en secondes.",
+   "role": "routine",
+   "etape": "Calcul de Q = I·Δt à partir de 320 A pendant 3600 s"
+  },
+  {
+   "nom": "Quantité d'électrons par la constante de Faraday",
+   "description": "Convertir une charge électrique en quantité de matière d'électrons en la divisant par la constante de Faraday.",
+   "role": "routine",
+   "etape": "Calcul de n(e⁻) = Q/F"
+  },
+  {
+   "nom": "Stœchiométrie électrons-produit via la demi-équation",
+   "description": "Relier la quantité d'électrons échangés à la quantité de matière du produit formé grâce au nombre d'électrons figurant dans la demi-équation électronique de réduction ou d'oxydation.",
+   "role": "cle",
+   "etape": "Passage de n(e⁻) à n(Mg) en tenant compte des 2 électrons de Mg²⁺ + 2e⁻ → Mg"
+  },
+  {
+   "nom": "Masse à partir de la quantité de matière",
+   "description": "Déterminer la masse d'un produit en multipliant sa quantité de matière par sa masse molaire.",
+   "role": "routine",
+   "etape": "Calcul de m = n(Mg)·M(Mg)"
+  }
+ ],
+ "prerequis": [
+  "Électrolyse",
+  "Loi de Faraday",
+  "Demi-équations électroniques",
+  "Stœchiométrie",
+  "Intensité du courant et charge électrique",
+  "Masse molaire"
+ ],
+ "piege": "Oublier le facteur 2 de la demi-équation Mg²⁺ + 2e⁻ → Mg, ce qui double la masse obtenue (environ 290 g au lieu de 145 g).",
+ "_jetons_sortie": 671
+}

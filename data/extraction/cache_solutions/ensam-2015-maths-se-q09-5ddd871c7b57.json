@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 (reconnaître la forme $u'/u$).** On pose $u(x)=\\ln x$. Alors $u'(x)=\\frac{1}{x}$, et donc\n$$\\frac{1}{x\\ln x}=\\frac{u'(x)}{u(x)}.$$\n\n**Étape 2 (primitives générales).** Sur $]1,+\\infty[$, on a $u(x)=\\ln x>0$. Une primitive de $\\frac{u'}{u}$ est alors $\\ln(u)$. Les primitives cherchées sont donc\n$$F(x)=\\ln(\\ln x)+C,\\quad C\\in\\mathbb{R}.$$\n\n**Étape 3 (condition $F(e)=1$).** On a $\\ln e=1$, donc $\\ln(\\ln e)=\\ln 1=0$. Ainsi $F(e)=0+C=C$. La condition $F(e)=1$ impose $C=1$.\n\n**Étape 4 (vérification).** On dérive : $F'(x)=\\frac{1/x}{\\ln x}=\\frac{1}{x\\ln x}$, ce qui correspond bien à la fonction donnée.\n\n**Conclusion :** $$F(x)=\\ln(\\ln x)+1,\\quad x>1.$$",
+ "option": null,
+ "reponse": "F(x)=\\ln(\\ln x)+1",
+ "valeur_numerique": null,
+ "confiance": 0.98,
+ "_jetons_sortie": 577
+}

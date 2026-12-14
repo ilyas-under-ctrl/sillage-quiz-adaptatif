@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Signe du terme \\frac{\\sqrt5}{2} inversé en résolvant I = \\sqrt5 - (I - 4J)",
+   "categorie": "signe",
+   "retour": "En isolant $I$ dans $I=\\sqrt5-(I-4J)$, fais attention au signe : $I$ passe à gauche avec le signe $+$, donc $2I=\\sqrt5+4J$. Reprends ce passage terme par terme.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Croit que \\frac{\\sqrt5}{2} s'écrit comme un logarithme et soustrait \\ln(\\sqrt5/2)",
+   "categorie": "notion",
+   "retour": "Le terme $\\frac{\\sqrt5}{2}$ vient du crochet $x\\sqrt{4+x^2}$ de l'intégration par parties, ce n'est pas un logarithme. Refais le calcul en séparant bien la partie algébrique de la partie $\\ln$.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Crochet mal évalué : \\frac52 au lieu de \\frac{\\sqrt5}{2}, avec un signe moins",
+   "categorie": "calcul",
+   "retour": "Évalue soigneusement $\\big[x\\sqrt{4+x^2}\\big]_0^1=\\sqrt5$ puis divise par $2$ : tu obtiens $\\frac{\\sqrt5}{2}$, pas $\\frac52$. Contrôle aussi le signe de ce terme dans $2I=\\ldots$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 564
+}

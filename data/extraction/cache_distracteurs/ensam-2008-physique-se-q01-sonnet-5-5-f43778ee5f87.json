@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Aucune erreur typique ne mène à cette valeur",
+   "categorie": "autre",
+   "retour": "Cette valeur ne vient pas d'une erreur courante : refais le calcul pas à pas avec $h = \\frac{v_0^2}{2g}$ en vérifiant chaque étape, puis contrôle avec $v_0 t - \\frac{1}{2}gt^2$.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Aucune erreur typique ne mène à cette valeur",
+   "categorie": "autre",
+   "retour": "Cette valeur ne s'obtient par aucune erreur classique : reprends le calcul depuis la conservation de l'énergie mécanique, $\\frac{1}{2}mv_0^2 = mgh$, et applique les données numériques avec soin.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Division par 25 au lieu de 20 ; remplissage",
+   "categorie": "autre",
+   "retour": "Aucune erreur courante ne mène à cette valeur. Refais l'application numérique : $v_0^2 = 2500$, puis divise par le bon dénominateur $2g$.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 411
+}

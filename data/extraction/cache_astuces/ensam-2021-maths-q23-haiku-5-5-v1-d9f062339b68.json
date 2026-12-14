@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Probabilité conditionnelle avec événement contraire et union",
+ "astuces": [
+  {
+   "nom": "Passage au complémentaire (De Morgan)",
+   "description": "Utiliser la loi de De Morgan pour transformer le complémentaire d'une union ou d'une intersection en intersection ou union de complémentaires, puis calculer la probabilité par différence à 1.",
+   "role": "cle",
+   "etape": "Passage de P(A ∪ B̄) à P(Ā ∩ B) par complémentaire"
+  },
+  {
+   "nom": "Décomposition en union disjointe",
+   "description": "Écrire un événement comme réunion disjointe de deux événements, puis appliquer l'additivité des probabilités pour isoler l'intersection recherchée.",
+   "role": "cle",
+   "etape": "Calcul de P(A ∩ B) à partir de P(B) = P(A ∩ B) + P(Ā ∩ B)"
+  },
+  {
+   "nom": "Formule de la probabilité de l'union",
+   "description": "Appliquer P(X ∪ Y) = P(X) + P(Y) − P(X ∩ Y) pour retrouver une intersection inconnue, afin de vérifier le résultat par une voie indépendante.",
+   "role": "routine",
+   "etape": "Vérification de P(A ∩ B) par la formule de l'union"
+  },
+  {
+   "nom": "Définition de la probabilité conditionnelle",
+   "description": "Calculer P_B(A) comme le quotient P(A ∩ B) / P(B), à condition que P(B) soit non nulle.",
+   "role": "routine",
+   "etape": "Calcul final de P_B(A) = (1/4)/(3/8)"
+  }
+ ],
+ "prerequis": [
+  "Événement contraire",
+  "Loi de De Morgan",
+  "Additivité des probabilités",
+  "Probabilité de l'union",
+  "Probabilité conditionnelle"
+ ],
+ "piege": "Confondre P(B) et P(A ∩ B) au dénominateur, ou diviser par une mauvaise probabilité, ce qui conduit aux fausses propositions C et D.",
+ "_jetons_sortie": 691
+}

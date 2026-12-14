@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Système et forces.** On étudie le véhicule de masse $m=6000\\ \\mathrm{kg}$ sur la pente. La force motrice est supprimée. Il reste trois forces :\n- le poids $\\vec P$ ;\n- la réaction normale $\\vec R_N$ ;\n- les frottements $\\vec f$, avec $f=250\\ \\mathrm{N}$, dirigés vers le bas de la pente puisque le véhicule monte.\n\n**Étape 2 – Deuxième loi de Newton.** On l'écrit sur l'axe $Ox$ parallèle à la pente, orienté dans le sens du mouvement (vers le haut). La composante du poids suivant cet axe vaut $-mg\\sin\\alpha$, et $\\vec R_N$ n'a pas de composante sur $Ox$ :\n$$m\\,a_x=-mg\\sin\\alpha-f$$\n\n**Étape 3 – Expression de l'accélération.**\n$$a_x=-\\left(g\\sin\\alpha+\\frac{f}{m}\\right)$$\nLe mouvement est donc rectiligne uniformément retardé.\n\n**Étape 4 – Application numérique.** Avec $\\alpha=10^\\circ$ :\n$$|a|=10\\times\\sin 10^\\circ+\\frac{250}{6000}=1{,}736+0{,}042\\approx1{,}78\\ \\mathrm{m/s^2}$$\nLa proposition la plus proche est $1{,}77\\ \\mathrm{m/s^2}$. L'écart vient de l'arrondi de $\\sin 10^\\circ$.\n\n**Étape 5 – Les autres options.** Elles ne correspondent à aucune combinaison raisonnable de $g\\sin\\alpha$ et $f/m$. Ce sont des valeurs pièges. Par exemple, ne pas oublier que le poids et les frottements s'ajoutent tous deux pour freiner le véhicule.\n\n**Réponse : option 2.**",
+ "option": 2,
+ "reponse": "|a| = g\\sin 10^\\circ + \\frac{f}{m} \\approx 1{,}77\\ \\mathrm{m/s^2}",
+ "valeur_numerique": 1.77,
+ "confiance": 0.93,
+ "_jetons_sortie": 891
+}

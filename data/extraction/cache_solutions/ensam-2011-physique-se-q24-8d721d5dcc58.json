@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Nature du circuit.** En position (2), $C_2$ chargé se décharge dans la bobine $L$ : circuit $LC$ idéal. La tension $u_L$ est sinusoïdale, de période propre $T_0 = 2\\pi\\sqrt{L C_2}$.\n\n**Étape 2 – Lecture de la demi-période.** Sur la Fig. 5, le maximum et le minimum consécutifs de $u_L$ sont séparés d'une demi-période, soit environ 5 divisions principales.\n\n**Étape 3 – Choix de l'échelle (point incertain).** Les grandes divisions (5 V ; 1 ms) semblent valoir deux petits carreaux. On le déduit d'un contrôle : l'amplitude lue vaut environ $4{,}8$ div, soit $4{,}8\\times 5\\ \\mathrm{V}\\approx 24\\ \\mathrm{V}=E$, ce qui suppose $C_2$ chargé sous $E$ en position (1) (non précisé par l'énoncé). Si chaque petit carreau valait 1 ms, on trouverait $T_0\\approx 20\\ \\mathrm{ms}$ mais une amplitude d'environ 47 V, incohérente avec $E = 24\\ \\mathrm{V}$.\n\n**Étape 4 – Calcul.**\n$$\\frac{T_0}{2}\\approx 5\\ \\text{div}\\times 1\\ \\mathrm{ms/div}=5\\ \\mathrm{ms}\\ \\Rightarrow\\ T_0\\approx 10\\ \\mathrm{ms}=1{,}0\\times10^{-2}\\ \\mathrm{s}$$\n\n**Étape 5 – Contrôle.** $L=\\dfrac{T_0^2}{4\\pi^2 C_2}=\\dfrac{(10^{-2}\\ \\mathrm{s})^2}{4\\pi^2\\times 150\\times10^{-6}\\ \\mathrm{F}}\\approx 17\\ \\mathrm{mH}$, valeur plausible.",
+ "option": null,
+ "reponse": "T_0 \\approx 10\\ \\mathrm{ms} = 1{,}0\\times10^{-2}\\ \\mathrm{s}",
+ "valeur_numerique": 0.01,
+ "confiance": 0.5,
+ "_jetons_sortie": 3217
+}

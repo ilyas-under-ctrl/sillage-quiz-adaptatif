@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 (cas $x>0$).** On applique la relation à $x^{1/2}$ : $f(x)=f\\big((x^{1/2})^2\\big)=f(x^{1/2})$. Par récurrence, $f(x)=f\\big(x^{1/2^n}\\big)$ pour tout $n\\in\\mathbb{N}$.\n\n**Étape 2.** Comme $x^{1/2^n}=e^{\\ln x/2^n}\\to 1$ quand $n\\to+\\infty$, la continuité de $f$ en $1$ donne $f(x)=\\lim_{n\\to+\\infty} f\\big(x^{1/2^n}\\big)=f(1)$. Donc $f(x)=f(1)$ pour tout $x>0$.\n\n**Étape 3 (point $0$).** Pour $0<x<1$, la relation donne aussi $f(x)=f\\big(x^{2^n}\\big)$, avec $x^{2^n}\\to 0$. La continuité de $f$ en $0$ donne alors $f(1)=f(x)=\\lim_{n\\to+\\infty} f\\big(x^{2^n}\\big)=f(0)$.\n\n**Étape 4 (cas $x<0$).** On a $x^2>0$, donc $f(x)=f(x^2)=f(1)$ d'après l'étape 2.\n\n**Conclusion.** $f(x)=f(1)$ pour tout réel $x$ : $f$ est constante. L'affirmation est vraie.\n\nRemarque : les deux hypothèses de continuité servent. Celle en $1$ fixe la valeur sur $]0,+\\infty[$, celle en $0$ permet de raccorder $f(0)$ à cette valeur.\n\nRéponse : **A**",
+ "option": 0,
+ "reponse": "\\text{Vrai}",
+ "valeur_numerique": null,
+ "confiance": 0.96,
+ "_jetons_sortie": 879
+}

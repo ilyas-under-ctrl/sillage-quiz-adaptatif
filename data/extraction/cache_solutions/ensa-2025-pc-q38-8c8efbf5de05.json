@@ -1,0 +1,8 @@
+{
+ "solution": "1) Volume de la couche d'argent (surface × épaisseur), avec $e = 20\\ \\mu\\mathrm{m} = 2{,}0\\times10^{-3}\\ \\mathrm{cm}$ :\n$$V = S\\cdot e = 200\\ \\mathrm{cm^2}\\times 2{,}0\\times10^{-3}\\ \\mathrm{cm} = 0{,}40\\ \\mathrm{cm^3}$$\n\n2) Masse d'argent déposée :\n$$m = \\rho_{Ag}\\,V = 10{,}5\\ \\mathrm{g\\cdot cm^{-3}}\\times 0{,}40\\ \\mathrm{cm^3} = 4{,}2\\ \\mathrm{g}$$\n\n3) Quantité de matière d'argent déposée :\n$$n(\\mathrm{Ag}) = \\frac{m}{M_{Ag}} = \\frac{4{,}2\\ \\mathrm{g}}{108\\ \\mathrm{g\\cdot mol^{-1}}} \\approx 3{,}89\\times10^{-2}\\ \\mathrm{mol}$$\n\n4) À la cathode (l'assiette), on a la réduction $\\mathrm{Ag^+ + e^- \\rightarrow Ag}$. Chaque ion $\\mathrm{Ag^+}$ consommé donne un atome d'argent déposé. L'anode en platine est inattaquable : elle n'apporte pas d'ions $\\mathrm{Ag^+}$ (on y oxyde l'eau en $\\mathrm{O_2}$). Tout l'argent déposé provient donc des ions initialement en solution. Il faut au minimum :\n$$n_0(\\mathrm{Ag^+}) = n(\\mathrm{Ag}) \\;\\Rightarrow\\; C_{min} = \\frac{n(\\mathrm{Ag})}{V_{sol}} = \\frac{3{,}89\\times10^{-2}\\ \\mathrm{mol}}{0{,}200\\ \\mathrm{L}} \\approx 1{,}9\\times10^{-1}\\ \\mathrm{mol\\cdot L^{-1}}$$\n\n5) Piège classique : oublier de convertir l'épaisseur des µm en cm, ou croire que l'anode régénère $\\mathrm{Ag^+}$ (c'est faux ici, car le platine est inattaquable).\n\nRéponse : B",
+ "option": 1,
+ "reponse": "C_{min} \\approx 1{,}9\\times10^{-1}\\ \\mathrm{mol\\cdot L^{-1}}",
+ "valeur_numerique": 0.194,
+ "confiance": 0.93,
+ "_jetons_sortie": 1069
+}

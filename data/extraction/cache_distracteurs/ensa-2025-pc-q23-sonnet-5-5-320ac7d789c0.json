@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "A pris la petite racine (tir tendu) au lieu de la plus grande",
+   "categorie": "lecture_enonce",
+   "retour": "Ton équation du second degré en $\\tan\\alpha$ a deux solutions. Tu as retenu la plus petite, alors que la question demande la plus grande valeur de l'angle.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Aucune erreur typique n'y mène ; valeur de remplissage",
+   "categorie": "autre",
+   "retour": "Cette valeur n'est solution de rien. Refais le calcul pas à pas : trajectoire en $x=20$ m, $z=2{,}6$ m, puis résous l'équation en $\\tan\\alpha$.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Aucune erreur typique n'y mène ; valeur de remplissage",
+   "categorie": "autre",
+   "retour": "Cette valeur ne vérifie pas l'équation de trajectoire. Reprends : $\\frac{gx^2}{2v_1^2}=5$, puis $u^2-4u+1{,}12=0$, et compare les deux racines.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 407
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Équation différentielle.** On applique la loi des mailles au circuit $E$, $R_1$, $C_1$ fermé par $K_0$ et $K_2$ :\n$$E = R_1 i + U_1,\\quad i = C_1\\frac{dU_1}{dt}\\;\\Rightarrow\\; \\tau\\frac{dU_1}{dt} + U_1 = E,\\quad \\tau = R_1C_1.$$\n\n**Étape 2 – Solution.** La solution générale est $U_1(t) = E + A\\,e^{-t/\\tau}$. La condition initiale $U_1(0)=0$ impose $A=-E$, d'où :\n$$U_1(t)=E\\left(1-e^{-t/\\tau}\\right).$$\n\n**Étape 3 – Condition cherchée.** On veut $U_1(t_1)=9{,}5\\ \\mathrm{V}$ :\n$$1-e^{-t_1/\\tau}=\\frac{9{,}5}{10}=0{,}95\\;\\Rightarrow\\; e^{-t_1/\\tau}=0{,}05=\\frac{1}{20}.$$\n\n**Étape 4 – Résultat.** En prenant le logarithme :\n$$t_1=\\tau\\ln 20\\approx 3{,}0\\,\\tau.$$\nOn retrouve le résultat classique : la tension atteint environ $95\\,\\%$ de sa valeur finale au bout de $3\\tau$.",
+ "option": null,
+ "reponse": "t_1=\\tau\\ln 20\\approx 3\\tau",
+ "valeur_numerique": 3.0,
+ "confiance": 0.93,
+ "_jetons_sortie": 724
+}

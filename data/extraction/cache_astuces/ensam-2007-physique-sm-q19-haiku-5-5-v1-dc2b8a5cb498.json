@@ -1,0 +1,24 @@
+{
+ "type_exercice": "Valeur maximale d'une tension sinusoïdale à partir de la valeur efficace",
+ "astuces": [
+  {
+   "nom": "Relation amplitude-efficace",
+   "description": "Pour une grandeur sinusoïdale, l'amplitude vaut la valeur efficace multipliée par racine de deux, la réciproque étant la division par racine de deux.",
+   "role": "cle",
+   "etape": "Étape 1 : relation entre U_m et U, puis calcul numérique à l'étape 2"
+  },
+  {
+   "nom": "Distinction valeur efficace et maximale",
+   "description": "Identifier quelle grandeur (efficace ou maximale) l'énoncé fournit et laquelle est demandée avant d'appliquer la relation.",
+   "role": "routine",
+   "etape": "Étape 3 : écarter la valeur efficace (10 V) et la division par racine de deux"
+  }
+ ],
+ "prerequis": [
+  "Régime sinusoïdal",
+  "Valeur efficace",
+  "Amplitude d'une tension sinusoïdale"
+ ],
+ "piege": "Diviser par racine de deux au lieu de multiplier, ce qui donne 7,07 V au lieu de 14,14 V.",
+ "_jetons_sortie": 398
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**1. Distance $OG$.** $O$ est le milieu d'un côté et $G$ le centre du carré de côté $2b$, donc $OG = b$. On vérifie le moment d'inertie donné par le théorème de Huygens : $J = J_G + m\\,OG^2 = \\dfrac{m\\left((2b)^2+(2b)^2\\right)}{12} + mb^2 = \\dfrac{5mb^2}{3}$.\n\n**2. Énergie cinétique.** La plaque est en rotation autour de l'axe fixe $(Oz)$, avec la vitesse angulaire $\\dot\\theta$ :\n$$E_c = \\frac{1}{2}J\\dot\\theta^2 = \\frac{5}{6}mb^2\\dot\\theta^2$$\n\n**3. Énergie potentielle de pesanteur.** L'axe $(Ox)$ est descendant, donc $E_p = -mg\\,x_G + \\text{cte}$, avec $x_G = b\\cos\\theta$. La condition $E_p(0)=0$ donne la constante, d'où :\n$$E_p = mgb(1-\\cos\\theta)$$\n\n**4. Énergie mécanique.** $E_m = E_c + E_p$ :\n$$E_m = \\frac{5}{6}mb^2\\dot\\theta^2 + mgb(1-\\cos\\theta)$$\n\nComme il n'y a pas de frottement, $E_m$ se conserve au cours des oscillations.",
+ "option": null,
+ "reponse": "E_c=\\frac{5}{6}mb^2\\dot\\theta^2,\\quad E_m=\\frac{5}{6}mb^2\\dot\\theta^2+mgb(1-\\cos\\theta)",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 815
+}

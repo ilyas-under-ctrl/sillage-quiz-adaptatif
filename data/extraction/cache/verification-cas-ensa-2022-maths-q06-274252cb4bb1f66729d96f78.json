@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nn = Symbol('n', positive=True)\nreponse = limit(n**(2/n), n, oo)\noption = 0 if reponse == 1 else 1",
+ "remarque": "n^(2/n) = exp(2 ln n / n) tend vers e^0 = 1, ce qui correspond à l'option 0."
+}

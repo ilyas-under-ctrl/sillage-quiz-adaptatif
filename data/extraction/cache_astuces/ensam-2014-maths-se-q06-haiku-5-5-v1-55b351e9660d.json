@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Somme télescopique avec factorielle",
+ "astuces": [
+  {
+   "nom": "Décomposition en différence de termes consécutifs",
+   "description": "Réécrire le numérateur d'une fraction comme différence d'un terme et d'une constante pour faire apparaître une différence de deux termes consécutifs d'une suite auxiliaire.",
+   "role": "cle",
+   "etape": "Écriture de k/(k+1)! sous la forme 1/k! − 1/(k+1)!"
+  },
+  {
+   "nom": "Simplification d'une factorielle",
+   "description": "Utiliser la relation (k+1)! = (k+1)·k! pour simplifier une fraction contenant une factorielle.",
+   "role": "routine",
+   "etape": "Simplification de (k+1)/(k+1)! en 1/k!"
+  },
+  {
+   "nom": "Somme télescopique",
+   "description": "Dans une somme de différences de termes consécutifs, les termes intermédiaires se compensent et il ne reste que le premier et le dernier terme.",
+   "role": "cle",
+   "etape": "Passage de la somme sur k à u_1 − u_{n+1}"
+  },
+  {
+   "nom": "Vérification sur un cas particulier",
+   "description": "Contrôler une formule obtenue pour une somme en la comparant au calcul direct pour une petite valeur de n.",
+   "role": "routine",
+   "etape": "Vérification pour n = 1"
+  }
+ ],
+ "prerequis": [
+  "Factorielle",
+  "Sommes finies",
+  "Sommes télescopiques",
+  "Suites"
+ ],
+ "piege": "Oublier que le terme négatif décale l'indice : la somme se termine par u_{n+1}, non par u_n, et le premier terme restant est u_1 et non u_0.",
+ "_jetons_sortie": 571
+}

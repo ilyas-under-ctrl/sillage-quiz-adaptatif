@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Formule de l'association en parallèle.** Pour deux résistances $R_1$ et $R_2$ montées en parallèle, les conductances s'ajoutent :\n$$\\frac{1}{R_{eq}}=\\frac{1}{R_1}+\\frac{1}{R_2}\\quad\\Rightarrow\\quad R_{eq}=\\frac{R_1R_2}{R_1+R_2}.$$\n\n**Étape 2 – Comparaison avec $R_1$.** On écrit :\n$$R_{eq}=R_1\\cdot\\frac{R_2}{R_1+R_2}.$$\nComme $R_1>0$, on a $R_2<R_1+R_2$, donc $\\dfrac{R_2}{R_1+R_2}<1$. On en déduit $R_{eq}<R_1$.\n\n**Étape 3 – Comparaison avec $R_2$.** Le même raisonnement, en échangeant les rôles, donne $R_{eq}<R_2$.\n\n**Étape 4 – Conclusion.** $R_{eq}<\\min(R_1,R_2)$ : la résistance équivalente est toujours inférieure à la plus faible des deux résistances. Le courant dispose d'un chemin supplémentaire, ce qui facilite son passage.\n\n**Exemple.** Pour $R_1=10\\,\\Omega$ et $R_2=1000\\,\\Omega$, on trouve $R_{eq}=\\dfrac{10\\times1000}{1010}\\approx 9{,}9\\,\\Omega<10\\,\\Omega$.\n\n**Piège à éviter.** Ne pas confondre avec l'association en série, où $R_{eq}=R_1+R_2$ est supérieure à la plus grande des deux résistances.\n\nL'affirmation est vraie : réponse **A**.",
+ "option": 0,
+ "reponse": "\\text{Vrai : } R_{eq}=\\frac{R_1R_2}{R_1+R_2}<\\min(R_1,R_2)",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 817
+}

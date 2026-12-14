@@ -1,0 +1,29 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Facteur 1/2 oublié et angle pris avec l'horizontale",
+   "categorie": "formule",
+   "retour": "Ton coefficient de $x'^2$ n'a pas le facteur $\\frac12$ issu de $y'=-\\frac12 g t^2+\\dots$, et tu as pris $\\alpha$ par rapport à l'horizontale. Relis l'énoncé : $\\alpha$ est mesuré avec la verticale, donc $v_{0x'}=v_0\\sin\\alpha$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Angle pris avec l'horizontale, signe de g perdu",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as pris $\\alpha$ par rapport à l'horizontale ($v_{0x'}=v_0\\cos\\alpha$) et obtenu un coefficient positif. Revois la figure pour l'angle, et le sens de $\\vec g$ vers le bas avec $(Oy')$ vers le haut, qui impose $a'<0$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Signe de g oublié, pente mal calculée",
+   "categorie": "signe",
+   "retour": "Avec $(Oy')$ vers le haut, $a_{y'}=-g$, donc le coefficient de $x'^2$ doit être négatif : la parabole est tournée vers le bas. Vérifie aussi $b'=\\frac{v_{0y'}}{v_{0x'}}$ avec $\\alpha$ mesuré par rapport à la verticale.",
+   "plausible": true
+  },
+  "4": {
+   "erreur": "Option de remplissage",
+   "categorie": "autre",
+   "retour": "Cette option n'est atteinte par aucune erreur courante. Refais le calcul pas à pas : équations horaires de $x'(t)$ et $y'(t)$, puis élimination du temps, et compare avec les propositions.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 677
+}

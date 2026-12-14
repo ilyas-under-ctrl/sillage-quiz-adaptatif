@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Décroissance radioactive, nombre de demi-vies",
+ "astuces": [
+  {
+   "nom": "Loi de décroissance exponentielle",
+   "description": "La masse restante après une durée t vaut m0 multiplié par 2 puissance moins t sur la demi-vie, donc elle est divisée par 2 à chaque demi-vie écoulée.",
+   "role": "cle",
+   "etape": "Étape 1, écriture de la loi m(t) = m0 2^(-t/t1/2)"
+  },
+  {
+   "nom": "Calcul du nombre de demi-vies",
+   "description": "Diviser la durée écoulée par la demi-vie de chaque isotope pour obtenir le nombre entier de divisions par deux à appliquer.",
+   "role": "routine",
+   "etape": "Étapes 2 et 3, calcul de n pour le strontium puis pour le césium"
+  },
+  {
+   "nom": "Division par puissance de deux",
+   "description": "Diviser la masse initiale par 2 puissance n, où n est le nombre de demi-vies écoulées.",
+   "role": "routine",
+   "etape": "Étapes 2 et 3, calcul de la masse restante de chaque isotope"
+  },
+  {
+   "nom": "Addition des masses restantes",
+   "description": "Additionner les masses restantes des différents isotopes pour obtenir la masse totale demandée.",
+   "role": "routine",
+   "etape": "Étape 4, calcul de la masse totale restante"
+  }
+ ],
+ "prerequis": [
+  "Radioactivité",
+  "Demi-vie",
+  "Loi de décroissance radioactive",
+  "Puissances de 2"
+ ],
+ "piege": "Oublier que les produits de désintégration (yttrium 90, baryum 137) ne se comptent pas dans la masse restante, seuls le strontium 90 et le césium 137 restants sont à additionner.",
+ "_jetons_sortie": 601
+}

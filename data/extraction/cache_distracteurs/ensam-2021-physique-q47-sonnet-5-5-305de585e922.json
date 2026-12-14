@@ -1,0 +1,29 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Prend la f.é.m. E comme tension entre A et B",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as pris la tension du générateur pour $V_{AB}$ : le pont et $R_5$ répartissent cette tension, elle n'apparaît pas telle quelle entre A et B. Regarde plutôt ce qui est branché entre A et B et ce que devient le condensateur initialement déchargé à $t=0^+$.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Ignore la continuité de $u_C$ ; valeur obtenue sans condensateur court-circuit",
+   "categorie": "notion",
+   "retour": "Ce résultat vient d'un calcul de pont qui néglige le comportement du condensateur à l'instant initial. Rappelle-toi que $u_C$ est continue : que vaut-elle à $t=0^+$ si C est déchargé, et que devient alors $V_{AB}$ ?",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Ignore la continuité de $u_C$ ; valeur obtenue sans condensateur court-circuit",
+   "categorie": "notion",
+   "retour": "Cette valeur ne tient pas compte de la tension nulle d'un condensateur déchargé à $t=0^+$. Reprends le calcul pas à pas en utilisant la continuité de $u_C$ et la position de C entre A et B.",
+   "plausible": false
+  },
+  "4": {
+   "erreur": "Conclut qu'aucune proposition ne convient, par doute sur le régime transitoire",
+   "categorie": "raisonnement",
+   "retour": "Tu écartes toutes les propositions alors que l'une d'elles découle directement d'une propriété du condensateur à $t=0^+$. Utilise la continuité de la tension $u_C$ et regarde entre quels points C est branché.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 643
+}

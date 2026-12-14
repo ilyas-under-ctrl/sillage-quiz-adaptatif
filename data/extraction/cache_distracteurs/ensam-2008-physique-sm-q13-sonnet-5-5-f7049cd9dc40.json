@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Oubli que le courant est continu dans la bobine",
+   "categorie": "notion",
+   "retour": "Tu as retenu la croissance vers un plateau, mais ta courbe démarre à une valeur non nulle à $t=0$. Une bobine s'oppose aux variations brusques du courant : que vaut $i(0^+)$ sachant que $i(0^-)=0$ ?",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Confusion entre établissement et rupture du courant",
+   "categorie": "notion",
+   "retour": "Cette allure décroissante correspond à la rupture du courant, pas à sa fermeture. Ici l'interrupteur est fermé sur une source $E$ : le courant part de $0$ et augmente.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Courbe linéaire décroissante : régime exponentiel ignoré",
+   "categorie": "raisonnement",
+   "retour": "Une droite décroissante ne correspond à aucun régime d'un circuit $RL$ : la solution de $E=L\\frac{di}{dt}+(R+r)i$ est exponentielle, et croissante à la fermeture. Résous l'équation avec $i(0)=0$ et regarde son allure.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 436
+}

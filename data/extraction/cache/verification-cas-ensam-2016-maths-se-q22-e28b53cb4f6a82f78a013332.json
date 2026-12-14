@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx,y,z=symbols('x y z')\nn1=Matrix([1,1,1])\nn2=Matrix([1,-1,1])\nn=n1.cross(n2)\nA=Matrix([1,1,1])\nB=Matrix([Rational(-1,2),Rational(3,2),0])\nd=n.dot(B-A)/n.norm()\nR2=(A-B).dot(A-B)\nr2=R2-d**2\nC=B-(n.dot(B-A)/n.dot(n))*n\nreponse=(tuple(C),r2)\n# option 0 : centre (-1/4,3/2,1/4), r^2=55/8 -> faux ; B pas dans H -> pas grand cercle ; A dans H -> non vide\noption=3\n",
+ "remarque": "Le centre du cercle est (-1/4,3/2,-1/4) et r²=27/8, donc aucune des trois premières options n'est correcte (option 3)."
+}

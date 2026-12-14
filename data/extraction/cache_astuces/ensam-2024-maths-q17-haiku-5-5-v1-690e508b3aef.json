@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Somme d'une série géométrique dérivée (série de type Σ n xⁿ) par télescopage",
+ "astuces": [
+  {
+   "nom": "Somme partielle et décalage d'indice",
+   "description": "Multiplier la somme partielle par la raison puis décaler l'indice de la seconde somme pour aligner les termes de même puissance.",
+   "role": "cle",
+   "etape": "Étape 1 : calcul de S_n − (1/5)S_n en décalant l'indice"
+  },
+  {
+   "nom": "Télescopage des sommes",
+   "description": "Soustraire terme à terme deux sommes décalées pour que la plupart des termes s'annulent et ne reste qu'une somme simple.",
+   "role": "cle",
+   "etape": "Étape 2 : différence qui réduit la somme à Σ 1/5^k moins un terme résiduel"
+  },
+  {
+   "nom": "Somme géométrique finie",
+   "description": "Calculer la somme des premiers termes d'une suite géométrique à l'aide de la formule q(1−q^n)/(1−q).",
+   "role": "routine",
+   "etape": "Étape 3 : somme de 1/5^k pour k de 1 à n"
+  },
+  {
+   "nom": "Passage à la limite par croissances comparées",
+   "description": "Démontrer qu'un terme de la forme n/a^n tend vers 0 pour |a|>1 et passer à la limite dans l'égalité pour obtenir la valeur de la série.",
+   "role": "routine",
+   "etape": "Étape 4 : limites de 1/5^n et n/5^(n+1) en l'infini"
+  },
+  {
+   "nom": "Vérification par série dérivée",
+   "description": "Retrouver le résultat à partir de la formule classique Σ n xⁿ = x/(1−x)² pour |x|<1.",
+   "role": "routine",
+   "etape": "Vérification finale avec x = 1/5"
+  }
+ ],
+ "prerequis": [
+  "Suites géométriques",
+  "Sommes finies et calcul de sommes partielles",
+  "Séries numériques et convergence",
+  "Limites et croissances comparées",
+  "Séries géométriques dérivées"
+ ],
+ "piege": "Oublier le terme résiduel −n/5^(n+1) lors du télescopage ou ne pas justifier sa limite nulle avant de passer à la limite.",
+ "_jetons_sortie": 757
+}

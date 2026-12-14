@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Ce qu'il faut voir.** Si $f$ et $g$ ont le même sens de variation, $f+g$ garde ce sens. La question porte donc sur le cas où les deux fonctions varient en sens contraires.\n\n**Étape 2 — Contre-exemple.** Sur $\\mathbb{R}$, on prend $f(x)=e^x$, strictement croissante, et $g(x)=-x$, strictement décroissante. Ces deux fonctions sont monotones.\n\n**Étape 3 — Étude de la somme.** On pose $h(x)=e^x-x$. Alors $h'(x)=e^x-1$. Comme la fonction exponentielle est strictement croissante et vaut $1$ en $0$ :\n- $h'(x)<0$ si $x<0$ ;\n- $h'(x)>0$ si $x>0$.\n\nDonc $h$ est strictement décroissante sur $]-\\infty,0]$ et strictement croissante sur $[0,+\\infty[$.\n\n**Étape 4 — Vérification par des valeurs.** On a $h(-1)=e^{-1}+1\\approx1{,}37$, $h(0)=1$ et $h(1)=e-1\\approx1{,}72$. Les inégalités $h(-1)>h(0)$ et $h(0)<h(1)$ montrent que $h$ n'est ni croissante ni décroissante sur $\\mathbb{R}$.\n\n**Conclusion.** La somme de deux fonctions monotones n'est pas toujours monotone : la proposition est fausse. Le piège est la propriété vraie « somme de deux fonctions croissantes est croissante », qui exige le même sens de variation.\n\nRéponse : **B**",
+ "option": 1,
+ "reponse": "\\text{Faux}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 821
+}

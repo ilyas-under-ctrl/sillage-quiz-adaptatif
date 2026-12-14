@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Équation du second degré à coefficients complexes, discriminant réduit et parties imaginaires des racines",
+ "astuces": [
+  {
+   "nom": "Discriminant réduit",
+   "description": "Pour une équation az²+2b'z+c=0, on calcule Δ'=b'²−ac, qui évite les fractions et permet d'écrire les racines sous la forme (−b'±√Δ')/a.",
+   "role": "routine",
+   "etape": "Étape 1 : calcul de Δ' à partir de a, b' et c"
+  },
+  {
+   "nom": "Développement d'un carré complexe",
+   "description": "Développer (u+v)² en identifiant les termes u², 2uv et v², en gardant les coefficients complexes (ici (1+i)²=2i), afin de faire apparaître des simplifications.",
+   "role": "routine",
+   "etape": "Étape 1 : développement de (m+1+i)²"
+  },
+  {
+   "nom": "Racine carrée d'un discriminant négatif",
+   "description": "Lorsque le discriminant réduit s'écrit −X² avec X réel ou complexe, sa racine carrée est iX, ce qui donne des solutions de la forme (−b'±iX)/a.",
+   "role": "cle",
+   "etape": "Étape 2 : reconnaître Δ'=(im)² pour écrire les racines"
+  },
+  {
+   "nom": "Parties imaginaires après calcul",
+   "description": "Une fois les racines simplifiées sous la forme α+iβ avec α, β réels, lire la partie imaginaire β, en distinguant bien les coefficients réels et imaginaires du numérateur.",
+   "role": "routine",
+   "etape": "Étape 4 : extraction de Im(z₁) et Im(z₂) pour m réel"
+  },
+  {
+   "nom": "Produit remarquable",
+   "description": "Reconnaître (a+b)(a−b)=a²−b² pour simplifier un produit de deux facteurs linéaires en une expression plus compacte.",
+   "role": "routine",
+   "etape": "Étape 5 : calcul du produit (1+m)(1−m)"
+  }
+ ],
+ "prerequis": [
+  "Équation du second degré à coefficients complexes",
+  "Discriminant réduit",
+  "Racine carrée d'un complexe",
+  "Partie imaginaire d'un complexe",
+  "Identités remarquables"
+ ],
+ "piege": "Oublier le facteur 1/2 de chaque racine (donc 1/4 pour le produit) et se tromper de signe dans (1+m)(1−m), ce qui conduit aux propositions A, B ou D.",
+ "_jetons_sortie": 844
+}

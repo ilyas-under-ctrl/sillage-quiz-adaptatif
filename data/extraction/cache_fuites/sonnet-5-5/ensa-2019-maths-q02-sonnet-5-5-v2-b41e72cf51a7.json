@@ -1,0 +1,20 @@
+{
+ "options": {
+  "0": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "calcule $u_1$ et vérifie si la borne $\\frac13$ est atteinte. Un intervalle ouvert en $\\frac13$ ne convient pas."
+  },
+  "2": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  },
+  "3": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "$2k+n\\ge n+2$, donc la somme de $n$ termes est strictement inférieure à $1$."
+  }
+ },
+ "_jetons_sortie": 185
+}

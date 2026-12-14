@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Le dénominateur ne s'annule jamais.** Il faudrait $2a=0$ et $a^2-1=0$ en même temps, ce qui est impossible. Donc $z$ est défini pour tout réel $a$.\n\n**Étape 2 – Factorisations.** D'une part, $i(a-i)=ai-i^2=1+ai$. D'autre part, $(a-i)^2=a^2-1-2ai$, donc $i(a-i)^2=(a^2-1)i+2a$.\n\n**Étape 3 – Simplification.** On en déduit\n$$z=\\frac{i(a-i)}{i(a-i)^2}=\\frac{1}{a-i}.$$\nOn multiplie par le conjugué $a+i$ :\n$$z=\\frac{a+i}{a^2+1}=\\frac{a}{a^2+1}+\\frac{1}{a^2+1}\\,i.$$\n\n**Étape 4 – Condition d'imaginaire pur.** $z$ est imaginaire pur si et seulement si $\\mathrm{Re}(z)=\\dfrac{a}{a^2+1}=0$, c'est-à-dire $a=0$. La partie imaginaire vaut alors $\\dfrac{1}{a^2+1}\\neq 0$.\n\n**Étape 5 – Vérification.** Pour $a=0$ : $z=\\dfrac{1}{-i}=i$, qui est bien imaginaire pur.\n\n**Conclusion :** $a=0$.",
+ "option": null,
+ "reponse": "a=0",
+ "valeur_numerique": 0,
+ "confiance": 0.95,
+ "_jetons_sortie": 1019
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Traduire l'événement.** Le ballon est intact au bout de deux tirs si et seulement si le 1er tir échoue **et** le 2e tir échoue. Si le 1er tir réussit, le ballon est crevé.\n\n**Étape 2 — Probabilité d'un échec.** À chaque tir, la probabilité de crever le ballon est $0{,}2$. La probabilité de rater est donc la probabilité de l'événement contraire :\n$$P(\\text{échec}) = 1 - 0{,}2 = 0{,}8.$$\n\n**Étape 3 — Utiliser l'indépendance.** Les tirs sont indépendants, donc la probabilité de l'intersection est le produit des probabilités :\n$$P(\\text{intact après 2 tirs}) = 0{,}8 \\times 0{,}8 = 0{,}64.$$\n\n**Résultat :** la probabilité que le ballon soit intact au bout de deux tirs est $0{,}64$.",
+ "option": null,
+ "reponse": "0{,}64",
+ "valeur_numerique": 0.64,
+ "confiance": 0.97,
+ "_jetons_sortie": 404
+}

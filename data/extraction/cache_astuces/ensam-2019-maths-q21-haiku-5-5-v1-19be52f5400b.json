@@ -1,0 +1,51 @@
+{
+ "type_exercice": "Étude de fonction puissance x^x, minimum par réécriture exponentielle",
+ "astuces": [
+  {
+   "nom": "Écriture exponentielle",
+   "description": "Réécrire une puissance dont la base et l'exposant dépendent de la variable sous la forme e^{u(x)} pour pouvoir dériver.",
+   "role": "cle",
+   "etape": "Étape 1 : passage de x^x à e^{x ln x}"
+  },
+  {
+   "nom": "Dérivée d'une exponentielle composée",
+   "description": "Dériver e^{u} en écrivant (u')e^{u}, puis factoriser par l'exponentielle, toujours strictement positive.",
+   "role": "routine",
+   "etape": "Étape 2 : calcul de f'(x)"
+  },
+  {
+   "nom": "Dérivée d'un produit",
+   "description": "Dériver un produit de deux fonctions en appliquant (uv)' = u'v + uv'.",
+   "role": "routine",
+   "etape": "Étape 2 : calcul de u'(x) = ln x + 1"
+  },
+  {
+   "nom": "Étude de signe de la dérivée",
+   "description": "Déduire le sens de variation de f à partir du signe de sa dérivée, en isolant le facteur qui change de signe et en ignorant les facteurs strictement positifs.",
+   "role": "cle",
+   "etape": "Étape 3 : tableau de variations"
+  },
+  {
+   "nom": "Extremum global par variations",
+   "description": "Identifier le minimum global d'une fonction sur un intervalle à partir de son tableau de variations, en calculant la valeur au point de changement de monotonie.",
+   "role": "routine",
+   "etape": "Étape 4 : calcul de f(1/e)"
+  },
+  {
+   "nom": "Limite d'un produit x ln x",
+   "description": "Utiliser la limite classique x ln x → 0 en 0+ pour déterminer le comportement aux bornes de l'intervalle.",
+   "role": "routine",
+   "etape": "Remarque : limite en 0+"
+  }
+ ],
+ "prerequis": [
+  "Fonction exponentielle",
+  "Fonction logarithme népérien",
+  "Dérivée d'un produit",
+  "Dérivée de la composée e^u",
+  "Signe de la dérivée et variations",
+  "Limite de x ln x en 0+"
+ ],
+ "piege": "Oublier de passer par l'écriture exponentielle et tenter de dériver x^x comme une puissance fixe (x^n), ou confondre le minimum avec la valeur de x au point où il est atteint.",
+ "_jetons_sortie": 824
+}

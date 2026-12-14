@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Somme géométrique : produit par (1-q) et factorisation de 1-q^{n+1}",
+ "astuces": [
+  {
+   "nom": "Distributivité sur une somme",
+   "description": "Multiplier chaque terme d'une somme par le facteur extérieur pour écrire le produit comme différence de deux sommes décalées.",
+   "role": "routine",
+   "etape": "Développer le produit en deux sommes"
+  },
+  {
+   "nom": "Télescopage",
+   "description": "Aligner deux sommes décalées d'un rang afin que les termes intermédiaires s'annulent deux à deux et qu'il ne reste que les termes extrêmes.",
+   "role": "cle",
+   "etape": "Simplifier les termes q à q^n qui s'annulent"
+  },
+  {
+   "nom": "Formule de la somme géométrique",
+   "description": "Déduire la somme des termes consécutifs d'une suite géométrique en divisant par (1-q) lorsque la raison est différente de 1.",
+   "role": "routine",
+   "etape": "Remarque finale : expression de 1+q+...+q^n"
+  }
+ ],
+ "prerequis": [
+  "Distributivité",
+  "Notation des sommes",
+  "Suites géométriques",
+  "Puissances"
+ ],
+ "piege": "Se tromper sur l'exposant final : on obtient q^{n+1} et non q^n.",
+ "_jetons_sortie": 437
+}

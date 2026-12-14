@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Mise en équation.** On repère le mobile par l'abscisse $x$, comptée depuis la position d'équilibre $O$. À l'équilibre, les tensions des deux ressorts se compensent. Si le mobile se déplace de $x$, le ressort $R_1$ s'allonge de $x$ et le ressort $R_2$ se raccourcit de $x$ (ou l'inverse). Les deux ressorts exercent donc une force de rappel dirigée vers $O$ :\n$$F_1=-k_1x,\\qquad F_2=-k_2x.$$\n\n**Étape 2 – Deuxième loi de Newton.** On projette sur l'axe horizontal. Le poids et la réaction du plan sont verticaux et se compensent ; il n'y a pas de frottement. On obtient :\n$$m\\ddot{x}=-(k_1+k_2)x \\;\\Rightarrow\\; \\ddot{x}+\\frac{k_1+k_2}{m}x=0.$$\n\n**Étape 3 – Identification.** On reconnaît l'équation d'un oscillateur harmonique de pulsation propre $\\omega_0=\\sqrt{\\dfrac{k_1+k_2}{m}}$. Tout se passe comme avec un ressort unique de raideur $k_{eq}=k_1+k_2$ : les deux ressorts sont en « parallèle ».\n\n**Étape 4 – Fréquence.**\n$$f=\\frac{\\omega_0}{2\\pi}=\\frac{1}{2\\pi}\\sqrt{\\frac{k_1+k_2}{m}}.$$\n\n**Les autres options.** La raideur $\\dfrac{k_1k_2}{k_1+k_2}$ (option 1) correspond à deux ressorts accrochés bout à bout (en série), ce qui n'est pas le cas ici. Les options 2 et 3 font intervenir une différence de raideurs : c'est une erreur de signe, car les deux forces de rappel s'ajoutent.\n\n**Réponse : option 0.**",
+ "option": 0,
+ "reponse": "f=\\dfrac{1}{2\\pi}\\sqrt{\\dfrac{k_1+k_2}{m}}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 817
+}

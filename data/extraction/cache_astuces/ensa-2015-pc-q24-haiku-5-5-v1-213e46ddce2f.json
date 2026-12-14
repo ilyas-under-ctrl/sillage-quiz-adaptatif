@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Période, longueur d'onde et nature d'une onde (ultrasons, célérité donnée)",
+ "astuces": [
+  {
+   "nom": "Période par inverse de la fréquence",
+   "description": "La période d'une vibration périodique est l'inverse de sa fréquence, T = 1/f, à convertir dans les unités du SI.",
+   "role": "routine",
+   "etape": "Étape 1 : calcul de T à partir de f = 20 kHz"
+  },
+  {
+   "nom": "Relation longueur d'onde, célérité et fréquence",
+   "description": "La longueur d'onde est le produit de la célérité de l'onde par sa période, soit λ = v/f = vT.",
+   "role": "cle",
+   "etape": "Étape 2 : calcul de λ = v/f avec v = 1500 m/s"
+  },
+  {
+   "nom": "Contrôle des puissances de dix",
+   "description": "Vérifier l'ordre de grandeur du résultat en comparant avec les valeurs proposées, car une erreur de préfixe (kHz, µs) change le résultat d'un facteur 10 ou 1000.",
+   "role": "routine",
+   "etape": "Étape 3 : rejet de B, facteur 10 d'écart"
+  },
+  {
+   "nom": "Nature des ondes mécaniques et électromagnétiques",
+   "description": "Une onde mécanique (sonore ou ultrasonore) se propage dans un milieu matériel, alors que l'infrarouge est une onde électromagnétique qui se propage dans le vide.",
+   "role": "routine",
+   "etape": "Étape 4 : rejet de D, un sonar émet une onde mécanique"
+  }
+ ],
+ "prerequis": [
+  "Période et fréquence",
+  "Célérité et longueur d'onde",
+  "Ondes mécaniques et ultrasons",
+  "Spectre des ondes électromagnétiques",
+  "Conversion des préfixes (kilo, micro)"
+ ],
+ "piege": "Confondre 20 kHz avec 20 Hz ou oublier le préfixe micro, ce qui donne des longueurs d'onde ou des périodes fausses d'un facteur 10 ou 1000 ; la proposition B est le piège classique.",
+ "_jetons_sortie": 717
+}

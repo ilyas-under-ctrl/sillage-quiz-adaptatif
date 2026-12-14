@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Condition de roulement sans glissement.** Le point de contact $M$ de la roue avec le sol a une vitesse nulle :\n$$\\vec v_M=\\vec v_C+\\vec\\omega\\wedge\\overrightarrow{CM}=\\vec 0.$$\nOn en déduit $\\dot x = R\\,\\dot\\theta$, avec $\\omega=\\dot\\theta$ la vitesse angulaire de la roue.\n\n**Étape 2 – Intégration.** On prend $x=0$ lorsque $\\theta=0$. En intégrant, on obtient $x=R\\,\\theta$.\n\n**Étape 3 – Interprétation géométrique.** Sans glissement, la longueur de l'arc de la roue qui a été en contact avec le sol, $R\\theta$, est égale à la distance parcourue sur le sol. Le centre $C$ avance donc de :\n$$x = R\\,\\theta \\quad (\\theta \\text{ en radians}).$$",
+ "option": null,
+ "reponse": "x = R\\,\\theta",
+ "valeur_numerique": null,
+ "confiance": 0.9,
+ "_jetons_sortie": 412
+}

@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Inéquation trigonométrique à deux variables, minoration par somme de termes positifs",
+ "astuces": [
+  {
+   "nom": "Minoration par bornes trigonométriques",
+   "description": "Utiliser que les fonctions sinus et cosinus sont comprises entre -1 et 1 pour minorer ou majorer une somme de termes trigonométriques.",
+   "role": "cle",
+   "etape": "Étape 1 : minorer le membre de gauche par -1-2+3=0"
+  },
+  {
+   "nom": "Passage de l'inégalité à l'égalité",
+   "description": "Lorsqu'une expression est minorée par une constante et que l'inégalité demandée est dans le sens opposé, elle n'est satisfaite que lorsque l'expression atteint sa borne, donc l'inégalité devient une égalité.",
+   "role": "cle",
+   "etape": "Étape 2 : l'inéquation équivaut à l'égalité stricte à 0"
+  },
+  {
+   "nom": "Somme de termes positifs nulle",
+   "description": "Une somme de termes positifs ou nuls est nulle si et seulement si chacun de ses termes est nul ; on réécrit la somme sous la forme de termes positifs pour l'exploiter.",
+   "role": "routine",
+   "etape": "Étape 3 : réécriture en (sin x+1)+2(sin y+1) puis annulation de chaque terme"
+  },
+  {
+   "nom": "Résolution d'équation trigonométrique sur un intervalle",
+   "description": "Résoudre une équation du type sin t = constante sur un intervalle donné en utilisant le cercle trigonométrique ou la périodicité.",
+   "role": "routine",
+   "etape": "Étape 4 : résolution de sin t = -1 dans ]-π, π]"
+  }
+ ],
+ "prerequis": [
+  "fonctions sinus et cosinus, bornes -1 et 1",
+  "inégalités et encadrements",
+  "somme de termes positifs nulle",
+  "cercle trigonométrique et équations trigonométriques élémentaires",
+  "intervalles et périodicité de sinus"
+ ],
+ "piege": "Ne pas chercher à résoudre l'inéquation directement en multipliant ou en séparant les variables : il faut d'abord la minorer par une constante pour comprendre que seule l'égalité est possible.",
+ "_jetons_sortie": 761
+}

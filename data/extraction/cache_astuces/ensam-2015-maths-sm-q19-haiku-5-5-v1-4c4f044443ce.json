@@ -1,0 +1,40 @@
+{
+ "type_exercice": "Base d'un espace vectoriel de fonctions et coordonnées d'une primitive",
+ "astuces": [
+  {
+   "nom": "Liberté par annulation de combinaison",
+   "description": "Pour montrer qu'une famille est libre, on pose une combinaison linéaire nulle, on la simplifie par un facteur non nul, puis on identifie les coefficients (ou on évalue en des points bien choisis).",
+   "role": "cle",
+   "etape": "Étape 1 : simplification de (α+βx)e^{2x}=0 par e^{2x}≠0, puis α=β=0"
+  },
+  {
+   "nom": "Primitive par deviner-et-dériver",
+   "description": "Pour primitiver une fonction de la forme polynôme × exponentielle, on propose une primitive de même forme dont on fixe les coefficients en dérivant avec la formule du produit.",
+   "role": "cle",
+   "etape": "Étape 2 : (t/2 · e^{2t})' = (t+1/2)e^{2t}"
+  },
+  {
+   "nom": "Intégrale définie avec primitive",
+   "description": "Une intégrale définie d'une fonction de x se calcule en évaluant une primitive aux bornes, la borne inférieure fournissant une constante à soustraire.",
+   "role": "routine",
+   "etape": "Étape 3 : g(x) = [t/2 · e^{2t}]_0^x = x/2 · e^{2x}"
+  },
+  {
+   "nom": "Lecture des coordonnées dans une base",
+   "description": "Pour exprimer un élément de l'espace dans une base donnée, on identifie ses coefficients dans la combinaison linéaire des vecteurs de base, ce qui établit aussi son appartenance à l'espace.",
+   "role": "routine",
+   "etape": "Étape 4 : g = 0·f1 + 1/2·f2, donc coordonnées (0, 1/2)"
+  }
+ ],
+ "prerequis": [
+  "Espace vectoriel",
+  "Famille libre et génératrice",
+  "Base et coordonnées",
+  "Primitives",
+  "Dérivée d'un produit",
+  "Intégrale définie et théorème fondamental",
+  "Exponentielle"
+ ],
+ "piege": "Oublier le facteur 1/2 issu de la dérivée de e^{2t} lors de la recherche de la primitive conduit à la mauvaise coordonnée 1 au lieu de 1/2.",
+ "_jetons_sortie": 787
+}

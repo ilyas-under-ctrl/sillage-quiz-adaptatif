@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Mouvement circulaire uniforme, nature de l'accélération",
+ "astuces": [
+  {
+   "nom": "Décomposition dans le repère de Frenet",
+   "description": "Décomposer l'accélération en composante tangentielle (variation de la norme de la vitesse) et composante normale (variation de la direction de la vitesse) dans le repère de Frenet.",
+   "role": "cle",
+   "etape": "Étape 1 : écriture de l'accélération dans le repère de Frenet"
+  },
+  {
+   "nom": "Accélération tangentielle nulle",
+   "description": "Si la norme de la vitesse est constante, la dérivée de la vitesse est nulle et l'accélération se réduit à sa composante normale.",
+   "role": "routine",
+   "etape": "Étape 2 : mouvement uniforme, dv/dt = 0"
+  },
+  {
+   "nom": "Norme de l'accélération normale",
+   "description": "La norme de l'accélération normale vaut v²/R, elle dépend donc uniquement de la vitesse et du rayon de la trajectoire.",
+   "role": "routine",
+   "etape": "Étape 3 : calcul de la valeur de l'accélération"
+  },
+  {
+   "nom": "Élimination par contre-exemple physique",
+   "description": "Vérifier chaque proposition en comparant avec la nature du mouvement : un vecteur tournant n'est pas constant, une accélération non nulle est attendue sur une trajectoire courbe.",
+   "role": "routine",
+   "etape": "Étape 4 : élimination des propositions A, B et C"
+  }
+ ],
+ "prerequis": [
+  "Repère de Frenet",
+  "Accélération en coordonnées intrinsèques",
+  "Mouvement uniforme",
+  "Vecteur vitesse tangent à la trajectoire",
+  "Accélération centripète"
+ ],
+ "piege": "Confondre mouvement circulaire uniforme et accélération nulle : l'accélération est nulle seulement dans un mouvement rectiligne uniforme, alors qu'ici elle est centripète de norme v²/R non nulle.",
+ "_jetons_sortie": 675
+}

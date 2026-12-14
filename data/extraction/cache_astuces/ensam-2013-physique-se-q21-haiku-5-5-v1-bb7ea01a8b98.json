@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Décharge d'un condensateur dans une résistance (circuit RC libre)",
+ "astuces": [
+  {
+   "nom": "Loi d'additivité des tensions",
+   "description": "Deux dipôles branchés entre les mêmes nœuds ont la même tension à leurs bornes.",
+   "role": "routine",
+   "etape": "Écrire u_R2 = u_C2 car C2 et R2 sont en parallèle sur la même branche fermée"
+  },
+  {
+   "nom": "Relation courant-charge du condensateur",
+   "description": "Le courant dans un condensateur est la dérivée de sa charge, avec le signe imposé par le sens de décharge.",
+   "role": "cle",
+   "etape": "Exprimer i2 = -C2 du_C2/dt puisque la charge de C2 diminue"
+  },
+  {
+   "nom": "Loi d'Ohm aux bornes d'un conducteur",
+   "description": "La tension aux bornes d'un conducteur ohmique est proportionnelle au courant qui le traverse.",
+   "role": "routine",
+   "etape": "Écrire u_R2 = R2 i2 et combiner avec les relations précédentes"
+  },
+  {
+   "nom": "Équation différentielle du premier ordre",
+   "description": "Mettre la relation obtenue sous forme normalisée et identifier la constante de temps τ = RC.",
+   "role": "routine",
+   "etape": "Diviser par R2C2 pour obtenir la forme du_C2/dt + u_C2/(R2C2) = 0"
+  }
+ ],
+ "prerequis": [
+  "Condensateur : q = Cu et i = dq/dt",
+  "Loi d'Ohm",
+  "Loi des mailles",
+  "Équation différentielle du premier ordre",
+  "Constante de temps RC"
+ ],
+ "piege": "Ne pas oublier le signe moins : dans la décharge, le courant i2 est orienté contre la convention récepteur du condensateur, donc i2 = -C2 du/dt.",
+ "_jetons_sortie": 640
+}

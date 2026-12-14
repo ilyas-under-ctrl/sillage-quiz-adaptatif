@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = Symbol('x', real=True)\nf = Rational(3,5)**x + Rational(4,5)**x - 1\nv = simplify(f.subs(x, 2))\nsol = nsolve(f, x, 1.5)\nreponse = FiniteSet(2) if (v == 0 and abs(sol-2) < 1e-9) else None\n",
+ "remarque": "En divisant par 5^x, la fonction (3/5)^x+(4/5)^x est strictement décroissante, donc la solution x=2 est unique."
+}

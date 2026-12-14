@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = Symbol('x')\nP = Poly(x**3 + 2*x - 1, x)\nr = P.all_roots()\nX = sum(t**3 for t in r)\nreponse = nsimplify(simplify(N(X, 50).as_real_imag()[0]), rational=True)\n",
+ "remarque": "La somme des cubes vaut 3 (x^3 = 1-2x et somme des racines nulle) ; le programme la recalcule numériquement avec les racines."
+}

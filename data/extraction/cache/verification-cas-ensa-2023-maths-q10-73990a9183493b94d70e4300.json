@@ -1,0 +1,4 @@
+{
+ "programme": "x = Symbol('x')\nvaleurs = [2, 3, Rational(1,2)]\nok = True\nfor a in valeurs:\n    v = Integral(log(x)/(1+x**2), (x, 1/a, a)).evalf(30)\n    if abs(v) > 1e-15:\n        ok = False\nreponse = 0 if ok else None\noption = 2",
+ "remarque": "Le changement de variable x→1/x montre que l'intégrale est égale à son opposée, donc nulle ; vérifié numériquement pour plusieurs valeurs de α."
+}

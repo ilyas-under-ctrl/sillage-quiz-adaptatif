@@ -1,0 +1,32 @@
+{
+ "type_exercice": "Retard temporel d'un point d'une corde par rapport à la source, onde progressive",
+ "astuces": [
+  {
+   "nom": "Retard temporel par distance et célérité",
+   "description": "Le retard d'un point par rapport à la source est le temps mis par l'onde pour parcourir la distance source-point à la vitesse de propagation, soit tau = d / v.",
+   "role": "cle",
+   "etape": "Étape 1 : écrire tau = SM1 / v, définition du retard."
+  },
+  {
+   "nom": "Lecture de distance sur un graphe",
+   "description": "Relever sur l'axe des abscisses la position de la source et celle du point étudié pour en déduire la distance qui les sépare.",
+   "role": "routine",
+   "etape": "Étape 2 : lire S en x = 0 et M1 en x = 30 cm, d'où SM1 = 30 cm."
+  },
+  {
+   "nom": "Conversion d'unités cohérentes",
+   "description": "Convertir les distances en mètres avant d'appliquer la formule avec une vitesse en m/s, puis exprimer le temps en millisecondes si nécessaire.",
+   "role": "routine",
+   "etape": "Étape 3 : passer 30 cm en 0,30 m, puis obtenir 0,06 s = 60 ms."
+  }
+ ],
+ "prerequis": [
+  "Onde progressive",
+  "Célérité d'une onde",
+  "Retard temporel",
+  "Conversion d'unités",
+  "Lecture graphique"
+ ],
+ "piege": "Oublier de convertir les centimètres en mètres, ce qui conduit aux valeurs fausses 6,0 ms ou 0,60 ms.",
+ "_jetons_sortie": 541
+}

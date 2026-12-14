@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Décomposer la fraction.** On écrit le numérateur en faisant apparaître le dénominateur :\n$$\\frac{1-x^2}{1+x^2}=\\frac{2-(1+x^2)}{1+x^2}=\\frac{2}{1+x^2}-1.$$\n\n**Étape 2 — Primitive.** Une primitive de $\\frac{1}{1+x^2}$ est $\\arctan x$. Une primitive de la fonction est donc $2\\arctan x - x$.\n\n**Étape 3 — Calcul de l'intégrale.**\n$$\\int_0^1 \\frac{1-x^2}{1+x^2}\\,dx=\\big[2\\arctan x - x\\big]_0^1=2\\cdot\\frac{\\pi}{4}-1-0=\\frac{\\pi}{2}-1.$$\n\n**Étape 4 — Vérification du signe.** Sur $[0,1]$, l'intégrande est positive, donc l'intégrale aussi. On a bien $\\frac{\\pi}{2}-1\\approx 0{,}571>0$.\n\n**Élimination des autres options.**\n- C ($\\frac{\\pi}{4}-1$) est négative : c'est l'erreur classique de l'oubli du facteur 2 devant $\\arctan$.\n- D est négative, donc exclue.\n- A ($\\frac{\\pi}{2}+1$) dépasse 1, ce qui est impossible car l'intégrande est inférieure ou égale à 1 sur un intervalle de longueur 1.\n\n**Réponse : B**",
+ "option": 1,
+ "reponse": "\\frac{\\pi}{2}-1",
+ "valeur_numerique": 0.5708,
+ "confiance": 0.99,
+ "_jetons_sortie": 692
+}

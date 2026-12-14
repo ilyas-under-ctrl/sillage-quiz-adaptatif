@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Mouvement vertical de deux mobiles, chute libre et lancer vertical, condition de rencontre",
+ "astuces": [
+  {
+   "nom": "Orientation de l'axe et signe de la vitesse",
+   "description": "Choisir un axe vertical orienté, écrire la vitesse de chaque mobile avec son signe, puis prendre la norme pour comparer les grandeurs.",
+   "role": "routine",
+   "etape": "Étapes 1 et 2 : écriture de v_A(t) et v_B(t)"
+  },
+  {
+   "nom": "Équations horaires de chute libre",
+   "description": "Sous la seule action de la pesanteur, la vitesse varie linéairement avec le temps à l'accélération -g, et un lancer avec vitesse initiale suit la même loi décalée de v_0.",
+   "role": "routine",
+   "etape": "Étapes 1 et 2 : v_A(t)=-gt et v_B(t)=v_0-gt"
+  },
+  {
+   "nom": "Traduction d'une condition de rencontre en équation",
+   "description": "Traduire une relation imposée entre grandeurs à un instant donné en une équation d'inconnue le temps, puis la résoudre algébriquement.",
+   "role": "cle",
+   "etape": "Étape 3 : gt_c = 2(v_0 - g t_c) puis résolution"
+  },
+  {
+   "nom": "Analyse dimensionnelle",
+   "description": "Vérifier qu'une expression littérale obtenue a la dimension attendue de la grandeur recherchée afin d'éliminer les réponses fausses.",
+   "role": "routine",
+   "etape": "Étape 4 : vérification de l'homogénéité en secondes"
+  },
+  {
+   "nom": "Vérification de domaine de validité",
+   "description": "S'assurer que la solution trouvée est cohérente avec le cadre physique, par exemple que le mobile est encore dans la phase de montée à l'instant trouvé.",
+   "role": "routine",
+   "etape": "Étape 4 : contrôle t_c < v_0/g"
+  }
+ ],
+ "prerequis": [
+  "Cinématique du point",
+  "Chute libre",
+  "Mouvement rectiligne uniformément varié",
+  "Vecteur vitesse et norme",
+  "Analyse dimensionnelle",
+  "Résolution d'équation du premier degré"
+ ],
+ "piege": "Confondre la condition v_a = 2v_b avec v_b = 2v_a, ce qui conduit à l'option D, ou oublier que la vitesse de B est v_0 - gt et non gt.",
+ "_jetons_sortie": 832
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Forme indéterminée.** Quand $x\\to0$, on a $e^{x^2}\\to1$ et $\\cos x\\to1$. Le numérateur tend donc vers $0$, comme le dénominateur : c'est une forme $\\frac{0}{0}$.\n\n**Étape 2 — Développements limités à l'ordre 2 en $0$.** On part de $e^u=1+u+o(u)$ avec $u=x^2$, ce qui donne $e^{x^2}=1+x^2+o(x^2)$. Par ailleurs, $\\cos x=1-\\frac{x^2}{2}+o(x^2)$.\n\n**Étape 3 — Numérateur.**\n$$e^{x^2}-\\cos x=x^2+\\frac{x^2}{2}+o(x^2)=\\frac{3}{2}x^2+o(x^2).$$\n\n**Étape 4 — Quotient.**\n$$f(x)=\\frac{\\frac{3}{2}x^2+o(x^2)}{2x^2}=\\frac{3}{4}+o(1).$$\n\n**Étape 5 — Vérification sans développements limités.** On écrit\n$$f(x)=\\frac12\\left(\\frac{e^{x^2}-1}{x^2}+\\frac{1-\\cos x}{x^2}\\right).$$\nOn utilise deux limites usuelles : $\\frac{e^{x^2}-1}{x^2}\\to1$ et $\\frac{1-\\cos x}{x^2}\\to\\frac12$. On obtient\n$$\\lim_{x\\to0}f(x)=\\frac12\\left(1+\\frac12\\right)=\\frac34.$$\n\n**Piège classique :** oublier le signe moins devant $\\cos x$. On trouverait alors $1-\\frac12$ au lieu de $1+\\frac12$, soit la valeur fausse $\\frac14$.\n\n**Conclusion :** $\\lim_{x\\to0}f(x)=\\frac34$.",
+ "option": null,
+ "reponse": "\\frac{3}{4}",
+ "valeur_numerique": 0.75,
+ "confiance": 0.98,
+ "_jetons_sortie": 843
+}

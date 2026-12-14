@@ -1,0 +1,46 @@
+{
+ "type_exercice": "Composition de fonctions par morceaux, déterminer une fonction inconnue via la réciproque",
+ "astuces": [
+  {
+   "nom": "Étude de bijectivité par morceaux",
+   "description": "Pour une fonction définie par morceaux, étudier la monotonie de chaque morceau et vérifier que les intervalles image sont disjoints et se raccordent, afin de conclure à une bijection sur son image.",
+   "role": "cle",
+   "etape": "Étape 1 : étude de g et de son image sur ]0,+∞["
+  },
+  {
+   "nom": "Inversion de fonction par morceaux",
+   "description": "Pour une bijection définie par morceaux, inverser chaque morceau séparément en résolvant l'équation y = g(t) sur le domaine correspondant à l'intervalle image de ce morceau.",
+   "role": "cle",
+   "etape": "Étape 2 : calcul de g^{-1}(y) avec ln y et y²−1"
+  },
+  {
+   "nom": "Résolution de f par composition inverse",
+   "description": "Si g∘f = h avec g bijective, alors f = g^{-1}∘h ; on applique donc la réciproque de g à l'expression imposée et on traite à nouveau les cas selon l'intervalle d'appartenance.",
+   "role": "cle",
+   "etape": "Étape 4 : f(x) = g^{-1}(2|x|) avec disjonction des cas"
+  },
+  {
+   "nom": "Domaine de définition par contrainte d'image",
+   "description": "Déterminer le domaine de f en imposant que la valeur de la composée appartienne à l'ensemble image de g, ce qui exclut les valeurs non atteintes.",
+   "role": "routine",
+   "etape": "Étape 3 : exclusion de x = 0"
+  },
+  {
+   "nom": "Vérification par recomposition",
+   "description": "Vérifier la formule obtenue en recalculant g(f(x)) dans chaque cas et en contrôlant le signe de f pour choisir la bonne branche de g.",
+   "role": "routine",
+   "etape": "Vérification finale dans les deux cas"
+  }
+ ],
+ "prerequis": [
+  "Fonctions par morceaux",
+  "Monotonie et bijection",
+  "Fonction réciproque",
+  "Exponentielle et logarithme népérien",
+  "Fonction racine carrée",
+  "Valeur absolue",
+  "Composition de fonctions"
+ ],
+ "piege": "Oublier de vérifier le domaine : en x = 0 la composée vaut 0, valeur que g n'atteint jamais, donc f n'existe pas en 0 ; et ne pas utiliser la branche de g^{-1} correspondant au bon intervalle image.",
+ "_jetons_sortie": 877
+}

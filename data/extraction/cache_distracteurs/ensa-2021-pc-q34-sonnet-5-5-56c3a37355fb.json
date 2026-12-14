@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Aucune erreur typique ne mène à 13,5 mm ; valeur de remplissage",
+   "categorie": "autre",
+   "retour": "Cette valeur ne vient pas d'une erreur courante. Refais le calcul pas à pas : relie $\\theta=\\lambda/a$ à la demi-largeur $L/2$ sur l'écran, puis convertis soigneusement les unités.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Aucune erreur typique ne mène à 17,5 mm ; valeur de remplissage",
+   "categorie": "autre",
+   "retour": "Cette valeur ne s'obtient par aucune erreur classique. Reprends le calcul : écris $\\theta=\\lambda/a$, puis $\\theta=\\dfrac{L/2}{D}$, et vérifie les puissances de dix.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Aucune erreur typique ne mène à 19,5 mm ; valeur de remplissage",
+   "categorie": "autre",
+   "retour": "Cette valeur ne correspond à aucune erreur courante. Refais le calcul en distinguant bien la demi-largeur de la largeur totale de la tache centrale, et contrôle tes conversions en mètres.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 447
+}

@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "A confondu « premier jet face » avec « au moins un face »",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as conditionné sur « au moins un face », soit 3 issues, alors que l'énoncé fixe le résultat du premier jet. Relis la condition : seules les issues commençant par face restent possibles.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Probabilité conditionnelle confondue avec $P(FF)$, condition ignorée",
+   "categorie": "notion",
+   "retour": "Tu as calculé $P(A\\cap B)$ sans diviser par $P(B)$, donc sans tenir compte de l'information donnée. Rappelle-toi que $P_B(A)=\\dfrac{P(A\\cap B)}{P(B)}$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Aucune erreur typique ; probablement un remplissage ou un complément mal fait",
+   "categorie": "autre",
+   "retour": "Cette valeur ne vient d'aucune méthode courante. Refais le calcul pas à pas : liste les issues compatibles avec « le premier jet donne face » et compte celles qui réalisent « deux fois face ».",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 428
+}

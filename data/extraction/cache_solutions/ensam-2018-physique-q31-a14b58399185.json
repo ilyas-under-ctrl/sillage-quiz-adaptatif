@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Formule utilisée.** L'énergie électrique emmagasinée dans un condensateur de capacité $C$ chargé sous la tension $U$ est :\n$$\\varepsilon_0=\\frac{1}{2}C_2U^2$$\n\n**Étape 2 – Application numérique.** Avec $C_2 = 10\\ \\mu\\mathrm F = 10^{-5}\\ \\mathrm F$ et $U = 20\\ \\mathrm V$ :\n$$\\varepsilon_0=\\frac{1}{2}\\times 10^{-5}\\times (20)^2=\\frac{1}{2}\\times 10^{-5}\\times 400=2\\cdot10^{-3}\\ \\mathrm J$$\n\n**Étape 3 – Conclusion.** On retient l'option 0 : $\\varepsilon_0 = 2\\cdot10^{-3}\\ \\mathrm J$.\n\n**Pièges à éviter :**\n- $4\\cdot10^{-3}\\ \\mathrm J$ correspond à l'oubli du facteur $\\frac{1}{2}$.\n- $10^{-4}\\ \\mathrm J$ correspond à l'oubli du carré : $\\frac{1}{2}C U$ au lieu de $\\frac{1}{2}C U^2$.\n- Les fréquences indiquées par le fréquencemètre ne servent pas pour cette question : elles concernent la suite de l'exercice.",
+ "option": 0,
+ "reponse": "\\varepsilon_0 = 2\\cdot10^{-3}\\ \\mathrm{J}",
+ "valeur_numerique": 0.002,
+ "confiance": 0.97,
+ "_jetons_sortie": 606
+}

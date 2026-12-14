@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = Symbol('x')\ny = (5 - x)/2\nf = x**2 + y**2\nsol = solve(diff(f, x), x)\nreponse = simplify(f.subs(x, sol[0]))",
+ "remarque": "On substitue y = (5 - x)/2, on dérive et on trouve le minimum 5 atteint en (1, 2)."
+}

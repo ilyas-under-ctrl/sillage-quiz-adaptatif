@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Hauteur de D mal calculée, avec sin α ou a(1+cos α) mal combinés",
+   "categorie": "formule",
+   "retour": "Revois la géométrie de l'arc : D est à la hauteur $a - a\\cos\\alpha$ au-dessus de la piste. Une autre combinaison de $\\sin\\alpha$ ou $\\cos\\alpha$ donne un résultat faux ; refais le calcul pas à pas.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Hauteur prise égale à a, facteur (1−cos α) oublié",
+   "categorie": "formule",
+   "retour": "Tu as pris $h = a$ comme si D était au sommet du cercle. Or D est à l'angle $\\alpha$ : exprime sa hauteur avec $a(1-\\cos\\alpha)$ avant d'appliquer le théorème de l'énergie cinétique.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Hauteur de D fausse (a cos α /2 au lieu de a(1−cos α))",
+   "categorie": "formule",
+   "retour": "Ta hauteur de D est fausse : la hauteur d'un point d'un arc de centre $O$ est $a - a\\cos\\alpha$ (distance verticale entre $O$ et le point, retranchée de $a$). Refais la figure et recalcule $h_D$ avant d'appliquer le théorème de l'énergie cinétique.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 514
+}

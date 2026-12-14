@@ -1,0 +1,46 @@
+{
+ "type_exercice": "Oscillateur mécanique à ressort avec poulie, énergie et inertie équivalente",
+ "astuces": [
+  {
+   "nom": "Liaison cinématique par inextensibilité",
+   "description": "Relier les déplacements de deux points d'un câble inextensible et les vitesses angulaires d'une poulie qui s'enroule sans glisser.",
+   "role": "cle",
+   "etape": "Étape 1 : établir x = 2y et θ̇ = ẋ/R"
+  },
+  {
+   "nom": "Énergie cinétique avec inertie de rotation",
+   "description": "Ajouter à l'énergie cinétique de translation le terme ½Jθ̇² d'une poulie en rotation, en exprimant tout en fonction d'une seule vitesse.",
+   "role": "cle",
+   "etape": "Étape 2 : écrire Ec en fonction de ẏ, obtenir la masse équivalente"
+  },
+  {
+   "nom": "Masse réduite équivalente",
+   "description": "Ramener l'ensemble des éléments en mouvement à une masse unique équivalente pour la coordonnée choisie.",
+   "role": "routine",
+   "etape": "Étape 5 : calculer m + 4J/R² = 37,8 kg"
+  },
+  {
+   "nom": "Conservation de l'énergie mécanique",
+   "description": "Dans un système conservatif, écrire que la dérivée temporelle de l'énergie mécanique totale est nulle pour obtenir l'équation différentielle.",
+   "role": "routine",
+   "etape": "Étape 4 : dériver Em et obtenir l'équation en ÿ et y"
+  },
+  {
+   "nom": "Pulsation et période propres",
+   "description": "Identifier la pulsation propre à partir de l'équation de l'oscillateur harmonique puis en déduire la période T0 = 2π/ω0.",
+   "role": "routine",
+   "etape": "Étapes 5 et 6 : ω0 ≈ 32,5 rad/s puis T0 ≈ 0,193 s"
+  }
+ ],
+ "prerequis": [
+  "Énergie cinétique de rotation",
+  "Moment d'inertie",
+  "Roulement sans glissement",
+  "Énergie potentielle élastique",
+  "Conservation de l'énergie mécanique",
+  "Oscillateur harmonique",
+  "Pulsation et période propres"
+ ],
+ "piege": "Oublier le facteur 2 entre x et y (raideur effective 4k et non k) ou négliger l'inertie de la poulie A (J/R²) fausse la période.",
+ "_jetons_sortie": 824
+}

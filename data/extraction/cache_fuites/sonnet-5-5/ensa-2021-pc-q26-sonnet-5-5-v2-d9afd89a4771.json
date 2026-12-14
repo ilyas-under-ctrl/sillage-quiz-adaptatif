@@ -1,0 +1,20 @@
+{
+ "options": {
+  "0": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  },
+  "1": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Ton coefficient est cohérent, mais le signe du terme en $i$ ne l'est pas avec la courbe sinusoïdale de la figure : un signe moins donnerait des solutions exponentielles."
+  },
+  "3": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "reprends $L\\frac{d^2i}{dt^2}+\\frac{i}{C}=0$ et regarde par quoi tu divises chaque terme."
+  }
+ },
+ "_jetons_sortie": 212
+}

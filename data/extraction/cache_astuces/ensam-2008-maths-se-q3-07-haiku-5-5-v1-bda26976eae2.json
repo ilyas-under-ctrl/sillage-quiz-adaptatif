@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Domaine de définition d'une composée de fonctions",
+ "astuces": [
+  {
+   "nom": "Conditions d'existence du logarithme",
+   "description": "Pour que ln(f(x)) existe, il faut f(x) strictement positive, ce qui impose de résoudre une inéquation de signe.",
+   "role": "cle",
+   "etape": "Étape 1 : imposer (x+1)/(x-1) > 0 pour u∘v"
+  },
+  {
+   "nom": "Tableau de signes d'un quotient",
+   "description": "Étudier le signe d'un quotient de facteurs affines à partir des racines de chaque facteur et de leur ordre sur la droite réelle.",
+   "role": "routine",
+   "etape": "Étape 2 : déterminer le signe de (x+1)/(x-1)"
+  },
+  {
+   "nom": "Domaine d'une fonction composée",
+   "description": "Pour g∘f, le domaine est formé des x du domaine de f tels que f(x) appartienne au domaine de g, ce qui impose de tenir compte des deux restrictions successives.",
+   "role": "cle",
+   "etape": "Étape 3 : combiner x>0 et ln x ≠ 1 pour v∘u"
+  },
+  {
+   "nom": "Contre-exemple pour infirmer une égalité",
+   "description": "Pour montrer que deux ensembles sont différents, il suffit d'exhiber un élément appartenant à l'un et pas à l'autre.",
+   "role": "routine",
+   "etape": "Étape 4 : choisir x = -2 comme témoin"
+  }
+ ],
+ "prerequis": [
+  "Fonction logarithme népérien",
+  "Fonction composée",
+  "Signe d'une fonction affine et d'un quotient",
+  "Ensemble de définition",
+  "Inéquations"
+ ],
+ "piege": "Ne pas oublier que ln x n'est défini que pour x > 0 dans v∘u, et que la composée u∘v ne se limite pas au domaine de v mais aussi à la positivité de son image.",
+ "_jetons_sortie": 654
+}

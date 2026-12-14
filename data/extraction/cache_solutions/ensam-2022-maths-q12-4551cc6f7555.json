@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Minorer le membre de gauche.** Pour tous réels $x$ et $y$, on a $\\sin(x)\\ge -1$ et $\\sin(y)\\ge -1$. On en déduit :\n$$\\sin(x)+2\\sin(y)+3\\ge -1-2+3=0.$$\n\n**Étape 2 — Se ramener à une égalité.** Le membre de gauche est toujours positif ou nul. L'inéquation $\\sin(x)+2\\sin(y)+3\\le 0$ équivaut donc à l'égalité $\\sin(x)+2\\sin(y)+3=0$.\n\n**Étape 3 — Cas d'égalité.** On a $\\sin(x)+2\\sin(y)+3=(\\sin x+1)+2(\\sin y+1)$. C'est une somme de deux termes positifs. Elle est nulle si et seulement si chacun des deux termes est nul, c'est-à-dire $\\sin(x)=-1$ et $\\sin(y)=-1$.\n\n**Étape 4 — Résolution dans $]-\\pi,\\pi]$.** Dans cet intervalle, l'équation $\\sin t=-1$ admet pour seule solution $t=-\\dfrac{\\pi}{2}$.\n\n**Conclusion.** L'inéquation admet une unique solution dans $]-\\pi,\\pi]^2$ : le couple $\\left(-\\dfrac{\\pi}{2},-\\dfrac{\\pi}{2}\\right)$.",
+ "option": null,
+ "reponse": "\\text{une unique solution : } (x,y)=\\left(-\\frac{\\pi}{2},-\\frac{\\pi}{2}\\right)",
+ "valeur_numerique": 1,
+ "confiance": 0.85,
+ "_jetons_sortie": 792
+}

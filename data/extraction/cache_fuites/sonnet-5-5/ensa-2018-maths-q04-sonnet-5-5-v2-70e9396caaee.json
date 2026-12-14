@@ -1,0 +1,20 @@
+{
+ "options": {
+  "1": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  },
+  "2": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Compte aussi les $n$ termes de $\\sum_{k=n+1}^{2n}\\frac1k$ et minore chacun par son plus petit dénominateur."
+  },
+  "3": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Chaque terme $\\frac1k$ est au moins égal à $\\frac1{2n}$"
+  }
+ },
+ "_jetons_sortie": 377
+}

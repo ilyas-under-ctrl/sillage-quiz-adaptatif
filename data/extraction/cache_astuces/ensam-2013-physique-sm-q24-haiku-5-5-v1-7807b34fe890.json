@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Partage de charges entre condensateurs en parallèle (régime permanent)",
+ "astuces": [
+  {
+   "nom": "Conservation de la charge",
+   "description": "Lorsque des armatures isolées du reste du circuit sont reliées entre elles, la somme algébrique des charges de cet ensemble reste constante.",
+   "role": "cle",
+   "etape": "Écriture de Q2 + Q3 = Q2(t0) + Q3(t0) après le basculement de k2"
+  },
+  {
+   "nom": "Condensateurs en parallèle",
+   "description": "Des condensateurs dont les armatures correspondantes sont reliées ont la même tension à leurs bornes.",
+   "role": "routine",
+   "etape": "Identification du montage en parallèle isolé du reste du circuit"
+  },
+  {
+   "nom": "Régime permanent en courant continu",
+   "description": "En régime permanent continu, le courant est nul dans les branches contenant des condensateurs, donc la tension aux bornes de chaque condensateur est fixée par les autres éléments du circuit.",
+   "role": "routine",
+   "etape": "Justification de l'égalité des tensions U2 = U3 en régime permanent"
+  },
+  {
+   "nom": "Relation charge-tension d'un condensateur",
+   "description": "La charge d'un condensateur est le produit de sa capacité par la tension à ses bornes (Q = C·u).",
+   "role": "routine",
+   "etape": "Passage de l'égalité des tensions à Q2 = (C2/C3)·Q3"
+  },
+  {
+   "nom": "Résolution d'équation linéaire",
+   "description": "Substitution d'une relation linéaire entre inconnues dans une équation de conservation, puis isolement de l'inconnue.",
+   "role": "routine",
+   "etape": "Report dans la conservation et isolement de Q3"
+  }
+ ],
+ "prerequis": [
+  "Charge et tension d'un condensateur",
+  "Association de condensateurs en parallèle",
+  "Conservation de la charge électrique",
+  "Régime permanent en continu",
+  "Bilan énergétique dans un circuit RC"
+ ],
+ "piege": "Conserver l'énergie au lieu de la charge : c'est la charge totale des armatures reliées qui se conserve, l'énergie est en partie dissipée par effet Joule.",
+ "_jetons_sortie": 744
+}

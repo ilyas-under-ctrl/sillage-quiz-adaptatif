@@ -1,0 +1,8 @@
+{
+ "solution": "**1. Équations horaires.** On prend un axe vertical vers le haut, d'origine au sol.\n- Balle A : $z_A=H-\\dfrac{1}{2}gt^2$. Sa vitesse en norme vaut $v_a=gt$.\n- Balle B : $z_B=v_0t-\\dfrac{1}{2}gt^2$. Sa vitesse vaut $v_b=v_0-gt$ tant qu'elle monte.\n\n**2. Instant de la collision.** La collision a lieu quand $z_A=z_B$, soit $H=v_0t_c$. On obtient $t_c=\\dfrac{H}{v_0}$. Les deux balles ont la même accélération, donc leur vitesse relative $v_0$ reste constante.\n\n**3. Condition sur les vitesses.** La condition $v_a=2v_b$ s'écrit $gt_c=2(v_0-gt_c)$. On en déduit $t_c=\\dfrac{2v_0}{3g}$.\n\n**4. Vitesse initiale.** En égalant les deux expressions de $t_c$ : $\\dfrac{H}{v_0}=\\dfrac{2v_0}{3g}$. Donc $v_0^2=\\dfrac{3gH}{2}$.\n\n**5. Hauteur de la collision.** $h=z_B(t_c)=v_0t_c-\\dfrac{1}{2}gt_c^2$.\nAvec $t_c=\\dfrac{2v_0}{3g}$ :\n$$h=\\dfrac{2v_0^2}{3g}-\\dfrac{2v_0^2}{9g}=\\dfrac{4v_0^2}{9g}.$$\nEn remplaçant $v_0^2=\\dfrac{3gH}{2}$, on obtient $h=\\dfrac{2H}{3}$, donc $3gh=2gH$.\n\n**6. Comparaison avec les propositions.**\n$$\\dfrac{gH+3gh}{2}=\\dfrac{gH+2gH}{2}=\\dfrac{3gH}{2}=v_0^2.$$\nC'est la proposition B.\n\n**7. Options écartées.**\n- A, C et D ne sont pas homogènes : on y additionne des grandeurs de dimensions différentes.\n- L'hypothèse « B déjà en descente » ($v_b=gt-v_0$) mène à $h=0$, c'est-à-dire une collision au sol, ce qui est absurde.\n\n**Réponse : B**",
+ "option": 1,
+ "reponse": "v_0=\\sqrt{\\dfrac{gH+3gh}{2}}",
+ "valeur_numerique": null,
+ "confiance": 0.88,
+ "_jetons_sortie": 1468
+}

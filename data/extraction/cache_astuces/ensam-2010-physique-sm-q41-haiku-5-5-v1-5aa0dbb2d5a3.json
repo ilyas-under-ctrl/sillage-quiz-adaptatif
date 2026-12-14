@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Réaction nucléaire : équation à noyau inconnu (lois de Soddy)",
+ "astuces": [
+  {
+   "nom": "Lois de Soddy",
+   "description": "Dans une réaction nucléaire, le nombre de nucléons A et le nombre de charge Z se conservent : la somme des indices supérieurs et la somme des indices inférieurs sont identiques de part et d'autre de la flèche.",
+   "role": "cle",
+   "etape": "Étapes 2 et 3 : détermination de A puis de Z du noyau inconnu"
+  },
+  {
+   "nom": "Notation symbolique des particules",
+   "description": "Savoir écrire les particules usuelles (alpha, neutron, proton, électron) sous forme de noyaux notés ^A_Z X avec leur numéro atomique et leur nombre de masse.",
+   "role": "routine",
+   "etape": "Étape 1 : écriture de la particule alpha et du neutron"
+  },
+  {
+   "nom": "Identification de l'élément par Z",
+   "description": "Associer le numéro atomique Z à l'élément chimique correspondant grâce à la classification périodique.",
+   "role": "routine",
+   "etape": "Étape 4 : Z = 6 correspond au carbone"
+  },
+  {
+   "nom": "Calcul du nombre de neutrons",
+   "description": "Le nombre de neutrons d'un noyau s'obtient par N = A − Z, à partir de sa composition en nucléons.",
+   "role": "routine",
+   "etape": "Étape 5 : description du carbone 12"
+  }
+ ],
+ "prerequis": [
+  "Constitution du noyau (protons, neutrons, nucléons)",
+  "Notation symbolique des noyaux",
+  "Lois de conservation de Soddy",
+  "Classification périodique des éléments",
+  "Isotopes"
+ ],
+ "piege": "Confondre le nombre de masse A avec le nombre de protons Z, ou oublier de vérifier la conservation de la charge séparément de celle des nucléons.",
+ "_jetons_sortie": 646
+}

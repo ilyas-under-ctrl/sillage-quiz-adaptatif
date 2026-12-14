@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : la fonction associée.** On pose $f(x)=\\dfrac{x-2}{2x-1}$ pour $x\\neq \\tfrac12$. On a alors $u_{n+1}=f(u_n)$.\n\n**Étape 2 : la suite est bien définie.** Supposons $u_0\\neq\\tfrac12$. L'équation $f(x)=\\tfrac12$ s'écrit $2(x-2)=2x-1$, soit $-4=-1$, ce qui est impossible. Donc $u_n\\neq\\tfrac12$ pour tout $n$, et tous les termes existent.\n\n**Étape 3 : calcul de $f\\circ f$.** On remplace $x$ par $f(x)$ :\n$$f(f(x))=\\frac{\\frac{x-2}{2x-1}-2}{2\\cdot\\frac{x-2}{2x-1}-1}.$$\nOn multiplie numérateur et dénominateur par $2x-1$ :\n$$f(f(x))=\\frac{x-2-4x+2}{2x-4-2x+1}=\\frac{-3x}{-3}=x.$$\nAinsi $u_{n+2}=f(f(u_n))=u_n$ pour tout $n$ : la suite est périodique de période 2.\n\n**Étape 4 : la période vaut exactement 2.** La suite serait de période 1 (stationnaire) si $u_0$ était un point fixe de $f$, c'est-à-dire si $f(x)=x$. Cela donne $x-2=2x^2-x$, soit $x^2-x+1=0$. Le discriminant vaut $\\Delta=1-4=-3<0$, donc il n'y a pas de solution réelle. La suite n'est donc jamais constante : $u_1\\neq u_0$.\n\n**Étape 5 : on écarte les autres options.**\n- A et B sont fausses : la suite prend alternativement les valeurs $u_0$ et $u_1$, ce qui n'est compatible ni avec une raison géométrique 2 ni avec une raison arithmétique 2.\n- D est fausse d'après l'étape 4.\n\n**Réponse : C**",
+ "option": 2,
+ "reponse": "u_{n+2}=u_n \\text{ : suite périodique de période } 2",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 1070
+}

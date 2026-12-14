@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Écrire la différence.** Les termes de $k=1$ à $k=n$ se simplifient :\n$$u_{2n}-u_n=\\sum_{k=n+1}^{2n}\\frac1k.$$\nCette somme contient $2n-(n+1)+1=n$ termes.\n\n**Étape 2 — Minorer chaque terme.** Pour $n+1\\le k\\le 2n$, on a $k\\le 2n$, donc $\\frac1k\\ge\\frac1{2n}$.\n\n**Étape 3 — Sommer les $n$ inégalités.**\n$$u_{2n}-u_n\\ge n\\cdot\\frac1{2n}=\\frac12.$$\n\n**Étape 4 — Vérifier sur un cas.** Pour $n=1$, $u_2-u_1=\\frac12$ : il y a égalité. Pour $n=2$, $u_4-u_2=\\frac13+\\frac14=\\frac7{12}>\\frac12$.\n\n**Étape 5 — Écarter les autres options.** B, C et D affirment que la différence est strictement inférieure à $\\frac12$ (ou à une valeur plus petite). C'est faux : par exemple $u_2-u_1=\\frac12$, qui n'est ni $<\\frac12$, ni $<\\frac13$, ni $\\le\\frac14$.\n\n**Remarque.** Cette minoration montre que $(u_n)$ n'est pas de Cauchy. Elle diverge donc vers $+\\infty$.\n\n**Réponse : A**",
+ "option": 0,
+ "reponse": "u_{2n}-u_n\\ge\\frac12",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 729
+}

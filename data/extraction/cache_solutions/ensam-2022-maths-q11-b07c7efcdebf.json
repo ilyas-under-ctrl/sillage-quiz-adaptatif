@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Changement de variable.** On pose $t = 2021x$. Quand $x$ parcourt $\\mathbb{R}$, $t$ parcourt aussi tout $\\mathbb{R}$, car $x\\mapsto 2021x$ est une bijection de $\\mathbb{R}$. L'hypothèse devient donc :\n$$\\forall t\\in\\mathbb{R},\\quad f(t)+2022\\le t\\le f(t+2022).$$\n\n**Étape 2 — Une première inégalité.** L'inégalité de droite donne $f(t+2022)\\ge t$ pour tout réel $t$.\n\n**Étape 3 — Une seconde inégalité.** On applique l'inégalité de gauche au réel $t+2022$ :\n$$f(t+2022)+2022\\le t+2022,$$\nc'est-à-dire $f(t+2022)\\le t$.\n\n**Étape 4 — Conclusion.** Les étapes 2 et 3 donnent $f(t+2022)=t$ pour tout réel $t$. On pose $u=t+2022$, qui parcourt aussi $\\mathbb{R}$. On obtient $f(u)=u-2022$ pour tout réel $u$.\n\n**Étape 5 — Vérification.** On a $f(t)+2022=t\\le t$ et $f(t+2022)=t\\ge t$. Les deux inégalités sont bien satisfaites, donc cette fonction convient.\n\n**Remarque.** L'énoncé demande de « choisir la proposition correcte » mais ne fournit aucune proposition. La réponse attendue est donc l'expression de $f$ :\n$$f(x)=x-2022 \\quad \\text{pour tout } x\\in\\mathbb{R}.$$\nPar exemple, $f(2022)=0$ et $f(0)=-2022$.",
+ "option": null,
+ "reponse": "f(x)=x-2022",
+ "valeur_numerique": null,
+ "confiance": 0.85,
+ "_jetons_sortie": 933
+}

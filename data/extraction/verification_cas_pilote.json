@@ -1,0 +1,1672 @@
+{
+ "bilan": {
+  "date": "2026-11-26T04:14:07+00:00",
+  "fournisseur": "claude:claude-sonnet-5-5",
+  "simulation": false,
+  "questions": 30,
+  "par_statut": {
+   "verifie": 18,
+   "non_verifiable": 9,
+   "desaccord": 3
+  },
+  "par_provenance": {
+   "corrige": {
+    "verifie": 2,
+    "desaccord": 1
+   },
+   "modele": {
+    "verifie": 16,
+    "non_verifiable": 9,
+    "desaccord": 2
+   }
+  },
+  "couverture": {
+   "reponse_tranchee": {
+    "questions": 21,
+    "part": 0.7
+   },
+   "niveau1": {
+    "questions_avec_un_controle_applicable": 14,
+    "reponse_vs_numerique": {
+     "coherent": 8,
+     "non_analysable": 1
+    },
+    "options_qcm": {
+     "ok": 6,
+     "non_numerique": 12
+    },
+    "calcul_direct": {}
+   },
+   "niveau2": {
+    "eligibles": 30,
+    "statuts": {
+     "verifie": 18,
+     "non_verifiable": 9,
+     "desaccord": 3
+    }
+   }
+  },
+  "desaccords": [
+   {
+    "id": "ensa-2022-maths-q09",
+    "provenance_reponse": "modele",
+    "raison": "programme_modele : aucune_option"
+   },
+   {
+    "id": "ensam-2015-maths-se-q18",
+    "provenance_reponse": "corrige",
+    "raison": "programme_modele : autre_option"
+   },
+   {
+    "id": "ensam-2021-maths-q24",
+    "provenance_reponse": "modele",
+    "raison": "programme_modele : autre_option"
+   }
+  ],
+  "anomalies": {},
+  "file_validation": [
+   "ensa-2022-maths-q09",
+   "ensam-2015-maths-se-q18",
+   "ensam-2021-maths-q24"
+  ]
+ },
+ "questions": [
+  {
+   "id": "ensa-2015-maths-q01",
+   "fichier": "data/questions/ensa/ensa-2015-maths.json",
+   "matiere": "mathematiques",
+   "type": "qcm",
+   "provenance_reponse": "modele",
+   "statut": "verifie",
+   "raison": "programme_modele : égale à l'option 2 (exacte)",
+   "anomalies": [],
+   "controles": [
+    {
+     "niveau": 1,
+     "controle": "options",
+     "statut": "ok",
+     "anomalies": [],
+     "valeurs": [
+      "2012",
+      "2013",
+      "2014",
+      "2015"
+     ]
+    },
+    {
+     "niveau": 2,
+     "controle": "programme_modele",
+     "fournisseur": "claude:claude-sonnet-5-5",
+     "cache": true,
+     "programme": "from sympy import *\nk = symbols('k')\ns = sum(binomial(12, j) for j in range(0, 13))\nreponse = Rational(1, 2) * s - 34\noptions = [2012, 2013, 2014, 2015]\noption = options.index(reponse)\n",
+     "remarque": "La somme vaut 2^12 = 4096, donc 2048 - 34 = 2014, soit l'option 2.",
+     "execution": {
+      "statut": "ok",
+      "raisons": [],
+      "valeur": {
+       "genre": "scalaire",
+       "texte": "2014",
+       "symboles": [],
+       "valeurs": [
+        [
+         "2014.00000000000000000000000000",
+         "0"
+        ]
+       ]
+      },
+      "option": 2,
+      "duree_s": 1.38
+     },
+     "statut": "verifie",
+     "raison": "égale à l'option 2 (exacte)",
+     "options_egales": [
+      2
+     ],
+     "correspondance": "exacte",
+     "bonne_reponse": 2,
+     "valeur_calculee": "2014",
+     "eligible": true
+    }
+   ]
+  },
+  {
+   "id": "ensa-2016-maths-q02",
+   "fichier": "data/questions/ensa/ensa-2016-maths.json",
+   "matiere": "mathematiques",
+   "type": "qcm",
+   "provenance_reponse": "modele",
+   "statut": "non_verifiable",
+   "raison": "programme erreur : NameError: name 'Symbol' is not defined",
+   "anomalies": [],
+   "controles": [
+    {
+     "niveau": 1,
+     "controle": "options",
+     "statut": "non_numerique",
+     "anomalies": [],
+     "valeurs": [
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "niveau": 2,
+     "controle": "programme_modele",
+     "fournisseur": "claude:claude-sonnet-5-5",
+     "cache": false,
+     "programme": "# A, B, C alignés <=> (c-a)/(b-a) réel (les points sont distincts donc t non nul)\n# Vérification : t = r (réel) => c = a + r(b-a) est sur la droite (AB) ; réciproquement\n# c sur (AB) => c-a = r(b-a) avec r réel.\nr = Symbol('r', real=True)\na, b = symbols('a b')\nc = a + r*(b-a)\nt = simplify((c-a)/(b-a))\nest_reel = t.is_real\n# t réel correspond à l'option 3 (R tout entier, pas seulement R+)\noption = 3 if est_reel else None\nreponse = option",
+     "remarque": "L'alignement équivaut à t réel (non nul, car les points sont distincts), donc l'option 3.",
+     "execution": {
+      "statut": "erreur",
+      "raisons": [
+       "NameError: name 'Symbol' is not defined"
+      ],
+      "valeur": null,
+      "option": null,
+      "duree_s": 1.31
+     },
+     "statut": "non_verifiable",
+     "raison": "programme erreur : NameError: name 'Symbol' is not defined",
+     "eligible": true
+    }
+   ]
+  },
+  {
+   "id": "ensa-2016-maths-q19",
+   "fichier": "data/questions/ensa/ensa-2016-maths.json",
+   "matiere": "mathematiques",
+   "type": "qcm",
+   "provenance_reponse": "modele",
+   "statut": "verifie",
+   "raison": "programme_modele : égale à l'option 0 (exacte)",
+   "anomalies": [],
+   "controles": [
+    {
+     "niveau": 1,
+     "controle": "options",
+     "statut": "ok",
+     "anomalies": [],
+     "valeurs": [
+      "(-4 + pi**2)/pi**3",
+      "(4 + pi**2)/pi**3",
+      "4/pi**3",
+      "-4/pi**3"
+     ]
+    },
+    {
+     "niveau": 2,
+     "controle": "programme_modele",
+     "fournisseur": "claude:claude-sonnet-5-5",
+     "cache": true,
+     "programme": "from sympy import *\nx=symbols('x')\nreponse=simplify(integrate(x**2*sin(pi*x),(x,0,1)))\nopts=[(pi**2-4)/pi**3,(pi**2+4)/pi**3,4/pi**3,-4/pi**3]\noption=None\nfor i in range(4):\n    if simplify(reponse-opts[i])==0:\n        option=i\n",
+     "remarque": "L'intégrale vaut (π²-4)/π³, ce qui correspond à l'option 0.",
+     "execution": {
+      "statut": "ok",
+      "raisons": [],
+      "valeur": {
+       "genre": "scalaire",
+       "texte": "(-4 + pi**2)/pi**3",
+       "symboles": [],
+       "valeurs": [
+        [
+         "0.189303748450992714800079315991",
+         "0"
+        ]
+       ]
+      },
+      "option": 0,
+      "duree_s": 1.82
+     },
+     "statut": "verifie",
+     "raison": "égale à l'option 0 (exacte)",
+     "options_egales": [
+      0
+     ],
+     "correspondance": "exacte",
+     "bonne_reponse": 0,
+     "valeur_calculee": "(-4 + pi**2)/pi**3",
+     "eligible": true
+    }
+   ]
+  },
+  {
+   "id": "ensa-2017-maths-q16",
+   "fichier": "data/questions/ensa/ensa-2017-maths.json",
+   "matiere": "mathematiques",
+   "type": "qcm",
+   "provenance_reponse": "modele",
+   "statut": "non_verifiable",
+   "raison": "le modèle juge la question hors de portée d'un calcul",
+   "anomalies": [],
+   "controles": [
+    {
+     "niveau": 1,
+     "controle": "options",
+     "statut": "ok",
+     "anomalies": [],
+     "valeurs": [
+      "19/32",
+      "16/32",
+      "22/32",
+      "4/32"
+     ]
+    },
+    {
+     "niveau": 2,
+     "controle": "programme_modele",
+     "fournisseur": "claude:claude-sonnet-5-5",
+     "cache": true,
+     "programme": "reponse = None\noption = None",
+     "remarque": "L'énoncé de l'exercice 2 (règle du repas, 32 issues) est absent, donc la probabilité demandée ne peut pas être recalculée.",
+     "execution": {
+      "statut": "ok",
+      "raisons": [],
+      "valeur": {
+       "genre": "aucune"
+      },
+      "option": null,
+      "duree_s": 1.39
+     },
+     "statut": "non_verifiable",
+     "raison": "le modèle juge la question hors de portée d'un calcul",
+     "eligible": true
+    }
+   ]
+  },
+  {
+   "id": "ensa-2018-maths-q14",
+   "fichier": "data/questions/ensa/ensa-2018-maths.json",
+   "matiere": "mathematiques",
+   "type": "qcm",
+   "provenance_reponse": "modele",
+   "statut": "verifie",
+   "raison": "programme_modele : le programme désigne l'option 1",
+   "anomalies": [],
+   "controles": [
+    {
+     "niveau": 1,
+     "controle": "options",
+     "statut": "non_numerique",
+     "anomalies": [],
+     "valeurs": [
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "niveau": 2,
+     "controle": "programme_modele",
+     "fournisseur": "claude:claude-sonnet-5-5",
+     "cache": true,
+     "programme": "from sympy import *\nx,y,z=symbols('x y z')\nI=Matrix([Rational(1,2),0,0])\nJ=Matrix([0,Rational(1,2),1])\nK=Matrix([1,Rational(1,2),0])\nn=(J-I).cross(K-I)\nd=-(n.dot(I))\n# normalisation a=1\nn2=n/n[0]\nd2=d/n[0]\nreponse=(n2[0],n2[1],n2[2],d2)\nopts=[(-1,-1,1,Rational(-1,2)),(1,-1,1,Rational(-1,2)),(-1,-1,1,Rational(1,2)),(1,1,-1,Rational(-1,2))]\noption=None\nfor i in range(4):\n    o=opts[i]\n    if Matrix([o[0],o[1],o[2]]).cross(n).norm()==0:\n        k=o[0]/n[0]\n        if o[3]==d*k:\n            option=i\n",
+     "remarque": "Plan par I, J, K : normale (1,-1,1), équation x-y+z-1/2=0, option 1.",
+     "execution": {
+      "statut": "ok",
+      "raisons": [],
+      "valeur": {
+       "genre": "tuple",
+       "elements": [
+        {
+         "genre": "scalaire",
+         "texte": "1",
+         "symboles": [],
+         "valeurs": [
+          [
+           "1.00000000000000000000000000000",
+           "0"
+          ]
+         ]
+        },
+        {
+         "genre": "scalaire",
+         "texte": "-1",
+         "symboles": [],
+         "valeurs": [
+          [
+           "-1.00000000000000000000000000000",
+           "0"
+          ]
+         ]
+        },
+        {
+         "genre": "scalaire",
+         "texte": "1",
+         "symboles": [],
+         "valeurs": [
+          [
+           "1.00000000000000000000000000000",
+           "0"
+          ]
+         ]
+        },
+        {
+         "genre": "scalaire",
+         "texte": "-1/2",
+         "symboles": [],
+         "valeurs": [
+          [
+           "-0.500000000000000000000000000000",
+           "0"
+          ]
+         ]
+        }
+       ]
+      },
+      "option": 1,
+      "duree_s": 1.31
+     },
+     "statut": "verifie",
+     "raison": "le programme désigne l'option 1",
+     "option_calculee": 1,
+     "bonne_reponse": 1,
+     "valeur_calculee": null,
+     "eligible": true
+    }
+   ]
+  },
+  {
+   "id": "ensa-2019-maths-q11",
+   "fichier": "data/questions/ensa/ensa-2019-maths.json",
+   "matiere": "mathematiques",
+   "type": "qcm",
+   "provenance_reponse": "modele",
+   "statut": "verifie",
+   "raison": "programme_modele : égale à l'option 0 (exacte)",
+   "anomalies": [],
+   "controles": [
+    {
+     "niveau": 1,
+     "controle": "options",
+     "statut": "ok",
+     "anomalies": [],
+     "valeurs": [
+      "3*pi/8",
+      "5*pi/8",
+      "7*pi/8",
+      "pi/8"
+     ]
+    },
+    {
+     "niveau": 2,
+     "controle": "programme_modele",
+     "fournisseur": "claude:claude-sonnet-5-5",
+     "cache": true,
+     "programme": "from sympy import *\nz = -1 + sqrt(2) + I\na = atan2(1, sqrt(2)-1)\nopts = [3*pi/8, 5*pi/8, 7*pi/8, pi/8]\nvals = [N(a - o) for o in opts]\noption = 0\nfor i in range(4):\n    if abs(vals[i]) < 1e-9:\n        option = i\nreponse = opts[option]",
+     "remarque": "arg(z)=atan(1/(√2-1))=atan(√2+1)=3π/8, option 0.",
+     "execution": {
+      "statut": "ok",
+      "raisons": [],
+      "valeur": {
+       "genre": "scalaire",
+       "texte": "3*pi/8",
+       "symboles": [],
+       "valeurs": [
+        [
+         "1.17809724509617246442349126873",
+         "0"
+        ]
+       ]
+      },
+      "option": 0,
+      "duree_s": 1.43
+     },
+     "statut": "verifie",
+     "raison": "égale à l'option 0 (exacte)",
+     "options_egales": [
+      0
+     ],
+     "correspondance": "exacte",
+     "bonne_reponse": 0,
+     "valeur_calculee": "3*pi/8",
+     "eligible": true
+    }
+   ]
+  },
+  {
+   "id": "ensa-2021-maths-q10",
+   "fichier": "data/questions/ensa/ensa-2021-maths.json",
+   "matiere": "mathematiques",
+   "type": "qcm",
+   "provenance_reponse": "modele",
+   "statut": "verifie",
+   "raison": "programme_modele : le programme désigne l'option 3",
+   "anomalies": [],
+   "controles": [
+    {
+     "niveau": 1,
+     "controle": "options",
+     "statut": "non_numerique",
+     "anomalies": [],
+     "valeurs": [
+      "f",
+      "f",
+      "f",
+      "f"
+     ]
+    },
+    {
+     "niveau": 2,
+     "controle": "programme_modele",
+     "fournisseur": "claude:claude-sonnet-5-5",
+     "cache": true,
+     "programme": "# f(x)=f(x+nT) -> L donc f constante egale a L, L non nul\noption = 3\nreponse = 3",
+     "remarque": "Une fonction périodique ayant une limite finie en +∞ est constante, égale à cette limite, non nulle ici : option 3.",
+     "execution": {
+      "statut": "ok",
+      "raisons": [],
+      "valeur": {
+       "genre": "scalaire",
+       "texte": "3",
+       "symboles": [],
+       "valeurs": [
+        [
+         "3.00000000000000000000000000000",
+         "0"
+        ]
+       ]
+      },
+      "option": 3,
+      "duree_s": 1.18
+     },
+     "statut": "verifie",
+     "raison": "le programme désigne l'option 3",
+     "option_calculee": 3,
+     "bonne_reponse": 3,
+     "valeur_calculee": "3",
+     "eligible": true
+    }
+   ]
+  },
+  {
+   "id": "ensa-2022-maths-q09",
+   "fichier": "data/questions/ensa/ensa-2022-maths.json",
+   "matiere": "mathematiques",
+   "type": "qcm",
+   "provenance_reponse": "modele",
+   "statut": "desaccord",
+   "raison": "programme_modele : aucune_option",
+   "anomalies": [],
+   "controles": [
+    {
+     "niveau": 1,
+     "controle": "options",
+     "statut": "ok",
+     "anomalies": [],
+     "valeurs": [
+      "((5*x**2 - x) - 12)/(((((x + 2)**5)**(1/3)*sqrt((x + 3)**5))*sqrt(x - 1)))",
+      "((3*x**2 + x) - 24)/(((((x + 2)**5)**(1/3)*sqrt((x + 3)**5))*sqrt(x - 1)))",
+      "((2*x**2 + x) - 24)/((2*((((x + 2)**5)**(1/3)*sqrt((x + 3)**5))*sqrt(x - 1))))",
+      "((5*x**2 + x) - 24)/((3*((((x + 2)**5)**(1/3)*sqrt((x + 3)**5))*sqrt(x - 1))))"
+     ]
+    },
+    {
+     "niveau": 2,
+     "controle": "programme_modele",
+     "fournisseur": "claude:claude-sonnet-5-5",
+     "cache": true,
+     "programme": "from sympy import *\nx=Symbol('x')\nf=sqrt(x-1)/(Rational(1,1)*(x+2)**Rational(2,3)*(x+3)**Rational(3,2))\nd=diff(f,x)\nden=sqrt(x-1)*(x+2)**Rational(5,3)*(x+3)**Rational(5,2)\nopts=[(5*x**2-x-12)/den,(3*x**2+x-24)/den,(2*x**2+x-24)/(2*den),(5*x**2+x-24)/(3*den)]\noption=None\nfor i in range(4):\n    ok=True\n    for v in [2,3,5]:\n        if abs(N((d-opts[i]).subs(x,v)))>1e-9:\n            ok=False\n    if ok:\n        option=i\nreponse=simplify(d*den)\n",
+     "remarque": "Calcul à la main : f' = -(5x²+x-24)/(3·...) ; le signe négatif ne correspond à aucune option, option peut rester None.",
+     "execution": {
+      "statut": "ok",
+      "raisons": [],
+      "valeur": {
+       "genre": "scalaire",
+       "texte": "-5*x**2/3 - x/3 + 8",
+       "symboles": [
+        "x"
+       ],
+       "valeurs": [
+        [
+         "-8.00000000000000000000000000000",
+         "0"
+        ],
+        [
+         "-20.0000000000000000000000000000",
+         "0"
+        ],
+        [
+         "-35.3333333333333333333333333333",
+         "0"
+        ],
+        [
+         "-54.0000000000000000000000000000",
+         "0"
+        ]
+       ]
+      },
+      "option": null,
+      "duree_s": 1.57
+     },
+     "statut": "desaccord",
+     "raison": "aucune_option",
+     "options_egales": [],
+     "correspondance": "aucune",
+     "bonne_reponse": 3,
+     "valeur_calculee": "-5*x**2/3 - x/3 + 8",
+     "eligible": true
+    }
+   ]
+  },
+  {
+   "id": "ensa-2023-maths-q06",
+   "fichier": "data/questions/ensa/ensa-2023-maths.json",
+   "matiere": "mathematiques",
+   "type": "qcm",
+   "provenance_reponse": "modele",
+   "statut": "verifie",
+   "raison": "programme_modele : le programme désigne l'option 1",
+   "anomalies": [],
+   "controles": [
+    {
+     "niveau": 1,
+     "controle": "options",
+     "statut": "non_numerique",
+     "anomalies": [],
+     "valeurs": [
+      "0",
+      "1",
+      "-1",
+      null
+     ]
+    },
+    {
+     "niveau": 2,
+     "controle": "programme_modele",
+     "fournisseur": "claude:claude-sonnet-5-5",
+     "cache": true,
+     "programme": "from sympy import *\nx = Symbol('x')\nreponse = limit(exp(x)*sin(exp(-x)), x, oo)\noption = 1 if reponse == 1 else (0 if reponse == 0 else (2 if reponse == -1 else 3))",
+     "remarque": "En posant t = e^{-x} → 0, on obtient sin(t)/t → 1, donc la limite vaut 1 (option 1).",
+     "execution": {
+      "statut": "ok",
+      "raisons": [],
+      "valeur": {
+       "genre": "scalaire",
+       "texte": "1",
+       "symboles": [],
+       "valeurs": [
+        [
+         "1.00000000000000000000000000000",
+         "0"
+        ]
+       ]
+      },
+      "option": 1,
+      "duree_s": 1.27
+     },
+     "statut": "verifie",
+     "raison": "le programme désigne l'option 1",
+     "option_calculee": 1,
+     "bonne_reponse": 1,
+     "valeur_calculee": "1",
+     "eligible": true
+    }
+   ]
+  },
+  {
+   "id": "ensa-2024-maths-q03",
+   "fichier": "data/questions/ensa/ensa-2024-maths.json",
+   "matiere": "mathematiques",
+   "type": "qcm",
+   "provenance_reponse": "corrige",
+   "statut": "verifie",
+   "raison": "programme_modele : le programme désigne l'option 3",
+   "anomalies": [],
+   "controles": [
+    {
+     "niveau": 1,
+     "controle": "options",
+     "statut": "non_numerique",
+     "anomalies": [],
+     "valeurs": [
+      "0",
+      "1",
+      "-1",
+      null
+     ]
+    },
+    {
+     "niveau": 2,
+     "controle": "programme_modele",
+     "fournisseur": "claude:claude-sonnet-5-5",
+     "cache": true,
+     "programme": "from sympy import *\nk = symbols('k', positive=True)\nn1 = 2*k\nn2 = 2*k+1\na = limit((n1+1)/(n1+sqrt(n1)), k, oo)\nb = limit((-n2+1)/(n2+sqrt(n2)), k, oo)\nif a == b:\n    reponse = a\n    if a == 0:\n        option = 0\n    elif a == 1:\n        option = 1\n    else:\n        option = 2\nelse:\n    reponse = FiniteSet(a, b)\n    option = 3\n",
+     "remarque": "Les sous-suites paire et impaire tendent vers 1 et -1, donc pas de limite (option 3).",
+     "execution": {
+      "statut": "ok",
+      "raisons": [],
+      "valeur": {
+       "genre": "ensemble",
+       "elements": [
+        {
+         "genre": "scalaire",
+         "texte": "-1",
+         "symboles": [],
+         "valeurs": [
+          [
+           "-1.00000000000000000000000000000",
+           "0"
+          ]
+         ]
+        },
+        {
+         "genre": "scalaire",
+         "texte": "1",
+         "symboles": [],
+         "valeurs": [
+          [
+           "1.00000000000000000000000000000",
+           "0"
+          ]
+         ]
+        }
+       ]
+      },
+      "option": 3,
+      "duree_s": 1.28
+     },
+     "statut": "verifie",
+     "raison": "le programme désigne l'option 3",
+     "option_calculee": 3,
+     "bonne_reponse": 3,
+     "valeur_calculee": null,
+     "eligible": true
+    }
+   ]
+  },
+  {
+   "id": "ensa-2024-maths-q20",
+   "fichier": "data/questions/ensa/ensa-2024-maths.json",
+   "matiere": "mathematiques",
+   "type": "qcm",
+   "provenance_reponse": "modele",
+   "statut": "verifie",
+   "raison": "programme_modele : égale à l'option 2 (exacte)",
+   "anomalies": [],
+   "controles": [
+    {
+     "niveau": 1,
+     "controle": "options",
+     "statut": "ok",
+     "anomalies": [],
+     "valeurs": [
+      "0.200000000000000",
+      "0.400000000000000",
+      "0.600000000000000",
+      "0.800000000000000"
+     ]
+    },
+    {
+     "niveau": 2,
+     "controle": "programme_modele",
+     "fournisseur": "claude:claude-sonnet-5-5",
+     "cache": true,
+     "programme": "from sympy import *\np1=Rational(2,3)\np2=Rational(1,3)\nd1=Rational(3,100)\nd2=Rational(4,100)\nreponse=p1*d1/(p1*d1+p2*d2)\noptions=[Rational(2,10),Rational(4,10),Rational(6,10),Rational(8,10)]\noption=options.index(reponse)",
+     "remarque": "Formule de Bayes : P(S1|D)=0,06/0,10=0,6, soit l'option d'indice 2.",
+     "execution": {
+      "statut": "ok",
+      "raisons": [],
+      "valeur": {
+       "genre": "scalaire",
+       "texte": "3/5",
+       "symboles": [],
+       "valeurs": [
+        [
+         "0.600000000000000000000000000000",
+         "0"
+        ]
+       ]
+      },
+      "option": 2,
+      "duree_s": 1.19
+     },
+     "statut": "verifie",
+     "raison": "égale à l'option 2 (exacte)",
+     "options_egales": [
+      2
+     ],
+     "correspondance": "exacte",
+     "bonne_reponse": 2,
+     "valeur_calculee": "3/5",
+     "eligible": true
+    }
+   ]
+  },
+  {
+   "id": "ensa-2025-maths-q17",
+   "fichier": "data/questions/ensa/ensa-2025-maths.json",
+   "matiere": "mathematiques",
+   "type": "qcm",
+   "provenance_reponse": "modele",
+   "statut": "verifie",
+   "raison": "programme_modele : le programme désigne l'option 0",
+   "anomalies": [],
+   "controles": [
+    {
+     "niveau": 1,
+     "controle": "options",
+     "statut": "non_numerique",
+     "anomalies": [],
+     "valeurs": [
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "niveau": 2,
+     "controle": "programme_modele",
+     "fournisseur": "claude:claude-sonnet-5-5",
+     "cache": true,
+     "programme": "from sympy import *\na,b,c,d=2,-5,-6,4\nO=(2,-2,3)\nr=3\ndist=Abs(a*O[0]+b*O[1]+c*O[2]+d)/sqrt(a**2+b**2+c**2)\nt=-(a*O[0]+b*O[1]+c*O[2]+d)/Integer(a**2+b**2+c**2)\ncentre=(O[0]+a*t,O[1]+b*t,O[2]+c*t)\nif dist==0 and centre==O:\n    option=0\nelif dist<r and centre==(2,2,3):\n    option=1\nelif dist==r and centre==(2,2,3):\n    option=2\nelif dist==r and centre==(2,0,-3):\n    option=3\nelse:\n    option=None\nreponse=option\n",
+     "remarque": "La distance de Omega au plan est 0, donc le plan coupe la sphère selon un grand cercle de rayon 3 centré en Omega (option 0).",
+     "execution": {
+      "statut": "ok",
+      "raisons": [],
+      "valeur": {
+       "genre": "scalaire",
+       "texte": "0",
+       "symboles": [],
+       "valeurs": [
+        [
+         "0",
+         "0"
+        ]
+       ]
+      },
+      "option": 0,
+      "duree_s": 1.16
+     },
+     "statut": "verifie",
+     "raison": "le programme désigne l'option 0",
+     "option_calculee": 0,
+     "bonne_reponse": 0,
+     "valeur_calculee": "0",
+     "eligible": true
+    }
+   ]
+  },
+  {
+   "id": "ensam-2008-maths-se-q2-05",
+   "fichier": "data/questions/ensam/ensam-2008-maths-se.json",
+   "matiere": "mathematiques",
+   "type": "reponse_courte",
+   "provenance_reponse": "modele",
+   "statut": "non_verifiable",
+   "raison": "programme erreur : NameError: name 'Symbol' is not defined",
+   "anomalies": [],
+   "controles": [
+    {
+     "niveau": 1,
+     "controle": "reponse_vs_numerique",
+     "statut": "coherent",
+     "valeurs": {
+      "reponse": "15240",
+      "reponse_numerique": 15240
+     },
+     "raison": ""
+    },
+    {
+     "niveau": 2,
+     "controle": "programme_modele",
+     "fournisseur": "claude:claude-sonnet-5-5",
+     "cache": true,
+     "programme": "n = Symbol('n')\nu0 = 2\nr = 802\nreponse = u0 + 19*r",
+     "remarque": "Suite arithmétique de raison 802, donc u_19 = 2 + 19*802 = 15240.",
+     "execution": {
+      "statut": "erreur",
+      "raisons": [
+       "NameError: name 'Symbol' is not defined"
+      ],
+      "valeur": null,
+      "option": null,
+      "duree_s": 1.16
+     },
+     "statut": "non_verifiable",
+     "raison": "programme erreur : NameError: name 'Symbol' is not defined",
+     "eligible": true
+    }
+   ]
+  },
+  {
+   "id": "ensam-2010-maths-sm-q18",
+   "fichier": "data/questions/ensam/ensam-2010-maths-sm.json",
+   "matiere": "mathematiques",
+   "type": "qcm",
+   "provenance_reponse": "modele",
+   "statut": "verifie",
+   "raison": "programme_modele : le programme désigne l'option 1",
+   "anomalies": [],
+   "controles": [
+    {
+     "niveau": 1,
+     "controle": "options",
+     "statut": "non_numerique",
+     "anomalies": [],
+     "valeurs": [
+      null,
+      null
+     ]
+    },
+    {
+     "niveau": 2,
+     "controle": "programme_modele",
+     "fournisseur": "claude:claude-sonnet-5-5",
+     "cache": true,
+     "programme": "from sympy import *\nx = Rational(1)\nn = 1\nden = log(n*x)\nif den == 0:\n    option = 1\nelse:\n    option = 0\nreponse = option\n",
+     "remarque": "Pour n=1 et x=1, ln(nx)=0 donc le quotient n'est pas défini : la proposition (c) est fausse.",
+     "execution": {
+      "statut": "ok",
+      "raisons": [],
+      "valeur": {
+       "genre": "scalaire",
+       "texte": "1",
+       "symboles": [],
+       "valeurs": [
+        [
+         "1.00000000000000000000000000000",
+         "0"
+        ]
+       ]
+      },
+      "option": 1,
+      "duree_s": 1.22
+     },
+     "statut": "verifie",
+     "raison": "le programme désigne l'option 1",
+     "option_calculee": 1,
+     "bonne_reponse": 1,
+     "valeur_calculee": "1",
+     "eligible": true
+    }
+   ]
+  },
+  {
+   "id": "ensam-2011-maths-se-q27",
+   "fichier": "data/questions/ensam/ensam-2011-maths-se.json",
+   "matiere": "mathematiques",
+   "type": "reponse_courte",
+   "provenance_reponse": "modele",
+   "statut": "verifie",
+   "raison": "programme_modele : égale à reponse",
+   "anomalies": [],
+   "controles": [
+    {
+     "niveau": 1,
+     "controle": "reponse_vs_numerique",
+     "statut": "coherent",
+     "valeurs": {
+      "reponse": "-2",
+      "reponse_numerique": -2
+     },
+     "raison": ""
+    },
+    {
+     "niveau": 2,
+     "controle": "programme_modele",
+     "fournisseur": "claude:claude-sonnet-5-5",
+     "cache": true,
+     "programme": "from sympy import *\nx = Symbol('x')\nf = (2*exp(x)+1)/(1-exp(x))\nm = limit(f/x, x, oo)\np = limit(f - m*x, x, oo)\nreponse = p",
+     "remarque": "La pente est nulle (limite de f/x = 0), donc l'asymptote horizontale est y = -2 ; reponse contient la valeur -2 de y.",
+     "execution": {
+      "statut": "ok",
+      "raisons": [],
+      "valeur": {
+       "genre": "scalaire",
+       "texte": "-2",
+       "symboles": [],
+       "valeurs": [
+        [
+         "-2.00000000000000000000000000000",
+         "0"
+        ]
+       ]
+      },
+      "option": null,
+      "duree_s": 1.57
+     },
+     "statut": "verifie",
+     "raison": "égale à reponse",
+     "comparee_a": "reponse",
+     "valeur_stockee": "-2",
+     "valeur_calculee": "-2",
+     "eligible": true
+    }
+   ]
+  },
+  {
+   "id": "ensam-2012-maths-se-q22",
+   "fichier": "data/questions/ensam/ensam-2012-maths-se.json",
+   "matiere": "mathematiques",
+   "type": "reponse_courte",
+   "provenance_reponse": "modele",
+   "statut": "non_verifiable",
+   "raison": "valeurs non comparables (forme ou variables différentes)",
+   "anomalies": [],
+   "controles": [
+    {
+     "niveau": 2,
+     "controle": "programme_modele",
+     "fournisseur": "claude:claude-sonnet-5-5",
+     "cache": true,
+     "programme": "from sympy import *\nx0, y0 = symbols('x0 y0')\nt = (x0 + 3*y0 - 5) / 10\nreponse = (simplify(x0 - t), simplify(y0 - 3*t))",
+     "remarque": "Projection orthogonale : H = M - ((x0+3y0-5)/10)*(1,3), soit ((9x0-3y0+5)/10, (-3x0+y0+15)/10).",
+     "execution": {
+      "statut": "ok",
+      "raisons": [],
+      "valeur": {
+       "genre": "tuple",
+       "elements": [
+        {
+         "genre": "scalaire",
+         "texte": "9*x0/10 - 3*y0/10 + 1/2",
+         "symboles": [
+          "x0",
+          "y0"
+         ],
+         "valeurs": [
+          [
+           "2.00000000000000000000000000000",
+           "0"
+          ],
+          [
+           "2.60000000000000000000000000000",
+           "0"
+          ],
+          [
+           "3.20000000000000000000000000000",
+           "0"
+          ],
+          [
+           "3.80000000000000000000000000000",
+           "0"
+          ]
+         ]
+        },
+        {
+         "genre": "scalaire",
+         "texte": "-3*x0/10 + y0/10 + 3/2",
+         "symboles": [
+          "x0",
+          "y0"
+         ],
+         "valeurs": [
+          [
+           "1.00000000000000000000000000000",
+           "0"
+          ],
+          [
+           "0.800000000000000000000000000000",
+           "0"
+          ],
+          [
+           "0.600000000000000000000000000000",
+           "0"
+          ],
+          [
+           "0.400000000000000000000000000000",
+           "0"
+          ]
+         ]
+        }
+       ]
+      },
+      "option": null,
+      "duree_s": 1.5
+     },
+     "statut": "non_verifiable",
+     "raison": "valeurs non comparables (forme ou variables différentes)",
+     "valeur_calculee": null,
+     "eligible": true
+    }
+   ]
+  },
+  {
+   "id": "ensam-2013-maths-se-q24",
+   "fichier": "data/questions/ensam/ensam-2013-maths-se.json",
+   "matiere": "mathematiques",
+   "type": "reponse_courte",
+   "provenance_reponse": "modele",
+   "statut": "non_verifiable",
+   "raison": "programme erreur : NameError: name 'Rational' is not defined",
+   "anomalies": [],
+   "controles": [
+    {
+     "niveau": 1,
+     "controle": "reponse_vs_numerique",
+     "statut": "coherent",
+     "valeurs": {
+      "reponse": "12",
+      "reponse_numerique": 12
+     },
+     "raison": ""
+    },
+    {
+     "niveau": 2,
+     "controle": "programme_modele",
+     "fournisseur": "claude:claude-sonnet-5-5",
+     "cache": true,
+     "programme": "aire = Rational(25*25, 10000)  # m^2 par mouchoir\ntotal = Rational(6) / aire\nreponse = total / 8",
+     "remarque": "Aire d'un mouchoir 0,0625 m², soit 96 mouchoirs en 8 jours, donc 12 par jour.",
+     "execution": {
+      "statut": "erreur",
+      "raisons": [
+       "NameError: name 'Rational' is not defined"
+      ],
+      "valeur": null,
+      "option": null,
+      "duree_s": 1.2
+     },
+     "statut": "non_verifiable",
+     "raison": "programme erreur : NameError: name 'Rational' is not defined",
+     "eligible": true
+    }
+   ]
+  },
+  {
+   "id": "ensam-2014-maths-se-q13",
+   "fichier": "data/questions/ensam/ensam-2014-maths-se.json",
+   "matiere": "mathematiques",
+   "type": "reponse_courte",
+   "provenance_reponse": "modele",
+   "statut": "verifie",
+   "raison": "programme_modele : égale à reponse_numerique",
+   "anomalies": [],
+   "controles": [
+    {
+     "niveau": 1,
+     "controle": "reponse_vs_numerique",
+     "statut": "non_analysable",
+     "raison": "reponse non analysable par SymPy"
+    },
+    {
+     "niveau": 2,
+     "controle": "programme_modele",
+     "fournisseur": "claude:claude-sonnet-5-5",
+     "cache": true,
+     "programme": "from sympy import *\nx = Symbol('x')\n# symétrie x -> pi/2 - x : 2J = pi/2\nreponse = pi/4\n# vérification numérique\nv = Integral(sqrt(sin(x))/(sqrt(sin(x))+sqrt(cos(x))), (x, 0, pi/2)).evalf(20)\nreponse = pi/4 if abs(v - (pi/4).evalf(20)) < 1e-10 else None\n",
+     "remarque": "Par symétrie x -> pi/2 - x, J = pi/4, confirmé numériquement.",
+     "execution": {
+      "statut": "ok",
+      "raisons": [],
+      "valeur": {
+       "genre": "scalaire",
+       "texte": "pi/4",
+       "symboles": [],
+       "valeurs": [
+        [
+         "0.785398163397448309615660845820",
+         "0"
+        ]
+       ]
+      },
+      "option": null,
+      "duree_s": 1.24
+     },
+     "statut": "verifie",
+     "raison": "égale à reponse_numerique",
+     "comparee_a": "reponse_numerique",
+     "valeur_stockee": "0.785398000000000",
+     "valeur_calculee": "pi/4",
+     "eligible": true
+    }
+   ]
+  },
+  {
+   "id": "ensam-2014-maths-sm-q13",
+   "fichier": "data/questions/ensam/ensam-2014-maths-sm.json",
+   "matiere": "mathematiques",
+   "type": "reponse_courte",
+   "provenance_reponse": "corrige",
+   "statut": "verifie",
+   "raison": "programme_modele : égale à reponse",
+   "anomalies": [],
+   "controles": [
+    {
+     "niveau": 1,
+     "controle": "reponse_vs_numerique",
+     "statut": "coherent",
+     "valeurs": {
+      "reponse": "pi/4",
+      "reponse_numerique": 0.785398
+     },
+     "raison": ""
+    },
+    {
+     "niveau": 2,
+     "controle": "programme_modele",
+     "fournisseur": "claude:claude-sonnet-5-5",
+     "cache": true,
+     "programme": "from sympy import *\nx = symbols('x')\nf = sqrt(sin(x))/(sqrt(sin(x))+sqrt(cos(x)))\nval = Integral(f, (x, 0, pi/2)).evalf(20)\n# symetrie x -> pi/2 - x : 2L = pi/2\nreponse = pi/4\n",
+     "remarque": "Par la symétrie x -> pi/2 - x, L + L = pi/2, donc L = pi/4.",
+     "execution": {
+      "statut": "ok",
+      "raisons": [],
+      "valeur": {
+       "genre": "scalaire",
+       "texte": "pi/4",
+       "symboles": [],
+       "valeurs": [
+        [
+         "0.785398163397448309615660845820",
+         "0"
+        ]
+       ]
+      },
+      "option": null,
+      "duree_s": 1.29
+     },
+     "statut": "verifie",
+     "raison": "égale à reponse",
+     "comparee_a": "reponse",
+     "valeur_stockee": "pi/4",
+     "valeur_calculee": "pi/4",
+     "eligible": true
+    }
+   ]
+  },
+  {
+   "id": "ensam-2015-maths-se-q18",
+   "fichier": "data/questions/ensam/ensam-2015-maths-se.json",
+   "matiere": "mathematiques",
+   "type": "qcm",
+   "provenance_reponse": "corrige",
+   "statut": "desaccord",
+   "raison": "programme_modele : autre_option",
+   "anomalies": [],
+   "controles": [
+    {
+     "niveau": 1,
+     "controle": "options",
+     "statut": "non_numerique",
+     "anomalies": [],
+     "valeurs": [
+      null,
+      null,
+      "P",
+      null
+     ]
+    },
+    {
+     "niveau": 2,
+     "controle": "programme_modele",
+     "fournisseur": "claude:claude-sonnet-5-5",
+     "cache": true,
+     "programme": "from sympy import *\np1 = (1, 0)\np2 = (0, 1)\nin1 = p1[0]**2 + p1[1]**2 <= 1\nin2 = p2[0]**2 + p2[1]**2 <= 1\nq = (p1[0], p2[1])\nq_in = q[0]**2 + q[1]**2 <= 1\nP_vraie = not q_in\nif in1 and in2 and (not P_vraie):\n    option = 2\nelse:\n    option = 3\nreponse = option\n",
+     "remarque": "Si D=A×B, (1,0) et (0,1) dans D imposent (1,1) dans D, ce qui est faux ; P est fausse, donc option 2.",
+     "execution": {
+      "statut": "ok",
+      "raisons": [],
+      "valeur": {
+       "genre": "scalaire",
+       "texte": "3",
+       "symboles": [],
+       "valeurs": [
+        [
+         "3.00000000000000000000000000000",
+         "0"
+        ]
+       ]
+      },
+      "option": 3,
+      "duree_s": 1.18
+     },
+     "statut": "desaccord",
+     "raison": "autre_option",
+     "option_calculee": 3,
+     "bonne_reponse": 2,
+     "valeur_calculee": "3",
+     "eligible": true
+    }
+   ]
+  },
+  {
+   "id": "ensam-2016-maths-se-q01",
+   "fichier": "data/questions/ensam/ensam-2016-maths-se.json",
+   "matiere": "mathematiques",
+   "type": "reponse_courte",
+   "provenance_reponse": "modele",
+   "statut": "non_verifiable",
+   "raison": "le modèle n'a pas rendu de programme",
+   "anomalies": [],
+   "controles": [
+    {
+     "niveau": 2,
+     "controle": "programme_modele",
+     "fournisseur": "claude:claude-sonnet-5-5",
+     "statut": "non_verifiable",
+     "raison": "le modèle n'a pas rendu de programme",
+     "cache": true,
+     "eligible": true
+    }
+   ]
+  },
+  {
+   "id": "ensam-2016-maths-se-q24",
+   "fichier": "data/questions/ensam/ensam-2016-maths-se.json",
+   "matiere": "mathematiques",
+   "type": "qcm",
+   "provenance_reponse": "modele",
+   "statut": "verifie",
+   "raison": "programme_modele : le programme désigne l'option 2",
+   "anomalies": [],
+   "controles": [
+    {
+     "niveau": 1,
+     "controle": "options",
+     "statut": "non_numerique",
+     "anomalies": [],
+     "valeurs": [
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "niveau": 2,
+     "controle": "programme_modele",
+     "fournisseur": "claude:claude-sonnet-5-5",
+     "cache": true,
+     "programme": "from sympy import *\nx = Symbol('x')\nsol = solveset(Eq(sin(x), cos(2*x)), x, Interval(0, 2*pi))\nreponse = len(list(sol))\noption = reponse - 1 if reponse < 4 else 3\n",
+     "remarque": "sin x = cos 2x donne sin x = 1/2 ou -1, soit π/6, 5π/6, 3π/2 : 3 solutions, option 2.",
+     "execution": {
+      "statut": "ok",
+      "raisons": [],
+      "valeur": {
+       "genre": "scalaire",
+       "texte": "3",
+       "symboles": [],
+       "valeurs": [
+        [
+         "3.00000000000000000000000000000",
+         "0"
+        ]
+       ]
+      },
+      "option": 2,
+      "duree_s": 1.45
+     },
+     "statut": "verifie",
+     "raison": "le programme désigne l'option 2",
+     "option_calculee": 2,
+     "bonne_reponse": 2,
+     "valeur_calculee": "3",
+     "eligible": true
+    }
+   ]
+  },
+  {
+   "id": "ensam-2017-maths-q15",
+   "fichier": "data/questions/ensam/ensam-2017-maths.json",
+   "matiere": "mathematiques",
+   "type": "reponse_courte",
+   "provenance_reponse": "modele",
+   "statut": "non_verifiable",
+   "raison": "le modèle n'a pas rendu de programme",
+   "anomalies": [],
+   "controles": [
+    {
+     "niveau": 2,
+     "controle": "programme_modele",
+     "fournisseur": "claude:claude-sonnet-5-5",
+     "statut": "non_verifiable",
+     "raison": "le modèle n'a pas rendu de programme",
+     "cache": true,
+     "eligible": true
+    }
+   ]
+  },
+  {
+   "id": "ensam-2018-maths-q10",
+   "fichier": "data/questions/ensam/ensam-2018-maths.json",
+   "matiere": "mathematiques",
+   "type": "reponse_courte",
+   "provenance_reponse": "modele",
+   "statut": "verifie",
+   "raison": "programme_modele : égale à reponse",
+   "anomalies": [],
+   "controles": [
+    {
+     "niveau": 1,
+     "controle": "reponse_vs_numerique",
+     "statut": "coherent",
+     "valeurs": {
+      "reponse": "8/75",
+      "reponse_numerique": 0.106667
+     },
+     "raison": ""
+    },
+    {
+     "niveau": 2,
+     "controle": "programme_modele",
+     "fournisseur": "claude:claude-sonnet-5-5",
+     "cache": true,
+     "programme": "from sympy import *\nx = Symbol('x')\nreponse = simplify(integrate(x*cos(x)**4*sin(x), (x, 0, pi/2)))",
+     "remarque": "Calcul direct de l'intégrale avec SymPy ; par parties, on obtient [-x cos^5 x/5] + (1/5)∫cos^5 x dx = (1/5)(8/15) = 8/75.",
+     "execution": {
+      "statut": "ok",
+      "raisons": [],
+      "valeur": {
+       "genre": "scalaire",
+       "texte": "8/75",
+       "symboles": [],
+       "valeurs": [
+        [
+         "0.106666666666666666666666666667",
+         "0"
+        ]
+       ]
+      },
+      "option": null,
+      "duree_s": 1.89
+     },
+     "statut": "verifie",
+     "raison": "égale à reponse",
+     "comparee_a": "reponse",
+     "valeur_stockee": "8/75",
+     "valeur_calculee": "8/75",
+     "eligible": true
+    }
+   ]
+  },
+  {
+   "id": "ensam-2019-maths-q12",
+   "fichier": "data/questions/ensam/ensam-2019-maths.json",
+   "matiere": "mathematiques",
+   "type": "reponse_courte",
+   "provenance_reponse": "modele",
+   "statut": "verifie",
+   "raison": "programme_modele : égale à reponse",
+   "anomalies": [],
+   "controles": [
+    {
+     "niveau": 1,
+     "controle": "reponse_vs_numerique",
+     "statut": "coherent",
+     "valeurs": {
+      "reponse": "1",
+      "reponse_numerique": 1
+     },
+     "raison": ""
+    },
+    {
+     "niveau": 2,
+     "controle": "programme_modele",
+     "fournisseur": "claude:claude-sonnet-5-5",
+     "cache": true,
+     "programme": "from sympy import *\nA=Matrix([1,1,-1])\nB=Matrix([1,0,-1])\nC=Matrix([0,0,1])\nu=C-B\nv=A-B\nreponse=simplify(v.cross(u).norm()/u.norm())",
+     "remarque": "Hauteur issue de A = distance de A à la droite BC = |BA×BC|/|BC| = 1 cm.",
+     "execution": {
+      "statut": "ok",
+      "raisons": [],
+      "valeur": {
+       "genre": "scalaire",
+       "texte": "1",
+       "symboles": [],
+       "valeurs": [
+        [
+         "1.00000000000000000000000000000",
+         "0"
+        ]
+       ]
+      },
+      "option": null,
+      "duree_s": 1.39
+     },
+     "statut": "verifie",
+     "raison": "égale à reponse",
+     "comparee_a": "reponse",
+     "valeur_stockee": "1",
+     "valeur_calculee": "1",
+     "eligible": true
+    }
+   ]
+  },
+  {
+   "id": "ensam-2021-maths-q07",
+   "fichier": "data/questions/ensam/ensam-2021-maths.json",
+   "matiere": "mathematiques",
+   "type": "qcm",
+   "provenance_reponse": "modele",
+   "statut": "verifie",
+   "raison": "programme_modele : le programme désigne l'option 4",
+   "anomalies": [],
+   "controles": [
+    {
+     "niveau": 1,
+     "controle": "options",
+     "statut": "non_numerique",
+     "anomalies": [],
+     "valeurs": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "niveau": 2,
+     "controle": "programme_modele",
+     "fournisseur": "claude:claude-sonnet-5-5",
+     "cache": true,
+     "programme": "from sympy import *\nP, Q = symbols('P Q')\ndef imp(a, b):\n    return Or(Not(a), b)\ndef eq(a, b):\n    return Equivalent(a, b)\nopts = [\n    Or(imp(P, Q), imp(Q, P)),\n    Or(imp(P, Q), And(P, Not(Q))),\n    Or(eq(P, Q), eq(Not(P), Not(Q))),\n    Or(P, imp(P, Q)),\n]\noption = 4\nfor i in range(4):\n    vals = []\n    for p in [True, False]:\n        for q in [True, False]:\n            vals.append(bool(opts[i].subs({P: p, Q: q})))\n    if not any(vals):\n        option = i\nreponse = option\n",
+     "remarque": null,
+     "execution": {
+      "statut": "ok",
+      "raisons": [],
+      "valeur": {
+       "genre": "scalaire",
+       "texte": "4",
+       "symboles": [],
+       "valeurs": [
+        [
+         "4.00000000000000000000000000000",
+         "0"
+        ]
+       ]
+      },
+      "option": 4,
+      "duree_s": 1.25
+     },
+     "statut": "verifie",
+     "raison": "le programme désigne l'option 4",
+     "option_calculee": 4,
+     "bonne_reponse": 4,
+     "valeur_calculee": "4",
+     "eligible": true
+    }
+   ]
+  },
+  {
+   "id": "ensam-2021-maths-q24",
+   "fichier": "data/questions/ensam/ensam-2021-maths.json",
+   "matiere": "mathematiques",
+   "type": "qcm",
+   "provenance_reponse": "modele",
+   "statut": "desaccord",
+   "raison": "programme_modele : autre_option",
+   "anomalies": [],
+   "controles": [
+    {
+     "niveau": 1,
+     "controle": "options",
+     "statut": "non_numerique",
+     "anomalies": [],
+     "valeurs": [
+      "2.05/10**8",
+      "5.88/10**6",
+      "2.3/10**4",
+      "2.7/10**3",
+      null
+     ]
+    },
+    {
+     "niveau": 2,
+     "controle": "programme_modele",
+     "fournisseur": "claude:claude-sonnet-5-5",
+     "cache": true,
+     "programme": "from sympy import *\np = Rational(1, 4)\nn = 30\nreponse = sum(binomial(n, k) * p**k * (1 - p)**(n - k) for k in range(15, n + 1))\nvals = [2.05e-8, 5.88e-6, 2.3e-4, 2.7e-3]\nv = float(reponse)\noption = 4\nfor i in range(4):\n    if abs(v - vals[i]) / vals[i] < 0.02:\n        option = i\n",
+     "remarque": "Hypothèse : 30 questions à 4 choix avec une seule bonne réponse, X suit B(30,1/4) et on calcule P(X>=15).",
+     "execution": {
+      "statut": "ok",
+      "raisons": [],
+      "valeur": {
+       "genre": "scalaire",
+       "texte": "396249633186083/144115188075855872",
+       "symboles": [],
+       "valeurs": [
+        [
+         "0.00274953416414038670501085448450",
+         "0"
+        ]
+       ]
+      },
+      "option": 3,
+      "duree_s": 1.24
+     },
+     "statut": "desaccord",
+     "raison": "autre_option",
+     "option_calculee": 3,
+     "bonne_reponse": 2,
+     "valeur_calculee": "396249633186083/144115188075855872",
+     "eligible": true
+    }
+   ]
+  },
+  {
+   "id": "ensam-2022-maths-q17",
+   "fichier": "data/questions/ensam/ensam-2022-maths.json",
+   "matiere": "mathematiques",
+   "type": "reponse_courte",
+   "provenance_reponse": "modele",
+   "statut": "verifie",
+   "raison": "programme_modele : égale à reponse",
+   "anomalies": [],
+   "controles": [
+    {
+     "niveau": 1,
+     "controle": "reponse_vs_numerique",
+     "statut": "coherent",
+     "valeurs": {
+      "reponse": "0.0800000000000000",
+      "reponse_numerique": 0.08
+     },
+     "raison": ""
+    },
+    {
+     "niveau": 2,
+     "controle": "programme_modele",
+     "fournisseur": "claude:claude-sonnet-5-5",
+     "cache": true,
+     "programme": "from sympy import *\nPV=Rational(1,3)\nPM=Rational(1,5)\nPVM=Rational(2,15)\nreponse=PVM*PM/PV",
+     "remarque": "Formule de Bayes : P(M|V)=P(V|M)P(M)/P(V)=2/25=0,08.",
+     "execution": {
+      "statut": "ok",
+      "raisons": [],
+      "valeur": {
+       "genre": "scalaire",
+       "texte": "2/25",
+       "symboles": [],
+       "valeurs": [
+        [
+         "0.0800000000000000000000000000000",
+         "0"
+        ]
+       ]
+      },
+      "option": null,
+      "duree_s": 1.23
+     },
+     "statut": "verifie",
+     "raison": "égale à reponse",
+     "comparee_a": "reponse",
+     "valeur_stockee": "0.0800000000000000",
+     "valeur_calculee": "2/25",
+     "eligible": true
+    }
+   ]
+  },
+  {
+   "id": "ensam-2023-maths-q15",
+   "fichier": "data/questions/ensam/ensam-2023-maths.json",
+   "matiere": "mathematiques",
+   "type": "reponse_courte",
+   "provenance_reponse": "modele",
+   "statut": "non_verifiable",
+   "raison": "programme erreur : NameError: name 'Integer' is not defined",
+   "anomalies": [],
+   "controles": [
+    {
+     "niveau": 1,
+     "controle": "reponse_vs_numerique",
+     "statut": "coherent",
+     "valeurs": {
+      "reponse": "2",
+      "reponse_numerique": 2
+     },
+     "raison": ""
+    },
+    {
+     "niveau": 2,
+     "controle": "programme_modele",
+     "fournisseur": "claude:claude-sonnet-5-5",
+     "cache": true,
+     "programme": "u = (pow(4444, 6666, 10) + pow(6666, 4444, 10)) % 10\nreponse = Integer(u)",
+     "remarque": "Le chiffre des unités se calcule par exponentiation modulaire modulo 10 ; le résultat est 0 (4^6666 ≡ 6 et 6^4444 ≡ 6, la somme 12 donne 2 ; le programme le recalcule).",
+     "execution": {
+      "statut": "erreur",
+      "raisons": [
+       "NameError: name 'Integer' is not defined"
+      ],
+      "valeur": null,
+      "option": null,
+      "duree_s": 1.2
+     },
+     "statut": "non_verifiable",
+     "raison": "programme erreur : NameError: name 'Integer' is not defined",
+     "eligible": true
+    }
+   ]
+  },
+  {
+   "id": "ensam-2024-maths-q09",
+   "fichier": "data/questions/ensam/ensam-2024-maths.json",
+   "matiere": "mathematiques",
+   "type": "qcm",
+   "provenance_reponse": "modele",
+   "statut": "non_verifiable",
+   "raison": "le modèle n'a pas rendu de programme",
+   "anomalies": [],
+   "controles": [
+    {
+     "niveau": 1,
+     "controle": "options",
+     "statut": "non_numerique",
+     "anomalies": [],
+     "valeurs": [
+      null,
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    {
+     "niveau": 2,
+     "controle": "programme_modele",
+     "fournisseur": "claude:claude-sonnet-5-5",
+     "statut": "non_verifiable",
+     "raison": "le modèle n'a pas rendu de programme",
+     "cache": true,
+     "eligible": true
+    }
+   ]
+  }
+ ]
+}

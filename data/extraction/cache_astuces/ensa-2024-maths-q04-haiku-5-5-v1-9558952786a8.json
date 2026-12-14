@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Limite en un point, forme indéterminée 0/0 (trigonométrique)",
+ "astuces": [
+  {
+   "nom": "Reconnaissance de la forme indéterminée",
+   "description": "Substituer la valeur limite dans numérateur et dénominateur pour vérifier qu'on obtient 0/0 avant d'appliquer une méthode de levée d'indétermination.",
+   "role": "routine",
+   "etape": "Étape 1 : évaluation en π/4 des deux membres"
+  },
+  {
+   "nom": "Règle de L'Hôpital",
+   "description": "Si le quotient de deux fonctions dérivables tend vers une forme 0/0, la limite du quotient est égale à celle du quotient des dérivées, pourvu que cette dernière existe.",
+   "role": "cle",
+   "etape": "Étape 2 : passage au quotient des dérivées (taux d'accroissement)"
+  },
+  {
+   "nom": "Dérivation de fonctions composées",
+   "description": "Dériver une fonction de la forme f(ax+b) en multipliant par le coefficient a et en conservant la fonction dérivée évaluée au point image.",
+   "role": "routine",
+   "etape": "Étape 3 : dérivée de N(x), termes en cos(2x/3) et sin(2x−π/3)"
+  },
+  {
+   "nom": "Valeurs remarquables des fonctions trigonométriques",
+   "description": "Connaître les valeurs de sinus et cosinus aux angles usuels (0, π/6, π/4, π/3, π/2) pour évaluer les expressions en un point.",
+   "role": "routine",
+   "etape": "Étapes 1, 3 et 4 : calcul des valeurs en π/4 et des angles associés"
+  },
+  {
+   "nom": "Vérification de la non-nullité du dénominateur dérivé",
+   "description": "Avant d'appliquer la règle de L'Hôpital, vérifier que la dérivée du dénominateur ne s'annule pas au point limite.",
+   "role": "routine",
+   "etape": "Étape 4 : calcul de D'(π/4) = −2 ≠ 0"
+  }
+ ],
+ "prerequis": [
+  "Limites de fonctions",
+  "Forme indéterminée 0/0",
+  "Nombre dérivé et taux d'accroissement",
+  "Dérivée d'une fonction composée",
+  "Dérivées des fonctions sinus et cosinus",
+  "Valeurs remarquables trigonométriques"
+ ],
+ "piege": "Oublier de diviser par D'(π/4) = −2 et répondre −N'(π/4) = 10/3 (proposition C).",
+ "_jetons_sortie": 850
+}

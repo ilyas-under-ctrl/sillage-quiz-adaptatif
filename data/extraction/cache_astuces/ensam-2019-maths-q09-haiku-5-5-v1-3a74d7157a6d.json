@@ -1,0 +1,50 @@
+{
+ "type_exercice": "Limite en un point, forme indéterminée 0/0 avec exponentielle et cosinus",
+ "astuces": [
+  {
+   "nom": "Reconnaître une forme indéterminée",
+   "description": "Vérifier par substitution directe que le numérateur et le dénominateur tendent tous deux vers 0 avant d'appliquer une technique de levée d'indétermination.",
+   "role": "routine",
+   "etape": "Étape 1 : constat de la forme 0/0 en x=1"
+  },
+  {
+   "nom": "Changement de variable de translation",
+   "description": "Poser h = x − a pour ramener la limite en a à une limite en 0, plus simple à manipuler avec les limites usuelles.",
+   "role": "routine",
+   "etape": "Étape 2 : poser h = x − 1"
+  },
+  {
+   "nom": "Limites usuelles en 0",
+   "description": "Utiliser les limites standard (exp(h)−1)/h → 1 et sin(u)/u → 1 pour transformer des quotients en 0/0 en quantités connues.",
+   "role": "cle",
+   "etape": "Étapes 3 et 4 : limites de (1−e^h)/h et de cos(π(1+h)/2)/h"
+  },
+  {
+   "nom": "Formule de réduction trigonométrique",
+   "description": "Exprimer un cosinus en un argument décalé de π/2 à l'aide de cos(π/2 + a) = −sin(a) pour faire apparaître une limite usuelle en sinus.",
+   "role": "cle",
+   "etape": "Étape 4 : cos(π/2 (1+h)) = −sin(πh/2)"
+  },
+  {
+   "nom": "Division par la variable pour faire apparaître les limites usuelles",
+   "description": "Diviser numérateur et dénominateur par le même infinitésimal h afin de séparer le quotient en facteurs ayant chacun une limite finie non nulle.",
+   "role": "routine",
+   "etape": "Étape 5 : réécriture de f en quotient de deux rapports tendant vers des limites finies"
+  },
+  {
+   "nom": "Passage à la limite par produit et quotient",
+   "description": "Une fois chaque facteur réécrit, appliquer les règles de limite d'un quotient et d'un produit de fonctions ayant des limites finies, le dénominateur limite étant non nul.",
+   "role": "routine",
+   "etape": "Étape 6 : limite du facteur (1+h) puis du quotient final"
+  }
+ ],
+ "prerequis": [
+  "Limites usuelles (e^h−1)/h et sin(u)/u",
+  "Formules de trigonométrie (cosinus d'une somme, réduction de π/2)",
+  "Changement de variable en limite",
+  "Forme indéterminée 0/0",
+  "Opérations sur les limites (produit, quotient)"
+ ],
+ "piege": "Oublier le signe moins issu de cos(π/2 + a) = −sin(a) ou du numérateur 1 − e^h, ce qui inverse le signe de la réponse finale 2/π.",
+ "_jetons_sortie": 984
+}

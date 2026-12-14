@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "ln 4 pris égal à ln 2 ; facteur 2 perdu partout",
+   "categorie": "calcul",
+   "retour": "Attention : $\\ln 4=\\ln(2^2)=2\\ln 2$ et non $\\ln 2$. Le crochet vaut donc deux fois ce que tu as écrit ; reprends aussi le facteur $\\frac23$ devant l'intégrale restante.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Signe + devant l'intégrale restante, et ln 4 pris égal à ln 2",
+   "categorie": "signe",
+   "retour": "L'intégration par parties donne $-\\int v\\,u'\\,dx$ : le signe moins s'applique à toute l'intégrale restante. Revérifie aussi la valeur de $\\ln 4$ et le facteur $\\frac23$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Intégrale restante oubliée ; ln 4 pris égal à ln 2",
+   "categorie": "raisonnement",
+   "retour": "Après l'intégration par parties, il reste $-\\frac23\\int_0^{\\sqrt3}\\frac{x^4}{x^2+1}dx$, qui n'est pas nulle : divise $x^4$ par $x^2+1$ pour la calculer. Vérifie aussi que $\\ln 4=2\\ln 2$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 497
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Quantité d'acide dissous.** On utilise $n = \\dfrac{m}{M}$ :\n$$n = \\frac{0{,}35\\ \\mathrm{g}}{176{,}0\\ \\mathrm{g\\cdot mol^{-1}}} \\approx 1{,}99\\times10^{-3}\\ \\mathrm{mol}$$\n\n**Étape 2 – Concentration apportée.** On utilise $C = \\dfrac{n}{V}$ :\n$$C = \\frac{1{,}99\\times10^{-3}\\ \\mathrm{mol}}{0{,}200\\ \\mathrm{L}} \\approx 9{,}94\\times10^{-3}\\ \\mathrm{mol\\cdot L^{-1}}$$\n\n**Étape 3 – Réaction avec l'eau.**\n$$C_6H_8O_6 + H_2O \\rightleftharpoons C_6H_7O_6^- + H_3O^+$$\nL'avancement maximal correspond à la réaction totale, d'où $x_{max} = C\\,V$. À l'état final, $x_f = [H_3O^+]_f\\,V$, avec $[H_3O^+]_f = 10^{-pH} = 10^{-3}\\ \\mathrm{mol\\cdot L^{-1}}$.\n\n**Étape 4 – Taux d'avancement final.**\n$$\\tau = \\frac{x_f}{x_{max}} = \\frac{10^{-pH}}{C} = \\frac{1{,}0\\times10^{-3}}{9{,}94\\times10^{-3}} \\approx 0{,}10 = 10\\%$$\n\nL'acide ascorbique est un acide faible : seulement 10 % des molécules réagissent avec l'eau.\n\n**Réponse : B**",
+ "option": 1,
+ "reponse": "\\tau \\approx 10\\%",
+ "valeur_numerique": 0.1,
+ "confiance": 0.97,
+ "_jetons_sortie": 780
+}

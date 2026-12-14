@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Inversion des rôles : défectueux parmi les capteurs du site 1 au lieu de la provenance",
+   "categorie": "notion",
+   "retour": "Tu as probablement confondu $P_D(S_1)$ avec $P_{S_1}(D)$, ou bien tu t'es arrêté à une valeur intermédiaire. Reprends : la probabilité demandée est celle du site sachant le défaut, donc $P(S_1\\cap D)$ divisé par $P(D)$.",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "Calcul de la probabilité que le capteur vienne du site 2",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as calculé $P_D(S_2)$ au lieu de $P_D(S_1)$, le site 2 au numérateur. Relis la question : quel site est demandé ? Mets $P(S_1)P_{S_1}(D)$ au numérateur.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Poids des sites mal pris, ou numérateur et dénominateur erronés",
+   "categorie": "calcul",
+   "retour": "Cette valeur ne vient pas d'une erreur courante : refais le calcul pas à pas. Vérifie $P(S_1)=\\frac{2}{3}$, calcule $P(D)$ par les probabilités totales, puis divise $P(S_1\\cap D)$ par $P(D)$.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 504
+}

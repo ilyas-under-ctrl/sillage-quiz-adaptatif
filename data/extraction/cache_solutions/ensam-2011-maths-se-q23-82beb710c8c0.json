@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Changement de variable.** On pose $u = t^2$, donc $du = 2t\\,dt$. On écrit $t^3\\,dt = t^2 \\cdot t\\,dt = u\\cdot\\frac{du}{2}$. On obtient :\n$$\\int t^3\\cos t^2\\,dt = \\frac12\\int u\\cos u\\,du.$$\n\n**Étape 2 – Intégration par parties.** On prend $f(u)=u$, donc $f'(u)=1$, et $g'(u)=\\cos u$, donc $g(u)=\\sin u$. Alors :\n$$\\int u\\cos u\\,du = u\\sin u - \\int \\sin u\\,du = u\\sin u + \\cos u + C.$$\n\n**Étape 3 – Retour à la variable $t$.** On remplace $u$ par $t^2$ :\n$$\\int t^3\\cos t^2\\,dt = \\frac12\\left(t^2\\sin t^2 + \\cos t^2\\right) + C.$$\n\n**Étape 4 – Vérification.** On dérive le résultat :\n$$\\frac12\\left(2t\\sin t^2 + t^2\\cdot 2t\\cos t^2 - 2t\\sin t^2\\right) = t^3\\cos t^2.$$\nOn retrouve bien la fonction à intégrer.",
+ "option": null,
+ "reponse": "\\frac{1}{2}\\left(t^2\\sin t^2+\\cos t^2\\right)+C",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 667
+}

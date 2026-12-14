@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Écrire la réaction.** Le noyau $^{235}_{92}U$ absorbe un neutron $^{1}_{0}n$ et donne $^{144}_{56}Ba^*$, $^{89}_{36}Kr^*$ et $x$ neutrons :\n$$^{1}_{0}n + {}^{235}_{92}U \\rightarrow {}^{144}_{56}Ba^* + {}^{89}_{36}Kr^* + x\\,{}^{1}_{0}n$$\n\n**Étape 2 – Conservation du nombre de charge $Z$ (lois de Soddy).** $0 + 92 = 56 + 36 + 0$, soit $92 = 92$ : la charge est bien conservée.\n\n**Étape 3 – Conservation du nombre de masse $A$.** $1 + 235 = 144 + 89 + x$, donc $236 = 233 + x$, d'où $x = 3$.\n\n**Étape 4 – Équation complète.**\n$$^{1}_{0}n + {}^{235}_{92}U \\rightarrow {}^{144}_{56}Ba^* + {}^{89}_{36}Kr^* + 3\\,{}^{1}_{0}n$$\n\n**Étape 5 – Nature de la réaction.** Un noyau lourd ($A = 235$), percuté par un neutron, se scinde en deux noyaux plus légers et libère des neutrons. C'est donc une **fission** nucléaire, et non une fusion : une fusion réunirait deux noyaux légers en un noyau plus lourd.\n\nLes 3 neutrons libérés peuvent provoquer d'autres fissions : c'est la réaction en chaîne exploitée dans le réacteur.",
+ "option": null,
+ "reponse": "{}^{1}_{0}n + {}^{235}_{92}U \\rightarrow {}^{144}_{56}Ba^* + {}^{89}_{36}Kr^* + 3\\,{}^{1}_{0}n \\text{ : fission nucléaire}",
+ "valeur_numerique": 3,
+ "confiance": 0.97,
+ "_jetons_sortie": 794
+}

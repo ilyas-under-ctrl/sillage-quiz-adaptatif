@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Deuxième loi de Newton.** Le ballon n'est soumis qu'à son poids (frottements négligés) : $m\\vec a = m\\vec g$, donc $\\vec a = -g\\,\\vec{e_z}$. On a ainsi $a_x = 0$ et $a_z = -g$.\n\n**Étape 2 – Vitesses.** On intègre avec $\\vec V(0)=\\vec{V_0}$ :\n$$v_x = v_{0x}, \\qquad v_z = -g\\,t + v_{0z}.$$\n\n**Étape 3 – Équations horaires.** On intègre à nouveau ; le ballon part de l'origine $O$ :\n$$x(t) = v_{0x}\\,t, \\qquad z(t) = -\\frac{1}{2}g\\,t^2 + v_{0z}\\,t.$$\n\n**Étape 4 – Élimination du temps.** De $x(t)$ on tire $t = \\dfrac{x}{v_{0x}}$, que l'on reporte dans $z(t)$ :\n$$z = -\\frac{g}{2v_{0x}^2}\\,x^2 + \\frac{v_{0z}}{v_{0x}}\\,x.$$\n\n**Étape 5 – Identification.** Par comparaison avec $z = ax^2 + bx$ :\n$$a = -\\frac{g}{2v_{0x}^2}, \\qquad b = \\frac{v_{0z}}{v_{0x}}.$$\n\n**Élimination des autres options.**\n- B a le mauvais signe : $a$ doit être négatif, car l'axe $OZ$ est orienté vers le haut et la parabole est tournée vers le bas.\n- C et D ne sont pas homogènes : $a$ doit s'exprimer en $\\mathrm{m^{-1}}$ et $b$ doit être sans dimension.\n\nRéponse : **A**",
+ "option": 0,
+ "reponse": "\\left(-\\frac{g}{2v_{0x}^2},\\ \\frac{v_{0z}}{v_{0x}}\\right)",
+ "valeur_numerique": null,
+ "confiance": 0.98,
+ "_jetons_sortie": 776
+}

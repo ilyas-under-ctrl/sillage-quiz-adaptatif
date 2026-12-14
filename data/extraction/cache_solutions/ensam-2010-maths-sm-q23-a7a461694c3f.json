@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Intérieur des morceaux.** Sur $[0,\\tfrac12[$, $g(x)=f(2x)$ est dérivable par composition, avec $g'(x)=2f'(2x)$. Sur $]\\tfrac12,1]$, $g(x)=f(2x-1)$ est dérivable, avec $g'(x)=2f'(2x-1)$. En $0$ et en $1$, il s'agit de dérivées à droite et à gauche ; elles existent car $f$ est dérivable sur $[0,1]$. Le seul point à étudier est donc $x=\\tfrac12$.\n\n**Étape 2 – Continuité en $\\tfrac12$.** On a $g(\\tfrac12)=f(1)$. Par continuité de $f$ en $0$ :\n$$\\lim_{x\\to\\frac12^+}g(x)=f(0)=f(1).$$\nL'hypothèse $f(0)=f(1)$ suffit donc pour que $g$ soit continue en $\\tfrac12$.\n\n**Étape 3 – Dérivée à gauche en $\\tfrac12$.** On pose $h=2x-1\\to0^-$ :\n$$\\frac{g(x)-g(\\frac12)}{x-\\frac12}=\\frac{f(1+h)-f(1)}{h/2}\\longrightarrow 2f'(1).$$\n\n**Étape 4 – Dérivée à droite en $\\tfrac12$.** On utilise $g(\\tfrac12)=f(1)=f(0)$ et on pose $h=2x-1\\to0^+$ :\n$$\\frac{g(x)-g(\\frac12)}{x-\\frac12}=\\frac{f(h)-f(0)}{h/2}\\longrightarrow 2f'(0).$$\n\n**Étape 5 – Conclusion.** $g$ est dérivable en $\\tfrac12$ si et seulement si ses dérivées à gauche et à droite coïncident :\n$$2f'(1)=2f'(0)\\iff f'(0)=f'(1).$$\nIci $f'(0)$ est la dérivée à droite en $0$ et $f'(1)$ la dérivée à gauche en $1$.\n\nL'hypothèse à rajouter est donc $f'(0)=f'(1)$, et elle suffit.",
+ "option": null,
+ "reponse": "f'(0)=f'(1)",
+ "valeur_numerique": null,
+ "confiance": 0.9,
+ "_jetons_sortie": 1053
+}

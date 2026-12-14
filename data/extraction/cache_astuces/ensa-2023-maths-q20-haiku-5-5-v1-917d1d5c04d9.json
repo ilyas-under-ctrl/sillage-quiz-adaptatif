@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Longueur de tangente issue d'un point extérieur à un cercle",
+ "astuces": [
+  {
+   "nom": "Mise sous forme canonique",
+   "description": "Compléter les carrés pour lire le centre et le rayon d'un cercle donné par une équation de la forme x²+y²+ax+by+c=0.",
+   "role": "routine",
+   "etape": "Étape 1 : détermination du centre Ω et du rayon r"
+  },
+  {
+   "nom": "Position d'un point par rapport au cercle",
+   "description": "Comparer la distance du point au centre avec le rayon pour savoir si le point est extérieur, sur ou intérieur au cercle, ce qui conditionne l'existence de tangentes.",
+   "role": "routine",
+   "etape": "Étape 2 : vérification que A est extérieur au cercle"
+  },
+  {
+   "nom": "Tangente perpendiculaire au rayon",
+   "description": "La tangente en un point d'un cercle est perpendiculaire au rayon joignant le centre à ce point, ce qui crée un triangle rectangle au point de contact.",
+   "role": "cle",
+   "etape": "Étape 3 : triangle AMΩ rectangle en M"
+  },
+  {
+   "nom": "Théorème de Pythagore pour la tangente",
+   "description": "Dans le triangle rectangle formé par le point extérieur, le centre et le point de contact, le carré de la tangente vaut la distance au centre au carré moins le rayon au carré.",
+   "role": "cle",
+   "etape": "Étape 3 : calcul de AM² = AΩ² − r²"
+  },
+  {
+   "nom": "Puissance d'un point par rapport à un cercle",
+   "description": "Remplacer les coordonnées d'un point dans le premier membre de l'équation du cercle donne la puissance du point, égale au carré de la longueur de la tangente issue de ce point.",
+   "role": "routine",
+   "etape": "Vérification rapide par la puissance de A"
+  }
+ ],
+ "prerequis": [
+  "Équation cartésienne du cercle",
+  "Complétion du carré",
+  "Distance entre deux points",
+  "Tangente à un cercle et rayon",
+  "Théorème de Pythagore",
+  "Puissance d'un point par rapport à un cercle"
+ ],
+ "piege": "Oublier de diviser ou de tenir compte des constantes lors de la complétion du carré, ce qui fausse le rayon r² (ici r² = 11/2 et non 3 ou 11).",
+ "_jetons_sortie": 801
+}

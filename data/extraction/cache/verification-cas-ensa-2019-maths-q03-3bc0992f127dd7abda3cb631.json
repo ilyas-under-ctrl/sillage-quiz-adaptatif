@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx=Symbol('x')\nreponse=integrate(1/(2*x+1),(x,0,1))\nreponse=simplify(reponse)\nopts=[sqrt(3),log(3),log(sqrt(3)),0]\noption=0\nfor i in range(4):\n    if simplify(expand_log(opts[i]-reponse,force=True))==0:\n        option=i\n",
+ "remarque": "La limite est la somme de Riemann de 1/(1+2x) sur [0,1], soit ln(3)/2 = ln(√3), option 2."
+}

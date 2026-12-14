@@ -1,0 +1,8 @@
+{
+ "solution": "**1. Circuit étudié.** Avec $K_1$ et $K_2$ fermés, $K_3$ et $K_4$ ouverts, seule la maille générateur $E$ – conducteur $R_1$ – condensateur $C$ est fermée. Le même courant $i$ parcourt donc $R_1$ et $C$ : c'est la charge d'un condensateur dans un dipôle $RC$.\n\n**2. Loi d'additivité des tensions.** On oriente $i$ dans le sens de la charge et on prend $u_C$ en convention récepteur :\n$$u_{R_1}+u_C=E.$$\n\n**3. Lois des dipôles.**\n- Loi d'Ohm : $u_{R_1}=R_1\\,i$.\n- Pour le condensateur : $q=C\\,u_C$, donc $i=\\dfrac{dq}{dt}=C\\dfrac{du_C}{dt}$.\n\n**4. Équation différentielle.** En substituant dans l'étape 2 :\n$$R_1C\\,\\frac{du_C}{dt}+u_C=E,$$\nsoit, sous forme canonique :\n$$\\frac{du_C}{dt}+\\frac{1}{R_1C}\\,u_C=\\frac{E}{R_1C}.$$\n\n**5. Vérification.** La constante de temps est $\\tau=R_1C$, homogène à un temps (s). En régime permanent, $\\dfrac{du_C}{dt}=0$, donc $u_C=E=10\\ \\mathrm{V}$ : le condensateur est chargé sous la tension du générateur.",
+ "option": null,
+ "reponse": "\\frac{du_C}{dt}+\\frac{1}{R_1C}\\,u_C=\\frac{E}{R_1C}",
+ "valeur_numerique": null,
+ "confiance": 0.9,
+ "_jetons_sortie": 761
+}

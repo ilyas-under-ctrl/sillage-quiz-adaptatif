@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Équation de fonctionnement.** À la borne $-$, le nickel s'oxyde : $Ni \\to Ni^{2+} + 2e^-$. À la borne $+$, les ions argent se réduisent : $Ag^+ + e^- \\to Ag$. Le bilan est :\n$$Ni_{(s)} + 2Ag^+_{(aq)} \\to Ni^{2+}_{(aq)} + 2Ag_{(s)}$$\nIl y a donc 2 électrons échangés par unité d'avancement.\n\n**Étape 2 – Quantité d'électrons.** On a $n(e^-) = 2x = 2\\times 18\\cdot10^{-5} = 3{,}6\\cdot10^{-4}\\ \\mathrm{mol}$.\n\n**Étape 3 – Charge débitée.** On utilise $Q = n(e^-)\\,F$ :\n$$Q = 3{,}6\\cdot10^{-4}\\times 96500 \\approx 34{,}74\\ \\mathrm{C}$$\n\n**Étape 4 – Intensité.** On utilise $I = \\dfrac{Q}{\\Delta t}$ avec $\\Delta t = 1\\ \\mathrm{h} = 3600\\ \\mathrm{s}$ :\n$$I = \\frac{34{,}74}{3600} \\approx 9{,}65\\cdot10^{-3}\\ \\mathrm{A} = 9{,}65\\ \\mathrm{mA}$$\n\n**Étape 5 – Choix de l'option.** La valeur la plus proche de $9{,}65\\ \\mathrm{mA}$ est $9{,}50\\ \\mathrm{mA}$ (écart de $0{,}15\\ \\mathrm{mA}$, contre $0{,}35\\ \\mathrm{mA}$ pour C).\n\n**Piège à éviter :** si l'on oublie le facteur 2 (soit $n(e^-)=x$), on trouve $I \\approx 4{,}8\\ \\mathrm{mA}$, valeur qui ne figure pas parmi les propositions.\n\n**Réponse : B**",
+ "option": 1,
+ "reponse": "I \\approx 9{,}65\\ \\mathrm{mA} \\approx 9{,}50\\ \\mathrm{mA}",
+ "valeur_numerique": 9.65,
+ "confiance": 0.88,
+ "_jetons_sortie": 994
+}

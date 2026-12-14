@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx=Symbol('x')\nL=limit((log(1+x)-x)/x**2,x,0,'+')\nb=L\nreponse=b\nif b==2:\n    option=0\nelif b==1:\n    option=1\nelif b==Rational(1,2):\n    option=2\nelif b==Rational(-1,2):\n    option=3\nelse:\n    option=None",
+ "remarque": "La limite à droite vaut -1/2, donc b=-1/2 et a est quelconque, ce qui donne l'option 3."
+}

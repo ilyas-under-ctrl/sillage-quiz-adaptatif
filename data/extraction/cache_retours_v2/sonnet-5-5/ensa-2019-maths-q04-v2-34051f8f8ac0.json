@@ -1,0 +1,14 @@
+{
+ "options": {
+  "A": {
+   "retour": "Ton terme algébrique a le mauvais signe : tu as sans doute mal géré le signe moins devant la parenthèse en passant $I$ d'un membre à l'autre. Reprends la résolution de l'équation en $I$ ligne par ligne, en développant la parenthèse avant de regrouper."
+  },
+  "B": {
+   "retour": "Tu as traité le terme venant du crochet de l'intégration par parties comme s'il était logarithmique. Les logarithmes ne viennent que de l'intégrale utilisant la primitive donnée : sépare bien ces deux contributions dans ton calcul."
+  },
+  "C": {
+   "retour": "Ton terme algébrique est mal évalué : revérifie la valeur du crochet $\\big[x\\sqrt{4+x^2}\\big]_0^1$, puis ce qu'il devient quand tu isoles $I$. Contrôle aussi son signe dans l'équation finale."
+  }
+ },
+ "_jetons_sortie": 330
+}

@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Confond base et exposant : écrit n^2 au lieu de 2^n",
+   "categorie": "formule",
+   "retour": "Tu as inversé la base et l'exposant. Pour chaque élément de $E$, il y a 2 choix (dans la partie ou non) : combien de choix au total pour $n$ éléments ?",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Compte n choix par élément au lieu de 2 (applications de E dans E)",
+   "categorie": "notion",
+   "retour": "Tu comptes $n$ choix pour chacun des $n$ éléments, ce qui dénombre les applications de $E$ dans $E$. Pour une partie, chaque élément a seulement deux possibilités : appartenir ou non.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Confond parties de E avec permutations de E",
+   "categorie": "notion",
+   "retour": "$n!$ compte les façons d'ordonner les éléments de $E$, pas de choisir une partie. Une partie ne dépend pas de l'ordre : teste avec $E=\\{a,b\\}$ et compte ses parties.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 399
+}

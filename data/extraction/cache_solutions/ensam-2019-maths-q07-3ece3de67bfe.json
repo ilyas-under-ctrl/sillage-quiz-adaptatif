@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Centre et rayon de $S$.** On complète les carrés :\n$$x^2+2x+y^2-4y+z^2=0 \\iff (x+1)^2+(y-2)^2+z^2=5.$$\n$S$ a pour centre $\\Omega(-1,2,0)$ et pour rayon $\\sqrt5$.\n\n**Étape 2 – $O$ est sur $S$.** Les coordonnées $(0,0,0)$ vérifient l'équation, car $0=0$.\n\n**Étape 3 – Condition de tangence.** Une droite passant par $O$ est tangente à $S$ en $O$ si et seulement si son vecteur directeur $\\vec u$ est orthogonal au rayon $\\overrightarrow{\\Omega O}=(1,-2,0)$.\n\n**Étape 4 – Condition d'orthogonalité.** $(D)$ doit être orthogonale à $(OA)$, donc $\\vec u\\perp\\overrightarrow{OA}=(2,1,0)$.\n\n**Étape 5 – Vecteur directeur.** On prend le produit vectoriel des deux vecteurs :\n$$\\overrightarrow{\\Omega O}\\wedge\\overrightarrow{OA}=\\begin{pmatrix}(-2)(0)-0\\cdot1\\\\ 0\\cdot2-1\\cdot0\\\\ 1\\cdot1-(-2)\\cdot2\\end{pmatrix}=\\begin{pmatrix}0\\\\0\\\\5\\end{pmatrix}.$$\nOn peut donc prendre $\\vec u=\\vec k=(0,0,1)$.\n\n**Étape 6 – Représentation paramétrique.** $(D)$ passe par $O$ et est dirigée par $\\vec k$ :\n$$(D):\\ \\begin{cases}x=0\\\\y=0\\\\z=t\\end{cases},\\quad t\\in\\mathbb R.$$\nC'est l'axe $(Oz)$.",
+ "option": null,
+ "reponse": "(D):\\ x=0,\\ y=0,\\ z=t\\quad (t\\in\\mathbb{R})",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 1068
+}

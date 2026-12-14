@@ -1,0 +1,8 @@
+{
+ "solution": "1) En régime permanent, le courant est constant : $\\dfrac{di}{dt}=0$. La bobine se comporte donc comme un simple conducteur ohmique de résistance $r$.\n\n2) On note $U_0'$ la valeur de $u_{BM}=u_{R'}$ en régime permanent. D'après la loi d'Ohm, $U_0'=R'I_0'$, d'où $I_0'=\\dfrac{U_0'}{R'}$.\n\n3) La loi d'additivité des tensions dans le circuit série donne en régime permanent :\n$$E=R'I_0'+rI_0'=(R'+r)I_0'.$$\n\n4) On en déduit :\n$$r=\\frac{E}{I_0'}-R'=\\frac{E-R'I_0'}{I_0'}=\\frac{E-U_0'}{U_0'/R'}=R'\\,\\frac{E-U_0'}{U_0'}.$$\n\n5) Vérification de cohérence : comme $U_0'<E$, on obtient bien $r>0$.\n\n6) Options écartées :\n- Options 0 et 1 : elles comportent une erreur de signe. L'option 0 donne $r<0$ et l'option 1 donne $r>R'$ sans justification.\n- Option 2 : elle fait apparaître $U_0$, qui n'est pas la tension aux bornes de $R'$ dans ce montage.\n\nRéponse : option 3.",
+ "option": 3,
+ "reponse": "r=R'\\left(\\dfrac{E-U_0'}{U_0'}\\right)",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 654
+}

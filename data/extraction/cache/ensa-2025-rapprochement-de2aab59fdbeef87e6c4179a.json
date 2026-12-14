@@ -1,0 +1,404 @@
+{
+ "rapprochements": [
+  {
+   "id": "ensa-2025-maths-q01",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 3,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "$-1+i\\sqrt3=2e^{i\\frac{2\\pi}{3}}$, donc $Z_1=(-1+i\\sqrt3)^{2010}=2^{2010}e^{i\\frac{2010\\times2\\pi}{3}}=2^{2010}e^{i\\,1340\\pi}=2^{2010}$.\nLe second terme est le conjugué de $Z_1$, donc $Z=Z_1+\\overline{Z_1}=2\\,\\mathrm{Re}(Z_1)=2^{2011}$.",
+   "notes": "Le corrigé recopie l'option B sous la forme $2\\cos\\left(\\frac{2\\pi}{3}\\right)\\exp\\left(\\frac{i4\\pi}{3}\\right)$, alors que la transcription porte $2i\\sin(\\dots)$. Vérifier l'option B sur le sujet."
+  },
+  {
+   "id": "ensa-2025-maths-q02",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 3,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "En prenant les modules : $|z|^6=|1-i|\\,|\\overline z|=\\sqrt2\\,|z|$.\nComme $z\\neq0$, $|z|^5=\\sqrt2=2^{1/2}$, d'où $|z|=2^{1/10}$.",
+   "notes": ""
+  },
+  {
+   "id": "ensa-2025-maths-q03",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 0,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Pour $z\\neq-1$, l'équation équivaut à $(z+1)(z^2+z+1)=1$, soit $z^3+2z^2+2z=0$, c'est-à-dire $z(z^2+2z+2)=0$.\nLes solutions non réelles sont les racines de $z^2+2z+2=0$, soit $-1\\pm i$. Elles sont conjuguées, donc $|z_1|=|z_2|=\\sqrt2$.",
+   "notes": ""
+  },
+  {
+   "id": "ensa-2025-maths-q04",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 2,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "On pose $z=x+iy$ et on élève au carré : $(x-3)^2+y^2=\\frac12\\left((x-5)^2+y^2\\right)$.\nAprès développement : $x^2-2x+y^2-7=0$, soit $(x-1)^2+y^2=8$.\n$S$ est donc le cercle de centre $(1,0)$ et de rayon $2\\sqrt2$.",
+   "notes": ""
+  },
+  {
+   "id": "ensa-2025-maths-q05",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé, qui renvoie au livre payant."
+  },
+  {
+   "id": "ensa-2025-maths-q06",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé."
+  },
+  {
+   "id": "ensa-2025-maths-q07",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé."
+  },
+  {
+   "id": "ensa-2025-maths-q08",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé."
+  },
+  {
+   "id": "ensa-2025-maths-q09",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé."
+  },
+  {
+   "id": "ensa-2025-maths-q10",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé."
+  },
+  {
+   "id": "ensa-2025-maths-q11",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé."
+  },
+  {
+   "id": "ensa-2025-maths-q12",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé."
+  },
+  {
+   "id": "ensa-2025-maths-q13",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé."
+  },
+  {
+   "id": "ensa-2025-maths-q14",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé."
+  },
+  {
+   "id": "ensa-2025-maths-q15",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé."
+  },
+  {
+   "id": "ensa-2025-maths-q16",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé."
+  },
+  {
+   "id": "ensa-2025-maths-q17",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé."
+  },
+  {
+   "id": "ensa-2025-maths-q18",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé."
+  },
+  {
+   "id": "ensa-2025-maths-q19",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé."
+  },
+  {
+   "id": "ensa-2025-maths-q20",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé."
+  },
+  {
+   "id": "ensa-2025-pc-q21",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement : la physique-chimie n'est pas couverte."
+  },
+  {
+   "id": "ensa-2025-pc-q22",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non couverte par ce corrigé."
+  },
+  {
+   "id": "ensa-2025-pc-q23",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non couverte par ce corrigé."
+  },
+  {
+   "id": "ensa-2025-pc-q24",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non couverte par ce corrigé."
+  },
+  {
+   "id": "ensa-2025-pc-q25",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non couverte par ce corrigé."
+  },
+  {
+   "id": "ensa-2025-pc-q26",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non couverte par ce corrigé."
+  },
+  {
+   "id": "ensa-2025-pc-q27",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non couverte par ce corrigé."
+  },
+  {
+   "id": "ensa-2025-pc-q28",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non couverte par ce corrigé."
+  },
+  {
+   "id": "ensa-2025-pc-q29",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non couverte par ce corrigé."
+  },
+  {
+   "id": "ensa-2025-pc-q30",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non couverte par ce corrigé."
+  },
+  {
+   "id": "ensa-2025-pc-q31",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non couverte par ce corrigé."
+  },
+  {
+   "id": "ensa-2025-pc-q32",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non couverte par ce corrigé."
+  },
+  {
+   "id": "ensa-2025-pc-q33",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non couverte par ce corrigé."
+  },
+  {
+   "id": "ensa-2025-pc-q34",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non couverte par ce corrigé."
+  },
+  {
+   "id": "ensa-2025-pc-q35",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non couverte par ce corrigé."
+  },
+  {
+   "id": "ensa-2025-pc-q36",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non couverte par ce corrigé."
+  },
+  {
+   "id": "ensa-2025-pc-q37",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non couverte par ce corrigé."
+  },
+  {
+   "id": "ensa-2025-pc-q38",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non couverte par ce corrigé."
+  },
+  {
+   "id": "ensa-2025-pc-q39",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non couverte par ce corrigé."
+  },
+  {
+   "id": "ensa-2025-pc-q40",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non couverte par ce corrigé."
+  }
+ ]
+}

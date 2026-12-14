@@ -1,0 +1,29 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Aucune erreur typique ne mène à 1/5 ; valeur de remplissage",
+   "categorie": "autre",
+   "retour": "Refais le calcul pas à pas : écris les deux conditions sur les discriminants de $f_n$ et $g_n$, puis divise l'encadrement obtenu par $n^2$ avant de passer à la limite.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Aucune erreur typique ne mène à 2/5 ; valeur de remplissage",
+   "categorie": "autre",
+   "retour": "Refais le calcul pas à pas : $b_n$ est coincé entre $\\frac{n^2}{4}$ et $\\frac{(n+1)^2}{4}$ ; vérifie que ta valeur est compatible avec cet encadrement.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Aucune erreur typique ne mène à 1/10 ; valeur de remplissage",
+   "categorie": "autre",
+   "retour": "Refais le calcul pas à pas : écris $\\Delta_f\\ge 0$ et $\\Delta_g<0$, puis divise par $n^2$. Ta valeur doit rester dans l'encadrement obtenu.",
+   "plausible": false
+  },
+  "4": {
+   "erreur": "Aucune erreur typique ne mène à 1/20 ; valeur de remplissage",
+   "categorie": "autre",
+   "retour": "Refais le calcul pas à pas : les discriminants $(n+1)^2-4b_n$ et $n^2-4b_n$ donnent deux bornes pour $b_n$ ; vérifie que ta limite est cohérente avec elles.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 578
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : réécrire la définition.** Par définition, $A\\Delta B=(A\\cup B)\\setminus(A\\cap B)$.\n\n**Étape 2 : calcul de $A\\Delta E$.** Comme $A\\subset E$, on a $A\\cup E=E$ et $A\\cap E=A$. Donc\n$$A\\Delta E=E\\setminus A=C_E^A.$$\n\n**Étape 3 : calcul de $A\\Delta C_E^A$.** Un élément de $E$ est soit dans $A$, soit dans son complémentaire, d'où $A\\cup C_E^A=E$. Un élément ne peut pas être dans les deux à la fois, d'où $A\\cap C_E^A=\\emptyset$. Donc\n$$A\\Delta C_E^A=E\\setminus\\emptyset=E.$$\n\n**Résultat :** $A\\Delta E=C_E^A$ et $A\\Delta C_E^A=E$.",
+ "option": null,
+ "reponse": "A\\Delta E=C_E^A \\quad ; \\quad A\\Delta C_E^A=E",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 477
+}

@@ -1,0 +1,11 @@
+{
+ "options": {
+  "C": {
+   "retour": "Tu as bien vu que $2x\\sin\\left(\\frac1x\\right)$ tend vers 0, mais cela ne suffit pas pour conclure sur $f'$ tout entière. Regarde ce que devient l'autre terme de $f'(x)$ quand $x\\to0$ : a-t-il une limite ?"
+  },
+  "D": {
+   "retour": "Ta dérivée de $\\sin\\left(\\frac1x\\right)$ semble avoir produit un terme qui explose, alors que les puissances de $x$ se simplifient. Refais le calcul de $f'(x)$ pour $x\\neq0$ avec la dérivée du produit et de la composée, puis examine si chaque terme peut vraiment tendre vers l'infini."
+  }
+ },
+ "_jetons_sortie": 274
+}

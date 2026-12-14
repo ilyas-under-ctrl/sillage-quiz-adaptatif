@@ -1,0 +1,4 @@
+{
+ "programme": "def xor(a, b):\n    return a != b\n\ndef imp(a, b):\n    return (not a) or b\n\nvals = [(True, True), (True, False), (False, True), (False, False)]\n\ndef o0(p, q):\n    return imp(p or q, xor(p, q))\n\ndef o1(p, q):\n    return imp((not p) or q, xor(p, q))\n\ndef o2(p, q):\n    return imp(p and q, xor(not p, not q))\n\ndef o3(p, q):\n    return imp(p and q, xor(not p, q))\n\nfs = [o0, o1, o2, o3]\noption = 4\nfor i in range(4):\n    ok = True\n    for (p, q) in vals:\n        if not fs[i](p, q):\n            ok = False\n    if ok and option == 4:\n        option = i\nreponse = option\n",
+ "remarque": "Seule l'option 3 est une tautologie, vérifiée par table de vérité."
+}

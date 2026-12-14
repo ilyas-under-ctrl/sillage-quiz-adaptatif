@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 (domaine).** $\\ln(x)$ et $\\ln(y)$ n'existent que si $x>0$ et $y>0$.\n\n**Étape 2 (transformer la seconde équation).** Pour $x>0$ et $y>0$, on a $\\ln(x)+\\ln(y)=\\ln(xy)$. La fonction $\\ln$ est injective, donc $\\ln(xy)=\\ln 2 \\iff xy=2$.\n\n**Étape 3 (identité remarquable).** On développe :\n$$(x+y)^2=x^2+y^2+2xy=5+2\\times 2=9.$$\nComme $x>0$ et $y>0$, on a $x+y>0$, donc $x+y=3$.\n\n**Étape 4 (somme et produit).** $x$ et $y$ ont pour somme $S=3$ et pour produit $P=2$. Ce sont donc les racines de $t^2-St+P=0$, soit :\n$$t^2-3t+2=0 \\iff (t-1)(t-2)=0.$$\nLes racines sont $t=1$ et $t=2$.\n\n**Étape 5 (vérification).** Les deux valeurs sont strictement positives. De plus, $1^2+2^2=5$ et $\\ln 1+\\ln 2=\\ln 2$.\n\n**Conclusion :**\n$$S=\\{(1,2)\\,;\\,(2,1)\\}.$$\n\n**Piège à éviter :** ne pas oublier la condition $x,y>0$. Elle écarte $x+y=-3$, qui donnerait les couples $(-1,-2)$ et $(-2,-1)$. Ces couples vérifient $xy=2$ mais rendent les logarithmes non définis.",
+ "option": null,
+ "reponse": "S=\\{(1,2);(2,1)\\}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 763
+}

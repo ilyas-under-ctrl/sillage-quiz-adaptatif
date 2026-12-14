@@ -1,0 +1,4 @@
+{
+ "programme": "n, k = symbols('n k', integer=True, positive=True)\nreponse = simplify(summation(2*k+7, (k, 1, n)))",
+ "remarque": "La somme vaut n(n+1)+7n = n^2+8n = n(n+8)."
+}

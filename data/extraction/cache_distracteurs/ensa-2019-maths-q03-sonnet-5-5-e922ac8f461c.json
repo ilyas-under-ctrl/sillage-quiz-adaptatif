@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Confusion entre ln(3)/2 et racine de 3, sans lien avec ln",
+   "categorie": "notion",
+   "retour": "Tu as probablement oublié que $\\ln$ reste présent : $\\frac12\\ln 3$ s'écrit $\\ln(3^{1/2})$, pas $3^{1/2}$. Ne confonds pas $\\frac12\\ln a$ avec $\\sqrt a$ : il manque le logarithme.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Facteur 1/2 oublié dans la primitive de 1/(1+2x)",
+   "categorie": "formule",
+   "retour": "Tu as intégré $\\frac{1}{1+2x}$ comme $\\ln(1+2x)$. Dérive ton résultat : la dérivée intérieure $2$ apparaît, donc il faut compenser par un coefficient.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Chaque terme tend vers 0, donc la somme tend vers 0",
+   "categorie": "raisonnement",
+   "retour": "Tu conclus que la somme tend vers $0$ parce que chaque terme tend vers $0$, mais il y a $n$ termes. Écris $u_n$ sous la forme $\\frac1n\\sum f(k/n)$ et reconnais une somme de Riemann.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 480
+}

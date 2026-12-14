@@ -1,0 +1,17 @@
+{
+ "options": {
+  "A": {
+   "retour": "Ton résultat contient une résistance en série de trop : une des résistances que tu as additionnées n'est pas réellement en série avec le reste. Redessine le circuit avec $K_1$ et $K_3$ ouverts et $K_2$ fermé, puis vérifie pour chaque association que deux résistances partagent bien un même courant."
+  },
+  "B": {
+   "retour": "Ton résultat contient une résistance en série de trop : après la transformation de Kennelly, tu as additionné une résistance qui ne se trouve pas dans la même branche. Redessine le schéma avec l'étoile et identifie quelles branches sont en parallèle, puis quelle résistance seulement est en série avec cet ensemble."
+  },
+  "D": {
+   "retour": "Ta valeur, $10{,}222\\ \\Omega$, trahit une erreur de puissance de dix quelque part dans le calcul. Refais les produits $R_iR_j$ et la somme au dénominateur de Kennelly, puis contrôle l'ordre de grandeur : une résistance équivalente ne peut pas être aussi petite que cela ici, car les branches contiennent des centaines d'ohms."
+  },
+  "E": {
+   "retour": "Ne conclus pas trop vite qu'aucune valeur ne convient : un petit écart de calcul peut te faire douter. Repars du circuit avec $K_2$ fermé, applique Kennelly au triangle formé par $R_6$, $R_3$ et $R_4$, puis fais les associations série/parallèle en gardant assez de décimales."
+  }
+ },
+ "_jetons_sortie": 537
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Domaine de $u\\circ v$.** On a $u\\circ v(x)=\\ln\\left(\\dfrac{x+1}{x-1}\\right)$. Cette expression est définie si $x\\neq 1$ et $\\dfrac{x+1}{x-1}>0$.\n\n**Étape 2 — Signe du quotient.** Un tableau de signes de $x+1$ et de $x-1$ donne : le quotient est strictement positif si $x<-1$ ou $x>1$. Donc\n$$\\mathcal{D}_{u\\circ v}=]-\\infty,-1[\\,\\cup\\,]1,+\\infty[.$$\n\n**Étape 3 — Domaine de $v\\circ u$.** On a $v\\circ u(x)=\\dfrac{\\ln x+1}{\\ln x-1}$. Il faut d'abord $x>0$ pour que $\\ln x$ existe. Il faut ensuite $\\ln x\\neq 1$, c'est-à-dire $x\\neq e$. Donc\n$$\\mathcal{D}_{v\\circ u}=]0,e[\\,\\cup\\,]e,+\\infty[.$$\n\n**Étape 4 — Comparaison.** Les deux ensembles sont différents. Par exemple, $x=-2$ appartient à $\\mathcal{D}_{u\\circ v}$ mais pas à $\\mathcal{D}_{v\\circ u}$. L'égalité est donc fausse.\n\nRéponse : **B**.",
+ "option": 1,
+ "reponse": "\\text{Faux}",
+ "valeur_numerique": null,
+ "confiance": 0.98,
+ "_jetons_sortie": 733
+}

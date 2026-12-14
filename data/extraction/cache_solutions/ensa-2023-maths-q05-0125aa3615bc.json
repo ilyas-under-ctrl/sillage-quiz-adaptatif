@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Encadrement.** Pour $n\\geq 1$ :\n$$n^2\\leq n^2+2n<n^2+2n+1=(n+1)^2.$$\nLa fonction racine carrée est croissante, donc $n\\leq\\sqrt{n^2+2n}<n+1$.\n\n**Étape 2 — Partie entière.** Par définition de la partie entière, l'encadrement précédent donne $[\\sqrt{n^2+2n}]=n$. Ainsi :\n$$u_{n^2+2n}=\\sqrt{n^2+2n}-n.$$\n\n**Étape 3 — Lever la forme indéterminée.** L'expression $\\sqrt{n^2+2n}-n$ est de la forme « $\\infty-\\infty$ ». On multiplie par la quantité conjuguée :\n$$\\sqrt{n^2+2n}-n=\\frac{(n^2+2n)-n^2}{\\sqrt{n^2+2n}+n}=\\frac{2n}{n\\left(\\sqrt{1+\\frac{2}{n}}+1\\right)}=\\frac{2}{\\sqrt{1+\\frac{2}{n}}+1}.$$\n\n**Étape 4 — Limite.** Quand $n\\to+\\infty$, $\\frac{2}{n}\\to 0$, donc $\\sqrt{1+\\frac{2}{n}}\\to 1$. Le dénominateur tend vers $2$, d'où :\n$$\\lim_{n\\to+\\infty}u_{n^2+2n}=\\frac{2}{2}=1.$$\n\n**Remarque.** On pourrait croire la limite impossible, car $u_n\\in[0,1[$ pour tout $n$. En fait, la limite $1$ est atteinte sans que $1$ soit jamais une valeur de la suite. Il ne faut pas répondre $0$ par réflexe (option A) : c'est le piège classique.\n\nRéponse : **B**",
+ "option": 1,
+ "reponse": "1",
+ "valeur_numerique": 1,
+ "confiance": 0.97,
+ "_jetons_sortie": 832
+}

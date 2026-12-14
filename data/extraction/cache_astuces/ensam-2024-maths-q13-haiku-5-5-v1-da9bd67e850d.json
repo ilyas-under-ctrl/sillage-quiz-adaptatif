@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Limite en un point, forme indéterminée 0/0 avec racine",
+ "astuces": [
+  {
+   "nom": "Nombre dérivé comme limite de taux",
+   "description": "Une limite de la forme 0/0 en un point a se ramène au quotient des nombres dérivés, à condition que le dénominateur soit dérivable en a avec dérivée non nulle.",
+   "role": "cle",
+   "etape": "Étape 2 : écriture du quotient des taux d'accroissement et passage à la limite"
+  },
+  {
+   "nom": "Dérivation de fonction composée",
+   "description": "Dériver une puissance d'une fonction en multipliant par l'exposant et par la dérivée de la fonction interne.",
+   "role": "routine",
+   "etape": "Étape 3 : calcul de f'(1) pour la racine quatrième"
+  },
+  {
+   "nom": "Dérivée d'un polynôme",
+   "description": "Dériver terme à terme un polynôme de degré 2 et l'évaluer en un point.",
+   "role": "routine",
+   "etape": "Étape 4 : calcul de g'(1)"
+  },
+  {
+   "nom": "Vérification par factorisation",
+   "description": "Factoriser le polynôme du dénominateur par la racine évidente puis comparer les équivalents au voisinage du point.",
+   "role": "routine",
+   "etape": "Remarque finale : contrôle du résultat"
+  }
+ ],
+ "prerequis": [
+  "Nombre dérivé",
+  "Dérivation des fonctions composées",
+  "Puissances fractionnaires",
+  "Limite d'un taux d'accroissement",
+  "Factorisation d'un polynôme"
+ ],
+ "piege": "Oublier de vérifier que la dérivée du dénominateur en 1 est non nulle, ou se tromper dans l'exposant 3/4 après dérivation de la racine quatrième.",
+ "_jetons_sortie": 600
+}

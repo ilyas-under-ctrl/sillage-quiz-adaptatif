@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Hauteur 1,6 m utilisée au lieu de 0,4 m",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as pris $1{,}6\\ \\mathrm{m}$ (hauteur de $A$ au-dessus du sol) comme hauteur de montée : $\\sqrt{2\\times10\\times1{,}6}=\\sqrt{32}$. La balle ne monte que de $A$ à $B$, relis la distance $AB$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Aucune erreur typique ne mène à $\\sqrt{50}$",
+   "categorie": "autre",
+   "retour": "Cette valeur ne découle d'aucune erreur courante. Refais le calcul pas à pas avec $v_0=\\sqrt{2g\\,AB}$ en vérifiant quelle hauteur de montée tu utilises.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Aucune erreur typique ne mène à $\\sqrt{18}$",
+   "categorie": "autre",
+   "retour": "Cette valeur ne correspond à aucune erreur courante. Reprends le théorème de l'énergie cinétique entre $A$ et $B$, avec $v_B=0$, et refais l'application numérique.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 457
+}

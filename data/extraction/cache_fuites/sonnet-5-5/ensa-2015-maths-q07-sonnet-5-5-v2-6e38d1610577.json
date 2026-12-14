@@ -1,0 +1,20 @@
+{
+ "options": {
+  "0": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  },
+  "1": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Ici $\\ln x\\to-\\infty$ et le facteur $1+\\sin^2(1/x)$ reste minoré par $1$"
+  },
+  "3": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Tu as ignoré le signe de $\\ln x$ pour $0<x<1$ : le facteur positif ne change pas ce signe."
+  }
+ },
+ "_jetons_sortie": 185
+}

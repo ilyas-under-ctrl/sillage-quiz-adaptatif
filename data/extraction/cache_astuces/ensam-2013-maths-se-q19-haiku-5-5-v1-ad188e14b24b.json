@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Dérivée d'une fonction composée avec logarithme, argument racine carrée",
+ "astuces": [
+  {
+   "nom": "Dérivée de la racine carrée",
+   "description": "Dériver une racine carrée de fonction en utilisant la formule (√v)' = v'/(2√v).",
+   "role": "routine",
+   "etape": "Étape 2 : calcul de u'(x)"
+  },
+  {
+   "nom": "Factorisation par l'expression elle-même",
+   "description": "Reconnaître dans la dérivée une expression identique à la fonction intérieure, afin de la simplifier par division.",
+   "role": "cle",
+   "etape": "Étape 2 : reconnaître u'(x) = u(x)/√(1+x²)"
+  },
+  {
+   "nom": "Dérivée d'une composée",
+   "description": "Appliquer (h∘u)' = u'·h'(u) et simplifier le quotient u'/u lorsque h' = 1/x.",
+   "role": "cle",
+   "etape": "Étape 3 : calcul de F'(x) = u'(x)/u(x)"
+  },
+  {
+   "nom": "Vérification du domaine de la composée",
+   "description": "Vérifier que la fonction intérieure ne prend pas de valeur interdite (ici 0) avant de composer avec h.",
+   "role": "routine",
+   "etape": "Étape 1 : prouver que u(x) > 0"
+  }
+ ],
+ "prerequis": [
+  "Dérivée d'une composée",
+  "Dérivée de la racine carrée",
+  "Dérivée du logarithme népérien",
+  "Inégalité triangulaire et valeur absolue"
+ ],
+ "piege": "Oublier de vérifier que u(x) ne s'annule pas avant d'appliquer h', ou ne pas reconnaître que u'(x) est proportionnel à u(x), ce qui permet la simplification.",
+ "_jetons_sortie": 600
+}

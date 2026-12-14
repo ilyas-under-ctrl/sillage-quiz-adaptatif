@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Aucune erreur typique ne mène à cette valeur",
+   "categorie": "autre",
+   "retour": "Cette valeur ne découle d'aucune relation à l'équivalence courante. Refais le calcul pas à pas : écris $n_a = n_b$, calcule $n_a = C_aV_a$ puis divise par $C_b$.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Valeur sans lien avec $C_aV_a=C_bV_b$ ; simple moitié de $V_a$",
+   "categorie": "autre",
+   "retour": "Ce résultat ne vient pas de la relation à l'équivalence. Écris $C_aV_a = C_bV_{bE}$, calcule $n_a$ en mol (attention aux mL et aux puissances de 10), puis isole $V_{bE}$.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Puissance de 10 fausse sur $C_a$ ($3\\cdot10^{-2}$ au lieu de $3\\cdot10^{-3}$)",
+   "categorie": "unite",
+   "retour": "Tu as probablement lu ou recopié $C_a$ avec un exposant erroné, ce qui multiplie le résultat par 10. Revérifie les puissances de 10 de chaque concentration avant de calculer $V_{bE}=\\frac{C_aV_a}{C_b}$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 1041
+}

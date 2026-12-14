@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "A confondu rapport constant et différence constante (arithmétique)",
+   "categorie": "notion",
+   "retour": "Tu as confondu suite arithmétique et géométrique. Calcule $v_{n+1}$ en fonction de $v_n$ : si c'est un multiple de $v_n$, ce n'est pas une différence constante.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "A cru $u_n=4$ constant, donc $v_n=\\ln 1=0$",
+   "categorie": "raisonnement",
+   "retour": "Une suite constante vérifierait $v_{n+1}=v_n$ ; calcule $v_1=\\ln\\frac14$ puis $v_2$ pour voir si les termes changent. Ne conclus pas à partir d'une simple impression.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "A douté de la relation, notamment la racine et le domaine de $\\ln$",
+   "categorie": "hypothese",
+   "retour": "Le logarithme impose $u_n>0$, donc $u_{n+1}=2\\sqrt{u_n}$ sans ambiguïté de signe. Réécris $v_{n+1}$ avec $\\ln\\sqrt{x}=\\frac12\\ln x$ : tu obtiens une relation simple avec $v_n$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 466
+}

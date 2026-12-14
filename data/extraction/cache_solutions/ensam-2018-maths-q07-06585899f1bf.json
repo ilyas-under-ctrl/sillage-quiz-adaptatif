@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Résolution de l'équation.** L'équation s'écrit $z^2-2\\cos(\\alpha)\\,z+1=0$. Son discriminant est\n$$\\Delta=4\\cos^2\\alpha-4=-4\\sin^2\\alpha=(2i\\sin\\alpha)^2.$$\nLes racines sont donc\n$$z=\\frac{2\\cos\\alpha\\pm 2i\\sin\\alpha}{2}=\\cos\\alpha\\pm i\\sin\\alpha=e^{\\pm i\\alpha}.$$\nCette formule reste valable si $\\sin\\alpha=0$ : on obtient alors une racine double $\\pm1$.\n\n**Étape 2 — Expression de $a$ et de $1/a$.** On a donc $a=e^{i\\alpha}$ ou $a=e^{-i\\alpha}$. Le produit des racines vaut $1$, donc $\\frac{1}{a}$ est l'autre racine : $\\frac{1}{a}=e^{-i\\alpha}$ ou $e^{i\\alpha}$.\n\n**Étape 3 — Calcul de $Q_7$.** D'après la formule de Moivre, $a^n=e^{\\pm in\\alpha}$ et $\\frac{1}{a^n}=e^{\\mp in\\alpha}$. Par la formule d'Euler,\n$$Q_7=a^n+\\frac{1}{a^n}=e^{in\\alpha}+e^{-in\\alpha}=2\\cos(n\\alpha).$$\n\n**Vérification.** Pour $n=0$, on obtient $Q_7=2$, ce qui est cohérent. Pour $n=1$, on obtient $a+\\frac1a=2\\cos\\alpha$, ce qui correspond bien à la somme des racines.",
+ "option": null,
+ "reponse": "Q_7=2\\cos(n\\alpha)",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 768
+}

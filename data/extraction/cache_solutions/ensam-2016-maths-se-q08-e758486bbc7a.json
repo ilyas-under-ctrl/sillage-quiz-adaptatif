@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 (dériver par rapport à $y$).** On fixe $x\\in\\mathbb{R}$ et on dérive par rapport à $y$ la relation $f(x+y)=f(x)f(y)$. Par la règle de dérivation d'une composée, on obtient :\n$$f'(x+y)=f(x)\\,f'(y).$$\n\n**Étape 2 (évaluer en $y=0$).** On pose $a=f'(0)$. Pour $y=0$, il vient :\n$$\\forall x\\in\\mathbb{R},\\quad f'(x)=f'(0)\\,f(x)=a\\,f(x).$$\n\n**Étape 3 (valeur de $f(0)$).** Avec $x=y=0$, on a $f(0)=f(0)^2$, donc $f(0)\\in\\{0,1\\}$.\n- Si $f(0)=0$, alors pour tout $x$ : $f(x)=f(x+0)=f(x)f(0)=0$. Donc $f\\equiv 0$ et $f'\\equiv 0$.\n- Si $f(0)=1$, $f$ est solution de l'équation différentielle $f'=af$ avec $f(0)=1$. Donc $f(x)=e^{ax}$ et $f'(x)=a\\,e^{ax}$.\n\n**Conclusion.** Dans les deux cas, on a :\n$$f'=f'(0)\\,f.$$",
+ "option": null,
+ "reponse": "f'(x)=f'(0)\\,f(x)\\ \\text{pour tout } x\\in\\mathbb{R} \\ (\\text{soit } f'\\equiv 0 \\text{ si } f\\equiv 0,\\ \\text{soit } f'(x)=a\\,e^{ax} \\text{ avec } a=f'(0))",
+ "valeur_numerique": null,
+ "confiance": 0.85,
+ "_jetons_sortie": 897
+}

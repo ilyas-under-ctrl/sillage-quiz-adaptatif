@@ -1,0 +1,1115 @@
+{
+ "questions": 1866,
+ "groupes": 887,
+ "plus_gros_groupe": 44,
+ "questions_par_pli": [
+  374,
+  373,
+  374,
+  372,
+  373
+ ],
+ "distribution": [
+  {
+   "chapitre": "M01",
+   "nom": "Limites et continuité",
+   "matiere": "mathematiques",
+   "questions": 79,
+   "part": 0.0423,
+   "petit": false
+  },
+  {
+   "chapitre": "M02",
+   "nom": "Dérivation et étude de fonctions",
+   "matiere": "mathematiques",
+   "questions": 77,
+   "part": 0.0413,
+   "petit": false
+  },
+  {
+   "chapitre": "M03",
+   "nom": "Fonctions réciproques (racine n-ième, arctangente)",
+   "matiere": "mathematiques",
+   "questions": 11,
+   "part": 0.0059,
+   "petit": false
+  },
+  {
+   "chapitre": "M04",
+   "nom": "Suites numériques",
+   "matiere": "mathematiques",
+   "questions": 65,
+   "part": 0.0348,
+   "petit": false
+  },
+  {
+   "chapitre": "M05",
+   "nom": "Fonctions logarithmes",
+   "matiere": "mathematiques",
+   "questions": 39,
+   "part": 0.0209,
+   "petit": false
+  },
+  {
+   "chapitre": "M06",
+   "nom": "Fonctions exponentielles",
+   "matiere": "mathematiques",
+   "questions": 16,
+   "part": 0.0086,
+   "petit": false
+  },
+  {
+   "chapitre": "M07",
+   "nom": "Calcul intégral",
+   "matiere": "mathematiques",
+   "questions": 99,
+   "part": 0.0531,
+   "petit": false
+  },
+  {
+   "chapitre": "M08",
+   "nom": "Équations différentielles",
+   "matiere": "mathematiques",
+   "questions": 15,
+   "part": 0.008,
+   "petit": false
+  },
+  {
+   "chapitre": "M09",
+   "nom": "Nombres complexes",
+   "matiere": "mathematiques",
+   "questions": 75,
+   "part": 0.0402,
+   "petit": false
+  },
+  {
+   "chapitre": "M10",
+   "nom": "Géométrie dans l'espace",
+   "matiere": "mathematiques",
+   "questions": 31,
+   "part": 0.0166,
+   "petit": false
+  },
+  {
+   "chapitre": "M11",
+   "nom": "Dénombrement et probabilités",
+   "matiere": "mathematiques",
+   "questions": 71,
+   "part": 0.038,
+   "petit": false
+  },
+  {
+   "chapitre": "M12",
+   "nom": "Arithmétique",
+   "matiere": "mathematiques",
+   "questions": 49,
+   "part": 0.0263,
+   "petit": false
+  },
+  {
+   "chapitre": "M13",
+   "nom": "Structures algébriques",
+   "matiere": "mathematiques",
+   "questions": 5,
+   "part": 0.0027,
+   "petit": false
+  },
+  {
+   "chapitre": "M14",
+   "nom": "Logique et raisonnement",
+   "matiere": "mathematiques",
+   "questions": 63,
+   "part": 0.0338,
+   "petit": false
+  },
+  {
+   "chapitre": "M15",
+   "nom": "Algèbre et calcul (polynômes, équations, sommes, trigonométrie)",
+   "matiere": "mathematiques",
+   "questions": 134,
+   "part": 0.0718,
+   "petit": false
+  },
+  {
+   "chapitre": "M16",
+   "nom": "Géométrie plane et calcul vectoriel",
+   "matiere": "mathematiques",
+   "questions": 16,
+   "part": 0.0086,
+   "petit": false
+  },
+  {
+   "chapitre": "P01",
+   "nom": "Ondes mécaniques progressives et périodiques",
+   "matiere": "physique",
+   "questions": 25,
+   "part": 0.0134,
+   "petit": false
+  },
+  {
+   "chapitre": "P02",
+   "nom": "Ondes lumineuses (diffraction, dispersion)",
+   "matiere": "physique",
+   "questions": 35,
+   "part": 0.0188,
+   "petit": false
+  },
+  {
+   "chapitre": "P03",
+   "nom": "Décroissance radioactive",
+   "matiere": "physique",
+   "questions": 39,
+   "part": 0.0209,
+   "petit": false
+  },
+  {
+   "chapitre": "P04",
+   "nom": "Noyaux, masse et énergie",
+   "matiere": "physique",
+   "questions": 18,
+   "part": 0.0096,
+   "petit": false
+  },
+  {
+   "chapitre": "P05",
+   "nom": "Dipôle RC",
+   "matiere": "physique",
+   "questions": 168,
+   "part": 0.09,
+   "petit": false
+  },
+  {
+   "chapitre": "P06",
+   "nom": "Dipôle RL",
+   "matiere": "physique",
+   "questions": 102,
+   "part": 0.0547,
+   "petit": false
+  },
+  {
+   "chapitre": "P07",
+   "nom": "Circuit RLC (oscillations libres et forcées)",
+   "matiere": "physique",
+   "questions": 107,
+   "part": 0.0573,
+   "petit": false
+  },
+  {
+   "chapitre": "P08",
+   "nom": "Ondes électromagnétiques et modulation",
+   "matiere": "physique",
+   "questions": 3,
+   "part": 0.0016,
+   "petit": true
+  },
+  {
+   "chapitre": "P09",
+   "nom": "Lois de Newton et mouvements (chute, projectile, plan incliné)",
+   "matiere": "physique",
+   "questions": 220,
+   "part": 0.1179,
+   "petit": false
+  },
+  {
+   "chapitre": "P10",
+   "nom": "Mouvement des satellites et des planètes",
+   "matiere": "physique",
+   "questions": 18,
+   "part": 0.0096,
+   "petit": false
+  },
+  {
+   "chapitre": "P11",
+   "nom": "Systèmes mécaniques oscillants",
+   "matiere": "physique",
+   "questions": 84,
+   "part": 0.045,
+   "petit": false
+  },
+  {
+   "chapitre": "P12",
+   "nom": "Aspects énergétiques des mouvements",
+   "matiere": "physique",
+   "questions": 86,
+   "part": 0.0461,
+   "petit": false
+  },
+  {
+   "chapitre": "P13",
+   "nom": "Électricité générale (lois des circuits, puissance)",
+   "matiere": "physique",
+   "questions": 62,
+   "part": 0.0332,
+   "petit": false
+  },
+  {
+   "chapitre": "P14",
+   "nom": "Champ magnétique et particules chargées",
+   "matiere": "physique",
+   "questions": 11,
+   "part": 0.0059,
+   "petit": false
+  },
+  {
+   "chapitre": "C01",
+   "nom": "Cinétique chimique",
+   "matiere": "chimie",
+   "questions": 0,
+   "part": 0.0,
+   "petit": true
+  },
+  {
+   "chapitre": "C02",
+   "nom": "Transformations non totales et équilibres",
+   "matiere": "chimie",
+   "questions": 5,
+   "part": 0.0027,
+   "petit": false
+  },
+  {
+   "chapitre": "C03",
+   "nom": "Réactions acido-basiques, pH et titrages",
+   "matiere": "chimie",
+   "questions": 7,
+   "part": 0.0038,
+   "petit": false
+  },
+  {
+   "chapitre": "C04",
+   "nom": "Évolution spontanée et piles",
+   "matiere": "chimie",
+   "questions": 9,
+   "part": 0.0048,
+   "petit": false
+  },
+  {
+   "chapitre": "C05",
+   "nom": "Électrolyse",
+   "matiere": "chimie",
+   "questions": 20,
+   "part": 0.0107,
+   "petit": false
+  },
+  {
+   "chapitre": "C06",
+   "nom": "Estérification, hydrolyse et contrôle des réactions",
+   "matiere": "chimie",
+   "questions": 1,
+   "part": 0.0005,
+   "petit": true
+  },
+  {
+   "chapitre": "C07",
+   "nom": "Chimie organique (nomenclature, groupes caractéristiques)",
+   "matiere": "chimie",
+   "questions": 1,
+   "part": 0.0005,
+   "petit": true
+  }
+ ],
+ "knn_historique": {
+  "copies_exclues": {
+   "exactitude": 0.7309753483386924,
+   "accord_avec_analyse_json": 1.0,
+   "analyse_json": 0.731
+  },
+  "groupe_exclu": {
+   "exactitude": 0.6318327974276527
+  },
+  "majoritaire_global": 0.11789924973204716
+ },
+ "meilleur": "e5b_affine",
+ "calibration": {
+  "e5b_affine": {
+   "ece": 0.1285636528241444,
+   "bacs": [
+    {
+     "bac": "0.2-0.3",
+     "n": 5,
+     "confiance": 0.257,
+     "exactitude": 0.0
+    },
+    {
+     "bac": "0.3-0.4",
+     "n": 29,
+     "confiance": 0.367,
+     "exactitude": 0.207
+    },
+    {
+     "bac": "0.4-0.5",
+     "n": 46,
+     "confiance": 0.457,
+     "exactitude": 0.283
+    },
+    {
+     "bac": "0.5-0.6",
+     "n": 97,
+     "confiance": 0.551,
+     "exactitude": 0.474
+    },
+    {
+     "bac": "0.6-0.7",
+     "n": 118,
+     "confiance": 0.649,
+     "exactitude": 0.542
+    },
+    {
+     "bac": "0.7-0.8",
+     "n": 126,
+     "confiance": 0.752,
+     "exactitude": 0.548
+    },
+    {
+     "bac": "0.8-0.9",
+     "n": 154,
+     "confiance": 0.854,
+     "exactitude": 0.617
+    },
+    {
+     "bac": "0.9-1.0",
+     "n": 1291,
+     "confiance": 0.983,
+     "exactitude": 0.871
+    }
+   ]
+  },
+  "e5b_affine_temperature": {
+   "ece": 0.039803197151788594,
+   "bacs": [
+    {
+     "bac": "0.1-0.2",
+     "n": 2,
+     "confiance": 0.182,
+     "exactitude": 0.0
+    },
+    {
+     "bac": "0.2-0.3",
+     "n": 42,
+     "confiance": 0.246,
+     "exactitude": 0.214
+    },
+    {
+     "bac": "0.3-0.4",
+     "n": 77,
+     "confiance": 0.359,
+     "exactitude": 0.338
+    },
+    {
+     "bac": "0.4-0.5",
+     "n": 130,
+     "confiance": 0.451,
+     "exactitude": 0.523
+    },
+    {
+     "bac": "0.5-0.6",
+     "n": 183,
+     "confiance": 0.548,
+     "exactitude": 0.601
+    },
+    {
+     "bac": "0.6-0.7",
+     "n": 158,
+     "confiance": 0.645,
+     "exactitude": 0.658
+    },
+    {
+     "bac": "0.7-0.8",
+     "n": 196,
+     "confiance": 0.753,
+     "exactitude": 0.719
+    },
+    {
+     "bac": "0.8-0.9",
+     "n": 296,
+     "confiance": 0.855,
+     "exactitude": 0.77
+    },
+    {
+     "bac": "0.9-1.0",
+     "n": 782,
+     "confiance": 0.959,
+     "exactitude": 0.936
+    }
+   ],
+   "temperatures": [
+    1.7817974362806785,
+    1.6817928305074288,
+    1.6817928305074288,
+    1.6817928305074288,
+    1.6817928305074288
+   ]
+  },
+  "knn_e5_k7": {
+   "ece": 0.09284054602900096,
+   "bacs": [
+    {
+     "bac": "0.2-0.3",
+     "n": 61,
+     "confiance": 0.287,
+     "exactitude": 0.328
+    },
+    {
+     "bac": "0.3-0.4",
+     "n": 1,
+     "confiance": 0.301,
+     "exactitude": 1.0
+    },
+    {
+     "bac": "0.4-0.5",
+     "n": 280,
+     "confiance": 0.429,
+     "exactitude": 0.486
+    },
+    {
+     "bac": "0.5-0.6",
+     "n": 430,
+     "confiance": 0.572,
+     "exactitude": 0.481
+    },
+    {
+     "bac": "0.7-0.8",
+     "n": 382,
+     "confiance": 0.715,
+     "exactitude": 0.618
+    },
+    {
+     "bac": "0.8-0.9",
+     "n": 300,
+     "confiance": 0.858,
+     "exactitude": 0.727
+    },
+    {
+     "bac": "0.9-1.0",
+     "n": 412,
+     "confiance": 1.0,
+     "exactitude": 0.905
+    }
+   ]
+  }
+ },
+ "confusions": [
+  {
+   "a": "P09",
+   "b": "P12",
+   "erreurs": 67,
+   "a_predit_b": 25,
+   "b_predit_a": 42
+  },
+  {
+   "a": "P09",
+   "b": "P11",
+   "erreurs": 42,
+   "a_predit_b": 25,
+   "b_predit_a": 17
+  },
+  {
+   "a": "M12",
+   "b": "M15",
+   "erreurs": 32,
+   "a_predit_b": 20,
+   "b_predit_a": 12
+  },
+  {
+   "a": "P05",
+   "b": "P07",
+   "erreurs": 31,
+   "a_predit_b": 13,
+   "b_predit_a": 18
+  },
+  {
+   "a": "M02",
+   "b": "M15",
+   "erreurs": 20,
+   "a_predit_b": 11,
+   "b_predit_a": 9
+  },
+  {
+   "a": "P05",
+   "b": "P13",
+   "erreurs": 19,
+   "a_predit_b": 5,
+   "b_predit_a": 14
+  },
+  {
+   "a": "P05",
+   "b": "P06",
+   "erreurs": 14,
+   "a_predit_b": 9,
+   "b_predit_a": 5
+  },
+  {
+   "a": "M01",
+   "b": "M15",
+   "erreurs": 14,
+   "a_predit_b": 8,
+   "b_predit_a": 6
+  },
+  {
+   "a": "M11",
+   "b": "M15",
+   "erreurs": 13,
+   "a_predit_b": 6,
+   "b_predit_a": 7
+  },
+  {
+   "a": "M01",
+   "b": "M02",
+   "erreurs": 12,
+   "a_predit_b": 8,
+   "b_predit_a": 4
+  }
+ ],
+ "f1_par_chapitre": {
+  "M01": 0.7123287671232876,
+  "M02": 0.6103896103896104,
+  "M03": 0.17391304347826086,
+  "M04": 0.8507462686567164,
+  "M05": 0.6744186046511628,
+  "M06": 0.37037037037037035,
+  "M07": 0.9538461538461539,
+  "M08": 0.9655172413793104,
+  "M09": 0.9305555555555556,
+  "M10": 0.9491525423728814,
+  "M11": 0.8811188811188811,
+  "M12": 0.5833333333333334,
+  "M13": 0.75,
+  "M14": 0.864406779661017,
+  "M15": 0.6006825938566553,
+  "M16": 0.6857142857142857,
+  "P01": 0.9583333333333334,
+  "P02": 0.9444444444444444,
+  "P03": 0.95,
+  "P04": 0.625,
+  "P05": 0.815028901734104,
+  "P06": 0.8317757009345794,
+  "P07": 0.7735849056603774,
+  "P08": 0.0,
+  "P09": 0.7522123893805309,
+  "P10": 0.6875,
+  "P11": 0.7103825136612022,
+  "P12": 0.44,
+  "P13": 0.6909090909090909,
+  "P14": 0.9090909090909091,
+  "C02": 0.6153846153846154,
+  "C03": 0.5333333333333333,
+  "C04": 0.875,
+  "C05": 1.0,
+  "C06": 0.0,
+  "C07": 0.0
+ },
+ "hyperparametres": {
+  "majoritaire": [
+   {},
+   {},
+   {},
+   {},
+   {}
+  ],
+  "tfidf_lr_enonce": [
+   {
+    "C": 100.0,
+    "poids": null
+   },
+   {
+    "C": 100.0,
+    "poids": "balanced"
+   },
+   {
+    "C": 100.0,
+    "poids": null
+   },
+   {
+    "C": 100.0,
+    "poids": "balanced"
+   },
+   {
+    "C": 100.0,
+    "poids": "balanced"
+   }
+  ],
+  "tfidf_lr_enonce_options": [
+   {
+    "C": 100.0,
+    "poids": "balanced"
+   },
+   {
+    "C": 100.0,
+    "poids": "balanced"
+   },
+   {
+    "C": 100.0,
+    "poids": "balanced"
+   },
+   {
+    "C": 10.0,
+    "poids": "balanced"
+   },
+   {
+    "C": 100.0,
+    "poids": "balanced"
+   }
+  ],
+  "tfidf_lr_complet": [
+   {
+    "C": 100.0,
+    "poids": null
+   },
+   {
+    "C": 100.0,
+    "poids": "balanced"
+   },
+   {
+    "C": 100.0,
+    "poids": "balanced"
+   },
+   {
+    "C": 100.0,
+    "poids": "balanced"
+   },
+   {
+    "C": 10.0,
+    "poids": "balanced"
+   }
+  ],
+  "latex_lr": [
+   {
+    "C": 10.0,
+    "poids": null
+   },
+   {
+    "C": 1.0,
+    "poids": null
+   },
+   {
+    "C": 1.0,
+    "poids": null
+   },
+   {
+    "C": 10.0,
+    "poids": null
+   },
+   {
+    "C": 1.0,
+    "poids": null
+   }
+  ],
+  "tfidf_latex_lr": [
+   {
+    "C": 100.0,
+    "poids": "balanced"
+   },
+   {
+    "C": 100.0,
+    "poids": "balanced"
+   },
+   {
+    "C": 100.0,
+    "poids": "balanced"
+   },
+   {
+    "C": 100.0,
+    "poids": null
+   },
+   {
+    "C": 10.0,
+    "poids": "balanced"
+   }
+  ],
+  "knn_e5_k7": [
+   {},
+   {},
+   {},
+   {},
+   {}
+  ],
+  "knn_e5": [
+   {
+    "k": 3
+   },
+   {
+    "k": 7
+   },
+   {
+    "k": 3
+   },
+   {
+    "k": 3
+   },
+   {
+    "k": 30
+   }
+  ],
+  "lr_e5": [
+   {
+    "C": 100.0,
+    "poids": null
+   },
+   {
+    "C": 100.0,
+    "poids": "balanced"
+   },
+   {
+    "C": 100.0,
+    "poids": "balanced"
+   },
+   {
+    "C": 100.0,
+    "poids": null
+   },
+   {
+    "C": 100.0,
+    "poids": null
+   }
+  ],
+  "lr_e5_latex": [
+   {
+    "C": 100.0,
+    "poids": null
+   },
+   {
+    "C": 100.0,
+    "poids": null
+   },
+   {
+    "C": 100.0,
+    "poids": null
+   },
+   {
+    "C": 100.0,
+    "poids": null
+   },
+   {
+    "C": 100.0,
+    "poids": null
+   }
+  ],
+  "knn_e5l": [
+   {
+    "k": 3
+   },
+   {
+    "k": 3
+   },
+   {
+    "k": 3
+   },
+   {
+    "k": 3
+   },
+   {
+    "k": 3
+   }
+  ],
+  "lr_e5l": [
+   {
+    "C": 100.0,
+    "poids": "balanced"
+   },
+   {
+    "C": 100.0,
+    "poids": "balanced"
+   },
+   {
+    "C": 100.0,
+    "poids": "balanced"
+   },
+   {
+    "C": 100.0,
+    "poids": "balanced"
+   },
+   {
+    "C": 100.0,
+    "poids": "balanced"
+   }
+  ]
+ },
+ "modeles": [
+  {
+   "modele": "e5b_affine",
+   "texte": "enonce_dabord",
+   "exactitude_37": 0.759914255091104,
+   "exactitude_37_ecart": 0.03641509776355141,
+   "exactitude": 0.759914255091104,
+   "exactitude_moy": 0.7598922002582766,
+   "exactitude_ecart": 0.03641509776355141,
+   "macro_f1": 0.6852353935937222,
+   "macro_f1_moy": 0.7068509221934021,
+   "macro_f1_ecart": 0.021338039348568663,
+   "top3": 0.947481243301179,
+   "ece": 0.1285636528241444,
+   "ece_temperature": 0.039803197151788594,
+   "exactitude_mathematiques": 0.7562130177514793,
+   "exactitude_physique": 0.7607361963190185,
+   "exactitude_chimie": 0.813953488372093,
+   "diff_ref_moy": 0.12166169275254542,
+   "diff_ref_ecart": 0.02114067937190367,
+   "plis_gagnes": 5,
+   "mcnemar_p": 2.0995138549343723e-25
+  },
+  {
+   "modele": "tfidf_latex_lr",
+   "texte": "complet",
+   "exactitude_37": 0.7502679528403001,
+   "exactitude_37_ecart": 0.04044181682532044,
+   "exactitude": 0.7583065380493034,
+   "exactitude_moy": 0.7582362175252276,
+   "exactitude_ecart": 0.04314671847661731,
+   "macro_f1": 0.6169999579146943,
+   "macro_f1_moy": 0.6555104907806042,
+   "macro_f1_ecart": 0.050665395739362254,
+   "top3": 0.9415862808145766,
+   "ece": 0.055562899863941834,
+   "ece_temperature": 0.07097650237753333,
+   "exactitude_mathematiques": 0.7396449704142012,
+   "exactitude_physique": 0.7770961145194274,
+   "exactitude_chimie": 0.6976744186046512,
+   "diff_ref_moy": 0.12000571001949636,
+   "diff_ref_ecart": 0.02091881459907418,
+   "plis_gagnes": 5,
+   "mcnemar_p": 2.5005058607971714e-25
+  },
+  {
+   "modele": "tfidf_lr_complet",
+   "texte": "complet",
+   "exactitude_37": 0.7465166130760986,
+   "exactitude_37_ecart": 0.03932565835468401,
+   "exactitude": 0.7502679528403001,
+   "exactitude_moy": 0.7502076587948868,
+   "exactitude_ecart": 0.041550423353689456,
+   "macro_f1": 0.619576112460239,
+   "macro_f1_moy": 0.6508169087010988,
+   "macro_f1_ecart": 0.023296142664824684,
+   "top3": 0.9437299035369775,
+   "ece": 0.055107934826956737,
+   "ece_temperature": 0.044011145390278575,
+   "exactitude_mathematiques": 0.7301775147928994,
+   "exactitude_physique": 0.7689161554192229,
+   "exactitude_chimie": 0.7209302325581395,
+   "diff_ref_moy": 0.11197715128915557,
+   "diff_ref_ecart": 0.024552027330928223,
+   "plis_gagnes": 5,
+   "mcnemar_p": 6.40765914501508e-26
+  },
+  {
+   "modele": "lr_e5",
+   "texte": "complet",
+   "exactitude_37": 0.7454448017148981,
+   "exactitude_37_ecart": 0.03927697892066261,
+   "exactitude": 0.7465166130760986,
+   "exactitude_moy": 0.7464700856795825,
+   "exactitude_ecart": 0.03981265526658906,
+   "macro_f1": 0.627959899670786,
+   "macro_f1_moy": 0.6591641508743145,
+   "macro_f1_ecart": 0.03215795267893079,
+   "top3": 0.9544480171489818,
+   "ece": 0.01998435654834817,
+   "ece_temperature": 0.02052156381219113,
+   "exactitude_mathematiques": 0.736094674556213,
+   "exactitude_physique": 0.7566462167689162,
+   "exactitude_chimie": 0.7209302325581395,
+   "diff_ref_moy": 0.10823957817385126,
+   "diff_ref_ecart": 0.023319666285146364,
+   "plis_gagnes": 5,
+   "mcnemar_p": 3.4923622460782813e-25
+  },
+  {
+   "modele": "lr_e5_latex",
+   "texte": "complet",
+   "exactitude_37": 0.7288317256162915,
+   "exactitude_37_ecart": 0.0313049215390027,
+   "exactitude": 0.7352625937834941,
+   "exactitude_moy": 0.7352071878416049,
+   "exactitude_ecart": 0.03023734051180277,
+   "macro_f1": 0.5917708252023881,
+   "macro_f1_moy": 0.6178957611485046,
+   "macro_f1_ecart": 0.04154556631240741,
+   "top3": 0.9330117899249732,
+   "ece": 0.07280730049119741,
+   "ece_temperature": 0.036340208724958876,
+   "exactitude_mathematiques": 0.7065088757396449,
+   "exactitude_physique": 0.7607361963190185,
+   "exactitude_chimie": 0.7209302325581395,
+   "diff_ref_moy": 0.09697668033587367,
+   "diff_ref_ecart": 0.022333196026113902,
+   "plis_gagnes": 5,
+   "mcnemar_p": 3.692037595800633e-16
+  },
+  {
+   "modele": "lr_e5l",
+   "texte": "complet",
+   "exactitude_37": 0.6907824222936764,
+   "exactitude_37_ecart": 0.02641119525506749,
+   "exactitude": 0.6939978563772776,
+   "exactitude_moy": 0.6939632267961472,
+   "exactitude_ecart": 0.027510746861220355,
+   "macro_f1": 0.6356378031243479,
+   "macro_f1_moy": 0.6725667344749418,
+   "macro_f1_ecart": 0.018564712893232305,
+   "top3": 0.9415862808145766,
+   "ece": 0.19630353925061286,
+   "ece_temperature": 0.025408430107042072,
+   "exactitude_mathematiques": 0.6982248520710059,
+   "exactitude_physique": 0.689161554192229,
+   "exactitude_chimie": 0.7209302325581395,
+   "diff_ref_moy": 0.05573271929041599,
+   "diff_ref_ecart": 0.01601915935042251,
+   "plis_gagnes": 5,
+   "mcnemar_p": 6.117291316943948e-06
+  },
+  {
+   "modele": "tfidf_lr_enonce_options",
+   "texte": "enonce_options",
+   "exactitude_37": 0.6795284030010718,
+   "exactitude_37_ecart": 0.021897382173923927,
+   "exactitude": 0.6891747052518756,
+   "exactitude_moy": 0.6891461146816719,
+   "exactitude_ecart": 0.026530421924452662,
+   "macro_f1": 0.5712735358834266,
+   "macro_f1_moy": 0.60350896832547,
+   "macro_f1_ecart": 0.029391278632875262,
+   "top3": 0.9030010718113612,
+   "ece": 0.05975534194847726,
+   "ece_temperature": 0.06448892675279441,
+   "exactitude_mathematiques": 0.7159763313609467,
+   "exactitude_physique": 0.6687116564417178,
+   "exactitude_chimie": 0.627906976744186,
+   "diff_ref_moy": 0.05091560717594059,
+   "diff_ref_ecart": 0.027462594437205067,
+   "plis_gagnes": 5,
+   "mcnemar_p": 3.774502822628013e-05
+  },
+  {
+   "modele": "tfidf_lr_enonce",
+   "texte": "enonce",
+   "exactitude_37": 0.6538049303322615,
+   "exactitude_37_ecart": 0.021164228996346728,
+   "exactitude": 0.6607717041800643,
+   "exactitude_moy": 0.6607421745832295,
+   "exactitude_ecart": 0.017963835466693563,
+   "macro_f1": 0.5380256449916332,
+   "macro_f1_moy": 0.5578838299275338,
+   "macro_f1_ecart": 0.022675368531653882,
+   "top3": 0.902465166130761,
+   "ece": 0.0555931559294222,
+   "ece_temperature": 0.03944397593306344,
+   "exactitude_mathematiques": 0.7266272189349112,
+   "exactitude_physique": 0.6063394683026585,
+   "exactitude_chimie": 0.6046511627906976,
+   "diff_ref_moy": 0.022511667077498233,
+   "diff_ref_ecart": 0.030168191325391322,
+   "plis_gagnes": 3,
+   "mcnemar_p": 0.07867540194486976
+  },
+  {
+   "modele": "knn_e5_k7",
+   "texte": "complet",
+   "exactitude_37": NaN,
+   "exactitude_37_ecart": NaN,
+   "exactitude": 0.6382636655948553,
+   "exactitude_moy": 0.6382305075057312,
+   "exactitude_ecart": 0.031827515179387186,
+   "macro_f1": 0.5337965286789685,
+   "macro_f1_moy": 0.5626171199966125,
+   "macro_f1_ecart": 0.02105254466755662,
+   "top3": 0.902465166130761,
+   "ece": 0.09284054602900096,
+   "ece_temperature": 0.1103255026704413,
+   "exactitude_mathematiques": 0.6686390532544378,
+   "exactitude_physique": 0.6114519427402862,
+   "exactitude_chimie": 0.6511627906976745,
+   "diff_ref_moy": 0.0,
+   "diff_ref_ecart": 0.0,
+   "plis_gagnes": 0,
+   "mcnemar_p": 1.0
+  },
+  {
+   "modele": "knn_e5",
+   "texte": "complet",
+   "exactitude_37": NaN,
+   "exactitude_37_ecart": NaN,
+   "exactitude": 0.6318327974276527,
+   "exactitude_moy": 0.6318063655926311,
+   "exactitude_ecart": 0.03518951952061441,
+   "macro_f1": 0.5590092952696581,
+   "macro_f1_moy": 0.5631615500881402,
+   "macro_f1_ecart": 0.07118546345479235,
+   "top3": 0.8772775991425509,
+   "ece": 0.11214515816721393,
+   "ece_temperature": 0.11310033395293326,
+   "exactitude_mathematiques": 0.6532544378698225,
+   "exactitude_physique": 0.6114519427402862,
+   "exactitude_chimie": 0.6744186046511628,
+   "diff_ref_moy": -0.006424141913100101,
+   "diff_ref_ecart": 0.05418850900293573,
+   "plis_gagnes": 3,
+   "mcnemar_p": 0.45634100150928236
+  },
+  {
+   "modele": "knn_e5l",
+   "texte": "complet",
+   "exactitude_37": NaN,
+   "exactitude_37_ecart": NaN,
+   "exactitude": 0.5959271168274384,
+   "exactitude_moy": 0.5958941737914729,
+   "exactitude_ecart": 0.017972282540224233,
+   "macro_f1": 0.553111365783795,
+   "macro_f1_moy": 0.5632038690408594,
+   "macro_f1_ecart": 0.03492537044290296,
+   "top3": 0.8488745980707395,
+   "ece": 0.1763436099456915,
+   "ece_temperature": 0.037552971738880676,
+   "exactitude_mathematiques": 0.6284023668639053,
+   "exactitude_physique": 0.5593047034764826,
+   "exactitude_chimie": 0.7906976744186046,
+   "diff_ref_moy": -0.042336333714258226,
+   "diff_ref_ecart": 0.03124749643817282,
+   "plis_gagnes": 0,
+   "mcnemar_p": 0.0009134736779553174
+  },
+  {
+   "modele": "latex_lr",
+   "texte": "complet",
+   "exactitude_37": 0.5707395498392283,
+   "exactitude_37_ecart": 0.010712173060858372,
+   "exactitude": 0.5943193997856377,
+   "exactitude_moy": 0.5942971257358934,
+   "exactitude_ecart": 0.02091976794638762,
+   "macro_f1": 0.4345142344176256,
+   "macro_f1_moy": 0.4495768039858136,
+   "macro_f1_ecart": 0.04559330948823883,
+   "top3": 0.8520900321543409,
+   "ece": 0.04943586434331982,
+   "ece_temperature": 0.04943375617796339,
+   "exactitude_mathematiques": 0.5751479289940828,
+   "exactitude_physique": 0.6094069529652352,
+   "exactitude_chimie": 0.627906976744186,
+   "diff_ref_moy": -0.04393338176983781,
+   "diff_ref_ecart": 0.04302721355662208,
+   "plis_gagnes": 1,
+   "mcnemar_p": 0.0019032162477037784
+  },
+  {
+   "modele": "majoritaire",
+   "texte": "complet",
+   "exactitude_37": 0.11789924973204716,
+   "exactitude_37_ecart": 0.00023657367749400636,
+   "exactitude": 0.20042872454448016,
+   "exactitude_moy": 0.20042924578257865,
+   "exactitude_ecart": 0.001094501785510651,
+   "macro_f1": 0.03544300433622837,
+   "macro_f1_moy": 0.03889310568031023,
+   "macro_f1_ecart": 0.0032924720686534873,
+   "top3": 0.4517684887459807,
+   "ece": 0.0021939130263313083,
+   "ece_temperature": 0.0021939130263313083,
+   "exactitude_mathematiques": 0.15857988165680473,
+   "exactitude_physique": 0.2249488752556237,
+   "exactitude_chimie": 0.46511627906976744,
+   "diff_ref_moy": -0.43780126172315253,
+   "diff_ref_ecart": 0.03267474618698082,
+   "plis_gagnes": 0,
+   "mcnemar_p": 1.0174638395902694e-153
+  }
+ ],
+ "secondes": 9
+}

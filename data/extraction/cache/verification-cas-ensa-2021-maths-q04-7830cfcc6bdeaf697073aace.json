@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = Symbol('x', real=True)\nt = Symbol('t')\n# y = 1/x ; (x+y)^2 + x^2 + y^2 = 10\neq = (x + 1/x)**2 + x**2 + 1/x**2 - 10\nsols = solve(eq, x)\nvals = set()\nfor s in sols:\n    vals.add(simplify(s**2))\nreponse = FiniteSet(*vals)\nopts = [FiniteSet(2-sqrt(3), 2+sqrt(3)), FiniteSet(1-sqrt(5), 1+sqrt(5)), FiniteSet(1-sqrt(3), 1+sqrt(3)), FiniteSet(2-sqrt(5), 2+sqrt(5))]\noption = 0\nfor i in range(4):\n    if simplify(Add(*reponse) - Add(*opts[i])) == 0 and len(reponse) == 2 and simplify(Mul(*reponse) - Mul(*opts[i])) == 0:\n        option = i\n",
+ "remarque": "On trouve x^2 + 1/x^2 = 4, donc x^2 = 2 ± √3, ce qui correspond à l'option 0."
+}

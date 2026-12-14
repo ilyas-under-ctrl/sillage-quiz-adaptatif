@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Rôles de u_b et u_R inversés : u_R exprimée par la dérivée de u_b",
+   "categorie": "raisonnement",
+   "retour": "Tu as exprimé $u_R$ en fonction de la dérivée de $u_b$, alors que c'est la bobine qui impose $u_b=L\\frac{di}{dt}$ avec $i=-\\frac{u_R}{R}$. Reprends ces deux relations et substitue $i$ dans la première.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Rapport L/R inversé en R/L, avec le bon signe",
+   "categorie": "formule",
+   "retour": "Tu as bien le signe moins, mais le facteur devant la dérivée est inversé. Substitue $i=-\\frac{u_R}{R}$ dans $u_b=L\\frac{di}{dt}$ et vérifie que $L/R$ a bien la dimension d'un temps.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Rôles inversés et rapport R/L inversé, en gardant le signe moins",
+   "categorie": "formule",
+   "retour": "Ici deux choses sont à revoir : $u_R$ ne dépend pas de la dérivée de $u_b$, et le facteur devant la dérivée doit être de dimension un temps. Pars de $u_b=L\\frac{di}{dt}$ et $i=-\\frac{u_R}{R}$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 505
+}

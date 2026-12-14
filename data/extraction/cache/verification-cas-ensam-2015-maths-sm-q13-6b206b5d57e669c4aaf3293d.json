@@ -1,0 +1,4 @@
+{
+ "programme": "x = Symbol('x')\nC1, C2 = symbols('C1 C2')\ny = sin(x)**2 + C1*cos(2*x) + C2*sin(2*x)\nsol = solve([y.subs(x, 0) - sqrt(2), diff(y, x).subs(x, 0) - 1], [C1, C2])\nreponse = simplify(y.subs(sol))",
+ "remarque": "Solution générale sin^2 x + C1 cos2x + C2 sin2x, avec C1=√2 et C2=1/2."
+}

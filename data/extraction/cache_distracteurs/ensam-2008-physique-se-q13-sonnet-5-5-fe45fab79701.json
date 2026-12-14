@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Capacité prise égale à 1 F : puissance $10^{-6}$ du microfarad oubliée",
+   "categorie": "unite",
+   "retour": "Tu as utilisé $C=1$ au lieu de $C=1\\times10^{-6}\\ \\mathrm{F}$ : $\\tfrac12 \\times 1 \\times 25$ donne bien ce résultat. Convertis toujours les microfarads en farads avant d'appliquer $\\tfrac12 C E^2$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Mauvaise conversion du microfarad : $10^{-3}$ utilisé au lieu de $10^{-6}$",
+   "categorie": "unite",
+   "retour": "Tu as pris $C=10^{-3}\\ \\mathrm{F}$ au lieu de $10^{-6}\\ \\mathrm{F}$, ce qui donne $\\tfrac12\\times10^{-3}\\times25$ et un résultat 1000 fois trop grand. Rappelle-toi que $1\\ \\mu\\mathrm{F}=10^{-6}\\ \\mathrm{F}$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Capacité prise égale à 1 mF au lieu de 1 µF",
+   "categorie": "unite",
+   "retour": "Tu as confondu µF et mF : avec $C=1\\ \\mathrm{mF}$, $\\tfrac12 C E^2$ donne ce résultat. Ici $C=1\\ \\mu\\mathrm{F}=10^{-6}\\ \\mathrm{F}$, refais l'application numérique avec cette valeur.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 592
+}

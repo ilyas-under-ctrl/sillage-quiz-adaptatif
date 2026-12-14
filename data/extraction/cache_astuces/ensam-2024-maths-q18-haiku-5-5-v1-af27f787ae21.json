@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Inéquation avec radical, factorisation et étude de signe",
+ "astuces": [
+  {
+   "nom": "Réécriture par factorisation commune",
+   "description": "Regrouper les termes d'une inéquation pour faire apparaître un produit de facteurs dont on peut étudier le signe.",
+   "role": "cle",
+   "etape": "Passage de f(x) ≤ x à (x+1)(u-1) ≤ 0"
+  },
+  {
+   "nom": "Changement de variable par inverse",
+   "description": "Poser un nouvel objet (l'inverse d'une racine) pour simplifier l'écriture et exploiter sa positivité.",
+   "role": "routine",
+   "etape": "Poser u = 1/√(x²+1)"
+  },
+  {
+   "nom": "Majoration d'une racine par bornes",
+   "description": "Utiliser que x² ≥ 0 pour encadrer une expression sous radical et en déduire le signe de la quantité associée.",
+   "role": "cle",
+   "etape": "Déduire u ≤ 1 de x²+1 ≥ 1"
+  },
+  {
+   "nom": "Étude de signe d'un produit",
+   "description": "Déterminer le signe d'un produit de facteurs en étudiant séparément le signe de chaque facteur selon les intervalles.",
+   "role": "routine",
+   "etape": "Distinction des cas x > -1, x = -1, x < -1"
+  },
+  {
+   "nom": "Discussion par cas sur la variable",
+   "description": "Séparer l'ensemble de définition en intervalles selon les zéros des facteurs et traiter chaque cas séparément.",
+   "role": "routine",
+   "etape": "Traitement des cas x > -1, x = -1, x < -1"
+  }
+ ],
+ "prerequis": [
+  "Fonctions à racine carrée",
+  "Inéquations",
+  "Signe d'un produit",
+  "Positivité et majoration de racines carrées",
+  "Résolution par cas"
+ ],
+ "piege": "Oublier le cas d'égalité x = -1 (où le produit est nul et l'inégalité est vérifiée) ou se tromper de sens en multipliant par x+1 sans en connaître le signe.",
+ "_jetons_sortie": 696
+}

@@ -1,0 +1,17 @@
+{
+ "options": {
+  "C": {
+   "retour": "Ta somme s'arrête un cran trop tôt : vérifie les bornes de l'indice dans $f'(0)=\\sum k$ en comptant combien de facteurs $(1+kx)$ composent $f$ et quelle est la valeur extrême de $k$."
+  },
+  "D": {
+   "retour": "Tu as multiplié les coefficients alors que le terme en $x$ du produit se construit en prenant $kx$ dans un seul facteur et $1$ dans tous les autres. Réfléchis à ce que devient la règle de dérivation d'un produit de $n$ facteurs évaluée en $0$."
+  },
+  "E": {
+   "retour": "Ta valeur est un produit, et sa borne va au-delà du nombre de facteurs de $f$. Reprends la dérivée d'un produit de $n$ facteurs : chaque terme dérive un seul facteur, puis évalue en $0$."
+  },
+  "F": {
+   "retour": "Une des propositions convient : refais le calcul en développant $f$ au premier ordre en $x$ (ou avec la dérivée d'un produit), puis identifie la quantité que tu obtiens parmi les formules classiques de ton cours."
+  }
+ },
+ "_jetons_sortie": 410
+}

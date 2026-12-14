@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "4 électrons par atome d'Al au lieu de 3",
+   "categorie": "formule",
+   "retour": "Tu as pris $n(\\mathrm{Al}) = n(e^-)/4$, sans doute à cause du coefficient 4 de l'équation bilan. Écris la demi-équation $\\mathrm{Al^{3+}} + 3e^- \\rightarrow \\mathrm{Al}$ pour trouver le bon nombre d'électrons échangés.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Aucune erreur typique ne mène à cette valeur",
+   "categorie": "autre",
+   "retour": "Cette valeur ne découle d'aucune erreur courante. Refais le calcul pas à pas : $Q=It$ avec $t$ en secondes, puis $n(e^-)=Q/F$, puis le lien avec $n(\\mathrm{Al})$ via la demi-équation.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "2 électrons par atome d'Al au lieu de 3",
+   "categorie": "formule",
+   "retour": "Tu as utilisé $n(\\mathrm{Al}) = n(e^-)/2$, comme si l'aluminium était $\\mathrm{Al^{2+}}$. L'ion aluminium est $\\mathrm{Al^{3+}}$ : vérifie la charge de l'ion et la demi-équation de réduction.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 673
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 (encadrement de l'intégrande).** On applique l'inégalité donnée avec $t = x^n \\ge 0$ pour $x \\in [0,1]$ :\n$$0 \\le \\ln(1+x^n) \\le x^n.$$\nComme $x \\ge 0$, on peut multiplier par $x$ sans changer le sens des inégalités :\n$$0 \\le x\\ln(1+x^n) \\le x^{n+1}.$$\n\n**Étape 2 (intégration).** L'intégrale conserve l'ordre, car les bornes vérifient $0 \\le 1$. On obtient\n$$0 \\le I_n \\le \\int_0^1 x^{n+1}\\,dx = \\left[\\frac{x^{n+2}}{n+2}\\right]_0^1 = \\frac{1}{n+2}.$$\n\n**Étape 3 (passage à la limite).** On a $\\dfrac{1}{n+2} \\to 0$ quand $n \\to +\\infty$. D'après le théorème des gendarmes, $I_n$ tend donc vers $0$.\n\n**Conclusion :**\n$$\\lim_{n\\to+\\infty} I_n = 0.$$",
+ "option": null,
+ "reponse": "0",
+ "valeur_numerique": 0,
+ "confiance": 0.99,
+ "_jetons_sortie": 531
+}

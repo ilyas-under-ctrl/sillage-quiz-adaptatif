@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Dynamique du point : lecture qualitative de trajectoires avec vecteurs vitesse, accélération et résultante des forces",
+ "astuces": [
+  {
+   "nom": "Deuxième loi de Newton",
+   "description": "La résultante des forces appliquées à un solide a la même direction et le même sens que son accélération, puisque somme F = m a.",
+   "role": "cle",
+   "etape": "Relier le vecteur somme des forces au vecteur accélération dans chaque situation"
+  },
+  {
+   "nom": "Décomposition dans la base de Frenet",
+   "description": "L'accélération se décompose en une composante tangentielle, qui modifie la valeur de la vitesse, et une composante normale, qui courbe la trajectoire.",
+   "role": "cle",
+   "etape": "Analyser la situation N°1 et la situation N°2 à partir des composantes de l'accélération"
+  },
+  {
+   "nom": "Lien entre courbure et force normale",
+   "description": "Une accélération normale non nulle impose une trajectoire courbe de rayon fini ; une trajectoire rectiligne exige une résultante nulle ou colinéaire à la vitesse.",
+   "role": "cle",
+   "etape": "Conclure que la trajectoire de la situation N°2 ne peut pas être rectiligne"
+  },
+  {
+   "nom": "Signe de la composante tangentielle",
+   "description": "Le signe du produit scalaire entre l'accélération et la vitesse indique si la valeur de la vitesse augmente ou diminue.",
+   "role": "routine",
+   "etape": "Vérifier que la vitesse augmente dans la situation N°1"
+  },
+  {
+   "nom": "Décomposition du vecteur vitesse",
+   "description": "Le vecteur vitesse se décompose en composantes horizontale et verticale ; à un sommet, seule la composante verticale s'annule.",
+   "role": "routine",
+   "etape": "Examiner la vitesse au sommet de la situation N°3"
+  }
+ ],
+ "prerequis": [
+  "Deuxième loi de Newton",
+  "Vecteur vitesse et vecteur accélération",
+  "Base de Frenet",
+  "Mouvement uniforme et mouvement varié",
+  "Mouvement dans le champ de pesanteur (projectile)"
+ ],
+ "piege": "Confondre le sens du vecteur vitesse avec celui du vecteur accélération : à la montée comme à la descente, l'accélération de la balle est toujours dirigée vers le bas (vecteur g).",
+ "_jetons_sortie": 810
+}

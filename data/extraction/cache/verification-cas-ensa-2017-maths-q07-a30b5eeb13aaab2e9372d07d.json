@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = Symbol('x')\nh = Symbol('h')\n# limites à droite et à gauche du taux d'accroissement de |x| en 0\nld = limit(Abs(h)/h, h, 0, '+')\nlg = limit(Abs(h)/h, h, 0, '-')\n# f dérivable en 0 seulement si les deux limites coïncident\nif ld == lg:\n    option = 1 if ld == 0 else (2 if ld == 1 else 3)\nelse:\n    option = 0\nreponse = option",
+ "remarque": "Les limites du taux d'accroissement valent 1 à droite et -1 à gauche, donc f n'est pas dérivable en 0 (option 0)."
+}

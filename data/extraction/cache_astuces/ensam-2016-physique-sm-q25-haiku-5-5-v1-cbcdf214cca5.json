@@ -1,0 +1,46 @@
+{
+ "type_exercice": "Équation différentielle d'un circuit RLC à deux branches parallèles (ordre 2, en courant)",
+ "astuces": [
+  {
+   "nom": "Loi des mailles avec condensateur",
+   "description": "Écrire la loi des mailles en faisant apparaître la tension aux bornes du condensateur, puis la dériver (la f.é.m. étant constante) pour relier le courant du condensateur à la dérivée d'une grandeur de branche.",
+   "role": "cle",
+   "etape": "Étape 2 : obtention de i en fonction de di2/dt"
+  },
+  {
+   "nom": "Loi des nœuds",
+   "description": "Exprimer le courant total comme somme des courants de branches parallèles pour éliminer une inconnue intermédiaire.",
+   "role": "routine",
+   "etape": "Étape 3 : expression de i1 à partir de i et i2"
+  },
+  {
+   "nom": "Égalité des tensions de branches parallèles",
+   "description": "Les branches en parallèle ont la même tension ; en écrivant cette tension dans deux branches différentes, on obtient une équation liant les courants.",
+   "role": "cle",
+   "etape": "Étape 4 : report dans la branche (r, L)"
+  },
+  {
+   "nom": "Mise sous forme canonique",
+   "description": "Diviser l'équation par le coefficient de la dérivée seconde pour faire apparaître les coefficients caractéristiques de l'équation différentielle.",
+   "role": "routine",
+   "etape": "Étape 5 : forme canonique"
+  },
+  {
+   "nom": "Analyse dimensionnelle et application numérique",
+   "description": "Vérifier les unités des coefficients (s^-1, s^-2) et calculer leurs valeurs numériques à partir des données.",
+   "role": "routine",
+   "etape": "Étape 6 : application numérique"
+  }
+ ],
+ "prerequis": [
+  "Loi des nœuds",
+  "Loi des mailles",
+  "Loi d'Ohm",
+  "Relation courant-tension du condensateur",
+  "Relation tension-courant de la bobine",
+  "Équations différentielles linéaires du second ordre à coefficients constants",
+  "Circuits en régime transitoire"
+ ],
+ "piege": "Ne pas oublier que i = i1 + i2 (et non i = i1) et dériver la loi des mailles pour éliminer E ; confondre la tension de la branche (r,L) avec celle du condensateur.",
+ "_jetons_sortie": 785
+}

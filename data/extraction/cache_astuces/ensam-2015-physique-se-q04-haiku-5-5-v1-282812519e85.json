@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Charge d'un condensateur à travers une résistance, instant où la tension aux bornes de la résistance atteint une valeur donnée",
+ "astuces": [
+  {
+   "nom": "Loi d'additivité des tensions",
+   "description": "Dans une maille série, la somme des tensions aux bornes des dipôles égale la tension d'alimentation, ce qui permet d'exprimer la tension aux bornes de l'un des dipôles à partir de l'autre.",
+   "role": "cle",
+   "etape": "Étape 2 : déduire u_R = E − u_C"
+  },
+  {
+   "nom": "Solution de l'équation de charge",
+   "description": "La tension aux bornes d'un condensateur en charge suit une loi exponentielle croissante vers la valeur d'alimentation, de constante de temps RC, dont on connaît l'expression explicite.",
+   "role": "routine",
+   "etape": "Étape 1 : écrire u_C(t) = E(1 − e^{−t/RC})"
+  },
+  {
+   "nom": "Passage au logarithme ou reconnaissance de e^{-1}",
+   "description": "Pour résoudre une équation de la forme e^{−x} = valeur, on prend le logarithme népérien, ou on reconnaît une puissance connue de e (ici e^{−1} ≈ 0,37).",
+   "role": "cle",
+   "etape": "Étape 3 à 4 : reconnaître 7,4/20 ≈ e^{−1} et conclure t = RC"
+  },
+  {
+   "nom": "Rapport de tensions en régime exponentiel",
+   "description": "Le rapport entre une tension mesurée et la tension d'alimentation donne directement l'exponentielle associée, à injecter dans la loi temporelle.",
+   "role": "routine",
+   "etape": "Étape 3 : former le rapport 7,4/20"
+  }
+ ],
+ "prerequis": [
+  "Circuit RC en régime transitoire",
+  "Constante de temps RC",
+  "Loi d'additivité des tensions",
+  "Fonction exponentielle et logarithme népérien"
+ ],
+ "piege": "Confondre u_C et u_R : appliquer la formule de la tension aux bornes du condensateur à la place de celle de la résistance conduit à une mauvaise réponse.",
+ "_jetons_sortie": 736
+}

@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Circuit RL série, régime permanent et courant établi",
+ "astuces": [
+  {
+   "nom": "Continuité et valeur initiale",
+   "description": "Dans une bobine, le courant ne peut pas varier brusquement : à l'instant de fermeture, il est nul et la bobine se comporte comme une tension égale à la force électromotrice.",
+   "role": "routine",
+   "etape": "Identifier les courbes et lire E à t=0"
+  },
+  {
+   "nom": "Régime permanent par loi des mailles",
+   "description": "En régime permanent, la bobine n'a plus de variation de courant : sa tension se réduit à rI et la loi des mailles donne le courant limite E/(R+r).",
+   "role": "cle",
+   "etape": "Lire u_R1 asymptotique et calculer A = I(infini)"
+  },
+  {
+   "nom": "Lecture graphique de tensions",
+   "description": "Lire les valeurs asymptotiques et initiales sur les courbes expérimentales pour en déduire les grandeurs électriques.",
+   "role": "routine",
+   "etape": "Lecture de 8 V et 10 V sur les courbes"
+  },
+  {
+   "nom": "Vérification par résistance interne",
+   "description": "Recouper le résultat en déduisant la résistance interne de la bobine à partir de la tension asymptotique aux bornes de la bobine, puis en recalculant le courant limite.",
+   "role": "routine",
+   "etape": "Vérification r = 2,5 ohms et A = 10/12,5"
+  }
+ ],
+ "prerequis": [
+  "Circuit RL série",
+  "Loi des mailles",
+  "Régime permanent",
+  "Continuité du courant dans une bobine",
+  "Loi d'Ohm",
+  "Constante de temps tau = L/R"
+ ],
+ "piege": "Les étiquettes des courbes sont inversées dans l'énoncé : la tension aux bornes de R1 part de 0 et croît, elle correspond à la courbe y2, et non à y1.",
+ "_jetons_sortie": 642
+}

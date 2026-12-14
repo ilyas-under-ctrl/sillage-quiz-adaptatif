@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Aucune erreur typique : valeur de remplissage proche de 90°",
+   "categorie": "autre",
+   "retour": "Cette valeur ne découle d'aucun calcul exact sur les affixes. Refais le calcul pas à pas : affixes de $\\vec{BA}$ et $\\vec{BC}$, puis leur quotient ou leur produit scalaire.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Aucune erreur typique : valeur de remplissage proche de 90°",
+   "categorie": "autre",
+   "retour": "Cette valeur ne s'obtient par aucun calcul exact ici. Calcule $\\frac{c-b}{a-b}$ ou le produit scalaire $\\vec{BA}\\cdot\\vec{BC}$ pour déterminer l'angle.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Quotient pris pour un réel : points crus alignés",
+   "categorie": "raisonnement",
+   "retour": "Un angle de $180^\\circ$ exigerait que $\\frac{c-b}{a-b}$ soit un réel négatif. Calcule ce quotient avec soin : sa nature (réel ou imaginaire pur) te donne l'angle.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 438
+}

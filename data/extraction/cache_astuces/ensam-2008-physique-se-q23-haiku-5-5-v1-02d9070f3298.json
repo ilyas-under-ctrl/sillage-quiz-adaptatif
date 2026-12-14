@@ -1,0 +1,51 @@
+{
+ "type_exercice": "Charge d'un condensateur dans un circuit RC série (échelon de tension), instant pour un pourcentage de charge",
+ "astuces": [
+  {
+   "nom": "Loi des mailles en régime transitoire",
+   "description": "Écrire la loi des mailles d'un circuit série RC en faisant apparaître la tension aux bornes de la résistance (u_R = R i) et celle du condensateur (i = dq/dt), pour obtenir une équation différentielle du premier ordre.",
+   "role": "routine",
+   "etape": "Étape 1 : mise en équation RC du/dt + u_C = U_0"
+  },
+  {
+   "nom": "Solution de charge exponentielle",
+   "description": "Reconnaître et utiliser la forme q(t) = Q_max (1 - e^{-t/τ}) de la charge d'un condensateur initialement déchargé soumis à un échelon de tension, avec Q_max = CU_0 et τ = RC.",
+   "role": "cle",
+   "etape": "Étape 1 : expression de la loi de charge q(t)"
+  },
+  {
+   "nom": "Calcul de la constante de temps",
+   "description": "Calculer la constante de temps τ = RC en veillant à la cohérence des unités (ohm, farad, seconde).",
+   "role": "routine",
+   "etape": "Étape 2 : calcul de τ = 0,1 s"
+  },
+  {
+   "nom": "Traduction d'un pourcentage de charge",
+   "description": "Traduire un pourcentage de la charge maximale en une équation sur l'exponentielle (1 - e^{-t/τ} = p) puis isoler l'exponentielle.",
+   "role": "routine",
+   "etape": "Étape 3 : e^{-t1/τ} = 10^{-3}"
+  },
+  {
+   "nom": "Résolution par logarithme népérien",
+   "description": "Isoler l'instant recherché en prenant le logarithme népérien de l'équation exponentielle, ce qui donne t = τ ln(1/x) pour un reste x.",
+   "role": "cle",
+   "etape": "Étape 4 : t1 = τ ln(1000)"
+  },
+  {
+   "nom": "Vérification de l'hypothèse de régime",
+   "description": "Vérifier que la durée d'application de l'échelon est suffisante pour que le régime considéré (charge complète) soit atteint avant la fin de l'impulsion.",
+   "role": "routine",
+   "etape": "Vérification finale avec T/2 >> RC"
+  }
+ ],
+ "prerequis": [
+  "Loi des mailles",
+  "Équation différentielle du premier ordre",
+  "Condensateur (q = Cu)",
+  "Constante de temps RC",
+  "Fonction exponentielle et logarithme népérien",
+  "Générateur basse fréquence et signal rectangulaire"
+ ],
+ "piege": "Confondre le pourcentage de charge (99,9 %, donc reste 10^{-3}) avec 99,9 % du temps caractéristique, ou oublier que ln(1000) = 3 ln 10 et non ln(10).",
+ "_jetons_sortie": 989
+}

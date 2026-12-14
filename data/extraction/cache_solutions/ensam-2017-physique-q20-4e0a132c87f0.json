@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Système et référentiel.** On étudie la bille (S) dans le référentiel terrestre, supposé galiléen. On néglige les frottements.\n\n**Étape 2 – Forces appliquées.**\n- Le poids $\\vec P = m\\vec g$, vertical vers le bas.\n- La réaction de la piste $\\vec R = N\\vec n$, normale à la piste, dirigée de O' vers la bille.\n\n**Étape 3 – Accélération dans la base de Frenet.** La bille décrit un cercle de rayon $R$. Sa vitesse est $v = R\\dot\\theta$. La composante tangentielle de l'accélération est donc $a_\\tau = \\dfrac{dv}{dt} = R\\ddot\\theta$, avec $\\vec\\tau$ orienté dans le sens des $\\theta$ croissants.\n\n**Étape 4 – Projection des forces sur $\\vec\\tau$.**\n- Quand la bille a tourné de $\\theta$ à partir du sommet B, la composante du poids sur $\\vec\\tau$ vaut $P_\\tau = mg\\sin\\theta$. Elle est motrice, car la bille descend.\n- $\\vec R$ est perpendiculaire à $\\vec\\tau$, donc $R_\\tau = 0$.\n\n**Étape 5 – Deuxième loi de Newton projetée sur $\\vec\\tau$.**\n$$mR\\ddot\\theta = mg\\sin\\theta$$\n\n**Résultat.**\n$$\\ddot\\theta = \\frac{g}{R}\\sin\\theta$$\nOn peut aussi l'écrire $\\ddot\\theta - \\dfrac{g}{R}\\sin\\theta = 0$.\n\n**Remarque.** Ce n'est pas l'équation d'un pendule (signe $+$ et non $-$). La position $\\theta = 0$, au sommet, est une position d'équilibre instable.",
+ "option": null,
+ "reponse": "\\ddot\\theta = \\frac{g}{R}\\sin\\theta",
+ "valeur_numerique": null,
+ "confiance": 0.9,
+ "_jetons_sortie": 881
+}

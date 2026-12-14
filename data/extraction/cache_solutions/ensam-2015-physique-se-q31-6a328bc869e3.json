@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Loi d'une branche.** Les trois branches sont en parallèle, donc elles ont la même tension $u = u_{AB}$. Pour la branche $k$ (bobine d'inductance $L$ et de résistance $R$), parcourue par $i_k$ :\n$$u = R\\,i_k + L\\frac{di_k}{dt}, \\quad k = 1,2,3$$\n\n**Étape 2 – Somme des trois équations.** On additionne membre à membre :\n$$3u = R\\,(i_1+i_2+i_3) + L\\frac{d(i_1+i_2+i_3)}{dt}$$\n\n**Étape 3 – Loi des nœuds.** Le courant total est $i = i_1+i_2+i_3$. On obtient donc :\n$$3u = R\\,i + L\\frac{di}{dt} \\;\\Longrightarrow\\; u = \\frac{R}{3}\\,i + \\frac{L}{3}\\frac{di}{dt}$$\n\n**Étape 4 – Identification.** Cette relation est celle d'une bobine unique d'inductance $L_{eq} = \\dfrac{L}{3}$ et de résistance interne $R_{eq} = \\dfrac{R}{3}$.\n\n**Vérification en régime sinusoïdal.** Chaque branche a pour impédance $Z = R + jL\\omega$. Trois impédances identiques en parallèle donnent $Z_{eq} = \\dfrac{Z}{3} = \\dfrac{R}{3} + j\\dfrac{L}{3}\\omega$, ce qui confirme le résultat.\n\n**Remarque.** On suppose qu'il n'y a pas de couplage magnétique (pas d'inductance mutuelle) entre les bobines.\n\n**Conclusion :** le dipôle $AB$ est équivalent à une bobine d'inductance $\\dfrac{L}{3}$ et de résistance $\\dfrac{R}{3}$.",
+ "option": null,
+ "reponse": "\\text{une bobine d'inductance } \\frac{L}{3} \\text{ et de résistance } \\frac{R}{3}",
+ "valeur_numerique": null,
+ "confiance": 0.9,
+ "_jetons_sortie": 933
+}

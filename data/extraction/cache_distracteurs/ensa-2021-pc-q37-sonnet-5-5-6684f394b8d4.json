@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "A oublié que l'estérification est lente et limitée",
+   "categorie": "notion",
+   "retour": "L'acide propanoïque donne bien le bon ester, mais son estérification avec l'éthanol est lente et limitée par l'hydrolyse. Relis les mots « rapide et totale » : quel dérivé d'acide faut-il utiliser pour les obtenir ?",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Bon dérivé réactif mais chaîne carbonée éthanoyle (2 C)",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as vu qu'il fallait un chlorure d'acyle, mais compte les carbones : le groupe acyle $CH_3CO-$ donnerait un éthanoate, pas un propanoate. Le nom de l'ester t'indique la chaîne de l'acyle à utiliser.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "A confondu éthanoïque et propanoïque, et oublié le caractère lent",
+   "categorie": "notion",
+   "retour": "L'acide éthanoïque ($2$ carbones) donnerait l'éthanoate d'éthyle, et sa réaction avec l'alcool serait de plus lente et limitée. Identifie d'abord le groupe acyle du « propanoate », puis le type de dérivé exigé par une réaction totale.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 485
+}

@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Produit télescopique après factorisation de trinômes",
+ "astuces": [
+  {
+   "nom": "Factorisation d'un trinôme",
+   "description": "Factoriser un trinôme du second degré en produit de deux facteurs linéaires en cherchant deux nombres de somme et de produit donnés.",
+   "role": "cle",
+   "etape": "Étape 1 : factoriser le numérateur et le dénominateur"
+  },
+  {
+   "nom": "Séparation d'un produit de quotients",
+   "description": "Écrire un produit de quotients de facteurs comme produit de deux sous-produits de facteurs de même forme, en regroupant numérateurs et dénominateurs.",
+   "role": "routine",
+   "etape": "Étape 2 : séparer le produit en deux produits"
+  },
+  {
+   "nom": "Produit télescopique",
+   "description": "Dans un produit où le numérateur d'un facteur se simplifie avec le dénominateur du suivant, seuls le premier dénominateur et le dernier numérateur subsistent.",
+   "role": "cle",
+   "etape": "Étapes 3 et 4 : calcul des deux produits télescopiques"
+  },
+  {
+   "nom": "Vérification sur une valeur particulière",
+   "description": "Tester l'expression obtenue pour une petite valeur de l'indice (par exemple n = 0) pour contrôler le résultat et éliminer les propositions incorrectes.",
+   "role": "routine",
+   "etape": "Vérification pour n = 0 et élimination des propositions"
+  }
+ ],
+ "prerequis": [
+  "Factorisation des trinômes du second degré",
+  "Produits finis",
+  "Produit télescopique",
+  "Simplification de fractions rationnelles"
+ ],
+ "piege": "Inverser le quotient final en confondant le produit télescopique (qui donne le dernier numérateur sur le premier dénominateur) et le résultat attendu, ce qui conduit à la proposition B.",
+ "_jetons_sortie": 626
+}

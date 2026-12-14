@@ -1,0 +1,20 @@
+{
+ "options": {
+  "0": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Effectue la division euclidienne de $x^4$ par $x^2+1$ et intègre chaque terme."
+  },
+  "1": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Écris $x^4=(x^2+1)(x^2-1)+1$ et intègre aussi ce reste."
+  },
+  "3": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "l'intégrale de $x^2-1$ sur $[0,1]$ vaut $\\frac13-1$"
+  }
+ },
+ "_jetons_sortie": 199
+}

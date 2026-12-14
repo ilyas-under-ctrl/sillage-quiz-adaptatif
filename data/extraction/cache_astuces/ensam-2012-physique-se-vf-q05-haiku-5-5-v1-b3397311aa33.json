@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Association de condensateurs en série, comparaison de capacités",
+ "astuces": [
+  {
+   "nom": "Inverse de la capacité équivalente",
+   "description": "En série, la somme des tensions se traduit par la somme des inverses des capacités : 1/C_eq = somme des 1/C_i.",
+   "role": "cle",
+   "etape": "Étape 1 : établir la relation 1/C_eq = 1/C_1 + 1/C_2 à partir de la charge commune et de l'addition des tensions."
+  },
+  {
+   "nom": "Comparaison par les inverses",
+   "description": "Pour comparer une grandeur positive à une autre, on compare leurs inverses, en tenant compte du sens de l'inégalité qui s'inverse pour des nombres positifs.",
+   "role": "cle",
+   "etape": "Étape 2 et 3 : montrer que 1/C_eq est supérieur à 1/C_min, donc C_eq est inférieur à C_min."
+  },
+  {
+   "nom": "Vérification par forme factorisée",
+   "description": "Écrire la capacité équivalente sous forme produit/somme pour en contrôler l'ordre de grandeur par un facteur inférieur à 1.",
+   "role": "routine",
+   "etape": "Étape 4 : écrire C_eq = C_1 C_2/(C_1+C_2) et comparer au facteur C_2/(C_1+C_2)."
+  },
+  {
+   "nom": "Contrôle par exemple numérique",
+   "description": "Tester l'affirmation sur deux valeurs numériques simples pour valider ou infirmer une inégalité générale.",
+   "role": "routine",
+   "etape": "Étape 5 : calcul avec 2 µF et 3 µF, donnant 1,2 µF."
+  }
+ ],
+ "prerequis": [
+  "Condensateur et charge électrique",
+  "Relation q = C u",
+  "Association de condensateurs en série",
+  "Association de condensateurs en parallèle",
+  "Inégalités et passage à l'inverse"
+ ],
+ "piege": "Confondre avec l'association en parallèle, où la capacité équivalente est la somme et donc supérieure à la plus grande capacité.",
+ "_jetons_sortie": 703
+}

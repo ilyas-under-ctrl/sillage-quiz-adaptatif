@@ -1,0 +1,8 @@
+{
+ "solution": "**Hypothèse.** L'énoncé ne donne pas la durée de la journée. On suppose que l'escargot grimpe à vitesse constante de 8 h à 20 h (12 h de jour), puis glisse pendant la nuit, de 20 h à 8 h.\n\n1. **Bilan d'un cycle jour + nuit.** L'escargot monte de $3\\ m$ puis redescend de $2\\ m$. Il gagne donc $3-2=1\\ m$ par cycle complet.\n\n2. **Piège classique.** On ne peut pas conclure à $12$ jours. Le dernier jour, l'escargot atteint le bord avant de glisser. Il suffit donc qu'au début d'un jour il soit à $12-3=9\\ m$ du fond.\n\n3. **Nombre de cycles nécessaires.** Il faut $9$ cycles complets pour atteindre $9 \\times 1 = 9\\ m$. Ces cycles couvrent les jours du 1er au 9 juin et leurs nuits. Le 10 juin à 8 h, l'escargot est donc à $9\\ m$.\n\n4. **Le dixième jour.** Il lui reste $3\\ m$ à grimper, soit exactement toute sa montée de la journée. Sa vitesse est $\\dfrac{3\\ m}{12\\ h}=0{,}25\\ m/h$. Il lui faut donc $\\dfrac{3}{0{,}25}=12\\ h$. Il atteint le bord à $8\\ h + 12\\ h = 20\\ h$.\n\n5. **Conclusion.** L'escargot sort du puits le **10 juin à 20 heures**. Le jour (10 juin) ne dépend d'aucune hypothèse. L'heure dépend de la durée supposée de la journée.",
+ "option": null,
+ "reponse": "\\text{le 10 juin à 20 h}",
+ "valeur_numerique": null,
+ "confiance": 0.6,
+ "_jetons_sortie": 1094
+}

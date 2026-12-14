@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Régime transitoire d'un circuit RL, tension aux bornes de la bobine à t=0+",
+ "astuces": [
+  {
+   "nom": "Continuité du courant dans une bobine",
+   "description": "L'intensité traversant une bobine ne peut pas varier brusquement : sa valeur à t=0+ est égale à celle à t=0-.",
+   "role": "cle",
+   "etape": "Étape 2 : déduire i_L(0+) = 0 à partir de l'absence d'alimentation avant t=0"
+  },
+  {
+   "nom": "Bobine équivalente à un interrupteur ouvert",
+   "description": "À l'instant initial d'un régime transitoire, une bobine dont le courant est nul se comporte comme un interrupteur ouvert, ce qui permet de simplifier le circuit.",
+   "role": "cle",
+   "etape": "Étape 2 : remplacer la bobine par un circuit ouvert pour analyser la répartition du courant à 0+"
+  },
+  {
+   "nom": "Diviseur de tension",
+   "description": "Dans un circuit série, la tension aux bornes d'un dipôle est proportionnelle à sa résistance par rapport à la résistance totale, pour une tension d'entrée donnée.",
+   "role": "routine",
+   "etape": "Étape 4 : calcul de la tension aux bornes de R2 via U = R2·I"
+  },
+  {
+   "nom": "Loi d'Ohm et loi des mailles",
+   "description": "Dans une maille série alimentée par une source de tension, le courant vaut la tension de la source divisée par la somme des résistances.",
+   "role": "routine",
+   "etape": "Étape 3 : calcul de l'intensité I = E/(R1+R2)"
+  },
+  {
+   "nom": "Vérification par l'équation différentielle",
+   "description": "Relier la tension aux bornes d'une bobine réelle à son courant par u = r·i + L·di/dt, et exploiter cette relation à t=0+ pour contrôler le résultat.",
+   "role": "routine",
+   "etape": "Étape 5 : vérification de la cohérence de u_L(0+) avec u_L = r i_L + L di_L/dt"
+  }
+ ],
+ "prerequis": [
+  "Régime transitoire RL",
+  "Continuité du courant dans une bobine",
+  "Loi d'Ohm",
+  "Association de résistances en série et en parallèle",
+  "Loi des mailles",
+  "Bobine réelle (inductance et résistance interne)"
+ ],
+ "piege": "Répondre u_L = E = 10 V en oubliant le diviseur de tension formé par R1 et R2.",
+ "_jetons_sortie": 846
+}

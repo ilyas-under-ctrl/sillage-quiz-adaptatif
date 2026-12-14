@@ -1,0 +1,50 @@
+{
+ "type_exercice": "Équilibre d'une masse suspendue à des ressorts inclinés",
+ "astuces": [
+  {
+   "nom": "Bilan des forces à l'équilibre",
+   "description": "Recenser les forces appliquées au point matériel (poids, tensions ou ressorts) et écrire que leur somme vectorielle est nulle à l'équilibre.",
+   "role": "routine",
+   "etape": "Étape 1 : identification du poids et des tensions des deux ressorts"
+  },
+  {
+   "nom": "Loi de Hooke pour un ressort",
+   "description": "La norme de la force d'un ressort vaut la raideur multipliée par l'allongement par rapport à la longueur à vide.",
+   "role": "routine",
+   "etape": "Étape 1 : expression de la tension T0 = k(l0 - l')"
+  },
+  {
+   "nom": "Projection et symétrie des composantes",
+   "description": "Projeter les forces sur les axes ; les composantes horizontales symétriques se compensent et seule la composante verticale d'un ressort incliné d'un angle donné intervient.",
+   "role": "cle",
+   "etape": "Étape 2 : composante verticale T0 sin(alpha0) de chaque ressort"
+  },
+  {
+   "nom": "Condition d'équilibre par projection",
+   "description": "Traduire le principe d'inertie en écrivant que la somme des composantes d'une force selon un axe est nulle à l'équilibre.",
+   "role": "cle",
+   "etape": "Étape 3 : 2k(l0 - l') sin(alpha0) = mg"
+  },
+  {
+   "nom": "Isolation de l'inconnue",
+   "description": "Résoudre l'équation obtenue pour isoler la grandeur demandée.",
+   "role": "routine",
+   "etape": "Étape 4 : expression littérale de l'longueur à vide l'"
+  },
+  {
+   "nom": "Vérification de cohérence numérique",
+   "description": "Contrôler que le résultat numérique est physiquement acceptable (longueur positive) avant de conclure.",
+   "role": "routine",
+   "etape": "Remarque finale sur l'application numérique"
+  }
+ ],
+ "prerequis": [
+  "Principe d'inertie",
+  "Loi de Hooke",
+  "Projection de forces",
+  "Trigonométrie dans un triangle rectangle",
+  "Équilibre d'un point matériel"
+ ],
+ "piege": "Oublier que chaque ressort intervient avec son allongement (l0 - l') et que la composante utile est verticale, soit sin(alpha0) et non cos(alpha0), puis ne pas contrôler la cohérence numérique du résultat.",
+ "_jetons_sortie": 846
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 (hypothèse).** L'expression n'a de sens que si $f(a)>0$. On le suppose : $f$ est positive, et $f(a)\\neq 0$ puisque $f(a)$ figure au dénominateur. Comme $f$ est dérivable en $a$, elle y est continue, donc $f(x)>0$ au voisinage de $a$.\n\n**Étape 2 (passage au logarithme).** Pour $x\\neq a$ proche de $a$ :\n$$\\ln\\left(\\frac{f(x)}{f(a)}\\right)^{\\frac{1}{\\ln x-\\ln a}}=\\frac{\\ln f(x)-\\ln f(a)}{\\ln x-\\ln a}=\\frac{\\dfrac{\\ln f(x)-\\ln f(a)}{x-a}}{\\dfrac{\\ln x-\\ln a}{x-a}}.$$\n\n**Étape 3 (limite du numérateur).** La fonction $\\ln\\circ f$ est dérivable en $a$ (composée, avec $f(a)>0$), de dérivée $\\dfrac{f'(a)}{f(a)}$. Donc ce taux d'accroissement tend vers $\\dfrac{f'(a)}{f(a)}$.\n\n**Étape 4 (limite du dénominateur).** Le taux d'accroissement de $\\ln$ en $a$ tend vers $\\ln'(a)=\\dfrac{1}{a}$.\n\n**Étape 5 (quotient).** Le logarithme de l'expression tend donc vers $\\dfrac{f'(a)/f(a)}{1/a}=\\dfrac{a\\,f'(a)}{f(a)}$.\n\n**Étape 6 (conclusion).** Par continuité de l'exponentielle :\n$$\\ell=\\exp\\left(\\frac{a\\,f'(a)}{f(a)}\\right).$$",
+ "option": null,
+ "reponse": "\\ell = e^{\\frac{a f'(a)}{f(a)}}",
+ "valeur_numerique": null,
+ "confiance": 0.93,
+ "_jetons_sortie": 897
+}

@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Pile électrochimique : intensité du courant à partir de l'avancement de la réaction",
+ "astuces": [
+  {
+   "nom": "Écriture du bilan redox",
+   "description": "Écrire les demi-équations d'oxydation et de réduction, puis les combiner pour obtenir le bilan global et le nombre d'électrons échangés par unité d'avancement.",
+   "role": "cle",
+   "etape": "Étape 1 : détermination de l'équation de fonctionnement et du nombre d'électrons échangés (2 pour x)"
+  },
+  {
+   "nom": "Quantité d'électrons via l'avancement",
+   "description": "Relier la quantité d'électrons échangés à l'avancement de la réaction grâce au coefficient stœchiométrique des électrons dans le bilan.",
+   "role": "routine",
+   "etape": "Étape 2 : calcul de n(e-) = 2x"
+  },
+  {
+   "nom": "Charge électrique et constante de Faraday",
+   "description": "Calculer la charge électrique débitée à partir de la quantité d'électrons échangés en multipliant par la constante de Faraday.",
+   "role": "routine",
+   "etape": "Étape 3 : calcul de la charge Q = n(e-)F"
+  },
+  {
+   "nom": "Intensité moyenne d'un courant constant",
+   "description": "Obtenir l'intensité d'un courant constant en divisant la charge transférée par la durée, en veillant à convertir le temps en secondes.",
+   "role": "routine",
+   "etape": "Étape 4 : calcul de I = Q/Δt avec Δt en secondes"
+  },
+  {
+   "nom": "Comparaison aux propositions",
+   "description": "Comparer le résultat numérique aux propositions en retenant celle dont la valeur est la plus proche, en tenant compte des arrondis.",
+   "role": "routine",
+   "etape": "Étape 5 : choix de l'option la plus proche"
+  }
+ ],
+ "prerequis": [
+  "Équations redox et demi-équations électroniques",
+  "Avancement d'une réaction et stœchiométrie",
+  "Constante de Faraday",
+  "Charge électrique et intensité d'un courant",
+  "Conversion d'unités (heure en seconde, A en mA)",
+  "Fonctionnement d'une pile électrochimique (bornes, anode, cathode)"
+ ],
+ "piege": "Oublier le facteur 2 dû aux deux électrons échangés par unité d'avancement, ce qui conduit à une intensité environ deux fois trop faible (≈ 4,8 mA).",
+ "_jetons_sortie": 828
+}

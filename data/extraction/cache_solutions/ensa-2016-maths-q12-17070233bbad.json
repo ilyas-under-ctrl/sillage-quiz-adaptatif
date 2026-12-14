@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Développer le carré.**\n$$\\sum_{i=1}^{10}\\sum_{j=1}^{10}(i+j)^2=\\sum_{i,j}i^2+\\sum_{i,j}j^2+2\\sum_{i,j}ij.$$\n\n**Étape 2 – Sommes de référence.**\n$$\\sum_{k=1}^{10}k=\\frac{10\\times 11}{2}=55,\\qquad \\sum_{k=1}^{10}k^2=\\frac{10\\times 11\\times 21}{6}=385.$$\n\n**Étape 3 – Termes en $i^2$ et en $j^2$.**\nLe terme $i^2$ ne dépend pas de $j$ : la somme sur $j$ le répète $10$ fois. On obtient donc $\\sum_{i,j}i^2=10\\times 385=3850$. Par symétrie, on a aussi $\\sum_{i,j}j^2=3850$.\n\n**Étape 4 – Terme croisé.**\nLa somme double se factorise en produit de deux sommes simples :\n$$2\\sum_{i,j}ij=2\\Big(\\sum_i i\\Big)\\Big(\\sum_j j\\Big)=2\\times 55^2=6050.$$\n\n**Étape 5 – Total.**\n$$3850+3850+6050=13750.$$\n\n**Remarque :** un piège classique consiste à oublier le facteur $10$ de l'étape 3, ou le facteur $2$ du double produit.\n\n**Réponse : D**",
+ "option": 3,
+ "reponse": "13750",
+ "valeur_numerique": 13750,
+ "confiance": 0.98,
+ "_jetons_sortie": 673
+}

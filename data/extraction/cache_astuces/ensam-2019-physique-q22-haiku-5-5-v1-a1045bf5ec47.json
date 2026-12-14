@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Circuit RL série : équation différentielle de l'intensité en régime transitoire",
+ "astuces": [
+  {
+   "nom": "Association de résistances en parallèle",
+   "description": "Remplacer des résistances montées en parallèle par une résistance équivalente, avec 1/Req = somme des inverses.",
+   "role": "routine",
+   "etape": "Étape 2 : calcul de la résistance équivalente des deux résistors R en parallèle (Req = R/2)."
+  },
+  {
+   "nom": "Branche sans courant",
+   "description": "Repérer les branches ouvertes par un interrupteur, dans lesquelles aucun courant ne circule, afin de les écarter du bilan.",
+   "role": "routine",
+   "etape": "Étape 1 : K2 ouvert, la branche des condensateurs ne participe pas au circuit."
+  },
+  {
+   "nom": "Tension aux bornes d'une bobine réelle",
+   "description": "Écrire la tension aux bornes d'une bobine d'inductance L et de résistance interne r en convention récepteur : L di/dt + r i.",
+   "role": "routine",
+   "etape": "Étape 3 : expression de la tension aux bornes de la bobine (L,r)."
+  },
+  {
+   "nom": "Loi d'additivité des tensions",
+   "description": "Dans une maille série, la somme des tensions aux bornes des dipôles est égale à la force électromotrice du générateur (loi des mailles).",
+   "role": "cle",
+   "etape": "Étape 4 : écriture E = L di/dt + (r + 3R/2) i."
+  },
+  {
+   "nom": "Forme canonique d'une équation différentielle du premier ordre",
+   "description": "Diviser l'équation par le coefficient de la dérivée pour obtenir la forme di/dt + (1/τ) i = constante, en identifiant le coefficient du terme en i.",
+   "role": "routine",
+   "etape": "Étape 5 : division par L pour obtenir la forme canonique."
+  }
+ ],
+ "prerequis": [
+  "Loi d'Ohm",
+  "Association de résistances en parallèle",
+  "Bobine réelle (inductance et résistance interne)",
+  "Loi des mailles",
+  "Équation différentielle du premier ordre",
+  "Régime transitoire d'un circuit RL"
+ ],
+ "piege": "Oublier la résistance interne r de la bobine, ou compter les deux résistances R en parallèle comme R au lieu de R/2 dans la somme des tensions.",
+ "_jetons_sortie": 801
+}

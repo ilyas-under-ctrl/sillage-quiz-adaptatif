@@ -1,0 +1,43 @@
+{
+ "type_exercice": "Nomenclature d'un alcool (IUPAC)",
+ "astuces": [
+  {
+   "nom": "Identification de la fonction principale",
+   "description": "Repérer le groupe fonctionnel prioritaire pour choisir le suffixe du nom (-ol pour un alcool) plutôt que le préfixe hydroxy.",
+   "role": "routine",
+   "etape": "1 : repérage de l'OH sur carbone saturé, suffixe -ol"
+  },
+  {
+   "nom": "Chaîne carbonée principale la plus longue",
+   "description": "Choisir comme chaîne principale la plus longue chaîne contenant le carbone fonctionnel, ce qui donne le radical de base (méthan, éthan, propan, butan...).",
+   "role": "cle",
+   "etape": "2 : chaîne de 4 carbones, base butan"
+  },
+  {
+   "nom": "Numérotation pour indice minimal",
+   "description": "Numéroter la chaîne dans le sens qui attribue au groupe fonctionnel l'indice le plus petit possible.",
+   "role": "cle",
+   "etape": "3 : numérotation depuis la gauche, OH en position 2"
+  },
+  {
+   "nom": "Nommer les ramifications",
+   "description": "Désigner chaque groupe alkyle substituant par son nom et son indice de position, en préfixe devant le nom de base.",
+   "role": "routine",
+   "etape": "4 : ramification méthyl en position 2"
+  },
+  {
+   "nom": "Classement des alcools (primaire, secondaire, tertiaire)",
+   "description": "Classer un alcool selon le nombre de carbones liés au carbone fonctionnel : 1 (primaire), 2 (secondaire), 3 (tertiaire).",
+   "role": "routine",
+   "etape": "5 : conclusion, alcool tertiaire"
+  }
+ ],
+ "prerequis": [
+  "Nomenclature IUPAC des alcanes",
+  "Groupes fonctionnels et suffixes",
+  "Numérotation de la chaîne principale",
+  "Classification des alcools"
+ ],
+ "piege": "Ne pas prendre une chaîne principale plus courte contenant le OH (par exemple éthanol avec substituants) : la chaîne la plus longue doit être retenue.",
+ "_jetons_sortie": 730
+}

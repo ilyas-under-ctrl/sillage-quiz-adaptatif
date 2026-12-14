@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : calcul des différences.** On a\n$$c-a=-3-i\\sqrt3, \\qquad b-a=-3+i\\sqrt3.$$\n\n**Étape 2 : simplification du quotient.** On simplifie par $-1$ :\n$$z=\\frac{-3-i\\sqrt3}{-3+i\\sqrt3}=\\frac{3+i\\sqrt3}{3-i\\sqrt3}.$$\nOn multiplie numérateur et dénominateur par le conjugué $3+i\\sqrt3$ :\n$$z=\\frac{(3+i\\sqrt3)^2}{9+3}=\\frac{9+6i\\sqrt3-3}{12}=\\frac{6+6i\\sqrt3}{12}=\\frac12+i\\frac{\\sqrt3}{2}.$$\n\n**Étape 3 : forme trigonométrique.** Le module vaut $|z|=\\sqrt{\\tfrac14+\\tfrac34}=1$. On reconnaît $\\cos\\frac{\\pi}{3}=\\frac12$ et $\\sin\\frac{\\pi}{3}=\\frac{\\sqrt3}{2}$, donc\n$$z=\\cos\\frac{\\pi}{3}+i\\sin\\frac{\\pi}{3}=e^{i\\pi/3}.$$\n\n**Étape 4 : interprétation géométrique.** On obtient $c-a=e^{i\\pi/3}(b-a)$. C'est exactement l'écriture complexe de la rotation de centre $A$ et d'angle $\\frac{\\pi}{3}$, appliquée au point $B$. Cette rotation transforme donc $B$ en $C$.\n\n**Remarque :** comme $|z|=1$, on a $AB=AC$, et l'angle vaut $\\frac{\\pi}{3}$. Le triangle $ABC$ est donc équilatéral.\n\n**Conclusion :** $\\theta=\\dfrac{\\pi}{3}$ (modulo $2\\pi$).",
+ "option": null,
+ "reponse": "z=\\cos\\frac{\\pi}{3}+i\\sin\\frac{\\pi}{3},\\ \\theta=\\frac{\\pi}{3}",
+ "valeur_numerique": 1.0472,
+ "confiance": 0.95,
+ "_jetons_sortie": 1052
+}

@@ -1,0 +1,32 @@
+{
+ "type_exercice": "Électrolyse à courant constant, quantité d'électrons par la loi de Faraday",
+ "astuces": [
+  {
+   "nom": "Charge électrique à courant constant",
+   "description": "La charge transportée pendant une durée donnée à intensité constante vaut le produit de l'intensité par la durée, en unités SI.",
+   "role": "routine",
+   "etape": "calcul de Q = I·Δt avec Δt converti en secondes"
+  },
+  {
+   "nom": "Loi de Faraday",
+   "description": "La charge totale est reliée à la quantité de matière d'électrons échangés par la constante de Faraday, soit Q = n(e⁻)·F.",
+   "role": "cle",
+   "etape": "passage de la charge à la quantité d'électrons n(e⁻) = I·Δt/F"
+  },
+  {
+   "nom": "Conversion d'unités",
+   "description": "Vérifier que toutes les grandeurs sont exprimées en unités cohérentes (ampères, secondes, coulombs par mole) avant le calcul numérique.",
+   "role": "routine",
+   "etape": "contrôle des unités et de l'ordre de grandeur du résultat"
+  }
+ ],
+ "prerequis": [
+  "Intensité du courant électrique",
+  "Charge électrique",
+  "Constante de Faraday",
+  "Quantité de matière",
+  "Électrolyse"
+ ],
+ "piege": "Le résultat littéral, appliqué à l'intensité de 400 A donnée dans l'énoncé, ne correspond à aucune proposition ; il faut détecter l'erreur d'unité (400 mA) plutôt que de choisir au hasard une réponse.",
+ "_jetons_sortie": 532
+}

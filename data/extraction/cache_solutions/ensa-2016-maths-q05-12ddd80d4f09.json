@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : structure d'une telle partie.** Une partie $X\\subset E$ se décompose de façon unique en $X=(X\\cap A)\\cup(X\\cap \\overline{A})$, où $\\overline{A}=E\\setminus A$ a $n-p$ éléments. La condition « $X$ contient un et un seul élément de $A$ » porte uniquement sur $X\\cap A$ : il faut que $X\\cap A$ soit un singleton.\n\n**Étape 2 : choix de l'élément de $A$.** Il y a $\\binom{p}{1}=p$ façons de choisir le singleton $X\\cap A$.\n\n**Étape 3 : choix de la partie hors de $A$.** La partie $X\\cap\\overline{A}$ est une partie quelconque de $\\overline{A}$. Comme $\\overline{A}$ a $n-p$ éléments, il y a $2^{n-p}$ choix possibles.\n\n**Étape 4 : principe multiplicatif.** Les deux choix sont indépendants, donc le nombre cherché est\n$$p\\times 2^{n-p}.$$\n\n**Vérification :** pour $n=2$ et $p=1$, avec $A=\\{a\\}$ et $E=\\{a,b\\}$, les parties qui conviennent sont $\\{a\\}$ et $\\{a,b\\}$, soit $2=1\\cdot 2^{1}$. Le résultat est cohérent.\n\n**Pièges à écarter :**\n- D oublie le choix de l'élément de $A$.\n- A et B font intervenir $n$ au lieu de $p$, en choisissant l'élément dans $E$ et non dans $A$.\n\n**Réponse : C**",
+ "option": 2,
+ "reponse": "p\\,2^{n-p}",
+ "valeur_numerique": null,
+ "confiance": 0.98,
+ "_jetons_sortie": 668
+}

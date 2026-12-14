@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Parallèle de 3R, 3R, 3R mal calculé (3R/3 oublié ou mal appliqué)",
+   "categorie": "formule",
+   "retour": "Tu as bien vu le parallèle, mais refais le calcul de la résistance équivalente de trois résistances identiques : $R_{eq}=R_0/n$. Vérifie ensuite la somme finale des trois blocs en série.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Un seul fil pris en compte : 3R en parallèle avec 3R, puis 3R en série",
+   "categorie": "raisonnement",
+   "retour": "Tu n'as pas exploité les deux fils : ils imposent des potentiels égaux sur deux paires de nœuds. Repère les bornes de chaque $3R$ : elles sont toutes entre les mêmes deux potentiels.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Fils de court-circuit ignorés : tout en série, R+3R+3R+3R+R",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as additionné toutes les résistances comme si les fils n'existaient pas. Un fil de résistance nulle impose le même potentiel à ses extrémités : nomme les nœuds et regarde entre quels points se trouve chaque $3R$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 465
+}

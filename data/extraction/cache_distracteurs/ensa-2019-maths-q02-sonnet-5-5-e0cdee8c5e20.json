@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Borne 1/3 exclue alors que u_1 = 1/3 l'atteint",
+   "categorie": "hypothese",
+   "retour": "Tu as bien vu que $u_n$ est petit, mais regarde le cas limite : calcule $u_1$ et vérifie si la borne $\\frac13$ est atteinte. Un intervalle ouvert en $\\frac13$ ne convient pas.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Somme de n termes non bornée par 1/(n+2) chacun",
+   "categorie": "raisonnement",
+   "retour": "Chaque terme est inférieur à $\\frac1{n+2}$, donc la somme de $n$ termes reste petite. Teste $n=1$ et $n=2$ : tu verras que $u_n$ est loin de $[2,3[$.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Majoration des termes par 1/n au lieu de 1/(n+2), somme prise égale à 1",
+   "categorie": "raisonnement",
+   "retour": "Majore chaque terme proprement : $2k+n\\ge n+2$, donc la somme de $n$ termes est strictement inférieure à $1$. Vérifie avec $u_1$ et $u_2$ : $u_n$ ne peut pas atteindre $1$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 466
+}

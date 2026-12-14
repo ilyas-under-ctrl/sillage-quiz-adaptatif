@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Aucune erreur typique identifiée ; valeur de remplissage",
+   "categorie": "autre",
+   "retour": "Refais le calcul pas à pas : l'activité volumique est une activité par unité de volume, donc $V=\\dfrac{A_0}{A_v}$. Vérifie ton application numérique et ne cherche pas à utiliser d'autres données.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "A_0 multiplié par la masse du patient avant de diviser",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as multiplié $78$ par $70$ : mais $78\\ \\mathrm{MBq}$ est déjà l'activité totale à injecter à ce patient, la masse est déjà prise en compte. Utilise directement $V=\\dfrac{A_0}{A_v}$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Masse du patient prise pour le volume",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as repris le nombre $70$ de l'énoncé, qui est la masse en kg, et non un volume. Le volume se calcule en divisant l'activité à injecter par l'activité volumique.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 426
+}

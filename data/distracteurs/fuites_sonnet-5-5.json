@@ -1,0 +1,1650 @@
+{
+ "ensa-2015-maths-q02": {
+  "1": {
+   "erreur": "Formule de $\\sum k^2$ mal retenue : facteur $(2n+1)/2$ remplacé par $2/... $, terme cassé",
+   "categorie": "formule",
+   "retour": "Ton expression a un degré 2 alors que la somme de $n^2$ termes dont beaucoup valent plus de 1 croît en $n^3$. Reviens à $\\sum_{k=1}^n (n-k+1)^2$ et utilise la bonne formule de $\\sum m^2$.",
+   "plausible": false,
+   "source": "juge",
+   "type": "etape",
+   "extrait": "Reviens à $\\sum_{k=1}^n (n-k+1)^2$ et utilise la bonne formule de $\\sum m^2$.",
+   "retour_v2": "Ta formule est de degré 2, alors que la somme porte sur $n^2$ termes dont la plupart sont supérieurs à 1 : l'ordre de grandeur attendu est plus élevé. Revois la formule du cours donnant la somme des carrés des $m$ premiers entiers : ton expression semble en être une version altérée.",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "etape",
+    "extrait": "Revois la formule du cours donnant la somme des carrés des $m$ premiers entiers : ton expression semble en être une version altérée."
+   }
+  }
+ },
+ "ensa-2015-maths-q07": {
+  "3": {
+   "erreur": "Oublier que $\\ln x<0$ près de $0^+$ (signe de la limite)",
+   "categorie": "signe",
+   "retour": "Tu as ignoré le signe de $\\ln x$ pour $0<x<1$ : le facteur positif ne change pas ce signe. Multiplier par $\\ln x<0$ inverse aussi le sens des inégalités.",
+   "plausible": true,
+   "source": "juge",
+   "type": "etape",
+   "extrait": "Tu as ignoré le signe de $\\ln x$ pour $0<x<1$ : le facteur positif ne change pas ce signe.",
+   "retour_v2": "Ta limite $+\\infty$ vient d'un oubli de signe : regarde le signe de $\\ln x$ pour $x$ proche de $0^+$. Pour comparer, souviens-toi qu'on ne multiplie pas une inégalité par un nombre négatif sans en inverser le sens.",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "etape",
+    "extrait": "regarde le signe de $\\ln x$ pour $x$ proche de $0^+$"
+   }
+  }
+ },
+ "ensa-2015-pc-q36": {
+  "1": {
+   "erreur": "Masse en mg au lieu de g : facteur 10^3 de trop",
+   "categorie": "unite",
+   "retour": "Tu as obtenu la bonne valeur numérique mais avec la mauvaise unité. Avec $n$ en mol et $M$ en $\\mathrm{g\\cdot mol^{-1}}$, le produit $nM$ s'exprime en grammes, pas en milligrammes.",
+   "plausible": true,
+   "source": "juge",
+   "type": "option",
+   "extrait": "Tu as obtenu la bonne valeur numérique mais avec la mauvaise unité. Avec $n$ en mol et $M$ en $\\mathrm{g\\cdot mol^{-1}}$, le produit $nM$ s'exprime en grammes, pas en milligrammes.",
+   "retour_v2": "Ton résultat est exprimé en milligrammes, soit $10^3$ fois trop grand. Refais le calcul de $n$ puis celui de $m$ en notant l'unité de chaque grandeur, et vérifie dans quelle unité sort le produit de $n$ (en mol) par $M$ (en $\\mathrm{g\\cdot mol^{-1}}$).",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "etape",
+    "extrait": "Ton résultat est exprimé en milligrammes, soit $10^3$ fois trop grand."
+   }
+  },
+  "3": {
+   "erreur": "Facteur 10 en trop et masse exprimée en mg",
+   "categorie": "unite",
+   "retour": "Deux erreurs d'unité se cumulent ici : le volume de $250\\ \\mathrm{mL}$ doit être converti en litres, et le résultat de $nM$ est déjà en grammes. Refais le calcul pas à pas en notant les unités.",
+   "plausible": false,
+   "source": "juge",
+   "type": "option",
+   "extrait": "le résultat de $nM$ est déjà en grammes",
+   "retour_v2": "Ton résultat est trop grand d'un facteur 10 et en plus tu l'exprimes en milligrammes, ce qui fait deux erreurs d'unité. Reprends la conversion de $250\\ \\mathrm{mL}$ en litres, puis écris l'unité de chaque grandeur jusqu'à la masse.",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "etape",
+    "extrait": "Ton résultat est trop grand d'un facteur 10 et en plus tu l'exprimes en milligrammes"
+   }
+  }
+ },
+ "ensa-2016-maths-q03": {
+  "2": {
+   "erreur": "Oublie le cas d'orientation inverse, argument $-\\frac{\\pi}{2}$",
+   "categorie": "raisonnement",
+   "retour": "Tu as pris seulement l'orientation $(\\overrightarrow{AB},\\overrightarrow{AC})=+\\frac{\\pi}{2}$. Mais l'angle droit en $A$ peut aussi valoir $-\\frac{\\pi}{2}$ : quels imaginaires purs cela ajoute-t-il ?",
+   "plausible": true,
+   "source": "juge",
+   "type": "etape",
+   "extrait": "l'angle droit en $A$ peut aussi valoir $-\\frac{\\pi}{2}$ : quels imaginaires purs cela ajoute-t-il ?",
+   "retour_v2": "Ta condition fixe un seul sens d'orientation pour l'angle en $A$. Or un triangle rectangle en $A$ peut être direct ou indirect : réfléchis à ce que ça change pour $\\arg(t)$ et pour la condition nécessaire et suffisante.",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "etape",
+    "extrait": "un triangle rectangle en $A$ peut être direct ou indirect : réfléchis à ce que ça change pour $\\arg(t)$"
+   }
+  }
+ },
+ "ensa-2016-maths-q05": {
+  "1": {
+   "erreur": "Facteur $n$ ajouté en plus du choix dans $A$",
+   "categorie": "raisonnement",
+   "retour": "Tu comptes deux fois le choix de l'élément : une fois parmi $p$ puis encore avec un facteur $n$. Le choix de $X\\cap A$ et celui de $X\\cap\\overline{A}$ sont indépendants, il ne reste qu'un seul facteur pour le premier.",
+   "plausible": true,
+   "source": "juge",
+   "type": "etape",
+   "extrait": "une fois parmi $p$ puis encore avec un facteur $n$. ... il ne reste qu'un seul facteur pour le premier.",
+   "retour_v2": "Tu comptes le choix de l'élément à deux reprises : ton facteur $n$ fait doublon avec un autre facteur de ton produit. Décompose $X$ en $X\\cap A$ et $X\\cap\\overline{A}$ et vérifie que chaque choix n'apparaît qu'une seule fois.",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "etape",
+    "extrait": "ton facteur $n$ fait doublon avec un autre facteur de ton produit"
+   }
+  }
+ },
+ "ensa-2016-maths-q07": {
+  "3": {
+   "erreur": "Injectivité affirmée à tort, surjectivité correctement réfutée",
+   "categorie": "raisonnement",
+   "retour": "Tu as vu que l'image est bornée, mais tu as admis l'injectivité sans la vérifier. Compare $f(2)$ et $f\\left(\\tfrac12\\right)$ : que constates-tu ?",
+   "plausible": true,
+   "source": "juge",
+   "type": "etape",
+   "extrait": "Compare $f(2)$ et $f\\left(\\tfrac12\\right)$ : que constates-tu ?",
+   "retour_v2": "Ton constat sur l'image de $f$ est juste, mais tu as admis l'injectivité sans la vérifier. Teste-la sur quelques valeurs bien choisies (par exemple un entier et son inverse) : y a-t-il deux antécédents distincts pour une même image ?",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "etape",
+    "extrait": "Teste-la sur quelques valeurs bien choisies (par exemple un entier et son inverse) : y a-t-il deux antécédents distincts pour une même image ?"
+   }
+  }
+ },
+ "ensa-2016-maths-q10": {
+  "1": {
+   "erreur": "Inégalité inversée : minorant pris pour majorant",
+   "categorie": "signe",
+   "retour": "Tu as inversé le sens de l'inégalité. Compare $\\alpha^3$ au produit des trois quantités, puis majore chaque $t(1-t)$ sur $[0,1]$ pour voir de quel côté de $\\frac14$ se trouve $\\alpha$.",
+   "plausible": true,
+   "source": "juge",
+   "type": "etape",
+   "extrait": "Tu as inversé le sens de l'inégalité.",
+   "retour_v2": "Tu as pris un minorant pour un majorant. Le minimum est inférieur ou égal à chacune des trois quantités, donc à leur produit en cube : écris cette relation proprement avant de majorer chaque facteur.",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "etape",
+    "extrait": "Le minimum est inférieur ou égal à chacune des trois quantités, donc à leur produit en cube : écris cette relation proprement avant de majorer chaque facteur."
+   }
+  },
+  "2": {
+   "erreur": "A cru que le maximum est atteint strictement sous 1/4",
+   "categorie": "hypothese",
+   "retour": "Tu as exclu le cas d'égalité : la majoration $t(1-t)\\le\\frac14$ est atteinte en $t=\\frac12$. Calcule $\\alpha$ pour $x=y=z=\\frac12$ et vérifie si l'inégalité est stricte ou large.",
+   "plausible": true,
+   "source": "juge",
+   "type": "etape",
+   "extrait": "la majoration $t(1-t)\\le\\frac14$ est atteinte en $t=\\frac12$. Calcule $\\alpha$ pour $x=y=z=\\frac12$ et vérifie si l'inégalité est stricte ou large.",
+   "retour_v2": "Tu as supposé que l'inégalité était forcément stricte, sans vérifier le cas d'égalité d'une majoration. Examine si les bornes que tu utilises sont atteintes pour une valeur de la variable, puis calcule $\\alpha$ avec cette valeur pour trancher entre inégalité large et stricte.",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "etape",
+    "extrait": "Examine si les bornes que tu utilises sont atteintes pour une valeur de la variable, puis calcule $\\alpha$ avec cette valeur pour trancher entre inégalité large et stricte."
+   }
+  }
+ },
+ "ensa-2016-pc-q27": {
+  "2": {
+   "erreur": "Carré de (R_T+h) gardé sous la racine pour v",
+   "categorie": "calcul",
+   "retour": "Après avoir simplifié par $(R_T+h)$ dans $v^2=\\frac{g_0R_T^2}{R_T+h}$, tu as gardé un carré sous la racine. Refais la simplification : l'accélération centripète contient déjà un facteur $\\frac{1}{R_T+h}$.",
+   "plausible": true,
+   "source": "juge",
+   "type": "etape",
+   "extrait": "Après avoir simplifié par $(R_T+h)$ dans $v^2=\\frac{g_0R_T^2}{R_T+h}$",
+   "retour_v2": "Ton $v$ a la dimension de la racine d'une accélération, pas d'une vitesse : il reste un carré de $(R_T+h)$ sous ta racine. Reprends la simplification entre la force de gravitation et l'accélération centripète $\\frac{v^2}{R_T+h}$ et compte soigneusement les puissances de $(R_T+h)$.",
+   "statut_v2": "non_jugee",
+   "fuite_v2": null
+  }
+ },
+ "ensa-2016-pc-q37": {
+  "0": {
+   "erreur": "Conversion L en m³ faite avec 10^4 au lieu de 10^3",
+   "categorie": "unite",
+   "retour": "Tu as dû diviser le volume en litres par $10^4$ pour passer aux m³. Rappelle-toi que $1\\ \\mathrm{m^3} = 10^3\\ \\mathrm{L}$, et refais la conversion.",
+   "plausible": true,
+   "source": "juge",
+   "type": "etape",
+   "extrait": "Tu as dû diviser le volume en litres par $10^4$ pour passer aux m³. Rappelle-toi que $1\\ \\mathrm{m^3} = 10^3\\ \\mathrm{L}$",
+   "retour_v2": "Ton ordre de grandeur est trop petit d'un facteur 10 : le problème vient de la conversion des litres en m³. Reprends la relation entre le litre et le dm³, puis entre le dm³ et le m³, et refais ta conversion pas à pas.",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "option",
+    "extrait": "Ton ordre de grandeur est trop petit d'un facteur 10"
+   }
+  },
+  "2": {
+   "erreur": "Conversion L en m³ : division par 100 au lieu de 1000",
+   "categorie": "unite",
+   "retour": "Ton volume en litres est correct, mais la conversion est fausse : il faut diviser par $10^3$ et non par $10^2$ pour obtenir des m³. Revérifie $1\\ \\mathrm{m^3} = 10^3\\ \\mathrm{L}$.",
+   "plausible": true,
+   "source": "juge",
+   "type": "etape",
+   "extrait": "Ton volume en litres est correct, mais la conversion est fausse : il faut diviser par $10^3$ et non par $10^2$ pour obtenir des m³.",
+   "retour_v2": "Ton volume en litres est cohérent, mais ton résultat en m³ est trop grand d'un facteur 10 : tu n'as pas divisé par le bon facteur. Reprends la relation entre le litre, le dm³ et le m³ avant de convertir.",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "option",
+    "extrait": "ton résultat en m³ est trop grand d'un facteur 10"
+   }
+  }
+ },
+ "ensa-2017-maths-q06": {
+  "3": {
+   "erreur": "Quotient inversé : dénominateur sur numérateur",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as inversé les deux facteurs restants après simplification. Reprends la forme factorisée $\\frac{(x+1)^2(\\ldots)}{(x+1)^2(\\ldots)}$ et vérifie quel facteur est au numérateur et lequel au dénominateur.",
+   "plausible": true,
+   "source": "juge",
+   "type": "etape",
+   "extrait": "Tu as inversé les deux facteurs restants après simplification.",
+   "retour_v2": "Ta valeur $\\frac32$ est l'inverse de la limite : tu as sans doute remis le quotient à l'envers en simplifiant. Après avoir factorisé numérateur et dénominateur par $(x+1)^2$, relis l'énoncé pour vérifier quelle expression reste en haut et laquelle reste en bas avant de substituer $x=-1$.",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "etape",
+    "extrait": "Ta valeur $\\frac32$ est l'inverse de la limite"
+   }
+  }
+ },
+ "ensa-2018-maths-q04": {
+  "3": {
+   "erreur": "Majoration stricte au lieu d'une minoration, cas d'égalité n=1 oublié",
+   "categorie": "hypothese",
+   "retour": "Chaque terme $\\frac1k$ est au moins égal à $\\frac1{2n}$ ; as-tu pensé au sens de l'inégalité ? Vérifie aussi le cas limite $n=1$ : l'inégalité stricte y est-elle satisfaite ?",
+   "plausible": true,
+   "source": "juge",
+   "type": "etape",
+   "extrait": "Chaque terme $\\frac1k$ est au moins égal à $\\frac1{2n}$",
+   "retour_v2": "Tu proposes une majoration stricte, mais rien ne la justifie : calcule $u_2-u_1$ pour voir si elle tient dans ce cas limite. Puis compare le dénominateur de chaque terme de $\\sum_{k=n+1}^{2n}\\frac1k$ à $2n$ pour décider du sens de l'inégalité.",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "etape",
+    "extrait": "calcule $u_2-u_1$ pour voir si elle tient dans ce cas limite"
+   }
+  }
+ },
+ "ensa-2018-maths-q09": {
+  "3": {
+   "erreur": "Signe inversé sur l'intégrale de x^2 - 1",
+   "categorie": "signe",
+   "retour": "Tu as additionné $\\frac23$ au lieu de le soustraire : l'intégrale de $x^2-1$ sur $[0,1]$ vaut $\\frac13-1$. Revois le signe du terme $-x$ en évaluant la primitive en $1$.",
+   "plausible": true,
+   "source": "juge",
+   "type": "etape",
+   "extrait": "l'intégrale de $x^2-1$ sur $[0,1]$ vaut $\\frac13-1$",
+   "retour_v2": "Ton signe est faux sur la partie polynomiale : tu as additionné $\\frac23$ là où l'évaluation de la primitive en $1$ le fait intervenir avec l'autre signe. Reprends le calcul de la primitive en $1$ terme par terme, en soignant le signe de $-x$.",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "option",
+    "extrait": "tu as additionné $\\frac23$ là où l'évaluation de la primitive en $1$ le fait intervenir avec l'autre signe"
+   }
+  }
+ },
+ "ensa-2018-maths-q10": {
+  "0": {
+   "erreur": "ln 4 pris égal à ln 2 ; facteur 2 perdu partout",
+   "categorie": "calcul",
+   "retour": "Attention : $\\ln 4=\\ln(2^2)=2\\ln 2$ et non $\\ln 2$. Le crochet vaut donc deux fois ce que tu as écrit ; reprends aussi le facteur $\\frac23$ devant l'intégrale restante.",
+   "plausible": true,
+   "source": "juge",
+   "type": "etape",
+   "extrait": "Le crochet vaut donc deux fois ce que tu as écrit",
+   "retour_v2": "Ton résultat vient de $\\ln 4$ pris pour $\\ln 2$ : revois la règle $\\ln(a^n)=n\\ln a$ en l'appliquant à la valeur du terme entre crochets en $\\sqrt3$. Reprends ensuite le calcul de chaque terme pour voir si ce facteur est perdu ailleurs.",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "etape",
+    "extrait": "Ton résultat vient de $\\ln 4$ pris pour $\\ln 2$ : revois la règle $\\ln(a^n)=n\\ln a$ en l'appliquant à la valeur du terme entre crochets en $\\sqrt3$."
+   }
+  }
+ },
+ "ensa-2018-maths-q12": {
+  "0": {
+   "erreur": "Signe de x faux : vecteur (1,1,-1) au lieu de (-1,1,-1)",
+   "categorie": "signe",
+   "retour": "Revois le calcul de $\\overrightarrow{FD}=D-F$ composante par composante : la première composante est $0-1$, donc négative. Avec ton vecteur, la droite ne passe pas par $F$ : vérifie en testant ce point.",
+   "plausible": true,
+   "source": "juge",
+   "type": "etape",
+   "extrait": "la première composante est $0-1$, donc négative",
+   "retour_v2": "Ton vecteur directeur $(1,1,-1)$ a un signe faux sur la composante en $x$ : il ne correspond pas à $\\overrightarrow{FD}$. Reprends les coordonnées de $F$ et de $D$, puis vérifie que ta droite passe bien par ces deux points en testant des valeurs de $t$.",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "etape",
+    "extrait": "Ton vecteur directeur $(1,1,-1)$ a un signe faux sur la composante en $x$"
+   }
+  },
+  "1": {
+   "erreur": "Signe de y faux : (-1,-1,-1) au lieu de (-1,1,-1)",
+   "categorie": "signe",
+   "retour": "Pour $y$, tu dois faire $y_D-y_F=1-0$, ce qui est positif. Un signe erroné sur une seule composante change la direction de la droite : contrôle en remplaçant $t$ pour retrouver $F$ et $D$.",
+   "plausible": true,
+   "source": "juge",
+   "type": "etape",
+   "extrait": "tu dois faire $y_D-y_F=1-0$, ce qui est positif",
+   "retour_v2": "Ton vecteur directeur $(-1,-1,-1)$ a un signe faux sur la composante en $y$ : revois ce calcul. Puis teste ta droite avec des valeurs de $t$ pour voir si elle passe bien par $F$ et par $D$.",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "etape",
+    "extrait": "Ton vecteur directeur $(-1,-1,-1)$ a un signe faux sur la composante en $y$"
+   }
+  },
+  "3": {
+   "erreur": "Signe de x faux : vecteur (1,1,-1) au lieu de (-1,1,-1)",
+   "categorie": "signe",
+   "retour": "Revois le calcul de $\\overrightarrow{FD}=D-F$ composante par composante : la première composante est $0-1$, donc négative. Avec ton vecteur, la droite ne passe pas par $F$ : vérifie en testant ce point.",
+   "plausible": true,
+   "source": "juge",
+   "type": "etape",
+   "extrait": "la première composante est $0-1$, donc négative",
+   "retour_v2": "Ton vecteur directeur $(1,1,-1)$ a un signe faux sur la composante en $x$ : il ne correspond pas à $\\overrightarrow{FD}$. Reprends les coordonnées de $F$ et de $D$, puis vérifie que ta droite passe bien par ces deux points en testant des valeurs de $t$.",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "etape",
+    "extrait": "Ton vecteur directeur $(1,1,-1)$ a un signe faux sur la composante en $x$"
+   }
+  }
+ },
+ "ensa-2018-maths-q20": {
+  "2": {
+   "erreur": "Dénominateur $4^{20}$ confondu avec $20^4$ (base et exposant échangés)",
+   "categorie": "calcul",
+   "retour": "Le nombre total de grilles est $4^{20}$ (4 choix pour chacune des 20 questions), pas $20^4$. Vérifie quelle valeur est la base et quelle valeur est l'exposant.",
+   "plausible": true,
+   "source": "juge",
+   "type": "etape",
+   "extrait": "Le nombre total de grilles est $4^{20}$ (4 choix pour chacune des 20 questions), pas $20^4$.",
+   "retour_v2": "Ton dénominateur $20^4$ n'est pas le nombre total de grilles : tu as échangé la base et l'exposant. Compte les grilles possibles en demandant combien de choix il y a par question, puis pour combien de questions.",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "etape",
+    "extrait": "tu as échangé la base et l'exposant"
+   }
+  },
+  "3": {
+   "erreur": "Double erreur : somme de 0 à 6 et dénominateur $20^4$",
+   "categorie": "lecture_enonce",
+   "retour": "Deux erreurs se cumulent : « au moins 6 » donne $n\\ge 6$ et non $n\\le 6$, et le nombre de grilles possibles est $4^{20}$ et non $20^4$. Reprends chacun de ces points séparément.",
+   "plausible": true,
+   "source": "juge",
+   "type": "option",
+   "extrait": "« au moins 6 » donne $n\\ge 6$ et non $n\\le 6$, et le nombre de grilles possibles est $4^{20}$ et non $20^4$.",
+   "retour_v2": "Deux erreurs se cumulent : les bornes de ta somme traduisent « au plus » et non « au moins », et ton dénominateur a la base et l'exposant échangés. Reprends séparément le sens de l'inégalité, puis le dénombrement de toutes les grilles possibles.",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "option",
+    "extrait": "les bornes de ta somme traduisent « au plus » et non « au moins », et ton dénominateur a la base et l'exposant échangés"
+   }
+  }
+ },
+ "ensa-2018-pc-q27": {
+  "0": {
+   "erreur": "A donné le rayon au lieu du diamètre",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as calculé $r=\\lambda D/d\\approx 0{,}045$ mm, mais la question demande le diamètre du fil. Pense à passer de $r$ à $2r$.",
+   "plausible": true,
+   "source": "juge",
+   "type": "etape",
+   "extrait": "Tu as calculé $r=\\lambda D/d\\approx 0{,}045$ mm, mais la question demande le diamètre du fil. Pense à passer de $r$ à $2r$.",
+   "retour_v2": "Ta valeur correspond au rayon du fil, pas à son diamètre. Relis ce que demande l'énoncé et termine en passant de la grandeur que tu as calculée à celle qui est demandée.",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "etape",
+    "extrait": "Ta valeur correspond au rayon du fil, pas à son diamètre."
+   }
+  }
+ },
+ "ensa-2018-pc-q32": {
+  "3": {
+   "erreur": "Facteur 2 oublié : $d=\\frac{v}{\\Delta f}$ au lieu de $\\frac{v}{2\\Delta f}$",
+   "categorie": "formule",
+   "retour": "Tu as pris $d=\\frac{v}{\\Delta f}$, comme si les ventres étaient séparés de $\\lambda$. Entre deux ventres consécutifs la distance est $\\frac{\\lambda}{2}$, ce qui introduit un facteur 2 au dénominateur.",
+   "plausible": true,
+   "source": "juge",
+   "type": "etape",
+   "extrait": "Entre deux ventres consécutifs la distance est $\\frac{\\lambda}{2}$, ce qui introduit un facteur 2 au dénominateur.",
+   "retour_v2": "Ta valeur de $30\\ \\mathrm{m}$ correspond à un facteur 2 oublié : tu as traité la distance entre deux ventres comme si elle valait $\\lambda$. Rappelle-toi la distance entre deux ventres consécutifs d'une onde stationnaire et reprends la relation entre $d$, $v$ et $\\Delta f$.",
+   "statut_v2": "non_jugee",
+   "fuite_v2": null
+  }
+ },
+ "ensa-2019-maths-q01": {
+  "1": {
+   "erreur": "Coefficient de n pris égal à 1 au lieu de a au numérateur",
+   "categorie": "calcul",
+   "retour": "Ton numérateur a perdu le facteur $a$ devant $n$ : en revenant à $u_n=\\frac{1}{b}\\left(a+\\frac{b}{v_n}\\right)$, développe et mets sur le même dénominateur sans simplifier trop vite. Vérifie aussi avec $n=1$ : tu dois trouver $u_1=1$ pour tout $a,b$.",
+   "plausible": true,
+   "source": "juge",
+   "type": "etape",
+   "extrait": "Ton numérateur a perdu le facteur $a$ devant $n$",
+   "retour_v2": "Ton expression de $u_n$ n'est pas homogène en $a$ et $b$ : un coefficient a disparu au numérateur lors de la mise au même dénominateur. Reprends le passage de $v_n$ à $u_n$ en développant soigneusement, puis teste ton résultat avec $n=1$ (tu dois retrouver $u_1=1$ pour tous $a,b>0$).",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "etape",
+    "extrait": "teste ton résultat avec $n=1$ (tu dois retrouver $u_1=1$ pour tous $a,b>0$)"
+   }
+  }
+ },
+ "ensa-2019-maths-q05": {
+  "2": {
+   "erreur": "Seul le cas cos(3x)=±1 retenu, cas sin(3x)=±1 oublié",
+   "categorie": "raisonnement",
+   "retour": "Tu n'as gardé que $\\sin(3x)=0$, soit $3x=k\\pi$, et oublié le cas $\\cos(3x)=0$, qui convient aussi. Passe par $1-\\frac{1}{2}\\sin^2(6x)=1$ pour obtenir toutes les solutions d'un coup.",
+   "plausible": true,
+   "source": "juge",
+   "type": "etape",
+   "extrait": "Passe par $1-\\frac{1}{2}\\sin^2(6x)=1$ pour obtenir toutes les solutions d'un coup.",
+   "retour_v2": "Tu n'as retenu que le cas où $\\cos(3x)=\\pm1$ et oublié l'autre cas possible, où c'est $\\sin(3x)$ qui vaut $\\pm1$. Au lieu de raisonner par cas, transforme le membre de gauche avec l'identité $a^4+b^4=(a^2+b^2)^2-2a^2b^2$ pour tout traiter d'un coup.",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "etape",
+    "extrait": "Tu n'as retenu que le cas où $\\cos(3x)=\\pm1$ et oublié l'autre cas possible, où c'est $\\sin(3x)$ qui vaut $\\pm1$."
+   }
+  }
+ },
+ "ensa-2019-maths-q15": {
+  "3": {
+   "erreur": "Égalité confondue avec une inégalité : cercle assimilé à un disque",
+   "categorie": "notion",
+   "retour": "Le disque correspond à $\\overrightarrow{MA}\\cdot\\overrightarrow{MG}\\le 0$, alors que l'énoncé impose l'égalité à $0$. Distingue le cercle (bord) du disque (cercle et intérieur).",
+   "plausible": true,
+   "source": "juge",
+   "type": "option",
+   "extrait": "Distingue le cercle (bord) du disque (cercle et intérieur).",
+   "retour_v2": "Ici la condition est une égalité (le produit scalaire vaut exactement $0$), alors qu'un disque correspond à une inégalité. Demande-toi quels points vérifient l'égalité seule : ceux de l'intérieur ou ceux du bord ?",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "option",
+    "extrait": "alors qu'un disque correspond à une inégalité. Demande-toi quels points vérifient l'égalité seule : ceux de l'intérieur ou ceux du bord ?"
+   }
+  }
+ },
+ "ensa-2019-maths-q16": {
+  "0": {
+   "erreur": "Terme 3(n+2) mal développé en 6n+3 (2 non multiplié par 3)",
+   "categorie": "calcul",
+   "retour": "Tu as bien trouvé le télescopage, mais en développant $3(n+2)$ tu n'as pas multiplié les deux termes par 3. Redéveloppe puis teste ta formule avec $n=0$.",
+   "plausible": true,
+   "source": "juge",
+   "type": "etape",
+   "extrait": "en développant $3(n+2)$ tu n'as pas multiplié les deux termes par 3",
+   "retour_v2": "Ton dénominateur $n+4$ est cohérent, mais le numérateur $6n+3$ vient d'un développement incomplet de $3(n+2)$ : relis ce que la distributivité demande sur chaque terme de la parenthèse. Teste ensuite ta formule en $n=0$ en la comparant à $u_0$ calculé directement.",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "etape",
+    "extrait": "le numérateur $6n+3$ vient d'un développement incomplet de $3(n+2)$"
+   }
+  },
+  "1": {
+   "erreur": "Fraction inversée : produit calculé pour le quotient inverse",
+   "categorie": "lecture_enonce",
+   "retour": "Ton résultat est l'inverse de $u_n$ : tu as sans doute inversé numérateur et dénominateur en factorisant. Vérifie avec $n=0$ : $u_0=\\frac{6}{4}$ est supérieur à 1.",
+   "plausible": true,
+   "source": "juge",
+   "type": "etape",
+   "extrait": "Ton résultat est l'inverse de $u_n$",
+   "retour_v2": "Ta fraction est à l'envers par rapport à $u_n$ : reprends la factorisation et vérifie quel polynôme se place au numérateur de chaque facteur. Calcule $u_0$ directement et compare-le à la valeur que donne ta formule en $n=0$.",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "etape",
+    "extrait": "Ta fraction est à l'envers par rapport à $u_n$"
+   }
+  },
+  "2": {
+   "erreur": "Inversion de fraction combinée à développement erroné (6n+3)",
+   "categorie": "calcul",
+   "retour": "Tu cumules deux fautes : le facteur 3 n'est pas distribué sur $n+2$, et la fraction est à l'envers. Reprends le télescopage et contrôle avec $n=0$.",
+   "plausible": true,
+   "source": "juge",
+   "type": "etape",
+   "extrait": "le facteur 3 n'est pas distribué sur $n+2$, et la fraction est à l'envers",
+   "retour_v2": "Ton résultat cumule deux soucis : un développement incomplet du numérateur après le télescopage, et une fraction placée à l'envers. Reprends la factorisation, calcule chaque produit télescopique séparément, puis contrôle avec $u_0$.",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "etape",
+    "extrait": "un développement incomplet du numérateur après le télescopage, et une fraction placée à l'envers"
+   }
+  }
+ },
+ "ensa-2019-maths-q20": {
+  "3": {
+   "erreur": "Majoration $nu_n^2\\le 2$ mal exploitée ; racine de $1/2$ retenue",
+   "categorie": "raisonnement",
+   "retour": "De $nu_n^2\\le 2$ on tire $u_n\\le\\sqrt{2/n}$, qui dépend de $n$ : ce n'est pas une constante. Fais tendre $\\sqrt{2/n}$ vers sa limite puis applique le théorème des gendarmes.",
+   "plausible": false,
+   "source": "juge",
+   "type": "etape",
+   "extrait": "De $nu_n^2\\le 2$ on tire $u_n\\le\\sqrt{2/n}$, qui dépend de $n$ : ce n'est pas une constante. Fais tendre $\\sqrt{2/n}$ vers sa limite puis applique le théorème des gendarmes.",
+   "retour_v2": "Ta valeur $\\sqrt{\\frac12}$ ressemble à une constante tirée de $nu_n^2\\le 2$, mais l'inégalité garde $n$ dans le membre de gauche : ne le perds pas en route. Isole $u_n$ en gardant $n$, puis demande-toi ce que devient ce majorant quand $n$ grandit.",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "etape",
+    "extrait": "$nu_n^2\\le 2$, mais l'inégalité garde $n$ dans le membre de gauche : ne le perds pas en route. Isole $u_n$ en gardant $n$, puis demande-toi ce que devient ce majorant quand $n$ grandit."
+   }
+  }
+ },
+ "ensa-2021-maths-q05": {
+  "1": {
+   "erreur": "Facteur 2 en trop dans la somme géométrique",
+   "categorie": "calcul",
+   "retour": "Tu as obtenu le double de la somme. Refais $\\frac{1-q^{10}}{1-q}$ avec $q=\\frac12$ : diviser par $\\frac12$ revient à multiplier par $2$ une seule fois.",
+   "plausible": true,
+   "source": "juge",
+   "type": "etape",
+   "extrait": "Tu as obtenu le double de la somme.",
+   "retour_v2": "Ton exposant est trop grand par un facteur $2$ : ton calcul de la somme géométrique $\\sum_{k=0}^{9}\\left(\\frac12\\right)^k$ contient une erreur sur le dénominateur. Reprends $\\frac{1-q^{10}}{1-q}$ avec $q=\\frac12$ en simplifiant soigneusement chaque fraction, puis n'oublie pas le facteur $\\frac13$ de l'exposant.",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "etape",
+    "extrait": "Ton exposant est trop grand par un facteur $2$"
+   }
+  }
+ },
+ "ensa-2021-maths-q14": {
+  "1": {
+   "erreur": "Facteur 1/2 oublié : 2I = α, puis I pris égal à α",
+   "categorie": "calcul",
+   "retour": "Tu as trouvé $2I=\\alpha$ mais tu as oublié de diviser par 2 pour obtenir $I$. Relis la dernière étape : c'est bien $I$ que l'on cherche, pas $2I$.",
+   "plausible": true,
+   "source": "juge",
+   "type": "etape",
+   "extrait": "Tu as trouvé $2I=\\alpha$ mais tu as oublié de diviser par 2 pour obtenir $I$.",
+   "retour_v2": "Ta valeur $\\alpha$ ressemble à celle de $2I$, pas de $I$ : tu as sans doute additionné les deux écritures de l'intégrale sans revenir à la quantité demandée. Relis ce que représente le membre de gauche après l'addition avant de conclure.",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "etape",
+    "extrait": "Ta valeur $\\alpha$ ressemble à celle de $2I$, pas de $I$"
+   }
+  }
+ },
+ "ensa-2021-maths-q18": {
+  "2": {
+   "erreur": "Signe oublié dans $z_1^2=1-6-2i\\sqrt6$",
+   "categorie": "signe",
+   "retour": "Revérifie le calcul de $z_1^2=(-1+i\\sqrt6)^2$ : $i^2=-1$, donc la partie réelle est $1-6$, de signe négatif.",
+   "plausible": true,
+   "source": "juge",
+   "type": "etape",
+   "extrait": "la partie réelle est $1-6$, de signe négatif",
+   "retour_v2": "Ton $\\frac{5}{7}$ a le bon numérateur en valeur absolue, mais un signe a sauté en route. Reprends le développement de $(-1+i\\sqrt6)^2$ en traitant soigneusement le terme en $i^2$, puis regarde le signe de la partie réelle obtenue.",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "option",
+    "extrait": "Ton $\\frac{5}{7}$ a le bon numérateur en valeur absolue, mais un signe a sauté en route."
+   }
+  }
+ },
+ "ensa-2021-pc-q26": {
+  "1": {
+   "erreur": "Signe du terme en i erroné (loi des mailles mal orientée)",
+   "categorie": "signe",
+   "retour": "Le coefficient $\\frac{1}{LC}$ est correct, mais le signe « − » conduit à des exponentielles, pas à des oscillations. Reprends $u_C+u_L=0$ avec $u_L=L\\frac{di}{dt}$ et la convention de signes.",
+   "plausible": true,
+   "source": "juge",
+   "type": "etape",
+   "extrait": "Le coefficient $\\frac{1}{LC}$ est correct, mais le signe « − » conduit à des exponentielles",
+   "retour_v2": "Ton coefficient est cohérent, mais le signe du terme en $i$ ne l'est pas avec la courbe sinusoïdale de la figure : un signe moins donnerait des solutions exponentielles. Reprends $u_C+u_L=0$ avec $u_L=L\\frac{di}{dt}$, dérive et suis soigneusement les signes.",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "etape",
+    "extrait": "Ton coefficient est cohérent, mais le signe du terme en $i$ ne l'est pas avec la courbe sinusoïdale de la figure : un signe moins donnerait des solutions exponentielles."
+   }
+  },
+  "3": {
+   "erreur": "Coefficient L/C au lieu de 1/(LC) après division par L",
+   "categorie": "calcul",
+   "retour": "Après avoir divisé par $L$ dans $L\\frac{d^2i}{dt^2}+\\frac{i}{C}=0$, le coefficient n'est pas $\\frac{L}{C}$. Refais la division et contrôle l'homogénéité : le coefficient doit valoir l'inverse d'un temps au carré.",
+   "plausible": true,
+   "source": "juge",
+   "type": "etape",
+   "extrait": "Après avoir divisé par $L$ dans $L\\frac{d^2i}{dt^2}+\\frac{i}{C}=0$, le coefficient n'est pas $\\frac{L}{C}$.",
+   "retour_v2": "Ton coefficient $\\frac{L}{C}$ vient d'une division mal faite : reprends $L\\frac{d^2i}{dt^2}+\\frac{i}{C}=0$ et regarde par quoi tu divises chaque terme. Vérifie ensuite l'homogénéité : le coefficient de $i$ doit s'exprimer en $\\mathrm{s}^{-2}$.",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "etape",
+    "extrait": "reprends $L\\frac{d^2i}{dt^2}+\\frac{i}{C}=0$ et regarde par quoi tu divises chaque terme."
+   }
+  }
+ },
+ "ensa-2022-maths-q07": {
+  "2": {
+   "erreur": "Signe inversé : calcul de √(…) − n au lieu de n − √(…)",
+   "categorie": "signe",
+   "retour": "Tu as obtenu la valeur opposée : vérifie le sens de la soustraction. Ici $\\sqrt{(n+5)(n+7)}>n$, donc l'expression $n-\\sqrt{\\cdots}$ est négative, et sa limite aussi.",
+   "plausible": true,
+   "source": "juge",
+   "type": "etape",
+   "extrait": "Tu as obtenu la valeur opposée : vérifie le sens de la soustraction.",
+   "retour_v2": "Ta valeur $6$ correspond à la limite de $\\sqrt{(n+5)(n+7)}-n$, c'est-à-dire que tu as inversé l'ordre de la soustraction. Relis l'énoncé : le terme qui est retranché est la racine, donc reprends ton calcul avec la quantité conjuguée en gardant ce sens-là.",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "etape",
+    "extrait": "Ta valeur $6$ correspond à la limite de $\\sqrt{(n+5)(n+7)}-n$, c'est-à-dire que tu as inversé l'ordre de la soustraction."
+   }
+  }
+ },
+ "ensa-2022-maths-q08": {
+  "2": {
+   "erreur": "Signe et valeur de b faux ; a fixé par confusion avec dérivabilité",
+   "categorie": "signe",
+   "retour": "Dans $\\ln(1+x)-x$, le terme restant est $-\\frac{x^2}{2}$ : surveille le signe de la limite. Et la continuité ne fixe pas $a$ ; cette condition viendrait de la dérivabilité, qui n'est pas demandée ici.",
+   "plausible": true,
+   "source": "juge",
+   "type": "etape",
+   "extrait": "le terme restant est $-\\frac{x^2}{2}$ : surveille le signe de la limite. Et la continuité ne fixe pas $a$",
+   "retour_v2": "Deux erreurs : le signe de ta limite à droite est à revoir (reprends soigneusement le coefficient d'ordre 2 du développement de $\\ln(1+x)$ et son signe), et la continuité en $0$ ne fixe pas $a$ ; cette condition relèverait de la dérivabilité, qui n'est pas demandée.",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "option",
+    "extrait": "la continuité en $0$ ne fixe pas $a$"
+   }
+  }
+ },
+ "ensa-2022-maths-q13": {
+  "0": {
+   "erreur": "Signe faux sous la racine intérieure : $2-\\sqrt2$ au lieu de $2+\\sqrt2$",
+   "categorie": "signe",
+   "retour": "Tu as changé le signe dans la racine intérieure. Refais la demi-angle deux fois : $\\cos(\\pi/8)=\\frac12\\sqrt{2+\\sqrt2}$, puis réinjecte cette valeur avec son signe $+$ dans $\\frac{1+\\cos 2x}{2}$.",
+   "plausible": true,
+   "source": "juge",
+   "type": "etape",
+   "extrait": "Refais la demi-angle deux fois : $\\cos(\\pi/8)=\\frac12\\sqrt{2+\\sqrt2}$, puis réinjecte cette valeur avec son signe $+$ dans $\\frac{1+\\cos 2x}{2}$.",
+   "retour_v2": null,
+   "statut_v2": "absent",
+   "fuite_v2": null
+  },
+  "2": {
+   "erreur": "Facteur $\\frac12$ remplacé par $\\frac1{16}$ (confusion avec le dénominateur de l'angle)",
+   "categorie": "calcul",
+   "retour": "Le facteur devant la racine est faux : tu as sans doute repris le $16$ de l'angle. Simplifie $\\sqrt{\\frac{2+\\sqrt{2+\\sqrt2}}{4}}$ : le dénominateur $4$ sort de la racine en $2$. Contrôle aussi que le résultat est proche de $1$.",
+   "plausible": true,
+   "source": "juge",
+   "type": "etape",
+   "extrait": "Simplifie $\\sqrt{\\frac{2+\\sqrt{2+\\sqrt2}}{4}}$ : le dénominateur $4$ sort de la racine en $2$.",
+   "retour_v2": null,
+   "statut_v2": "absent",
+   "fuite_v2": null
+  }
+ },
+ "ensa-2022-maths-q15": {
+  "3": {
+   "erreur": "Signe oublié : argument 5π/6 remplacé par −π/6 (même module 32)",
+   "categorie": "signe",
+   "retour": "Ton module est correct, mais le signe ne l'est pas. Calcule $\\cos\\frac{5\\pi}{6}$ : il est négatif, donc la partie réelle de $z^5$ est négative alors que celle de $\\bar z$ est positive.",
+   "plausible": true,
+   "source": "juge",
+   "type": "option",
+   "extrait": "Ton module est correct, mais le signe ne l'est pas.",
+   "retour_v2": "Ton module $32$ est bon, mais ton signe est à revoir : $16\\bar z$ a pour argument $-\\frac{\\pi}{6}$, alors que la formule de Moivre donne ici l'argument $5\\times\\frac{\\pi}{6}$. Calcule le signe de $\\cos\\frac{5\\pi}{6}$ et compare-le à celui de la partie réelle de ta proposition.",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "etape",
+    "extrait": "Ton module $32$ est bon, mais ton signe est à revoir : $16\\bar z$ a pour argument $-\\frac{\\pi}{6}$, alors que la formule de Moivre donne ici l'argument $5\\times\\frac{\\pi}{6}$."
+   }
+  }
+ },
+ "ensa-2022-pc-q27": {
+  "1": {
+   "erreur": "Largeur centrale confondue avec celle des taches secondaires ; direction juste",
+   "categorie": "notion",
+   "retour": "Compare les minima $\\theta_k = k\\lambda/a$ : la tache centrale est limitée par $k=\\pm1$ et s'étend sur $2\\lambda/a$, alors qu'une tache secondaire n'occupe que $\\lambda/a$. Les largeurs ne sont donc pas égales.",
+   "plausible": true,
+   "source": "juge",
+   "type": "valeur",
+   "extrait": "la tache centrale est limitée par $k=\\pm1$ et s'étend sur $2\\lambda/a$, alors qu'une tache secondaire n'occupe que $\\lambda/a$.",
+   "retour_v2": "Ta direction d'étalement est correcte, mais tu as mis sur le même plan la tache centrale et les taches secondaires. Repère, avec les angles des minima d'extinction $\\theta_k = k\\lambda/a$, entre quels $k$ chaque tache est comprise, puis compare leurs largeurs angulaires.",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "etape",
+    "extrait": "Ta direction d'étalement est correcte, mais tu as mis sur le même plan la tache centrale et les taches secondaires."
+   }
+  },
+  "2": {
+   "erreur": "Direction d'étalement faussement parallèle à la fente",
+   "categorie": "notion",
+   "retour": "La diffraction étale la lumière dans la direction où l'ouverture est limitée, donc perpendiculairement à la fente. Pense à la largeur $a$ de la fente et à sa direction par rapport à la fente horizontale.",
+   "plausible": true,
+   "source": "juge",
+   "type": "etape",
+   "extrait": "La diffraction étale la lumière dans la direction où l'ouverture est limitée, donc perpendiculairement à la fente.",
+   "retour_v2": "Tu as bien jugé la largeur de la tache centrale, mais pas la direction d'étalement. Demande-toi dans quelle direction l'ouverture de la fente est limitée : c'est dans cette direction que la lumière se disperse. Compare-la à l'orientation de la fente horizontale.",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "etape",
+    "extrait": "Tu as bien jugé la largeur de la tache centrale, mais pas la direction d'étalement."
+   }
+  },
+  "3": {
+   "erreur": "Deux erreurs cumulées : largeurs égales et étalement parallèle à la fente",
+   "categorie": "notion",
+   "retour": "Revois deux points : la tache centrale est limitée par $k=\\pm1$, donc elle vaut $2\\lambda D/a$ contre $\\lambda D/a$ pour les autres, et l'étalement se fait perpendiculairement à la fente.",
+   "plausible": true,
+   "source": "juge",
+   "type": "option",
+   "extrait": "la tache centrale est limitée par $k=\\pm1$, donc elle vaut $2\\lambda D/a$ contre $\\lambda D/a$ pour les autres, et l'étalement se fait perpendiculairement à la fente.",
+   "retour_v2": "Deux points sont à revoir. D'abord, compare les largeurs de la tache centrale et des taches secondaires à partir des minima $\\theta_k = k\\lambda/a$ : entre quels $k$ chacune est-elle comprise ? Ensuite, repère dans quelle direction la fente limite la lumière, et donc dans quelle direction la figure s'étale par rapport à la fente.",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "option",
+    "extrait": "Deux points sont à revoir. D'abord, compare les largeurs de la tache centrale et des taches secondaires"
+   }
+  }
+ },
+ "ensa-2023-pc-q25": {
+  "1": {
+   "erreur": "Rapport L/R inversé en R/L, avec le bon signe",
+   "categorie": "formule",
+   "retour": "Tu as bien le signe moins, mais le facteur devant la dérivée est inversé. Substitue $i=-\\frac{u_R}{R}$ dans $u_b=L\\frac{di}{dt}$ et vérifie que $L/R$ a bien la dimension d'un temps.",
+   "plausible": true,
+   "source": "juge",
+   "type": "etape",
+   "extrait": "Substitue $i=-\\frac{u_R}{R}$ dans $u_b=L\\frac{di}{dt}$ et vérifie que $L/R$ a bien la dimension d'un temps.",
+   "retour_v2": "Tu as bien exprimé $u_b$ avec une dérivée de $u_R$, mais le facteur devant la dérivée est inversé. Vérifie sa dimension : il doit être homogène à un temps pour multiplier une dérivée temporelle, et reprends le calcul à partir de la loi de la bobine.",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "etape",
+    "extrait": "il doit être homogène à un temps pour multiplier une dérivée temporelle"
+   }
+  }
+ },
+ "ensa-2023-pc-q36": {
+  "0": {
+   "erreur": "Utilise ln 12,3 au lieu de ln 26 : t = 3×2,5/0,7 ≈ 10,7",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as pris la mauvaise donnée logarithmique : $\\ln 12{,}3$ correspond à $37/3$, c'est-à-dire à l'activité volumique, pas à l'activité injectée. Le rapport à utiliser est celui de l'activité initiale injectée sur le seuil.",
+   "plausible": true,
+   "source": "juge",
+   "type": "etape",
+   "extrait": "Le rapport à utiliser est celui de l'activité initiale injectée sur le seuil.",
+   "retour_v2": "Ton $\\ln 12{,}3$ vient d'un rapport construit avec l'activité volumique ($37\\ \\mathrm{MBq\\cdot mL^{-1}}$), qui n'est pas l'activité du traceur injecté. Relis l'énoncé pour repérer quelle activité décroît réellement dans le corps, puis reprends le rapport $A_0/A(t)$ avec elle.",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "etape",
+    "extrait": "Relis l'énoncé pour repérer quelle activité décroît réellement dans le corps, puis reprends le rapport $A_0/A(t)$ avec elle."
+   }
+  }
+ },
+ "ensa-2023-pc-q37": {
+  "0": {
+   "erreur": "Facteur 1/2 de trop : division par 2 du résultat final",
+   "categorie": "formule",
+   "retour": "Ton résultat vaut la moitié du bon : tu as sans doute divisé par 2 en trop (par exemple en prenant 5/4 au lieu de 5/2). Reprends l'équation-bilan $2\\,\\mathrm{MnO_4^-}+5\\,\\mathrm{H_2O_2}$ et écris $n(\\mathrm{H_2O_2})/5=n(\\mathrm{MnO_4^-})/2$ avec soin.",
+   "plausible": true,
+   "source": "juge",
+   "type": "etape",
+   "extrait": "Ton résultat vaut la moitié du bon",
+   "retour_v2": "Ton résultat est trop faible d'un facteur 2 : il y a sans doute un facteur 2 en trop quelque part dans ta chaîne de calcul (rapport stœchiométrique, ou conversion de volume). Reprends l'équation-bilan équilibrée, écris la relation à l'équivalence $\\frac{n(\\mathrm{H_2O_2})}{5}=\\frac{n(\\mathrm{MnO_4^-})}{2}$, puis vérifie chaque étape, jusqu'à la multiplication par $M$.",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "valeur",
+    "extrait": "Ton résultat est trop faible d'un facteur 2"
+   }
+  }
+ },
+ "ensa-2023-pc-q38": {
+  "2": {
+   "erreur": "Concentration en mmol/L non convertie ou divisée par n0",
+   "categorie": "unite",
+   "retour": "Tu as un facteur $10^{3}$ de trop au dénominateur : $C=n_0/V$ doit être calculée en $\\mathrm{mol\\cdot L^{-1}}$, donc convertis les mmol en mol avant de diviser par $V$.",
+   "plausible": true,
+   "source": "juge",
+   "type": "etape",
+   "extrait": "Tu as un facteur $10^{3}$ de trop au dénominateur",
+   "retour_v2": "Ton résultat est trop petit d'un facteur $10^{3}$, ce qui trahit un souci d'unités dans le calcul de la concentration apportée $C$. Reprends $C=n_0/V$ en convertissant chaque grandeur ($\\mathrm{mmol}$ en $\\mathrm{mol}$, $\\mathrm{mL}$ en $\\mathrm{L}$) avant de calculer $K$.",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "valeur",
+    "extrait": "Ton résultat est trop petit d'un facteur $10^{3}$"
+   }
+  }
+ },
+ "ensa-2024-maths-q08": {
+  "3": {
+   "erreur": "Oublie la condition f(0)=0 : constante non nulle choisie",
+   "categorie": "lecture_enonce",
+   "retour": "Une constante vérifie bien $f'=0\\le a f$, mais relis la donnée en $0$ : elle impose la valeur de cette constante. Une constante non nulle est-elle compatible avec $f(0)=0$ ?",
+   "plausible": true,
+   "source": "juge",
+   "type": "etape",
+   "extrait": "Une constante non nulle est-elle compatible avec $f(0)=0$ ?",
+   "retour_v2": "Tu as bien vu qu'une fonction constante vérifie l'hypothèse sur $f'$, mais tu as laissé de côté la donnée $f(0)=0$. Relis-la : que dit-elle sur la valeur que peut prendre une fonction constante ?",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "etape",
+    "extrait": "tu as laissé de côté la donnée $f(0)=0$. Relis-la : que dit-elle sur la valeur que peut prendre une fonction constante ?"
+   }
+  }
+ },
+ "ensa-2024-maths-q16": {
+  "0": {
+   "erreur": "Signe perdu : $(1+i)^4$ pris égal à $4$ au lieu de $-4$",
+   "categorie": "signe",
+   "retour": "Tu as perdu le signe en calculant $(2i)^2$ : rappelle-toi que $i^2=-1$, donc $(2i)^2=-4$ et non $4$. Refais le calcul de $(1+i)^4$ et de $(i-1)^4$ pas à pas avant de conclure sur le signe de $Z$.",
+   "plausible": true,
+   "source": "juge",
+   "type": "etape",
+   "extrait": "$(2i)^2=-4$ et non $4$",
+   "retour_v2": "Ton résultat correspond à un $Z$ réel positif, donc un signe a été perdu en route. Reprends le carré de $2i$ en appliquant soigneusement $i^2=-1$, puis refais de même pour $(i-1)^4$ avant de conclure sur le signe de $Z$.",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "etape",
+    "extrait": "Ton résultat correspond à un $Z$ réel positif, donc un signe a été perdu en route."
+   }
+  }
+ },
+ "ensa-2025-maths-q01": {
+  "0": {
+   "erreur": "Somme de deux termes égaux à 2^2010 mal comptée : une seule puissance",
+   "categorie": "calcul",
+   "retour": "Tu as bien trouvé que chaque terme vaut $2^{2010}$, mais la somme de deux termes identiques vaut $2\\times 2^{2010}$, pas la moitié. Vérifie l'addition des deux puissances.",
+   "plausible": true,
+   "source": "juge",
+   "type": "valeur",
+   "extrait": "la somme de deux termes identiques vaut $2\\times 2^{2010}$",
+   "retour_v2": "Ton résultat $2^{2009}$ est la moitié d'un terme : il y a une erreur dans le traitement de la somme. Revois combien de termes égaux tu additionnes, puis regroupe-les proprement avec les règles sur les puissances de $2$.",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "etape",
+    "extrait": "Ton résultat $2^{2009}$ est la moitié d'un terme : il y a une erreur dans le traitement de la somme. Revois combien de termes égaux tu additionnes, puis regroupe-les proprement"
+   }
+  }
+ },
+ "ensa-2025-maths-q16": {
+  "2": {
+   "erreur": "A gardé le facteur 2 du numérateur devant le logarithme",
+   "categorie": "formule",
+   "retour": "Le 2 fait déjà partie de $u'=\\dfrac{2\\ln x}{x}$ : il ne ressort pas en facteur devant $\\ln(u)$. Dérive ta réponse : tu obtiens $2f$ et non $f$.",
+   "plausible": true,
+   "source": "juge",
+   "type": "etape",
+   "extrait": "Le 2 fait déjà partie de $u'=\\dfrac{2\\ln x}{x}$ : il ne ressort pas en facteur devant $\\ln(u)$. Dérive ta réponse : tu obtiens $2f$ et non $f$.",
+   "retour_v2": "Ton facteur 2 est de trop : il appartient au numérateur de $f$ et ne se retrouve pas devant le logarithme. Dérive ta proposition et compare le résultat à $f$ pour voir ce qu'il faut ajuster.",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "etape",
+    "extrait": "Ton facteur 2 est de trop : il appartient au numérateur de $f$ et ne se retrouve pas devant le logarithme."
+   }
+  }
+ },
+ "ensam-2007-physique-sm-q13": {
+  "1": {
+   "erreur": "Rayon et diamètre confondus dans la distance entre bobines",
+   "categorie": "formule",
+   "retour": "Tu as confondu rayon et diamètre. Annule la dérivée seconde de $B(z)$ au milieu : la condition $4z^2=R_b^2$ avec $z=d/2$ donne la distance entre les bobines en fonction de $R_b$, pas de $2R_b$.",
+   "plausible": true,
+   "source": "juge",
+   "type": "etape",
+   "extrait": "la condition $4z^2=R_b^2$ avec $z=d/2$ donne la distance entre les bobines en fonction de $R_b$, pas de $2R_b$.",
+   "retour_v2": "Tu as confondu rayon et diamètre dans la distance entre les bobines. Reprends la condition d'uniformité : on annule la dérivée seconde de $B(z)$ au point milieu, en posant $z=d/2$, et tu en tires $d$ en fonction du rayon $R_b$ des bobines.",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "etape",
+    "extrait": "Tu as confondu rayon et diamètre dans la distance entre les bobines."
+   }
+  }
+ },
+ "ensam-2007-physique-sm-q17": {
+  "1": {
+   "erreur": "Facteur 2 perdu : e/m = 2U/(R²B²) puis R² remplacé par D²/2",
+   "categorie": "calcul",
+   "retour": "Quand tu passes de $R$ à $D$, rappelle-toi que $R^2=\\frac{D^2}{4}$ et non $\\frac{D^2}{2}$ ; refais la substitution dans $\\frac{2U}{R^2B^2}$ en gardant le facteur 2 du départ.",
+   "plausible": true,
+   "source": "juge",
+   "type": "etape",
+   "extrait": "refais la substitution dans $\\frac{2U}{R^2B^2}$ en gardant le facteur 2 du départ",
+   "retour_v2": "Ton résultat contient un facteur 4 au lieu du bon coefficient : il y a une erreur de calcul quand tu passes du rayon $R$ au diamètre $D=2R$. Reprends cette substitution en élevant bien au carré le rapport entre $R$ et $D$, puis simplifie la fraction avec soin.",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "etape",
+    "extrait": "Ton résultat contient un facteur 4 au lieu du bon coefficient : il y a une erreur de calcul quand tu passes du rayon $R$ au diamètre $D=2R$."
+   }
+  }
+ },
+ "ensam-2007-physique-sm-q20": {
+  "2": {
+   "erreur": "Puissance de dix : 10 mA converti en 0,1 A",
+   "categorie": "unite",
+   "retour": "Tu as converti les milliampères avec un décalage d'une puissance de dix : $1\\ \\mathrm{mA}=10^{-3}\\ \\mathrm A$, pas $10^{-2}$. Reprends $R=U_{\\text{eff}}/I_{\\text{eff}}$ avec la bonne conversion.",
+   "plausible": true,
+   "source": "juge",
+   "type": "etape",
+   "extrait": "$1\\ \\mathrm{mA}=10^{-3}\\ \\mathrm A$, pas $10^{-2}$. Reprends $R=U_{\\text{eff}}/I_{\\text{eff}}$ avec la bonne conversion.",
+   "retour_v2": "Ta valeur de $R$ est dix fois trop petite, ce qui trahit une erreur de puissance de dix dans la conversion de l'intensité de milliampères en ampères. Reprends cette conversion calmement, puis refais le calcul avec $U_{\\text{eff}} = R\\,I_{\\text{eff}}$ en vérifiant bien à quoi correspondent les $10\\ \\mathrm{mA}$ de l'énoncé.",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "etape",
+    "extrait": "Ta valeur de $R$ est dix fois trop petite"
+   }
+  }
+ },
+ "ensam-2007-physique-sm-q22": {
+  "1": {
+   "erreur": "C pris 10 fois trop grand ; rapport C₁/C ignoré",
+   "categorie": "calcul",
+   "retour": "Ce couple donne $f_0\\approx159$ Hz, incompatible avec $f_1$. Utilise le rapport $(f_1/f_2)^2=1+C_1/C$ pour trouver $C$ et vérifie l'ordre de grandeur (le rapport vaut environ 6).",
+   "plausible": true,
+   "source": "juge",
+   "type": "etape",
+   "extrait": "Utilise le rapport $(f_1/f_2)^2=1+C_1/C$ pour trouver $C$ et vérifie l'ordre de grandeur (le rapport vaut environ 6).",
+   "retour_v2": "Ta valeur de $C$ est dix fois trop grande : tu n'as pas exploité la deuxième résonance $f_2$. Écris les deux fréquences de résonance, fais leur rapport pour éliminer $L$, et sers-toi de $C_1=5\\ \\mu\\mathrm F$ pour déterminer $C$ avant de calculer $L$.",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "valeur",
+    "extrait": "Ta valeur de $C$ est dix fois trop grande"
+   }
+  }
+ },
+ "ensam-2008-physique-se-q04": {
+  "3": {
+   "erreur": "Durée de la seconde phase donnée à la place de la première",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as calculé la durée de la phase à vitesse constante, pas celle de la phase accélérée demandée. Relis la question : après avoir trouvé $t_1$ et $t_2$, choisis la bonne.",
+   "plausible": true,
+   "source": "juge",
+   "type": "etape",
+   "extrait": "Tu as calculé la durée de la phase à vitesse constante, pas celle de la phase accélérée demandée.",
+   "retour_v2": "Ta valeur $3{,}333\\ \\mathrm{s}$ correspond à une autre phase du mouvement que celle qui est demandée. Relis bien l'énoncé de la question, puis repère à quelle phase appartient chaque durée que tu as calculée.",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "etape",
+    "extrait": "Ta valeur $3{,}333\\ \\mathrm{s}$ correspond à une autre phase du mouvement que celle qui est demandée."
+   }
+  }
+ },
+ "ensam-2008-physique-sm-q14": {
+  "2": {
+   "erreur": "A pris la tension de la bobine en régime permanent",
+   "categorie": "notion",
+   "retour": "Tu as confondu $E$ avec la tension $r\\,I_0$ aux bornes de la bobine en régime permanent, qui vaut $E-u_R$. $E$ est la tension totale du dipôle $AC$, lue sur la courbe constante.",
+   "plausible": true,
+   "source": "juge",
+   "type": "etape",
+   "extrait": "$E$ est la tension totale du dipôle $AC$, lue sur la courbe constante.",
+   "retour_v2": "Ton $2\\ \\mathrm{V}$ correspond à la tension aux bornes de la bobine en régime permanent, pas à celle de la source. Écris la loi d'additivité des tensions sur le dipôle $AC$ et demande-toi ce que $E$ représente dans cette relation.",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "etape",
+    "extrait": "Ton $2\\ \\mathrm{V}$ correspond à la tension aux bornes de la bobine en régime permanent"
+   }
+  }
+ },
+ "ensam-2010-maths-sm-q14": {
+  "1": {
+   "erreur": "A oublié 0, qui est multiple de tout entier",
+   "categorie": "raisonnement",
+   "retour": "Tu as cherché seulement parmi les entiers non nuls : pour eux, aucun n'est multiple de tous les autres. Pense à l'entier $0$ : peut-on écrire $0 = k \\times m$ pour tout $m$ ?",
+   "plausible": true,
+   "source": "juge",
+   "type": "etape",
+   "extrait": "Pense à l'entier $0$ : peut-on écrire $0 = k \\times m$ pour tout $m$ ?",
+   "retour_v2": "Ton raisonnement tient pour les entiers non nuls, mais la proposition dit « il existe un entier » sans exclure aucune valeur. Reprends la définition « $n$ est multiple de $m$ » et teste-la sur les cas particuliers que tu as écartés un peu vite, en cherchant lequel marche pour tout $m$.",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "etape",
+    "extrait": "teste-la sur les cas particuliers que tu as écartés un peu vite, en cherchant lequel marche pour tout $m$"
+   }
+  }
+ },
+ "ensam-2011-maths-sm-q01": {
+  "0": {
+   "erreur": "Propriété des ensembles finis généralisée à tout ensemble",
+   "categorie": "hypothese",
+   "retour": "Tu as appliqué un résultat vrai pour un ensemble fini sans vérifier cette hypothèse, alors que l'énoncé parle de tout ensemble. Cherche un contre-exemple sur un ensemble infini, comme $\\mathbb{N}$, avec une application du type $n\\mapsto n+1$ et teste sa surjectivité.",
+   "plausible": true,
+   "source": "juge",
+   "type": "etape",
+   "extrait": "Cherche un contre-exemple sur un ensemble infini, comme $\\mathbb{N}$, avec une application du type $n\\mapsto n+1$ et teste sa surjectivité.",
+   "retour_v2": "Tu as appliqué à tout ensemble un résultat qui n'est valable que pour un ensemble fini, sans vérifier cette hypothèse. L'énoncé dit « toute application » sur un ensemble quelconque : demande-toi si la conclusion tient encore quand l'ensemble est infini, et teste-la sur un exemple de ton choix.",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "etape",
+    "extrait": "Tu as appliqué à tout ensemble un résultat qui n'est valable que pour un ensemble fini, sans vérifier cette hypothèse."
+   }
+  }
+ },
+ "ensam-2011-physique-se-q32": {
+  "1": {
+   "erreur": "Confusion avec le condensateur, dont l'impédance diminue avec la fréquence",
+   "categorie": "notion",
+   "retour": "Tu as sans doute appliqué le comportement du condensateur ($Z=\\frac{1}{C\\omega}$) à la bobine. Pour une bobine, $Z=\\sqrt{r^2+(L\\omega)^2}$ : regarde comment ce terme varie quand $\\omega=2\\pi N$ augmente.",
+   "plausible": true,
+   "source": "juge",
+   "type": "etape",
+   "extrait": "Pour une bobine, $Z=\\sqrt{r^2+(L\\omega)^2}$ : regarde comment ce terme varie quand $\\omega=2\\pi N$ augmente.",
+   "retour_v2": "Ta réponse ressemble au comportement d'un condensateur, dont l'impédance varie en sens inverse de la fréquence : ne transpose pas cela à la bobine. Reprends l'expression de l'impédance d'une bobine en fonction de $\\omega=2\\pi N$ et étudie comment elle évolue quand $N$ croît.",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "etape",
+    "extrait": "ne transpose pas cela à la bobine"
+   }
+  }
+ },
+ "ensam-2011-physique-se-q33": {
+  "1": {
+   "erreur": "Rejette 3,53 V car l'arrondi strict donnerait 3,54 V",
+   "categorie": "approximation",
+   "retour": "Tu as probablement trouvé $5/\\sqrt{2}\\approx 3{,}535$ et jugé l'énoncé faux à cause de la dernière décimale. Un écart d'arrondi (troncature) ne change pas la physique : la relation $U_{\\text{eff}}=U_{\\max}/\\sqrt{2}$ est bien vérifiée à l'arrondi près.",
+   "plausible": true,
+   "source": "juge",
+   "type": "option",
+   "extrait": "Un écart d'arrondi (troncature) ne change pas la physique : la relation $U_{\\text{eff}}=U_{\\max}/\\sqrt{2}$ est bien vérifiée à l'arrondi près.",
+   "retour_v2": "Tu rejettes l'énoncé sur une différence de dernière décimale, ce qui est un critère trop strict pour juger une valeur donnée en physique. Demande-toi plutôt si le procédé de calcul (relation et application numérique) est celui de l'énoncé, et comment un arrondi ou une troncature peut expliquer un tel écart.",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "option",
+    "extrait": "Tu rejettes l'énoncé sur une différence de dernière décimale, ce qui est un critère trop strict pour juger une valeur donnée en physique."
+   }
+  }
+ },
+ "ensam-2012-physique-se-vf-q02": {
+  "0": {
+   "erreur": "Confond τ avec la durée totale du régime transitoire",
+   "categorie": "notion",
+   "retour": "Calcule $i(\\tau)=I_0(1-e^{-1})$ : le courant n'a atteint qu'une partie de sa valeur finale à $t=\\tau$. Demande-toi après combien de $\\tau$ on peut raisonnablement parler de régime permanent.",
+   "plausible": true,
+   "source": "juge",
+   "type": "etape",
+   "extrait": "le courant n'a atteint qu'une partie de sa valeur finale à $t=\\tau$",
+   "retour_v2": "Tu confonds la constante de temps $\\tau$ avec la durée totale du régime transitoire. Évalue $i(t)$ à l'instant $t=\\tau$ dans $i(t)=I_0\\left(1-e^{-t/\\tau}\\right)$ et compare le résultat à $I_0$ avant de décider si le courant est déjà stabilisé.",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "etape",
+    "extrait": "Tu confonds la constante de temps $\\tau$ avec la durée totale du régime transitoire."
+   }
+  }
+ },
+ "ensam-2012-physique-se-vf-q20": {
+  "0": {
+   "erreur": "Généralisation du régime pseudopériodique à toutes les valeurs de R",
+   "categorie": "raisonnement",
+   "retour": "Tu as généralisé le cas le plus étudié en classe à toutes les situations. Le régime dépend du signe du discriminant $\\Delta=R^2C^2-4LC$, donc de la valeur de $R$ comparée à $2\\sqrt{L/C}$ : regarde ce qui se passe quand $\\Delta\\ge 0$, et aussi quand $R=0$.",
+   "plausible": true,
+   "source": "juge",
+   "type": "etape",
+   "extrait": "Tu as généralisé le cas le plus étudié en classe à toutes les situations. Le régime dépend du signe du discriminant $\\Delta=R^2C^2-4LC$",
+   "retour_v2": "Le mot « toujours » est le piège : tu as étendu à tous les cas le régime le plus souvent vu en classe. Reprends l'équation caractéristique de l'équation différentielle de $u_C$ et demande-toi si son discriminant garde le même signe quelle que soit la résistance du circuit.",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "option",
+    "extrait": "Le mot « toujours » est le piège : tu as étendu à tous les cas le régime le plus souvent vu en classe."
+   }
+  }
+ },
+ "ensam-2014-maths-se-q22": {
+  "2": {
+   "erreur": "Confondre e^{x/n} avec e^0 ; oublier que x/n tend vers 1",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as probablement fait tendre $\\frac{x}{n}$ vers $0$ alors que sur $[n,n+1]$ on a $\\frac{x}{n}\\to1$. Revois la valeur limite de l'intégrande puis encadre l'intégrale (longueur de l'intervalle : $1$).",
+   "plausible": true,
+   "source": "juge",
+   "type": "etape",
+   "extrait": "sur $[n,n+1]$ on a $\\frac{x}{n}\\to1$",
+   "retour_v2": "Ta valeur $1$ correspond à $e^0$ : tu as fait tendre $\\frac{x}{n}$ vers $0$. Relis les bornes de l'intégrale : pour $x$ entre $n$ et $n+1$, vers quelle valeur $\\frac{x}{n}$ tend-il quand $n$ grandit ? Utilise-la pour encadrer l'intégrale.",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "etape",
+    "extrait": "pour $x$ entre $n$ et $n+1$, vers quelle valeur $\\frac{x}{n}$ tend-il quand $n$ grandit ? Utilise-la pour encadrer l'intégrale."
+   }
+  }
+ },
+ "ensam-2014-maths-se-q23": {
+  "2": {
+   "erreur": "Parité oubliée : un seul extremum retenu en $x=1$",
+   "categorie": "raisonnement",
+   "retour": "Tu as trouvé le bon type d'extremum mais tu n'en comptes qu'un. $f$ est paire et $\\mathbb{R}^*$ est formé de deux intervalles : étudie aussi le signe de $f'$ sur les réels négatifs.",
+   "plausible": true,
+   "source": "juge",
+   "type": "option",
+   "extrait": "Tu as trouvé le bon type d'extremum mais tu n'en comptes qu'un. $f$ est paire et $\\mathbb{R}^*$ est formé de deux intervalles",
+   "retour_v2": "Tu as bien identifié le type d'extremum, mais tu l'as cherché sur un seul côté. Étudie aussi le signe de $f'$ sur $]-\\infty,0[$ et compare avec ce que t'apporte la parité de $f$.",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "option",
+    "extrait": "Tu as bien identifié le type d'extremum, mais tu l'as cherché sur un seul côté. Étudie aussi le signe de $f'$ sur $]-\\\\infty,0[$ et compare avec ce que t'apporte la parité de $f$."
+   }
+  }
+ },
+ "ensam-2014-maths-sm-q16": {
+  "0": {
+   "erreur": "Erreur de signe sur la seconde racine de $3m-1=0$",
+   "categorie": "signe",
+   "retour": "Revois la factorisation de $3m^2+2m-1$ : résous $3m-1=0$ avec soin, sans changer le signe de la solution. Vérifie ensuite en remplaçant dans le déterminant.",
+   "plausible": true,
+   "source": "juge",
+   "type": "etape",
+   "extrait": "sans changer le signe de la solution",
+   "retour_v2": "Ta seconde valeur n'a pas le bon signe : tu as sans doute fait une erreur en isolant $m$ dans le deuxième facteur. Refais cette résolution pas à pas, puis teste ta valeur dans $-3m^2-2m+1$ pour vérifier qu'elle annule bien le déterminant.",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "etape",
+    "extrait": "Ta seconde valeur n'a pas le bon signe"
+   }
+  }
+ },
+ "ensam-2014-physique-se-q37": {
+  "2": {
+   "erreur": "Facteur l sorti de la racine sans être mis au carré",
+   "categorie": "calcul",
+   "retour": "Ton $\\cos\\varphi$ est correct, mais en écrivant $r = l\\sqrt{1-\\cos^2\\varphi}$ tu as mal rentré $l$ sous la racine. Le $l$ est en facteur devant la racine, donc il passe au carré dessous : $l\\sqrt{X}=\\sqrt{l^2X}$.",
+   "plausible": true,
+   "source": "juge",
+   "type": "etape",
+   "extrait": "Le $l$ est en facteur devant la racine, donc il passe au carré dessous : $l\\sqrt{X}=\\sqrt{l^2X}$.",
+   "retour_v2": "Ton calcul de l'angle est bon, mais l'erreur est dans la dernière étape : tu as laissé $l$ devant une racine que tu as écrite comme si $l$ était dessous, et la dimension du résultat s'en ressent. Revois comment un facteur placé devant une racine entre sous celle-ci.",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "etape",
+    "extrait": "Ton calcul de l'angle est bon, mais l'erreur est dans la dernière étape : tu as laissé $l$ devant une racine que tu as écrite comme si $l$ était dessous"
+   }
+  }
+ },
+ "ensam-2014-physique-se-q38": {
+  "3": {
+   "erreur": "Confond valeur instantanée et valeur mesurée par le voltmètre",
+   "categorie": "notion",
+   "retour": "La valeur instantanée $u(t)$ change à chaque instant, un voltmètre ne peut pas afficher une valeur stable pour elle. Elle se visualise à l'oscilloscope ; le voltmètre donne une grandeur moyennée liée à la puissance dissipée.",
+   "plausible": true,
+   "source": "juge",
+   "type": "etape",
+   "extrait": "le voltmètre donne une grandeur moyennée liée à la puissance dissipée.",
+   "retour_v2": "La valeur instantanée $u(t)$ varie à chaque instant : un voltmètre ne peut pas afficher une valeur stable pour elle, c'est le rôle de l'oscilloscope. Cherche quelle grandeur est définie sur une période entière.",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "etape",
+    "extrait": "Cherche quelle grandeur est définie sur une période entière."
+   }
+  }
+ },
+ "ensam-2014-physique-se-q42": {
+  "1": {
+   "erreur": "Comportement de la charge/tension appliqué au courant",
+   "categorie": "notion",
+   "retour": "Tu décris l'allure de $q$ ou de $u_C$, qui est monotone en régime apériodique. Le courant vaut $i=\\frac{dq}{dt}$, part de 0 (continuité dans la bobine) et revient à 0 : que doit-il faire entre les deux ?",
+   "plausible": true,
+   "source": "juge",
+   "type": "etape",
+   "extrait": "Le courant vaut $i=\\frac{dq}{dt}$, part de 0 (continuité dans la bobine) et revient à 0 : que doit-il faire entre les deux ?",
+   "retour_v2": "Ce que tu décris, une évolution monotone, correspond à la charge $q$ ou à la tension $u_C$, pas au courant. Rappelle-toi que $i=\\frac{dq}{dt}$ et compare les valeurs de $i$ à l'instant initial et en régime permanent avant de conclure.",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "etape",
+    "extrait": "Ce que tu décris, une évolution monotone, correspond à la charge $q$ ou à la tension $u_C$, pas au courant."
+   }
+  }
+ },
+ "ensam-2014-physique-se-q43": {
+  "3": {
+   "erreur": "Inversion du facteur 2 : $\\frac{R}{2L}$ pris pour $\\frac{1}{\\tau}$ puis mal inversé",
+   "categorie": "calcul",
+   "retour": "L'exposant est $-\\frac{R}{2L}t=-\\frac{t}{\\tau}$, donc $\\tau$ est l'inverse de $\\frac{R}{2L}$. Fais attention : le $2$ passe au numérateur quand tu inverses la fraction.",
+   "plausible": true,
+   "source": "juge",
+   "type": "etape",
+   "extrait": "L'exposant est $-\\frac{R}{2L}t=-\\frac{t}{\\tau}$, donc $\\tau$ est l'inverse de $\\frac{R}{2L}$. Fais attention : le $2$ passe au numérateur quand tu inverses la fraction.",
+   "retour_v2": "Tu as bien repéré que le coefficient d'amortissement est en $\\frac{1}{2}\\cdot\\frac{R}{L}$, mais ta proposition ressemble à ce coefficient mal inversé : il est homogène à $\\text{s}^{-1}$, alors que $\\tau$ est un temps. Reprends l'identification $-\\frac{t}{\\tau}$ avec l'exposant et inverse la fraction avec soin.",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "etape",
+    "extrait": "le coefficient d'amortissement est en $\\frac{1}{2}\\cdot\\frac{R}{L}$, mais ta proposition ressemble à ce coefficient mal inversé"
+   }
+  }
+ },
+ "ensam-2015-maths-sm-q25": {
+  "2": {
+   "erreur": "Factorisation de Sophie Germain non reconnue, N cru premier",
+   "categorie": "raisonnement",
+   "retour": "Tu as conclu à partir d'un cas particulier comme $a=b=1$ qui donne un nombre premier. Complète le carré : $a^4+4b^4=(a^2+2b^2)^2-(2ab)^2$, puis factorise et regarde si les deux facteurs peuvent être $\\ge 2$.",
+   "plausible": true,
+   "source": "juge",
+   "type": "etape",
+   "extrait": "$a^4+4b^4=(a^2+2b^2)^2-(2ab)^2$, puis factorise et regarde si les deux facteurs peuvent être $\\ge 2$",
+   "retour_v2": "Tu n'as pas reconnu que $a^4+4b^4$ se factorise. Écris $a^4+4b^4=(a^2+2b^2)^2-(2ab)^2$ et utilise $x^2-y^2=(x-y)(x+y)$, puis examine la taille des deux facteurs obtenus avant de conclure sur la primalité.",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "etape",
+    "extrait": "Écris $a^4+4b^4=(a^2+2b^2)^2-(2ab)^2$ et utilise $x^2-y^2=(x-y)(x+y)$"
+   }
+  }
+ },
+ "ensam-2015-physique-se-q03": {
+  "2": {
+   "erreur": "Confond tension du condensateur et courant, oublie la dérivée",
+   "categorie": "formule",
+   "retour": "Pour un condensateur, $I = C\\,\\dfrac{dV_C}{dt}$ : le courant dépend de la dérivée de $V_C$, pas de $V_C$ elle-même. Vérifie quelle tension est proportionnelle à $I$ par une relation sans dérivation.",
+   "plausible": true,
+   "source": "juge",
+   "type": "etape",
+   "extrait": "Vérifie quelle tension est proportionnelle à $I$ par une relation sans dérivation.",
+   "retour_v2": "Tu as relié le courant à la tension du condensateur, mais la loi $I = C\\,\\dfrac{dV_C}{dt}$ fait intervenir une dérivée, pas une simple proportionnalité. Regarde quel dipôle a une loi tension-courant sans dérivation, puis à quelle voie il est relié.",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "etape",
+    "extrait": "Regarde quel dipôle a une loi tension-courant sans dérivation, puis à quelle voie il est relié."
+   }
+  }
+ },
+ "ensam-2015-physique-se-q10": {
+  "2": {
+   "erreur": "Confusion avec le montage longue dérivation : erreur sur U.",
+   "categorie": "notion",
+   "retour": "Tu as confondu les deux montages. Ici le voltmètre est branché directement aux bornes de $R$ : vérifie quelle mesure est exacte et laquelle inclut le courant dérivé dans le voltmètre.",
+   "plausible": true,
+   "source": "juge",
+   "type": "etape",
+   "extrait": "vérifie quelle mesure est exacte et laquelle inclut le courant dérivé dans le voltmètre.",
+   "retour_v2": "Tu as confondu ce montage avec l'autre montage possible (longue dérivation), où l'erreur porte sur la tension. Ici, regarde entre quels points le voltmètre est branché, puis ce que traverse le courant lu par l'ampèremètre, pour décider quelle mesure est faussée.",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "etape",
+    "extrait": "Tu as confondu ce montage avec l'autre montage possible (longue dérivation), où l'erreur porte sur la tension."
+   }
+  }
+ },
+ "ensam-2015-physique-se-q17": {
+  "3": {
+   "erreur": "Signes des deux travaux inversés (poids moteur, tension résistante)",
+   "categorie": "signe",
+   "retour": "Tu as inversé les signes : le poids est dirigé vers le bas alors que la masse monte, et la tension vers le haut. Détermine l'angle $\\alpha$ de chaque force avec le déplacement, puis le signe de $\\cos\\alpha$.",
+   "plausible": true,
+   "source": "juge",
+   "type": "etape",
+   "extrait": "le poids est dirigé vers le bas alors que la masse monte, et la tension vers le haut",
+   "retour_v2": "Tes deux signes sont l'inverse l'un de l'autre. Reprends chaque force séparément : dessine $\\vec P$ et $\\vec T$ à côté du vecteur déplacement, lis l'angle $\\alpha$ de chacune, puis le signe de $\\cos\\alpha$.",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "etape",
+    "extrait": "Tes deux signes sont l'inverse l'un de l'autre."
+   }
+  }
+ },
+ "ensam-2016-maths-se-q17": {
+  "2": {
+   "erreur": "Signe de la racine 3 inversé en -3",
+   "categorie": "signe",
+   "retour": "Tu as la bonne racine double $-1$, mais l'autre racine a un signe erroné. Après factorisation, $\\lambda^2-2\\lambda-3=0$ se résout avec $\\Delta$ ; vérifie ta valeur en l'injectant dans le polynôme caractéristique.",
+   "plausible": true,
+   "source": "juge",
+   "type": "etape",
+   "extrait": "l'autre racine a un signe erroné",
+   "retour_v2": "Ta racine $-1$ est correcte, mais ta seconde valeur ne convient pas. Reprends la résolution de $\\lambda^2-2\\lambda-3=0$ avec $\\Delta$ en soignant les signes, puis teste ta valeur dans $\\chi_A(\\lambda)=\\lambda^3-\\lambda^2-5\\lambda-3$.",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "etape",
+    "extrait": "teste ta valeur dans $\\chi_A(\\lambda)=\\lambda^3-\\lambda^2-5\\lambda-3$"
+   }
+  }
+ },
+ "ensam-2016-physique-se-q12": {
+  "2": {
+   "erreur": "Inversion du coefficient 2/3 en 3/2",
+   "categorie": "calcul",
+   "retour": "Tu as inversé le rapport : l'inertie effective $\\frac32 m$ se trouve au dénominateur, pas au numérateur. Refais $\\frac32 m\\ddot x+kx=0$ et isole $\\ddot x$.",
+   "plausible": true,
+   "source": "juge",
+   "type": "etape",
+   "extrait": "l'inertie effective $\\frac32 m$ se trouve au dénominateur, pas au numérateur. Refais $\\frac32 m\\ddot x+kx=0$ et isole $\\ddot x$.",
+   "retour_v2": "Ton coefficient est l'inverse de celui qu'il faut : tu as dû mal isoler $\\ddot x$ à la dernière étape. Reprends ton équation du mouvement sous la forme (inertie effective)$\\times\\ddot x + kx = 0$ et vérifie de quel côté passe l'inertie quand tu divises.",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "etape",
+    "extrait": "Ton coefficient est l'inverse de celui qu'il faut"
+   }
+  }
+ },
+ "ensam-2016-physique-se-q33": {
+  "3": {
+   "erreur": "A oublié la branche R en parallèle",
+   "categorie": "raisonnement",
+   "retour": "Tu as la bonne idée que $\\frac{1}{jL\\omega}+jC\\omega$ s'annule, mais tu as oublié le terme $\\frac{1}{R}$ de $\\underline{Y}$. Il reste non nul : l'impédance est donc finie.",
+   "plausible": true,
+   "source": "juge",
+   "type": "etape",
+   "extrait": "$\\frac{1}{jL\\omega}+jC\\omega$ s'annule, mais tu as oublié le terme $\\frac{1}{R}$ de $\\underline{Y}$. Il reste non nul",
+   "retour_v2": "Ton idée d'une compensation entre les branches $L$ et $C$ est juste, mais elle ne concerne que ces deux branches. Reprends l'écriture complète de l'admittance $\\underline{Y}$ du dipôle en parallèle : toutes les branches y contribuent, pense à celle que tu as laissée de côté.",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "etape",
+    "extrait": "Ton idée d'une compensation entre les branches $L$ et $C$ est juste, mais elle ne concerne que ces deux branches."
+   }
+  }
+ },
+ "ensam-2017-physique-q27": {
+  "1": {
+   "erreur": "Bonne valeur numérique mais unité $\\mathrm{m\\Omega}$ au lieu de $\\Omega$.",
+   "categorie": "unite",
+   "retour": "Tu as converti $50\\ \\mathrm{mA}$ en ampères, mais pas l'unité du résultat : $\\frac{11\\ \\mathrm{V}}{0{,}05\\ \\mathrm{A}}$ donne des ohms, pas des milliohms. Vérifie toujours l'unité finale.",
+   "plausible": true,
+   "source": "juge",
+   "type": "etape",
+   "extrait": "$\\frac{11\\ \\mathrm{V}}{0{,}05\\ \\mathrm{A}}$ donne des ohms, pas des milliohms",
+   "retour_v2": "Ton résultat numérique est correct, mais l'unité ne l'est pas : $\\mathrm{m\\Omega}$ n'est pas cohérent avec le quotient d'une tension en $\\mathrm{V}$ par une intensité en $\\mathrm{A}$. Vérifie l'unité obtenue en divisant des volts par des ampères, et demande-toi si un conducteur ohmique de quelques milliohms serait réaliste ici.",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "option",
+    "extrait": "Ton résultat numérique est correct, mais l'unité ne l'est pas"
+   }
+  }
+ },
+ "ensam-2017-physique-q33": {
+  "0": {
+   "erreur": "Signe de la loi des mailles mal appliqué",
+   "categorie": "signe",
+   "retour": "Tu as écrit $u_R - U_{AB}=0$ au lieu de $u_R + U_{AB}=0$ : sans générateur, la somme des tensions dans la maille est nulle. Ce signe donnerait une exponentielle croissante, absurde pour une décharge.",
+   "plausible": true,
+   "source": "juge",
+   "type": "etape",
+   "extrait": "sans générateur, la somme des tensions dans la maille est nulle. Ce signe donnerait une exponentielle croissante, absurde pour une décharge.",
+   "retour_v2": null,
+   "statut_v2": "absent",
+   "fuite_v2": null
+  },
+  "1": {
+   "erreur": "Produit $RC_1$ placé du mauvais côté",
+   "categorie": "formule",
+   "retour": "Tu as mis $RC_1$ en facteur de $U_{AB}$ au lieu de la dérivée. Vérifie l'homogénéité : $RC_1$ est un temps et doit multiplier $\\dfrac{dU_{AB}}{dt}$ pour obtenir une tension.",
+   "plausible": true,
+   "source": "juge",
+   "type": "etape",
+   "extrait": "$RC_1$ est un temps et doit multiplier $\\dfrac{dU_{AB}}{dt}$ pour obtenir une tension.",
+   "retour_v2": null,
+   "statut_v2": "absent",
+   "fuite_v2": null
+  },
+  "3": {
+   "erreur": "Constante de temps inversée : $1/(RC_1)$ sur la dérivée",
+   "categorie": "formule",
+   "retour": "Tu as placé $\\dfrac{1}{RC_1}$ devant la dérivée, ce qui revient à inverser $\\tau$. Reprends $u_R=Ri=RC_1\\dfrac{dU_{AB}}{dt}$ puis $u_R+U_{AB}=0$ : le facteur est $RC_1$, un temps.",
+   "plausible": true,
+   "source": "juge",
+   "type": "valeur",
+   "extrait": "$u_R=Ri=RC_1\\dfrac{dU_{AB}}{dt}$ puis $u_R+U_{AB}=0$ : le facteur est $RC_1$, un temps.",
+   "retour_v2": null,
+   "statut_v2": "absent",
+   "fuite_v2": null
+  }
+ },
+ "ensam-2018-physique-q13": {
+  "3": {
+   "erreur": "Signe de b inversé en résolvant 40 + b = 10",
+   "categorie": "signe",
+   "retour": "Tu as la bonne pente, mais en résolvant $2\\times 20+b=10$ tu as fait une erreur de signe sur $b$. Refais le passage de $40$ de l'autre côté de l'égalité, puis vérifie avec $v(25)=20$.",
+   "plausible": true,
+   "source": "juge",
+   "type": "etape",
+   "extrait": "en résolvant $2\\times 20+b=10$ tu as fait une erreur de signe sur $b$",
+   "retour_v2": "Ta pente est correcte, mais le signe de $b$ est inversé. Reprends le calcul de $b$ en imposant à la droite de passer par un point de la 3e étape, en faisant attention au signe quand tu passes un terme de l'autre côté de l'égalité. Vérifie ensuite ton équation en $t=25$ s.",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "etape",
+    "extrait": "Ta pente est correcte, mais le signe de $b$ est inversé."
+   }
+  }
+ },
+ "ensam-2021-maths-q01": {
+  "4": {
+   "erreur": "Choix de remplissage, sans erreur typique menant à une autre valeur",
+   "categorie": "autre",
+   "retour": "Aucune erreur courante ne conduit à cette option : refais le calcul pas à pas. Montre que $(Y_n)$ est géométrique de raison $\\frac{2}{3}$, puis déduis la limite de $X_n=Y_n+a^2$.",
+   "plausible": false,
+   "source": "juge",
+   "type": "etape",
+   "extrait": "puis déduis la limite de $X_n=Y_n+a^2$",
+   "retour_v2": "Ici la limite existe bien et s'exprime simplement en fonction de $a$, donc reprends le calcul. Montre d'abord que $(Y_n)$ est géométrique en calculant $Y_{n+1}$, puis exprime $X_n$ avec $Y_n$ et passe à la limite.",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "option",
+    "extrait": "Ici la limite existe bien et s'exprime simplement en fonction de $a$"
+   }
+  }
+ },
+ "ensam-2021-maths-q05": {
+  "0": {
+   "erreur": "Signe de b faux dans la deuxième racine (+bj² au lieu de −bj²)",
+   "categorie": "signe",
+   "retour": "Tu as perdu un signe en passant du facteur $z+ja+j^2b$ à sa racine. Si $z+ja+j^2b=0$, alors $z=-ja-j^2b$ : les deux termes changent de signe ensemble.",
+   "plausible": true,
+   "source": "juge",
+   "type": "valeur",
+   "extrait": "alors $z=-ja-j^2b$ : les deux termes changent de signe ensemble.",
+   "retour_v2": "Dans ta deuxième racine, le signe devant $bj^2$ est faux : quand un facteur s'annule, il faut isoler $z$ en faisant passer tous les termes de l'autre côté. Refais cette étape en vérifiant le signe de chaque terme.",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "etape",
+    "extrait": "le signe devant $bj^2$ est faux"
+   }
+  }
+ },
+ "ensam-2021-maths-q10": {
+  "2": {
+   "erreur": "Écrit $c=\\frac{1}{2-m}$ au lieu de $\\frac{1}{m-2}$ (signe de $-2+m$).",
+   "categorie": "signe",
+   "retour": "Ton résultat est l'opposé de la valeur attendue : en $X=-2$, $X+m$ vaut $m-2$ et non $2-m$. Vérifie le signe, par exemple en testant avec $m=0$.",
+   "plausible": true,
+   "source": "juge",
+   "type": "valeur",
+   "extrait": "Ton résultat est l'opposé de la valeur attendue : en $X=-2$, $X+m$ vaut $m-2$ et non $2-m$.",
+   "retour_v2": "Ton résultat a le bon module mais un signe qui ne tient pas : calcule précisément la valeur de $X+m$ en $X=-2$ avant de former $c$. Pour contrôler, teste ta formule avec $m=0$ en décomposant directement $F_0$.",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "valeur",
+    "extrait": "Ton résultat a le bon module mais un signe qui ne tient pas"
+   }
+  }
+ },
+ "ensam-2021-physique-q53": {
+  "3": {
+   "erreur": "Masse M mise dans le moment d'inertie de la tige",
+   "categorie": "lecture_enonce",
+   "retour": "Regarde la figure : les deux masses au bout de la tige valent $m$, pas $M$. Le moment d'inertie de la poulie vaut donc $2ml^2$ ($M$ est la masse de $(S)$ suspendu).",
+   "plausible": true,
+   "source": "juge",
+   "type": "etape",
+   "extrait": "Le moment d'inertie de la poulie vaut donc $2ml^2$ ($M$ est la masse de $(S)$ suspendu).",
+   "retour_v2": "Tu as mis la masse $M$ dans le moment d'inertie de la tige. Relis l'énoncé et la figure : qui est porté par la tige, et que représente $M$ ? Recalcule ensuite $J_\\Delta$ à partir de ces masses seulement.",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "etape",
+    "extrait": "Recalcule ensuite $J_\\Delta$ à partir de ces masses seulement."
+   }
+  }
+ },
+ "ensam-2024-maths-q03": {
+  "2": {
+   "erreur": "Somme des entiers de 1 à n-1 au lieu de 1 à n",
+   "categorie": "calcul",
+   "retour": "Ta somme s'arrête à $n-1$ : un terme manque. Chaque facteur $(1+kx)$, pour $k$ de $1$ à $n$, apporte son $k$ ; compte bien tous les facteurs.",
+   "plausible": true,
+   "source": "juge",
+   "type": "etape",
+   "extrait": "Chaque facteur $(1+kx)$, pour $k$ de $1$ à $n$, apporte son $k$ ; compte bien tous les facteurs.",
+   "retour_v2": "Ta somme s'arrête un cran trop tôt : vérifie les bornes de l'indice dans $f'(0)=\\sum k$ en comptant combien de facteurs $(1+kx)$ composent $f$ et quelle est la valeur extrême de $k$.",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "etape",
+    "extrait": "vérifie les bornes de l'indice dans $f'(0)=\\sum k$ en comptant combien de facteurs $(1+kx)$ composent $f$ et quelle est la valeur extrême de $k$"
+   }
+  },
+  "3": {
+   "erreur": "A pris le produit des k au lieu de leur somme",
+   "categorie": "raisonnement",
+   "retour": "Tu as multiplié les coefficients $k$ alors que la dérivée de $f$ en $0$ est une somme. Regarde le terme en $x$ du développement : on prend $kx$ dans un seul facteur et $1$ dans les autres.",
+   "plausible": true,
+   "source": "juge",
+   "type": "etape",
+   "extrait": "la dérivée de $f$ en $0$ est une somme. Regarde le terme en $x$ du développement : on prend $kx$ dans un seul facteur et $1$ dans les autres.",
+   "retour_v2": "Tu as multiplié les coefficients alors que le terme en $x$ du produit se construit en prenant $kx$ dans un seul facteur et $1$ dans tous les autres. Réfléchis à ce que devient la règle de dérivation d'un produit de $n$ facteurs évaluée en $0$.",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "etape",
+    "extrait": "le terme en $x$ du produit se construit en prenant $kx$ dans un seul facteur et $1$ dans tous les autres"
+   }
+  },
+  "5": {
+   "erreur": "Aucune erreur typique ; option de remplissage",
+   "categorie": "autre",
+   "retour": "Refais le calcul pas à pas : développe $f$ au premier ordre ou utilise la dérivée d'un produit, puis sers-toi de la somme des $n$ premiers entiers. Une des propositions proposées convient.",
+   "plausible": false,
+   "source": "juge",
+   "type": "option",
+   "extrait": "sers-toi de la somme des $n$ premiers entiers. Une des propositions proposées convient.",
+   "retour_v2": "Une des propositions convient : refais le calcul en développant $f$ au premier ordre en $x$ (ou avec la dérivée d'un produit), puis identifie la quantité que tu obtiens parmi les formules classiques de ton cours.",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "option",
+    "extrait": "Une des propositions convient"
+   }
+  }
+ },
+ "ensam-2024-maths-q08": {
+  "2": {
+   "erreur": "Inverse la condition : prend le seul cas où A_n n'est pas divisible",
+   "categorie": "raisonnement",
+   "retour": "Pour $n$ multiple de 4, on a $5^n\\equiv 1 \\pmod{13}$, donc $A_n\\equiv 4$ : ce n'est pas $0$. Recalcule $A_n$ modulo 13 pour chaque reste de $n$ modulo 4 et conclus sur la bonne condition.",
+   "plausible": true,
+   "source": "juge",
+   "type": "etape",
+   "extrait": "Pour $n$ multiple de 4, on a $5^n\\equiv 1 \\pmod{13}$, donc $A_n\\equiv 4$ : ce n'est pas $0$.",
+   "retour_v2": "Tu as inversé la condition : ton choix correspond au seul cas où $A_n$ n'est justement pas divisible par 13. Reprends $A_n=(1+x)(1+x^2)$ avec $x=5^n$ et teste chacun des quatre restes de $n$ modulo 4 pour voir lesquels annulent $A_n$ modulo 13.",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "option",
+    "extrait": "ton choix correspond au seul cas où $A_n$ n'est justement pas divisible par 13"
+   }
+  }
+ },
+ "ensam-2024-maths-q12": {
+  "4": {
+   "erreur": "Oublie une racine : compte deux solutions seulement",
+   "categorie": "hypothese",
+   "retour": "Vérifie les trois intervalles de Rolle entre les zéros de $f$, puis compte toutes les racines de $f'$ : le facteur linéaire et les deux racines du trinôme.",
+   "plausible": true,
+   "source": "juge",
+   "type": "etape",
+   "extrait": "Vérifie les trois intervalles de Rolle entre les zéros de $f$, puis compte toutes les racines de $f'$ : le facteur linéaire et les deux racines du trinôme.",
+   "retour_v2": "Tu as compté une racine de trop peu : reprends ton dénombrement des zéros de $f'$ en examinant chaque facteur un par un. Pense aussi à utiliser le théorème de Rolle entre des zéros consécutifs de $f$ pour contrôler ton résultat.",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "valeur",
+    "extrait": "Tu as compté une racine de trop peu"
+   }
+  },
+  "5": {
+   "erreur": "Remplissage, aucune erreur typique ne mène à « autre »",
+   "categorie": "autre",
+   "retour": "Refais le calcul pas à pas : dérive $f$ (ou utilise Rolle) et compte les racines distinctes de $f'$, polynôme de degré 3.",
+   "plausible": false,
+   "source": "juge",
+   "type": "valeur",
+   "extrait": "compte les racines distinctes de $f'$, polynôme de degré 3",
+   "retour_v2": "Aucune des autres pistes n'est nécessaire ici : la réponse est un nombre précis de solutions. Pour le trouver, applique le théorème de Rolle entre les zéros de $f$, puis demande-toi ce que le degré de $f'$ impose comme borne supérieure.",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "etape",
+    "extrait": "applique le théorème de Rolle entre les zéros de $f$, puis demande-toi ce que le degré de $f'$ impose comme borne supérieure"
+   }
+  }
+ },
+ "ensam-2025-maths-q04": {
+  "0": {
+   "erreur": "Ne retient que r = 0 et oublie q = 1",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as bien trouvé que la suite est constante, donc $r=0$, mais tu as oublié que la raison géométrique $q$ vaut elle aussi une valeur non nulle. Calcule $q$ avec $(q-1)^2=0$, puis additionne bien $q$ et $r$.",
+   "plausible": true,
+   "source": "juge",
+   "type": "etape",
+   "extrait": "Calcule $q$ avec $(q-1)^2=0$, puis additionne bien $q$ et $r$.",
+   "retour_v2": "Tu as trouvé que la suite est constante, donc $r=0$, mais tu as oublié que $q$ compte aussi dans la somme $q+r$. Détermine la valeur de $q$ à partir de la condition arithmétique, puis additionne les deux.",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "etape",
+    "extrait": "Tu as trouvé que la suite est constante, donc $r=0$"
+   }
+  }
+ },
+ "ensam-2025-maths-q05": {
+  "3": {
+   "erreur": "Dernière fraction non inversée : $\\frac{m-(k-m)}{k-m}$ gardé tel quel",
+   "categorie": "calcul",
+   "retour": "Tu as oublié d'inverser la fraction à la dernière étape : $\\frac{1}{\\frac{x}{y}}=\\frac{y}{x}$. Reprends le calcul de $a_{98}=\\frac{1}{\\frac{m-(k-m)}{k-m}}$ avec soin.",
+   "plausible": true,
+   "source": "juge",
+   "type": "option",
+   "extrait": "Une des propositions est correcte",
+   "retour_v2": "Ton expression est celle d'un quotient qui n'a pas été inversé : à la dernière étape, tu dois calculer $1$ divisé par une fraction. Rappelle-toi que diviser par $\\frac{x}{y}$ revient à multiplier par $\\frac{y}{x}$, puis vérifie sur $a_4=\\frac{5}{3}$.",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "etape",
+    "extrait": "Ton expression est celle d'un quotient qui n'a pas été inversé : à la dernière étape, tu dois calculer $1$ divisé par une fraction."
+   }
+  }
+ },
+ "ensam-2025-physique-q31": {
+  "4": {
+   "erreur": "Option AR : aucune erreur de calcul ne mène à elle",
+   "categorie": "autre",
+   "retour": "Refais la démonstration pas à pas : $\\vec a=-g\\,\\vec{e_z}$, intégration deux fois, puis élimination de $t$. Tu devrais trouver un couple $(a,b)$ qui figure dans la liste.",
+   "plausible": false,
+   "source": "juge",
+   "type": "option",
+   "extrait": "Tu devrais trouver un couple $(a,b)$ qui figure dans la liste.",
+   "retour_v2": "Aucune erreur de calcul ne conduit à « aucune réponse correcte ». Refais la démarche pas à pas : deuxième loi de Newton, deux intégrations, élimination de $t$, puis identification avec $z=ax^2+bx$.",
+   "statut_v2": "fuite",
+   "fuite_v2": {
+    "source": "juge",
+    "type": "option",
+    "extrait": "Aucune erreur de calcul ne conduit à « aucune réponse correcte »."
+   }
+  }
+ }
+}

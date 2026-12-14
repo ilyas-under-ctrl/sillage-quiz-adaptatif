@@ -1,0 +1,8 @@
+{
+ "solution": "**1. Quantité d'électricité.** L'intensité est constante, donc $Q = I\\,\\Delta t$ :\n$$Q = 0{,}500\\ \\mathrm{A} \\times 900\\ \\mathrm{s} = 450\\ \\mathrm{C}$$\n\n**2. Quantité d'électrons échangés.**\n$$n(e^-) = \\frac{Q}{\\mathcal{F}} = \\frac{450}{96500} \\approx 4{,}66\\times10^{-3}\\ \\mathrm{mol}$$\n\n**3. Vérification du réactif limitant.** On a $n(\\mathrm{Fe^{3+}})_0 = C\\,V = 2{,}00\\times10^{-2} \\times 0{,}250 = 5{,}00\\times10^{-3}\\ \\mathrm{mol}$. La réduction $\\mathrm{Fe^{3+}} + e^- \\to \\mathrm{Fe^{2+}}$ consomme $4{,}66\\times10^{-3}\\ \\mathrm{mol}$ de $\\mathrm{Fe^{3+}}$, ce qui est inférieur à $5{,}00\\times10^{-3}\\ \\mathrm{mol}$. Les ions $\\mathrm{Fe^{3+}}$ ne s'épuisent donc pas. Les ions $\\mathrm{Cl^-}$ sont en excès ($1{,}5\\times10^{-2}\\ \\mathrm{mol}$).\n\n**4. Quantité de dichlore.** À l'anode, $2\\mathrm{Cl^-} \\to \\mathrm{Cl_2} + 2e^-$, donc :\n$$n(\\mathrm{Cl_2}) = \\frac{n(e^-)}{2} \\approx 2{,}33\\times10^{-3}\\ \\mathrm{mol}$$\n\n**5. Volume du gaz (loi des gaz parfaits).** Avec $T = 27 + 273 = 300\\ \\mathrm{K}$ :\n$$V = \\frac{nRT}{P} = \\frac{2{,}33\\times10^{-3} \\times 8{,}32 \\times 300}{1{,}00\\times10^{5}} \\approx 5{,}8\\times10^{-5}\\ \\mathrm{m^3} = 58\\ \\mathrm{mL}$$\n\n**6. Pièges.** L'option A ($29\\ \\mathrm{mL}$) correspond à une division supplémentaire par 2. L'oubli de ce facteur 2, en prenant $n(\\mathrm{Cl_2}) = n(e^-)$, conduirait à environ $116\\ \\mathrm{mL}$, proche de l'option D.\n\n**Réponse : B**",
+ "option": 1,
+ "reponse": "V(\\mathrm{Cl_2}) \\approx 58\\ \\mathrm{mL}",
+ "valeur_numerique": 58,
+ "confiance": 0.95,
+ "_jetons_sortie": 1263
+}

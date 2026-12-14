@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Équation trigonométrique se ramenant à sin(6x)=0 par identité",
+ "astuces": [
+  {
+   "nom": "Identité de la somme des puissances quatrièmes",
+   "description": "Écrire a^4+b^4 = (a^2+b^2)^2 - 2a^2b^2 pour exploiter la relation fondamentale sin^2+cos^2=1.",
+   "role": "cle",
+   "etape": "Étape 1 : simplification du membre de gauche"
+  },
+  {
+   "nom": "Formule de l'angle double",
+   "description": "Remplacer le produit sin(u)cos(u) par sin(2u)/2 pour faire apparaître un angle double.",
+   "role": "routine",
+   "etape": "Étape 2 : passage à sin(6x)"
+  },
+  {
+   "nom": "Résolution de sin(u)=0",
+   "description": "Ramener sin(u)=0 à u=kπ, k entier, puis diviser par le coefficient de x.",
+   "role": "routine",
+   "etape": "Étape 3 : résolution de l'équation"
+  },
+  {
+   "nom": "Vérification sur une valeur particulière",
+   "description": "Tester une solution obtenue dans l'équation d'origine pour valider la forme des solutions et écarter les options incorrectes.",
+   "role": "routine",
+   "etape": "Étape 4 : vérification"
+  }
+ ],
+ "prerequis": [
+  "Relation sin^2+cos^2=1",
+  "Formule de l'angle double",
+  "Équation sin(u)=0",
+  "Équations trigonométriques élémentaires",
+  "Périodicité des fonctions trigonométriques"
+ ],
+ "piege": "Ne retenir que les solutions où cos(3x)=±1 (ou sin(3x)=0), ce qui conduit à la mauvaise option C et oublie les solutions intermédiaires comme x=π/6.",
+ "_jetons_sortie": 603
+}

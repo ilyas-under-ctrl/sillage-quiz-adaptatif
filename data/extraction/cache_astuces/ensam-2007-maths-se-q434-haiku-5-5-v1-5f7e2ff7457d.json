@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Irrationalité d'un réel par l'absurde (intégrales de Niven)",
+ "astuces": [
+  {
+   "nom": "Raisonnement par l'absurde",
+   "description": "Supposer le contraire de la conclusion visée, puis dériver une contradiction avec un résultat établi.",
+   "role": "cle",
+   "etape": "Étape 4 : opposer la nullité de P_{2n}(π/2) à sa positivité stricte pour conclure"
+  },
+  {
+   "nom": "Suite d'entiers tendant vers zéro",
+   "description": "Une suite à valeurs entières qui converge vers 0 est nulle à partir d'un certain rang, car ses termes non nuls ont une valeur absolue au moins égale à 1.",
+   "role": "routine",
+   "etape": "Étape 1 : passer de I_n ∈ ℤ et I_n → 0 à I_{2n} = 0 à partir de N"
+  },
+  {
+   "nom": "Positivité d'une intégrale continue",
+   "description": "Une fonction continue et positive sur un intervalle dont l'intégrale est nulle est identiquement nulle sur cet intervalle.",
+   "role": "cle",
+   "etape": "Étape 2 : déduire P_{2n}(π/2) = 0 de l'annulation de l'intégrale"
+  },
+  {
+   "nom": "Évaluation directe d'un polynôme en un point",
+   "description": "Substituer la valeur du point dans l'expression polynomiale puis simplifier en tenant compte des signes des facteurs.",
+   "role": "routine",
+   "etape": "Étape 3 : calculer q·π/2 − p = −p/2 puis évaluer P_{2n}(π/2)"
+  }
+ ],
+ "prerequis": [
+  "Intégrale définie",
+  "Continuité et positivité",
+  "Suites d'entiers",
+  "Raisonnement par l'absurde",
+  "Fonction polynomiale",
+  "Valeurs de sin"
+ ],
+ "piege": "Ne pas confondre la nullité de l'intégrale avec la nullité de la fonction sans justifier la positivité de P_{2n}(x)sin(x) sur [0,π].",
+ "_jetons_sortie": 701
+}

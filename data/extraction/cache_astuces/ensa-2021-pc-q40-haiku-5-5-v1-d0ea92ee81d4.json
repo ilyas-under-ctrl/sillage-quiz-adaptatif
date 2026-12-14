@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Avancement final d'un acide faible en solution, à partir du pH",
+ "astuces": [
+  {
+   "nom": "Quantité de matière par cv",
+   "description": "Calculer une quantité de matière d'un soluté à partir de sa concentration molaire et du volume de solution (n = cV, volume converti en litres).",
+   "role": "routine",
+   "etape": "calcul de la quantité initiale d'acide n0"
+  },
+  {
+   "nom": "Concentration à partir du pH",
+   "description": "Retrouver la concentration en ions oxonium à partir du pH par [H3O+] = 10^(-pH).",
+   "role": "routine",
+   "etape": "calcul de [H3O+] à partir du pH mesuré"
+  },
+  {
+   "nom": "Avancement final via la quantité d'ions oxonium",
+   "description": "Dans un tableau d'avancement, l'avancement final est égal à la quantité de matière de l'espèce produite par la réaction (ici H3O+), soit x_f = [H3O+] × V.",
+   "role": "cle",
+   "etape": "passage de la concentration en H3O+ à l'avancement final x_f"
+  },
+  {
+   "nom": "Bilan de matière par tableau d'avancement",
+   "description": "La quantité restante d'un réactif est sa quantité initiale diminuée de l'avancement final de la réaction (n_restant = n0 - x_f).",
+   "role": "routine",
+   "etape": "calcul de n(CH3COOH) restant"
+  }
+ ],
+ "prerequis": [
+  "Quantité de matière et concentration molaire",
+  "Définition du pH",
+  "Tableau d'avancement",
+  "Acide faible et équilibre acido-basique",
+  "Taux d'avancement final"
+ ],
+ "piege": "Oublier de multiplier [H3O+] par le volume V pour obtenir l'avancement final x_f en moles, et soustraire la concentration au lieu de la quantité de matière.",
+ "_jetons_sortie": 620
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 (idée).** $A\\in\\mathbb{Z}$ si et seulement si $k+3$ divise $P(k)=(2k^2+5k-2)(4k^2+11k+4)$. On cherche donc le reste de $P(k)$ modulo $k+3$.\n\n**Étape 2 (réduction modulo $k+3$).** On a $k\\equiv -3 \\pmod{k+3}$. Comme une expression polynomiale à coefficients entiers est compatible avec les congruences, on peut remplacer $k$ par $-3$ :\n$$2k^2+5k-2\\equiv 2\\cdot 9-15-2=1 \\pmod{k+3},$$\n$$4k^2+11k+4\\equiv 4\\cdot 9-33+4=7 \\pmod{k+3}.$$\nDonc $P(k)\\equiv 1\\times 7=7 \\pmod{k+3}$.\n\n**Étape 3 (condition sur $k$).** On en déduit que $k+3\\mid P(k) \\iff k+3\\mid 7$. Les diviseurs de $7$ dans $\\mathbb{Z}$ sont $\\pm1$ et $\\pm7$, d'où :\n- $k+3=1$ donne $k=-2$ ;\n- $k+3=-1$ donne $k=-4$ ;\n- $k+3=7$ donne $k=4$ ;\n- $k+3=-7$ donne $k=-10$.\n\nAucune de ces valeurs n'est égale à $-3$, elles sont donc toutes admissibles.\n\n**Étape 4 (vérification sur un exemple).** Pour $k=4$ : $2k^2+5k-2=50$ et $4k^2+11k+4=112$, donc $A=\\frac{50\\times112}{7}=800\\in\\mathbb{Z}$.\n\n**Conclusion.** $S=\\{-10,-4,-2,4\\}$.",
+ "option": null,
+ "reponse": "S=\\{-10,-4,-2,4\\}",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 906
+}

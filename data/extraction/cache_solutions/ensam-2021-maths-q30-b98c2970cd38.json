@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Principe de l'engrenage.** Quand deux roues s'engrènent, il passe au point de contact autant de dents sur l'une que sur l'autre. Le nombre de dents qui défilent se conserve donc le long de la chaîne $A$–$B$–$C$.\n\n**Étape 2 – Dents parcourues par $A$.** La roue $A$ fait 18 tours avec 39 dents par tour :\n$$N = 18 \\times 39 = 702 \\text{ dents}.$$\n\n**Étape 3 – Rôle de la roue $B$.** La roue $B$ est une roue intermédiaire. Elle transmet les 702 dents sans les modifier. Elle inverse seulement le sens de rotation. Son nombre de dents (17) n'intervient donc pas dans le résultat : $C$ tourne comme si elle était directement engrenée avec $A$, dans le même sens que $A$.\n\n**Étape 4 – Tours de $C$.**\n$$n_C = \\frac{702}{26} = 27 \\text{ tours}.$$\nOn retrouve aussi ce résultat par $n_C = n_A \\dfrac{Z_A}{Z_C} = 18 \\times \\dfrac{39}{26} = 18 \\times 1{,}5 = 27$.\n\n**Pièges à éviter.** Il ne faut pas utiliser le nombre de dents de $B$ dans le calcul : la roue intermédiaire ne change pas le rapport de transmission. Il ne faut pas non plus inverser le rapport, ce qui donnerait $18 \\times \\tfrac{26}{39} = 12$. Les valeurs 29, 31 et 32 ne correspondent à aucun calcul cohérent.\n\n**Remarque.** La figure fournie porte la mention « C 31 », qui ressemble à une ligne de corrigé. Elle concerne probablement une autre question ou une autre version de l'énoncé. Avec les données de cet énoncé, le calcul donne sans ambiguïté 27.\n\n**Réponse : A**",
+ "option": 0,
+ "reponse": "27",
+ "valeur_numerique": 27,
+ "confiance": 0.85,
+ "_jetons_sortie": 931
+}

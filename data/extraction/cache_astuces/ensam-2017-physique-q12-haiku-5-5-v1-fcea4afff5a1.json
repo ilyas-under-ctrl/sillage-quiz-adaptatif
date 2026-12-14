@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Mouvement sur plan incliné sans frottement après coupure d'un fil relié à une poulie",
+ "astuces": [
+  {
+   "nom": "Vitesse d'un point de la périphérie",
+   "description": "Un fil inextensible qui ne glisse pas sur une poulie impose à son point de contact la vitesse tangentielle r·ω de la périphérie.",
+   "role": "cle",
+   "etape": "Étape 1 : calcul de la vitesse initiale v0 = r·ω0 de la bille"
+  },
+  {
+   "nom": "Bilan des forces sans frottement",
+   "description": "Lister les forces agissant sur le solide après la coupure (poids et réaction normale), en négligeant les frottements.",
+   "role": "routine",
+   "etape": "Étape 2 : identification des forces après t0"
+  },
+  {
+   "nom": "Projection de la 2e loi de Newton sur la pente",
+   "description": "Projeter la relation fondamentale de la dynamique sur l'axe de la pente pour éliminer la réaction normale et obtenir l'accélération.",
+   "role": "routine",
+   "etape": "Étape 3 : calcul de l'accélération a = -g·sinα"
+  },
+  {
+   "nom": "Relation vitesse-distance indépendante du temps",
+   "description": "Utiliser v² − v0² = 2a·d pour relier vitesses initiale et finale à la distance parcourue lors d'un mouvement uniformément accéléré.",
+   "role": "cle",
+   "etape": "Étape 4 : détermination de la distance d'arrêt d"
+  },
+  {
+   "nom": "Vérification par théorème de l'énergie cinétique",
+   "description": "Vérifier un résultat de dynamique en égalant la variation d'énergie cinétique au travail des forces (ici le poids).",
+   "role": "routine",
+   "etape": "Vérification finale du résultat"
+  }
+ ],
+ "prerequis": [
+  "Cinétique du solide en rotation (vitesse angulaire et vitesse linéaire)",
+  "Condition de roulement sans glissement / fil inextensible",
+  "Deuxième loi de Newton",
+  "Mouvement rectiligne uniformément varié",
+  "Théorème de l'énergie cinétique",
+  "Projection des forces sur un plan incliné"
+ ],
+ "piege": "Confondre la vitesse angulaire ω0 de la poulie avec la vitesse de la bille, ou oublier que la vitesse linéaire de la bille est r·ω0 et non ω0 seul.",
+ "_jetons_sortie": 812
+}

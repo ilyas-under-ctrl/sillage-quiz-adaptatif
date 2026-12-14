@@ -1,0 +1,37 @@
+{
+ "fichiers": [
+  {
+   "sortie": "data/questions/ensam/ensam-2022-maths.json",
+   "sujet": {
+    "concours": "ENSAM",
+    "annee": 2022,
+    "matiere": "mathematiques",
+    "fichiers": [
+     "ensam-2022-feuille-reponses-maths.pdf"
+    ],
+    "tache": "ensam-2022",
+    "remarque": "Lot 5/6 : aucune question transcrite. Ce lot ne contient pour les mathématiques que la feuille de réponses (pages 1 et 2), qui donne les propositions des Q1 à Q15 et les cases à remplir des Q16 à Q25, sans les énoncés. Selon les notes de session, elle ne sert qu'à connaître le format des réponses. Les questions sont à transcrire depuis le PDF ensam-maths-2022, dans un autre lot. Transcription par agent, à valider.",
+    "ignorees": [],
+    "manquantes": []
+   },
+   "questions": []
+  },
+  {
+   "sortie": "data/questions/ensam/ensam-2022-physique.json",
+   "sujet": {
+    "concours": "ENSAM",
+    "annee": 2022,
+    "matiere": "physique",
+    "fichiers": [
+     "ensam-2022-image-07-att6177.jpg",
+     "ensam-2022-feuille-reponses-physique.pdf"
+    ],
+    "tache": "ensam-2022",
+    "remarque": "Lot 5/6 : aucune question transcrite. La photo ensam-2022-image-07-att6177.jpg est la page 2 de la version arabe du sujet de physique (Q26 à Q48 : ondes, radioactivité, datation au carbone 14, mouvement d'une bille sur le parcours ABCD, système à poulies et ressort). Selon les notes de session, ces photos doublent le PDF ensam-physique-2022 et ne servent qu'à lever un doute de lecture. Les questions sont donc à transcrire depuis la version française, dans un autre lot, pour éviter les doublons. La feuille de réponses de physique (Q1 à Q19, propositions seules) sert uniquement au format. À vérifier par le validateur : la numérotation de la photo arabe (Q26 à Q48) ne semble pas correspondre à celle de la feuille de réponses française (QCM Q1 à Q19). Il faut s'assurer que les deux documents portent sur la même version du sujet. Transcription par agent, à valider.",
+    "ignorees": [],
+    "manquantes": []
+   },
+   "questions": []
+  }
+ ]
+}

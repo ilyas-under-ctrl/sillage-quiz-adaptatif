@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Mouvement rectiligne uniformément accéléré, vitesse et accélération à partir de la deuxième loi de Newton",
+ "astuces": [
+  {
+   "nom": "Deuxième loi de Newton",
+   "description": "Appliquer la somme des forces extérieures égale au produit de la masse par l'accélération dans un référentiel galiléen, en éliminant les forces qui se compensent.",
+   "role": "cle",
+   "etape": "Étape 1 : établir F = m·a, avec P et R qui se compensent"
+  },
+  {
+   "nom": "Conversion d'unités de vitesse",
+   "description": "Convertir une vitesse exprimée en km/h en m/s en divisant par 3,6 avant tout calcul de grandeur en unités SI.",
+   "role": "routine",
+   "etape": "Étape 2 : passage de 72 km/h à 20 m/s"
+  },
+  {
+   "nom": "Loi horaire de vitesse uniforme",
+   "description": "Pour un mouvement rectiligne uniformément varié partant du repos, la vitesse croît linéairement avec le temps, donc l'accélération vaut la vitesse divisée par la durée.",
+   "role": "routine",
+   "etape": "Étape 3 : calcul de γ = v/t"
+  }
+ ],
+ "prerequis": [
+  "Deuxième loi de Newton",
+  "Référentiel galiléen",
+  "Mouvement rectiligne uniformément varié",
+  "Conversion d'unités"
+ ],
+ "piege": "Diviser 72 km/h par 40 s sans convertir en m/s donne 1,8, résultat faux pour une accélération en m/s².",
+ "_jetons_sortie": 531
+}

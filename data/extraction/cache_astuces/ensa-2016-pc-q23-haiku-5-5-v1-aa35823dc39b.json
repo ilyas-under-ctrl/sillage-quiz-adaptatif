@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Ondes mécaniques progressives : position des crêtes dans une cuve à ondes",
+ "astuces": [
+  {
+   "nom": "Déphasage par retard temporel",
+   "description": "Un point situé à distance l d'une source reproduit son mouvement avec un retard τ = l/v, ce qui se traduit par un déphasage dans le temps.",
+   "role": "cle",
+   "etape": "Étape 2 : écrire le retard τ = l/v du point M par rapport à la source S."
+  },
+  {
+   "nom": "Opposition de phase et demi-période",
+   "description": "Deux points sont en opposition de phase lorsque leur retard relatif vaut un nombre impair de demi-périodes, soit (k+1/2)T.",
+   "role": "cle",
+   "etape": "Étape 2 : imposer τ = (k+1/2)T pour que M soit sur une crête quand S est dans un creux."
+  },
+  {
+   "nom": "Relation longueur d'onde, célérité, période",
+   "description": "La longueur d'onde est la distance parcourue par l'onde pendant une période, λ = vT, ce qui permet de convertir un retard temporel en distance.",
+   "role": "routine",
+   "etape": "Étape 3 : multiplier par v et utiliser λ = vT pour exprimer l_k en fonction de λ."
+  },
+  {
+   "nom": "Lecture de la position des crêtes",
+   "description": "Pour déterminer la position des crêtes, il faut relier l'élongation de la source à l'instant considéré (extremum haut ou bas) à la condition de phase du point observé.",
+   "role": "routine",
+   "etape": "Étape 1 : identifier l'élongation de S (y_S = -Y_m, source au creux)."
+  },
+  {
+   "nom": "Distinction longueur d'onde et sa fraction",
+   "description": "Lorsque la distance entre crêtes successives est donnée, on en déduit λ en comptant le nombre d'intervalles entre crêtes, et non le nombre de crêtes.",
+   "role": "routine",
+   "etape": "Étape 4 : calculer λ = 6/4 = 1,5 cm à partir de 5 crêtes (4 intervalles)."
+  }
+ ],
+ "prerequis": [
+  "Ondes mécaniques progressives",
+  "Période, fréquence et longueur d'onde",
+  "Célérité d'une onde",
+  "Retard temporel et déphasage",
+  "Opposition de phase",
+  "Élongation d'un point vibrant"
+ ],
+ "piege": "Confondre les positions des crêtes lorsque la source est au plus haut (l = kλ) avec celles obtenues lorsqu'elle est au plus bas, où il faut un retard de demi-période impaire.",
+ "_jetons_sortie": 879
+}

@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Mouvement vertical avec frottement constant (montée jusqu'au point le plus haut)",
+ "astuces": [
+  {
+   "nom": "Projection de la deuxième loi de Newton",
+   "description": "Appliquer la deuxième loi de Newton dans un référentiel galiléen et la projeter sur l'axe du mouvement en tenant compte du signe des forces.",
+   "role": "routine",
+   "etape": "Étape 2 : écriture de m a_z = -mg - f"
+  },
+  {
+   "nom": "Force de frottement opposée à la vitesse",
+   "description": "Une force de frottement s'oppose au vecteur vitesse : son sens change selon le sens du mouvement, il faut donc orienter la force par rapport au vecteur vitesse et non par rapport à l'axe.",
+   "role": "cle",
+   "etape": "Étape 1 : frottement dirigé vers le bas pendant la montée"
+  },
+  {
+   "nom": "Mouvement uniformément accéléré",
+   "description": "Lorsque la somme des forces est constante, l'accélération est constante et la vitesse suit une loi affine en fonction du temps.",
+   "role": "routine",
+   "etape": "Étape 3 : loi horaire de la vitesse v_z(t)"
+  },
+  {
+   "nom": "Condition de vitesse nulle au sommet",
+   "description": "Au point le plus haut d'une trajectoire verticale, la vitesse s'annule ; cette condition donne la durée de la phase ascendante.",
+   "role": "cle",
+   "etape": "Étape 4 : v_z(Δt) = 0 pour obtenir Δt"
+  },
+  {
+   "nom": "Vérification par cas limite",
+   "description": "Comparer le résultat à celui du cas sans frottement pour vérifier son cohérence physique.",
+   "role": "routine",
+   "etape": "Étape 5 : comparaison avec Δt = V_0/g"
+  }
+ ],
+ "prerequis": [
+  "Deuxième loi de Newton",
+  "Forces : poids et frottement",
+  "Mouvement rectiligne uniformément varié",
+  "Loi horaire de la vitesse",
+  "Référentiel galiléen"
+ ],
+ "piege": "Oublier que le frottement est dirigé vers le bas pendant la montée (il s'oppose à la vitesse), et donc l'ajouter au poids au lieu de le retrancher, ou utiliser la valeur sans frottement V_0/g = 1 s.",
+ "_jetons_sortie": 795
+}

@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Confond résistance et inertie : plus de résistance, croit-il, ralentit le courant.",
+   "categorie": "notion",
+   "retour": "Tu penses qu'une résistance plus grande « freine » l'établissement du courant. Or $\\tau = \\dfrac{L}{R_{tot}}$ : regarde comment $\\tau$ varie quand $R_{tot}$ augmente, puis compare à la durée du régime transitoire.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Pense que la durée du régime transitoire ne dépend pas de R.",
+   "categorie": "formule",
+   "retour": "Le régime transitoire dépend bien de la résistance totale du circuit, car $\\tau = \\dfrac{L}{R'+r}$. Si tu ne changes pas $R'$, $\\tau$ reste identique : la durée ne peut donc pas devenir plus longue.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Applique le même contresens que pour B : R plus grand donnerait τ plus grand.",
+   "categorie": "notion",
+   "retour": "Doubler $R'$ augmente la résistance totale, donc modifie $\\tau = \\dfrac{L}{R_{tot}}$ dans un sens que tu dois vérifier. Dans $\\tau=\\dfrac{L}{R_{tot}}$, $R_{tot}$ est au dénominateur : que devient $\\tau$ quand il augmente ?",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 518
+}

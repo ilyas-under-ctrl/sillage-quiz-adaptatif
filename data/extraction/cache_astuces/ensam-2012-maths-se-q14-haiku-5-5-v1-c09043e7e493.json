@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Intégrale d'une exponentielle multipliée par un sinus, par intégration par parties répétée ou primitive de forme trigonométrique-exponentielle",
+ "astuces": [
+  {
+   "nom": "Primitive de la forme exponentielle-trigonométrique",
+   "description": "Chercher une primitive sous la forme e^{-x}(a sin x + b cos x) avec des coefficients constants, puis identifier a et b en dérivant et en comparant les coefficients de sin et cos.",
+   "role": "cle",
+   "etape": "Étape 1 : recherche de la primitive F(x) = e^{-x}(a sin x + b cos x) et détermination de a = b = -1/2"
+  },
+  {
+   "nom": "Évaluation de fonction trigonométrique aux multiples de π",
+   "description": "Utiliser sin(kπ) = 0 et cos(kπ) = (-1)^k pour simplifier une primitive évaluée en un multiple entier de π.",
+   "role": "routine",
+   "etape": "Étape 2 : calcul de F(kπ)"
+  },
+  {
+   "nom": "Formule de Newton-Leibniz",
+   "description": "Calculer une intégrale définie comme la différence des valeurs d'une primitive aux bornes.",
+   "role": "routine",
+   "etape": "Étape 3 : J = F((n+1)π) - F(nπ)"
+  },
+  {
+   "nom": "Vérification par le signe de l'intégrande",
+   "description": "Contrôler le signe du résultat à partir du signe de la fonction intégrée sur l'intervalle, en particulier pour n = 0.",
+   "role": "routine",
+   "etape": "Étape 4 : vérification pour n = 0 et alternance du signe"
+  }
+ ],
+ "prerequis": [
+  "primitives",
+  "dérivation des fonctions composées",
+  "fonction exponentielle",
+  "fonctions sin et cos et leurs valeurs en kπ",
+  "formule de Newton-Leibniz",
+  "intégrale définie"
+ ],
+ "piege": "Confondre le signe de (-1)^{n+1} lors de la différence F((n+1)π) - F(nπ) et oublier que le signe de J alterne avec n.",
+ "_jetons_sortie": 712
+}

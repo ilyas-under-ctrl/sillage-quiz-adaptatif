@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nn = Symbol('n', integer=True, nonnegative=True)\ncandidats = [(6*n+3)/(n+4), (n+4)/(3*n+6), (n+4)/(6*n+3), (3*n+6)/(n+4)]\ndef u(m):\n    p = Integer(1)\n    for j in range(0, m+1):\n        p = p*Rational(j**2+5*j+6, j**2+5*j+4)\n    return p\noption = None\nfor i in range(4):\n    ok = True\n    for m in range(0, 7):\n        if candidats[i].subs(n, m) != u(m):\n            ok = False\n    if ok:\n        option = i\nreponse = (3*n+6)/(n+4)\n",
+ "remarque": "Le produit télescopique donne 3(n+2)/(n+4), soit l'option 3, confirmée par un test numérique pour n de 0 à 6."
+}

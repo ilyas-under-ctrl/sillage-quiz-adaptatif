@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Produit de racines puissances, somme géométrique dans l'exposant",
+ "astuces": [
+  {
+   "nom": "Racine n-ième en puissance fractionnaire",
+   "description": "Écrire une racine n-ième sous forme de puissance d'exposant 1/n pour pouvoir appliquer les règles de calcul sur les puissances.",
+   "role": "routine",
+   "etape": "Étape 1 : réécriture de chaque facteur en 5^(1/(3·2^k))"
+  },
+  {
+   "nom": "Produit de puissances de même base",
+   "description": "Un produit de puissances de même base s'écrit comme une puissance dont l'exposant est la somme des exposants.",
+   "role": "routine",
+   "etape": "Étape 1 : regroupement en une seule puissance de 5"
+  },
+  {
+   "nom": "Somme géométrique finie",
+   "description": "Une somme de termes consécutifs de raison constante q se calcule par (1 - q^(n+1)) / (1 - q), avec n+1 termes ; penser à compter correctement le nombre de termes.",
+   "role": "cle",
+   "etape": "Étape 2 : calcul de la somme de (1/2)^k pour k de 0 à 9"
+  },
+  {
+   "nom": "Factorisation de l'exposant",
+   "description": "Mettre en facteur la constante 1/3 de l'exposant pour isoler la somme à calculer.",
+   "role": "routine",
+   "etape": "Étape 1 : sortie du facteur 1/3 de la somme des exposants"
+  }
+ ],
+ "prerequis": [
+  "Puissances et racines n-ièmes",
+  "Règles de calcul sur les puissances",
+  "Somme géométrique finie",
+  "Fractions et simplification"
+ ],
+ "piege": "Bien compter le nombre de termes de la somme (ici 10, de k=0 à k=9) : oublier un terme ou erreur de dénominateur conduit aux propositions fausses.",
+ "_jetons_sortie": 629
+}

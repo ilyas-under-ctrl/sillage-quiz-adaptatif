@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Équation horaire de la vitesse, mouvement rectiligne uniformément varié (lecture d'un diagramme v(t))",
+ "astuces": [
+  {
+   "nom": "Lecture de la pente d'un graphe v(t)",
+   "description": "Sur un segment de droite du diagramme v(t), la pente représente l'accélération, obtenue comme le rapport de la variation de vitesse à la variation de temps.",
+   "role": "cle",
+   "etape": "Étape 2 : calcul de l'accélération a à partir de la pente du segment"
+  },
+  {
+   "nom": "Équation affine de la vitesse",
+   "description": "Pour un mouvement rectiligne uniformément varié, la vitesse est de la forme v(t)=at+b, avec a l'accélération et b la vitesse à l'instant initial de l'étape.",
+   "role": "routine",
+   "etape": "Étape 1 : identification de la forme v(t)=at+b à partir du graphe"
+  },
+  {
+   "nom": "Détermination de l'ordonnée à l'origine",
+   "description": "Substituer les coordonnées d'un point connu de la droite (instant et vitesse lus sur le graphe) dans l'équation affine pour en déduire la constante b.",
+   "role": "cle",
+   "etape": "Étape 3 : calcul de b à partir du point v(20)=10 m/s"
+  },
+  {
+   "nom": "Vérification par un point supplémentaire",
+   "description": "Contrôler l'équation trouvée en la testant sur un autre point du graphe afin de valider la pente et l'ordonnée à l'origine.",
+   "role": "routine",
+   "etape": "Étape 4 : vérification à t=25 s"
+  }
+ ],
+ "prerequis": [
+  "Mouvement rectiligne uniformément varié",
+  "Accélération comme dérivée de la vitesse, pente d'un graphe v(t)",
+  "Lecture graphique",
+  "Équation affine"
+ ],
+ "piege": "Oublier que la date t est comptée depuis l'origine de l'axe et non depuis le début de l'étape : une équation avec la bonne pente mais une mauvaise ordonnée à l'origine (options A, B, D) ne vérifie pas la vitesse imposée au début de l'étape.",
+ "_jetons_sortie": 731
+}

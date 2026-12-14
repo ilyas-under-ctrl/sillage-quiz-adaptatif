@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Circuit RL en régime transitoire : identification des tensions à la fermeture d'un interrupteur",
+ "astuces": [
+  {
+   "nom": "Loi d'Ohm aux bornes d'un conducteur",
+   "description": "La tension aux bornes d'un conducteur ohmique est proportionnelle au courant qui le traverse, elle a donc la même forme temporelle que l'intensité.",
+   "role": "cle",
+   "etape": "Identifier la courbe 2 comme u_BC = R i(t), proportionnelle au courant"
+  },
+  {
+   "nom": "Continuité du courant dans une bobine",
+   "description": "L'intensité traversant une bobine ne peut pas varier brusquement : elle est nulle juste après la fermeture d'un circuit qui était ouvert.",
+   "role": "cle",
+   "etape": "Déduire que u_BC part de 0 à t = 0"
+  },
+  {
+   "nom": "Régime permanent et valeur asymptotique",
+   "description": "En régime permanent, la bobine se comporte comme une résistance r et le courant tend vers E/(R+r), ce qui permet de lire la valeur limite de la tension.",
+   "role": "routine",
+   "etape": "Calculer I_0 = E/(R+r) et retrouver r = 8 Ω"
+  },
+  {
+   "nom": "Élimination par analyse des valeurs initiales",
+   "description": "Comparer la valeur de chaque tension à t = 0 et son sens de variation pour écarter les propositions incompatibles avec l'enregistrement.",
+   "role": "routine",
+   "etape": "Écarter u_AB, u_AC et E + u_BC"
+  }
+ ],
+ "prerequis": [
+  "Loi d'Ohm",
+  "Circuit RL, établissement du courant",
+  "Continuité de l'intensité dans une bobine",
+  "Régime permanent continu",
+  "Association en série de dipôles et loi des mailles"
+ ],
+ "piege": "Confondre la tension aux bornes de la bobine (u_AB, qui part de E puis décroît) avec celle du conducteur ohmique (u_BC, qui part de 0 et croît).",
+ "_jetons_sortie": 693
+}

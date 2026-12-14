@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Oubli du +1 : produit des exposants 80×220",
+   "categorie": "formule",
+   "retour": "Tu as multiplié directement les exposants. Pour chaque nombre premier, l'exposant d'un diviseur peut aussi valoir $0$ : il y a donc $a+1$ choix, pas $a$.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Un seul +1 appliqué : 81×220 ou 80×221",
+   "categorie": "formule",
+   "retour": "Tu n'as ajouté $1$ qu'à un seul exposant. Dans le produit $(a_1+1)(a_2+1)$, chaque facteur premier doit recevoir son $+1$ : recompte les choix pour chacun.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Erreur de calcul probable sur 81×221 ou sur les exposants",
+   "categorie": "calcul",
+   "retour": "Ta méthode semble bonne, mais le résultat ne colle pas. Vérifie la multiplication $81\\times 221$ en la décomposant, par exemple $80\\times 221 + 221$, ainsi que les exposants obtenus.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 413
+}

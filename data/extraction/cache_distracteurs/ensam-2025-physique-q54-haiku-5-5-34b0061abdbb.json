@@ -1,0 +1,29 @@
+{
+ "options": {
+  "1": {
+   "erreur": "confusion fission et fusion : sens de la réaction inversé",
+   "categorie": "notion",
+   "retour": "Tu confonds une fusion, qui réunit deux noyaux légers en un plus lourd, avec la situation ici où un noyau lourd se scinde en deux noyaux plus légers. Regarde le sens de la transformation : l'uranium 235 se casse-t-il ou se forme-t-il ?",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "confusion avec la radioactivité β⁻ : émission d'électron",
+   "categorie": "notion",
+   "retour": "Une désintégration β⁻ est une émission spontanée d'électron par un noyau isolé. Ici aucun électron n'apparaît dans l'équation, et la réaction est provoquée par l'arrivée d'un neutron. Vérifie quelles particules figurent de part et d'autre de la flèche.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "confusion avec la capture électronique : absorption d'électron",
+   "categorie": "notion",
+   "retour": "La capture électronique suppose qu'un noyau absorbe un électron de son cortège. Or aucun électron n'intervient dans cette équation, seul un neutron est absorbé. Reprends les particules présentes à gauche et à droite.",
+   "plausible": true
+  },
+  "4": {
+   "erreur": "aucune erreur typique ne mène à cette option",
+   "categorie": "autre",
+   "retour": "Ce n'est pas une option tirée d'une erreur courante : refais le raisonnement pas à pas, en appliquant les lois de conservation pour identifier X, puis en comparant les types de réactions nucléaires proposés.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 582
+}

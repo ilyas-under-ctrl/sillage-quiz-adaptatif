@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Somme de deux suites géométriques (somme de termes exponentiels)",
+ "astuces": [
+  {
+   "nom": "Séparation d'une somme en suites géométriques",
+   "description": "Décomposer le terme général d'une somme en une combinaison linéaire de puissances de la forme a·q^k, en isolant les parties exponentielles.",
+   "role": "cle",
+   "etape": "Étape 1 : écriture du terme général comme somme de deux termes géométriques."
+  },
+  {
+   "nom": "Somme d'une suite géométrique",
+   "description": "Utiliser la formule de la somme partielle d'une suite géométrique de raison q différente de 1, égale à q(1-q^n)/(1-q).",
+   "role": "routine",
+   "etape": "Étapes 3 et 4 : calcul des deux sommes partielles."
+  },
+  {
+   "nom": "Réduction au même dénominateur",
+   "description": "Additionner des fractions de nature différente en les ramenant au même dénominateur pour obtenir une expression simplifiée.",
+   "role": "routine",
+   "etape": "Étape 5 : regroupement des termes constants."
+  },
+  {
+   "nom": "Vérification par cas particulier",
+   "description": "Contrôler une formule générale en la testant sur une petite valeur de l'entier n et en comparant au calcul direct.",
+   "role": "routine",
+   "etape": "Étape 6 : vérification pour n=1."
+  }
+ ],
+ "prerequis": [
+  "Suites géométriques",
+  "Somme des termes d'une suite géométrique",
+  "Puissances et propriétés des exposants",
+  "Calcul fractionnaire"
+ ],
+ "piege": "Oublier de factoriser correctement les constantes (1/5 et 9/5) ou confondre la raison q avec le coefficient multiplicatif, ce qui fausse le prefacteur de la somme géométrique.",
+ "_jetons_sortie": 603
+}

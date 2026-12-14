@@ -1,0 +1,32 @@
+{
+ "type_exercice": "Limite d'une suite avec partie entière, forme indéterminée ∞−∞",
+ "astuces": [
+  {
+   "nom": "Encadrement par la partie entière",
+   "description": "Pour déterminer la partie entière d'une expression, encadrer celle-ci entre deux entiers consécutifs en utilisant la croissance de la fonction, puis conclure par définition de la partie entière.",
+   "role": "routine",
+   "etape": "Étape 1-2 : encadrer √(n²+2n) entre n et n+1 pour obtenir sa partie entière égale à n"
+  },
+  {
+   "nom": "Expression conjuguée",
+   "description": "Pour lever une forme indéterminée de type ∞−∞ impliquant une racine carrée, multiplier et diviser par la quantité conjuguée afin de faire apparaître un quotient dont la limite se lit directement.",
+   "role": "cle",
+   "etape": "Étape 3 : multiplier par le conjugué √(n²+2n)+n pour simplifier la différence"
+  },
+  {
+   "nom": "Factorisation par le terme dominant",
+   "description": "Factoriser le terme de plus haut degré sous la racine pour faire apparaître une expression de la forme √(1+a/n) dont la limite est connue.",
+   "role": "routine",
+   "etape": "Étape 3-4 : factoriser n au dénominateur puis passer à la limite en 2/n → 0"
+  }
+ ],
+ "prerequis": [
+  "Partie entière",
+  "Fonction racine carrée et sa croissance",
+  "Limites de suites",
+  "Formes indéterminées",
+  "Expression conjuguée"
+ ],
+ "piege": "Confondre la limite avec 0 (la partie entière ne donne pas 0 ici) : u_n est proche de 1 car n²+2n est juste sous (n+1)², donc la limite vaut 1, non 0.",
+ "_jetons_sortie": 610
+}

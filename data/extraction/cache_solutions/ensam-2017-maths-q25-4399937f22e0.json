@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Réduction des bases modulo 5.**\nOn utilise le dernier chiffre :\n$$2222 \\equiv 2 \\pmod 5,\\qquad 3333 \\equiv 3 \\pmod 5.$$\n\n**Étape 2 — Période des puissances.**\nComme $5$ est premier et ne divise ni $2$ ni $3$, le petit théorème de Fermat donne\n$$2^4 \\equiv 1 \\pmod 5,\\qquad 3^4 \\equiv 1 \\pmod 5.$$\nIl suffit donc de connaître les exposants modulo $4$.\n\n**Étape 3 — Exposants modulo 4.**\n- $3333 = 4\\times 833 + 1$, donc $3333 \\equiv 1 \\pmod 4$.\n- $2222 = 4\\times 555 + 2$, donc $2222 \\equiv 2 \\pmod 4$.\n\n**Étape 4 — Calcul des deux termes.**\n$$2222^{3333} \\equiv 2^{3333} = (2^4)^{833}\\cdot 2 \\equiv 2 \\pmod 5$$\n$$3333^{2222} \\equiv 3^{2222} = (3^4)^{555}\\cdot 3^2 \\equiv 9 \\equiv 4 \\pmod 5$$\n\n**Étape 5 — Conclusion.**\n$$2222^{3333} + 3333^{2222} \\equiv 2 + 4 = 6 \\equiv 1 \\pmod 5.$$\nLe reste est donc $r = 1$.",
+ "option": null,
+ "reponse": "r = 1",
+ "valeur_numerique": 1,
+ "confiance": 0.98,
+ "_jetons_sortie": 746
+}

@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\ncyber = Rational(60)*(1-Rational(30,100))\nsport = Rational(90)*(1-Rational(60,100))\nenv = Rational(150)*(1-Rational(72,100))\nreponse = env/(cyber+sport+env)\nopts = [Rational(1,4), Rational(35,100), Rational(45,100), Rational(55,100)]\noption = opts.index(reponse)",
+ "remarque": "Garçons : 42 + 36 + 42 = 120, probabilité 42/120 = 0,35, option 1."
+}

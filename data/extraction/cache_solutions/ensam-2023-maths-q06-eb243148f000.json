@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : limite de $f$ en $+\\infty$.**\nPar croissances comparées, $\\dfrac{e^x}{\\sqrt{x}} \\to +\\infty$. On a aussi $\\dfrac{\\ln x}{1+x} = \\dfrac{\\ln x}{x}\\cdot\\dfrac{x}{1+x} \\to 0\\times 1 = 0$. Donc $\\lim_{x\\to+\\infty} f(x)=+\\infty$. Il n'y a pas d'asymptote horizontale.\n\n**Étape 2 : limite de $\\dfrac{f(x)}{x}$.**\n$$\\frac{f(x)}{x}=\\frac{e^x}{x\\sqrt{x}}-\\frac{\\ln x}{x(1+x)}.$$\nPar croissances comparées, $\\dfrac{e^x}{x^{3/2}}\\to+\\infty$. Le second terme tend vers $0$. Donc $\\lim_{x\\to+\\infty}\\dfrac{f(x)}{x}=+\\infty$.\n\n**Étape 3 : conclusion.**\nComme $f(x)\\to+\\infty$ et $\\dfrac{f(x)}{x}\\to+\\infty$, il n'y a pas non plus d'asymptote oblique. La courbe $C_f$ admet en $+\\infty$ une branche parabolique de direction l'axe des ordonnées $(Oy)$.",
+ "option": null,
+ "reponse": "\\text{une branche parabolique de direction l'axe des ordonnées }(Oy)",
+ "valeur_numerique": null,
+ "confiance": 0.93,
+ "_jetons_sortie": 679
+}

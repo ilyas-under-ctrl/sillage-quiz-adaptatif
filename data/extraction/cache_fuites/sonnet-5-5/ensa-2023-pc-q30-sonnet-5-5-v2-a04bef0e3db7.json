@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "un ion positif est accéléré vers les potentiels décroissants",
+   "commentaire": "Avec le travail q(V_départ − V_arrivée) donné, l'ordre U1−U2 s'en déduit immédiatement."
+  },
+  "2": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "quand tu isoles $v^2$ le facteur $\\tfrac12$ devient un facteur $2$ au numérateur. Vérifie aussi l'ordre de $U_1$ et $U_2$",
+   "commentaire": "Donne le facteur 2 dans la racine, et l'élève sachant que l'ordre est à corriger (C→ U1−U2) identifie A."
+  },
+  "3": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "il faut encore prendre la racine carrée",
+   "commentaire": "Ton expression correspond à v² : l'expression de D avec racine carrée donne exactement A."
+  }
+ },
+ "_jetons_sortie": 342
+}

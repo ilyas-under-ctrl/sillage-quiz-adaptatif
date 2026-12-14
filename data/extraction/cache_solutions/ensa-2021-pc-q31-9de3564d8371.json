@@ -1,0 +1,8 @@
+{
+ "solution": "1) En régime permanent, $\\frac{di}{dt}=0$. L'équation différentielle donne alors $I_{max}=\\frac{E}{R+r}$. Sur la courbe, l'asymptote horizontale se lit à $I_{max}\\approx 55\\ \\mathrm{mA}$.\n\n2) Vérification de cohérence : $\\tau=\\frac{L}{R+r}=\\frac{0{,}2}{240}\\approx 0{,}83\\ \\mathrm{ms}$. C'est compatible avec la courbe, où $i$ atteint environ 63 % de $I_{max}$ vers $0{,}8\\ \\mathrm{ms}$.\n\n3) L'énergie magnétique stockée dans une bobine vaut $E_m=\\frac{1}{2}Li^2$. Elle est maximale quand $i=I_{max}$ :\n$$E'_{max}=\\frac{1}{2}LI_{max}^2=\\frac{1}{2}\\times 0{,}2\\times(55\\times10^{-3})^2\\approx 3{,}0\\times10^{-4}\\ \\mathrm{J}=0{,}30\\ \\mathrm{mJ}.$$\n\n4) Ce résultat est presque à égale distance de A ($0{,}25\\ \\mathrm{mJ}$) et de B ($0{,}35\\ \\mathrm{mJ}$). Avec la lecture $55\\ \\mathrm{mJ}$… pardon, $55\\ \\mathrm{mA}$, on obtient $0{,}3025\\ \\mathrm{mJ}$, ce qui est très légèrement plus proche de B. Le choix entre A et B dépend donc de la précision de la lecture graphique. La donnée $\\pi^2=10$ n'intervient pas ici ; elle sert sans doute à une autre question de la série.\n\n5) Écart des autres options : C ($0{,}45\\ \\mathrm{mJ}$) et D ($0{,}85\\ \\mathrm{mJ}$) sont nettement trop grandes. D correspondrait par exemple à un oubli du facteur $\\frac12$ combiné à une erreur de lecture.\n\nRéponse retenue : B.",
+ "option": 1,
+ "reponse": "E'_{max}=\\frac{1}{2}LI_{max}^2\\approx 0{,}30\\ \\mathrm{mJ}\\ (\\text{option la plus proche : }0{,}35\\ \\mathrm{mJ})",
+ "valeur_numerique": 0.0003,
+ "confiance": 0.5,
+ "_jetons_sortie": 1675
+}

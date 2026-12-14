@@ -1,0 +1,8 @@
+{
+ "solution": "**1. Circuit en position 2.** Quand $K$ est en position 2, le générateur $E$ alimente la branche série formée de la bobine $(r, L)$ et de $R_3$. Le condensateur et les résistances $R_1$, $R_2$ sont hors circuit.\n\n**2. Loi d'additivité des tensions.**\n$$E = U_L + R_3\\,i \\quad\\Rightarrow\\quad i = \\frac{E - U_L}{R_3}$$\n\n**3. Tension aux bornes de la bobine réelle.**\n$$U_L = r\\,i + L\\frac{di}{dt}$$\nComme $E$ est constante, $\\dfrac{di}{dt} = -\\dfrac{1}{R_3}\\dfrac{dU_L}{dt}$.\n\n**4. Substitution.**\n$$U_L = \\frac{r(E - U_L)}{R_3} - \\frac{L}{R_3}\\frac{dU_L}{dt}$$\nOn multiplie par $R_3$ :\n$$(R_3 + r)\\,U_L + L\\frac{dU_L}{dt} = r\\,E$$\n\n**5. Identification.** On obtient $g = L$ et $h = r$, donc le couple $(g,h) = (L,\\ r)$.\n\nL'option C, $(r, L)$, est le piège : elle inverse les deux termes. L'analyse dimensionnelle aide à trancher : $g$ multiplie $\\dfrac{dU_L}{dt}$, il doit donc avoir la dimension $\\Omega\\cdot\\mathrm{s}$, c'est-à-dire celle d'une inductance (H).\n\n**Réponse : B**",
+ "option": 1,
+ "reponse": "(g,h)=(L,\\ r)",
+ "valeur_numerique": null,
+ "confiance": 0.93,
+ "_jetons_sortie": 958
+}

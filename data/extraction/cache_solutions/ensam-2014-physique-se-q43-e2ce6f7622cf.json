@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Équation du circuit.** Pour un circuit RLC série en régime libre, la loi d'additivité des tensions donne :\n$$L\\ddot q + R\\dot q + \\frac{q}{C} = 0 \\quad\\Longleftrightarrow\\quad \\ddot q + \\frac{R}{L}\\dot q + \\omega_0^2 q = 0,\\qquad \\omega_0^2=\\frac{1}{LC}.$$\n\n**Étape 2 – Solution pseudo-périodique.** En régime faiblement amorti, on cherche une solution en $e^{rt}$. L'équation caractéristique est $r^2+\\frac{R}{L}r+\\omega_0^2=0$. Ses racines complexes ont pour partie réelle $-\\frac{R}{2L}$. La solution s'écrit donc :\n$$q(t)=Q_m\\,e^{-\\frac{R}{2L}t}\\cos(\\omega t+\\varphi).$$\n\n**Étape 3 – Identification.** L'enveloppe de l'amplitude décroît en $e^{-t/\\tau}$. Par identification avec l'exposant $-\\frac{R}{2L}t$, on obtient la constante de temps d'amortissement :\n$$\\tau=\\frac{2L}{R}.$$\n\n**Étape 4 – Vérification dimensionnelle.** $L/R$ est homogène à un temps (en s). Les propositions A, B et D sont donc toutes homogènes à un temps, et C ne l'est pas. Seul le facteur $2$ permet de trancher.\n\n**Pièges à éviter :**\n- A ($L/R$) est la constante de temps d'un circuit RL, pas d'un circuit RLC.\n- D ($L/2R$) inverse le facteur 2 : $\\frac{R}{2L}$ est le coefficient d'amortissement, homogène à $\\text{s}^{-1}$, et non une constante de temps.\n\n**Réponse : B**",
+ "option": 1,
+ "reponse": "\\tau = \\frac{2L}{R}",
+ "valeur_numerique": null,
+ "confiance": 0.8,
+ "_jetons_sortie": 879
+}

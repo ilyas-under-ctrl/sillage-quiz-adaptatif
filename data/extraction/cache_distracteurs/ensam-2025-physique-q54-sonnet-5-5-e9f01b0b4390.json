@@ -1,0 +1,29 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Confond fusion et fission : retient seulement que de l'énergie est libérée",
+   "categorie": "notion",
+   "retour": "Tu confonds les deux réactions nucléaires productrices d'énergie. Regarde le sens : ici un noyau lourd est frappé par un neutron et donne deux noyaux plus légers, alors que dans une fusion deux noyaux légers s'unissent.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Prend toute transformation nucléaire pour une désintégration radioactive",
+   "categorie": "notion",
+   "retour": "Une désintégration $\\beta^-$ est spontanée et émet un électron ${}^{0}_{-1}\\mathrm{e}$ ; ici il n'y en a pas. Observe plutôt le noyau lourd frappé par un neutron et les produits obtenus.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Confond réaction induite par neutron et capture électronique",
+   "categorie": "notion",
+   "retour": "Une capture électronique absorbe un électron du cortège et transforme un proton en neutron. Ici le projectile est un neutron et aucun électron n'intervient dans l'équation.",
+   "plausible": true
+  },
+  "4": {
+   "erreur": "Choisit « aucune réponse » sans identifier la réaction",
+   "categorie": "raisonnement",
+   "retour": "Avant d'écarter les propositions, identifie la particule X avec les lois de Soddy, puis compare la réaction aux définitions. Une des propositions correspond exactement.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 536
+}

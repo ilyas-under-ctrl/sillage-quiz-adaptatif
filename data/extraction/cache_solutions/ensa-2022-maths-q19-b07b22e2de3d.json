@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Nombre de filles par club.** On applique chaque pourcentage à l'effectif du club :\n- Cyber Sécurité : $0{,}30\\times 60 = 18$ filles ;\n- Sport : $0{,}60\\times 90 = 54$ filles ;\n- Environnement : $0{,}72\\times 150 = 108$ filles.\n\n**Étape 2 — Nombre total de filles.** Chaque élève pratique une seule activité, donc les trois groupes ne se recouvrent pas. On peut additionner :\n$$18+54+108 = 180.$$\n\n**Étape 3 — Probabilité.** Le choix se fait au hasard, donc tous les élèves sont équiprobables :\n$$P(F)=\\frac{180}{300}=0{,}6.$$\n\n**Vérification par la formule des probabilités totales :**\n$$P(F)=\\frac{60}{300}\\times0{,}3+\\frac{90}{300}\\times0{,}6+\\frac{150}{300}\\times0{,}72=0{,}06+0{,}18+0{,}36=0{,}6.$$\n\n**Piège à éviter :** faire la moyenne simple des pourcentages, $\\frac{30+60+72}{3}=54\\,\\%$. Cette moyenne ne tient pas compte des effectifs différents des clubs, et le résultat obtenu ne correspond d'ailleurs à aucune proposition.\n\nRéponse : **C**.",
+ "option": 2,
+ "reponse": "0{,}6",
+ "valeur_numerique": 0.6,
+ "confiance": 0.99,
+ "_jetons_sortie": 616
+}

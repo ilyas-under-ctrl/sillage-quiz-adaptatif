@@ -1,0 +1,8 @@
+{
+ "solution": "**1. Loi d'additivité des tensions.** Pour un circuit série (générateur de f.é.m. $E$, résistance $R$, condensateur $C$) à la fermeture de l'interrupteur :\n$$E = u_R + u_C = R\\,i + u_C.$$\n\n**2. Condition initiale.** La tension aux bornes d'un condensateur est continue. S'il est initialement déchargé, $u_C(0^+) = u_C(0^-) = 0$.\n\n**3. Intensité au début de la charge.** On en déduit :\n$$i(0^+) = \\frac{E - u_C(0^+)}{R} = \\frac{E}{R} \\neq 0.$$\nC'est même la valeur maximale de l'intensité. Elle décroît ensuite selon $i(t) = \\frac{E}{R}\\,e^{-t/(RC)}$.\n\n**4. Piège à éviter.** Il ne faut pas confondre avec la bobine, dont l'intensité est continue et vaut $0$ à l'instant initial dans un circuit RL. Pour le condensateur, c'est la tension $u_C$ qui est continue, pas l'intensité, qui peut donc subir une discontinuité.\n\n**Conclusion.** L'affirmation est vraie : option **A**.",
+ "option": 0,
+ "reponse": "\\text{Vrai : } i(0^+) = \\frac{E}{R}",
+ "valeur_numerique": null,
+ "confiance": 0.92,
+ "_jetons_sortie": 592
+}

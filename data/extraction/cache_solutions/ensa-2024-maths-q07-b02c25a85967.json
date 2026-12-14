@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Changement de variable.** On pose $t=e^x$, avec $t>0$. L'équation devient\n$$t^2-2mt+1=0 \\quad (P).$$\nChaque racine $t>0$ de $(P)$ donne une unique solution $x=\\ln t$. Les racines $t\\le 0$ ne donnent aucune solution.\n\n**Étape 2 — Discriminant et relations de Viète.** On a $\\Delta=4(m^2-1)$. Si les racines existent, leur produit vaut $t_1t_2=1$ et leur somme vaut $t_1+t_2=2m$.\n\n**Étape 3 — Cas $m\\in]-1,1[$.** Alors $\\Delta<0$, donc $(P)$ n'a pas de racine réelle et $(E_m)$ n'a pas de solution. B est fausse.\n\n**Étape 4 — Cas $m\\le -1$.** Les racines ont un produit positif et une somme $2m<0$ : elles sont toutes deux négatives. Aucune n'est un $e^x$, donc il n'y a pas de solution. C est fausse.\n\n**Étape 5 — Cas $m=1$.** On a $\\Delta=0$ et la racine double est $t=1$. Il y a une seule solution, $x=0$.\n\n**Étape 6 — Cas $m>1$.** On a $\\Delta>0$. Le produit $1>0$ et la somme $2m>0$ montrent que les deux racines sont positives. Comme $t_1t_2=1$ avec $t_1\\ne t_2$, on a $0<t_1<1<t_2$.\n\nAinsi $x_1=\\ln t_1<0<x_2=\\ln t_2$. De plus $x_1+x_2=\\ln(t_1t_2)=\\ln 1=0$, donc $x_1=-x_2$ : les deux solutions sont de signe contraire. A est vraie.\n\n**Étape 7 — Proposition D.** Elle est fausse : pour $m=1$ il n'y a qu'une solution, et pour $m>1$ les deux solutions sont de signes contraires, pas toutes deux positives.\n\n**Réponse : A**",
+ "option": 0,
+ "reponse": "\\text{A}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 993
+}

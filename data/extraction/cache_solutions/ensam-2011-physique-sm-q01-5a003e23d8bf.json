@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Système et forces.** On étudie le système {ascenseur + charge}, de masse $M+m$, dans un référentiel terrestre supposé galiléen. Il subit trois forces :\n- son poids $(M+m)\\vec g$, vertical vers le bas ;\n- la traction $\\vec T$ du moteur, verticale vers le haut ;\n- le frottement $\\vec f$, opposé au mouvement, donc vers le bas.\n\n**Étape 2 – Principe d'inertie.** La vitesse est constante, donc la somme des forces est nulle : $\\vec T + (M+m)\\vec g + \\vec f = \\vec 0$.\nOn projette sur un axe vertical orienté vers le haut :\n$$T - (M+m)g - f = 0 \\quad\\Rightarrow\\quad T = (M+m)g + f$$\n\n**Étape 3 – Application numérique.**\n$$T = (1000+800)\\times 10 + 4000 = 22\\,000\\ \\mathrm{N}$$\n\n**Étape 4 – Puissance du moteur.** La traction est colinéaire et de même sens que la vitesse, donc $P_1 = \\vec T\\cdot\\vec v = T\\,v$ :\n$$P_1 = 22\\,000 \\times 3 = 66\\,000\\ \\mathrm{W} = 66\\ \\mathrm{kW}$$\n\n**Piège à éviter :** oublier le frottement donnerait $P = 18\\,000 \\times 3 = 54\\ \\mathrm{kW}$, ce qui est faux.",
+ "option": null,
+ "reponse": "T=(M+m)g+f=22000\\ \\mathrm{N},\\quad P_1=\\left[(M+m)g+f\\right]v=66000\\ \\mathrm{W}",
+ "valeur_numerique": 66000,
+ "confiance": 0.97,
+ "_jetons_sortie": 722
+}

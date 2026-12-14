@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Confond famille liée et famille de fonctions non proportionnelles",
+   "categorie": "notion",
+   "retour": "Pour savoir si $f_1$ et $f_2$ sont liés, écris $\\alpha f_1+\\beta f_2=0$ et simplifie par $e^{2x}\\neq 0$ : tu obtiens un polynôme nul. Que vaut alors $\\alpha,\\beta$ ? Ici $f_2$ n'est pas un multiple constant de $f_1$.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Croit qu'une intégrale de fonction de $E$ sort de $E$",
+   "categorie": "raisonnement",
+   "retour": "Ne conclus pas sans calculer : cherche une primitive de la forme $(\\lambda t+\\mu)e^{2t}$ en dérivant avec $(uv)'=u'v+uv'$. Le résultat a-t-il la forme $(ax+b)e^{2x}$ ?",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Facteur $\\frac12$ oublié dans la primitive de $(t+\\frac12)e^{2t}$",
+   "categorie": "formule",
+   "retour": "Vérifie ta primitive en la dérivant : $(t e^{2t})' = e^{2t}+2te^{2t}$, donc le facteur $2$ issu de la dérivée de $e^{2t}$ intervient. Ajuste le coefficient de $x e^{2x}$ en conséquence.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 536
+}

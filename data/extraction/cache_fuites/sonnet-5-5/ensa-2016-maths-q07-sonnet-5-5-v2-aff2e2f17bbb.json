@@ -1,0 +1,22 @@
+{
+ "options": {
+  "0": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "essaie $x$ et $\\frac{1}{x}$",
+   "justification": "Indique la paire de réels distincts de même image ; une simple évaluation montre f(x)=f(1/x), donc f non injective."
+  },
+  "1": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  },
+  "3": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Compare $f(2)$ et $f\\left(\\tfrac12\\right)$ : que constates-tu ?",
+   "justification": "Donne le contre-exemple précis ; une évaluation immédiate (f(2)=f(1/2)=4/5) montre la non-injectivité, donc C."
+  }
+ },
+ "_jetons_sortie": 257
+}

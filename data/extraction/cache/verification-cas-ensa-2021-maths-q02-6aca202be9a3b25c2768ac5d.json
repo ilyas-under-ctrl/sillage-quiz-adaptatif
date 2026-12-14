@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\n# jours entre le 17/07/2021 et le 29/02/2024\nd = 365 + 365 + (14 + 31 + 30 + 31 + 30 + 31 + 12 + 0)\n# calcul explicite : 17 juil 2023 -> 17 fev 2024 = 215 jours, puis +12\nd = 730 + 215 + 12\nnoms = ['mardi', 'jeudi', 'samedi', 'lundi']\n# samedi = 5 si lundi = 0\nj = (5 + d) % 7\n# lundi=0, mardi=1, mercredi=2, jeudi=3, vendredi=4, samedi=5, dimanche=6\ncorr = {1: 0, 3: 1, 5: 2, 0: 3}\noption = corr[j]\nreponse = noms[option]\n",
+ "remarque": "957 jours d'écart, 957 mod 7 = 5, samedi + 5 = jeudi (option 1)."
+}

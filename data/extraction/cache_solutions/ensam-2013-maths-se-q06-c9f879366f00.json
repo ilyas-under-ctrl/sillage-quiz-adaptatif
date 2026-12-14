@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Paramétrage.** Trois réels en progression arithmétique s'écrivent $a = b - r$, $b$, $c = b + r$, où $r$ est la raison.\n\n**Étape 2 — Première équation.** On a $a+b+c = 3b = 9$, donc $b = 3$.\n\n**Étape 3 — Développement de la somme des cubes.** Par l'identité $(x-y)^3+(x+y)^3 = 2x^3+6xy^2$ :\n$$(3-r)^3+(3+r)^3 = 2\\cdot 27 + 6\\cdot 3\\, r^2 = 54+18r^2.$$\nDonc\n$$a^3+b^3+c^3 = 54+18r^2+27 = 81+18r^2.$$\n\n**Étape 4 — Seconde équation.** $81+18r^2 = 153 \\iff 18r^2 = 72 \\iff r^2 = 4$, donc $r = 2$ ou $r = -2$.\n\n**Étape 5 — Conclusion.**\n- Pour $r = 2$ : $(a,b,c) = (1,3,5)$.\n- Pour $r = -2$ : $(a,b,c) = (5,3,1)$.\n\n**Vérification :** $1+3+5 = 9$ et $1+27+125 = 153$.",
+ "option": null,
+ "reponse": "(a,b,c)=(1,3,5)\\ \\text{ou}\\ (5,3,1)",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 699
+}

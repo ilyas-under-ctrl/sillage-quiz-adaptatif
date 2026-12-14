@@ -1,0 +1,11 @@
+{
+ "options": {
+  "B": {
+   "retour": "Tu as fait tendre $e^{1/n}-1$ vers $0$ et conclu que tout s'annule, mais $u_n$ contient un facteur $n$ qui tend vers $+\\infty$ : c'est une forme indéterminée $\\infty\\times 0$. Calcule d'abord la primitive de $x\\mapsto e^{x/n}$, puis reconnais un taux d'accroissement pour lever l'indétermination."
+  },
+  "C": {
+   "retour": "Ta valeur $1$ correspond à $e^0$ : tu as fait tendre $\\frac{x}{n}$ vers $0$. Relis les bornes de l'intégrale : pour $x$ entre $n$ et $n+1$, vers quelle valeur $\\frac{x}{n}$ tend-il quand $n$ grandit ? Utilise-la pour encadrer l'intégrale."
+  }
+ },
+ "_jetons_sortie": 318
+}

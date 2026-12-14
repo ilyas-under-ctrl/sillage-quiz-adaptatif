@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Association en parallèle de dipôles RL identiques",
+ "astuces": [
+  {
+   "nom": "Loi des mailles et des nœuds",
+   "description": "Écrire la loi des mailles pour chaque branche, puis utiliser la loi des nœuds pour exprimer le courant total comme somme des courants de branches.",
+   "role": "routine",
+   "etape": "Écriture de u = R i_k + L di_k/dt pour chaque branche puis loi des nœuds i = i_1+i_2+i_3"
+  },
+  {
+   "nom": "Sommation des équations de branches",
+   "description": "Additionner membre à membre les équations de plusieurs branches de même tension pour faire apparaître le courant total et une équation d'un dipôle unique.",
+   "role": "cle",
+   "etape": "Addition des trois équations pour obtenir 3u = R i + L di/dt"
+  },
+  {
+   "nom": "Identification à un dipôle équivalent",
+   "description": "Mettre l'équation obtenue sous la forme caractéristique d'un dipôle élémentaire pour en lire les paramètres équivalents.",
+   "role": "routine",
+   "etape": "Identification de L_eq = L/3 et R_eq = R/3"
+  },
+  {
+   "nom": "Vérification par impédances complexes",
+   "description": "En régime sinusoïdal, associer les impédances comme des résistances en parallèle pour vérifier le résultat.",
+   "role": "routine",
+   "etape": "Contrôle Z_eq = Z/3 en régime sinusoïdal"
+  }
+ ],
+ "prerequis": [
+  "Loi des mailles",
+  "Loi des nœuds",
+  "Bobine réelle (inductance et résistance interne)",
+  "Équation différentielle du premier ordre",
+  "Association de dipôles en parallèle",
+  "Impédance complexe"
+ ],
+ "piege": "Ne pas associer les inductances comme des résistances en série ou parallèle sans tenir compte de l'équation différentielle ; supposer à tort qu'il faut additionner les inductances en parallèle (inverse) ou oublier qu'il n'y a pas de couplage mutuel.",
+ "_jetons_sortie": 691
+}

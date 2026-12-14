@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Limite de suite définie par une somme de n termes, encadrement",
+ "astuces": [
+  {
+   "nom": "Encadrement par monotonie de la fonction inverse",
+   "description": "Pour une somme de termes de la forme f(k) avec f décroissante, encadrer chaque terme entre la valeur minimale et la valeur maximale atteintes sur l'intervalle des indices.",
+   "role": "cle",
+   "etape": "Étape 2 : encadrement de chaque terme 1/(k+n²) entre 1/(n+n²) et 1/(1+n²)"
+  },
+  {
+   "nom": "Sommation d'un encadrement",
+   "description": "Multiplier les bornes par le nombre de termes de la somme pour obtenir un encadrement de la somme entière.",
+   "role": "routine",
+   "etape": "Étape 3 : somme des n inégalités, donnant n/(n+n²) ≤ uₙ ≤ n/(1+n²)"
+  },
+  {
+   "nom": "Théorème des gendarmes",
+   "description": "Si une suite est encadrée par deux suites de même limite, elle admet cette limite.",
+   "role": "routine",
+   "etape": "Étape 5 : conclusion lim uₙ = 0"
+  },
+  {
+   "nom": "Équivalent pour calculer une limite de quotient",
+   "description": "Pour une fraction rationnelle en n, remplacer les termes par leurs termes de plus haut degré afin d'en déterminer la limite.",
+   "role": "routine",
+   "etape": "Étape 4 : n/(1+n²) ~ 1/n → 0"
+  }
+ ],
+ "prerequis": [
+  "Suites numériques",
+  "Sommes finies",
+  "Monotonie de la fonction inverse",
+  "Théorème des gendarmes (encadrement)",
+  "Équivalents en l'infini",
+  "Limites de fractions rationnelles"
+ ],
+ "piege": "Confondre avec une somme de Riemann (qui donnerait ln 2) : ici le dénominateur est en n², donc chaque terme est négligeable et la somme tend vers 0.",
+ "_jetons_sortie": 676
+}

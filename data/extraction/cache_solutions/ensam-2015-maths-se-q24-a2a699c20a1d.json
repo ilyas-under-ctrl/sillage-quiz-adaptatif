@@ -1,0 +1,8 @@
+{
+ "solution": "**Domaine.** La fonction $\\ln$ impose $x>0$, donc $D_f=\\,]0,+\\infty[$.\n\n**Comportement en $+\\infty$.**\n$$\\frac{f(x)}{x}=\\frac{e^x-1}{x^2}+\\frac{\\ln x}{x}.$$\nPar croissances comparées, $\\frac{e^x}{x^2}\\to+\\infty$ et $\\frac{\\ln x}{x}\\to 0$. Donc $\\frac{f(x)}{x}\\to+\\infty$.\n\nPar conséquent, $\\mathcal{C}_f$ admet en $+\\infty$ une branche parabolique de direction l'axe $(Oy)$, et non la droite $y=0$. On écarte A.\n\nComme $\\frac{f(x)}{x}$ n'a pas de limite finie, il n'y a pas d'asymptote oblique. On écarte B.\n\n**Position par rapport à $y=0$.**\nEn $0^+$, on a $\\frac{e^x-1}{x}\\to 1$ (nombre dérivé de $e^x$ en $0$) et $\\ln x\\to-\\infty$. Donc $f(x)\\to-\\infty$.\n\nLa fonction prend ainsi des valeurs négatives au voisinage de $0^+$ : la courbe n'est pas au-dessus de la droite $y=0$. On écarte C.\n\n**Conclusion.** Aucune des trois propositions n'est vraie : réponse D.\n\nPiège classique : confondre « $\\frac{f(x)}{x}\\to+\\infty$ », qui donne une direction $(Oy)$, avec « $\\frac{f(x)}{x}\\to 0$ », qui donnerait une direction $(Ox)$.",
+ "option": 3,
+ "reponse": "\\text{D : aucune des trois réponses}",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 1416
+}

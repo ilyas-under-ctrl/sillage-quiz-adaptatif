@@ -1,0 +1,8 @@
+{
+ "solution": "1) Avec $k_1$ en position (1) et $k_2$ en position (1), le générateur $E$ alimente, à travers $R_1$, les condensateurs $C_1$ et $C_2$ montés en parallèle. Le condensateur équivalent a pour capacité $C=C_1+C_2=20\\ \\mu\\mathrm{F}$. Le circuit de charge est donc un circuit $RC$ série ($R_1$, $C$).\n\n2) Dans ce circuit, seul le condensateur peut stocker de l'énergie : les résistances la dissipent par effet Joule. Les bobines $L_1$, $L_2$, $L_3$ ne sont pas parcourues par le courant de charge, et aucun courant n'y circule à $t_0$. Leur énergie $\\frac{1}{2}Li^2$ est donc nulle.\n\n3) L'énergie stockée dans le condensateur équivalent vaut $\\mathcal{E}_e=\\frac{1}{2}C\\,u_C^2$.\n\n4) À $t_0$, les condensateurs sont totalement déchargés, donc $u_C(t_0)=0$. On en déduit $\\mathcal{E}_e(t_0)=\\frac{1}{2}\\times 20\\times10^{-6}\\times 0^2=0\\ \\mathrm{J}$.\n\n5) L'énergie totale stockée dans le circuit à l'instant $t_0$ est donc nulle : $\\mathcal{E}(t_0)=0\\ \\mathrm{mJ}$.\n\nPiège à éviter : ne pas calculer $\\frac{1}{2}CE^2=1\\ \\mathrm{mJ}$. C'est l'énergie atteinte en régime permanent, une fois les condensateurs chargés, et non celle de l'instant initial.",
+ "option": null,
+ "reponse": "0\\ \\mathrm{mJ}",
+ "valeur_numerique": 0,
+ "confiance": 0.85,
+ "_jetons_sortie": 845
+}

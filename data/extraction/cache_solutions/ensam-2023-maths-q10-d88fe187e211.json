@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Écriture compacte de $P$.** On regroupe les termes de coefficient $a$ :\n$$P(x)=x^n+a\\left(x^{n-1}+x^{n-2}+\\cdots+x+1\\right).$$\nPour $x\\neq 1$, la somme géométrique donne $\\displaystyle\\sum_{k=0}^{n-1}x^k=\\frac{x^n-1}{x-1}$.\n\n**Étape 2 — Cas $a\\neq 0$.** On pose $x=1-a$, donc $x\\neq 1$ et $x-1=-a$. Alors :\n$$P(1-a)=(1-a)^n+a\\cdot\\frac{(1-a)^n-1}{-a}=(1-a)^n-\\left((1-a)^n-1\\right)=1.$$\n\n**Étape 3 — Cas $a=0$.** On a $P=X^n$, d'où $P(1-a)=P(1)=1^n=1$.\n\n**Conclusion.** Dans tous les cas, $P(1-a)=1$.",
+ "option": null,
+ "reponse": "1",
+ "valeur_numerique": 1,
+ "confiance": 0.97,
+ "_jetons_sortie": 572
+}

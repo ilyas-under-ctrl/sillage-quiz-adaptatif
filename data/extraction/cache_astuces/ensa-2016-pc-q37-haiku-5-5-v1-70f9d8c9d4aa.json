@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Électrolyse : volume de gaz produit à partir de l'intensité et de la durée (loi de Faraday)",
+ "astuces": [
+  {
+   "nom": "Quantité d'électricité par intensité et durée",
+   "description": "La charge traversant un circuit est le produit de l'intensité du courant par la durée, en veillant à exprimer le temps en secondes.",
+   "role": "routine",
+   "etape": "calcul de Q = I·Δt sur un jour"
+  },
+  {
+   "nom": "Loi de Faraday",
+   "description": "La quantité d'électrons échangés se déduit de la charge par la relation Q = n(e⁻)·F, F étant la constante de Faraday.",
+   "role": "cle",
+   "etape": "passage de la charge à la quantité d'électrons n(e⁻)"
+  },
+  {
+   "nom": "Stœchiométrie des demi-équations électroniques",
+   "description": "Les demi-équations électrodiques fixent le nombre d'électrons échangés par molécule de gaz formée, ce qui relie la quantité d'électrons à la quantité de gaz.",
+   "role": "cle",
+   "etape": "passage de n(e⁻) à n(gaz) via le facteur 2 électrons par molécule"
+  },
+  {
+   "nom": "Volume molaire et conversion d'unités",
+   "description": "Le volume d'un gaz s'obtient en multipliant la quantité de matière par le volume molaire, puis on convertit les litres en mètres cubes.",
+   "role": "routine",
+   "etape": "calcul de V = n·Vm puis conversion en m³"
+  }
+ ],
+ "prerequis": [
+  "Électrolyse",
+  "Demi-équations électroniques",
+  "Loi de Faraday",
+  "Quantité de matière et volume molaire",
+  "Intensité et charge électrique",
+  "Conversion d'unités"
+ ],
+ "piege": "Oublier que chaque molécule de gaz (Cl₂ ou H₂) met en jeu 2 électrons, ce qui double la quantité de gaz obtenue ; ou se tromper dans la conversion L en m³ (1 m³ = 10³ L).",
+ "_jetons_sortie": 691
+}

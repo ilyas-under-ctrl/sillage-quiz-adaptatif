@@ -1,0 +1,8 @@
+{
+ "solution": "**1. Raideur du ressort.** Il faut une force $F = 5\\ \\mathrm{N}$ pour une compression $\\Delta l = 1\\ \\mathrm{cm}$. D'après la loi de Hooke $F = k\\,\\Delta l$ :\n$$k = \\frac{F}{\\Delta l} = \\frac{5}{0{,}01} = 500\\ \\mathrm{N\\cdot m^{-1}}$$\n\n**2. Compression initiale.**\n$$x = l_0 - l_1 = 10 - 4 = 6\\ \\mathrm{cm} = 0{,}06\\ \\mathrm{m}$$\n\n**3. Conservation de l'énergie mécanique.** Le pistolet est horizontal, donc l'énergie potentielle de pesanteur ne varie pas pendant le tir. Les frottements sont négligés. L'énergie potentielle élastique du ressort comprimé se convertit donc entièrement en énergie cinétique de la flèche :\n$$\\frac12 k x^2 = \\frac12 m v^2$$\n\n**4. Énergie élastique stockée.**\n$$E_{p,e} = \\frac12 \\times 500 \\times (0{,}06)^2 = 0{,}9\\ \\mathrm{J}$$\n\n**5. Vitesse de sortie.**\n$$v = x\\sqrt{\\frac{k}{m}} = \\sqrt{\\frac{2\\times 0{,}9}{0{,}05}} = \\sqrt{36} = 6\\ \\mathrm{m\\cdot s^{-1}}$$\n\n**Pièges à éviter :**\n- Il faut convertir les cm en m pour $k$ et pour $x$, et la masse en kg.\n- La hauteur $h$ ne sert pas ici : elle intervient seulement dans la suite du problème, pour le mouvement de chute.\n\n**Réponse : B**",
+ "option": 1,
+ "reponse": "6\\ \\mathrm{m\\cdot s^{-1}}",
+ "valeur_numerique": 6,
+ "confiance": 0.97,
+ "_jetons_sortie": 885
+}

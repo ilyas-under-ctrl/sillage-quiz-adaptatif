@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Inclusion entre ensembles, opérations booléennes (union, différence)",
+ "astuces": [
+  {
+   "nom": "Définition de la différence ensembliste",
+   "description": "Un élément appartient à E\\F si et seulement si il appartient à E et n'appartient pas à F, ce qui permet de traduire l'appartenance en conditions élémentaires.",
+   "role": "routine",
+   "etape": "Étape 1 : traduction de x dans (A∪B)\\(A∪C)"
+  },
+  {
+   "nom": "Lois de De Morgan",
+   "description": "La négation d'une union est l'intersection des négations : x ∉ E∪F équivaut à x ∉ E et x ∉ F.",
+   "role": "routine",
+   "etape": "Étape 2 : passage de x ∉ A∪C à x ∉ A et x ∉ C"
+  },
+  {
+   "nom": "Raisonnement par élimination",
+   "description": "Si x appartient à une union E∪F et n'appartient pas à E, alors x appartient à F.",
+   "role": "cle",
+   "etape": "Étape 3 : déduction de x ∈ B à partir de x ∈ A∪B et x ∉ A"
+  },
+  {
+   "nom": "Inclusion par éléments",
+   "description": "Pour démontrer E ⊂ F, on prend un élément quelconque de E et on montre qu'il appartient à F.",
+   "role": "cle",
+   "etape": "Étape 4 : conclusion x ∈ A∪(B\\C) pour tout x du membre de gauche"
+  }
+ ],
+ "prerequis": [
+  "Réunion et intersection d'ensembles",
+  "Différence ensembliste",
+  "Lois de De Morgan",
+  "Inclusion d'ensembles",
+  "Raisonnement par éléments"
+ ],
+ "piege": "Confondre l'inclusion demandée avec l'égalité ou penser qu'il faut une hypothèse sur A, B, C ; ici l'inclusion est vraie sans hypothèse, et la justification se fait par éléments.",
+ "_jetons_sortie": 659
+}

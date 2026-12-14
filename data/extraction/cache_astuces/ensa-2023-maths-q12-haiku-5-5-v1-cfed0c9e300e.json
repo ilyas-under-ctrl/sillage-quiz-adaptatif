@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Intégrale de la forme u'u^n (changement de variable par reconnaissance de dérivée)",
+ "astuces": [
+  {
+   "nom": "Reconnaissance de la forme u'u^n",
+   "description": "Repérer dans l'intégrande le produit d'une fonction composée u(x)^n par la dérivée u'(x) (à un facteur constant près) pour en déduire une primitive directe.",
+   "role": "cle",
+   "etape": "Étape 1 : écrire (cos x)^1445 sin x = -u'(x) u(x)^1445 avec u = cos"
+  },
+  {
+   "nom": "Primitive d'une puissance de fonction composée",
+   "description": "Utiliser la formule ∫u'u^n = u^(n+1)/(n+1), valable pour n différent de -1, en ajustant le signe et le coefficient issus de la dérivée.",
+   "role": "routine",
+   "etape": "Étape 2 : primitive F(x) = -(cos x)^1446 / 1446"
+  },
+  {
+   "nom": "Évaluation d'une intégrale définie par primitive",
+   "description": "Calculer F(b) - F(a) en évaluant la primitive aux bornes, en utilisant les valeurs remarquables des fonctions trigonométriques.",
+   "role": "routine",
+   "etape": "Étape 3 : F(π/2) - F(0) = 0 - (-1/1446) = 1/1446"
+  },
+  {
+   "nom": "Contrôle de signe et de cohérence",
+   "description": "Vérifier que le résultat a le signe de l'intégrande sur l'intervalle et que les termes parasites absents de la primitive (comme π) ne figurent pas dans la réponse.",
+   "role": "routine",
+   "etape": "Étape 4 : élimination de B (négative) et de B, D (terme en π)"
+  }
+ ],
+ "prerequis": [
+  "Dérivée d'une fonction composée",
+  "Primitives usuelles",
+  "Intégrale définie et théorème fondamental de l'analyse",
+  "Valeurs remarquables de cos et sin"
+ ],
+ "piege": "Oublier d'augmenter l'exposant de 1 lors de la primitivation (réponse A) ou oublier le signe moins issu de la dérivée de cos x.",
+ "_jetons_sortie": 737
+}

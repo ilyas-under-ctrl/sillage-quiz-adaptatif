@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Condition au point A.** La bille roule à l'intérieur de la boucle de rayon $R=\\frac{D}{2}$. En A, le poids et la réaction $N$ du support sont dirigés vers le centre. La deuxième loi de Newton donne :\n$$mg+N=\\frac{mv_A^2}{R}$$\nLa bille reste en contact tant que $N\\ge 0$, d'où :\n$$v_A^2\\ge gR=\\frac{gD}{2}$$\n\n**Étape 2 – Conservation de l'énergie mécanique.** Les frottements sont négligés et la réaction ne travaille pas. L'énergie mécanique se conserve donc entre le départ (vitesse nulle, hauteur $h$) et A (hauteur $D$) :\n$$mgh=mgD+\\tfrac12 mv_A^2$$\n\n**Étape 3 – Hauteur minimale.** On remplace $v_A^2$ par sa valeur minimale $\\frac{gD}{2}$ :\n$$h_{min}=D+\\frac{D}{4}=\\frac{5D}{4}=1{,}25\\,D$$\n\n**Étape 4 – Comparaison avec les propositions.** Aucune des options A, B, C, D ne vaut $1{,}25\\,D$.\n- L'option A ($h=D$) suppose $v_A=0$. Ce cas n'est possible que si la bille est guidée, par exemple dans un tube. Sur une boucle ouverte, la bille décroche avant d'atteindre A.\n- L'option D ($2{,}5D$) correspond au résultat classique $h=2{,}5R$, mais en confondant le rayon $R$ avec le diamètre $D$.\n\n**Conclusion.** Aucune proposition ne convient : la bonne valeur est $h_{min}=1{,}25\\,D$.",
+ "option": null,
+ "reponse": "h_{min}=\\frac{5D}{4}",
+ "valeur_numerique": null,
+ "confiance": 0.5,
+ "_jetons_sortie": 1499
+}

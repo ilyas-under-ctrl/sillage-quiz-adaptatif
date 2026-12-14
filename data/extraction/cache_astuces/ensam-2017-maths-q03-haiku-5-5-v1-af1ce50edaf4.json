@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Somme et produit des racines d'un polynôme de degré 3 (relations de Viète)",
+ "astuces": [
+  {
+   "nom": "Identité trigonométrique de triplement",
+   "description": "Utiliser la formule cos(3θ)=4cos³θ−3cosθ pour relier un polynôme en cosinus à un cosinus d'angle triplé et vérifier qu'un nombre est racine.",
+   "role": "cle",
+   "etape": "Étape 1 : montrer que P(cos θ)=2cos(3θ)−1 est nul pour les trois angles donnés"
+  },
+  {
+   "nom": "Réduction modulo 2π",
+   "description": "Ramener un angle à un représentant équivalent dans un intervalle usuel pour calculer son cosinus.",
+   "role": "routine",
+   "etape": "Étape 1 : réduire 3θ modulo 2π pour obtenir cos(3θ)=1/2"
+  },
+  {
+   "nom": "Injectivité du cosinus sur [0,π]",
+   "description": "Justifier que des nombres cos θ sont distincts en utilisant que cos est strictement décroissante sur [0,π], donc injective.",
+   "role": "routine",
+   "etape": "Étape 1 : prouver que les trois racines sont distinctes et forment l'ensemble complet des racines"
+  },
+  {
+   "nom": "Relations de Viète",
+   "description": "Exprimer la somme et le produit des racines d'un polynôme de degré 3 à partir de ses coefficients, avec les signes adéquats.",
+   "role": "cle",
+   "etape": "Étapes 2 à 4 : calcul de S=−b/a et P=−d/a"
+  }
+ ],
+ "prerequis": [
+  "Polynômes et racines",
+  "Relations de Viète",
+  "Formule de triplement du cosinus",
+  "Cosinus et périodicité",
+  "Injectivité du cosinus sur [0,π]"
+ ],
+ "piege": "Oublier le signe moins dans la relation produit −d/a, ce qui donne −1/8 au lieu de 1/8.",
+ "_jetons_sortie": 671
+}

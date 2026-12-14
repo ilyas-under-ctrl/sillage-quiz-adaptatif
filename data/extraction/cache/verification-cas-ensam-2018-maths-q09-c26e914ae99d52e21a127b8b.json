@@ -1,0 +1,3 @@
+{
+ "programme": "from sympy import *\nx = Symbol('x', positive=True)\nreponse = limit(log(tan(pi*x/(2*x+1)))/x, x, oo)\nreponse = exp(reponse)\n"
+}

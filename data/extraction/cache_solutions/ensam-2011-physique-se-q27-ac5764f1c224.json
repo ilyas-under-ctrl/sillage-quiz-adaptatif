@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Tension finale.** En position (1), le condensateur se charge à travers $R_1$ sous la f.é.m. constante $E$. En régime permanent, le courant est nul : $i = C\\,\\dfrac{du_C}{dt} = 0$. La tension aux bornes de $R_1$ est donc nulle, et la loi des mailles donne $u_C = E = 15\\ \\mathrm{V}$. Cette valeur est cohérente avec le palier de la Fig. 7 (environ 3,75 divisions de 4 V).\n\n**Étape 2 – Formule de l'énergie.** L'énergie électrique emmagasinée dans un condensateur est :\n$$\\mathcal{E}_e = \\frac{1}{2}\\,C\\,u_C^2 = \\frac{1}{2}\\,C\\,E^2$$\n\n**Étape 3 – Application numérique.**\n$$\\mathcal{E}_e = \\frac{1}{2}\\times 42\\times10^{-6}\\ \\mathrm{F}\\times(15\\ \\mathrm{V})^2 = 4{,}725\\times10^{-3}\\ \\mathrm{J}$$\n\n**Résultat :** $\\mathcal{E}_e \\approx 4{,}7\\ \\mathrm{mJ}$.\n\n**Piège à éviter :** il faut convertir $\\mu\\mathrm{F}$ en $\\mathrm{F}$ ($1\\ \\mu\\mathrm{F} = 10^{-6}\\ \\mathrm{F}$), sinon le résultat est faux d'un facteur $10^6$.",
+ "option": null,
+ "reponse": "\\mathcal{E}_e=\\frac{1}{2}CE^2\\approx 4{,}725\\times10^{-3}\\ \\mathrm{J}",
+ "valeur_numerique": 0.004725,
+ "confiance": 0.93,
+ "_jetons_sortie": 740
+}

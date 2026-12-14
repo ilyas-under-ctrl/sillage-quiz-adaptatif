@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx0, y0 = symbols('x0 y0')\nt = (x0 + 3*y0 - 5) / 10\nreponse = (simplify(x0 - t), simplify(y0 - 3*t))",
+ "remarque": "Projection orthogonale : H = M - ((x0+3y0-5)/10)*(1,3), soit ((9x0-3y0+5)/10, (-3x0+y0+15)/10)."
+}

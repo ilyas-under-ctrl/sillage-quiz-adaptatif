@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Fonction auxiliaire.** On pose $f(x)=\\sin x + x - 1$ sur $\\left[0,\\frac{\\pi}{6}\\right]$. Résoudre $(E)$ revient à résoudre $f(x)=0$.\n\n**Étape 2 — Monotonie.** $f$ est dérivable et $f'(x)=\\cos x + 1$. Sur $\\left]0,\\frac{\\pi}{6}\\right[$, on a $\\cos x>0$, donc $f'(x)>0$. Ainsi $f$ est continue et strictement croissante.\n\n**Étape 3 — Valeurs aux bornes.**\n- $f(0)=0+0-1=-1<0$.\n- $f\\left(\\frac{\\pi}{6}\\right)=\\frac12+\\frac{\\pi}{6}-1=\\frac{\\pi}{6}-\\frac12$.\n\nComme $\\pi>3$, on a $\\frac{\\pi}{6}>\\frac12$, donc $f\\left(\\frac{\\pi}{6}\\right)>0$ (numériquement $\\approx 0{,}024$).\n\n**Étape 4 — Conclusion par le théorème des valeurs intermédiaires.** $f$ est continue, strictement croissante, et change de signe entre $0$ et $\\frac{\\pi}{6}$. Le théorème des valeurs intermédiaires, dans sa version strictement monotone (théorème de la bijection), donne une unique solution $\\alpha$ avec $f(\\alpha)=0$. Comme $f(0)\\neq 0$ et $f\\left(\\frac{\\pi}{6}\\right)\\neq 0$, cette solution appartient bien à l'intervalle ouvert $\\left]0,\\frac{\\pi}{6}\\right[$.\n\n**Réponse :** l'équation $(E)$ admet exactement **une** solution dans $\\left]0,\\frac{\\pi}{6}\\right[$.",
+ "option": null,
+ "reponse": "1",
+ "valeur_numerique": 1,
+ "confiance": 0.97,
+ "_jetons_sortie": 843
+}

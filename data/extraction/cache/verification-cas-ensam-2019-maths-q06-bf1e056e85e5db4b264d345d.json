@@ -1,0 +1,4 @@
+{
+ "programme": "x = Symbol('x')\nc = Symbol('c')\ny = 1/(3*x + c)\n# verification de l'equation\nassert simplify(diff(y, x) + 3*y**2) == 0\nsol = solve(Eq(y.subs(x, 1), 1), c)\nreponse = simplify(y.subs(c, sol[0]))",
+ "remarque": "y0(x)=1/(3x-2), obtenue par séparation des variables et la condition y(1)=1."
+}

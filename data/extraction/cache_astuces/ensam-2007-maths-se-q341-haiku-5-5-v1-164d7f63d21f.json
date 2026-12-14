@@ -1,0 +1,38 @@
+{
+ "type_exercice": "PGCD de deux expressions entières via mise en facteur commun",
+ "astuces": [
+  {
+   "nom": "Mise en facteur du PGCD",
+   "description": "Si deux entiers s'écrivent c×a et c×b, alors leur PGCD vaut c multiplié par le PGCD de a et b.",
+   "role": "cle",
+   "etape": "Étape 2 : extraire le facteur commun (2p+1)^2 des deux termes."
+  },
+  {
+   "nom": "Factorisation par la formule de somme",
+   "description": "Remplacer une somme de cubes par la formule fermée de son carré pour faire apparaître des facteurs explicites.",
+   "role": "routine",
+   "etape": "Étape 1 : écrire S_{2p} et S_{2p+1} sous forme factorisée à partir de S_n = (n(n+1)/2)^2."
+  },
+  {
+   "nom": "Consécutifs premiers entre eux",
+   "description": "Deux entiers consécutifs n et n+1 sont premiers entre eux, car tout diviseur commun divise leur différence 1.",
+   "role": "cle",
+   "etape": "Étape 3 : établir que p et p+1 sont premiers entre eux."
+  },
+  {
+   "nom": "PGCD des puissances",
+   "description": "Si a et b sont premiers entre eux, leurs carrés le sont aussi, par le lemme d'Euclide appliqué aux nombres premiers.",
+   "role": "routine",
+   "etape": "Étape 4 : passer de p∧(p+1)=1 à p^2∧(p+1)^2=1."
+  }
+ ],
+ "prerequis": [
+  "PGCD et diviseurs",
+  "Somme des cubes",
+  "Nombres premiers entre eux",
+  "Lemme d'Euclide",
+  "Propriété du PGCD par multiplication par un entier"
+ ],
+ "piege": "Oublier que le facteur commun (2p+1)^2 se met en facteur et croire que le PGCD se réduit à 1 ou à une autre puissance, alors que p et p+1 étant premiers entre eux, seul le facteur (2p+1)^2 subsiste.",
+ "_jetons_sortie": 693
+}

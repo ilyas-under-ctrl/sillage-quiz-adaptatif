@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Tension à la fermeture.**\nLa tension aux bornes d'un condensateur est continue : elle ne peut pas varier brusquement, car sa charge $q = C\\,u_C$ ne peut pas varier instantanément. Juste après la fermeture, elle garde donc sa valeur d'avant :\n$$U_0 = u_C(0^+) = u_C(0^-) = U = 1000\\ \\mathrm{V}$$\n\n**Étape 2 – Loi des mailles.**\nLe circuit ne comporte que le condensateur et la résistance. D'après la figure, $u_C$ est orientée vers l'armature du haut et $i$ sort de cette armature vers $R$. La tension aux bornes de $R$ vaut donc $u_R = R\\,i$ (loi d'Ohm), et la loi des mailles donne :\n$$u_C = R\\,i$$\n\n**Étape 3 – Courant initial.**\n$$i_0 = \\frac{U_0}{R} = \\frac{1000\\ \\mathrm{V}}{100\\times 10^{3}\\ \\Omega} = 1{,}0\\times 10^{-2}\\ \\mathrm{A} = 10\\ \\mathrm{mA}$$\n\n**Étape 4 – Sens du courant.**\n$i_0 > 0$ : le courant circule dans le sens indiqué sur la figure. C'est le courant de décharge, qui va de l'armature positive vers $R$.\n\n**Remarque.** Le courant passe brusquement de $0$ à $10\\ \\mathrm{mA}$ : contrairement à la tension $u_C$, le courant dans le circuit peut être discontinu.\n\n**Résultat :** $U_0 = 1000\\ \\mathrm{V}$ et $i_0 = 10\\ \\mathrm{mA}$.",
+ "option": null,
+ "reponse": "U_0 = 1000\\ \\mathrm{V},\\quad i_0 = \\dfrac{U_0}{R} = 10\\ \\mathrm{mA}",
+ "valeur_numerique": 10,
+ "confiance": 0.93,
+ "_jetons_sortie": 926
+}

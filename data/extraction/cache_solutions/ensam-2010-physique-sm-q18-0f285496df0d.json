@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Propriété utilisée.** Des rayons parallèles entre eux, inclinés d'un angle $\\theta$ sur l'axe optique, convergent après la lentille en un point du plan focal image : c'est un foyer secondaire. Pour repérer ce point, on utilise le rayon de la famille qui passe par le centre optique $O_L$ de la lentille, car il n'est pas dévié.\n\n**Étape 2 – Triangle rectangle.** Ce rayon non dévié forme, avec l'axe optique et l'écran placé en $F'$, le triangle $O_L F' M$, rectangle en $F'$. On y a :\n- $O_LF' = f$ (distance focale) ;\n- $F'M = x$ ;\n- angle $\\widehat{F'O_LM} = \\theta$.\n\n**Étape 3 – Relation trigonométrique.** Dans ce triangle :\n$$\\tan\\theta = \\frac{F'M}{O_LF'} = \\frac{x}{f}\\quad\\Longrightarrow\\quad x = f\\,\\tan\\theta$$\n\n**Remarque (petits angles).** Si $\\theta$ est petit, $\\tan\\theta \\approx \\theta$ (en radians), d'où $x \\approx f\\,\\theta$.\n\nIci, cette approximation n'est pas justifiée pour l'ordre 1. La relation du réseau donne $\\sin\\theta_1 = \\dfrac{\\lambda}{a} = 0{,}4$, soit $\\theta_1 \\approx 23{,}6^\\circ$. On garde donc la forme exacte $x = f\\tan\\theta$.",
+ "option": null,
+ "reponse": "x = f\\tan\\theta",
+ "valeur_numerique": null,
+ "confiance": 0.88,
+ "_jetons_sortie": 717
+}

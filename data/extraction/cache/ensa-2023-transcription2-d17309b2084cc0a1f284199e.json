@@ -1,0 +1,899 @@
+{
+ "fichiers": [
+  {
+   "sortie": "data/questions/ensa/ensa-2023-maths.json",
+   "sujet": {
+    "concours": "ENSA",
+    "annee": 2023,
+    "matiere": "mathematiques",
+    "fichiers": [
+     "ensa-2023-image-05-att8328.jpg"
+    ],
+    "tache": "ensa-2023",
+    "remarque": "Transcription par agent, à valider. Lot 2/3 : Q16 à Q20.",
+    "ignorees": [],
+    "manquantes": []
+   },
+   "questions": [
+    {
+     "id": "ensa-2023-maths-q16",
+     "concours": "ENSA",
+     "annee": 2023,
+     "matiere": "mathematiques",
+     "chapitre": "M09",
+     "filiere": null,
+     "origine": "annale",
+     "source": {
+      "fichier": "ensa-2023-image-05-att8328.jpg",
+      "page": 1,
+      "question_originale": "Q16"
+     },
+     "groupe": null,
+     "contexte": null,
+     "depend_de": null,
+     "enonce": "La somme $$\\left(1+e^{\\frac{i2\\pi}{5}}+e^{\\frac{i4\\pi}{5}}+e^{\\frac{i6\\pi}{5}}+e^{\\frac{i8\\pi}{5}}\\right)^{1000}=$$",
+     "type": "qcm",
+     "options": [
+      "$0$",
+      "$1$",
+      "$i$",
+      "$-i$"
+     ],
+     "bonne_reponse": 0,
+     "reponse": null,
+     "reponse_numerique": null,
+     "tolerance": null,
+     "unite": null,
+     "provenance_reponse": "modele",
+     "explication": "La parenthèse est la somme des racines 5-ièmes de l'unité. Avec $\\omega=e^{i2\\pi/5}\\neq1$, on a $1+\\omega+\\omega^2+\\omega^3+\\omega^4=\\frac{1-\\omega^5}{1-\\omega}=0$. Donc $0^{1000}=0$.",
+     "difficulte_estimee": 2,
+     "figure": null,
+     "confiance_extraction": 0.95,
+     "langue": "fr",
+     "forme": null,
+     "statut": "a_valider",
+     "annotateur": "agent-claude",
+     "notes": ""
+    },
+    {
+     "id": "ensa-2023-maths-q17",
+     "concours": "ENSA",
+     "annee": 2023,
+     "matiere": "mathematiques",
+     "chapitre": "M08",
+     "filiere": null,
+     "origine": "annale",
+     "source": {
+      "fichier": "ensa-2023-image-05-att8328.jpg",
+      "page": 1,
+      "question_originale": "Q17"
+     },
+     "groupe": null,
+     "contexte": null,
+     "depend_de": null,
+     "enonce": "La solution $f(x)$ de l'équation différentielle $y''-7y'+12y=0$ vérifiant $f(0)=0,\\ f'(0)=1$ est :",
+     "type": "qcm",
+     "options": [
+      "$e^{-4x}-e^{3x}$",
+      "$e^{5x}-e^{3x}$",
+      "$e^{4x}-e^{3x}$",
+      "$e^{5x}-e^{4x}$"
+     ],
+     "bonne_reponse": 2,
+     "reponse": null,
+     "reponse_numerique": null,
+     "tolerance": null,
+     "unite": null,
+     "provenance_reponse": "modele",
+     "explication": "L'équation caractéristique $r^2-7r+12=0$ a pour racines $3$ et $4$, donc $f(x)=ae^{4x}+be^{3x}$. De $f(0)=a+b=0$ et $f'(0)=4a+3b=1$, on tire $a=1$ et $b=-1$. Donc $f(x)=e^{4x}-e^{3x}$.",
+     "difficulte_estimee": 1,
+     "figure": null,
+     "confiance_extraction": 0.95,
+     "langue": "fr",
+     "forme": null,
+     "statut": "a_valider",
+     "annotateur": "agent-claude",
+     "notes": ""
+    },
+    {
+     "id": "ensa-2023-maths-q18",
+     "concours": "ENSA",
+     "annee": 2023,
+     "matiere": "mathematiques",
+     "chapitre": "M10",
+     "filiere": null,
+     "origine": "annale",
+     "source": {
+      "fichier": "ensa-2023-image-05-att8328.jpg",
+      "page": 1,
+      "question_originale": "Q18"
+     },
+     "groupe": null,
+     "contexte": null,
+     "depend_de": null,
+     "enonce": "Soient $d_A$ la distance du point $A(1,0,2)$ au plan $(P):2x+y+z+4=0$, et $d_B$ la distance du point $B(3,2,1)$ au plan $(Q):-x+5y-4z=5$. Alors le produit des distances $d_Ad_B$ est :",
+     "type": "qcm",
+     "options": [
+      "$\\dfrac{8}{3\\sqrt7}$",
+      "$\\dfrac{10}{3\\sqrt7}$",
+      "$\\dfrac{11}{3\\sqrt7}$",
+      "$\\dfrac{13}{3\\sqrt7}$"
+     ],
+     "bonne_reponse": 0,
+     "reponse": null,
+     "reponse_numerique": null,
+     "tolerance": null,
+     "unite": null,
+     "provenance_reponse": "modele",
+     "explication": "On a $d_A=\\frac{|2+0+2+4|}{\\sqrt6}=\\frac{8}{\\sqrt6}$ et $d_B=\\frac{|-3+10-4-5|}{\\sqrt{42}}=\\frac{2}{\\sqrt{42}}$. Donc $d_Ad_B=\\frac{16}{\\sqrt{252}}=\\frac{16}{6\\sqrt7}=\\frac{8}{3\\sqrt7}$.",
+     "difficulte_estimee": 2,
+     "figure": null,
+     "confiance_extraction": 0.95,
+     "langue": "fr",
+     "forme": null,
+     "statut": "a_valider",
+     "annotateur": "agent-claude",
+     "notes": ""
+    },
+    {
+     "id": "ensa-2023-maths-q19",
+     "concours": "ENSA",
+     "annee": 2023,
+     "matiere": "mathematiques",
+     "chapitre": "M07",
+     "filiere": null,
+     "origine": "annale",
+     "source": {
+      "fichier": "ensa-2023-image-05-att8328.jpg",
+      "page": 1,
+      "question_originale": "Q19"
+     },
+     "groupe": null,
+     "contexte": null,
+     "depend_de": null,
+     "enonce": "L'aire sous la cloche d'équation $y=\\dfrac{1}{1+x^2}$ et au-dessus de la parabole d'équation $y=\\dfrac{x^2}{2}$ est :",
+     "type": "qcm",
+     "options": [
+      "$\\dfrac13$",
+      "$-\\dfrac13+\\dfrac{\\pi}{2}$",
+      "$\\dfrac{\\pi}{2}$",
+      "$\\dfrac{\\pi}{2}+\\dfrac13$"
+     ],
+     "bonne_reponse": 1,
+     "reponse": null,
+     "reponse_numerique": null,
+     "tolerance": null,
+     "unite": null,
+     "provenance_reponse": "modele",
+     "explication": "Les courbes se coupent quand $x^4+x^2-2=0$, soit $x^2=1$, donc $x=\\pm1$. L'aire vaut $\\int_{-1}^{1}\\left(\\frac{1}{1+x^2}-\\frac{x^2}{2}\\right)dx=\\left[\\arctan x\\right]_{-1}^{1}-\\frac13=\\frac{\\pi}{2}-\\frac13$.",
+     "difficulte_estimee": 2,
+     "figure": null,
+     "confiance_extraction": 0.95,
+     "langue": "fr",
+     "forme": null,
+     "statut": "a_valider",
+     "annotateur": "agent-claude",
+     "notes": ""
+    },
+    {
+     "id": "ensa-2023-maths-q20",
+     "concours": "ENSA",
+     "annee": 2023,
+     "matiere": "mathematiques",
+     "chapitre": "M16",
+     "filiere": null,
+     "origine": "annale",
+     "source": {
+      "fichier": "ensa-2023-image-05-att8328.jpg",
+      "page": 1,
+      "question_originale": "Q20"
+     },
+     "groupe": null,
+     "contexte": null,
+     "depend_de": null,
+     "enonce": "On considère le cercle $(C)$ d'équation $x^2+y^2+x-3y-3=0$ et $(D)$ la droite passant par le point $A$ de coordonnées $(1,-2)$ et tangente à $(C)$ au point $M$.\nLa longueur du segment $[AM]$ est égale à :",
+     "type": "qcm",
+     "options": [
+      "$1$",
+      "$2$",
+      "$3$",
+      "$4$"
+     ],
+     "bonne_reponse": 2,
+     "reponse": null,
+     "reponse_numerique": null,
+     "tolerance": null,
+     "unite": null,
+     "provenance_reponse": "modele",
+     "explication": "La longueur de la tangente vérifie $AM^2=$ puissance de $A$ par rapport à $(C)$. On a $AM^2=1+4+1+6-3=9$, donc $AM=3$.",
+     "difficulte_estimee": 2,
+     "figure": null,
+     "confiance_extraction": 0.85,
+     "langue": "fr",
+     "forme": null,
+     "statut": "a_valider",
+     "annotateur": "agent-claude",
+     "notes": "Le terme « +x » est surchargé à la main dans le sujet. Lu « x », ce qui donne une réponse entière ; avec « 2x », on obtiendrait $\\sqrt{10}$."
+    }
+   ]
+  },
+  {
+   "sortie": "data/questions/ensa/ensa-2023-pc.json",
+   "sujet": {
+    "concours": "ENSA",
+    "annee": 2023,
+    "matiere": "physique-chimie",
+    "fichiers": [
+     "ensa-2023-image-06-att8329.jpg",
+     "ensa-2023-image-07-att8330.jpg",
+     "ensa-2023-image-08-att8331.jpg"
+    ],
+    "tache": "ensa-2023",
+    "remarque": "Transcription par agent, à valider. Lot 2/3 : Q21 à Q34. Le corrigé ne couvre pas la physique-chimie.",
+    "ignorees": [],
+    "manquantes": []
+   },
+   "questions": [
+    {
+     "id": "ensa-2023-pc-q21",
+     "concours": "ENSA",
+     "annee": 2023,
+     "matiere": "physique",
+     "chapitre": "P02",
+     "filiere": null,
+     "origine": "annale",
+     "source": {
+      "fichier": "ensa-2023-image-06-att8329.jpg",
+      "page": 1,
+      "question_originale": "Q21"
+     },
+     "groupe": null,
+     "contexte": null,
+     "depend_de": null,
+     "enonce": "Cocher la bonne proposition.",
+     "type": "qcm",
+     "options": [
+      "La fréquence d'une onde lumineuse monochromatique ne dépend pas du milieu de propagation.",
+      "Les ondes lumineuses ont besoin d'un milieu matériel pour se propager.",
+      "Les ondes sonores se propagent plus vite dans l'air que dans l'eau.",
+      "La longueur d'onde des ondes lumineuses est plus courte dans l'air que dans le verre."
+     ],
+     "bonne_reponse": 0,
+     "reponse": null,
+     "reponse_numerique": null,
+     "tolerance": null,
+     "unite": null,
+     "provenance_reponse": "modele",
+     "explication": "La fréquence est imposée par la source : elle ne dépend pas du milieu. La lumière se propage dans le vide, ce qui exclut B. Le son est plus rapide dans l'eau que dans l'air, ce qui exclut C. On a $\\lambda=\\lambda_0/n$ et $n_{verre}>n_{air}$, donc $\\lambda$ est plus courte dans le verre, ce qui exclut D.",
+     "difficulte_estimee": 1,
+     "figure": null,
+     "confiance_extraction": 0.95,
+     "langue": "fr",
+     "forme": null,
+     "statut": "a_valider",
+     "annotateur": "agent-claude",
+     "notes": ""
+    },
+    {
+     "id": "ensa-2023-pc-q22",
+     "concours": "ENSA",
+     "annee": 2023,
+     "matiere": "physique",
+     "chapitre": "P02",
+     "filiere": null,
+     "origine": "annale",
+     "source": {
+      "fichier": "ensa-2023-image-06-att8329.jpg",
+      "page": 1,
+      "question_originale": "Q22"
+     },
+     "groupe": null,
+     "contexte": null,
+     "depend_de": null,
+     "enonce": "Pour déterminer le diamètre d'un cheveu, on choisit d'utiliser le phénomène de diffraction des ondes lumineuses. On dispose alors le cheveu parallèlement au plan d'un écran d'observation distant de $1\\ \\mathrm{m}$ et on l'éclaire avec un faisceau laser de longueur d'onde $650\\ \\mathrm{nm}$. Grâce à ce montage, on a pu mesurer et représenter les positions $X_n$ des zéros d'intensité de la figure de diffraction observée sur l'écran en fonction de leur ordre $n$ compté par rapport au centre de la frange centrale (cf. figure).\nEn exploitant cette courbe, donner parmi les valeurs suivantes celle qui se rapproche le plus du diamètre du cheveu.",
+     "type": "qcm",
+     "options": [
+      "$55\\ \\mathrm{\\mu m}$",
+      "$74\\ \\mathrm{\\mu m}$",
+      "$0{,}87\\ \\mathrm{mm}$",
+      "$105\\ \\mathrm{\\mu m}$"
+     ],
+     "bonne_reponse": 1,
+     "reponse": null,
+     "reponse_numerique": null,
+     "tolerance": null,
+     "unite": null,
+     "provenance_reponse": "modele",
+     "explication": "Les zéros sont situés en $X_n=n\\dfrac{\\lambda D}{a}$. La pente du graphe vaut environ $0{,}85\\ \\mathrm{cm}$ par ordre. On en déduit $a=\\dfrac{\\lambda D}{\\text{pente}}=\\dfrac{650\\times10^{-9}\\times1}{8{,}5\\times10^{-3}}\\approx 76\\ \\mathrm{\\mu m}$, valeur la plus proche de $74\\ \\mathrm{\\mu m}$.",
+     "difficulte_estimee": 3,
+     "figure": {
+      "page": "data/pages/ensa-2023-image-06-att8329/p01.png",
+      "bbox": [
+       0.56,
+       0.29,
+       0.98,
+       0.6
+      ],
+      "description": "Graphe de $X_n$ (cm) en fonction de l'ordre $n$ : points alignés passant par l'origine, $X_6\\approx5$ cm."
+     },
+     "confiance_extraction": 0.85,
+     "langue": "fr",
+     "forme": null,
+     "statut": "a_valider",
+     "annotateur": "agent-claude",
+     "notes": "Valeurs lues : $X_6\\approx5{,}1$ cm, pente $\\approx0{,}85$ cm par ordre."
+    },
+    {
+     "id": "ensa-2023-pc-q23",
+     "concours": "ENSA",
+     "annee": 2023,
+     "matiere": "physique",
+     "chapitre": "P05",
+     "filiere": null,
+     "origine": "annale",
+     "source": {
+      "fichier": "ensa-2023-image-06-att8329.jpg",
+      "page": 1,
+      "question_originale": "Q23"
+     },
+     "groupe": null,
+     "contexte": null,
+     "depend_de": null,
+     "enonce": "On considère le circuit RC ci-contre, avec $R=1{,}0\\ \\mathrm{k\\Omega}$, $C=0{,}1\\ \\mathrm{\\mu F}$ et $E$ un générateur de tension constante. Le condensateur est initialement déchargé ; on ferme le circuit en mettant l'interrupteur en position 1.\nUne seule parmi les propositions suivantes est fausse, laquelle ?",
+     "type": "qcm",
+     "options": [
+      "On peut considérer que la charge du condensateur est complètement terminée à $t=0{,}2\\ \\mathrm{ms}$.",
+      "On peut visualiser l'allure de la variation temporelle de la tension aux bornes du condensateur en branchant la Voie 1 de l'oscilloscope entre le condensateur et la résistance, et la Masse (la Terre) entre le condensateur et le générateur.",
+      "L'équation qui régit la tension $u_R$ aux bornes de la résistance ohmique pendant la charge est : $\\dfrac{du_R}{dt}+\\dfrac{u_R}{RC}=0$",
+      "Lorsqu'on ouvre l'interrupteur à $t=5\\ \\mathrm{s}$, l'intensité du courant dans le circuit est nulle."
+     ],
+     "bonne_reponse": 0,
+     "reponse": null,
+     "reponse_numerique": null,
+     "tolerance": null,
+     "unite": null,
+     "provenance_reponse": "modele",
+     "explication": "On a $\\tau=RC=10^3\\times10^{-7}=0{,}1\\ \\mathrm{ms}$. La charge est pratiquement terminée à $5\\tau=0{,}5\\ \\mathrm{ms}$ et non à $0{,}2\\ \\mathrm{ms}$ : A est fausse. Pour C, on a $u_R=E-u_C$, d'où $\\frac{du_R}{dt}=-\\frac{i}{C}=-\\frac{u_R}{RC}$ : C est vraie.",
+     "difficulte_estimee": 2,
+     "figure": {
+      "page": "data/pages/ensa-2023-image-06-att8329/p01.png",
+      "bbox": [
+       0.74,
+       0.59,
+       0.99,
+       0.77
+      ],
+      "description": "Circuit RC série : générateur E, interrupteur K (position 1), résistance R, condensateur C."
+     },
+     "confiance_extraction": 0.9,
+     "langue": "fr",
+     "forme": null,
+     "statut": "a_valider",
+     "annotateur": "agent-claude",
+     "notes": ""
+    },
+    {
+     "id": "ensa-2023-pc-q24",
+     "concours": "ENSA",
+     "annee": 2023,
+     "matiere": "physique",
+     "chapitre": "P14",
+     "filiere": null,
+     "origine": "annale",
+     "source": {
+      "fichier": "ensa-2023-image-06-att8329.jpg",
+      "page": 1,
+      "question_originale": "Q24"
+     },
+     "groupe": null,
+     "contexte": null,
+     "depend_de": null,
+     "enonce": "On considère une bobine longue de longueur $l=0{,}40\\ \\mathrm{m}$, constituée de 200 spires jointives et traversée par un courant d'intensité $I=2{,}0\\ \\mathrm{A}$.\nLa valeur du champ magnétique créé au centre de la bobine est proche de :\nDonnée : perméabilité magnétique du vide $\\mu_0=4\\pi\\times10^{-7}$ SI.",
+     "type": "qcm",
+     "options": [
+      "$5\\ \\mathrm{mT}$",
+      "$3{,}9\\ \\mathrm{mT}$",
+      "$0{,}87\\ \\mathrm{\\mu T}$",
+      "$1{,}3\\ \\mathrm{mT}$"
+     ],
+     "bonne_reponse": 3,
+     "reponse": null,
+     "reponse_numerique": null,
+     "tolerance": null,
+     "unite": null,
+     "provenance_reponse": "modele",
+     "explication": "Pour un solénoïde long, $B=\\mu_0\\dfrac{N}{l}I=4\\pi\\times10^{-7}\\times\\dfrac{200}{0{,}40}\\times2=4\\pi\\times10^{-4}\\approx1{,}26\\ \\mathrm{mT}$.",
+     "difficulte_estimee": 1,
+     "figure": null,
+     "confiance_extraction": 0.9,
+     "langue": "fr",
+     "forme": null,
+     "statut": "a_valider",
+     "annotateur": "agent-claude",
+     "notes": "Énoncé sur la page 1 de ensa-2023-image-06, propositions sur ensa-2023-image-07."
+    },
+    {
+     "id": "ensa-2023-pc-q25",
+     "concours": "ENSA",
+     "annee": 2023,
+     "matiere": "physique",
+     "chapitre": "P06",
+     "filiere": null,
+     "origine": "annale",
+     "source": {
+      "fichier": "ensa-2023-image-07-att8330.jpg",
+      "page": 1,
+      "question_originale": "Q25"
+     },
+     "groupe": "ensa-2023-pc-ex5",
+     "contexte": "On cherche à déterminer l'inductance $L$ d'une bobine de résistance négligeable. Pour ce faire, on utilise le montage représenté dans la figure ci-contre, comprenant cette bobine, un conducteur ohmique de résistance $R=1{,}5\\ \\mathrm{k\\Omega}$, un GBF qui délivre une tension triangulaire de période $T$ et un interrupteur $K$. Un oscilloscope permet de visualiser les deux tensions, $u_b(t)$ aux bornes de la bobine et $u_R(t)$ aux bornes de la résistance $R$ (masse entre la bobine et la résistance, voies $Y_1$ et $Y_2$).",
+     "depend_de": null,
+     "enonce": "Quelle est la relation qui lie $u_b$ à $u_R$ quand l'interrupteur est fermé ?",
+     "type": "qcm",
+     "options": [
+      "$u_R=-\\dfrac{L}{R}\\dfrac{du_b}{dt}$",
+      "$u_b=-\\dfrac{R}{L}\\dfrac{du_R}{dt}$",
+      "$u_b=-\\dfrac{L}{R}\\dfrac{du_R}{dt}$",
+      "$u_R=-\\dfrac{R}{L}\\dfrac{du_b}{dt}$"
+     ],
+     "bonne_reponse": 2,
+     "reponse": null,
+     "reponse_numerique": null,
+     "tolerance": null,
+     "unite": null,
+     "provenance_reponse": "modele",
+     "explication": "La masse est commune, entre la bobine et la résistance. On a donc $u_b=L\\frac{di}{dt}$ et $u_R=-Ri$ avec ces orientations. D'où $i=-u_R/R$ et $u_b=-\\dfrac{L}{R}\\dfrac{du_R}{dt}$.",
+     "difficulte_estimee": 2,
+     "figure": {
+      "page": "data/pages/ensa-2023-image-07-att8330/p01.png",
+      "bbox": [
+       0.72,
+       0.09,
+       0.99,
+       0.33
+      ],
+      "description": "Montage : GBF, interrupteur K, bobine L (tension $u_b$, voie $Y_1$), masse, résistance R (tension $u_R$, voie $Y_2$)."
+     },
+     "confiance_extraction": 0.85,
+     "langue": "fr",
+     "forme": null,
+     "statut": "a_valider",
+     "annotateur": "agent-claude",
+     "notes": ""
+    },
+    {
+     "id": "ensa-2023-pc-q26",
+     "concours": "ENSA",
+     "annee": 2023,
+     "matiere": "physique",
+     "chapitre": "P06",
+     "filiere": null,
+     "origine": "annale",
+     "source": {
+      "fichier": "ensa-2023-image-07-att8330.jpg",
+      "page": 1,
+      "question_originale": "Q26"
+     },
+     "groupe": "ensa-2023-pc-ex5",
+     "contexte": "On cherche à déterminer l'inductance $L$ d'une bobine de résistance négligeable. Pour ce faire, on utilise le montage représenté dans la figure ci-contre, comprenant cette bobine, un conducteur ohmique de résistance $R=1{,}5\\ \\mathrm{k\\Omega}$, un GBF qui délivre une tension triangulaire de période $T$ et un interrupteur $K$. Un oscilloscope permet de visualiser les deux tensions, $u_b(t)$ aux bornes de la bobine et $u_R(t)$ aux bornes de la résistance $R$ (masse entre la bobine et la résistance, voies $Y_1$ et $Y_2$).",
+     "depend_de": "ensa-2023-pc-q25",
+     "enonce": "L'oscilloscope affiche les deux traces montrées sur la figure ci-contre. Les sensibilités de l'appareil sont fixées à $2\\ \\mathrm{V/div}$ et $0{,}2\\ \\mathrm{ms/div}$.\nEn utilisant la question précédente et les traces de l'oscilloscope sur une demi-période, déterminer la valeur de $L$. Elle est la plus proche de :",
+     "type": "qcm",
+     "options": [
+      "$0{,}05\\ \\mathrm{H}$",
+      "$0{,}1\\ \\mathrm{mH}$",
+      "$0{,}1\\ \\mathrm{H}$",
+      "$1{,}3\\ \\mathrm{mH}$"
+     ],
+     "bonne_reponse": 2,
+     "reponse": null,
+     "reponse_numerique": null,
+     "tolerance": null,
+     "unite": null,
+     "provenance_reponse": "modele",
+     "explication": "Sur une demi-période ($\\approx0{,}4\\ \\mathrm{ms}$), $u_R$ varie linéairement d'environ $10$ à $12\\ \\mathrm{V}$, soit $|du_R/dt|\\approx2{,}5$ à $3\\times10^4\\ \\mathrm{V/s}$. Pendant ce temps, $|u_b|\\approx2\\ \\mathrm{V}$ (une division). On obtient $L=\\dfrac{R|u_b|}{|du_R/dt|}\\approx\\dfrac{1500\\times2}{3\\times10^4}\\approx0{,}1\\ \\mathrm{H}$.",
+     "difficulte_estimee": 3,
+     "figure": {
+      "page": "data/pages/ensa-2023-image-07-att8330/p01.png",
+      "bbox": [
+       0.53,
+       0.33,
+       1.0,
+       0.53
+      ],
+      "description": "Oscillogramme : $u_R(t)$ triangulaire et $u_b(t)$ en créneaux, demi-période d'environ 2 divisions."
+     },
+     "confiance_extraction": 0.7,
+     "langue": "fr",
+     "forme": null,
+     "statut": "a_valider",
+     "annotateur": "agent-claude",
+     "notes": "Valeurs lues : demi-période ≈ 2 div = 0,4 ms (annotation manuscrite « 0,4 ms ») ; amplitude crête à crête de $u_R$ ≈ 5 à 6 div ; $|u_b|$ ≈ 1 div. Lecture approximative, mais seule la réponse 0,1 H est compatible. Des annotations manuscrites sur la photo (0,1 mH souligné, 0,1 H entouré) n'ont pas été prises en compte."
+    },
+    {
+     "id": "ensa-2023-pc-q27",
+     "concours": "ENSA",
+     "annee": 2023,
+     "matiere": "physique",
+     "chapitre": "P07",
+     "filiere": null,
+     "origine": "annale",
+     "source": {
+      "fichier": "ensa-2023-image-07-att8330.jpg",
+      "page": 1,
+      "question_originale": "Q27"
+     },
+     "groupe": "ensa-2023-pc-ex6",
+     "contexte": "On considère un circuit RLC série alimenté par un GBF délivrant une tension alternative sinusoïdale. Les valeurs de $R$, $L$ et $C$ sont inconnues. On maintient constante la tension efficace $U$ aux bornes du GBF : $U=5\\ \\mathrm{V}$. On fait varier la fréquence $f$ du GBF dans la gamme $800$–$1200\\ \\mathrm{Hz}$ et on relève la valeur efficace de l'intensité $I$ du courant circulant dans le circuit (courbe $I(f)$ ci-contre). On donne : $\\sqrt2=1{,}41$.",
+     "depend_de": null,
+     "enonce": "En exploitant cette courbe, on trouve que la valeur de $R$ est très proche de :",
+     "type": "qcm",
+     "options": [
+      "$0{,}01\\ \\mathrm{k\\Omega}$",
+      "$1\\ \\mathrm{k\\Omega}$",
+      "$1\\ \\Omega$",
+      "$100\\ \\Omega$"
+     ],
+     "bonne_reponse": 1,
+     "reponse": null,
+     "reponse_numerique": null,
+     "tolerance": null,
+     "unite": null,
+     "provenance_reponse": "modele",
+     "explication": "À la résonance, l'impédance est minimale et égale à $R$. On lit $I_0=5\\ \\mathrm{mA}$, donc $R=\\dfrac{U}{I_0}=\\dfrac{5}{5\\times10^{-3}}=1\\ \\mathrm{k\\Omega}$.",
+     "difficulte_estimee": 2,
+     "figure": {
+      "page": "data/pages/ensa-2023-image-07-att8330/p01.png",
+      "bbox": [
+       0.51,
+       0.54,
+       0.99,
+       0.94
+      ],
+      "description": "Courbe de résonance $I$ (mA) en fonction de $f$ (Hz) de 800 à 1200 Hz, maximum de 5 mA vers 1000 Hz."
+     },
+     "confiance_extraction": 0.9,
+     "langue": "fr",
+     "forme": null,
+     "statut": "a_valider",
+     "annotateur": "agent-claude",
+     "notes": "Valeurs lues : $I_0\\approx5{,}0$ mA à $f_0\\approx1000$ Hz."
+    },
+    {
+     "id": "ensa-2023-pc-q28",
+     "concours": "ENSA",
+     "annee": 2023,
+     "matiere": "physique",
+     "chapitre": "P07",
+     "filiere": null,
+     "origine": "annale",
+     "source": {
+      "fichier": "ensa-2023-image-07-att8330.jpg",
+      "page": 1,
+      "question_originale": "Q28"
+     },
+     "groupe": "ensa-2023-pc-ex6",
+     "contexte": "On considère un circuit RLC série alimenté par un GBF délivrant une tension alternative sinusoïdale. Les valeurs de $R$, $L$ et $C$ sont inconnues. On maintient constante la tension efficace $U$ aux bornes du GBF : $U=5\\ \\mathrm{V}$. On fait varier la fréquence $f$ du GBF dans la gamme $800$–$1200\\ \\mathrm{Hz}$ et on relève la valeur efficace de l'intensité $I$ du courant circulant dans le circuit (courbe $I(f)$ ci-contre). On donne : $\\sqrt2=1{,}41$.",
+     "depend_de": null,
+     "enonce": "Le facteur de qualité du circuit est proche de :",
+     "type": "qcm",
+     "options": [
+      "$10$",
+      "$5{,}5$",
+      "$9$",
+      "$7$"
+     ],
+     "bonne_reponse": 3,
+     "reponse": null,
+     "reponse_numerique": null,
+     "tolerance": null,
+     "unite": null,
+     "provenance_reponse": "modele",
+     "explication": "La bande passante est délimitée par $I=I_0/\\sqrt2\\approx3{,}55\\ \\mathrm{mA}$. On lit $f_1\\approx930\\ \\mathrm{Hz}$ et $f_2\\approx1070\\ \\mathrm{Hz}$, soit $\\Delta f\\approx140\\ \\mathrm{Hz}$. Donc $Q=\\dfrac{f_0}{\\Delta f}\\approx\\dfrac{1000}{140}\\approx7$.",
+     "difficulte_estimee": 3,
+     "figure": {
+      "page": "data/pages/ensa-2023-image-07-att8330/p01.png",
+      "bbox": [
+       0.51,
+       0.54,
+       0.99,
+       0.94
+      ],
+      "description": "Courbe de résonance $I$ (mA) en fonction de $f$ (Hz) de 800 à 1200 Hz, maximum de 5 mA vers 1000 Hz."
+     },
+     "confiance_extraction": 0.75,
+     "langue": "fr",
+     "forme": null,
+     "statut": "a_valider",
+     "annotateur": "agent-claude",
+     "notes": "Valeurs lues : $f_1\\approx930$ Hz, $f_2\\approx1070$ Hz pour $I\\approx3{,}55$ mA. La réponse Q29 = 1,1 H confirme Q = 7."
+    },
+    {
+     "id": "ensa-2023-pc-q29",
+     "concours": "ENSA",
+     "annee": 2023,
+     "matiere": "physique",
+     "chapitre": "P07",
+     "filiere": null,
+     "origine": "annale",
+     "source": {
+      "fichier": "ensa-2023-image-07-att8330.jpg",
+      "page": 1,
+      "question_originale": "Q29"
+     },
+     "groupe": "ensa-2023-pc-ex6",
+     "contexte": "On considère un circuit RLC série alimenté par un GBF délivrant une tension alternative sinusoïdale. Les valeurs de $R$, $L$ et $C$ sont inconnues. On maintient constante la tension efficace $U$ aux bornes du GBF : $U=5\\ \\mathrm{V}$. On fait varier la fréquence $f$ du GBF dans la gamme $800$–$1200\\ \\mathrm{Hz}$ et on relève la valeur efficace de l'intensité $I$ du courant circulant dans le circuit (courbe $I(f)$ ci-contre). On donne : $\\sqrt2=1{,}41$.",
+     "depend_de": "ensa-2023-pc-q28",
+     "enonce": "La valeur de l'inductance de la bobine est proche de :",
+     "type": "qcm",
+     "options": [
+      "$0{,}11\\ \\mathrm{H}$",
+      "$22\\ \\mathrm{mH}$",
+      "$2{,}2\\ \\mathrm{H}$",
+      "$1{,}1\\ \\mathrm{H}$"
+     ],
+     "bonne_reponse": 3,
+     "reponse": null,
+     "reponse_numerique": null,
+     "tolerance": null,
+     "unite": null,
+     "provenance_reponse": "modele",
+     "explication": "Le facteur de qualité s'écrit $Q=\\dfrac{L\\omega_0}{R}$. D'où $L=\\dfrac{QR}{2\\pi f_0}=\\dfrac{7\\times1000}{2\\pi\\times1000}\\approx1{,}1\\ \\mathrm{H}$.",
+     "difficulte_estimee": 2,
+     "figure": {
+      "page": "data/pages/ensa-2023-image-07-att8330/p01.png",
+      "bbox": [
+       0.51,
+       0.54,
+       0.99,
+       0.94
+      ],
+      "description": "Courbe de résonance $I$ (mA) en fonction de $f$ (Hz) de 800 à 1200 Hz, maximum de 5 mA vers 1000 Hz."
+     },
+     "confiance_extraction": 0.85,
+     "langue": "fr",
+     "forme": null,
+     "statut": "a_valider",
+     "annotateur": "agent-claude",
+     "notes": ""
+    },
+    {
+     "id": "ensa-2023-pc-q30",
+     "concours": "ENSA",
+     "annee": 2023,
+     "matiere": "physique",
+     "chapitre": "P14",
+     "filiere": null,
+     "origine": "annale",
+     "source": {
+      "fichier": "ensa-2023-image-08-att8331.jpg",
+      "page": 1,
+      "question_originale": "Q30"
+     },
+     "groupe": "ensa-2023-pc-ex7",
+     "contexte": "Un ion de charge $q$ positive et de poids négligeable, initialement immobile, est accéléré à l'entrée d'une plaque métallique $P_1$, portée à un potentiel électrique $U_1$, pour atteindre une autre plaque métallique $P_2$ portant le potentiel électrique $U_2$ (cf. figure ci-contre). À la sortie de $P_2$, l'ion entre dans une zone où règne un champ magnétique $\\vec B$ uniforme.",
+     "depend_de": null,
+     "enonce": "À l'arrivée en $P_2$, la vitesse de la particule a l'expression suivante :",
+     "type": "qcm",
+     "options": [
+      "$v=\\sqrt{\\dfrac{2q(U_1-U_2)}{m}}$",
+      "$v=\\sqrt{\\dfrac{2q(U_2-U_1)}{m}}$",
+      "$v=\\sqrt{\\dfrac{q(U_2-U_1)}{m}}$",
+      "$v=\\dfrac{2q(U_1-U_2)}{m}$"
+     ],
+     "bonne_reponse": 0,
+     "reponse": null,
+     "reponse_numerique": null,
+     "tolerance": null,
+     "unite": null,
+     "provenance_reponse": "modele",
+     "explication": "Le théorème de l'énergie cinétique donne $\\frac12mv^2=W=q(U_1-U_2)$. D'où $v=\\sqrt{\\dfrac{2q(U_1-U_2)}{m}}$.",
+     "difficulte_estimee": 2,
+     "figure": {
+      "page": "data/pages/ensa-2023-image-08-att8331/p01.png",
+      "bbox": [
+       0.57,
+       0.03,
+       0.98,
+       0.19
+      ],
+      "description": "Zone d'accélération entre les plaques P1 et P2, puis zone de champ $\\vec B$ sortant."
+     },
+     "confiance_extraction": 0.9,
+     "langue": "fr",
+     "forme": null,
+     "statut": "a_valider",
+     "annotateur": "agent-claude",
+     "notes": ""
+    },
+    {
+     "id": "ensa-2023-pc-q31",
+     "concours": "ENSA",
+     "annee": 2023,
+     "matiere": "physique",
+     "chapitre": "P14",
+     "filiere": null,
+     "origine": "annale",
+     "source": {
+      "fichier": "ensa-2023-image-08-att8331.jpg",
+      "page": 1,
+      "question_originale": "Q31"
+     },
+     "groupe": "ensa-2023-pc-ex7",
+     "contexte": "Un ion de charge $q$ positive et de poids négligeable, initialement immobile, est accéléré à l'entrée d'une plaque métallique $P_1$, portée à un potentiel électrique $U_1$, pour atteindre une autre plaque métallique $P_2$ portant le potentiel électrique $U_2$ (cf. figure ci-contre). À la sortie de $P_2$, l'ion entre dans une zone où règne un champ magnétique $\\vec B$ uniforme.",
+     "depend_de": "ensa-2023-pc-q30",
+     "enonce": "À la sortie de la plaque $P_2$, l'ion rentre dans une zone où règne un champ magnétique $B$ uniforme (cf. figure). Quelle est l'expression du rayon de courbure de la trajectoire de la particule ?",
+     "type": "qcm",
+     "options": [
+      "$r=\\dfrac1B\\sqrt{\\dfrac{2m(U_2-U_1)}{q}}$",
+      "$r=\\dfrac1B\\dfrac{q(U_2-U_1)}{m}$",
+      "$r=\\dfrac1B\\sqrt{\\dfrac{2m(U_1-U_2)}{q}}$",
+      "$r=\\sqrt{\\dfrac{2m(U_2-U_1)}{B}}$"
+     ],
+     "bonne_reponse": 2,
+     "reponse": null,
+     "reponse_numerique": null,
+     "tolerance": null,
+     "unite": null,
+     "provenance_reponse": "modele",
+     "explication": "Le mouvement est circulaire uniforme de rayon $r=\\dfrac{mv}{qB}$. Avec $v=\\sqrt{2q(U_1-U_2)/m}$, on obtient $r=\\dfrac1B\\sqrt{\\dfrac{2m(U_1-U_2)}{q}}$.",
+     "difficulte_estimee": 2,
+     "figure": {
+      "page": "data/pages/ensa-2023-image-08-att8331/p01.png",
+      "bbox": [
+       0.57,
+       0.03,
+       0.98,
+       0.19
+      ],
+      "description": "Zone d'accélération entre les plaques P1 et P2, puis zone de champ $\\vec B$ sortant."
+     },
+     "confiance_extraction": 0.9,
+     "langue": "fr",
+     "forme": null,
+     "statut": "a_valider",
+     "annotateur": "agent-claude",
+     "notes": ""
+    },
+    {
+     "id": "ensa-2023-pc-q32",
+     "concours": "ENSA",
+     "annee": 2023,
+     "matiere": "physique",
+     "chapitre": "P12",
+     "filiere": null,
+     "origine": "annale",
+     "source": {
+      "fichier": "ensa-2023-image-08-att8331.jpg",
+      "page": 1,
+      "question_originale": "Q32"
+     },
+     "groupe": "ensa-2023-pc-ex8",
+     "contexte": "L'une des extrémités d'un ressort de raideur $k$ est fixée à un mur et l'autre est comprimée d'une longueur $d$. On place alors une petite bille de masse $m$ à l'extrémité libre du ressort. À $t=0$, on libère brusquement le ressort, qui se détend et pousse la bille vers une piste sous forme d'une rampe verticale et circulaire $(AB)$ de rayon $R$ et d'angle d'ouverture $\\alpha$ (cf. figure ci-contre). On supposera que tous les déplacements de la bille se font sans frottement et se déroulent dans le repère du laboratoire, supposé galiléen.",
+     "depend_de": null,
+     "enonce": "Quelle doit être la valeur minimale ($k_{min}$) de la raideur du ressort pour que la masse quitte la piste ?",
+     "type": "qcm",
+     "options": [
+      "$k_{min}=\\dfrac{2mgR\\alpha}{d^2}$",
+      "$k_{min}=\\dfrac{2mgR}{d^2}(1-\\cos\\alpha)$",
+      "$k_{min}=\\dfrac{mgR}{d^2}(1+\\cos\\alpha)$",
+      "$k_{min}=\\dfrac{mgd}{R^2}(1+\\cos\\alpha)$"
+     ],
+     "bonne_reponse": 1,
+     "reponse": null,
+     "reponse_numerique": null,
+     "tolerance": null,
+     "unite": null,
+     "provenance_reponse": "modele",
+     "explication": "La bille doit atteindre $B$, situé à la hauteur $h=R(1-\\cos\\alpha)$. La conservation de l'énergie mécanique impose $\\frac12kd^2\\ge mgR(1-\\cos\\alpha)$. D'où $k_{min}=\\dfrac{2mgR}{d^2}(1-\\cos\\alpha)$.",
+     "difficulte_estimee": 2,
+     "figure": {
+      "page": "data/pages/ensa-2023-image-08-att8331/p01.png",
+      "bbox": [
+       0.56,
+       0.38,
+       0.99,
+       0.52
+      ],
+      "description": "Ressort k contre un mur, bille, rampe circulaire AB de rayon R et d'angle α, trajectoire parabolique après B, portée D."
+     },
+     "confiance_extraction": 0.9,
+     "langue": "fr",
+     "forme": null,
+     "statut": "a_valider",
+     "annotateur": "agent-claude",
+     "notes": ""
+    },
+    {
+     "id": "ensa-2023-pc-q33",
+     "concours": "ENSA",
+     "annee": 2023,
+     "matiere": "physique",
+     "chapitre": "P09",
+     "filiere": null,
+     "origine": "annale",
+     "source": {
+      "fichier": "ensa-2023-image-08-att8331.jpg",
+      "page": 1,
+      "question_originale": "Q33"
+     },
+     "groupe": "ensa-2023-pc-ex8",
+     "contexte": "L'une des extrémités d'un ressort de raideur $k$ est fixée à un mur et l'autre est comprimée d'une longueur $d$. On place alors une petite bille de masse $m$ à l'extrémité libre du ressort. À $t=0$, on libère brusquement le ressort, qui se détend et pousse la bille vers une piste sous forme d'une rampe verticale et circulaire $(AB)$ de rayon $R$ et d'angle d'ouverture $\\alpha$ (cf. figure ci-contre). On supposera que tous les déplacements de la bille se font sans frottement et se déroulent dans le repère du laboratoire, supposé galiléen.",
+     "depend_de": null,
+     "enonce": "La condition précédente étant réalisée, on note $v_0$ la norme de la vitesse avec laquelle la particule quitte la piste. À quelle distance $D$ de son point de décollage la masse touchera-t-elle le sol ?",
+     "type": "qcm",
+     "options": [
+      "$D=\\dfrac{v_0^2\\sin2\\alpha}{2g}\\sqrt{1-\\dfrac{gR}{v_0^2\\cos^2\\frac{\\alpha}{2}}}$",
+      "$D=\\dfrac{v_0^2\\sin2\\alpha}{g}$",
+      "$D=\\dfrac{v_0^2\\sin2\\alpha}{2g}$",
+      "$D=\\dfrac{v_0^2\\sin2\\alpha}{2g}\\left(1+\\sqrt{1+\\dfrac{gR}{v_0^2\\cos^2\\frac{\\alpha}{2}}}\\right)$"
+     ],
+     "bonne_reponse": 3,
+     "reponse": null,
+     "reponse_numerique": null,
+     "tolerance": null,
+     "unite": null,
+     "provenance_reponse": "modele",
+     "explication": "En $B$, la vitesse fait l'angle $\\alpha$ avec l'horizontale et la hauteur vaut $h=R(1-\\cos\\alpha)=2R\\sin^2\\frac{\\alpha}{2}$. On résout $h+v_0\\sin\\alpha\\, t-\\frac12gt^2=0$, puis $D=v_0\\cos\\alpha\\, t$. On obtient $D=\\frac{v_0^2\\sin2\\alpha}{2g}\\left(1+\\sqrt{1+\\frac{2gh}{v_0^2\\sin^2\\alpha}}\\right)$, et $\\frac{2gh}{v_0^2\\sin^2\\alpha}=\\frac{gR}{v_0^2\\cos^2(\\alpha/2)}$.",
+     "difficulte_estimee": 4,
+     "figure": {
+      "page": "data/pages/ensa-2023-image-08-att8331/p01.png",
+      "bbox": [
+       0.56,
+       0.38,
+       0.99,
+       0.52
+      ],
+      "description": "Ressort k contre un mur, bille, rampe circulaire AB de rayon R et d'angle α, trajectoire parabolique après B, portée D."
+     },
+     "confiance_extraction": 0.85,
+     "langue": "fr",
+     "forme": null,
+     "statut": "a_valider",
+     "annotateur": "agent-claude",
+     "notes": "D est la distance horizontale entre la verticale de B et le point d'impact (d'après la figure)."
+    },
+    {
+     "id": "ensa-2023-pc-q34",
+     "concours": "ENSA",
+     "annee": 2023,
+     "matiere": "physique",
+     "chapitre": "P01",
+     "filiere": null,
+     "origine": "annale",
+     "source": {
+      "fichier": "ensa-2023-image-08-att8331.jpg",
+      "page": 1,
+      "question_originale": "Q34"
+     },
+     "groupe": null,
+     "contexte": null,
+     "depend_de": null,
+     "enonce": "Un bateau utilise un sonar pour scruter la profondeur de l'océan. L'appareil envoie verticalement vers le fond une impulsion de durée $1\\ \\mathrm{ms}$ et enregistre le temps s'écoulant entre l'instant du début de l'émission et la détection de l'impulsion réfléchie. On admettra que cette dernière doit parvenir au plus tôt $0{,}5\\ \\mathrm{ms}$ après la fin de l'émission pour qu'elle soit clairement distinguée du signal émis.\nQuelle profondeur minimale un tel dispositif peut-il mesurer ?\nDonnée : la vitesse de propagation du son dans l'eau est de $1500\\ \\mathrm{m/s}$.",
+     "type": "qcm",
+     "options": [
+      "$2{,}26\\ \\mathrm{m}$",
+      "$1{,}13\\ \\mathrm{m}$",
+      "$0{,}375\\ \\mathrm{m}$",
+      "$113\\ \\mathrm{m}$"
+     ],
+     "bonne_reponse": 1,
+     "reponse": null,
+     "reponse_numerique": null,
+     "tolerance": null,
+     "unite": null,
+     "provenance_reponse": "modele",
+     "explication": "L'écho doit arriver au moins $1+0{,}5=1{,}5\\ \\mathrm{ms}$ après le début de l'émission. On doit donc avoir $\\frac{2h}{v}\\ge1{,}5\\times10^{-3}$, soit $h\\ge\\frac{1500\\times1{,}5\\times10^{-3}}{2}\\approx1{,}13\\ \\mathrm{m}$.",
+     "difficulte_estimee": 2,
+     "figure": null,
+     "confiance_extraction": 0.9,
+     "langue": "fr",
+     "forme": null,
+     "statut": "a_valider",
+     "annotateur": "agent-claude",
+     "notes": ""
+    }
+   ]
+  }
+ ]
+}

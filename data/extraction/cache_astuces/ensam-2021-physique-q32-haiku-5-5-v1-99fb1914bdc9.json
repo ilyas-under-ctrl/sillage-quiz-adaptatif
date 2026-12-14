@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Résistance de Thévenin par extinction des sources et association de résistances",
+ "astuces": [
+  {
+   "nom": "Extinction des sources pour Thévenin",
+   "description": "Pour calculer la résistance de Thévenin, on éteint les sources indépendantes (générateur de tension remplacé par un fil, source de courant par un coupe-circuit) puis on calcule la résistance vue entre les deux bornes.",
+   "role": "cle",
+   "etape": "Ouverture de K1 (générateur E déconnecté) avant le calcul de Rth"
+  },
+  {
+   "nom": "Identification des nœuds par court-circuit",
+   "description": "Un interrupteur fermé relie deux points au même potentiel ; il faut repérer les nœuds équivalents pour voir quelles résistances sont réellement entre les deux bornes.",
+   "role": "cle",
+   "etape": "Fermeture de K2 qui relie l'extrémité de R2 au nœud D"
+  },
+  {
+   "nom": "Association de résistances en parallèle",
+   "description": "Deux résistances placées entre les mêmes deux nœuds sont en parallèle et leur résistance équivalente vaut le produit divisé par la somme.",
+   "role": "routine",
+   "etape": "Calcul de R1 // R2 entre A et D"
+  },
+  {
+   "nom": "Résolution des relations entre résistances",
+   "description": "Des relations de proportionnalité entre résistances (par exemple R1 = 2R2) permettent de déterminer chaque valeur à partir d'une seule donnée.",
+   "role": "routine",
+   "etape": "Déduction de R2 et R à partir de R1 = 200 Ω"
+  }
+ ],
+ "prerequis": [
+  "Théorème de Thévenin",
+  "Association de résistances en série et en parallèle",
+  "Équivalence de nœuds par interrupteur fermé",
+  "Sources idéales éteintes"
+ ],
+ "piege": "Confondre le montage en série (300 Ω) avec le montage en parallèle entre A et D, ou prendre une seule résistance comme valeur de Rth.",
+ "_jetons_sortie": 677
+}

@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Croit que les deux racines cubiques s'annulent ; ignore a > b",
+   "categorie": "raisonnement",
+   "retour": "Compare les deux radicandes : $3+s>-3+s$, donc les deux racines cubiques ne sont pas égales et leur différence n'est pas nulle. Passe par $\\lambda^3$ et l'équation en $\\lambda$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Oublie le terme $-3ab(a-b)$ dans le développement de $(a-b)^3$",
+   "categorie": "formule",
+   "retour": "Dans $(a-b)^3$ il y a un terme croisé $-3ab(a-b)$ que tu as oublié, ce qui donne $\\lambda^3=6$ et une valeur non entière. Reprends l'identité $(a-b)^3=a^3-b^3-3ab(a-b)$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Prend $ab=1$ ; ou confond $\\lambda$ avec la valeur 3 du radicande",
+   "categorie": "calcul",
+   "retour": "Vérifie le calcul de $ab=\\sqrt[3]{s^2-9}$ : sans la bonne valeur de $ab$, l'équation en $\\lambda$ est fausse. Teste ensuite ta valeur dans $\\lambda^3+5\\lambda-6=0$ pour voir si elle convient.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 509
+}

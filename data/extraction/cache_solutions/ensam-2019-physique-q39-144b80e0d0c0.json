@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Loi de décroissance.** L'activité d'un échantillon radioactif suit $A(t)=A_0\\,e^{-\\lambda t}$, avec la constante radioactive $\\lambda=\\dfrac{\\ln 2}{t_{1/2}}$.\n\n**Étape 2 – Expression de l'âge.** On isole $t$ :\n$$\\ln\\frac{A_0}{A}=\\lambda t \\quad\\Longrightarrow\\quad t=\\frac{t_{1/2}}{\\ln 2}\\,\\ln\\frac{A_0}{A}$$\n\n**Étape 3 – Rapport des activités.** $\\dfrac{A_0}{A}=\\dfrac{13{,}5}{4{,}8}=2{,}8125$, donc $\\ln(2{,}8125)\\approx 1{,}034$.\n\n**Étape 4 – Application numérique.**\n$$t=\\frac{5600\\ \\text{ans}}{0{,}693}\\times 1{,}034\\approx 8079\\ \\text{ans}\\times 1{,}034\\approx 8{,}35\\times 10^{3}\\ \\text{ans}$$\n\n**Étape 5 – Conclusion.** L'éruption volcanique a eu lieu il y a environ $8350$ ans. Le rapport $A_0/A\\approx 2{,}8$ est compris entre $2$ et $4$ : l'âge doit donc se situer entre une et deux demi-vies, soit entre $5600$ et $11\\,200$ ans, ce qui est bien le cas.",
+ "option": null,
+ "reponse": "t=\\frac{t_{1/2}}{\\ln 2}\\ln\\frac{A_0}{A}\\approx 8{,}35\\times10^{3}\\ \\text{ans}",
+ "valeur_numerique": 8354,
+ "confiance": 0.88,
+ "_jetons_sortie": 881
+}

@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Décalage lu une demi-division (0,5 ms) au lieu d'une division",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as lu un retard de $0{,}5$ ms, ce qui donne $d=340\\times 0{,}5\\times10^{-3}$. Relis le décalage entre deux maxima homologues en divisions, puis multiplie par $1$ ms/div.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Facteur 10 en conversion du retard ou de la distance",
+   "categorie": "unite",
+   "retour": "Ton résultat est dix fois trop petit : vérifie la conversion de ms en s et de m en cm. Avec $\\tau$ en secondes, $d=v\\tau$ est en mètres, à convertir ensuite.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Erreur d'un facteur 10 sur la conversion (m en cm)",
+   "categorie": "unite",
+   "retour": "Tu as mal converti le résultat en centimètres : $1\\ \\mathrm{m}=100\\ \\mathrm{cm}$. Refais $d=v\\tau$ en mètres puis convertis soigneusement.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 429
+}

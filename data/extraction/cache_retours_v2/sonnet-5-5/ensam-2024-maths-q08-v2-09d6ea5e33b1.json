@@ -1,0 +1,13 @@
+{
+ "options": {
+  "C": {
+   "retour": "Tu as inversé la condition : ton choix correspond au seul cas où $A_n$ n'est justement pas divisible par 13. Reprends $A_n=(1+x)(1+x^2)$ avec $x=5^n$ et teste chacun des quatre restes de $n$ modulo 4 pour voir lesquels annulent $A_n$ modulo 13.",
+   "leak": false
+  },
+  "E": {
+   "retour": "Ne conclus pas trop vite qu'aucune proposition ne convient : ton calcul doit d'abord aboutir. Écris $A_n=(1+x)(1+x^2)$ avec $x=5^n$, cherche la période de $5^n$ modulo 13, puis étudie chaque reste de $n$ modulo cette période.",
+   "leak": false
+  }
+ },
+ "_jetons_sortie": 279
+}

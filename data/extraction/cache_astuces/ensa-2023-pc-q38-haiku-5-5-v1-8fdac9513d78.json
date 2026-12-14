@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Constante d'acidité Ka d'un acide faible à partir du pH d'équilibre",
+ "astuces": [
+  {
+   "nom": "Concentration molaire apportée",
+   "description": "Convertir la quantité de matière dissoute en concentration molaire en divisant par le volume de solution, en prenant soin des unités (mmol vers mol, mL vers L).",
+   "role": "routine",
+   "etape": "calcul de C = n0/V"
+  },
+  {
+   "nom": "Conversion pH en concentration",
+   "description": "Obtenir la concentration en ion oxonium à l'équilibre par la relation [H3O+] = 10^(-pH).",
+   "role": "routine",
+   "etape": "calcul de [H3O+]eq à partir du pH = 5"
+  },
+  {
+   "nom": "Tableau d'avancement et conservation",
+   "description": "Relier les concentrations à l'équilibre à partir des stœchiométries de la réaction et de la concentration initiale, en utilisant la conservation de la matière (C = [HA] + [A-]).",
+   "role": "cle",
+   "etape": "déduction de [A-]eq et [HA]eq"
+  },
+  {
+   "nom": "Expression de la constante d'équilibre",
+   "description": "Écrire la constante d'équilibre comme quotient des concentrations à l'équilibre des produits sur les réactifs, en tenant compte de l'eau comme solvant de activité unitaire.",
+   "role": "cle",
+   "etape": "calcul de K = [A-][H3O+]/[HA]"
+  },
+  {
+   "nom": "Approximation de l'autoprotolyse négligée",
+   "description": "Négliger la contribution de l'autoprotolyse de l'eau à la concentration en ion oxonium lorsque l'acide apporte une concentration nettement supérieure à 10^(-7) mol/L.",
+   "role": "routine",
+   "etape": "hypothèse [A-]eq = [H3O+]eq"
+  }
+ ],
+ "prerequis": [
+  "quantité de matière et concentration molaire",
+  "pH et concentration en ion oxonium",
+  "tableau d'avancement",
+  "constante d'acidité Ka",
+  "conservation de la matière",
+  "approximation de l'autoprotolyse de l'eau"
+ ],
+ "piege": "Oublier de convertir les mmol en mol ou de diviser par le bon volume, ce qui fait perdre un facteur 10^3 et conduit au distracteur C.",
+ "_jetons_sortie": 787
+}

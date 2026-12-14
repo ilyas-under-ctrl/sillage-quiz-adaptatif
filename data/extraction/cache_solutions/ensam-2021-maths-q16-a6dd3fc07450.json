@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Forme indéterminée.** Quand $x\\to+\\infty$, on obtient la forme $\\infty-\\infty$. On multiplie donc par l'expression conjuguée :\n$$\\sqrt{x+\\sqrt{x+\\sqrt x}}-\\sqrt x=\\frac{\\left(x+\\sqrt{x+\\sqrt x}\\right)-x}{\\sqrt{x+\\sqrt{x+\\sqrt x}}+\\sqrt x}=\\frac{\\sqrt{x+\\sqrt x}}{\\sqrt{x+\\sqrt{x+\\sqrt x}}+\\sqrt x}.$$\n\n**Étape 2 — Mise en facteur de $\\sqrt x$ au numérateur.** Pour $x>0$ :\n$$\\sqrt{x+\\sqrt x}=\\sqrt x\\,\\sqrt{1+\\frac{1}{\\sqrt x}}.$$\n\n**Étape 3 — Mise en facteur de $\\sqrt x$ au dénominateur.** On a\n$$\\sqrt{x+\\sqrt{x+\\sqrt x}}=\\sqrt x\\,\\sqrt{1+\\frac{\\sqrt{x+\\sqrt x}}{x}}=\\sqrt x\\,\\sqrt{1+\\frac{1}{\\sqrt x}\\sqrt{1+\\frac{1}{\\sqrt x}}}.$$\n\n**Étape 4 — Simplification par $\\sqrt x$.**\n$$\\sqrt{x+\\sqrt{x+\\sqrt x}}-\\sqrt x=\\frac{\\sqrt{1+\\frac{1}{\\sqrt x}}}{\\sqrt{1+\\frac{1}{\\sqrt x}\\sqrt{1+\\frac{1}{\\sqrt x}}}+1}.$$\n\n**Étape 5 — Passage à la limite.** Comme $\\frac{1}{\\sqrt x}\\to0$, le numérateur tend vers $1$ et le dénominateur vers $1+1=2$. Donc\n$$L_1=\\frac12.$$\n\n**Conclusion.** La bonne réponse est **C**.\n\n**Pourquoi écarter les autres options.** Les propositions A et B proviennent d'un dénominateur mal évalué. La proposition D vient d'une conclusion hâtive face à la forme $\\infty-\\infty$.",
+ "option": 2,
+ "reponse": "L_1=\\frac12",
+ "valeur_numerique": 0.5,
+ "confiance": 0.98,
+ "_jetons_sortie": 1026
+}

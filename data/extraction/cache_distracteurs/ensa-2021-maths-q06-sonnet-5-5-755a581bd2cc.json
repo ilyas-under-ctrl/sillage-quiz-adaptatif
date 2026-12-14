@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Forme indéterminée 0 × ∞ traitée comme un produit valant 1",
+   "categorie": "raisonnement",
+   "retour": "Tu as conclu à une forme « $\\infty \\times 0$ » égale à $1$, mais une forme indéterminée n'a pas de valeur imposée. Regroupe les puissances en $\\left(\\frac{3}{e^3}\\right)^n$ et compare la raison à $1$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Croit que 3^n l'emporte sur e^{-3n} sans comparer 3 et e^3",
+   "categorie": "raisonnement",
+   "retour": "Tu as pensé que $3^n$ tend vers $+\\infty$ et domine, sans comparer les deux facteurs. Écris $3^n e^{-3n}=\\left(3e^{-3}\\right)^n$ et compare $3$ à $e^3$ pour situer la raison par rapport à $1$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Aucune erreur typique ; valeur sans lien avec le calcul",
+   "categorie": "autre",
+   "retour": "Cette valeur n'apparaît dans aucun calcul naturel ici. Refais le calcul pas à pas : regroupe $3^n e^{-3n}$ en une seule puissance $n$-ième et étudie sa raison.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 488
+}

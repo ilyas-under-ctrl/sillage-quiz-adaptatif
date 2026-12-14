@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Circuit étudié.** $K_1$ et $K_2$ sont fermés, $K_3$ et $K_4$ sont ouverts. Le générateur $E$ alimente donc seulement la branche série $R_1$–$C$ : c'est un dipôle $RC$ soumis à un échelon de tension.\n\n**Étape 2 — Constante de temps.** La loi d'additivité des tensions donne $R_1C\\,\\dfrac{du_C}{dt}+u_C=E$. Par identification avec la forme canonique $\\tau\\,\\dfrac{du_C}{dt}+u_C=E$, on obtient $\\tau = R_1 C$.\n\n**Étape 3 — Expression de $C$.** On isole la capacité :\n$$C=\\frac{\\tau}{R_1}$$\n\n**Étape 4 — Application numérique.**\n$$C=\\frac{0{,}4\\times10^{-3}\\ \\mathrm{s}}{20\\ \\Omega}=2\\times10^{-5}\\ \\mathrm{F}=20\\ \\mu\\mathrm{F}$$\n\n**Piège à éviter :** oublier de convertir les millisecondes en secondes, ce qui donnerait une capacité 1000 fois trop grande.",
+ "option": null,
+ "reponse": "C=\\dfrac{\\tau}{R_1}=2\\times10^{-5}\\ \\mathrm{F}",
+ "valeur_numerique": 2e-05,
+ "confiance": 0.95,
+ "_jetons_sortie": 581
+}

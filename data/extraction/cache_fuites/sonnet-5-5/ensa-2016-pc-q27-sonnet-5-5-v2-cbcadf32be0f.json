@@ -1,0 +1,25 @@
+{
+ "options": {
+  "0": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  },
+  "1": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Reprends $\\frac{v^2}{R_T+h}=\\frac{g_0R_T^2}{(R_T+h)^2}$ et isole $v^2$ sans inverser le rapport."
+  },
+  "2": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Après avoir simplifié par $(R_T+h)$ dans $v^2=\\frac{g_0R_T^2}{R_T+h}$"
+  },
+  "3": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  }
+ },
+ "_jetons_sortie": 234
+}

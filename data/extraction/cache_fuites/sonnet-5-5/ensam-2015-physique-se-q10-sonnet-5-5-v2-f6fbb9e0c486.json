@@ -1,0 +1,20 @@
+{
+ "options": {
+  "0": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "le voltmètre a une résistance interne finie et dérive un courant. Regarde ce que mesure réellement l'ampèremètre en appliquant la loi des nœuds."
+  },
+  "1": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "le voltmètre est directement aux bornes de $R$, donc que vaut vraiment $U$ ? Ne retiens que la grandeur réellement faussée."
+  },
+  "2": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "vérifie quelle mesure est exacte et laquelle inclut le courant dérivé dans le voltmètre."
+  }
+ },
+ "_jetons_sortie": 236
+}

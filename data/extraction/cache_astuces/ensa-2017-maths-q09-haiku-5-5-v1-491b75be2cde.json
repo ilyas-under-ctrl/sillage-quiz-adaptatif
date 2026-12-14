@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Intégrale avec changement de variable et racine cubique",
+ "astuces": [
+  {
+   "nom": "Factorisation pour faire apparaître une puissance",
+   "description": "Mettre en facteur la plus grande puissance de la variable sous une racine pour simplifier l'expression et isoler un terme dont la dérivée apparaît ailleurs dans l'intégrande.",
+   "role": "routine",
+   "etape": "Étape 1 : écriture de (x - x^3)^{1/3} sous la forme x(1/x^2 - 1)^{1/3}"
+  },
+  {
+   "nom": "Changement de variable par substitution",
+   "description": "Poser une nouvelle variable égale à une fonction de x dont la dérivée est (à une constante près) le facteur restant dans l'intégrande, afin de ramener l'intégrale à une forme simple.",
+   "role": "cle",
+   "etape": "Étape 2 : poser t = 1/x^2 - 1 et exprimer dx/x^3 en fonction de dt"
+  },
+  {
+   "nom": "Transformation des bornes d'intégration",
+   "description": "Recalculer les bornes de l'intégrale en appliquant la fonction de changement de variable aux anciennes bornes, puis inverser l'ordre si la nouvelle borne inférieure est supérieure à la supérieure.",
+   "role": "routine",
+   "etape": "Étape 3 : calcul de t pour x = 1/3 (t = 8) et x = 1 (t = 0)"
+  },
+  {
+   "nom": "Primitive d'une puissance et puissances rationnelles",
+   "description": "Primitiver une fonction puissance t^a en t^{a+1}/(a+1) puis évaluer les puissances fractionnaires en utilisant que (n^{1/k})^m = n^{m/k}.",
+   "role": "routine",
+   "etape": "Étape 4 : intégration de t^{1/3} puis calcul de 8^{4/3} = 16"
+  },
+  {
+   "nom": "Gestion du facteur constant lors du changement de variable",
+   "description": "Tenir compte du coefficient multiplicatif obtenu en exprimant dx en fonction de dt, et du signe provenant de la dérivée de la substitution.",
+   "role": "cle",
+   "etape": "Étape 4 : facteur 1/2 issu de dt = -2/x^3 dx et inversion des bornes"
+  }
+ ],
+ "prerequis": [
+  "Intégrale définie",
+  "Changement de variable",
+  "Primitives des fonctions puissances",
+  "Puissances rationnelles",
+  "Dérivée d'une composée"
+ ],
+ "piege": "Oublier le facteur 1/2 issu de dt = -2/x^3 dx, ce qui donne 12 au lieu de 6, valeur absente des propositions.",
+ "_jetons_sortie": 909
+}

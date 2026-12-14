@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Écriture complexe.** Pour $x$ réel :\n$$f(x)=e^{-x}\\sin x=\\operatorname{Im}\\big(e^{(-1+i)x}\\big).$$\n\n**Étape 2 — Dérivées successives.** On a $\\big(e^{ax}\\big)'=a\\,e^{ax}$ avec $a=-1+i$. La partie imaginaire commute avec la dérivation, d'où :\n$$f^{(n)}(x)=\\operatorname{Im}\\big((-1+i)^n e^{(-1+i)x}\\big).$$\n\n**Étape 3 — Calcul de $(-1+i)^4$.**\n$$(-1+i)^2=1-2i+i^2=-2i,$$\ndonc\n$$(-1+i)^4=(-2i)^2=4i^2=-4.$$\n\n**Étape 4 — Conclusion.** $-4$ est un réel, il sort de la partie imaginaire :\n$$f^{(4)}(x)=\\operatorname{Im}\\big(-4\\,e^{(-1+i)x}\\big)=-4f(x).$$\n\n**Étape 5 — Vérification directe.**\n- $f'(x)=e^{-x}(\\cos x-\\sin x)$\n- $f''(x)=-2e^{-x}\\cos x$\n- $f'''(x)=2e^{-x}(\\cos x+\\sin x)$\n- $f^{(4)}(x)=-4e^{-x}\\sin x=-4f(x)$\n\nLes deux méthodes concordent.\n\nLes options A, C et D sont donc fausses. L'option C correspond à l'oubli de $i^2=-1$ dans $(-2i)^2$.\n\n**Réponse : B**",
+ "option": 1,
+ "reponse": "f^{(4)}(x)=-4f(x)",
+ "valeur_numerique": null,
+ "confiance": 0.99,
+ "_jetons_sortie": 784
+}

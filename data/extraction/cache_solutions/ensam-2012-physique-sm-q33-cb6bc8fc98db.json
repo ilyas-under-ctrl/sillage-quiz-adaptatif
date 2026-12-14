@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Loi d'association en série.** Pour deux conducteurs ohmiques en série, traversés par le même courant, les tensions s'additionnent : $U = R_1 I + R_2 I$. On en déduit :\n$$R_{eq} = R_1 + R_2$$\n\n**Étape 2 — Comparaison.** Supposons $R_1 \\geq R_2$. Un conducteur ohmique a une résistance strictement positive, donc $R_2 > 0$. Par conséquent :\n$$R_{eq} = R_1 + R_2 > R_1 = \\max(R_1, R_2)$$\n\n**Étape 3 — Conclusion.** La résistance équivalente est toujours supérieure à la plus grande des deux résistances. L'affirmation est vraie.\n\n**Piège à éviter :** ne pas confondre avec l'association en parallèle. Dans ce cas, $\\frac{1}{R_{eq}} = \\frac{1}{R_1} + \\frac{1}{R_2}$, et $R_{eq}$ est inférieure à la plus petite des deux résistances.\n\nRéponse : **A**",
+ "option": 0,
+ "reponse": "\\text{Vrai : } R_{eq}=R_1+R_2>\\max(R_1,R_2)",
+ "valeur_numerique": null,
+ "confiance": 0.93,
+ "_jetons_sortie": 550
+}

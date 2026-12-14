@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Négation d'une proposition quantifiée",
+ "astuces": [
+  {
+   "nom": "Règle de négation des quantificateurs",
+   "description": "La négation d'une proposition universelle « pour tout » est une proposition existentielle « il existe » dont la propriété est niée, et inversement.",
+   "role": "cle",
+   "etape": "Passer de « ∀x, f(x)=0 » à « ∃x, f(x)≠0 »"
+  },
+  {
+   "nom": "Traduction d'une propriété en quantificateurs",
+   "description": "Exprimer une phrase du langage courant (« f est la fonction nulle ») sous forme logique avec les quantificateurs et les symboles adéquats.",
+   "role": "routine",
+   "etape": "Écrire « f est nulle » comme ∀x∈ℝ, f(x)=0"
+  },
+  {
+   "nom": "Contre-exemple pour écarter une proposition",
+   "description": "Pour montrer qu'une proposition ne peut pas être la négation, exhiber une fonction ou une valeur qui la contredit.",
+   "role": "routine",
+   "etape": "Utiliser f(x)=x pour réfuter la proposition B"
+  }
+ ],
+ "prerequis": [
+  "Logique mathématique",
+  "Quantificateurs",
+  "Négation d'une proposition",
+  "Fonctions numériques"
+ ],
+ "piege": "Nier seulement la conclusion sans changer le quantificateur universel en existentiel, ou confondre négation et contraire (écrire f(x)≠0 pour tout x, qui est une autre affirmation).",
+ "_jetons_sortie": 512
+}

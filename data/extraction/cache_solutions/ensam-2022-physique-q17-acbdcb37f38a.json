@@ -1,0 +1,8 @@
+{
+ "solution": "1. La fréquence est fixée par la source et ne change pas quand l'onde passe d'un milieu à un autre : $\\nu = \\dfrac{c}{\\lambda_0}$.\n\n2. Dans le diamant, la vitesse de propagation est $v = \\dfrac{c}{n}$, d'après la définition de l'indice de réfraction.\n\n3. La longueur d'onde dans le diamant s'en déduit :\n$$\\lambda = \\frac{v}{\\nu} = \\frac{c/n}{c/\\lambda_0} = \\frac{\\lambda_0}{n}$$\n\n4. Application numérique :\n$$\\lambda = \\frac{624\\ \\mathrm{nm}}{2{,}418} \\approx 258\\ \\mathrm{nm}$$\n\nPiège classique : multiplier par $n$ au lieu de diviser. Dans un milieu plus réfringent ($n>1$), l'onde est plus lente, donc sa longueur d'onde est plus courte.",
+ "option": null,
+ "reponse": "\\lambda = \\dfrac{\\lambda_0}{n} \\approx 258\\ \\mathrm{nm}",
+ "valeur_numerique": 258,
+ "confiance": 0.97,
+ "_jetons_sortie": 513
+}

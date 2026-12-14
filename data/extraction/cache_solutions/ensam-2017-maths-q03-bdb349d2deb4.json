@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Vérifier que les trois nombres sont bien les trois racines.**\nD'après la formule $\\cos(3\\theta)=4\\cos^3\\theta-3\\cos\\theta$, on a :\n$$8\\cos^3\\theta-6\\cos\\theta-1=2\\cos(3\\theta)-1.$$\nPour $\\theta\\in\\left\\{\\frac{\\pi}{9},\\frac{7\\pi}{9},\\frac{13\\pi}{9}\\right\\}$, on obtient $3\\theta\\in\\left\\{\\frac{\\pi}{3},\\frac{7\\pi}{3},\\frac{13\\pi}{3}\\right\\}$. Ces angles sont égaux à $\\frac{\\pi}{3}$ modulo $2\\pi$, donc $\\cos(3\\theta)=\\frac12$ et $P(\\cos\\theta)=0$.\n\nCes trois cosinus sont distincts. En effet, $\\cos\\frac{13\\pi}{9}=\\cos\\frac{5\\pi}{9}$, et les angles $\\frac{\\pi}{9},\\frac{5\\pi}{9},\\frac{7\\pi}{9}$ sont distincts dans $[0,\\pi]$, où la fonction $\\cos$ est injective. Ce sont donc exactement les trois racines du polynôme de degré 3.\n\n**Étape 2 — Relations de Viète.**\nPour $ax^3+bx^2+cx+d$ de racines $x_1,x_2,x_3$, on a :\n$$x_1+x_2+x_3=-\\frac{b}{a},\\qquad x_1x_2x_3=-\\frac{d}{a}.$$\nIci $a=8$, $b=0$, $c=-6$, $d=-1$.\n\n**Étape 3 — Somme.**\n$$S=-\\frac{0}{8}=0.$$\n\n**Étape 4 — Produit.**\n$$P=-\\frac{-1}{8}=\\frac18.$$\n\n**Piège classique :** oublier le signe $-$ dans $-\\frac{d}{a}$ conduit à la valeur fausse $-\\frac18$.",
+ "option": null,
+ "reponse": "S=0,\\quad P=\\frac{1}{8}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 1037
+}

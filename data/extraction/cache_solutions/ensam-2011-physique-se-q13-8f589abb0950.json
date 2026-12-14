@@ -1,0 +1,8 @@
+{
+ "solution": "**Hypothèse sur la figure (non fournie).** On suppose la configuration la plus courante : la masse $m$ est placée entre les deux ressorts, chacun fixé à un mur. Un déplacement $x$ allonge alors l'un des ressorts de $x$ et comprime l'autre de $x$.\n\n**1. Énergie mécanique.** On prend comme référence l'état où les ressorts sont au repos ($x=0$). Le mouvement est horizontal, donc l'énergie potentielle de pesanteur reste constante. On a :\n$$E_m=\\frac12 m\\dot x^2+\\frac12 k_1x^2+\\frac12 k_2x^2$$\n\n**2. Conservation.** Les frottements sont négligés, donc $E_m$ est constante et $\\dfrac{dE_m}{dt}=0$ :\n$$m\\dot x\\ddot x+(k_1+k_2)x\\dot x=0$$\n\n**3. Équation différentielle.** On divise par $\\dot x$, non nul pendant le mouvement :\n$$\\ddot x+\\frac{k_1+k_2}{m}x=0$$\n\n**4. Nature du mouvement.** C'est l'équation d'un oscillateur harmonique de pulsation propre $\\omega_0=\\sqrt{\\dfrac{k_1+k_2}{m}}$. Les deux ressorts se comportent comme un ressort unique de raideur $k_1+k_2$.\n\n**5. Période.** On utilise $T_0=\\dfrac{2\\pi}{\\omega_0}$ :\n$$T_0=2\\pi\\sqrt{\\frac{m}{k_1+k_2}}\\ \\text{(en s)}$$\n\n**Remarque.** Si la figure montrait les ressorts montés en série (l'un à la suite de l'autre), la raideur équivalente serait $\\dfrac{k_1k_2}{k_1+k_2}$ et la période deviendrait $2\\pi\\sqrt{\\dfrac{m(k_1+k_2)}{k_1k_2}}$.",
+ "option": null,
+ "reponse": "\\ddot x+\\frac{k_1+k_2}{m}x=0,\\quad T_0=2\\pi\\sqrt{\\frac{m}{k_1+k_2}}",
+ "valeur_numerique": null,
+ "confiance": 0.75,
+ "_jetons_sortie": 1031
+}

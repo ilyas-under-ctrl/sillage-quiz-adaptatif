@@ -1,0 +1,14 @@
+{
+ "options": {
+  "B": {
+   "retour": "Ton résultat est exprimé en milligrammes alors que ton calcul de masse ne l'est pas forcément. Regarde l'unité de $M$ dans $m = n\\,M$ : dans quelle unité sort $m$ ?"
+  },
+  "C": {
+   "retour": "Ta masse est trop grande : l'erreur vient d'une conversion de volume. Reprends le passage de $250\\ \\mathrm{mL}$ en litres avant de calculer $n = C_b V$."
+  },
+  "D": {
+   "retour": "Tu cumules deux erreurs d'unités, l'une sur le volume et l'autre sur la masse. Reprends séparément la conversion de $250\\ \\mathrm{mL}$ en litres, puis l'unité de $m$ obtenue avec $M$ en $\\mathrm{g\\cdot mol^{-1}}$."
+  }
+ },
+ "_jetons_sortie": 308
+}

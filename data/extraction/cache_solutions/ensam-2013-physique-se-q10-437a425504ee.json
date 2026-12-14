@@ -1,0 +1,8 @@
+{
+ "solution": "Hypothèse : le câble part du support, descend à gauche de la poulie mobile, passe dessous, remonte, passe sur la poulie fixe puis redescend à $m_1$ ; tous les brins sont verticaux (comme sur la figure).\n\n**Étape 1 – Repérage.** $x_1$ (point $O_1$) et $x_2$ (centre $O_2$) sont mesurés depuis le support, vers le bas ; $O_3$ est à la cote $d$.\n\n**Étape 2 – Poulie mobile.** Brin gauche : $x_2$. Demi-tour : $\\pi R_2$. Brin droit, du niveau de $O_2$ à celui de $O_3$ : $x_2-d$.\n\n**Étape 3 – Poulie fixe.** Demi-tour : $\\pi R_3$. Brin descendant jusqu'à $O_1$ : $x_1-d$.\n\n**Étape 4 – Somme.**\n$$L=x_2+\\pi R_2+(x_2-d)+\\pi R_3+(x_1-d)=x_1+2x_2+\\pi(R_2+R_3)-2d$$\n\n**Étape 5 – Identification.**\n$$C=\\pi(R_2+R_3)-2d$$\nC'est bien une constante, d'où $\\dot x_1=-2\\dot x_2$.",
+ "option": null,
+ "reponse": "C=\\pi(R_2+R_3)-2d",
+ "valeur_numerique": null,
+ "confiance": 0.85,
+ "_jetons_sortie": 1481
+}

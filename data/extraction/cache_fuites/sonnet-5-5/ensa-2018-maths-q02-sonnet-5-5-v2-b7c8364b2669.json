@@ -1,0 +1,20 @@
+{
+ "options": {
+  "1": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Le numérateur n'a pas de limite, mais il est borné"
+  },
+  "2": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "il reste compris entre deux constantes. Dividendes bornés et dénominateur $n\\to+\\infty$ ne donnent jamais une limite infinie"
+  },
+  "3": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "le dénominateur grandit, il écrase le numérateur"
+  }
+ },
+ "_jetons_sortie": 740
+}

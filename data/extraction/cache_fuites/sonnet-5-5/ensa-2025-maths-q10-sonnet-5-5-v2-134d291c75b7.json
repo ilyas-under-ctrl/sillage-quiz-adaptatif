@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Compare plutôt $u_n$ à $\\sqrt{n}$ et regarde ce que devient le terme extérieur $n$ quand $n$ grandit.",
+   "note": ""
+  },
+  "1": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Minore $u_n$ par $\\sqrt{n}$ et applique le théorème de comparaison",
+   "note": ""
+  },
+  "3": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "$u_n\\geq 1$ pour tout $n$ puisque $u_n=\\sqrt{n+\\dots}\\geq\\sqrt{n}$, ce qui exclut cette limite.",
+   "note": ""
+  }
+ },
+ "_jetons_sortie": 263
+}

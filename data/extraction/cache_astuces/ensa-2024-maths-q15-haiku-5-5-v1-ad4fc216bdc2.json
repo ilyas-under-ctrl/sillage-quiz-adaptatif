@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Équation du second degré à coefficients complexes, calcul de module",
+ "astuces": [
+  {
+   "nom": "Normalisation du coefficient dominant",
+   "description": "Multiplier une équation à coefficients complexes par l'inverse du coefficient du terme de degré le plus élevé pour se ramener à un coefficient dominant égal à 1.",
+   "role": "routine",
+   "etape": "Multiplication de l'équation par -i pour obtenir z² au lieu de iz²"
+  },
+  {
+   "nom": "Discriminant complexe",
+   "description": "Calculer le discriminant Δ = b² − 4ac avec b et c complexes, en développant et en regroupant parties réelle et imaginaire.",
+   "role": "routine",
+   "etape": "Calcul de Δ = -15 - 8i"
+  },
+  {
+   "nom": "Racine carrée d'un complexe par système",
+   "description": "Chercher δ = a + bi tel que δ² = Δ en identifiant parties réelle et imaginaire, puis en utilisant le module |Δ| = a² + b² pour trouver a² et b², et le signe de ab pour lever l'ambiguïté.",
+   "role": "cle",
+   "etape": "Détermination de δ = 1 - 4i à partir du système"
+  },
+  {
+   "nom": "Formules des racines et vérification par le produit",
+   "description": "Appliquer z = (−b ± δ)/(2a) puis contrôler les racines en vérifiant que leur produit redonne c/a.",
+   "role": "routine",
+   "etape": "Calcul de z₁ = 2 - i et z₂ = 1 + 3i et vérification du produit"
+  },
+  {
+   "nom": "Calcul direct du module au carré",
+   "description": "Calculer |z|² = x² + y² pour chaque racine séparément puis sommer, plutôt que d'utiliser une formule sur la somme et le produit qui est fausse en général.",
+   "role": "cle",
+   "etape": "Somme |z₁|² + |z₂|² = 5 + 10 = 15"
+  }
+ ],
+ "prerequis": [
+  "Nombres complexes : forme algébrique",
+  "Module d'un nombre complexe",
+  "Racines carrées d'un complexe",
+  "Équation du second degré à coefficients complexes",
+  "Relations entre racines et coefficients"
+ ],
+ "piege": "Confondre |z₁|² + |z₂|² avec |z₁+z₂|² − 2|z₁z₂| ou utiliser la somme et le produit des racines, ce qui donne un résultat faux ; il faut calculer les racines explicitement.",
+ "_jetons_sortie": 841
+}

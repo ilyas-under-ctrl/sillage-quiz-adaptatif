@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Événements et données.** On note $V$ : « la personne est vaccinée » et $M$ : « la personne est malade ». L'énoncé donne :\n$$P(V)=\\frac13,\\qquad P(M)=0{,}2=\\frac15,\\qquad P_M(V)=\\frac{2}{15}.$$\nLa dernière égalité traduit « sur 15 malades, 2 sont vaccinés ».\n\n**Étape 2 – Probabilité de l'intersection.** Par la formule des probabilités composées :\n$$P(V\\cap M)=P(M)\\times P_M(V)=\\frac15\\times\\frac{2}{15}=\\frac{2}{75}.$$\n\n**Étape 3 – Probabilité conditionnelle cherchée.** Par définition :\n$$P=P_V(M)=\\frac{P(V\\cap M)}{P(V)}=\\frac{2/75}{1/3}=\\frac{6}{75}=\\frac{2}{25}=0{,}08.$$\n\n**Étape 4 – Interprétation.** Une personne vaccinée a 8 % de risque d'être malade, contre 20 % dans l'ensemble de la population.\n\n**Piège à éviter :** ne pas confondre $P_M(V)=\\frac{2}{15}$, donnée par l'énoncé, avec $P_V(M)$, qui est la probabilité demandée.",
+ "option": null,
+ "reponse": "P=\\frac{2}{25}",
+ "valeur_numerique": 0.08,
+ "confiance": 0.97,
+ "_jetons_sortie": 644
+}

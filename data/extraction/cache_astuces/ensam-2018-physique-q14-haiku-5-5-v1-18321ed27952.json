@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Trajectoire d'un point à partir des équations horaires paramétriques",
+ "astuces": [
+  {
+   "nom": "Élimination du paramètre",
+   "description": "Isoler une fonction trigonométrique du paramètre temps dans une équation horaire, puis la substituer dans l'autre pour obtenir une relation directe entre les coordonnées.",
+   "role": "cle",
+   "etape": "Étapes 1 et 2 : isoler sin(4t) dans x(t), puis le remplacer dans y(t)"
+  },
+  {
+   "nom": "Identification de la nature de la courbe",
+   "description": "Reconnaître la forme de la trajectoire selon la relation obtenue : droite si linéaire, cercle ou ellipse si somme de carrés de sinus et cosinus, parabole si relation quadratique.",
+   "role": "routine",
+   "etape": "Étape 2 : conclure qu'il s'agit d'une droite de pente 3/2"
+  },
+  {
+   "nom": "Bornes sur les coordonnées",
+   "description": "Utiliser l'encadrement de la fonction sinus pour déterminer l'intervalle parcouru par la coordonnée, afin de préciser le support réel de la trajectoire (segment, demi-droite ou droite entière).",
+   "role": "routine",
+   "etape": "Étape 3 : déduire -3 ≤ x ≤ 1 et le segment parcouru"
+  },
+  {
+   "nom": "Vérification de la phase des coordonnées",
+   "description": "Comparer les fonctions trigonométriques présentes dans les deux coordonnées (même fonction ou sinus et cosinus) pour distinguer une trajectoire rectiligne d'une trajectoire circulaire ou elliptique.",
+   "role": "routine",
+   "etape": "Étape 4 : écarter cercle et ellipse car les deux coordonnées varient en phase"
+  }
+ ],
+ "prerequis": [
+  "Équations horaires d'un mouvement",
+  "Fonctions trigonométriques sinus et cosinus",
+  "Équation d'une droite",
+  "Encadrement de la fonction sinus",
+  "Nature des courbes (droite, cercle, ellipse, parabole)"
+ ],
+ "piege": "Croire à tort qu'une trajectoire sinusoïdale est forcément un cercle ou une ellipse, alors que des coordonnées en sinus de même argument donnent une droite.",
+ "_jetons_sortie": 784
+}

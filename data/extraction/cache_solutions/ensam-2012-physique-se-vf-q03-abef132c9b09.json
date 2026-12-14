@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Équation du circuit.** Dans un circuit $LC$ idéal, la loi d'additivité des tensions donne :\n$$L\\frac{d^2q}{dt^2}+\\frac{q}{C}=0 \\quad\\Longleftrightarrow\\quad \\ddot q+\\frac{1}{LC}\\,q=0.$$\nC'est l'équation d'un oscillateur harmonique, de pulsation propre $\\omega_0=\\dfrac{1}{\\sqrt{LC}}$.\n\n**Étape 2 — Période propre.** On en déduit :\n$$T_0=\\frac{2\\pi}{\\omega_0}=2\\pi\\sqrt{LC}.$$\n\n**Étape 3 — Effet de $C$.** $T_0$ est proportionnelle à $\\sqrt{C}$, et la fonction racine carrée est strictement croissante. À $L$ fixée, si $C$ augmente, alors $T_0$ augmente. Par exemple, si $C$ est multipliée par 4, $T_0$ est multipliée par 2.\n\n**Étape 4 — Conclusion.** L'affirmation est vraie.\n\nPiège classique : confondre avec la fréquence propre $f_0=\\dfrac{1}{2\\pi\\sqrt{LC}}$, qui, elle, diminue quand $C$ augmente.\n\nRéponse : **A**",
+ "option": 0,
+ "reponse": "\\text{Vrai : } T_0=2\\pi\\sqrt{LC}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 577
+}

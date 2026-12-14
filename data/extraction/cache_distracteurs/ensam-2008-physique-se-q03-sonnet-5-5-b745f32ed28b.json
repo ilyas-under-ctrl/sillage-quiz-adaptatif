@@ -1,0 +1,29 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Calcul a=v/t1 avec t1=5 s et v=15 m/s ? Non, valeur non atteinte",
+   "categorie": "autre",
+   "retour": "Cette valeur ne découle d'aucune erreur courante : refais le calcul pas à pas. Pose $t_1+t_2=10$ s, $d_1=\\frac{v t_1}{2}$ et $d_2=v t_2$, puis déduis $v$ et $a$.",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "",
+   "categorie": "autre",
+   "retour": "",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Suppose t1 = 5 s pour chaque phase, puis a = 2d/t² = 4 ? Non : a=v/t1 avec v=25,75",
+   "categorie": "raisonnement",
+   "retour": "Tu supposes sans doute que la phase d'accélération dure $5$ s, comme la phase à vitesse constante. Or la phase accélérée dure plus longtemps car la vitesse moyenne y est plus faible ; écris $t_1+t_2=10$ s avec $t_1=\\frac{2d_1}{v}$ et $t_2=\\frac{d_2}{v}$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Oublie le facteur 1/2 : a = v²/d1 avec v ≈ 15,4 ? valeur non retrouvée",
+   "categorie": "formule",
+   "retour": "Vérifie la formule $v^2=2a\\,d_1$ et la vitesse moyenne $\\frac{v}{2}$ en phase accélérée. Détermine d'abord $v$ à partir de la durée totale, puis calcule $a$ pas à pas.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 604
+}

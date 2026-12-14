@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Base tend vers 0, donc conclut que la puissance tend vers 0",
+   "categorie": "raisonnement",
+   "retour": "Tu as conclu trop vite : ici l'exposant $\\frac{1}{\\ln 3x}$ tend aussi vers $0$, donc on a une forme indéterminée $0^0$. Écris $x^{u}=e^{u\\ln x}$ et étudie la limite de l'exposant.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Confusion avec $\\ln 3$ apparu dans le calcul de l'exposant",
+   "categorie": "lecture_enonce",
+   "retour": "Le terme $\\ln 3$ apparaît dans $\\ln(3x)=\\ln 3+\\ln x$, mais il devient négligeable devant $\\ln x$ quand $x\\to0^+$. Regarde ce que devient $\\frac{\\ln 3}{\\ln x}$ et ce que vaut alors l'exposant.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Exposant mal évalué ou $e$ ajouté à $1$ au lieu de l'élever",
+   "categorie": "calcul",
+   "retour": "Si l'exposant tend vers $1$, il faut calculer $e^{1}$ et non ajouter $1$ à $e$. Reprends le passage de la limite de l'exposant à celle de l'exponentielle.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 503
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Équation différentielle.** On applique la loi d'additivité des tensions sur $[0,T/2]$ : $u_R+u_C=U_0$. Avec $u_R=Ri$ et $i=C\\dfrac{du_C}{dt}$, on obtient :\n$$RC\\frac{du_C}{dt}+u_C=U_0.$$\n\n**Étape 2 – Report de la solution proposée.** On a $\\dfrac{du_C}{dt}=A\\alpha e^{-\\alpha t}$. En remplaçant dans l'équation :\n$$RCA\\alpha e^{-\\alpha t}+A-Ae^{-\\alpha t}=U_0 \\iff Ae^{-\\alpha t}(RC\\alpha-1)+A-U_0=0.$$\n\n**Étape 3 – Identification.** Cette égalité doit être vraie pour tout $t$. Le terme en $e^{-\\alpha t}$ et le terme constant doivent donc s'annuler séparément :\n- $A=U_0$ ;\n- $RC\\alpha-1=0$, soit $\\alpha=\\dfrac{1}{RC}=\\dfrac{1}{\\tau}$.\n\nLa condition initiale $u_C(0)=0$ (condensateur déchargé) est bien vérifiée par cette forme.\n\n**Étape 4 – Application numérique.**\n- $A=U_0=10\\ \\mathrm{V}$.\n- $RC=10\\times10^{3}\\ \\Omega\\times10\\times10^{-6}\\ \\mathrm{F}=0{,}1\\ \\mathrm{s}$, donc $\\alpha=\\dfrac{1}{0{,}1\\ \\mathrm{s}}=10\\ \\mathrm{s^{-1}}$.\n\n**Résultat :** $A=U_0=10\\ \\mathrm{V}$ et $\\alpha=\\dfrac{1}{RC}=10\\ \\mathrm{s^{-1}}$.",
+ "option": null,
+ "reponse": "A=U_0=10\\ \\mathrm{V},\\quad \\alpha=\\dfrac{1}{RC}=10\\ \\mathrm{s^{-1}}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 912
+}

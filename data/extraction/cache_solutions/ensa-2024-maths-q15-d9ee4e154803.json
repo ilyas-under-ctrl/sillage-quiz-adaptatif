@@ -1,0 +1,8 @@
+{
+ "solution": "**1. Forme normalisée.** On multiplie l'équation par $-i$, puisque $\\frac{1}{i}=-i$.\n- $(2-3i)(-i)=-2i+3i^2=-3-2i$\n- $(5i-5)(-i)=5+5i$\n\nL'équation devient :\n$$z^2-(3+2i)z+(5+5i)=0$$\n\n**2. Discriminant.**\n$$\\Delta=(3+2i)^2-4(5+5i)=9+12i-4-20-20i=-15-8i$$\n\n**3. Racine carrée de $\\Delta$.** On cherche $\\delta=a+bi$ tel que $\\delta^2=\\Delta$. On écrit le système :\n- partie réelle : $a^2-b^2=-15$\n- partie imaginaire : $2ab=-8$\n- module : $a^2+b^2=|\\Delta|=17$\n\nOn obtient $a^2=1$ et $b^2=16$. Comme $ab<0$, on prend $\\delta=1-4i$.\n\n**4. Solutions.**\n$$z_1=\\frac{3+2i+1-4i}{2}=2-i,\\qquad z_2=\\frac{3+2i-1+4i}{2}=1+3i$$\n\nVérification par le produit des racines : $(2-i)(1+3i)=2+6i-i+3=5+5i$ ✓\n\n**5. Calcul demandé.**\n$$|z_1|^2+|z_2|^2=(4+1)+(1+9)=5+10=15$$\n\n**Piège à éviter.** On ne peut pas calculer $|z_1|^2+|z_2|^2$ directement à partir de la somme $S$ et du produit $P$, car $|z_1|^2+|z_2|^2\\neq|z_1+z_2|^2-2|z_1z_2|$ en général. Ici, cette formule donnerait $13-2\\sqrt{50}$, valeur fausse. Il faut donc calculer les racines explicitement.\n\nRéponse : **B**",
+ "option": 1,
+ "reponse": "15",
+ "valeur_numerique": 15,
+ "confiance": 0.98,
+ "_jetons_sortie": 1176
+}

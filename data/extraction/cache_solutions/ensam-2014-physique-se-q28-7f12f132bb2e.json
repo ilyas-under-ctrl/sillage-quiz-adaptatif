@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Comportement de la bobine en régime permanent.** Le courant est alors constant, donc $\\frac{di_2}{dt}=0$. La tension aux bornes de la bobine vaut $u_2 = L_1\\frac{di_2}{dt} + r\\,i_2$. Comme $r = 0$, on obtient $u_2 = 0$ : la bobine se comporte comme un fil, c'est-à-dire un court-circuit.\n\n**Étape 2 – Conséquence sur la branche de $R_2$.** $R_2$ est en parallèle avec ce court-circuit. La tension à ses bornes est donc nulle et $i_3 = \\frac{u_2}{R_2} = 0$ : $R_2$ est court-circuitée. Formellement, $R_2 \\parallel 0 = \\frac{R_2\\times 0}{R_2+0} = 0$.\n\n**Étape 3 – Résistance équivalente vue par le générateur.** Il reste $R_1$ en série avec un ensemble de résistance nulle :\n$$R_{eq} = R_1 + (R_2\\parallel 0) = R_1 = 10\\ \\Omega$$\n\n**Vérification.** En régime permanent, $i_1 = i_2 = \\frac{E}{R_1}$ et $i_3 = 0$, ce qui est cohérent.\n\n**Piège à éviter :** répondre $R_1 + R_2 = 20\\ \\Omega$ ou $R_1 + \\frac{R_2}{2} = 15\\ \\Omega$, en oubliant que la bobine idéale court-circuite $R_2$.",
+ "option": null,
+ "reponse": "R_{eq}=R_1=10\\ \\Omega",
+ "valeur_numerique": 10,
+ "confiance": 0.88,
+ "_jetons_sortie": 728
+}

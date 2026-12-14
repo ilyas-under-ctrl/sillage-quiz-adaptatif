@@ -1,0 +1,50 @@
+{
+ "type_exercice": "Association de condensateurs série-parallèle avec conditions initiales",
+ "astuces": [
+  {
+   "nom": "Même courant dans la branche série",
+   "description": "Dans une branche série, le même courant traverse chaque élément, ce qui impose l'égalité des variations de charge et donc des produits capacité × dérivée de tension.",
+   "role": "cle",
+   "etape": "Étape 1 : écriture de i = C du1/dt = 2C du2/dt"
+  },
+  {
+   "nom": "Intégration avec conditions initiales",
+   "description": "Intégrer une relation entre dérivées de tensions entre 0 et t, en tenant compte des valeurs initiales des tensions pour fixer la constante d'intégration.",
+   "role": "routine",
+   "etape": "Étape 2 : intégration pour obtenir u1 = 2u2 − 5"
+  },
+  {
+   "nom": "Loi d'additivité des tensions",
+   "description": "Dans une maille, la tension globale est la somme des tensions aux bornes des éléments en série.",
+   "role": "routine",
+   "etape": "Étape 3 : U = u1 + u2, donc u2 = U − u1"
+  },
+  {
+   "nom": "Élimination d'une inconnue par substitution",
+   "description": "Remplacer une variable par son expression issue d'une autre relation pour obtenir une équation ne contenant qu'une seule inconnue, puis l'isoler.",
+   "role": "routine",
+   "etape": "Étape 4 : substitution de u2 pour obtenir 3u1 = 2U − 5"
+  },
+  {
+   "nom": "Identification par comparaison de forme affine",
+   "description": "Ramener l'expression obtenue à la forme imposée par l'énoncé pour lire directement les coefficients recherchés.",
+   "role": "routine",
+   "etape": "Étape 5 : identification de λ et γ"
+  },
+  {
+   "nom": "Vérification par valeurs initiales",
+   "description": "Contrôler le résultat en l'évaluant à l'instant initial et en le comparant aux données de l'énoncé.",
+   "role": "routine",
+   "etape": "Vérification à t = 0"
+  }
+ ],
+ "prerequis": [
+  "Condensateur : relation i = C du/dt",
+  "Association de condensateurs en série et en parallèle",
+  "Loi des mailles (additivité des tensions)",
+  "Conditions initiales",
+  "Intégration d'une équation différentielle simple"
+ ],
+ "piege": "Oublier les conditions initiales et écrire u1 = (2/3)U, alors que les condensateurs sont déjà chargés à t = 0 (γ n'est pas nul).",
+ "_jetons_sortie": 850
+}

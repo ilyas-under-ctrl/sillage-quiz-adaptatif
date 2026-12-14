@@ -1,0 +1,50 @@
+{
+ "type_exercice": "Système poulies et câble inextensible, accélération par théorème de l'énergie cinétique",
+ "astuces": [
+  {
+   "nom": "Liaison cinématique du câble",
+   "description": "Un câble inextensible impose une relation linéaire entre les positions des solides qu'il relie ; on la dérive pour relier les vitesses puis les accélérations.",
+   "role": "cle",
+   "etape": "Étape 1 : relation x1+2x2=cte, dérivée deux fois"
+  },
+  {
+   "nom": "Condition de roulement sans glissement",
+   "description": "Pour une poulie entraînée par un câble sans glissement, la vitesse périphérique égale la vitesse du brin, ce qui donne la vitesse angulaire.",
+   "role": "routine",
+   "etape": "Étape 2 : ω3 = |ẋ1|/R3"
+  },
+  {
+   "nom": "Énergie cinétique d'un système de solides",
+   "description": "Sommer les énergies cinétiques de translation des masses et de rotation des poulies, exprimées en une seule variable cinématique.",
+   "role": "routine",
+   "etape": "Étape 3 : expression de Ec en ẋ2"
+  },
+  {
+   "nom": "Puissance des poids et liaisons parfaites",
+   "description": "Ne retenir que la puissance des forces dont le travail n'est pas nul ; les réactions d'axes fixes et de liaisons sans glissement ne travaillent pas.",
+   "role": "routine",
+   "etape": "Étape 4 : calcul de la puissance des poids"
+  },
+  {
+   "nom": "Théorème de l'énergie cinétique",
+   "description": "Égaler la dérivée temporelle de l'énergie cinétique à la puissance des forces extérieures, puis simplifier par la vitesse non nulle pour isoler l'accélération.",
+   "role": "cle",
+   "etape": "Étape 5 : dEc/dt = P puis simplification par ẋ2"
+  },
+  {
+   "nom": "Interprétation du signe de l'accélération",
+   "description": "Discuter le signe de l'accélération obtenue pour déduire le sens du mouvement selon les valeurs relatives des masses.",
+   "role": "routine",
+   "etape": "Étape 6 : signe de γ selon m2 et 2m1"
+  }
+ ],
+ "prerequis": [
+  "Liaison cinématique par câble inextensible",
+  "Vitesse angulaire et roulement sans glissement",
+  "Énergie cinétique de translation et de rotation",
+  "Puissance des forces et travail des poids",
+  "Théorème de l'énergie cinétique"
+ ],
+ "piege": "Oublier que la masse m1 se déplace à la vitesse double de la poulie mobile (signe négatif, facteur 2) et que la rotation de la poulie fixe fait intervenir 4I3/R3^2 dans l'énergie cinétique.",
+ "_jetons_sortie": 933
+}

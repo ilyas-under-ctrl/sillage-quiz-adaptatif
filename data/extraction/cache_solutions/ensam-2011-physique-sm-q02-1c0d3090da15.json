@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Système et forces.** On étudie le système {ascenseur + charge}, de masse $M+m$. Il subit trois forces :\n- son poids $(M+m)g$, vers le bas ;\n- la traction $T$ du moteur, vers le haut ;\n- le frottement $f$, vers le bas, car il s'oppose à la montée.\n\n**Étape 2 – Deuxième loi de Newton** (projection sur un axe vertical orienté vers le haut) :\n$$T-(M+m)g-f=(M+m)\\gamma$$\n$$\\Rightarrow\\ T=(M+m)(g+\\gamma)+f$$\n\n**Étape 3 – Puissance du moteur.** La force $T$ est colinéaire à la vitesse et de même sens. On a donc $P_2=T\\,v$, soit :\n$$P_2=\\big[(M+m)(g+\\gamma)+f\\big]\\,v$$\n\n**Étape 4 – Vitesse à $t=2\\ \\mathrm{s}$.** Le mouvement est uniformément accéléré avec un départ à vitesse nulle :\n$$v=\\gamma t=0{,}8\\times 2=1{,}6\\ \\mathrm{m/s}$$\n\n**Étape 5 – Valeur de la traction :**\n$$T=1800\\times(10+0{,}8)+4000=19\\,440+4000=23\\,440\\ \\mathrm{N}$$\n\n**Étape 6 – Application numérique :**\n$$P_2=23\\,440\\times 1{,}6=37\\,504\\ \\mathrm{W}\\approx 37{,}5\\ \\mathrm{kW}$$\n\n**Remarque :** la puissance n'est pas constante. Elle augmente proportionnellement à $v$, donc au temps.",
+ "option": null,
+ "reponse": "P_2=\\big[(M+m)(g+\\gamma)+f\\big]v\\approx 3{,}75\\times 10^{4}\\ \\mathrm{W}",
+ "valeur_numerique": 37504,
+ "confiance": 0.93,
+ "_jetons_sortie": 860
+}

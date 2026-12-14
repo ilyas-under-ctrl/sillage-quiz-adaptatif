@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Limite d'un taux d'accroissement en 1 (forme indéterminée 0/0) avec somme de puissances",
+ "astuces": [
+  {
+   "nom": "Regroupement en différences de puissances",
+   "description": "Écrire une constante comme somme de termes égaux à 1 pour regrouper l'expression en une somme de différences de la forme x^j − 1.",
+   "role": "routine",
+   "etape": "Étape 1 : réécriture de −k sous forme de somme de k fois 1 pour former des termes a_n^j − 1."
+  },
+  {
+   "nom": "Factorisation de x^j − 1",
+   "description": "Utiliser l'identité x^j − 1 = (x − 1)(1 + x + ... + x^{j−1}) pour faire apparaître le facteur qui s'annule au dénominateur.",
+   "role": "cle",
+   "etape": "Étape 2 : division de a_n^j − 1 par a_n − 1."
+  },
+  {
+   "nom": "Passage à la limite par sommes de termes",
+   "description": "Lorsque la limite d'un terme est connue et que la somme est finie, la limite de la somme est la somme des limites ; chaque somme géométrique tend vers le nombre de ses termes.",
+   "role": "routine",
+   "etape": "Étape 3 et 4 : limite de chaque quotient égale à j, puis somme finie."
+  },
+  {
+   "nom": "Interprétation comme dérivée",
+   "description": "Reconnaître un taux d'accroissement en un point comme la dérivée de la fonction en ce point, ce qui permet de vérifier le résultat par calcul de dérivée.",
+   "role": "routine",
+   "etape": "Vérification finale : identification à f'(1) pour f(x) = x + ... + x^k."
+  }
+ ],
+ "prerequis": [
+  "Limite d'une suite",
+  "Limite d'une somme finie",
+  "Factorisation de x^n − 1",
+  "Somme des entiers",
+  "Nombre dérivé et taux d'accroissement"
+ ],
+ "piege": "Ne pas oublier de justifier la division par a_n − 1 par l'hypothèse a_n ≠ 1, puis d'appliquer la limite terme à terme sur une somme à nombre fixe de termes (k fixé).",
+ "_jetons_sortie": 736
+}

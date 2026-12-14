@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Hauteur BC=6 m prise pour y_C, sans soustraire OA",
+   "categorie": "lecture_enonce",
+   "retour": "Le repère a son origine en $O$, pas au sol : l'ordonnée de $C$ se mesure depuis $O$. Retranche la hauteur $OA$ à $BC$ avant d'utiliser $\\tan\\alpha = \\frac{2y_C}{x_C}$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Facteur 2 oublié : tan α = y_C/x_C utilisé",
+   "categorie": "formule",
+   "retour": "Au sommet, $y_S = \\frac{v_0^2\\sin^2\\alpha}{2g_0}$ et $x_S = \\frac{v_0^2\\sin\\alpha\\cos\\alpha}{g_0}$ : le rapport $\\frac{y_S}{x_S}$ contient un facteur $\\frac12$. Refais le calcul en gardant ce $\\frac12$ de l'équation $y(t)$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Facteur 1/2 appliqué à l'envers : tan α = y_C/(2x_C)",
+   "categorie": "formule",
+   "retour": "Tu as placé le facteur 2 au mauvais endroit. Écris $\\frac{y_S}{x_S}$ avec $y_S=\\frac{v_0^2\\sin^2\\alpha}{2g_0}$ et $x_S=\\frac{v_0^2\\sin\\alpha\\cos\\alpha}{g_0}$, puis isole $\\tan\\alpha$ pas à pas.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 594
+}

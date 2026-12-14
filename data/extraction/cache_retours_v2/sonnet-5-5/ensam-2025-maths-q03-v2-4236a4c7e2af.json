@@ -1,0 +1,14 @@
+{
+ "options": {
+  "A": {
+   "retour": "Ton $+1$ dans l'argument de $h$ vient d'une substitution incomplète : quand tu appliques $g'(t)=h(t-1)$ au point $t=x+1$, il faut remplacer $t$ partout dans le membre de droite. Refais cette substitution en écrivant chaque étape."
+  },
+  "D": {
+   "retour": "Ton facteur $4$ correspond à la dérivée seconde de la fonction $x\\mapsto f(2x)$, or l'énoncé demande $f''$ évaluée au point $2x$. Distingue bien ces deux objets : établis d'abord l'expression de $f''(x)$, puis pense à ce que signifie l'évaluer en $2x$."
+  },
+  "E": {
+   "retour": "Cette option ne correspond à aucune erreur de calcul : l'énoncé permet bien d'obtenir une expression explicite. Dérive la première relation, puis exploite la seconde en un point bien choisi, et vérifie ton résultat."
+  }
+ },
+ "_jetons_sortie": 350
+}

@@ -1,0 +1,25 @@
+{
+ "options": {
+  "0": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Calcule $q$ avec $(q-1)^2=0$, puis additionne bien $q$ et $r$."
+  },
+  "2": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  },
+  "3": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  },
+  "4": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "donnent $(q-1)^2v_0=0$ : en supposant la suite non nulle, $q$ et $r$ sont bien déterminés."
+  }
+ },
+ "_jetons_sortie": 203
+}

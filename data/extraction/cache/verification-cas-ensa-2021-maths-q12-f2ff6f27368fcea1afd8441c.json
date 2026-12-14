@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx=Symbol('x')\nn=Symbol('n', positive=True)\nfp=2*x+3*x**2*cos(1/x)+x*sin(1/x)\nq=simplify(fp/x)\n# suite 1: x=1/(n*pi)\nl1=limit(q.subs(x,1/(n*pi)),n,oo)\n# suite 2: x=2/((4n+1)pi)\nl2=limit(q.subs(x,2/((4*n+1)*pi)),n,oo)\ndiff_ok = simplify(l1-l2)==0\nif diff_ok:\n    option=0\nelse:\n    option=3\nreponse=option\n",
+ "remarque": "Le taux (f'(h)-f'(0))/h = 2+3h cos(1/h)+sin(1/h) n'a pas de limite en 0, donc f n'est pas deux fois dérivable en 0."
+}

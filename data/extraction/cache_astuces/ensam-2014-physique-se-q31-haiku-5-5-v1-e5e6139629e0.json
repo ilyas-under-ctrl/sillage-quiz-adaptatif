@@ -1,0 +1,50 @@
+{
+ "type_exercice": "Deux mobiles en chute libre, rencontre et condition sur les vitesses",
+ "astuces": [
+  {
+   "nom": "Mise en équations horaires",
+   "description": "Écrire la position et la vitesse de chaque mobile en chute libre sur un axe orienté, avec la position initiale et la vitesse initiale de chacun.",
+   "role": "routine",
+   "etape": "1. Équations horaires"
+  },
+  {
+   "nom": "Instant de rencontre par égalité des positions",
+   "description": "Traduire une collision par l'égalité des positions des deux mobiles à un même instant, puis en tirer l'instant de rencontre.",
+   "role": "cle",
+   "etape": "2. Instant de la collision"
+  },
+  {
+   "nom": "Traduction d'une relation entre vitesses",
+   "description": "Remplacer les vitesses par leurs expressions en fonction du temps pour transformer une condition sur les vitesses en équation d'inconnue temporelle.",
+   "role": "routine",
+   "etape": "3. Condition sur les vitesses"
+  },
+  {
+   "nom": "Égalisation de deux expressions du même temps",
+   "description": "Lorsqu'une inconnue est obtenue de deux façons différentes, égaliser les deux expressions pour en déduire une grandeur restante.",
+   "role": "cle",
+   "etape": "4. Vitesse initiale"
+  },
+  {
+   "nom": "Substitution dans la position",
+   "description": "Reporter l'instant trouvé dans l'équation horaire de position pour exprimer une hauteur en fonction des autres données.",
+   "role": "routine",
+   "etape": "5. Hauteur de la collision"
+  },
+  {
+   "nom": "Analyse dimensionnelle des propositions",
+   "description": "Vérifier l'homogénéité de chaque expression proposée pour éliminer rapidement les réponses incorrectes.",
+   "role": "routine",
+   "etape": "7. Options écartées"
+  }
+ ],
+ "prerequis": [
+  "Chute libre",
+  "Équations horaires du mouvement uniformément accéléré",
+  "Vitesse instantanée",
+  "Rencontre de deux mobiles",
+  "Analyse dimensionnelle"
+ ],
+ "piege": "Oublier que la balle B change de sens à son sommet et vérifier le cas où elle redescend, ou ne pas contrôler l'homogénéité des propositions.",
+ "_jetons_sortie": 762
+}

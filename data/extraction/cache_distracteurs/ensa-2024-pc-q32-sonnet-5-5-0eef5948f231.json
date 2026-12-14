@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Énergie prise à t=0 (condensateur déchargé) au lieu de l'état final",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as considéré le condensateur déchargé, comme à l'instant initial. Ici l'énergie demandée correspond à la fin de la charge : lis la tension finale sur la courbe et utilise $W=\\frac{1}{2}Cu^2$.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Capacité prise égale à 1 F au lieu de 1 µF",
+   "categorie": "unite",
+   "retour": "Tu as utilisé $C=1\\ \\mathrm{F}$ : vérifie l'unité de la capacité. Convertis $\\mu\\mathrm{F}$ en farads ($10^{-6}$) avant de calculer $\\frac{1}{2}Cu^2$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Conversion fausse de µF en F (10^-3 au lieu de 10^-6)",
+   "categorie": "unite",
+   "retour": "Tu as converti $1\\ \\mu\\mathrm{F}$ avec le mauvais exposant, $10^{-3}$ au lieu de $10^{-6}$. Rappelle-toi que « micro » vaut $10^{-6}$, puis refais $W=\\frac{1}{2}Cu^2$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 491
+}

@@ -1,0 +1,4 @@
+{
+ "programme": "n = Symbol('n', integer=True, positive=True)\nk = Symbol('k', integer=True, positive=True)\ns = summation(1/(k*(k+1)*(k+2)), (k, 1, n))\nreponse = limit(s, n, oo)\noption = 1 if reponse == Rational(1, 4) else 4",
+ "remarque": "La somme télescopique vaut 1/4 - 1/(2(n+1)(n+2)), de limite 1/4, ce qui correspond à l'option 1."
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "1) Pour un pendule de torsion de constante $C$ et de moment d'inertie $J$, l'équation $J\\ddot\\theta + C\\theta = 0$ donne la période $T = 2\\pi\\sqrt{\\dfrac{J}{C}}$.\n\n2) Sans surcharges : $T_1 = 2\\pi\\sqrt{\\dfrac{J}{C}}$.\n\n3) Avec surcharges : chaque masse ponctuelle est à $d = \\dfrac{L}{2} = 0{,}5\\ \\mathrm{m}$ de l'axe. Le moment d'inertie ajouté vaut $$J' = 2m\\left(\\frac{L}{2}\\right)^2 = 2\\times 0{,}05\\times 0{,}25 = 2{,}5\\times10^{-2}\\ \\mathrm{kg\\cdot m^2}.$$ On a alors $T_2 = 2\\pi\\sqrt{\\dfrac{J+J'}{C}}$.\n\n4) Le rapport élimine $C$ : $$\\frac{T_2^2}{T_1^2} = \\frac{J+J'}{J} \\quad\\Rightarrow\\quad J = \\frac{J'}{\\dfrac{T_2^2}{T_1^2}-1} = \\frac{J'\\,T_1^2}{T_2^2-T_1^2}.$$\n\n5) Application numérique : $T_1^2 = 2{,}690\\ \\mathrm{s^2}$ et $T_2^2 = 5{,}856\\ \\mathrm{s^2}$. $$J = \\frac{2{,}5\\times10^{-2}\\times 2{,}690}{5{,}856-2{,}690} \\approx 2{,}12\\times10^{-2}\\ \\mathrm{kg\\cdot m^2}.$$\n\n6) Pièges écartés : oublier le facteur 2 (deux masses) ou prendre $d = L$ au lieu de $L/2$ conduit à des valeurs fausses.\n\nRéponse : A",
+ "option": 0,
+ "reponse": "J \\approx 2{,}12\\times10^{-2}\\ \\mathrm{kg\\cdot m^2}",
+ "valeur_numerique": 0.0212,
+ "confiance": 0.96,
+ "_jetons_sortie": 959
+}

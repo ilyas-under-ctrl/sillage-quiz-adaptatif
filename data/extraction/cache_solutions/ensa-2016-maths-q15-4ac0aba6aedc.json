@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : forme indéterminée.** Quand $x\\to+\\infty$, $\\frac{x-1}{x+3}\\to 1$ et l'exposant $x+2\\to+\\infty$. On est donc face à une forme indéterminée $1^{\\infty}$.\n\n**Étape 2 : écriture exponentielle.** Pour $x>1$, la base est strictement positive, donc\n$$\\left(\\frac{x-1}{x+3}\\right)^{x+2}=\\exp\\left[(x+2)\\ln\\left(1-\\frac{4}{x+3}\\right)\\right],$$\ncar $\\frac{x-1}{x+3}=1-\\frac{4}{x+3}$.\n\n**Étape 3 : limite usuelle.** On pose $u=\\frac{4}{x+3}\\to 0$. On utilise $\\lim_{u\\to0}\\frac{\\ln(1-u)}{u}=-1$ :\n$$(x+2)\\ln\\left(1-\\frac{4}{x+3}\\right)=\\frac{4(x+2)}{x+3}\\cdot\\frac{\\ln(1-u)}{u}.$$\n\n**Étape 4 : calcul de l'exposant.** On a $\\frac{4(x+2)}{x+3}\\to 4$, donc l'exposant tend vers $4\\times(-1)=-4$.\n\n**Étape 5 : conclusion.** Par continuité de la fonction exponentielle, la limite vaut $e^{-4}$.\n\nRéponse : **B**.\n\n**Pièges à éviter :**\n- Conclure $1$ (option A) parce que la base tend vers $1$ : c'est l'erreur classique, car $1^{\\infty}$ est une forme indéterminée.\n- Conclure $0$ (option D) en pensant que la base est inférieure à $1$ : la base tend vers $1$, pas vers une valeur fixe strictement inférieure à $1$, donc cet argument ne s'applique pas.",
+ "option": 1,
+ "reponse": "e^{-4}",
+ "valeur_numerique": 0.0183,
+ "confiance": 0.99,
+ "_jetons_sortie": 768
+}

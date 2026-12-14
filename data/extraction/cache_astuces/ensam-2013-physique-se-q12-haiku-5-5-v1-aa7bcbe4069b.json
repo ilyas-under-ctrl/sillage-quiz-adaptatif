@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Système poulies mobile et fixe, câble inextensible, relation de liaison des vitesses",
+ "astuces": [
+  {
+   "nom": "Relation de liaison par câble inextensible",
+   "description": "Écrire la longueur du câble comme une constante en fonction des positions, puis dériver pour relier les vitesses (et accélérations) des différents solides.",
+   "role": "cle",
+   "etape": "Écriture de L = x1 + 2x2 + C constante et dérivation donnant v1 = -2v2"
+  },
+  {
+   "nom": "Intégration d'un mouvement uniformément accéléré",
+   "description": "Lorsque l'accélération est constante et les conditions initiales connues, intégrer une fois pour la vitesse puis une fois pour la position.",
+   "role": "routine",
+   "etape": "Obtention de v2(t), x2(t), v1(t), x1(t) à partir de a2 = γ et a1 = -2γ"
+  },
+  {
+   "nom": "Vérification par invariant de liaison",
+   "description": "Contrôler que la combinaison issue de la contrainte (position pondérée) reste constante au cours du mouvement, pour valider les expressions obtenues.",
+   "role": "routine",
+   "etape": "Vérification que x1 + 2x2 = x01 + 2x02 est constant"
+  }
+ ],
+ "prerequis": [
+  "Dérivée et vitesse, accélération",
+  "Mouvement rectiligne uniformément varié",
+  "Contrainte de câble inextensible",
+  "Conditions initiales et primitives"
+ ],
+ "piege": "Oublier que la poulie mobile entraîne le câble à vitesse double : la masse m1 a une vitesse égale à -2 fois celle de O2, et non la même valeur.",
+ "_jetons_sortie": 568
+}

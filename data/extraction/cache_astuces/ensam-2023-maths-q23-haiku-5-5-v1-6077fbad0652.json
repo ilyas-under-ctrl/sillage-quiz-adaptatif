@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Plan tangent à une sphère en un point de la sphère",
+ "astuces": [
+  {
+   "nom": "Forme canonique de la sphère",
+   "description": "Compléter les carrés dans l'équation cartésienne d'une sphère pour identifier son centre et son rayon.",
+   "role": "routine",
+   "etape": "Étape 1 : passage à $x^2+(y-1)^2+(z-1)^2=2$"
+  },
+  {
+   "nom": "Appartenance d'un point à une surface",
+   "description": "Vérifier qu'un point donné satisfait l'équation de la surface pour s'assurer qu'il lui appartient.",
+   "role": "routine",
+   "etape": "Étape 2 : substitution de $O$ dans l'équation de $S$"
+  },
+  {
+   "nom": "Plan tangent orthogonal au rayon",
+   "description": "Le plan tangent à une sphère en un point est orthogonal au rayon issu du centre jusqu'à ce point, ce rayon fournit donc un vecteur normal.",
+   "role": "cle",
+   "etape": "Étape 3 : choix du vecteur normal $\\vec n$ via $\\overrightarrow{\\Omega O}$"
+  },
+  {
+   "nom": "Équation cartésienne d'un plan par produit scalaire",
+   "description": "Un point M appartient au plan de vecteur normal n passant par un point A si et seulement si le vecteur AM est orthogonal à n, ce qui donne une équation linéaire.",
+   "role": "routine",
+   "etape": "Étape 4 : écriture de $\\overrightarrow{OM}\\cdot\\vec n=0$"
+  },
+  {
+   "nom": "Test de tangence par distance",
+   "description": "Un plan est tangent à une sphère si la distance du centre au plan est égale au rayon.",
+   "role": "routine",
+   "etape": "Vérification finale : calcul de la distance de $\\Omega$ au plan"
+  }
+ ],
+ "prerequis": [
+  "Équation cartésienne de la sphère",
+  "Forme canonique et centre-rayon",
+  "Produit scalaire et orthogonalité",
+  "Équation cartésienne d'un plan",
+  "Distance d'un point à un plan"
+ ],
+ "piege": "Confondre le centre de la sphère avec l'origine du repère et prendre le vecteur OM comme normal au lieu de utiliser le rayon ΩO.",
+ "_jetons_sortie": 777
+}

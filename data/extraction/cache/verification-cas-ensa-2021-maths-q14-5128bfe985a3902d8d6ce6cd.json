@@ -1,0 +1,4 @@
+{
+ "programme": "x=Symbol('x')\nal=Symbol('alpha',positive=True)\n# exemple concret f(x)=exp(x-3/2) avec alpha=3\nI=integrate(1/(1+exp(x-Rational(3,2))),(x,0,3))\nrapport=simplify(I/3)\nreponse=al*rapport\noption=0\n",
+ "remarque": "Par le changement de variable x→α−x, 2I=α, donc I=α/2 ; vérifié sur l'exemple f(x)=exp(x−α/2)."
+}

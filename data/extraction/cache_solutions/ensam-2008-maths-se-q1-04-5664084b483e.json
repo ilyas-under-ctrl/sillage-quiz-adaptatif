@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Calcul de $u_n$.** On pose $x=\\ln t$, donc $dx=\\frac{dt}{t}$. Les bornes $t=1$ et $t=2$ deviennent $x=0$ et $x=\\ln 2$ :\n$$u_n=\\int_0^{\\ln 2}x^n\\,dx=\\frac{(\\ln 2)^{n+1}}{n+1}.$$\n\n**Étape 2 — Signe de $u_n$.** Pour tout $n$, $u_n>0$, car $\\ln 2>0$. On peut donc comparer $u_{n+1}$ et $u_n$ à l'aide de leur quotient :\n$$\\frac{u_{n+1}}{u_n}=\\ln 2\\cdot\\frac{n+1}{n+2}.$$\n\n**Étape 3 — Conclusion.** On a $0<\\ln 2<1$ et $\\frac{n+1}{n+2}<1$. Le quotient est donc strictement inférieur à $1$, d'où $u_{n+1}<u_n$.\n\n**Autre méthode, sans calcul de $u_n$.** Pour $t\\in[1,2]$, on a $0\\le\\ln t\\le\\ln 2<1$. Donc $(\\ln t)^{n+1}\\le(\\ln t)^n$. En intégrant cette inégalité entre $1$ et $2$, on obtient $u_{n+1}\\le u_n$. L'inégalité est stricte, car les deux fonctions continues ne sont pas égales sur $]1,2]$.\n\n**Conclusion.** Oui, la suite $(u_n)$ est monotone : elle est strictement décroissante. De plus, elle tend vers $0$.",
+ "option": null,
+ "reponse": "\\text{Oui : } u_n=\\frac{(\\ln 2)^{n+1}}{n+1}\\text{, la suite est strictement décroissante}",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 789
+}

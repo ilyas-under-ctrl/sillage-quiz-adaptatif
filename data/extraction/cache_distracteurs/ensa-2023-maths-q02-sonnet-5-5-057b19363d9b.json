@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Croit que le déplacement du chiffre décale le reste de 1",
+   "categorie": "raisonnement",
+   "retour": "Tu supposes que déplacer le chiffre change le reste, sans le justifier. Comme $10\\equiv 1 \\pmod 9$, regarde ce que devient la somme des chiffres de $y$ par rapport à celle de $x$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Reste obtenu en confondant la position décalée avec un reste",
+   "categorie": "notion",
+   "retour": "Le décalage du chiffre ne produit pas un reste de ce type. Utilise le fait qu'un nombre est congru à la somme de ses chiffres modulo 9 : que deviennent ces chiffres dans $y$ ?",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Confond avec la divisibilité par 3 ou ajoute un reste arbitraire",
+   "categorie": "notion",
+   "retour": "Aucune erreur courante ne mène naturellement à cette valeur : refais le raisonnement pas à pas. Compare la somme des chiffres de $x$ et celle de $y$, puis conclus modulo 9.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 419
+}

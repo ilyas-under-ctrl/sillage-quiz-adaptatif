@@ -1,0 +1,4 @@
+{
+ "programme": "a = 2\nb = -1 + I*sqrt(3)\nc = -1 - I*sqrt(3)\nz = simplify((c - a)/(b - a))\nz = simplify(expand_complex(z))\nr = simplify(Abs(z))\ntheta = simplify(arg(z))\nreponse = (r, theta)",
+ "remarque": "z = cos(π/3)+i sin(π/3) = e^{iπ/3}, donc module 1 et θ = π/3."
+}

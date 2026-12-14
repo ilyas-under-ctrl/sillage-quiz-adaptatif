@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Domaine.** La racine carrée est définie si $2(x+1)\\ge 0$, c'est-à-dire si $x\\ge -1$.\n\n**Étape 2 — Cas $-1\\le x<0$.** On a $\\sqrt{2(x+1)}\\ge 0>x$. L'inéquation est donc toujours vraie. Par exemple, pour $x=-1$, on obtient $0>-1$. Tout l'intervalle $[-1,0[$ est solution.\n\n**Étape 3 — Cas $x\\ge 0$.** Les deux membres sont positifs. La fonction carré est croissante sur $\\mathbb{R}_+$, donc l'inéquation équivaut à $2x+2>x^2$, c'est-à-dire $x^2-2x-2<0$.\n\n**Étape 4 — Signe du trinôme.** On calcule $\\Delta=4+8=12$. Les racines sont $x=\\dfrac{2\\pm 2\\sqrt3}{2}=1\\pm\\sqrt3$. Le coefficient de $x^2$ est positif, donc le trinôme est strictement négatif entre ses racines : $1-\\sqrt3<x<1+\\sqrt3$. Avec la condition $x\\ge 0$, on garde $0\\le x<1+\\sqrt3$.\n\n**Étape 5 — Conclusion.** On réunit les deux cas : $S=[-1,0[\\,\\cup\\,[0,1+\\sqrt3[$, soit\n$$S=[-1\\,;\\,1+\\sqrt3[$$\n\n**Piège classique :** élever au carré sans distinguer le signe de $x$. On obtiendrait alors $]1-\\sqrt3,1+\\sqrt3[$, et on oublierait l'intervalle $[-1,1-\\sqrt3]$, qui est pourtant solution.",
+ "option": null,
+ "reponse": "S=[-1\\,;\\,1+\\sqrt{3}[",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 858
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : décomposition.** Pour tout $k \\in \\mathbb{N}^*$, on utilise $\\frac{1}{k(k+1)} = \\frac{1}{k} - \\frac{1}{k+1}$. Donc :\n$$u_n = \\sum_{k=1}^{n} \\left(\\frac{1}{k} - \\frac{1}{k+1}\\right).$$\n\n**Étape 2 : somme télescopique.** En écrivant les termes, ils se simplifient deux à deux :\n$$u_n = \\left(1 - \\frac{1}{2}\\right) + \\left(\\frac{1}{2} - \\frac{1}{3}\\right) + \\cdots + \\left(\\frac{1}{n} - \\frac{1}{n+1}\\right).$$\nIl ne reste que le premier et le dernier terme :\n$$u_n = 1 - \\frac{1}{n+1}.$$\n\n**Étape 3 : passage à la limite.** Comme $\\lim_{n\\to+\\infty} \\frac{1}{n+1} = 0$, on obtient :\n$$\\lim_{n\\to+\\infty} u_n = 1.$$",
+ "option": null,
+ "reponse": "1",
+ "valeur_numerique": 1,
+ "confiance": 0.99,
+ "_jetons_sortie": 465
+}

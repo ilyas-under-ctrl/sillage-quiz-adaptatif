@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Analyse dimensionnelle d'une loi de force",
+ "astuces": [
+  {
+   "nom": "Analyse dimensionnelle par quotient",
+   "description": "Isoler la constante inconnue dans la loi physique, puis calculer son unité comme le quotient des unités de chaque membre.",
+   "role": "cle",
+   "etape": "Étape 1 : écrire α = F / v²"
+  },
+  {
+   "nom": "Unité de la force via la deuxième loi de Newton",
+   "description": "Retrouver l'unité d'une force à partir de F = m·a, soit kg·m·s⁻² (le newton).",
+   "role": "routine",
+   "etape": "Étape 2 : déterminer [F] = N = kg·m·s⁻²"
+  },
+  {
+   "nom": "Puissance d'une unité composée",
+   "description": "Élever une unité au carré en appliquant l'exposant à chaque unité de base du produit.",
+   "role": "routine",
+   "etape": "Étape 3 : calculer [v²] = m²·s⁻²"
+  },
+  {
+   "nom": "Simplification des puissances d'unités",
+   "description": "Diviser les unités en soustrayant les exposants des unités de base identiques.",
+   "role": "routine",
+   "etape": "Étape 4 : simplifier kg·m·s⁻² / m²·s⁻² pour obtenir kg·m⁻¹"
+  }
+ ],
+ "prerequis": [
+  "Deuxième loi de Newton",
+  "Unités du système international",
+  "Analyse dimensionnelle",
+  "Puissances et simplification d'unités"
+ ],
+ "piege": "Oublier de simplifier les s⁻² (qui disparaissent au quotient) ou inverser l'exposant du mètre, ce qui conduit à écarter la bonne unité kg·m⁻¹.",
+ "_jetons_sortie": 583
+}

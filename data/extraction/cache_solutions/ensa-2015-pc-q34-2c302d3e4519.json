@@ -1,0 +1,8 @@
+{
+ "solution": "1. On lit l'oscillogramme avec la sensibilité verticale de $2\\ \\mathrm{V/div}$ (l'énoncé inverse les deux réglages). Le premier maximum est à environ 3 divisions : $U_{m1}\\approx 6\\ \\mathrm{V}$, ce qui correspond bien à la tension de charge.\n\n2. Le maximum suivant, une pseudo-période $T$ plus tard, est à environ 2,5 divisions : $U_{m2}\\approx 5\\ \\mathrm{V}$. Cette lecture est approximative, à 0,1 division près.\n\n3. Quand $u_C$ est maximale, $i=0$ et toute l'énergie est stockée dans le condensateur : $\\mathcal{E}=\\frac{1}{2}CU_m^2$.\n\n4. Le pourcentage d'énergie perdue en une période vaut donc :\n$$\\frac{\\Delta \\mathcal{E}}{\\mathcal{E}_1}=1-\\left(\\frac{U_{m2}}{U_{m1}}\\right)^2=1-\\left(\\frac{5}{6}\\right)^2\\approx 0{,}31=31\\ \\%$$\n\n5. Cette valeur est comprise entre $30\\ \\%$ et $34\\ \\%$. Le résultat est sensible à la lecture du graphe : si l'on lit 4,8 V au lieu de 5 V, on trouve 36 %.\n\n6. Pour écarter les autres options :\n- C et D (60 % et plus) supposeraient un amortissement beaucoup plus fort que celui observé.\n- B correspondrait à $U_{m2}\\approx 4{,}8\\ \\mathrm{V}$, ce qui est un peu bas par rapport à la lecture.\n- Piège classique : oublier le carré. Le rapport des tensions seul ($1-5/6\\approx 17\\ \\%$) ne donne pas la perte d'énergie.\n\nRéponse : A",
+ "option": 0,
+ "reponse": "1-\\left(\\frac{5}{6}\\right)^2\\approx 31\\%",
+ "valeur_numerique": 31,
+ "confiance": 0.6,
+ "_jetons_sortie": 1443
+}

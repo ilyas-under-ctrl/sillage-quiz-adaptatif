@@ -1,0 +1,11 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Signe global ignoré : on ne retient que la forme (2x+3)e^x",
+   "categorie": "signe",
+   "retour": "Tu as reconnu le facteur $(2x+3)e^x$ mais sans contrôler son signe. Le signe moins devant $f$ se propage dans $f'-f$ : refais ce calcul puis compare avec le second membre, par exemple en $x=0$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 159
+}

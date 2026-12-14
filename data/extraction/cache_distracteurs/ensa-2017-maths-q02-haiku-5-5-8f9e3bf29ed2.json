@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "signe moins oublié sur $3ab(a-b)$ ou erreur de signe dans l'identité",
+   "categorie": "signe",
+   "retour": "Reprends l'identité $(a-b)^3=a^3-b^3-3ab(a-b)$ : le terme $-3ab(a-b)$ doit être compté avec son signe. Si tu obtiens $X^3=-3X$ ou $X^3=4+3X$ au lieu de $X^3+3X-4=0$, refais le développement pas à pas.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "racine $X=2$ tirée sans vérifier dans $X^3+3X-4=0$",
+   "categorie": "raisonnement",
+   "retour": "Une valeur candidate doit vérifier l'équation obtenue : remplace $X$ par $2$ dans $X^3+3X-4$ et regarde si tu trouves $0$. Ensuite, factorise pour être sûr qu'il n'existe pas d'autre racine réelle.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "confusion entre $a^3-b^3=4$ et $X$, ou oubli du produit $ab$ dans l'identité",
+   "categorie": "calcul",
+   "retour": "Vérifie d'abord le produit $ab$ : $(\\sqrt5+2)(\\sqrt5-2)=5-4$. Puis, dans $X^3=a^3-b^3-3abX$, il faut remplacer $a^3-b^3$ et $ab$ par leurs valeurs ; $X=3$ ne satisfait pas $X^3+3X-4=0$, refais donc la substitution numérique.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 582
+}

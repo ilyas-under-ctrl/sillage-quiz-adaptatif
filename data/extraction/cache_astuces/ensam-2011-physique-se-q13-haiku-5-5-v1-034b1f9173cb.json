@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Oscillateur harmonique horizontal à deux ressorts, équation du mouvement par conservation de l'énergie mécanique",
+ "astuces": [
+  {
+   "nom": "Énergie mécanique en référence au repos",
+   "description": "Écrire l'énergie mécanique comme somme de l'énergie cinétique et des énergies potentielles élastiques, en prenant comme origine la position où les ressorts sont au repos.",
+   "role": "routine",
+   "etape": "Écriture de E_m à la question 1"
+  },
+  {
+   "nom": "Conservation de l'énergie par dérivation",
+   "description": "Si l'énergie mécanique est constante (pas de frottements), sa dérivée par rapport au temps est nulle, ce qui fournit l'équation différentielle du mouvement.",
+   "role": "cle",
+   "etape": "Passage de E_m constante à dE_m/dt = 0 puis à l'équation différentielle"
+  },
+  {
+   "nom": "Simplification par la vitesse non nulle",
+   "description": "Diviser l'équation obtenue par la vitesse, en justifiant qu'elle n'est pas nulle au cours du mouvement, pour obtenir l'équation différentielle du second ordre.",
+   "role": "routine",
+   "etape": "Division par x' pour obtenir x'' + (k1+k2)/m x = 0"
+  },
+  {
+   "nom": "Raideur équivalente de ressorts en parallèle",
+   "description": "Deux ressorts sollicités ensemble par le même déplacement se comportent comme un ressort unique de raideur égale à la somme de leurs raideurs.",
+   "role": "cle",
+   "etape": "Identification de la raideur k1+k2 dans l'équation et la période"
+  },
+  {
+   "nom": "Période d'un oscillateur harmonique",
+   "description": "Pour une équation x'' + ω0² x = 0, la période vaut 2π/ω0 avec ω0 = racine de la raideur sur la masse.",
+   "role": "routine",
+   "etape": "Calcul de T0 = 2π√(m/(k1+k2))"
+  }
+ ],
+ "prerequis": [
+  "Énergie cinétique",
+  "Énergie potentielle élastique",
+  "Conservation de l'énergie mécanique",
+  "Équation différentielle de l'oscillateur harmonique",
+  "Pulsation propre et période",
+  "Association de ressorts en parallèle et en série"
+ ],
+ "piege": "Confondre l'association en parallèle (raideurs qui s'ajoutent, ici k1+k2) avec l'association en série (inverse de la somme des inverses), selon la disposition réelle des ressorts sur la figure.",
+ "_jetons_sortie": 862
+}

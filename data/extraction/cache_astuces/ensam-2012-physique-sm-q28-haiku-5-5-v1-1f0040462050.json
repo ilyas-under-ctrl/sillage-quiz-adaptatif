@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Période propre d'un circuit LC, influence de la capacité",
+ "astuces": [
+  {
+   "nom": "Équation différentielle de l'oscillateur LC",
+   "description": "Écrire la loi des mailles du circuit LC idéal pour obtenir une équation différentielle du second ordre en la charge, de la forme q'' + q/(LC) = 0.",
+   "role": "routine",
+   "etape": "Étape 1 : établissement de l'équation différentielle en q"
+  },
+  {
+   "nom": "Identification de la pulsation propre",
+   "description": "Identifier la pulsation propre à partir de la forme canonique de l'équation d'oscillateur harmonique, puis en déduire la période par T = 2π/ω.",
+   "role": "cle",
+   "etape": "Étape 1 : expression de la période propre T0 = 2π√(LC)"
+  },
+  {
+   "nom": "Étude de variation d'une fonction monotone",
+   "description": "Déterminer le sens de variation d'une grandeur en étudiant la monotonie de la fonction racine carrée, puis conclure sur la dépendance par rapport à un paramètre.",
+   "role": "routine",
+   "etape": "Étape 2 : influence de C sur T0 via la croissance de √C"
+  },
+  {
+   "nom": "Vérification par multiplication du paramètre",
+   "description": "Tester l'effet d'une variation d'un paramètre par un facteur numérique simple pour confirmer le sens de variation d'une grandeur proportionnelle à une racine carrée.",
+   "role": "routine",
+   "etape": "Étape 2 : exemple avec C multiplié par 4"
+  }
+ ],
+ "prerequis": [
+  "Circuit LC idéal",
+  "Loi des mailles",
+  "Oscillateur harmonique",
+  "Pulsation propre et période",
+  "Fonction racine carrée et monotonie"
+ ],
+ "piege": "Confondre la période propre T0 (qui augmente avec C) avec la fréquence propre N0 (qui diminue quand C augmente).",
+ "_jetons_sortie": 655
+}

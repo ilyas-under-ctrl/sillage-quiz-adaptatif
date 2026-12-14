@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Intégrale de la forme u'/u (logarithme d'une fonction trigonométrique)",
+ "astuces": [
+  {
+   "nom": "Reconnaître la forme u'/u",
+   "description": "Repérer qu'au numérateur figure la dérivée du dénominateur, ce qui donne une primitive en logarithme.",
+   "role": "cle",
+   "etape": "Étape 1 : identifier u = cos x + sin x et vérifier que u' est le numérateur"
+  },
+  {
+   "nom": "Vérifier la positivité du dénominateur",
+   "description": "Avant d'écrire ln(u), contrôler que u ne s'annule pas et est strictement positive sur l'intervalle d'intégration, pour que la valeur absolue soit inutile.",
+   "role": "routine",
+   "etape": "Étape 2 : étude du signe de cos x + sin x sur [0, π/4]"
+  },
+  {
+   "nom": "Primitive logarithmique",
+   "description": "Une primitive de u'/u sur un intervalle où u>0 est ln(u), ce qui permet d'intégrer directement par un crochet.",
+   "role": "routine",
+   "etape": "Étape 3 : écriture de la primitive ln(cos x + sin x)"
+  },
+  {
+   "nom": "Évaluation de valeurs trigonométriques remarquables",
+   "description": "Calculer les valeurs de sin et cos aux angles usuels (0, π/4) et simplifier le logarithme obtenu, notamment ln(√2) = ½ ln 2.",
+   "role": "routine",
+   "etape": "Étape 4 : calcul de u(π/4) = √2 et u(0) = 1"
+  }
+ ],
+ "prerequis": [
+  "Primitives usuelles",
+  "Dérivée de la fonction logarithme",
+  "Intégrale définie et crochet",
+  "Fonctions trigonométriques usuelles",
+  "Propriétés du logarithme (ln(a^n) = n ln a)"
+ ],
+ "piege": "Oublier de vérifier que le dénominateur ne s'annule pas et est positif sur l'intervalle, ou tenter une intégration par parties ou un changement de variable inutilement compliqué au lieu de reconnaître directement u'/u.",
+ "_jetons_sortie": 725
+}

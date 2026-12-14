@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : modéliser une grille.** Une grille réponse est la donnée d'une réponse choisie pour chacune des 20 questions. C'est donc un 20-uplet $(r_1, r_2, \\dots, r_{20})$, où chaque $r_i$ appartient à un ensemble de 4 réponses possibles.\n\n**Étape 2 : principe multiplicatif.** Les choix sont indépendants d'une question à l'autre. On a 4 choix pour la question 1, 4 pour la question 2, etc. Le nombre total de grilles est donc :\n$$\\underbrace{4\\times 4\\times\\cdots\\times 4}_{20\\text{ facteurs}} = 4^{20}.$$\nC'est le nombre d'applications d'un ensemble à 20 éléments (les questions) vers un ensemble à 4 éléments (les réponses), soit $4^{20}$.\n\n**Étape 3 : écarter les autres options.**\n- $20^4$ inverse la base et l'exposant. Ce serait le nombre de façons d'associer à chacune des 4 réponses l'une des 20 questions, ce qui ne correspond pas à l'énoncé.\n- $800 = 20\\times 4\\times 10$ et $80 = 20\\times 4$ additionnent ou multiplient les nombres de choix au lieu d'élever 4 à la puissance 20, ce qui est faux.\n\n**Réponse : option 0, $4^{20}$.**",
+ "option": 0,
+ "reponse": "4^{20}",
+ "valeur_numerique": 1099511627776,
+ "confiance": 0.98,
+ "_jetons_sortie": 567
+}

@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Relation R = mV/(eB) lue comme proportionnelle à B",
+   "categorie": "formule",
+   "retour": "Tu as pris $R$ proportionnel à $B$, donc à $I$. Réécris $R=\\dfrac{mV}{eB}$ : $B$ est au dénominateur, donc quand $B$ augmente, le rayon varie dans l'autre sens.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Vitesse constante, mais oubli que B dépend de I",
+   "categorie": "raisonnement",
+   "retour": "Tu as vu que $V$ ne dépend que de $U$, mais $B$ est créé par le courant dans les bobines : $B$ est proportionnel à $I$. Si $I$ change, $B$ change, donc $R=\\dfrac{mV}{eB}$ change aussi.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Confusion entre B qui augmente et B qui tend vers zéro",
+   "categorie": "raisonnement",
+   "retour": "Un rayon infini correspond à un champ presque nul, donc à un courant presque nul. Ici on augmente $I$ : regarde comment $R=\\dfrac{mV}{eB}$ évolue quand $B$ grandit.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 449
+}

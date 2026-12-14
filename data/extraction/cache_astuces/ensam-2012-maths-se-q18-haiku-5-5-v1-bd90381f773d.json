@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Limite en +∞ d'une expression logarithmique, forme indéterminée ∞×0 se ramenant à une limite usuelle",
+ "astuces": [
+  {
+   "nom": "Propriétés du logarithme",
+   "description": "Utiliser ln(√x)=½ln x et ln(a/b)=ln a − ln b pour transformer un logarithme de quotient en différence de logarithmes.",
+   "role": "routine",
+   "etape": "Étape 1 : réécriture de l'expression avec ln(1+1/n) − ln(1−1/n)"
+  },
+  {
+   "nom": "Changement de variable vers zéro",
+   "description": "Poser h = 1/x pour ramener une limite en +∞ à une limite en 0⁺ et faire apparaître une forme exploitable.",
+   "role": "cle",
+   "etape": "Étape 2 : poser h = 1/n, avec h → 0⁺"
+  },
+  {
+   "nom": "Limite usuelle du logarithme",
+   "description": "Reconnaître lim_{u→0} ln(1+u)/u = 1 et l'appliquer à un quotient où le dénominateur est exactement l'argument du logarithme.",
+   "role": "cle",
+   "etape": "Étape 3 : application de la limite usuelle avec u = h puis u = −h"
+  },
+  {
+   "nom": "Passage à la limite d'une somme",
+   "description": "Calculer la limite de chaque terme d'une combinaison linéaire finie puis additionner les limites.",
+   "role": "routine",
+   "etape": "Étape 4 : combinaison des deux limites égales à 1 pour obtenir A = 1"
+  }
+ ],
+ "prerequis": [
+  "Logarithme népérien : propriétés algébriques",
+  "Limites en +∞ et changement de variable",
+  "Limite usuelle de ln(1+u)/u en 0",
+  "Opérations sur les limites"
+ ],
+ "piege": "Oublier le facteur ½ issu de √ ou ne pas repérer que le produit n·ln(...) est une forme indéterminée ∞×0 qui demande de se ramener à une limite usuelle au lieu de développer naïvement.",
+ "_jetons_sortie": 698
+}

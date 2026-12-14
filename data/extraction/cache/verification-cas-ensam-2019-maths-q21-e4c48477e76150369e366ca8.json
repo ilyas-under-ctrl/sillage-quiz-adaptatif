@@ -1,0 +1,4 @@
+{
+ "programme": "x = Symbol('x', positive=True)\nf = x**x\nsol = solve(diff(x*log(x), x), x)\nreponse = simplify(f.subs(x, sol[0]))",
+ "remarque": "Le minimum est atteint en x=1/e et vaut exp(-1/e) = e^(-1/e)."
+}

@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nA=(1,0,2)\nB=(3,2,1)\ndA=Abs(2*A[0]+A[1]+A[2]+4)/sqrt(6)\ndB=Abs(-B[0]+5*B[1]-4*B[2]-5)/sqrt(42)\nreponse=simplify(dA*dB)\nopts=[Rational(8,3)/sqrt(7),Rational(10,3)/sqrt(7),Rational(11,3)/sqrt(7),Rational(13,3)/sqrt(7)]\noption=[i for i in range(4) if simplify(opts[i]-reponse)==0][0]",
+ "remarque": "Le produit vaut 8/(3√7), soit l'option 0."
+}

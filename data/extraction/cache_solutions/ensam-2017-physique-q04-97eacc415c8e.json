@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Système et forces.** On étudie la bille dans le référentiel terrestre, supposé galiléen. Elle subit son poids $\\vec P = m\\vec g$ et la réaction $\\vec R$ du plan. Sans frottement, $\\vec R$ est perpendiculaire au plan.\n\n**Étape 2 — Deuxième loi de Newton.** On écrit $m\\vec a = \\vec P + \\vec R$ et on projette sur l'axe $Ox$ dirigé selon la ligne de plus grande pente, vers le bas. La réaction n'a pas de composante sur cet axe :\n$$m\\,a_x = m g \\sin\\alpha \\quad\\Rightarrow\\quad a_x = g\\sin\\alpha$$\n\n**Étape 3 — Nature du mouvement.** L'accélération est constante : le mouvement est rectiligne uniformément accéléré. Avec $v_0 = 0$ et $x_0 = 0$, on intègre deux fois :\n$$x(t) = \\frac{1}{2} g\\sin\\alpha\\, t^2$$\n\n**Étape 4 — Exploitation de la donnée.** À $t = \\tau$, la bille a parcouru $x = d$ :\n$$d = \\frac{1}{2} g\\sin\\alpha\\,\\tau^2 \\quad\\Rightarrow\\quad \\sin\\alpha = \\frac{2d}{g\\tau^2}$$\n\n**Étape 5 — Résultat.**\n$$\\alpha = \\arcsin\\left(\\frac{2d}{g\\tau^2}\\right)$$\nCe résultat n'a de sens que si $2d \\le g\\tau^2$.\n\n**Piège classique :** projeter le poids avec $\\cos\\alpha$ au lieu de $\\sin\\alpha$. Pour vérifier, prendre $\\alpha = 0$ (plan horizontal) : l'accélération doit être nulle, ce que donne bien $g\\sin\\alpha$.",
+ "option": null,
+ "reponse": "\\alpha = \\arcsin\\left(\\dfrac{2d}{g\\tau^{2}}\\right)",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 864
+}

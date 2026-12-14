@@ -1,0 +1,4 @@
+{
+ "programme": "N = 11**2025 + 2025**11\nreponse = N % 9\noption = [1, 4, 6, 8].index(reponse) if reponse in [1, 4, 6, 8] else 4",
+ "remarque": "Calcul direct de N modulo 9 ; 11^2025 ≡ 2^2025 ≡ 8 (mod 9) et 2025 ≡ 0 (mod 9), donc le reste est 8, soit l'option d'indice 3."
+}

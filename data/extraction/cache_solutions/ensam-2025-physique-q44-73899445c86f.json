@@ -1,0 +1,8 @@
+{
+ "solution": "**1. Circuit en position 1.**\nLe générateur $E$ alimente, en série, le dipôle ($R_1$ en parallèle avec $C$) puis l'association des deux résistances $R_2$ montées en parallèle. La branche de la bobine et de $R_3$ n'est pas alimentée.\n\n**2. Résistance équivalente.**\nDeux résistances $R_2$ en parallèle sont équivalentes à :\n$$R_{eq}=\\frac{R_2\\cdot R_2}{R_2+R_2}=\\frac{R_2}{2}$$\n\n**3. Loi des nœuds.**\nLe courant $i$ fourni par le générateur se partage entre $R_1$ et $C$ :\n$$i=\\frac{U_C}{R_1}+C\\frac{dU_C}{dt}$$\n\n**4. Loi des mailles.**\n$$E=U_C+\\frac{R_2}{2}\\,i=U_C+\\frac{R_2}{2}\\left(\\frac{U_C}{R_1}+C\\frac{dU_C}{dt}\\right)$$\n\n**5. Forme canonique.**\nOn multiplie les deux membres par $\\frac{2}{R_2C}$ :\n$$\\frac{dU_C}{dt}+\\left(\\frac{1}{R_1C}+\\frac{2}{R_2C}\\right)U_C=\\frac{2E}{R_2C}$$\n\n**6. Identification.**\n$$e=\\frac{2R_1+R_2}{R_1R_2C},\\qquad f=\\frac{2E}{CR_2}$$\n\n**7. Conclusion.**\nCe couple correspond à la proposition B. La proposition A oublie la résistance $R_2/2$ dans le coefficient de $U_C$. La proposition D inverse les rôles de $R_1$ et $R_2$ dans le coefficient $e$.\n\n**Réponse : B**",
+ "option": 1,
+ "reponse": "\\left(\\frac{2R_1+R_2}{R_1R_2C},\\ \\frac{2E}{CR_2}\\right)",
+ "valeur_numerique": null,
+ "confiance": 0.9,
+ "_jetons_sortie": 1021
+}

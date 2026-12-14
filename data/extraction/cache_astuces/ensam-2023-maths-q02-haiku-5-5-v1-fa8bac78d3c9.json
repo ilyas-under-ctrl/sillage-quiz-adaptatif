@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Somme géométrique partielle et limite d'une suite",
+ "astuces": [
+  {
+   "nom": "Isolement du terme constant",
+   "description": "Séparer le premier terme d'une somme pour faire apparaître une somme géométrique standard sur un indice qui commence à 1.",
+   "role": "routine",
+   "etape": "Étape 1 : réécriture de S_n sous la forme 1 moins une somme de k=1 à n"
+  },
+  {
+   "nom": "Formule de la somme géométrique",
+   "description": "Une somme de n termes consécutifs d'une suite géométrique de premier terme a et de raison q différente de 1 vaut a fois (1 moins q puissance n) divisé par (1 moins q).",
+   "role": "cle",
+   "etape": "Étape 2 : calcul de la somme de 1 sur 3 puissance k pour k de 1 à n"
+  },
+  {
+   "nom": "Limite d'une puissance de raison comprise entre 0 et 1",
+   "description": "Si la raison d'une suite géométrique est strictement comprise entre 0 et 1, ses puissances tendent vers 0 à l'infini.",
+   "role": "routine",
+   "etape": "Étape 4 : passage à la limite de 1 sur 3 puissance n qui tend vers 0"
+  },
+  {
+   "nom": "Vérification sur petites valeurs",
+   "description": "Contrôler une formule obtenue pour une suite en la testant sur les premières valeurs de n.",
+   "role": "routine",
+   "etape": "Vérification pour n égal à 0 et n égal à 1"
+  }
+ ],
+ "prerequis": [
+  "suites géométriques",
+  "somme des termes d'une suite géométrique",
+  "limite d'une suite géométrique",
+  "limite de suite"
+ ],
+ "piege": "Oublier que la somme commence à k=1 et que le premier terme 1 est séparé, ce qui décale le nombre de termes et fausse la formule.",
+ "_jetons_sortie": 626
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "1. Quand $K_5$ est fermé, il est branché en parallèle sur $R_3$. Il court-circuite donc $R_3$, et le courant $I_3$ traverse uniquement l'interrupteur.\n2. Le condensateur $C_2$, préalablement chargé, se décharge alors dans la bobine idéale $L$ seule. On obtient un circuit $LC$ sans résistance.\n3. Loi d'additivité des tensions dans la maille : $u_{C_2}+L\\dfrac{dI_3}{dt}=0$. Comme $I_3=C_2\\dfrac{du_{C_2}}{dt}$, on en déduit : $$\\frac{d^2 u_{C_2}}{dt^2}+\\frac{1}{LC_2}\\,u_{C_2}=0.$$\n4. C'est l'équation d'un oscillateur harmonique, de pulsation propre $\\omega_0=\\dfrac{1}{\\sqrt{LC_2}}$. Le courant $I_3$, dérivée de $u_{C_2}$, oscille à la même pulsation, et ces oscillations ne sont pas amorties.\n5. La fréquence d'oscillation vaut donc $$f_0=\\frac{\\omega_0}{2\\pi}=\\frac{1}{2\\pi\\sqrt{LC_2}}.$$\n6. Les valeurs de $L$ et $C_2$ ne figurent pas dans l'énoncé fourni. On donne donc la réponse sous forme littérale. Avec $R_3$ (cas où $K_5$ est ouvert), on aurait eu des oscillations amorties de pseudo-fréquence légèrement inférieure à $f_0$.",
+ "option": null,
+ "reponse": "f_0=\\dfrac{1}{2\\pi\\sqrt{LC_2}}",
+ "valeur_numerique": null,
+ "confiance": 0.8,
+ "_jetons_sortie": 757
+}

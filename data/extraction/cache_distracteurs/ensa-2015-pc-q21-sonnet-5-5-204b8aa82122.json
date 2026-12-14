@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "A0/A = 16 pris pour 16 périodes : T = 8/16 = 0,5, puis arrondi à 1",
+   "categorie": "raisonnement",
+   "retour": "Tu as confondu le rapport $A_0/A=16$ avec le nombre de périodes. Ce rapport vaut $2^n$ : cherche l'exposant $n$, puis divise la durée par $n$.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Durée d'observation (8 jours) prise pour la période",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as pris l'intervalle de 8 jours pour la période. Ce n'est que la durée de décroissance : combien de fois l'activité a-t-elle été divisée par 2 pendant ce temps ?",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Addition 2+8 = 10 puis approximation, ou durée totale mal utilisée",
+   "categorie": "lecture_enonce",
+   "retour": "Les 2 jours d'expédition ne servent pas ici : seul l'intervalle entre les deux mesures compte. Écris $A_0/A=2^{\\Delta t/T}$ et refais le calcul pas à pas.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 433
+}

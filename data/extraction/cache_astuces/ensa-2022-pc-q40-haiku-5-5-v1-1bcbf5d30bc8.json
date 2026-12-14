@@ -1,0 +1,46 @@
+{
+ "type_exercice": "Électrolyse : volume de gaz produit à partir d'une intensité et d'une durée",
+ "astuces": [
+  {
+   "nom": "Demi-équations électroniques",
+   "description": "Écrire les demi-équations d'oxydation et de réduction pour identifier le nombre d'électrons échangés par molécule de gaz formée.",
+   "role": "routine",
+   "etape": "1) Demi-équations à l'anode et à la cathode"
+  },
+  {
+   "nom": "Rapport stœchiométrique électrons-gaz",
+   "description": "Déduire la quantité de gaz produite à partir de la quantité d'électrons échangés, en tenant compte du nombre d'électrons par molécule.",
+   "role": "cle",
+   "etape": "4) Quantité de chaque gaz à partir de n(e-)/2"
+  },
+  {
+   "nom": "Quantité d'électricité par intensité et durée",
+   "description": "Calculer la charge électrique transférée par Q = I·Δt, en convertissant la durée en secondes.",
+   "role": "routine",
+   "etape": "2) Quantité d'électricité en un jour"
+  },
+  {
+   "nom": "Quantité d'électrons par loi de Faraday",
+   "description": "Obtenir la quantité de matière d'électrons à partir de la charge et de la constante de Faraday.",
+   "role": "routine",
+   "etape": "3) Quantité d'électrons"
+  },
+  {
+   "nom": "Conversion quantité de matière en volume",
+   "description": "Convertir une quantité de matière de gaz en volume à l'aide du volume molaire, puis ajuster l'unité au résultat demandé.",
+   "role": "routine",
+   "etape": "5) Volume de chaque gaz"
+  }
+ ],
+ "prerequis": [
+  "Électrolyse",
+  "Oxydoréduction",
+  "Demi-équations électroniques",
+  "Loi de Faraday",
+  "Quantité d'électricité",
+  "Volume molaire d'un gaz",
+  "Conversion d'unités"
+ ],
+ "piege": "Oublier le facteur 2 (2 électrons par molécule de gaz) conduit à environ 1200 m³, valeur absente des propositions ; la tension U n'intervient pas dans ce calcul.",
+ "_jetons_sortie": 715
+}

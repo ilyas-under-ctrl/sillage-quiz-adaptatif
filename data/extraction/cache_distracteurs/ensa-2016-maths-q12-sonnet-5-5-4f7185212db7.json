@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Aucune erreur typique ne mène à ce résultat (valeur de remplissage)",
+   "categorie": "autre",
+   "retour": "Refais le calcul pas à pas : développe $(i+j)^2$, puis calcule séparément $\\sum i^2$, $\\sum j^2$ et le terme croisé avec les sommes de référence, sans deviner.",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "Valeur proche d'un oubli du facteur 2, mais sans calcul qui y mène",
+   "categorie": "autre",
+   "retour": "Reprends le développement $i^2+j^2+2ij$ et vérifie chaque terme : le terme croisé vaut $2\\left(\\sum i\\right)\\left(\\sum j\\right)$ et les termes carrés se répètent 10 fois. Refais les sommes pas à pas.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Aucune erreur typique ne mène à ce résultat (valeur de remplissage)",
+   "categorie": "autre",
+   "retour": "Refais le calcul pas à pas : $\\sum_{k=1}^{10}k=55$ et $\\sum_{k=1}^{10}k^2=385$, puis assemble les trois sommes en comptant bien les répétitions.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 821
+}

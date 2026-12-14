@@ -1,0 +1,11 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Confond τ=L/R avec τ=RC du dipôle RC",
+   "categorie": "notion",
+   "retour": "Tu as sans doute transposé la formule du dipôle RC, où la constante de temps est proportionnelle à $R$. Pour le dipôle RL, repars de l'équation différentielle $L\\frac{di}{dt}+Ri=E$ et identifie $\\tau$ avec la forme canonique.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 169
+}

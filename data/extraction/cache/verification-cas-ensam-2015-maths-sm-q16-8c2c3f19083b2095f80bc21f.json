@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nsols = []\nfor a in [1, -1, 2, -2]:\n    b = Rational(-2, 1) / a\n    y = (b - a) / 3\n    x = a + y\n    if x.is_integer and y.is_integer:\n        sols.append((x, y))\nreponse = FiniteSet(*sols)\n",
+ "remarque": "On factorise (x-y)(x+2y) = -2, on énumère les diviseurs de -2 et on garde les solutions entières : (0,1), (0,-1), (1,-1), (-1,1)."
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Changement de variable.** On pose $t=\\frac{\\pi}{2}-x$, donc $dx=-dt$. Les bornes $0$ et $\\frac{\\pi}{2}$ s'échangent. Comme $\\sin\\left(\\frac{\\pi}{2}-t\\right)=\\cos t$ et $\\cos\\left(\\frac{\\pi}{2}-t\\right)=\\sin t$, on obtient :\n$$L=\\int_0^{\\frac\\pi2}\\frac{\\sqrt{\\cos t}}{\\sqrt{\\cos t}+\\sqrt{\\sin t}}\\,dt.$$\n\n**Étape 2 — Intégrale associée.** On note $M=\\int_0^{\\frac\\pi2}\\frac{\\sqrt{\\cos x}}{\\sqrt{\\sin x}+\\sqrt{\\cos x}}\\,dx$. L'étape 1 montre que $L=M$, car la variable d'intégration est muette.\n\n**Étape 3 — Somme des deux intégrales.** Par linéarité de l'intégrale :\n$$L+M=\\int_0^{\\frac\\pi2}\\frac{\\sqrt{\\sin x}+\\sqrt{\\cos x}}{\\sqrt{\\sin x}+\\sqrt{\\cos x}}\\,dx=\\int_0^{\\frac\\pi2}1\\,dx=\\frac{\\pi}{2}.$$\nLe dénominateur ne s'annule pas sur $\\left[0,\\frac{\\pi}{2}\\right]$, car $\\sin x$ et $\\cos x$ ne sont jamais nuls simultanément. L'intégrande est donc continue.\n\n**Étape 4 — Conclusion.** Comme $L=M$, on a $2L=\\frac{\\pi}{2}$, d'où :\n$$L=\\frac{\\pi}{4}.$$",
+ "option": null,
+ "reponse": "\\frac{\\pi}{4}",
+ "valeur_numerique": 0.7853981634,
+ "confiance": 0.99,
+ "_jetons_sortie": 792
+}

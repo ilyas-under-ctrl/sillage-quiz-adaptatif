@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Notations.** On pose $a=3+\\sqrt5$ et $b=3-\\sqrt5$. Par hypothèse, $a^n+b^n=2k_n$ avec $k_n\\in\\mathbb{Z}$. On en déduit $a^n=2k_n-b^n$.\n\n**Étape 2 — Transformation du cosinus.** Le cosinus est $2\\pi$-périodique et pair. Donc :\n$$\\cos(a^n\\pi)=\\cos(2k_n\\pi-b^n\\pi)=\\cos(-b^n\\pi)=\\cos(b^n\\pi).$$\n\n**Étape 3 — Limite de $b^n$.** On a $2<\\sqrt5<3$, donc $0<b=3-\\sqrt5<1$ (en effet $b\\approx0{,}76$). Une suite géométrique de raison comprise strictement entre $0$ et $1$ tend vers $0$, donc $b^n\\to0$.\n\n**Étape 4 — Conclusion.** Le cosinus est continu en $0$. Ainsi $\\cos(b^n\\pi)\\to\\cos 0=1$, et donc $L=1$.\n\n**Pièges à éviter.**\n- Croire que $(3+\\sqrt5)^n\\pi$ « tend vers l'infini », donc que la limite n'existe pas. C'est faux : $a^n$ s'approche d'un entier pair, et le cosinus se stabilise.\n- La réponse D n'a pas de sens : la valeur $\\frac{\\pi}{4}$ n'est liée à aucun calcul ici.\n\n**Réponse : C.**",
+ "option": 2,
+ "reponse": "L = 1",
+ "valeur_numerique": 1,
+ "confiance": 0.98,
+ "_jetons_sortie": 733
+}

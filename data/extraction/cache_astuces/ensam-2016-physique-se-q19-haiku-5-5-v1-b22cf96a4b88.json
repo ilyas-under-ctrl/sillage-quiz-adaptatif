@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Circuit RC à basculement, intensité initiale après commutation",
+ "astuces": [
+  {
+   "nom": "Continuité de la tension aux bornes du condensateur",
+   "description": "La tension aux bornes d'un condensateur ne peut pas subir de discontinuité : sa valeur juste après une commutation est égale à sa valeur juste avant.",
+   "role": "cle",
+   "etape": "Passage de u_C(0^-)=E à u_C(0^+)=E"
+  },
+  {
+   "nom": "Loi des mailles et additivité des tensions",
+   "description": "Écrire la loi des mailles sur la branche active du circuit, en tenant compte de la force électromotrice, de la résistance interne et de la tension du condensateur.",
+   "role": "routine",
+   "etape": "Écriture de 3E = (R+r) i + u_C"
+  },
+  {
+   "nom": "Intensité à l'instant initial par substitution",
+   "description": "Remplacer la tension du condensateur par sa valeur initiale dans la relation courant-tension de la maille pour obtenir l'intensité à t = 0^+.",
+   "role": "routine",
+   "etape": "Calcul de i(0) = (3E - E)/(R+r)"
+  },
+  {
+   "nom": "Vérification par la solution de l'équation différentielle",
+   "description": "Dériver la forme analytique de la charge et évaluer en t = 0 pour recouper le résultat obtenu par la loi des mailles.",
+   "role": "routine",
+   "etape": "Contrôle i(0) = dq/dt(0) = -B/τ"
+  }
+ ],
+ "prerequis": [
+  "Condensateur et charge q = Cu",
+  "Continuité de la tension aux bornes d'un condensateur",
+  "Loi des mailles",
+  "Générateur réel (force électromotrice et résistance interne)",
+  "Équation différentielle du premier ordre et régime transitoire",
+  "Basculement d'interrupteur"
+ ],
+ "piege": "Oublier que le condensateur est déjà chargé sous E avant le basculement, et écrire i(0)=3E/(R+r) au lieu de 2E/(R+r).",
+ "_jetons_sortie": 691
+}

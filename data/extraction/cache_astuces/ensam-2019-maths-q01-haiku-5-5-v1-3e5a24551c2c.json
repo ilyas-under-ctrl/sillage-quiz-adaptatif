@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Somme géométrique partielle et limite de la série",
+ "astuces": [
+  {
+   "nom": "Reconnaître une suite géométrique",
+   "description": "Identifier qu'une somme de puissances successives d'une même raison q est une somme géométrique et repérer son premier terme et sa raison.",
+   "role": "routine",
+   "etape": "Étape 1 : S_n est la somme des n+1 premiers termes de raison q = 1-α."
+  },
+  {
+   "nom": "Vérifier la raison différente de 1",
+   "description": "Avant d'appliquer la formule de la somme géométrique, s'assurer que la raison est différente de 1 pour pouvoir diviser par 1-q.",
+   "role": "routine",
+   "etape": "Étape 2 : q = 1-α ∈ ]0,1[, donc q ≠ 1."
+  },
+  {
+   "nom": "Formule de la somme géométrique",
+   "description": "Pour une raison q différente de 1, la somme des n+1 premiers termes d'une suite géométrique vaut (1-q^(n+1))/(1-q).",
+   "role": "routine",
+   "etape": "Étape 3 : écriture de S_n sous forme fermée."
+  },
+  {
+   "nom": "Limite d'une puissance de raison dans ]-1,1[",
+   "description": "Si la raison q appartient à ]-1,1[, alors q^n tend vers 0 quand n tend vers l'infini.",
+   "role": "cle",
+   "etape": "Étape 4 : (1-α)^(n+1) → 0 car 0 < 1-α < 1."
+  }
+ ],
+ "prerequis": [
+  "Suites géométriques",
+  "Somme des termes d'une suite géométrique",
+  "Limite d'une suite géométrique",
+  "Limites de suites",
+  "Opérations sur les limites"
+ ],
+ "piege": "Oublier que la formule de la somme requiert q ≠ 1, ou négliger de vérifier que |q| < 1 avant d'affirmer que q^(n+1) tend vers 0.",
+ "_jetons_sortie": 653
+}

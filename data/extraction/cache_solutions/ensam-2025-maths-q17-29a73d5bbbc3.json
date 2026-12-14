@@ -1,0 +1,8 @@
+{
+ "solution": "**Attention : l'énoncé est incomplet.** L'expression de $z(\\theta)$ et l'intervalle de $\\theta$ ne sont pas donnés. On suppose ici l'exercice classique $z(\\theta)=\\dfrac{3+2i\\sin\\theta}{1-2i\\sin\\theta}$ avec $\\theta\\in[0,\\pi]$. C'est une hypothèse, pas l'énoncé confirmé.\n\n1. Posons $s=\\sin\\theta$. On multiplie numérateur et dénominateur par le conjugué $1+2is$ :\n$$z=\\frac{(3+2is)(1+2is)}{1+4s^2}=\\frac{3-4s^2+8is}{1+4s^2}.$$\n\n2. $z$ est purement imaginaire si et seulement si sa partie réelle est nulle. La partie imaginaire doit aussi être non nulle si l'on exclut $0$. On obtient : $3-4s^2=0$, donc $\\sin^2\\theta=\\dfrac34$.\n\n3. Sur $[0,\\pi]$, $\\sin\\theta\\ge 0$, donc $\\sin\\theta=\\dfrac{\\sqrt3}{2}$. Les solutions sont $\\theta=\\dfrac{\\pi}{3}$ et $\\theta=\\dfrac{2\\pi}{3}$. Pour ces valeurs, $\\operatorname{Im}(z)\\neq0$.\n\n4. Somme : $\\dfrac{\\pi}{3}+\\dfrac{2\\pi}{3}=\\pi$.\n\nRéponse : **B**. Piège : A ($\\frac{\\pi}{3}$) ne donne qu'une seule des deux solutions, pas leur somme.",
+ "option": 1,
+ "reponse": "\\pi",
+ "valeur_numerique": 3.14159,
+ "confiance": 0.4,
+ "_jetons_sortie": 1287
+}

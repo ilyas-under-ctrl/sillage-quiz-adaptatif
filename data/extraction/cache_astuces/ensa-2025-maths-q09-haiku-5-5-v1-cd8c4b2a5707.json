@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Suite récurrente homographique, passage à l'inverse et équivalent",
+ "astuces": [
+  {
+   "nom": "Changement de suite auxiliaire",
+   "description": "Poser une nouvelle suite définie comme l'inverse (ou une fonction simple) des termes de la suite donnée pour transformer une relation de récurrence non linéaire en une relation plus simple.",
+   "role": "cle",
+   "etape": "Passage à v_n = 1/u_n"
+  },
+  {
+   "nom": "Reconnaissance de suite arithmétique",
+   "description": "Montrer qu'une suite vérifie v_{n+1} = v_n + r, ce qui identifie une suite arithmétique de raison r dont on déduit l'expression explicite v_n = v_0 + nr.",
+   "role": "cle",
+   "etape": "Nature de (v_n) et expression de v_n"
+  },
+  {
+   "nom": "Vérification de la positivité par récurrence",
+   "description": "Établir par récurrence qu'une suite reste strictement positive afin de garantir que les quotients et inverses introduits sont bien définis.",
+   "role": "routine",
+   "etape": "Justification que u_n > 0 et que v_n est définie"
+  },
+  {
+   "nom": "Limite d'une fraction rationnelle en l'infini",
+   "description": "Diviser numérateur et dénominateur par le terme de plus haut degré pour faire apparaître des quantités tendant vers 0 et obtenir la limite.",
+   "role": "routine",
+   "etape": "Calcul de la limite de n u_n"
+  }
+ ],
+ "prerequis": [
+  "Suites récurrentes",
+  "Raisonnement par récurrence",
+  "Suites arithmétiques",
+  "Limites de suites",
+  "Opérations sur les limites"
+ ],
+ "piege": "Croire que u_n → 0 implique n u_n → 0 : il faut un équivalent précis de u_n (ici u_n ~ 1/(2n)) pour évaluer le produit par n.",
+ "_jetons_sortie": 643
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Circuit étudié.** Avec $K_1$ ouvert, la branche du générateur est coupée : les deux résistances $R$ en parallèle ne sont parcourues par aucun courant. Avec $K_2$ et $K_3$ fermés, on a une boucle série formée de : condensateur équivalent $C_{eq}=2C$, bobine $(L,r)$, conducteur ohmique $R$.\n\n**Étape 2 – Loi d'additivité des tensions** (avec $i=\\frac{dq}{dt}$) :\n$$L\\frac{di}{dt}+(R+r)\\,i+\\frac{q}{2C}=0$$\n\n**Étape 3 – Dérivation par rapport au temps :**\n$$L\\frac{d^2i}{dt^2}+(R+r)\\frac{di}{dt}+\\frac{i}{2C}=0$$\n\n**Étape 4 – Passage à $U_R$.** Loi d'Ohm : $U_R=R\\,i$, donc $i=\\frac{U_R}{R}$. On remplace puis on multiplie par $\\frac{R}{L}$ :\n$$\\frac{d^2U_R}{dt^2}+\\frac{R+r}{L}\\frac{dU_R}{dt}+\\frac{1}{2LC}U_R=0$$\n\n**Étape 5 – Identification** avec la forme donnée :\n$$2\\lambda=\\frac{R+r}{L}\\quad\\Rightarrow\\quad \\lambda=\\frac{R+r}{2L}$$\nDe même, $\\frac{4\\pi^2}{T_0^2}=\\frac{1}{2LC}$, d'où $T_0=2\\pi\\sqrt{2LC}$.\n\n**Piège à éviter :** les résistances $R$ en parallèle ne sont parcourues par aucun courant une fois $K_1$ ouvert ; elles n'interviennent donc pas dans l'amortissement.",
+ "option": null,
+ "reponse": "\\lambda=\\frac{R+r}{2L}",
+ "valeur_numerique": null,
+ "confiance": 0.88,
+ "_jetons_sortie": 1922
+}

@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Forme trigonométrique d'un nombre complexe",
+ "astuces": [
+  {
+   "nom": "Formule de duplication du sinus",
+   "description": "Réécrire sin(x) sous la forme 2 sin(x/2) cos(x/2) pour faire apparaître un facteur commun avec les autres termes.",
+   "role": "cle",
+   "etape": "Remplacer sin θ par 2 sin(θ/2) cos(θ/2) dans la partie réelle de z"
+  },
+  {
+   "nom": "Mise en facteur commun",
+   "description": "Factoriser une expression par son facteur commun pour la ramener à la forme module × (cos + i sin).",
+   "role": "cle",
+   "etape": "Mettre 2 sin(θ/2) en facteur dans z"
+  },
+  {
+   "nom": "Reconnaissance de la forme trigonométrique",
+   "description": "Identifier le module (coefficient positif) et l'argument (angle de cos + i sin) dans une écriture r(cos α + i sin α), en tenant compte du signe du module.",
+   "role": "routine",
+   "etape": "Lire module 2 sin(θ/2) et argument θ/2 dans l'expression obtenue"
+  },
+  {
+   "nom": "Élimination par identification",
+   "description": "Écarter les propositions en vérifiant parties réelle et imaginaire, le conjugué, les facteurs oubliés ou les fonctions remplacées.",
+   "role": "routine",
+   "etape": "Comparer chaque proposition à l'expression factorisée"
+  }
+ ],
+ "prerequis": [
+  "Nombres complexes",
+  "Forme trigonométrique",
+  "Formules de duplication",
+  "Conjugué d'un complexe",
+  "Signe du module"
+ ],
+ "piege": "Confondre le conjugué (signe de la partie imaginaire) ou oublier le facteur 2 lors de la factorisation, et ne pas vérifier que sin(θ/2) est positif pour que la forme soit bien trigonométrique.",
+ "_jetons_sortie": 646
+}

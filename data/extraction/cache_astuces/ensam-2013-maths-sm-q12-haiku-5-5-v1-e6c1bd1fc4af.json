@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Suite récurrente linéaire d'ordre 2 issue d'un partage de segment par milieux",
+ "astuces": [
+  {
+   "nom": "Relation de récurrence par milieu",
+   "description": "Traduire géométriquement un point milieu en une relation linéaire entre les abscisses (moyenne des deux extrémités) sur une droite graduée.",
+   "role": "cle",
+   "etape": "Étape 2 : écrire x_{n+2} = (x_n + x_{n+1})/2"
+  },
+  {
+   "nom": "Équation caractéristique",
+   "description": "Associer à une récurrence linéaire d'ordre 2 à coefficients constants son équation caractéristique et en déduire la forme générale des termes.",
+   "role": "cle",
+   "etape": "Étape 3 : résoudre 2r² - r - 1 = 0 et écrire x_n = α + β(-1/2)^n"
+  },
+  {
+   "nom": "Détermination des constantes par conditions initiales",
+   "description": "Fixer les constantes de la solution générale en résolvant le système formé par les premiers termes connus de la suite.",
+   "role": "routine",
+   "etape": "Étape 4 : résoudre le système en α et β à partir de x_0 et x_1"
+  },
+  {
+   "nom": "Vérification sur un terme supplémentaire",
+   "description": "Contrôler la formule obtenue en calculant un terme de la suite par la récurrence et en le comparant à la formule close.",
+   "role": "routine",
+   "etape": "Étape 5 : calculer x_2 et le comparer à la position géométrique du milieu"
+  },
+  {
+   "nom": "Convention d'indexation de départ",
+   "description": "Introduire un point fictif pour amorcer la récurrence lorsque la relation géométrique commence à un rang où deux termes initiaux manquent.",
+   "role": "routine",
+   "etape": "Étape 1 : poser M_0 = B pour définir x_0 et x_1"
+  }
+ ],
+ "prerequis": [
+  "Milieu d'un segment et abscisses sur une droite graduée",
+  "Suites récurrentes linéaires d'ordre 2",
+  "Équation caractéristique",
+  "Résolution de systèmes linéaires à deux inconnues",
+  "Limite d'une suite géométrique de raison de module inférieur à 1"
+ ],
+ "piege": "Oublier de fixer le point de départ (M_0 = B) ou confondre le rang de départ de la récurrence avec le rang de la formule, ce qui décale les conditions initiales.",
+ "_jetons_sortie": 817
+}

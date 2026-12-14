@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Mouvement circulaire uniforme dans un champ gravitationnel, période de révolution",
+ "astuces": [
+  {
+   "nom": "Projection du PFD en polaires",
+   "description": "Appliquer le principe fondamental de la dynamique dans un référentiel galiléen puis projeter l'accélération en coordonnées polaires sur les vecteurs radial et orthoradial.",
+   "role": "routine",
+   "etape": "Étapes 1 et 2 : écriture du PFD et de l'accélération polaire"
+  },
+  {
+   "nom": "Force centrale et mouvement uniforme",
+   "description": "Une force centrale n'ayant pas de composante orthoradiale implique que la vitesse angulaire est constante, donc que le mouvement circulaire est uniforme.",
+   "role": "cle",
+   "etape": "Étape 2 : déduction de ddot théta = 0"
+  },
+  {
+   "nom": "Égalité force centripète et accélération",
+   "description": "Pour un mouvement circulaire, identifier la force attractive à l'accélération centripète m r omega carré pour en tirer la relation entre vitesse angulaire et rayon.",
+   "role": "cle",
+   "etape": "Étape 3 : projection sur e_r donnant omega carré égal à GM sur r cube"
+  },
+  {
+   "nom": "Relation période-pulsation",
+   "description": "La période d'un mouvement périodique de pulsation omega vaut 2 pi divisé par omega.",
+   "role": "routine",
+   "etape": "Étape 4 : calcul de T_rev"
+  },
+  {
+   "nom": "Vérification par la troisième loi de Kepler",
+   "description": "Contrôler le résultat en vérifiant que le rapport T carré sur r cube ne dépend que de la masse de l'astre et de la constante gravitationnelle, et non de la masse du mobile.",
+   "role": "routine",
+   "etape": "Vérification finale"
+  }
+ ],
+ "prerequis": [
+  "Principe fondamental de la dynamique",
+  "Loi de gravitation universelle",
+  "Coordonnées polaires et accélération",
+  "Mouvement circulaire uniforme",
+  "Vitesse angulaire et période",
+  "Troisième loi de Kepler"
+ ],
+ "piege": "Confondre la vitesse angulaire omega avec la période : la période vaut 2 pi divisé par omega, et non omega divisé par 2 pi, et l'erreur de signe sur la composante radiale de l'accélération est fréquente.",
+ "_jetons_sortie": 805
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Conversions en unités SI.**\nVitesse finale : $v = 36\\ \\mathrm{km/h} = \\dfrac{36}{3{,}6} = 10\\ \\mathrm{m/s}$.\nDurée : $t = 10\\ \\mathrm{mn} = 600\\ \\mathrm{s}$.\nVitesse initiale : $v_0 = 0$, car le train part sans vitesse initiale.\n\n**Étape 2 — Loi horaire de la vitesse.**\nLe mouvement est rectiligne uniformément accéléré, donc $v = a\\,t + v_0$, c'est-à-dire $a = \\dfrac{v - v_0}{t}$.\n\n**Étape 3 — Application numérique.**\n$$a = \\frac{10 - 0}{600} = \\frac{1}{60} \\approx 0{,}0167\\ \\mathrm{m/s^2}$$\nLa proposition $0{,}016\\ \\mathrm{m/s^2}$ correspond à cette valeur tronquée.\n\n**Étape 4 — Remarque sur les données.**\nLa masse $M$ et la résistance de $20000\\ \\mathrm{N}$ ne servent pas ici. Elles serviront plus tard, avec le principe fondamental de la dynamique, pour calculer la force motrice.\n\n**Pièges à éviter.**\n- La proposition C ($0{,}033\\ \\mathrm{m/s^2}$) correspond à $2\\times\\dfrac{1}{60}$, soit une confusion avec la formule $x = \\dfrac{1}{2}at^2$.\n- Les propositions A et D proviennent d'erreurs de conversion, par exemple garder les minutes au lieu des secondes.\n\n**Réponse : B**",
+ "option": 1,
+ "reponse": "a = \\frac{1}{60} \\approx 0{,}016\\ \\mathrm{m/s^2}",
+ "valeur_numerique": 0.0167,
+ "confiance": 0.95,
+ "_jetons_sortie": 775
+}

@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Somme des racines confondue avec le produit, ou sommation des parties réelles seules",
+   "categorie": "notion",
+   "retour": "Tu as probablement pris $z_1 z_2$ ou une somme de parties réelles. Rappelle-toi que $z_1+z_2=-\\dfrac{b}{a}$ (somme) et que la partie imaginaire se somme : $\\mathrm{Im}(z_1)+\\mathrm{Im}(z_2)=\\mathrm{Im}(z_1+z_2)$. Recalcule $-\\dfrac{b}{a}$ avec $b=-4i$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Calcul de la somme avec un facteur 1/2 ou une racine mal simplifiée",
+   "categorie": "calcul",
+   "retour": "Si tu obtiens 2, tu as probablement divisé $4i$ par 2 en trop, comme si tu calculais la demi-somme. La formule $z_1+z_2=-\\dfrac{b}{a}$ ne contient pas de facteur $\\tfrac12$ : refais le calcul de $z_{1,2}=\\dfrac{-b\\pm\\sqrt{\\Delta}}{2a}$ en additionnant les deux racines.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Valeur sans lien avec le calcul, issue d'une erreur sur le discriminant ou le radical",
+   "categorie": "raisonnement",
+   "retour": "Le résultat 3 ne se retrouve par aucune erreur courante simple sur cet exercice. Refais pas à pas le calcul : discriminant $\\Delta=(-4i)^2+16(1+i)$, puis racines $z_{1,2}$, puis parties imaginaires, et additionne-les.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 636
+}

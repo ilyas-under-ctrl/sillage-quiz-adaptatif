@@ -1,0 +1,21 @@
+{
+ "options": {
+  "0": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Le rapport à utiliser est celui de l'activité initiale injectée sur le seuil.",
+   "explication": "Le retour indique que le rapport pertinent est 78/3 = 26, donc ln 26 ≈ 3,3 (donnée), d'où t = 3×3,3/0,7 ≈ 14 : une seule évaluation immédiate."
+  },
+  "1": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  },
+  "2": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  }
+ },
+ "_jetons_sortie": 201
+}

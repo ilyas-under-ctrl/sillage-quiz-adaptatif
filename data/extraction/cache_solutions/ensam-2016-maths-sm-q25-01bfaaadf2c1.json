@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : écrire $F$ comme un noyau.** Soit $f:\\mathbb{R}^4\\to\\mathbb{R}$ définie par $f(x,y,z,t)=x+y+z+t$. C'est une forme linéaire et $F=\\ker f$.\n\n**Étape 2 : déterminer le rang de $f$.** $f$ n'est pas nulle, car $f(\\vec i)=1\\neq 0$. Son image est donc un sous-espace non nul de $\\mathbb{R}$, d'où $\\operatorname{Im} f=\\mathbb{R}$ et $\\operatorname{rg} f=1$.\n\n**Étape 3 : appliquer le théorème du rang.**\n$$\\dim F=\\dim\\mathbb{R}^4-\\operatorname{rg} f=4-1=3.$$\nAutrement dit, $F$ est un hyperplan de $\\mathbb{R}^4$.\n\n**Étape 4 : vérifier avec une base explicite.** L'équation donne $x=-y-z-t$, donc\n$$\\vec u=y(-1,1,0,0)+z(-1,0,1,0)+t(-1,0,0,1).$$\nCes trois vecteurs engendrent $F$. Ils sont libres, car leurs trois dernières coordonnées forment la matrice identité. On retrouve bien $\\dim F=3$.\n\n**Pièges à éviter :**\n- D correspond à $\\mathbb{R}^4$ entier ; or l'équation est une contrainte non triviale, qui fait perdre une dimension.\n- A (dimension 1) serait la réponse avec 3 équations indépendantes, pas avec une seule.\n- B (dimension 2) correspondrait à 2 équations indépendantes.\n\n**Réponse : C**",
+ "option": 2,
+ "reponse": "3",
+ "valeur_numerique": 3,
+ "confiance": 0.99,
+ "_jetons_sortie": 685
+}

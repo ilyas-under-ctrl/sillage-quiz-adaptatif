@@ -1,0 +1,4 @@
+{
+ "programme": "s = sum(k**17 for k in range(1, 16))\nreponse = s % 17\noption = 3 if reponse == 1 else 5\n",
+ "remarque": "Le reste vaut 1 (Fermat : la somme est congrue à 120 modulo 17), ce qui correspond à l'option d'indice 3."
+}

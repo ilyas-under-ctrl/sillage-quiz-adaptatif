@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Éliminer le temps.** Les deux équations contiennent le même terme $\\sin(4t)$. On l'isole dans la première :\n$$\\sin(4t)=\\frac{x+1}{2}$$\n\n**Étape 2 — Substituer dans la seconde.**\n$$y=2+3\\cdot\\frac{x+1}{2}=\\frac{3}{2}x+\\frac{7}{2}$$\nC'est l'équation d'une droite de pente $\\frac{3}{2}$.\n\n**Étape 3 — Préciser la trajectoire.** On a $-1\\le\\sin(4t)\\le 1$, donc $-3\\le x\\le 1$. Le point parcourt donc un segment de cette droite, entre les points $(-3\\,;\\,-1)$ et $(1\\,;\\,5)$. Il y effectue un mouvement rectiligne sinusoïdal, c'est-à-dire un aller-retour.\n\n**Étape 4 — Écarter les autres options.** On obtiendrait un cercle (A) ou une ellipse (B) si l'une des coordonnées faisait intervenir $\\sin(4t)$ et l'autre $\\cos(4t)$. Ce n'est pas le cas ici, car les deux coordonnées varient en phase. Rien ne conduit non plus à une relation quadratique, ce qui exclut la parabole (D).\n\n**Réponse : C.**",
+ "option": 2,
+ "reponse": "\\text{Droite : } y=\\frac{3}{2}x+\\frac{7}{2}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 629
+}

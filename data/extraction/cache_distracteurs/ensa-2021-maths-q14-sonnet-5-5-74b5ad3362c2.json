@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Facteur 1/2 oublié : 2I = α, puis I pris égal à α",
+   "categorie": "calcul",
+   "retour": "Tu as trouvé $2I=\\alpha$ mais tu as oublié de diviser par 2 pour obtenir $I$. Relis la dernière étape : c'est bien $I$ que l'on cherche, pas $2I$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Réponse « $1+\\alpha$ » : aucune erreur typique n'y mène",
+   "categorie": "autre",
+   "retour": "Cette valeur ne découle d'aucun calcul courant. Teste avec $f\\equiv 1$ : calcule $\\int_0^{\\alpha}\\frac{dx}{1+f(x)}$ et compare, puis refais la démonstration pas à pas.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Intégrale confondue avec une fraction : $\\frac{1}{1+\\alpha}$ au lieu d'intégrer",
+   "categorie": "raisonnement",
+   "retour": "Tu as traité $\\frac{1}{1+f(x)}$ comme une constante sans intégrer sur $[0;\\alpha]$. Vérifie avec $f\\equiv 1$ : l'intégrale d'une constante sur $[0;\\alpha]$ vaut cette constante fois $\\alpha$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 497
+}

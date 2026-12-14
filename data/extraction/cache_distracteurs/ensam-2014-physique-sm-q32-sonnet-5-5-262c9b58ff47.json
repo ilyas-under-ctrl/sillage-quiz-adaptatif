@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Prendre les brins verticaux : 2T = F, donc T = F/2",
+   "categorie": "raisonnement",
+   "retour": "Tu as écrit $2T=F$ comme si les brins étaient verticaux. Ici ils font un petit angle $\\theta$ avec l'horizontale : projette l'équilibre avec $2T\\sin\\theta=F$ et calcule $\\sin\\theta$ à partir de $h$ et $L/2$.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Confondre la tension avec la force appliquée : T = F",
+   "categorie": "notion",
+   "retour": "Tu as identifié la tension à la force $F$ sans projeter l'équilibre. Chaque brin est presque horizontal, donc sa tension n'est pas égale à $F$ : utilise $2T\\sin\\theta=F$ avec $\\sin\\theta$ déduit de la géométrie.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Oubli du facteur 2 : T = F L/(2h)",
+   "categorie": "formule",
+   "retour": "Tu as oublié qu'il y a deux brins qui supportent $F$ ensemble. L'équilibre vertical donne $2T\\sin\\theta=F$, donc $T=\\dfrac{F}{2\\sin\\theta}$ : reprends le calcul avec ce facteur 2.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 493
+}

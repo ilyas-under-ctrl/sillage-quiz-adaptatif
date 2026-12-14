@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Aucune erreur typique identifiée ; valeur de remplissage",
+   "categorie": "autre",
+   "retour": "Refais le calcul pas à pas : distance de $A$ à $(P)$, puis de $B$ à $(Q)$ après avoir mis $(Q)$ sous la forme $ax+by+cz+d=0$, puis multiplie les deux distances.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Équation de (Q) non mise sous forme ax+by+cz+d=0 (5 oublié)",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as gardé $-x+5y-4z$ sans passer le $5$ à gauche : le numérateur devient $|-3+10-4|=3$ au lieu de $|-3+10-4-5|$. Écris d'abord $(Q)$ sous la forme $ax+by+cz+d=0$, avec $d=-5$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Aucune erreur typique identifiée ; valeur de remplissage",
+   "categorie": "autre",
+   "retour": "Refais le calcul pas à pas : calcule séparément $d_A$ et $d_B$ avec la formule de distance, sans oublier le terme constant de chaque plan, puis multiplie les deux résultats.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 464
+}

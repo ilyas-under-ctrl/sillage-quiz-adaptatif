@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Système non linéaire avec logarithme, substitution et condition de domaine",
+ "astuces": [
+  {
+   "nom": "Domaine de définition du logarithme",
+   "description": "Avant de résoudre, imposer que les arguments des logarithmes soient strictement positifs pour déterminer le domaine admissible des inconnues.",
+   "role": "routine",
+   "etape": "Étape 1 : détermination du domaine x>0 et y>0"
+  },
+  {
+   "nom": "Propriétés du logarithme et injectivité",
+   "description": "Transformer une différence de logarithmes en logarithme d'un quotient, puis utiliser l'injectivité de la fonction logarithme pour éliminer le logarithme.",
+   "role": "cle",
+   "etape": "Étape 2 : passage de ln x − ln y = ln 2 à x = 2y"
+  },
+  {
+   "nom": "Substitution dans un système",
+   "description": "Exprimer une inconnue en fonction de l'autre à partir d'une équation linéaire, puis reporter dans l'autre équation pour obtenir une équation d'une seule inconnue.",
+   "role": "cle",
+   "etape": "Étape 3 : remplacement de x par 2y dans x² − y² = 12"
+  },
+  {
+   "nom": "Condition de signe sur les racines",
+   "description": "Lorsqu'une équation du second degré donne deux racines opposées, ne retenir que celle compatible avec les contraintes de signe du domaine.",
+   "role": "routine",
+   "etape": "Étape 4 : choix de y = 2 car y > 0"
+  },
+  {
+   "nom": "Vérification par réinjection",
+   "description": "Reporter la solution trouvée dans les équations initiales pour contrôler qu'elle les satisfait toutes deux.",
+   "role": "routine",
+   "etape": "Étape 5 : vérification de 16 − 4 = 12 et ln 4 − ln 2 = ln 2"
+  }
+ ],
+ "prerequis": [
+  "Domaine de définition de la fonction logarithme",
+  "Propriétés algébriques du logarithme népérien",
+  "Injectivité de la fonction logarithme",
+  "Résolution de systèmes par substitution",
+  "Équations du second degré en y²"
+ ],
+ "piege": "Conserver la solution (−4 ; −2), qui vérifie la première équation mais est hors du domaine du logarithme.",
+ "_jetons_sortie": 767
+}

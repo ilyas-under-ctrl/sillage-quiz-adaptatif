@@ -1,0 +1,24 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Division par 2 en pensant à n(Cu) = n(e⁻)/2",
+   "categorie": "formule",
+   "retour": "Tu as divisé par 2, comme si tu cherchais la quantité de cuivre déposé. Ici on demande la quantité d'électrons : $n(e^-)=\\frac{I\\,\\Delta t}{F}$, sans facteur lié à $\\mathrm{Cu^{2+}}$.",
+   "plausible": true
+  },
+  "1": {},
+  "2": {
+   "erreur": "Multiplication par 2 : coefficient des électrons de Cu²⁺ appliqué à tort",
+   "categorie": "formule",
+   "retour": "Tu as multiplié par 2 en pensant à la demi-équation $\\mathrm{Cu^{2+}}+2e^-=\\mathrm{Cu}$. La relation $Q=n(e^-)F$ donne directement $n(e^-)$, sans ce coefficient.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Multiplication par 3, coefficient stœchiométrique inventé",
+   "categorie": "formule",
+   "retour": "Ton résultat est trois fois trop grand : tu as introduit un facteur qui n'a pas lieu d'être. Reprends $Q=I\\,\\Delta t$ puis $n(e^-)=Q/F$ avec $\\Delta t$ en secondes, sans autre coefficient.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 503
+}

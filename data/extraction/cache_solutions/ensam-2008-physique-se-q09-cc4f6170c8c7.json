@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Conservation de l'énergie mécanique.** Les frottements sont négligés et la réaction du support est perpendiculaire au mouvement, donc elle ne travaille pas. L'énergie mécanique se conserve entre le point de lâcher (vitesse nulle, altitude $h$) et le point $A$ (altitude $D$ au-dessus de $O$) :\n$$mgh = mgD + \\frac{1}{2}mv_A^2$$\n\n**Étape 2 – Expression de la vitesse.** On isole la vitesse :\n$$v_A^2 = 2g(h-D)$$\nAvec $h = 2D$, on obtient $v_A^2 = 2gD$, donc :\n$$v_A = \\sqrt{2gD}$$\n\n**Étape 3 – Vérification que la bille atteint bien $A$ en restant sur le cercle.** Au sommet $A$, la réaction du support est dirigée vers le centre. La deuxième loi de Newton selon la normale donne :\n$$mg + R = \\frac{m v_A^2}{D/2}$$\nLa bille reste en contact si $R \\ge 0$, c'est-à-dire si $v_A^2 \\ge g\\dfrac{D}{2}$.\nIci $2gD > \\dfrac{gD}{2}$ : la condition est vérifiée et la bille passe bien en $A$.\n\n**Étape 4 – Écarter les autres options.** Les options A, B et C surestiment la vitesse. Par exemple, $2\\sqrt{gD}$ correspondrait à $v_A^2 = 4gD = 2gh$, c'est-à-dire à une chute jusqu'à $O$ et non jusqu'à $A$. C'est le piège classique : oublier que $A$ est à la hauteur $D$.\n\n**Réponse : D**",
+ "option": 3,
+ "reponse": "v_A=\\sqrt{2gD}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 797
+}

@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Chute verticale avec frottement fluide linéaire (équation différentielle du premier ordre)",
+ "astuces": [
+  {
+   "nom": "Bilan des forces et projection",
+   "description": "Lister les forces appliquées au système, puis projeter la deuxième loi de Newton sur l'axe du mouvement pour obtenir une équation scalaire.",
+   "role": "routine",
+   "etape": "Étapes 1 et 2 : poids et frottement projetés sur (Oz)"
+  },
+  {
+   "nom": "Résolution par forme imposée",
+   "description": "Injecter une solution de forme donnée dans l'équation différentielle et identifier les constantes en annulant les termes en exponentielle et les termes constants.",
+   "role": "cle",
+   "etape": "Étape 3 : identification de τ et de la compatibilité des termes constants"
+  },
+  {
+   "nom": "Condition initiale",
+   "description": "Utiliser la valeur de la grandeur à t = 0 (ici la vitesse initiale nulle) pour déterminer la constante d'intégration restante.",
+   "role": "routine",
+   "etape": "Étape 4 : détermination de A à partir de v(0) = 0"
+  },
+  {
+   "nom": "Analyse d'homogénéité",
+   "description": "Vérifier que la constante de temps obtenue a bien la dimension d'un temps et que la solution a le bon signe et la bonne limite physique.",
+   "role": "routine",
+   "etape": "Étape 5 : vérification de τ en secondes et de la vitesse limite"
+  }
+ ],
+ "prerequis": [
+  "Deuxième loi de Newton",
+  "Équation différentielle linéaire du premier ordre à coefficients constants",
+  "Solution homogène et particulière",
+  "Conditions initiales",
+  "Vitesse limite",
+  "Frottement fluide linéaire"
+ ],
+ "piege": "Oublier le signe négatif de la vitesse sur l'axe (Oz) ascendant, ou confondre la constante A avec la vitesse limite au lieu de la déduire de la condition initiale v(0)=0.",
+ "_jetons_sortie": 673
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Simplifier le membre de gauche.** Un élément de $(A\\cup B)\\setminus(A\\cup C)$ n'est pas dans $A$, car il n'est pas dans $A\\cup C$. Il est donc dans $B$. On obtient :\n$$(A\\cup B)\\setminus(A\\cup C)=B\\setminus(A\\cup C)=(B\\setminus C)\\setminus A.$$\n\n**Étape 2 — Comparer les deux membres.** Le membre de gauche ne contient aucun élément de $A$. Le membre de droite $A\\cup(B\\setminus C)$ contient $A$. L'égalité impose donc $A=\\varnothing$.\n\n**Étape 3 — Trouver un contre-exemple.** Si $A=\\varnothing$, les deux membres valent $B\\setminus C$. L'égalité est alors vraie, quels que soient $B$ et $C$. Exemple : $A=\\varnothing$, $B=\\{1\\}$, $C=\\varnothing$ donne $\\{1\\}=\\{1\\}$.\n\n**Étape 4 — Conclure.** L'égalité a lieu exactement lorsque $A=\\varnothing$. L'affirmation « on n'a jamais » est donc fausse. Le piège est de raisonner avec un $A$ non vide et de croire l'égalité toujours impossible.\n\nRéponse : **B** (Faux).",
+ "option": 1,
+ "reponse": "\\text{Faux}",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 683
+}

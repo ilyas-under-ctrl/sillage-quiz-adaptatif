@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Système et forces.** On étudie la masse $m$ à l'équilibre. Elle subit son poids $m\\vec g$, vertical vers le bas. Elle subit aussi les deux tensions des ressorts, dirigées vers les points d'attache. Chaque tension a pour norme $T_0=k\\,(l_0-l')$, puisque l'allongement du ressort vaut $l_0-l'$.\n\n**Étape 2 – Projections.** Chaque ressort fait l'angle $\\alpha_0$ avec l'horizontale. La composante verticale de chaque tension vaut donc $T_0\\sin\\alpha_0$, vers le haut. Les composantes horizontales sont opposées et se compensent par symétrie.\n\n**Étape 3 – Condition d'équilibre.** D'après le principe d'inertie, $\\sum \\vec F=\\vec 0$. En projection sur la verticale :\n$$2k\\,(l_0-l')\\sin\\alpha_0 = m g$$\n\n**Étape 4 – Expression de $l'$.** On isole $l'$ :\n$$l' = l_0-\\frac{m g}{2k\\sin\\alpha_0}$$\nOn peut aussi l'écrire avec la géométrie de la figure. On a $\\sin\\alpha_0=\\dfrac{x_0}{l_0}$, d'où $l'=l_0-\\dfrac{m g\\, l_0}{2k\\,x_0}$.\n\n**Remarque sur l'application numérique.** Avec les valeurs données, on obtient $\\dfrac{mg}{2k\\sin\\alpha_0}=\\dfrac{50\\times 9{,}8}{2\\times 0{,}5\\times 0{,}5}=980\\ \\mathrm{m}$. On trouverait alors $l'<0$, ce qui est physiquement impossible. Les données numériques de l'énoncé sont donc incohérentes, très probablement à cause d'une coquille sur $k$ ou sur $m$. Seule l'expression littérale est retenue.",
+ "option": null,
+ "reponse": "l' = l_0-\\dfrac{m g}{2k\\sin\\alpha_0}",
+ "valeur_numerique": null,
+ "confiance": 0.85,
+ "_jetons_sortie": 988
+}

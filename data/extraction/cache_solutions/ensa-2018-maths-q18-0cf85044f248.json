@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Modélisation.** Pour chaque question, l'étudiant coche une réponse au hasard parmi 4. Une seule est correcte, donc :\n- la probabilité d'une réponse correcte est $p=\\dfrac14$ ;\n- la probabilité d'une réponse incorrecte est $1-p=\\dfrac34$.\n\nLes 20 choix sont indépendants. Le nombre $X$ de réponses correctes suit donc la loi binomiale $\\mathcal{B}\\left(20,\\tfrac14\\right)$ :\n$$P(A_n)=\\binom{20}{n}\\left(\\tfrac14\\right)^n\\left(\\tfrac34\\right)^{20-n}.$$\n\n**Étape 2 — Cas $n=0$.** Comme $\\binom{20}{0}=1$ :\n$$P(A_0)=\\binom{20}{0}\\left(\\tfrac14\\right)^0\\left(\\tfrac34\\right)^{20}=\\frac{3^{20}}{4^{20}}\\approx 3{,}2\\times10^{-3}.$$\n\n**Étape 3 — Vérification par dénombrement.** Il y a $4^{20}$ grilles possibles, toutes équiprobables. Les grilles entièrement fausses comportent 3 choix possibles par question, soit $3^{20}$ grilles. On retrouve bien $\\dfrac{3^{20}}{4^{20}}$.\n\n**Étape 4 — Rejet des autres options.**\n- B, C et D sont beaucoup trop petites ou ne correspondent à aucun dénombrement cohérent.\n- Par exemple, D vaut $\\dfrac{1}{80}\\approx 0{,}0125$, ce qui est différent de $0{,}0032$.\n\n**Réponse : A**",
+ "option": 0,
+ "reponse": "\\dfrac{3^{20}}{4^{20}}",
+ "valeur_numerique": 0.003171,
+ "confiance": 0.98,
+ "_jetons_sortie": 719
+}

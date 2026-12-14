@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Constante de temps.** Pour un circuit RC série, $\\tau = RC$. On a donc $\\tau = 1{,}0\\times10^{3}\\ \\Omega \\times 0{,}1\\times10^{-6}\\ \\mathrm{F} = 1{,}0\\times10^{-4}\\ \\mathrm{s} = 0{,}1\\ \\mathrm{ms}$.\n\n**Étape 2 — Proposition A.** On considère la charge terminée à partir de $t \\approx 5\\tau = 0{,}5\\ \\mathrm{ms}$. À $t = 0{,}2\\ \\mathrm{ms} = 2\\tau$, on a $u_C = E(1-e^{-2}) \\approx 0{,}86\\,E$. La charge n'est donc pas terminée : A est **fausse**.\n\n**Étape 3 — Proposition B.** La voie 1 est reliée au point commun entre $R$ et $C$. La masse est reliée à l'autre borne du condensateur, côté générateur. L'oscilloscope mesure donc bien $u_C$ : B est vraie.\n\n**Étape 4 — Proposition C.** La loi d'additivité des tensions donne $u_R + u_C = E$. En dérivant par rapport au temps : $\\dfrac{du_R}{dt} = -\\dfrac{du_C}{dt}$.\nOr $i = C\\dfrac{du_C}{dt}$ et $u_R = Ri$, d'où $\\dfrac{du_C}{dt} = \\dfrac{u_R}{RC}$.\nOn obtient $\\dfrac{du_R}{dt} + \\dfrac{u_R}{RC} = 0$ : C est vraie.\n\n**Étape 5 — Proposition D.** Quand l'interrupteur est ouvert, le circuit est ouvert et aucun courant ne circule : $i = 0$. De plus, à $t = 5\\ \\mathrm{s} \\gg 5\\tau$, le régime permanent est atteint depuis longtemps. D est vraie.\n\n**Conclusion :** la proposition fausse est **A**. Le piège classique consiste à confondre $\\tau$ (ou $2\\tau$) avec la durée de charge complète, qui vaut environ $5\\tau$.",
+ "option": 0,
+ "reponse": "A",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 1078
+}

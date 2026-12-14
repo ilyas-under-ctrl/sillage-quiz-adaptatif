@@ -1,0 +1,32 @@
+{
+ "type_exercice": "Circuit LC oscillant, équation différentielle de la tension avec association de condensateurs",
+ "astuces": [
+  {
+   "nom": "Association de condensateurs",
+   "description": "Des condensateurs en parallèle s'additionnent ; des condensateurs en série se combinent par la somme des inverses.",
+   "role": "routine",
+   "etape": "Étape 1 : calcul de la capacité équivalente C_eq = 2C/3"
+  },
+  {
+   "nom": "Équation du circuit LC",
+   "description": "Dans un circuit LC sans résistance, la combinaison de la relation courant-tension du condensateur et de celle de la bobine donne une équation différentielle d'oscillateur harmonique pour la tension.",
+   "role": "cle",
+   "etape": "Étapes 3 à 5 : obtention de d²U/dt² + U/(L·C_eq) = 0"
+  },
+  {
+   "nom": "Identification de la pulsation",
+   "description": "Par identification à la forme d²x/dt² + μx = 0, la constante μ vaut le carré de la pulsation propre, ici 1/(L·C_eq).",
+   "role": "routine",
+   "etape": "Étape 6 : μ = 3/(2LC)"
+  }
+ ],
+ "prerequis": [
+  "Association de condensateurs en série et en parallèle",
+  "Relation courant-tension d'un condensateur",
+  "Relation tension-courant d'une bobine",
+  "Oscillations libres d'un circuit LC",
+  "Équation différentielle du second ordre"
+ ],
+ "piege": "Confondre l'association des trois condensateurs : ils ne sont pas tous en parallèle (C_eq = 2C/3 et non 3C), ce qui fausse la valeur de μ.",
+ "_jetons_sortie": 564
+}

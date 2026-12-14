@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Charge à courant constant.** En position 0, la source idéale impose $i = I$ constant. La charge du condensateur vaut donc\n$$q(t) = \\int_0^t I\\,dt' = I\\,t \\quad (\\text{car } q(0)=0).$$\n\n**Étape 2 – Relation charge–tension.** Pour un condensateur, $q = C\\,u_C$. On en déduit\n$$u_C(t) = \\frac{I}{C}\\,t.$$\nLa tension croît donc linéairement avec le temps.\n\n**Étape 3 – Expression de $C$.** À $t_0$, on a $u_C = U_0$, d'où\n$$C = \\frac{I\\,t_0}{U_0}.$$\n\n**Étape 4 – Application numérique.**\n$$C = \\frac{100\\ \\mathrm{A} \\times 52\\ \\mathrm{s}}{2\\ \\mathrm{V}} = 2600\\ \\mathrm{F}.$$\n\n**Remarque.** Cette valeur énorme est cohérente avec un supercondensateur. Les données de décharge ($R$, $U_1$) servent aux questions suivantes et non à celle-ci.",
+ "option": null,
+ "reponse": "C=\\frac{I t_0}{U_0}=2600\\ \\mathrm{F}",
+ "valeur_numerique": 2600,
+ "confiance": 0.97,
+ "_jetons_sortie": 554
+}

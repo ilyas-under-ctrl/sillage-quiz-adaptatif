@@ -1,0 +1,14 @@
+{
+ "options": {
+  "A": {
+   "retour": "Tu as additionné le nombre de questions et le nombre de réponses possibles ($20+4$). Pour des choix successifs et indépendants, l'addition ne convient pas : relis le principe multiplicatif et applique-le en partant d'une grille à 2 questions seulement."
+  },
+  "B": {
+   "retour": "Ton écriture $20^4$ mélange les rôles dans une puissance. Demande-toi, en testant sur une grille à 2 questions et 3 réponses, combien de choix tu as à chaque question et combien de fois tu les enchaînes, puis reporte cela dans la puissance."
+  },
+  "C": {
+   "retour": "Tu as calculé $20\\times 4$, comme si chaque question n'intervenait qu'une seule fois dans un produit. Teste le principe multiplicatif sur 2 questions à 4 réponses : compte les grilles une par une et vois si ton produit les retrouve, puis généralise."
+  }
+ },
+ "_jetons_sortie": 330
+}

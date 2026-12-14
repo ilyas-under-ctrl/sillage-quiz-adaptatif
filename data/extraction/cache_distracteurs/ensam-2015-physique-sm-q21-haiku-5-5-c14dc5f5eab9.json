@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Oubli de la composante négative : arctan(4/9) pris comme angle direct",
+   "categorie": "signe",
+   "retour": "Ton vecteur vitesse $\\vec v=(-4\\,;\\,9)$ a une abscisse négative : il est dans le deuxième quadrant, donc son angle est strictement supérieur à $\\pi/2$. Un angle donné directement par $\\arctan$ ne tient pas compte du signe de $v_x$ ; vérifie le quadrant avant de conclure.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Signe de l'arctangente gardé sans tenir compte du quadrant",
+   "categorie": "signe",
+   "retour": "Tu obtiens $\\tan\\theta=-\\dfrac{9}{4}$ mais tu écris un angle négatif, ce qui place le vecteur dans le quatrième quadrant. Or $v_x<0$ et $v_y>0$ : refais le choix du quadrant avant de prendre l'arctangente, et ramène l'angle dans l'intervalle $]\\pi/2\\,;\\,\\pi[$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Oubli du signe de $v_x$ : angle traité comme dans le premier quadrant",
+   "categorie": "signe",
+   "retour": "Attention : $v_x=-4$ est négatif, donc le vecteur n'est pas dans le premier quadrant. Un angle inférieur à $\\pi/2$ suppose $v_x>0$. Reprends le calcul de $\\theta$ en tenant compte du signe des deux composantes de $\\vec v$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 580
+}

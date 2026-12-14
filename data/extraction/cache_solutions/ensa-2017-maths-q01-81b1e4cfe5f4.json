@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Simplifier l'exposant.** On a $-\\frac{4}{8} = -\\frac{1}{2}$. Pour $a>0$, on sait que $a^{-1/2} = \\frac{1}{\\sqrt{a}} = \\sqrt{\\frac{1}{a}}$. Donc :\n$$\\left(\\frac{147}{375}\\right)^{-\\frac{1}{2}} = \\sqrt{\\frac{375}{147}}$$\n\n**Étape 2 — Regrouper sous une seule racine.** On utilise $\\sqrt{a}\\,\\sqrt{b} = \\sqrt{ab}$ pour $a,b \\ge 0$ :\n$$\\sqrt{9{,}8}\\,\\sqrt{\\frac{375}{147}} = \\sqrt{\\frac{9{,}8 \\times 375}{147}}$$\n\n**Étape 3 — Calculer le numérateur.**\n$$9{,}8 \\times 375 = 3675$$\n\n**Étape 4 — Simplifier la fraction.** Comme $147 \\times 25 = 3675$, on obtient :\n$$\\frac{3675}{147} = 25$$\n\n**Étape 5 — Conclure.**\n$$\\sqrt{25} = 5$$\n\n**Piège à éviter :** l'exposant est négatif, il faut donc inverser la fraction. Avec $+\\frac{1}{2}$ au lieu de $-\\frac{1}{2}$, on n'obtiendrait pas un entier.\n\n**Réponse : B**",
+ "option": 1,
+ "reponse": "5",
+ "valeur_numerique": 5,
+ "confiance": 0.99,
+ "_jetons_sortie": 683
+}

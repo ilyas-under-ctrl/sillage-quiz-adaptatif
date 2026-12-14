@@ -1,0 +1,33 @@
+{
+ "type_exercice": "Constante de temps d'un dipôle RC, charge sous échelon de tension",
+ "astuces": [
+  {
+   "nom": "Équation différentielle par loi des mailles",
+   "description": "Écrire la loi des mailles dans un circuit série et remplacer le courant par la relation du condensateur pour obtenir une équation différentielle du premier ordre en la tension aux bornes du condensateur.",
+   "role": "cle",
+   "etape": "Étape 2 : mise en équation de la maille R1-C1 avec le générateur E"
+  },
+  {
+   "nom": "Identification à la forme canonique",
+   "description": "Mettre une équation différentielle du premier ordre sous la forme τ dy/dt + y = cste pour lire directement la constante de temps.",
+   "role": "routine",
+   "etape": "Étape 3 : identification de τ = R1C1"
+  },
+  {
+   "nom": "Analyse dimensionnelle",
+   "description": "Vérifier qu'une combinaison de grandeurs électriques donne bien un temps en contrôlant les unités de chaque composant.",
+   "role": "routine",
+   "etape": "Étape 4 : vérification que R1C1 est homogène à un temps"
+  }
+ ],
+ "prerequis": [
+  "Dipôle RC",
+  "Relation courant-tension du condensateur",
+  "Loi des mailles",
+  "Équation différentielle du premier ordre",
+  "Constante de temps",
+  "Analyse dimensionnelle"
+ ],
+ "piege": "Ne pas confondre la constante de temps τ = R1C1 avec la tension finale E ni utiliser C2 ou R3 qui sont isolés par les interrupteurs ouverts.",
+ "_jetons_sortie": 538
+}

@@ -1,0 +1,20 @@
+{
+ "options": {
+  "0": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "l'enveloppe est en $e^{-\\frac{R}{2L}t}$ : identifie l'exposant avec $-t/\\tau$ pour trouver $\\tau$."
+  },
+  "2": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  },
+  "3": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "L'exposant est $-\\frac{R}{2L}t=-\\frac{t}{\\tau}$, donc $\\tau$ est l'inverse de $\\frac{R}{2L}$. Fais attention : le $2$ passe au numérateur quand tu inverses la fraction."
+  }
+ },
+ "_jetons_sortie": 247
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Circuit à étudier.** $K_2$ est ouvert, donc le condensateur est hors circuit. Le générateur $E$ alimente, à travers $R_1$, deux branches en parallèle : la bobine $(L, r)$ et le conducteur ohmique $R_2$.\n\n**Étape 2 – Continuité du courant dans la bobine.** L'intensité qui traverse une bobine ne peut pas varier brusquement. Avant $t=0$, le circuit n'était pas alimenté, donc $i_L(0^-)=0$. On en déduit $i_L(0^+)=0$. À cet instant, la bobine se comporte comme un interrupteur ouvert.\n\n**Étape 3 – Courant à $t=0^+$.** Tout le courant passe par $R_1$ puis $R_2$, montés en série. D'après la loi d'Ohm et la loi des mailles :\n$$I=\\frac{E}{R_1+R_2}=\\frac{10}{10+30}=0{,}25\\ \\mathrm{A}$$\n\n**Étape 4 – Tension aux bornes des branches parallèles.**\n$$U=R_2 I=30\\times 0{,}25=7{,}5\\ \\mathrm{V}$$\n\n**Étape 5 – Tension aux bornes de la bobine.** La bobine est en parallèle avec $R_2$, donc $u_L(0^+)=U$. On vérifie la cohérence avec $u_L=r\\,i_L+L\\frac{di_L}{dt}$ : comme $r\\,i_L(0^+)=0$, on a $u_L(0^+)=L\\left.\\frac{di_L}{dt}\\right|_{0^+}$, et cette tension vaut $7{,}5\\ \\mathrm{V}$.\n\n**Piège classique :** répondre $u_L=E=10\\ \\mathrm{V}$ en oubliant le diviseur de tension formé par $R_1$ et $R_2$.\n\n**Résultat :** $u_L(0^+)=7{,}5\\ \\mathrm{V}$.",
+ "option": null,
+ "reponse": "u_L(0^+)=7{,}5\\ \\mathrm{V}",
+ "valeur_numerique": 7.5,
+ "confiance": 0.85,
+ "_jetons_sortie": 1013
+}

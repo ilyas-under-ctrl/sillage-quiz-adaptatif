@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Résonance d'intensité dans un circuit RLC série, détermination de R",
+ "astuces": [
+  {
+   "nom": "Résonance d'intensité",
+   "description": "À la résonance, les réactances inductive et capacitive se compensent et l'impédance est minimale, égale à la résistance.",
+   "role": "cle",
+   "etape": "Identifier que le maximum de la courbe I(f) correspond à la résonance, donc Z = R."
+  },
+  {
+   "nom": "Lecture graphique du maximum",
+   "description": "Relever sur la courbe la valeur maximale de l'intensité efficace et la fréquence associée.",
+   "role": "routine",
+   "etape": "Lire I0 ≈ 5,0 mA à f0 ≈ 1000 Hz sur la courbe."
+  },
+  {
+   "nom": "Loi d'Ohm en régime sinusoïdal",
+   "description": "Dans un circuit à impédance Z, l'intensité efficace vaut la tension efficace divisée par l'impédance.",
+   "role": "routine",
+   "etape": "Calculer R = U / I0 avec U = 5 V."
+  },
+  {
+   "nom": "Conversion d'unités",
+   "description": "Convertir les milliampères en ampères avant d'appliquer la loi d'Ohm, puis exprimer le résultat en ohms ou kilo-ohms.",
+   "role": "routine",
+   "etape": "Passer de 5,0 mA à 5,0×10⁻³ A puis obtenir R en Ω et kΩ."
+  }
+ ],
+ "prerequis": [
+  "Circuit RLC série",
+  "Impédance d'un circuit RLC",
+  "Résonance d'intensité",
+  "Loi d'Ohm en régime sinusoïdal",
+  "Valeurs efficaces",
+  "Lecture de courbes"
+ ],
+ "piege": "Oublier de convertir les milliampères en ampères, ce qui conduit à 10 Ω ou 1 Ω au lieu de 1 kΩ.",
+ "_jetons_sortie": 644
+}

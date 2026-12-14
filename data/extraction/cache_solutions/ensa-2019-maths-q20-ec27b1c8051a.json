@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Existence et unicité.** Sur $[0,+\\infty[$, $f_n'(x)=e^x+2nx>0$, donc $f_n$ est strictement croissante et continue. De plus $f_n(0)=1-3=-2<0$ et $\\lim_{x\\to+\\infty}f_n(x)=+\\infty$. D'après le théorème des valeurs intermédiaires (cas strictement monotone), $f_n(x)=0$ admet une unique solution $u_n>0$.\n\n**Étape 2 — Encadrement.** De $f_n(u_n)=0$ on tire\n$$n u_n^2 = 3-e^{u_n}.$$\nComme $u_n\\ge 0$, on a $e^{u_n}\\ge 1$, donc $n u_n^2\\le 2$.\n\n**Étape 3 — Conclusion.** On obtient\n$$0< u_n\\le \\sqrt{\\frac{2}{n}}.$$\nOr $\\sqrt{2/n}\\to 0$ quand $n\\to+\\infty$. Par le théorème des gendarmes, $\\lim_{n\\to+\\infty}u_n=0$.\n\n**Remarque.** La suite est d'ailleurs décroissante : $f_{n+1}(u_n)=f_n(u_n)+u_n^2=u_n^2>0$. Comme $f_{n+1}$ est croissante et s'annule en $u_{n+1}$, on en déduit $u_{n+1}<u_n$.\n\n**Options écartées.** Les valeurs $\\frac12$, $1$ et $\\sqrt{\\frac12}$ (A, C, D) sont incompatibles avec $u_n\\le\\sqrt{2/n}$ dès que $n$ est grand.\n\nRéponse : **B**.",
+ "option": 1,
+ "reponse": "0",
+ "valeur_numerique": 0,
+ "confiance": 0.97,
+ "_jetons_sortie": 843
+}

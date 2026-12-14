@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : image d'un intervalle.** $\\mathbb{R}$ est un intervalle et $f$ est continue. D'après le théorème des valeurs intermédiaires, $f(\\mathbb{R})$ est donc un intervalle de $\\mathbb{R}$.\n\n**Étape 2 : raisonnement par l'absurde.** Supposons qu'il existe $a, b$ tels que $f(a) \\neq f(b)$. Comme $f(a)$ et $f(b)$ sont des entiers distincts, $|f(a)-f(b)| \\geq 1$. L'intervalle compris entre $f(a)$ et $f(b)$ contient alors un réel non entier, par exemple $\\frac{f(a)+f(b)}{2}+\\frac{1}{4}$ (ce n'est pas un entier car $\\frac{f(a)+f(b)}{2}$ est entier ou demi-entier).\n\n**Étape 3 : contradiction.** Par le théorème des valeurs intermédiaires, ce réel non entier serait atteint par $f$. Or $f$ est à valeurs dans $\\mathbb{Z}$ : c'est impossible.\n\n**Étape 4 : conclusion.** On a donc $f(a)=f(b)$ pour tous $a, b$ : $f$ est constante.\n\n**Pourquoi écarter les autres options.** Une fonction constante n'est ni strictement croissante ni strictement décroissante, donc C et D sont fausses. A contredit directement le résultat.\n\n**Réponse : B**",
+ "option": 1,
+ "reponse": "f \\text{ est constante}",
+ "valeur_numerique": null,
+ "confiance": 0.99,
+ "_jetons_sortie": 598
+}

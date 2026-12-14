@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Nombre minimal de racines réelles par Rolle, polynôme factorisé en produit de deux dérivées",
+ "astuces": [
+  {
+   "nom": "Factorisation par produit de facteurs",
+   "description": "Reconnaître dans une expression polynomiale symétrique un produit de deux facteurs de même forme, en développant pour vérifier l'identité.",
+   "role": "cle",
+   "etape": "Étape 1 : écrire Q comme produit (xP+P')(P+xP')"
+  },
+  {
+   "nom": "Reconnaissance d'une dérivée via facteur exponentiel",
+   "description": "Multiplier une expression de la forme u' + a(x)u par un facteur exponentiel e^{A(x)} pour la faire apparaître comme la dérivée d'un produit u·e^{A}.",
+   "role": "cle",
+   "etape": "Étape 2 : écrire xP+P' comme e^{-x^2/2} f' avec f = e^{x^2/2} P"
+  },
+  {
+   "nom": "Dérivée d'un produit par multiplication par x",
+   "description": "Identifier une expression de la forme u + x u' comme la dérivée du produit x·u.",
+   "role": "routine",
+   "etape": "Étape 2 : écrire P+xP' comme g' avec g = xP"
+  },
+  {
+   "nom": "Théorème de Rolle pour compter les racines de la dérivée",
+   "description": "Si une fonction s'annule en k points distincts, sa dérivée s'annule en au moins k-1 points, chacun situé entre deux zéros consécutifs.",
+   "role": "cle",
+   "etape": "Étapes 3 et 4 : comptage des zéros de f' et g'"
+  },
+  {
+   "nom": "Séparation des racines par absence de zéros communs",
+   "description": "Montrer que deux familles de racines sont disjointes en utilisant qu'une fonction non nulle entre deux zéros consécutifs n'a pas de racine, et en comparant les intervalles de localisation.",
+   "role": "routine",
+   "etape": "Étape 5 : vérification que les racines des deux facteurs sont distinctes"
+  }
+ ],
+ "prerequis": [
+  "Factorisation de polynômes",
+  "Dérivée d'un produit",
+  "Théorème de Rolle",
+  "Fonction exponentielle et ses dérivées",
+  "Racines d'un polynôme et localisation par intervalles"
+ ],
+ "piege": "Oublier la racine apportée par le zéro x=0 de xP (ou de g), ce qui fait passer de 2n-1 à 2n-2 racines garanties.",
+ "_jetons_sortie": 844
+}

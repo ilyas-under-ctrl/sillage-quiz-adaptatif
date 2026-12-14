@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Puissance d'un nombre complexe (forme algébrique ou exponentielle)",
+ "astuces": [
+  {
+   "nom": "Carré d'un binôme complexe",
+   "description": "Développer le carré d'une somme complexe à l'aide de l'identité remarquable et de la relation i² = −1.",
+   "role": "routine",
+   "etape": "Étape 1 : calcul de (1+i)²"
+  },
+  {
+   "nom": "Regroupement en puissance de puissance",
+   "description": "Écrire un exposant pair comme multiple d'un exposant plus petit pour se ramener à une puissance connue.",
+   "role": "cle",
+   "etape": "Étape 2 : écrire (1+i)^2000 comme ((1+i)^2)^1000"
+  },
+  {
+   "nom": "Périodicité des puissances de i",
+   "description": "Utiliser que i⁴ = 1 pour réduire une puissance entière de i modulo 4.",
+   "role": "routine",
+   "etape": "Étape 3 : calcul de i^1000 = 1"
+  },
+  {
+   "nom": "Passage en forme exponentielle",
+   "description": "Écrire un complexe sous forme module-argument puis élever à une puissance avec la formule de Moivre.",
+   "role": "cle",
+   "etape": "Vérification : 1+i = √2 e^{iπ/4}, puis élévation à la puissance 2000"
+  },
+  {
+   "nom": "Puissance d'une puissance de 2",
+   "description": "Réécrire une puissance de 2 sous forme de puissance d'un autre entier (2^1000 = 4^500) pour identifier la bonne option.",
+   "role": "routine",
+   "etape": "Étape 4 : conclusion 2^1000 = 4^500"
+  }
+ ],
+ "prerequis": [
+  "Nombres complexes",
+  "Identités remarquables",
+  "Puissances de i",
+  "Module et argument",
+  "Formule de Moivre",
+  "Puissances entières"
+ ],
+ "piege": "Confondre le module |1+i| = √2 avec 2, ce qui conduit à 4^1000 au lieu de 4^500.",
+ "_jetons_sortie": 676
+}

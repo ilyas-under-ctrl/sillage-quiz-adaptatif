@@ -1,0 +1,8 @@
+{
+ "solution": "1. Les composantes de la vitesse s'obtiennent en dérivant les coordonnées par rapport au temps : $V_x=\\dfrac{dx}{dt}$ et $V_y=\\dfrac{dy}{dt}$.\n2. On obtient $V_x=-4\\ \\mathrm{cm/s}$, une valeur constante, et $V_y=-3+3t^2$.\n3. À $t=2\\ \\mathrm{s}$ : $V_x=-4\\ \\mathrm{cm/s}$ et $V_y=-3+3\\times 4=9\\ \\mathrm{cm/s}$.\n4. Le module de la vitesse vaut $$\\|\\vec V\\|=\\sqrt{V_x^2+V_y^2}=\\sqrt{16+81}=\\sqrt{97}\\ \\mathrm{cm/s}\\approx 9{,}85\\ \\mathrm{cm/s}.$$\n5. Pour écarter les autres options : A ne retient que $|V_x|$ et C ne retient que la composante $-3$ de $V_y$. D vient d'un calcul erroné de $V_y$ : avec $V_y=3$, on trouverait $\\sqrt{16+9}=5$, et non $\\sqrt{13}$.\n\nRéponse : B",
+ "option": 1,
+ "reponse": "\\|\\vec V\\|=\\sqrt{97}\\ \\mathrm{cm/s}",
+ "valeur_numerique": 9.849,
+ "confiance": 0.98,
+ "_jetons_sortie": 590
+}

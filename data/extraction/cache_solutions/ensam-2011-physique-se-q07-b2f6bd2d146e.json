@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Système et référentiel.** On étudie la masse $m_2$ dans le référentiel terrestre, supposé galiléen. On oriente l'axe vertical vers le haut, c'est-à-dire dans le sens du mouvement.\n\n**Étape 2 – Bilan des forces.** Deux forces s'exercent sur $m_2$ :\n- son poids $\\vec P = m_2\\vec g$, vertical vers le bas ;\n- la tension du câble $\\vec T_2$, verticale vers le haut.\n\n**Étape 3 – Deuxième loi de Newton.** $m_2$ monte avec l'accélération $\\gamma$, donc :\n$$\\vec P + \\vec T_2 = m_2\\vec a$$\nEn projection sur l'axe vertical ascendant :\n$$T_2 - m_2 g = m_2\\gamma$$\n\n**Étape 4 – Résultat.**\n$$T_2 = m_2(g+\\gamma)$$\n\n**Remarque :** si $\\gamma>0$ (montée accélérée), la tension dépasse le poids $m_2 g$. Le piège classique est d'écrire $T_2 = m_2(g-\\gamma)$ en se trompant de signe : ce serait le cas d'une masse qui descend en accélérant.",
+ "option": null,
+ "reponse": "T_2 = m_2(g+\\gamma)",
+ "valeur_numerique": null,
+ "confiance": 0.93,
+ "_jetons_sortie": 523
+}

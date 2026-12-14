@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Arrondi de 2,68 h vers le bas, au lieu de la valeur la plus proche",
+   "categorie": "approximation",
+   "retour": "Tu as bien trouvé une durée voisine de $2{,}68\\ \\mathrm{h}$, mais tu l'as arrondie trop bas. Compare les écarts avec chaque proposition avant de choisir la valeur la plus proche.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Arrondi de 2,68 h vers le haut, ou approximation trop grossière de F",
+   "categorie": "approximation",
+   "retour": "Ta durée est proche de $2{,}68\\ \\mathrm{h}$, mais tu l'as arrondie trop haut. Calcule précisément $\\Delta t = Q/I$ puis compare les écarts avec chaque proposition.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Aucune erreur typique ne mène à cette valeur ; simple remplissage",
+   "categorie": "autre",
+   "retour": "Cette valeur ne découle d'aucune erreur courante. Refais le calcul pas à pas : réactif limitant, $Q = 2xF$, puis $\\Delta t = Q/I$ converti en heures.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 441
+}

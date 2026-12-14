@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Régime permanent.** Les deux condensateurs se chargent jusqu'à ce que le courant s'annule. On a alors $i = 0$, donc la tension aux bornes de $R_1$ est nulle : $u_{R_1} = R_1 i = 0$.\n\n**Étape 2 – Loi des mailles.** Dans la maille $E$, $R_1$, $C_1$, $C_2$, on obtient en régime permanent :\n$$U_1 + U_2 = E.$$\n\n**Étape 3 – Conservation de la charge.** Les condensateurs sont en série et initialement déchargés ($U_1(0)=U_2(0)=0$). Le même courant les traverse à chaque instant, donc ils portent la même charge $q$ :\n$$q = C_1 U_1 = C_2 U_2.$$\n\n**Étape 4 – Résolution.** De l'étape 3, on tire $U_2 = \\dfrac{C_1}{C_2}U_1$. En reportant dans l'étape 2 :\n$$U_1\\left(1+\\frac{C_1}{C_2}\\right) = E \\quad\\Rightarrow\\quad U_1 = \\frac{C_2}{C_1+C_2}\\,E.$$\n\n**Étape 5 – Application numérique.** L'énoncé fourni ne donne pas les valeurs de $C_1$ et $C_2$. On ne peut donc conclure qu'avec la formule générale $U_1 = \\dfrac{10\\,C_2}{C_1+C_2}\\ \\mathrm{V}$. Par exemple, si $C_1 = C_2$, alors $U_1 = 5\\ \\mathrm{V}$.\n\n**Piège à éviter :** écrire $U_1 = E$ en oubliant $C_2$. Le condensateur qui a la plus petite capacité prend la plus grande tension, comme dans un diviseur de tension « inversé ».",
+ "option": null,
+ "reponse": "U_1=\\frac{C_2}{C_1+C_2}E",
+ "valeur_numerique": null,
+ "confiance": 0.75,
+ "_jetons_sortie": 964
+}

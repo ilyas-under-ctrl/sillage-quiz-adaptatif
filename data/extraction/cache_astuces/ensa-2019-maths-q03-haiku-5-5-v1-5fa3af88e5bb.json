@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Limite de suite somme, reconnaissance d'une somme de Riemann",
+ "astuces": [
+  {
+   "nom": "Factorisation pour faire apparaître 1/n",
+   "description": "Mettre en facteur le paramètre n dans le dénominateur afin d'écrire la somme sous la forme (1/n) somme de f(k/n), où f est une fonction continue sur un intervalle.",
+   "role": "cle",
+   "etape": "Étape 1 : écriture de u_n sous la forme (1/n) somme f(k/n) avec f(x)=1/(1+2x)"
+  },
+  {
+   "nom": "Théorème des sommes de Riemann",
+   "description": "Une somme (1/n) somme f(k/n) pour f continue sur [a,b] converge vers l'intégrale de f sur [a,b] lorsque n tend vers l'infini.",
+   "role": "cle",
+   "etape": "Étape 2 : passage à la limite vers l'intégrale de 0 à 1"
+  },
+  {
+   "nom": "Primitive par forme logarithmique",
+   "description": "Reconnaître une fonction de la forme u'/u ou 1/(ax+b) dont la primitive est un logarithme, en tenant compte du coefficient multiplicatif lié à la dérivation de la fonction interne.",
+   "role": "routine",
+   "etape": "Étape 3 : calcul de l'intégrale de 1/(1+2x) égale à (1/2) ln 3"
+  },
+  {
+   "nom": "Simplification logarithmique",
+   "description": "Réécrire un coefficient devant un logarithme sous forme de logarithme d'une puissance, pour identifier la proposition correcte.",
+   "role": "routine",
+   "etape": "Étape 4 : identification de (1/2) ln 3 avec ln(racine de 3)"
+  }
+ ],
+ "prerequis": [
+  "Sommes de Riemann",
+  "Intégrale définie",
+  "Primitives usuelles",
+  "Propriétés du logarithme népérien",
+  "Continuité d'une fonction sur un intervalle"
+ ],
+ "piege": "Oublier le facteur 1/2 de la primitive (conduisant à ln 3) ou croire que la limite est nulle parce que chaque terme tend vers 0, alors que la somme compte n termes.",
+ "_jetons_sortie": 744
+}

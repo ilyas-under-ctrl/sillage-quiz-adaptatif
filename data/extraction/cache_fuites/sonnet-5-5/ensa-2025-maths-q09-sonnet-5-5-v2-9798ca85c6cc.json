@@ -1,0 +1,20 @@
+{
+ "options": {
+  "0": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Calcule explicitement $u_n$ via $v_n$ puis étudie $\\frac{n}{2n+1}$."
+  },
+  "1": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "ajoute $2$ et non $1$ à chaque étape"
+  },
+  "3": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "tu dois obtenir une constante ajoutée égale à $2$, pas $4$. Reprends la simplification et la forme de $v_n$, puis la limite de $\\frac{n}{2n+1}$."
+  }
+ },
+ "_jetons_sortie": 219
+}

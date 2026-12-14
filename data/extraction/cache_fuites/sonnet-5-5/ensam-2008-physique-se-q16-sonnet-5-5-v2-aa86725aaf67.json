@@ -1,0 +1,20 @@
+{
+ "options": {
+  "0": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  },
+  "1": {
+   "fuite": true,
+   "type": "valeur",
+   "extrait": "Tu trouves bien $I\\approx 3{,}33\\times10^{-2}$ A, mais tu as converti avec un facteur 10 de trop."
+  },
+  "3": {
+   "fuite": true,
+   "type": "valeur",
+   "extrait": "$0{,}0333\\ \\mathrm{A}$ ne vaut pas autant que tu l'écris en mA. Vérifie que $1\\ \\mathrm{A}=10^3\\ \\mathrm{mA}$."
+  }
+ },
+ "_jetons_sortie": 223
+}

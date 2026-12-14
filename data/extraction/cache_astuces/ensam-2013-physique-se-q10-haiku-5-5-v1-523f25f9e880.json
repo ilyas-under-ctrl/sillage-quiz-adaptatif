@@ -1,0 +1,32 @@
+{
+ "type_exercice": "Longueur de câble inextensible, poulies mobile et fixe, constante d'intégration",
+ "astuces": [
+  {
+   "nom": "Décomposition du câble en brins",
+   "description": "Décomposer la longueur totale d'un câble passant sur des poulies en somme de brins rectilignes verticaux et d'arcs de demi-cercle, en repérant chaque brin par la cote de ses extrémités.",
+   "role": "cle",
+   "etape": "Étapes 2 et 3 : découpage du câble en brins et demi-tours autour de O2 et O3"
+  },
+  {
+   "nom": "Longueur d'un demi-tour de poulie",
+   "description": "Un câble qui enveloppe une demi-circonférence d'une poulie de rayon R contribue à la longueur par πR.",
+   "role": "routine",
+   "etape": "Étapes 2 et 3 : demi-tours πR2 et πR3"
+  },
+  {
+   "nom": "Identification de la constante par somme",
+   "description": "Regrouper les termes en variables et en constantes, puis identifier la constante C de la relation linéaire entre positions, ce qui donne par dérivation la relation entre vitesses.",
+   "role": "routine",
+   "etape": "Étapes 4 et 5 : sommation puis identification de C"
+  }
+ ],
+ "prerequis": [
+  "Câble inextensible",
+  "Longueur d'un arc de cercle",
+  "Poulies fixes et mobiles",
+  "Repérage et cinématique à une dimension",
+  "Dérivation d'une relation linéaire"
+ ],
+ "piege": "Oublier de compter le brin reliant la poulie mobile à la poulie fixe (le brin droit de O2 à O3, de longueur x2 − d) ou oublier le −d sur chaque brin vertical issu d'un point situé à la cote d.",
+ "_jetons_sortie": 592
+}

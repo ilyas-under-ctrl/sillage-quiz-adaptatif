@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Reconnais la forme $\\dfrac{u'}{u}$ avec $u=1+(\\ln x)^2$ et rappelle-toi la primitive de ce type de quotient.",
+   "note": "Gives u and the u'/u form; the primitive ln(u) follows by one immediate step."
+  },
+  "2": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Le 2 fait déjà partie de $u'=\\dfrac{2\\ln x}{x}$ : il ne ressort pas en facteur devant $\\ln(u)$. Dérive ta réponse : tu obtiens $2f$ et non $f$.",
+   "note": "Says the 2 is not a factor in front of ln(u), so the answer is ln(1+(ln x)^2), option A."
+  },
+  "3": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "pose $u=1+(\\ln x)^2$, calcule $u'$ puis reconnais $\\dfrac{u'}{u}$",
+   "note": "Gives the substitution and u'/u form; the answer ln(u) follows immediately."
+  }
+ },
+ "_jetons_sortie": 397
+}

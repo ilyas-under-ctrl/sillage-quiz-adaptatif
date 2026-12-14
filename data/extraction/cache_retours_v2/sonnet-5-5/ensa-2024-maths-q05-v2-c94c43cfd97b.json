@@ -1,0 +1,14 @@
+{
+ "options": {
+  "A": {
+   "retour": "Tu as pris $\\frac14$, la valeur qui figure dans l'énoncé, pour la limite de la suite, alors que c'est un majorant du produit $x(1-x)$. Passe à la limite dans l'inégalité de l'énoncé et demande-toi ce que cela impose sur $\\ell$."
+  },
+  "B": {
+   "retour": "Ton sens de variation est à revoir, et $\\frac14$ n'est pas la limite : c'est une borne du produit $x(1-x)$. Compare $(1-u_n)u_{n+1}$ à $(1-u_n)u_n$ à l'aide de $x(1-x)\\le\\frac14$, puis étudie soigneusement le signe de $1-u_n$ avant de simplifier."
+  },
+  "D": {
+   "retour": "Tu n'as pas étudié la monotonie de la suite : commence par comparer $u_{n+1}$ et $u_n$ avec l'inégalité de l'énoncé. Rappelle-toi ensuite ce que le théorème de la limite monotone te permet de conclure lorsque la suite est de plus bornée."
+  }
+ },
+ "_jetons_sortie": 393
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : taux d'accroissement en 0.**\nPour $x\\neq 0$ :\n$$\\frac{f(x)-f(0)}{x-0}=\\frac{|x|}{x}.$$\n\n**Étape 2 : dérivée à droite.**\nPour $x>0$, on a $|x|=x$, donc le taux vaut $1$. Ainsi $f'_d(0)=\\lim_{x\\to 0^+}\\frac{|x|}{x}=1$.\n\n**Étape 3 : dérivée à gauche.**\nPour $x<0$, on a $|x|=-x$, donc le taux vaut $-1$. Ainsi $f'_g(0)=\\lim_{x\\to 0^-}\\frac{|x|}{x}=-1$.\n\n**Étape 4 : conclusion.**\nLes dérivées à gauche et à droite existent mais sont différentes ($-1\\neq 1$). Le taux d'accroissement n'a donc pas de limite en $0$ : $f$ n'est pas dérivable en $0$. Graphiquement, la courbe présente un point anguleux en $0$, avec deux demi-tangentes.\n\n**Pourquoi écarter les autres options.**\nB, C et D sont fausses, car $f'(0)$ n'existe pas. Les valeurs $1$ et $-1$ ne sont que les dérivées à droite et à gauche : c'est le piège classique.\n\n**Réponse : A**",
+ "option": 0,
+ "reponse": "f \\text{ n'est pas dérivable en } 0",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 578
+}

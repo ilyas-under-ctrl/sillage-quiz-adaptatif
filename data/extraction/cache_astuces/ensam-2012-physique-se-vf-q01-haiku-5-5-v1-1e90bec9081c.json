@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Constante de temps d'un dipôle RL",
+ "astuces": [
+  {
+   "nom": "Équation différentielle canonique",
+   "description": "Écrire la loi des mailles du circuit, puis la mettre sous la forme τ di/dt + i = I0 pour lire la constante de temps.",
+   "role": "cle",
+   "etape": "Étape 1 : établissement de l'équation du circuit"
+  },
+  {
+   "nom": "Identification à la forme canonique",
+   "description": "Identifier le coefficient du terme dérivé pour en déduire la constante de temps en fonction des paramètres du circuit.",
+   "role": "cle",
+   "etape": "Étape 2 : identification de τ = L/R"
+  },
+  {
+   "nom": "Vérification d'homogénéité",
+   "description": "Contrôler l'unité de l'expression obtenue en la comparant à celle d'un temps (seconde) à partir des unités de L et R.",
+   "role": "routine",
+   "etape": "Étape 2 : vérification de l'unité en seconde"
+  },
+  {
+   "nom": "Analyse de la dépendance en fonction d'un paramètre",
+   "description": "Faire varier un seul paramètre en gardant les autres fixes pour déterminer la nature de la dépendance (proportionnelle, inversement proportionnelle).",
+   "role": "routine",
+   "etape": "Étape 3 : conclusion sur la dépendance en R"
+  }
+ ],
+ "prerequis": [
+  "Loi d'additivité des tensions",
+  "Dipôle RL",
+  "Équation différentielle du premier ordre",
+  "Constante de temps",
+  "Inductance et résistance (unités)"
+ ],
+ "piege": "Confondre le dipôle RL (τ = L/R, inversement proportionnel à R) avec le dipôle RC (τ = RC, proportionnel à R).",
+ "_jetons_sortie": 590
+}

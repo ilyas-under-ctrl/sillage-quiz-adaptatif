@@ -1,0 +1,20 @@
+{
+ "options": {
+  "1": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  },
+  "2": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "à $\\omega_0$ les termes en $L$ et $C$ s'annulent, mais $\\frac{1}{R}$ reste."
+  },
+  "3": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "$\\frac{1}{jL\\omega}+jC\\omega$ s'annule, mais tu as oublié le terme $\\frac{1}{R}$ de $\\underline{Y}$. Il reste non nul"
+  }
+ },
+ "_jetons_sortie": 209
+}

@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Somme géométrique de 9 termes au lieu de 10",
+   "categorie": "lecture_enonce",
+   "retour": "Pour $k$ allant de $0$ à $9$, il y a $10$ termes, pas $9$. Le exposant dans la formule $\\frac{1-q^{n}}{1-q}$ doit être le nombre de termes.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Facteur 2 en trop dans la somme géométrique",
+   "categorie": "calcul",
+   "retour": "Tu as obtenu le double de la somme. Refais $\\frac{1-q^{10}}{1-q}$ avec $q=\\frac12$ : diviser par $\\frac12$ revient à multiplier par $2$ une seule fois.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Division par 2 au lieu de multiplier, et 9 termes",
+   "categorie": "formule",
+   "retour": "Dans $\\frac{1-q^{n}}{1-q}$, le dénominateur vaut $\\frac12$ : diviser par $\\frac12$ multiplie par $2$. Vérifie aussi le nombre de termes de la somme.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 888
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Remarque :** l'énoncé « Alors : » ne précise pas la grandeur demandée. On donne $|z|$, qui est la réponse la plus probable, ainsi que les arguments et $z^7$.\n\n**Étape 1 (modules).** On pose $r=|z|>0$. On prend le module des deux membres, avec $|1-i|=\\sqrt2$ et $|\\overline z|=|z|$ :\n$$r^6=\\sqrt2\\,r.$$\nComme $r\\neq0$, on obtient $r^5=\\sqrt2=2^{1/2}$, donc $r=2^{1/10}$.\n\n**Étape 2 (arguments).** On écrit $z=re^{i\\theta}$, donc $\\overline z=re^{-i\\theta}$, et $1-i=\\sqrt2\\,e^{-i\\pi/4}$. L'égalité des arguments donne $6\\theta\\equiv-\\frac{\\pi}{4}-\\theta\\ [2\\pi]$. D'où\n$$\\theta=-\\frac{\\pi}{28}+\\frac{2k\\pi}{7},\\quad k\\in\\{0,\\dots,6\\}.$$\nIl y a donc 7 solutions non nulles.\n\n**Étape 3 (conséquence utile).** On multiplie l'équation par $z$ et on utilise $z\\overline z=|z|^2$ :\n$$z^7=(1-i)\\,|z|^2=(1-i)\\,2^{1/5}.$$\n\n**Conclusion :** toute solution non nulle vérifie $|z|=2^{1/10}\\approx1{,}072$.",
+ "option": null,
+ "reponse": "|z|=2^{1/10}",
+ "valeur_numerique": 1.0718,
+ "confiance": 0.6,
+ "_jetons_sortie": 877
+}

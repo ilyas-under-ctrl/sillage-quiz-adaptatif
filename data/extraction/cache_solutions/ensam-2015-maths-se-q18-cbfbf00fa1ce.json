@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : points du disque.** On a $(1,0)\\in D$ car $1^2+0^2=1\\leq 1$. De même $(0,1)\\in D$ car $0^2+1^2=1\\leq 1$.\n\n**Étape 2 : raisonnement par l'absurde.** Supposons qu'il existe $A,B\\subset\\mathbb{R}$ tels que $D=A\\times B$.\n\n**Étape 3 : conséquences des deux points.**\n- $(1,0)\\in A\\times B$ donne $1\\in A$ et $0\\in B$.\n- $(0,1)\\in A\\times B$ donne $0\\in A$ et $1\\in B$.\n\n**Étape 4 : contradiction.** Comme $1\\in A$ et $1\\in B$, on obtient $(1,1)\\in A\\times B=D$. Or $1^2+1^2=2>1$, donc $(1,1)\\notin D$. C'est contradictoire.\n\n**Étape 5 : conclusion.** Le disque unité n'est pas un produit cartésien de deux parties de $\\mathbb{R}$, donc $P$ est fausse.\n\n**Options écartées.** A et B sont fausses : leur première affirmation est juste, mais elles prétendent que $P$ est vraie. D est donc écartée aussi, puisque C convient.\n\nRéponse : **C**",
+ "option": 2,
+ "reponse": "P \\text{ est fausse}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 634
+}

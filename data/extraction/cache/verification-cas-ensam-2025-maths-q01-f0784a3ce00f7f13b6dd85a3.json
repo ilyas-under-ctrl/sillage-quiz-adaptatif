@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nk = symbols('k')\ntotal = 0\nfor j in range(0, 31):\n    if 2*j - (30 - j) == 25:\n        total += binomial(30, j) * Rational(1, 5)**j * Rational(4, 5)**(30 - j)\nreponse = total\noption = 2\n",
+ "remarque": "Le score vaut 3k-30, donc 25 est impossible (k non entier) : la probabilité est 0."
+}

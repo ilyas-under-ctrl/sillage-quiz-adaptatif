@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Équation complexe en z et conjugué z̄, résolution par identification partie réelle / partie imaginaire",
+ "astuces": [
+  {
+   "nom": "Forme algébrique et conjugué",
+   "description": "Poser z = x + iy et exprimer z·z̄ = x² + y² et les autres termes en partie réelle et imaginaire.",
+   "role": "routine",
+   "etape": "Étape 1 : passage en forme algébrique"
+  },
+  {
+   "nom": "Identification partie réelle et imaginaire",
+   "description": "Deux nombres complexes sont égaux si et seulement si leurs parties réelles sont égales et leurs parties imaginaires sont égales, ce qui transforme l'équation complexe en système de deux équations réelles.",
+   "role": "cle",
+   "etape": "Étape 2 : écriture du système réel"
+  },
+  {
+   "nom": "Résolution d'équation du second degré",
+   "description": "Résoudre l'équation réelle obtenue en reconnaissant une identité remarquable (carré parfait) ou en calculant le discriminant.",
+   "role": "routine",
+   "etape": "Étape 3 : résolution du système (racine double y = 2)"
+  },
+  {
+   "nom": "Vérification par substitution",
+   "description": "Reporter la solution trouvée dans l'équation de départ pour contrôler le résultat.",
+   "role": "routine",
+   "etape": "Étape 4 : vérification de u = 1 + 2i"
+  }
+ ],
+ "prerequis": [
+  "Nombres complexes",
+  "Conjugué et module",
+  "Partie réelle et partie imaginaire",
+  "Égalité de deux complexes",
+  "Identités remarquables",
+  "Équation du second degré"
+ ],
+ "piege": "Oublier que z·z̄ = x² + y² est réel, ou se tromper dans le signe du terme 4iz = 4ix − 4y en séparant mal les parties réelle et imaginaire.",
+ "_jetons_sortie": 622
+}

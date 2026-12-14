@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Vrai ou faux : comparaison de la résistance équivalente d'une association en parallèle",
+ "astuces": [
+  {
+   "nom": "Formule de l'association en parallèle",
+   "description": "Pour des dipôles en parallèle, la somme des inverses des résistances donne l'inverse de la résistance équivalente, ce qui conduit à R_eq = R1R2/(R1+R2) pour deux résistances.",
+   "role": "routine",
+   "etape": "Étape 1 : écriture de R_eq à partir des conductances"
+  },
+  {
+   "nom": "Comparaison par facteur multiplicatif",
+   "description": "Pour comparer une grandeur à l'une de ses composantes, on factorise l'expression pour faire apparaître un rapport inférieur à 1 et on conclut sur l'inégalité.",
+   "role": "cle",
+   "etape": "Étape 2 : mise en évidence de R_eq = R1 × R2/(R1+R2) et comparaison avec R1"
+  },
+  {
+   "nom": "Symétrie des rôles",
+   "description": "Lorsqu'une expression est symétrique en deux variables, le même raisonnement s'applique en échangeant ces variables, ce qui évite de refaire le calcul.",
+   "role": "routine",
+   "etape": "Étape 3 : comparaison avec R2 par échange des rôles"
+  },
+  {
+   "nom": "Vérification numérique sur un exemple",
+   "description": "Tester l'inégalité sur un couple de valeurs numériques contrastées permet de confirmer un résultat général avant de conclure.",
+   "role": "routine",
+   "etape": "Exemple avec R1 = 10 Ω et R2 = 1000 Ω"
+  }
+ ],
+ "prerequis": [
+  "Association de résistances en parallèle",
+  "Association de résistances en série",
+  "Inégalités sur les réels strictement positifs",
+  "Lois d'additivité des conductances"
+ ],
+ "piege": "Confondre l'association en parallèle, où R_eq est inférieure à la plus petite résistance, avec l'association en série, où R_eq dépasse la plus grande.",
+ "_jetons_sortie": 687
+}

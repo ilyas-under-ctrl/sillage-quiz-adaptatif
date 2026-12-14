@@ -1,0 +1,8 @@
+{
+ "solution": "1. Etat initial (K en position (1)) : le condensateur est charge sous la tension $E$, donc $u_C(0^-)=E$ et $q(0^-)=CE$. On suppose que les deux generateurs ont leur borne positive en haut, ce que la figure ne permet pas de verifier avec certitude.\n2. Continuite de la tension : la charge d'un condensateur ne peut pas varier instantanement, donc $u_C(0^+)=u_C(0^-)=E$.\n3. Circuit apres basculement (K en position (2)) : la branche de droite (generateur $E$ et $R_2$) est ouverte en haut, aucun courant n'y circule. Le condensateur est en serie avec le generateur $(3E,r)$ et $R_1=R$.\n4. Loi d'additivite des tensions dans la maille : $$3E=(R+r)\\,i+u_C \\quad\\Rightarrow\\quad i=\\frac{3E-u_C}{R+r}$$\n5. A $t=0^+$ : $$i(0)=\\frac{3E-E}{R+r}=\\frac{2E}{R+r}$$\n6. Coherence avec $q(t)=A+Be^{-t/\\tau}$ : $A=3CE$, $B=-2CE$, $\\tau=(R+r)C$, d'ou $i(0)=\\frac{dq}{dt}(0)=-\\frac{B}{\\tau}=\\frac{2E}{R+r}$.\nPiege : ecrire $i(0)=\\frac{3E}{R+r}$ revient a oublier que le condensateur etait deja charge sous $E$.",
+ "option": null,
+ "reponse": "i(0)=\\frac{2E}{R+r}",
+ "valeur_numerique": null,
+ "confiance": 0.85,
+ "_jetons_sortie": 1707
+}

@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Période et fréquence propres d'un circuit LC (formule de Thomson)",
+ "astuces": [
+  {
+   "nom": "Formule de Thomson",
+   "description": "La période propre d'un circuit LC idéal est T0 = 2π√(LC), la fréquence propre étant son inverse.",
+   "role": "cle",
+   "etape": "calcul de la période propre T0 à partir de L et C"
+  },
+  {
+   "nom": "Élévation au carré pour approximer π",
+   "description": "Élever la formule au carré permet d'utiliser directement l'approximation π² ≈ 10 donnée par l'énoncé, sans calcul intermédiaire de π.",
+   "role": "routine",
+   "etape": "calcul de T0² = 4π²LC ≈ 4×10⁻⁶ s²"
+  },
+  {
+   "nom": "Conversion des unités (µF en F)",
+   "description": "Convertir les capacités exprimées en microfarads en farads avant tout calcul numérique.",
+   "role": "routine",
+   "etape": "passage de C = 0,1 µF à 10⁻⁷ F"
+  },
+  {
+   "nom": "Passage période-fréquence",
+   "description": "La fréquence est l'inverse de la période, ce qui permet de vérifier la cohérence des résultats.",
+   "role": "routine",
+   "etape": "calcul de f0 = 1/T0 = 500 Hz"
+  },
+  {
+   "nom": "Vérification par produit T×f",
+   "description": "Le produit période × fréquence doit valoir 1 ; ce test élimine les options incohérentes.",
+   "role": "routine",
+   "etape": "élimination de l'option D par T0×f0 ≠ 1"
+  }
+ ],
+ "prerequis": [
+  "Circuit LC idéal",
+  "Période propre",
+  "Formule de Thomson",
+  "Fréquence et période",
+  "Unités (µF, mH, ms)"
+ ],
+ "piege": "Oublier de convertir le microfarad en farad (µF → 10⁻⁶ F) ou confondre la période propre avec la pulsation propre ω0 = 1/√(LC) ; ici, c'est bien T0 = 2π√(LC) qu'il faut calculer.",
+ "_jetons_sortie": 706
+}

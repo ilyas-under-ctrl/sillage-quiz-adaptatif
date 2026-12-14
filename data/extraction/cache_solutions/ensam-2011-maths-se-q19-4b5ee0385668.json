@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Linéarité de la somme.**\n$$\\beta=\\sum_{k=1}^{n}(2k+7)=2\\sum_{k=1}^{n}k+\\sum_{k=1}^{n}7.$$\n\n**Étape 2 — Somme des premiers entiers.** On utilise la formule classique :\n$$\\sum_{k=1}^{n}k=\\frac{n(n+1)}{2}.$$\nDonc $2\\sum_{k=1}^{n}k=n(n+1)$.\n\n**Étape 3 — Somme d'une constante.** La somme comporte $n$ termes (de $k=1$ à $k=n$), donc :\n$$\\sum_{k=1}^{n}7=7n.$$\n\n**Étape 4 — Conclusion.**\n$$\\beta=n(n+1)+7n=n^2+8n=n(n+8).$$\n\n**Vérification pour $n=1$ :** $2\\times1+7=9$, et $1\\times(1+8)=9$. ✓\n\n**Variante.** C'est une somme de $n$ termes d'une suite arithmétique, de premier terme $9$ et de dernier terme $2n+7$. Donc $\\beta=\\dfrac{n(9+2n+7)}{2}=n(n+8)$.",
+ "option": null,
+ "reponse": "\\beta=n(n+8)=n^2+8n",
+ "valeur_numerique": null,
+ "confiance": 0.98,
+ "_jetons_sortie": 570
+}

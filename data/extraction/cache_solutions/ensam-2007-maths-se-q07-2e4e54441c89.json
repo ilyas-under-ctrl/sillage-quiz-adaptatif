@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Recherche d'une racine évidente.**\n$P(2)=8-24+26-10=0$, donc $2$ est racine de $P$.\n\n**Étape 2 — Factorisation.**\nOn divise par $(x-2)$ (division euclidienne ou identification des coefficients) :\n$$P(x)=(x-2)(x^2-4x+5).$$\n\n**Étape 3 — Racines du facteur du second degré.**\n$x^2-4x+5=(x-2)^2+1$. Ce facteur s'annule pour $(x-2)^2=-1$, soit $x=2\\pm i$.\nLes racines de $P$ sont donc $2$, $2+i$ et $2-i$.\n\n**Étape 4 — Conclusion.**\n$2-i$ est bien racine de $P$. En revanche, $2013-i$ n'est pas racine, car $P$ est de degré $3$ et ses trois racines sont déjà connues. L'affirmation « les deux nombres sont racines » est donc fausse.\n\nLe piège est de se contenter de vérifier la première racine : il faut que les deux le soient.\n\nRéponse : **B**",
+ "option": 1,
+ "reponse": "\\text{Faux}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 556
+}

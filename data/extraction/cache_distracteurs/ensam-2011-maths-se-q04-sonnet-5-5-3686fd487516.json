@@ -1,0 +1,11 @@
+{
+ "options": {
+  "1": {
+   "erreur": "A jugé la conclusion seule, sans voir que l'hypothèse est impossible",
+   "categorie": "raisonnement",
+   "retour": "Tu as sans doute testé $x=1$ pour la conclusion $x<0$, mais une implication ne se juge pas ainsi. Regarde d'abord si l'hypothèse $x^2<0$ peut être vraie : si elle ne l'est jamais, que vaut l'implication ?",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 172
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Formule utilisée.** On part de la formule de duplication $\\sin(2x)=2\\sin x\\cos x$. Pour $x=\\dfrac{a}{2^k}$, elle donne :\n$$\\sin\\left(\\frac{a}{2^{k-1}}\\right)=2\\sin\\left(\\frac{a}{2^k}\\right)\\cos\\left(\\frac{a}{2^k}\\right).$$\n\n**Étape 2 — Le sinus ne s'annule pas.** Comme $a\\in]0,\\pi[$, on a $\\dfrac{a}{2^k}\\in\\left]0,\\dfrac{\\pi}{2}\\right[$ pour tout $k\\ge 1$. Donc $\\sin\\left(\\dfrac{a}{2^k}\\right)>0$ et l'on peut diviser :\n$$\\cos\\left(\\frac{a}{2^k}\\right)=\\frac{\\sin\\left(\\frac{a}{2^{k-1}}\\right)}{2\\,\\sin\\left(\\frac{a}{2^k}\\right)}.$$\n\n**Étape 3 — Produit télescopique.** On fait le produit pour $k=1,\\dots,n$. Le facteur $2$ apparaît $n$ fois, d'où $2^n$ au dénominateur. Le numérateur d'un facteur se simplifie avec le dénominateur du facteur précédent :\n$$D=\\frac{1}{2^n}\\cdot\\frac{\\sin a}{\\sin\\frac a2}\\cdot\\frac{\\sin\\frac a2}{\\sin\\frac a4}\\cdots\\frac{\\sin\\frac{a}{2^{n-1}}}{\\sin\\frac{a}{2^n}}.$$\n\n**Étape 4 — Résultat.** Il ne reste que le premier numérateur et le dernier dénominateur :\n$$D=\\frac{\\sin a}{2^n\\,\\sin\\left(\\frac{a}{2^n}\\right)}.$$\n\n**Vérification pour $n=1$.** La formule donne $\\dfrac{\\sin a}{2\\sin(a/2)}=\\cos\\dfrac a2$, ce qui est bien le produit réduit à un seul terme.\n\n**Remarque.** Comme $2^n\\sin\\left(\\dfrac{a}{2^n}\\right)\\to a$, on en déduit que $D\\to\\dfrac{\\sin a}{a}$ quand $n\\to+\\infty$.",
+ "option": null,
+ "reponse": "D=\\dfrac{\\sin a}{2^n\\sin\\left(\\frac{a}{2^n}\\right)}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 1184
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : système et référentiel.**\nOn étudie la bille (S) dans le référentiel terrestre, supposé galiléen. On prend un axe $Oz$ vertical orienté vers le haut, avec l'origine au sol. Les frottements sont négligés : la seule force est le poids $\\vec P = m\\vec g$.\n\n**Étape 2 : deuxième loi de Newton.**\n$$m\\vec a = m\\vec g \\Rightarrow a_z = -g$$\nLe mouvement est rectiligne uniformément varié.\n\n**Étape 3 : équations horaires.**\nAvec $v_z(0)=v_0$ et $z(0)=0$ :\n$$v_z(t) = -g\\,t + v_0, \\qquad z(t) = -\\tfrac{1}{2}g\\,t^2 + v_0\\,t$$\n\n**Étape 4 : durée de la montée.**\nAu sommet, la vitesse s'annule : $v_z(\\Delta t)=0$, donc\n$$\\Delta t = \\frac{v_0}{g}$$\n\n**Étape 5 : hauteur maximale.**\nOn remplace $t$ par $\\Delta t$ dans $z(t)$ :\n$$h_m = -\\tfrac{1}{2}g\\left(\\frac{v_0}{g}\\right)^2 + v_0\\,\\frac{v_0}{g} = \\frac{v_0^2}{2g}$$\n\n**Étape 6 : vérification énergétique.**\nL'énergie mécanique se conserve. Entre le sol et le sommet :\n$$\\tfrac{1}{2}m v_0^2 = m g h_m \\Rightarrow h_m = \\frac{v_0^2}{2g}$$\nOn retrouve le même résultat.\n\n**Piège à éviter :** écrire $h_m = v_0^2/g$ en oubliant le facteur $\\tfrac{1}{2}$.",
+ "option": null,
+ "reponse": "h_m = \\frac{v_0^2}{2g}\\ ;\\ \\Delta t = \\frac{v_0}{g}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 790
+}

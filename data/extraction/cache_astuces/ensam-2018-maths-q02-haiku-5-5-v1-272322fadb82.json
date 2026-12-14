@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Somme télescopique par décomposition en éléments simples",
+ "astuces": [
+  {
+   "nom": "Décomposition en éléments simples",
+   "description": "Écrire une fraction rationnelle à dénominateur factorisé comme somme de fractions simples dont les coefficients se déterminent par identification ou vérification.",
+   "role": "cle",
+   "etape": "Étape 1 : écrire u_k sous la forme (1/2)(1/(2k-1) - 1/(2k+1))"
+  },
+  {
+   "nom": "Somme télescopique",
+   "description": "Reconnaître une suite dont le terme général est la différence de deux termes consécutifs d'une même suite, de sorte que la somme partielle se réduit au premier et au dernier terme.",
+   "role": "cle",
+   "etape": "Étape 2 : éliminer les termes intermédiaires pour obtenir S_n = (1/2)(v_0 - v_{n+1})"
+  },
+  {
+   "nom": "Vérification sur petits indices",
+   "description": "Contrôler une formule de somme partielle en la testant sur les premiers termes calculés directement, notamment pour détecter un terme particulier comme celui de l'indice initial.",
+   "role": "routine",
+   "etape": "Étape 3 : vérifier u_0 + u_1 = -2/3 avec la formule obtenue"
+  },
+  {
+   "nom": "Passage à la limite d'une somme partielle",
+   "description": "Calculer la limite d'une suite de sommes partielles en faisant tendre vers zéro les termes de reste qui dépendent de n.",
+   "role": "routine",
+   "etape": "Étape 4 : faire tendre 1/(2n+1) vers 0 pour obtenir la limite -1/2"
+  }
+ ],
+ "prerequis": [
+  "Fractions rationnelles",
+  "Décomposition en éléments simples",
+  "Sommes télescopiques",
+  "Suites numériques",
+  "Limite d'une suite"
+ ],
+ "piege": "Oublier le terme u_0 = -1 (négatif) en commençant la somme à k = 1, ce qui donne une limite fausse de 1/2.",
+ "_jetons_sortie": 689
+}

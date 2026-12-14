@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "A confondu la tension de la bobine avec celle du résistor.",
+   "categorie": "notion",
+   "retour": "Tu as pris $u_{AB}$ (bobine) pour la tension croissante. À $t=0$ le courant est nul, donc $u_{BC}=Ri=0$, alors que $u_{AB}=E-Ri$ vaut $E$ au départ : elle décroît. Regarde ce que vaut chaque tension à $t=0$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "A pris la tension aux bornes du générateur, constante.",
+   "categorie": "lecture_enonce",
+   "retour": "$u_{AC}$ est la tension entre les bornes du dipôle, donc celle du générateur : elle est constante. La courbe 2 est croissante et part de $0$, elle ne peut donc pas être $u_{AC}$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "A additionné $E$ et $u_{BC}$ au lieu d'appliquer la loi des mailles.",
+   "categorie": "raisonnement",
+   "retour": "La loi des mailles donne $E=u_{AB}+u_{BC}$ ; il n'y a aucune raison d'ajouter $E$ à une tension. Cette somme partirait de $12$ V, pas de $0$ : compare avec la courbe tracée.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 478
+}

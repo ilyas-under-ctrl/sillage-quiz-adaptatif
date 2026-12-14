@@ -1,0 +1,22 @@
+{
+ "options": {
+  "0": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Si $f$ prenait deux valeurs entières distinctes, elle devrait prendre toutes les valeurs entre elles, dont des non-entiers.",
+   "note": "Cela montre que f ne peut pas prendre deux valeurs distinctes, donc f est constante : une seule évaluation immédiate."
+  },
+  "1": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "l'image de $\\mathbb{R}$ est un intervalle contenu dans $\\mathbb{Z}$.",
+   "note": "Un intervalle inclus dans Z est un singleton, donc f est constante : conclusion immédiate."
+  },
+  "2": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  }
+ },
+ "_jetons_sortie": 271
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Bilan des forces sur l'axe horizontal.** On néglige les frottements. Le poids et la réaction du support sont verticaux et se compensent. Seules restent les tensions des deux ressorts.\n\n**Étape 2 – Position d'équilibre.** À l'équilibre, les deux tensions se compensent :\n$$k_1(l_{e1}-l_0)=k_2(l_{e2}-l_0).$$\nLa distance entre les supports impose $l_{e1}+l_{e2}=d=60\\ \\mathrm{cm}$. On obtient $l_{e1}=35\\ \\mathrm{cm}$ et $l_{e2}=25\\ \\mathrm{cm}$. Les deux ressorts sont donc allongés à l'équilibre.\n\n**Étape 3 – Longueurs pour une abscisse $x$ quelconque.** Quand $M$ est en $x$, la longueur du ressort 1 vaut $l_1=l_{e1}+x$ et celle du ressort 2 vaut $l_2=l_{e2}-x$.\n\n**Étape 4 – Tensions projetées sur $(Ox)$.**\n- Le ressort 1, allongé, tire $M$ vers $S_1$ : $T_{1x}=-k_1(l_{e1}+x-l_0)$.\n- Le ressort 2, allongé, tire $M$ vers $S_2$ : $T_{2x}=+k_2(l_{e2}-x-l_0)$.\n\n**Étape 5 – Deuxième loi de Newton.**\n$$m\\ddot x=-k_1(l_{e1}-l_0)+k_2(l_{e2}-l_0)-(k_1+k_2)x.$$\nLes deux premiers termes s'annulent d'après la condition d'équilibre. Il reste :\n$$m\\ddot x+(k_1+k_2)x=0.$$\n\n**Étape 6 – Application numérique.**\n$$\\lambda=k_1+k_2=100+300=400\\ \\mathrm{N/m}.$$\n\n**Remarque :** les deux ressorts agissent « en parallèle » sur $M$, même s'ils sont placés de part et d'autre. Leurs raideurs s'additionnent donc ; elles ne se combinent pas comme des ressorts en série.",
+ "option": null,
+ "reponse": "\\lambda = k_1+k_2 = 400\\ \\mathrm{N/m}",
+ "valeur_numerique": 400,
+ "confiance": 0.97,
+ "_jetons_sortie": 1066
+}

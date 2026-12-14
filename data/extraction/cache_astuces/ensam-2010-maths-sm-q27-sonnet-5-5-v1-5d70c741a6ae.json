@@ -1,0 +1,36 @@
+{
+ "type_exercice": "Système d'équations en nombres entiers (dénombrement sous contraintes de somme)",
+ "astuces": [
+  {
+   "nom": "Modélisation par inconnues entières",
+   "description": "Traduire un problème de choix d'objets par des inconnues entières (effectifs de chaque type) soumises à des équations sur le nombre total et sur la somme.",
+   "role": "routine",
+   "etape": "Mise en équation avec a, b, c"
+  },
+  {
+   "nom": "Élimination d'une inconnue",
+   "description": "Combiner linéairement deux équations pour supprimer une inconnue et se ramener à une équation à deux inconnues.",
+   "role": "cle",
+   "etape": "Retrancher 3 fois la première équation pour obtenir b+5c=17"
+  },
+  {
+   "nom": "Encadrement des inconnues entières",
+   "description": "Utiliser les bornes sur les entiers (positivité, maximum disponible) pour limiter les valeurs possibles et conclure à une solution unique.",
+   "role": "cle",
+   "etape": "Déduire c=3 de 0≤b≤7 puis b et a"
+  },
+  {
+   "nom": "Vérification de la solution",
+   "description": "Remplacer la solution trouvée dans les conditions de départ pour confirmer le résultat.",
+   "role": "routine",
+   "etape": "Contrôle de la somme 41 et du nombre 13 éliminés"
+  }
+ ],
+ "prerequis": [
+  "Systèmes d'équations linéaires",
+  "Équations en nombres entiers",
+  "Inégalités et encadrements"
+ ],
+ "piege": "Oublier que a, b, c sont bornés par 7 et positifs, ce qui élimine les solutions comme c=2 (qui donne a=-1).",
+ "_jetons_sortie": 566
+}

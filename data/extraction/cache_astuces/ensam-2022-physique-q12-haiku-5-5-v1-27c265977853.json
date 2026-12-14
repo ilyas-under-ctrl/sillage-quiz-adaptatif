@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Oscillations libres RLC série, bilan énergétique (dérivée de l'énergie totale)",
+ "astuces": [
+  {
+   "nom": "Énergie totale d'un circuit LC",
+   "description": "L'énergie totale est la somme de l'énergie électrique du condensateur (q²/2C) et de l'énergie magnétique de la bobine (½Li²).",
+   "role": "routine",
+   "etape": "Écriture de E_t en fonction de q et i"
+  },
+  {
+   "nom": "Équation différentielle de maille",
+   "description": "Appliquer la loi d'additivité des tensions dans la maille série (tension aux bornes du condensateur, résistances et bobine) pour obtenir l'équation différentielle du circuit.",
+   "role": "cle",
+   "etape": "Écriture de l'équation de maille"
+  },
+  {
+   "nom": "Dérivation d'une énergie par règle de la chaîne",
+   "description": "Dériver une somme de termes quadratiques en utilisant la règle de la chaîne, puis regrouper les facteurs communs en i.",
+   "role": "routine",
+   "etape": "Calcul de dE_t/dt"
+  },
+  {
+   "nom": "Substitution dans l'équation de maille",
+   "description": "Remplacer dans l'expression de la dérivée le groupe de termes issu de l'équation de maille afin de faire apparaître directement la puissance dissipée.",
+   "role": "cle",
+   "etape": "Remplacement de q/C + L di/dt par -(R+r)i"
+  },
+  {
+   "nom": "Interprétation par effet Joule",
+   "description": "Un signe négatif de dE/dt traduit une dissipation d'énergie par effet Joule dans les résistances du circuit.",
+   "role": "routine",
+   "etape": "Interprétation du signe et comparaison avec la courbe"
+  }
+ ],
+ "prerequis": [
+  "Circuit RLC série",
+  "Énergie électrique d'un condensateur",
+  "Énergie magnétique d'une bobine",
+  "Loi des mailles",
+  "Dérivation (règle de la chaîne)",
+  "Effet Joule"
+ ],
+ "piege": "Oublier la résistance interne r de la bobine dans la maille, ou se tromper sur la configuration du circuit après ouverture de K2 (K3 court-circuite G, K4 ouvert, K1 en position 2).",
+ "_jetons_sortie": 762
+}

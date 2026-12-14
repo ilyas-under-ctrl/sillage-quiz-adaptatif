@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Domaine.** $\\ln|x+1|$ est définie si et seulement si $x+1\\neq 0$. Donc $f$ est définie et dérivable sur $D=\\mathbb{R}\\setminus\\{-1\\}$, comme produit de fonctions dérivables.\n\n**Étape 2 – Dérivée de $\\ln|u|$.** Sur tout intervalle où $u$ est dérivable et ne s'annule pas, on a $(\\ln|u|)'=\\dfrac{u'}{u}$. Avec $u(x)=x+1$, on obtient :\n$$\\left(\\ln|x+1|\\right)'=\\frac{1}{x+1}.$$\n\n**Étape 3 – Règle du produit.** On applique $(uv)'=u'v+uv'$ avec $u(x)=x$ et $v(x)=\\ln|x+1|$ :\n$$f'(x)=1\\cdot\\ln|x+1|+x\\cdot\\frac{1}{x+1}.$$\n\n**Résultat.** Pour tout $x\\neq -1$ :\n$$f'(x)=\\ln|x+1|+\\frac{x}{x+1}.$$\n\n**Remarque.** On ne peut pas parler de dérivée en $x=-1$, car $f$ n'y est même pas définie.",
+ "option": null,
+ "reponse": "f'(x)=\\ln|x+1|+\\dfrac{x}{x+1},\\quad x\\neq -1",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 590
+}

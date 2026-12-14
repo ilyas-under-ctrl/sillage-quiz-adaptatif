@@ -1,0 +1,11 @@
+{
+ "options": {
+  "B": {
+   "retour": "Ton $Ra$ revient à traiter la bobine comme un simple conducteur ohmique, ce qui oublie son inductance. Reprends la loi de la tension aux bornes d'une bobine réelle, calcule la dérivée de $i(t)$, puis écris à nouveau les deux conditions demandées."
+  },
+  "C": {
+   "retour": "Ton résultat est incohérent : $U_B(0)$ ignore le terme inductif, alors que ton $t_1$ en tient compte, et avec un signe douteux. Dérive soigneusement $i(t)=a-bt$ et applique le même terme inductif, avec son signe, à $t=0$ comme dans l'équation $u(t_1)=0$."
+  }
+ },
+ "_jetons_sortie": 258
+}

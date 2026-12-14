@@ -1,0 +1,43 @@
+{
+ "type_exercice": "Carré d'un répunit, produit de nombres formés de chiffres 1",
+ "astuces": [
+  {
+   "nom": "Reconnaissance de motif sur petits cas",
+   "description": "Calculer quelques cas simples d'une famille de nombres pour repérer une régularité avant de la généraliser.",
+   "role": "routine",
+   "etape": "Étape 1 : calcul de 11², 111² et 1111²"
+  },
+  {
+   "nom": "Développement en produit de sommes de puissances",
+   "description": "Écrire un nombre comme somme de puissances de la base et développer le produit pour regrouper les termes par puissance.",
+   "role": "cle",
+   "etape": "Étape 2 : écriture de R_n² comme double somme de puissances de 10"
+  },
+  {
+   "nom": "Absence de retenue par contrôle des coefficients",
+   "description": "Vérifier que chaque coefficient issu du développement reste inférieur à la base, ce qui évite toute retenue lors de l'écriture décimale.",
+   "role": "cle",
+   "etape": "Étape 2 : justification que les coefficients ≤ 9 n'engendrent pas de retenue"
+  },
+  {
+   "nom": "Comptage du nombre de chiffres du résultat",
+   "description": "Estimer le nombre de chiffres d'un produit à partir du nombre de chiffres des facteurs pour éliminer les propositions incohérentes.",
+   "role": "routine",
+   "etape": "Étape 4 : contrôle que le résultat comporte 17 chiffres"
+  },
+  {
+   "nom": "Élimination par identification de cas voisins",
+   "description": "Associer chaque proposition erronée à un cas voisin de la famille (nombre de chiffres différent) pour écarter les distracteurs.",
+   "role": "routine",
+   "etape": "Étape 5 : rattachement de A et B à des répunits à 7 et 8 chiffres"
+  }
+ ],
+ "prerequis": [
+  "Puissances de 10 et écriture décimale",
+  "Développement d'un produit de sommes",
+  "Sommes géométriques",
+  "Raisonnement par récurrence ou par généralisation d'un motif"
+ ],
+ "piege": "Confondre le nombre de chiffres « 1 » du facteur avec le motif du résultat et choisir une proposition au mauvais nombre de chiffres (ex. 8 ou 7 chiffres « 1 » au lieu de 9).",
+ "_jetons_sortie": 784
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**1. Position des points.** Le demi-cercle $BC$ a pour centre $O'$ et pour rayon $R$. Le point $B$ est à la verticale de $O'$, sur $AB$. Le point $C$ est le sommet du demi-cercle, à la hauteur $2R$ au-dessus de $AB$. Le point $D$ est à la hauteur de $O'$ (hauteur $R$), à la distance horizontale $d=2R$ de la verticale passant par $C$.\n\n**2. Conditions initiales en $C$.** Au sommet $C$, la vitesse est tangente au cercle, donc horizontale, dirigée vers la gauche, c'est-à-dire selon $+x'$. Entre $C$ et $D$, la bille n'est soumise qu'à son poids : c'est un mouvement de projectile, d'accélération $\\vec a=\\vec g$.\n\n**3. Équations horaires dans $(C,x',y')$.** On a $y'=-y$, donc l'axe $y'$ est orienté vers le bas. La deuxième loi de Newton donne :\n$$x'(t)=v_C\\,t,\\qquad y'(t)=\\tfrac12 g t^2.$$\n\n**4. Équation de la trajectoire.** En éliminant $t$ : $y'=\\dfrac{g}{2v_C^2}x'^2$, ce qui est bien une parabole.\n\n**5. Passage par $D$.** Dans ce repère, $D$ a pour coordonnées $x'_D=2R$ et $y'_D=2R-R=R$. On écrit que la trajectoire passe par $D$ :\n$$R=\\frac{g}{2v_C^2}(2R)^2\\;\\Rightarrow\\; v_C^2=2gR\\;\\Rightarrow\\; v_C=\\sqrt{2gR}.$$\n\n**6. Application numérique.** $v_C=\\sqrt{2\\times10\\times1}=\\sqrt{20}\\approx4{,}47\\ \\mathrm{m/s}$.\n\n**7. Vérification.** Pour que la bille reste en contact avec la piste en $C$, il faut $v_C^2\\ge gR$. Ici $2gR\\ge gR$, la condition est satisfaite.",
+ "option": null,
+ "reponse": "v_C=\\sqrt{2gR}",
+ "valeur_numerique": 4.47,
+ "confiance": 0.85,
+ "_jetons_sortie": 1144
+}

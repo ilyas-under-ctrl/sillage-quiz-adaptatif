@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Exposant 1/n → 0 appliqué directement : « n² puissance 0 » donne 0",
+   "categorie": "raisonnement",
+   "retour": "Tu as passé à la limite sur l'exposant seul, comme si $x^0$ valait $0$. Or $a^0=1$ pour $a\\neq 0$, et ici la base tend aussi vers l'infini : c'est une forme indéterminée, il faut passer par $e^{\\frac{2\\ln n}{n}}$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Base n² → +∞ retenue, exposant 1/n ignoré",
+   "categorie": "hypothese",
+   "retour": "Tu as conclu à partir de $n^2\\to+\\infty$ sans tenir compte de l'exposant $\\frac{1}{n}$ qui tend vers $0$. C'est une forme indéterminée $\\infty^0$ : écris $n^{2/n}=e^{\\frac{2\\ln n}{n}}$ et utilise les croissances comparées.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Confusion avec la limite classique (1+1/n)^n → e",
+   "categorie": "notion",
+   "retour": "Tu as rapproché cette limite de $\\left(1+\\frac{1}{n}\\right)^n\\to e$, mais ici il n'y a pas de terme $1+\\frac{1}{n}$ : la base est $n^2$. Passe à l'exponentielle et regarde la limite de $\\frac{2\\ln n}{n}$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 552
+}

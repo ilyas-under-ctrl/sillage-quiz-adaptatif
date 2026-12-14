@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Limite en un point, forme indéterminée 0/0 (fraction rationnelle)",
+ "astuces": [
+  {
+   "nom": "Identification de la forme indéterminée",
+   "description": "Substituer la valeur limite dans numérateur et dénominateur pour repérer une forme 0/0 avant tout calcul.",
+   "role": "routine",
+   "etape": "Étape 1 : vérification que numérateur et dénominateur s'annulent en -1"
+  },
+  {
+   "nom": "Factorisation par regroupement",
+   "description": "Regrouper les termes d'un polynôme deux à deux pour faire apparaître un facteur commun.",
+   "role": "routine",
+   "etape": "Étape 2 : factorisation du numérateur en (x+1)^2(x-1)"
+  },
+  {
+   "nom": "Factorisation par racine connue",
+   "description": "Utiliser une racine évidente du polynôme pour le diviser par le facteur correspondant, puis vérifier par développement.",
+   "role": "cle",
+   "etape": "Étape 3 : factorisation du dénominateur par (x+1)^2(x-2)"
+  },
+  {
+   "nom": "Simplification par facteur commun",
+   "description": "Simplifier une fraction rationnelle par un facteur commun aux deux polynômes, valable hors du point considéré.",
+   "role": "cle",
+   "etape": "Étape 4 : suppression du facteur (x+1) pour x différent de -1"
+  },
+  {
+   "nom": "Passage à la limite par substitution",
+   "description": "Une fois la forme indéterminée levée, remplacer la variable par la valeur limite dans l'expression simplifiée.",
+   "role": "routine",
+   "etape": "Étape 5 : calcul de (-2)/(-3)"
+  }
+ ],
+ "prerequis": [
+  "Limites de fonctions",
+  "Formes indéterminées",
+  "Factorisation de polynômes",
+  "Racine d'un polynôme",
+  "Identités remarquables"
+ ],
+ "piege": "Inverser numérateur et dénominateur après simplification, ce qui donne 3/2 au lieu de 2/3 (option D).",
+ "_jetons_sortie": 683
+}

@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Divise la somme par 5 au lieu de... en fait confond avec 2,04/4,5 ; sans cause nette",
+   "categorie": "autre",
+   "retour": "Refais le calcul pas à pas : note $x$ la distance de $M_1$ à la première mise en phase, écris $M_1M_2$ et $M_1M_3$ en fonction de $x$ et $\\lambda$, puis élimine $x$.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Divise 2,04 par 2 : deux mises en phase au lieu de trois",
+   "categorie": "raisonnement",
+   "retour": "Tu supposes que $M_1$ est une position en phase et tu comptes mal les intervalles. Écris $M_1M_2$ et $M_1M_3$ en fonction de $\\lambda$ et du décalage $x$, puis élimine $x$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Confond rang de mise en phase et nombre de longueurs d'onde",
+   "categorie": "raisonnement",
+   "retour": "Entre deux mises en phase consécutives, il y a exactement $\\lambda$, mais $M_1$ n'est pas forcément en phase. Exprime les deux distances avec $x$ et $\\lambda$ et additionne-les.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 458
+}

@@ -1,0 +1,4 @@
+{
+ "programme": "sols = []\nfor d in divisors(404):\n    e = 404 // d\n    if d <= e and (d + e) % 2 == 0:\n        x = (d + e) // 2\n        y = (e - d) // 2\n        if x >= 0 and y >= 0:\n            sols.append((x, y))\nreponse = FiniteSet(*sols)",
+ "remarque": "Seul le couple (102, 100) convient, car 404 = 4*101 impose deux facteurs pairs de produit 404."
+}

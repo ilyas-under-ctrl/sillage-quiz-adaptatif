@@ -1,0 +1,51 @@
+{
+ "type_exercice": "Suite récurrente à inégalité, monotonie et limite par encadrement",
+ "astuces": [
+  {
+   "nom": "Majoration d'un produit par identité remarquable",
+   "description": "Majorer une expression polynomiale du second degré en la récrivant sous forme de constante moins un carré, qui est toujours positif.",
+   "role": "cle",
+   "etape": "Étape 1 : x(1-x) = 1/4 - (x-1/2)^2 ≤ 1/4, avec égalité en x = 1/2"
+  },
+  {
+   "nom": "Encadrement pour déduire la monotonie",
+   "description": "Enchaîner une inégalité stricte et une inégalité large pour comparer deux termes consécutifs d'une suite récurrente.",
+   "role": "cle",
+   "etape": "Étape 2 : (1-u_n)u_{n+1} > 1/4 ≥ (1-u_n)u_n donne u_{n+1} > u_n"
+  },
+  {
+   "nom": "Division par une quantité strictement positive",
+   "description": "Diviser une inégalité par un facteur strictement positif sans en changer le sens, en vérifiant d'abord le signe du facteur.",
+   "role": "routine",
+   "etape": "Étape 2 : division par 1-u_n > 0"
+  },
+  {
+   "nom": "Théorème de la limite monotone",
+   "description": "Une suite monotone et bornée converge ; sa limite est bornée par son premier terme et la borne supérieure.",
+   "role": "routine",
+   "etape": "Étape 3 : suite croissante majorée par 1, donc convergente"
+  },
+  {
+   "nom": "Passage à la limite dans une inégalité",
+   "description": "Passer à la limite dans une inégalité large entre suites convergentes, puis résoudre l'équation obtenue.",
+   "role": "cle",
+   "etape": "Étape 4 : (1-ℓ)ℓ ≥ 1/4 combiné à (1-ℓ)ℓ ≤ 1/4 donne ℓ = 1/2"
+  },
+  {
+   "nom": "Élimination des options par contre-exemple logique",
+   "description": "Vérifier chaque proposition en la confrontant aux propriétés déjà établies (monotonie, valeur de la limite, convergence).",
+   "role": "routine",
+   "etape": "Écarter A, B et D"
+  }
+ ],
+ "prerequis": [
+  "suites réelles",
+  "suites monotones",
+  "suites bornées et convergence",
+  "passage à la limite dans une inégalité",
+  "identités remarquables",
+  "signe d'un polynôme du second degré"
+ ],
+ "piege": "Confondre la borne maximale 1/4 du produit x(1-x) avec la limite de la suite, alors que la limite est atteinte en x = 1/2.",
+ "_jetons_sortie": 896
+}

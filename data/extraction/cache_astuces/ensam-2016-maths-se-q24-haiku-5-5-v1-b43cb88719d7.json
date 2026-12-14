@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Équation trigonométrique se ramenant à un second degré en sinus",
+ "astuces": [
+  {
+   "nom": "Formule de duplication du cosinus",
+   "description": "Exprimer cos(2x) en fonction de sin x (ou de cos x) pour ramener une équation trigonométrique à une seule fonction.",
+   "role": "cle",
+   "etape": "Étape 1 : remplacer cos(2x) par 1-2sin²x"
+  },
+  {
+   "nom": "Changement de variable trigonométrique",
+   "description": "Poser s = sin x (avec la contrainte s ∈ [-1,1]) pour transformer l'équation en équation polynomiale connue.",
+   "role": "routine",
+   "etape": "Étape 2 : poser s = sin x"
+  },
+  {
+   "nom": "Résolution d'une équation du second degré",
+   "description": "Calculer le discriminant, en déduire les racines, puis vérifier qu'elles appartiennent à l'intervalle imposé.",
+   "role": "routine",
+   "etape": "Étape 2 : calcul de Δ et des racines s = 1/2 et s = -1"
+  },
+  {
+   "nom": "Résolution de sin x = a sur un intervalle",
+   "description": "Repérer sur le cercle trigonométrique les angles dont le sinus vaut une valeur donnée, puis compter les solutions dans l'intervalle d'étude.",
+   "role": "routine",
+   "etape": "Étapes 3 et 4 : sin x = 1/2 puis sin x = -1 sur [0,2π]"
+  }
+ ],
+ "prerequis": [
+  "Formules de duplication",
+  "Équations du second degré",
+  "Discriminant",
+  "Cercle trigonométrique",
+  "Équations trigonométriques élémentaires",
+  "Intervalle de résolution"
+ ],
+ "piege": "Pour sin x = -1, il n'existe qu'une seule solution sur [0,2π] (3π/2), et non deux comme pour les autres valeurs de sinus.",
+ "_jetons_sortie": 645
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Lois de conservation pour un choc.** Soit $v$ la vitesse du neutron avant un choc, $v'$ sa vitesse après, et $V$ celle du noyau (masse $km$, initialement au repos).\n- Quantité de mouvement : $mv = mv' + kmV$, d'où $v - v' = kV$.\n- Énergie cinétique : $\\frac{1}{2}mv^2 = \\frac{1}{2}mv'^2 + \\frac{1}{2}kmV^2$, d'où $v^2 - v'^2 = kV^2$.\n\n**Étape 2 – Vitesse du neutron après un choc.** On divise la seconde relation par la première (choc non trivial, donc $v \\neq v'$) :\n$$v + v' = V.$$\nOn reporte dans $v - v' = kV$ :\n$$v - v' = k(v + v'),$$\nd'où\n$$v' = \\frac{1-k}{1+k}\\,v.$$\n\n**Étape 3 – Énergie cinétique après un choc.** Comme $E_c = \\frac{1}{2}mv^2$, l'énergie cinétique est proportionnelle au carré de la vitesse :\n$$E_c' = \\left(\\frac{1-k}{1+k}\\right)^2 E_c.$$\n\n**Étape 4 – Après $n$ chocs identiques.** Chaque choc multiplie l'énergie cinétique par le même facteur. On obtient donc une suite géométrique :\n$$E_{cn} = \\left[\\frac{1-k}{1+k}\\right]^{2n} E_{c0}.$$\n\n**Étape 5 – Élimination des autres propositions.**\n- A inverse le rapport : elle donnerait une énergie qui augmente à chaque choc, ce qui est impossible.\n- B suppose une loi linéaire en $n$ au lieu d'une suite géométrique.\n- C oublie l'exposant 2 : elle traduit le rapport des vitesses, pas celui des énergies.\n\n**Réponse : D**",
+ "option": 3,
+ "reponse": "E_{cn}=\\left[\\frac{1-k}{1+k}\\right]^{2n}E_{c0}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 891
+}

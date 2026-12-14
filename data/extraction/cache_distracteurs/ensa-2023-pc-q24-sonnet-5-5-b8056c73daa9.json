@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Mauvaise valeur de n ou de μ0 ; aucun calcul typique n'y mène",
+   "categorie": "autre",
+   "retour": "Refais le calcul pas à pas : calcule d'abord $n=N/l$, puis multiplie par $\\mu_0$ et par $I$. Vérifie ton ordre de grandeur final.",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "Facteur π multiplié par 1/ (ex. μ0 pris égal à 4π×10⁻⁷×π, ou 3π)",
+   "categorie": "formule",
+   "retour": "Tu obtiens environ $\\pi$ fois trop. Revérifie la valeur de $\\mu_0=4\\pi\\times10^{-7}$ : ne remultiplie pas par $\\pi$ au cours du calcul.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Longueur prise en cm et facteur 10⁻⁶ appliqué (erreur de puissance de dix)",
+   "categorie": "unite",
+   "retour": "Ton résultat est environ mille fois trop petit : revois les puissances de dix et exprime bien $l$ en mètres. Vérifie que $n$ est en spires par mètre.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 437
+}

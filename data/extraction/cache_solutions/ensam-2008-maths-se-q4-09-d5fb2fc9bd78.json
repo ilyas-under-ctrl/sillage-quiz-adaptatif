@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Forme exponentielle.** Le module vaut $|1+i\\sqrt3|=\\sqrt{1+3}=2$. On a donc $1+i\\sqrt3 = 2\\left(\\frac12+i\\frac{\\sqrt3}{2}\\right)=2e^{i\\pi/3}$, car $\\cos\\frac{\\pi}{3}=\\frac12$ et $\\sin\\frac{\\pi}{3}=\\frac{\\sqrt3}{2}$.\n\n**Étape 2 – Formule de Moivre.**\n$$(1+i\\sqrt3)^9 = 2^9\\,e^{i\\,9\\pi/3} = 512\\,e^{i3\\pi}.$$\n\n**Étape 3 – Simplification.** Comme $3\\pi \\equiv \\pi \\pmod{2\\pi}$, on a $e^{i3\\pi}=e^{i\\pi}=-1$. Donc\n$$(1+i\\sqrt3)^9 = -512.$$\n\n**Conclusion :** la partie réelle vaut $-512$ et la partie imaginaire vaut $0$.",
+ "option": null,
+ "reponse": "\\operatorname{Re}=-512,\\ \\operatorname{Im}=0",
+ "valeur_numerique": -512,
+ "confiance": 0.99,
+ "_jetons_sortie": 539
+}

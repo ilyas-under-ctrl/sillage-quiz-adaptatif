@@ -1,0 +1,8 @@
+{
+ "solution": "1) $f$ est dérivable sur $\\mathbb{R}_+^*$ avec $f'(t)=1+\\dfrac{1}{t}=\\dfrac{t+1}{t}>0$. Comme $f'$ ne s'annule pas, la réciproque $g$ est dérivable sur $\\mathbb{R}$.\n\n2) On utilise la formule de dérivation d'une fonction réciproque :\n$$g'(x)=\\frac{1}{f'(g(x))}.$$\n\n3) En remplaçant $t$ par $g(x)>0$ dans $f'$ :\n$$f'(g(x))=1+\\frac{1}{g(x)}=\\frac{g(x)+1}{g(x)}.$$\n\n4) On en déduit :\n$$g'(x)=\\frac{g(x)}{g(x)+1}.$$\n\n5) Piège classique : l'option B est $f'(g(x))$ et non son inverse. Elle oublie de prendre l'inverse de la dérivée.\n\nRéponse : C.",
+ "option": 2,
+ "reponse": "g'(x)=\\dfrac{g(x)}{g(x)+1}",
+ "valeur_numerique": null,
+ "confiance": 0.98,
+ "_jetons_sortie": 441
+}

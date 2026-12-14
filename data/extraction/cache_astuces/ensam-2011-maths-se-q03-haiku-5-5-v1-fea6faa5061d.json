@@ -1,0 +1,32 @@
+{
+ "type_exercice": "Vrai ou faux : égalité d'ensembles avec réunion et intersection",
+ "astuces": [
+  {
+   "nom": "Distributivité des ensembles",
+   "description": "Développer une expression mêlant réunion et intersection à l'aide des lois de distributivité de ∩ sur ∪ et de ∪ sur ∩.",
+   "role": "routine",
+   "etape": "Étape 1 : développer les deux membres de l'égalité"
+  },
+  {
+   "nom": "Contre-exemple à l'aide de petits ensembles",
+   "description": "Pour réfuter une égalité d'ensembles, choisir des ensembles très simples (singleton, ensemble vide) et comparer les deux membres élément par élément.",
+   "role": "cle",
+   "etape": "Étape 2 : construire un contre-exemple avec A={1}, B=C=∅"
+  },
+  {
+   "nom": "Caractérisation d'une inclusion",
+   "description": "Déterminer dans quelles conditions une inclusion générale devient une égalité, en identifiant la relation d'inclusion qui doit tenir entre les ensembles.",
+   "role": "routine",
+   "etape": "Étape 3 : identifier l'inclusion toujours vraie et la condition d'égalité"
+  }
+ ],
+ "prerequis": [
+  "Opérations sur les ensembles (réunion, intersection)",
+  "Distributivité de ∩ sur ∪ et de ∪ sur ∩",
+  "Ensemble vide",
+  "Inclusion d'ensembles",
+  "Raisonnement par contre-exemple"
+ ],
+ "piege": "Supposer à tort une associativité mixte entre réunion et intersection, c'est-à-dire « déplacer les parenthèses » comme si les deux opérations pouvaient s'échanger librement.",
+ "_jetons_sortie": 581
+}

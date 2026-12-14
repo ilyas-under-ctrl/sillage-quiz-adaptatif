@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Impédance équivalente d'un dipôle RLC parallèle à la résonance",
+ "astuces": [
+  {
+   "nom": "Association en parallèle par admittances",
+   "description": "Les admittances complexes de branches en parallèle s'additionnent, puis l'impédance équivalente est l'inverse de l'admittance totale.",
+   "role": "routine",
+   "etape": "Étape 1 : addition des admittances de R, L et C"
+  },
+  {
+   "nom": "Admittances imaginaires opposées à la résonance",
+   "description": "À la pulsation de résonance, la condition ω²LC = 1 rend égales les susceptances de l'inductance et du condensateur, de signes opposés, si bien que leur somme s'annule.",
+   "role": "cle",
+   "etape": "Étape 2 : simplification de la partie imaginaire pour ω = ω₀"
+  },
+  {
+   "nom": "Inversion de l'admittance en impédance",
+   "description": "L'impédance équivalente se déduit de l'admittance totale par Z = 1/Y, ce qui donne une grandeur purement réelle lorsque la partie imaginaire disparaît.",
+   "role": "routine",
+   "etape": "Étape 3 : calcul de Z = 1/Y"
+  },
+  {
+   "nom": "Analyse physique du dipôle résonant",
+   "description": "Un dipôle LC parallèle idéal se comporte comme un circuit ouvert à la résonance, ce qui permet de contrôler le résultat sans calcul.",
+   "role": "routine",
+   "etape": "Étape 3 : interprétation du bloc L∥C à la résonance"
+  }
+ ],
+ "prerequis": [
+  "Impédance complexe d'une résistance, d'une bobine et d'un condensateur",
+  "Association de dipôles en parallèle",
+  "Admittance complexe",
+  "Pulsation propre et résonance d'un circuit RLC",
+  "Analyse dimensionnelle des grandeurs électriques"
+ ],
+ "piege": "Confondre le cas parallèle avec le cas série : en série, l'impédance s'annule à la résonance (réponse C), alors qu'en parallèle elle devient maximale et vaut R, puisque L et C s'annulent mutuellement en courant.",
+ "_jetons_sortie": 728
+}

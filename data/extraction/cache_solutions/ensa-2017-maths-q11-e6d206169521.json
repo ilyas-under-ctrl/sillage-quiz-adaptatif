@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Vecteur directeur.** Une droite orthogonale au plan $2x-3y+4z+1=0$ a pour vecteur directeur un vecteur normal à ce plan. On lit les coefficients de $x$, $y$, $z$ : $\\vec n(2,-3,4)$.\n\n**Étape 2 — Représentation paramétrique.** La droite passe par $A(-1,2,-3)$ et est dirigée par $\\vec n$. Pour tout point $M(x,y,z)$, on a $\\overrightarrow{AM}=t\\,\\vec n$ avec $t\\in\\mathbb{R}$, d'où :\n$$\\begin{cases}x=-1+2t\\\\y=2-3t\\\\z=-3+4t\\end{cases}\\quad (t\\in\\mathbb{R})$$\n\n**Étape 3 — Comparaison avec les propositions.** C'est exactement la proposition D. Pour $t=0$, on retrouve bien le point $A$.\n\n**Pourquoi écarter les autres.** Leurs vecteurs directeurs ne sont pas colinéaires à $(2,-3,4)$ :\n- A : $(-2,-1,1)$ ;\n- B : $(2,-2,-4)$ ;\n- C : $(2,-1,1)$.\n\n**Réponse : D**",
+ "option": 3,
+ "reponse": "\\begin{cases}x=-1+2t\\\\y=2-3t\\\\z=-3+4t\\end{cases}",
+ "valeur_numerique": null,
+ "confiance": 0.99,
+ "_jetons_sortie": 629
+}

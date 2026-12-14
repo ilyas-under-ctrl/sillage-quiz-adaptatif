@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Ordonnée à l'origine lue 0,15 ; capacité trouvée avec un facteur 10 en moins",
+   "categorie": "lecture_enonce",
+   "retour": "Relis l'ordonnée à l'origine : elle vaut $\\ln E$, donc $E=e^{\\ln E}$ avec la valeur lue sur le graphe, sans la modifier. Pour $C=\\tau/R$, reprends la conversion de $\\tau=1\\ \\mathrm{ms}$ en secondes.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Facteur 10 perdu en calculant C = τ/R",
+   "categorie": "unite",
+   "retour": "Ton $E$ est correct, mais ta capacité est dix fois trop petite. Refais $C=\\dfrac{\\tau}{R}$ avec $\\tau=10^{-3}\\ \\mathrm{s}$ et $R=100\\ \\Omega$, en soignant les puissances de dix.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Ordonnée à l'origine mal lue (0,15 au lieu de 1,5)",
+   "categorie": "lecture_enonce",
+   "retour": "Ta valeur de $C$ est cohérente, mais l'ordonnée à l'origine a été mal lue : $\\ln E$ correspond à la valeur du graphe en $t=0$. Relis-la sur l'axe puis applique l'exponentielle.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 519
+}

@@ -1,0 +1,20 @@
+{
+ "options": {
+  "0": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  },
+  "1": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Compare leurs termes dominants : $x^2$ au numérateur, $x$ au dénominateur ; que devient leur rapport ?"
+  },
+  "3": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "numérateur et dénominateur sont positifs, car $\\frac{\\ln x}{x}\\to 0$ implique $x-\\ln x\\sim x>0$"
+  }
+ },
+ "_jetons_sortie": 193
+}

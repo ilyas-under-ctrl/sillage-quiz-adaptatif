@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = Symbol('x')\ny = Function('y')\nsol = dsolve(Eq(y(x).diff(x, 2) - 2*y(x).diff(x) + 2*y(x), cos(x) + 2*sin(x)), y(x), ics={y(0): 0, y(x).diff(x).subs(x, 0): -1})\nreponse = simplify(sol.rhs)\n",
+ "remarque": "Solution attendue : y = cos x - e^x cos x."
+}

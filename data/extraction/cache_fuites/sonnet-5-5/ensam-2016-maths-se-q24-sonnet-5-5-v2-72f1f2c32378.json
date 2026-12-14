@@ -1,0 +1,20 @@
+{
+ "options": {
+  "0": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  },
+  "1": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "soit tu n'as pris qu'un seul angle pour $\\sin x=\\frac12$, soit tu as écarté la racine $s=-1$ alors qu'elle est dans $[-1,1]$."
+  },
+  "3": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "un seul point sur $[0,2\\pi]$ a pour ordonnée $-1$. Recompte aussi les solutions de $\\sin x=\\frac12$"
+  }
+ },
+ "_jetons_sortie": 215
+}

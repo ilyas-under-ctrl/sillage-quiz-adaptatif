@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Circuit RLC série, oscillations amorties, énergie dissipée par effet Joule",
+ "astuces": [
+  {
+   "nom": "Énergie électrique du condensateur",
+   "description": "Lorsque la tension aux bornes d'un condensateur est maximale, l'intensité est nulle et toute l'énergie du circuit est stockée dans le condensateur, égale à ½ C U².",
+   "role": "cle",
+   "etape": "Passage de la tension maximale à l'énergie E = ½ C U_max² en chaque maximum"
+  },
+  {
+   "nom": "Lecture d'un oscillogramme",
+   "description": "Relever une amplitude sur un oscillogramme en multipliant le nombre de divisions lu par la sensibilité verticale, et une durée en multipliant par la sensibilité horizontale.",
+   "role": "routine",
+   "etape": "Détermination des tensions U1 et U2 aux deux maxima"
+  },
+  {
+   "nom": "Conversion des unités préfixées",
+   "description": "Ramener les grandeurs préfixées (nF, ms, mV) à leurs unités du Système international avant tout calcul numérique.",
+   "role": "routine",
+   "etape": "Conversion de la capacité 10 nF en 10⁻⁸ F"
+  },
+  {
+   "nom": "Bilan énergétique par différence",
+   "description": "L'énergie dissipée par effet Joule entre deux instants est égale à la diminution de l'énergie totale du circuit entre ces instants.",
+   "role": "cle",
+   "etape": "Calcul de E_J = E_1 − E_2"
+  }
+ ],
+ "prerequis": [
+  "Circuit RLC série",
+  "Régime pseudo-périodique",
+  "Énergie d'un condensateur",
+  "Effet Joule",
+  "Conservation et dissipation de l'énergie",
+  "Lecture d'oscillogramme"
+ ],
+ "piege": "Oublier la conversion de 10 nF en 10⁻⁸ F, ce qui donne des résultats 100 fois trop grands (options C et D).",
+ "_jetons_sortie": 665
+}

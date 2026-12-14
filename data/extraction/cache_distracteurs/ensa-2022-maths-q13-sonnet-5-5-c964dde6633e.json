@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Signe faux sous la racine intérieure : $2-\\sqrt2$ au lieu de $2+\\sqrt2$",
+   "categorie": "signe",
+   "retour": "Tu as changé le signe dans la racine intérieure. Refais la demi-angle deux fois : $\\cos(\\pi/8)=\\frac12\\sqrt{2+\\sqrt2}$, puis réinjecte cette valeur avec son signe $+$ dans $\\frac{1+\\cos 2x}{2}$.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Formule $\\sin^2 x=\\frac{1-\\cos 2x}{2}$ utilisée à la place de celle du cosinus",
+   "categorie": "formule",
+   "retour": "Tu as pris la formule du sinus (avec $1-\\cos 2x$) au lieu de celle du cosinus. Pour $\\cos x$ avec $x$ petit, utilise $\\cos^2 x=\\frac{1+\\cos 2x}{2}$ et vérifie que le résultat est proche de $1$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Facteur $\\frac12$ remplacé par $\\frac1{16}$ (confusion avec le dénominateur de l'angle)",
+   "categorie": "calcul",
+   "retour": "Le facteur devant la racine est faux : tu as sans doute repris le $16$ de l'angle. Simplifie $\\sqrt{\\frac{2+\\sqrt{2+\\sqrt2}}{4}}$ : le dénominateur $4$ sort de la racine en $2$. Contrôle aussi que le résultat est proche de $1$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 596
+}

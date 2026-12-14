@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "inversion de la base et de l'exposant",
+   "categorie": "calcul",
+   "retour": "Tu as pris $20$ choix par question et $4$ questions : vérifie que l'exposant est le nombre de questions et la base le nombre de réponses par question. Le calcul $20^{4}$ donne $160000$, qui ne correspond pas au nombre de grilles.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "produit $20\\times 4\\times 10$ au lieu d'une puissance",
+   "categorie": "raisonnement",
+   "retour": "Tu as multiplié quelques nombres sans structure : chaque question apporte un facteur $4$, donc il faut $4$ multiplié $20$ fois. Refais le principe multiplicatif question par question.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "additionne les choix au lieu de les multiplier",
+   "categorie": "raisonnement",
+   "retour": "Tu as additionné les possibilités : $4\\times 20$ correspond à un simple total, pas à un nombre de grilles. Les choix faits sur les différentes questions sont indépendants et se multiplient.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 404
+}

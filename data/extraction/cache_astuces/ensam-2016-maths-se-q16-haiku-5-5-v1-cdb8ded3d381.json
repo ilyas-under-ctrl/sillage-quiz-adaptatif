@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Limite d'une suite avec partie entière, encadrement par une fraction inférieure à 1",
+ "astuces": [
+  {
+   "nom": "Encadrement par la partie entière",
+   "description": "Si une quantité est strictement comprise entre 0 et 1, sa partie entière est nulle ; on encadre donc la quantité pour déterminer sa partie entière.",
+   "role": "cle",
+   "etape": "Étapes 1 à 3 : montrer 0 < ln n/(n − ln n) < 1 pour n ≥ 2"
+  },
+  {
+   "nom": "Inégalité ln x < x",
+   "description": "Utiliser l'inégalité classique ln x < x (valable pour tout x > 0) pour comparer un logarithme à une variable linéaire.",
+   "role": "routine",
+   "etape": "Étape 1 : justifier n − ln n > 0"
+  },
+  {
+   "nom": "Étude de fonction par dérivée",
+   "description": "Étudier le signe d'une fonction auxiliaire via sa dérivée, identifier son minimum et conclure sur le signe de la fonction.",
+   "role": "routine",
+   "etape": "Étape 2 : étude de g(x) = x − 2 ln x et calcul de son minimum"
+  },
+  {
+   "nom": "Limite d'une suite nulle",
+   "description": "Une suite nulle à partir d'un certain rang a pour limite 0, quel que soit le facteur multiplicatif qui la précède.",
+   "role": "routine",
+   "etape": "Étape 4 : passage à la limite de (1/n)·0"
+  }
+ ],
+ "prerequis": [
+  "Partie entière",
+  "Logarithme népérien et inégalité ln x < x",
+  "Étude de fonctions et dérivée",
+  "Limite de suites"
+ ],
+ "piege": "Ne pas conclure trop vite : il faut prouver que la fraction reste inférieure à 1 pour tout n assez grand (ici n ≥ 2), et non seulement pour quelques valeurs, car sinon la partie entière n'est pas constante.",
+ "_jetons_sortie": 666
+}

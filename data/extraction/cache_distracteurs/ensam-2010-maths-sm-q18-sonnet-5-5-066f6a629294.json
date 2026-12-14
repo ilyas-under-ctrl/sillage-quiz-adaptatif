@@ -1,0 +1,11 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Vérifie nx>0 mais oublie que ln(nx) peut s'annuler",
+   "categorie": "hypothese",
+   "retour": "Tu as contrôlé que $\\ln(nx)$ existe, mais un quotient exige aussi un dénominateur non nul. Cherche si $\\ln(nx)=0$ est possible pour un couple $(n,x)$ avec $x>0$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 160
+}

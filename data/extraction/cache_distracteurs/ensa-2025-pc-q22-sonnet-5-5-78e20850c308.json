@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Distance D prise égale à 4 m au lieu de 12 m",
+   "categorie": "lecture_enonce",
+   "retour": "Ta valeur correspond à $D=4$ m dans la formule. La distance joueur-filet est donnée par l'énoncé : relis-la et remplace-la dans $v_1 = D\\sqrt{\\frac{g}{2(z_B-h)}}$.",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "Distance D prise égale à 6 m (moitié de 12 m)",
+   "categorie": "lecture_enonce",
+   "retour": "Ce résultat revient à utiliser $D=6$ m, comme si la balle devait parcourir seulement la moitié de la distance au filet. Reprends la donnée de l'énoncé pour $D$ et refais l'application numérique.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Distance D prise égale à 8 m ou facteur 2/3 sur D",
+   "categorie": "calcul",
+   "retour": "Ta valeur correspond à $D=8$ m dans $v_1 = D\\sqrt{\\frac{g}{2(z_B-h)}}$. Vérifie que tu utilises bien la distance joueur-filet de l'énoncé, puis refais le calcul pas à pas.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 458
+}

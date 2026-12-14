@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Image d'une fonction homographique",
+ "astuces": [
+  {
+   "nom": "Réécriture par division euclidienne",
+   "description": "Écrire un quotient de polynômes de degré 1 sous la forme constante plus fraction simple, pour faire apparaître le comportement de la fonction.",
+   "role": "cle",
+   "etape": "Étape 1 : réécrire f(x) = 1 - 1/(x+2)"
+  },
+  {
+   "nom": "Résolution de l'équation f(x)=y",
+   "description": "Pour déterminer l'image, fixer un réel y quelconque et chercher les antécédents x en résolvant l'équation f(x)=y, en vérifiant qu'ils appartiennent au domaine.",
+   "role": "cle",
+   "etape": "Étape 2 : poser f(x)=y pour y réel quelconque"
+  },
+  {
+   "nom": "Valeur non atteinte par un inverse",
+   "description": "Une fraction de la forme 1/u ne prend jamais la valeur 0, ce qui permet d'exclure une valeur de l'image.",
+   "role": "routine",
+   "etape": "Étape 3 : cas y=1, l'équation 1/(x+2)=0 est impossible"
+  },
+  {
+   "nom": "Vérification du domaine de la solution",
+   "description": "Après avoir trouvé un antécédent, vérifier qu'il appartient bien à l'ensemble de définition de la fonction.",
+   "role": "routine",
+   "etape": "Étape 4 : contrôle que x appartient à E"
+  }
+ ],
+ "prerequis": [
+  "Ensemble de définition",
+  "Image d'une fonction",
+  "Équation f(x)=y",
+  "Fonctions homographiques",
+  "Inverse d'un réel non nul"
+ ],
+ "piege": "Oublier que la valeur 1 (asymptote horizontale) n'est pas atteinte par f, et conclure à tort que f(E)=R.",
+ "_jetons_sortie": 623
+}

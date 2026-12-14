@@ -1,0 +1,50 @@
+{
+ "type_exercice": "Intégrale d'une racine de la forme √(a²+x²) par intégration par parties",
+ "astuces": [
+  {
+   "nom": "Intégration par parties",
+   "description": "Choisir u comme fonction dont la dérivée se simplifie et v' comme la partie restante, puis intégrer v' pour obtenir v.",
+   "role": "cle",
+   "etape": "Étape 1 : intégration par parties avec u = √(4+x²) et v = x"
+  },
+  {
+   "nom": "Réécriture du numérateur pour faire réapparaître l'intégrale",
+   "description": "Écrire le numérateur comme la somme ou la différence du dénominateur et d'une constante, afin de scinder l'intégrale en un terme identique à l'intégrale de départ et un terme plus simple.",
+   "role": "cle",
+   "etape": "Étape 2 : écriture x² = (4+x²) − 4"
+  },
+  {
+   "nom": "Primitive fournie par l'énoncé",
+   "description": "Utiliser la primitive donnée par l'énoncé pour calculer directement une intégrale de la forme ∫ dx/√(a²+x²) par évaluation aux bornes.",
+   "role": "routine",
+   "etape": "Étape 3 : calcul de J par évaluation de ln(x+√(4+x²))"
+  },
+  {
+   "nom": "Résolution d'équation en l'intégrale inconnue",
+   "description": "Lorsqu'une intégrale réapparaît de part et d'autre d'une égalité, la traiter comme une inconnue et la isoler algébriquement.",
+   "role": "routine",
+   "etape": "Étape 4 : résolution de I = √5 − (I − 4J)"
+  },
+  {
+   "nom": "Propriétés du logarithme",
+   "description": "Utiliser a·ln b = ln(b^a) et les règles de calcul sur les logarithmes pour regrouper et simplifier une expression logarithmique.",
+   "role": "routine",
+   "etape": "Étape 5 : mise sous la forme ln((3+√5)/2)"
+  },
+  {
+   "nom": "Contrôle d'ordre de grandeur par encadrement",
+   "description": "Encadrer l'intégrande par des constantes sur l'intervalle d'intégration pour obtenir un intervalle de valeurs possibles et éliminer les propositions incohérentes.",
+   "role": "routine",
+   "etape": "Vérification de cohérence : 2 ≤ I ≤ √5"
+  }
+ ],
+ "prerequis": [
+  "Intégration par parties",
+  "Primitives usuelles et primitive donnée",
+  "Propriétés de la fonction logarithme népérien",
+  "Calcul intégral sur un segment",
+  "Calcul algébrique avec racines carrées"
+ ],
+ "piege": "Erreur de signe lors de la résolution de I = √5 − (I − 4J), ce qui conduit à la proposition A avec −√5/2.",
+ "_jetons_sortie": 945
+}

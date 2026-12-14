@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Source au plus haut supposée : crêtes en phase avec S",
+   "categorie": "raisonnement",
+   "retour": "Tu as placé les crêtes en phase avec la source, ce qui vaut quand le vibreur est en haut. Ici il est au plus bas : la source est dans un creux, donc une crête vibre en opposition de phase avec elle.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Demi-période convertie en λ/2 puis divisée encore par 2",
+   "categorie": "formule",
+   "retour": "Le retard est $\\tau=(k+\\frac12)T$, donc $l=(k+\\frac12)\\lambda$. Tu as ajouté un facteur $\\frac12$ en trop : $\\frac{\\lambda}{2}$ est déjà inclus dans $(k+\\frac12)$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Confond crêtes et creux : tous les λ/2 sont alternés",
+   "categorie": "notion",
+   "retour": "Des points distants de $k\\frac{\\lambda}{2}$ sont tour à tour en phase puis en opposition avec S : ce sont des crêtes et des creux mélangés. Cherche la condition de retard qui place seulement des crêtes, sachant que S est dans un creux.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 462
+}

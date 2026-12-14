@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = Symbol('x')\nreponse = integrate(x**2/(x+1), (x, 0, 1))\nreponse = simplify(reponse)",
+ "remarque": "Intégrale calculée directement avec SymPy ; on attend ln(2) - 1/2."
+}

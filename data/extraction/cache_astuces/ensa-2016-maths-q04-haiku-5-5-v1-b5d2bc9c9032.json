@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Dénombrement du nombre de parties d'un ensemble fini",
+ "astuces": [
+  {
+   "nom": "Codage par suite de choix binaires",
+   "description": "Décrire un objet comme une suite de choix indépendants à deux issues, un par élément, pour appliquer le principe multiplicatif.",
+   "role": "cle",
+   "etape": "Étape 1 : chaque élément est dans la partie ou hors de la partie, soit 2 choix par élément."
+  },
+  {
+   "nom": "Principe multiplicatif",
+   "description": "Le nombre total d'objets construits par une suite de choix indépendants est le produit des nombres de choix à chaque étape.",
+   "role": "routine",
+   "etape": "Étape 2 : multiplier les n choix de 2, ce qui donne 2^n."
+  },
+  {
+   "nom": "Vérification par la formule du binôme",
+   "description": "Compter les parties selon leur cardinal k avec les coefficients binomiaux puis reconnaître une identité du binôme de Newton pour contrôler le résultat.",
+   "role": "routine",
+   "etape": "Vérification : somme des binomiaux égale (1+1)^n = 2^n."
+  },
+  {
+   "nom": "Vérification sur un petit exemple",
+   "description": "Tester la formule sur un ensemble de petit cardinal en listant explicitement ses parties pour confirmer le résultat.",
+   "role": "routine",
+   "etape": "Exemple avec E = {a, b} : 4 parties, soit 2^2."
+  },
+  {
+   "nom": "Distinction entre parties et applications ou permutations",
+   "description": "Reconnaître les formules voisines (applications, permutations, couples) pour éliminer les propositions qui comptent autre chose.",
+   "role": "routine",
+   "etape": "Options écartées : n^n, n! et n^2 ne comptent pas les parties."
+  }
+ ],
+ "prerequis": [
+  "Ensembles finis et cardinal",
+  "Parties d'un ensemble",
+  "Principe multiplicatif",
+  "Coefficients binomiaux",
+  "Formule du binôme de Newton"
+ ],
+ "piege": "Confondre le nombre de parties 2^n avec le nombre d'applications n^n ou de permutations n!, ou avec le nombre de couples n^2.",
+ "_jetons_sortie": 738
+}

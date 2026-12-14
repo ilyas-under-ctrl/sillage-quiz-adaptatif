@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Temps divisé par 2 et hauteur fausse (20 cm)",
+   "categorie": "calcul",
+   "retour": "Ton temps $0{,}84\\ \\mathrm{s}$ correspond à environ $6\\ \\mathrm{m}$ parcourus, pas à la distance du joueur adverse. Reprends $t=x/(V_0\\cos\\alpha)$ avec la bonne abscisse, puis recalcule $y(t)$ pour la hauteur.",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "Hauteur mal calculée, probablement terme $gx^2/(2V_0^2\\cos^2\\alpha)$ erroné",
+   "categorie": "calcul",
+   "retour": "Ton temps est correct, mais la hauteur ne l'est pas : revérifie le terme $-\\frac{g x^2}{2V_0^2\\cos^2\\alpha}$ (valeur de $\\cos^2 45^\\circ$, carré de $x$) et la somme finale avec $H$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Temps calculé avec une abscisse de 6 m au lieu de 12 m",
+   "categorie": "lecture_enonce",
+   "retour": "Ton temps $0{,}84\\ \\mathrm{s}$ correspond à $x\\approx 6\\ \\mathrm{m}$ : tu n'as pas repéré que le joueur est à $2\\ \\mathrm{m}$ derrière le filet, donc loin de $O$. Replace son abscisse depuis $O$ avant de calculer $t$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 567
+}

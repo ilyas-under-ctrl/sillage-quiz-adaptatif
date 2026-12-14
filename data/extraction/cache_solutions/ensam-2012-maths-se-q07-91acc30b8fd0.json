@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : réécrire $f$.** Par division, on obtient\n$$f(x)=\\frac{x+2-1}{x+2}=1-\\frac{1}{x+2}.$$\n\n**Étape 2 : chercher les antécédents.** Soit $y\\in\\mathbb{R}$. On cherche $x\\neq -2$ tel que $f(x)=y$, c'est-à-dire\n$$\\frac{1}{x+2}=1-y.$$\n\n**Étape 3 : cas $y=1$.** L'équation devient $\\frac{1}{x+2}=0$. Elle n'a pas de solution, car un inverse ne s'annule jamais. Donc $1\\notin f(E)$.\n\n**Étape 4 : cas $y\\neq 1$.** On trouve $x+2=\\frac{1}{1-y}$, soit\n$$x=\\frac{1}{1-y}-2=\\frac{2y-1}{1-y}.$$\nCe $x$ appartient bien à $E$, car $x+2=\\frac{1}{1-y}\\neq 0$. Tout réel $y\\neq 1$ admet donc un antécédent.\n\n**Conclusion.**\n$$f(E)=\\mathbb{R}\\setminus\\{1\\}.$$\nPiège classique : $1$ est l'asymptote horizontale de la courbe de $f$, c'est une valeur que $f$ n'atteint jamais.",
+ "option": null,
+ "reponse": "f(E)=\\mathbb{R}\\setminus\\{1\\}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 625
+}

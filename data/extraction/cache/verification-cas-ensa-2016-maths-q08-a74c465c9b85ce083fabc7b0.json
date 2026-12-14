@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nn = factorial(15)\nreponse = divisor_count(n)\nopts = [4032, 3042, 2034, 3044]\noption = opts.index(reponse)",
+ "remarque": "15! = 2^11·3^6·5^3·7^2·11·13, soit 12·7·4·3·2·2 = 4032 diviseurs (option 0)."
+}

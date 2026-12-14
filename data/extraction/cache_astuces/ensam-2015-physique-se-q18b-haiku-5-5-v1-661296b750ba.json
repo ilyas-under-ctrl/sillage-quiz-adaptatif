@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Orientation du vecteur vitesse à partir des coordonnées paramétriques",
+ "astuces": [
+  {
+   "nom": "Dérivation des coordonnées",
+   "description": "Obtenir les composantes du vecteur vitesse en dérivant chaque coordonnée par rapport au temps.",
+   "role": "routine",
+   "etape": "Étape 1 : calcul de v_x et v_y"
+  },
+  {
+   "nom": "Lecture du quadrant par les signes",
+   "description": "Déterminer le quadrant du vecteur vitesse à partir du signe de ses composantes pour choisir la bonne branche de l'angle.",
+   "role": "cle",
+   "etape": "Étape 3 : v_x < 0 et v_y > 0, donc deuxième quadrant"
+  },
+  {
+   "nom": "Angle par arctangente du rapport des composantes",
+   "description": "Exprimer l'angle d'un vecteur par rapport à un axe à l'aide de l'arctangente du rapport de ses composantes, puis ajuster selon le quadrant.",
+   "role": "cle",
+   "etape": "Étape 4 : passage de arctan(4/9) à π/2 + arctan(4/9)"
+  },
+  {
+   "nom": "Vérification par identité trigonométrique",
+   "description": "Contrôler un résultat angulaire en le ramenant à une autre écriture équivalente via les identités arctan(x) + arctan(1/x) = π/2.",
+   "role": "routine",
+   "etape": "Vérification finale"
+  }
+ ],
+ "prerequis": [
+  "Dérivée d'une fonction polynomiale",
+  "Vecteur vitesse et composantes",
+  "Fonction arctangente",
+  "Repérage d'un vecteur dans le plan et quadrants",
+  "Identités trigonométriques réciproques"
+ ],
+ "piege": "Oublier le signe négatif de v_x, ce qui fait tomber dans les quadrants 1 ou 4 (réponses B et C) ou dans un angle inférieur à π/2 (réponse D).",
+ "_jetons_sortie": 661
+}

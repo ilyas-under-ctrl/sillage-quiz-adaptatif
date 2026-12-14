@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Rendement de 12 % oublié : énergie solaire reçue",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as calculé l'énergie solaire reçue ($4000\\ \\mathrm{W}\\times 43200\\ \\mathrm{s}$). La question demande l'énergie électrique : il faut appliquer le taux de conversion $\\eta = 0{,}12$.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Énergie reçue divisée par 100 : écart de puissance de dix",
+   "categorie": "unite",
+   "retour": "Tu sembles avoir confondu le rendement $12\\%$ avec un facteur $1/100$ appliqué à l'énergie reçue. Convertis $12\\%$ en $0{,}12$ et multiplie la puissance reçue par ce facteur.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Aucune erreur typique n'aboutit à cette valeur",
+   "categorie": "autre",
+   "retour": "Cette valeur est trop petite et ne correspond pas à une erreur courante. Refais le calcul pas à pas : puissance reçue, puissance électrique, durée en secondes, puis $E=P\\,\\Delta t$.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 710
+}

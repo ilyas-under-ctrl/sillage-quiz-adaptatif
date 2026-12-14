@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Probabilités conditionnelles mal assignées (3/5 et 2/5 inversés)",
+   "categorie": "raisonnement",
+   "retour": "Vérifie quelle boule est ajoutée dans $U_2$ selon le résultat du premier tirage : une verte ajoutée donne plus de vertes dans $U_2$. Associe bien chaque cas à la bonne composition, puis refais la formule des probabilités totales.",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "Erreur de calcul dans la formule des probabilités totales",
+   "categorie": "calcul",
+   "retour": "Aucune erreur classique ne mène à cette valeur : refais le calcul pas à pas. Écris les deux termes $P(E_1)P_{E_1}(E_2)$ et $P(\\overline{E_1})P_{\\overline{E_1}}(E_2)$, puis additionne-les.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Valeur arrondie ou approximative, sans calcul exact",
+   "categorie": "calcul",
+   "retour": "Aucune erreur typique ne mène à $0{,}45$ : refais le calcul pas à pas. Calcule chaque produit en fractions sur 25, puis additionne les deux termes.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 436
+}

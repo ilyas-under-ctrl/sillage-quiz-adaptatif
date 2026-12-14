@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Circuit de charge.** En position (1), le condensateur se charge à travers $R_1$ seule : c'est un circuit $R_1C$ série. Sa constante de temps est donc $$\\tau = R_1 C.$$\n\n**Étape 2 – Expression de $R_1$.** $$R_1 = \\frac{\\tau}{C}.$$\n\n**Étape 3 – Application numérique.** On convertit en unités SI : $\\tau = 0{,}9\\ \\mathrm{ms} = 0{,}9\\times10^{-3}\\ \\mathrm{s}$ et $C = 42\\ \\mu\\mathrm{F} = 42\\times10^{-6}\\ \\mathrm{F}$. $$R_1 = \\frac{0{,}9\\times10^{-3}\\ \\mathrm{s}}{42\\times10^{-6}\\ \\mathrm{F}} = \\frac{150}{7}\\ \\Omega \\approx 21{,}4\\ \\Omega.$$\n\n**Étape 4 – Vérification de l'unité.** On a $\\Omega\\cdot\\mathrm{F} = \\mathrm{s}$, donc $\\mathrm{s}/\\mathrm{F} = \\Omega$ : le résultat est bien une résistance.\n\n**Piège classique :** oublier de convertir les ms et les µF en unités SI. On trouverait alors $0{,}9/42 \\approx 0{,}021$, valeur fausse d'un facteur $10^3$.\n\n**Résultat :** $R_1 \\approx 21\\ \\Omega$.",
+ "option": null,
+ "reponse": "R_1 = \\frac{\\tau}{C} \\approx 21{,}4\\ \\Omega",
+ "valeur_numerique": 21.43,
+ "confiance": 0.9,
+ "_jetons_sortie": 695
+}

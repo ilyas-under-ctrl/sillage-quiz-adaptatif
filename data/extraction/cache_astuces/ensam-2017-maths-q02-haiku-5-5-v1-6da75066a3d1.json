@@ -1,0 +1,32 @@
+{
+ "type_exercice": "Suite définie par une somme télescopique, calcul de limite",
+ "astuces": [
+  {
+   "nom": "Décomposition en éléments simples",
+   "description": "Écrire un terme fractionnaire sous la forme d'une différence de deux fractions simples pour faire apparaître des termes qui s'annulent entre eux.",
+   "role": "cle",
+   "etape": "Étape 1 : utilisation de l'identité 1/(k(k+1)) = 1/k − 1/(k+1) pour réécrire le terme général de la somme."
+  },
+  {
+   "nom": "Télescopage de la somme",
+   "description": "Dans une somme dont les termes sont des différences de deux éléments consécutifs, les termes intermédiaires s'annulent deux à deux et il ne reste que le premier et le dernier.",
+   "role": "cle",
+   "etape": "Étape 2 : simplification des termes consécutifs pour obtenir u_n = 1 − 1/(n+1)."
+  },
+  {
+   "nom": "Passage à la limite d'une suite usuelle",
+   "description": "Utiliser la limite connue d'une suite de référence, comme 1/n qui tend vers 0 à l'infini, pour conclure sur la limite d'une expression.",
+   "role": "routine",
+   "etape": "Étape 3 : lim 1/(n+1) = 0, donc lim u_n = 1."
+  }
+ ],
+ "prerequis": [
+  "Suites numériques",
+  "Sommes finies",
+  "Décomposition en éléments simples",
+  "Limite d'une suite de référence",
+  "Somme télescopique"
+ ],
+ "piege": "Oublier de conserver le premier et le dernier terme après le télescopage, ou écrire le décalage d'indice de façon erronée (le dernier terme est 1/(n+1), non 1/n).",
+ "_jetons_sortie": 586
+}

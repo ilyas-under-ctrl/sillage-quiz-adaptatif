@@ -1,0 +1,8 @@
+{
+ "solution": "1) Condition de phase : $U(t)$ et $U_1(t)=R_1 i(t)$ sont en phase. Le courant est donc en phase avec la tension du générateur : le circuit RLC série est à la **résonance d'intensité**, $L'C\\omega^2=1$.\n\n2) Calcul de $L'$, avec la fréquence donnée $f=5000\\ \\mathrm{Hz}$ :\n$$L'=\\frac{1}{4\\pi^2 f^2 C}=\\frac{1}{4\\pi^2\\times(5000)^2\\times 10\\times10^{-6}}\\approx 1{,}0\\times10^{-4}\\ \\mathrm{H}=0{,}1\\ \\mathrm{mH}$$\n\n3) Amplitudes lues sur la figure (sensibilité $1\\ \\mathrm{V/cm}$) :\n- $U_m=\\dfrac{8}{2}\\times1=4\\ \\mathrm{V}$ ;\n- $U_{1m}=\\dfrac{5}{2}\\times1=2{,}5\\ \\mathrm{V}$.\n\n4) À la résonance, l'impédance du circuit est purement résistive : $U_m=(R_1+R')I_m$. D'autre part, $U_{1m}=R_1 I_m$. En faisant le rapport :\n$$\\frac{R_1+R'}{R_1}=\\frac{U_m}{U_{1m}}=\\frac{4}{2{,}5}=1{,}6$$\n$$R'=0{,}6\\,R_1=0{,}6\\times5=3\\ \\Omega$$\n\n5) Remarque : l'énoncé est incohérent sur la fréquence. Sur l'oscillogramme, la période vaut 5 cm. Avec $2\\ \\mathrm{ms/cm}$, cela donne $T=10\\ \\mathrm{ms}$, soit $f=100\\ \\mathrm{Hz}$. Avec cette fréquence, on obtiendrait $L'=\\dfrac{1}{4\\pi^2\\times100^2\\times10^{-5}}\\approx0{,}25\\ \\mathrm{H}$. On a retenu ici la fréquence explicitement donnée, $5000\\ \\mathrm{Hz}$. La valeur $R'=3\\ \\Omega$ ne dépend pas de ce choix.",
+ "option": null,
+ "reponse": "L'=\\frac{1}{4\\pi^2f^2C}\\approx 1{,}0\\times10^{-4}\\ \\mathrm{H}\\ ;\\ R'=3\\ \\Omega",
+ "valeur_numerique": 3,
+ "confiance": 0.5,
+ "_jetons_sortie": 1797
+}

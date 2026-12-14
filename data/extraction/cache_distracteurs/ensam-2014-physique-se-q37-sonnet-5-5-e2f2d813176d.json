@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Racine de l·(…) au lieu de l·√(…) ; cosφ pris sans ω ; m parasite",
+   "categorie": "formule",
+   "plausible": false,
+   "retour": "Ton expression n'est pas homogène à une longueur et contient la masse $m$, qui s'élimine dans les équations. Reprends $\\cos\\varphi = \\dfrac{g}{l\\omega^2}$ et $r = l\\sin\\varphi$ pas à pas, en vérifiant les dimensions."
+  },
+  "1": {
+   "erreur": "Oubli de ω dans cosφ et racine mal placée sur l",
+   "categorie": "formule",
+   "plausible": true,
+   "retour": "Tu as oublié que $\\omega$ intervient dans l'angle d'équilibre : l'équation horizontale donne $T=m\\omega^2 l$, donc $\\cos\\varphi$ dépend de $\\omega$. Vérifie aussi l'homogénéité : $g^2/l^2$ n'est pas sans dimension."
+  },
+  "2": {
+   "erreur": "Facteur l sorti de la racine sans être mis au carré",
+   "categorie": "calcul",
+   "plausible": true,
+   "retour": "Ton $\\cos\\varphi$ est correct, mais en écrivant $r = l\\sqrt{1-\\cos^2\\varphi}$ tu as mal rentré $l$ sous la racine. Le $l$ est en facteur devant la racine, donc il passe au carré dessous : $l\\sqrt{X}=\\sqrt{l^2X}$."
+  }
+ },
+ "_jetons_sortie": 545
+}

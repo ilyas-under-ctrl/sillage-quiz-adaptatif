@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Mouvement circulaire uniforme d'un satellite, vitesse orbitale",
+ "astuces": [
+  {
+   "nom": "Deuxième loi de Newton en centripète",
+   "description": "Appliquer la deuxième loi de Newton dans un référentiel galiléen à un système soumis à une seule force centripète, en égalant la force à m fois l'accélération normale v²/r.",
+   "role": "cle",
+   "etape": "Étape 1 : égalité de l'attraction gravitationnelle et de m v²/(R+h)"
+  },
+  {
+   "nom": "Relation g0 et constante gravitationnelle",
+   "description": "Remplacer le produit GM par g0 R² en écrivant l'égalité entre poids et force de gravitation à la surface d'un astre de rayon R.",
+   "role": "cle",
+   "etape": "Étape 2 : expression de GM en fonction de g0 et R"
+  },
+  {
+   "nom": "Distance au centre de l'astre",
+   "description": "Utiliser le rayon orbital mesuré depuis le centre de l'astre, c'est-à-dire la somme du rayon de l'astre et de l'altitude.",
+   "role": "routine",
+   "etape": "Étape 3 : calcul de R+h = 40000 km"
+  },
+  {
+   "nom": "Simplification de l'expression littérale",
+   "description": "Simplifier l'expression littérale avant l'application numérique pour réduire les erreurs de calcul.",
+   "role": "routine",
+   "etape": "Étape 3 : application numérique de v = R sqrt(g0/(R+h))"
+  }
+ ],
+ "prerequis": [
+  "Loi de la gravitation universelle",
+  "Deuxième loi de Newton",
+  "Mouvement circulaire uniforme",
+  "Poids et pesanteur à la surface d'un astre",
+  "Référentiel géocentrique galiléen"
+ ],
+ "piege": "Utiliser l'altitude h au lieu de la distance au centre de la Terre R+h dans la formule de la vitesse orbitale.",
+ "_jetons_sortie": 657
+}

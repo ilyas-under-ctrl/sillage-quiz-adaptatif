@@ -1,0 +1,46 @@
+{
+ "type_exercice": "Intégrale impropre avec changement de variable de Weierstrass (tangente de l'arc moitié)",
+ "astuces": [
+  {
+   "nom": "Continuité de l'intégrale par rapport à la borne",
+   "description": "Si l'intégrande reste continu jusqu'à une borne, la limite de l'intégrale quand la borne tend vers cette valeur est simplement l'intégrale évaluée à la valeur limite.",
+   "role": "routine",
+   "etape": "Étape 1 : remplacer la limite par l'intégrale sur [π/2, π]"
+  },
+  {
+   "nom": "Changement de variable en tangente de l'arc moitié",
+   "description": "Pour une intégrale rationnelle en sin et cos, poser u = tan(t/2) transforme sin, cos et dt en fractions rationnelles de u.",
+   "role": "cle",
+   "etape": "Étape 2 : poser u = tan(t/2) et réécrire les bornes"
+  },
+  {
+   "nom": "Formules de l'arc moitié",
+   "description": "Les expressions de sin t, cos t et dt en fonction de u = tan(t/2) permettent de réduire l'intégrande à une fraction rationnelle en u.",
+   "role": "routine",
+   "etape": "Étape 2 : substituer sin t, cos t et dt"
+  },
+  {
+   "nom": "Décomposition en éléments simples",
+   "description": "Une fraction rationnelle de la forme 1/(u(u+1)) se décompose en 1/u − 1/(u+1), ce qui permet une primitive immédiate.",
+   "role": "cle",
+   "etape": "Étape 3 : décomposer 1/(u(u+1))"
+  },
+  {
+   "nom": "Intégrale impropre comme limite",
+   "description": "Une borne infinie se traite en calculant une primitive sur [a, A] puis en faisant tendre A vers l'infini.",
+   "role": "routine",
+   "etape": "Étape 4 : passer à la limite A → +∞"
+  }
+ ],
+ "prerequis": [
+  "Intégrale définie et primitives",
+  "Continuité et limite d'une intégrale",
+  "Formules trigonométriques de l'arc moitié",
+  "Changement de variable en intégrale",
+  "Décomposition en éléments simples",
+  "Intégrales impropres",
+  "Fonction logarithme népérien"
+ ],
+ "piege": "Oublier de vérifier que le dénominateur ne s'annule pas en t = π, ou se tromper dans les bornes après le changement de variable (t → π⁻ correspond à u → +∞, non à une valeur finie).",
+ "_jetons_sortie": 840
+}

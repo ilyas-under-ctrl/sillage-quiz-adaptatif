@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Idée.** Une fonction est constante sur un intervalle si elle prend la même valeur en tout point de cet intervalle. Il existe donc un réel $c$ tel que $f(x)=c$ pour tout $x\\in[0,5]$.\n\n**Étape 2 — Ordre des quantificateurs.** Le réel $c$ ne dépend pas de $x$. Il faut donc écrire $\\exists c$ avant $\\forall x$ :\n$$\\exists c\\in\\mathbb{R},\\ \\forall x\\in[0,5],\\ f(x)=c.$$\n\n**Étape 3 — Formulation équivalente.** Deux points quelconques de l'intervalle ont la même image :\n$$\\forall (x,y)\\in[0,5]^2,\\ f(x)=f(y).$$\n\n**Piège à éviter :** écrire $\\forall x\\in[0,5],\\ \\exists c\\in\\mathbb{R},\\ f(x)=c$. Cette phrase est vraie pour toute fonction, car il suffit de prendre $c=f(x)$, qui change avec $x$. L'ordre des quantificateurs est donc essentiel.",
+ "option": null,
+ "reponse": "\\exists c\\in\\mathbb{R},\\ \\forall x\\in[0,5],\\ f(x)=c",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 505
+}

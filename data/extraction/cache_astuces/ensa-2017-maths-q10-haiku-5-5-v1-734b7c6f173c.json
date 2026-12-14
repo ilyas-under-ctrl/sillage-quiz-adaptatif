@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Intégrale par reconnaissance de la dérivée d'un quotient",
+ "astuces": [
+  {
+   "nom": "Reconnaître la dérivée d'un quotient",
+   "description": "Identifier dans l'intégrande la dérivée d'un quotient de deux fonctions usuelles, ce qui donne directement une primitive sans intégration par parties.",
+   "role": "cle",
+   "etape": "Étape 1 : trouver la primitive F(x)=e^x/(x+1)"
+  },
+  {
+   "nom": "Vérification par dérivation",
+   "description": "Dériver la primitive candidate avec la formule de la dérivée d'un quotient pour confirmer qu'elle redonne bien l'intégrande.",
+   "role": "routine",
+   "etape": "Étape 1 : vérification que F' correspond à l'intégrande"
+  },
+  {
+   "nom": "Calcul par primitive et bornes",
+   "description": "Calculer l'intégrale définie comme la différence F(b)-F(a) de la primitive évaluée aux bornes, après avoir vérifié que F est définie sur l'intervalle.",
+   "role": "routine",
+   "etape": "Étape 3 : évaluation de F(1)-F(0)"
+  },
+  {
+   "nom": "Encadrement de l'intégrale",
+   "description": "Majorer la valeur absolue de l'intégrande par une constante sur l'intervalle pour obtenir une borne de l'intégrale et écarter les réponses absurdes.",
+   "role": "routine",
+   "etape": "Étape 4 : contrôle de cohérence et élimination des options"
+  }
+ ],
+ "prerequis": [
+  "Dérivée d'un quotient",
+  "Primitives des fonctions usuelles",
+  "Dérivée de l'exponentielle",
+  "Intégrale définie et théorème fondamental de l'analyse",
+  "Encadrement d'une intégrale par majoration"
+ ],
+ "piege": "Tenter une intégration par parties au hasard ou confondre la primitive de e^x/(x+1)^2 avec celle de xe^x, au lieu de reconnaître directement la dérivée d'un quotient.",
+ "_jetons_sortie": 692
+}

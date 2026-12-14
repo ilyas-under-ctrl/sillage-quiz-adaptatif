@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Vecteurs.** On calcule les vecteurs issus de $A$ :\n$$\\vec{AB}=(2-(-1),\\,4-0)=(3,4),\\qquad \\vec{AC}=(3-(-1),\\,3-0)=(4,3).$$\n\n**Étape 2 – Déterminant.** On calcule le déterminant des deux vecteurs :\n$$\\det(\\vec{AB},\\vec{AC})=3\\times 3-4\\times 4=9-16=-7.$$\n\n**Étape 3 – Aire.** L'aire d'un triangle est la moitié de la valeur absolue de ce déterminant :\n$$\\mathcal{A}=\\frac12\\left|\\det(\\vec{AB},\\vec{AC})\\right|=\\frac{7}{2}.$$\n\n**Étape 4 – Vérification.** On a $AB=AC=5$ et $BC=\\sqrt{1^2+1^2}=\\sqrt2$, donc le triangle est isocèle en $A$. Le milieu de $[BC]$ est $I\\left(\\tfrac52,\\tfrac72\\right)$. On obtient $AI=\\sqrt{\\left(\\tfrac72\\right)^2+\\left(\\tfrac72\\right)^2}=\\tfrac{7}{\\sqrt2}$. D'où :\n$$\\mathcal{A}=\\frac12\\times\\sqrt2\\times\\frac{7}{\\sqrt2}=\\frac72.$$\n\n**Remarque.** Ce calcul suppose le repère orthonormé, ce qui est l'interprétation usuelle. Si le repère était seulement orthogonal, l'aire vaudrait $\\frac72$ unités d'aire, une unité d'aire étant l'aire du rectangle construit sur les deux vecteurs de base.\n\n**Réponse :** $\\mathcal{A}=\\dfrac{7}{2}$ (unités d'aire).",
+ "option": null,
+ "reponse": "\\frac{7}{2}",
+ "valeur_numerique": 3.5,
+ "confiance": 0.93,
+ "_jetons_sortie": 868
+}

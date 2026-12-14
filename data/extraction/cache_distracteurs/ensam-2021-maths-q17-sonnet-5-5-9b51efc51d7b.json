@@ -1,0 +1,29 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Coefficient 1/7 au lieu de 1/3! dans le développement de sin x",
+   "categorie": "formule",
+   "retour": "Tu as retenu un mauvais coefficient pour le terme en $x^3$ de $\\sin x$. Rappelle-toi qu'il vaut $-\\frac{x^3}{3!}$ : calcule bien la factorielle avant de diviser par $x$.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Coefficient 1/5 au lieu de 1/3! dans le développement de sin x",
+   "categorie": "formule",
+   "retour": "Tu as retenu un mauvais coefficient pour le terme en $x^3$ de $\\sin x$. Reprends le développement : le terme en $x^3$ est $-\\frac{x^3}{3!}$, pas un autre coefficient.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Dénominateur 4 au lieu de 3! dans le terme en x^3 de sin x",
+   "categorie": "formule",
+   "retour": "Tu as utilisé un dénominateur faux pour le terme en $x^3$ de $\\sin x$ (par exemple $2^2$ au lieu de $3!$). Reprends le développement : le terme en $x^3$ est $-\\frac{x^3}{3!}$.",
+   "plausible": true
+  },
+  "4": {
+   "erreur": "Conclure « autre » en croyant la forme 1^∞ indéterminée sans issue",
+   "categorie": "raisonnement",
+   "retour": "La limite existe bel et bien. Passe au logarithme, écris $\\frac{1}{x^2}\\ln\\frac{\\sin x}{x}$ et utilise le développement limité de $\\sin x$ à l'ordre 3 pour lever l'indétermination.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 627
+}

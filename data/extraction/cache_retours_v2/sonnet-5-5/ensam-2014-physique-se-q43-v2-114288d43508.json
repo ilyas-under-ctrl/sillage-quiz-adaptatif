@@ -1,0 +1,11 @@
+{
+ "options": {
+  "A": {
+   "retour": "$L/R$ est la constante de temps d'un circuit RL, pas celle d'un RLC : tu as repris ce résultat sans repartir de l'équation différentielle du RLC. Écris l'équation caractéristique, regarde la partie réelle de ses racines, puis identifie l'exposant de l'enveloppe avec $-t/\\tau$."
+  },
+  "D": {
+   "retour": "Tu as bien repéré que le coefficient d'amortissement est en $\\frac{1}{2}\\cdot\\frac{R}{L}$, mais ta proposition ressemble à ce coefficient mal inversé : il est homogène à $\\text{s}^{-1}$, alors que $\\tau$ est un temps. Reprends l'identification $-\\frac{t}{\\tau}$ avec l'exposant et inverse la fraction avec soin."
+  }
+ },
+ "_jetons_sortie": 305
+}

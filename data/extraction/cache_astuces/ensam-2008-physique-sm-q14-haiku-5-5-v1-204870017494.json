@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Circuit RL en régime transitoire, lecture de tensions à l'oscilloscope",
+ "astuces": [
+  {
+   "nom": "Continuité du courant dans la bobine",
+   "description": "Le courant traversant une bobine ne peut pas varier brusquement ; il est nul à l'instant de fermeture si le circuit était ouvert auparavant, ce qui impose une tension nulle aux bornes de la résistance juste après la fermeture.",
+   "role": "cle",
+   "etape": "Identification de la courbe 2 comme tension aux bornes de R, partant de 0 à t = 0"
+  },
+  {
+   "nom": "Lecture des branches de l'oscilloscope",
+   "description": "Déterminer quelle tension mesure chaque voie en fonction des points reliés à la masse, pour exprimer chaque tension mesurée par rapport à la référence commune.",
+   "role": "routine",
+   "etape": "Écriture de u_AC et u_BC = u_R à partir du branchement de l'oscilloscope"
+  },
+  {
+   "nom": "Tension constante imposée par le générateur",
+   "description": "Une borne directement reliée à une source de tension continue présente une tension constante égale à la force électromotrice de cette source, indépendamment de l'évolution du reste du circuit.",
+   "role": "cle",
+   "etape": "Affectation de E à la tension u_AC constante (courbe 1)"
+  },
+  {
+   "nom": "Régime permanent d'une bobine",
+   "description": "En régime permanent continu, la bobine se comporte comme une simple résistance r ; la tension finale aux bornes du circuit se répartit entre la résistance interne de la bobine et la résistance externe R.",
+   "role": "routine",
+   "etape": "Justification du piège : 10 V aux bornes de R et 2 V aux bornes de la bobine"
+  }
+ ],
+ "prerequis": [
+  "Circuit RL série",
+  "Loi d'Ohm",
+  "Loi de Faraday et auto-induction",
+  "Continuité du courant dans une bobine",
+  "Régime permanent continu",
+  "Utilisation de l'oscilloscope (tensions par rapport à la masse)"
+ ],
+ "piege": "Confondre la tension finale aux bornes de R (10 V) avec la force électromotrice E ; E est la tension constante mesurée en A, soit 12 V.",
+ "_jetons_sortie": 761
+}

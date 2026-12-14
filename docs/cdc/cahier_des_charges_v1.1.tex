@@ -1,0 +1,719 @@
+\documentclass[11pt,a4paper]{report}
+
+\usepackage{iftex}
+\ifXeTeX
+  \usepackage{fontspec}       % XeTeX (Tectonic) : polices Unicode
+\else
+  \usepackage[utf8]{inputenc} % pdfLaTeX (Overleaf par défaut)
+  \usepackage[T1]{fontenc}
+  \usepackage{lmodern}
+\fi
+\usepackage[french]{babel}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{shapes.geometric,shapes.multipart,arrows.meta,calc,babel}
+\usepackage[hidelinks]{hyperref}
+
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+\setlist[itemize]{label=---}
+
+\setlength{\headheight}{14pt}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small Cahier des charges --- Projet n\textsuperscript{o}30}
+\fancyhead[R]{\small Plateforme de préparation aux concours post-bac}
+\fancyfoot[C]{\thepage}
+
+\begin{document}
+
+% ---------------------------------------------------------------- Page de garde
+\begin{titlepage}
+\centering
+{\large École Nationale Supérieure d'Arts et Métiers --- ENSAM Meknès\par}
+{Filière : Intelligence Artificielle, Technologies de Données et Systèmes Industriels\par}
+\vspace{3cm}
+{\color{blue!50!black}\rule{\linewidth}{1pt}\par}
+\vspace{0.5cm}
+{\Huge\bfseries Cahier des charges\par}
+\vspace{0.4cm}
+{\Large Plateforme de Préparation aux Concours Post-Bac\par (Quiz Adaptatifs)\par}
+\vspace{0.5cm}
+{\color{blue!50!black}\rule{\linewidth}{1pt}\par}
+\vspace{1.5cm}
+{Projet n\textsuperscript{o}30 --- Thème 4 : IA dans l'Éducation (Campus)\par}
+\vspace{2cm}
+\begin{tabular}{rl}
+\textbf{Encadrant :} & Pr. Hosni \\
+\textbf{Équipe :} & \textit{Ilyas BENSAID, Djibril SALL} \\
+\textbf{Version :} & 1.1 \\
+\textbf{Date :} & \today \\
+\end{tabular}
+\vfill
+{Année universitaire 2026--2027\par}
+\end{titlepage}
+
+\tableofcontents
+
+% ---------------------------------------------------------------- Historique
+\chapter*{Historique du document}
+\addcontentsline{toc}{chapter}{Historique du document}
+
+
+\noindent\begin{tabularx}{\linewidth}{llLl}
+\toprule
+\textbf{Version} & \textbf{Date} & \textbf{Description} & \textbf{Auteur(s)} \\
+\midrule
+0.1 & 25 octobre 2026 & Version initiale & Équipe \\
+1.0 & 25 octobre 2026 & Version complète soumise à l'encadrant & Équipe \\
+1.1 & \today & Périmètre précisé (ENSA, ENSAM, web), modèle Rasch d'abord, séparation mesure et entraînement, tests diagnostiques à formes fixes, validation humaine précisée, résultats de simulation (détail en annexe B) & Équipe \\
+\bottomrule
+\end{tabularx}
+
+% ================================================================ 1
+\chapter{Introduction}
+
+\section{Objet du document}
+Ce document constitue le cahier des charges du projet « Plateforme de Préparation aux Concours Post-Bac (Quiz Adaptatifs) ». Il définit le contexte, les objectifs, le périmètre, les besoins fonctionnels et non fonctionnels, l'architecture cible, les contraintes, les livrables et l'organisation du projet. Il sert de référence contractuelle entre l'équipe de réalisation et l'encadrant. La version 1.1 intègre les décisions prises après l'étude des concours visés et les premiers résultats de simulation du moteur adaptatif.
+
+\section{Contexte et problématique}
+Les bacheliers préparent les concours d'accès aux grandes écoles (ENSAM, ENSA, médecine, etc.) à l'aide de ressources dispersées (annales en PDF, groupes de réseaux sociaux, cours particuliers) et \textbf{sans suivi personnalisé} de leur niveau. Les quiz disponibles sont généralement statiques : la difficulté est fixe et les questions sont tirées aléatoirement, sans tenir compte du niveau réel de l'élève ni de ses lacunes.
+
+\textbf{Problématique :} comment offrir à chaque candidat un parcours d'entraînement personnalisé, qui ajuste la difficulté en temps réel, qui s'appuie sur les annales officielles et qui mesure objectivement sa progression ?
+
+\section{Objectifs du projet}
+\subsection{Objectif général}
+Concevoir et réaliser une plateforme web de préparation aux concours post-bac, fondée sur des \textbf{quiz adaptatifs}.
+
+\subsection{Objectifs spécifiques}
+\begin{itemize}
+  \item Proposer des quiz dont la difficulté s'ajuste en fonction des réponses de l'utilisateur.
+  \item Constituer une banque d'annales classée par concours, par matière, par chapitre et par niveau de difficulté.
+  \item Fournir un suivi de l'évolution des scores : tableau de bord, points forts et points faibles.
+  \item Mettre en place un modèle de calibration de la difficulté des questions (théorie de réponse à l'item, IRT).
+  \item Valider scientifiquement l'apport de l'adaptatif par comparaison avec des baselines.
+  \item Intégrer une boucle de feedback avec validation humaine (Human-in-the-Loop).
+\end{itemize}
+
+\section{Métrique de succès}
+La métrique principale à optimiser est la \textbf{progression des scores des utilisateurs entre deux tests diagnostiques}. Pour que cette progression soit mesurable et comparable, les tests diagnostiques initial et final sont des \textbf{formes fixes} (forme A et forme B), identiques pour tous les candidats, de difficulté et de couverture de chapitres équivalentes. L'ordre des formes est contrebalancé : la moitié des candidats passe A puis B, l'autre moitié B puis A. Les questions des formes A et B sont exclues des quiz d'entraînement.
+
+Le score $S_u$ est le pourcentage de bonnes réponses du candidat $u$ sur la forme passée :
+\[
+G_u = S_u^{\text{final}} - S_u^{\text{initial}}, \qquad \text{Gain moyen} = \frac{1}{N}\sum_{u=1}^{N} G_u .
+\]
+Les formes étant fixes, le score maximal $S_{\max} = 100$ est défini et le gain normalisé de Hake peut être calculé :
+\[
+g_u = \frac{S_u^{\text{final}} - S_u^{\text{initial}}}{S_{\max} - S_u^{\text{initial}}} .
+\]
+Le score selon le barème officiel des concours (+2 pour une bonne réponse, $-1$ pour une mauvaise, 0 sans réponse) est rapporté en complément.
+
+\section{Glossaire}
+
+\noindent\begin{tabularx}{\linewidth}{lL}
+\toprule
+\textbf{Terme} & \textbf{Définition} \\
+\midrule
+Quiz adaptatif & Quiz dont la prochaine question dépend des réponses précédentes (CAT : Computerized Adaptive Testing). \\
+IRT & Item Response Theory : modèle probabiliste reliant le niveau d'un apprenant ($\theta$) aux paramètres d'une question (difficulté $b$, discrimination $a$, hasard $c$). \\
+Modèle de Rasch & Modèle IRT le plus simple : chaque question n'a qu'un paramètre, sa difficulté. \\
+EAP & Expected A Posteriori : estimation bayésienne du niveau, définie même lorsque toutes les réponses sont justes ou fausses. \\
+Information de Fisher & Mesure de ce qu'une question apprend sur le niveau d'un candidat donné ; elle est maximale lorsque la question est à sa portée. \\
+Erreur standard (SE) & Incertitude sur le niveau estimé ; elle diminue à chaque réponse. \\
+Annale & Sujet officiel d'un concours d'une année passée. \\
+Variante & Question rédigée par l'équipe sur le modèle d'une annale, validée humainement et marquée « non-annale ». \\
+Test diagnostique & Test à forme fixe (A ou B) servant à mesurer le niveau initial ou final. \\
+HITL & Human-in-the-Loop : validation ou correction humaine des décisions du système. \\
+Baseline & Modèle de référence simple servant de point de comparaison. \\
+\bottomrule
+\end{tabularx}
+
+% ================================================================ 2
+\chapter{Analyse de l'existant et état de l'art}
+
+\section{Existant}
+\begin{itemize}
+  \item \textbf{Annales en PDF} diffusées sur des sites ou groupes : souvent scannées, non structurées, corrigés incomplets, sans suivi.
+  \item \textbf{Plateformes de cours en ligne généralistes} : peu ou pas spécialisées dans les concours marocains.
+  \item \textbf{Applications de quiz statiques} : difficulté fixe, tirage aléatoire, aucun profil d'apprenant.
+\end{itemize}
+
+\section{Limites constatées}
+\begin{itemize}
+  \item Absence d'adaptation au niveau réel de l'élève.
+  \item Absence de suivi longitudinal de la progression.
+  \item Absence de classification des questions par difficulté calibrée.
+  \item Ressources dispersées et non organisées par concours et par matière.
+\end{itemize}
+
+\section{État de l'art}
+\begin{itemize}
+  \item \textbf{Théorie de réponse à l'item} : modèle de Rasch (Rasch, 1960), modèles 2PL et 3PL (Lord, 1980). Le 3PL demande un volume de réponses par question bien supérieur à celui que le projet peut collecter ; le modèle de Rasch est robuste avec peu de données.
+  \item \textbf{Calibration} : estimation des paramètres par maximum de vraisemblance marginale et algorithme EM (Bock et Aitkin, 1981).
+  \item \textbf{Estimation du niveau} : estimation bayésienne EAP (Bock et Mislevy, 1982), préférée au maximum de vraisemblance en début de test.
+  \item \textbf{Tests adaptatifs informatisés (CAT)} : sélection de la question maximisant l'information de Fisher, avec contrôle de l'exposition et équilibrage des contenus (Kingsbury et Zara, 1989 ; Sympson et Hetter, 1985).
+  \item \textbf{Knowledge Tracing} : BKT (Corbett et Anderson, 1994) et DKT (Piech et al., 2015), comme piste d'évolution pour suivre l'apprentissage dans le temps.
+  \item \textbf{Mesure du gain d'apprentissage} : gain normalisé de Hake (Hake, 1998).
+  \item \textbf{Outils} : bibliothèques existantes (py-irt, catsim, mirt) étudiées ; le moteur est implémenté en NumPy pour maîtriser chaque étape et l'expliquer, ce qui reste léger pour une banque de quelques centaines de questions.
+\end{itemize}
+
+% ================================================================ 3
+\chapter{Périmètre du projet}
+
+\section{Concours visés}
+Le périmètre initial est limité aux concours d'accès en première année des \textbf{ENSA} et des \textbf{ENSAM}. Ces deux concours portent sur les mathématiques et la physique, sous forme de QCM. L'extension à d'autres concours (médecine, etc.) est prévue par la conception de la base de données, mais n'est pas réalisée dans ce projet.
+
+
+\noindent\begin{tabularx}{\linewidth}{lLL}
+\toprule
+ & \textbf{ENSA (session 2026--2027)} & \textbf{ENSAM (session 2026--2027)} \\
+\midrule
+Épreuves & Mathématiques, Physique & Mathématiques, Physique \\
+Questions & 20 + 20, coefficient 1 chacune & 30 + 30 \\
+Durée totale & 3 h & 3 h 30 \\
+Barème & +2 / $-1$ / 0 & +2 / $-1$ / 0 \\
+Calculatrice & Interdite & Non programmable autorisée \\
+\bottomrule
+\end{tabularx}
+
+\medskip
+\noindent La présence de questions de chimie dans l'épreuve de physique de l'ENSA (« Physique-Chimie » dans les consignes) et le nombre d'options par question seront vérifiés sur les sujets récents. Le format ENSAM provient d'une source secondaire et sera confirmé.
+
+\section{Dans le périmètre}
+\begin{itemize}
+  \item Authentification et gestion des profils utilisateurs.
+  \item Banque de questions ENSA et ENSAM en mathématiques et physique, classée par concours, matière, chapitre, année et difficulté.
+  \item Moteur de quiz adaptatif basé sur l'IRT (modèle de Rasch, extension 2PL prévue).
+  \item Tests diagnostiques initial et final à formes fixes.
+  \item Tableau de bord de progression (scores, points forts et points faibles).
+  \item Interface d'administration (import et annotation des questions).
+  \item Interface de validation humaine (HITL) et registre d'erreurs.
+  \item API documentée (OpenAPI/Swagger), conteneurisation (Docker).
+  \item Interface web responsive, utilisable sur mobile.
+\end{itemize}
+
+\section{Hors périmètre}
+\begin{itemize}
+  \item Application mobile native.
+  \item Concours autres que ENSA et ENSAM.
+  \item Cours vidéo complets et contenu pédagogique de cours.
+  \item Paiement en ligne et abonnements.
+  \item Correction automatique de questions ouvertes rédigées (seuls les QCM sont couverts).
+  \item Tutorat humain en direct.
+\end{itemize}
+
+\section{Parties prenantes et utilisateurs cibles}
+
+\noindent\begin{tabularx}{\linewidth}{lL}
+\toprule
+\textbf{Acteur} & \textbf{Rôle} \\
+\midrule
+Candidat (bachelier) & Utilisateur principal : passe les tests et les quiz, consulte sa progression. \\
+Enseignant / Validateur & Annote, valide et corrige les questions et les décisions du système. \\
+Administrateur & Gère les utilisateurs, les concours, les matières et la plateforme. \\
+Encadrant (Pr. Hosni) & Valide le cahier des charges et évalue les livrables. \\
+\bottomrule
+\end{tabularx}
+
+% ================================================================ 4
+\chapter{Spécification des besoins fonctionnels}
+
+Priorités : \textbf{M} = Must (indispensable), \textbf{S} = Should (important), \textbf{C} = Could (souhaitable). Les identifiants de la version 1.0 sont conservés ; les exigences nouvelles sont numérotées à partir de F-30.
+
+\section{Gestion des comptes}
+
+\noindent\begin{tabularx}{\linewidth}{lLc}
+\toprule
+\textbf{ID} & \textbf{Description} & \textbf{Prio.} \\
+\midrule
+F-01 & Inscription d'un candidat (e-mail, mot de passe, concours visés, niveau de départ déclaré). & M \\
+F-02 & Connexion / déconnexion sécurisée (JWT) et réinitialisation du mot de passe. & M \\
+F-03 & Gestion du profil (concours ciblés, matières, objectifs de score). & S \\
+F-04 & Gestion des rôles : candidat, validateur, administrateur. & M \\
+\bottomrule
+\end{tabularx}
+
+\section{Banque de questions}
+
+\noindent\begin{tabularx}{\linewidth}{lLc}
+\toprule
+\textbf{ID} & \textbf{Description} & \textbf{Prio.} \\
+\midrule
+F-05 & Consultation de la banque filtrée par concours, matière, chapitre, année et difficulté. & M \\
+F-06 & Import des questions (CSV/JSON) avec métadonnées : concours, matière, chapitre, année, origine, nombre d'options, difficulté estimée, bonne réponse, explication. & M \\
+F-07 & Annotation et correction des questions par un validateur. & M \\
+F-08 & Support des formules mathématiques (LaTeX, rendu KaTeX) et des images dans les énoncés. & \textbf{M} \\
+F-09 & Mode « annale complète » : passer un sujet réel en conditions d'examen chronométré. & S \\
+F-30 & Distinction des questions issues d'annales et des variantes rédigées par l'équipe ; une variante n'est utilisable qu'après validation humaine. & M \\
+\bottomrule
+\end{tabularx}
+
+\section{Tests diagnostiques et quiz}
+
+\noindent\begin{tabularx}{\linewidth}{lLc}
+\toprule
+\textbf{ID} & \textbf{Description} & \textbf{Prio.} \\
+\midrule
+F-10 & Test diagnostique initial et final par matière, sur forme fixe A ou B, avec estimation du niveau $\theta$. & M \\
+F-11 & Évaluation adaptative : sélection de la prochaine question maximisant l'information de Fisher. & M \\
+F-12 & Mise à jour du niveau estimé $\hat\theta$ après chaque réponse. & M \\
+F-13 & Critère d'arrêt de l'évaluation adaptative : erreur standard $\leq 0{,}5$ ou 30 questions. & M \\
+F-14 & Correction immédiate avec explication de la solution. & M \\
+F-15 & Choix du concours, de la matière et du chapitre avant de lancer un quiz. & M \\
+F-16 & Modes baseline (tirage aléatoire, staircase) activables par l'administrateur pour la comparaison expérimentale. & M \\
+F-17 & Chronomètre configurable par quiz. & S \\
+F-31 & Mode entraînement : questions choisies dans le chapitre le plus faible, avec une probabilité de réussite visée d'environ 70 \%. & M \\
+F-32 & Option « je ne sais pas » sur chaque question, cohérente avec le barème négatif des concours. & M \\
+\bottomrule
+\end{tabularx}
+
+\section{Suivi et tableau de bord}
+
+\noindent\begin{tabularx}{\linewidth}{lLc}
+\toprule
+\textbf{ID} & \textbf{Description} & \textbf{Prio.} \\
+\midrule
+F-18 & Historique des quiz et courbe d'évolution des scores. & M \\
+F-19 & Identification automatique des points forts et points faibles par matière et par chapitre. & M \\
+F-20 & Comparaison entre test diagnostique initial et test final (gain de progression). & M \\
+F-21 & Recommandation de chapitres à retravailler. & S \\
+F-22 & Estimation du score probable au concours visé. & C \\
+F-23 & Statistiques globales pour l'administrateur (utilisateurs actifs, gain moyen, questions problématiques). & S \\
+\bottomrule
+\end{tabularx}
+
+\section{Calibration IRT et Human-in-the-Loop}
+
+\noindent\begin{tabularx}{\linewidth}{lLc}
+\toprule
+\textbf{ID} & \textbf{Description} & \textbf{Prio.} \\
+\midrule
+F-24 & Calibration des difficultés des questions à partir des réponses collectées (modèle de Rasch, EM marginal). & M \\
+F-25 & Attribution d'un \textbf{score de confiance} (0 à 1) à chaque difficulté estimée et à chaque classification automatique (section 5.6). & M \\
+F-26 & Interface de validation humaine : le validateur confirme ou corrige la difficulté, le chapitre ou la réponse proposée. & M \\
+F-27 & Enregistrement des corrections dans un registre d'erreurs (dataset de réentraînement). & M \\
+F-28 & Recalibrage périodique du modèle à partir des réponses et du registre d'erreurs. & S \\
+F-29 & Signalement d'une question erronée par un candidat. & S \\
+F-33 & Retour du candidat sur l'adaptation (« niveau trop facile / adapté / trop difficile »), enregistré dans le registre d'erreurs. & S \\
+\bottomrule
+\end{tabularx}
+
+\section{Scénarios d'usage principaux}
+\subsection{Scénario nominal : premier parcours d'un candidat}
+\begin{enumerate}
+  \item Le candidat se connecte et choisit le concours et la matière.
+  \item S'il s'agit de sa première session, il passe le test diagnostique initial (forme A ou B).
+  \item Le système estime $\hat\theta$ et identifie les chapitres faibles.
+  \item En mode entraînement, le système propose une question du chapitre le plus faible ; le candidat répond, le système corrige, explique et met à jour $\hat\theta$.
+  \item La boucle se répète jusqu'à la fin de la session ; le tableau de bord est mis à jour.
+  \item En fin de période, le candidat passe le test diagnostique final sur l'autre forme.
+\end{enumerate}
+
+\subsection{Scénario : validation humaine d'une question}
+\begin{enumerate}
+  \item Une question nouvellement importée reçoit une difficulté initiale (annotation experte) et un score de confiance nul.
+  \item Le validateur ouvre la file de validation, triée par confiance croissante, puis confirme ou corrige.
+  \item La correction est stockée dans le registre d'erreurs et prise en compte au recalibrage suivant.
+\end{enumerate}
+
+% ================================================================ 5
+\chapter{Modèle d'adaptation : spécification scientifique}
+
+\section{Modèle IRT}
+Le modèle général est le modèle logistique à trois paramètres :
+\[
+P(X_{ui} = 1 \mid \theta_u) = c_i + \frac{1 - c_i}{1 + e^{-a_i(\theta_u - b_i)}}
+\]
+où $\theta_u$ est le niveau latent du candidat $u$, $b_i$ la difficulté de la question $i$, $a_i$ sa discrimination et $c_i$ la probabilité de réponse correcte par hasard.
+
+\textbf{Choix retenu :} le moteur fonctionne d'abord en \textbf{modèle de Rasch}, avec $a_i = 1$ et $c_i$ fixé à $1/k_i$, où $k_i$ est le nombre d'options de la question. Seule la difficulté $b_i$ est estimée. Le passage au 2PL, qui estime aussi $a_i$, est prévu lorsque le volume de réponses par question le permettra ; il est expérimenté dès maintenant sur des données publiques (ASSISTments, EdNet) et par simulation. Le 3PL complet n'est pas visé : son paramètre $c_i$ est mal estimé sans un très grand volume de données.
+
+\section{Estimation du niveau}
+Le niveau $\hat\theta$ est estimé par \textbf{EAP} : moyenne a posteriori sur une grille de $-4$ à $4$, avec un a priori normal $\mathcal{N}(0, 1)$. Cette méthode reste définie lorsque toutes les réponses sont justes ou fausses, contrairement au maximum de vraisemblance. L'écart-type a posteriori sert d'erreur standard $SE(\hat\theta)$. Les réponses « je ne sais pas » n'apportent pas d'information sur le niveau et sont ignorées dans l'estimation ; elles sont comptées à part dans les statistiques.
+
+\section{Sélection de la question suivante}
+Le système distingue deux objectifs, car mesurer un niveau et faire progresser un candidat ne demandent pas les mêmes questions.
+
+\textbf{Évaluation adaptative (mesure).} La question choisie maximise l'information de Fisher au niveau courant $\hat\theta$ :
+\[
+I_i(\theta) = a_i^2 \, \frac{(P_i(\theta) - c_i)^2}{(1 - c_i)^2} \, \frac{1 - P_i(\theta)}{P_i(\theta)}, \qquad
+i^* = \arg\max_{i \in \mathcal{B} \setminus \mathcal{A}} I_i(\hat\theta)
+\]
+avec $\mathcal{B}$ la banque de questions et $\mathcal{A}$ l'ensemble des questions déjà posées. Pour limiter la surexposition, la question est tirée au hasard parmi les trois plus informatives ; un équilibrage par chapitre est appliqué. L'évaluation s'arrête lorsque $SE(\hat\theta) \leq 0{,}5$ ou après 30 questions.
+
+\textbf{Entraînement (apprentissage).} Le niveau est estimé par chapitre, en le ramenant vers le niveau global tant que le chapitre compte peu de réponses. La question est choisie dans le chapitre le plus faible, parmi celles dont la probabilité de réussite est la plus proche de 70 \%. Ce seuil est un paramètre réglable.
+
+\section{Baselines obligatoires}
+Conformément aux directives, la modélisation est comparée à deux baselines :
+\begin{itemize}
+  \item \textbf{Baseline 1} : quiz statique, questions tirées aléatoirement.
+  \item \textbf{Baseline 2} : règle « staircase » : la difficulté monte d'un niveau après une bonne réponse et descend d'un niveau après une mauvaise, sur cinq niveaux de difficulté.
+\end{itemize}
+
+\section{Calibration}
+Les difficultés sont calibrées par maximum de vraisemblance marginale avec l'algorithme EM. Chaque difficulté reçoit un a priori normal centré sur la difficulté annotée par l'équipe, d'écart-type 1. Sans réponse, la difficulté reste donc celle de l'annotation ; à mesure que les réponses arrivent, les données prennent le dessus. Le démarrage à froid est ainsi traité sans règle particulière.
+
+\section{Score de confiance}
+Pour chaque difficulté calibrée, le score de confiance est la part de l'incertitude initiale levée par les données :
+\[
+\text{confiance}_i = 1 - \frac{\text{précision a priori}}{\text{précision a posteriori}} \in [0, 1].
+\]
+Il vaut 0 pour une question sans réponse et tend vers 1 lorsque les réponses s'accumulent. Les questions de faible confiance, ou dont la difficulté calibrée s'écarte fortement de l'annotation, sont placées en tête de la file du validateur.
+
+\section{Validation humaine des décisions}
+Les directives imposent que toute décision du modèle passe par une validation humaine. Deux types de décisions sont distingués :
+\begin{itemize}
+  \item \textbf{Décisions sur les questions} (difficulté, chapitre, bonne réponse, variante) : validées systématiquement par un validateur avant ou après calibration, selon le score de confiance.
+  \item \textbf{Décisions en temps réel} (choix de la question suivante, estimation du niveau) : elles doivent être prises en moins de 500 ms et ne peuvent pas attendre un validateur. Elles sont journalisées avec leur score de confiance, puis contrôlées a posteriori : signalement par le candidat (F-29), retour sur l'adaptation (F-33) et revue par le validateur depuis le registre.
+\end{itemize}
+Toutes les corrections alimentent le registre d'erreurs, utilisé au recalibrage.
+
+\section{Résultats préliminaires de simulation}
+Le moteur a été évalué sur des candidats virtuels de niveau connu. Les réponses sont générées par un modèle 2PL avec hasard (discriminations variables, quatre options), tandis que le moteur ne connaît que des difficultés bruitées (écart-type du bruit 0,5), ce qui reproduit une annotation experte imparfaite. Chaque configuration porte sur 2\,000 candidats (5 banques de 400 candidats).
+
+
+\noindent\begin{tabularx}{\linewidth}{Lccc}
+\toprule
+\textbf{Politique} (banque de 100 questions) & \textbf{10 questions} & \textbf{20 questions} & \textbf{30 questions} \\
+\midrule
+Aléatoire (baseline 1) & 0,71 & 0,60 & 0,52 \\
+Staircase (baseline 2) & 0,71 & 0,58 & 0,51 \\
+CAT, modèle de Rasch & 0,66 & 0,54 & 0,47 \\
+CAT, discriminations connues & 0,56 & 0,46 & 0,41 \\
+\bottomrule
+\end{tabularx}
+
+\smallskip
+\noindent\textit{Erreur quadratique moyenne (RMSE) sur le niveau estimé ; plus la valeur est basse, plus l'estimation est précise.}
+
+\medskip
+Enseignements :
+\begin{itemize}
+  \item Le CAT en Rasch est plus précis que les deux baselines, d'environ 8 à 10 \%. Le staircase en est proche, ce qui sera discuté dans l'analyse.
+  \item Avec un seuil $SE \leq 0{,}5$, 99 \% des candidats virtuels atteignent l'arrêt en 30 questions, avec une médiane de 23 questions. Un seuil de 0,4 n'est pas atteignable en Rasch dans cette limite.
+  \item Une banque de 100 questions par matière suffit pour la mesure ; 300 questions n'améliorent presque pas la précision en Rasch.
+  \item Lorsque les difficultés annotées sont très erronées (bruit d'écart-type 1), le CAT devient moins précis que le tirage aléatoire. La qualité de l'annotation, la validation humaine et le recalibrage sont donc déterminants.
+  \item La question la plus exposée est vue par environ 65 \% des candidats : un contrôle d'exposition plus fort sera étudié.
+  \item Le 2PL apporte le gain le plus net ; il justifie la collecte de réponses en vue du recalibrage.
+\end{itemize}
+Ces résultats valident la qualité de la \emph{mesure}. Ils ne prouvent pas un meilleur \emph{apprentissage}, qui relève de l'expérimentation avec de vrais candidats.
+
+\section{Protocole d'évaluation}
+
+\noindent\begin{tabularx}{\linewidth}{lL}
+\toprule
+\textbf{Métrique} & \textbf{Description} \\
+\midrule
+Gain de score & Différence entre test diagnostique final et initial (métrique principale). \\
+Gain normalisé & Gain de Hake défini au chapitre 1. \\
+RMSE sur $\theta$ & Précision de l'estimation du niveau, sur candidats simulés. \\
+Questions pour converger & Nombre de questions pour atteindre $SE \leq 0{,}5$. \\
+AUC / log-loss & Qualité de la prédiction de la réponse correcte par le modèle, sur réponses réelles. \\
+Corrélation $b_i$ / taux d'échec & Cohérence de la difficulté calibrée avec les résultats observés. \\
+Taux de correction humaine & Part des décisions du système modifiées par le validateur. \\
+\bottomrule
+\end{tabularx}
+
+\medskip
+\textbf{Démarche expérimentale.} L'évaluation se fait en deux niveaux.
+\begin{enumerate}
+  \item \textbf{Simulation} : comparaison des politiques sur candidats virtuels (section 5.8), qui permet de mesurer la précision avec un niveau réel connu.
+  \item \textbf{Étude pilote} : deux groupes de candidats volontaires, répartis aléatoirement après stratification sur le score initial, passent le test diagnostique initial, s'entraînent pendant une période donnée (groupe adaptatif ou groupe baseline aléatoire), puis passent le test final sur l'autre forme. Les gains sont comparés par analyse de covariance sur le score initial, complétée d'un test t de Student ou de Mann-Whitney selon la distribution. Les tailles d'effet sont rapportées avec leurs intervalles de confiance, et les abandons sont documentés.
+\end{enumerate}
+Détecter un effet moyen (d de Cohen égal à 0,5) avec une puissance de 80 \% demanderait environ 64 candidats par groupe. Avec l'effectif réalisable, l'expérimentation est présentée comme une \textbf{étude pilote}, dont les conclusions sont prudentes. Les candidats sont des bacheliers qui n'ont pas encore passé le concours ; pour les participants mineurs, une autorisation parentale est demandée.
+
+% ================================================================ 6
+\chapter{Données}
+
+\section{Sources}
+\begin{itemize}
+  \item \textbf{Annales ENSAM} : sujets de mathématiques et de physique des années 2007 à 2016 (hors 2009), en deux séries selon la filière, disponibles publiquement ; certains corrigés sont manquants.
+  \item \textbf{Annales ENSA} : sujets signalés pour plusieurs années (dont 2013, 2014, 2018 et 2024), à collecter et vérifier.
+  \item \textbf{Variantes} rédigées par l'équipe sur le modèle des annales, marquées « non-annale » et validées humainement avant usage. Les formes A et B ne contiennent que de vraies annales.
+  \item \textbf{Données de réponses} des utilisateurs, collectées par la plateforme.
+  \item \textbf{Jeux de données éducatifs publics} (ASSISTments, EdNet) pour l'expérimentation 2PL.
+\end{itemize}
+L'objectif est d'environ 100 questions validées par matière, conformément aux résultats de simulation.
+
+\section{Préparation des données}
+Les annales sont souvent des scans. Chaque question est extraite (reconnaissance de caractères puis saisie manuelle), les formules sont réécrites en LaTeX, et la question est annotée (chapitre, difficulté estimée de 1 à 5 convertie sur l'échelle $\theta$, bonne réponse, explication). Les questions enchaînées, dont la réponse dépend d'une question précédente, sont exclues ou reformulées en questions indépendantes, car le modèle IRT suppose des réponses indépendantes.
+
+\section{Modèle conceptuel de données}
+
+\noindent\begin{tabularx}{\linewidth}{lL}
+\toprule
+\textbf{Entité} & \textbf{Attributs principaux} \\
+\midrule
+Utilisateur & id, nom, e-mail, mot\_de\_passe\_hash, rôle, date\_inscription \\
+Concours & id, nom, année, description \\
+Matière & id, nom, concours\_id \\
+Chapitre & id, nom, matière\_id \\
+Question & id, énoncé, type, nb\_options, réponse\_correcte, explication, origine (annale / variante), source\_annale, année, chapitre\_id, $a$, $b$, $c$, confiance, statut\_validation, forme (A / B / aucune) \\
+Option & id, question\_id, texte, est\_correcte \\
+Session\_Quiz & id, utilisateur\_id, mode (diagnostic / adaptatif / entraînement / aléatoire / staircase), forme, début, fin, score, $\hat\theta$ final \\
+Réponse & id, session\_id, question\_id, réponse\_donnée (vide si « je ne sais pas »), correcte, temps\_réponse \\
+Profil\_Niveau & utilisateur\_id, matière\_id, chapitre\_id, $\hat\theta$, SE, date \\
+Décision\_Modèle & id, session\_id, question\_id, $\hat\theta$, SE, confiance, date (journal des décisions temps réel) \\
+Correction\_Validation & id, question\_id, validateur\_id, champ, valeur\_proposée, valeur\_corrigée, confiance, date (registre d'erreurs) \\
+\bottomrule
+\end{tabularx}
+
+\section{Qualité et droits}
+Les annales sont des documents publics ; les droits de réutilisation seront vérifiés et la source de chaque question sera conservée. Aucune annale ne sera diffusée publiquement sans vérification de ces droits. Les données personnelles des utilisateurs sont minimisées et protégées (voir exigences non fonctionnelles), conformément à la loi marocaine 09-08 sur la protection des données personnelles.
+
+% ================================================================ 7
+\chapter{Exigences non fonctionnelles}
+
+
+\noindent\begin{tabularx}{\linewidth}{llL}
+\toprule
+\textbf{ID} & \textbf{Catégorie} & \textbf{Exigence} \\
+\midrule
+NF-01 & Performance & Sélection de la question suivante en moins de 500 ms (95\textsuperscript{e} percentile) ; chargement des pages en moins de 3 s. \\
+NF-02 & Scalabilité & Support de 500 utilisateurs simultanés, vérifié par un test de charge sur l'environnement de démonstration. \\
+NF-03 & Disponibilité & Disponibilité cible de 99 \% en production ; non mesurée dans le cadre du projet. \\
+NF-04 & Sécurité & Mots de passe hachés (bcrypt/Argon2), JWT, HTTPS, protection OWASP (injection SQL, XSS, CSRF). \\
+NF-05 & Confidentialité & Minimisation des données personnelles, droit de suppression du compte, consentement parental pour les mineurs participant à l'étude. \\
+NF-06 & Ergonomie & Interface web responsive, utilisable sur mobile ; interface en français, extension possible à l'arabe. \\
+NF-07 & Maintenabilité & Code documenté (docstrings), tests unitaires avec couverture $\geq 70$ \%, intégration continue. \\
+NF-08 & Portabilité & Déploiement conteneurisé (Docker, docker-compose). \\
+NF-09 & Interopérabilité & API REST documentée avec OpenAPI/Swagger. \\
+NF-10 & Traçabilité & Journalisation des décisions du modèle et des corrections humaines. \\
+NF-11 & Fiabilité du modèle & Score de confiance retourné pour chaque décision ; validation humaine selon la section 5.7. \\
+\bottomrule
+\end{tabularx}
+
+% ================================================================ 8
+\chapter{Architecture technique}
+
+\section{Stack technologique}
+
+\noindent\begin{tabularx}{\linewidth}{lLL}
+\toprule
+\textbf{Couche} & \textbf{Technologie} & \textbf{Justification} \\
+\midrule
+Backend & Django + Django REST Framework & Productivité et écosystème Python pour la science des données. \\
+Frontend & React & Interface dynamique et composants réutilisables. \\
+Base de données & PostgreSQL & Robustesse, requêtes analytiques et prise en charge de JSONB. \\
+Moteur IA & Microservice FastAPI, moteur IRT en NumPy & Implémentation maîtrisée et légère de la calibration et de la sélection. \\
+Mathématiques & KaTeX & Affichage rapide des formules. \\
+Conteneurs & Docker, Docker Compose & Reproductibilité et déploiement simplifié. \\
+Documentation API & drf-spectacular, Swagger de FastAPI & Documentation et test des endpoints. \\
+CI/CD & GitHub Actions & Automatisation des tests et des vérifications. \\
+\bottomrule
+\end{tabularx}
+
+\section{Architecture logique}
+L'architecture en couches comprend :
+\begin{enumerate}
+  \item \textbf{Interface utilisateur} (React) : tests, quiz, tableau de bord, administration, validation.
+  \item \textbf{API backend} (Django REST) : authentification, gestion des questions, sessions, scores.
+  \item \textbf{Microservice IA} (Python, FastAPI) : estimation de $\hat\theta$, sélection de la question, calibration ; retourne un score de confiance.
+  \item \textbf{Base de données PostgreSQL} dédiée au microservice, incluant le journal des décisions et le registre d'erreurs.
+  \item \textbf{Interface HITL} : validation humaine des décisions du microservice IA.
+\end{enumerate}
+Flux principal : l'interface appelle l'API ; l'API interroge le microservice IA pour obtenir la prochaine question ; la réponse est enregistrée en base ; les corrections humaines alimentent le registre d'erreurs puis le recalibrage. Un diagramme d'architecture (Mermaid) est fourni dans la documentation.
+
+% ================================================================ 9
+\chapter{Modélisation UML}
+Les diagrammes de la version 1.0 sont mis à jour pour distinguer le test diagnostique à forme fixe, l'évaluation adaptative et le mode entraînement, et pour faire apparaître le retour du candidat sur l'adaptation. Deux diagrammes sont ajoutés : un diagramme de séquence de l'échange avec le microservice IA et un diagramme de classes du modèle de données. Les sources des diagrammes sont versionnées avec le document (dossier \texttt{uml}).
+
+\section{Diagramme de cas d'utilisation}
+La figure~\ref{fig:uc} présente les acteurs et leurs cas d'utilisation. Tous les cas, sauf « S'inscrire », nécessitent d'être authentifié ; cette inclusion n'est pas représentée pour garder le diagramme lisible.
+
+\begin{figure}[p]
+  \centering
+  \resizebox{\linewidth}{!}{\input{uml/cas_utilisation.tex}}
+  \caption{Diagramme de cas d'utilisation}
+  \label{fig:uc}
+\end{figure}
+
+\section{Diagramme d'activités}
+La figure~\ref{fig:act} décrit le parcours d'un candidat, du test diagnostique initial à la validation humaine d'un signalement.
+
+\begin{figure}[p]
+  \centering
+  \resizebox{!}{0.88\textheight}{\input{uml/activites.tex}}
+  \caption{Diagramme d'activités : parcours d'un candidat}
+  \label{fig:act}
+\end{figure}
+
+\section{Diagramme de séquence}
+La figure~\ref{fig:seq} détaille l'enchaînement des appels lorsqu'un candidat répond à une question : l'API enregistre la réponse, interroge le microservice IA, qui estime le niveau, choisit la question suivante et journalise sa décision.
+
+\begin{figure}[htbp]
+  \centering
+  \resizebox{\linewidth}{!}{\input{uml/sequence.tex}}
+  \caption{Diagramme de séquence : réponse à une question}
+  \label{fig:seq}
+\end{figure}
+
+\section{Diagramme de classes}
+La figure~\ref{fig:classes} traduit le modèle conceptuel de données du chapitre 6.
+
+\begin{figure}[p]
+  \centering
+  \resizebox{\linewidth}{!}{\input{uml/classes.tex}}
+  \caption{Diagramme de classes du modèle de données}
+  \label{fig:classes}
+\end{figure}
+
+% ================================================================ 10
+\chapter{Documentation, qualité et tests}
+
+\section{Documentation obligatoire}
+\begin{itemize}
+  \item README.md exhaustif : description, prérequis, déploiement, variables d'environnement, commandes d'exécution.
+  \item Documentation d'API via Swagger UI / OpenAPI.
+  \item Docstrings structurés pour fonctions et classes.
+  \item Diagrammes d'architecture (C4 ou Mermaid.js) détaillant les flux entre interface, backend, base de données et microservice IA.
+\end{itemize}
+
+\section{Stratégie de tests}
+
+\noindent\begin{tabularx}{\linewidth}{lL}
+\toprule
+\textbf{Niveau} & \textbf{Description} \\
+\midrule
+Unitaires & Fonctions IRT (probabilité, information, estimation, sélection, calibration), modèles et services. \\
+Intégration & Appels API $\leftrightarrow$ microservice IA $\leftrightarrow$ base de données. \\
+Système / E2E & Parcours complet : inscription, diagnostic, quiz, tableau de bord. \\
+Performance & Temps de sélection de la question, montée en charge. \\
+Modèle & Simulation de candidats virtuels de niveau connu pour vérifier la convergence de $\hat\theta$. \\
+Recette & Tests avec un échantillon de bacheliers volontaires. \\
+\bottomrule
+\end{tabularx}
+
+\medskip
+\noindent État actuel : le moteur IRT est couvert par 23 tests unitaires et de convergence, avec une couverture de 98 \%.
+
+\section{Packaging et boucle de feedback}
+Conformément aux directives, chaque microservice est packagé dans un conteneur isolé avec une base de données dédiée, afin d'assurer la collecte automatique des erreurs. Les décisions du modèle passent par la validation humaine selon la section 5.7 ; les corrections sont enregistrées dans le registre d'erreurs, utilisé pour le recalibrage régulier du modèle.
+
+% ================================================================ 11
+\chapter{Livrables et critères d'acceptation}
+
+\section{Livrables}
+\begin{enumerate}
+  \item Code source complet (dépôt Git) et images Docker.
+  \item Plateforme web déployée et fonctionnelle.
+  \item Banque de questions annotée et chargée en base.
+  \item Moteur IRT calibré, avec notebooks d'expérimentation, simulation et comparaison aux baselines.
+  \item Documentation : README, Swagger/OpenAPI, docstrings, diagrammes d'architecture.
+  \item Rapport final et présentation de soutenance.
+  \item Démonstration en direct.
+\end{enumerate}
+
+\section{Critères d'acceptation}
+\begin{itemize}
+  \item Toutes les exigences de priorité M sont implémentées et testées.
+  \item Le moteur adaptatif surpasse les baselines sur au moins une des métriques d'évaluation, ou l'écart est analysé et justifié.
+  \item Le tableau de bord affiche correctement progression, points forts et points faibles.
+  \item La chaîne de validation humaine et le registre d'erreurs sont opérationnels.
+  \item La documentation est complète et le déploiement est reproductible avec une seule commande (\texttt{docker compose up}).
+\end{itemize}
+
+% ================================================================ 12
+\chapter{Organisation et planning}
+
+\section{Méthodologie}
+Méthode agile (Scrum allégé) : itérations courtes, revue avec l'encadrant à la fin de chaque itération, gestion du backlog avec GitHub Projects. La démarche suit les étapes du processus KDD : sélection et préparation des données, modélisation, évaluation, puis exploitation.
+
+\section{Répartition des rôles}
+L'équipe compte deux membres. Les responsabilités sont réparties en deux profils, la préparation des données et la validation humaine étant partagées.
+
+\noindent\begin{tabularx}{\linewidth}{lL}
+\toprule
+\textbf{Profil} & \textbf{Responsabilités} \\
+\midrule
+Données et IA & Banque de questions, moteur IRT, simulation, calibration, évaluation. \\
+Plateforme & API, base de données, authentification, interfaces, Docker, CI. \\
+Partagé & Annotation des questions, validation humaine, tests, documentation, coordination avec l'encadrant. \\
+\bottomrule
+\end{tabularx}
+
+\section{Phases du projet}
+Les phases s'enchaînent dans l'ordre ci-dessous ; les phases 2 à 4 se recouvrent en partie.
+
+\noindent\begin{tabularx}{\linewidth}{lLl}
+\toprule
+\textbf{Phase} & \textbf{Contenu} & \textbf{État} \\
+\midrule
+1. Cadrage & Cahier des charges, état de l'art, choix techniques, UML. & En cours \\
+2. Moteur et simulation & Moteur IRT, baselines, simulateur de candidats virtuels. & Réalisé \\
+3. Données & Collecte et extraction des annales, annotation, variantes, formes A et B. & À venir \\
+4. Plateforme & API, microservice IA, base de données, interfaces, tableau de bord, Docker. & À venir \\
+5. HITL et feedback & Interface de validation, journal des décisions, registre d'erreurs, recalibrage. & À venir \\
+6. Pilote et évaluation & Test avec quelques volontaires, étude pilote, analyse. & À venir \\
+7. Finalisation & Tests, documentation, rapport, soutenance. & À venir \\
+\bottomrule
+\end{tabularx}
+
+% ================================================================ 13
+\chapter{Gestion des risques}
+
+
+\noindent\begin{tabularx}{\linewidth}{LllL}
+\toprule
+\textbf{Risque} & \textbf{Proba.} & \textbf{Impact} & \textbf{Mitigation} \\
+\midrule
+Données insuffisantes pour calibrer l'IRT (démarrage à froid) & Élevée & Élevé & Modèle de Rasch, difficultés initiales par annotation experte servant d'a priori, simulation de candidats. \\
+Annales scannées, partiellement en QCM, questions enchaînées & Élevée & Moyen & Saisie manuelle en LaTeX, exclusion ou reformulation des questions enchaînées, variantes validées. \\
+Difficultés annotées erronées & Moyenne & Élevé & Validation humaine, recalibrage ; la simulation montre que le CAT se dégrade fortement sinon. \\
+Écart faible entre CAT et staircase & Élevée & Moyen & Analyse explicite de l'écart, comparaison sur plusieurs métriques, passage au 2PL. \\
+Peu d'utilisateurs pour l'évaluation & Élevée & Moyen & Étude présentée comme pilote, simulation en complément, analyse de covariance. \\
+Droits d'auteur sur certains sujets & Moyenne & Moyen & Vérification des sources, conservation de l'origine, retrait sur demande. \\
+Surexposition de certaines questions & Moyenne & Faible & Tirage parmi les plus informatives, contrôle d'exposition. \\
+Complexité d'intégration du microservice IA & Faible & Moyen & Contrat d'API défini tôt, tests d'intégration. \\
+\bottomrule
+\end{tabularx}
+
+% ================================================================ 14
+\chapter{Conclusion}
+Ce cahier des charges définit une plateforme de préparation aux concours ENSA et ENSAM apportant ce que les ressources actuelles n'offrent pas : un entraînement personnalisé par quiz adaptatif, une banque d'annales structurée et un suivi quantifié de la progression. La démarche part de baselines, compare un moteur fondé sur l'IRT d'abord par simulation puis sur de vrais candidats, et s'appuie sur une validation humaine et une boucle de feedback. Les premiers résultats de simulation confirment l'intérêt du moteur pour la mesure du niveau et soulignent l'importance de la qualité des données.
+
+% ================================================================ Annexes
+\appendix
+
+\chapter{Matrice de traçabilité}
+
+\noindent\begin{tabularx}{\linewidth}{lLl}
+\toprule
+\textbf{Objectif} & \textbf{Exigences associées} & \textbf{Livrable} \\
+\midrule
+Quiz adaptatifs & F-10 à F-17, F-24, F-31, F-32 & Moteur IRT \\
+Banque d'annales & F-05 à F-09, F-30 & Base de questions \\
+Suivi des scores & F-18 à F-23 & Tableau de bord \\
+Validation HITL & F-25 à F-29, F-33, NF-10, NF-11 & Interface validateur \\
+Rigueur scientifique & F-16, chapitre 5 & Rapport d'évaluation \\
+\bottomrule
+\end{tabularx}
+
+\chapter{Modifications par rapport à la version 1.0}
+
+\noindent\begin{tabularx}{\linewidth}{lL}
+\toprule
+\textbf{Élément} & \textbf{Modification et justification} \\
+\midrule
+Périmètre & Limité aux concours ENSA et ENSAM (mathématiques et physique), web seul ; extension prévue ensuite. \\
+Modèle IRT & Rasch d'abord ($c$ fixé à $1/k$), 2PL ensuite ; le 3PL demande trop de données. \\
+Estimation & EAP dès le début du test, car le maximum de vraisemblance n'est pas défini si toutes les réponses sont justes ou fausses. \\
+Mesure et entraînement & Séparés : l'information de Fisher optimise la précision de la mesure, pas l'apprentissage ; l'entraînement vise les chapitres faibles (F-31). \\
+Tests diagnostiques & Formes fixes A et B contrebalancées, pour que le gain soit comparable et que le gain de Hake soit défini. \\
+Critère d'arrêt & $SE \leq 0{,}5$ ou 30 questions, fixé à partir de la simulation. \\
+Validation humaine & Distinction entre décisions sur les questions (validées) et décisions temps réel (journalisées et contrôlées a posteriori). \\
+Score de confiance & Défini à partir de la précision de la calibration. \\
+Données & Variantes validées marquées « non-annale » ; objectif d'environ 100 questions par matière. \\
+Exigences & F-08 passe en M ; ajout de F-30 à F-33 ; NF-02 vérifié par test de charge ; NF-03 non mesuré. \\
+Évaluation & Simulation ajoutée ; expérimentation réelle présentée comme étude pilote. \\
+Planning & Phases ordonnées remplaçant le planning en semaines. \\
+\bottomrule
+\end{tabularx}
+
+\end{document}

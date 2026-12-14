@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Mesure de la distance entre deux récepteurs d'une onde sonore progressive à partir d'un oscillogramme (retard entre les deux voies)",
+ "astuces": [
+  {
+   "nom": "Lecture de la période",
+   "description": "Déterminer la période d'un signal sinusoïdal en comptant le nombre de divisions entre deux maxima successifs et en multipliant par la sensibilité horizontale (balayage).",
+   "role": "routine",
+   "etape": "Lire T = 5 div × 1 ms/div = 5 ms"
+  },
+  {
+   "nom": "Lecture du retard temporel",
+   "description": "Mesurer le décalage horizontal entre deux courbes homologues (maxima ou passages par zéro) pour obtenir le retard τ en unités de temps, et identifier quelle voie est en retard.",
+   "role": "cle",
+   "etape": "Lire τ = 1 div × 1 ms/div = 1 ms entre les deux maxima"
+  },
+  {
+   "nom": "Relation distance, célérité et retard",
+   "description": "Relier la distance parcourue par l'onde à sa célérité et au retard : d = v(τ + kT), la distance minimale correspondant à k = 0, soit d = v·τ.",
+   "role": "cle",
+   "etape": "Poser d_min = v·τ avec k = 0"
+  },
+  {
+   "nom": "Célérité usuelle du son",
+   "description": "Utiliser la valeur usuelle de la célérité du son dans l'air (340 m/s) lorsque l'énoncé ne la donne pas.",
+   "role": "routine",
+   "etape": "Prendre v = 340 m/s"
+  },
+  {
+   "nom": "Conversion d'unités",
+   "description": "Convertir soigneusement ms en s et m en cm pour éviter les erreurs d'un facteur 10 ou 100.",
+   "role": "routine",
+   "etape": "Calculer 340 × 10⁻³ = 0,34 m = 34 cm"
+  }
+ ],
+ "prerequis": [
+  "Onde progressive sinusoïdale",
+  "Période et fréquence",
+  "Célérité d'une onde",
+  "Retard temporel entre deux points",
+  "Lecture d'un oscillogramme (sensibilité, balayage)"
+ ],
+ "piege": "Lire un décalage d'une demi-division au lieu d'une division, ou se tromper d'un facteur 10 dans la conversion des unités.",
+ "_jetons_sortie": 758
+}

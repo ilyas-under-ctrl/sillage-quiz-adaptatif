@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Équilibre d'un solide sur plan incliné retenu par un ressort",
+ "astuces": [
+  {
+   "nom": "Bilan des forces et conditions d'équilibre",
+   "description": "Recenser toutes les forces agissant sur le solide (poids, réaction, tension de ressort) puis écrire que leur somme vectorielle est nulle à l'équilibre.",
+   "role": "routine",
+   "etape": "Étape 1 et 2 : bilan des forces puis équilibre"
+  },
+  {
+   "nom": "Projection sur l'axe du plan incliné",
+   "description": "Choisir un axe parallèle au plan incliné et projeter chaque force ; la composante du poids parallèle au plan vaut mg sin θ, la composante normale étant annulée par la réaction.",
+   "role": "cle",
+   "etape": "Étape 3 : projection sur l'axe de la pente"
+  },
+  {
+   "nom": "Loi de Hooke et allongement du ressort",
+   "description": "La tension d'un ressort vaut k fois son allongement par rapport à la longueur à vide, ce qui permet d'exprimer l'équilibre en fonction de la longueur l.",
+   "role": "routine",
+   "etape": "Étape 3 : expression de la tension T = k(l - l0)"
+  },
+  {
+   "nom": "Vérification par analyse dimensionnelle et cas limites",
+   "description": "Contrôler l'homogénéité de la formule obtenue et tester les cas limites (angle nul) pour valider ou rejeter une expression.",
+   "role": "routine",
+   "etape": "Vérification et rejet des options"
+  }
+ ],
+ "prerequis": [
+  "Principe d'inertie",
+  "Forces (poids, réaction normale, tension)",
+  "Loi de Hooke",
+  "Projection de vecteurs",
+  "Trigonométrie dans le triangle rectangle",
+  "Analyse dimensionnelle"
+ ],
+ "piege": "Confondre la composante du poids parallèle au plan (mg sin θ) avec la composante normale (mg cos θ), qui est compensée par la réaction du plan.",
+ "_jetons_sortie": 678
+}

@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Tension aux bornes d'une bobine idéale alimentée en courant triangulaire",
+ "astuces": [
+  {
+   "nom": "Tension de bobine idéale",
+   "description": "Pour une bobine sans résistance interne, la tension à ses bornes est proportionnelle à la dérivée du courant qui la traverse (u = L di/dt).",
+   "role": "cle",
+   "etape": "Écrire u_AB = L di/dt puisque r = 0"
+  },
+  {
+   "nom": "Lecture de la pente par morceaux",
+   "description": "Un signal affine par morceaux a une dérivée constante sur chaque morceau ; sa dérivée est donc une fonction en créneaux dont le signe suit le sens de variation.",
+   "role": "routine",
+   "etape": "Identifier les phases de montée et de descente du courant et leur signe"
+  },
+  {
+   "nom": "Symétrie du signal",
+   "description": "Si les pentes de montée et de descente ont même valeur absolue, la tension dérivée est un créneau symétrique par rapport à zéro.",
+   "role": "routine",
+   "etape": "Comparer les amplitudes positive et négative du créneau"
+  },
+  {
+   "nom": "Élimination par la forme de tension",
+   "description": "Une tension de bobine idéale est un créneau et non une rampe ; une courbe triangulaire correspond plutôt à une tension de résistance proportionnelle au courant.",
+   "role": "cle",
+   "etape": "Écarter les courbes c) et d) et la courbe b) qui ne change pas de signe"
+  }
+ ],
+ "prerequis": [
+  "Loi d'Ohm",
+  "Tension aux bornes d'une bobine (u = L di/dt)",
+  "Dérivée et signe d'une fonction affine",
+  "Signal triangulaire et créneau"
+ ],
+ "piege": "Confondre la tension de la bobine (dérivée du courant, donc créneaux) avec celle de la résistance (proportionnelle au courant, donc triangle) et oublier que la dérivée change de signe entre montée et descente.",
+ "_jetons_sortie": 669
+}

@@ -1,0 +1,50 @@
+{
+ "type_exercice": "Congruences et problème de rendez-vous périodique (ppcm de deux périodes avec décalage initial)",
+ "astuces": [
+  {
+   "nom": "Origine des temps",
+   "description": "Fixer un instant de référence et exprimer chaque événement périodique par un nombre entier de jours écoulés depuis cette origine.",
+   "role": "routine",
+   "etape": "Étape 1 : numérotation des jours à partir du 1er juin 2012"
+  },
+  {
+   "nom": "Traduction en congruence",
+   "description": "Traduire la condition de coïncidence de deux événements périodiques décalés en une congruence modulaire à résoudre.",
+   "role": "cle",
+   "etape": "Étape 3 : écriture de 51k ≡ 27 (mod 72)"
+  },
+  {
+   "nom": "Simplification par le PGCD",
+   "description": "Diviser les deux membres d'une congruence et le module par le PGCD, à condition que ce diviseur divise le second membre.",
+   "role": "cle",
+   "etape": "Étape 3 : division par 3 pour obtenir 17k ≡ 9 (mod 24)"
+  },
+  {
+   "nom": "Inverse modulaire",
+   "description": "Déterminer l'inverse d'un entier modulo n en cherchant un carré ou un produit congru à 1, puis multiplier la congruence par cet inverse.",
+   "role": "routine",
+   "etape": "Étape 4 : 17 est son propre inverse mod 24, donc k ≡ 153 ≡ 9 (mod 24)"
+  },
+  {
+   "nom": "Vérification par substitution",
+   "description": "Contrôler la solution trouvée en vérifiant que la différence entre l'événement et le décalage est multiple du module.",
+   "role": "routine",
+   "etape": "Étape 4 : vérification 459 − 27 = 432 = 72 × 6"
+  },
+  {
+   "nom": "Conversion d'un numéro de jour en date",
+   "description": "Ajouter les durées cumulées des mois successifs à partir de la date de départ, en tenant compte des années bissextiles.",
+   "role": "routine",
+   "etape": "Étape 5 : passage du jour 459 au 3 septembre 2013"
+  }
+ ],
+ "prerequis": [
+  "Divisibilité et PGCD",
+  "Congruences modulo n",
+  "Inverse modulaire",
+  "Arithmétique de la date (années bissextiles)",
+  "PPCM"
+ ],
+ "piege": "Oublier de décaler l'origine (le 28 juin est le jour 27, non le jour 28) ou compter le 1er juin comme jour 1 au lieu de jour 0 lors de la conversion en date.",
+ "_jetons_sortie": 862
+}

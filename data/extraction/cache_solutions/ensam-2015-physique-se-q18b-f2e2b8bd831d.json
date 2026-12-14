@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Composantes de la vitesse.** On dérive les coordonnées par rapport au temps :\n$$v_x=\\frac{dx}{dt}=-4\\ \\mathrm{cm/s},\\qquad v_y=\\frac{dy}{dt}=-3+3t^2.$$\n\n**Étape 2 – Valeurs à $t=2\\ \\mathrm{s}$.** On a $v_x=-4\\ \\mathrm{cm/s}$ et $v_y=-3+12=9\\ \\mathrm{cm/s}$.\n\n**Étape 3 – Quadrant.** Comme $v_x<0$ et $v_y>0$, le vecteur $\\vec v=(-4\\,;\\,9)$ est dans le deuxième quadrant. L'angle $\\theta$ cherché vérifie donc $\\pi/2<\\theta<\\pi$.\n\n**Étape 4 – Calcul de l'angle.** L'angle entre $\\vec v$ et l'axe $(Oy)$ positif a pour tangente $\\dfrac{|v_x|}{v_y}=\\dfrac{4}{9}$. Il vaut donc $\\arctan(4/9)$. Ce décalage se fait du côté des $x$ négatifs, d'où :\n$$\\theta=\\frac{\\pi}{2}+\\arctan\\left(\\frac{4}{9}\\right)\\approx 1{,}99\\ \\mathrm{rad}.$$\n\n**Vérification.** On a $\\theta=\\pi-\\arctan(9/4)$. Avec la relation $\\arctan(9/4)=\\pi/2-\\arctan(4/9)$, on retrouve bien $\\pi/2+\\arctan(4/9)$.\n\n**Options écartées.** B et C donnent des angles dans les quadrants 1 et 4. D donne un angle inférieur à $\\pi/2$, ce qui correspondrait à $v_x>0$. Toutes trois ignorent le signe négatif de $v_x$ : c'est le piège classique.\n\n**Réponse : A**",
+ "option": 0,
+ "reponse": "\\frac{\\pi}{2}+\\arctan\\left(\\frac{4}{9}\\right)",
+ "valeur_numerique": 1.9939,
+ "confiance": 0.93,
+ "_jetons_sortie": 921
+}

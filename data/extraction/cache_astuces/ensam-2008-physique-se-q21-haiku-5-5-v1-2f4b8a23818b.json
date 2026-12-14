@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Charge d'un condensateur dans un circuit RC série sous échelon de tension",
+ "astuces": [
+  {
+   "nom": "Loi des mailles et équation différentielle",
+   "description": "Écrire la loi d'additivité des tensions dans le circuit, exprimer la tension aux bornes de la résistance et du condensateur, puis obtenir une équation différentielle linéaire du premier ordre en tension de condensateur.",
+   "role": "routine",
+   "etape": "Étape 1 : obtention de RC du_C/dt + u_C = U_0"
+  },
+  {
+   "nom": "Identification par report de solution",
+   "description": "Injecter une forme de solution proposée dans l'équation différentielle, puis annuler séparément le terme en exponentielle et le terme constant pour identifier les constantes.",
+   "role": "cle",
+   "etape": "Étapes 2 et 3 : report de u_C et identification de A et alpha"
+  },
+  {
+   "nom": "Constante de temps d'un circuit RC",
+   "description": "Reconnaître que le produit RC est une constante de temps tau, dont l'inverse donne le coefficient de décroissance exponentielle de la réponse.",
+   "role": "cle",
+   "etape": "Étape 3 : relation alpha = 1/(RC)"
+  },
+  {
+   "nom": "Vérification des conditions initiales",
+   "description": "Contrôler que la solution obtenue respecte la condition initiale physique, par exemple tension nulle aux bornes d'un condensateur initialement déchargé.",
+   "role": "routine",
+   "etape": "Étape 3 : vérification de u_C(0)=0"
+  },
+  {
+   "nom": "Conversion des unités en système SI",
+   "description": "Convertir les préfixes (kΩ, µF) en unités de base avant de calculer le produit RC, afin d'obtenir une constante de temps en secondes.",
+   "role": "routine",
+   "etape": "Étape 4 : calcul numérique de RC"
+  }
+ ],
+ "prerequis": [
+  "Loi d'additivité des tensions",
+  "Relation courant-tension du condensateur",
+  "Loi d'Ohm",
+  "Équation différentielle linéaire du premier ordre",
+  "Constante de temps d'un circuit RC",
+  "Conditions initiales"
+ ],
+ "piege": "Oublier de convertir kΩ et µF en unités SI, ce qui donne un RC faux d'un facteur 1000 ou 10^6.",
+ "_jetons_sortie": 789
+}

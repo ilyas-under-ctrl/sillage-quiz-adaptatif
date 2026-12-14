@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = Symbol('x')\nreponse = simplify(integrate(x*cos(x)**4*sin(x), (x, 0, pi/2)))",
+ "remarque": "Calcul direct de l'intégrale avec SymPy ; par parties, on obtient [-x cos^5 x/5] + (1/5)∫cos^5 x dx = (1/5)(8/15) = 8/75."
+}

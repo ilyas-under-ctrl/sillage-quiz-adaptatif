@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Relation utilisée.** Dans le vide, une onde lumineuse se propage à la vitesse $c$. Sa fréquence $f$ et sa longueur d'onde $\\lambda_0$ sont liées par :\n$$\\lambda_0 = \\frac{c}{f} \\quad\\Longrightarrow\\quad f = \\frac{c}{\\lambda_0}$$\n\n**Étape 2 — Conversion d'unité.** On exprime la longueur d'onde en mètres : $\\lambda_0 = 624\\ \\mathrm{nm} = 624\\times10^{-9}\\ \\mathrm{m}$.\n\n**Étape 3 — Application numérique.**\n$$f = \\frac{3\\cdot10^{8}\\ \\mathrm{m\\cdot s^{-1}}}{624\\times10^{-9}\\ \\mathrm{m}} \\approx 4{,}81\\times10^{14}\\ \\mathrm{Hz}$$\n\n**Étape 4 — Conversion en THz.** Avec $1\\ \\mathrm{THz}=10^{12}\\ \\mathrm{Hz}$ :\n$$f \\approx 481\\ \\mathrm{THz}$$\n\n**Remarque.** Le piège classique est d'oublier le facteur $10^{-9}$ du nanomètre, ce qui fausse le résultat de plusieurs ordres de grandeur.",
+ "option": null,
+ "reponse": "f \\approx 481\\ \\mathrm{THz}",
+ "valeur_numerique": 481,
+ "confiance": 0.93,
+ "_jetons_sortie": 624
+}

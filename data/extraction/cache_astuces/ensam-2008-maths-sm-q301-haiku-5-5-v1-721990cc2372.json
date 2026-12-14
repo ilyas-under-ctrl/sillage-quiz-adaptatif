@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Quantificateurs, négation et contre-exemple (QCM)",
+ "astuces": [
+  {
+   "nom": "Lecture de l'ordre des quantificateurs",
+   "description": "Identifier l'ordre des quantificateurs universels et existentiels, car l'ordre détermine si la variable existentielle peut dépendre des précédentes.",
+   "role": "cle",
+   "etape": "Étape 1 : comprendre que y est fixé avant le choix de z et que tout x doit être multiple de y"
+  },
+  {
+   "nom": "Négation d'une proposition quantifiée",
+   "description": "Pour réfuter un énoncé de la forme « pour tout … il existe … », écrire sa négation, qui devient « il existe … pour tout … », puis la vérifier.",
+   "role": "cle",
+   "etape": "Étape 2 : transformer la réfutation en négation avec ∃ x, ∃ y, ∀ z"
+  },
+  {
+   "nom": "Recherche de contre-exemple",
+   "description": "Choisir des valeurs particulières simples des variables universelles (souvent 0, 1 ou un petit entier) pour mettre en défaut la propriété.",
+   "role": "cle",
+   "etape": "Étape 3 : choisir x=1 et y=2, puis vérifier l'absence de z"
+  },
+  {
+   "name": "Cas limite zéro",
+   "nom": "Cas limite zéro",
+   "description": "Tester les valeurs extrêmes comme 0, qui donnent souvent un produit nul et mettent en défaut une égalité de type multiplicatif.",
+   "role": "routine",
+   "etape": "Étape 4 : vérifier avec y=0 comme second contre-exemple"
+  }
+ ],
+ "prerequis": [
+  "Logique des quantificateurs",
+  "Négation d'une proposition quantifiée",
+  "Ensemble des entiers naturels",
+  "Divisibilité et multiples"
+ ],
+ "piege": "Confondre avec ∀x, ∃y, ∃z, x=yz, qui est vraie (y=1, z=x) : ici y est imposé avant le choix de z.",
+ "_jetons_sortie": 682
+}

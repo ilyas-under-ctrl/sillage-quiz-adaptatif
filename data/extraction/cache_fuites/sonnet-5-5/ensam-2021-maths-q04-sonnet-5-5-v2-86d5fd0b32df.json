@@ -1,0 +1,25 @@
+{
+ "options": {
+  "1": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "le coefficient de $c$ est $e^{i\\pi/3}$ et celui de $b$ est $1-e^{i\\pi/3}$"
+  },
+  "2": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Reprends $a=b+e^{i\\pi/3}(c-b)$ et développe soigneusement."
+  },
+  "3": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Écris $a=(1-e^{i\\pi/3})b+e^{i\\pi/3}c$ avec $e^{i\\pi/3}=\\frac{1+i\\sqrt3}{2}$"
+  },
+  "4": {
+   "fuite": true,
+   "type": "option",
+   "extrait": "Une des propositions découle directement de $a-b=e^{i\\pi/3}(c-b)$."
+  }
+ },
+ "_jetons_sortie": 303
+}

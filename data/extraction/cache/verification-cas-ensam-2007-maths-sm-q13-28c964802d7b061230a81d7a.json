@@ -1,0 +1,3 @@
+{
+ "programme": "from sympy import *\nvals = set()\nfor p in range(1, 60):\n    s = lambda n: (n*(n+1)//2)**2\n    vals.add(igcd(igcd(s(2*p), s(2*p+1)), s(2*p+2)))\nreponse = Integer(list(vals)[0]) if len(vals) == 1 else None\n"
+}

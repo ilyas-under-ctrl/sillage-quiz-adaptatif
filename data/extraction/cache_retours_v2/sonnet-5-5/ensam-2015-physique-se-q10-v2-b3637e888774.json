@@ -1,0 +1,17 @@
+{
+ "options": {
+  "A": {
+   "retour": "Tu as traité le voltmètre comme un appareil idéal, qui ne prélève aucun courant. Un voltmètre réel a une résistance interne finie : reprends la loi des nœuds au point où l'ampèremètre est branché et demande-toi ce qu'il mesure vraiment.",
+   "_note": ""
+  },
+  "B": {
+   "retour": "Tu as supposé que les deux mesures sont faussées sans analyser chaque appareil. Reprends-les une par une : regarde où est branché chacun et ce que chacun mesure exactement.",
+   "_note": ""
+  },
+  "C": {
+   "retour": "Tu as confondu ce montage avec l'autre montage possible (longue dérivation), où l'erreur porte sur la tension. Ici, regarde entre quels points le voltmètre est branché, puis ce que traverse le courant lu par l'ampèremètre, pour décider quelle mesure est faussée.",
+   "_note": ""
+  }
+ },
+ "_jetons_sortie": 329
+}

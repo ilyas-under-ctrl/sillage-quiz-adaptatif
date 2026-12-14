@@ -1,0 +1,8 @@
+{
+ "solution": "**1. Charge de $C_1$ en position 1.** $C_1$ se charge sous la tension $E$ :\n$$Q_0 = C_1E = 1\\times10^{-6}\\times10 = 10\\ \\mathrm{\\mu C}.$$\nSon énergie vaut alors $W_0=\\tfrac12 C_1E^2 = \\tfrac12\\times10^{-6}\\times100 = 50\\ \\mathrm{\\mu J}$.\n\n**2. Partage des charges en position 2.** $C_1$ est isolé du générateur et relié à $C_2$, qui est initialement déchargé. Les deux condensateurs sont donc en parallèle. La charge totale se conserve :\n$$Q_0 = (C_1+C_2)\\,U.$$\n\n**3. Tension commune.**\n$$U=\\frac{Q_0}{C_1+C_2}=\\frac{10\\ \\mathrm{\\mu C}}{3{,}5\\ \\mathrm{\\mu F}}\\approx 2{,}86\\ \\mathrm{V}.$$\n\n**4. Énergie totale finale.**\n$$W=\\frac{Q_0^2}{2(C_1+C_2)}=\\frac{(10\\times10^{-6})^2}{2\\times3{,}5\\times10^{-6}}\\approx 14{,}3\\ \\mathrm{\\mu J}.$$\n\n**5. Écarter les autres options.**\n- C ($50\\ \\mathrm{\\mu J}$) est l'énergie initiale de $C_1$. Elle n'est pas conservée : environ $35{,}7\\ \\mathrm{\\mu J}$ sont dissipés lors de la mise en contact (effet Joule, rayonnement).\n- D ($54{,}3\\ \\mathrm{\\mu J}$) additionne à tort l'énergie initiale et l'énergie finale.\n- B ($10\\ \\mathrm{\\mu J}$) ne correspond à aucun calcul cohérent.\n\n**Réponse : A**",
+ "option": 0,
+ "reponse": "W \\approx 14{,}3\\ \\mathrm{\\mu J}",
+ "valeur_numerique": 1.43e-05,
+ "confiance": 0.95,
+ "_jetons_sortie": 903
+}

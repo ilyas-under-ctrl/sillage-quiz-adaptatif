@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Milieux des diagonales.** On a $a+c=b+d$, donc $\\dfrac{a+c}{2}=\\dfrac{b+d}{2}$. Les diagonales $[AC]$ et $[BD]$ ont le même milieu. Le quadrilatère $ABCD$ est donc un parallélogramme.\n\n**Étape 2 – Points distincts.** Le quotient $\\dfrac{c-a}{b-d}$ est défini, donc $b\\neq d$. Il vaut $i\\neq 0$, donc $c\\neq a$. Le parallélogramme n'est donc pas aplati.\n\n**Étape 3 – Longueurs des diagonales.** On passe au module : $\\left|\\dfrac{c-a}{b-d}\\right|=|i|=1$, donc $|c-a|=|b-d|$. Ainsi $AC=BD$ : les diagonales ont la même longueur, et le parallélogramme est un rectangle.\n\n**Étape 4 – Angle des diagonales.** On passe à l'argument : $\\arg\\left(\\dfrac{c-a}{b-d}\\right)\\equiv\\dfrac{\\pi}{2}\\ [2\\pi]$, c'est-à-dire $(\\overrightarrow{DB},\\overrightarrow{AC})\\equiv\\dfrac{\\pi}{2}\\ [2\\pi]$. Donc $(AC)\\perp(BD)$ : les diagonales sont perpendiculaires, et le parallélogramme est un losange.\n\n**Conclusion.** Un parallélogramme à la fois rectangle et losange est un carré : $ABCD$ est un **carré**.",
+ "option": null,
+ "reponse": "ABCD \\text{ est un carré}",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 788
+}

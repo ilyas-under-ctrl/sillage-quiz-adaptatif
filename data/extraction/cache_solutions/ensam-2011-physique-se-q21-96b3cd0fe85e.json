@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Circuit étudié.** En position (2), seul le condensateur $C_2$ est relié à la bobine $L$. On suppose la bobine idéale (résistance nulle), ce qui est cohérent avec la Fig. 5 : la sinusoïde n'est pas amortie. Le circuit est donc un circuit $LC_2$ série.\n\n**Étape 2 – Relations utilisées.**\n- Loi d'additivité des tensions dans la maille : $u_L + u_{C_2} = 0$, donc $u_{C_2} = -u_L$.\n- Relation du condensateur : $i = C_2\\,\\dfrac{du_{C_2}}{dt}$, en convention récepteur et avec le même sens d'orientation du courant $i$ pour les deux dipôles.\n- Relation de la bobine idéale : $u_L = L\\,\\dfrac{di}{dt}$.\n\n**Étape 3 – Dérivation.** De $u_{C_2} = -u_L$, on tire :\n$$i = -C_2\\,\\frac{du_L}{dt}$$\nOn reporte dans la relation de la bobine :\n$$u_L = L\\,\\frac{di}{dt} = -L C_2\\,\\frac{d^2u_L}{dt^2}$$\n\n**Étape 4 – Équation différentielle.**\n$$\\frac{d^2u_L}{dt^2} + \\frac{1}{L C_2}\\,u_L = 0$$\n\n**Étape 5 – Interprétation.** C'est l'équation d'un oscillateur harmonique de pulsation propre $\\omega_0 = \\dfrac{1}{\\sqrt{L C_2}}$, soit une période propre $T_0 = 2\\pi\\sqrt{L C_2}$, avec $C_2 = 150\\ \\mu\\mathrm{F}$. Les solutions sont sinusoïdales, ce qui est conforme à la Fig. 5.",
+ "option": null,
+ "reponse": "\\frac{d^2u_L}{dt^2}+\\frac{1}{LC_2}\\,u_L=0",
+ "valeur_numerique": null,
+ "confiance": 0.88,
+ "_jetons_sortie": 1055
+}

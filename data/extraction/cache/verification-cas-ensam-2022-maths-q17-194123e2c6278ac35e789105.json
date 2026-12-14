@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nPV=Rational(1,3)\nPM=Rational(1,5)\nPVM=Rational(2,15)\nreponse=PVM*PM/PV",
+ "remarque": "Formule de Bayes : P(M|V)=P(V|M)P(M)/P(V)=2/25=0,08."
+}

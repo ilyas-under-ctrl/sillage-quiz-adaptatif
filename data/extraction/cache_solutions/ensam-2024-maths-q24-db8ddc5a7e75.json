@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Chercher la racine imaginaire pure.** On pose $z=iy$ avec $y\\in\\mathbb{R}$. Comme $(iy)^2=-y^2$ et $(iy)^3=-iy^3$ :\n$$P(iy)=-iy^3+(-8+i)(-y^2)+(17-8i)(iy)+17i.$$\nOn développe et on regroupe :\n$$P(iy)=(8y^2+8y)+i(-y^3-y^2+17y+17).$$\n\n**Étape 2 – Annuler la partie réelle.** Un complexe est nul si et seulement si ses parties réelle et imaginaire sont nulles. La partie réelle donne $8y(y+1)=0$, donc $y=0$ ou $y=-1$.\n\n**Étape 3 – Annuler la partie imaginaire.** On factorise :\n$$-y^3-y^2+17y+17=-(y+1)(y^2-17).$$\nElle s'annule pour $y=-1$, mais pas pour $y=0$ (elle vaut alors $17$). Donc $z_0=-i$ est la racine imaginaire pure.\n\n**Étape 4 – Factoriser $P$.** Comme $-i$ est racine, on écrit $P(z)=(z+i)(z^2+az+b)$. En développant :\n$$P(z)=z^3+(a+i)z^2+(b+ai)z+bi.$$\nPar identification des coefficients :\n- $a+i=-8+i$, donc $a=-8$ ;\n- $bi=17i$, donc $b=17$ ;\n- vérification : $b+ai=17-8i$ ✓.\n\n**Étape 5 – Résoudre l'équation du second degré.** On résout $z^2-8z+17=0$. Le discriminant vaut $\\Delta=64-68=-4=(2i)^2$. Les racines sont donc :\n$$z=\\frac{8\\pm 2i}{2}=4\\pm i.$$\n\n**Conclusion :** l'ensemble des solutions est $S=\\{-i,\\;4+i,\\;4-i\\}$.",
+ "option": null,
+ "reponse": "S=\\{-i,\\;4+i,\\;4-i\\}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 1212
+}

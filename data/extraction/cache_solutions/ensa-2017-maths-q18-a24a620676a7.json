@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Propriété utilisée.** Le module d'un quotient est le quotient des modules :\n$$|Z| = \\frac{|z_1|}{|z_2|}.$$\n\n**Étape 2 — Module de $z_1$.**\n$$|z_1| = \\sqrt{(\\sqrt{2})^2 + (\\sqrt{6})^2} = \\sqrt{2+6} = \\sqrt{8} = 2\\sqrt{2}.$$\n\n**Étape 3 — Module de $z_2$.**\n$$|z_2| = \\sqrt{2^2 + 2^2} = \\sqrt{8} = 2\\sqrt{2}.$$\n\n**Étape 4 — Conclusion.**\n$$|Z| = \\frac{2\\sqrt{2}}{2\\sqrt{2}} = 1.$$\n\n**Pièges à éviter.** On ne divise pas les parties réelles et imaginaires séparément. Il ne faut pas non plus oublier la racine carrée dans le calcul du module : on obtiendrait alors $8/8$, ce qui donne encore $1$ ici, mais l'erreur est fausse en général.\n\nRéponse : **D**",
+ "option": 3,
+ "reponse": "|Z| = 1",
+ "valeur_numerique": 1,
+ "confiance": 0.99,
+ "_jetons_sortie": 535
+}

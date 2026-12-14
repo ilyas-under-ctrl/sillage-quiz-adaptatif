@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Centre et rayon.** Le centre $\\Omega$ est le milieu de $[AB]$ :\n$$\\Omega\\left(\\frac{-2+2}{2},\\frac{1+3}{2},\\frac{2+0}{2}\\right)=(0,2,1).$$\nOn a $\\overrightarrow{AB}=(4,2,-2)$, donc $AB=\\sqrt{16+4+4}=2\\sqrt6$. Le rayon vaut $R=\\frac{AB}{2}=\\sqrt6$.\n\n**Étape 2 – Distance au plan.** On utilise la formule $d(\\Omega,(P))=\\dfrac{|ax_0+by_0+cz_0+d'|}{\\sqrt{a^2+b^2+c^2}}$ :\n$$d=\\frac{|2\\cdot0+2-1-1|}{\\sqrt{4+1+1}}=\\frac{0}{\\sqrt6}=0.$$\n\n**Étape 3 – Conséquence.** Puisque $d=0$, le centre $\\Omega$ appartient à $(P)$. Le plan coupe donc la sphère selon un grand cercle.\n\n**Étape 4 – Description du cercle.** Ce cercle a pour centre $\\Omega(0,2,1)$. Son rayon vaut $\\sqrt{R^2-d^2}=\\sqrt6$.\n\n**Conclusion.** $d=0$ et $S\\cap(P)$ est le cercle de centre $\\Omega(0,2,1)$ et de rayon $\\sqrt6$, contenu dans $(P)$.",
+ "option": null,
+ "reponse": "d=0,\\ S\\cap(P)=\\mathcal{C}(\\Omega(0,2,1),\\sqrt{6})",
+ "valeur_numerique": 0,
+ "confiance": 0.95,
+ "_jetons_sortie": 774
+}

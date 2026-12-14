@@ -1,0 +1,56 @@
+{
+ "type_exercice": "Choc élastique frontal neutron-noyau, suite géométrique de l'énergie cinétique",
+ "astuces": [
+  {
+   "nom": "Conservation de la quantité de mouvement",
+   "description": "Écrire la conservation de la quantité de mouvement pour un système isolé, en tenant compte des masses et des vitesses algébriques (sens positif choisi).",
+   "role": "routine",
+   "etape": "Étape 1 : relation mv = mv' + kmV"
+  },
+  {
+   "nom": "Conservation de l'énergie cinétique élastique",
+   "description": "Pour un choc élastique, écrire la conservation de l'énergie cinétique totale, qui s'ajoute à la conservation de la quantité de mouvement pour déterminer les vitesses après choc.",
+   "role": "routine",
+   "etape": "Étape 1 : relation v² - v'² = kV²"
+  },
+  {
+   "nom": "Factorisation par différence de carrés",
+   "description": "Factoriser une différence de carrés et simplifier par le facteur non nul (la vitesse relative est non nulle) pour obtenir une relation linéaire entre les vitesses.",
+   "role": "cle",
+   "etape": "Étape 2 : division des deux relations pour obtenir v + v' = V"
+  },
+  {
+   "nom": "Résolution d'un système linéaire de vitesses",
+   "description": "Substituer une relation linéaire dans l'autre pour exprimer la vitesse après choc en fonction de la vitesse avant choc.",
+   "role": "routine",
+   "etape": "Étape 2 : obtention de v' = (1-k)/(1+k) v"
+  },
+  {
+   "nom": "Énergie cinétique proportionnelle au carré de la vitesse",
+   "description": "Exprimer l'énergie cinétique comme 1/2 m v², donc le rapport des énergies est le carré du rapport des vitesses.",
+   "role": "routine",
+   "etape": "Étape 3 : passage de v' à E_c'"
+  },
+  {
+   "nom": "Suite géométrique itérative",
+   "description": "Lorsqu'un processus répété multiplie une grandeur par un facteur constant, la valeur après n étapes est le produit du premier terme par la raison à la puissance n.",
+   "role": "cle",
+   "etape": "Étape 4 : E_cn = raison^(2n) E_c0"
+  },
+  {
+   "nom": "Élimination par analyse de cohérence",
+   "description": "Vérifier les propositions par des contraintes physiques (une énergie ne peut pas croître lors d'un choc sans apport extérieur) et par l'ordre de grandeur des exposants.",
+   "role": "routine",
+   "etape": "Étape 5 : élimination de A, B et C"
+  }
+ ],
+ "prerequis": [
+  "Quantité de mouvement",
+  "Énergie cinétique",
+  "Chocs élastiques unidimensionnels",
+  "Suites géométriques",
+  "Puissances et exposants"
+ ],
+ "piege": "Oublier que l'énergie cinétique est proportionnelle au carré de la vitesse et prendre le facteur de vitesse (1-k)/(1+k) sans l'exposant 2, ce qui conduit à la proposition C.",
+ "_jetons_sortie": 1038
+}

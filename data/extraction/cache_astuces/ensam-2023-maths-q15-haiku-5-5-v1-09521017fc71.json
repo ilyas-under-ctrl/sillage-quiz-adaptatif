@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Chiffre des unités d'une puissance (arithmétique modulo 10)",
+ "astuces": [
+  {
+   "nom": "Réduction modulo 10",
+   "description": "Pour trouver le chiffre des unités d'une somme, d'un produit ou d'une puissance, on remplace chaque terme par son reste modulo 10 et on calcule avec ces restes.",
+   "role": "cle",
+   "etape": "Étape 1 : ramener chaque base à son chiffre des unités"
+  },
+  {
+   "nom": "Périodicité des puissances modulo 10",
+   "description": "Les puissances successives d'un entier modulo 10 deviennent périodiques ; on détermine la période et on réduit l'exposant en conséquence (ici la parité suffit).",
+   "role": "cle",
+   "etape": "Étape 2 : cycle de 4^n modulo 10 selon la parité de l'exposant"
+  },
+  {
+   "nom": "Idempotence modulo 10",
+   "description": "Certains restes sont stables par multiplication (un reste r tel que r·r ≡ r modulo 10), ce qui permet de conclure directement par récurrence pour toute puissance.",
+   "role": "routine",
+   "etape": "Étape 3 : 6^n ≡ 6 modulo 10"
+  },
+  {
+   "nom": "Addition des restes modulo 10",
+   "description": "On additionne les restes obtenus pour chaque terme puis on réduit le résultat modulo 10 pour obtenir le chiffre des unités.",
+   "role": "routine",
+   "etape": "Étape 4 : 6 + 6 = 12 ≡ 2"
+  }
+ ],
+ "prerequis": [
+  "Arithmétique modulaire",
+  "Congruences",
+  "Divisibilité",
+  "Parité",
+  "Raisonnement par récurrence",
+  "Chiffre des unités d'un entier en écriture décimale"
+ ],
+ "piege": "Oublier de réduire l'exposant selon la parité (ou la période) et calculer directement 4444^6666, ou confondre le chiffre des unités de la somme avec celui de chaque terme pris séparément.",
+ "_jetons_sortie": 682
+}

@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Diffraction par un fil fin, détermination du diamètre à partir de la largeur de la tache centrale",
+ "astuces": [
+  {
+   "nom": "Demi-angle de diffraction",
+   "description": "Pour une ouverture de taille a éclairée par une onde monochromatique, le demi-angle de la tache centrale vaut environ lambda divisé par a.",
+   "role": "cle",
+   "etape": "Étape 1 : écriture de l'écart angulaire theta = lambda / a"
+  },
+  {
+   "nom": "Approximation des petits angles",
+   "description": "Pour un angle petit, la tangente est assimilable à l'angle en radian, ce qui relie la demi-largeur de la tache à la distance écran-objet.",
+   "role": "routine",
+   "etape": "Étape 2 : tan(theta) approché par theta, puis theta = L/(2D)"
+  },
+  {
+   "nom": "Isolement de la grandeur recherchée",
+   "description": "Égaler les deux expressions d'un même angle puis isoler la grandeur inconnue au dénominateur ou au numérateur.",
+   "role": "routine",
+   "etape": "Étape 3 : résolution de lambda/a = L1/(2D) en a = 2 lambda D / L1"
+  },
+  {
+   "nom": "Conversion et calcul d'ordre de grandeur",
+   "description": "Convertir toutes les grandeurs en unités SI avant le calcul numérique, puis comparer le résultat aux propositions proposées.",
+   "role": "routine",
+   "etape": "Étape 4 : application numérique en mètres puis conversion en micromètres"
+  }
+ ],
+ "prerequis": [
+  "Diffraction de Fraunhofer",
+  "Demi-largeur angulaire de la tache centrale",
+  "Approximation des petits angles",
+  "Relation entre longueur d'onde, taille de l'ouverture et angle de diffraction",
+  "Conversion d'unités (nm, cm, µm)"
+ ],
+ "piege": "Confondre la largeur totale L1 de la tache centrale avec sa demi-largeur, ce qui fausse le facteur 2 et conduit à un diamètre deux fois trop grand ou trop petit.",
+ "_jetons_sortie": 711
+}

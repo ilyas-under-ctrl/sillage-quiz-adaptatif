@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Trajectoire parabolique d'un projectile, condition de passage par un point",
+ "astuces": [
+  {
+   "nom": "Équations horaires par Newton",
+   "description": "Appliquer la deuxième loi de Newton à un projectile soumis seulement à son poids pour obtenir x(t) et y(t) par double intégration, avec les conditions initiales.",
+   "role": "routine",
+   "etape": "Étape 1 : établissement de x(t) et y(t)"
+  },
+  {
+   "nom": "Élimination du temps",
+   "description": "Exprimer le temps à partir de l'une des équations horaires et le reporter dans l'autre pour obtenir l'équation cartésienne de la trajectoire.",
+   "role": "cle",
+   "etape": "Étape 2 : équation de la trajectoire y(x)"
+  },
+  {
+   "nom": "Simplification des valeurs trigonométriques",
+   "description": "Utiliser les valeurs remarquables des cosinus, sinus et tangente pour simplifier les coefficients avant l'application numérique.",
+   "role": "routine",
+   "etape": "Étape 3 : application numérique à α = 45°"
+  },
+  {
+   "nom": "Condition de passage par un point",
+   "description": "Imposer que les coordonnées d'un point donné vérifient l'équation de la trajectoire, ce qui conduit à une équation linéaire en l'inconnue recherchée.",
+   "role": "cle",
+   "etape": "Étape 4 : passage par le centre C du cerceau"
+  }
+ ],
+ "prerequis": [
+  "Deuxième loi de Newton",
+  "Chute libre",
+  "Mouvement dans un champ de pesanteur uniforme",
+  "Décomposition de la vitesse initiale",
+  "Équation cartésienne d'une trajectoire parabolique",
+  "Fonctions trigonométriques usuelles"
+ ],
+ "piege": "Oublier que l'origine du repère est au sol en O, de sorte que h_A intervient comme ordonnée à l'origine de la trajectoire, et confondre la distance horizontale d' (position du défenseur) avec l'abscisse d du panier.",
+ "_jetons_sortie": 687
+}

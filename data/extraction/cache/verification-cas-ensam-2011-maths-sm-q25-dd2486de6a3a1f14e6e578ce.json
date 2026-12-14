@@ -1,0 +1,4 @@
+{
+ "programme": "x = Symbol('x')\nf = x*log(Abs(x+1))\nd = diff(f, x)\n# forme simplifiée attendue : ln|x+1| + x/(x+1)\nreponse = log(Abs(x+1)) + x/(x+1)\n",
+ "remarque": "Dérivée sur R\\{-1} : ln|x+1| + x/(x+1) ; la fonction n'est pas définie en -1."
+}

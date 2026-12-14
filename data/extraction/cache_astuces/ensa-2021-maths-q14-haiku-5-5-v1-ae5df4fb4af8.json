@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Intégrale avec symétrie x ↦ α−x et relation fonctionnelle",
+ "astuces": [
+  {
+   "nom": "Changement de variable par symétrie",
+   "description": "Poser t = a − x pour transformer une intégrale sur [0, a] en une autre intégrale de même bornes, afin d'obtenir une seconde expression de la même intégrale.",
+   "role": "cle",
+   "etape": "Étape 2 : changement de variable t = α − x, qui donne une seconde écriture de I."
+  },
+  {
+   "nom": "Exploitation d'une relation fonctionnelle",
+   "description": "Utiliser une identité liant f(x) et f(a − x) pour exprimer la seconde écriture de l'intégrale en fonction de f(x) seul.",
+   "role": "cle",
+   "etape": "Étape 3 : remplacer f(α−x) par 1/f(x) pour réécrire l'intégrande."
+  },
+  {
+   "nom": "Addition des deux expressions",
+   "description": "Additionner une intégrale et sa version transformée pour que l'intégrande se simplifie en une constante, ce qui permet un calcul direct.",
+   "role": "routine",
+   "etape": "Étape 4 : 2I = ∫ 1 dx = α."
+  },
+  {
+   "nom": "Test sur une fonction particulière",
+   "description": "Vérifier un résultat général en testant une fonction constante compatible avec les hypothèses pour éliminer les propositions incorrectes.",
+   "role": "routine",
+   "etape": "Vérification finale avec f ≡ 1."
+  }
+ ],
+ "prerequis": [
+  "Intégrale définie",
+  "Changement de variable dans une intégrale",
+  "Linéarité de l'intégrale",
+  "Relations fonctionnelles",
+  "Continuité"
+ ],
+ "piege": "Oublier que le changement de variable inverse les bornes et ne pas remplacer correctement f(α−x) par 1/f(x), ou croire à tort que I vaut ∫ f dx sans passer par la somme des deux écritures.",
+ "_jetons_sortie": 664
+}

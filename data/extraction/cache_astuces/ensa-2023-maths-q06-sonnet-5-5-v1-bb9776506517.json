@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Limite en +∞ d'une forme indéterminée ∞×0 avec exponentielle et sinus",
+ "astuces": [
+  {
+   "nom": "Changement de variable",
+   "description": "Remplacer l'expression qui tend vers une valeur finie (ici la quantité qui tend vers 0) par une nouvelle variable pour se ramener à une limite en un point fini.",
+   "role": "cle",
+   "etape": "Poser t = e^{-x} avec t → 0⁺ quand x → +∞"
+  },
+  {
+   "nom": "Réécriture en quotient",
+   "description": "Exprimer le facteur qui diverge comme l'inverse de la nouvelle variable afin de transformer le produit ∞×0 en un quotient usuel.",
+   "role": "routine",
+   "etape": "Écrire e^x = 1/t pour obtenir sin t / t"
+  },
+  {
+   "nom": "Limite usuelle sin t / t",
+   "description": "Reconnaître la limite de référence sin t / t en 0, égale au nombre dérivé du sinus en 0.",
+   "role": "cle",
+   "etape": "Appliquer lim sin t / t = 1 quand t → 0"
+  }
+ ],
+ "prerequis": [
+  "Limite de l'exponentielle en +∞",
+  "Limite usuelle sin t / t en 0",
+  "Nombre dérivé",
+  "Composition de limites"
+ ],
+ "piege": "Conclure que la limite vaut 0 parce que sin(e^{-x}) tend vers 0, en oubliant que e^x tend vers +∞ (forme indéterminée ∞×0).",
+ "_jetons_sortie": 521
+}

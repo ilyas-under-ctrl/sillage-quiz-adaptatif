@@ -1,0 +1,29 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Chute de tension dans R5 négligée, V_CD pris égal à E",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as pris $V_{CD}=E$ comme si le pont était branché directement sur le générateur. Or $R_5$ est en série avec $E$ : fais un diviseur de tension avec $R_5$ et la résistance du pont.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Diviseur de tension avec mauvaise résistance de pont (ou R6 incluse)",
+   "categorie": "calcul",
+   "retour": "Revois ta résistance équivalente entre C et D : les branches $R_2+R_1$ et $R_4+R_3$ sont en parallèle, et $R_6$ n'est parcourue par aucun courant. Reprends le diviseur avec $R_5$ en série.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Tension aux bornes de R5 calculée au lieu de V_CD",
+   "categorie": "lecture_enonce",
+   "retour": "Tu sembles avoir calculé la tension aux bornes de $R_5$ (la part restante de $E$) et non celle entre C et D. Identifie bien la grandeur demandée : c'est la tension aux bornes du pont.",
+   "plausible": true
+  },
+  "4": {
+   "erreur": "Aucune erreur typique : option de remplissage",
+   "categorie": "autre",
+   "retour": "Une des propositions convient. Refais le calcul pas à pas : résistance du pont, puis diviseur de tension avec $R_5$.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 545
+}

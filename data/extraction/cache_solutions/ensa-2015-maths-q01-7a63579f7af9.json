@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Somme des coefficients binomiaux.** D'après la formule du binôme de Newton, $(a+b)^n=\\sum_{k=0}^{n} C_n^k a^k b^{n-k}$. Avec $a=b=1$ et $n=12$ :\n$$\\sum_{k=0}^{12} C_{12}^{k}=(1+1)^{12}=2^{12}=4096.$$\n\n**Étape 2 — Moitié de cette somme.**\n$$\\frac{1}{2}\\times 4096=2^{11}=2048.$$\n\n**Étape 3 — Soustraction.**\n$$2048-34=2014.$$\n\n**Conclusion.** La bonne réponse est **C**.\n\nPiège à éviter : oublier le facteur $\\frac12$ donne $4096-34=4062$, qui ne figure pas parmi les propositions.",
+ "option": 2,
+ "reponse": "2014",
+ "valeur_numerique": 2014,
+ "confiance": 0.99,
+ "_jetons_sortie": 399
+}

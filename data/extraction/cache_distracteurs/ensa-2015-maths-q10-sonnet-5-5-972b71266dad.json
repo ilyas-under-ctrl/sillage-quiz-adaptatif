@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Oubli du logarithme : valeur de l'argument donnée directement",
+   "categorie": "formule",
+   "retour": "Tu as trouvé le bon quotient $\\frac{4}{3}$ mais tu as oublié que la primitive de $\\frac{1}{x+a}$ est $\\ln(x+a)$. Un contrôle simple : l'intégrande est inférieur à $\\frac12$ sur $[0,1]$, donc l'intégrale ne peut pas dépasser $\\frac12$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Mauvaise évaluation des bornes ou de la décomposition en éléments simples",
+   "categorie": "calcul",
+   "retour": "Ton résultat est de la bonne forme (un logarithme), mais l'argument est faux. Revérifie $F(1)-F(0)$ avec $F(x)=\\ln\\frac{x+1}{x+2}$ en calculant chaque valeur séparément, puis le quotient. Vérifie aussi les coefficients de la décomposition.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Oubli du logarithme, avec argument erroné",
+   "categorie": "formule",
+   "retour": "Une primitive de $\\frac{1}{x+a}$ est $\\ln(x+a)$ et non $x+a$ ou un simple quotient. De plus, l'intégrale d'une fonction inférieure à $\\frac12$ sur $[0,1]$ ne peut pas dépasser $\\frac12$ : ton résultat est trop grand.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 550
+}

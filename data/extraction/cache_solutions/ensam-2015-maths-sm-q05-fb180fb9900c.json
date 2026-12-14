@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : simplifier l'exposant.** On a $\\cos(\\pi-x)=-\\cos x$, donc\n$$3^{\\cos(\\pi-x)+1}=3\\cdot 3^{-\\cos x}.$$\n\n**Étape 2 : changer de variable.** On pose $t=3^{\\cos x}$, avec $t>0$. L'inéquation devient\n$$t+\\frac{3}{t}\\le 2\\sqrt3.$$\n\n**Étape 3 : se ramener à un carré.** Comme $t>0$, on multiplie par $t$ sans changer le sens de l'inégalité :\n$$t^2-2\\sqrt3\\,t+3\\le 0 \\iff (t-\\sqrt3)^2\\le 0.$$\n\n**Étape 4 : conclure sur $t$.** Un carré est toujours positif ou nul. L'inégalité impose donc $(t-\\sqrt3)^2=0$, c'est-à-dire $t=\\sqrt3=3^{1/2}$.\n\n**Étape 5 : revenir à $x$.** L'égalité $3^{\\cos x}=3^{1/2}$ donne $\\cos x=\\frac12$, car $u\\mapsto 3^u$ est strictement croissante donc injective. On obtient $x=\\pm\\frac{\\pi}{3}+2k\\pi$, avec $k\\in\\mathbb{Z}$.\n\n**Remarque.** L'inégalité arithmético-géométrique donne directement $t+\\frac3t\\ge 2\\sqrt3$. L'inéquation n'est donc vérifiée que dans le cas d'égalité.\n\n**Ensemble des solutions :**\n$$S=\\left\\{\\frac{\\pi}{3}+2k\\pi,\\ -\\frac{\\pi}{3}+2k\\pi \\;/\\; k\\in\\mathbb{Z}\\right\\}.$$",
+ "option": null,
+ "reponse": "S=\\left\\{\\pm\\frac{\\pi}{3}+2k\\pi \\,/\\, k\\in\\mathbb{Z}\\right\\}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 914
+}

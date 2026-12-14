@@ -1,0 +1,21 @@
+{
+ "options": {
+  "B": {
+   "retour": "Ton coefficient devant $c$ est le même que devant $b$ : c'est un indice. Dans une rotation de centre $B$, les deux coefficients jouent des rôles différents ; additionne-les pour voir si la relation reste cohérente (le point $B$ doit rester fixe).",
+   "lettre": "B"
+  },
+  "C": {
+   "retour": "Ton signe devant $c$ est suspect. Pose la rotation de centre $B$ qui envoie $C$ sur $A$, développe $a-b=\\ldots$ et isole $a$ en suivant les signes terme à terme.",
+   "lettre": "C"
+  },
+  "D": {
+   "retour": "Tes coefficients de $b$ et $c$ semblent mal répartis et un signe a changé. Refais l'isolement de $a$ depuis la relation de rotation, puis teste ta formule dans le cas $b=c$ : que doit valoir $a$ ?",
+   "lettre": "D"
+  },
+  "E": {
+   "retour": "Ne rejette pas les propositions sans calcul. Traduis la condition « rotation de centre $B$ et d'angle $\\frac{\\pi}{3}$ » en une égalité sur $a-b$ et $c-b$, développe, puis compare avec chaque ligne.",
+   "lettre": "E"
+  }
+ },
+ "_jetons_sortie": 447
+}

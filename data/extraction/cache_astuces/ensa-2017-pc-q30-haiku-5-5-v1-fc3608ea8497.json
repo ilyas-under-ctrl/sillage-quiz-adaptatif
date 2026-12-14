@@ -1,0 +1,52 @@
+{
+ "type_exercice": "Mouvement dans le champ de pesanteur, lancer oblique : trajectoire, passage au-dessus d'un obstacle",
+ "astuces": [
+  {
+   "nom": "Équations horaires du lancer oblique",
+   "description": "Projeter le vecteur accélération sur les axes, intégrer deux fois avec les conditions initiales de position et de vitesse pour obtenir x(t) et y(t).",
+   "role": "routine",
+   "etape": "Étape 1 : établir x(t) et y(t) à partir de la deuxième loi de Newton"
+  },
+  {
+   "nom": "Équation cartésienne de la trajectoire",
+   "description": "Éliminer le temps entre x(t) et y(t) pour exprimer y en fonction de x, sous forme parabolique.",
+   "role": "cle",
+   "etape": "Étape 2 : obtenir y(x) en éliminant t"
+  },
+  {
+   "nom": "Simplification par valeurs trigonométriques remarquables",
+   "description": "Remplacer les fonctions trigonométriques de l'angle par leurs valeurs exactes pour simplifier l'équation de la trajectoire.",
+   "role": "routine",
+   "etape": "Étape 3 : remplacer cos²α et tanα pour α = 45°"
+  },
+  {
+   "nom": "Évaluation de la trajectoire en un abscisse donnée",
+   "description": "Substituer la position horizontale de l'obstacle dans l'équation de la trajectoire pour obtenir la hauteur atteinte à cette abscisse.",
+   "role": "routine",
+   "etape": "Étape 4 : calculer y pour x = 10 m (au niveau du filet)"
+  },
+  {
+   "nom": "Hauteur relative à un obstacle",
+   "description": "Retrancher la hauteur de l'obstacle à la hauteur de la trajectoire pour obtenir la marge de passage au-dessus de l'obstacle.",
+   "role": "routine",
+   "etape": "Étape 5 : h' = y − h"
+  },
+  {
+   "nom": "Vérification du point de chute",
+   "description": "Résoudre y = 0 pour trouver l'abscisse d'impact au sol et vérifier qu'elle se situe dans la zone demandée.",
+   "role": "routine",
+   "etape": "Étape 6 : contrôle de la réussite du service"
+  }
+ ],
+ "prerequis": [
+  "Deuxième loi de Newton",
+  "Chute libre",
+  "Mouvement uniformément accéléré",
+  "Projection de vecteurs",
+  "Équation de la trajectoire parabolique",
+  "Fonctions trigonométriques (cos, tan)",
+  "Résolution d'équation du second degré"
+ ],
+ "piege": "Soustraire le rayon du ballon (10 cm) à la hauteur du centre d'inertie, ce qui donne 20 cm, alors que l'énoncé demande la hauteur du centre d'inertie au-dessus du filet.",
+ "_jetons_sortie": 950
+}

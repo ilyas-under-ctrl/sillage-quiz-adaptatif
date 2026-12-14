@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Circuit utile.** $K_2$ est ouvert, donc la branche $R_6$ n'est parcourue par aucun courant. $K_3$ est ouvert, donc la branche $R_c\\parallel C$ entre A et B est coupée. $K_1$ est fermé : le générateur $E$, en série avec $R_5$, alimente le pont entre C et D.\n\n**Étape 2 – Valeurs des résistances.** De $R_1=2R_2=4R_3=2R_4=200\\ \\Omega$, on tire : $R_1=200\\ \\Omega$, $R_2=100\\ \\Omega$, $R_3=50\\ \\Omega$ et $R_4=100\\ \\Omega$.\n\n**Étape 3 – Résistance du pont entre C et D.** Les deux branches sont en parallèle :\n- branche $R_2+R_1=300\\ \\Omega$ ;\n- branche $R_4+R_3=150\\ \\Omega$.\n\n$$R_{CD}=\\frac{300\\times150}{300+150}=100\\ \\Omega$$\n\n**Étape 4 – Diviseur de tension.** $R_5$ et $R_{CD}$ sont en série avec $E$ :\n$$V_{CD}=E\\,\\frac{R_{CD}}{R_{CD}+R_5}=15\\times\\frac{100}{125}=12\\ \\mathrm{V}$$\n\n**Piège.** La proposition A ($15\\ \\mathrm{V}$) revient à négliger la chute de tension dans $R_5$.\n\nRéponse : **B**.",
+ "option": 1,
+ "reponse": "V_{CD}=12\\ \\mathrm{V}",
+ "valeur_numerique": 12,
+ "confiance": 0.85,
+ "_jetons_sortie": 952
+}

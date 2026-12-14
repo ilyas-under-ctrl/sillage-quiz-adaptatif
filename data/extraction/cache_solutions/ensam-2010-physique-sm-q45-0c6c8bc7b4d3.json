@@ -1,0 +1,8 @@
+{
+ "solution": "**1. Énergie électrique fournie en une journée.** On a $\\Delta t = 24\\times3600 = 86\\,400\\ \\mathrm{s}$, donc\n$$E_e = P_e\\,\\Delta t = 920\\times10^{6}\\times 86\\,400 \\approx 7{,}95\\times10^{13}\\ \\mathrm{J}.$$\n\n**2. Énergie nucléaire libérée par les fissions.** Seuls 30 % de cette énergie deviennent électriques. Il faut donc libérer\n$$E_{nuc} = \\frac{E_e}{0{,}30} \\approx 2{,}65\\times10^{14}\\ \\mathrm{J}.$$\n\n**3. Énergie libérée par une fission.**\n$$E_1 = 200\\times10^{6}\\times1{,}6\\times10^{-19} = 3{,}2\\times10^{-11}\\ \\mathrm{J}.$$\n\n**4. Nombre de noyaux fissionnés par jour.**\n$$N = \\frac{E_{nuc}}{E_1} = \\frac{2{,}65\\times10^{14}}{3{,}2\\times10^{-11}} \\approx 8{,}28\\times10^{24}\\ \\text{noyaux}.$$\n\n**5. Masse d'uranium 235 consommée.** La masse d'un noyau vaut $m_1 = 235\\times1{,}66\\times10^{-27} \\approx 3{,}90\\times10^{-25}\\ \\mathrm{kg}$, d'où\n$$m = N\\,m_1 = 8{,}28\\times10^{24}\\times3{,}90\\times10^{-25} \\approx 3{,}23\\ \\mathrm{kg}.$$\n\n**Conclusion :** la centrale consomme environ $3{,}2\\ \\mathrm{kg}$ d'uranium 235 par jour.\n\nPiège classique : oublier de diviser par le rendement de 0,30. On obtiendrait alors une masse trois fois trop faible, environ $0{,}97\\ \\mathrm{kg}$.",
+ "option": null,
+ "reponse": "m \\approx 3{,}23\\ \\mathrm{kg}",
+ "valeur_numerique": 3.23,
+ "confiance": 0.93,
+ "_jetons_sortie": 1040
+}

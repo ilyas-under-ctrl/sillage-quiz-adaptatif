@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Division de $v_B$ par 2 : racine de 24 mal simplifiée",
+   "categorie": "calcul",
+   "retour": "Tu as bien obtenu $v_B^2=24$, mais $\\sqrt{24}$ ne vaut pas $\\sqrt6$ : factorise $24=4\\times 6$ et sors le carré parfait de la racine. Vérifie en élevant ton résultat au carré.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Option remplissage : $v_B^2=54$ n'est atteint par aucune erreur courante",
+   "categorie": "autre",
+   "retour": "Ce résultat suppose $v_B^2=54$, qui ne découle pas du théorème de l'énergie cinétique. Refais le calcul pas à pas : $v_B^2=v_A^2+2gr$ avec les valeurs de l'énoncé.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Option remplissage : $v_B^2=150$ n'est atteint par aucune erreur courante",
+   "categorie": "autre",
+   "retour": "Ce résultat suppose $v_B^2=150$, très supérieur à ce que donne le bilan énergétique. Refais le calcul pas à pas : énergie cinétique en A, travail du poids sur le dénivelé $r$, puis $v_B^2$.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 477
+}

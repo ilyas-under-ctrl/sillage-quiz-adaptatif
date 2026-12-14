@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Principe.** Les jours de la semaine se répètent tous les $7$ jours. Il suffit donc de compter le nombre $N$ de jours écoulés, puis de calculer le reste de $N$ dans la division par $7$.\n\n**Étape 2 – Du 17/07/2021 au 17/07/2023.** Ces deux années ne contiennent pas de 29 février : $2022$ et $2023$ ne sont pas bissextiles. On a donc $2\\times 365 = 730$ jours.\n\n**Étape 3 – Du 17/07/2023 au 29/02/2024.** On additionne les jours restants de chaque mois ; février 2024 compte $29$ jours car $2024$ est bissextile :\n$$14\\,(\\text{juil.}) + 31 + 30 + 31 + 30 + 31 + 31 + 29 = 227 \\text{ jours.}$$\n\n**Étape 4 – Total.** $N = 730 + 227 = 957$ jours.\n\n**Étape 5 – Réduction modulo 7.** On a $957 = 7\\times 136 + 5$, donc $957 \\equiv 5 \\pmod 7$.\n\n**Étape 6 – Conclusion.** On avance de $5$ jours à partir du samedi : dimanche, lundi, mardi, mercredi, jeudi. Le 29 février 2024 est donc un **jeudi**.\n\nPiège classique : oublier le 29 février 2024 dans le décompte. On obtiendrait alors un reste de $4$, soit mercredi, qui ne figure pas parmi les propositions.\n\nRéponse : **B**",
+ "option": 1,
+ "reponse": "\\text{jeudi}",
+ "valeur_numerique": null,
+ "confiance": 0.98,
+ "_jetons_sortie": 877
+}

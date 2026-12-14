@@ -1,0 +1,8 @@
+{
+ "solution": "1. Résonance d'intensité : on lit $f_0\\approx 1000\\ \\mathrm{Hz}$ et $I_0\\approx 5{,}0\\ \\mathrm{mA}$.\n2. Bande passante à $-3\\ \\mathrm{dB}$ : fréquences où $I=\\dfrac{I_0}{\\sqrt2}=\\dfrac{5{,}0}{1{,}41}\\approx 3{,}55\\ \\mathrm{mA}$.\n3. Lecture graphique (valeurs approchées, à environ $\\pm 5\\ \\mathrm{Hz}$) : $f_1\\approx 930\\ \\mathrm{Hz}$ et $f_2\\approx 1075\\ \\mathrm{Hz}$.\n4. Largeur de bande : $\\Delta f=f_2-f_1\\approx 145\\ \\mathrm{Hz}$.\n5. Facteur de qualité : $$Q=\\frac{f_0}{\\Delta f}\\approx\\frac{1000\\ \\mathrm{Hz}}{145\\ \\mathrm{Hz}}\\approx 6{,}9\\approx 7$$\n6. $Q=10$ ou $9$ supposerait une bande passante de 100 à 110 Hz (trop étroite) ; $5{,}5$ correspondrait à environ 180 Hz (trop large). Piège : lire les fréquences à $I_0/2$ au lieu de $I_0/\\sqrt2$.\n\nRéponse : D",
+ "option": 3,
+ "reponse": "Q\\approx 7",
+ "valeur_numerique": 7,
+ "confiance": 0.8,
+ "_jetons_sortie": 1576
+}

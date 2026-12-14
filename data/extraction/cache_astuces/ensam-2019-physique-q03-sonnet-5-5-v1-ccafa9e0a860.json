@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Travail d'une force motrice constante par le théorème de l'énergie cinétique (mouvement rectiligne horizontal)",
+ "astuces": [
+  {
+   "nom": "Conversion d'unités km/h en m/s",
+   "description": "Diviser une vitesse exprimée en km/h par 3,6 pour obtenir des m/s avant tout calcul d'énergie.",
+   "role": "routine",
+   "etape": "Conversion de 72 km/h en 20 m/s"
+  },
+  {
+   "nom": "Bilan des forces",
+   "description": "Recenser toutes les forces appliquées au système et identifier celles dont le travail est nul (forces perpendiculaires au déplacement ou frottements négligés).",
+   "role": "routine",
+   "etape": "Poids, réaction normale et force motrice, travaux du poids et de la réaction nuls"
+  },
+  {
+   "nom": "Théorème de l'énergie cinétique",
+   "description": "La variation d'énergie cinétique est égale à la somme des travaux des forces extérieures ; on en déduit directement le travail d'une force inconnue sans connaître la distance.",
+   "role": "cle",
+   "etape": "W(F) = ΔEc = ½mv² − 0"
+  },
+  {
+   "nom": "Vérification par le principe fondamental de la dynamique",
+   "description": "Recalculer le résultat via a, F = ma, la distance d = ½at² puis W = F·d pour contrôler le résultat.",
+   "role": "routine",
+   "etape": "Vérification avec a = 0,5 m/s², F = 7500 N, d = 400 m"
+  }
+ ],
+ "prerequis": [
+  "Énergie cinétique",
+  "Travail d'une force constante",
+  "Théorème de l'énergie cinétique",
+  "Principe fondamental de la dynamique",
+  "Mouvement rectiligne uniformément accéléré"
+ ],
+ "piege": "Garder la vitesse en km/h dans ½mv² donne un résultat faux ; il faut la convertir en m/s.",
+ "_jetons_sortie": 629
+}

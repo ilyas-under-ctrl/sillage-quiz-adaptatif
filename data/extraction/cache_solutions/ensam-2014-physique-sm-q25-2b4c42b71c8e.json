@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Condition initiale.** Les parties sont indépendantes. On suppose donc qu'avant $t=0$ aucun courant ne circule : la bobine n'est pas encore alimentée, donc $i_4(0^-)=0$.\n\n**Étape 2 – Continuité dans la bobine.** L'énergie magnétique $\\frac{1}{2}Li^2$ ne peut pas varier brutalement. Le courant dans une bobine est donc continu : $i_4(0^+)=i_4(0^-)=0$. À $t=0^+$, la branche de la bobine se comporte comme un interrupteur ouvert.\n\n**Étape 3 – Circuit équivalent à $t=0^+$.** $K_2$ est ouvert, donc $i_2=0$. Le courant ne passe que par $R_1$ puis $R_2$, montées en série : $i_1=i_5$.\n\n**Étape 4 – Loi des mailles.** Dans la maille $E$, $R_1$, $R_2$ :\n$$E=R_1 i_1+R_2 i_1 \\Rightarrow i_1(0^+)=\\frac{E}{R_1+R_2}$$\n\n**Étape 5 – Application numérique.**\n$$i_1(0^+)=\\frac{10\\ \\mathrm{V}}{10\\ \\Omega+30\\ \\Omega}=0{,}25\\ \\mathrm{A}$$\n\n**Piège à éviter :** ne pas mettre la bobine en parallèle avec $R_2$ comme une simple résistance $r$. Cela ne vaut qu'en régime permanent, pas à $t=0^+$.",
+ "option": null,
+ "reponse": "i_1(0^+)=\\frac{E}{R_1+R_2}=0{,}25\\ \\mathrm{A}",
+ "valeur_numerique": 0.25,
+ "confiance": 0.85,
+ "_jetons_sortie": 816
+}

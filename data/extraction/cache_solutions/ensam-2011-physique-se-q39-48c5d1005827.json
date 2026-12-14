@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : établir l'équation différentielle.** Pour un circuit LC idéal, la loi d'additivité des tensions donne $u_C + u_L = 0$, soit :\n$$\\frac{d^2q}{dt^2} + \\frac{1}{LC}\\,q = 0$$\n\n**Étape 2 : en déduire la pulsation et la période propres.** On a $\\omega_0 = \\frac{1}{\\sqrt{LC}}$, d'où :\n$$T_0 = \\frac{2\\pi}{\\omega_0} = 2\\pi\\sqrt{LC}$$\n\n**Étape 3 : analyser la dépendance en $C$.** $T_0$ est proportionnelle à $\\sqrt{C}$. Elle augmente donc quand $C$ augmente : par exemple, si $C$ est multiplié par 4, $T_0$ est multipliée par 2.\n\n**Étape 4 : conclure.** $T_0$ n'est pas inversement proportionnelle à $C$, ce qui imposerait $T_0 \\propto 1/C$. L'affirmation est fausse.\n\n**Piège classique :** c'est la pulsation $\\omega_0$ (ou la fréquence $N_0$) qui varie en $1/\\sqrt{C}$. Elle n'est pas non plus inversement proportionnelle à $C$.\n\nRéponse : **B**",
+ "option": 1,
+ "reponse": "\\text{Faux : } T_0 = 2\\pi\\sqrt{LC} \\propto \\sqrt{C}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 585
+}

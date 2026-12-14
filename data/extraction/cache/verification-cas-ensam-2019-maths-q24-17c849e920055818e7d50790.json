@@ -1,0 +1,4 @@
+{
+ "programme": "reponse = None\nsols = []\nfor n in range(32, 100):\n    m = n*n\n    if 1000 <= m <= 9999:\n        d = [m // 1000, (m // 100) % 10, (m // 10) % 10, m % 10]\n        if d[0] == d[1] and d[2] == d[3]:\n            sols.append(m)\nreponse = sols[0] if len(sols) == 1 else tuple(sols)\n",
+ "remarque": "Énumération des carrés à quatre chiffres de la forme aabb ; on obtient 7744 = 88²."
+}

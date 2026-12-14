@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Inégalité mal interprétée : tirs tendus jugés passer le filet",
+   "categorie": "raisonnement",
+   "retour": "Pour $\\tan\\alpha<0{,}5$, calcule la hauteur $y(D)=-5(1+T^2)+10T+2{,}8$ : elle est inférieure à la hauteur du filet. Un tir trop tendu heurte le filet, il ne le franchit pas.",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "Borne basse 0,5 prise sans résoudre l'inéquation du second degré",
+   "categorie": "calcul",
+   "retour": "Résous bien $5T^2-10T+4{,}7<0$ avec son discriminant et ses deux racines. Teste $T=0{,}5$ : $y(D)=-5(1{,}25)+5+2{,}8=1{,}55\\ \\mathrm{m}<2{,}5\\ \\mathrm{m}$, le ballon touche le filet.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Sens de l'inégalité du trinôme inversé, ou seule la racine supérieure retenue",
+   "categorie": "signe",
+   "retour": "Le ballon passe au-dessus du filet quand le trinôme est négatif, donc entre les deux racines, pas à l'extérieur. Pour $\\tan\\alpha$ grand, la hauteur $y(D)$ redevient inférieure à celle du filet : vérifie-le avec $T=2$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 528
+}

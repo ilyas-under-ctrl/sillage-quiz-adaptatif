@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Masse d'un dépôt mince à partir de sa surface, de son épaisseur et de la masse volumique",
+ "astuces": [
+  {
+   "nom": "Volume d'une couche mince",
+   "description": "Le volume d'un dépôt d'épaisseur uniforme sur une surface est le produit de l'aire par l'épaisseur.",
+   "role": "routine",
+   "etape": "Étape 1 : calcul du volume V = S·e"
+  },
+  {
+   "nom": "Conversion d'unités de longueur",
+   "description": "Convertir une longueur dans l'unité compatible avec l'aire utilisée (ici micromètres en centimètres, 1 µm = 10^-4 cm) avant tout calcul.",
+   "role": "cle",
+   "etape": "Étape 2 : passage de 50 µm à 5,0×10^-3 cm"
+  },
+  {
+   "nom": "Masse à partir de la masse volumique",
+   "description": "La masse d'un solide se déduit de son volume par la relation m = masse volumique × volume.",
+   "role": "routine",
+   "etape": "Étape 4 : calcul de la masse m = μ·V"
+  }
+ ],
+ "prerequis": [
+  "Masse volumique",
+  "Volume d'un parallélépipède ou d'une couche mince",
+  "Conversion d'unités (puissances de 10)",
+  "Écriture scientifique"
+ ],
+ "piege": "Oublier de convertir les micromètres en centimètres, ce qui fait apparaître un facteur 10 ou 100 d'erreur sur la masse.",
+ "_jetons_sortie": 500
+}

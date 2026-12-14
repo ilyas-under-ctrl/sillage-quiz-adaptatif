@@ -1,0 +1,8 @@
+{
+ "solution": "1) Lecture de la courbe : à $t = 0$, la courbe $u_C(t)$ part de $4$ divisions verticales.\n\n2) Valeur réelle de $u_C(0)$ : le condensateur est complètement chargé par le générateur. En régime permanent, aucun courant ne traverse le condensateur. On admet qu'aucune résistance ne crée alors de chute de tension sur le chemin de charge, de sorte que $u_C(0) = E = 10\\ \\mathrm{V}$. Le schéma (Fig.1) n'est pas fourni : cette hypothèse ne peut pas être vérifiée. Si la charge se faisait à travers un pont diviseur, on aurait $u_C(0) < E$ et la sensibilité serait plus faible.\n\n3) Sensibilité verticale : elle vaut tension réelle divisée par nombre de divisions.\n$$S_v = \\frac{u_C(0)}{4\\ \\text{div}} = \\frac{10\\ \\mathrm{V}}{4\\ \\text{div}} = 2{,}5\\ \\mathrm{V/div}$$\n\n4) Contrôle de cohérence : avec ce calibrage, $u_C$ tend bien vers $0$ (décharge complète), ce qui est conforme à la courbe.",
+ "option": null,
+ "reponse": "2{,}5\\ \\mathrm{V/div}",
+ "valeur_numerique": 2.5,
+ "confiance": 0.8,
+ "_jetons_sortie": 806
+}

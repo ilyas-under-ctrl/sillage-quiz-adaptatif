@@ -1,0 +1,4 @@
+{
+ "programme": "x = Symbol('x', positive=True)\ng = (x+1)*log(x+1)-(x-1)*log(x-1)\nreponse = simplify(diff(g, x))\n",
+ "remarque": "g'(x) = ln(x+1) - ln(x-1) = ln((x+1)/(x-1))."
+}

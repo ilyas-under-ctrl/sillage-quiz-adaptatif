@@ -1,0 +1,29 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Multiplié F par v² au lieu de diviser, ou exposant de m inversé",
+   "categorie": "calcul",
+   "retour": "Tu as inversé le rôle de $v^2$ : de $F=\\alpha v^2$ on tire $\\alpha = F/v^2$. Refais la division des unités en simplifiant $\\mathrm{m}$ et $\\mathrm{s}$.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Les s^{-2} du numérateur et du dénominateur mal simplifiés",
+   "categorie": "calcul",
+   "retour": "Ici $\\mathrm{s^{-2}}$ apparaît au numérateur et au dénominateur : ils se simplifient, aucune seconde ne subsiste. Reprends la division $\\mathrm{kg\\cdot m\\cdot s^{-2}} / \\mathrm{m^2\\cdot s^{-2}}$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Unité inversée : calculé v²/F ou kg et m intervertis",
+   "categorie": "calcul",
+   "retour": "Vérifie le sens de la division : $\\alpha = F/v^2$ et non $v^2/F$. Le kilogramme vient de la force, donc il doit rester au numérateur.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Pense que l'unité de α n'est pas dans les propositions",
+   "categorie": "raisonnement",
+   "retour": "Refais l'analyse dimensionnelle pas à pas avec $\\alpha = F/v^2$, $F$ en $\\mathrm{kg\\cdot m\\cdot s^{-2}}$ et $v^2$ en $\\mathrm{m^2\\cdot s^{-2}}$. Une des propositions convient.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 631
+}

@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Argument pris dans le deuxième quadrant ; partie réelle prise négative",
+   "categorie": "signe",
+   "retour": "Ici $\\operatorname{Re}(z)=\\sqrt2-1$ est positive, car $\\sqrt2>1$. Ne retiens pas $-1$ comme partie réelle : place le point dans le bon quadrant avant de chercher l'angle.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Partie réelle lue comme $-1$ ; angle de $\\tan=-1$ pris",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as oublié le $\\sqrt2$ dans la partie réelle : $z=(\\sqrt2-1)+i$, et non $-1+i$. Avec $-1+i$, l'argument serait dans le deuxième quadrant, ce qui n'est pas le cas ici.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Parties réelle et imaginaire inversées dans la tangente",
+   "categorie": "formule",
+   "retour": "Tu as calculé $\\tan\\theta=\\frac{\\operatorname{Re}(z)}{\\operatorname{Im}(z)}$ au lieu de $\\frac{\\operatorname{Im}(z)}{\\operatorname{Re}(z)}$. Reprends : la tangente est le rapport de la partie imaginaire sur la partie réelle.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 509
+}

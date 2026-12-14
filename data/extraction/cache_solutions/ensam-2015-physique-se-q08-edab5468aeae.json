@@ -1,0 +1,8 @@
+{
+ "solution": "1) Structure d'une cellule : une résistance $r$ est montée entre A et B. Elle est suivie d'une résistance $r$ en série sur la ligne du haut et d'une résistance $r$ en série sur la ligne du bas. Le reste du réseau, qui comporte $(n-1)$ cellules, se branche ensuite.\n\n2) Vu de la première cellule, le reste du réseau équivaut à une résistance $R_{n-1}$.\n\n3) Les deux résistances $r$ (haut et bas) sont parcourues par le même courant que $R_{n-1}$. Ces trois résistances sont donc en série : $$R' = r + r + R_{n-1} = 2r + R_{n-1}.$$\n\n4) Cette branche est en parallèle avec la résistance $r$ placée entre A et B : $$R_n = \\frac{r\\,(2r+R_{n-1})}{r + 2r + R_{n-1}} = \\frac{r\\,(2r+R_{n-1})}{3r+R_{n-1}}.$$\n\n5) Vérification sur une cellule : la cellule est fermée par une résistance $r$, d'où $R_0 = r$. On obtient $R_1 = \\dfrac{r\\cdot 3r}{4r} = \\dfrac{3r}{4}$. C'est bien $r$ en parallèle avec $3r$. Pour une seconde cellule : $R_2 = \\dfrac{r\\,(2r + 3r/4)}{3r + 3r/4} = \\dfrac{11r}{15}$, ce qui correspond bien à $r$ en parallèle avec $(2r + R_1)$.\n\n6) Les options A, B et C ne correspondent à aucune association série/parallèle cohérente. Avec $R_0 = r$, elles ne donnent pas $R_1 = 3r/4$.\n\nRéponse : D",
+ "option": 3,
+ "reponse": "R_n=\\frac{r(2r+R_{n-1})}{3r+R_{n-1}}",
+ "valeur_numerique": null,
+ "confiance": 0.88,
+ "_jetons_sortie": 1132
+}

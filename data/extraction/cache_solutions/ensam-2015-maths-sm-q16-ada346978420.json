@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Factorisation.** On cherche $x^2+xy-2y^2$ comme produit de deux facteurs linéaires. Ses racines en $x$ sont $x=y$ et $x=-2y$, donc :\n$$x^2+xy-2y^2=(x-y)(x+2y).$$\nL'équation devient $(x-y)(x+2y)=-2$.\n\n**Étape 2 – Changement de variables.** On pose $a=x-y$ et $b=x+2y$. Ce sont des entiers vérifiant $ab=-2$. On a aussi $b-a=3y$ et $2a+b=3x$. Il faut donc $b\\equiv a \\pmod 3$.\n\n**Étape 3 – Diviseurs de $-2$.** Les couples possibles sont $(a,b)\\in\\{(1,-2),(-1,2),(2,-1),(-2,1)\\}$.\n- Pour $(1,-2)$ : $y=\\frac{-3}{3}=-1$ et $x=\\frac{0}{3}=0$.\n- Pour $(-1,2)$ : $y=1$ et $x=0$.\n- Pour $(2,-1)$ : $y=-1$ et $x=\\frac{3}{3}=1$.\n- Pour $(-2,1)$ : $y=1$ et $x=-1$.\nTous les couples vérifient bien la condition de congruence.\n\n**Étape 4 – Vérification.**\n- Pour $(1,-1)$ : $1-2-1+2=0$.\n- Pour $(0,1)$ : $0-2+0+2=0$.\n- Pour $(0,-1)$ et $(-1,1)$ : le calcul est identique par symétrie, et l'on obtient $0$.\n\n**Conclusion.** $S=\\{(0,1),(0,-1),(1,-1),(-1,1)\\}$.",
+ "option": null,
+ "reponse": "S=\\{(0,1),\\,(0,-1),\\,(1,-1),\\,(-1,1)\\}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 1071
+}

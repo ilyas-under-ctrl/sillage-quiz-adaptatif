@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Écrire $u_n$ comme une somme télescopique.** On pose $v_k = u_{k+1}-u_k$, de sorte que $v_k \\to 2$. Alors\n$$u_n = u_0 + \\sum_{k=0}^{n-1} v_k.$$\n\n**Étape 2 — Faire apparaître une moyenne.** En divisant par $n$ :\n$$\\frac{u_n}{n} = \\frac{u_0}{n} + \\frac{1}{n}\\sum_{k=0}^{n-1} v_k.$$\n\n**Étape 3 — Appliquer le lemme de Cesàro.** Si $v_k \\to \\ell$, alors la moyenne $\\frac{1}{n}\\sum_{k=0}^{n-1} v_k$ tend aussi vers $\\ell$. Ici $\\ell = 2$, donc cette moyenne tend vers $2$.\n\n**Étape 4 — Justification rapide de Cesàro.** Soit $\\varepsilon>0$. À partir d'un rang $N$, on a $|v_k-2|<\\varepsilon$. On découpe la somme :\n$$\\left|\\frac{1}{n}\\sum_{k=0}^{n-1}(v_k-2)\\right| \\le \\frac{1}{n}\\sum_{k<N}|v_k-2| + \\varepsilon.$$\nLe premier terme est une constante divisée par $n$ : il tend vers $0$. Donc, pour $n$ assez grand, l'écart est inférieur à $2\\varepsilon$.\n\n**Étape 5 — Conclure.** Comme $\\frac{u_0}{n}\\to 0$, on obtient :\n$$\\lim_{n\\to+\\infty}\\frac{u_n}{n} = 2.$$\n\n**Vérification sur un exemple.** Avec $u_n = 2n$, on a $u_{n+1}-u_n = 2$ et $\\frac{u_n}{n} = 2$.\n\n**Pourquoi écarter les autres options.**\n- C est un piège : on a bien $u_n \\to +\\infty$, mais c'est le quotient $\\frac{u_n}{n}$ qui est demandé, et il reste fini.\n- A et B ne tiennent pas compte de la valeur $2$ de la limite de $u_{n+1}-u_n$.\n\n**Réponse : D**",
+ "option": 3,
+ "reponse": "2",
+ "valeur_numerique": 2,
+ "confiance": 0.98,
+ "_jetons_sortie": 925
+}

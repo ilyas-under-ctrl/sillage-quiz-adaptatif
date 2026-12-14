@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Théorème de l'énergie cinétique sur piste courbe lisse (chute avec vitesse initiale)",
+ "astuces": [
+  {
+   "nom": "Théorème de l'énergie cinétique",
+   "description": "La variation d'énergie cinétique entre deux points est égale à la somme des travaux des forces appliquées.",
+   "role": "cle",
+   "etape": "Écriture de ½mv_B² − ½mv_A² = W(P) + W(R) entre A et B"
+  },
+  {
+   "nom": "Réaction normale sans travail",
+   "description": "Sur une piste lisse, la réaction normale à la trajectoire ne travaille pas, seul le poids intervient dans le bilan.",
+   "role": "routine",
+   "etape": "Justification que W(R) = 0 sur AB"
+  },
+  {
+   "nom": "Calcul du dénivelé",
+   "description": "Le travail du poids ne dépend que de la différence d'altitude entre le point de départ et le point d'arrivée.",
+   "role": "routine",
+   "etape": "Identification de h = r entre A (niveau du centre) et B (point bas)"
+  },
+  {
+   "nom": "Simplification par la masse",
+   "description": "Dans un bilan énergétique où toutes les énergies sont proportionnelles à la masse, celle-ci se simplifie et la vitesse ne dépend pas de m.",
+   "role": "routine",
+   "etape": "Obtention de v_B² = v_A² + 2gr"
+  },
+  {
+   "nom": "Vérification par exclusion des options",
+   "description": "Comparer le carré de chaque proposition au résultat du bilan énergétique pour éliminer les valeurs incompatibles.",
+   "role": "routine",
+   "etape": "Élimination de A, C et D"
+  }
+ ],
+ "prerequis": [
+  "Théorème de l'énergie cinétique",
+  "Travail du poids",
+  "Travail de la réaction normale",
+  "Conservation de l'énergie mécanique",
+  "Racine carrée et calcul numérique"
+ ],
+ "piege": "Oublier que A est au niveau du centre du cercle (dénivelé r et non 0) ou faire intervenir le frottement f alors qu'il n'agit que sur BC.",
+ "_jetons_sortie": 710
+}

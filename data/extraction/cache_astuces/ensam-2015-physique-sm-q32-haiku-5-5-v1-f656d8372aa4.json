@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Association en parallèle de bobines (inductance et résistance)",
+ "astuces": [
+  {
+   "nom": "Loi d'une branche",
+   "description": "Écrire la tension aux bornes d'une bobine réelle comme somme de sa chute ohmique et de sa tension d'auto-induction.",
+   "role": "routine",
+   "etape": "Étape 1 : écriture de u_AB pour chaque branche"
+  },
+  {
+   "nom": "Répartition du courant par symétrie",
+   "description": "Lorsque plusieurs branches identiques sont soumises à la même tension, elles se partagent le courant total à parts égales, la loi des nœuds donnant la relation entre courant total et courants de branche.",
+   "role": "cle",
+   "etape": "Étape 2 : i_k = i/3 grâce à la loi des nœuds"
+  },
+  {
+   "nom": "Identification à un dipôle équivalent",
+   "description": "Substituer le courant de branche dans la loi de la branche et reconnaître la relation tension-courant d'un dipôle unique dont on lit l'inductance et la résistance.",
+   "role": "cle",
+   "etape": "Étape 3 à 4 : réécriture de u_AB et lecture de L_eq et R_eq"
+  },
+  {
+   "nom": "Comparaison aux propositions",
+   "description": "Confronter le résultat obtenu à chaque proposition pour vérifier qu'elle correspond, et signaler une incohérence de l'énoncé si aucune ne convient.",
+   "role": "routine",
+   "etape": "Étape 5 : élimination des propositions"
+  }
+ ],
+ "prerequis": [
+  "Bobine réelle (inductance et résistance interne)",
+  "Loi des nœuds",
+  "Association de dipôles en parallèle",
+  "Loi d'Ohm et tension d'auto-induction"
+ ],
+ "piege": "Confondre l'association en parallèle, qui divise L et R par 3, avec une association en série, qui les multiplie par 3.",
+ "_jetons_sortie": 640
+}

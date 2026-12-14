@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Projeté orthogonal d'un point sur une droite de l'espace",
+ "astuces": [
+  {
+   "nom": "Point courant paramétré",
+   "description": "Exprimer les coordonnées d'un point générique de la droite à l'aide de son paramètre, puis écrire le vecteur reliant le point fixe au point courant.",
+   "role": "routine",
+   "etape": "Étape 1 et 2 : écriture de M(t) puis du vecteur AM"
+  },
+  {
+   "nom": "Orthogonalité par produit scalaire nul",
+   "description": "Un point est le projeté orthogonal d'un point donné sur une droite si le vecteur reliant ce point au projeté est orthogonal à un vecteur directeur de la droite, ce qui se traduit par un produit scalaire nul.",
+   "role": "cle",
+   "etape": "Étape 3 : condition AM·u = 0 conduisant à l'équation en t"
+  },
+  {
+   "nom": "Résolution d'équation linéaire en paramètre",
+   "description": "Développer le produit scalaire, regrouper les termes en paramètre et les constantes, puis isoler le paramètre.",
+   "role": "routine",
+   "etape": "Étape 3 : calcul 17t + 8 = 0 et t = -8/17"
+  },
+  {
+   "nom": "Substitution du paramètre dans la représentation",
+   "description": "Reporter la valeur trouvée du paramètre dans chacune des équations paramétriques pour obtenir les coordonnées du point.",
+   "role": "routine",
+   "etape": "Étape 4 : calcul de x, y, z à partir de t = -8/17"
+  },
+  {
+   "nom": "Vérification d'appartenance à la droite",
+   "description": "Pour écarter une proposition, vérifier qu'elle appartient à la droite en retrouvant un paramètre cohérent sur les trois équations.",
+   "role": "routine",
+   "etape": "Étape 5 : élimination des options B, C et D"
+  }
+ ],
+ "prerequis": [
+  "Représentation paramétrique d'une droite de l'espace",
+  "Vecteur directeur d'une droite",
+  "Vecteur reliant deux points",
+  "Produit scalaire dans un repère orthonormé",
+  "Projection orthogonale d'un point sur une droite"
+ ],
+ "piege": "Confondre le signe du paramètre (t = -8/17 et non +8/17), ce qui produit une abscisse de signe opposé comme dans l'option C.",
+ "_jetons_sortie": 797
+}

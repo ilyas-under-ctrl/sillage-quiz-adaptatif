@@ -1,0 +1,8 @@
+{
+ "solution": "**1) Même courant dans les deux branches.** Le condensateur de tension $u_1$ (capacité $C$) est en série avec l'association de deux condensateurs en parallèle. Cette association est équivalente à une capacité $2C$, de tension $u_2$. Le même courant $i$ traverse donc les deux, en charge (position 0) comme en décharge (position 1). On a :\n$$i=C\\frac{du_1}{dt}=2C\\frac{du_2}{dt}\\;\\Rightarrow\\;\\frac{du_1}{dt}=2\\frac{du_2}{dt}$$\n\n**2) Intégration avec les conditions initiales.** On intègre entre $0$ et $t$, avec $u_1(0)=u_2(0)=5\\ \\mathrm{V}$ :\n$$u_1-5=2(u_2-5)\\;\\Rightarrow\\;u_2=\\frac{u_1+5}{2}$$\n\n**3) Loi d'additivité des tensions.** $U=u_1+u_2=u_1+\\frac{u_1+5}{2}=\\frac{3u_1+5}{2}$.\n\n**4) Expression de $u_1$.** On isole $u_1$ :\n$$u_1(t)=\\frac{2U(t)-5}{3}=\\frac{2}{3}\\left(U(t)-\\frac{5}{2}\\right)$$\n\n**5) Vérification.** À $t=0$ : $U(0)=10\\ \\mathrm{V}$, d'où $u_1=\\frac{2}{3}(10-2{,}5)=5\\ \\mathrm{V}$. C'est cohérent avec l'énoncé.\n\n**Résultat :** $\\lambda=\\frac{2}{3}$ et $\\gamma=-\\frac{5}{2}\\ \\mathrm{V}=-2{,}5\\ \\mathrm{V}$.\n\n**Piège classique :** oublier les charges initiales donnerait $u_1=\\frac{2}{3}U$, donc $\\gamma=0$.",
+ "option": null,
+ "reponse": "(\\lambda,\\gamma)=\\left(\\frac{2}{3},\\,-\\frac{5}{2}\\ \\mathrm{V}\\right)",
+ "valeur_numerique": null,
+ "confiance": 0.85,
+ "_jetons_sortie": 1084
+}

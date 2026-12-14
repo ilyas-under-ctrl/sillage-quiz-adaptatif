@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Établissement du courant dans un circuit RL série, lecture d'oscillogrammes",
+ "astuces": [
+  {
+   "nom": "Additivité des tensions",
+   "description": "Dans une maille, la tension entre deux bornes extrêmes est la somme des tensions intermédiaires, ce qui permet d'exprimer une tension mesurée à partir des autres.",
+   "role": "routine",
+   "etape": "Relier u_AC à u_AB et u_BC pour identifier la tension constante"
+  },
+  {
+   "nom": "Tension constante aux bornes du générateur",
+   "description": "Aux bornes d'un générateur idéal de tension continue, la tension reste égale à sa force électromotrice quel que soit le régime du circuit.",
+   "role": "cle",
+   "etape": "Identifier la courbe 1 comme u_AC = E = 12 V"
+  },
+  {
+   "nom": "Loi d'Ohm aux bornes d'un conducteur",
+   "description": "La tension aux bornes d'un conducteur ohmique est proportionnelle au courant qui le traverse, u = R i, ce qui relie la forme de la courbe à celle de l'intensité.",
+   "role": "routine",
+   "etape": "Associer u_BC = R i(t) à la courbe 2 qui tend vers R I_0 = 10 V"
+  },
+  {
+   "nom": "Lecture du régime d'établissement",
+   "description": "Lors de la fermeture d'un circuit inductif, la tension aux bornes d'une résistance croît progressivement depuis zéro, alors que la tension du générateur saute immédiatement à sa valeur finale.",
+   "role": "routine",
+   "etape": "Distinguer la courbe croissante de la courbe constante"
+  }
+ ],
+ "prerequis": [
+  "Loi d'additivité des tensions",
+  "Loi d'Ohm",
+  "Générateur idéal de tension",
+  "Établissement du courant dans un circuit RL",
+  "Masse et mesure de tensions à l'oscilloscope"
+ ],
+ "piege": "Confondre u_AB (aux bornes de la bobine, qui décroît de 12 V vers 2 V) avec la tension constante u_AC : seul u_AC reste égal à E pendant tout le régime transitoire.",
+ "_jetons_sortie": 731
+}

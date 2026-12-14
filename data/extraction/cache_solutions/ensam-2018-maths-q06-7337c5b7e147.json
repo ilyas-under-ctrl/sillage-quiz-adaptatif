@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Reconnaître un taux d'accroissement.** Posons $f(x)=\\sqrt[3]{x+8}=(x+8)^{1/3}$. Alors $f(0)=\\sqrt[3]{8}=2$, donc\n$$\\frac{\\sqrt[3]{x+8}-2}{x}=\\frac{f(x)-f(0)}{x-0}.$$\n\n**Étape 2 — Dérivabilité.** $f$ est dérivable en $0$, car $x+8>0$ au voisinage de $0$. Par définition du nombre dérivé, la limite cherchée vaut $f'(0)$.\n\n**Étape 3 — Calcul de la dérivée.** On a $f'(x)=\\frac{1}{3}(x+8)^{-2/3}$. Donc $f'(0)=\\frac{1}{3}\\cdot 8^{-2/3}=\\frac{1}{3}\\cdot\\frac{1}{4}=\\frac{1}{12}$.\n\n**Vérification par la quantité conjuguée.** On utilise $a^3-b^3=(a-b)(a^2+ab+b^2)$ avec $a=\\sqrt[3]{x+8}$ et $b=2$ :\n$$\\frac{a-2}{x}=\\frac{a^3-8}{x\\,(a^2+2a+4)}=\\frac{1}{a^2+2a+4}.$$\nQuand $x\\to0$, $a\\to2$, donc l'expression tend vers $\\frac{1}{4+4+4}=\\frac{1}{12}$.\n\n**Conclusion :** $Q_6=\\dfrac{1}{12}$.",
+ "option": null,
+ "reponse": "\\dfrac{1}{12}",
+ "valeur_numerique": 0.08333333333333333,
+ "confiance": 0.99,
+ "_jetons_sortie": 706
+}

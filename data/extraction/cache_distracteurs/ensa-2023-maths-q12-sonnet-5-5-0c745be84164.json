@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Exposant non augmenté de 1 : diviseur 1445 au lieu de 1446",
+   "categorie": "formule",
+   "retour": "En intégrant $u'u^n$, l'exposant passe de $n$ à $n+1$ et on divise par ce nouvel exposant. Ici tu as divisé par l'ancien exposant : reprends la formule $\\frac{u^{n+1}}{n+1}$.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Bonne fraction, mais ajout d'un terme en pi/2 parasite",
+   "categorie": "raisonnement",
+   "retour": "Une primitive de $(\\cos x)^{1445}\\sin x$ ne fait intervenir que $\\cos x$ : aucun $\\pi$ ne peut apparaître. De plus l'intégrande est positive sur $[0,\\frac{\\pi}{2}]$, donc l'intégrale ne peut pas être négative.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Exposant mal incrémenté (+2) et terme pi/2 parasite",
+   "categorie": "raisonnement",
+   "retour": "Refais le calcul pas à pas : avec $u=\\cos x$, l'exposant augmente de 1 seulement, et aucun terme en $\\pi$ ne peut surgir car la primitive ne contient que des puissances de $\\cos x$.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 492
+}

@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\na=Integer(2)\nb=3+I*sqrt(3)\nc=2*I*sqrt(3)\nz=simplify((a-b)/(c-b))\nang=abs(arg(z))*180/pi\nang=simplify(ang)\nreponse=ang\nlist_opts=[90,95,85,180]\noption=list_opts.index(ang)",
+ "remarque": "Le produit scalaire de BA et BC est nul, donc l'angle ABC vaut 90°."
+}

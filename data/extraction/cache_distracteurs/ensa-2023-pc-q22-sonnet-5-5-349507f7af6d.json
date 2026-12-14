@@ -1,0 +1,24 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Pente mal lue sur la courbe (valeur trop grande)",
+   "categorie": "lecture_enonce",
+   "retour": "Ce diamètre correspond à une pente d'environ $1{,}2$ cm par ordre, trop grande par rapport à la droite tracée. Relis la pente avec deux points éloignés, par exemple $n=1$ et $n=6$, puis refais $a=\\lambda D/k$.",
+   "plausible": true
+  },
+  "1": null,
+  "2": {
+   "erreur": "Pente $k$ en cm prise pour le diamètre du cheveu",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as repris la valeur numérique de la pente $k$ (en cm) comme si c'était le diamètre. La pente vaut $\\lambda D/a$ : il faut encore la convertir en mètres et isoler $a$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Pente mal lue (valeur trop petite), ou rayon pris pour le diamètre",
+   "categorie": "lecture_enonce",
+   "retour": "Ce résultat correspond à une pente d'environ $0{,}62$ cm par ordre, trop faible pour la droite tracée. Relis la pente avec deux points éloignés, puis recalcule $a=\\lambda D/k$ en unités SI.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 468
+}

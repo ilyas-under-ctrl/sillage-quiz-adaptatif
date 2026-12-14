@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Onde sinusoïdale, dates de passage par une position extrémale",
+ "astuces": [
+  {
+   "nom": "Mise en équation sinusoïdale",
+   "description": "Écrire l'élongation d'un point en mouvement sinusoïdal sous la forme Y_m cos(2πt/T) en tenant compte de la condition initiale (phase à t=0).",
+   "role": "routine",
+   "etape": "Étape 1 : écriture de y_A(t) à partir de l'amplitude, de la période et de la position initiale"
+  },
+  {
+   "nom": "Résolution d'équation trigonométrique élémentaire",
+   "description": "Résoudre cos(θ)=±1 en repérant les angles correspondants modulo 2π, donc les valeurs de la forme π+2nπ pour −1.",
+   "role": "cle",
+   "etape": "Étape 2 : traduction de la condition « creux » en cos(2πt/T) = −1 puis résolution en t"
+  },
+  {
+   "nom": "Lecture de la période et demi-période",
+   "description": "Déduire des instants remarquables d'un mouvement périodique à partir de la période : le demi-tour correspond à une demi-période, qui sépare un sommet d'un creux.",
+   "role": "routine",
+   "etape": "Étape 3 : expression t = (n+1/2)T et calcul du premier creux T/2"
+  },
+  {
+   "nom": "Élimination par analyse physique",
+   "description": "Comparer les propositions avec le comportement attendu (sommets aux multiples de T, creux aux demi-périodes impaires) pour écarter les formules incohérentes.",
+   "role": "routine",
+   "etape": "Étape 4 : rejet de A, B et C"
+  }
+ ],
+ "prerequis": [
+  "Mouvement sinusoïdal",
+  "Période et amplitude",
+  "Fonction cosinus et ses valeurs remarquables",
+  "Ondes progressives et houle"
+ ],
+ "piege": "Confondre la demi-période avec la période entière, ou oublier que le creux est décalé d'une demi-période par rapport au sommet (B semble plausible mais mélange sommets et creux).",
+ "_jetons_sortie": 696
+}

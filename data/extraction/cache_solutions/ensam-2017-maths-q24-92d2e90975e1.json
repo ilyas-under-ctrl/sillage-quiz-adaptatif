@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Réduction modulo 10.** Le chiffre des unités d'un entier est son reste dans la division par $10$. Comme $2017 = 201\\times 10 + 7$, on a $2017 \\equiv 7 \\pmod{10}$. Donc $2017^{2016} \\equiv 7^{2016} \\pmod{10}$.\n\n**Étape 2 — Puissances successives de 7 modulo 10.**\n$$7^1 \\equiv 7,\\quad 7^2 = 49 \\equiv 9,\\quad 7^3 \\equiv 9\\times 7 = 63 \\equiv 3,\\quad 7^4 \\equiv 3\\times 7 = 21 \\equiv 1 \\pmod{10}.$$\nLes chiffres des unités se répètent donc avec une période de $4$.\n\n**Étape 3 — Division euclidienne de l'exposant par 4.** On a $2016 = 4\\times 504$ : le reste est $0$.\n\n**Étape 4 — Conclusion.**\n$$7^{2016} = \\left(7^4\\right)^{504} \\equiv 1^{504} = 1 \\pmod{10}.$$\nLe chiffre des unités de $2017^{2016}$ est donc $u = 1$.",
+ "option": null,
+ "reponse": "1",
+ "valeur_numerique": 1,
+ "confiance": 0.99,
+ "_jetons_sortie": 565
+}

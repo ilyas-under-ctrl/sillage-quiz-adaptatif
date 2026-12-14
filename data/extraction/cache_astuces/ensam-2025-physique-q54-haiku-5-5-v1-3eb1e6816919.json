@@ -1,0 +1,33 @@
+{
+ "type_exercice": "Identification d'une réaction nucléaire par les lois de Soddy",
+ "astuces": [
+  {
+   "nom": "Lois de conservation de Soddy",
+   "description": "Dans une réaction nucléaire, la somme des nombres de masse et la somme des nombres de charge se conservent entre les réactifs et les produits, ce qui permet de déterminer une particule inconnue.",
+   "role": "cle",
+   "etape": "Détermination de Z et A de la particule X (ici le neutron, n = 3)"
+  },
+  {
+   "nom": "Reconnaissance du type de réaction",
+   "description": "Associer la nature de la transformation (fission d'un noyau lourd, fusion de noyaux légers, radioactivité spontanée) à l'équation écrite, en repérant les nombres de masse des réactifs et produits.",
+   "role": "routine",
+   "etape": "Identification de la fission à partir de l'uranium 235 scindé en deux noyaux plus légers"
+  },
+  {
+   "nom": "Élimination par exclusion des types",
+   "description": "Écarter les propositions incompatibles en vérifiant la présence ou l'absence de particules caractéristiques (électron émis ou capturé) et le sens de la transformation (fusion ou fission).",
+   "role": "routine",
+   "etape": "Rejet de la fusion, de la désintégration bêta moins et de la capture électronique"
+  }
+ ],
+ "prerequis": [
+  "Équation de réaction nucléaire",
+  "Lois de conservation de Soddy",
+  "Fission nucléaire",
+  "Fusion nucléaire",
+  "Radioactivité bêta moins",
+  "Capture électronique"
+ ],
+ "piege": "Ne pas confondre fission (noyau lourd scindé, neutrons émis) et fusion (noyaux légers réunis), ni désintégration bêta moins et capture électronique qui mettent en jeu des électrons.",
+ "_jetons_sortie": 614
+}

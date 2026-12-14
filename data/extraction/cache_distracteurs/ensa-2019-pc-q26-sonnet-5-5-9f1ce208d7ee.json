@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "A cru que les deux ressorts portent la même charge totale",
+   "categorie": "raisonnement",
+   "retour": "Tu as appliqué la charge totale aux deux ressorts. Isole séparément chaque masse : le ressort du bas ne retient que $M_2$, alors que celui du haut retient tout ce qui est suspendu en dessous de lui.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Ressort du bas jugé non étiré, tension oubliée",
+   "categorie": "notion",
+   "retour": "Un ressort qui retient une masse est tendu, donc il s'allonge. Applique l'équilibre de $M_2$ : son poids est compensé par la tension $k\\,\\Delta\\ell_2$ du ressort du bas.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Chaque ressort supposé ne porter qu'une seule masse",
+   "categorie": "raisonnement",
+   "retour": "Tu as compté un poids $M g$ pour chaque ressort. Le ressort du haut supporte à la fois $M_1$ et, via le ressort du bas, $M_2$ : isole le système {$M_1$, ressort, $M_2$} pour le voir.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 428
+}

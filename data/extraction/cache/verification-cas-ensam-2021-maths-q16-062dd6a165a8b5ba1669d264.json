@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nt = symbols('t', positive=True)\nx = t**2\nexpr = sqrt(x + sqrt(x + t)) - t\nL = limit(expr, t, oo)\nreponse = L\nif simplify(L - 1/(sqrt(2)+1)) == 0:\n    option = 0\nelif simplify(L - 1/(sqrt(3)+1)) == 0:\n    option = 1\nelif simplify(L - Rational(1, 2)) == 0:\n    option = 2\nelif L == oo:\n    option = 3\nelse:\n    option = 4\n",
+ "remarque": "Substitution x=t^2 puis limite en t->+oo ; la limite attendue est 1/2 (option 2)."
+}

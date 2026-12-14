@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Limite d'une intégrale à paramètre par encadrement",
+ "astuces": [
+  {
+   "nom": "Majoration par écart à la limite",
+   "description": "Écrire la différence entre l'intégrande et sa limite supposée, la simplifier algébriquement, puis la majorer par une fonction intégrable indépendante du paramètre tendant vers 0.",
+   "role": "cle",
+   "etape": "Étape 1 : majoration de 1 - 1/(1+t^n)^2 par 2t^n + t^{2n}"
+  },
+  {
+   "nom": "Intégration d'un encadrement",
+   "description": "Intégrer l'inégalité de part et d'autre sur l'intervalle d'intégration pour transférer la majoration à l'intégrale, en utilisant la monotonie de l'intégrale.",
+   "role": "routine",
+   "etape": "Étape 2 : intégration de 0 à 1 et calcul des intégrales de t^n et t^{2n}"
+  },
+  {
+   "nom": "Théorème des gendarmes",
+   "description": "Si une quantité positive est majorée par une suite tendant vers 0, alors elle tend vers 0, ce qui donne la limite de la suite d'origine.",
+   "role": "routine",
+   "etape": "Étape 3 : passage à la limite dans l'encadrement de 1 - I_n"
+  },
+  {
+   "nom": "Bornes par positivité de l'intégrale",
+   "description": "Utiliser la positivité de l'intégrande pour borner la suite entre 0 et une constante, afin d'éliminer les propositions impossibles.",
+   "role": "routine",
+   "etape": "Options écartées : 0 < I_n <= 1 exclut 2 et +infini"
+  }
+ ],
+ "prerequis": [
+  "Intégrale définie et monotonie de l'intégrale",
+  "Limite de t^n sur [0,1[",
+  "Calcul de primitives de puissances",
+  "Théorème des gendarmes",
+  "Limite d'une suite de type 1/n"
+ ],
+ "piege": "Confondre la limite de l'intégrande en un point isolé (t=1, valeur 1/4) avec la limite de l'intégrale, qui ne dépend pas d'un point isolé.",
+ "_jetons_sortie": 721
+}

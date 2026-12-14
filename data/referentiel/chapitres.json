@@ -1,0 +1,311 @@
+{
+  "_note": "Chapitres du programme de 2e année du baccalauréat marocain (Sciences Mathématiques et Sciences Physiques). Liste à vérifier contre le programme officiel. 'filieres' indique les filières concernées : SM = Sciences Mathématiques, PC = Sciences Physiques. Les chapitres marqués 'ajout' ont été ajoutés pendant l'extraction des annales pour des questions hors des chapitres du programme de 2e année ; à valider.",
+  "matieres": {
+    "mathematiques": [
+      {
+        "id": "M01",
+        "nom": "Limites et continuité",
+        "filieres": [
+          "SM",
+          "PC"
+        ]
+      },
+      {
+        "id": "M02",
+        "nom": "Dérivation et étude de fonctions",
+        "filieres": [
+          "SM",
+          "PC"
+        ]
+      },
+      {
+        "id": "M03",
+        "nom": "Fonctions réciproques (racine n-ième, arctangente)",
+        "filieres": [
+          "SM",
+          "PC"
+        ]
+      },
+      {
+        "id": "M04",
+        "nom": "Suites numériques",
+        "filieres": [
+          "SM",
+          "PC"
+        ]
+      },
+      {
+        "id": "M05",
+        "nom": "Fonctions logarithmes",
+        "filieres": [
+          "SM",
+          "PC"
+        ]
+      },
+      {
+        "id": "M06",
+        "nom": "Fonctions exponentielles",
+        "filieres": [
+          "SM",
+          "PC"
+        ]
+      },
+      {
+        "id": "M07",
+        "nom": "Calcul intégral",
+        "filieres": [
+          "SM",
+          "PC"
+        ]
+      },
+      {
+        "id": "M08",
+        "nom": "Équations différentielles",
+        "filieres": [
+          "SM",
+          "PC"
+        ]
+      },
+      {
+        "id": "M09",
+        "nom": "Nombres complexes",
+        "filieres": [
+          "SM",
+          "PC"
+        ]
+      },
+      {
+        "id": "M10",
+        "nom": "Géométrie dans l'espace",
+        "filieres": [
+          "SM",
+          "PC"
+        ]
+      },
+      {
+        "id": "M11",
+        "nom": "Dénombrement et probabilités",
+        "filieres": [
+          "SM",
+          "PC"
+        ]
+      },
+      {
+        "id": "M12",
+        "nom": "Arithmétique",
+        "filieres": [
+          "SM"
+        ]
+      },
+      {
+        "id": "M13",
+        "nom": "Structures algébriques",
+        "filieres": [
+          "SM"
+        ]
+      },
+      {
+        "id": "M14",
+        "nom": "Logique et raisonnement",
+        "filieres": [
+          "SM",
+          "PC"
+        ],
+        "ajout": "extraction 2026-11-25, à valider"
+      },
+      {
+        "id": "M15",
+        "nom": "Algèbre et calcul (polynômes, équations, sommes, trigonométrie)",
+        "filieres": [
+          "SM",
+          "PC"
+        ],
+        "ajout": "extraction 2026-11-25, à valider"
+      },
+      {
+        "id": "M16",
+        "nom": "Géométrie plane et calcul vectoriel",
+        "filieres": [
+          "SM",
+          "PC"
+        ],
+        "ajout": "extraction 2026-11-25, à valider"
+      }
+    ],
+    "physique": [
+      {
+        "id": "P01",
+        "nom": "Ondes mécaniques progressives et périodiques",
+        "filieres": [
+          "SM",
+          "PC"
+        ]
+      },
+      {
+        "id": "P02",
+        "nom": "Ondes lumineuses (diffraction, dispersion)",
+        "filieres": [
+          "SM",
+          "PC"
+        ]
+      },
+      {
+        "id": "P03",
+        "nom": "Décroissance radioactive",
+        "filieres": [
+          "SM",
+          "PC"
+        ]
+      },
+      {
+        "id": "P04",
+        "nom": "Noyaux, masse et énergie",
+        "filieres": [
+          "SM",
+          "PC"
+        ]
+      },
+      {
+        "id": "P05",
+        "nom": "Dipôle RC",
+        "filieres": [
+          "SM",
+          "PC"
+        ]
+      },
+      {
+        "id": "P06",
+        "nom": "Dipôle RL",
+        "filieres": [
+          "SM",
+          "PC"
+        ]
+      },
+      {
+        "id": "P07",
+        "nom": "Circuit RLC (oscillations libres et forcées)",
+        "filieres": [
+          "SM",
+          "PC"
+        ]
+      },
+      {
+        "id": "P08",
+        "nom": "Ondes électromagnétiques et modulation",
+        "filieres": [
+          "SM",
+          "PC"
+        ]
+      },
+      {
+        "id": "P09",
+        "nom": "Lois de Newton et mouvements (chute, projectile, plan incliné)",
+        "filieres": [
+          "SM",
+          "PC"
+        ]
+      },
+      {
+        "id": "P10",
+        "nom": "Mouvement des satellites et des planètes",
+        "filieres": [
+          "SM",
+          "PC"
+        ]
+      },
+      {
+        "id": "P11",
+        "nom": "Systèmes mécaniques oscillants",
+        "filieres": [
+          "SM",
+          "PC"
+        ]
+      },
+      {
+        "id": "P12",
+        "nom": "Aspects énergétiques des mouvements",
+        "filieres": [
+          "SM",
+          "PC"
+        ]
+      },
+      {
+        "id": "P13",
+        "nom": "Électricité générale (lois des circuits, puissance)",
+        "filieres": [
+          "SM",
+          "PC"
+        ],
+        "ajout": "extraction 2026-11-25, à valider"
+      },
+      {
+        "id": "P14",
+        "nom": "Champ magnétique et particules chargées",
+        "filieres": [
+          "SM",
+          "PC"
+        ],
+        "ajout": "extraction 2026-11-25, à valider"
+      }
+    ],
+    "chimie": [
+      {
+        "id": "C01",
+        "nom": "Cinétique chimique",
+        "filieres": [
+          "SM",
+          "PC"
+        ]
+      },
+      {
+        "id": "C02",
+        "nom": "Transformations non totales et équilibres",
+        "filieres": [
+          "SM",
+          "PC"
+        ]
+      },
+      {
+        "id": "C03",
+        "nom": "Réactions acido-basiques, pH et titrages",
+        "filieres": [
+          "SM",
+          "PC"
+        ]
+      },
+      {
+        "id": "C04",
+        "nom": "Évolution spontanée et piles",
+        "filieres": [
+          "SM",
+          "PC"
+        ]
+      },
+      {
+        "id": "C05",
+        "nom": "Électrolyse",
+        "filieres": [
+          "SM",
+          "PC"
+        ]
+      },
+      {
+        "id": "C06",
+        "nom": "Estérification, hydrolyse et contrôle des réactions",
+        "filieres": [
+          "SM",
+          "PC"
+        ]
+      },
+      {
+        "id": "C07",
+        "nom": "Chimie organique (nomenclature, groupes caractéristiques)",
+        "filieres": [
+          "SM",
+          "PC"
+        ],
+        "ajout": "extraction 2026-11-25, à valider"
+      }
+    ]
+  }
+}

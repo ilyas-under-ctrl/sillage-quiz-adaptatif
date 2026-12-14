@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Projectile sans frottement : instant et hauteur d'interception à une abscisse donnée",
+ "astuces": [
+  {
+   "nom": "Équations horaires par Newton",
+   "description": "Appliquer la deuxième loi de Newton à un projectile soumis à son seul poids pour en déduire x(t) et y(t) dans un repère choisi.",
+   "role": "routine",
+   "etape": "Mise en équations du mouvement dans le repère (O, x, y)"
+  },
+  {
+   "nom": "Décomposition de la vitesse initiale",
+   "description": "Projeter la vitesse initiale inclinée sur les axes horizontal et vertical à l'aide de l'angle qu'elle fait avec l'horizontale.",
+   "role": "routine",
+   "etape": "Calcul de V0 cos α et V0 sin α"
+  },
+  {
+   "nom": "Instant par abscisse imposée",
+   "description": "Déterminer l'instant où le projectile atteint une abscisse donnée en résolvant x(t) = x_cible, la composante horizontale étant uniforme.",
+   "role": "cle",
+   "etape": "Calcul de t2 = x2 / (V0 cos α)"
+  },
+  {
+   "nom": "Équation cartésienne de la trajectoire",
+   "description": "Éliminer le temps entre x(t) et y(t) pour obtenir y en fonction de x, ce qui permet de lire directement la hauteur à une abscisse donnée.",
+   "role": "cle",
+   "etape": "Calcul de la hauteur h2 à x = 12 m"
+  },
+  {
+   "nom": "Vérification par cohérence de l'abscisse",
+   "description": "Contrôler qu'une durée ou une hauteur trouvée correspond bien à la position réelle du point étudié, en recalculant l'abscisse atteinte à cet instant.",
+   "role": "routine",
+   "etape": "Écarter les options A et D (t2 correspondant à 6 m, avant le filet)"
+  }
+ ],
+ "prerequis": [
+  "Deuxième loi de Newton",
+  "Mouvement uniformément accéléré (chute libre)",
+  "Mouvement de projectile",
+  "Équation de la trajectoire",
+  "Décomposition vectorielle",
+  "Fonctions trigonométriques"
+ ],
+ "piege": "Oublier que l'abscisse de réception est 12 m (filet à 10 m plus 2 m), et non 10 m ou 2 m, ce qui fausse à la fois l'instant et la hauteur.",
+ "_jetons_sortie": 807
+}

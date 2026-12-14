@@ -1,0 +1,11 @@
+{
+ "options": {
+  "A": {
+   "retour": "Tu as confondu suite arithmétique (différence $v_{n+1}-v_n$ constante) et suite géométrique (rapport $\\frac{v_{n+1}}{v_n}$ constant). Exprime $v_{n+1}$ en fonction de $v_n$, puis teste proprement chacune des deux définitions."
+  },
+  "D": {
+   "retour": "Ton doute sur la racine est légitime, mais le logarithme impose $u_n>0$, ce qui lève toute ambiguïté de signe pour $u_{n+1}$. Pars de cette expression de $u_{n+1}$ et simplifie $v_{n+1}$ avec les propriétés du logarithme avant de conclure qu'aucune réponse ne convient."
+  }
+ },
+ "_jetons_sortie": 268
+}

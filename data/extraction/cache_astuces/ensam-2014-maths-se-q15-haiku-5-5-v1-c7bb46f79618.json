@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Équation exponentielle à bases différentes, résolution par monotonie",
+ "astuces": [
+  {
+   "nom": "Division par une puissance",
+   "description": "Diviser les deux membres d'une équation exponentielle par la plus grande puissance pour ramener les bases à des nombres inférieurs à 1 et faire apparaître une fonction de référence.",
+   "role": "cle",
+   "etape": "Étape 1 : division par 5^x pour obtenir (3/5)^x + (4/5)^x = 1"
+  },
+  {
+   "nom": "Dérivée d'une exponentielle de base quelconque",
+   "description": "Écrire a^x = e^{x ln a} pour dériver une fonction exponentielle de base quelconque et en déduire son sens de variation selon le signe de ln a.",
+   "role": "routine",
+   "etape": "Étape 2 : calcul de f'(x) et signe de ln(3/5), ln(4/5)"
+  },
+  {
+   "nom": "Unicité par stricte monotonie",
+   "description": "Une fonction strictement monotone est injective, donc toute équation f(x) = c admet au plus une solution ; il suffit alors d'en exhiber une.",
+   "role": "cle",
+   "etape": "Étape 3 : unicité de la solution grâce à la décroissance stricte de f"
+  },
+  {
+   "nom": "Recherche d'une solution évidente",
+   "description": "Tester des valeurs entières simples (souvent liées à des triplets remarquables comme les nombres pythagoriciens) pour trouver une solution évidente d'une équation transcendante.",
+   "role": "routine",
+   "etape": "Étape 4 : vérification que f(2) = 1"
+  }
+ ],
+ "prerequis": [
+  "Puissances et exponentielle de base quelconque",
+  "Logarithme népérien et ses propriétés",
+  "Dérivation des fonctions composées",
+  "Sens de variation et injectivité",
+  "Triplets pythagoriciens"
+ ],
+ "piege": "Vouloir résoudre l'équation directement par passage au logarithme, ce qui ne donne pas de forme exploitable : il faut d'abord ramener à une fonction monotone et conclure par unicité.",
+ "_jetons_sortie": 710
+}

@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx,y,b=symbols('x y b', real=True)\nexpr = expand((x**2+y**2) - 4*(x*(x-b)+y*y))\n# divise par -3 pour obtenir la forme x^2+y^2+Dx+Ey+F\ne = expand(expr/(-3))\nD = e.coeff(x,1)\nE = e.coeff(y,1)\nF = e.subs({x:0,y:0})\nr2 = simplify((D/2)**2+(E/2)**2-F)\n# r2 > 0 pour b non nul : cercle\noption = 1 if r2 == (2*b/3)**2 else 0\nreponse = option",
+ "remarque": "Dans un repère d'origine A, l'équation se ramène à x²+y²-(4b/3)x=0, un cercle de centre (2b/3,0) et de rayon 2|b|/3."
+}

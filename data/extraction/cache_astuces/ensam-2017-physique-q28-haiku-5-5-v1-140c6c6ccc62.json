@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Circuit RL série en régime permanent, résistance interne d'une bobine",
+ "astuces": [
+  {
+   "nom": "Bobine en régime permanent",
+   "description": "En régime permanent continu, le courant est constant, donc la dérivée du courant est nulle et la bobine se comporte comme une simple résistance.",
+   "role": "cle",
+   "etape": "étape 1 : annulation de di/dt et réduction de u_L à r·I"
+  },
+  {
+   "nom": "Loi d'Ohm aux bornes d'un conducteur",
+   "description": "La tension aux bornes d'un conducteur ohmique est le produit de sa résistance par le courant qui le traverse, ce qui permet de relier une tension mesurée à l'intensité.",
+   "role": "routine",
+   "etape": "étape 2 : calcul de I_0' à partir de U_0' et R'"
+  },
+  {
+   "nom": "Loi d'additivité des tensions",
+   "description": "Dans un circuit série, la somme des tensions aux bornes des dipôles est égale à la f.é.m. du générateur ; un ampèremètre idéal n'introduit pas de chute de tension.",
+   "role": "cle",
+   "etape": "étape 3 : écriture E = (R' + r) I_0'"
+  },
+  {
+   "nom": "Isolation d'une grandeur dans une équation",
+   "description": "Pour exprimer une résistance inconnue en fonction des grandeurs mesurées, on isole le terme recherché puis on factorise et simplifie les fractions.",
+   "role": "routine",
+   "etape": "étape 4 : passage de E/I_0' - R' à la forme factorisée"
+  },
+  {
+   "nom": "Vérification de cohérence physique",
+   "description": "On contrôle le signe et l'ordre de grandeur du résultat, et on repère les erreurs de signe ou de grandeur dans les propositions.",
+   "role": "routine",
+   "etape": "étape 5 : contrôle r > 0 et élimination des options fausses"
+  }
+ ],
+ "prerequis": [
+  "Dipôle RL",
+  "Régime permanent continu",
+  "Loi d'Ohm",
+  "Loi d'additivité des tensions",
+  "Circuit série",
+  "Résistance interne d'une bobine"
+ ],
+ "piege": "Confondre la tension U_0 (ou la tension aux bornes de la bobine) avec U_0' et commettre une erreur de signe dans la loi des tensions, ce qui donne une résistance négative.",
+ "_jetons_sortie": 800
+}

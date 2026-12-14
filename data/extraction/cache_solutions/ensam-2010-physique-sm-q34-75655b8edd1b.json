@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Loi statistique de la désintégration.** Pendant une courte durée $dt$, le nombre de noyaux qui se désintègrent est proportionnel :\n- au nombre $N$ de noyaux présents ;\n- à la durée $dt$.\n\nLe coefficient de proportionnalité est la constante radioactive $\\lambda$. Le nombre de désintégrations vaut donc $\\lambda N\\,dt$.\n\n**Étape 2 – Signe de $dN$.** Chaque désintégration fait disparaître un noyau de cobalt 60. $N$ diminue donc et la variation $dN$ est négative :\n$$dN = -\\lambda N\\,dt$$\n\n**Étape 3 – Forme équivalente.** On peut aussi écrire\n$$\\frac{dN}{dt} + \\lambda N = 0.$$\nSa solution est $N(t)=N_0\\,e^{-\\lambda t}$.\n\n**Remarque.** Ici $\\lambda = 4\\times10^{-9}\\ \\mathrm{s^{-1}}$ : chaque seconde, une fraction $4\\times10^{-9}$ des noyaux présents se désintègre.\n\n**Piège à éviter :** oublier le signe moins. Le nombre de désintégrations est $-dN>0$, alors que $dN<0$.",
+ "option": null,
+ "reponse": "dN=-\\lambda N\\,dt",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 536
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Amplitude.** (S) est écarté de $5\\ \\mathrm{cm}$ de sa position d'équilibre, puis lâché sans vitesse initiale. Les frottements sont négligés, donc l'oscillation n'est pas amortie. Le point de lâcher est un point de vitesse nulle, c'est-à-dire une élongation extrême : $z_m=5\\ \\mathrm{cm}$.\n\n**Étape 2 – Position à $t=0$.** À $t=0$, (S) passe par l'équilibre, donc $z(0)=z_m\\cos\\varphi=0$, d'où $\\varphi=\\pm\\pi/2$.\n\n**Étape 3 – Sens du mouvement à $t=0$.** La vitesse s'écrit $\\dot z(t)=-z_m\\omega\\sin(\\omega t+\\varphi)$. L'axe $z$ est orienté vers le bas et (S) monte à $t=0$, donc $\\dot z(0)<0$. Comme $z_m\\omega>0$, il faut $\\sin\\varphi>0$, d'où $\\varphi=\\pi/2$.\n\n**Étape 4 – Conclusion.** $z(t)=5\\cos(\\omega t+\\pi/2)$ (en cm).\n\n**Pourquoi écarter les autres options :** A et D sont des pièges de signe. $\\varphi=-\\pi/2$ et $\\varphi=3\\pi/2$ sont équivalents à $2\\pi$ près et donnent $\\dot z(0)>0$, donc un passage vers le bas. C donne $z(0)\\neq0$, ce qui contredit le passage par l'équilibre.\n\n**Réponse : B**",
+ "option": 1,
+ "reponse": "z_m=5\\ \\mathrm{cm},\\ \\varphi=\\frac{\\pi}{2}",
+ "valeur_numerique": null,
+ "confiance": 0.92,
+ "_jetons_sortie": 1508
+}

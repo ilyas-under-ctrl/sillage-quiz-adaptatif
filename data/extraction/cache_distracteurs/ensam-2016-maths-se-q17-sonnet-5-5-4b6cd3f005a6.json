@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Racine 3 remplacée par 2 ; valeurs propres mal factorisées",
+   "categorie": "calcul",
+   "retour": "Tu as trouvé $-1$ mais ta seconde valeur est fausse. Refais la factorisation de $\\lambda^3-\\lambda^2-5\\lambda-3$ après avoir mis $(\\lambda+1)$ en facteur, puis vérifie ta racine en la remplaçant dans le polynôme.",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "Racine double -1 vue, racine 3 oubliée",
+   "categorie": "raisonnement",
+   "retour": "Tu as bien repéré $-1$, mais ton polynôme caractéristique a une autre racine. Après avoir factorisé par $(\\lambda+1)$, résous complètement le quotient du second degré.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Signe de la racine 3 inversé en -3",
+   "categorie": "signe",
+   "retour": "Tu as la bonne racine double $-1$, mais l'autre racine a un signe erroné. Après factorisation, $\\lambda^2-2\\lambda-3=0$ se résout avec $\\Delta$ ; vérifie ta valeur en l'injectant dans le polynôme caractéristique.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 462
+}

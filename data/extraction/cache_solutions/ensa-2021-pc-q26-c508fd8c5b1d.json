@@ -1,0 +1,8 @@
+{
+ "solution": "**1. Loi d'additivité des tensions.** Dans la maille LC, la bobine est idéale (résistance interne $r=0$). On a donc :\n$$u_C + u_L = 0 \\quad\\text{avec}\\quad u_L = L\\frac{di}{dt}.$$\n\n**2. Relation entre $i$ et la tension du condensateur.** Avec l'orientation choisie, $i=\\frac{dq}{dt}$ et $q=C\\,u_C$. On en déduit :\n$$\\frac{du_C}{dt}=\\frac{i}{C}.$$\n\n**3. Dérivation de la loi des mailles par rapport au temps :**\n$$\\frac{du_C}{dt}+L\\frac{d^2i}{dt^2}=0 \\;\\Rightarrow\\; \\frac{i}{C}+L\\frac{d^2i}{dt^2}=0.$$\n\n**4. Équation différentielle.** On divise par $L$ :\n$$\\frac{d^2i}{dt^2}+\\frac{1}{LC}\\,i=0.$$\nC'est l'équation d'un oscillateur harmonique de pulsation propre $\\omega_0=\\frac{1}{\\sqrt{LC}}$. Elle est cohérente avec la sinusoïde d'amplitude constante de la figure.\n\n**5. Élimination des autres options.**\n- Options 0 et 1 : le signe « $-$ » donnerait des solutions exponentielles, non oscillantes. De plus, l'option 0 n'est pas homogène.\n- Option 3 : $\\frac{L}{C}$ n'a pas la dimension de l'inverse d'un temps au carré ($\\mathrm{s^{-2}}$).\n\n**Réponse : option 2.**",
+ "option": 2,
+ "reponse": "\\frac{d^2i(t)}{dt^2}+\\frac{1}{LC}i(t)=0",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 710
+}

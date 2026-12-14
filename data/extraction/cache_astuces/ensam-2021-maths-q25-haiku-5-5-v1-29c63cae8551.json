@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Limite en un point, forme indéterminée 0×∞ avec tangente",
+ "astuces": [
+  {
+   "nom": "Changement d'angle complémentaire",
+   "description": "Pour une tangente tendant vers l'infini, poser u comme écart à π/2 et utiliser tan(π/2 − u) = 1/tan u pour ramener le calcul à une limite en 0.",
+   "role": "cle",
+   "etape": "Étape 2 : passage à u = π/2 − π/(2x) et réécriture de la tangente"
+  },
+  {
+   "nom": "Limite usuelle tan u / u",
+   "description": "Reconnaître et utiliser la limite fondamentale lim tan(u)/u = 1 quand u tend vers 0 pour lever une indétermination.",
+   "role": "cle",
+   "etape": "Étape 4 : passage à la limite de u/tan u"
+  },
+  {
+   "nom": "Réécriture par multiplication et division",
+   "description": "Multiplier et diviser par une quantité qui fait apparaître une limite usuelle, en exprimant la variable x en fonction de la nouvelle variable.",
+   "role": "routine",
+   "etape": "Étape 3 : écriture de x − 1 = 2xu/π pour faire apparaître u/tan u"
+  },
+  {
+   "nom": "Approximation numérique d'une constante",
+   "description": "Calculer la valeur décimale d'une constante connue (par exemple 2/π) et l'arrondir à la précision demandée.",
+   "role": "routine",
+   "etape": "Étape 5 : calcul de 2/π et arrondi à 10^-4"
+  }
+ ],
+ "prerequis": [
+  "Limites usuelles",
+  "Forme indéterminée",
+  "Fonctions trigonométriques et identités de complément",
+  "Limite fondamentale de tan u / u",
+  "Arrondis et approximations numériques"
+ ],
+ "piege": "Ne pas oublier le facteur 2x/π lors du changement de variable : remplacer x − 1 par u seul donne une valeur fausse, et l'arrondi de 2/π ≈ 0,636620 doit être correctement fait pour distinguer 0,6366 de 0,6367.",
+ "_jetons_sortie": 709
+}

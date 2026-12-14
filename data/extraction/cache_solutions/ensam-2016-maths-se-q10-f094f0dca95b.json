@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : vérification directe de la condition initiale.**\nEn $x=0$ on a $\\tan 0=0$. L'équation impose donc $y(0)\\ln y(0)=0$. Avec $y(0)=\\pi$, cela donne $\\pi\\ln\\pi=0$, ce qui est faux car $\\ln\\pi\\neq 0$.\nLe problème posé n'a donc aucune solution.\n\n**Étape 2 : résolution générale, pour confirmer.**\nOn suppose $y>0$ (pour que $\\ln y$ existe) et $y\\neq 1$ (sinon $\\ln y=0$). Sur un intervalle où $\\sin x\\neq 0$, on sépare les variables :\n$$\\frac{y'}{y\\ln y}=\\frac{\\cos x}{\\sin x}.$$\n\n**Étape 3 : intégration.**\nUne primitive de $\\dfrac{y'}{y\\ln y}$ est $\\ln|\\ln y|$, et une primitive de $\\dfrac{\\cos x}{\\sin x}$ est $\\ln|\\sin x|$. On obtient donc $\\ln y=k\\sin x$ avec $k\\in\\mathbb{R}$. La solution constante $y=1$ correspond au cas $k=0$.\nLes solutions générales sont donc :\n$$y(x)=e^{k\\sin x}.$$\n\n**Étape 4 : conséquence en $x=0$.**\nToutes ces solutions vérifient $y(0)=e^{0}=1$. Aucune ne peut vérifier $y(0)=\\pi$, ce qui confirme l'étape 1.\n\n**Étape 5 : énoncé probablement mal recopié.**\nLa condition voulue est vraisemblablement $y(\\pi/2)=\\pi$. On aurait alors $e^{k}=\\pi$, soit $k=\\ln\\pi$, d'où :\n$$y(x)=e^{\\ln\\pi\\,\\sin x}=\\pi^{\\sin x}.$$\n\n**Conclusion :** avec la condition $y(0)=\\pi$ telle qu'elle est écrite, il n'y a pas de solution. Si la condition était $y(\\pi/2)=\\pi$, la réponse serait $y=\\pi^{\\sin x}$.",
+ "option": null,
+ "reponse": "\\text{Aucune solution (toute solution vérifie } y(0)=1\\text{) ; si la condition était } y(\\pi/2)=\\pi : y=\\pi^{\\sin x}",
+ "valeur_numerique": null,
+ "confiance": 0.5,
+ "_jetons_sortie": 1594
+}

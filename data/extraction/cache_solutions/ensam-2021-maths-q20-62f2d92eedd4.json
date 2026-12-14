@@ -1,0 +1,8 @@
+{
+ "solution": "On pose $F(x)=\\int_0^x e^{t^2}dt$ (avec $F(x)>0$ pour $x>0$) et l'on étudie $\\dfrac{\\ln F(x)}{x^2}$, puisque $F(x)^{1/x^2}=\\exp\\left(\\dfrac{\\ln F(x)}{x^2}\\right)$.\n\n**Majoration.** Sur $[0,x]$, on a $e^{t^2}\\le e^{x^2}$, donc $F(x)\\le x\\,e^{x^2}$.\nAinsi $\\dfrac{\\ln F(x)}{x^2}\\le 1+\\dfrac{\\ln x}{x^2}$.\n\n**Minoration** (pour $x\\ge 1$). La fonction intégrée est positive. On restreint donc l'intégrale à $[x-\\tfrac1x,\\,x]\\subset[0,x]$. Sur cet intervalle, $e^{t^2}\\ge e^{(x-1/x)^2}$. D'où\n$$F(x)\\ge \\frac1x\\,e^{(x-1/x)^2}=\\frac1x\\,e^{x^2-2+1/x^2}.$$\nAinsi $\\dfrac{\\ln F(x)}{x^2}\\ge 1-\\dfrac{2}{x^2}+\\dfrac{1}{x^4}-\\dfrac{\\ln x}{x^2}$.\n\n**Encadrement.** Par croissances comparées, $\\dfrac{\\ln x}{x^2}\\to 0$. Les deux bornes tendent donc vers $1$. Par le théorème des gendarmes, $\\dfrac{\\ln F(x)}{x^2}\\to 1$.\n\n**Conclusion.** Par continuité de l'exponentielle, la limite vaut $e^1=e$.\n\nRéponse : **B**.\n\nPiège : on pourrait croire que la puissance $\\frac1{x^2}\\to0$ donne $1$ (option A). Mais l'intégrale croît comme $\\dfrac{e^{x^2}}{2x}$, ce qui compense exactement l'exposant.",
+ "option": 1,
+ "reponse": "e",
+ "valeur_numerique": 2.718281828,
+ "confiance": 0.97,
+ "_jetons_sortie": 1053
+}

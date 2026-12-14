@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Base tend vers 1, donc 1^∞ conclu égal à 1",
+   "categorie": "raisonnement",
+   "retour": "Une base qui tend vers $1$ ne donne pas forcément $1$ : $1^{\\infty}$ est une forme indéterminée. Passe en écriture exponentielle $e^{(x+2)\\ln(\\cdot)}$ et étudie la limite de l'exposant.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Exposant mal calculé, limite de l'exposant prise égale à 1/2",
+   "categorie": "calcul",
+   "retour": "Ta limite de l'exposant est fausse. Écris $\\frac{x-1}{x+3}=1-\\frac{4}{x+3}$ puis utilise $\\ln(1-u)\\sim -u$ avec $u=\\frac{4}{x+3}$ et refais le produit avec $x+2$.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Base <1 supposée donner une puissance tendant vers 0",
+   "categorie": "raisonnement",
+   "retour": "Une base inférieure à $1$ ne suffit pas à conclure $0$ : ici elle tend vers $1$, et l'exposant tend vers l'infini. C'est une forme indéterminée ; étudie $(x+2)\\ln\\left(1-\\frac{4}{x+3}\\right)$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 499
+}

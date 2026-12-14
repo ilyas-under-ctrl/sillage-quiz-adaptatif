@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = Symbol('x')\nreponse = limit(exp(x)*sin(exp(-x)), x, oo)\noption = 1 if reponse == 1 else (0 if reponse == 0 else (2 if reponse == -1 else 3))",
+ "remarque": "En posant t = e^{-x} → 0, on obtient sin(t)/t → 1, donc la limite vaut 1 (option 1)."
+}

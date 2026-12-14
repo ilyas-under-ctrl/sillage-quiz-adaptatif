@@ -1,0 +1,8 @@
+{
+ "solution": "1. Le signal modulant est l'enveloppe du signal modulé, c'est-à-dire la courbe qui relie les sommets des oscillations rapides de la porteuse.\n2. Sur le chronogramme, l'amplitude est maximale (environ $1{,}5\\ \\mathrm{V}$) vers $t_1 \\approx 25\\ \\mu\\mathrm{s}$, puis de nouveau vers $t_2 \\approx 125\\ \\mu\\mathrm{s}$. Les minima de l'enveloppe, vers $75\\ \\mu\\mathrm{s}$ et $175\\ \\mu\\mathrm{s}$, sont eux aussi espacés de $100\\ \\mu\\mathrm{s}$.\n3. La période du signal modulant est donc l'intervalle entre deux maxima consécutifs de l'enveloppe :\n$$T_m = t_2 - t_1 \\approx 125 - 25 = 100\\ \\mu\\mathrm{s}.$$\n4. On en déduit sa fréquence :\n$$f_m = \\frac{1}{T_m} = \\frac{1}{100\\times10^{-6}\\ \\mathrm{s}} = 10^4\\ \\mathrm{Hz} = 10\\ \\mathrm{kHz}.$$\n5. Les options C et D ($200$ et $400\\ \\mathrm{kHz}$) sont des ordres de grandeur de porteuse, car on compte environ 20 oscillations rapides en $100\\ \\mu\\mathrm{s}$, soit environ $200\\ \\mathrm{kHz}$. L'option B ($20\\ \\mathrm{kHz}$) correspondrait à une période de $50\\ \\mu\\mathrm{s}$, c'est-à-dire à l'écart entre un maximum et un minimum de l'enveloppe, qui ne représente qu'une demi-période.\n\nRéponse : A.",
+ "option": 0,
+ "reponse": "f_m = 10\\ \\mathrm{kHz}",
+ "valeur_numerique": 10000,
+ "confiance": 0.92,
+ "_jetons_sortie": 859
+}

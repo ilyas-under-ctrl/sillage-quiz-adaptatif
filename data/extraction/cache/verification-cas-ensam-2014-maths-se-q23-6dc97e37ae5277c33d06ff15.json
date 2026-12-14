@@ -1,0 +1,4 @@
+{
+ "programme": "x = Symbol('x', real=True)\nf = log(x**2 + 1/x**2)\nd = simplify(diff(f, x))\ncrit = solve(numer(together(d)), x)\ncrit = [c for c in crit if c != 0]\nd2 = diff(f, x, 2)\nmins = 0\nmaxs = 0\nfor c in crit:\n    v = simplify(d2.subs(x, c))\n    if v > 0:\n        mins += 1\n    elif v < 0:\n        maxs += 1\nreponse = (maxs, mins)\nif maxs == 1 and mins == 0:\n    option = 0\nelif maxs == 2 and mins == 0:\n    option = 1\nelif mins == 1 and maxs == 0:\n    option = 2\nelif mins == 2 and maxs == 0:\n    option = 3\nelse:\n    option = None",
+ "remarque": "Minimum de x²+1/x² égal à 2 atteint en x=±1, donc deux minimums locaux (option 3)."
+}

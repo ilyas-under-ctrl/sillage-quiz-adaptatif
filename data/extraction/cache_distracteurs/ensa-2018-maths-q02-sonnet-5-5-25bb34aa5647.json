@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Prendre le quotient comme $n/n$ ou $\\sin^2 n/n$ qui tend vers 1",
+   "categorie": "raisonnement",
+   "retour": "Le numérateur n'a pas de limite, mais il est borné : tu ne peux pas le remplacer par $n$ ou par une constante non nulle. Encadre-le puis divise par $n$ et utilise le théorème des gendarmes.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Croire que le numérateur peut être négatif et tendre vers $-\\infty$",
+   "categorie": "raisonnement",
+   "retour": "Le numérateur peut être négatif, mais il reste compris entre deux constantes. Dividendes bornés et dénominateur $n\\to+\\infty$ ne donnent jamais une limite infinie : encadre $\\sin^2 n-\\cos^3 n$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Prendre la forme $\\frac{\\text{quelque chose}}{n}$ avec $n\\to+\\infty$ comme infinie",
+   "categorie": "raisonnement",
+   "retour": "Diviser une quantité bornée par $n$ qui tend vers $+\\infty$ ne peut pas donner $+\\infty$ : le dénominateur grandit, il écrase le numérateur. Encadre le numérateur par deux constantes.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 490
+}

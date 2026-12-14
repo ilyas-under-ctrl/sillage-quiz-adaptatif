@@ -1,0 +1,20 @@
+{
+ "options": {
+  "0": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "combien de singletons $X\\cap A$ sont possibles ?"
+  },
+  "1": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "une fois parmi $p$ puis encore avec un facteur $n$. ... il ne reste qu'un seul facteur pour le premier."
+  },
+  "3": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Multiplie par le nombre de singletons possibles dans $A$."
+  }
+ },
+ "_jetons_sortie": 178
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Loi des mailles.** Dans le circuit (a), la résistance et le condensateur sont en série avec le générateur. Pour $t>0$ :\n$$u_R+u_C=E.$$\n\n**Étape 2 — Régime permanent.** Lorsque $t\\to\\infty$, le condensateur est complètement chargé. Sa tension devient constante : $u_C\\to E$. Le courant vaut alors $i=C\\,\\dfrac{du_C}{dt}\\to 0$.\n\n**Étape 3 — Loi d'Ohm.** On en déduit $u_R=R\\,i\\to 0$.\n\n**Étape 4 — Vérification par l'expression exacte.** La solution de l'équation différentielle du circuit RC est $u_R(t)=E\\,e^{-t/(RC)}$, qui tend bien vers $0$ quand $t\\to\\infty$.\n\n**Pièges à éviter :**\n- La proposition B ($u_R=E$) correspond à l'instant $t=0^+$, pas au régime permanent : c'est la tension aux bornes du condensateur qui tend vers $E$.\n- Les propositions C ($E/2$) et D ($-E$) n'ont aucun sens physique ici.\n\n**Réponse : A**",
+ "option": 0,
+ "reponse": "u_R=0",
+ "valeur_numerique": 0,
+ "confiance": 0.98,
+ "_jetons_sortie": 503
+}

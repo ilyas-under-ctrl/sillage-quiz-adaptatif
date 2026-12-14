@@ -1,0 +1,28 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Confusion entre résistances et grandeurs de l'équation : g pris comme R3, h comme r",
+   "categorie": "raisonnement",
+   "plausible": false,
+   "retour": "Cette proposition ne découle d'aucune erreur courante de calcul. Refais la démarche pas à pas : écris $E = U_L + R_3 i$, puis $U_L = r i + L\\frac{di}{dt}$, et élimine $i$. Regarde la dimension de $g$ : il multiplie une dérivée par rapport au temps."
+  },
+  "2": {
+   "erreur": "Coefficients inversés : r devant la dérivée, L au second membre",
+   "categorie": "formule",
+   "retour": "Tu as échangé les rôles de $r$ et $L$. Dans $U_L = r i + L\\frac{di}{dt}$, c'est $L$ qui multiplie la dérivée ; vérifie la dimension : $g\\frac{dU_L}{dt}$ doit être en volts, donc $g$ en $\\Omega\\cdot$s."
+  },
+  "3": {
+   "erreur": "Second membre E et produit Lr inventés, sans dimension cohérente",
+   "categorie": "raisonnement",
+   "plausible": false,
+   "retour": "Cette proposition n'est atteinte par aucune erreur courante. Refais le calcul : exprime $i$ avec $E = U_L + R_3 i$, remplace dans $U_L = r i + L\\frac{di}{dt}$ et identifie les termes. Le second membre est de la forme $h\\,E$, avec $h$ sans $E$ à l'intérieur."
+  },
+  "4": {
+   "erreur": "Réponse « Aucune » choisie faute d'avoir mené le calcul à terme",
+   "categorie": "raisonnement",
+   "plausible": false,
+   "retour": "Une des propositions convient bien. Reprends l'élimination de $i$ entre $E = U_L + R_3 i$ et $U_L = r i + L\\frac{di}{dt}$ en multipliant par $R_3$, puis identifie $g$ et $h$."
+  }
+ },
+ "_jetons_sortie": 711
+}

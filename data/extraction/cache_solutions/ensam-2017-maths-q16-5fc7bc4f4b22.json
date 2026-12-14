@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Paramétrage.** Un rectangle inscrit dans $C$ a ses quatre sommets sur le cercle. Ses diagonales sont donc des diamètres : $d = 2R = 4\\ \\mathrm{m}$.\n\nOn note $x$ et $y$ les côtés. Par le théorème de Pythagore : $x^2 + y^2 = d^2 = 16$.\n\n**Étape 2 — Majoration.** L'aire vaut $S = xy$. Comme $(x-y)^2 \\ge 0$, on a $2xy \\le x^2 + y^2$. Donc :\n$$S = xy \\le \\frac{x^2+y^2}{2} = \\frac{16}{2} = 8\\ \\mathrm{m^2}.$$\n\n**Étape 3 — Cas d'égalité.** L'égalité a lieu si et seulement si $x = y$. Le rectangle est alors un carré de côté $x = y = 2\\sqrt{2}\\ \\mathrm{m}$. Cette borne est donc atteinte, ce qui en fait bien le maximum.\n\n**Étape 4 — Vérification par une autre méthode.** Paramétrons les côtés par un angle : $x = 4\\cos\\theta$ et $y = 4\\sin\\theta$, avec $\\theta \\in \\left]0, \\frac{\\pi}{2}\\right[$. Alors :\n$$S = 16\\sin\\theta\\cos\\theta = 8\\sin 2\\theta.$$\nCette expression est maximale pour $\\theta = \\frac{\\pi}{4}$, et vaut alors $S_m = 8\\ \\mathrm{m^2}$.\n\n**Conclusion.** $S_m = 8\\ \\mathrm{m^2}$ (soit $2R^2$ avec $R = 2\\ \\mathrm{m}$).",
+ "option": null,
+ "reponse": "S_m = 8\\ \\mathrm{m^2}",
+ "valeur_numerique": 8,
+ "confiance": 0.97,
+ "_jetons_sortie": 782
+}

@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Lecture graphique trop courte, T estimée à 2,9 divisions",
+   "categorie": "lecture_enonce",
+   "retour": "Ta lecture de la durée est un peu courte : repère bien deux minima (ou deux maxima) consécutifs sur plusieurs oscillations. Mesure sur deux pseudo-périodes puis divise par 2 pour réduire l'erreur.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Lecture graphique trop longue, T estimée à 3,4 divisions",
+   "categorie": "lecture_enonce",
+   "retour": "Tu surestimes la distance entre deux pics consécutifs. Mesure sur plusieurs oscillations (deux pseudo-périodes) puis divise par 2 pour affiner ta lecture.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Lecture graphique trop longue, T estimée à 3,7 divisions",
+   "categorie": "lecture_enonce",
+   "retour": "Cette durée dépasse ce que tu mesures entre deux maxima consécutifs. Reprends la lecture sur l'écran en comptant les divisions horizontales sur plusieurs pseudo-périodes, puis divise.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 431
+}

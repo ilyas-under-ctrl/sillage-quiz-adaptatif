@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Frottements soustraits au lieu d'ajoutés, ou conversion ratée",
+   "categorie": "signe",
+   "retour": "Reprends la deuxième loi de Newton : $F - f = m\\,a$, donc $F = m\\,a + f$. Vérifie le signe de la force de frottement dans ton bilan, puis refais le calcul avec $m\\,a = 1250\\ \\mathrm{N}$.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Accélération calculée avec une vitesse ou une durée fausse, puis frottements mal intégrés",
+   "categorie": "calcul",
+   "retour": "Vérifie d'abord la conversion $45\\ \\mathrm{km/h} = 12{,}5\\ \\mathrm{m/s}$, puis $a = v/t$ avec $t = 60\\ \\mathrm{s}$. Refais ensuite $F = m\\,a + f$ pas à pas.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Vitesse non convertie en m/s (45 utilisé directement) ou facteur multiplicatif erroné",
+   "categorie": "unite",
+   "retour": "Attention aux unités : la vitesse doit être en $\\mathrm{m/s}$ pour que $a$ soit en $\\mathrm{m/s^2}$. Divise $45$ par $3{,}6$, puis recalcule $m\\,a$ avant d'ajouter $f$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 516
+}

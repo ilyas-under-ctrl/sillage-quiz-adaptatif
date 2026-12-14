@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : dérivée première.** On utilise $(uv)'=u'v+uv'$ :\n$$f'(x)=e^x+(x-1)e^x=xe^x.$$\n$f'$ s'annule en $0$ en passant du négatif au positif. Donc $f$ admet en $0$ un **minimum** local, égal à $f(0)=-1$. C est donc fausse.\n\n**Étape 2 : dérivée seconde.** De même :\n$$f''(x)=e^x+xe^x=(x+1)e^x.$$\n\n**Étape 3 : signe de $f''$.** Comme $e^x>0$, $f''(x)$ a le signe de $x+1$ :\n- $f''<0$ sur $]-\\infty,-1[$, donc $\\mathcal{C}_f$ y est concave ;\n- $f''>0$ sur $]-1,+\\infty[$, donc $\\mathcal{C}_f$ y est convexe.\n\nLa courbe n'est donc ni convexe ni concave sur tout $\\mathbb{R}$. A et B sont fausses.\n\n**Étape 4 : point d'inflexion.** $f''$ s'annule et change de signe en $x=-1$. On calcule $f(-1)=(-1-1)e^{-1}=-\\frac{2}{e}$. Le point $A\\left(-1,-\\frac{2}{e}\\right)$ est donc un point d'inflexion de $\\mathcal{C}_f$.\n\n**Conclusion :** réponse D.\n\nPiège classique pour C : la dérivée $f'$ s'annule bien en $0$, mais il s'agit d'un minimum et non d'un maximum.",
+ "option": 3,
+ "reponse": "A\\left(-1,-\\frac{2}{e}\\right)\\text{ est un point d'inflexion}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 750
+}

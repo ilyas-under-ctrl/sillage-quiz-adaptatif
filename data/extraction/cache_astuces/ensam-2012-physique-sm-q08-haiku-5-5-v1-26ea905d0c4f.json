@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Roulement sans glissement, relation entre distance parcourue et angle de rotation",
+ "astuces": [
+  {
+   "nom": "Condition de roulement sans glissement",
+   "description": "Au point de contact avec le sol, la vitesse du point de la roue est nulle, ce qui relie la vitesse du centre à la vitesse angulaire par v = Rω.",
+   "role": "cle",
+   "etape": "Étape 1 : écriture de la vitesse nulle du point de contact M"
+  },
+  {
+   "nom": "Composition des vitesses en un point",
+   "description": "La vitesse d'un point d'un solide en rotation s'écrit comme la somme de la vitesse du centre et du produit vectoriel de la vitesse angulaire par le vecteur reliant le centre au point considéré.",
+   "role": "routine",
+   "etape": "Étape 1 : développement de v_M = v_C + ω ∧ CM"
+  },
+  {
+   "nom": "Intégration avec condition initiale",
+   "description": "Pour passer d'une relation entre vitesses à une relation de position, on intègre en temps en fixant la constante grâce à une position initiale connue.",
+   "role": "routine",
+   "etape": "Étape 2 : intégration de ẋ = Rθ̇ avec x = 0 pour θ = 0"
+  },
+  {
+   "nom": "Interprétation géométrique de l'arc",
+   "description": "En roulement sans glissement, la distance parcourue sur le sol est égale à la longueur de l'arc de cercle ayant été en contact, soit R fois l'angle en radians.",
+   "role": "routine",
+   "etape": "Étape 3 : identification de x à la longueur d'arc Rθ"
+  }
+ ],
+ "prerequis": [
+  "Cinématique du solide en rotation",
+  "Vitesse d'un point d'un solide",
+  "Vitesse angulaire",
+  "Roulement sans glissement",
+  "Intégration temporelle",
+  "Mesure d'angle en radians"
+ ],
+ "piege": "Oublier que θ doit être exprimé en radians, ou confondre la vitesse du centre avec celle du point de contact, qui est nulle.",
+ "_jetons_sortie": 692
+}

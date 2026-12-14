@@ -1,0 +1,30 @@
+{
+ "type_exercice": "Sensibilité horizontale de l'oscilloscope à partir d'un oscillogramme sinusoïdal",
+ "astuces": [
+  {
+   "nom": "Période à partir de la fréquence",
+   "description": "La période d'un signal périodique est l'inverse de sa fréquence, T = 1/f.",
+   "role": "routine",
+   "etape": "Étape 1 : calcul de T = 1/5000 s = 200 µs"
+  },
+  {
+   "nom": "Lecture de la période sur l'écran",
+   "description": "Repérer sur l'oscillogramme le nombre de divisions correspondant à une période complète (deux passages par zéro de même sens, ou deux sommets successifs).",
+   "role": "cle",
+   "etape": "Étape 2 : une période occupe 5 divisions, soit deux périodes sur 10 divisions"
+  },
+  {
+   "nom": "Sensibilité horizontale par division",
+   "description": "La sensibilité horizontale est la durée représentée par une division : durée de la période divisée par le nombre de divisions qu'elle occupe.",
+   "role": "routine",
+   "etape": "Étape 3 : S_h = 200 µs / 5 div = 40 µs/div"
+  }
+ ],
+ "prerequis": [
+  "Période et fréquence d'un signal périodique",
+  "Oscilloscope : base de temps et sensibilité horizontale",
+  "Lecture graphique d'une sinusoïde"
+ ],
+ "piege": "Confondre les deux périodes affichées avec une seule : il faut diviser la durée d'une période (et non des deux) par le nombre de divisions qu'occupe une seule période.",
+ "_jetons_sortie": 528
+}

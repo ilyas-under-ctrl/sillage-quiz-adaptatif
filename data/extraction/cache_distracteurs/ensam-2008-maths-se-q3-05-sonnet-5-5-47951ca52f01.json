@@ -1,0 +1,11 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Décroissante confondue avec tend vers moins l'infini",
+   "categorie": "raisonnement",
+   "retour": "Une fonction strictement décroissante peut converger vers une limite finie, car elle peut rester minorée. Teste avec $x\\mapsto \\frac{1}{x}$ sur $]0,+\\infty[$ : que vaut sa limite en $+\\infty$ ?",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 159
+}

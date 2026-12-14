@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Quantificateurs, négation et contre-exemple",
+ "astuces": [
+  {
+   "nom": "Négation d'une proposition quantifiée",
+   "description": "Pour réfuter une proposition de la forme « pour tout … il existe … », on nie chaque quantificateur en inversant ∀ et ∃, puis on cherche un objet qui vérifie la négation.",
+   "role": "cle",
+   "etape": "Étape 1 : écrire la négation de la proposition"
+  },
+  {
+   "nom": "Contre-exemple par valeur particulière",
+   "description": "Pour montrer qu'une propriété universelle est fausse, il suffit d'exhiber une valeur qui la contredit.",
+   "role": "cle",
+   "etape": "Étape 2 : choisir x = 1 et z = 0 pour contredire la proposition"
+  },
+  {
+   "nom": "Vérification par disjonction de cas",
+   "description": "Pour contrôler un choix de valeur, on examine séparément les cas (nul ou non nul) qui peuvent annuler ou non le produit.",
+   "role": "routine",
+   "etape": "Étape 3 : vérifier la variante z = 2 selon que y = 0 ou y ≥ 1"
+  },
+  {
+   "nom": "Caractérisation des solutions d'une équation",
+   "description": "Pour résoudre une égalité produit dans les entiers, on identifie toutes les solutions possibles et on vérifie si elles couvrent l'ensemble voulu.",
+   "role": "routine",
+   "etape": "Étape 4 : identifier que seul x = 0 vérifie la propriété"
+  }
+ ],
+ "prerequis": [
+  "Logique des quantificateurs",
+  "Négation d'une proposition",
+  "Ensemble des entiers naturels",
+  "Multiplication dans N"
+ ],
+ "piege": "Confondre l'ordre des quantificateurs : « ∀x ∃y ∀z » est fausse alors que « ∀x ∃y ∃z » est vraie avec y = x et z = 1.",
+ "_jetons_sortie": 653
+}

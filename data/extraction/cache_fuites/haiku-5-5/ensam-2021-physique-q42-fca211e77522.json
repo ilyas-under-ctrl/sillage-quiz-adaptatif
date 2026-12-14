@@ -1,0 +1,25 @@
+{
+ "options": {
+  "0": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  },
+  "2": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "les deux branches $R_2+R_1$ et $R_4+R_3$ sont en parallèle, pas en série"
+  },
+  "3": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "recalcule $R_{CD}$ à partir de $R_1=200\\ \\Omega$, $R_2=100\\ \\Omega$, $R_3=50\\ \\Omega$, $R_4=100\\ \\Omega$ en vérifiant chaque association"
+  },
+  "4": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  }
+ },
+ "_jetons_sortie": 247
+}

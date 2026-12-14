@@ -1,0 +1,8 @@
+{
+ "solution": "1. Le voltmètre est branché directement aux bornes de $R$ : la tension mesurée $U$ est exactement la tension aux bornes de la résistance. Il n'y a donc pas d'erreur sur $U$.\n\n2. L'ampèremètre est placé en série avec l'ensemble ($R$ en parallèle avec le voltmètre). D'après la loi des nœuds, il mesure $$I = I_R + I_V,$$ où $I_V$ est le courant qui traverse le voltmètre, de résistance interne $R_V$ finie.\n\n3. La valeur calculée par la loi d'Ohm est donc $$R_{mes} = \\frac{U}{I} = \\frac{U}{I_R + I_V} = \\frac{R\\,R_V}{R + R_V} < R.$$\n\n4. Le résultat est entaché d'une erreur, due uniquement à $I$, qui est surestimé. C'est le montage « courte dérivation » (ou « aval »). Il ne devient précis que si $R \\ll R_V$.\n\n5. On écarte les autres options. A est fausse, car $R_V$ n'est pas infinie. B et C sont fausses, car $U$ est mesurée exactement. L'erreur sur $U$ concerne le montage « longue dérivation », où l'ampèremètre est placé entre $R$ et le voltmètre.\n\nRéponse : D",
+ "option": 3,
+ "reponse": "\\text{D : imprécision au niveau de } I",
+ "valeur_numerique": null,
+ "confiance": 0.88,
+ "_jetons_sortie": 599
+}

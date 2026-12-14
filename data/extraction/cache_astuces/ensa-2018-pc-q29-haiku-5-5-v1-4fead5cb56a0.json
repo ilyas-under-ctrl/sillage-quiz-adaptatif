@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Énergie et nombre de photons émis par une source de puissance donnée",
+ "astuces": [
+  {
+   "nom": "Énergie d'un photon",
+   "description": "Calculer l'énergie d'un photon à partir de la relation de Planck-Einstein E = hc/λ, en exprimant λ en mètres.",
+   "role": "cle",
+   "etape": "Étape 1 : calcul de E pour λ0 = 630 nm"
+  },
+  {
+   "nom": "Bilan de puissance et énergie",
+   "description": "Relier la puissance d'une source à l'énergie émise par seconde (P = N·E), donc au nombre de quanta émis par unité de temps.",
+   "role": "cle",
+   "etape": "Étape 2 : N = P/E sur une seconde"
+  },
+  {
+   "nom": "Conversion d'unités et ordres de grandeur",
+   "description": "Convertir le résultat dans l'unité demandée par les propositions en utilisant les préfixes et puissances de dix.",
+   "role": "routine",
+   "etape": "Étape 3 : traduction de 6,3×10^15 en millions de milliards"
+  },
+  {
+   "nom": "Vérification par ordre de grandeur",
+   "description": "Comparer les propositions qui diffèrent d'un facteur 10 pour repérer une erreur de préfixe (nano, milli) et valider le résultat.",
+   "role": "routine",
+   "etape": "Étape 4 : élimination des options A, C et D"
+  }
+ ],
+ "prerequis": [
+  "Relation de Planck-Einstein",
+  "Puissance et énergie",
+  "Puissances de dix et préfixes",
+  "Notation scientifique"
+ ],
+ "piege": "Oublier de convertir la longueur d'onde de nanomètres en mètres (facteur 10^-9), ce qui fausse l'énergie du photon d'un facteur 10^9 et donc le nombre de photons.",
+ "_jetons_sortie": 612
+}

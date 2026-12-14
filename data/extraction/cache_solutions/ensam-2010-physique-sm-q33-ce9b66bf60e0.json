@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Quantité de matière.** On utilise $n = \\dfrac{m}{M}$, avec $m = 1\\ \\mu\\mathrm{g} = 1\\times10^{-6}\\ \\mathrm{g}$ et $M = 60\\ \\mathrm{g\\cdot mol^{-1}}$ :\n$$n = \\frac{1\\times10^{-6}}{60} \\approx 1{,}67\\times10^{-8}\\ \\mathrm{mol}.$$\n\n**Étape 2 — Nombre de noyaux.** Chaque atome contient un seul noyau, donc $N_0 = n\\,N_A = \\dfrac{m}{M}N_A$ :\n$$N_0 = \\frac{1\\times10^{-6}}{60}\\times 6{,}02\\times10^{23} \\approx 1{,}0\\times10^{16}\\ \\text{noyaux}.$$\n\n**Étape 3 — Vérification des unités.** Les grammes se simplifient, puis les moles : $N_0$ est bien un nombre sans dimension.\n\n**Piège à éviter.** Il ne faut pas confondre $1\\ \\mu\\mathrm{g} = 10^{-6}\\ \\mathrm{g}$ avec $1\\ \\mathrm{mg} = 10^{-3}\\ \\mathrm{g}$. On n'a pas non plus à convertir en kilogrammes, puisque $M$ est donnée en $\\mathrm{g\\cdot mol^{-1}}$.",
+ "option": null,
+ "reponse": "N_0=\\frac{m}{M}N_A\\approx 1{,}0\\times10^{16}\\ \\text{noyaux}",
+ "valeur_numerique": 1e+16,
+ "confiance": 0.95,
+ "_jetons_sortie": 642
+}

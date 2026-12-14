@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Séparer la double inégalité.** On a $2\\le |x|<4$ si et seulement si $|x|\\ge 2$ **et** $|x|<4$.\n\n**Étape 2 — Traiter $|x|<4$.** Par la propriété $|x|<a \\iff -a<x<a$ (avec $a>0$) :\n$$|x|<4 \\iff x\\in\\,]-4,4[.$$\n\n**Étape 3 — Traiter $|x|\\ge 2$.** Par la propriété $|x|\\ge a \\iff x\\le -a \\text{ ou } x\\ge a$ :\n$$|x|\\ge 2 \\iff x\\in\\,]-\\infty,-2]\\cup[2,+\\infty[.$$\n\n**Étape 4 — Intersection.** On prend les $x$ qui vérifient les deux conditions :\n$$A=\\,]-4,4[\\,\\cap\\big(]-\\infty,-2]\\cup[2,+\\infty[\\big)=\\,]-4,-2]\\cup[2,4[.$$\n\n**Vérification rapide.**\n- $x=-2$ et $x=2$ donnent $|x|=2$ : ils sont dans $A$ (crochets fermés).\n- $x=\\pm4$ donnent $|x|=4$, qui n'est pas $<4$ : ils sont exclus (crochets ouverts).\n\n**Piège classique :** oublier la partie négative et répondre seulement $[2,4[$.",
+ "option": null,
+ "reponse": "A=\\left]-4,-2\\right]\\cup\\left[2,4\\right[",
+ "valeur_numerique": null,
+ "confiance": 0.98,
+ "_jetons_sortie": 615
+}

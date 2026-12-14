@@ -1,0 +1,43 @@
+{
+ "type_exercice": "Dérivabilité en un point par taux d'accroissement (développements limités)",
+ "astuces": [
+  {
+   "nom": "Taux d'accroissement en un point",
+   "description": "Pour étudier la dérivabilité en un point a, former le quotient (f(x)-f(a))/(x-a) et chercher sa limite finie quand x tend vers a.",
+   "role": "cle",
+   "etape": "Étape 1 : écriture du taux d'accroissement en 0 avec f(0)=0"
+  },
+  {
+   "nom": "Développement limité à l'ordre 2",
+   "description": "Remplacer les fonctions usuelles (exponentielle, cosinus) par leur développement limité à un ordre suffisant au voisinage de 0 pour lever une indétermination.",
+   "role": "cle",
+   "etape": "Étape 2 : DL de e^{x^2} et de cos x à l'ordre 2"
+  },
+  {
+   "nom": "Calcul de la différence de DL",
+   "description": "Soustraire les développements limités terme à terme et regrouper les termes de même degré pour identifier le premier terme non nul.",
+   "role": "routine",
+   "etape": "Étape 3 : calcul de e^{x^2} - cos x"
+  },
+  {
+   "nom": "Passage à la limite du quotient",
+   "description": "Diviser le développement obtenu par la puissance de x au dénominateur et faire tendre x vers 0 pour obtenir la limite du taux d'accroissement.",
+   "role": "routine",
+   "etape": "Étape 4 : simplification par x^2 et limite"
+  },
+  {
+   "nom": "Équation de la tangente",
+   "description": "Une fonction dérivable en a admet une tangente au point d'abscisse a d'équation y = f(a) + f'(a)(x-a).",
+   "role": "routine",
+   "etape": "Étape 5 : équation de la tangente en O"
+  }
+ ],
+ "prerequis": [
+  "Nombre dérivé et taux d'accroissement",
+  "Développements limités usuels (exp, cos)",
+  "Limites et formes indéterminées",
+  "Équation de tangente"
+ ],
+ "piege": "Oublier le signe moins devant cos x dans la différence, ce qui donne 1 - 1/2 = 1/2 au lieu de 3/2.",
+ "_jetons_sortie": 737
+}

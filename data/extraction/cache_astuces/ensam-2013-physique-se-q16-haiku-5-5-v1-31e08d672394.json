@@ -1,0 +1,32 @@
+{
+ "type_exercice": "Association de condensateurs en parallèle",
+ "astuces": [
+  {
+   "nom": "Identification série ou parallèle",
+   "description": "Repérer si des dipôles partagent les mêmes deux nœuds (parallèle, même tension) ou s'enchaînent sans nœud intermédiaire (série, même charge).",
+   "role": "cle",
+   "etape": "Étape 1 : reconnaître que C1 et C2 ont leurs armatures reliées aux mêmes nœuds"
+  },
+  {
+   "nom": "Capacité équivalente en parallèle",
+   "description": "Pour des condensateurs en parallèle, les capacités s'ajoutent : C = somme des Ci, car les charges s'additionnent sous une même tension.",
+   "role": "routine",
+   "etape": "Étape 2 : écrire C = C1 + C2 à partir de la conservation de la charge totale"
+  },
+  {
+   "nom": "Application numérique avec unités",
+   "description": "Substituer les valeurs numériques en conservant les préfixes de puissance de dix et vérifier l'ordre de grandeur du résultat.",
+   "role": "routine",
+   "etape": "Étape 3 : calculer 10 µF + 10 µF = 20 µF"
+  }
+ ],
+ "prerequis": [
+  "Condensateur et capacité",
+  "Association de condensateurs en parallèle",
+  "Association de condensateurs en série",
+  "Charge d'un condensateur",
+  "Tension aux bornes d'un condensateur"
+ ],
+ "piege": "Appliquer la formule de l'association en série (1/C = 1/C1 + 1/C2), ce qui donne 5 µF au lieu de 20 µF.",
+ "_jetons_sortie": 542
+}

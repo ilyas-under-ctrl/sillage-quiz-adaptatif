@@ -1,0 +1,8 @@
+{
+ "solution": "1. On lit dans le tableau la valeur correspondant à $l = 20\\ \\mathrm{cm}$, soit $l^2 = 400\\ \\mathrm{cm^2}$ : $T^2 = 5{,}6\\ \\mathrm{s^2}$.\n\n2. La pulsation propre est liée à la période propre par $\\omega = \\dfrac{2\\pi}{T}$. On en déduit :\n$$\\omega^2 = \\frac{4\\pi^2}{T^2}.$$\n\n3. Application numérique, avec $\\pi^2 = 10$ :\n$$\\omega^2 = \\frac{4\\times 10}{5{,}6} \\approx 7{,}14\\ \\mathrm{rad^2\\cdot s^{-2}}$$\n$$\\omega \\approx 2{,}67\\ \\mathrm{rad\\cdot s^{-1}}.$$\n\n4. Pièges écartés :\n- A ($5{,}6$) est la valeur de $T^2$ en $\\mathrm{s^2}$, et non une pulsation.\n- C ($2{,}76$) correspond à une inversion de chiffres.\n- D ($7{,}65$) ne correspond à aucun calcul cohérent (la valeur de $\\omega^2$ est $7{,}14$).\n\nRéponse : B",
+ "option": 1,
+ "reponse": "\\omega \\approx 2{,}67\\ \\mathrm{rad\\cdot s^{-1}}",
+ "valeur_numerique": 2.67,
+ "confiance": 0.93,
+ "_jetons_sortie": 639
+}

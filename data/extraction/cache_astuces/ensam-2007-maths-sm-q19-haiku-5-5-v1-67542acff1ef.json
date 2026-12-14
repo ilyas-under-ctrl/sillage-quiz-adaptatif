@@ -1,0 +1,40 @@
+{
+ "type_exercice": "Diagonalisation d'une matrice 2×2 et calcul de sa puissance n-ième",
+ "astuces": [
+  {
+   "nom": "Inverse d'une matrice 2×2",
+   "description": "Calculer l'inverse d'une matrice 2×2 inversible via la formule de la comatrice, en divisant par le déterminant.",
+   "role": "routine",
+   "etape": "Étape 1 : calcul de P^{-1}"
+  },
+  {
+   "nom": "Produit par une matrice diagonale",
+   "description": "Multiplier une matrice à droite par une matrice diagonale revient à multiplier chaque colonne par le coefficient diagonal correspondant.",
+   "role": "routine",
+   "etape": "Étape 2 : calcul de PD"
+  },
+  {
+   "nom": "Vérification de la diagonalisation",
+   "description": "Vérifier qu'une matrice A est diagonalisable en calculant le produit PDP^{-1} et en constatant qu'il redonne A.",
+   "role": "cle",
+   "etape": "Étape 3 : calcul de PDP^{-1} = A"
+  },
+  {
+   "nom": "Puissance d'une matrice diagonale",
+   "description": "Élever une matrice diagonale à la puissance n en élevant chacun de ses coefficients diagonaux à la puissance n.",
+   "role": "cle",
+   "etape": "Étape 4 : calcul de D^n"
+  }
+ ],
+ "prerequis": [
+  "Matrices inversibles",
+  "Déterminant d'une matrice 2×2",
+  "Produit matriciel",
+  "Matrices diagonales",
+  "Diagonalisation",
+  "Puissance d'une matrice diagonale",
+  "Récurrence"
+ ],
+ "piege": "Ne pas oublier que la matrice P^{-1} doit être calculée avec le bon signe et le bon facteur (division par le déterminant, ici -3), puis que pour obtenir A^n il faut utiliser A^n = PD^nP^{-1} et non élever A coefficient par coefficient.",
+ "_jetons_sortie": 654
+}

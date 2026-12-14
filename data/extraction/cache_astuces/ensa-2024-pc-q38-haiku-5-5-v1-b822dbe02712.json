@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Masse d'un dépôt métallique à partir de l'épaisseur et de la masse volumique",
+ "astuces": [
+  {
+   "nom": "Volume d'une couche uniforme",
+   "description": "Le volume d'un dépôt d'épaisseur uniforme sur une surface donnée est le produit de l'aire par l'épaisseur.",
+   "role": "routine",
+   "etape": "Étape 1 : calcul de V = S·e"
+  },
+  {
+   "nom": "Conversion d'unités de longueur",
+   "description": "Convertir une longueur dans l'unité cohérente avec la surface avant de calculer un volume (micromètre vers centimètre).",
+   "role": "cle",
+   "etape": "Étape 1 : conversion de 50 µm en 5,0×10⁻³ cm"
+  },
+  {
+   "nom": "Masse à partir de la masse volumique",
+   "description": "La masse d'un solide homogène est le produit de sa masse volumique par son volume.",
+   "role": "routine",
+   "etape": "Étape 2 : calcul de m = µ·V"
+  }
+ ],
+ "prerequis": [
+  "Masse volumique",
+  "Conversion d'unités",
+  "Volume d'un solide",
+  "Notation scientifique"
+ ],
+ "piege": "Confondre 1 µm avec 10⁻⁶ cm au lieu de 10⁻⁴ cm, ce qui fausse le résultat d'un facteur 100.",
+ "_jetons_sortie": 461
+}

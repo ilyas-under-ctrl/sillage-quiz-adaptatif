@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Principe.** Pour montrer qu'une affirmation générale est fausse, il suffit d'un contre-exemple.\n\n**Étape 2 — Choix du contre-exemple.** Prenons $a=0$ et $f(x)=\\dfrac{1}{x}$ sur $]0,+\\infty[$.\n\n**Étape 3 — Vérification de l'hypothèse.** On a $f'(x)=-\\dfrac{1}{x^2}<0$ pour tout $x>0$. Donc $f$ est strictement décroissante sur $]0,+\\infty[$.\n\n**Étape 4 — Calcul de la limite.** $$\\lim_{x\\to+\\infty}\\frac{1}{x}=0\\neq-\\infty.$$\n\n**Étape 5 — Ce qu'il faut retenir.** Une fonction décroissante sur $]a,+\\infty[$ admet toujours une limite en $+\\infty$ (théorème de la limite monotone) :\n- cette limite est finie si $f$ est minorée ;\n- elle vaut $-\\infty$ seulement si $f$ n'est pas minorée.\n\n**Conclusion.** L'affirmation est fausse : réponse **B**. Le piège est de confondre « décroissante » avec « tend vers $-\\infty$ ».",
+ "option": 1,
+ "reponse": "\\text{Faux}",
+ "valeur_numerique": null,
+ "confiance": 0.99,
+ "_jetons_sortie": 520
+}

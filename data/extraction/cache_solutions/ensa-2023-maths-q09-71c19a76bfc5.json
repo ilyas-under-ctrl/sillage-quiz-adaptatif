@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Calcul de $f(0)$.** On prend $x=y=0$ dans la relation :\n$$f(0)\\big(1-f(0)^2\\big)=2f(0)\\iff f(0)\\big(1+f(0)^2\\big)=0.$$\nComme $1+f(0)^2>0$, on obtient $f(0)=0$.\n\n**Étape 2 — Dérivation par rapport à $y$.** On fixe $x$. Les deux membres sont des fonctions dérivables de $y$ (car $f$ est dérivable). On dérive le produit à gauche :\n$$f'(x+y)\\big(1-f(x)f(y)\\big)-f(x+y)\\,f(x)f'(y)=f'(y).$$\n\n**Étape 3 — On prend $y=0$.** Avec $f(0)=0$ :\n$$f'(x)\\cdot 1-f(x)\\cdot f(x)f'(0)=f'(0).$$\n\n**Étape 4 — Conclusion.** On en déduit $f'(x)=f'(0)\\big(1+f(x)^2\\big)$. Comme $1+f(x)^2>0$ :\n$$\\forall x\\in\\mathbb{R},\\quad \\frac{f'(x)}{1+f(x)^2}=f'(0).$$\n\nCe résultat est cohérent avec l'exemple $f(x)=\\tan(ax)$, qui vérifie la formule d'addition de la tangente (sur son domaine de définition).\n\n**Pourquoi écarter B, C, D :** en $x=0$, avec $f(0)=0$, le membre de gauche vaut exactement $f'(0)$. Une constante qui décale $f'(0)$ (comme $-1$, $+\\frac12$ ou $-\\frac12$) est donc impossible.\n\n**Réponse : A**",
+ "option": 0,
+ "reponse": "f'(0)",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 907
+}

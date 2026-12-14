@@ -1,0 +1,25 @@
+{
+ "type_exercice": "Lecture graphique de la pseudo-période d'oscillations amorties (RLC série)",
+ "astuces": [
+  {
+   "nom": "Pseudo-période par maxima consécutifs",
+   "description": "Mesurer l'intervalle entre deux maxima (ou minima) successifs d'une oscillation amortie, et moyenner sur plusieurs pseudo-périodes pour réduire l'incertitude de lecture.",
+   "role": "cle",
+   "etape": "repérer les maxima après t1 et mesurer leur écart en divisions"
+  },
+  {
+   "nom": "Conversion divisions en unité de temps",
+   "description": "Multiplier le nombre de divisions horizontales mesuré par la sensibilité horizontale de l'oscilloscope pour obtenir une durée.",
+   "role": "routine",
+   "etape": "2 div × 1 ms/div = 2 ms"
+  }
+ ],
+ "prerequis": [
+  "Oscillateur RLC série amorti",
+  "Pseudo-période",
+  "Lecture d'oscillogramme et sensibilité horizontale",
+  "Régime transitoire de la charge d'un condensateur"
+ ],
+ "piege": "Confondre la pseudo-période avec la période propre T0 = 2π√(LC), ou oublier d'appliquer la sensibilité horizontale (1 ms/div) à la mesure en divisions.",
+ "_jetons_sortie": 447
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Équation différentielle.** Pour un circuit RC série soumis à un échelon $E$, la loi d'additivité des tensions donne $$RC\\\\,\\\\frac{du_C}{dt}+u_C=E$$ C'est une équation du premier ordre ($E=0$ en décharge).\\n\\n**Étape 2 – Solution.** $$u_C(t)=E+(u_C(0)-E)\\\\,e^{-t/\\\\tau},\\\\quad \\\\tau=RC$$ C'est une exponentielle monotone : $u_C$ tend vers sa valeur finale sans la dépasser ni osciller.\\n\\n**Étape 3 – Pourquoi pas d'oscillation.** Des oscillations exigent un échange d'énergie entre deux réservoirs (condensateur et bobine, circuit RLC, équation du second ordre). Le circuit RC n'en a qu'un, le condensateur : son régime est toujours apériodique.\\n\\n**Conclusion :** l'affirmation est vraie, réponse **A**.\\n\\nRemarque : avec un générateur périodique (signal carré ou sinusoïdal), $u_C$ devient périodique en régime établi, ce qui rend le mot « toujours » discutable ; l'énoncé vise cependant le caractère non oscillant de la réponse d'un circuit du premier ordre.",
+ "option": 0,
+ "reponse": "\\\\text{Vrai}",
+ "valeur_numerique": null,
+ "confiance": 0.65,
+ "_jetons_sortie": 1496
+}

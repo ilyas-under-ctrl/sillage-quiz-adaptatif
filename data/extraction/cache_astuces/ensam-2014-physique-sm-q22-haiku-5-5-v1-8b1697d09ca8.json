@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Régime transitoire d'un circuit RL série (établissement du courant)",
+ "astuces": [
+  {
+   "nom": "Loi des mailles et équation différentielle",
+   "description": "Écrire la loi d'additivité des tensions dans le circuit, en exprimant chaque tension en fonction du courant, pour obtenir une équation différentielle du premier ordre.",
+   "role": "routine",
+   "etape": "Étape 2 : écriture de E = (R1+r)i + L di/dt"
+  },
+  {
+   "nom": "Solution exponentielle d'un premier ordre",
+   "description": "Résoudre une équation différentielle linéaire du premier ordre à second membre constant en écrivant la solution comme régime permanent plus terme exponentiel, puis vérifier la condition initiale.",
+   "role": "cle",
+   "etape": "Étape 3 : forme i(t)=I0(1-e^{-t/τ}) avec I0 et τ identifiés"
+  },
+  {
+   "nom": "Constante de temps d'un circuit RL",
+   "description": "Identifier la constante de temps d'un circuit RL série comme le rapport inductance sur résistance totale du circuit.",
+   "role": "routine",
+   "etape": "Étape 3 : τ = L/(R1+r)"
+  },
+  {
+   "nom": "Tension aux bornes d'un conducteur ohmique",
+   "description": "Déduire la tension aux bornes d'un conducteur ohmique à partir du courant qui le traverse, par la loi d'Ohm.",
+   "role": "routine",
+   "etape": "Étape 4 : u_R1 = R1 i(t)"
+  },
+  {
+   "nom": "Lecture du régime permanent",
+   "description": "Calculer la valeur asymptotique d'une grandeur en régime permanent en faisant tendre le temps vers l'infini, le terme exponentiel s'annulant.",
+   "role": "routine",
+   "etape": "Étape 5 : valeur de u_R1 en régime permanent"
+  }
+ ],
+ "prerequis": [
+  "Loi d'additivité des tensions",
+  "Loi d'Ohm",
+  "Tension aux bornes d'une bobine (u = L di/dt, avec résistance interne)",
+  "Équation différentielle du premier ordre",
+  "Constante de temps d'un circuit RL",
+  "Régime permanent et régime transitoire"
+ ],
+ "piege": "Oublier la résistance interne r de la bobine dans la somme (R1+r) de l'équation différentielle et dans la constante de temps, ou confondre la tension aux bornes de R1 avec celle de la bobine.",
+ "_jetons_sortie": 839
+}

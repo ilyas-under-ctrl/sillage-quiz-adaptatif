@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "A pris 7 chiffres « 1 » au lieu de 9 (repunit mal compté)",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as appliqué le motif à un nombre de 7 chiffres « 1 ». Recompte soigneusement les chiffres de $111111111$ : le sommet de la pyramide vaut ce nombre de chiffres.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "A pris 8 chiffres « 1 » au lieu de 9 (repunit mal compté)",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as appliqué le motif à un nombre de 8 chiffres « 1 », il t'en manque un. Recompte les chiffres de $111111111$ : le chiffre central du résultat est ce nombre.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Motif brisé : chiffre 7 oublié à la montée, descente erronée",
+   "categorie": "raisonnement",
+   "retour": "Ton résultat ne respecte pas la symétrie $1,2,\\ldots,n,\\ldots,2,1$ : la montée saute le 7 et la descente est incohérente. Vérifie que le nombre de chiffres vaut $2n-1$ et que la suite est palindromique.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 459
+}

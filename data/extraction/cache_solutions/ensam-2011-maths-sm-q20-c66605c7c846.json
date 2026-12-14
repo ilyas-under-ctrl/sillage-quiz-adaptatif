@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Relation de récurrence.** On a $u_1=\\sqrt2$ et $u_{n+1}=\\sqrt{2u_n}$ pour tout $n\\ge1$.\n\n**Étape 2 – Forme exponentielle.** Posons $u_n=2^{a_n}$. La récurrence donne $a_{n+1}=\\frac{1+a_n}{2}$ avec $a_1=\\frac12$.\n\n**Étape 3 – Suite géométrique.** On a $a_{n+1}-1=\\frac12(a_n-1)$. La suite $(a_n-1)$ est donc géométrique de raison $\\frac12$ et de premier terme $a_1-1=-\\frac12$. Par conséquent :\n$$a_n=1-\\frac{1}{2^n},\\qquad u_n=2^{1-\\frac{1}{2^n}}.$$\n\n**Étape 4 – Passage à la limite.** Comme $\\frac{1}{2^n}\\to0$, on a $a_n\\to1$. La fonction $x\\mapsto 2^x$ est continue, donc $u_n\\to 2^1=2$.\n\n**Vérification.** La suite est croissante et majorée par 2. Sa limite $\\ell$ vérifie $\\ell=\\sqrt{2\\ell}$ avec $\\ell\\ge\\sqrt2>0$, ce qui donne bien $\\ell=2$.\n\n**Réponse :** $\\lim u_n=2$.",
+ "option": null,
+ "reponse": "2",
+ "valeur_numerique": 2,
+ "confiance": 0.98,
+ "_jetons_sortie": 626
+}

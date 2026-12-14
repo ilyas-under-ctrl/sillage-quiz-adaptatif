@@ -1,0 +1,20 @@
+{
+ "options": {
+  "0": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Divise chaque terme de $L\\frac{di}{dt}+(r+R)i=E$ par $L$"
+  },
+  "1": {
+   "fuite": true,
+   "type": "valeur",
+   "extrait": "le coefficient de $i$ devient $\\frac{r+R}{L}$"
+  },
+  "2": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "En divisant l'équation $L\\frac{di}{dt}+(r+R)i=E$ par $L$, tu as oublié le second membre. Il faut diviser tous les termes, y compris $E$"
+  }
+ },
+ "_jetons_sortie": 220
+}

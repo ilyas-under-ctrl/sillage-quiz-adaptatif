@@ -1,0 +1,29 @@
+{
+ "options": {
+  "1": {
+   "erreur": "addition au lieu de soustraction : $578+400$ mal utilisé",
+   "categorie": "calcul",
+   "retour": "Tu as probablement additionné $400+578$ au lieu de calculer la différence $578-400$ ; or la règle est $c=2(b-a)$, donc il faut soustraire le premier nombre du deuxième. Refais le calcul avec $b-a$ puis multiplie par 2.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "oubli de la multiplication par 2 et mauvaise différence",
+   "categorie": "formule",
+   "retour": "Tu as sans doute trouvé la bonne différence mais oublié le facteur 2 de la règle $c=2(b-a)$, ou utilisé une différence erronée. Vérifie la règle sur la ligne 1 : $2(275-218)=114$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "différence correcte mais division par 2 au lieu de multiplication",
+   "categorie": "formule",
+   "retour": "Tu as dû diviser par 2 au lieu de multiplier, alors que la colonne $c$ vaut le double de $b-a$. Reprends la règle sur la ligne 2 : $2(160-111)=98$, donc le facteur est bien $2$ en multiplication.",
+   "plausible": true
+  },
+  "4": {
+   "erreur": "réponse non déterminée par une erreur typique identifiée",
+   "categorie": "autre",
+   "retour": "La règle $c=2(b-a)$ est vérifiée sur les trois lignes et donne une valeur unique pour la dernière case. Refais le calcul pas à pas : $b-a$ puis le double, et compare avec les propositions.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 586
+}

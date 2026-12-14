@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "A confondu la limite de u_n/n avec celle de u_{n+1}-u_n.",
+   "categorie": "raisonnement",
+   "retour": "Tu as sans doute pensé que $u_n$ est négligeable devant $n$. Écris $u_n$ comme somme télescopique de $u_0$ et des différences $u_{k+1}-u_k$, puis divise par $n$ : la moyenne de ces différences ne tend pas vers $0$.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "A oublié la valeur 2 : croissance « en n » assimilée à coefficient 1.",
+   "categorie": "raisonnement",
+   "retour": "Tu as retenu que $u_n$ croît comme $n$ sans tenir compte du coefficient. Teste avec $u_n=2n$ : ici $u_{n+1}-u_n=2$, donc calcule $\\frac{u_n}{n}$ et vois ce que devient la limite.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "A conclu que u_n tend vers l'infini, donc u_n/n aussi.",
+   "categorie": "raisonnement",
+   "retour": "Il est vrai que $u_n\\to+\\infty$, mais on te demande la limite du quotient $\\frac{u_n}{n}$. Pense au lemme de Cesàro : $u_n$ se comporte comme $n$ fois une constante, donc le quotient reste fini.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 507
+}

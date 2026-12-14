@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = Symbol('x')\na, b = symbols('a b')\n# a = f(x), b = f(1/x)\nsol = solve([a + 3*b - x**2, b + 3*a - 1/x**2], [a, b])\nreponse = simplify(sol[a])",
+ "remarque": "On obtient l'unique solution f(x) = (3/x^2 - x^2)/8 en résolvant le système formé par l'équation et celle obtenue en remplaçant x par 1/x."
+}

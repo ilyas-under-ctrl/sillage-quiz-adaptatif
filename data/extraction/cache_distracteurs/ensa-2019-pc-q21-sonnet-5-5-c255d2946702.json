@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "A vu une trajectoire courbe et conclu mouvement circulaire uniforme",
+   "categorie": "raisonnement",
+   "retour": "Une trajectoire courbe ne suffit pas pour que le mouvement soit uniforme : regarde l'angle entre $\\vec{a}$ et $\\vec{v}$. Si $\\vec{a}$ a une composante le long de $\\vec{v}$, alors $a_t=\\frac{dv}{dt}\\neq 0$ et la vitesse varie.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Vitesse entière annulée au sommet au lieu de sa seule composante verticale",
+   "categorie": "notion",
+   "retour": "Au sommet d'un tir oblique, seule la composante verticale $v_y$ s'annule. Que devient la composante horizontale $v_x=v_0\\cos\\alpha$, sans force horizontale ?",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Accélération confondue avec le sens du mouvement (vers le haut)",
+   "categorie": "notion",
+   "retour": "Tu confonds le sens de $\\vec{v}$ et celui de $\\vec{a}$. Utilise $\\sum\\vec{F}=m\\vec{a}$ : $\\vec{a}$ a toujours le sens de la résultante des forces, ici dessinée sur la figure.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 492
+}

@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Limite d'un produit de cosinus en progression géométrique (produit télescopique)",
+ "astuces": [
+  {
+   "nom": "Formule de l'angle double",
+   "description": "Écrire un cosinus comme quotient de deux sinus en utilisant sin(2x) = 2 sin x cos x, à condition que le dénominateur soit non nul.",
+   "role": "cle",
+   "etape": "Étape 1 : réécriture de chaque cos(2^k θ) en sin(2^{k+1} θ) / (2 sin(2^k θ))"
+  },
+  {
+   "nom": "Télescopage de produit",
+   "description": "Dans un produit de quotients dont le numérateur d'un facteur coïncide avec le dénominateur du suivant, les termes intermédiaires se simplifient et seuls les termes extrêmes subsistent.",
+   "role": "cle",
+   "etape": "Étape 2 : multiplication des égalités pour k = 0, ..., n-1 et simplification"
+  },
+  {
+   "nom": "Réduction modulo la période et symétrie du sinus",
+   "description": "Utiliser la condition sur l'argument (un multiple d'un angle égal à π) pour ramener un sinus à une expression plus simple via sin(π + x) = -sin x.",
+   "role": "routine",
+   "etape": "Étape 3 : calcul de sin(2^n θ) = sin(π + θ) = -sin θ"
+  },
+  {
+   "nom": "Majoration d'une valeur absolue par 1",
+   "description": "Un produit de cosinus est borné en valeur absolue par 1 ; cela permet d'éliminer les réponses infinies ou égales à 1 sans calcul complet.",
+   "role": "routine",
+   "etape": "Pourquoi les autres options sont fausses : |P_n| ≤ 1 exclut +∞ et 1"
+  },
+  {
+   "nom": "Passage à la limite d'une suite exponentielle",
+   "description": "Une expression de la forme constante divisée par une puissance de 2 qui tend vers l'infini tend vers 0.",
+   "role": "routine",
+   "etape": "Étape 5 : passage à la limite lorsque 2^n → +∞"
+  }
+ ],
+ "prerequis": [
+  "Formules trigonométriques (angle double)",
+  "Parité et périodicité du sinus, sin(π + x)",
+  "Produits télescopiques",
+  "Limites de suites usuelles (puissances de 2)",
+  "Encadrement de cosinus par 1"
+ ],
+ "piege": "Oublier de vérifier que sin θ ≠ 0 avant de diviser, ou se tromper de signe en écrivant sin(π + θ) comme +sin θ au lieu de -sin θ.",
+ "_jetons_sortie": 882
+}

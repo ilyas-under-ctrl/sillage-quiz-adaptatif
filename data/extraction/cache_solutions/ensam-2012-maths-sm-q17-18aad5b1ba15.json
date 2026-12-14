@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Encadrement.** Par définition de la partie entière, pour tout entier $k$ :\n$$kx-1 < E(kx) \\le kx.$$\n\n**Étape 2 – Sommation.** On somme pour $k=1,\\dots,n$, en utilisant $\\sum_{k=1}^{n} k=\\frac{n(n+1)}{2}$ :\n$$x\\,\\frac{n(n+1)}{2}-n < \\sum_{k=1}^{n}E(kx) \\le x\\,\\frac{n(n+1)}{2}.$$\n\n**Étape 3 – Division par $n^2>0$.** L'ordre des inégalités est conservé :\n$$\\frac{x}{2}\\cdot\\frac{n+1}{n}-\\frac{1}{n} < \\frac{\\sum_{k=1}^{n}E(kx)}{n^2} \\le \\frac{x}{2}\\cdot\\frac{n+1}{n}.$$\n\n**Étape 4 – Passage à la limite.** On a $\\frac{n+1}{n}\\to 1$ et $\\frac{1}{n}\\to 0$. Les deux bornes tendent donc vers $\\frac{x}{2}$. D'après le théorème des gendarmes :\n$$F=\\frac{x}{2}.$$",
+ "option": null,
+ "reponse": "\\frac{x}{2}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 573
+}

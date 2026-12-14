@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : position des zéros d'intensité.** Pour un obstacle de largeur $a$ (le cheveu), le $n$-ième minimum est observé dans la direction $\\theta_n$ telle que $\\sin\\theta_n = \\dfrac{n\\lambda}{a}$.\n\n**Étape 2 : approximation des petits angles.** Les angles sont petits, donc $\\sin\\theta_n \\approx \\tan\\theta_n = \\dfrac{X_n}{D}$. On en déduit :\n$$X_n = \\frac{\\lambda D}{a}\\, n$$\nLa courbe $X_n = f(n)$ est donc une droite passant par l'origine, de pente $k = \\dfrac{\\lambda D}{a}$. C'est bien ce que montre la figure.\n\n**Étape 3 : lecture de la pente.** On prend deux points éloignés de la droite : $X_1 \\approx 0{,}8\\ \\mathrm{cm}$ et $X_6 \\approx 5{,}2\\ \\mathrm{cm}$.\n$$k = \\frac{5{,}2 - 0{,}8}{6-1} \\approx 0{,}87\\ \\mathrm{cm} = 8{,}7\\times10^{-3}\\ \\mathrm{m}$$\n\n**Étape 4 : calcul du diamètre.**\n$$a = \\frac{\\lambda D}{k} = \\frac{650\\times10^{-9}\\ \\mathrm{m}\\times 1\\ \\mathrm{m}}{8{,}7\\times10^{-3}\\ \\mathrm{m}} \\approx 7{,}5\\times10^{-5}\\ \\mathrm{m} \\approx 74\\ \\mu\\mathrm{m}$$\n\n**Étape 5 : choix de l'option.** La valeur la plus proche est $74\\ \\mu\\mathrm{m}$, soit l'option **B**.\n\n**Pièges à éviter :**\n- La valeur $0{,}87$ (option C) correspond à la pente de la droite en cm, et non au diamètre du cheveu.\n- Les options A et D proviennent d'une mauvaise lecture de la pente.\n\n**Réponse : B**",
+ "option": 1,
+ "reponse": "a = \\frac{\\lambda D}{k} \\approx 74\\ \\mu\\mathrm{m}",
+ "valeur_numerique": 7.4e-05,
+ "confiance": 0.88,
+ "_jetons_sortie": 1087
+}

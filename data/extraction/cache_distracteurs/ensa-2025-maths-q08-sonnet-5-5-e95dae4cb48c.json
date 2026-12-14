@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Conclut que le quotient de deux infinis vaut 1",
+   "categorie": "raisonnement",
+   "retour": "Une forme $\\frac{\\infty}{\\infty}$ n'a pas de valeur imposée : elle est indéterminée. Compare plutôt les équivalents $\\frac{1}{2}\\ln n$ et $3\\ln n$, qui ne sont pas du même ordre.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Confond les exposants 1/2 et 3 : rapport 3/(1/2)... puis racine",
+   "categorie": "calcul",
+   "retour": "Revois comment sortir les exposants du logarithme : $\\ln(n^{1/2})=\\frac12\\ln n$ et $\\ln(n^3)=3\\ln n$. Fais ensuite le quotient des coefficients sans introduire de racine.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Oublie l'exposant 1/2 de $\\sqrt{n}$ au numérateur",
+   "categorie": "formule",
+   "retour": "Au numérateur, $\\sqrt{n}=n^{1/2}$, donc $\\ln\\sqrt n=\\frac12\\ln n$ et non $\\ln n$. Ce facteur $\\frac12$ doit apparaître dans ta limite.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 478
+}

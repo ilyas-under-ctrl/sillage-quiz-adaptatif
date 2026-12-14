@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 (cas $n=0$).** On a $u_0=\\frac{0}{1+0}=0$.\n\n**Étape 2 (réécriture pour $n\\geq1$).** On divise le numérateur et le dénominateur par $\\sqrt{n}>0$ :\n$$u_n=\\frac{1}{\\sqrt{1+\\frac1n}+1}.$$\n\n**Étape 3 (monotonie pour $n\\geq1$).** La suite $n\\mapsto \\frac1n$ est décroissante. La fonction $x\\mapsto\\sqrt{1+x}+1$ est croissante, donc le dénominateur décroît. Il reste strictement positif, donc $u_n$ est croissante pour $n\\geq1$.\n\n**Étape 4 (raccord avec $u_0$).** $u_1=\\frac{1}{\\sqrt2+1}>0=u_0$. La suite est donc croissante sur $\\mathbb{N}$ tout entier.\n\n**Étape 5 (bornes).** Pour $n\\geq1$, on a $\\sqrt{n+1}>\\sqrt n$, donc $\\sqrt{n+1}+\\sqrt n>2\\sqrt n$. Il en résulte $u_n<\\frac{\\sqrt n}{2\\sqrt n}=\\frac12$. De plus $u_n\\geq0$ pour tout $n$. Ainsi $0\\leq u_n<\\frac12$ : la suite est bornée. On peut aussi noter que $u_n\\to\\frac12$.\n\n**Conclusion.** La suite est bornée et croissante : réponse **D**.\n\n**Options écartées.** A et E sont fausses car la suite est bornée. B et C sont fausses car le dénominateur augmente aussi, mais moins vite que le numérateur relativement, donc la suite croît.",
+ "option": 3,
+ "reponse": "\\text{Bornée et croissante}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 778
+}

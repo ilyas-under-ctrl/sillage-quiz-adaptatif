@@ -1,0 +1,8 @@
+{
+ "solution": "1. On nomme les nœuds dans l'ordre de A vers B : $A$, $N_1$ (après le premier $R$), $N_2$, $N_3$, $N_4$ (avant le dernier $R$), puis $B$.\n\n2. Un fil de résistance nulle impose le même potentiel à ses deux extrémités.\n- Le fil du haut relie $N_1$ et $N_3$ : on pose $N_1 = N_3 = X$.\n- Le fil du bas relie $N_2$ et $N_4$ : on pose $N_2 = N_4 = Y$.\n\n3. On repère alors les bornes de chaque résistance $3R$ :\n- la première est entre $N_1$ et $N_2$, donc entre $X$ et $Y$ ;\n- la deuxième est entre $N_2$ et $N_3$, donc entre $Y$ et $X$ ;\n- la troisième est entre $N_3$ et $N_4$, donc entre $X$ et $Y$.\n\nLes trois résistances $3R$ ont les mêmes bornes : elles sont **en parallèle**.\n\n4. Pour $n$ résistances identiques $R_0$ en parallèle, $R_{eq} = R_0/n$. Ici :\n$$R_{XY} = \\frac{3R}{3} = R$$\n\n5. Le circuit se réduit à $R$, puis $R_{XY}$, puis $R$, tous en série :\n$$R_{AB} = R + R + R = 3R$$\n\nRéponse : **A**.\n\nPiège : ignorer les fils de court-circuit donne $2R + 9R = 11R$ (option D).",
+ "option": 0,
+ "reponse": "3R",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 770
+}

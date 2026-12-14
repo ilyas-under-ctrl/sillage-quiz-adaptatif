@@ -1,0 +1,14 @@
+{
+ "options": {
+  "A": {
+   "retour": "Ta réponse $0$ ressemble à la valeur initiale $X_0=0$, ou à la limite de $\\left(\\frac{2}{3}\\right)^n$ : ce n'est pas la limite de $(X_n)$ elle-même. Exprime d'abord $X_n$ en fonction de $Y_n$, puis demande-toi ce qui tend vers $0$ et ce qui reste."
+  },
+  "C": {
+   "retour": "Tu sembles avoir repris le coefficient $\\frac{2}{3}$ de la récurrence comme facteur de la limite, mais ce coefficient est la raison de la suite géométrique $(Y_n)$. Une limite finie $\\ell$ vérifie la même relation de récurrence : écris-la avec $\\ell$ à la place de $X_n$ et $X_{n+1}$, puis résous."
+  },
+  "E": {
+   "retour": "Ici la limite existe bien et s'exprime simplement en fonction de $a$, donc reprends le calcul. Montre d'abord que $(Y_n)$ est géométrique en calculant $Y_{n+1}$, puis exprime $X_n$ avec $Y_n$ et passe à la limite."
+  }
+ },
+ "_jetons_sortie": 422
+}

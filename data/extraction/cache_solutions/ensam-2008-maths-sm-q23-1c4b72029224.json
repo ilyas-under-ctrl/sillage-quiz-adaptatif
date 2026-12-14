@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Changement de variable.** On pose $t=x-1$, avec $t\\to 0$ et $t\\neq 0$. Alors\n$$f(x)=\\frac{\\sin t}{|t|\\,t^{p}}=\\frac{\\sin t}{t}\\cdot\\frac{t}{|t|}\\cdot t^{-p}.$$\n\n**Étape 2 — Équivalent.** On sait que $\\dfrac{\\sin t}{t}\\to 1$ quand $t\\to 0$. Par ailleurs $\\dfrac{t}{|t|}=\\operatorname{sgn}(t)=\\pm1$. On en déduit :\n$$f(x)\\sim \\operatorname{sgn}(t)\\,t^{-p}.$$\n\n**Étape 3 — Cas $p\\ge 1$.** On a $|t^{-p}|=\\dfrac{1}{|t|^{p}}\\to+\\infty$. Donc $f$ n'a pas de limite finie en 1. Aucune valeur de $f(1)$ ne rend $f$ continue.\n\n**Étape 4 — Cas $p=0$.** On a $f(x)\\to 1$ quand $x\\to1^+$ et $f(x)\\to -1$ quand $x\\to1^-$. Les limites à droite et à gauche diffèrent, donc $f$ n'a pas de limite en 1. On ne peut pas la prolonger par continuité.\n\n**Étape 5 — Cas $p\\le -1$.** On a $|f(x)|\\sim |t|^{-p}=|t|^{|p|}\\to 0$, donc $f(x)\\to 0$. Il faut alors poser $f(1)=0$.\n\n**Conclusion.** Le prolongement par continuité n'est possible que pour $p\\le -1$, et il impose $f(1)=0$. Pour $p\\ge 0$, l'énoncé n'admet pas de valeur convenable.",
+ "option": null,
+ "reponse": "f(1)=0 \\text{ (possible seulement si } p\\le -1\\text{ ; impossible si } p\\ge 0)",
+ "valeur_numerique": 0,
+ "confiance": 0.8,
+ "_jetons_sortie": 1038
+}

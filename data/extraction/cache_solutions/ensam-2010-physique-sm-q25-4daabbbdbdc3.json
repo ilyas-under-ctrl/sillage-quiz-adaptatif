@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Énergie nécessaire.** Pour faire passer l'atome de l'état fondamental ($n=1$) au niveau $n$, il faut lui fournir exactement\n$$\\Delta E = E_n - E_1 = -\\frac{E_0}{n^2} + E_0 = E_0\\left(1-\\frac{1}{n^2}\\right).$$\n\n**Étape 2 – Condition sur l'électron.** Lors du choc, l'électron incident cède une partie de son énergie cinétique à l'atome. Il peut céder au plus toute son énergie cinétique. L'excitation est donc possible si\n$$\\frac{1}{2}mV^2 \\geq \\Delta E.$$\nOn néglige l'énergie de recul de l'atome, car $m \\ll m_H$ (rapport de masses d'environ $1/1836$).\n\n**Étape 3 – Vitesse minimale.** La vitesse minimale correspond au cas d'égalité :\n$$\\frac{1}{2}mV_{min}^2 = E_0\\left(1-\\frac{1}{n^2}\\right).$$\n\n**Étape 4 – Résultat.**\n$$V_{min} = \\sqrt{\\frac{2E_0}{m}\\left(1-\\frac{1}{n^2}\\right)}$$\n\n**Application numérique (exemple, $n=2$).** On a $\\Delta E = 10{,}2\\ \\mathrm{eV}$. Avec $m = 9{,}11\\times10^{-31}\\ \\mathrm{kg}$ (masse de l'électron, valeur usuelle non fournie par l'énoncé), on obtient $V_{min} \\approx 1{,}9\\times10^{6}\\ \\mathrm{m\\cdot s^{-1}}$.\n\n**Remarque.** Si l'on tenait compte du recul de l'atome (conservation de la quantité de mouvement), la vitesse seuil serait multipliée par $\\sqrt{1 + m/m_H}$. Cette correction est négligeable ici.",
+ "option": null,
+ "reponse": "V_{min}=\\sqrt{\\dfrac{2E_0}{m}\\left(1-\\dfrac{1}{n^2}\\right)}",
+ "valeur_numerique": null,
+ "confiance": 0.88,
+ "_jetons_sortie": 983
+}

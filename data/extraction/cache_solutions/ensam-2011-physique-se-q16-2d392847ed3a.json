@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Identifier le montage.** Avec K en position (1), $C_1$ et $C_2$ sont branchés en série aux bornes du générateur. Ils portent donc la même charge $q$, et leurs tensions s'additionnent :\n$$E = u_1 + u_2 = \\frac{q}{C_1} + \\frac{q}{C_2}.$$\n\n**Étape 2 – Définir le condensateur équivalent.** Le condensateur équivalent porte la même charge $q$ sous la tension $E$, donc $E = \\dfrac{q}{C}$.\n\n**Étape 3 – Identifier les deux expressions.** En comparant avec l'étape 1, on obtient :\n$$\\frac{1}{C} = \\frac{1}{C_1} + \\frac{1}{C_2} \\quad\\Longrightarrow\\quad C = \\frac{C_1 C_2}{C_1 + C_2}.$$\n\n**Étape 4 – Application numérique.**\n$$C = \\frac{10 \\times 150}{10 + 150}\\ \\mu\\mathrm{F} = \\frac{1500}{160}\\ \\mu\\mathrm{F} \\approx 9{,}375\\ \\mu\\mathrm{F}.$$\n\n**Remarque :** en série, la capacité équivalente est toujours inférieure à la plus petite des deux capacités. Ici, $C < C_1 = 10\\ \\mu\\mathrm{F}$, ce qui est cohérent. Additionner directement les capacités ($C_1 + C_2$) correspondrait à un montage en parallèle : c'est un piège classique.",
+ "option": null,
+ "reponse": "C=\\frac{C_1C_2}{C_1+C_2}\\approx 9{,}375\\ \\mu\\mathrm{F}",
+ "valeur_numerique": 9.375e-06,
+ "confiance": 0.95,
+ "_jetons_sortie": 712
+}

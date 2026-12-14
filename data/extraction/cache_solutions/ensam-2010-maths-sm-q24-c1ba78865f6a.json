@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Décomposition de la fraction.** Le degré du numérateur est supérieur à celui du dénominateur. On fait donc la division euclidienne de $x^2$ par $x+1$ :\n$$x^2=(x+1)(x-1)+1.$$\nComme $x+1>0$ sur $[0,1]$, on peut diviser :\n$$\\frac{x^2}{x+1}=x-1+\\frac{1}{x+1}.$$\n\n**Étape 2 – Primitive.** Une primitive de $x-1$ est $\\frac{x^2}{2}-x$. Une primitive de $\\frac{1}{x+1}$ est $\\ln(x+1)$, car $x+1>0$ sur $[0,1]$.\n\n**Étape 3 – Calcul de l'intégrale.**\n$$\\int_0^1\\frac{x^2}{x+1}\\,dx=\\left[\\frac{x^2}{2}-x+\\ln(x+1)\\right]_0^1.$$\nEn $x=1$, le crochet vaut $\\frac12-1+\\ln 2$. En $x=0$, il vaut $0$. Donc :\n$$\\int_0^1\\frac{x^2}{x+1}\\,dx=\\ln 2-\\frac12.$$\n\n**Étape 4 – Vérification.** On trouve $\\ln 2-\\frac12\\approx 0{,}193$. Cette valeur est positive, ce qui est cohérent car l'intégrande est positif sur $[0,1]$. Elle est aussi inférieure à $\\int_0^1 x^2\\,dx=\\frac13$, ce qui est cohérent car $x+1\\ge1$ sur $[0,1]$.",
+ "option": null,
+ "reponse": "\\ln 2-\\frac{1}{2}",
+ "valeur_numerique": 0.1931471806,
+ "confiance": 0.99,
+ "_jetons_sortie": 740
+}

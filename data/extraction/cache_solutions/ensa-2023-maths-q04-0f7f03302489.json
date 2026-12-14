@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Réduction modulo 3.** Pour $x\\in\\mathbb{Z}$, posons $f(x)=9x^5-12x^4+6x-5$. Les coefficients $9$, $12$ et $6$ sont multiples de $3$. On peut donc écrire :\n$$f(x)=3\\,(3x^5-4x^4+2x)-5.$$\n\n**Étape 2 — Conclusion.** Si $x$ est entier, $3x^5-4x^4+2x$ est entier. Donc $f(x)\\equiv -5\\equiv 1 \\pmod 3$. Ainsi $f(x)$ n'est jamais divisible par $3$, et en particulier $f(x)\\neq 0$.\n\n**Étape 3 — Vérification par les diviseurs.** Une racine entière d'un polynôme à coefficients entiers divise le terme constant $-5$. Les seules candidates sont donc $\\pm1$ et $\\pm5$ :\n- $f(1)=9-12+6-5=-2\\neq0$ ;\n- $f(-1)=-9-12-6-5=-32\\neq0$ ;\n- $f(5)=28125-7500+30-5=20650\\neq0$ ;\n- $f(-5)=-28125-7500-30-5=-35660\\neq0$.\n\nAucune ne convient. L'équation n'admet donc aucune solution entière (elle a au moins une racine réelle, car elle est de degré impair, mais cette racine n'est pas entière).\n\n**Élimination des autres options.** Les propositions A, B et C supposent au moins une racine entière, ce qui est impossible d'après l'étape 2.\n\nRéponse : **D**",
+ "option": 3,
+ "reponse": "\\text{Aucune solution entière}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 900
+}

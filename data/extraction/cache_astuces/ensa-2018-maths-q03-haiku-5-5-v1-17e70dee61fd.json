@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Limite en un point, forme indéterminée 0×(-∞) avec logarithmes",
+ "astuces": [
+  {
+   "nom": "Changement de variable",
+   "description": "Poser une nouvelle variable qui envoie le point limite sur 0 ou l'infini pour ramener la limite à une forme connue.",
+   "role": "cle",
+   "etape": "Poser t = ln x, avec t → 0+ quand x → 1+"
+  },
+  {
+   "nom": "Limites usuelles par croissances comparées",
+   "description": "Utiliser le fait qu'une puissance positive l'emporte sur le logarithme, donc t ln t tend vers 0 quand t tend vers 0 par valeurs positives.",
+   "role": "cle",
+   "etape": "Affirmer lim t ln t = 0 en t → 0+"
+  },
+  {
+   "nom": "Inversion pour se ramener à l'infini",
+   "description": "Poser t = 1/u pour transformer une limite en 0+ en une limite en +∞, puis appliquer les croissances comparées.",
+   "role": "routine",
+   "etape": "Vérifier t ln t = -ln u / u avec u → +∞"
+  },
+  {
+   "nom": "Lever une forme indéterminée produit",
+   "description": "Reconnaître une forme 0×∞ dans un produit et déterminer laquelle des deux quantités tend vers zéro le plus vite.",
+   "role": "routine",
+   "etape": "Conclure que la limite du produit vaut 0"
+  }
+ ],
+ "prerequis": [
+  "Fonction logarithme népérien",
+  "Continuité et monotonie de ln",
+  "Croissances comparées",
+  "Limites usuelles",
+  "Formes indéterminées",
+  "Changement de variable dans une limite"
+ ],
+ "piege": "Reconnaître la forme 0×(-∞) et conclure à -∞ en oubliant que ln x tend vers 0 plus vite que ln(ln x) ne tend vers -∞.",
+ "_jetons_sortie": 633
+}

@@ -1,0 +1,29 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Oubli de la chute de tension dans R5",
+   "categorie": "raisonnement",
+   "retour": "Tu considères que C et D sont directement aux bornes de $E$ : or $R_5$ est en série avec le pont. Relis le circuit et écris la loi des mailles avant de conclure.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Mauvaise résistance équivalente du pont (confusion des branches)",
+   "categorie": "formule",
+   "retour": "Vérifie comment $R_1$, $R_2$, $R_3$, $R_4$ sont associées entre C et D : les deux branches $R_2+R_1$ et $R_4+R_3$ sont en parallèle, pas en série. Refais le calcul de $R_{CD}$ puis le diviseur de tension.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Mauvaise valeur de $R_{CD}$ ou rapport de diviseur inversé",
+   "categorie": "calcul",
+   "retour": "Refais le diviseur : $V_{CD}=E\\,\\frac{R_{CD}}{R_{CD}+R_5}$ et recalcule $R_{CD}$ à partir de $R_1=200\\ \\Omega$, $R_2=100\\ \\Omega$, $R_3=50\\ \\Omega$, $R_4=100\\ \\Omega$ en vérifiant chaque association.",
+   "plausible": false
+  },
+  "4": {
+   "erreur": "Affirmer qu'aucune réponse ne convient alors qu'une valeur est calculable",
+   "categorie": "raisonnement",
+   "retour": "Ta conclusion ne suit pas : une fois $R_{CD}$ et le diviseur calculés, la tension est déterminée. Reprends les étapes 2 à 4 et compare le résultat aux propositions.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 638
+}

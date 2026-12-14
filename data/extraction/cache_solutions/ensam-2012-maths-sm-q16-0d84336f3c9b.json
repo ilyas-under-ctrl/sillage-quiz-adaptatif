@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Sommer l'égalité.** On écrit l'égalité $(k+1)^3-k^3=3k^2+3k+1$ pour $k=1,\\dots,n$, puis on additionne membre à membre.\n\n**Étape 2 — Membre de gauche (somme télescopique).** Les termes intermédiaires s'annulent :\n$$\\sum_{k=1}^{n}\\left[(k+1)^3-k^3\\right]=(n+1)^3-1.$$\n\n**Étape 3 — Membre de droite.** Avec $\\sum_{k=1}^{n}k=\\frac{n(n+1)}{2}$ et $\\sum_{k=1}^{n}1=n$, on obtient :\n$$3S_n+3\\cdot\\frac{n(n+1)}{2}+n.$$\n\n**Étape 4 — Isoler $S_n$.**\n$$3S_n=(n+1)^3-1-n-\\frac{3n(n+1)}{2}=(n+1)^3-(n+1)-\\frac{3n(n+1)}{2}.$$\nOn factorise par $(n+1)$ :\n$$3S_n=(n+1)\\left[(n+1)^2-1-\\frac{3n}{2}\\right]=(n+1)\\cdot\\frac{2n^2+4n-3n}{2}=\\frac{n(n+1)(2n+1)}{2}.$$\n\n**Étape 5 — Conclusion.**\n$$S_n=\\frac{n(n+1)(2n+1)}{6}.$$\n\n**Vérification.** Pour $n=2$ : $1+4=5$ et $\\frac{2\\cdot3\\cdot5}{6}=5$. La formule est correcte.",
+ "option": null,
+ "reponse": "S_n=\\frac{n(n+1)(2n+1)}{6}",
+ "valeur_numerique": null,
+ "confiance": 0.99,
+ "_jetons_sortie": 688
+}

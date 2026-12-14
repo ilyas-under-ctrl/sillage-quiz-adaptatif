@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Domaine.** Pour tout réel $x$, on a $e^{2x}+1>0$ et $e^{2x}+3>0$. Le quotient est donc strictement positif, et $g$ est définie et dérivable sur $\\mathbb{R}$ comme composée de fonctions dérivables.\n\n**Étape 2 – Décomposition.** On pose $u(x)=\\ln\\left(\\frac{e^{2x}+1}{e^{2x}+3}\\right)=\\ln(e^{2x}+1)-\\ln(e^{2x}+3)$, en utilisant la propriété $\\ln\\frac{a}{b}=\\ln a-\\ln b$ pour $a,b>0$. On a alors $g=\\sin\\circ u$, d'où $g'(x)=u'(x)\\cos(u(x))$.\n\n**Étape 3 – Dérivée de $u$.** On applique $(\\ln v)'=\\frac{v'}{v}$ avec $(e^{2x})'=2e^{2x}$ :\n$$u'(x)=\\frac{2e^{2x}}{e^{2x}+1}-\\frac{2e^{2x}}{e^{2x}+3}.$$\n\n**Étape 4 – Réduction au même dénominateur.**\n$$u'(x)=2e^{2x}\\,\\frac{(e^{2x}+3)-(e^{2x}+1)}{(e^{2x}+1)(e^{2x}+3)}=\\frac{4e^{2x}}{(e^{2x}+1)(e^{2x}+3)}.$$\n\n**Étape 5 – Conclusion.**\n$$g'(x)=\\frac{4e^{2x}}{(e^{2x}+1)(e^{2x}+3)}\\cos\\left(\\ln\\left(\\frac{e^{2x}+1}{e^{2x}+3}\\right)\\right).$$",
+ "option": null,
+ "reponse": "g'(x)=\\frac{4e^{2x}}{(e^{2x}+1)(e^{2x}+3)}\\cos\\left(\\ln\\left(\\frac{e^{2x}+1}{e^{2x}+3}\\right)\\right)",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 1029
+}

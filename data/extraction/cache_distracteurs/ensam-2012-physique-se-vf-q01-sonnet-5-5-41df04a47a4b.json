@@ -1,0 +1,11 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Confusion avec le dipôle RC : τ = RC proportionnelle à R",
+   "categorie": "notion",
+   "retour": "Tu as sans doute transposé la formule du dipôle RC ($\\tau = RC$) au dipôle RL. Retrouve $\\tau$ en identifiant l'équation $E = Ri + L\\frac{di}{dt}$ avec la forme canonique, puis regarde comment $\\tau$ dépend de $R$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 182
+}

@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Valeur de t/RC obtenue sans résoudre l'équation exponentielle, ni lien avec 0,37",
+   "categorie": "autre",
+   "retour": "Aucune erreur courante n'aboutit à ce choix. Refais le calcul pas à pas : écris $u_R=E\\,e^{-t/RC}$, calcule $u_R/E$ puis reconnais la valeur de $e^{-1}$.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Confond avec la durée de charge quasi complète (5τ ou 3τ)",
+   "categorie": "notion",
+   "retour": "Tu as retenu l'ordre de grandeur de la fin de charge, mais ici $u_R/E=0{,}37$ est une valeur précise : résous $e^{-t/RC}=0{,}37$ et compare à $e^{-1}$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Prend 7,4 V pour u_C et résout 1−e^{-x}=0,37, ou lecture inversée",
+   "categorie": "lecture_enonce",
+   "retour": "Vérifie quelle tension est donnée : 7,4 V est celle de la résistance $u_R=E\\,e^{-t/RC}$, pas celle du condensateur. Exprime $u_R$ correctement puis résous l'équation.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 472
+}

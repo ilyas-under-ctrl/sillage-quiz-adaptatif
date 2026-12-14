@@ -1,0 +1,46 @@
+{
+ "type_exercice": "Suite définie par récurrence u_{n+1}=f(u_n) avec f homographique, nature de la suite (périodicité)",
+ "astuces": [
+  {
+   "nom": "Suite récurrente du type f(u_n)",
+   "description": "Reconnaître qu'une suite définie par u_{n+1}=f(u_n) est l'itérée d'une fonction f, et étudier f pour en déduire le comportement de la suite.",
+   "role": "routine",
+   "etape": "Étape 1 : introduction de la fonction associée f"
+  },
+  {
+   "nom": "Condition de définition de la suite",
+   "description": "Vérifier que l'équation f(x)=valeur interdite n'a pas de solution, afin de s'assurer que chaque terme de la suite existe bien.",
+   "role": "routine",
+   "etape": "Étape 2 : vérification que tous les termes sont bien définis"
+  },
+  {
+   "nom": "Itérée d'ordre deux",
+   "description": "Calculer f∘f et la simplifier ; si elle se réduit à l'identité, la suite est 2-périodique.",
+   "role": "cle",
+   "etape": "Étape 3 : calcul de f∘f qui donne l'identité"
+  },
+  {
+   "nom": "Points fixes et discriminant",
+   "description": "Résoudre f(x)=x pour écarter les suites stationnaires ; un discriminant négatif garantit l'absence de point fixe réel.",
+   "role": "cle",
+   "etape": "Étape 4 : preuve que la période vaut exactement 2"
+  },
+  {
+   "nom": "Élimination par contre-exemple numérique",
+   "description": "Pour réfuter une suite géométrique ou arithmétique, comparer les premiers termes calculés directement.",
+   "role": "routine",
+   "etape": "Étape 5 : élimination des options A, B et D"
+  }
+ ],
+ "prerequis": [
+  "Suites récurrentes",
+  "Fonctions homographiques",
+  "Composition de fonctions",
+  "Points fixes",
+  "Suites géométriques et arithmétiques",
+  "Suites périodiques et stationnaires",
+  "Discriminant du trinôme"
+ ],
+ "piege": "Confondre suite 2-périodique et suite stationnaire, ou croire à tort que la suite est géométrique alors qu'elle alterne entre deux valeurs.",
+ "_jetons_sortie": 750
+}

@@ -1,0 +1,4 @@
+{
+ "programme": "n = Symbol('n', positive=True)\nreponse = limit(n*log(sqrt((n+1)/(n-1))), n, oo)",
+ "remarque": "La limite vaut 1, car ln((n+1)/(n-1)) est équivalent à 2/n quand n tend vers l'infini."
+}

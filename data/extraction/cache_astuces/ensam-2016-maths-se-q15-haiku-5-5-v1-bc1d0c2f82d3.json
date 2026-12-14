@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Équation logarithmique trigonométrique avec valeurs absolues",
+ "astuces": [
+  {
+   "nom": "Ensemble de définition",
+   "description": "Repérer les conditions d'existence des logarithmes et des fonctions trigonométriques (arguments strictement positifs ou non nuls) pour restreindre le domaine de résolution.",
+   "role": "routine",
+   "etape": "1. Domaine"
+  },
+  {
+   "nom": "Regroupement des logarithmes",
+   "description": "Transformer une somme de logarithmes en logarithme d'un produit, puis utiliser l'injectivité de la fonction logarithme pour retirer le logarithme.",
+   "role": "cle",
+   "etape": "2. Regroupement"
+  },
+  {
+   "nom": "Simplification par identité trigonométrique",
+   "description": "Exprimer une fonction trigonométrique à l'aide des autres (ici la tangente en sinus sur cosinus) pour simplifier l'équation.",
+   "role": "routine",
+   "etape": "3. Simplification"
+  },
+  {
+   "nom": "Passage par l'angle double",
+   "description": "Ramener une égalité entre carrés de sinus et cosinus à une équation cos(2x)=0, puis résoudre une équation trigonométrique élémentaire.",
+   "role": "cle",
+   "etape": "4. Résolution"
+  },
+  {
+   "nom": "Vérification de l'appartenance au domaine",
+   "description": "Contrôler, après résolution, que les solutions obtenues respectent les conditions d'existence établies au départ.",
+   "role": "routine",
+   "etape": "5. Vérification"
+  }
+ ],
+ "prerequis": [
+  "Logarithme népérien",
+  "Propriétés du logarithme",
+  "Valeurs absolues",
+  "Fonctions trigonométriques et tangente",
+  "Identités trigonométriques",
+  "Équations trigonométriques élémentaires"
+ ],
+ "piege": "Oublier les conditions d'existence (sin x ≠ 0, cos x ≠ 0) ou les valeurs absolues lors du passage par le logarithme, ce qui peut introduire des solutions parasites ou faire perdre des solutions.",
+ "_jetons_sortie": 699
+}

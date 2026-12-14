@@ -1,0 +1,57 @@
+{
+ "type_exercice": "Freinage d'un solide glissant sur un sol avec frottement, coefficient de frottement déduit de la distance d'arrêt",
+ "astuces": [
+  {
+   "nom": "Bilan des forces",
+   "description": "Recenser toutes les forces agissant sur le solide (poids, réaction du support décomposée en composantes normale et tangentielle) et orienter chacune par rapport au mouvement.",
+   "role": "routine",
+   "etape": "Étape 1 : bilan des forces (poids et réaction R = N y + T x)"
+  },
+  {
+   "nom": "Loi de Frottement de Coulomb",
+   "description": "La composante tangentielle de la réaction est liée à la composante normale par |T| = μN, et s'oppose au mouvement relatif.",
+   "role": "cle",
+   "etape": "Étape 1 : écriture de T = -μN et exploitation du sens du frottement"
+  },
+  {
+   "nom": "Projection du PFD",
+   "description": "Appliquer la deuxième loi de Newton dans un référentiel galiléen et la projeter sur chaque axe ; l'axe sans mouvement donne la réaction normale.",
+   "role": "routine",
+   "etape": "Étape 2 : projection selon Oy (N = mg) et selon Ox (a = -μg)"
+  },
+  {
+   "nom": "Mouvement uniformément accéléré",
+   "description": "Reconnaître qu'une accélération constante correspond à un mouvement rectiligne uniformément varié, ce qui permet d'utiliser les formules cinématiques.",
+   "role": "routine",
+   "etape": "Étape 3 : nature du mouvement décélérée uniforme"
+  },
+  {
+   "nom": "Relation vitesse-distance sans temps",
+   "description": "Utiliser la relation v² − v₀² = 2aΔx pour relier vitesses et distance parcourue sans passer par le temps.",
+   "role": "cle",
+   "etape": "Étape 4 : calcul de μ à partir de v₀, d et a"
+  },
+  {
+   "nom": "Théorème de l'énergie cinétique",
+   "description": "La variation d'énergie cinétique est égale au travail des forces appliquées ; les forces normale et poids ne travaillent pas sur un déplacement horizontal.",
+   "role": "routine",
+   "etape": "Étape 4 : vérification du résultat par le travail de la force de frottement"
+  },
+  {
+   "nom": "Analyse dimensionnelle",
+   "description": "Vérifier l'homogénéité de l'expression littérale et la nature sans dimension du coefficient obtenu.",
+   "role": "routine",
+   "etape": "Étape 5 : constat que μ est sans dimension"
+  }
+ ],
+ "prerequis": [
+  "Deuxième loi de Newton",
+  "Loi de Coulomb du frottement",
+  "Mouvement rectiligne uniformément varié",
+  "Théorème de l'énergie cinétique",
+  "Travail d'une force",
+  "Analyse dimensionnelle"
+ ],
+ "piege": "Oublier le signe de T (force de frottement opposée au mouvement) et conclure à une accélération positive, ou confondre v₀ avec la vitesse en un autre point du trajet.",
+ "_jetons_sortie": 1032
+}

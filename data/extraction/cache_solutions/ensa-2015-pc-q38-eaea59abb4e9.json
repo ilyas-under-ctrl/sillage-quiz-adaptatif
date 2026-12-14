@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Demi-équations.** Au pôle $-$, le nickel est oxydé : $Ni \\rightarrow Ni^{2+} + 2e^-$. Au pôle $+$, les ions argent sont réduits : $Ag^+ + e^- \\rightarrow Ag$.\n\n**Étape 2 – Équation bilan.** $$Ni_{(s)} + 2Ag^+_{(aq)} \\rightarrow Ni^{2+}_{(aq)} + 2Ag_{(s)}$$ Pour un avancement $x$, la quantité d'électrons échangés est $n(e^-) = 2x$.\n\n**Étape 3 – Quantité d'électricité.** Pour un courant constant, $Q = I\\,\\Delta t$. Avec $I = 10\\times10^{-3}\\ \\mathrm{A}$ et $\\Delta t = 30\\times60 = 1800\\ \\mathrm{s}$ : $$Q = 10\\times10^{-3}\\times1800 = 18\\ \\mathrm{C}$$\n\n**Étape 4 – Relation avec l'avancement.** On a $Q = n(e^-)\\,F = 2x\\,F$, donc : $$x = \\frac{I\\,\\Delta t}{2F} = \\frac{18}{2\\times96500} \\approx 9{,}3\\times10^{-5}\\ \\mathrm{mol}$$\n\n**Conclusion.** La valeur la plus proche est $9\\times10^{-5}\\ \\mathrm{mol}$ : réponse **C**.\n\n**Piège à éviter.** Si l'on oublie le facteur 2, on prend $x = n(e^-) \\approx 18{,}7\\times10^{-5}\\ \\mathrm{mol}$ et l'on choisit à tort la proposition B.",
+ "option": 2,
+ "reponse": "x = \\frac{I\\Delta t}{2F} \\approx 9\\times10^{-5}\\ \\mathrm{mol}",
+ "valeur_numerique": 9.3e-05,
+ "confiance": 0.93,
+ "_jetons_sortie": 848
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Système et référentiel.** On étudie la bille, assimilée à un point matériel, dans le référentiel terrestre supposé galiléen. Le repère est $(A,x,y)$.\n\n**Étape 2 – Bilan des forces sur $AB$.**\n- Le poids $\\vec P=-mg\\,\\vec y$.\n- La réaction normale du support $\\vec R_N=R_N\\,\\vec y$.\n- La force de frottement $\\vec f=-f\\,\\vec x$. Elle est horizontale et opposée au mouvement, qui se fait dans le sens des $x$ croissants.\n\n**Étape 3 – Deuxième loi de Newton.** On écrit $\\vec P+\\vec R_N+\\vec f=m\\vec\\gamma$.\n- Projection sur $\\vec y$ : le mouvement est rectiligne horizontal, donc $\\gamma_y=0$. On obtient $R_N=mg$.\n- Projection sur $\\vec x$ : $-f=m\\gamma$.\n\n**Étape 4 – Résultat.**\n$$\\gamma=-\\frac{f}{m}$$\nL'accélération est constante et négative : le mouvement sur $AB$ est rectiligne uniformément décéléré.\n\n**Application numérique :**\n$$\\gamma=-\\frac{2\\ \\mathrm{N}}{0{,}5\\ \\mathrm{kg}}=-4\\ \\mathrm{m/s^2}$$\n\n**Piège à éviter :** ne pas oublier le signe « $-$ ». La force de frottement est opposée à la vitesse, qui est dirigée selon $+\\vec x$.",
+ "option": null,
+ "reponse": "\\gamma=-\\dfrac{f}{m}=-4\\ \\mathrm{m/s^2}",
+ "valeur_numerique": -4,
+ "confiance": 0.88,
+ "_jetons_sortie": 746
+}

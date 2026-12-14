@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Probabilité sur tirage sans remise avec lettres répétées (dénombrement par combinaisons)",
+ "astuces": [
+  {
+   "nom": "Tirage successif assimilé à simultané",
+   "description": "Lorsque l'ordre des tirages sans remise n'intervient pas dans l'événement, on peut considérer le tirage simultané de k objets parmi n, tous équiprobables.",
+   "role": "cle",
+   "etape": "Étape 2 : définition de l'univers, Card(Ω)=C(14,5)"
+  },
+  {
+   "nom": "Dénombrement par combinaisons",
+   "description": "Le nombre de façons de choisir k éléments parmi n sans ordre est le coefficient binomial C(n,k), à utiliser pour compter les sous-ensembles.",
+   "role": "routine",
+   "etape": "Étape 2 : calcul de Card(Ω)=C(14,5)=2002"
+  },
+  {
+   "nom": "Décompte par lettres répétées",
+   "description": "Quand des objets portent la même étiquette, on compte séparément les choix de chaque catégorie puis on multiplie, en utilisant C(nombre d'exemplaires, nombre demandé) pour chaque lettre.",
+   "role": "cle",
+   "etape": "Étape 3 : cas favorables, choix de 2 A parmi 5 et de 1 R parmi 2"
+  },
+  {
+   "nom": "Principe multiplicatif",
+   "description": "Le nombre d'issues d'un événement composé de choix indépendants est le produit des nombres de choix de chaque étape.",
+   "role": "routine",
+   "etape": "Étape 3 : Card(E)=1×1×10×2=20"
+  },
+  {
+   "nom": "Probabilité uniforme par rapport cas favorables",
+   "description": "Dans un univers équiprobable, la probabilité d'un événement est le quotient du nombre de cas favorables par le nombre de cas possibles, puis simplifiée.",
+   "role": "routine",
+   "etape": "Étape 4 : P(E)=20/2002=10/1001"
+  }
+ ],
+ "prerequis": [
+  "Dénombrement",
+  "Coefficients binomiaux",
+  "Principe multiplicatif",
+  "Probabilité sur univers fini équiprobable",
+  "Tirage sans remise"
+ ],
+ "piege": "Oublier que plusieurs jetons portent la même lettre (5 A, 2 R) et compter comme s'ils étaient tous distincts, ou utiliser 14^5 comme dénominateur, ce qui suppose un tirage avec remise.",
+ "_jetons_sortie": 837
+}

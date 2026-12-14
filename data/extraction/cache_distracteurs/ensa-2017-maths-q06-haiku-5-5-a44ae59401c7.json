@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Simplification faite sur $x^2-1$ oubliée ou facteur $(x+1)$ mal extrait",
+   "categorie": "calcul",
+   "retour": "Tu as probablement obtenu $\\frac{1}{2}$ en gardant un mauvais facteur au numérateur ou au dénominateur. Refais la factorisation $(x+1)^2(x-1)$ et $(x+1)^2(x-2)$ pas à pas, puis évalue $\\frac{x-1}{x-2}$ en $x=-1$.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Confusion de degré : mauvaise factorisation du dénominateur, par exemple $(x+1)(x-2)$ au lieu de $(x+1)^2(x-2)$",
+   "categorie": "calcul",
+   "retour": "Vérifie la factorisation du dénominateur en développant : $(x+1)^2(x-2)$ doit redonner $x^3-3x-2$. Un facteur $(x+1)$ en moins conduit à une valeur fausse après simplification.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Inversion du rapport : calcul de $\\frac{x-2}{x-1}$ au lieu de $\\frac{x-1}{x-2}$",
+   "categorie": "signe",
+   "retour": "Attention au sens de la fraction : après simplification on a $\\frac{x-1}{x-2}$ (numérateur en haut). Inverser numérateur et dénominateur donne un résultat faux ; reprends la simplification de l'étape 4.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 552
+}

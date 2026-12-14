@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Amplitude.** Les frottements sont négligés, donc le mouvement est sinusoïdal non amorti. La bille est lâchée sans vitesse initiale à $5\\ \\mathrm{cm}$ de sa position d'équilibre. Cette position est donc un extremum, et l'amplitude vaut :\n$$z_m = 5\\ \\mathrm{cm} = 0{,}05\\ \\mathrm{m}$$\n\n**Étape 2 – Vitesse maximale.** On dérive $z(t)=z_m\\cos(\\omega_0 t+\\varphi)$ :\n$$\\dot z(t) = -z_m\\omega_0\\sin(\\omega_0 t+\\varphi)$$\nAu passage par la position d'équilibre ($z=0$), la norme de la vitesse est maximale :\n$$v_m = z_m\\,\\omega_0$$\n\n**Étape 3 – Pulsation propre.** Avec $v_m = 0{,}25\\ \\mathrm{m\\cdot s^{-1}}$ :\n$$\\omega_0 = \\frac{v_m}{z_m} = \\frac{0{,}25}{0{,}05} = 5\\ \\mathrm{rad\\cdot s^{-1}}$$\n\n**Étape 4 – Période propre.**\n$$T_0 = \\frac{2\\pi}{\\omega_0} = \\frac{2\\pi}{5} \\approx 1{,}26\\ \\mathrm{s}$$",
+ "option": null,
+ "reponse": "T_0=\\frac{2\\pi}{5}\\approx 1{,}26\\ \\mathrm{s}",
+ "valeur_numerique": 1.257,
+ "confiance": 0.88,
+ "_jetons_sortie": 794
+}

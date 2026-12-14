@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Charge d'un condensateur (dipôle RC), régime permanent",
+ "astuces": [
+  {
+   "nom": "Loi des mailles en régime transitoire",
+   "description": "Écrire la somme des tensions le long de la maille et exprimer chaque tension aux bornes des dipôles en fonction de l'intensité du courant.",
+   "role": "routine",
+   "etape": "Étape 2 : E = u_R1 + u_C"
+  },
+  {
+   "nom": "Relation courant-tension du condensateur",
+   "description": "Le courant traversant un condensateur est proportionnel à la dérivée de sa tension, i = C du/dt, ce qui donne une équation différentielle du premier ordre.",
+   "role": "cle",
+   "etape": "Étape 2 : remplacer i_2 par C du_C/dt"
+  },
+  {
+   "nom": "Annulation de la dérivée en régime permanent",
+   "description": "En régime permanent une grandeur est constante, sa dérivée est nulle, et le condensateur se comporte comme un interrupteur ouvert (courant nul).",
+   "role": "cle",
+   "etape": "Étape 3 : du_C/dt = 0, donc i_2 = 0"
+  },
+  {
+   "nom": "Absence de chute de tension dans la résistance",
+   "description": "Lorsque le courant est nul, la tension aux bornes d'une résistance est nulle et la tension du générateur se retrouve intégralement aux bornes du dipôle restant.",
+   "role": "routine",
+   "etape": "Étape 3 : u_R1 = 0 donc u_C = E"
+  }
+ ],
+ "prerequis": [
+  "Dipôle RC",
+  "Loi des mailles",
+  "Relation i = C du/dt",
+  "Régime permanent",
+  "Constante de temps"
+ ],
+ "piege": "Confondre la tension aux bornes de R1 avec celle du condensateur : en régime permanent le courant s'annule et u_C vaut E, pas E ou 0 selon le sens de lecture.",
+ "_jetons_sortie": 646
+}

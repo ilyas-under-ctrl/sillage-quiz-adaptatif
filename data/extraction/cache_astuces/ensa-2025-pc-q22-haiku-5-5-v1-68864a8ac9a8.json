@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Projectile horizontal depuis une hauteur, condition de passage au-dessus d'un obstacle",
+ "astuces": [
+  {
+   "nom": "Référentiel et altitude de départ",
+   "description": "Repérer l'altitude initiale du mouvement en additionnant les hauteurs successives données par le schéma avant d'appliquer les équations horaires.",
+   "role": "routine",
+   "etape": "Calcul de z_B = 1,6 + 0,4 = 2 m"
+  },
+  {
+   "nom": "Étude d'un mouvement dans le champ de pesanteur",
+   "description": "Après le lancement, seul le poids agit : l'accélération est égale à g, horizontale nulle et verticale -g, d'après la deuxième loi de Newton.",
+   "role": "routine",
+   "etape": "Détermination des accélérations a_x = 0 et a_z = -g"
+  },
+  {
+   "nom": "Équation cartésienne de la trajectoire",
+   "description": "Éliminer le temps entre les équations horaires pour obtenir z en fonction de x, ce qui permet de traiter directement une condition de position sur un obstacle.",
+   "role": "cle",
+   "etape": "Obtention de z = z_B - g x²/(2 v_1²)"
+  },
+  {
+   "nom": "Traduction d'une condition de passage",
+   "description": "Imposer que la trajectoire passe exactement par le point limite (distance donnée, hauteur de l'obstacle) puis isoler l'inconnue.",
+   "role": "cle",
+   "etape": "Écriture de h = z_B - g D²/(2 v_1²) puis isolement de v_1"
+  },
+  {
+   "nom": "Application numérique et simplification de racine",
+   "description": "Remplacer les valeurs numériques puis simplifier le radical pour identifier la proposition correspondante.",
+   "role": "routine",
+   "etape": "v_1 = 12√(10/2) = 12√5 m/s"
+  }
+ ],
+ "prerequis": [
+  "Deuxième loi de Newton",
+  "Mouvement uniformément accéléré",
+  "Équations horaires du mouvement de chute libre",
+  "Équation de la trajectoire d'un projectile",
+  "Calcul avec racines carrées"
+ ],
+ "piege": "Oublier les 0,4 m entre A et B et prendre z = 1,6 m comme altitude de frappe, ce qui donne un résultat qui ne correspond à aucune proposition.",
+ "_jetons_sortie": 787
+}

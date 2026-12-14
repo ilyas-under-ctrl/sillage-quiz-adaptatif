@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Intégrale à paramètre entier, relation de récurrence par intégration par parties",
+ "astuces": [
+  {
+   "nom": "Intégration par parties avec primitive de 1",
+   "description": "Pour une intégrale d'une puissance d'un polynôme, poser v' = 1 et v = x, puis dériver la puissance pour faire apparaître une intégrale de rang inférieur.",
+   "role": "cle",
+   "etape": "Étape 1 : écriture de I_n = -2n ∫ x²(x²-1)^(n-1) dx"
+  },
+  {
+   "nom": "Annulation du crochet aux bornes",
+   "description": "Vérifier que le terme tout intégré s'annule aux bornes d'intégration, ce qui supprime le terme de bord dans l'intégration par parties.",
+   "role": "routine",
+   "etape": "Étape 1 : crochet [x(x²-1)^n] nul en -1 et 1"
+  },
+  {
+   "nom": "Décomposition x² = (x²-1) + 1",
+   "description": "Réécrire un facteur polynomial en combinaison de l'expression de base et d'une constante pour obtenir une relation de récurrence fermée.",
+   "role": "cle",
+   "etape": "Étape 2 : passage à la relation (2n+1)I_n = -2n I_(n-1)"
+  },
+  {
+   "nom": "Calcul itératif par récurrence",
+   "description": "Calculer les termes successifs d'une suite définie par une relation de récurrence à partir de la valeur initiale.",
+   "role": "routine",
+   "etape": "Étape 3 et 4 : calcul de I_0 à I_4"
+  },
+  {
+   "nom": "Intégrale de constante sur intervalle symétrique",
+   "description": "Calculer l'intégrale d'une constante sur un intervalle, soit la longueur de l'intervalle multipliée par la constante.",
+   "role": "routine",
+   "etape": "Étape 3 : I_0 = 2"
+  }
+ ],
+ "prerequis": [
+  "Intégration par parties",
+  "Intégrale définie",
+  "Relation de récurrence",
+  "Puissance d'un polynôme",
+  "Calcul de primitives"
+ ],
+ "piege": "Une erreur de signe ou de facteur 2n lors de l'intégration par parties, ou un oubli du terme I_(n-1) après la décomposition de x², conduit à un numérateur faux.",
+ "_jetons_sortie": 774
+}

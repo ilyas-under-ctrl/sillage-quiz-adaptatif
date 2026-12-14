@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Dérivabilité en 0 affirmée sans comparer dérivées à gauche et à droite",
+   "categorie": "hypothese",
+   "retour": "Tu as oublié que $e^{\\ln|x|}=|x|$ et que la valeur absolue pose problème en $0$. Calcule la limite de $\\frac{f(x)-f(0)}{x}$ en $0^+$ puis en $0^-$ et compare : une tangente exige une limite unique.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Sens de l'inégalité inversé : e^{x²-x} supposé ≥ 1",
+   "categorie": "signe",
+   "retour": "Étudie le signe de $x^2-x=x(x-1)$ sur $[0,1]$ : il est négatif, donc compare $e^{x^2-x}$ à $1$ avec soin avant de conclure sur la position relative de la courbe et de la droite.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Dérivée du produit mal calculée, pente 3 obtenue au lieu de 2",
+   "categorie": "calcul",
+   "retour": "Dérive $x\\,e^{x^2-x}$ avec la formule du produit : $(x)'e^{x^2-x}+x(x^2-x)'e^{x^2-x}$, sans te tromper sur $(x^2-x)'=2x-1$. Évalue ensuite en $x=1$ en recomptant chaque terme.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 513
+}

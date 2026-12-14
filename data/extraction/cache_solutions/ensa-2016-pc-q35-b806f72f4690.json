@@ -1,0 +1,8 @@
+{
+ "solution": "1) En régime permanent, le courant est constant : $\\dfrac{di}{dt}=0$, donc la tension aux bornes de la bobine se réduit à $u = r\\,I$. La loi des mailles donne $U = r\\,I$.\n\n2) Intensité du courant : $$I = \\frac{U}{r} = \\frac{24\\ \\mathrm{V}}{6\\ \\Omega} = 4\\ \\mathrm{A}$$\n\n3) Énergie magnétique stockée dans la bobine : $$E = \\frac{1}{2}L I^2 = \\frac{1}{2}\\times 0{,}5\\ \\mathrm{H}\\times (4\\ \\mathrm{A})^2 = 4\\ \\mathrm{J}$$\n\n4) Piège classique : ne pas convertir $L$ en henrys. Avec $L = 500$ au lieu de $0{,}5\\ \\mathrm{H}$, on obtient une valeur absurde.\n\nRéponse : D",
+ "option": 3,
+ "reponse": "E = 4\\ \\mathrm{J}",
+ "valeur_numerique": 4,
+ "confiance": 0.97,
+ "_jetons_sortie": 463
+}

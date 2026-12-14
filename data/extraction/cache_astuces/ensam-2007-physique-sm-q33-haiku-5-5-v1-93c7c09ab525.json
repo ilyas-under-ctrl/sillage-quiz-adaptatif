@@ -1,0 +1,40 @@
+{
+ "type_exercice": "Mouvement sur piste circulaire sans frottement, réaction du support en un point",
+ "astuces": [
+  {
+   "nom": "Conservation de l'énergie mécanique",
+   "description": "Lorsque les frottements sont négligeables et que la réaction ne travaille pas, l'énergie mécanique se conserve entre deux positions et permet d'obtenir la vitesse.",
+   "role": "cle",
+   "etape": "Calcul de la vitesse v_M à partir de la hauteur de chute entre A et M"
+  },
+  {
+   "nom": "Hauteur repérée par l'angle",
+   "description": "Exprimer la différence d'altitude entre deux points d'un arc circulaire à l'aide du rayon et de l'angle repérant la position, via la projection sur la verticale.",
+   "role": "routine",
+   "etape": "Écriture de la profondeur de M sous O égale à r cos θ"
+  },
+  {
+   "nom": "Projection de la loi de Newton sur la normale",
+   "description": "Appliquer la deuxième loi de Newton en projetant les forces sur la direction radiale dirigée vers le centre, où l'accélération vaut v²/r.",
+   "role": "cle",
+   "etape": "Écriture de R − mg cos θ = m v²/r"
+  },
+  {
+   "nom": "Application numérique avec cosinus",
+   "description": "Remplacer les grandeurs par leurs valeurs numériques en veillant aux unités et à la valeur du cosinus de l'angle.",
+   "role": "routine",
+   "etape": "Calcul R = 18 × cos 20° ≈ 16,9 N"
+  }
+ ],
+ "prerequis": [
+  "Énergie cinétique",
+  "Énergie potentielle de pesanteur",
+  "Conservation de l'énergie mécanique",
+  "Deuxième loi de Newton",
+  "Accélération normale dans un mouvement circulaire",
+  "Projection de forces",
+  "Trigonométrie dans le triangle rectangle"
+ ],
+ "piege": "Oublier le terme centripète m v²/r dans la projection radiale, ce qui donne R = mg cos θ ≈ 5,6 N, valeur absente des propositions.",
+ "_jetons_sortie": 702
+}

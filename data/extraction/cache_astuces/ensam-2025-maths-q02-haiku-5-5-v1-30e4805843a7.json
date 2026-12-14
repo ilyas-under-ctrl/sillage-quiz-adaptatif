@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Fonction définie par intégrale, dérivées successives et lecture graphique",
+ "astuces": [
+  {
+   "nom": "Dérivée d'une fonction intégrale",
+   "description": "Si h(x) est l'intégrale de f entre une borne constante et x, alors h' vaut f(x) lorsque f est continue.",
+   "role": "cle",
+   "etape": "Étape 1 : h'(x)=f(x) et h''(x)=f'(x)"
+  },
+  {
+   "nom": "Signe d'une intégrale par lecture graphique",
+   "description": "L'intégrale d'une fonction sur un intervalle est une aire signée : elle est négative quand la courbe reste sous l'axe des abscisses sur cet intervalle.",
+   "role": "routine",
+   "etape": "Étape 2 : h(6)<0 car f≤0 sur [0,6]"
+  },
+  {
+   "nom": "Lecture de la valeur d'une fonction par son graphe",
+   "description": "Un point d'intersection de la courbe avec l'axe des abscisses donne une valeur nulle de la fonction en ce point.",
+   "role": "routine",
+   "etape": "Étape 3 : f(6)=0 donc h'(6)=0"
+  },
+  {
+   "nom": "Signe de la dérivée par variation graphique",
+   "description": "Une fonction croissante au voisinage d'un point a une dérivée positive en ce point.",
+   "role": "cle",
+   "etape": "Étape 4 : f croissante en 6 donc h''(6)=f'(6)>0"
+  }
+ ],
+ "prerequis": [
+  "Intégrale définie",
+  "Primitive et théorème fondamental de l'analyse",
+  "Dérivée et sens de variation",
+  "Lecture graphique"
+ ],
+ "piege": "Confondre h(6), aire signée négative d'environ -14, avec f(6)=0 ou avec la dérivée seconde.",
+ "_jetons_sortie": 612
+}

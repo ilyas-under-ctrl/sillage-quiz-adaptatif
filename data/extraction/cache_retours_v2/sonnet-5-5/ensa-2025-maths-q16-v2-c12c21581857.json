@@ -1,0 +1,14 @@
+{
+ "options": {
+  "B": {
+   "retour": "Ta proposition a pour dérivée $\\dfrac{2\\ln x}{x}$, c'est-à-dire seulement le numérateur de $f$ : le dénominateur $1+(\\ln x)^2$ a été oublié. Repère dans $f$ le quotient d'une fonction par sa dérivée ou par une expression liée, et demande-toi quelle primitive correspond à ce type de quotient."
+  },
+  "C": {
+   "retour": "Ton facteur 2 est de trop : il appartient au numérateur de $f$ et ne se retrouve pas devant le logarithme. Dérive ta proposition et compare le résultat à $f$ pour voir ce qu'il faut ajuster."
+  },
+  "D": {
+   "retour": "Cette expression ne découle d'aucune méthode de calcul de primitive. Dérive-la pour constater qu'elle ne redonne pas $f$, puis repars de la structure de $f$ : observe ce que fait $\\dfrac{2\\ln x}{x}$ par rapport à $1+(\\ln x)^2$."
+  }
+ },
+ "_jetons_sortie": 377
+}

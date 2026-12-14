@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nZ = Rational(1,2)*((1+I)**4 + (I-1)**4)\nZ = expand(Z)\nreponse = arg(Z)\noptions = [0, pi/4, pi/2, pi]\noption = 0\nfor k in range(4):\n    if simplify(options[k]-reponse) == 0:\n        option = k\n",
+ "remarque": "Z = -4, donc arg(Z) = pi, ce qui correspond à l'option 3."
+}

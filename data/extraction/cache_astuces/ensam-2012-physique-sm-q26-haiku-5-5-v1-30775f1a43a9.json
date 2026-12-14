@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Constante de temps d'un dipôle RL, comparaison de dépendance",
+ "astuces": [
+  {
+   "nom": "Identification à la forme canonique",
+   "description": "Réécrire l'équation différentielle du premier ordre sous la forme τ·dy/dt + y = cte pour lire directement la constante de temps.",
+   "role": "cle",
+   "etape": "Étape 1 : division de l'équation par R pour faire apparaître L/R devant di/dt."
+  },
+  {
+   "nom": "Analyse d'homogénéité",
+   "description": "Vérifier qu'une expression issue d'une équation différentielle a bien la dimension d'un temps en contrôlant les unités des grandeurs qui la composent.",
+   "role": "routine",
+   "etape": "Étape 2 : contrôle que L/R s'exprime en seconde avec les unités V·s·A⁻¹ et V·A⁻¹."
+  },
+  {
+   "nom": "Lecture de la dépendance fonctionnelle",
+   "description": "Déterminer si une grandeur croît ou décroît avec un paramètre en examinant la forme de son expression à autres paramètres fixés.",
+   "role": "routine",
+   "etape": "Étape 3 : à L fixée, τ = L/R varie en 1/R, donc inversement proportionnelle."
+  },
+  {
+   "nom": "Comparaison avec un dipôle de référence",
+   "description": "Confronter une affirmation à la dépendance d'un dipôle voisin connu, pour repérer les confusions entre dipôles RC et RL.",
+   "role": "routine",
+   "etape": "Étape 3 (piège) : rappel que pour le dipôle RC, τ = RC est proportionnelle à R."
+  }
+ ],
+ "prerequis": [
+  "Dipôle RL",
+  "Équation différentielle du premier ordre",
+  "Constante de temps",
+  "Analyse dimensionnelle",
+  "Inductance propre d'une bobine"
+ ],
+ "piege": "Confondre la dépendance de la constante de temps du dipôle RL (inverse de R) avec celle du dipôle RC (proportionnelle à R).",
+ "_jetons_sortie": 688
+}

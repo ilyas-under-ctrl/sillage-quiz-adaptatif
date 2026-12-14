@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Reconnaître une somme géométrique.** On pose $\\omega = e^{\\frac{i2\\pi}{5}}$. Alors $e^{\\frac{i4\\pi}{5}} = \\omega^2$, $e^{\\frac{i6\\pi}{5}} = \\omega^3$ et $e^{\\frac{i8\\pi}{5}} = \\omega^4$. La somme s'écrit donc\n$$S = 1+\\omega+\\omega^2+\\omega^3+\\omega^4.$$\n\n**Étape 2 — Propriétés de $\\omega$.** $\\omega$ est une racine 5-ième de l'unité : $\\omega^5 = e^{i2\\pi} = 1$. De plus $\\omega \\neq 1$, car $\\frac{2\\pi}{5} \\notin 2\\pi\\mathbb{Z}$.\n\n**Étape 3 — Calcul de la somme.** On applique la formule de la somme géométrique de raison $\\omega \\neq 1$ :\n$$S = \\frac{1-\\omega^5}{1-\\omega} = \\frac{1-1}{1-\\omega} = 0.$$\nC'est le résultat classique : la somme des racines $n$-ièmes de l'unité est nulle pour $n \\geq 2$.\n\n**Étape 4 — Élévation à la puissance.** On en déduit $S^{1000} = 0^{1000} = 0$.\n\n**Options écartées.** La proposition B ($1$) correspond au piège qui consiste à confondre la somme des racines avec leur produit, ou à croire que $\\omega^{1000} = 1$ suffit à conclure. Les propositions C et D ne correspondent à aucun calcul.\n\n**Réponse : A**",
+ "option": 0,
+ "reponse": "0",
+ "valeur_numerique": 0,
+ "confiance": 0.99,
+ "_jetons_sortie": 675
+}

@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Dérivée d'une composée imbriquée avec exponentielle",
+ "astuces": [
+  {
+   "nom": "Dérivée de la fonction exponentielle composée",
+   "description": "Pour dériver exp(u(x)), on multiplie la dérivée de u par exp(u(x)) : (e^u)' = u' e^u.",
+   "role": "routine",
+   "etape": "Étape 1 : écriture de g sous la forme e^u et application de la formule"
+  },
+  {
+   "nom": "Dérivée de la puissance d'une fonction",
+   "description": "Pour dériver v(x)^2, on utilise (v^2)' = 2 v v', en faisant apparaître la dérivée de la fonction interne.",
+   "role": "routine",
+   "etape": "Étape 3 : calcul de u' à partir de v(x)=f(x^2)"
+  },
+  {
+   "nom": "Dérivation de composée avec fonction interne",
+   "description": "Pour dériver h(φ(x)) où h est dérivable, on calcule h'(φ(x)) multiplié par φ'(x) (règle de la chaîne).",
+   "role": "cle",
+   "etape": "Étape 2 : dérivée de x ↦ f(x^2), qui donne le facteur 2x f'(x^2)"
+  },
+  {
+   "nom": "Règle de la chaîne itérée",
+   "description": "Quand plusieurs fonctions sont imbriquées, on applique la règle de la chaîne de l'extérieur vers l'intérieur, en gardant chaque dérivée intermédiaire.",
+   "role": "cle",
+   "etape": "Enchaînement des étapes 1 à 4 pour assembler tous les facteurs"
+  }
+ ],
+ "prerequis": [
+  "dérivée de la fonction exponentielle",
+  "dérivée d'une fonction puissance",
+  "dérivée d'une fonction composée",
+  "règle de la chaîne",
+  "dérivée de x^2"
+ ],
+ "piege": "Oublier le facteur 2x provenant de la dérivée de x^2 à l'intérieur de f, et donc écrire f'(x^2) sans le multiplier par 2x.",
+ "_jetons_sortie": 693
+}

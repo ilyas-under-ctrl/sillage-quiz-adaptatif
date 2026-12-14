@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Idée.** L'énoncé dit « tout ensemble ». Il suffit donc d'un seul contre-exemple sur un ensemble infini pour le réfuter.\n\n**Étape 2 — Contre-exemple.** On prend $f:\\mathbb{N}\\to\\mathbb{N}$ définie par $f(n)=n+1$.\n\n**Étape 3 — $f$ est injective.** Si $f(n)=f(m)$, alors $n+1=m+1$, donc $n=m$.\n\n**Étape 4 — $f$ n'est pas surjective.** Pour tout $n\\in\\mathbb{N}$, $f(n)=n+1\\geq 1$. L'entier $0$ n'a donc aucun antécédent par $f$. Ainsi $f$ n'est pas bijective.\n\n**Étape 5 — Remarque.** La propriété est vraie seulement pour un ensemble **fini** $E$ : une injection $E\\to E$ a une image de même cardinal que $E$, donc égale à $E$. Le piège consiste à généraliser ce résultat des ensembles finis à tous les ensembles.\n\nL'affirmation est fausse : **B**.",
+ "option": 1,
+ "reponse": "\\text{Faux}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 516
+}

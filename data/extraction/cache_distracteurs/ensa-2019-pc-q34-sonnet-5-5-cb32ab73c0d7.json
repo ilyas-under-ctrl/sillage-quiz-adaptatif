@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Croit que le condensateur déchargé impose un courant nul à t=0",
+   "categorie": "notion",
+   "retour": "Confondre « condensateur déchargé » et « courant nul » est une erreur : c'est la tension $u_C$ qui est nulle avant la fermeture. Ici le générateur impose $u_C=E$ aussitôt, regarde ce que donne $i_C=C\\,\\dfrac{du_C}{dt}$ lors de ce saut.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Ignore le courant du condensateur, ne garde que celui de R",
+   "categorie": "raisonnement",
+   "retour": "Tu n'as compté que la branche de la résistance : $E/R$. Le courant du générateur est la somme des courants des deux branches, $i=\\dfrac{E}{R}+i_C$ ; que vaut $i_C$ à l'instant où la tension saute de $0$ à $E$ ?",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Applique la charge RC du circuit série au montage parallèle",
+   "categorie": "hypothese",
+   "retour": "La loi en $e^{-t/RC}$ suppose une résistance en série avec le condensateur, ce qui est le cas du circuit (a). Dans (b), $C$ est branché directement aux bornes du générateur parfait : il n'y a pas de constante de temps qui limite le courant.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 497
+}

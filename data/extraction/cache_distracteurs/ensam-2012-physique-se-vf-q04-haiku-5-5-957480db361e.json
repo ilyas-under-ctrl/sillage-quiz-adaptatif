@@ -1,0 +1,11 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Confusion entre amortissement et modification de la période : résistance jugée sans effet sur T",
+   "categorie": "raisonnement",
+   "retour": "Tu as raisonné comme si la résistance n'agissait pas du tout, alors qu'elle modifie légèrement la pseudo-période : relis la formule $T=\\frac{2\\pi}{\\sqrt{\\omega_0^2-\\left(\\frac{r}{2L}\\right)^2}}$. L'expression « on peut considérer » signale une approximation valable pour un amortissement faible, et non une absence stricte d'effet.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 227
+}

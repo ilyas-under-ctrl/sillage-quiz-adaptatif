@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Énergie potentielle élastique et énergie mécanique initiale, masse lâchée sans vitesse",
+ "astuces": [
+  {
+   "nom": "Référence de l'énergie potentielle",
+   "description": "Choisir la position de référence de l'énergie potentielle de pesanteur, puis fixer son énergie à zéro.",
+   "role": "routine",
+   "etape": "Étape 1 : E_pp1 = 0 en position (1)"
+  },
+  {
+   "nom": "Énergie potentielle élastique",
+   "description": "Calculer l'énergie potentielle d'un ressort à partir de son allongement Δl = l − l0 et de sa raideur k, avec E_pe = ½ k (Δl)².",
+   "role": "cle",
+   "etape": "Étape 2 : E_pe1 = ½ × 500 × (0,100)² = 2,5 J"
+  },
+  {
+   "nom": "Énergie mécanique initiale",
+   "description": "Additionner énergie cinétique et énergie potentielle totale (pesanteur plus élastique) pour obtenir l'énergie mécanique à un instant donné.",
+   "role": "routine",
+   "etape": "Étape 5 : E_m1 = E_c1 + E_p1"
+  },
+  {
+   "nom": "Lâcher sans vitesse",
+   "description": "Une masse lâchée sans vitesse initiale a une énergie cinétique nulle à l'instant du lâcher.",
+   "role": "routine",
+   "etape": "Étape 4 : E_c1 = 0"
+  }
+ ],
+ "prerequis": [
+  "Énergie potentielle de pesanteur",
+  "Énergie potentielle élastique",
+  "Énergie cinétique",
+  "Conservation de l'énergie mécanique",
+  "Longueur à vide et allongement d'un ressort"
+ ],
+ "piege": "Ne pas confondre la longueur du ressort l avec l'allongement Δl = l − l0 : il faut bien soustraire la longueur à vide avant d'élever au carré.",
+ "_jetons_sortie": 647
+}

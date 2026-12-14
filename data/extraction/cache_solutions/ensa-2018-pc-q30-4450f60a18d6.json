@@ -1,0 +1,8 @@
+{
+ "solution": "**Nombre de noyaux dans 1 g d'uranium 238**\nLa masse molaire vaut $M = 238\\ \\mathrm{g\\,mol^{-1}}$, donc :\n$$N = \\frac{m}{M}N_A = \\frac{1}{238}\\times 6{,}02\\times10^{23} \\approx 2{,}53\\times10^{21}\\ \\text{noyaux}$$\n\n**Constante radioactive**\nL'activité s'écrit $A = \\lambda N$, d'où :\n$$\\lambda = \\frac{A}{N} = \\frac{12200}{2{,}53\\times10^{21}} \\approx 4{,}82\\times10^{-18}\\ \\mathrm{s^{-1}}$$\n\n**Demi-vie en secondes**\nOn utilise $t_{1/2} = \\dfrac{\\ln 2}{\\lambda}$ :\n$$t_{1/2} = \\frac{0{,}7}{4{,}82\\times10^{-18}} \\approx 1{,}45\\times10^{17}\\ \\mathrm{s}$$\n\n**Conversion en années**\n$$t_{1/2} = \\frac{1{,}45\\times10^{17}}{31{,}536\\times10^{6}} \\approx 4{,}6\\times10^{9}\\ \\text{ans}$$\nC'est bien la valeur connue pour l'uranium 238 : environ 4,5 milliards d'années.\n\n**Choix de l'option**\nAucune proposition ne donne exactement $4{,}6\\times10^{9}$ ans. La plus proche est D (un milliard d'années), qui est du même ordre de grandeur, le milliard d'années.\n\nLes options A, B et C sont inférieures d'au moins un facteur 10. On tombe sur l'une d'elles si l'on oublie de diviser par 238 ou si l'on se trompe dans la conversion secondes–années.\n\nRéponse : **D**",
+ "option": 3,
+ "reponse": "t_{1/2}\\approx 4{,}6\\times10^{9}\\ \\text{ans (ordre du milliard d'années)}",
+ "valeur_numerique": 4600000000.0,
+ "confiance": 0.85,
+ "_jetons_sortie": 975
+}

@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Conclut à l'ensemble vide sans résoudre l'équation",
+   "categorie": "raisonnement",
+   "retour": "Ne conclus pas sans calcul : pose $z=x+iy$, élève au carré et regarde si l'équation obtenue admet des solutions. Ici elle en a, ce qui te le montrera.",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "Conclut que tout le plan convient, sans calcul",
+   "categorie": "raisonnement",
+   "retour": "Ce n'est pas parce que l'équation semble simple qu'elle est toujours vraie : teste un point, par exemple $z=3$, puis développe avec $z=x+iy$. Le rapport $\\frac{\\sqrt2}{2}\\neq1$ impose une courbe précise, pas tout le plan.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Centre et rayon obtenus sans développement correct, valeurs inventées",
+   "categorie": "calcul",
+   "retour": "Aucune erreur courante ne mène à ce cercle : refais le calcul pas à pas. Développe $2[(x-3)^2+y^2]=(x-5)^2+y^2$, puis mets sous forme canonique en regroupant les termes en $x$ et en $y$ ; le centre est sur l'axe réel.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 468
+}

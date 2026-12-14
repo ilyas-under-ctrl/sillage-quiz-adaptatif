@@ -1,0 +1,8 @@
+{
+ "solution": "**1. Premiers termes.** Une primitive de $\\frac{1}{\\cos^2 x}$ est $\\tan x$, donc $u_0=\\tan\\frac{\\pi}{4}-\\tan 0=1$.\n\nPour $u_1$, on remarque que $\\frac{\\sin x}{\\cos^2 x}$ est la dérivée de $\\frac{1}{\\cos x}$. Donc $u_1=\\left[\\frac{1}{\\cos x}\\right]_0^{\\pi/4}=\\sqrt2-1$.\n\n**2. Monotonie.** Pour $x\\in[0,\\frac{\\pi}{4}]$, on a $0\\le \\sin x\\le \\frac{\\sqrt2}{2}<1$. Donc $\\sin^{n+1}x\\le \\sin^n x$. Par positivité de l'intégrale, $u_{n+1}\\le u_n$ : la suite est décroissante. Comme $u_1<u_0$, elle n'est pas croissante, ce qui écarte A.\n\n**3. Encadrement.** Sur $[0,\\frac{\\pi}{4}]$, on a $0\\le \\frac{\\sin^n x}{\\cos^2 x}\\le \\left(\\frac{\\sqrt2}{2}\\right)^n\\frac{1}{\\cos^2 x}$. En intégrant :\n$$0\\le u_n\\le \\left(\\frac{\\sqrt2}{2}\\right)^n u_0=\\left(\\frac{\\sqrt2}{2}\\right)^n.$$\n\n**4. Limite.** Comme $0<\\frac{\\sqrt2}{2}<1$, le majorant tend vers $0$. Par le théorème des gendarmes, $\\lim_{n\\to\\infty}u_n=0$. La suite converge, ce qui écarte B.\n\n**5. La suite n'est pas géométrique.** On calcule $u_2=\\int_0^{\\pi/4}\\tan^2x\\,dx=\\int_0^{\\pi/4}\\left(\\frac{1}{\\cos^2x}-1\\right)dx=1-\\frac{\\pi}{4}$.\nOn compare les quotients : $\\frac{u_1}{u_0}=\\sqrt2-1\\approx0{,}414$ et $\\frac{u_2}{u_1}\\approx0{,}518$. Ils sont différents, ce qui écarte C.\n\n**Réponse : D**",
+ "option": 3,
+ "reponse": "\\lim_{n\\to\\infty}u_n=0",
+ "valeur_numerique": 0,
+ "confiance": 0.97,
+ "_jetons_sortie": 1180
+}

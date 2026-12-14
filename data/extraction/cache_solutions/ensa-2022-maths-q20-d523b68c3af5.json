@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Nombre de garçons par club.** On utilise le complément du pourcentage de filles.\n- Cyber Sécurité : $60\\times(1-0{,}30)=60\\times0{,}70=42$ garçons.\n- Sport : $90\\times(1-0{,}60)=90\\times0{,}40=36$ garçons.\n- Environnement : $150\\times(1-0{,}72)=150\\times0{,}28=42$ garçons.\n\n**Étape 2 — Nombre total de garçons.** Chaque élève pratique une seule activité, donc les clubs ne se recoupent pas :\n$$42+36+42=120 \\text{ garçons}.$$\n\n**Étape 3 — Probabilité conditionnelle.** On applique $P_G(E)=\\dfrac{P(E\\cap G)}{P(G)}$. En situation d'équiprobabilité, cela revient à un rapport d'effectifs :\n$$P_G(E)=\\frac{42/300}{120/300}=\\frac{42}{120}=0{,}35.$$\n\n**Conclusion.** La bonne réponse est **B**.\n\n**Piège à éviter.** Ne pas diviser par l'effectif total : $42/300=0{,}14$ est $P(E\\cap G)$ et non la probabilité conditionnelle.",
+ "option": 1,
+ "reponse": "0{,}35",
+ "valeur_numerique": 0.35,
+ "confiance": 0.98,
+ "_jetons_sortie": 575
+}

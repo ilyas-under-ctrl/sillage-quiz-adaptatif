@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Traduire l'énoncé.** La proposition affirme que pour tous entiers naturels $x$ et $y$, il existe $z\\in\\mathbb{N}$ tel que $x=yz$. Autrement dit, $y$ divise $x$ pour tous les couples $(x,y)$.\n\n**Étape 2 — Écrire la négation.** Pour montrer que c'est faux, il suffit d'un contre-exemple, c'est-à-dire de vérifier : $\\exists x,\\ \\exists y,\\ \\forall z\\in\\mathbb{N},\\ x\\neq yz$.\n\n**Étape 3 — Contre-exemple.** Prenons $x=1$ et $y=2$.\n- Si $z=0$, alors $2z=0\\neq 1$.\n- Si $z\\geq 1$, alors $2z\\geq 2>1$.\n\nDonc aucun $z\\in\\mathbb{N}$ ne vérifie $1=2z$.\n\n**Étape 4 — Autre contre-exemple.** On peut aussi prendre $y=0$ et $x=1$ : on a $0\\cdot z=0\\neq 1$ pour tout $z$.\n\n**Conclusion.** La proposition est fausse. Réponse : **B**.\n\n**Piège à éviter :** l'ordre des quantificateurs. La proposition $\\forall x,\\ \\exists z,\\ x=1\\cdot z$ est vraie, mais ici $y$ est quantifié universellement avant $z$, ce qui exigerait que tout entier divise tout entier.",
+ "option": 1,
+ "reponse": "\\text{Faux}",
+ "valeur_numerique": null,
+ "confiance": 0.98,
+ "_jetons_sortie": 659
+}

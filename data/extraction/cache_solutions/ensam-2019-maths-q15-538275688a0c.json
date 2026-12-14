@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Réécrire le logarithme.** Pour tout réel $x$, on a $1+e^x = e^x(1+e^{-x})$. Donc :\n$$\\ln(1+e^x)=x+\\ln(1+e^{-x}).$$\nOn en déduit :\n$$f(x)=x+\\ln(1+e^{-x})-\\dfrac{1}{1+e^x}.$$\n\n**Étape 2 — Calculer les limites des termes restants.** Quand $x\\to+\\infty$, $e^{-x}\\to 0$, donc $\\ln(1+e^{-x})\\to \\ln 1=0$. De même, $e^x\\to+\\infty$, donc $\\dfrac{1}{1+e^x}\\to 0$.\n\n**Étape 3 — Conclure sur l'asymptote.** On obtient $\\lim_{x\\to+\\infty}\\big(f(x)-x\\big)=0$. La droite $\\Delta : y=x$ est donc asymptote oblique à $C_f$ au voisinage de $+\\infty$.\n\n**Étape 4 — Étudier la position relative.** On pose $t=e^{-x}>0$. Comme $\\dfrac{1}{1+e^x}=\\dfrac{e^{-x}}{e^{-x}+1}=\\dfrac{t}{1+t}$, on a :\n$$f(x)-x=\\ln(1+t)-\\dfrac{t}{1+t}.$$\nOn pose $g(t)=\\ln(1+t)-\\dfrac{t}{1+t}$. Alors :\n$$g'(t)=\\dfrac{1}{1+t}-\\dfrac{1}{(1+t)^2}=\\dfrac{t}{(1+t)^2}>0 \\text{ pour } t>0.$$\nLa fonction $g$ est donc strictement croissante sur $]0,+\\infty[$. Comme $g(0)=0$, on a $g(t)>0$ pour tout $t>0$.\n\n**Étape 5 — Conclusion.** On a $f(x)-x>0$ : $C_f$ est au-dessus de la droite $y=x$. Remarque : un développement limité donne $f(x)-x\\sim \\dfrac{e^{-2x}}{2}$ au voisinage de $+\\infty$.\n\n**Réponse :** au voisinage de $+\\infty$, $C_f$ admet une asymptote oblique d'équation $y=x$, et la courbe est située au-dessus de cette asymptote.",
+ "option": null,
+ "reponse": "\\text{une asymptote oblique d'équation } y=x \\text{ (courbe au-dessus)}",
+ "valeur_numerique": null,
+ "confiance": 0.88,
+ "_jetons_sortie": 1262
+}

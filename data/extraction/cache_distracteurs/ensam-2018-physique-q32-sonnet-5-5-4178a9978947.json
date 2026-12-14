@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Rapport f1/f2 non élevé au carré : 1,22 → C2/C1≈0,22, C1≈45 µF ; ici C1=C2 supposé",
+   "categorie": "formule",
+   "retour": "Tu as sans doute traité la capacité comme si elle était inversement proportionnelle à $f$. Or $f=\\frac{1}{2\\pi\\sqrt{LC}}$ : il faut élever le rapport des fréquences au carré avant d'en déduire $C_2/C_1$.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Rapport des capacités inversé ou C1+C2 confondu avec C1, d'où C1=3·C2",
+   "categorie": "raisonnement",
+   "retour": "Vérifie quelle capacité apparaît au numérateur dans $\\left(\\frac{f_1}{f_2}\\right)^2$ : c'est la capacité équivalente en parallèle, $C_1+C_2$, divisée par $C_1$. Reprends l'égalité $1+\\frac{C_2}{C_1}$ et résous-la pas à pas.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Confusion : C1+C2 prise égale à 40 µF ou C1=4·C2, par erreur de calcul sur le rapport",
+   "categorie": "calcul",
+   "retour": "Ton résultat est trop grand : revois le calcul de $\\left(\\frac{356}{290{,}7}\\right)^2$ puis la résolution de $1+\\frac{C_2}{C_1}$. Attention à ne pas confondre $C_2/C_1$ avec $C_1/C_2$ en isolant $C_1$.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 594
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Les solutions sont imaginaires pures.** Si $z$ est solution, alors $(z-2)^n=(\\bar z+2)^n$. En prenant les modules, $|z-2|^n=|\\bar z+2|^n$. Comme $|\\bar z+2|=|\\overline{z+2}|=|z+2|$, on obtient $|z-2|=|z+2|$. Le point $M(z)$ est donc équidistant de $A(2)$ et $B(-2)$ : il appartient à la médiatrice de $[AB]$, c'est-à-dire à l'axe imaginaire. On a donc $\\mathrm{Re}(z)=0$, ce qui justifie la condition $\\arg(z)\\equiv\\frac{\\pi}{2}\\ [\\pi]$ lorsque $z\\neq 0$.\n\n**Étape 2 – Mise en équation.** Posons $z=iy$ avec $y\\in\\mathbb{R}$. Alors $\\bar z=-iy$, donc :\n$$\\bar z+2=2-iy=-(iy-2)=-(z-2).$$\n\n**Étape 3 – Simplification.** L'équation devient :\n$$(iy-2)^n-(-1)^n(iy-2)^n=0 \\iff (iy-2)^n\\left(1-(-1)^n\\right)=0.$$\nOr $iy-2\\neq 0$, car sa partie réelle vaut $-2$. L'équation équivaut donc à $1-(-1)^n=0$.\n\n**Étape 4 – Discussion selon la parité de $n$.**\n- Si $n$ est pair, $1-(-1)^n=0$ est toujours vrai : tout imaginaire pur $iy$ ($y\\in\\mathbb{R}$) est solution.\n- Si $n$ est impair, $1-(-1)^n=2\\neq 0$ : il n'y a aucune solution.\n\n**Étape 5 – Remarques.**\n- Le complexe $z=0$ (argument non défini) vérifie bien l'équation pour $n$ pair, car $(-2)^n-2^n=0$.\n- Le cas $n=0$ est trivial : l'équation s'écrit $1-1=0$, donc tout $\\mathbb{C}$ est solution.\n\n**Conclusion.** Pour $n$ pair non nul, $S=i\\mathbb{R}$ ; pour $n$ impair, $S=\\varnothing$.",
+ "option": null,
+ "reponse": "n \\text{ pair } (n\\neq 0) : S=\\{iy,\\ y\\in\\mathbb{R}\\}\\ ;\\quad n \\text{ impair} : S=\\varnothing",
+ "valeur_numerique": null,
+ "confiance": 0.8,
+ "_jetons_sortie": 1454
+}

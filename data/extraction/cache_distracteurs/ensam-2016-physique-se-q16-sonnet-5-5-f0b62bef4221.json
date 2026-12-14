@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Champ pris en 1/(R+z) : racine carrée oubliée",
+   "categorie": "formule",
+   "retour": "Tu as traité le champ comme proportionnel à $1/(R+z)$. La loi de Newton donne une dépendance en $1/(R+z)^2$ : le rapport $G_1/G_2$ est donc un carré, il faut prendre sa racine.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Exposant faux (1/(R+z)) et indices 1 et 2 permutés",
+   "categorie": "formule",
+   "retour": "Tu as oublié que $G$ varie en $1/(R+z)^2$ : le rapport des champs est un carré et la racine carrée disparaît à tort. Reprends aussi l'ordre des indices en isolant $R$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Forme équivalente à la bonne, indices permutés",
+   "categorie": "autre",
+   "retour": "Cette écriture est obtenue en échangeant les rôles des points 1 et 2 dans le même calcul. Revérifie en isolant $R$ à partir de $\\sqrt{G_2/G_1}=\\frac{R+z_1}{R+z_2}$ et compare avec les autres propositions.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 447
+}

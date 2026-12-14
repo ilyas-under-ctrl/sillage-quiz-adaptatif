@@ -1,0 +1,32 @@
+{
+ "type_exercice": "Énergie d'ionisation de l'atome d'hydrogène (niveaux de Bohr)",
+ "astuces": [
+  {
+   "nom": "Énergie d'un niveau de Bohr",
+   "description": "Calculer l'énergie d'un niveau quantique en substituant le nombre quantique n dans la formule E_n = -E_0/n^2.",
+   "role": "routine",
+   "etape": "Étape 2 : calcul de E_1 pour n = 1"
+  },
+  {
+   "nom": "Ionisation comme passage à l'infini",
+   "description": "L'ionisation correspond au passage de l'électron d'un niveau donné vers un état de référence d'énergie nulle (n tendant vers l'infini), l'énergie d'ionisation étant égale à cette énergie nulle moins l'énergie du niveau initial.",
+   "role": "cle",
+   "etape": "Étape 1 et étape 3 : définition de E_i comme E_infini - E_1"
+  },
+  {
+   "nom": "Conversion d'unité eV vers J",
+   "description": "Convertir une énergie exprimée en électronvolts en joules à l'aide du facteur 1 eV = 1,602×10^-19 J.",
+   "role": "routine",
+   "etape": "Conversion finale de E_i en joules"
+  }
+ ],
+ "prerequis": [
+  "Niveaux d'énergie de l'atome d'hydrogène",
+  "Modèle de Bohr",
+  "Nombre quantique principal",
+  "Énergie d'ionisation",
+  "Conversion d'unités énergétiques (eV, J)"
+ ],
+ "piege": "Confondre l'énergie d'ionisation, positive car fournie à l'atome, avec l'énergie négative E_1 = -13,6 eV de l'état fondamental.",
+ "_jetons_sortie": 574
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**1. Circuit étudié après $t=0$.** $K_1$ est en position (2) et $K_4$ est ouvert. $K_3$ reste fermé et court-circuite le générateur $G$ (lecture de la figure : $K_3$ est branché en parallèle sur $G$). L'ouverture de $K_2$ insère $R_r$ dans la maille. Le circuit est donc série : condensateur $C$, résistance $R_r$, bobine $(L,r)$.\n\n**2. Énergie totale.** Elle est la somme de l'énergie électrique du condensateur et de l'énergie magnétique de la bobine :\n$$E_t=\\frac{q^2}{2C}+\\frac{1}{2}L\\,i^2,\\qquad i=\\frac{dq}{dt}.$$\n\n**3. Loi d'additivité des tensions dans la maille.**\n$$\\frac{q}{C}+R_r\\,i+r\\,i+L\\frac{di}{dt}=0.$$\n\n**4. Dérivée de l'énergie.**\n$$\\frac{dE_t}{dt}=\\frac{q}{C}\\frac{dq}{dt}+L\\,i\\frac{di}{dt}=i\\left(\\frac{q}{C}+L\\frac{di}{dt}\\right).$$\n\n**5. Utilisation de l'équation de maille.** D'après l'étape 3, $\\frac{q}{C}+L\\frac{di}{dt}=-(R_r+r)\\,i$. On obtient :\n$$\\frac{dE_t}{dt}=-(R_r+r)\\,i^2(t).$$\n\n**6. Interprétation.** $\\frac{dE_t}{dt}\\le 0$ : l'énergie totale diminue par effet Joule dans $R_r$ et $r$. C'est cohérent avec la Figure 2, où $E_t$ passe de $31{,}25\\ \\mu\\mathrm J$ à $11{,}25\\ \\mu\\mathrm J$.",
+ "option": null,
+ "reponse": "\\frac{dE_t}{dt}=-(R_r+r)\\,i^2(t)",
+ "valeur_numerique": null,
+ "confiance": 0.8,
+ "_jetons_sortie": 1146
+}

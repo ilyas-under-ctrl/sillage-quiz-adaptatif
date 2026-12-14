@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Limite d'une suite d'intégrales par encadrement (théorème des gendarmes)",
+ "astuces": [
+  {
+   "nom": "Majoration par inégalité de convexité",
+   "description": "Utiliser une inégalité fournie (ici une minoration de sin par une droite) pour majorer une fonction exponentielle décroissante par une autre plus simple.",
+   "role": "cle",
+   "etape": "Étape 1 : passage de e^{-n sin x} à e^{-2nx/π}"
+  },
+  {
+   "nom": "Croissance de l'intégrale",
+   "description": "Si une fonction positive est majorée par une autre sur un intervalle, son intégrale est majorée par celle de la fonction majorante.",
+   "role": "routine",
+   "etape": "Étape 2 : encadrement de I_n par l'intégrale majorante"
+  },
+  {
+   "nom": "Calcul de primitive exponentielle",
+   "description": "Primitiver une exponentielle affine e^{ax} en divisant par le coefficient a, puis évaluer aux bornes.",
+   "role": "routine",
+   "etape": "Étape 3 : calcul de l'intégrale majorante"
+  },
+  {
+   "nom": "Théorème des gendarmes",
+   "description": "Si une suite positive est encadrée par deux suites dont la limite commune est connue, elle converge vers cette limite.",
+   "role": "cle",
+   "etape": "Étape 5 : passage à la limite"
+  }
+ ],
+ "prerequis": [
+  "Intégrales définies",
+  "Monotonie de la fonction exponentielle",
+  "Croissance de l'intégrale",
+  "Primitives usuelles",
+  "Théorème des gendarmes",
+  "Limite d'une suite de référence"
+ ],
+ "piege": "Oublier que e^{-n sin x} est majorée (et non minorée) grâce à la décroissance de l'exponentielle, donc inverser le sens de l'inégalité sur sin x.",
+ "_jetons_sortie": 625
+}

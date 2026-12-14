@@ -1,0 +1,4 @@
+{
+ "programme": "e=Symbol('e')\nsol=solve(Eq(2-e**2,0),e)\n# solutions +-sqrt(2): ni dans ]2,oo[, ni ]-oo,-2[, ni [-1,1]; l'option 3 admet aussi -3, donc fausse\nreponse=FiniteSet(*sol)\noption=4",
+ "remarque": "f(x)+f(-x)=ln((2-e^2)x^2+4)=2ln2 impose e^2=2, soit e=±√2, ce qui ne correspond à aucune des options 0 à 3 (l'option 3 a aussi la racine -3), donc Autre réponse."
+}

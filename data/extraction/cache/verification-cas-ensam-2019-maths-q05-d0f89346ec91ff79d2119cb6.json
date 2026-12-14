@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = Symbol('x')\nreponse = simplify(integrate(1/x - x**2, (x, Rational(1,2), 1)))",
+ "remarque": "Sur [1/2,1], 1/x ≥ x² ; l'aire vaut ln2 − 7/24 cm²."
+}

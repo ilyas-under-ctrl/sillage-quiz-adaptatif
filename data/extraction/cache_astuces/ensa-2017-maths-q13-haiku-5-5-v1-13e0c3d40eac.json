@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Intersection droite-plan dans l'espace (plan de coordonnées)",
+ "astuces": [
+  {
+   "nom": "Représentation paramétrique de droite",
+   "description": "Écrire une droite de l'espace à partir d'un point et d'un vecteur directeur, sous forme de système paramétrique en un paramètre réel.",
+   "role": "routine",
+   "etape": "Étape 1 : écriture de la droite avec le point A et le vecteur u"
+  },
+  {
+   "nom": "Équation d'un plan de coordonnées",
+   "description": "Identifier directement l'équation d'un plan de base (xOy, xOz, yOz) : la coordonnée absente du nom du plan est nulle.",
+   "role": "routine",
+   "etape": "Étape 2 : passage de (xOy) à l'équation z=0"
+  },
+  {
+   "nom": "Résolution de l'intersection par substitution",
+   "description": "Injecter la condition du plan dans la représentation paramétrique pour obtenir la valeur du paramètre, puis calculer les coordonnées du point d'intersection.",
+   "role": "cle",
+   "etape": "Étapes 2 et 3 : résolution de 3+t=0 puis calcul de B"
+  },
+  {
+   "nom": "Vérification par colinéarité",
+   "description": "Contrôler qu'un point candidat appartient à une droite en vérifiant que le vecteur joignant un point connu au candidat est colinéaire au vecteur directeur.",
+   "role": "routine",
+   "etape": "Vérification : AB colinéaire à u"
+  },
+  {
+   "nom": "Élimination des options par test",
+   "description": "Tester chaque proposition dans les conditions du problème (appartenance au plan, à la droite) pour écarter les mauvaises réponses.",
+   "role": "routine",
+   "etape": "Options écartées"
+  }
+ ],
+ "prerequis": [
+  "Géométrie analytique dans l'espace",
+  "Représentation paramétrique d'une droite",
+  "Équation d'un plan de l'espace",
+  "Vecteurs colinéaires",
+  "Repère orthonormé"
+ ],
+ "piege": "Confondre le plan (xOy), d'équation z=0, avec un autre plan, ou oublier que le point d'intersection doit satisfaire la condition de cote nulle, ce qui conduit à choisir un point de la droite qui n'est pas dans le plan.",
+ "_jetons_sortie": 768
+}

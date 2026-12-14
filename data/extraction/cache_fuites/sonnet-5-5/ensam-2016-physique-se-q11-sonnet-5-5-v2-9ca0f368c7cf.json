@@ -1,0 +1,20 @@
+{
+ "options": {
+  "0": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Utilise $R_c=v^2/a_n$ avec $a_n=\\dfrac{2}{\\sqrt{1+t^2}}$ et regarde l'exposant final."
+  },
+  "1": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Cette expression est celle de l'accélération normale $a_n$, pas celle du rayon de courbure. Le rayon s'obtient par $R_c=v^2/a_n$"
+  },
+  "3": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Revois $a_n=v^2/R_c$, d'où $R_c=v^2/a_n$ : une courbure plus faible donne un rayon plus grand."
+  }
+ },
+ "_jetons_sortie": 257
+}

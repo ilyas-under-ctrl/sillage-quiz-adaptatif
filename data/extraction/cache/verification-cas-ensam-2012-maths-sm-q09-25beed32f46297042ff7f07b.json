@@ -1,0 +1,4 @@
+{
+ "programme": "x = Symbol('x', positive=True)\nreponse = floor(x/3) + 1",
+ "remarque": "Multiples de 3 : 0, 3, ..., 3k avec 3k <= x, soit floor(x/3)+1 en comptant 0 ; l'énoncé est ambigu sur l'inclusion de 0."
+}

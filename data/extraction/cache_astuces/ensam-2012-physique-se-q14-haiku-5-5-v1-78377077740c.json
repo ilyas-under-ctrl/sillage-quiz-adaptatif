@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Énergie potentielle élastique et de pesanteur, ressort oblique avec glissière verticale",
+ "astuces": [
+  {
+   "nom": "Théorème de Pythagore pour longueur de ressort",
+   "description": "Déterminer la longueur d'un ressort oblique en le considérant comme l'hypoténuse d'un triangle rectangle dont les côtés sont les distances horizontale et verticale de ses extrémités.",
+   "role": "cle",
+   "etape": "Étape 1 : calcul de la longueur l_2 du ressort en position (2)"
+  },
+  {
+   "nom": "Énergie potentielle de pesanteur avec référence choisie",
+   "description": "Exprimer l'énergie potentielle de pesanteur comme mgz, avec z l'altitude relative à la référence choisie et l'axe orienté vers le haut.",
+   "role": "routine",
+   "etape": "Étape 2 : E_pp2 = -mgh"
+  },
+  {
+   "nom": "Énergie potentielle élastique à partir de la longueur à vide",
+   "description": "L'énergie potentielle élastique vaut (1/2)k(l - l_0)^2, nulle lorsque le ressort est à sa longueur à vide.",
+   "role": "routine",
+   "etape": "Étape 3 : expression de E_pe2 à partir de l'allongement"
+  },
+  {
+   "nom": "Somme des énergies potentielles",
+   "description": "L'énergie potentielle totale d'un système est la somme de ses énergies potentielles de pesanteur et élastique.",
+   "role": "routine",
+   "etape": "Étape 4 : écriture de E_p2"
+  },
+  {
+   "nom": "Énergie cinétique d'un point matériel",
+   "description": "L'énergie cinétique d'un point matériel de masse m animé de la vitesse v vaut (1/2)mv^2.",
+   "role": "routine",
+   "etape": "Étape 5 : expression de E_c2"
+  }
+ ],
+ "prerequis": [
+  "Énergie potentielle de pesanteur",
+  "Énergie potentielle élastique",
+  "Énergie cinétique",
+  "Théorème de Pythagore",
+  "Conservation de l'énergie mécanique",
+  "Choix d'une référence d'énergie potentielle"
+ ],
+ "piege": "Prendre l+h ou h comme longueur du ressort en (2) alors qu'il est oblique : il faut utiliser Pythagore, soit sqrt(l^2+h^2).",
+ "_jetons_sortie": 799
+}

@@ -1,0 +1,14 @@
+{
+ "options": {
+  "B": {
+   "retour": "Ton vecteur directeur n'est pas colinéaire à un vecteur normal du plan : tu as modifié le signe de certaines coordonnées seulement. Rappelle-toi que les coefficients de $x$, $y$, $z$ dans l'équation cartésienne donnent directement un vecteur normal, et vérifie que ton vecteur lui est bien proportionnel."
+  },
+  "C": {
+   "retour": "Tu as mal lu le signe de la coordonnée $z$ du centre après la complétion du carré. Refais $z^2+10z=(z-z_0)^2-\\dots$ et vérifie que ton point de départ annule bien $z-z_0$."
+  },
+  "D": {
+   "retour": "Tu as mal lu le signe de l'abscisse du centre : le signe dans $(x-x_0)^2$ n'est pas celui de $x_0$. Refais la complétion du carré sur $x^2-6x$ et teste ton point de départ dans $(x-x_0)^2$."
+  }
+ },
+ "_jetons_sortie": 351
+}

@@ -1,0 +1,32 @@
+{
+ "type_exercice": "Accélération d'une particule chargée par une tension, relation vitesse-tension",
+ "astuces": [
+  {
+   "nom": "Théorème de l'énergie cinétique",
+   "description": "Égaler la variation d'énergie cinétique au travail des forces électriques, qui vaut la charge multipliée par la tension traversée.",
+   "role": "cle",
+   "etape": "Passage de la relation (1) à l'expression de V en fonction de U"
+  },
+  {
+   "nom": "Isolement d'une grandeur par racine carrée",
+   "description": "Résoudre une relation quadratique en la vitesse en extrayant la racine carrée, puis identifier les facteurs constants et les facteurs variables.",
+   "role": "routine",
+   "etape": "Calcul de V = sqrt(2eU/m) et reconnaissance de la constante sqrt(2e/m)"
+  },
+  {
+   "nom": "Analyse de proportionnalité",
+   "description": "Déterminer le type de dépendance (proportionnelle, racine carrée, indépendante) entre deux grandeurs à partir de leur expression et tester l'effet d'une multiplication sur l'une d'elles.",
+   "role": "routine",
+   "etape": "Élimination des propositions A, B et C"
+  }
+ ],
+ "prerequis": [
+  "Théorème de l'énergie cinétique",
+  "Travail de la force électrique",
+  "Énergie potentielle électrique et tension",
+  "Charge et masse de l'électron",
+  "Proportionnalité et fonction racine carrée"
+ ],
+ "piege": "Confondre une dépendance en racine carrée avec une proportionnalité : doubler U ne double pas V mais le multiplie par sqrt(2).",
+ "_jetons_sortie": 550
+}

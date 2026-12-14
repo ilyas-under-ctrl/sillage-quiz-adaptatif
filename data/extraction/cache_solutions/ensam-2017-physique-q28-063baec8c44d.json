@@ -1,0 +1,8 @@
+{
+ "solution": "1) En régime permanent, le courant est constant : $\\dfrac{di}{dt}=0$. La tension aux bornes de la bobine se réduit donc à $u_L=r\\,I_0'$.\n\n2) Loi d'Ohm pour le conducteur ohmique : $U_0'=u_{BM}=R'\\,I_0'$. On en déduit $I_0'=\\dfrac{U_0'}{R'}$.\n\n3) Loi d'additivité des tensions dans le circuit série (ampèremètre de résistance négligeable) :\n$$E=R'I_0'+rI_0'=(R'+r)\\,I_0'.$$\n\n4) On isole $r$ :\n$$r=\\frac{E}{I_0'}-R'=\\frac{E\\,R'}{U_0'}-R'=R'\\left(\\frac{E-U_0'}{U_0'}\\right).$$\n\n5) Vérification de cohérence : comme $U_0'<E$, on obtient bien $r>0$. Les options A et B correspondent à une erreur de signe ; A donne même une résistance négative. L'option C mélange $U_0$ et $U_0'$.\n\nRéponse : D.",
+ "option": 3,
+ "reponse": "r=R'\\left(\\dfrac{E-U_0'}{U_0'}\\right)",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 568
+}

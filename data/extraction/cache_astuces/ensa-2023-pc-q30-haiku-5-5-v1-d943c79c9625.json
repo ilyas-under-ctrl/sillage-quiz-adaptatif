@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Accélération d'une particule chargée entre deux plaques (théorème de l'énergie cinétique)",
+ "astuces": [
+  {
+   "nom": "Théorème de l'énergie cinétique",
+   "description": "La variation d'énergie cinétique d'un système est égale au travail des forces qui s'exercent sur lui, ce qui permet de relier une vitesse à une différence de potentiel sans étudier le mouvement en détail.",
+   "role": "cle",
+   "etape": "Égalité entre la variation d'énergie cinétique et le travail de la force électrique entre P1 et P2"
+  },
+  {
+   "nom": "Travail de la force électrique",
+   "description": "Le travail d'une force électrique entre deux points vaut la charge multipliée par la différence de potentiel entre ces points, W = q(V_A − V_B).",
+   "role": "cle",
+   "etape": "Calcul de W(F) = q(U1 − U2) entre P1 et P2"
+  },
+  {
+   "nom": "Isolement de la vitesse",
+   "description": "Résoudre une égalité d'énergie cinétique pour la vitesse en tenant compte de la vitesse initiale et en vérifiant que l'expression sous la racine est positive.",
+   "role": "routine",
+   "etape": "Passage de ½mv² = q(U1 − U2) à l'expression de v"
+  },
+  {
+   "nom": "Analyse d'homogénéité et de signe",
+   "description": "Vérifier l'unité et le signe d'un résultat littéral pour éliminer les expressions incorrectes sans calcul complet.",
+   "role": "routine",
+   "etape": "Élimination des propositions B, C et D"
+  }
+ ],
+ "prerequis": [
+  "Énergie cinétique",
+  "Théorème de l'énergie cinétique",
+  "Force électrique et champ électrique",
+  "Potentiel électrique et différence de potentiel",
+  "Travail d'une force électrique"
+ ],
+ "piege": "Confondre le signe de la différence de potentiel (U1 − U2 et non U2 − U1) ou oublier le facteur 2 lors de l'isolement de v dans ½mv² = qU.",
+ "_jetons_sortie": 692
+}

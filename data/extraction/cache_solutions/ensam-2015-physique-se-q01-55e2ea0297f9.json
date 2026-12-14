@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Équations du mouvement.** Le mouvement est rectiligne uniformément varié d'accélération $\\gamma$. On prend comme origine des dates le passage devant PO1, où la vitesse vaut $v_1$. On a alors :\n$$v(t)=\\gamma t+v_1,\\qquad x(t)=\\tfrac12\\gamma t^2+v_1t.$$\n\n**Étape 2 — Vitesse à la porte PO2.** Le mobile passe devant PO2 à la date $t=T$, d'où :\n$$v_2=\\gamma T+v_1 \\quad (1)$$\n\n**Étape 3 — Distance parcourue entre les portes.** Pendant la durée $T$, le mobile parcourt $d$ :\n$$d=\\tfrac12\\gamma T^2+v_1T \\quad (2)$$\n\n**Étape 4 — Calcul de $v_1$.** On remplace $\\gamma T=v_2-v_1$, tiré de (1), dans (2) :\n$$d=\\tfrac12(v_2-v_1)T+v_1T=\\frac{(v_1+v_2)T}{2}.$$\nOn en déduit :\n$$v_1=\\frac{2d}{T}-v_2.$$\n\n**Étape 5 — Calcul de $\\gamma$.** D'après (1) :\n$$\\gamma=\\frac{v_2-v_1}{T}=\\frac{1}{T}\\left(2v_2-\\frac{2d}{T}\\right)=\\frac{2(v_2T-d)}{T^2}.$$\n\n**Vérification.** En partant de PO2 et en remontant le temps, on a aussi $d=v_2T-\\tfrac12\\gamma T^2$. Cette relation redonne bien $\\gamma=\\dfrac{2(v_2T-d)}{T^2}$.",
+ "option": null,
+ "reponse": "v_1=\\frac{2d}{T}-v_2,\\qquad \\gamma=\\frac{2(v_2T-d)}{T^2}",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 879
+}

@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Mélange de formules ; facteur 1/2 mal placé devant le cosinus",
+   "categorie": "formule",
+   "retour": "Cette expression ne s'annule pas en A et ne vient pas d'un calcul de travail propre. Applique le théorème de l'énergie cinétique entre A et M et exprime la dénivellation en fonction de $\\theta$ ; vérifie ensuite que $v=0$ en A.",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "Dénivellation prise comme $r(1-\\cos\\theta)$, hauteur au-dessus de B",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as mesuré la hauteur de M par rapport à B, ou pris l'angle depuis le point bas, alors que A est au niveau de O. Ici la dénivellation entre A et M est la profondeur de M sous O ; teste ton résultat en B, où la vitesse ne peut pas être nulle.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Facteur 2 oublié : $\\frac12 mv^2$ non multiplié par 2, et dénivellation fausse",
+   "categorie": "formule",
+   "retour": "De $\\frac12 mv^2 = mgh$ on tire $v^2=2gh$ : n'oublie pas le facteur 2. Vérifie aussi la dénivellation entre A et M, qui dépend de la position de A par rapport à O.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 508
+}

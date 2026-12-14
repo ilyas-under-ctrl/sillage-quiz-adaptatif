@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx=Symbol('x')\nn=Symbol('n', positive=True, integer=True)\nk=Symbol('k', positive=True, integer=True)\n# f(x)=x/2 + x**2 (f(0)=0, f'(0)=1/2)\nf=lambda t: t/2+t**2\nS=summation(k*f(x/k),(k,1,n))\nreponse=simplify(limit(x/S,x,0))",
+ "remarque": "Chaque terme k f(x/k) ~ x/2, la somme ~ n x/2, donc la limite vaut 2/n."
+}

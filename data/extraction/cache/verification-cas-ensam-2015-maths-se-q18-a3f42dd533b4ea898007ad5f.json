@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\np1 = (1, 0)\np2 = (0, 1)\nin1 = p1[0]**2 + p1[1]**2 <= 1\nin2 = p2[0]**2 + p2[1]**2 <= 1\nq = (p1[0], p2[1])\nq_in = q[0]**2 + q[1]**2 <= 1\nP_vraie = not q_in\nif in1 and in2 and (not P_vraie):\n    option = 2\nelse:\n    option = 3\nreponse = option\n",
+ "remarque": "Si D=A×B, (1,0) et (0,1) dans D imposent (1,1) dans D, ce qui est faux ; P est fausse, donc option 2."
+}

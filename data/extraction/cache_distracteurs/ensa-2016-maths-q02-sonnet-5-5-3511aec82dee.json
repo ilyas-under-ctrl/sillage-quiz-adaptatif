@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Confond alignement (arg ≡ 0 mod π) et orthogonalité (arg ≡ π/2 mod π)",
+   "categorie": "notion",
+   "retour": "Pour $t\\in i\\mathbb{R}$, on a $\\arg t\\equiv \\frac{\\pi}{2} \\pmod{\\pi}$ : c'est la perpendiculaire en $A$, pas l'alignement. Alignés signifie $\\arg t\\equiv 0 \\pmod{\\pi}$, donc que dire de la partie imaginaire de $t$ ?",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Prend $\\arg t=0$ modulo $2\\pi$ au lieu de modulo $\\pi$",
+   "categorie": "raisonnement",
+   "retour": "Avec $t\\in\\mathbb{R}_+$, tu ne gardes que le cas où $C$ est du même côté de $A$ que $B$. Si $A$ est entre $B$ et $C$, que vaut le signe de $t$ ? L'alignement doit couvrir tous les cas, donc $\\arg t\\equiv 0 \\pmod{\\pi}$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Cumule la confusion alignement/orthogonalité et la restriction au signe positif",
+   "categorie": "notion",
+   "retour": "Un imaginaire pur positif correspond à un angle droit direct en $A$ ($\\arg t=\\frac{\\pi}{2}$), ce qui est l'opposé de l'alignement. Reviens à la colinéarité de $\\overrightarrow{AB}$ et $\\overrightarrow{AC}$ : quel type de nombre est le quotient $t$ ?",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 619
+}

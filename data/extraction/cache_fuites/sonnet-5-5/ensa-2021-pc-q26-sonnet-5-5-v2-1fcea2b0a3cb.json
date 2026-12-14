@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "il faut le carré de $\\frac{1}{\\sqrt{LC}}$. Vérifie aussi le signe : une solution sinusoïdale exige un signe « + ».",
+   "justification": ""
+  },
+  "1": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Le coefficient $\\frac{1}{LC}$ est correct, mais le signe « − » conduit à des exponentielles",
+   "justification": ""
+  },
+  "3": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Après avoir divisé par $L$ dans $L\\frac{d^2i}{dt^2}+\\frac{i}{C}=0$, le coefficient n'est pas $\\frac{L}{C}$.",
+   "justification": ""
+  }
+ },
+ "_jetons_sortie": 280
+}

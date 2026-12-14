@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Puissance à exposant négatif et racine carrée, regroupement sous une racine",
+ "astuces": [
+  {
+   "nom": "Exposant fractionnaire en racine",
+   "description": "Écrire une puissance d'exposant 1/n comme une racine n-ième, et une puissance négative comme l'inverse de la puissance positive.",
+   "role": "routine",
+   "etape": "Étape 1 : réécriture de (147/375)^(-1/2) en racine carrée de 375/147"
+  },
+  {
+   "nom": "Produit de racines carrées",
+   "description": "Regrouper un produit de racines carrées de nombres positifs en une seule racine du produit.",
+   "role": "routine",
+   "etape": "Étape 2 : passage de √9,8 × √(375/147) à √(9,8×375/147)"
+  },
+  {
+   "nom": "Simplification de fraction par facteur commun",
+   "description": "Reconnaître dans un quotient un facteur qui divise exactement le numérateur, pour obtenir un entier avant d'extraire la racine.",
+   "role": "cle",
+   "etape": "Étape 4 : constater que 3675/147 = 25 grâce à 147 × 25 = 3675"
+  },
+  {
+   "nom": "Racine carrée d'un carré parfait",
+   "description": "Extraire la racine carrée d'un entier qui est le carré d'un entier naturel.",
+   "role": "routine",
+   "etape": "Étape 5 : calcul de √25 = 5"
+  }
+ ],
+ "prerequis": [
+  "Puissances à exposant rationnel",
+  "Puissances à exposant négatif",
+  "Racine carrée et ses propriétés",
+  "Calcul sur les fractions",
+  "Décimaux"
+ ],
+ "piege": "Oublier d'inverser la fraction lorsque l'exposant est négatif, ce qui donne +1/2 au lieu de -1/2 et un résultat non entier.",
+ "_jetons_sortie": 614
+}

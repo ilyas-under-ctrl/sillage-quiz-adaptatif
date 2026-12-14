@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Vitesse de lancement.** Le ressort comprimé de $x$ stocke l'énergie $\\frac12 kx^2$. Elle est entièrement transmise à la bille, sans frottement : $\\frac12 kx^2=\\frac12 m v_0^2$. On en déduit $v_0=x\\sqrt{\\dfrac{k}{m}}$.\n\n**Étape 2 – Durée de chute.** Le tir est horizontal. Le mouvement vertical est donc une chute libre sans vitesse initiale : $h=\\frac12 g t^2$, d'où $t=\\sqrt{\\dfrac{2h}{g}}$.\n\n**Étape 3 – Portée du premier tir.** Le mouvement horizontal est uniforme : $d_1=v_0t=x\\sqrt{\\dfrac{2hk}{gm}}$. La portée est donc proportionnelle à la compression : $d=Cx$, avec $C=\\sqrt{\\dfrac{2hk}{gm}}$.\n\n**Étape 4 – Distance de la boîte.** Sur la figure, la bille tombe avant la boîte, à la distance $y$. Donc $\\ell=d_1+y=x\\sqrt{\\dfrac{2hk}{gm}}+y$.\n\n**Étape 5 – Compression nécessaire.** Il faut $Cx'=\\ell$, soit :\n$$x'=\\frac{\\ell}{C}=x+y\\sqrt{\\frac{gm}{2hk}}$$\n\n**Conclusion.** Aucune proposition ne donne ce résultat ; l'énoncé et les propositions semblent ne pas correspondre.\n- La proposition A, $\\sqrt{\\dfrac{2hk}{gm}}\\,x$, est en réalité la portée $d_1$ du premier tir, et non la compression demandée.\n- Les propositions B et C ne sont pas homogènes à une longueur (elles s'expriment en $\\mathrm{N^{1/2}}$).\n- La proposition D, $x\\sqrt{\\dfrac{gm}{hk}}$, ne fait pas intervenir $y$, alors que la compression demandée en dépend nécessairement.\n\nAucune option n'est retenue.",
+ "option": null,
+ "reponse": "x' = x + y\\sqrt{\\dfrac{mg}{2hk}}",
+ "valeur_numerique": null,
+ "confiance": 0.5,
+ "_jetons_sortie": 1382
+}

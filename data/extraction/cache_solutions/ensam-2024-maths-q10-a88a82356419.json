@@ -1,0 +1,8 @@
+{
+ "solution": "1) $f$ est continue et strictement monotone sur $[0,1]$, et « de $[0,1]$ sur $[0,1]$ » signifie que $f([0,1])=[0,1]$. Par le théorème de la bijection, $f$ réalise donc une bijection de $[0,1]$ sur $[0,1]$.\n\n2) Soit $\\alpha\\in[0,1]$. Il existe donc un unique $t\\in[0,1]$ tel que $f(t)=\\alpha$, à savoir $t=f^{-1}(\\alpha)$.\n\n3) Pour $x\\in[0,1]$, on a $x^2\\in[0,1]$. L'équation $f(x^2)=\\alpha$ équivaut alors, par injectivité de $f$, à $x^2=f^{-1}(\\alpha)$.\n\n4) La fonction $x\\mapsto x^2$ est une bijection de $[0,1]$ sur $[0,1]$, puisqu'elle est continue et strictement croissante sur cet intervalle. Il y a donc une unique solution : $x=\\sqrt{f^{-1}(\\alpha)}\\in[0,1]$.\n\n5) Le piège est la racine négative $-\\sqrt{f^{-1}(\\alpha)}$, qui n'appartient pas à $[0,1]$ (sauf dans le cas $0$, où elle est confondue avec la racine positive). Les réponses A et D sont donc fausses. La réponse B est fausse grâce à la surjectivité de $f$.\n\nRéponse : C.",
+ "option": 2,
+ "reponse": "x=\\sqrt{f^{-1}(\\alpha)} \\text{ solution unique dans } [0,1]",
+ "valeur_numerique": null,
+ "confiance": 0.88,
+ "_jetons_sortie": 766
+}

@@ -1,0 +1,32 @@
+{
+ "type_exercice": "Loi de décroissance radioactive, équation différentielle de désintégration",
+ "astuces": [
+  {
+   "nom": "Loi statistique de désintégration",
+   "description": "Le nombre de noyaux désintégrés pendant une durée dt est proportionnel au nombre de noyaux présents et à dt, le coefficient étant la constante radioactive.",
+   "role": "cle",
+   "etape": "Étape 1 : écriture de la loi statistique, nombre de désintégrations = λN dt"
+  },
+  {
+   "nom": "Signe de la variation du nombre de noyaux",
+   "description": "Le nombre de noyaux diminue à chaque désintégration, donc la variation dN d'une grandeur qui décroît est négative, alors que le nombre de désintégrations est positif.",
+   "role": "routine",
+   "etape": "Étape 2 : passage de la quantité de désintégrations à dN avec signe moins"
+  },
+  {
+   "nom": "Équation différentielle du premier ordre",
+   "description": "Réécrire la loi de désintégration sous forme dN/dt + λN = 0 pour identifier une équation linéaire homogène à coefficients constants dont la solution est une exponentielle décroissante.",
+   "role": "routine",
+   "etape": "Étape 3 : forme équivalente et solution N(t)=N0 e^(-λt)"
+  }
+ ],
+ "prerequis": [
+  "Radioactivité",
+  "Loi de décroissance radioactive",
+  "Constante radioactive",
+  "Équations différentielles du premier ordre",
+  "Dérivée et signe de variation"
+ ],
+ "piege": "Oublier le signe moins : dN est négatif puisque le nombre de noyaux diminue, alors que le nombre de désintégrations -dN est positif.",
+ "_jetons_sortie": 570
+}

@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Limite d'une suite d'intégrales par encadrement (théorème des gendarmes)",
+ "astuces": [
+  {
+   "nom": "Encadrement par inégalité donnée",
+   "description": "Appliquer une inégalité de référence à un argument composé (ici t = x^n) pour encadrer l'intégrande.",
+   "role": "cle",
+   "etape": "Étape 1 : appliquer 0 ≤ ln(1+t) ≤ t avec t = x^n"
+  },
+  {
+   "nom": "Multiplication préservant l'ordre",
+   "description": "Multiplier une double inégalité par une quantité positive sans changer le sens des inégalités.",
+   "role": "routine",
+   "etape": "Étape 1 : multiplier par x ≥ 0"
+  },
+  {
+   "nom": "Majoration par intégrale de fonction puissance",
+   "description": "Intégrer une inégalité entre fonctions sur un segment (les bornes sont dans le bon ordre) puis calculer la primitive d'une puissance.",
+   "role": "routine",
+   "etape": "Étape 2 : intégration de x^(n+1) sur [0,1]"
+  },
+  {
+   "nom": "Théorème des gendarmes",
+   "description": "Si une suite est encadrée par deux suites de même limite, elle converge vers cette limite commune.",
+   "role": "cle",
+   "etape": "Étape 3 : passage à la limite avec 0 et 1/(n+2)"
+  }
+ ],
+ "prerequis": [
+  "Intégrale définie et primitives",
+  "Fonction logarithme et inégalités",
+  "Théorème des gendarmes",
+  "Limite de suites de référence (1/n)"
+ ],
+ "piege": "Oublier de vérifier que x ≥ 0 avant de multiplier l'inégalité par x, ou tenter de calculer I_n exactement au lieu de l'encadrer.",
+ "_jetons_sortie": 605
+}

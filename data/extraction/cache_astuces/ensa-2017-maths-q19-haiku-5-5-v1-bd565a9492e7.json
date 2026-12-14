@@ -1,0 +1,32 @@
+{
+ "type_exercice": "Argument d'un quotient de nombres complexes",
+ "astuces": [
+  {
+   "nom": "Forme exponentielle par factorisation du module",
+   "description": "Écrire un complexe a+ib sous la forme r(cos θ + i sin θ) en factorisant son module r, puis reconnaître les valeurs remarquables de cos et sin pour identifier l'argument.",
+   "role": "routine",
+   "etape": "Étapes 1 et 2 : mise de z1 et z2 sous forme exponentielle"
+  },
+  {
+   "nom": "Argument d'un quotient par soustraction",
+   "description": "L'argument d'un quotient de complexes non nuls est la différence des arguments, modulo 2π ; le module du quotient est le quotient des modules.",
+   "role": "cle",
+   "etape": "Étape 3 : calcul de arg(Z) = arg(z1) − arg(z2)"
+  },
+  {
+   "nom": "Valeurs remarquables de cosinus et sinus",
+   "description": "Reconnaître les angles π/3 et π/4 à partir de leurs cosinus et sinus usuels (1/2, √3/2, √2/2).",
+   "role": "routine",
+   "etape": "Étapes 1 et 2 : identification de π/3 et π/4"
+  }
+ ],
+ "prerequis": [
+  "Module d'un nombre complexe",
+  "Forme trigonométrique et exponentielle d'un complexe",
+  "Argument d'un complexe",
+  "Propriétés de l'argument d'un quotient",
+  "Valeurs remarquables de cos et sin"
+ ],
+ "piege": "Additionner les arguments au lieu de les soustraire (ce qui donne 7π/12) ou confondre l'argument de z1 seul (π/3) avec celui du quotient.",
+ "_jetons_sortie": 575
+}

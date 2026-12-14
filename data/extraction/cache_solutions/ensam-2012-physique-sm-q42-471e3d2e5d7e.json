@@ -1,0 +1,8 @@
+{
+ "solution": "1. Relation courant-tension d'un condensateur : $$i = C\\,\\frac{du_C}{dt}.$$\n2. En régime continu permanent, toutes les grandeurs sont constantes, donc $\\frac{du_C}{dt} = 0$ et $i = 0$.\n3. Le condensateur ne laisse passer aucun courant alors que la tension à ses bornes peut être non nulle. Il se comporte donc comme un **interrupteur ouvert** (circuit ouvert), et non comme un court-circuit.\n4. C'est la bobine idéale qui est équivalente à un court-circuit en régime continu : $u_L = L\\,\\frac{di}{dt} = 0$. Confondre les deux est le piège classique.\n\nL'affirmation est donc fausse. Réponse : **B**.",
+ "option": 1,
+ "reponse": "\\text{Faux}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 378
+}

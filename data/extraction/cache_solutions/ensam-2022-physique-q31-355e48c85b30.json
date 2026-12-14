@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Système et forces.** On étudie la bille dans le référentiel terrestre, supposé galiléen. Elle est soumise à son poids $\\vec P = m\\vec g$ et à la réaction $\\vec R_N$ du support. Les frottements sont négligés, donc $\\vec R_N$ est perpendiculaire à la trajectoire et ne travaille pas.\n\n**Étape 2 – Conservation de l'énergie mécanique.** Seul le poids travaille, et c'est une force conservative. L'énergie mécanique se conserve donc entre $A$ et $C$ :\n$$\\frac12 m v_0^2 + m g\\,y_A = \\frac12 m v_C^2 + m g\\,y_C$$\n\n**Étape 3 – Altitudes.** On prend l'origine des énergies potentielles sur l'horizontale $AB$, donc $y_A = 0$. Le point $C$ est le sommet du demi-cercle $BC$ de rayon $R$, d'où $y_C = 2R$.\n\n**Étape 4 – Résultat.** En remplaçant :\n$$\\frac12 v_0^2 = \\frac12 v_C^2 + 2gR \\;\\Rightarrow\\; v_C^2 = v_0^2 - 4gR$$\nd'où\n$$v_C = \\sqrt{v_0^2 - 4gR}$$\n\n**Remarque.** Cette expression n'a de sens que si $v_0^2 > 4gR$. Pour que la bille atteigne réellement $C$ sans quitter la piste, il faut une condition plus forte. Elle s'obtient en exprimant la réaction en $C$, ce qui fait l'objet d'une autre question.",
+ "option": null,
+ "reponse": "v_C=\\sqrt{v_0^2-4gR}",
+ "valeur_numerique": null,
+ "confiance": 0.93,
+ "_jetons_sortie": 741
+}

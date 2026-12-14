@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "√((t-1)²) écrit t-1 sans valeur absolue, d'où x=5/4",
+   "categorie": "hypothese",
+   "retour": "Tu as simplifié $\\sqrt{(t-1)^2}$ en $t-1$, alors que $\\sqrt{a^2}=|a|$. Reprends avec les valeurs absolues puis vérifie ta solution dans l'équation de départ.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Cas $t<1$ et $t\\ge1$ traités sans retour au domaine ni vérification",
+   "categorie": "raisonnement",
+   "retour": "Deux solutions apparaissent si tu oublies de vérifier chaque cas par rapport à son intervalle. Dans chaque cas, vérifie que la solution trouvée appartient bien à l'intervalle considéré.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Aucune erreur typique ne mène à trois solutions",
+   "categorie": "autre",
+   "retour": "Trois solutions ne correspondent à aucune erreur courante ici. Refais le calcul pas à pas : pose $t=\\sqrt{x-1}$ et étudie $|t+1|+|t-1|$.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 436
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Système et repère.** On étudie la particule dans le référentiel terrestre, supposé galiléen. On repère sa position sur le cercle de centre $O$ et de rayon $R$ par l'angle $\\theta$, mesuré à partir du point le plus bas $A$. Le ressort ne touche plus la particule : il n'intervient donc pas dans l'énergie.\n\n**Étape 2 – Énergie cinétique.** La trajectoire est circulaire de rayon $R$, donc $v = R\\dot\\theta$. On en déduit :\n$$E_c = \\frac{1}{2}mv^2 = \\frac{1}{2}mR^2\\dot\\theta^2$$\n\n**Étape 3 – Énergie potentielle de pesanteur.** On choisit $E_p = 0$ au point le plus bas $A$, qui est aussi le niveau du rail horizontal. L'altitude de la particule au-dessus de $A$ est $z = R - R\\cos\\theta = R(1-\\cos\\theta)$. On en déduit :\n$$E_p = mgz = mgR(1-\\cos\\theta)$$\n\n**Étape 4 – Énergie mécanique.** C'est la somme des deux termes :\n$$E_m = E_c + E_p = \\frac{1}{2}mR^2\\dot\\theta^2 + mgR(1-\\cos\\theta)$$\n\n**Remarque.** En l'absence de frottements, la réaction du rail est perpendiculaire à la vitesse et ne travaille pas. $E_m$ est donc conservée et vaut $\\frac{1}{2}kx_0^2$, où $x_0$ est la compression initiale du ressort.",
+ "option": null,
+ "reponse": "E_m=\\frac{1}{2}mR^2\\dot\\theta^2+mgR(1-\\cos\\theta)",
+ "valeur_numerique": null,
+ "confiance": 0.88,
+ "_jetons_sortie": 759
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Repère.** On se place dans le repère orthonormé d'origine $A$, avec $B(a,0)$ et $C(0,a)$, où $a = AB = AC = 2\\sqrt2$ m. L'hypoténuse $(BC)$ a pour équation $x + y = a$.\n\n**Étape 2 – Paramétrage du rectangle.** Le rectangle $AIJK$ a pour sommets $I(x,0)$ sur $[AB]$, $K(0,y)$ sur $[AC]$ et $J(x,y)$. Il est inscrit dans le triangle, donc $J$ est sur $[BC]$ : $x + y = a$, avec $0 \\le x \\le a$.\n\n**Étape 3 – Expression de l'aire.** L'aire vaut $S(x) = xy = x(a - x) = ax - x^2$.\n\n**Étape 4 – Maximisation.** On a $S'(x) = a - 2x$. Cette dérivée s'annule en $x = \\dfrac{a}{2}$. Elle est positive avant et négative après, donc $S$ atteint son maximum en ce point. On en déduit $y = \\dfrac{a}{2}$ : le rectangle optimal est un carré.\n\n**Étape 5 – Application numérique.**\n$$S_m = \\frac{a^2}{4} = \\frac{(2\\sqrt2)^2}{4} = \\frac{8}{4} = 2\\ \\mathrm{m^2}.$$\n\n**Remarque.** On retrouve un résultat classique : $S_m$ vaut la moitié de l'aire du triangle, qui est $\\dfrac{a^2}{2} = 4\\ \\mathrm{m^2}$.",
+ "option": null,
+ "reponse": "S_m = 2\\ \\mathrm{m^2}",
+ "valeur_numerique": 2,
+ "confiance": 0.95,
+ "_jetons_sortie": 750
+}

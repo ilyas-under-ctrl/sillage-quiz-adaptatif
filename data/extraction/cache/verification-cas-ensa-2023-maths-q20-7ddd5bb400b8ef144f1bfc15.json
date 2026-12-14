@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx,y=symbols('x y')\nf=x**2+y**2+x-3*y-3\np=f.subs({x:1,y:-2})\nreponse=sqrt(p)\noption=[1,2,3,4].index(reponse)",
+ "remarque": "La puissance du point A vaut 9, donc AM=3 (option d'indice 2)."
+}

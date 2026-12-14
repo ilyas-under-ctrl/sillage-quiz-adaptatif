@@ -1,0 +1,20 @@
+{
+ "options": {
+  "0": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  },
+  "1": {
+   "fuite": true,
+   "type": "valeur",
+   "extrait": "la tension aux bornes de la bobine vaut $E-U_0'$ : c'est une soustraction."
+  },
+  "2": {
+   "fuite": true,
+   "type": "option",
+   "extrait": "c'est $U_0'$, tension aux bornes de $R'$, qui doit apparaître au dénominateur, et $E-U_0'$ au numérateur."
+  }
+ },
+ "_jetons_sortie": 177
+}

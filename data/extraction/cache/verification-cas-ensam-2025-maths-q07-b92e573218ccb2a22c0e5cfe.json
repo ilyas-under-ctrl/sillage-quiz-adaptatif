@@ -1,0 +1,4 @@
+{
+ "programme": "sol = None\nfor x in range(100, 1000):\n    if (27 - 43*x) % 77 == 0:\n        sol = x\n        break\nreponse = sum(int(c) for c in str(sol))\n",
+ "remarque": "On cherche le plus petit x entre 100 et 999 tel que 77 divise 27-43x, puis on somme ses chiffres."
+}

@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Composée trigonométrique inverse : cosinus d'un arctan",
+ "astuces": [
+  {
+   "nom": "Identité de Pythagore trigonométrique",
+   "description": "Utiliser l'identité 1 + tan² = 1/cos² pour exprimer le carré d'une fonction trigonométrique en fonction du carré de la tangente.",
+   "role": "cle",
+   "etape": "passage de tan θ = x à cos²θ = 1/(1+x²)"
+  },
+  {
+   "nom": "Choix du signe via l'intervalle de l'arc",
+   "description": "Déterminer le signe de la fonction trigonométrique à partir de l'intervalle de validité de l'arc inverse (image de la fonction réciproque) avant de prendre la racine carrée.",
+   "role": "cle",
+   "etape": "cos θ > 0 car θ ∈ ]-π/2, π/2[, on garde la racine positive"
+  },
+  {
+   "nom": "Vérification sur une valeur particulière",
+   "description": "Contrôler le résultat obtenu en l'évaluant en une valeur simple (par exemple 0) pour vérifier sa cohérence.",
+   "role": "routine",
+   "etape": "vérification pour x = 0"
+  },
+  {
+   "nom": "Éliminer par domaine de définition",
+   "description": "Écarter une proposition en comparant son domaine de définition à celui de la fonction de départ.",
+   "role": "routine",
+   "etape": "rejet de A et D, définies seulement pour |x|<1"
+  }
+ ],
+ "prerequis": [
+  "Fonctions trigonométriques inverses (Arctan)",
+  "Identités trigonométriques fondamentales",
+  "Domaine de définition des fonctions",
+  "Signe du cosinus sur ]-π/2, π/2["
+ ],
+ "piege": "Confondre Arctan avec Arcsin et obtenir une expression définie seulement pour |x|<1 ; oublier que le cosinus de l'arc est positif et garder le signe moins.",
+ "_jetons_sortie": 649
+}

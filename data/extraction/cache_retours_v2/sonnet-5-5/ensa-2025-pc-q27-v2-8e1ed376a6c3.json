@@ -1,0 +1,14 @@
+{
+ "options": {
+  "A": {
+   "retour": "Ta valeur de $T$ ne vient pas d'un calcul qu'on peut identifier. Écris la 2e loi de Newton projetée sur l'axe radial, vers le centre du cercle, en exprimant le rayon de la trajectoire en fonction de $L$ et $\\alpha$, puis vois ce que devient l'équation une fois simplifiée."
+  },
+  "B": {
+   "retour": "Ta valeur de $T$ ne s'obtient pas par la projection radiale de la 2e loi de Newton, où l'accélération est centripète. Reprends cette projection en exprimant le rayon du cercle avec $L$ et $\\alpha$, simplifie ce qui peut l'être, et refais l'application numérique avec $m$ en kg et $L$ en m."
+  },
+  "C": {
+   "retour": "Ton expression de $\\cos\\alpha$ vient de la projection verticale, mais l'application numérique est fausse. Refais-la en vérifiant les unités : $\\omega^2$ en $\\mathrm{s^{-2}}$ et $L$ en m, puis soigne la division."
+  }
+ },
+ "_jetons_sortie": 390
+}

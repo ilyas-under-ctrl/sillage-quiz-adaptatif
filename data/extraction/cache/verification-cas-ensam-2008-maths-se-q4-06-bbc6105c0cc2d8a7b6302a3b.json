@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = Symbol('x')\nreponse = simplify(integrate(log(x+1) - log(x-1), (x, 2, 3)))\nreponse = expand_log(reponse, force=True)",
+ "remarque": "Résultat attendu : 6 ln 2 - 3 ln 3 = 3 ln(4/3)."
+}

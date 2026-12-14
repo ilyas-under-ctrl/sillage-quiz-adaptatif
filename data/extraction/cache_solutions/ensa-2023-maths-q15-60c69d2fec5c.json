@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Simplifier le quotient.** On cherche un lien entre le numérateur et le dénominateur. On calcule :\n$$-i(15+7i) = -15i - 7i^2 = 7 - 15i.$$\nDonc :\n$$\\frac{7-15i}{15+7i} = -i.$$\n\n**Étape 2 — Mettre la puissance en forme.** On écrit :\n$$(-i)^{2023} = (-1)^{2023}\\, i^{2023} = -\\,i^{2023}.$$\n\n**Étape 3 — Calculer $i^{2023}$.** Les puissances de $i$ sont périodiques de période 4, car $i^4 = 1$. On effectue la division euclidienne : $2023 = 4 \\times 505 + 3$. Ainsi :\n$$i^{2023} = i^3 = -i.$$\n\n**Étape 4 — Conclure.**\n$$\\left(\\frac{7-15i}{15+7i}\\right)^{2023} = -(-i) = i.$$\n\n**Les autres options.**\n- B ($-i$) correspond à un oubli du facteur $(-1)^{2023} = -1$.\n- C ($-1$) et D ($i+1$) ne sont pas des puissances cohérentes de $-i$.\n\n**Réponse : A**",
+ "option": 0,
+ "reponse": "i",
+ "valeur_numerique": null,
+ "confiance": 0.98,
+ "_jetons_sortie": 626
+}

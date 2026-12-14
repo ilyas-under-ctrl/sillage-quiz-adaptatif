@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Loi de Newton.** Dans le repère géocentrique, supposé galiléen, le satellite n'est soumis qu'à l'attraction terrestre :\n$$F=\\frac{GMm}{(R+h)^2}.$$\nLe mouvement est circulaire uniforme, donc l'accélération est centripète, de norme $a=\\frac{v_S^2}{R+h}$. La deuxième loi de Newton donne :\n$$\\frac{GMm}{(R+h)^2}=m\\frac{v_S^2}{R+h}\\;\\Rightarrow\\; v_S^2=\\frac{GM}{R+h}.$$\n\n**Étape 2 – Utiliser $g_0$.** À la surface de la Terre, le poids est égal à la force de gravitation : $mg_0=\\frac{GMm}{R^2}$, donc $GM=g_0R^2$. On en déduit :\n$$v_S=R\\sqrt{\\frac{g_0}{R+h}}.$$\n\n**Étape 3 – Application numérique.** $R+h=6380+33620=40000\\ \\mathrm{km}=4{,}0\\times10^{7}\\ \\mathrm{m}$.\n$$v_S=6{,}38\\times10^{6}\\times\\sqrt{\\frac{10}{4{,}0\\times10^{7}}}=6{,}38\\times10^{6}\\times5{,}0\\times10^{-4}=3190\\ \\mathrm{m\\cdot s^{-1}}.$$\n\n**Étape 4 – Piège à éviter.** Il faut utiliser la distance au centre de la Terre, $R+h$, et non l'altitude $h$ seule. Les autres valeurs (A, B, C) ne correspondent pas à ce calcul.\n\nRéponse : **D**",
+ "option": 3,
+ "reponse": "v_S=3190\\ \\mathrm{m\\cdot s^{-1}}",
+ "valeur_numerique": 3190,
+ "confiance": 0.98,
+ "_jetons_sortie": 835
+}

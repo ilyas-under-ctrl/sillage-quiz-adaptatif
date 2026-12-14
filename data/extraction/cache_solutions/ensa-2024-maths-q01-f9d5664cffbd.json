@@ -1,0 +1,8 @@
+{
+ "solution": "**Modélisation.** On numérote les feuilles $n = 1, 2, \\dots, 100$ dans l'ordre de distribution. On suppose que chaque candidat reçoit une seule feuille : le candidat placé en $n$ reçoit la feuille $n$.\n\n**Couleur.** Les couleurs se répètent avec une période de $3$ : bleu ($n\\equiv 1$), vert ($n\\equiv 2$), jaune ($n\\equiv 0 \\pmod 3$). Une feuille est donc jaune si et seulement si $3 \\mid n$.\n\n**Logo.** Une feuille sur quatre porte le logo, en commençant par la quatrième. La feuille $n$ porte donc le logo si et seulement si $4 \\mid n$.\n\n**Les deux conditions.** Comme $\\gcd(3,4)=1$, on a $3\\mid n$ et $4\\mid n$ si et seulement si $12 \\mid n$.\n\n**Dénombrement.** Le nombre de multiples de $12$ entre $1$ et $100$ vaut $\\left\\lfloor \\frac{100}{12} \\right\\rfloor = 8$. Ce sont $12, 24, 36, 48, 60, 72, 84, 96$.\n\n**Options écartées.** Compter seulement les feuilles avec logo donnerait $25$, et seulement les feuilles jaunes donnerait $33$. Aucune des autres options (B, C, D) ne correspond.\n\nRéponse : **A**",
+ "option": 0,
+ "reponse": "8",
+ "valeur_numerique": 8,
+ "confiance": 0.88,
+ "_jetons_sortie": 692
+}

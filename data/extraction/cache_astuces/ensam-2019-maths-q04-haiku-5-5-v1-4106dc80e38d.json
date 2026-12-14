@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Intégrale par parties avec primitive de la fonction à intégrer ln(u)",
+ "astuces": [
+  {
+   "nom": "Dérivée d'un logarithme composé",
+   "description": "Calculer la dérivée de ln(u) en la ramenant à u'/u, puis simplifier l'expression obtenue par factorisation ou quantité conjuguée pour reconnaître une forme simple.",
+   "role": "cle",
+   "etape": "Étape 1 : calcul de f'(x) et simplification à 1/√(2+x²)"
+  },
+  {
+   "nom": "Intégration par parties avec v'=1",
+   "description": "Pour intégrer une fonction transcendante seule (logarithme, arctangente), poser u égal à cette fonction et v' égal à 1 afin de faire disparaître le logarithme sous l'intégrale.",
+   "role": "cle",
+   "etape": "Étape 2 : choix de u = f(x) et v = x, écriture de la formule"
+  },
+  {
+   "nom": "Évaluation d'un crochet aux bornes",
+   "description": "Remplacer la primitive par ses valeurs aux bornes de l'intervalle et soustraire, en veillant à annuler les termes multipliés par zéro.",
+   "role": "routine",
+   "etape": "Étape 3 : évaluation de x ln(...) entre 0 et 1"
+  },
+  {
+   "nom": "Primitive de la forme w'/(2√w)",
+   "description": "Reconnaître une dérivée de la forme w'/√w, dont la primitive est 2√w, afin d'intégrer directement une fraction avec racine au dénominateur.",
+   "role": "routine",
+   "etape": "Étape 4 : primitive de x/√(2+x²) égale à √(2+x²)"
+  }
+ ],
+ "prerequis": [
+  "Dérivée de ln(u)",
+  "Intégration par parties",
+  "Primitives usuelles",
+  "Calcul de primitives de forme u'/√u",
+  "Quantité conjuguée",
+  "Évaluation d'intégrales définies"
+ ],
+ "piege": "Oublier le signe moins devant l'intégrale restante après l'intégration par parties, ou simplifier à tort la dérivée sans vérifier le numérateur.",
+ "_jetons_sortie": 725
+}

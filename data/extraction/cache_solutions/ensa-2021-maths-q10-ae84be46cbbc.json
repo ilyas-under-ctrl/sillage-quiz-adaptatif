@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Notation.** Soit $L=\\lim_{x\\to+\\infty} f(x)$, avec $L\\in\\mathbb{R}^*$, donc $L\\neq 0$.\n\n**Étape 2 — Périodicité.** Fixons $x\\in\\mathbb{R}$. Par $T$-périodicité, pour tout $n\\in\\mathbb{N}$ : $$f(x)=f(x+nT).$$\n\n**Étape 3 — Passage à la limite.** Comme $T>0$, on a $x+nT\\to+\\infty$ quand $n\\to+\\infty$. Par composition des limites (caractérisation séquentielle), $f(x+nT)\\to L$. Or la suite $\\big(f(x+nT)\\big)_n$ est constante, égale à $f(x)$. Donc $f(x)=L$.\n\n**Étape 4 — Conclusion.** Ce résultat vaut pour tout réel $x$ : $f$ est constante, égale à $L\\neq 0$.\n\n**Options écartées.**\n- A et B : une fonction constante n'est ni strictement croissante ni strictement décroissante.\n- C : la fonction nulle a pour limite $0\\notin\\mathbb{R}^*$, ce qui est exclu par l'énoncé.\n\n**Réponse : D**",
+ "option": 3,
+ "reponse": "f \\text{ est constante égale à } L=\\lim_{+\\infty} f \\neq 0",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 599
+}

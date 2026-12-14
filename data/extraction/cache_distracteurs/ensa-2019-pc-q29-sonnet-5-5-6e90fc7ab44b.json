@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Amplitude de 1 m retenue, et départ à y=0 non vérifié",
+   "categorie": "lecture_enonce",
+   "retour": "Relis l'énoncé : l'amplitude de la houle vaut $2{,}0$ m, pas $1$ m. Regarde aussi la valeur de $y(0)$ imposée par « au sommet d'une vague ».",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Amplitude correcte mais condition initiale y(0)=Ym ignorée",
+   "categorie": "lecture_enonce",
+   "retour": "L'amplitude convient, mais tu as oublié la condition initiale : à $t=0$, $A$ est au sommet donc $y(0)=+Y_m$, pas $y(0)=0$. Compare le point de départ de chaque courbe.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Amplitude de 1 m et période trop courte non contrôlées",
+   "categorie": "lecture_enonce",
+   "retour": "Cette courbe a une amplitude de $1$ m et une période d'environ $4$ s. Vérifie l'amplitude donnée ($2{,}0$ m) et la période $T=9{,}1$ s en lisant l'écart entre deux maxima.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 445
+}

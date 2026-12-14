@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Aucune erreur typique ne mène à cette valeur",
+   "categorie": "autre",
+   "retour": "Refais le calcul pas à pas : $Q=I\\Delta t$, puis $n(e^-)=Q/F$, puis relie $n(\\mathrm{Mg})$ à $n(e^-)$ grâce à la demi-équation. Vérifie chaque étape.",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "Aucune erreur typique ne mène à cette valeur",
+   "categorie": "autre",
+   "retour": "Reprends le calcul depuis $Q=I\\Delta t$ avec $\\Delta t$ en secondes, puis la quantité d'électrons et la stœchiométrie de $\\mathrm{Mg^{2+}}+2e^-\\rightarrow\\mathrm{Mg}$. Contrôle chaque étape.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Facteur 2 oublié : $n(\\mathrm{Mg})=n(e^-)$ au lieu de $n(e^-)/2$",
+   "categorie": "formule",
+   "retour": "Tu as pris $n(\\mathrm{Mg})=n(e^-)$. Écris la demi-équation $\\mathrm{Mg^{2+}}+2e^-\\rightarrow\\mathrm{Mg}$ : il faut deux électrons pour former un atome de magnésium.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 506
+}

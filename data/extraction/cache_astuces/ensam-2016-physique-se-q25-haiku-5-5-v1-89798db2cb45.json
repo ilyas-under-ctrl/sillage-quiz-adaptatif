@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Régime transitoire d'un circuit RC série alimenté par un échelon de tension",
+ "astuces": [
+  {
+   "nom": "Loi des mailles avec condensateur",
+   "description": "Écrire la loi des mailles dans une branche RC série en reliant la tension source à la somme de la tension aux bornes de la résistance et de la tension du condensateur q/C.",
+   "role": "routine",
+   "etape": "Étape 2 : écriture de E = R2 i2 + q/C"
+  },
+  {
+   "nom": "Dérivation de la loi des mailles",
+   "description": "Dériver la loi des mailles par rapport au temps, la source étant constante, pour obtenir une équation différentielle du premier ordre en courant ou en tension.",
+   "role": "cle",
+   "etape": "Étape 3 : obtention de di2/dt + i2/(R2 C) = 0"
+  },
+  {
+   "nom": "Solution d'une équation différentielle du premier ordre",
+   "description": "Résoudre une équation différentielle linéaire homogène du premier ordre de la forme dx/dt + x/τ = 0 en x(t) = A exp(-t/τ), avec τ la constante de temps.",
+   "role": "routine",
+   "etape": "Étape 4 : i2(t) = A exp(-t/τ2)"
+  },
+  {
+   "nom": "Continuité de la tension du condensateur",
+   "description": "La tension aux bornes d'un condensateur est continue à l'instant de fermeture d'un interrupteur ; on en déduit la valeur initiale du courant pour fixer la constante d'intégration.",
+   "role": "cle",
+   "etape": "Étape 5 : u_C(0+) = 0, donc A = E/R2"
+  },
+  {
+   "nom": "Comportement asymptotique du condensateur",
+   "description": "En régime permanent, un condensateur chargé se comporte comme un interrupteur ouvert, ce qui annule le courant de la branche.",
+   "role": "routine",
+   "etape": "Résultat : interprétation de la décroissance vers 0"
+  }
+ ],
+ "prerequis": [
+  "Circuit RC série",
+  "Loi des mailles",
+  "Équation différentielle du premier ordre",
+  "Constante de temps",
+  "Continuité de la tension aux bornes d'un condensateur",
+  "Régime permanent"
+ ],
+ "piege": "Oublier que la tension aux bornes du condensateur est continue, et donc écrire un courant initial nul ou mal fixer la constante d'intégration, alors que le courant initial vaut E/R2.",
+ "_jetons_sortie": 821
+}

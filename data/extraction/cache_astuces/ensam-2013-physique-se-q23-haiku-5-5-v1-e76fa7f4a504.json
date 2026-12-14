@@ -1,0 +1,30 @@
+{
+ "type_exercice": "Énergie stockée dans un condensateur",
+ "astuces": [
+  {
+   "nom": "Formule de l'énergie d'un condensateur",
+   "description": "L'énergie électrique stockée dans un condensateur de capacité C sous une tension u vaut ½·C·u², à reporter avec les unités SI.",
+   "role": "cle",
+   "etape": "Étape 1 : écriture de la formule de l'énergie électrique"
+  },
+  {
+   "nom": "Conversion d'unités (µF, mJ)",
+   "description": "Ramener les capacités en farads et les énergies en joules avant le calcul, puis reconvertir le résultat dans l'unité demandée.",
+   "role": "routine",
+   "etape": "Étapes 2 à 4 : conversion de C en farads puis de J en mJ"
+  },
+  {
+   "nom": "Lecture de la bonne composante du montage",
+   "description": "Identifier sur le schéma le condensateur concerné par la question, en distinguant les composants de valeurs voisines.",
+   "role": "routine",
+   "etape": "Étape 2 : repérage de C2 parmi les condensateurs du montage"
+  }
+ ],
+ "prerequis": [
+  "Énergie électrique d'un condensateur",
+  "Capacité d'un condensateur",
+  "Unités SI et préfixes"
+ ],
+ "piege": "Confondre C2 = 10 µF avec C3 = 100 µF, ce qui donnerait 5 mJ au lieu de 0,5 mJ.",
+ "_jetons_sortie": 481
+}

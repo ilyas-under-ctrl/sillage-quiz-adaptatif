@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Aucune erreur typique ne mène à cette valeur",
+   "categorie": "autre",
+   "retour": "Cette valeur n'est atteinte par aucune erreur courante. Refais le calcul pas à pas : écris que $y(d)=h_C$ dans l'équation de la trajectoire et calcule chaque terme séparément.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Aucune erreur typique ne mène à cette valeur",
+   "categorie": "autre",
+   "retour": "Cette valeur ne correspond à aucune erreur courante. Reprends l'équation de la trajectoire, remplace $x$ par $d$ et $y$ par $h_C$, puis isole $h_A$ avec soin.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Terme en g oublié : on obtient 3 − 6 + 5 = 2,25 ?",
+   "categorie": "calcul",
+   "retour": "Vérifie le coefficient du terme en $x^2$ : $\\frac{g}{2v_0^2\\cos^2\\alpha}$. Une erreur sur ce terme de la parabole décale $h_A$ ; recalcule $\\frac{5}{36}\\times 36$ avec soin.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 436
+}

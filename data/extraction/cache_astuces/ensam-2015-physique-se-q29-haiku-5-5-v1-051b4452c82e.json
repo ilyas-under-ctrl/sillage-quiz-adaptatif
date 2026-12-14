@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Décharge d'un condensateur dans une bobine et résistance (circuit RLC série libre), régime permanent",
+ "astuces": [
+  {
+   "nom": "Loi des mailles",
+   "description": "Écrire que la somme algébrique des tensions le long d'une maille fermée est nulle, en exprimant chaque tension aux bornes des dipôles.",
+   "role": "routine",
+   "etape": "Écriture de U2 = R3 i + L di/dt dans la maille de décharge"
+  },
+  {
+   "nom": "Équation différentielle d'un RLC série",
+   "description": "Relier le courant à la dérivée de la tension aux bornes du condensateur, puis substituer dans la loi des mailles pour obtenir une équation du second ordre en la tension.",
+   "role": "cle",
+   "etape": "Obtention de L C2 d²U2/dt² + R3 C2 dU2/dt + U2 = 0"
+  },
+  {
+   "nom": "Régime permanent d'un circuit libre",
+   "description": "En régime permanent, les dérivées temporelles s'annulent, ce qui permet de déterminer la valeur finale des grandeurs sans résoudre l'équation complète.",
+   "role": "cle",
+   "etape": "Annulation des dérivées pour trouver U2 = 0"
+  },
+  {
+   "nom": "Bilan énergétique avec dissipation",
+   "description": "Vérifier qu'un circuit sans source conserve l'énergie électrique et magnétique diminuée de la puissance dissipée par effet Joule, donc tend vers zéro.",
+   "role": "routine",
+   "etape": "Justification que l'énergie est dissipée dans R3 jusqu'à s'annuler"
+  }
+ ],
+ "prerequis": [
+  "Condensateur et charge/décharge",
+  "Bobine idéale et auto-induction",
+  "Loi des mailles",
+  "Équation différentielle du second ordre",
+  "Régime permanent",
+  "Effet Joule"
+ ],
+ "piege": "Ne pas confondre le régime permanent d'un circuit libre (tout s'annule) avec celui d'un circuit alimenté par le générateur E, où la tension finale serait non nulle.",
+ "_jetons_sortie": 704
+}

@@ -1,0 +1,4 @@
+{
+ "programme": "sols = []\nfor x in range(0, 101):\n    for y in range(0, 101):\n        if x**2 - y**2 - 21 == 0:\n            sols.append((x, y))\nreponse = len(sols)",
+ "remarque": "Les options manquent ; je calcule le nombre de solutions dans N^2 (2 : (11,10) et (5,2))."
+}

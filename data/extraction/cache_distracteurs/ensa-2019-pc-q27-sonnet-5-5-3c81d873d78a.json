@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Distance convertie en 0,030 m : cm en m divisé par 100 deux fois",
+   "categorie": "unite",
+   "retour": "Tu as une puissance de dix de trop dans la conversion : $30\\ \\mathrm{cm}=0{,}30\\ \\mathrm{m}$ et non $0{,}030\\ \\mathrm{m}$. Reprends la conversion puis recalcule $\\tau=SM_1/v$.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Distance prise à 0,0030 m : conversion cm en m fausse",
+   "categorie": "unite",
+   "retour": "Ta conversion de la distance est fausse de plusieurs puissances de dix : $1\\ \\mathrm{cm}=10^{-2}\\ \\mathrm{m}$. Convertis $SM_1$ en mètres avant de diviser par $v$, puis exprime le résultat en ms.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Distance 6 cm utilisée, ou v pris à 25 m/s, non cohérent avec la figure",
+   "categorie": "lecture_enonce",
+   "retour": "Cette valeur ne correspond à aucune distance lue sur la figure. Relis l'abscisse de $M_1$ et la célérité, puis refais le calcul $\\tau=SM_1/v$ pas à pas.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 487
+}

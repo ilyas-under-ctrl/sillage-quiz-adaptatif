@@ -1,0 +1,8 @@
+{
+ "solution": "Les propositions du QCM ne sont pas fournies. On établit donc le résultat attendu sur le comportement de $I_n$.\n\n**Étape 1 – Écriture exponentielle.** Pour $x\\in[0,1[$, on a $(1-x)^n e^{-nx}=e^{n(\\ln(1-x)-x)}$. Au voisinage de $0$, $\\ln(1-x)-x\\approx -2x$. On s'attend donc à $I_n\\approx\\int_0^1 e^{-2nx}dx\\approx \\frac{1}{2n}$.\n\n**Étape 2 – Majoration.** On utilise l'inégalité de concavité $\\ln(1-x)\\le -x$. Elle donne $(1-x)^ne^{-nx}\\le e^{-2nx}$, d'où\n$$I_n\\le\\int_0^1 e^{-2nx}dx=\\frac{1-e^{-2n}}{2n}\\le\\frac{1}{2n}.$$\n\n**Étape 3 – Minoration.** Pour $0\\le x\\le\\frac12$, on a $\\ln(1-x)\\ge -x-x^2$. Posons $a_n=n^{-3/4}\\le\\frac12$. L'intégrande étant positive, on peut se restreindre à $[0,a_n]$ :\n$$I_n\\ge\\int_0^{a_n}e^{-2nx-nx^2}dx\\ge e^{-na_n^2}\\int_0^{a_n}e^{-2nx}dx=e^{-1/\\sqrt n}\\,\\frac{1-e^{-2n^{1/4}}}{2n}.$$\n\n**Étape 4 – Encadrement de $nI_n$.** En multipliant par $n$ :\n$$\\frac{e^{-1/\\sqrt n}\\left(1-e^{-2n^{1/4}}\\right)}{2}\\le nI_n\\le\\frac12.$$\nLe minorant tend vers $\\frac12$. Par le théorème des gendarmes, $\\lim nI_n=\\frac12$.\n\n**Conclusion.** $I_n\\sim\\frac{1}{2n}$, donc $\\lim I_n=0$ et $\\lim_{n\\to+\\infty} nI_n=\\frac12$.\n\n**Piège classique :** croire que $nI_n\\to1$ en oubliant le facteur $e^{-nx}$. Ce facteur double la vitesse de décroissance : on obtient $e^{-2nx}$ et non $e^{-nx}$.",
+ "option": null,
+ "reponse": "\\lim_{n\\to+\\infty} nI_n=\\frac{1}{2}\\ (\\text{donc } \\lim I_n=0)",
+ "valeur_numerique": 0.5,
+ "confiance": 0.55,
+ "_jetons_sortie": 1906
+}

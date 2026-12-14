@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Équation du mouvement d'un système rotatif par conservation de l'énergie mécanique",
+ "astuces": [
+  {
+   "nom": "Paramétrage par l'angle",
+   "description": "Exprimer l'altitude des masses et la longueur déformée du ressort en fonction de l'angle de rotation, en tenant compte de la liaison (roulement sans glissement du fil sur la poulie).",
+   "role": "routine",
+   "etape": "Étape 1 : paramétrage"
+  },
+  {
+   "nom": "Énergie cinétique de rotation",
+   "description": "Écrire l'énergie cinétique d'un solide en rotation autour d'un axe fixe comme un demi-moment d'inertie multiplié par le carré de la vitesse angulaire, en sommant les moments d'inertie des différentes parties.",
+   "role": "routine",
+   "etape": "Étape 2 : énergie cinétique"
+  },
+  {
+   "nom": "Énergie potentielle totale",
+   "description": "Additionner l'énergie potentielle de pesanteur et l'énergie potentielle élastique, en fonction de la coordonnée angulaire.",
+   "role": "routine",
+   "etape": "Étape 3 : énergie potentielle"
+  },
+  {
+   "nom": "Conservation de l'énergie mécanique",
+   "description": "En l'absence de frottement, dériver l'énergie mécanique totale par rapport au temps et l'annuler pour obtenir une relation entre la coordonnée, sa vitesse et son accélération.",
+   "role": "cle",
+   "etape": "Étape 4 : dérivation de l'énergie mécanique"
+  },
+  {
+   "nom": "Simplification par la vitesse angulaire",
+   "description": "Diviser l'équation obtenue par la dérivée première non identiquement nulle pour obtenir l'équation différentielle du second ordre.",
+   "role": "cle",
+   "etape": "Étape 5 : équation du mouvement"
+  }
+ ],
+ "prerequis": [
+  "Moment d'inertie",
+  "Énergie cinétique de rotation",
+  "Énergie potentielle de pesanteur",
+  "Énergie potentielle élastique",
+  "Conservation de l'énergie mécanique",
+  "Équation différentielle du second ordre"
+ ],
+ "piege": "Oublier que le moment d'inertie total inclut la contribution de la masse ponctuelle ml² en plus de celui du disque, ou oublier de simplifier par θ̇ pour obtenir l'équation différentielle.",
+ "_jetons_sortie": 806
+}

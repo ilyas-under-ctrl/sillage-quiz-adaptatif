@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Dynamique d'un solide sur plan horizontal avec traction inclinée et frottement",
+ "astuces": [
+  {
+   "nom": "Bilan des forces",
+   "description": "Recenser toutes les forces agissant sur le solide (poids, réaction, frottement, forces extérieures, tensions) et orienter les axes par rapport au mouvement.",
+   "role": "routine",
+   "etape": "Étape 1, bilan des forces sur m1"
+  },
+  {
+   "nom": "Équilibre vertical et réaction normale",
+   "description": "Appliquer la RFD suivant la direction perpendiculaire au mouvement (sans accélération) pour exprimer la réaction normale en fonction des forces verticales.",
+   "role": "routine",
+   "etape": "Étape 2, calcul de N"
+  },
+  {
+   "nom": "RFD par projection sur un axe",
+   "description": "Projeter la somme des forces sur l'axe du mouvement et l'égaler à la masse fois l'accélération.",
+   "role": "routine",
+   "etape": "Étape 3, équation horizontale"
+  },
+  {
+   "nom": "Substitution du frottement",
+   "description": "Remplacer la norme du frottement par μN après avoir exprimé N, pour isoler l'inconnue recherchée.",
+   "role": "cle",
+   "etape": "Étape 4, expression de T1"
+  }
+ ],
+ "prerequis": [
+  "Relation fondamentale de la dynamique",
+  "Projection de forces",
+  "Frottement de glissement (|T| = μN)",
+  "Réaction normale",
+  "Tension d'un câble"
+ ],
+ "piege": "Oublier que la composante verticale de F diminue la réaction normale, donc le frottement (il faut écrire +μF sinα, et non -μF sinα).",
+ "_jetons_sortie": 568
+}

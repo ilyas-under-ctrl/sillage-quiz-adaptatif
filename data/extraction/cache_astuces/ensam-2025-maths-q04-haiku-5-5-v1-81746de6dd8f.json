@@ -1,0 +1,43 @@
+{
+ "type_exercice": "Suite géométrique dont une transformée est arithmétique",
+ "astuces": [
+  {
+   "nom": "Conservation de la raison géométrique",
+   "description": "Multiplier une suite géométrique par une constante non nulle donne une suite géométrique de même raison.",
+   "role": "routine",
+   "etape": "Étape 1 : écrire v_n = v_0 q^n et reconnaître que (v_n) est géométrique de raison q"
+  },
+  {
+   "nom": "Traduction de la suite arithmétique",
+   "description": "Une suite est arithmétique de raison r si et seulement si ses différences consécutives valent toutes r ; on l'exprime avec v_{n+1} - v_n = r.",
+   "role": "routine",
+   "etape": "Étape 2 : écrire (q-1)v_n = r pour tout n"
+  },
+  {
+   "nom": "Égalité des différences consécutives",
+   "description": "Pour qu'une suite soit arithmétique, deux différences consécutives doivent être égales ; leur comparaison donne une équation sur la raison géométrique.",
+   "role": "cle",
+   "etape": "Étape 3 : écrire v_1 - v_0 = v_2 - v_1 pour obtenir v_0 (q-1)^2 = 0"
+  },
+  {
+   "nom": "Annulation d'un facteur carré",
+   "description": "Si un produit est nul avec un facteur non nul, le facteur restant doit être nul ; on en déduit la valeur de la raison.",
+   "role": "routine",
+   "etape": "Étape 4 : utiliser u_0 non nul pour obtenir q = 1, puis r = 0"
+  },
+  {
+   "nom": "Discussion des cas dégénérés",
+   "description": "Examiner le cas où la suite initiale est nulle, qui peut rendre certaines grandeurs indéterminées.",
+   "role": "routine",
+   "etape": "Remarque : traiter le cas u_0 = 0 séparément"
+  }
+ ],
+ "prerequis": [
+  "Suite géométrique",
+  "Suite arithmétique",
+  "Raison d'une suite",
+  "Factorisation et produit nul"
+ ],
+ "piege": "Oublier que la suite géométrique doit être non nulle : on obtient q = 1 et r = 0, et il faut ne pas répondre 0 comme si q était nul.",
+ "_jetons_sortie": 749
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Circuit étudié.** $K_1$ et $K_3$ sont fermés et $K_2$ est ouvert. La branche des condensateurs n'est donc parcourue par aucun courant. Le même courant $i(t)$ traverse en série le générateur $E$, la bobine $(L,r)$, le résistor $R$ et les deux résistors $R$ montés en parallèle.\n\n**Étape 2 – Résistance équivalente des deux résistors en parallèle.**\n$$\\frac{1}{R_{eq}}=\\frac{1}{R}+\\frac{1}{R}\\ \\Rightarrow\\ R_{eq}=\\frac{R}{2}$$\n\n**Étape 3 – Tensions aux bornes de chaque dipôle (convention récepteur).**\n- Bobine : $u_b=L\\dfrac{di}{dt}+r\\,i$.\n- Résistor seul : $U_R=R\\,i$ (loi d'Ohm).\n- Association parallèle : $u'=\\dfrac{R}{2}\\,i$.\n\n**Étape 4 – Loi d'additivité des tensions.**\n$$E=L\\frac{di}{dt}+r\\,i+R\\,i+\\frac{R}{2}\\,i=L\\frac{di}{dt}+\\left(r+\\frac{3R}{2}\\right)i$$\n\n**Étape 5 – Forme canonique.** On divise par $L$ :\n$$\\frac{di}{dt}+\\frac{r+\\frac{3R}{2}}{L}\\,i=\\frac{E}{L}$$\n\n**Étape 6 – Application numérique.** Avec $R=20\\ \\Omega$, on a $\\dfrac{3R}{2}=30\\ \\Omega$, d'où :\n$$\\frac{di}{dt}+\\frac{r+30}{L}\\,i=\\frac{E}{L}$$",
+ "option": null,
+ "reponse": "\\frac{di}{dt}+\\frac{r+\\frac{3R}{2}}{L}\\,i=\\frac{E}{L}",
+ "valeur_numerique": null,
+ "confiance": 0.85,
+ "_jetons_sortie": 1706
+}

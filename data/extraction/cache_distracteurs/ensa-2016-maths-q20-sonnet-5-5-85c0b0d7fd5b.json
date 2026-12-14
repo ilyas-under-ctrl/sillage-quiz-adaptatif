@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Confond antisymétrie avec I = -J, concluant que I = J = 0",
+   "categorie": "raisonnement",
+   "retour": "Les intégrandes sont strictement positifs sur $]0,\\frac\\pi2[$, donc $I>0$ et $J>0$. Ne conclus pas à une valeur nulle sans avoir étudié le signe de l'intégrande.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Prend I = π/2, valeur de I+J, et déduit J = π/4 sans cohérence",
+   "categorie": "lecture_enonce",
+   "retour": "Calcule $I+J$ par linéarité : tu obtiens $\\frac\\pi2$. Ici $I$ ne peut pas valoir seul cette somme : revérifie que ta réponse satisfait $I+J$ et la symétrie $x\\to\\frac\\pi2-x$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Valeurs arbitraires, aucune erreur typique n'y mène",
+   "categorie": "autre",
+   "retour": "Ces valeurs ne vérifient pas $I+J=\\frac\\pi2$, obtenu par simple linéarité. Refais le calcul pas à pas : somme, puis changement de variable $x=\\frac\\pi2-t$.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 467
+}

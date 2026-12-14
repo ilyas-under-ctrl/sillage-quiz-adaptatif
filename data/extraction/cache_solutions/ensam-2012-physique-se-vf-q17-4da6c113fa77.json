@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Relation courant-tension du condensateur.** Pour un condensateur de capacité $C$ en convention récepteur :\n$$i = C\\,\\frac{du_C}{dt}$$\n\n**Étape 2 — Régime continu.** En régime continu (permanent), toutes les grandeurs sont constantes dans le temps. On a donc $u_C = \\text{cte}$, d'où $\\frac{du_C}{dt} = 0$ et $i = 0$.\n\n**Étape 3 — Interprétation.** Le courant est nul alors que la tension aux bornes, $u_C = q/C$, peut être non nulle. C'est le comportement d'un **interrupteur ouvert** (circuit ouvert), et non d'un court-circuit.\n\n**Étape 4 — Piège classique.** C'est la **bobine** qui équivaut à un court-circuit en régime continu, si sa résistance est négligeable. En effet, $u_L = L\\,\\frac{di}{dt} = 0$ lorsque $i$ est constant.\n\nL'affirmation est donc fausse. Réponse : **B**.",
+ "option": 1,
+ "reponse": "\\text{Faux}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 443
+}

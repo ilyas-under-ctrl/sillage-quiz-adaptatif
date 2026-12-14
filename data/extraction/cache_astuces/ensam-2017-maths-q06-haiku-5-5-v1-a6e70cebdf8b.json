@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Limite en 0+ par équivalents (forme 0/0 avec racines)",
+ "astuces": [
+  {
+   "nom": "Développement limité de l'exponentielle",
+   "description": "Remplacer une exponentielle au voisinage de 0 par son développement limité d'ordre 1 pour en extraire un équivalent simple.",
+   "role": "routine",
+   "etape": "Étape 1 : simplification de e^t − e^{−t} en 2t."
+  },
+  {
+   "nom": "Équivalent usuel du sinus",
+   "description": "Utiliser sin(u) ~ u au voisinage de 0 pour remplacer un sinus par son argument.",
+   "role": "routine",
+   "etape": "Étape 2 : sin(√t) ~ √t."
+  },
+  {
+   "nom": "Compatibilité des équivalents avec les puissances",
+   "description": "Élever un équivalent à une puissance réelle (ici racine carrée) donne un équivalent de la puissance, à condition que la base soit positive.",
+   "role": "cle",
+   "etape": "Étape 3 : passage de √(sin√t) à t^{1/4}."
+  },
+  {
+   "nom": "Équivalents et quotient",
+   "description": "Un quotient de deux fonctions équivalentes à des produits de puissances se simplifie par équivalents, ce qui ramène la limite à l'étude d'une puissance.",
+   "role": "routine",
+   "etape": "Étape 4 : quotient équivalent à t^{3/4}."
+  }
+ ],
+ "prerequis": [
+  "Développements limités usuels",
+  "Équivalents en 0",
+  "Équivalents usuels (sin, exp)",
+  "Compatibilité des équivalents avec produit, quotient et puissance",
+  "Limites de puissances de t"
+ ],
+ "piege": "Confondre √(sin√t) avec sin√t : l'équivalent du dénominateur devient t^{1/4} et non √t, ce qui change l'ordre de grandeur de la fonction.",
+ "_jetons_sortie": 638
+}

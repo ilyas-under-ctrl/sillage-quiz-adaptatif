@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Longueur d'onde à partir de la distance entre crêtes successives",
+ "astuces": [
+  {
+   "nom": "Compter les intervalles, non les crêtes",
+   "description": "Pour n crêtes consécutives, il y a n-1 intervalles, chacun égal à une longueur d'onde ; la distance mesurée vaut (n-1)λ.",
+   "role": "cle",
+   "etape": "Étape 1 : nombre d'intervalles entre la 1re et la 5e crête (4 intervalles)"
+  },
+  {
+   "nom": "Relation distance-longueur d'onde",
+   "description": "La distance entre deux crêtes consécutives est égale à la longueur d'onde λ, et une distance composée de plusieurs intervalles se écrit comme un multiple de λ.",
+   "role": "routine",
+   "etape": "Étape 2 : écriture de 4λ = 6 cm"
+  },
+  {
+   "nom": "Isolement de l'inconnue",
+   "description": "Isoler la grandeur recherchée en divisant les deux membres de l'égalité par le coefficient qui la multiplie.",
+   "role": "routine",
+   "etape": "Étape 3 : calcul de λ = 6/4 cm"
+  },
+  {
+   "nom": "Relation fondamentale célérité-fréquence",
+   "description": "La célérité d'une onde est le produit de sa longueur d'onde par sa fréquence, v = λf.",
+   "role": "routine",
+   "etape": "Remarque finale : calcul de la célérité (non demandée)"
+  }
+ ],
+ "prerequis": [
+  "Ondes mécaniques progressives périodiques",
+  "Longueur d'onde",
+  "Relation v = λf",
+  "Période et fréquence"
+ ],
+ "piege": "Diviser la distance par le nombre de crêtes (5) au lieu du nombre d'intervalles (4), ce qui conduit à 1,2 cm (option A).",
+ "_jetons_sortie": 618
+}

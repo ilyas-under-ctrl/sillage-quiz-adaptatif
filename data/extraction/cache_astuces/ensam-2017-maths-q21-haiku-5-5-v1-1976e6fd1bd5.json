@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Intersection d'une courbe avec l'axe des abscisses, équation trigonométrique linéaire",
+ "astuces": [
+  {
+   "nom": "Élimination d'un facteur strictement positif",
+   "description": "Un produit d'un facteur strictement positif (exponentielle) avec une autre expression s'annule si et seulement si cette autre expression s'annule.",
+   "role": "routine",
+   "etape": "Étape 2 : suppression de e^{-x} dans l'équation f(x)=0"
+  },
+  {
+   "nom": "Combinaison linéaire de cosinus et sinus",
+   "description": "Écrire a cos x + b sin x sous la forme R cos(x - φ) à l'aide de la formule de cos(a - b) et des valeurs remarquables.",
+   "role": "cle",
+   "etape": "Étape 3 : transformation de cos x + sin x en √2 cos(x - π/4)"
+  },
+  {
+   "nom": "Résolution de cos θ = 0",
+   "description": "Résoudre cos θ = 0 en posant θ = π/2 + kπ, k entier, puis en réduisant modulo π pour obtenir la forme générique de l'ensemble des solutions.",
+   "role": "routine",
+   "etape": "Étape 4 : résolution de cos(x - π/4) = 0 et réécriture de 3π/4 en -π/4 + π"
+  },
+  {
+   "nom": "Vérification sur une solution explicite",
+   "description": "Contrôler la solution générale en l'injectant dans l'équation pour une valeur particulière de k.",
+   "role": "routine",
+   "etape": "Étape 5 : test en x = -π/4"
+  }
+ ],
+ "prerequis": [
+  "Fonction exponentielle et signe",
+  "Formules de trigonométrie (addition, cos(a-b))",
+  "Valeurs remarquables de cos et sin",
+  "Équations trigonométriques élémentaires",
+  "Périodicité de cos et sin",
+  "Intersection courbe / axe des abscisses"
+ ],
+ "piege": "Oublier que l'ensemble des solutions est périodique de période π (et non 2π) et écrire seulement une solution au lieu de la famille générale en k∈ℤ, ou diviser par e^{-x} sans justifier qu'il est strictement positif.",
+ "_jetons_sortie": 741
+}

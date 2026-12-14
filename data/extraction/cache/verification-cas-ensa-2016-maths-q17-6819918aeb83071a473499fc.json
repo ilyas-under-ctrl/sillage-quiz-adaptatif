@@ -1,0 +1,4 @@
+{
+ "programme": "x = Symbol('x')\np = Poly(expand((x-7)*(x-5)*(x+4)*(x+6) - 608), x)\nc = p.all_coeffs()\nreponse = c[-1]/c[0]\noption = 2",
+ "remarque": "Produit des racines = terme constant 840-608 = 232 (degré 4, polynôme unitaire), soit l'option 2."
+}

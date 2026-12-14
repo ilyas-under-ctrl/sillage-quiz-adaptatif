@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Impédance d'un condensateur.** En régime sinusoïdal de pulsation $\\omega$, l'impédance d'un condensateur de capacité $C$ a pour module :\n$$Z_C = \\frac{1}{C\\omega}$$\n\n**Étape 2 — Cas du régime continu.** En régime continu, la fréquence est nulle : $f = 0$, donc $\\omega = 2\\pi f = 0$. On obtient :\n$$Z_C = \\lim_{\\omega \\to 0} \\frac{1}{C\\omega} = +\\infty$$\n\n**Étape 3 — Interprétation physique.** En régime permanent continu, le condensateur est chargé et l'intensité qui le traverse vaut $i = C\\dfrac{du_C}{dt} = 0$. Il se comporte donc comme un interrupteur ouvert : son impédance est infinie, et non très faible.\n\n**Étape 4 — Conclusion.** L'affirmation est fausse : on retient **B**.\n\nPiège classique : c'est la bobine idéale qui a une impédance nulle en continu, puisque $Z_L = L\\omega = 0$ pour $\\omega = 0$. Elle se comporte alors comme un fil.",
+ "option": 1,
+ "reponse": "\\text{Faux}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 536
+}

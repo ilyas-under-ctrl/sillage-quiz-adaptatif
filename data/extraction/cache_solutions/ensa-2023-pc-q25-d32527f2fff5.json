@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Mesures à l'oscilloscope.** La masse est placée entre la bobine et la résistance. La voie $Y_1$ affiche donc $u_b = V_{Y_1} - V_M$ et la voie $Y_2$ affiche $u_R = V_{Y_2} - V_M$.\n\n**Étape 2 – Tension aux bornes de la bobine.** Le courant $i$ circule de $Y_1$ vers la masse à travers la bobine. Elle est donc en convention récepteur. Sa résistance étant négligeable :\n$$u_b = L\\frac{di}{dt}$$\n\n**Étape 3 – Tension aux bornes de la résistance.** Dans $R$, le même courant circule de la masse vers $Y_2$. La loi d'Ohm donne $V_M - V_{Y_2} = Ri$. La tension visualisée est donc :\n$$u_R = V_{Y_2} - V_M = -Ri \\quad\\Rightarrow\\quad i = -\\frac{u_R}{R}$$\nC'est l'oscilloscope qui inverse le signe : $u_R$ est mesurée en convention générateur par rapport au sens de $i$.\n\n**Étape 4 – Relation entre $u_b$ et $u_R$.** En dérivant $i$ ($R$ étant constante) et en reportant dans l'étape 2 :\n$$u_b = L\\frac{d}{dt}\\left(-\\frac{u_R}{R}\\right) = -\\frac{L}{R}\\frac{du_R}{dt}$$\n\n**Étape 5 – Élimination des autres options.** A et D expriment $u_R$ en fonction de la dérivée de $u_b$, ce qui inverse les rôles. B intervertit $L$ et $R$. Un contrôle d'unités suffit à l'écarter : $\\frac{L}{R}$ a la dimension d'un temps, ce qui est cohérent avec une dérivée temporelle, alors que $\\frac{R}{L}$ ne l'est pas.\n\nRéponse : **C**",
+ "option": 2,
+ "reponse": "u_b=-\\dfrac{L}{R}\\dfrac{du_R}{dt}",
+ "valeur_numerique": null,
+ "confiance": 0.93,
+ "_jetons_sortie": 1017
+}

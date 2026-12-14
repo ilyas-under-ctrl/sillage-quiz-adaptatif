@@ -1,0 +1,32 @@
+{
+ "type_exercice": "Mouvement uniformément accéléré puis uniforme, chrono imposé",
+ "astuces": [
+  {
+   "nom": "Vitesse moyenne en MRUV",
+   "description": "Pendant une phase à accélération constante partant de l'arrêt, la distance parcourue vaut la vitesse moyenne (moitié de la vitesse finale) multipliée par la durée.",
+   "role": "routine",
+   "etape": "Étape 1 : écriture de d1 = v t1 / 2"
+  },
+  {
+   "nom": "Système de deux équations horaires",
+   "description": "Écrire la distance de chaque phase en fonction de la vitesse finale commune, puis imposer la durée totale pour éliminer les inconnues temporelles.",
+   "role": "cle",
+   "etape": "Étapes 2 et 3 : relation t1 + t2 = 10 s conduisant à v = 15 m/s"
+  },
+  {
+   "nom": "Relation vitesse-distance en MRUV",
+   "description": "Pour un mouvement à accélération constante sans vitesse initiale, le carré de la vitesse finale est égal au double du produit de l'accélération par la distance.",
+   "role": "routine",
+   "etape": "Étape 4 : calcul de a = v² / (2 d1)"
+  }
+ ],
+ "prerequis": [
+  "Cinématique du point",
+  "MRUV",
+  "MRU",
+  "Vitesse moyenne",
+  "Relations horaires"
+ ],
+ "piege": "Supposer que chaque moitié de course dure 5 s : la phase d'accélération dure en fait environ 6,67 s, car la vitesse moyenne y est plus faible.",
+ "_jetons_sortie": 531
+}

@@ -1,0 +1,29 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Moyenne de sin² et cos² prise égale à 1/2 ; intégrale de 1 oubliée",
+   "categorie": "calcul",
+   "retour": "Tu as sans doute remplacé l'intégrande par sa valeur moyenne $\\frac{1}{2}$ au lieu d'intégrer correctement. Linéarise : $\\sin^2x+3\\cos^2x=2+\\cos 2x$, puis intègre terme à terme sur $[0,\\frac{\\pi}{2}]$.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Longueur de l'intervalle prise égale à π au lieu de π/2",
+   "categorie": "calcul",
+   "retour": "Tu intègres la constante 2 sur une longueur de $\\pi$ au lieu de $\\frac{\\pi}{2}$ (ou tu doubles le résultat). Reprends : $\\int_0^{\\pi/2}2\\,dx$ vaut $2\\times\\frac{\\pi}{2}$, puis ajoute le terme en $\\cos 2x$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Intégrale de 3cos²x prise comme 3 sur l'intervalle, plus sin² mal intégré",
+   "categorie": "formule",
+   "retour": "Tu intègres $3\\cos^2x$ comme si c'était la constante $3$, ce qui est faux : $\\cos^2x$ n'est pas constant. Linéarise avec $\\cos^2x=\\frac{1+\\cos 2x}{2}$ avant d'intégrer.",
+   "plausible": true
+  },
+  "4": {
+   "erreur": "Intégrale de 3cos²x prise comme 3 sur l'intervalle, plus sin² mal intégré",
+   "categorie": "formule",
+   "retour": "Tu intègres $3\\cos^2x$ comme si c'était la constante $3$, ce qui est faux : $\\cos^2x$ n'est pas constant. Linéarise avec $\\cos^2x=\\frac{1+\\cos 2x}{2}$ avant d'intégrer.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 739
+}

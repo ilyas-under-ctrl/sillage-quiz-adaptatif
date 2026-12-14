@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Asymptote oblique en +∞ (fonction avec exponentielle)",
+ "astuces": [
+  {
+   "nom": "Réécriture par ajout-retrait",
+   "description": "Écrire un numérateur sous la forme (dénominateur + constante) pour séparer la fraction en une constante et un terme simple tendant vers 0.",
+   "role": "cle",
+   "etape": "Étape 1 : réécrire (e^x+1)/(e^x-1) = 1 + 2/(e^x-1)"
+  },
+  {
+   "nom": "Limite de l'exponentielle en +∞",
+   "description": "Utiliser que e^x tend vers +∞ en +∞, donc un quotient dont le dénominateur tend vers +∞ tend vers 0.",
+   "role": "routine",
+   "etape": "Étape 2 : 2/(e^x-1) tend vers 0"
+  },
+  {
+   "nom": "Asymptote oblique par écart nul",
+   "description": "Une droite y = ax + b est asymptote oblique en +∞ si la différence f(x) - (ax + b) tend vers 0.",
+   "role": "cle",
+   "etape": "Étape 3 : calcul de f(x) - (x+1) qui tend vers 0"
+  },
+  {
+   "nom": "Position relative par signe de l'écart",
+   "description": "Étudier le signe de f(x) - (ax + b) pour savoir si la courbe est au-dessus ou au-dessous de son asymptote.",
+   "role": "routine",
+   "etape": "Étape 4 : signe positif de l'écart pour x > 0"
+  }
+ ],
+ "prerequis": [
+  "Limites en +∞",
+  "Fonction exponentielle",
+  "Asymptote oblique",
+  "Position relative d'une courbe et d'une droite"
+ ],
+ "piege": "Ne pas conclure à une asymptote horizontale ou ne pas vérifier que f(x) tend vers +∞ ; penser à calculer la différence f(x) - (ax+b) avant de conclure à une asymptote oblique.",
+ "_jetons_sortie": 656
+}

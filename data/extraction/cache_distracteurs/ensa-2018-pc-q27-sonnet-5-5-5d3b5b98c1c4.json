@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "A donné le rayon au lieu du diamètre",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as calculé $r=\\lambda D/d\\approx 0{,}045$ mm, mais la question demande le diamètre du fil. Pense à passer de $r$ à $2r$.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Moitié de la largeur d prise comme largeur angulaire, doublant le résultat",
+   "categorie": "formule",
+   "retour": "Tu as probablement utilisé $\\alpha=d/(2D)$, alors que $\\alpha$ est la largeur angulaire totale de la tache, donc $\\alpha\\approx d/D$. Revois la relation entre $\\alpha$, $d$ et $D$ sur la figure.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Facteur 2 en trop sur le diamètre (r doublé puis redoublé)",
+   "categorie": "formule",
+   "retour": "Tu as sans doute pris $\\alpha=d/(2D)$ et ensuite multiplié par 2 pour le diamètre, ce qui donne un facteur 4 sur le rayon. Vérifie la relation entre $\\alpha$, $d$ et $D$, puis une seule fois $a=2r$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 462
+}

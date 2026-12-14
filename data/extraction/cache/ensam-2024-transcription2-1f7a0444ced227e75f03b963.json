@@ -1,0 +1,155 @@
+{
+ "fichiers": [
+  {
+   "sortie": "data/questions/ensam/ensam-2024-maths.json",
+   "sujet": {
+    "concours": "ENSAM",
+    "annee": 2024,
+    "matiere": "mathematiques",
+    "fichiers": [
+     "ensam-maths-2024-corrige-fayssalmaths.pdf"
+    ],
+    "tache": "ensam-2024",
+    "remarque": "Transcription par agent, à valider. Lot 2/2 : énoncés repris depuis le corrigé de Prof Fayssal (QCM 1 à 3). Les pages 7 et 8 sont de la publicité. Le corrigé publié ne traite que les trois premiers QCM et renvoie au livre pour la suite.",
+    "ignorees": [],
+    "manquantes": [
+     {
+      "question_originale": "QCM 4 et suivants",
+      "raison": "non reproduits dans le corrigé publié (renvoi au livre de préparation)"
+     }
+    ]
+   },
+   "questions": [
+    {
+     "id": "ensam-2024-maths-q01",
+     "concours": "ENSAM",
+     "annee": 2024,
+     "matiere": "mathematiques",
+     "chapitre": "M11",
+     "filiere": null,
+     "origine": "annale",
+     "source": {
+      "fichier": "ensam-maths-2024-corrige-fayssalmaths.pdf",
+      "page": 5,
+      "question_originale": "QCM 1"
+     },
+     "groupe": null,
+     "contexte": null,
+     "depend_de": null,
+     "enonce": "On propose à un candidat un QCM de 30 questions. Pour chaque question, il y a 5 réponses possibles dont une seule est correcte. Quelle est la probabilité $P$ pour que toutes ses réponses soient justes, sachant qu'il va répondre au hasard à ce questionnaire ? La probabilité $P$ est égale à :",
+     "type": "qcm",
+     "options": [
+      "$\\dfrac{1}{30^5}$",
+      "$\\dfrac{5!}{(30-5)!}$",
+      "$\\dfrac{(30-5)!}{30!}$",
+      "$\\dfrac{1}{5}$",
+      "$\\dfrac{1}{5^{30}}$",
+      "autre réponse"
+     ],
+     "bonne_reponse": 4,
+     "reponse": null,
+     "reponse_numerique": null,
+     "tolerance": null,
+     "unite": null,
+     "provenance_reponse": "modele",
+     "reponse_corrige": null,
+     "explication": "Le nombre $X$ de réponses justes suit la loi binomiale $\\mathcal{B}(30, \\tfrac15)$. On a donc $P(X=30)=\\left(\\tfrac15\\right)^{30}=\\dfrac{1}{5^{30}}$, les 30 réponses données au hasard étant indépendantes.",
+     "difficulte_estimee": 1,
+     "figure": null,
+     "confiance_extraction": 0.95,
+     "langue": "fr",
+     "forme": null,
+     "statut": "a_valider",
+     "annotateur": "agent-claude",
+     "notes": ""
+    },
+    {
+     "id": "ensam-2024-maths-q02",
+     "concours": "ENSAM",
+     "annee": 2024,
+     "matiere": "mathematiques",
+     "chapitre": "M03",
+     "filiere": null,
+     "origine": "annale",
+     "source": {
+      "fichier": "ensam-maths-2024-corrige-fayssalmaths.pdf",
+      "page": 5,
+      "question_originale": "QCM 2"
+     },
+     "groupe": null,
+     "contexte": null,
+     "depend_de": null,
+     "enonce": "Soit $f(x)=x+\\ln x$ une fonction strictement croissante et bijective de $\\mathbb{R}_+^*$ sur $\\mathbb{R}$. On note $g$ sa fonction réciproque, qui est dérivable sur $\\mathbb{R}$. Quelle est la valeur de $g'(x)$ ? $g'(x)$ vaut :",
+     "type": "qcm",
+     "options": [
+      "$1+e^x$",
+      "$\\dfrac{g(x)+1}{g(x)}$",
+      "$\\dfrac{g(x)}{g(x)+1}$",
+      "$g(\\ln x)$",
+      "$\\ln(g(x))$",
+      "autre réponse"
+     ],
+     "bonne_reponse": 2,
+     "reponse": null,
+     "reponse_numerique": null,
+     "tolerance": null,
+     "unite": null,
+     "provenance_reponse": "modele",
+     "reponse_corrige": null,
+     "explication": "Par la formule de dérivation de la réciproque, $g'(x)=\\dfrac{1}{f'(g(x))}$. Comme $f'(t)=1+\\dfrac1t$, on obtient $g'(x)=\\dfrac{1}{1+\\frac{1}{g(x)}}=\\dfrac{g(x)}{g(x)+1}$.",
+     "difficulte_estimee": 2,
+     "figure": null,
+     "confiance_extraction": 0.9,
+     "langue": "fr",
+     "forme": null,
+     "statut": "a_valider",
+     "annotateur": "agent-claude",
+     "notes": "Coquille du document : il est écrit $\\mathbb{R}_-^*$ au lieu de $\\mathbb{R}_+^*$ (domaine de $\\ln$) ; transcrit $\\mathbb{R}_+^*$."
+    },
+    {
+     "id": "ensam-2024-maths-q03",
+     "concours": "ENSAM",
+     "annee": 2024,
+     "matiere": "mathematiques",
+     "chapitre": "M02",
+     "filiere": null,
+     "origine": "annale",
+     "source": {
+      "fichier": "ensam-maths-2024-corrige-fayssalmaths.pdf",
+      "page": 6,
+      "question_originale": "QCM 3"
+     },
+     "groupe": null,
+     "contexte": null,
+     "depend_de": null,
+     "enonce": "On pose $f(x)=(1+x)(1+2x)\\cdots(1+nx)$. Cocher la valeur de $f'(0)$. La valeur de $f'(0)$ est :",
+     "type": "qcm",
+     "options": [
+      "$1$",
+      "$\\dfrac{n(n+1)}{2}$",
+      "$\\dfrac{(n-1)n}{2}$",
+      "$n!$",
+      "$(n+1)!$",
+      "autre réponse"
+     ],
+     "bonne_reponse": 1,
+     "reponse": null,
+     "reponse_numerique": null,
+     "tolerance": null,
+     "unite": null,
+     "provenance_reponse": "modele",
+     "reponse_corrige": "C",
+     "explication": "On a $f(0)=1$ et la dérivée logarithmique donne $\\dfrac{f'(x)}{f(x)}=\\sum_{k=1}^{n}\\dfrac{k}{1+kx}$. En $x=0$ : $f'(0)=\\sum_{k=1}^{n}k=\\dfrac{n(n+1)}{2}$.",
+     "difficulte_estimee": 2,
+     "figure": null,
+     "confiance_extraction": 0.9,
+     "langue": "fr",
+     "forme": null,
+     "statut": "a_valider",
+     "annotateur": "agent-claude",
+     "notes": "désaccord corrigé : le corrigé calcule bien $f'(0)=\\frac{n(n+1)}{2}$ mais annonce la réponse (C) $\\frac{(n-1)n}{2}$. La valeur obtenue correspond à l'option (B). Exemple de contrôle : pour $n=1$, $f'(0)=1=\\frac{1\\cdot 2}{2}$."
+    }
+   ]
+  }
+ ]
+}

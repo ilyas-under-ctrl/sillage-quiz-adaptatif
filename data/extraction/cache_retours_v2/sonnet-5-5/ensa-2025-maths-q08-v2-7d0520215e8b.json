@@ -1,0 +1,14 @@
+{
+ "options": {
+  "A": {
+   "retour": "Une forme $\\frac{\\infty}{\\infty}$ est indéterminée : elle ne vaut pas automatiquement $1$. Pour la lever, factorise l'argument de chaque logarithme par sa puissance de $n$ dominante, puis compare les deux comportements."
+  },
+  "B": {
+   "retour": "Ta valeur fait apparaître une racine qui n'a pas lieu d'être ici. Reprends la factorisation de chaque logarithme en sortant la puissance de $n$ : la limite est un simple rapport de deux coefficients, sans racine."
+  },
+  "D": {
+   "retour": "Ta valeur revient à traiter $\\ln(\\sqrt n)$ comme $\\ln n$ au numérateur. Reprends $\\sqrt n=n^{a}$, identifie l'exposant $a$ et utilise $\\ln(n^a)=a\\ln n$ avant de former le quotient."
+  }
+ },
+ "_jetons_sortie": 330
+}

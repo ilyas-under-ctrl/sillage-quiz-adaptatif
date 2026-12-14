@@ -1,0 +1,8 @@
+{
+ "solution": "**Système et référentiel.** On étudie la bille (S), de masse $m$, dans le référentiel terrestre, supposé galiléen.\n\n**Bilan des forces :**\n- le poids $\\vec P = m\\vec g$ ;\n- la réaction de la piste $\\vec R_N$, perpendiculaire à (AO) puisqu'il n'y a pas de frottement ;\n- la tension du fil $\\vec F = F\\,\\vec i'$.\n\n**Projection sur l'axe $(Ox')$.** Cet axe est orienté de O vers A, c'est-à-dire vers le haut de la pente inclinée de $\\alpha$. On obtient :\n- pour le poids : $P_{x'} = -mg\\sin\\alpha$ ;\n- pour la réaction : $R_{x'} = 0$ ;\n- pour la tension : $F_{x'} = F$.\n\n**Deuxième loi de Newton.** On écrit $m\\vec a_G = \\vec P + \\vec R_N + \\vec F$. Comme $X = x' - x'_0$ avec $x'_0$ constant, on a $\\ddot X = \\ddot x'$. La projection sur $(Ox')$ donne :\n$$m\\ddot X = F - mg\\sin\\alpha$$\n\n**Résultat :**\n$$\\ddot X = \\frac{F}{m} - g\\sin\\alpha$$",
+ "option": null,
+ "reponse": "\\ddot X = \\frac{F}{m} - g\\sin\\alpha",
+ "valeur_numerique": null,
+ "confiance": 0.88,
+ "_jetons_sortie": 710
+}

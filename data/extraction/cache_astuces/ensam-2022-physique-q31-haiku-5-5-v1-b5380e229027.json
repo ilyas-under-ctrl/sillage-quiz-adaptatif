@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Conservation de l'énergie mécanique sur trajet avec demi-cercle vertical",
+ "astuces": [
+  {
+   "nom": "Conservation de l'énergie mécanique",
+   "description": "Lorsque les frottements sont négligés et que seul le poids travaille, l'énergie mécanique (cinétique plus potentielle de pesanteur) se conserve entre deux points.",
+   "role": "cle",
+   "etape": "Écriture de l'égalité des énergies mécaniques entre A et C"
+  },
+  {
+   "nom": "Choix de l'origine des altitudes",
+   "description": "Choisir l'origine de l'énergie potentielle de pesanteur sur un niveau de référence commode, souvent la portion horizontale, pour simplifier les termes.",
+   "role": "routine",
+   "etape": "Prise de y_A = 0"
+  },
+  {
+   "nom": "Altitude du sommet d'un demi-cercle",
+   "description": "Le sommet d'un demi-cercle vertical de rayon R situé sur un plan de référence se trouve à l'altitude 2R au-dessus de ce plan, son diamètre étant vertical.",
+   "role": "routine",
+   "etape": "Détermination de y_C = 2R"
+  },
+  {
+   "nom": "Réaction du support non travaillante",
+   "description": "Lorsque la réaction du support est perpendiculaire au déplacement et qu'il n'y a pas de frottement, elle ne travaille pas et n'intervient pas dans le bilan énergétique.",
+   "role": "routine",
+   "etape": "Justification de l'absence de la réaction dans le bilan"
+  }
+ ],
+ "prerequis": [
+  "Énergie cinétique",
+  "Énergie potentielle de pesanteur",
+  "Forces conservatives",
+  "Théorème de l'énergie mécanique",
+  "Mouvement circulaire"
+ ],
+ "piege": "Oublier que le point C est à la hauteur 2R (diamètre vertical) et non R, ce qui conduit à un facteur 2gR au lieu de 4gR.",
+ "_jetons_sortie": 663
+}

@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Travail de F oublié ; seule la montée en D considérée",
+   "categorie": "raisonnement",
+   "retour": "Tu as négligé le travail de $\\vec F$ sur $AB$, alors que c'est lui qui donne l'énergie au projectile. Applique le théorème de l'énergie cinétique entre $A$ et $D$ en comptant tous les travaux.",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "Facteur 2 oublié dans V² = 2(F·AB/m − g h)",
+   "categorie": "formule",
+   "retour": "Vérifie ton application de $\\tfrac12 mV_D^2$ : en isolant $V_D^2$, il faut multiplier par 2 et non oublier ce facteur. Refais le calcul pas à pas depuis le théorème de l'énergie cinétique.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Facteur 2 oublié devant F·AB/m mais pas devant g h",
+   "categorie": "formule",
+   "retour": "En isolant $V_D^2$ dans $\\tfrac12 mV_D^2 = F\\cdot AB - mg\\,h_D$, le facteur 2 s'applique aux deux termes du second membre. Refais ce calcul pas à pas en traitant les deux termes de la même façon.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 465
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 (somme des racines).** Pour $az^2+bz+c=0$, on a $z_1+z_2=-\\dfrac{b}{a}$. Ici $a=1$ et $b=-4i$, donc $$z_1+z_2=4i.$$\n\n**Étape 2 (linéarité de la partie imaginaire).** $\\mathrm{Im}$ est additive : $\\mathrm{Im}(z_1)+\\mathrm{Im}(z_2)=\\mathrm{Im}(z_1+z_2)=\\mathrm{Im}(4i)=4$.\n\n**Étape 3 (vérification par le calcul des racines).**\n- Le discriminant vaut $\\Delta=(-4i)^2+16(1+i)=-16+16+16i=16i$.\n- Une racine carrée de $\\Delta$ est $\\delta=2\\sqrt2(1+i)$, car $\\delta^2=8\\cdot 2i=16i$.\n- On obtient $z_{1,2}=\\dfrac{4i\\pm 2\\sqrt2(1+i)}{2}=2i\\pm\\sqrt2(1+i)$.\n- Les parties imaginaires sont $2+\\sqrt2$ et $2-\\sqrt2$, de somme $4$.\n\n**Pourquoi pas A ?** On l'obtiendrait en se trompant de signe dans $-b/a$ ou en confondant somme et produit des racines.\n\n**Réponse : B**",
+ "option": 1,
+ "reponse": "4",
+ "valeur_numerique": 4,
+ "confiance": 0.98,
+ "_jetons_sortie": 746
+}

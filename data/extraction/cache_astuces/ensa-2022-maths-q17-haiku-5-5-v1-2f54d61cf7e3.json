@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Équation différentielle linéaire d'ordre 2 à coefficients constants, racines complexes, problème de Cauchy",
+ "astuces": [
+  {
+   "nom": "Équation caractéristique",
+   "description": "Associer à une équation différentielle linéaire homogène à coefficients constants son polynôme caractéristique en remplaçant y'' par r² et y' par r.",
+   "role": "routine",
+   "etape": "Étape 1 : écriture de r²+r+5/2=0"
+  },
+  {
+   "nom": "Discriminant négatif, racines complexes",
+   "description": "Lorsque le discriminant est strictement négatif, les racines sont complexes conjuguées α±iβ, ce qui détermine la forme de la solution générale.",
+   "role": "cle",
+   "etape": "Étape 1 : calcul de Δ=-9 et des racines -1/2 ± 3i/2"
+  },
+  {
+   "nom": "Solution réelle par exponentielle et sinus-cosinus",
+   "description": "Pour des racines α±iβ, la solution générale réelle est e^{αx}(a cos βx + b sin βx) avec a et b constantes réelles.",
+   "role": "cle",
+   "etape": "Étape 2 : écriture de la forme générale"
+  },
+  {
+   "nom": "Détermination des constantes par conditions initiales",
+   "description": "Imposer y(0) puis y'(0) à la solution générale pour obtenir un système donnant les constantes d'intégration.",
+   "role": "routine",
+   "etape": "Étapes 3 et 4 : calcul de a=-4 puis b=8/3"
+  },
+  {
+   "nom": "Dérivation d'un produit",
+   "description": "Dériver une expression de la forme e^{αx} f(x) en utilisant la règle du produit, en gardant le facteur α de l'exponentielle.",
+   "role": "routine",
+   "etape": "Étape 4 : calcul de y'(0)"
+  }
+ ],
+ "prerequis": [
+  "Équation différentielle linéaire d'ordre 2 à coefficients constants",
+  "Équation caractéristique",
+  "Discriminant d'un trinôme",
+  "Nombres complexes et racines",
+  "Solutions réelles à valeurs exponentielle-trigonométriques",
+  "Problème de Cauchy"
+ ],
+ "piege": "Confondre le signe de la partie réelle α : avec α=-1/2 la solution porte e^{-x/2}, et non e^{x/2} comme dans les propositions A et B.",
+ "_jetons_sortie": 804
+}

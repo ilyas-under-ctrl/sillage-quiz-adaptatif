@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Rotation d'un solide autour d'axe fixe sous couple de freinage constant, nombre de tours avant arrêt",
+ "astuces": [
+  {
+   "nom": "Théorème de l'énergie cinétique en rotation",
+   "description": "La variation d'énergie cinétique de rotation d'un solide en rotation autour d'un axe fixe est égale au travail des moments des forces extérieures, ici le travail d'un couple constant est égal au moment multiplié par l'angle balayé.",
+   "role": "cle",
+   "etape": "Écriture de 0 − ½Jω₀² = Mc·θ entre t₀ et l'arrêt"
+  },
+  {
+   "nom": "Élimination des forces sans moment",
+   "description": "Identifier les forces dont le moment par rapport à l'axe fixe est nul (poids passant par l'axe, réaction de l'axe) afin de ne garder que les couples travaillant.",
+   "role": "routine",
+   "etape": "Justification que seul le couple de freinage intervient"
+  },
+  {
+   "nom": "Moment d'inertie d'un solide en rotation",
+   "description": "Utiliser le moment d'inertie du solide par rapport à son axe fixe, donné ou calculé, dans l'expression de l'énergie cinétique de rotation.",
+   "role": "routine",
+   "etape": "Remplacement de J_Δ = 2mr²"
+  },
+  {
+   "nom": "Conversion angle en nombre de tours",
+   "description": "Convertir un angle en radians en nombre de tours en divisant par 2π.",
+   "role": "routine",
+   "etape": "Passage de θ à n = θ/(2π)"
+  }
+ ],
+ "prerequis": [
+  "Dynamique de rotation",
+  "Moment d'inertie",
+  "Théorème de l'énergie cinétique",
+  "Travail d'un couple",
+  "Énergie cinétique de rotation"
+ ],
+ "piege": "Oublier le signe moins : comme le couple de freinage Mc est négatif, il faut prendre −Mc·... pour obtenir un nombre de tours positif.",
+ "_jetons_sortie": 671
+}

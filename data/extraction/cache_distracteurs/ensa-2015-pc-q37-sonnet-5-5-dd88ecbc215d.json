@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Masse molaire erronée ou arrondi de C trop grossier",
+   "categorie": "approximation",
+   "retour": "Ton résultat est un peu trop faible : vérifie la valeur de $M$ utilisée et ne sur-arrondis pas $n$ et $C$ avant de calculer $\\tau = 10^{-pH}/C$. Refais le calcul pas à pas avec 3 chiffres significatifs.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Volume ou masse mal utilisés, C trop faible (~8,3e-3)",
+   "categorie": "calcul",
+   "retour": "Ton résultat est un peu trop grand : cela revient à une concentration apportée trop faible. Revérifie $n=m/M$ et $C=n/V$ avec $V=0{,}200$ L, puis $\\tau=10^{-pH}/C$.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Concentration apportée trop faible (~6,7e-3), calcul de n ou V faux",
+   "categorie": "calcul",
+   "retour": "Ton taux est trop grand : la concentration $C$ que tu as utilisée semble trop petite. Recalcule $n=m/M$ puis $C=n/V$ avec $V$ en litres avant de faire $\\tau = 10^{-pH}/C$.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 472
+}

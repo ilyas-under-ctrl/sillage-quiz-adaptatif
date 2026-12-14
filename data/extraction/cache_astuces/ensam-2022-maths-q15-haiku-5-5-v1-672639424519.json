@@ -1,0 +1,52 @@
+{
+ "type_exercice": "Divisibilité d'une somme de puissances",
+ "astuces": [
+  {
+   "nom": "Somme de puissances impaires",
+   "description": "Pour un exposant n impair, a^n + b^n est divisible par a + b ; permet de factoriser une somme de puissances par une somme de bases.",
+   "role": "cle",
+   "etape": "Étape 1 : montrer 5 divise 1^2021+4^2021 et 2^2021+3^2021"
+  },
+  {
+   "nom": "Parité d'une somme",
+   "description": "Étudier la parité d'une somme en comptant le nombre de termes impairs ; une somme contenant un nombre pair de termes impairs est paire.",
+   "role": "routine",
+   "etape": "Étape 2 : déterminer que S est paire"
+  },
+  {
+   "nom": "Premiers entre eux et divisibilité",
+   "description": "Si deux entiers premiers entre eux divisent un entier, leur produit le divise aussi.",
+   "role": "routine",
+   "etape": "Étape 2 : conclure 10 divise S à partir de 2 et 5"
+  },
+  {
+   "nom": "Cycle des chiffres des unités",
+   "description": "Les chiffres des unités des puissances d'un entier suivent un cycle périodique ; réduire l'exposant modulo la période du cycle.",
+   "role": "routine",
+   "etape": "Étape 3 : calculer les chiffres des unités de chaque terme"
+  },
+  {
+   "nom": "Réduction modulo via Euler",
+   "description": "Si a est premier avec m, a^φ(m) ≡ 1 mod m ; permet de réduire un exposant modulo φ(m) pour calculer une puissance modulo m.",
+   "role": "routine",
+   "etape": "Étape 4 : calculer S modulo 25 avec φ(25)=20"
+  },
+  {
+   "nom": "Vérification par congruence modulo 3",
+   "description": "Calculer une somme modulo 3 en réduisant chaque terme ; le reste de la somme est la somme des restes.",
+   "role": "routine",
+   "etape": "Étape 4 : montrer que 3 ne divise pas S"
+  }
+ ],
+ "prerequis": [
+  "Arithmétique dans Z",
+  "Divisibilité",
+  "Congruences",
+  "Théorème d'Euler",
+  "Parité",
+  "Nombres premiers entre eux",
+  "Factorisation a^n + b^n pour n impair"
+ ],
+ "piege": "Croire que la divisibilité par 10 implique la divisibilité par 100 ou 25 ; il faut vérifier modulo 25 pour exclure cette option.",
+ "_jetons_sortie": 837
+}

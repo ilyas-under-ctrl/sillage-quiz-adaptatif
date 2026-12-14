@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Période mal calculée : $1/(20\\times10^3)$ arrondi ou confondu avec 2×10⁻⁵ s",
+   "categorie": "calcul",
+   "retour": "Refais $T=\\dfrac{1}{f}$ avec $f=20\\times10^{3}$ Hz : $1/2=0{,}5$, donc attention à la puissance de dix. Convertis ensuite ton résultat en $\\mu$s avant de comparer à l'intervalle.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Facteur 10 sur la fréquence ou la puissance de dix dans $\\lambda=v/f$",
+   "categorie": "unite",
+   "retour": "Tu as un facteur 10 de trop dans ton résultat : vérifie la conversion $20\\ \\mathrm{kHz}=20\\times10^{3}$ Hz et ton calcul de $1500/(20\\times10^3)$. Contrôle l'ordre de grandeur de $\\lambda$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Confond onde sonore (mécanique) et onde électromagnétique infrarouge",
+   "categorie": "notion",
+   "retour": "Une onde sonore ou ultrasonore est une onde mécanique qui a besoin d'un milieu matériel, alors que l'infrarouge est électromagnétique. Compare aussi les fréquences : l'infrarouge est de l'ordre de $10^{14}$ Hz.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 523
+}

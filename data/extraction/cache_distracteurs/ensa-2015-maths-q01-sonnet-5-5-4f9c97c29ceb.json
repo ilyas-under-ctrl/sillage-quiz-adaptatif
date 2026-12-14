@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Aucune erreur typique ne mène à 2012 ; valeur de remplissage.",
+   "categorie": "autre",
+   "retour": "Refais le calcul pas à pas : calcule d'abord $\\sum_{k=0}^{12} C_{12}^k$ avec le binôme de Newton, prends-en la moitié, puis retire $34$.",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "Aucune erreur typique ne mène à 2013 ; valeur de remplissage.",
+   "categorie": "autre",
+   "retour": "Refais le calcul pas à pas : $\\sum_{k=0}^{12} C_{12}^k=(1+1)^{12}$, puis prends la moitié et retire $34$ sans te tromper dans la soustraction.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Aucune erreur typique ne mène à 2015 ; valeur de remplissage.",
+   "categorie": "autre",
+   "retour": "Refais le calcul pas à pas : calcule $\\frac{1}{2}\\times 2^{12}$ avec soin, puis soustrais $34$. Vérifie ta soustraction finale.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 412
+}

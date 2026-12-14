@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Rapport des vitesses inversé : (1+k)/(1-k) au lieu de (1-k)/(1+k)",
+   "categorie": "calcul",
+   "retour": "Tu as inversé le rapport en résolvant $v - v' = k(v+v')$ : isole bien $v'$ en regroupant les termes. Un neutron qui cède de l'énergie à chaque choc ne peut pas en gagner : vérifie ton résultat avec ce critère.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Facteur de réduction multiplié par n au lieu d'être élevé à la puissance n",
+   "categorie": "raisonnement",
+   "retour": "Chaque choc multiplie l'énergie par le même facteur : $E_{c1}=qE_{c0}$, $E_{c2}=q^2E_{c0}$... C'est une suite géométrique, pas une progression linéaire en $n$. Et n'oublie pas que le facteur porte sur l'énergie, donc sur le carré de la vitesse.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Rapport des vitesses appliqué à l'énergie, carré oublié",
+   "categorie": "formule",
+   "retour": "Le rapport $\\frac{1-k}{1+k}$ concerne la vitesse. Or $E_c=\\frac{1}{2}mv^2$ dépend de $v^2$ : l'énergie est donc multipliée par le carré de ce rapport à chaque choc, avant d'élever à la puissance $n$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 536
+}

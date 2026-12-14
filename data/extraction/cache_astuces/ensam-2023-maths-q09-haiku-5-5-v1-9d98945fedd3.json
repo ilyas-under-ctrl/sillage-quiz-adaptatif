@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Somme d'intégrales de fonctions rationnelles, regroupement par linéarité",
+ "astuces": [
+  {
+   "nom": "Linéarité de l'intégrale",
+   "description": "Deux intégrales sur un même intervalle se regroupent en une seule intégrale de la somme des intégrandes.",
+   "role": "routine",
+   "etape": "Étape 1 : regroupement des deux intégrales sur [0,1]"
+  },
+  {
+   "nom": "Simplification de fraction identique",
+   "description": "Lorsque le numérateur d'une fraction est égal à son dénominateur (après addition), la fraction vaut 1 à condition que le dénominateur ne s'annule pas, ce qu'on vérifie par un signe.",
+   "role": "cle",
+   "etape": "Étape 2 : (1+x^n)/(1+x^n) = 1 après vérification que 1+x^n > 0"
+  },
+  {
+   "nom": "Intégrale d'une constante",
+   "description": "L'intégrale d'une fonction constante égale à 1 sur un intervalle [a,b] vaut la longueur b−a.",
+   "role": "routine",
+   "etape": "Étape 3 : calcul de l'intégrale de 1 sur [0,1]"
+  }
+ ],
+ "prerequis": [
+  "Intégrale définie",
+  "Linéarité de l'intégrale",
+  "Fractions rationnelles",
+  "Signe d'une expression x^n sur [0,1]"
+ ],
+ "piege": "Oublier de vérifier que le dénominateur 1+x^n ne s'annule pas (ici il est ≥ 1) avant de simplifier la fraction.",
+ "_jetons_sortie": 532
+}

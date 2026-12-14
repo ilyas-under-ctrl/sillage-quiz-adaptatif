@@ -1,0 +1,11 @@
+{
+ "options": {
+  "B": {
+   "retour": "Ton résultat est un nombre sans logarithme : tu as oublié qu'une primitive de $\\frac{1}{x+a}$ est $\\ln|x+a|$. Teste aussi la cohérence : l'intégrande est majoré par $\\frac12$ sur $[0,1]$, donc l'intégrale ne peut pas dépasser $\\frac12$."
+  },
+  "C": {
+   "retour": "Ton résultat a la bonne forme (un logarithme), mais son argument est faux. Revérifie les coefficients de la décomposition en éléments simples, puis calcule séparément chaque valeur de la primitive aux deux bornes avant de les combiner."
+  }
+ },
+ "_jetons_sortie": 243
+}

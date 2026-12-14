@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Paramétrage.** On note $x_n = AM_n$. On pose $M_0 = B$, ce qui est cohérent avec la relation donnée puisque $M_2$ est le milieu de $[M_0, M_1] = [B, M_1]$. On a alors $x_0 = a$ et $x_1 = \\dfrac{a}{2}$.\n\n**Étape 2 — Relation de récurrence.** Tous les points sont sur le segment $[A,B]$. Si $M_{n+2}$ est le milieu de $[M_n, M_{n+1}]$, son abscisse depuis $A$ est la moyenne des deux autres :\n$$x_{n+2} = \\frac{x_n + x_{n+1}}{2}.$$\n\n**Étape 3 — Équation caractéristique.** La suite vérifie $2x_{n+2} - x_{n+1} - x_n = 0$. Son équation caractéristique est $2r^2 - r - 1 = 0$, de racines $r = 1$ et $r = -\\dfrac{1}{2}$. Donc :\n$$x_n = \\alpha + \\beta\\left(-\\frac{1}{2}\\right)^n.$$\n\n**Étape 4 — Conditions initiales.**\n- $n = 0$ : $\\alpha + \\beta = a$.\n- $n = 1$ : $\\alpha - \\dfrac{\\beta}{2} = \\dfrac{a}{2}$.\n\nEn soustrayant, $\\dfrac{3\\beta}{2} = \\dfrac{a}{2}$, d'où $\\beta = \\dfrac{a}{3}$ et $\\alpha = \\dfrac{2a}{3}$.\n\n**Étape 5 — Vérification.** $x_2 = \\dfrac{2a}{3} + \\dfrac{a}{12} = \\dfrac{3a}{4}$. C'est bien la position du milieu de $[B, M_1]$.\n\n**Résultat :**\n$$AM_n = \\frac{2a}{3} + \\frac{a}{3}\\left(-\\frac{1}{2}\\right)^n.$$\nLorsque $n \\to \\infty$, $AM_n \\to \\dfrac{2a}{3}$.",
+ "option": null,
+ "reponse": "AM_n=\\frac{2a}{3}+\\frac{a}{3}\\left(-\\frac{1}{2}\\right)^n",
+ "valeur_numerique": null,
+ "confiance": 0.88,
+ "_jetons_sortie": 1156
+}

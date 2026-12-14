@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Relation de charge.** Pour $K$ en position 0, la source impose un courant constant $I$ dans le condensateur :\n$$i=\\frac{dq}{dt}=C\\frac{du_C}{dt}=I.$$\n\n**Étape 2 – Intégration.** Avec la condition initiale $u_C(0)=0$, on obtient $u_C(t)=\\dfrac{I}{C}\\,t$ : la tension croît linéairement.\n\n**Étape 3 – Expression de la capacité.** À $t=t_0$, on a $u_C=U_0$, donc :\n$$C=\\frac{I\\,t_0}{U_0}.$$\n\n**Étape 4 – Application numérique.**\n$$C=\\frac{100\\ \\mathrm{A}\\times 52\\ \\mathrm{s}}{2\\ \\mathrm{V}}=2600\\ \\mathrm{F}.$$\n\nCette valeur très élevée est bien celle attendue pour un supercondensateur.",
+ "option": null,
+ "reponse": "C=\\dfrac{I\\,t_0}{U_0}=2600\\ \\mathrm{F}",
+ "valeur_numerique": 2600,
+ "confiance": 0.97,
+ "_jetons_sortie": 490
+}

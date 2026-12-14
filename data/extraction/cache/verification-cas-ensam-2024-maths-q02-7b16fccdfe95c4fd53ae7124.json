@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\ny = Symbol('y', positive=True)\nfp = diff(y + log(y), y)\nexpr = simplify(1/fp)\nopts = [1+exp(Symbol('x')), (y+1)/y, y/(y+1)]\noption = 5\nfor i in range(3):\n    if simplify(expr - opts[i]) == 0:\n        option = i\nreponse = expr\n",
+ "remarque": "g'(x)=1/f'(g(x))=g(x)/(g(x)+1), donc l'option 2."
+}

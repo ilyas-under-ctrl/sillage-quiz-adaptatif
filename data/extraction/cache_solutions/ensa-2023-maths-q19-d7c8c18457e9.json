@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Points d'intersection.** On résout $\\dfrac{1}{1+x^2}=\\dfrac{x^2}{2}$, ce qui équivaut à $x^4+x^2-2=0$. En posant $X=x^2$, on obtient $X^2+X-2=0$, soit $(X-1)(X+2)=0$. Comme $X=x^2\\ge 0$, on retient $X=1$, donc $x=\\pm1$.\n\n**Étape 2 — Position relative.** En $x=0$, la cloche vaut $1$ et la parabole vaut $0$. La cloche est donc au-dessus de la parabole sur $[-1,1]$.\n\n**Étape 3 — Intégrale de l'aire.** Les deux fonctions sont paires, donc :\n$$\\mathcal{A}=\\int_{-1}^{1}\\left(\\frac{1}{1+x^2}-\\frac{x^2}{2}\\right)dx=2\\int_{0}^{1}\\left(\\frac{1}{1+x^2}-\\frac{x^2}{2}\\right)dx.$$\n\n**Étape 4 — Primitives.** Une primitive de $\\dfrac{1}{1+x^2}$ est $\\arctan x$, et une primitive de $\\dfrac{x^2}{2}$ est $\\dfrac{x^3}{6}$. D'où :\n$$\\mathcal{A}=2\\left[\\arctan x-\\frac{x^3}{6}\\right]_0^1=2\\left(\\frac{\\pi}{4}-\\frac16\\right)=\\frac{\\pi}{2}-\\frac13\\approx 1{,}24 \\text{ u.a.}$$\n\n**Étape 5 — Options écartées.**\n- C, soit $\\dfrac{\\pi}{2}$, est l'aire sous la cloche seule sur $[-1,1]$ : on a oublié de retirer l'aire sous la parabole.\n- D ajoute cette aire au lieu de la soustraire : c'est une erreur de signe.\n- A, soit $\\dfrac13$, est l'aire sous la parabole seule.\n\n**Réponse : B**",
+ "option": 1,
+ "reponse": "\\dfrac{\\pi}{2}-\\dfrac13",
+ "valeur_numerique": 1.2375,
+ "confiance": 0.98,
+ "_jetons_sortie": 962
+}

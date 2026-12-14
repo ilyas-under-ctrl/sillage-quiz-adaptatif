@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "A confondu sommet et creux : dates des sommets retenues",
+   "categorie": "notion",
+   "retour": "Les dates $t=nT$ sont celles où $A$ revient à sa position initiale, donc au sommet. Écris $y_A(t)=Y_m\\cos(2\\pi t/T)$ et résous $\\cos(2\\pi t/T)=-1$.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "A pris tous les demi-multiples de T sans distinguer sommet et creux",
+   "categorie": "raisonnement",
+   "retour": "Les dates $t=\\frac{n}{2}T$ regroupent à la fois les sommets ($n$ pair) et les creux ($n$ impair) : ce n'est pas la condition « creux » seule. Résous $\\cos(2\\pi t/T)=-1$, qui impose $\\frac{2\\pi t}{T}=\\pi+2n\\pi$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "A décalé d'une période : sommets avec n+1 au lieu de n",
+   "categorie": "notion",
+   "retour": "Les dates $t=(n+1)T$ sont encore des multiples entiers de la période, donc des sommets : décaler l'entier ne change pas la phase. Le creux arrive une demi-période après un sommet.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 472
+}

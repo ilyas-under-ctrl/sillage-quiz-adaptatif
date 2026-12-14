@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Établissement du courant dans un circuit RL, condition initiale à t=0+",
+ "astuces": [
+  {
+   "nom": "Continuité du courant dans une bobine",
+   "description": "L'intensité traversant une bobine ne peut pas varier instantanément, donc sa valeur à t=0+ est égale à celle à t=0-.",
+   "role": "cle",
+   "etape": "Étape 3 : passage de i(0-)=0 à i(0+)=0"
+  },
+  {
+   "nom": "Identification du circuit équivalent",
+   "description": "Repérer, selon la position des interrupteurs, quelles branches sont réellement alimentées et réduire le montage à un circuit série simple.",
+   "role": "routine",
+   "etape": "Étape 1 : réduction au circuit générateur, R1, bobine"
+  },
+  {
+   "nom": "État initial par hypothèse explicite",
+   "description": "Lorsque l'énoncé ne donne pas l'état initial, poser une hypothèse raisonnable (circuit ouvert avant basculement) et la justifier.",
+   "role": "routine",
+   "etape": "Étape 2 : hypothèse i(0-)=0"
+  },
+  {
+   "nom": "Régime permanent d'un circuit RL",
+   "description": "En régime permanent d'une bobine en série avec une résistance, la bobine se comporte comme une résistance r et l'intensité vaut E divisé par la somme des résistances.",
+   "role": "routine",
+   "etape": "Étape 4 : calcul de I0 à titre de comparaison"
+  }
+ ],
+ "prerequis": [
+  "Circuit RL en régime transitoire",
+  "Continuité du courant dans une bobine",
+  "Loi d'Ohm",
+  "Régime permanent continu"
+ ],
+ "piege": "Confondre la valeur à t=0+ (nulle, car la bobine s'oppose au courant) avec la valeur du régime permanent E/(R1+r)=0,5 A.",
+ "_jetons_sortie": 630
+}

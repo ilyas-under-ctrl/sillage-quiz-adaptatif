@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Forme indéterminée.** En $x=\\frac{\\pi}{4}$ :\n- $\\cos\\left(\\frac{2}{3}\\cdot\\frac{\\pi}{4}\\right)=\\cos\\frac{\\pi}{6}=\\frac{\\sqrt3}{2}$ ;\n- $\\sqrt3\\sin\\left(\\frac{\\pi}{2}-\\frac{\\pi}{3}\\right)=\\sqrt3\\sin\\frac{\\pi}{6}=\\frac{\\sqrt3}{2}$, donc le numérateur vaut $0$ ;\n- $\\cos\\frac{\\pi}{2}=0$, donc le dénominateur vaut $0$.\n\nOn a une forme $\\frac{0}{0}$.\n\n**Étape 2 – Taux d'accroissement.** Posons $N(x)=\\cos\\left(\\frac{2}{3}x\\right)-\\sqrt3\\sin\\left(2x-\\frac{\\pi}{3}\\right)$ et $D(x)=\\cos(2x)$. Ces fonctions sont dérivables et $N\\left(\\frac{\\pi}{4}\\right)=D\\left(\\frac{\\pi}{4}\\right)=0$. On écrit donc :\n$$\\frac{N(x)}{D(x)}=\\frac{\\frac{N(x)-N(\\pi/4)}{x-\\pi/4}}{\\frac{D(x)-D(\\pi/4)}{x-\\pi/4}}\\longrightarrow\\frac{N'(\\pi/4)}{D'(\\pi/4)},$$\nà condition que $D'(\\pi/4)\\neq0$.\n\n**Étape 3 – Dérivée du numérateur.**\n$$N'(x)=-\\frac{2}{3}\\sin\\left(\\frac{2}{3}x\\right)-2\\sqrt3\\cos\\left(2x-\\frac{\\pi}{3}\\right)$$\nEn $\\frac{\\pi}{4}$ : $N'\\left(\\frac{\\pi}{4}\\right)=-\\frac{2}{3}\\cdot\\frac12-2\\sqrt3\\cdot\\frac{\\sqrt3}{2}=-\\frac13-3=-\\frac{10}{3}$.\n\n**Étape 4 – Dérivée du dénominateur.**\n$D'(x)=-2\\sin(2x)$, donc $D'\\left(\\frac{\\pi}{4}\\right)=-2\\neq0$.\n\n**Étape 5 – Conclusion.**\n$$\\lim_{x\\to\\frac{\\pi}{4}}\\frac{N(x)}{D(x)}=\\frac{-10/3}{-2}=\\frac{5}{3}=\\frac{10}{6}$$\n\nLa proposition C ($\\frac{10}{3}$) est le piège classique : c'est $-N'(\\pi/4)$, obtenu en oubliant de diviser par $D'(\\pi/4)=-2$.\n\nRéponse : **B**",
+ "option": 1,
+ "reponse": "\\frac{10}{6}",
+ "valeur_numerique": 1.6667,
+ "confiance": 0.93,
+ "_jetons_sortie": 1460
+}

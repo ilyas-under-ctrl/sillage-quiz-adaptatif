@@ -1,0 +1,11 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Croit que x² ≥ x pour tout réel (testé sur entiers seulement)",
+   "categorie": "raisonnement",
+   "retour": "Tu généralises à partir d'entiers : pour prouver « il existe », un seul exemple suffit, donc cherche-le aussi parmi les nombres entre $0$ et $1$. Étudie le signe de $x(1-x)$ pour voir où $x>x^2$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 167
+}

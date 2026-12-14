@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Idée.** Comme $f(0)=0$, on fait apparaître des taux d'accroissement en $0$. Pour chaque $j\\in\\{1,\\dots,k\\}$ et $x\\neq 0$ :\n$$\\frac{1}{x}f\\left(\\frac{x}{j}\\right)=\\frac{1}{j}\\cdot\\frac{f\\left(\\frac{x}{j}\\right)-f(0)}{\\frac{x}{j}}.$$\n\n**Étape 2 — Limite de chaque terme.** Quand $x\\to0$, on a $u=\\frac{x}{j}\\to0$. Par définition de la dérivabilité de $f$ en $0$ :\n$$\\frac{f(u)-f(0)}{u}\\to f'(0).$$\nDonc $\\dfrac{1}{x}f\\left(\\dfrac{x}{j}\\right)\\to \\dfrac{f'(0)}{j}$.\n\n**Étape 3 — Somme finie.** La somme comporte $k$ termes, nombre fixe. La limite de la somme est donc la somme des limites :\n$$Q9=\\sum_{j=1}^{k}\\frac{f'(0)}{j}=f'(0)\\left(1+\\frac12+\\frac13+\\cdots+\\frac1k\\right).$$\n\n**Remarque.** Ne pas oublier le facteur $\\frac{1}{j}$ : répondre $k\\,f'(0)$ est le piège classique.\n\n**Résultat :** $Q9=f'(0)\\displaystyle\\sum_{j=1}^{k}\\frac1j$.",
+ "option": null,
+ "reponse": "f'(0)\\sum_{j=1}^{k}\\frac{1}{j}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 668
+}

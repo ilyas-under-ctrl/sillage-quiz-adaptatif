@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Oscillations libres d'un circuit RLC, effet de la résistance interne sur la période",
+ "astuces": [
+  {
+   "nom": "Équation différentielle du circuit RLC",
+   "description": "Écrire la loi des mailles d'un circuit série à partir de la tension aux bornes de chaque dipôle, puis la traduire en équation différentielle du second ordre en la charge.",
+   "role": "routine",
+   "etape": "Établissement de l'équation différentielle en q(t)"
+  },
+  {
+   "nom": "Identification de la pulsation propre",
+   "description": "Identifier dans l'équation différentielle la pulsation propre à partir du coefficient du terme en q, et le facteur d'amortissement à partir du coefficient du terme en dérivée première.",
+   "role": "routine",
+   "etape": "Lecture de ω0 = 1/√(LC) et du terme d'amortissement r/L"
+  },
+  {
+   "nom": "Régime pseudo-périodique",
+   "description": "Reconnaître le régime pseudo-périodique lorsque le discriminant de l'équation caractéristique est négatif, et en déduire la pseudo-période comme fonction de la pulsation propre et de l'amortissement.",
+   "role": "cle",
+   "etape": "Expression de la pseudo-période T en fonction de r, L et C"
+  },
+  {
+   "nom": "Approximation d'un amortissement faible",
+   "description": "Lorsque le terme d'amortissement est très petit devant la pulsation propre, négliger le terme correctif sous la racine pour obtenir l'expression simplifiée de la période.",
+   "role": "cle",
+   "etape": "Passage à T ≈ T0 = 2π√(LC) pour r/(2L) ≪ ω0"
+  },
+  {
+   "nom": "Distinction amplitude et période",
+   "description": "Séparer l'effet d'un amortissement sur l'amplitude décroissante des oscillations et sur leur période, qui n'est modifiée que très faiblement.",
+   "role": "routine",
+   "etape": "Conclusion : la résistance agit surtout sur l'amplitude"
+  }
+ ],
+ "prerequis": [
+  "Circuit RLC série",
+  "Loi des mailles et équation différentielle du second ordre",
+  "Pulsation propre d'un circuit LC",
+  "Régime pseudo-périodique et amortissement",
+  "Approximation des petites perturbations"
+ ],
+ "piege": "La période dépend strictement de la résistance (T > T0) ; c'est l'approximation d'amortissement faible qui permet de répondre Vrai, il faut donc bien identifier la formulation « on peut considérer » comme signalant cette approximation.",
+ "_jetons_sortie": 865
+}

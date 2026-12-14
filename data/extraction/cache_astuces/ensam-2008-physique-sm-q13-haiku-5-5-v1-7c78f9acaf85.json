@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Établissement du courant dans un circuit RL série",
+ "astuces": [
+  {
+   "nom": "Équation différentielle d'un circuit RL",
+   "description": "Appliquer la loi des mailles à un circuit série comportant une bobine et des résistances pour obtenir une équation différentielle du premier ordre en l'intensité.",
+   "role": "routine",
+   "etape": "Étape 1 : écriture de E = L di/dt + (R+r) i"
+  },
+  {
+   "nom": "Continuité de l'intensité dans une bobine",
+   "description": "L'intensité traversant une bobine ne peut pas subir de discontinuité ; on en déduit la valeur initiale du courant juste après la fermeture ou l'ouverture de l'interrupteur.",
+   "role": "cle",
+   "etape": "Étape 2 : détermination de i(0) = 0 avant fermeture de K"
+  },
+  {
+   "nom": "Régime transitoire et régime permanent",
+   "description": "Une équation du premier ordre à second membre constant a une solution exponentielle tendant vers une valeur limite, de constante de temps L/(R+r) ; le régime permanent donne cette limite.",
+   "role": "routine",
+   "etape": "Étape 3 : expression i(t) = E/(R+r) (1 - e^{-t/τ})"
+  },
+  {
+   "nom": "Lecture qualitative de courbes",
+   "description": "Identifier une courbe d'évolution en confrontant son point de départ, son sens de variation et sa limite aux propriétés attendues de la grandeur étudiée.",
+   "role": "cle",
+   "etape": "Étape 4 : élimination de a), c), d) et choix de b)"
+  }
+ ],
+ "prerequis": [
+  "Loi des mailles",
+  "Dipôle RL",
+  "Équation différentielle linéaire du premier ordre",
+  "Continuité du courant dans une bobine",
+  "Constante de temps"
+ ],
+ "piege": "Confondre l'établissement du courant (croissance depuis zéro) avec la rupture du courant (décroissance), ou oublier que l'intensité part de zéro à cause de la bobine.",
+ "_jetons_sortie": 688
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Loi de décroissance radioactive.** Le nombre de noyaux de cobalt 60 présents à la date $t$ vérifie\n$$N(t)=N_0e^{-\\lambda t},$$\noù $N_0$ est le nombre de noyaux à $t=0$.\n\n**Étape 2 – Dérivation.** Par définition de l'activité :\n$$A=-\\frac{dN}{dt}=-\\left(-\\lambda N_0e^{-\\lambda t}\\right)=\\lambda N_0e^{-\\lambda t}.$$\n\n**Étape 3 – Identification.** On compare avec $A=A_0e^{-\\lambda t}$ et on obtient :\n$$A_0=\\lambda N_0.$$\n$A_0$ est l'activité initiale, en becquerels (Bq). On a aussi, à tout instant, $A(t)=\\lambda N(t)$.\n\n**Remarque.** Pour une masse initiale $m_0$ de cobalt 60, le nombre initial de noyaux est $N_0=\\dfrac{m_0}{M}\\,\\mathcal{N}_A$. On en déduit :\n$$A_0=\\lambda\\,\\frac{m_0\\,\\mathcal{N}_A}{M}.$$",
+ "option": null,
+ "reponse": "A_0=\\lambda N_0",
+ "valeur_numerique": null,
+ "confiance": 0.93,
+ "_jetons_sortie": 513
+}

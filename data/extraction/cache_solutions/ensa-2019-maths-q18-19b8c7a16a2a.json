@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Idée.** On utilise l'identité $(a-b)(a+b)=a^2-b^2$. On pose $a_k=e^{2^k}$, donc $a_k^2=e^{2^{k+1}}=a_{k+1}$. On multiplie le produit par $e^{2}-e^{-2}$, qui est le facteur « conjugué » du premier terme ($k=1$).\n\n**Étape 2 – Télescopage.** On a $(e^{2}-e^{-2})(e^{2}+e^{-2})=e^{4}-e^{-4}$. Ensuite $(e^{4}-e^{-4})(e^{4}+e^{-4})=e^{8}-e^{-8}$. De proche en proche :\n$$(e^{2}-e^{-2})\\prod_{k=1}^{n}\\left(e^{2^k}+e^{-2^k}\\right)=e^{2^{n+1}}-e^{-2^{n+1}}.$$\n\n**Étape 3 – Résultat.** Comme $e^2-e^{-2}\\neq 0$ :\n$$u_n=\\frac{e^{2^{n+1}}-e^{-2^{n+1}}}{e^{2}-e^{-2}}.$$\n\n**Étape 4 – Vérification pour $n=1$.** On doit trouver $u_1=e^2+e^{-2}$.\n- Notre formule donne $\\dfrac{e^4-e^{-4}}{e^2-e^{-2}}=e^2+e^{-2}$ : elle convient.\n- L'option A donne $\\dfrac{e^4-e^{-4}}{e-e^{-1}}=(e^2+e^{-2})(e+e^{-1})\\neq u_1$.\n- L'option C donne $(e^2+e^{-2})(e-e^{-1})\\neq u_1$.\n- Les options B et D ne sont même pas de la forme télescopique « différence sur différence ».\n\n**Conclusion.** Aucune proposition ne convient pour le produit tel qu'il est écrit, avec $k$ allant de $1$ à $n$. L'option A serait juste si le produit commençait à $k=0$, car il contiendrait alors en plus le facteur $e+e^{-1}$. C'est très probablement la réponse attendue par le concours, mais l'énoncé comporte une erreur.",
+ "option": null,
+ "reponse": "u_n=\\dfrac{e^{2^{n+1}}-e^{-2^{n+1}}}{e^{2}-e^{-2}}",
+ "valeur_numerique": null,
+ "confiance": 0.85,
+ "_jetons_sortie": 1310
+}

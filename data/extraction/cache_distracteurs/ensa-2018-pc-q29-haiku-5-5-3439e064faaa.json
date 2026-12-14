@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Mauvaise puissance de dix sur la longueur d'onde ou l'énergie",
+   "categorie": "unite",
+   "retour": "Vérifie la conversion de $630\\ \\mathrm{nm}$ en mètres : $630\\times10^{-9}\\ \\mathrm{m}$. Refais aussi $N=P/E$ avec $P=2\\times10^{-3}\\ \\mathrm{W}$ et $E\\approx3{,}15\\times10^{-19}\\ \\mathrm{J}$ en gardant les exposants, puis compare à un million de milliards ($10^{15}$).",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Puissance de dix erronée d'un facteur 10 (ex. oubli du milli sur P)",
+   "categorie": "unite",
+   "retour": "Reprends l'exposant de $P=2\\ \\mathrm{mW}$ : $2\\times10^{-3}\\ \\mathrm{W}$. Un facteur 10 près sur l'exposant de $N$ vient souvent d'une erreur de préfixe ; recalcule $N=\\dfrac{2\\times10^{-3}}{3{,}15\\times10^{-19}}$ en séparant mantisses et puissances de dix.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Facteur 100 dû à une erreur de puissance de dix sur $E$ ou $P$",
+   "categorie": "unite",
+   "retour": "Un écart d'environ deux ordres de grandeur signale une erreur de puissance de dix. Vérifie que $1\\ \\mathrm{nm}=10^{-9}\\ \\mathrm{m}$ et que $h\\times c/\\lambda$ donne bien l'ordre de $10^{-19}\\ \\mathrm{J}$, puis recalcule $N$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 652
+}

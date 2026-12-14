@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Expression non homogène, obtenue par un calcul sans contrôle dimensionnel",
+   "categorie": "formule",
+   "retour": "Ici $g\\left(H+\\dfrac{3gh}{2}\\right)$ additionne une longueur et le produit $gh$, de dimensions différentes. Reprends $H=v_0t_c$ et $gt_c=2(v_0-gt_c)$, puis exprime $h$ avec $t_c$ et vérifie l'homogénéité de ton résultat.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Facteur $g$ oublié sous la racine : $v_0^2$ non homogène",
+   "categorie": "formule",
+   "retour": "Ton $v_0^2$ s'exprime en mètres alors qu'il doit s'exprimer en m²/s² : un facteur $g$ a disparu. Reprends l'égalité $\\dfrac{H}{v_0}=\\dfrac{2v_0}{3g}$ et isole $v_0^2$ sans perdre $g$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Expression non homogène, aucune erreur de calcul typique n'y mène",
+   "categorie": "autre",
+   "retour": "Le terme $\\dfrac{2h}{H}$ est sans dimension alors que $gH$ est en m²/s² : on ne peut pas les additionner. Refais le calcul pas à pas : $t_c=\\dfrac{H}{v_0}$, puis $gt_c=2(v_0-gt_c)$, puis $v_0^2$, et traduis le résultat avec $h$.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 570
+}

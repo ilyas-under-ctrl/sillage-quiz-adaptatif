@@ -1,0 +1,8 @@
+{
+ "solution": "1. Lorsque $k_1$ et $k_2$ sont en position (1), le générateur $E$, le conducteur ohmique $R_1$ et les condensateurs $C_1$ et $C_2$ forment un circuit série. $C_1$ et $C_2$ sont en parallèle et ont donc la même tension : $u_{C_1}=u_{C_2}$. On les remplace par un condensateur équivalent de capacité $C=C_1+C_2$.\n\n2. La loi d'additivité des tensions dans la maille donne : $$u_{R_1}+u_{C_1}=E.$$\n\n3. La loi d'Ohm s'écrit $u_{R_1}=R_1 i_1$. Pour le condensateur équivalent, en convention récepteur, $i_1=\\dfrac{dq}{dt}=C\\dfrac{du_{C_1}}{dt}$.\n\n4. En reportant dans la loi des mailles : $$R_1C\\frac{du_{C_1}}{dt}+u_{C_1}=E.$$\n\n5. On peut aussi l'écrire $$\\frac{du_{C_1}}{dt}+\\frac{1}{R_1C}u_{C_1}=\\frac{E}{R_1C}.$$ C'est une équation du premier ordre, de constante de temps $\\tau=R_1C$. La condition initiale est $u_{C_1}(0)=0$, car les condensateurs sont déchargés à $t=0$.",
+ "option": null,
+ "reponse": "\\frac{du_{C_1}}{dt}+\\frac{1}{R_1C}u_{C_1}=\\frac{E}{R_1C}",
+ "valeur_numerique": null,
+ "confiance": 0.93,
+ "_jetons_sortie": 755
+}

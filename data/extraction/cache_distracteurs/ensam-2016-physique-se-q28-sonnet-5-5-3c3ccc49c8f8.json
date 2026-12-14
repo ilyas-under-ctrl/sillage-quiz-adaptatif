@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Charge Q₀ = 10 µC confondue avec l'énergie en µJ",
+   "categorie": "unite",
+   "retour": "Tu as retenu la charge initiale de $C_1$, qui est en $\\mu C$, comme si c'était une énergie. Pour l'énergie, utilise $W=\\frac{Q^2}{2C}$ avec la capacité équivalente des deux condensateurs en parallèle.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Énergie initiale de C1 prise pour l'énergie finale",
+   "categorie": "raisonnement",
+   "retour": "Tu as supposé que l'énergie se conserve lors du passage en position 2. Ce qui se conserve, c'est la charge ; une partie de l'énergie est dissipée lors du partage des charges.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Somme de l'énergie initiale et de l'énergie finale",
+   "categorie": "raisonnement",
+   "retour": "Tu as additionné l'énergie de départ et celle d'arrivée, alors que l'énergie totale après la commutation est seulement celle des deux condensateurs en parallèle. Calcule $\\frac{Q_0^2}{2(C_1+C_2)}$ et ne rajoute rien.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 454
+}

@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Dérivée d'une intégrale à borne variable et composée avec 1/x",
+ "astuces": [
+  {
+   "nom": "Dérivée d'une intégrale à borne variable",
+   "description": "Si F(x) = intégrale de a à x d'une fonction continue h, alors F est dérivable et F' = h(x), par le théorème fondamental de l'analyse.",
+   "role": "cle",
+   "etape": "Étape 1 : calcul de f'(x)"
+  },
+  {
+   "nom": "Dérivée d'une fonction composée",
+   "description": "La dérivée de u(x) ↦ f(u(x)) est u'(x) multiplié par f'(u(x)), composée de dérivées.",
+   "role": "routine",
+   "etape": "Étape 2 : dérivée de x ↦ f(1/x)"
+  },
+  {
+   "nom": "Simplification par propriétés du logarithme",
+   "description": "Utiliser ln(1/x) = -ln x et simplifier les fractions rationnelles pour faire apparaître la même expression que f'(x).",
+   "role": "routine",
+   "etape": "Étape 3 : simplification"
+  },
+  {
+   "nom": "Dérivée d'une différence de fonctions",
+   "description": "La dérivée d'une différence est la différence des dérivées ; si les deux termes coïncident, la dérivée est nulle.",
+   "role": "routine",
+   "etape": "Étape 4 : conclusion"
+  }
+ ],
+ "prerequis": [
+  "Théorème fondamental de l'analyse",
+  "Dérivée d'une fonction composée",
+  "Dérivée de 1/x",
+  "Propriétés du logarithme népérien",
+  "Fonction constante à dérivée nulle"
+ ],
+ "piege": "Oublier le facteur -1/x² de la dérivée de 1/x, ou oublier de dériver la fonction composée f(1/x) et non seulement f.",
+ "_jetons_sortie": 608
+}

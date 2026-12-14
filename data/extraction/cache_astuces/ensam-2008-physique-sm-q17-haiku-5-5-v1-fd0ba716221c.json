@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Bobine réelle en régime permanent dans un circuit RL (détermination de la résistance interne)",
+ "astuces": [
+  {
+   "nom": "Lecture des tensions sur oscilloscope",
+   "description": "Identifier quelle courbe correspond à la tension aux bornes du générateur (constante) et laquelle correspond à la tension aux bornes d'un conducteur ohmique (proportionnelle au courant, qui s'établit progressivement).",
+   "role": "routine",
+   "etape": "Attribution de la courbe 1 à E et de la courbe 2 à u_R"
+  },
+  {
+   "nom": "Régime permanent en circuit inductif",
+   "description": "En régime permanent continu, la dérivée du courant est nulle, donc la tension aux bornes de l'inductance (L di/dt) s'annule et seule la résistance ohmique totale intervient.",
+   "role": "cle",
+   "etape": "Passage de la limite t→∞ à l'équation E = (r+R)I_0"
+  },
+  {
+   "nom": "Loi d'Ohm et intensité finale",
+   "description": "Calculer le courant en régime permanent à partir de la tension mesurée aux bornes d'une résistance connue, par I = U/R.",
+   "role": "routine",
+   "etape": "Calcul de I_0 = 10/40 = 0,25 A"
+  },
+  {
+   "nom": "Additivité des tensions dans un circuit série",
+   "description": "La tension du générateur est égale à la somme des tensions aux bornes de chaque dipôle en série ; on en déduit une résistance inconnue par différence.",
+   "role": "cle",
+   "etape": "Isolement de r = E/I_0 − R"
+  }
+ ],
+ "prerequis": [
+  "Loi d'Ohm",
+  "Circuit RL série et régime transitoire",
+  "Régime permanent continu d'une bobine",
+  "Loi d'additivité des tensions",
+  "Lecture graphique d'un oscillogramme"
+ ],
+ "piege": "Oublier que la bobine possède une résistance interne r non nulle, et confondre la tension aux bornes de la bobine avec celle de l'inductance pure, puis se tromper d'unité (mΩ au lieu de Ω).",
+ "_jetons_sortie": 719
+}

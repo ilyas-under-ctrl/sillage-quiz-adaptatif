@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Simplifier l'intégrande.** On utilise $\\sin^2x=1-\\cos^2x$ :\n$$\\sin^2x+3\\cos^2x = 1+2\\cos^2x.$$\nPuis, par la formule de linéarisation $2\\cos^2x = 1+\\cos 2x$ :\n$$\\sin^2x+3\\cos^2x = 2+\\cos 2x.$$\n\n**Étape 2 — Trouver une primitive.** Une primitive de $2+\\cos 2x$ est $2x+\\dfrac{\\sin 2x}{2}$.\n\n**Étape 3 — Calculer l'intégrale.**\n$$I=\\left[2x+\\frac{\\sin 2x}{2}\\right]_0^{\\pi/2} = \\pi+\\frac{\\sin\\pi}{2}-0 = \\pi.$$\n\n**Étape 4 — Vérifier par symétrie.** On sait que $\\int_0^{\\pi/2}\\sin^2x\\,dx=\\int_0^{\\pi/2}\\cos^2x\\,dx=\\dfrac{\\pi}{4}$. Donc :\n$$I=\\frac{\\pi}{4}+3\\cdot\\frac{\\pi}{4}=\\pi.$$\nLes deux méthodes donnent le même résultat.\n\n**Conclusion.** Les options C et E ($\\frac{3\\pi}{2}$) correspondent à l'erreur classique qui consiste à intégrer $3\\cos^2x$ comme s'il valait $3$ sur l'intervalle.\n\nRéponse : **D**.",
+ "option": 3,
+ "reponse": "\\pi",
+ "valeur_numerique": 3.14159,
+ "confiance": 0.98,
+ "_jetons_sortie": 727
+}

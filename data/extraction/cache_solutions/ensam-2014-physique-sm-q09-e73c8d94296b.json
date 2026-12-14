@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Principe fondamental de la dynamique.** On l'applique au vaisseau dans le référentiel galiléen $\\mathcal{R}$ : $m\\vec a = -\\dfrac{GMm}{r^2}\\vec e_r$.\n\n**Étape 2 — Mouvement circulaire uniforme.** En coordonnées polaires, avec $r$ constant, l'accélération vaut $\\vec a = -r\\dot\\theta^2\\vec e_r + r\\ddot\\theta\\,\\vec e_\\theta$. La force n'a pas de composante orthoradiale, donc $\\ddot\\theta = 0$. La vitesse angulaire $\\omega = \\dot\\theta$ est constante : le mouvement est uniforme.\n\n**Étape 3 — Projection sur $\\vec e_r$.**\n$$m r\\omega^2 = \\dfrac{GMm}{r^2} \\quad\\Longrightarrow\\quad \\omega^2 = \\dfrac{GM}{r^3}.$$\n\n**Étape 4 — Période.**\n$$T_{rev} = \\dfrac{2\\pi}{\\omega} = 2\\pi\\sqrt{\\dfrac{r^3}{GM}}.$$\n\n**Vérification — troisième loi de Kepler.** On retrouve $\\dfrac{T_{rev}^2}{r^3} = \\dfrac{4\\pi^2}{GM}$, qui est bien indépendant de la masse $m$ du vaisseau.",
+ "option": null,
+ "reponse": "T_{rev} = 2\\pi\\sqrt{\\dfrac{r^3}{GM}}",
+ "valeur_numerique": null,
+ "confiance": 0.98,
+ "_jetons_sortie": 630
+}

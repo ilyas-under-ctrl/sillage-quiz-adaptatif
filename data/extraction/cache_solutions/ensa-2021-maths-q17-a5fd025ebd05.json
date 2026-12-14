@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Forme algébrique.** On pose $z = x + iy$ avec $x, y \\in \\mathbb{R}$. On a alors $z\\bar z = x^2 + y^2$ et $4iz = 4ix - 4y$.\n\n**Étape 2 — Identification.** L'équation s'écrit $(x^2 + y^2 - 4y) + 4x\\,i = -3 + 4i$. Deux complexes sont égaux si leurs parties réelles et imaginaires le sont :\n$$\\begin{cases} x^2 + y^2 - 4y = -3 \\\\ 4x = 4 \\end{cases}$$\n\n**Étape 3 — Résolution.** La deuxième équation donne $x = 1$. En reportant dans la première : $1 + y^2 - 4y + 3 = 0$, soit $y^2 - 4y + 4 = (y-2)^2 = 0$. D'où $y = 2$ (racine double).\n\nLa solution est donc unique : $u = 1 + 2i$.\n\n**Étape 4 — Vérification.** $u\\bar u = 5$ et $4iu = 4i - 8$. Donc $u\\bar u + 4iu = 5 - 8 + 4i = -3 + 4i$. ✓\n\n**Étape 5 — Conclusion.** $\\mathrm{Re}(u) \\times \\mathrm{Im}(u) = 1 \\times 2 = 2$.\n\n**Options écartées.**\n- B est fausse, car le produit vaut $2$ et non $1$.\n- C est fausse, car $\\mathrm{Re}(u) + \\mathrm{Im}(u) = 3$.\n- D est fausse, car $\\mathrm{Re}(u) = 1 \\neq 0$.\n\n**Réponse : A**",
+ "option": 0,
+ "reponse": "u=1+2i,\\ \\mathrm{Re}(u)\\times \\mathrm{Im}(u)=2",
+ "valeur_numerique": 2,
+ "confiance": 0.98,
+ "_jetons_sortie": 866
+}

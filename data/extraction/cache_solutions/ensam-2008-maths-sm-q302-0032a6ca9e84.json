@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Négation.** Pour montrer que la proposition est fausse, il suffit d'exhiber un $x\\in\\mathbb{N}$ tel que $\\forall y\\in\\mathbb{N},\\ \\exists z\\in\\mathbb{N},\\ x\\neq yz$.\n\n**Étape 2 — Contre-exemple.** Prenons $x=1$. Soit $y\\in\\mathbb{N}$ quelconque et choisissons $z=0$. On obtient $yz=0\\neq 1=x$.\n\n**Étape 3 — Variante.** On peut aussi prendre $z=2$ :\n- si $y=0$, alors $yz=0\\neq 1$ ;\n- si $y\\geq 1$, alors $yz=2y\\geq 2>1$.\n\n**Étape 4 — Remarque.** Seul $x=0$ vérifie la propriété, avec $y=0$. Mais l'énoncé exige la propriété pour **tout** $x\\in\\mathbb{N}$. Elle est donc fausse.\n\n**Piège classique :** confondre avec « $\\forall x,\\ \\exists y,\\ \\exists z,\\ x=yz$ ». Celle-ci est vraie, avec $y=x$ et $z=1$. L'ordre et la nature des quantificateurs changent tout.\n\n**Réponse : B (Faux).**",
+ "option": 1,
+ "reponse": "\\text{Faux}",
+ "valeur_numerique": null,
+ "confiance": 0.98,
+ "_jetons_sortie": 652
+}

@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Tir balistique : hauteur maximale d'un projectile lancé avec un angle",
+ "astuces": [
+  {
+   "nom": "Décomposition du vecteur vitesse initiale",
+   "description": "Projeter la vitesse initiale sur les axes horizontal et vertical à l'aide de cos et sin de l'angle de lancement.",
+   "role": "routine",
+   "etape": "Étape 2 : conditions initiales v_x(0) et v_z(0)"
+  },
+  {
+   "nom": "Bilan des forces et loi de Newton",
+   "description": "Identifier les forces s'exerçant sur le système (ici le seul poids, frottements négligés) et en déduire l'accélération par la deuxième loi de Newton dans un référentiel galiléen.",
+   "role": "routine",
+   "etape": "Étape 1 : détermination de l'accélération"
+  },
+  {
+   "nom": "Intégration des équations du mouvement",
+   "description": "Intégrer l'accélération puis la vitesse en tenant compte des conditions initiales pour obtenir la vitesse puis la position en fonction du temps.",
+   "role": "routine",
+   "etape": "Étapes 2 et 3 : vitesse puis position"
+  },
+  {
+   "nom": "Condition d'extremum par annulation de la vitesse",
+   "description": "Au sommet d'une trajectoire, la composante verticale de la vitesse s'annule ; on utilise cette condition pour déterminer l'instant où la hauteur est maximale.",
+   "role": "cle",
+   "etape": "Étape 4 : instant du sommet"
+  },
+  {
+   "nom": "Conservation de l'énergie mécanique",
+   "description": "En l'absence de frottements, l'énergie mécanique se conserve, ce qui permet de relier vitesses et hauteurs sans intégrer le mouvement, et de vérifier un résultat.",
+   "role": "routine",
+   "etape": "Étape 6 : vérification énergétique"
+  }
+ ],
+ "prerequis": [
+  "Deuxième loi de Newton",
+  "Cinématique du mouvement à accélération constante",
+  "Projection d'un vecteur vitesse",
+  "Trigonométrie (cos, sin)",
+  "Conservation de l'énergie mécanique",
+  "Mouvement dans le champ de pesanteur uniforme"
+ ],
+ "piege": "Confondre la hauteur maximale en sin²α (v0² sin²α / 2g) avec la portée en sin(2α) (v0² sin(2α) / g).",
+ "_jetons_sortie": 808
+}

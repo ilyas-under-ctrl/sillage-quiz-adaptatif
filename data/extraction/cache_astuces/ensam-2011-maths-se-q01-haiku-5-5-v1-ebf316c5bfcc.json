@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Vrai ou faux : monotonie de la somme de deux fonctions",
+ "astuces": [
+  {
+   "nom": "Contre-exemple",
+   "description": "Pour réfuter une affirmation générale, construire un cas particulier qui la met en défaut.",
+   "role": "cle",
+   "etape": "Étape 2 : choix de f(x)=e^x et g(x)=-x comme contre-exemple"
+  },
+  {
+   "nom": "Étude de variations par la dérivée",
+   "description": "Calculer la dérivée d'une fonction, étudier son signe, puis en déduire le sens de variation.",
+   "role": "routine",
+   "etape": "Étape 3 : calcul de h' et étude de son signe"
+  },
+  {
+   "nom": "Vérification numérique par valeurs",
+   "description": "Comparer les valeurs de la fonction en quelques points pour confirmer ou infirmer une propriété de monotonie.",
+   "role": "routine",
+   "etape": "Étape 4 : comparaison de h(-1), h(0) et h(1)"
+  }
+ ],
+ "prerequis": [
+  "Monotonie d'une fonction",
+  "Dérivée et signe de la dérivée",
+  "Fonction exponentielle",
+  "Somme de fonctions"
+ ],
+ "piege": "Confondre avec la propriété vraie « somme de deux fonctions croissantes est croissante » : il faut que les deux fonctions aient le même sens de variation.",
+ "_jetons_sortie": 461
+}

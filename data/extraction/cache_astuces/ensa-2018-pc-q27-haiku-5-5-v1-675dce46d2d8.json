@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Diffraction par un fil fin, mesure de diamètre par tache de Fraunhofer",
+ "astuces": [
+  {
+   "nom": "Petit angle par tangente",
+   "description": "Pour un angle petit, la tangente de la moitié de l'angle est assimilée à l'angle lui-même (en radians), ce qui relie une largeur sur un écran à distance connue à un angle.",
+   "role": "routine",
+   "etape": "passage de la largeur d de la tache à l'angle α ≈ d/D"
+  },
+  {
+   "nom": "Relation géométrique tache-écran",
+   "description": "La largeur d'une figure observée sur un écran placé à distance D se relie à l'angle d'ouverture par la géométrie du triangle (demi-largeur sur distance d'observation).",
+   "role": "cle",
+   "etape": "écriture de tan(α/2) = d/(2D) puis α ≈ d/D"
+  },
+  {
+   "nom": "Isolement de la grandeur recherchée",
+   "description": "Combiner deux relations données pour exprimer la grandeur cherchée en fonction des seules quantités mesurées, puis en déduire la grandeur physique demandée.",
+   "role": "cle",
+   "etape": "égalisation λ/r = d/D puis r = λD/d"
+  },
+  {
+   "nom": "Diamètre à partir du rayon",
+   "description": "Le diamètre d'un objet circulaire vaut le double de son rayon ; une question portant sur le diamètre impose de doubler le rayon calculé.",
+   "role": "routine",
+   "etape": "calcul de a = 2r"
+  },
+  {
+   "nom": "Conversion d'unités et ordre de grandeur",
+   "description": "Convertir toutes les grandeurs en unités SI avant le calcul puis exprimer le résultat dans l'unité demandée par les propositions.",
+   "role": "routine",
+   "etape": "conversion nm et cm en m, puis résultat en mm"
+  }
+ ],
+ "prerequis": [
+  "Diffraction de Fraunhofer",
+  "Demi-angle de diffraction",
+  "Approximation des petits angles",
+  "Trigonométrie dans un triangle rectangle",
+  "Conversion d'unités"
+ ],
+ "piege": "Confondre le rayon r avec le diamètre a : le calcul donne d'abord r ≈ 0,045 mm, et oublier de doubler conduit à la proposition A.",
+ "_jetons_sortie": 776
+}

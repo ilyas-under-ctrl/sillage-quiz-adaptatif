@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Théorème de l'énergie cinétique avec frottement sur trajet horizontal",
+ "astuces": [
+  {
+   "nom": "Théorème de l'énergie cinétique",
+   "description": "La variation d'énergie cinétique entre deux points est égale à la somme des travaux des forces appliquées entre ces points.",
+   "role": "cle",
+   "etape": "Écriture de l'égalité entre variation d'énergie cinétique et travaux entre A et B"
+  },
+  {
+   "nom": "Travail nul des forces perpendiculaires",
+   "description": "Une force perpendiculaire au déplacement ne travaille pas ; le poids et la réaction normale sur un trajet horizontal ont un travail nul.",
+   "role": "routine",
+   "etape": "Calcul des travaux du poids et de la réaction normale sur AB"
+  },
+  {
+   "nom": "Signe du travail d'une force résistante",
+   "description": "Une force de frottement opposée au déplacement a un travail négatif égal à moins son intensité multipliée par la longueur parcourue.",
+   "role": "cle",
+   "etape": "Calcul du travail de la force de frottement sur AB, valant -fL"
+  },
+  {
+   "nom": "Isolation de la vitesse au carré",
+   "description": "Après application du théorème, on isole le carré de la vitesse puis on extrait la racine positive en tenant compte de la condition d'existence.",
+   "role": "routine",
+   "etape": "Expression de v_B à partir de l'égalité d'énergie"
+  }
+ ],
+ "prerequis": [
+  "Travail d'une force constante",
+  "Théorème de l'énergie cinétique",
+  "Forces de frottement",
+  "Référentiel galiléen"
+ ],
+ "piege": "Compter le travail du frottement avec un signe positif, ce qui donnerait une vitesse en B supérieure à celle en A.",
+ "_jetons_sortie": 597
+}

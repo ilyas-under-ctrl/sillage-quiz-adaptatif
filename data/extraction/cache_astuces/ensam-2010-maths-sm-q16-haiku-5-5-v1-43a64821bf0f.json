@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Logique : implication et racine carrée de x au carré",
+ "astuces": [
+  {
+   "nom": "Racine carrée de x au carré",
+   "description": "Pour tout réel x, la racine carrée de x² vaut la valeur absolue de x, car elle est positive et de carré égal à x².",
+   "role": "cle",
+   "etape": "Étape 2 : écrire √(x²) = |x|"
+  },
+  {
+   "nom": "Levée de valeur absolue par signe",
+   "description": "Lorsque le signe de x est connu, on remplace |x| par x s'il est positif ou par −x s'il est négatif.",
+   "role": "routine",
+   "etape": "Étape 3 : sur x < 0, |x| = −x"
+  },
+  {
+   "nom": "Implication à prémisse fausse",
+   "description": "Une implication P ⇒ Q est vraie dès que P est fausse, quel que soit le statut de Q.",
+   "role": "routine",
+   "etape": "Étape 4 : analyse de la lecture littérale de la proposition"
+  },
+  {
+   "nom": "Vérification par exemple numérique",
+   "description": "Tester une valeur concrète (positive ou négative) pour valider ou invalider une égalité algébrique.",
+   "role": "routine",
+   "etape": "Étape 3 : contrôle avec x = −3"
+  }
+ ],
+ "prerequis": [
+  "Valeur absolue",
+  "Racine carrée",
+  "Logique des quantificateurs",
+  "Implication logique"
+ ],
+ "piege": "Confondre √(x²) avec x, ce qui est faux pour x négatif ; la bonne égalité est √(x²) = |x|.",
+ "_jetons_sortie": 525
+}

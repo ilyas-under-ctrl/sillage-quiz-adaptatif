@@ -1,0 +1,8 @@
+{
+ "solution": "**1. Concentration apportée en acide ascorbique**\n$$n=\\frac{m}{M}=\\frac{0{,}35\\ \\mathrm{g}}{176{,}0\\ \\mathrm{g\\cdot mol^{-1}}}\\approx 1{,}99\\times10^{-3}\\ \\mathrm{mol}$$\n$$C=\\frac{n}{V}=\\frac{1{,}99\\times10^{-3}\\ \\mathrm{mol}}{0{,}200\\ \\mathrm{L}}\\approx 9{,}94\\times10^{-3}\\ \\mathrm{mol\\cdot L^{-1}}$$\n\n**2. Équation de la réaction avec l'eau**\n$$C_6H_8O_6+H_2O\\rightleftharpoons C_6H_7O_6^-+H_3O^+$$\nL'avancement maximal correspond à la disparition totale de l'acide : $x_{max}=CV$.\n\n**3. Avancement final**\nD'après la stœchiométrie, $x_f=[H_3O^+]_f\\,V$ avec $[H_3O^+]_f=10^{-\\mathrm{pH}}=10^{-3}\\ \\mathrm{mol\\cdot L^{-1}}$.\n\n**4. Taux d'avancement final**\nLe volume $V$ se simplifie :\n$$\\tau=\\frac{x_f}{x_{max}}=\\frac{[H_3O^+]_f}{C}=\\frac{10^{-3}}{9{,}94\\times10^{-3}}\\approx 0{,}10$$\nsoit $\\tau\\approx 10\\%$. La réaction est donc limitée : l'acide ascorbique est un acide faible.\n\n**5. Conclusion**\nLa valeur la plus proche est $10\\%$ : **réponse B**.",
+ "option": 1,
+ "reponse": "\\tau \\approx 10\\%",
+ "valeur_numerique": 0.1,
+ "confiance": 0.97,
+ "_jetons_sortie": 813
+}

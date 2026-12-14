@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nk = symbols('k', positive=True)\nn1 = 2*k\nn2 = 2*k+1\na = limit((n1+1)/(n1+sqrt(n1)), k, oo)\nb = limit((-n2+1)/(n2+sqrt(n2)), k, oo)\nif a == b:\n    reponse = a\n    if a == 0:\n        option = 0\n    elif a == 1:\n        option = 1\n    else:\n        option = 2\nelse:\n    reponse = FiniteSet(a, b)\n    option = 3\n",
+ "remarque": "Les sous-suites paire et impaire tendent vers 1 et -1, donc pas de limite (option 3)."
+}

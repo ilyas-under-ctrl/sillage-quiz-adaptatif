@@ -1,0 +1,32 @@
+{
+ "type_exercice": "Forme algébrique d'un nombre complexe, quotient et puissance",
+ "astuces": [
+  {
+   "nom": "Multiplication par le conjugué",
+   "description": "Pour écrire un quotient de complexes sous forme algébrique, multiplier le numérateur et le dénominateur par le conjugué du dénominateur afin de rendre celui-ci réel.",
+   "role": "cle",
+   "etape": "Étapes 1 et 3 : suppression de i au dénominateur de (1+i)/(2-i) et de (3+6i)/(3-4i)"
+  },
+  {
+   "nom": "Identité remarquable avec i carré",
+   "description": "Développer un carré de somme de complexes avec (a+b)^2 = a^2 + 2ab + b^2 en remplaçant systématiquement i^2 par -1.",
+   "role": "routine",
+   "etape": "Étape 2 : calcul de ((1+3i)/5)^2"
+  },
+  {
+   "nom": "Addition de fractions de même dénominateur",
+   "description": "Additionner des fractions de même dénominateur en regroupant les parties réelles et imaginaires de leurs numérateurs.",
+   "role": "routine",
+   "etape": "Étape 4 : somme des deux fractions de dénominateur 25"
+  }
+ ],
+ "prerequis": [
+  "Nombres complexes",
+  "Conjugué d'un complexe",
+  "Puissance i^2 = -1",
+  "Forme algébrique a+ib",
+  "Développement d'une identité remarquable"
+ ],
+ "piege": "Oublier que i^2 = -1 lors du développement du carré ou du produit de deux complexes, ou multiplier par un facteur qui n'est pas le conjugué du dénominateur.",
+ "_jetons_sortie": 559
+}

@@ -1,0 +1,46 @@
+{
+ "type_exercice": "Mouvement circulaire dans un plan vertical, équation du mouvement et petites oscillations (analogue pendule simple)",
+ "astuces": [
+  {
+   "nom": "Projection tangentielle de la deuxième loi de Newton",
+   "description": "Projeter la somme des forces sur la tangente à la trajectoire circulaire, en utilisant l'accélération tangentielle R θ̈, pour obtenir l'équation différentielle du mouvement, la réaction normale étant éliminée.",
+   "role": "cle",
+   "etape": "Étape 2 : projection sur la tangente orientée dans le sens des θ croissants"
+  },
+  {
+   "nom": "Réaction normale ne travaillant pas",
+   "description": "Une force perpendiculaire au déplacement (liaison sans frottement) ne contribue pas à la composante tangentielle et peut être ignorée dans l'équation du mouvement.",
+   "role": "routine",
+   "etape": "Étape 1 : identification des forces, réaction normale sans frottement"
+  },
+  {
+   "nom": "Linéarisation pour petites oscillations",
+   "description": "Pour de petits angles, remplacer sin θ par θ afin de ramener l'équation non linéaire à celle d'un oscillateur harmonique de pulsation ω0 = √(g/L), L étant la longueur caractéristique du mouvement circulaire.",
+   "role": "cle",
+   "etape": "Étape 5 : passage à l'oscillateur harmonique pour |θ| ≪ 1"
+  },
+  {
+   "nom": "Vérification par conservation de l'énergie",
+   "description": "Écrire l'énergie mécanique (cinétique plus potentielle de pesanteur), la dériver par rapport au temps et retrouver l'équation du mouvement comme contrôle de cohérence.",
+   "role": "routine",
+   "etape": "Étape 4 : contrôle énergétique de l'équation"
+  },
+  {
+   "nom": "Période propre d'un oscillateur harmonique",
+   "description": "Déduire la période à partir de la pulsation propre par T = 2π/ω0, et vérifier qu'elle ne dépend que des paramètres géométriques et gravitationnels.",
+   "role": "routine",
+   "etape": "Étape 6 : calcul de la période T0"
+  }
+ ],
+ "prerequis": [
+  "Deuxième loi de Newton",
+  "Repère de Frenet et accélération tangentielle",
+  "Poids et composante tangentielle",
+  "Conservation de l'énergie mécanique",
+  "Équation différentielle de l'oscillateur harmonique",
+  "Approximation des petits angles",
+  "Période et pulsation propres"
+ ],
+ "piege": "Ne pas confondre le rôle du ressort (il ne fixe que l'amplitude initiale) avec la période, qui ne dépend que de g et R ; et ne pas oublier le signe moins de la composante tangentielle du poids avec θ mesuré depuis la verticale descendante.",
+ "_jetons_sortie": 968
+}

@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Aucune erreur typique ne mène à 9,00 mA ; valeur de remplissage",
+   "categorie": "autre",
+   "retour": "Cette valeur ne découle d'aucune étape de calcul courante. Refais le calcul pas à pas : $n(e^-)$, puis $Q=n(e^-)F$, puis $I=Q/\\Delta t$ avec $\\Delta t$ en secondes.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Arrondi grossier de l'intensité à 10 mA, sans comparer les écarts",
+   "categorie": "approximation",
+   "retour": "Tu as sans doute arrondi ton résultat à l'entier supérieur trop vite. Calcule $I$ avec précision puis compare l'écart avec chaque proposition.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Aucune erreur typique ne mène à 10,50 mA ; valeur de remplissage",
+   "categorie": "autre",
+   "retour": "Cette valeur ne correspond à aucune erreur courante de calcul. Refais le calcul pas à pas en vérifiant le nombre d'électrons échangés et la conversion de l'heure en secondes.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 426
+}

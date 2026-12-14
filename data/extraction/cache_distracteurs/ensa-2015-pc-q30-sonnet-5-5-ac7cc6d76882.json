@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Compression prise égale à 4 cm (longueur finale) au lieu de 6 cm",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as utilisé la longueur finale du ressort comme compression. La compression est la différence entre la longueur à vide et la longueur comprimée : refais $x = l_0 - l_1$ puis $v = x\\sqrt{k/m}$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Compression prise égale à 8 cm, sans lien clair avec les données",
+   "categorie": "calcul",
+   "retour": "Cette valeur ne découle d'aucune lecture directe des longueurs données. Refais pas à pas : $k$, la compression $x$, puis $\\frac12 kx^2 = \\frac12 mv^2$.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Compression prise égale à 10 cm (longueur à vide)",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as pris la longueur à vide $l_0$ comme compression. La compression est l'écart entre la longueur à vide et la longueur comprimée ; recalcule $x$ avant d'appliquer la conservation de l'énergie.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 432
+}

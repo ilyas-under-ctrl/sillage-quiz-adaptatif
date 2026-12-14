@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Limite d'un taux d'accroissement via dérivée en un point",
+ "astuces": [
+  {
+   "nom": "Taux d'accroissement et dérivée",
+   "description": "Reconnaître dans une limite de quotient différentiel (f(x)-f(a))/(x-a) la dérivée f'(a) lorsque f est dérivable en a.",
+   "role": "cle",
+   "etape": "Étape 1 : écrire g(x) = (f(x)-f(0))/x et identifier lim g = f'(0)."
+  },
+  {
+   "nom": "Dérivée d'un quotient",
+   "description": "Appliquer la formule (u/v)' = (u'v - uv')/v² pour dériver une fraction de fonctions.",
+   "role": "routine",
+   "etape": "Étape 2 : calcul de h'(x) pour h(x) = (sin x - 1)/(sin x + 1)."
+  },
+  {
+   "nom": "Dérivée d'une puissance composée",
+   "description": "Dériver u² en 2uu' en tenant compte de la dérivée de la fonction intérieure par la règle de la chaîne.",
+   "role": "routine",
+   "etape": "Étape 3 : calcul de f'(0) = 2h(0)h'(0)."
+  },
+  {
+   "nom": "Évaluation en un point et signes",
+   "description": "Substituer la valeur de la variable dans la fonction et sa dérivée en tenant rigoureusement compte des signes.",
+   "role": "routine",
+   "etape": "Étape 2-3 : h(0) = -1 et h'(0) = 2, d'où f'(0) = -4."
+  }
+ ],
+ "prerequis": [
+  "Dérivabilité en un point",
+  "Taux d'accroissement",
+  "Dérivée d'un quotient",
+  "Dérivée de u²",
+  "Dérivées de sin et cos",
+  "Règle de la chaîne"
+ ],
+ "piege": "Oublier le signe de h(0) = -1 conduit à 4 au lieu de -4 (option A).",
+ "_jetons_sortie": 647
+}

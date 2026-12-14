@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Aucune erreur typique ne mène à 0,54 ; valeur de remplissage",
+   "categorie": "autre",
+   "retour": "Refais le calcul pas à pas : compte les boules vertes de $U_1$, puis divise par le nombre total de boules de cette urne.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Probabilité de P_2 mal calculée ou mélangée avec P_1",
+   "categorie": "lecture_enonce",
+   "retour": "On te demande $P_1$, la probabilité de tirer une boule verte dans $U_1$ seule, avant tout transfert. Il n'y a ni formule des probabilités totales ni urne suivante à considérer.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Aucune erreur typique ne mène à 0,64 ; valeur de remplissage",
+   "categorie": "autre",
+   "retour": "Refais le calcul pas à pas : $P_1$ est un simple rapport entre boules vertes et total des boules de $U_1$.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 363
+}

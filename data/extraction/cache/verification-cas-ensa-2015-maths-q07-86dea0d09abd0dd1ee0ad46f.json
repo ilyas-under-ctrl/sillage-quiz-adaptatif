@@ -1,0 +1,4 @@
+{
+ "programme": "x = Symbol('x', positive=True)\n# 1 <= 1+sin^2 <= 2, et ln x -> -oo ; le produit est majoré par ln x\nborne = limit(log(x), x, 0, '+')\nreponse = borne\noption = 2",
+ "remarque": "Le facteur 1+sin²(1/x) est supérieur ou égal à 1, donc le produit est majoré par ln x, qui tend vers -∞ ; la limite est -∞."
+}

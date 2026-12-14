@@ -1,0 +1,8 @@
+{
+ "solution": "1) Dans le milieu d'indice $n$, la lumière se propage à la célérité $v=\\dfrac{c}{n}=\\dfrac{3\\cdot10^{8}}{4/3}=2{,}25\\cdot10^{8}\\ \\mathrm{m\\cdot s^{-1}}$.\n\n2) La longueur d'onde dans ce milieu vérifie $\\lambda=\\dfrac{v}{\\nu}$, donc $\\nu=\\dfrac{v}{\\lambda}=\\dfrac{c}{n\\lambda}$.\n\n3) Application numérique : $\\nu=\\dfrac{2{,}25\\cdot10^{8}\\ \\mathrm{m\\cdot s^{-1}}}{540\\cdot10^{-9}\\ \\mathrm{m}}\\approx4{,}17\\cdot10^{14}\\ \\mathrm{Hz}$.\n\n4) Conversion : $1\\ \\mathrm{GHz}=10^{9}\\ \\mathrm{Hz}$, donc $\\nu\\approx4{,}17\\cdot10^{5}\\ \\mathrm{GHz}$.\n\nPiège : utiliser $c$ au lieu de $v$ donne $\\nu=\\dfrac{c}{\\lambda}\\approx5{,}6\\cdot10^{5}\\ \\mathrm{GHz}$, ce qui conduirait à C. Or $\\lambda=540\\ \\mathrm{nm}$ est la longueur d'onde dans le milieu, pas dans le vide.\n\nRéponse : B.",
+ "option": 1,
+ "reponse": "\\nu \\approx 4{,}17\\cdot10^{5}\\ \\mathrm{GHz}",
+ "valeur_numerique": 417000,
+ "confiance": 0.95,
+ "_jetons_sortie": 725
+}

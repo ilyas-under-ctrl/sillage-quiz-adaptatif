@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : poser l'intégrale.** On note $I=\\int_0^{\\alpha}\\frac{dx}{1+f(x)}$. Comme $f(x)\\neq -1$ et $f$ est continue, $I$ est bien définie.\n\n**Étape 2 : changement de variable $t=\\alpha-x$.** On a $dt=-dx$, et les bornes $0\\to\\alpha$ deviennent $\\alpha\\to 0$. On obtient :\n$$I=\\int_0^{\\alpha}\\frac{dt}{1+f(\\alpha-t)}.$$\n\n**Étape 3 : utiliser la relation $f(x)f(\\alpha-x)=1$.** Elle montre que $f(x)\\neq 0$ et que $f(\\alpha-x)=\\frac{1}{f(x)}$. Donc :\n$$\\frac{1}{1+f(\\alpha-x)}=\\frac{1}{1+\\frac{1}{f(x)}}=\\frac{f(x)}{f(x)+1}.$$\nAinsi $I=\\int_0^{\\alpha}\\frac{f(x)}{1+f(x)}\\,dx$.\n\n**Étape 4 : additionner les deux expressions de $I$.**\n$$2I=\\int_0^{\\alpha}\\frac{1+f(x)}{1+f(x)}\\,dx=\\int_0^{\\alpha}1\\,dx=\\alpha.$$\n\n**Étape 5 : conclure.** On en déduit $I=\\frac{\\alpha}{2}$.\n\n**Vérification avec $f\\equiv 1$ :** cette fonction satisfait bien $f(x)f(\\alpha-x)=1$, et $\\int_0^{\\alpha}\\frac{1}{2}\\,dx=\\frac{\\alpha}{2}$. Ce cas particulier élimine directement B, C et D.\n\nRéponse : **A**",
+ "option": 0,
+ "reponse": "\\frac{\\alpha}{2}",
+ "valeur_numerique": null,
+ "confiance": 0.98,
+ "_jetons_sortie": 863
+}

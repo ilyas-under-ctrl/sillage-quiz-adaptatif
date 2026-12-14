@@ -1,0 +1,46 @@
+{
+ "type_exercice": "Équivalence de propositions logiques, implications imbriquées",
+ "astuces": [
+  {
+   "nom": "Élimination de l'implication",
+   "description": "Remplacer X ⇒ Y par ¬X ∨ Y pour ramener toutes les propositions à une forme sans implication.",
+   "role": "cle",
+   "etape": "Étape 1 : réécriture de chaque proposition avec (X ⇒ Y) ≡ (¬X ∨ Y)"
+  },
+  {
+   "nom": "Lois de De Morgan",
+   "description": "Transformer la négation d'une conjonction ou d'une disjonction en disjonction ou conjonction des négations.",
+   "role": "routine",
+   "etape": "Étapes 2 et 4 : développement de ¬(P ∧ Q) et de ¬(¬P ∨ Q)"
+  },
+  {
+   "nom": "Distributivité de la disjonction sur la conjonction",
+   "description": "Développer une conjonction de disjonctions en factorisant un terme commun pour obtenir une forme simplifiée.",
+   "role": "routine",
+   "etape": "Étape 5 : développement de la proposition D"
+  },
+  {
+   "nom": "Contre-exemple par table de vérité",
+   "description": "Choisir une valeur de vérité pour chaque variable qui distingue deux propositions afin de prouver qu'elles ne sont pas équivalentes.",
+   "role": "cle",
+   "etape": "Étape 6 : contre-exemples pour écarter A et D"
+  },
+  {
+   "nom": "Loi d'exportation",
+   "description": "Identifier l'équivalence entre (P ∧ Q) ⇒ R et P ⇒ (Q ⇒ R), qui permet de passer d'une conjonction d'hypothèses à des implications successives.",
+   "role": "routine",
+   "etape": "Étape 7 : justification de l'équivalence de B et C"
+  }
+ ],
+ "prerequis": [
+  "Logique propositionnelle",
+  "Équivalence logique",
+  "Implication",
+  "Lois de De Morgan",
+  "Distributivité",
+  "Table de vérité",
+  "Contre-exemple"
+ ],
+ "piege": "Confondre D avec B : D équivaut à (P ∨ Q) ⇒ R et non à (P ∧ Q) ⇒ R.",
+ "_jetons_sortie": 743
+}

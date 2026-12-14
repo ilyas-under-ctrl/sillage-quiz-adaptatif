@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Fonction étudiée.** On pose $f(x)=\\ln(x)\\,e^{x}-\\cos(x)-1$ sur $[1,\\pi]$. Elle est continue et dérivable sur cet intervalle, comme somme et produit de fonctions qui le sont.\n\n**Étape 2 — Monotonie.** On dérive le produit $\\ln(x)\\,e^x$ avec la formule $(uv)'=u'v+uv'$ :\n$$f'(x)=\\frac{e^x}{x}+\\ln(x)\\,e^x+\\sin(x).$$\nSur $[1,\\pi]$ :\n- $\\frac{e^x}{x}>0$ ;\n- $\\ln x\\ge 0$, donc $\\ln(x)\\,e^x\\ge 0$ ;\n- $\\sin x\\ge 0$.\n\nDonc $f'(x)>0$ et $f$ est strictement croissante sur $[1,\\pi]$.\n\n**Étape 3 — Valeurs aux bornes.**\n- $f(1)=0\\cdot e-\\cos 1-1=-(1+\\cos 1)\\approx-1{,}54<0$, car $\\ln 1=0$.\n- $f(\\pi)=\\ln(\\pi)\\,e^{\\pi}-(-1)-1=\\ln(\\pi)\\,e^{\\pi}\\approx 26{,}5>0$, car $\\cos\\pi=-1$.\n\n**Étape 4 — Conclusion.** $f$ est continue et strictement croissante sur $[1,\\pi]$, avec $f(1)<0<f(\\pi)$. D'après le théorème des valeurs intermédiaires (corollaire de la bijection), l'équation $f(x)=0$ admet **une unique solution** dans $[1,\\pi]$.",
+ "option": null,
+ "reponse": "1",
+ "valeur_numerique": 1,
+ "confiance": 0.97,
+ "_jetons_sortie": 843
+}

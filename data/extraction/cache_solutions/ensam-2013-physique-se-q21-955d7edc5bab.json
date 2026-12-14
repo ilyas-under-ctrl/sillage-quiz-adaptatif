@@ -1,0 +1,8 @@
+{
+ "solution": "**1. Le circuit étudié.** Avec $k_2$ en position (2), le condensateur $C_2$, chargé sous $u_{C_2}(t_0)=10\\ \\mathrm{V}$, est relié uniquement au conducteur ohmique $R_2$. Il se décharge dans $R_2$ ; il n'y a pas de générateur dans cette maille.\n\n**2. Loi d'additivité des tensions.** $C_2$ et $R_2$ sont branchés entre les deux mêmes nœuds, donc $u_{R_2}=u_{C_2}$.\n\n**3. Courant de décharge.** Le courant $i_2$ sort de l'armature positive de $C_2$ et traverse $R_2$. La charge de $C_2$ diminue, d'où :\n$$i_2=-\\frac{dq}{dt}=-C_2\\frac{du_{C_2}}{dt}.$$\n\n**4. Loi d'Ohm.** $u_{R_2}=R_2\\,i_2$. En combinant avec les étapes 2 et 3 :\n$$u_{C_2}=-R_2C_2\\frac{du_{C_2}}{dt}.$$\n\n**5. Équation différentielle.**\n$$\\frac{du_{C_2}}{dt}+\\frac{1}{R_2C_2}\\,u_{C_2}=0.$$\nLa constante de temps vaut $\\tau=R_2C_2=100\\ \\Omega\\times10\\times10^{-6}\\ \\mathrm{F}=1\\ \\mathrm{ms}$.",
+ "option": null,
+ "reponse": "\\frac{du_{C_2}}{dt}+\\frac{1}{R_2C_2}u_{C_2}=0",
+ "valeur_numerique": null,
+ "confiance": 0.9,
+ "_jetons_sortie": 843
+}

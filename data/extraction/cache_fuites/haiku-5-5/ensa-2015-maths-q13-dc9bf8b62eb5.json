@@ -1,0 +1,20 @@
+{
+ "options": {
+  "0": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Tu as probablement gardé un seul chemin de l'arbre, par exemple $P(E_1)\\,P_{E_1}(E_2)=\\dfrac{2}{5}\\cdot\\dfrac{3}{5}=\\dfrac{6}{25}$"
+  },
+  "1": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Vérifie quelle urne contient 3 vertes sur 5 : c'est celle où la boule verte a été ajoutée, donc la condition $E_1$."
+  },
+  "3": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Refais le calcul pas à pas : $\\dfrac{2}{5}\\cdot\\dfrac{3}{5}+\\dfrac{3}{5}\\cdot\\dfrac{2}{5}$. Les deux produits sont égaux, et leur somme est une fraction de dénominateur 25"
+  }
+ },
+ "_jetons_sortie": 340
+}

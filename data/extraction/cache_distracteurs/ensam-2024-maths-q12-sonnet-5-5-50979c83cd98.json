@@ -1,0 +1,35 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Confond équation polynomiale et infinité de solutions",
+   "categorie": "notion",
+   "retour": "Une dérivée de polynôme de degré 4 est un polynôme de degré 3 non nul : il ne peut avoir qu'un nombre fini de racines. Utilise le degré pour borner le nombre de solutions.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Croit que f' ne s'annule pas car f a des racines simples",
+   "categorie": "raisonnement",
+   "retour": "Pense au théorème de Rolle : entre deux zéros consécutifs de $f$, la dérivée s'annule. Ici $f$ a plusieurs zéros distincts, donc $f'$ en a aussi.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Ne trouve que la racine de 2x+3 dans f'",
+   "categorie": "raisonnement",
+   "retour": "Tu as sans doute trouvé le facteur $2x+3$ et oublié l'autre facteur. Étudie aussi les racines du trinôme restant avec son discriminant.",
+   "plausible": true
+  },
+  "4": {
+   "erreur": "Oublie une racine : compte deux solutions seulement",
+   "categorie": "hypothese",
+   "retour": "Vérifie les trois intervalles de Rolle entre les zéros de $f$, puis compte toutes les racines de $f'$ : le facteur linéaire et les deux racines du trinôme.",
+   "plausible": true
+  },
+  "5": {
+   "erreur": "Remplissage, aucune erreur typique ne mène à « autre »",
+   "categorie": "autre",
+   "retour": "Refais le calcul pas à pas : dérive $f$ (ou utilise Rolle) et compte les racines distinctes de $f'$, polynôme de degré 3.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 617
+}

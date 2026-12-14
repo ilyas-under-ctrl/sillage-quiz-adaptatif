@@ -1,0 +1,8 @@
+{
+ "solution": "1. Période : deux maxima successifs de la voie 2 sont séparés d'environ 5 divisions, donc $T = 5\\ \\mathrm{div}\\times 1\\ \\mathrm{ms/div} = 5\\ \\mathrm{ms}$.\n2. Retard : $M_2$ est plus loin du haut-parleur, donc la voie 2 est en retard sur la voie 1. Son maximum apparaît environ 1 division après celui de la voie 1, donc $\\tau = 1\\ \\mathrm{div}\\times 1\\ \\mathrm{ms/div} = 1\\ \\mathrm{ms}$.\n3. Relation : l'onde met la durée $\\tau + kT$ ($k\\in\\mathbb{N}$) pour aller de $M_1$ à $M_2$, donc $d = v(\\tau + kT)$. La distance minimale correspond à $k=0$ : $d_{min} = v\\,\\tau$.\n4. Application numérique : la célérité du son n'est pas donnée par l'énoncé, on prend la valeur usuelle $v = 340\\ \\mathrm{m/s}$. $$d_{min} = 340\\ \\mathrm{m/s}\\times 1\\times10^{-3}\\ \\mathrm{s} = 0{,}34\\ \\mathrm{m} = 34\\ \\mathrm{cm}.$$\n5. Options écartées : B (17 cm) correspondrait à un décalage d'une demi-division ($\\tau = 0{,}5\\ \\mathrm{ms}$), d'où l'importance de lire le décalage avec soin. C et D proviennent d'une erreur d'un facteur 10 sur l'unité.\n\nRéponse : A",
+ "option": 0,
+ "reponse": "d=34\\ \\mathrm{cm}",
+ "valeur_numerique": 0.34,
+ "confiance": 0.72,
+ "_jetons_sortie": 2024
+}

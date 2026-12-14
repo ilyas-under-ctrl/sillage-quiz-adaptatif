@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Bielle-manivelle, PFD sur le piston et équilibre de la tige à deux forces",
+ "astuces": [
+  {
+   "nom": "PFD projeté sur l'axe du mouvement",
+   "description": "Appliquer le principe fondamental de la dynamique à un solide en translation et projeter l'équation vectorielle sur l'axe de translation, en éliminant les forces perpendiculaires à cet axe.",
+   "role": "cle",
+   "etape": "Projection du PFD sur Ox pour le piston"
+  },
+  {
+   "nom": "Bilan complet des forces",
+   "description": "Recenser toutes les forces agissant sur un solide (poids, frottements, forces extérieures, réaction du support, action de la tige) et déterminer leur composante sur l'axe considéré.",
+   "role": "routine",
+   "etape": "Bilan des forces sur le piston"
+  },
+  {
+   "nom": "Équilibre d'une tige de masse négligeable",
+   "description": "Une tige de masse négligeable soumise à deux forces est en équilibre si et seulement si ces deux forces sont opposées et portées par la tige.",
+   "role": "cle",
+   "etape": "Équilibre de la tige entre piston et bras"
+  },
+  {
+   "nom": "Principe des actions réciproques",
+   "description": "Les forces d'interaction entre deux solides sont égales et opposées ; on en déduit les forces exercées sur le second solide à partir de celles exercées sur le premier.",
+   "role": "routine",
+   "etape": "Passage de la force sur le piston à celle sur le bras"
+  },
+  {
+   "nom": "Approximation des petits angles dans la projection",
+   "description": "Simplifier les projections d'une force inclinée en négligeant le cosinus d'un angle proche de zéro lorsque l'énoncé le suggère.",
+   "role": "routine",
+   "etape": "Utilisation de cos β ≈ 1"
+  }
+ ],
+ "prerequis": [
+  "Principe fondamental de la dynamique",
+  "Forces de frottement fluide",
+  "Poids et réaction d'un support",
+  "Équilibre d'un solide soumis à deux forces",
+  "Principe des actions réciproques",
+  "Cinématique de la bielle-manivelle"
+ ],
+ "piege": "Le signe du module dépend de l'orientation choisie : sans les projections exactes, on oublie que la force de la tige sur le piston n'est pas toujours dirigée dans le sens de compression, et on oublie le signe négatif de \\dot x pendant la descente.",
+ "_jetons_sortie": 815
+}

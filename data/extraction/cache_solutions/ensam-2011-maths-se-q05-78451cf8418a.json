@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Méthode.** Pour montrer qu'une affirmation générale (« pour tous irrationnels $a$ et $b$, $a+b$ est irrationnel ») est fausse, il suffit d'exhiber un contre-exemple.\n\n**Étape 2 — Choix des nombres.** On prend $a=\\sqrt{2}$, qui est irrationnel (résultat classique). On prend $b=-\\sqrt{2}$, qui est aussi irrationnel. En effet, si $-\\sqrt{2}=\\frac{p}{q}$ avec $p,q$ entiers, alors $\\sqrt{2}=\\frac{-p}{q}$ serait rationnel, ce qui est absurde.\n\n**Étape 3 — Calcul.** $$a+b=\\sqrt{2}+(-\\sqrt{2})=0=\\frac{0}{1}\\in\\mathbb{Q}.$$ La somme est rationnelle.\n\n**Étape 4 — Un autre contre-exemple.** Avec $a=1+\\sqrt{2}$ et $b=1-\\sqrt{2}$, tous deux irrationnels, on obtient $a+b=2\\in\\mathbb{Q}$.\n\n**Étape 5 — À retenir.** Ce qui est vrai : la somme d'un rationnel et d'un irrationnel est irrationnelle. Si $r+x=s$ avec $r$ et $s$ rationnels, alors $x=s-r$ serait rationnel, ce qui est impossible. Le piège est de confondre ces deux énoncés.\n\nL'affirmation est donc fausse. **Réponse : B**",
+ "option": 1,
+ "reponse": "\\text{Faux}",
+ "valeur_numerique": null,
+ "confiance": 0.99,
+ "_jetons_sortie": 634
+}

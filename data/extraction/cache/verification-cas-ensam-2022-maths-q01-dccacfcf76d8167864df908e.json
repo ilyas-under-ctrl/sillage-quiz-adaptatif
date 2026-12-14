@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nn = symbols('n', positive=True, integer=True)\nborne_inf = n*n/(n**2+n)\nborne_sup = n*n/(n**2+1)\nl1 = limit(borne_inf, n, oo)\nl2 = limit(borne_sup, n, oo)\n# les deux bornes ont la même limite, donc S_n aussi\nreponse = l1 if l1 == l2 else None\n",
+ "remarque": "Encadrement n^2/(n^2+n) <= S_n <= n^2/(n^2+1), les deux bornes tendent vers 1."
+}

@@ -1,0 +1,40 @@
+{
+ "type_exercice": "Mouvement après rupture d'une corde, trajectoire rectiligne ou parabolique",
+ "astuces": [
+  {
+   "nom": "Vitesse tangente au cercle",
+   "description": "Dans un mouvement circulaire, la vitesse est tangente à la trajectoire, donc perpendiculaire au rayon.",
+   "role": "cle",
+   "etape": "Déterminer la direction de la vitesse initiale au moment de la rupture"
+  },
+  {
+   "nom": "Colinéarité vitesse-accélération",
+   "description": "Si la vitesse initiale et l'accélération sont colinéaires, le mouvement est rectiligne ; sinon il est plan (parabolique si l'accélération est constante).",
+   "role": "cle",
+   "etape": "Comparer la direction de la vitesse initiale à celle du poids"
+  },
+  {
+   "nom": "Deuxième loi de Newton après rupture",
+   "description": "Après suppression d'une liaison, appliquer la deuxième loi de Newton aux seules forces restantes pour obtenir l'accélération.",
+   "role": "routine",
+   "etape": "Écrire a = g après disparition de la tension"
+  },
+  {
+   "nom": "Équations horaires du mouvement uniformément varié",
+   "description": "Intégrer une accélération constante deux fois pour obtenir la position en fonction du temps.",
+   "role": "routine",
+   "etape": "Établir z(t) à partir de g et de v0z"
+  }
+ ],
+ "prerequis": [
+  "Mouvement circulaire uniforme",
+  "Vitesse tangente",
+  "Deuxième loi de Newton",
+  "Chute libre",
+  "Mouvement rectiligne uniformément varié",
+  "Mouvement parabolique",
+  "Colinéarité des vecteurs"
+ ],
+ "piege": "Répondre « parabolique » par analogie avec le lancer d'un projectile, alors que la vitesse initiale est verticale et colinéaire au poids.",
+ "_jetons_sortie": 630
+}

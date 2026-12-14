@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Signe sous la racine inversé et « 1+ » devant la racine oublié",
+   "categorie": "signe",
+   "retour": "Lors de la résolution de $\\frac{g}{2}t^2 - v_0\\sin\\alpha\\, t - h = 0$, regarde le signe de $h$ : l'altitude de départ allonge la chute. Reprends le discriminant et choisis bien la racine positive.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Portée classique d'un tir depuis le sol, hauteur de B oubliée",
+   "categorie": "hypothese",
+   "retour": "Tu as appliqué la portée d'un tir au niveau du sol. Or le point B est situé à la hauteur $R(1-\\cos\\alpha)$ au-dessus du sol : la bille retombe plus loin.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Facteur 1/2 de la portée classique, hauteur de B oubliée",
+   "categorie": "formule",
+   "retour": "Ta formule est mal retenue : la portée au sol est $\\frac{v_0^2\\sin 2\\alpha}{g}$, et elle ne s'applique de toute façon que si le départ est au sol. Ici il faut résoudre $y(t)=0$ en tenant compte de la hauteur de B.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 467
+}

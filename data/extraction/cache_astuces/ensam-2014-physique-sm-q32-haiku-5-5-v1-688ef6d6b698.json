@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Équilibre d'une corde tendue chargée en son milieu",
+ "astuces": [
+  {
+   "nom": "Symétrie des tensions",
+   "description": "Lorsqu'un système est symétrique, les tensions ou forces des deux brins symétriques sont égales en intensité.",
+   "role": "routine",
+   "etape": "Bilan des forces au milieu de la corde : T1 = T2 = T"
+  },
+  {
+   "nom": "Projection de l'équilibre",
+   "description": "Écrire la somme vectorielle nulle en projetant sur les axes horizontal et vertical, les composantes horizontales se compensant par symétrie.",
+   "role": "cle",
+   "etape": "Projection verticale : 2T sin θ = F"
+  },
+  {
+   "nom": "Angle par trigonométrie du triangle",
+   "description": "Exprimer l'angle d'un brin à partir de la flèche et de la demi-portée d'un triangle rectangle, via tan θ ou sin θ.",
+   "role": "routine",
+   "etape": "Calcul de tan θ = h/(L/2) puis de sin θ"
+  },
+  {
+   "nom": "Approximation des petits angles",
+   "description": "Pour un angle petit, sin θ ≈ tan θ, ce qui simplifie fortement l'expression de la tension en fonction des grandeurs géométriques.",
+   "role": "cle",
+   "etape": "Passage à T ≈ FL/(4h) pour l'application numérique"
+  }
+ ],
+ "prerequis": [
+  "Équilibre d'un point matériel",
+  "Projection de forces",
+  "Trigonométrie du triangle rectangle",
+  "Tension d'un fil",
+  "Approximation des petits angles"
+ ],
+ "piege": "Oublier le facteur 2 dû aux deux brins (ce qui donne 15000 N) ou confondre la tension avec la charge en supposant des brins verticaux (500 N).",
+ "_jetons_sortie": 615
+}

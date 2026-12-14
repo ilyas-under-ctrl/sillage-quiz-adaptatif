@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Capacité équivalente.** Les deux condensateurs en parallèle équivalent à $C_p = C + C = 2C$. Ce bloc est en série avec le troisième condensateur $C$, donc\n$$\\frac{1}{C_{eq}}=\\frac{1}{C}+\\frac{1}{2C}=\\frac{3}{2C}\\quad\\Rightarrow\\quad C_{eq}=\\frac{2C}{3}.$$\n\n**Étape 2 – Circuit en position 1.** L'association des condensateurs, de capacité $C_{eq}$ et de tension $U$, est branchée directement aux bornes de la bobine idéale $L$. On obtient un circuit LC sans résistance.\n\n**Étape 3 – Relation courant-tension pour les condensateurs.** Le courant $i_2$ sort de l'armature positive et décharge les condensateurs, d'où\n$$i_2=-C_{eq}\\frac{dU}{dt}.$$\n\n**Étape 4 – Relation pour la bobine.** La bobine a une résistance interne négligeable, donc\n$$U=L\\frac{di_2}{dt}=-LC_{eq}\\frac{d^2U}{dt^2}.$$\n\n**Étape 5 – Équation différentielle.** En réorganisant :\n$$\\frac{d^2U}{dt^2}+\\frac{1}{LC_{eq}}U=0.$$\n\n**Étape 6 – Identification de $\\mu$.**\n$$\\mu=\\frac{1}{L\\cdot\\frac{2C}{3}}=\\frac{3}{2LC}.$$\n\n**Piège classique :** prendre $C_{eq}=3C$, comme si les trois condensateurs étaient en parallèle, ce qui donnerait $\\mu=\\frac{1}{3LC}$.",
+ "option": null,
+ "reponse": "\\mu=\\dfrac{3}{2LC}",
+ "valeur_numerique": null,
+ "confiance": 0.93,
+ "_jetons_sortie": 886
+}

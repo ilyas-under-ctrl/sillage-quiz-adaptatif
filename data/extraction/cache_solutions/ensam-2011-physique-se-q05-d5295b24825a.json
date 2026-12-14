@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Forces appliquées.** Le solide est soumis à son poids $\\vec P$ et à la réaction du plan $\\vec R = N\\vec y + T\\vec x$. L'axe $Ox$ est pris le long de la ligne de plus grande pente, orienté vers le haut. Le solide monte, donc $T$ est dirigé vers le bas de la pente : $T=-\\mu N$.\n\n**Étape 2 – Composante normale.** Il n'y a pas de mouvement suivant $Oy$. La deuxième loi de Newton projetée sur cet axe donne $N - mg\\cos\\alpha = 0$, d'où $N = mg\\cos\\alpha$.\n\n**Étape 3 – Travaux sur le déplacement $d$.** On note $d$ la distance parcourue sur le plan incliné avant l'arrêt.\n- Le solide s'élève de $h = d\\sin\\alpha$, donc $W(\\vec P) = -mg\\,d\\sin\\alpha$.\n- $W(\\vec N) = 0$, car cette force est perpendiculaire au déplacement.\n- $W(\\vec T) = -\\mu N d = -\\mu mg\\,d\\cos\\alpha$.\n\n**Étape 4 – Théorème de l'énergie cinétique.** Entre le départ (vitesse $v_0$) et l'arrêt (vitesse nulle) :\n$$0 - \\tfrac12 m v_0^2 = -mg\\,d\\sin\\alpha - \\mu mg\\,d\\cos\\alpha$$\n\n**Étape 5 – Expression de $\\mu$.** La masse se simplifie et on isole $\\mu$ :\n$$\\mu = \\frac{v_0^2 - 2gd\\sin\\alpha}{2gd\\cos\\alpha} = \\frac{v_0^2}{2gd\\cos\\alpha} - \\tan\\alpha$$\n\n**Vérification.** Pour $\\alpha = 0$, on retrouve le cas horizontal $\\mu = \\dfrac{v_0^2}{2gd}$.",
+ "option": null,
+ "reponse": "\\mu = \\dfrac{v_0^2 - 2gd\\sin\\alpha}{2gd\\cos\\alpha}",
+ "valeur_numerique": null,
+ "confiance": 0.88,
+ "_jetons_sortie": 974
+}

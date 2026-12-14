@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : coordonnées des points dans le repère.**\nLe repère $(A,\\overrightarrow{AB},\\overrightarrow{AD},\\overrightarrow{AE})$ est orthonormé, donc :\n- $A(0,0,0)$ ;\n- $B(1,0,0)$ ;\n- $D(0,1,0)$ ;\n- $E(0,0,1)$.\n\n**Étape 2 : coordonnées de $F$.**\n$F$ est au-dessus de $B$, donc $\\overrightarrow{BF}=\\overrightarrow{AE}$. On en déduit :\n$$\\overrightarrow{AF}=\\overrightarrow{AB}+\\overrightarrow{AE}, \\quad \\text{d'où } F(1,0,1).$$\n\n**Étape 3 : coordonnées du vecteur.**\nOn applique $\\overrightarrow{FD}=(x_D-x_F,\\;y_D-y_F,\\;z_D-z_F)$ :\n$$\\overrightarrow{FD}=(0-1,\\;1-0,\\;0-1)=(-1,1,-1).$$\n\n**Étape 4 : vérification.**\nOn peut aussi décomposer : $\\overrightarrow{FD}=\\overrightarrow{FE}+\\overrightarrow{EA}+\\overrightarrow{AD}=-\\overrightarrow{AB}-\\overrightarrow{AE}+\\overrightarrow{AD}$. On retrouve bien $(-1,1,-1)$.\n\n**Réponse : option 2.**\n\nPiège : l'option $(-1,1,1)$ correspond à $\\overrightarrow{BH}$. C'est une erreur de signe sur la cote, car $F$ est en haut et $D$ en bas, donc la cote diminue.",
+ "option": 2,
+ "reponse": "(-1,1,-1)",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 705
+}

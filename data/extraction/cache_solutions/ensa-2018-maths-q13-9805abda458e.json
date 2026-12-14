@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Coordonnées.** Dans le repère $(A,\\overrightarrow{AB},\\overrightarrow{AD},\\overrightarrow{AE})$, on a : $B(1,0,0)$, $C(1,1,0)$, $D(0,1,0)$, $E(0,0,1)$, $F(1,0,1)$ et $H(0,1,1)$.\n\nLes milieux s'obtiennent en faisant la demi-somme des coordonnées des extrémités :\n- $I$, milieu de $[AB]$ : $I\\left(\\tfrac12,0,0\\right)$ ;\n- $J$, milieu de $[EH]$ : $J\\left(0,\\tfrac12,1\\right)$ ;\n- $K$, milieu de $[BC]$ : $K\\left(1,\\tfrac12,0\\right)$.\n\n**Étape 2 – Vecteur directeur de $(FD)$.**\n$$\\overrightarrow{FD}=D-F=(-1,\\,1,\\,-1).$$\n\n**Étape 3 – Deux vecteurs non colinéaires du plan $(IJK)$.**\n$$\\overrightarrow{IJ}=\\left(-\\tfrac12,\\,\\tfrac12,\\,1\\right),\\qquad \\overrightarrow{IK}=\\left(\\tfrac12,\\,\\tfrac12,\\,0\\right).$$\nIls ne sont pas colinéaires (troisièmes coordonnées $1$ et $0$, alors que les autres coordonnées ne sont pas nulles). Ils dirigent donc bien le plan.\n\n**Étape 4 – Produits scalaires.**\n$$\\overrightarrow{FD}\\cdot\\overrightarrow{IJ}=\\tfrac12+\\tfrac12-1=0,\\qquad \\overrightarrow{FD}\\cdot\\overrightarrow{IK}=-\\tfrac12+\\tfrac12+0=0.$$\n\n**Étape 5 – Conclusion.** Une droite orthogonale à deux vecteurs non colinéaires d'un plan est orthogonale à ce plan. Donc $(FD)$ est orthogonale au plan $(IJK)$, et $\\overrightarrow{FD}$ en est un vecteur normal.\n\nLes options B, C et D sont alors exclues : une droite orthogonale à un plan ne peut ni lui être parallèle, ni y être contenue.\n\nRéponse : **A**",
+ "option": 0,
+ "reponse": "(FD)\\perp(IJK)",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 1166
+}

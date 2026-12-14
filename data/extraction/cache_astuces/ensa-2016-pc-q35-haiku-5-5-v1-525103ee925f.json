@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Bobine en régime permanent, énergie magnétique stockée",
+ "astuces": [
+  {
+   "nom": "Régime permanent d'une bobine",
+   "description": "En régime permanent continu, la dérivée du courant est nulle, donc la bobine se comporte comme une simple résistance et la loi des mailles se réduit à U = r·I.",
+   "role": "cle",
+   "etape": "Étape 1 : passage à U = r·I, courant constant."
+  },
+  {
+   "nom": "Loi d'Ohm dans un circuit série",
+   "description": "L'intensité d'un circuit série alimenté en tension continue s'obtient en divisant la tension totale par la résistance totale.",
+   "role": "routine",
+   "etape": "Étape 2 : calcul de I = U/r."
+  },
+  {
+   "nom": "Énergie magnétique d'une bobine",
+   "description": "L'énergie emmagasinée dans une bobine parcourue par un courant constant vaut un demi de l'inductance multipliée par le carré de l'intensité.",
+   "role": "cle",
+   "etape": "Étape 3 : calcul de E = ½LI²."
+  },
+  {
+   "nom": "Conversion des unités SI",
+   "description": "Convertir les grandeurs non SI (ici le millihenry) en unités du Système International avant tout calcul numérique.",
+   "role": "routine",
+   "etape": "Conversion de L = 500 mH en 0,5 H."
+  }
+ ],
+ "prerequis": [
+  "Bobine et auto-induction",
+  "Régime permanent continu",
+  "Loi des mailles",
+  "Loi d'Ohm",
+  "Énergie magnétique",
+  "Conversion d'unités"
+ ],
+ "piege": "Oublier de convertir 500 mH en 0,5 H : sans conversion, l'énergie obtenue est absurde (1000 fois trop grande).",
+ "_jetons_sortie": 595
+}

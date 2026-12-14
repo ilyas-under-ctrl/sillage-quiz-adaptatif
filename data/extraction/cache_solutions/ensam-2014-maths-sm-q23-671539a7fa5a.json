@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Résoudre le système.** On exprime certaines inconnues en fonction des autres.\n- La seconde équation $2x+y=0$ donne $y=-2x$.\n- On reporte dans la première équation : $x-2x+z+t=0$, d'où $t=x-z$.\n\n**Étape 2 — Paramétrer $E$.** Les éléments de $E$ sont donc les vecteurs\n$$(x,y,z,t)=(x,\\,-2x,\\,z,\\,x-z)=x\\,(1,-2,0,1)+z\\,(0,0,1,-1),\\quad x,z\\in\\mathbb{R}.$$\nAinsi $E=\\mathrm{Vect}(u,v)$ avec $u=(1,-2,0,1)$ et $v=(0,0,1,-1)$.\n\n**Étape 3 — Vérifier la liberté.** Supposons $\\alpha u+\\beta v=0$.\n- La première coordonnée donne $\\alpha=0$.\n- La troisième coordonnée donne $\\beta=0$.\n\nLa famille $(u,v)$ est donc libre. C'est une base de $E$.\n\n**Étape 4 — Conclure.** On obtient $\\dim E=2$.\n\nVérification par le théorème du rang : $E$ est le noyau d'une application linéaire de $\\mathbb{R}^4$ dans $\\mathbb{R}^2$. Cette application est de rang $2$, car les deux équations ne sont pas proportionnelles. Donc $\\dim E=4-2=2$.\n\nOption retenue : $2$ (indice 1).\n\nPour écarter les autres options :\n- $3$ correspondrait à une seule équation, par exemple si l'on oubliait l'une des deux contraintes.\n- $1$ correspondrait à trois équations indépendantes.",
+ "option": 1,
+ "reponse": "\\dim E = 2",
+ "valeur_numerique": 2,
+ "confiance": 0.99,
+ "_jetons_sortie": 799
+}

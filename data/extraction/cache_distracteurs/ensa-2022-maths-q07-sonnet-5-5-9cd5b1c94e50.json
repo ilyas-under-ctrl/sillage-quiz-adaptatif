@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Conclut trop vite que n − √(n²+…) tend vers 0",
+   "categorie": "raisonnement",
+   "retour": "Tu as sans doute pensé que $\\sqrt{(n+5)(n+7)}$ « ressemble » à $n$, donc que la différence s'annule. Une forme $\\infty-\\infty$ ne se résout pas ainsi : multiplie par la quantité conjuguée et factorise par $n$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Signe inversé : calcul de √(…) − n au lieu de n − √(…)",
+   "categorie": "signe",
+   "retour": "Tu as obtenu la valeur opposée : vérifie le sens de la soustraction. Ici $\\sqrt{(n+5)(n+7)}>n$, donc l'expression $n-\\sqrt{\\cdots}$ est négative, et sa limite aussi.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Forme indéterminée traitée comme une limite infinie",
+   "categorie": "hypothese",
+   "retour": "$\\infty-\\infty$ est une forme indéterminée : on ne peut pas conclure directement. Utilise la quantité conjuguée pour lever l'indétermination avant de passer à la limite.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 453
+}

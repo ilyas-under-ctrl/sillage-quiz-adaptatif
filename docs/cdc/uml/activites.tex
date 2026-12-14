@@ -1,0 +1,74 @@
+% Diagramme d'activités : parcours d'un candidat
+\begin{tikzpicture}[
+  act/.style={draw, rounded corners=5pt, text width=3.9cm, align=center,
+              font=\small, inner sep=4pt, fill=white},
+  sact/.style={act, text width=1.9cm, font=\footnotesize},
+  dec/.style={draw, diamond, aspect=2.4, align=center, font=\footnotesize,
+              inner sep=1pt, fill=white},
+  merge/.style={draw, diamond, minimum size=0.45cm, inner sep=0pt, fill=white},
+  flow/.style={-{Stealth[length=2mm]}, thin},
+  lbl/.style={font=\footnotesize, inner sep=2pt},
+  start/.style={circle, fill=black, minimum size=0.35cm, inner sep=0pt},
+  stop/.style={circle, draw, double, double distance=1.5pt, fill=black,
+               minimum size=0.35cm, inner sep=0pt}
+]
+  % Couloirs
+  \foreach \x/\t in {0/Candidat, 5.5/{Système (microservice IA)}, 11/Validateur} {
+    \draw (\x,1.4) rectangle ++(5.5,-30.4);
+    \draw (\x,0.7) -- ++(5.5,0);
+    \node[font=\bfseries\small] at (\x+2.75,1.05) {\t};
+  }
+
+  % Connexion et test initial
+  \node[start] (s) at (2.75,0.1) {};
+  \node[act] (n1) at (2.75,-0.9) {Se connecter};
+  \node[act] (n2) at (2.75,-2.1) {Choisir le concours et la matière};
+  \node[dec] (d1) at (2.75,-3.7) {Test initial\\déjà passé ?};
+  \node[act] (n3) at (2.75,-5.9) {Passer le test diagnostique initial (forme A ou B)};
+  \node[act] (n4) at (8.25,-5.9) {Corriger, estimer $\hat\theta$ et le niveau par chapitre};
+
+  % Boucle de quiz
+  \node[act] (n5) at (2.75,-7.9) {Choisir le mode : évaluation adaptative ou entraînement};
+  \node[act] (n6) at (8.25,-9.7) {Sélectionner la question : information de Fisher ou chapitre faible ($P \approx 0{,}7$)};
+  \node[act] (n7) at (2.75,-11.6) {Répondre ou choisir « je ne sais pas »};
+  \node[act] (n8) at (8.25,-13.3) {Corriger, expliquer, mettre à jour $\hat\theta$ et $SE$, journaliser la décision};
+  \node[dec] (d2) at (8.25,-15.4) {Critère d'arrêt\\atteint ?};
+  \node[act] (n9) at (8.25,-17.5) {Enregistrer la session, mettre à jour le tableau de bord};
+
+  % Suivi et retour
+  \node[act] (n10) at (2.75,-19.2) {Consulter le tableau de bord};
+  \node[dec] (d3) at (2.75,-20.9) {Signaler ou\\donner un retour ?};
+  \node[act, text width=3.4cm] (n11) at (13.75,-20.9) {Examiner le signalement};
+  \node[dec] (d4) at (13.75,-22.6) {Correction\\nécessaire ?};
+  \node[sact] (n12) at (12.35,-24.5) {Corriger la question et sa difficulté};
+  \node[sact] (n14) at (15.25,-24.5) {Confirmer la question};
+  \node[sact] (n13) at (12.35,-26.5) {Enregistrer dans le registre d'erreurs};
+  \node[merge] (m) at (15.25,-28.0) {};
+  \node[stop] (e) at (2.75,-28.0) {};
+
+  % Flux
+  \draw[flow] (s) -- (n1);
+  \draw[flow] (n1) -- (n2);
+  \draw[flow] (n2) -- (d1);
+  \draw[flow] (d1) -- node[lbl, right, pos=0.45] {non} (n3);
+  \draw[flow] (n3) -- (n4);
+  \draw[flow] (n4.south) |- (n5.east);
+  \draw[flow] (d1.west) -- ++(-0.4,0) |- node[lbl, left, pos=0.2] {oui} (n5.west);
+  \draw[flow] (n5.south) |- (n6.west);
+  \draw[flow] (n6.south) |- (n7.east);
+  \draw[flow] (n7.south) |- (n8.west);
+  \draw[flow] (n8) -- (d2);
+  \draw[flow] (d2.east) -- ++(0.65,0) |- node[lbl, left, pos=0.25] {non} (n6.east);
+  \draw[flow] (d2) -- node[lbl, right, pos=0.45] {oui} (n9);
+  \draw[flow] (n9.south) |- (n10.east);
+  \draw[flow] (n10) -- (d3);
+  \draw[flow] (d3.east) -- node[lbl, above, pos=0.15] {oui} (n11.west);
+  \draw[flow] (d3) -- node[lbl, right, pos=0.5] {non} (e);
+  \draw[flow] (n11) -- (d4);
+  \draw[flow] (d4.west) -| node[lbl, left, pos=0.75] {oui} (n12.north);
+  \draw[flow] (d4.east) -| node[lbl, right, pos=0.75] {non} (n14.north);
+  \draw[flow] (n12) -- (n13);
+  \draw[flow] (n13.south) |- (m.west);
+  \draw[flow] (n14) -- (m);
+  \draw[flow] (m.south) -- ++(0,-0.4) -| ([xshift=0.6cm]e.east) -- (e.east);
+\end{tikzpicture}

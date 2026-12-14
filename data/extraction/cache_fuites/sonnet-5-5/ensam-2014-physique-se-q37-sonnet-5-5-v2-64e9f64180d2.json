@@ -1,0 +1,20 @@
+{
+ "options": {
+  "0": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Reprends $\\cos\\varphi = \\dfrac{g}{l\\omega^2}$ et $r = l\\sin\\varphi$ pas à pas"
+  },
+  "1": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  },
+  "2": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Le $l$ est en facteur devant la racine, donc il passe au carré dessous : $l\\sqrt{X}=\\sqrt{l^2X}$."
+  }
+ },
+ "_jetons_sortie": 200
+}

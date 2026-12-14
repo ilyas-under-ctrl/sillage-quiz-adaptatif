@@ -1,0 +1,11 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Confusion entre fonction périodique continue et fonction non bornée comme tan",
+   "categorie": "hypothese",
+   "retour": "Tu as sans doute pensé à $\\tan$, qui est périodique mais n'est pas continue sur $\\mathbb{R}$. Ici $f$ est continue sur tout $\\mathbb{R}$ : ramène l'étude à une seule période $[0,T]$ et rappelle-toi ce que dit le théorème des bornes atteintes sur un segment.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 196
+}

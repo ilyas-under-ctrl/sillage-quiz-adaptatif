@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Existence et unicité d'une solution d'équation par étude de fonction strictement monotone",
+ "astuces": [
+  {
+   "nom": "Étude de monotonie par dérivée",
+   "description": "Calculer la dérivée d'une fonction et étudier son signe pour déterminer ses variations sur l'intervalle considéré.",
+   "role": "cle",
+   "etape": "Étape 2 : calcul de f'(x) et signe strict négatif"
+  },
+  {
+   "nom": "Théorème de la bijection",
+   "description": "Une fonction continue et strictement monotone sur un intervalle réalise une bijection sur son image ; si 0 appartient à l'image, l'équation f(x)=0 admet une unique solution.",
+   "role": "cle",
+   "etape": "Étape 4 : justification de l'existence et de l'unicité de la solution"
+  },
+  {
+   "nom": "Calcul des limites aux bornes",
+   "description": "Déterminer les valeurs de la fonction en 0 et sa limite en +∞ pour établir l'image de l'intervalle.",
+   "role": "routine",
+   "etape": "Étape 3 : calcul de f(0) et de la limite en +∞"
+  },
+  {
+   "nom": "Encadrement par changement de signe",
+   "description": "Évaluer la fonction en deux points et utiliser le changement de signe pour localiser la racine dans un intervalle.",
+   "role": "routine",
+   "etape": "Étape 5 : calcul de f(1) et f(2) et localisation de α"
+  }
+ ],
+ "prerequis": [
+  "Dérivation",
+  "Signe de la dérivée et sens de variation",
+  "Limites de fonctions exponentielles",
+  "Continuité",
+  "Théorème des valeurs intermédiaires",
+  "Théorème de la bijection"
+ ],
+ "piege": "Oublier de vérifier que 0 appartient bien à l'image de f (ici f(0)>0 et la limite est -∞) avant de conclure à l'existence d'une solution.",
+ "_jetons_sortie": 639
+}

@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Limite d'une fonction partie entière, limites à gauche et à droite",
+ "astuces": [
+  {
+   "nom": "Expression sur un intervalle unitaire",
+   "description": "Sur un intervalle où la partie entière est constante, remplacer E(x) par sa valeur constante pour obtenir une expression ordinaire de la fonction.",
+   "role": "cle",
+   "etape": "Étapes 1 et 2 : pour 0 ≤ x < 1 on a E(x)=0, et pour 1 ≤ x < 2 on a E(x)=1."
+  },
+  {
+   "nom": "Limites latérales",
+   "description": "Calculer séparément la limite à gauche et la limite à droite d'un point, puis comparer leurs valeurs pour conclure à l'existence ou non de la limite.",
+   "role": "cle",
+   "etape": "Étapes 1 à 3 : calcul de la limite à gauche, puis à droite, puis conclusion."
+  },
+  {
+   "nom": "Substitution de la limite dans une expression continue",
+   "description": "Une fois la fonction réécrite sur un intervalle où elle est définie par une expression continue, la limite s'obtient en remplaçant la variable par le point considéré.",
+   "role": "routine",
+   "etape": "Étapes 1 et 2 : passage à la limite dans x et x+1."
+  },
+  {
+   "nom": "Continuité latérale",
+   "description": "Vérifier si la valeur de la fonction en un point coïncide avec la limite à gauche ou à droite pour en déduire la continuité latérale.",
+   "role": "routine",
+   "etape": "Conclusion : comparaison de f(1) = 2 avec la limite à droite."
+  }
+ ],
+ "prerequis": [
+  "Partie entière",
+  "Limite à gauche et à droite",
+  "Continuité en un point",
+  "Limite d'une fonction affine"
+ ],
+ "piege": "Confondre la valeur de E(1) avec celle de E(x) juste avant 1 : E(1)=1 alors que E(x)=0 pour x<1, ce qui fait apparaître un saut en 1.",
+ "_jetons_sortie": 680
+}

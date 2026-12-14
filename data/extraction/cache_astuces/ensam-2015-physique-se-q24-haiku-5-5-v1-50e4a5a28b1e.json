@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Charge d'un condensateur à travers une résistance (régime permanent)",
+ "astuces": [
+  {
+   "nom": "Maille série RC",
+   "description": "Identifier le circuit équivalent réduit à une maille série (générateur, résistance, condensateur) en ne retenant que les branches parcourues par le courant après fermeture des interrupteurs.",
+   "role": "routine",
+   "etape": "Étape 1 : repérer la maille formée par K0, K2, R1, C1 et E"
+  },
+  {
+   "nom": "Loi des mailles",
+   "description": "Écrire la loi d'additivité des tensions le long d'une maille, en reliant les tensions aux bornes des dipôles au générateur.",
+   "role": "routine",
+   "etape": "Étape 2 : écrire E = R1 i + U1"
+  },
+  {
+   "nom": "Relation courant-tension du condensateur",
+   "description": "Exprimer le courant traversant un condensateur en fonction de la dérivée de sa tension, i = C dU/dt.",
+   "role": "routine",
+   "etape": "Étape 3 : écrire i = C1 dU1/dt pour obtenir l'équation différentielle"
+  },
+  {
+   "nom": "Régime permanent en courant continu",
+   "description": "En régime permanent continu, la tension aux bornes d'un condensateur est constante, donc le courant qui le traverse est nul et la chute de tension dans la résistance s'annule.",
+   "role": "cle",
+   "etape": "Étape 4 : annuler dU1/dt et donc i, d'où R1 i = 0"
+  },
+  {
+   "nom": "Équilibre des tensions en régime établi",
+   "description": "Lorsque le courant est nul, la tension aux bornes du condensateur égale la force électromotrice du générateur.",
+   "role": "cle",
+   "etape": "Étape 5 : conclure U1(t1) = E"
+  }
+ ],
+ "prerequis": [
+  "Loi des mailles",
+  "Condensateur : relation i = C du/dt",
+  "Charge d'un condensateur (RC)",
+  "Constante de temps",
+  "Régime permanent en courant continu"
+ ],
+ "piege": "Ne pas confondre la tension aux bornes du condensateur avec celle de la résistance : en régime permanent le courant est nul, donc U1 vaut E et non E/2 ni zéro.",
+ "_jetons_sortie": 755
+}

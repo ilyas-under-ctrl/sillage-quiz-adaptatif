@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Première intégration par parties.** On pose $u=\\sin x$ et $v'=e^x$, donc $u'=\\cos x$ et $v=e^x$ :\n$$I=\\int_0^{\\pi/2}\\sin x\\,e^x\\,dx=\\big[e^x\\sin x\\big]_0^{\\pi/2}-\\int_0^{\\pi/2}\\cos x\\,e^x\\,dx=e^{\\pi/2}-J,$$\noù $J=\\int_0^{\\pi/2}\\cos x\\,e^x\\,dx$.\n\n**Étape 2 – Seconde intégration par parties.** On pose $u=\\cos x$ et $v'=e^x$, donc $u'=-\\sin x$ et $v=e^x$ :\n$$J=\\big[e^x\\cos x\\big]_0^{\\pi/2}+\\int_0^{\\pi/2}\\sin x\\,e^x\\,dx=(0-1)+I=-1+I.$$\n\n**Étape 3 – Résolution.** En reportant : $I=e^{\\pi/2}-(-1+I)$, donc $2I=1+e^{\\pi/2}$, soit\n$$I=\\frac{1+e^{\\pi/2}}{2}\\approx 2{,}905.$$\n\n**Vérification.** La fonction $F(x)=\\frac{e^x(\\sin x-\\cos x)}{2}$ vérifie $F'(x)=e^x\\sin x$. On a $F(\\pi/2)-F(0)=\\frac{e^{\\pi/2}}{2}+\\frac12$. Le résultat concorde.\n\n**Options écartées.** A oublie le facteur $\\frac12$. C et D proviennent d'une erreur de signe dans l'une des intégrations par parties.\n\nRéponse : **B**",
+ "option": 1,
+ "reponse": "\\frac{1+e^{\\frac{\\pi}{2}}}{2}",
+ "valeur_numerique": 2.9052,
+ "confiance": 0.98,
+ "_jetons_sortie": 862
+}

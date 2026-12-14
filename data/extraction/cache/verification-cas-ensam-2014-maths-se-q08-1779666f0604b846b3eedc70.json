@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx=Symbol('x')\nreponse=limit(cos(pi/2*cos(x))/(x*sin(sin(x))),x,0)\n",
+ "remarque": "Développement limité : le numérateur est équivalent à πx²/4 et le dénominateur à x², d'où la limite π/4."
+}

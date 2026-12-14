@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\n# F est le noyau de la forme lineaire (1,1,1,1) : dim = 4 - rang\nM = Matrix([[1, 1, 1, 1]])\nreponse = 4 - M.rank()\noption = 2",
+ "remarque": "F est un hyperplan de R^4 (noyau d'une forme linéaire non nulle), donc dim F = 3, ce qui correspond à l'option d'indice 2."
+}

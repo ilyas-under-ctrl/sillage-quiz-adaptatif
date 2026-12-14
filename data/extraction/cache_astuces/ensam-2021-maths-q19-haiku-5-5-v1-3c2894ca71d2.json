@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Intégrale de la forme u'/u",
+ "astuces": [
+  {
+   "nom": "Reconnaître la forme u'/u",
+   "description": "Repérer qu'au numérateur figure la dérivée du dénominateur, ce qui donne une primitive en logarithme du dénominateur.",
+   "role": "cle",
+   "etape": "Étape 1 : identifier u(x) = sin x + cos x et u'(x) = cos x − sin x."
+  },
+  {
+   "nom": "Vérifier le signe de u",
+   "description": "S'assurer que la fonction sous le logarithme est strictement positive sur l'intervalle d'intégration pour écrire ln|u| sans valeur absolue.",
+   "role": "routine",
+   "etape": "Étape 2 : montrer que sin x + cos x > 0 sur [0, π/4]."
+  },
+  {
+   "nom": "Calcul de la primitive et évaluation aux bornes",
+   "description": "Écrire la primitive ln(u) puis calculer la différence entre les valeurs aux bornes supérieure et inférieure.",
+   "role": "routine",
+   "etape": "Étape 3 : évaluer ln(√2) − ln(1)."
+  },
+  {
+   "nom": "Simplification des logarithmes",
+   "description": "Utiliser les propriétés du logarithme (ln a^k = k ln a) pour écrire le résultat sous forme simple.",
+   "role": "routine",
+   "etape": "Étape 4 : écrire ln√2 = (1/2) ln 2."
+  },
+  {
+   "nom": "Contrôle du signe de l'intégrale",
+   "description": "Comparer les valeurs de l'intégrande pour vérifier le signe du résultat et éliminer les propositions incohérentes.",
+   "role": "routine",
+   "etape": "Étape 5 : constater que cos x ≥ sin x donc I > 0."
+  }
+ ],
+ "prerequis": [
+  "Primitives usuelles",
+  "Dérivée d'une somme de fonctions trigonométriques",
+  "Primitive de u'/u égale à ln|u|",
+  "Propriétés du logarithme népérien",
+  "Valeurs remarquables de sin et cos en π/4"
+ ],
+ "piege": "Oublier le signe de la dérivée (écrire cos x + sin x au lieu de cos x − sin x) ou se tromper de signe dans le résultat final, ce qui conduit à la proposition A.",
+ "_jetons_sortie": 777
+}

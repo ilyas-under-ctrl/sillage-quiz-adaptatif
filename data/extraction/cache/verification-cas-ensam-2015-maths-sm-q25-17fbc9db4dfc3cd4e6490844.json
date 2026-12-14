@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nok=[True]*4\nfor x in range(1,15):\n    for y in range(1,15):\n        N=x**4+4*y**4\n        if not N<(x-y)**2+y**2: ok[0]=False\n        if not N<(x+y)**2+y**2: ok[1]=False\n        if not isprime(N): ok[2]=False\n        if isprime(N) and not (x==1 and y==1): ok[3]=False\n# seule exception : a=b=1 donne 5, premier\noption=[i for i in range(4) if ok[i]][0]\nreponse=option\n",
+ "remarque": "Identité de Sophie Germain : N=((a+b)^2+b^2)((a-b)^2+b^2), composé sauf a=b=1 ; l'option 3 est la meilleure."
+}

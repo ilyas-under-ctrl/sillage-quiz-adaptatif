@@ -1,0 +1,33 @@
+{
+ "type_exercice": "Équation de réaction nucléaire, fission de l'uranium 235",
+ "astuces": [
+  {
+   "nom": "Lois de Soddy",
+   "description": "Dans une réaction nucléaire, les nombres de charge Z et de masse A se conservent entre les réactifs et les produits.",
+   "role": "cle",
+   "etape": "Étapes 2 et 3 : conservation de Z puis de A pour déterminer le nombre de neutrons émis"
+  },
+  {
+   "nom": "Identification des particules",
+   "description": "Reconnaître le neutron (A=1, Z=0) et les noyaux à partir de leurs notations AZX pour écrire les réactifs et produits.",
+   "role": "routine",
+   "etape": "Étape 1 : écriture de la réaction avec le neutron incident et les produits"
+  },
+  {
+   "nom": "Critère fission ou fusion",
+   "description": "Une fission scinde un noyau lourd en noyaux plus légers ; une fusion réunit des noyaux légers en un noyau plus lourd.",
+   "role": "routine",
+   "etape": "Étape 5 : identification de la nature de la réaction"
+  }
+ ],
+ "prerequis": [
+  "Notation AZX des noyaux",
+  "Lois de conservation de Soddy",
+  "Fission nucléaire",
+  "Fusion nucléaire",
+  "Réaction en chaîne",
+  "Réacteur nucléaire PWR"
+ ],
+ "piege": "Oublier le neutron incident dans le bilan de A (1 + 235) et conclure à tort x = 2 au lieu de 3 neutrons émis.",
+ "_jetons_sortie": 515
+}

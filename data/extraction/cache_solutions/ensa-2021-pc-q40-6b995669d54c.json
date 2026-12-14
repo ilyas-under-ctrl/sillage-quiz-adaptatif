@@ -1,0 +1,8 @@
+{
+ "solution": "1) Quantité initiale d'acide (relation $n = cV$) :\n$$n_0 = c\\,V = 3\\cdot10^{-2}\\ \\mathrm{mol\\cdot L^{-1}} \\times 0{,}200\\ \\mathrm{L} = 6{,}0\\cdot10^{-3}\\ \\mathrm{mol}$$\n\n2) Équation de la réaction : $CH_3COOH + H_2O \\rightleftharpoons CH_3COO^- + H_3O^+$.\n\n3) Concentration des ions oxonium (définition du pH) :\n$$[H_3O^+] = 10^{-pH} = 10^{-3{,}4} = 4\\cdot10^{-4}\\ \\mathrm{mol\\cdot L^{-1}}$$\n\n4) Avancement final. D'après le tableau d'avancement, $n(H_3O^+)_f = x_f$, donc :\n$$x_f = [H_3O^+]\\,V = 4\\cdot10^{-4}\\ \\mathrm{mol\\cdot L^{-1}} \\times 0{,}200\\ \\mathrm{L} = 8\\cdot10^{-5}\\ \\mathrm{mol}$$\n\n5) Quantité d'acide restante (tableau d'avancement) :\n$$n(CH_3COOH)_f = n_0 - x_f = 6{,}0\\cdot10^{-3} - 8\\cdot10^{-5} = 5{,}92\\cdot10^{-3}\\ \\mathrm{mol}$$\n\nRéponse : A.\n\nLes autres valeurs ne correspondent pas à $n_0 - x_f$. Le piège principal est d'oublier de multiplier $[H_3O^+]$ par le volume $V$ pour obtenir $x_f$.",
+ "option": 0,
+ "reponse": "n(CH_3COOH)_f = 5{,}92\\cdot10^{-3}\\ \\mathrm{mol}",
+ "valeur_numerique": 0.00592,
+ "confiance": 0.97,
+ "_jetons_sortie": 829
+}

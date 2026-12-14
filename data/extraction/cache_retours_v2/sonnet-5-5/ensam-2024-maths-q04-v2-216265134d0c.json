@@ -1,0 +1,11 @@
+{
+ "options": {
+  "A": {
+   "retour": "Ton exposant limite tend vers $+\\frac12$ : le signe du terme en $x^2$ dans ton développement de $\\cos x$ en $0$ est à revoir. Rappelle-toi le comportement de $\\cos x$ quand $x$ s'éloigne de $0$, puis reprends le calcul de $n^2\\ln\\left(\\cos\\frac1n\\right)$."
+  },
+  "C": {
+   "retour": "Ton exposant limite vaut $\\frac32$, ce qui trahit un coefficient erroné pour le terme en $x^2$ dans ton développement de $\\cos x$ en $0$. Reprends ce développement (coefficient et signe), puis utilise $\\ln(1+h)\\sim h$ quand $h\\to0$ avant de multiplier par $n^2$."
+  }
+ },
+ "_jetons_sortie": 296
+}

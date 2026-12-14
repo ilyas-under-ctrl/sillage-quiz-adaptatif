@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : modéliser.** Une grille-réponse associe à chacune des 20 questions une réponse choisie parmi 4. C'est une 20-liste (un 20-uplet) d'éléments d'un ensemble à 4 éléments.\n\n**Étape 2 : principe multiplicatif.** Les choix sont indépendants d'une question à l'autre. On a 4 possibilités pour la question 1, 4 pour la question 2, et ainsi de suite jusqu'à la question 20. Donc :\n$$N = \\underbrace{4\\times 4\\times\\cdots\\times 4}_{20\\text{ facteurs}} = 4^{20}.$$\n\n**Étape 3 : conclusion.** Le nombre de grilles possibles est $4^{20}$ (environ $1{,}1\\times 10^{12}$). Réponse **A**.\n\n**Pièges à éviter :**\n- $20^4$ (B) inverse les rôles : l'exposant est le nombre de questions, la base le nombre de choix par question.\n- $80 = 4\\times 20$ (D) additionne les choix au lieu de les multiplier.\n- $800$ (C) ne correspond à aucun dénombrement de ce problème.",
+ "option": 0,
+ "reponse": "4^{20}",
+ "valeur_numerique": 1099511627776,
+ "confiance": 0.97,
+ "_jetons_sortie": 480
+}

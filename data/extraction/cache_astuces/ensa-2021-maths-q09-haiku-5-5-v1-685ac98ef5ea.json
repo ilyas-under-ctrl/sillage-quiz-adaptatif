@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Limite en 0+ d'une puissance à exposant variable (forme indéterminée 0^0 via exponentielle du logarithme)",
+ "astuces": [
+  {
+   "nom": "Passage à la forme exponentielle",
+   "description": "Écrire une expression de la forme u^v sous la forme exp(v·ln u) pour se ramener à la limite d'un exposant, la fonction exponentielle étant continue.",
+   "role": "cle",
+   "etape": "Étape 1 : réécriture de x^(1/ln 3x) en exp(ln x / ln 3x)"
+  },
+  {
+   "nom": "Factorisation par le terme dominant",
+   "description": "Diviser numérateur et dénominateur par le terme qui tend vers l'infini pour faire apparaître une limite connue de la forme a/infini ou a/(1+b) avec b → 0.",
+   "role": "cle",
+   "etape": "Étape 2 : factorisation par ln x dans le quotient ln x/(ln 3 + ln x)"
+  },
+  {
+   "nom": "Limite de référence du logarithme",
+   "description": "Utiliser que ln x tend vers -infini quand x tend vers 0+, donc qu'un quotient constant divisé par ln x tend vers 0.",
+   "role": "routine",
+   "etape": "Étape 2 : ln 3 / ln x → 0"
+  },
+  {
+   "nom": "Continuité de l'exponentielle",
+   "description": "Pour calculer la limite d'une exponentielle, on passe la limite à l'intérieur : lim exp(f) = exp(lim f) dès que la limite de f existe.",
+   "role": "routine",
+   "etape": "Étape 3 : passage de l'exposant limite 1 à e^1"
+  }
+ ],
+ "prerequis": [
+  "Logarithme népérien et ses limites",
+  "Fonction exponentielle et ses propriétés",
+  "Continuité des fonctions composées",
+  "Formes indéterminées (notamment 0^0)",
+  "Propriétés algébriques du logarithme (ln(ab) = ln a + ln b)"
+ ],
+ "piege": "Croire que la base tendant vers 0 donne directement 0 alors que l'exposant tend aussi vers 0 : il s'agit d'une forme indéterminée 0^0 qu'il faut lever par la forme exponentielle.",
+ "_jetons_sortie": 757
+}

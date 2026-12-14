@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Équation de la décharge.** Pour $t' \\ge 0$, le GBF impose $u=0$. La loi des mailles donne $Ri + \\dfrac{q}{C} = 0$ avec $i = \\dfrac{dq}{dt'}$, soit :\n$$\\frac{dq}{dt'} + \\frac{q}{RC} = 0.$$\n\n**Étape 2 – Solution.** Le condensateur est complètement chargé à $t'=0$, donc $q(0)=Q_{max}=CU_0$. La solution est :\n$$q(t') = Q_{max}\\,e^{-t'/\\tau},\\quad \\tau = RC.$$\n\n**Étape 3 – Condition $q = 37\\,\\%\\,Q_{max}$.** On écrit $e^{-t'_2/\\tau} = 0{,}37$. Or $e^{-1} \\approx 0{,}37$, donc $t'_2 = \\tau$.\n\n**Étape 4 – Application numérique.**\n$$t'_2 = RC = 10\\times10^{3}\\ \\Omega \\times 10\\times10^{-6}\\ \\mathrm{F} = 0{,}1\\ \\mathrm{s}.$$\n\n**Remarque – piège classique.** Ne pas confondre avec la charge du condensateur. À $t=\\tau$ au cours d'une charge, $q$ vaut $63\\,\\%$ de $Q_{max}$, et non $37\\,\\%$.",
+ "option": null,
+ "reponse": "t'_2 = RC = 0{,}1\\ \\mathrm{s}",
+ "valeur_numerique": 0.1,
+ "confiance": 0.96,
+ "_jetons_sortie": 665
+}

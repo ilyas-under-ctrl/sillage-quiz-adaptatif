@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Récurrence sur $v_n$.** Comme $v_n=\\dfrac{1}{u_n}$, la relation de définition s'écrit :\n$$v_{n+2}=\\frac{v_{n+1}+v_n}{2}.$$\n\n**Étape 2 — Différences successives.** On soustrait $v_{n+1}$ aux deux membres :\n$$v_{n+2}-v_{n+1}=\\frac{v_n-v_{n+1}}{2}=-\\frac12\\,(v_{n+1}-v_n).$$\nLa suite $d_n=v_{n+1}-v_n$ est donc géométrique de raison $-\\frac12$. On en déduit :\n$$d_n=\\left(-\\tfrac12\\right)^n(v_1-v_0).$$\n\n**Étape 3 — Signe des différences.** Deux cas se présentent :\n- si $v_1\\neq v_0$, $d_n$ change de signe à chaque rang ;\n- si $v_1=v_0$, $d_n=0$ pour tout $n$ et la suite est constante.\n\nDans les deux cas, $(v_n)$ n'est ni strictement croissante ni strictement décroissante.\n\n**Étape 4 — Retour à $u_n$.** Tous les $u_n$ sont strictement positifs. La fonction $x\\mapsto \\dfrac1x$ est donc strictement décroissante sur $\\mathbb{R}^{+,*}$. Ainsi $u_{n+1}-u_n$ est de signe opposé à $v_{n+1}-v_n$.\n\nPar conséquent, $u_{n+1}-u_n$ alterne de signe, ou bien $u_n$ est constante si $u_0=u_1$.\n\n**Conclusion :** la suite $(u_n)$ ne peut être ni strictement croissante ni strictement décroissante. Réponse : **non**.",
+ "option": null,
+ "reponse": "\\text{Non : } u_{n+2}-u_{n+1} \\text{ et } u_{n+1}-u_n \\text{ sont de signes contraires (ou nuls), donc } (u_n) \\text{ n'est jamais strictement monotone}",
+ "valeur_numerique": null,
+ "confiance": 0.93,
+ "_jetons_sortie": 932
+}

@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nA = Matrix([-1, 0])\nB = Matrix([2, 4])\nC = Matrix([3, 3])\nu = B - A\nv = C - A\nreponse = Abs(u[0]*v[1] - u[1]*v[0]) / 2",
+ "remarque": "Aire = |det(AB, AC)|/2 = 7/2."
+}

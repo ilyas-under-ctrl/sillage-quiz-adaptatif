@@ -1,0 +1,47 @@
+{
+ "type_exercice": "Droite tangente à une sphère en un point, représentation paramétrique",
+ "astuces": [
+  {
+   "nom": "Forme canonique d'une sphère",
+   "description": "Compléter les carrés pour ramener l'équation d'une sphère à la forme (x-a)²+(y-b)²+(z-c)²=R² afin de lire le centre et le rayon.",
+   "role": "routine",
+   "etape": "Étape 1 : on complète les carrés pour obtenir centre et rayon de S."
+  },
+  {
+   "nom": "Tangence et rayon orthogonal",
+   "description": "Une droite tangente à une sphère en un point est orthogonale au rayon issu du centre vers ce point ; son vecteur directeur est donc orthogonal au rayon.",
+   "role": "cle",
+   "etape": "Étape 3 : traduction de la tangence en orthogonalité avec le vecteur ΩO."
+  },
+  {
+   "nom": "Produit vectoriel pour direction orthogonale",
+   "description": "Un vecteur orthogonal à deux vecteurs non colinéaires s'obtient par leur produit vectoriel, ce qui ramène la recherche de direction à un calcul déterministe.",
+   "role": "cle",
+   "etape": "Étape 5 : calcul de ΩO ∧ OA pour obtenir le vecteur directeur."
+  },
+  {
+   "nom": "Représentation paramétrique d'une droite",
+   "description": "Une droite de l'espace passant par un point donné et dirigée par un vecteur non nul s'écrit en coordonnées avec un paramètre réel.",
+   "role": "routine",
+   "etape": "Étape 6 : écriture de (D) passant par O de vecteur directeur k."
+  },
+  {
+   "nom": "Appartenance d'un point à une sphère",
+   "description": "Un point appartient à une sphère si ses coordonnées vérifient l'équation de la sphère.",
+   "role": "routine",
+   "etape": "Étape 2 : vérification que O est sur S."
+  }
+ ],
+ "prerequis": [
+  "équation cartésienne de sphère",
+  "centre et rayon d'une sphère",
+  "produit scalaire",
+  "produit vectoriel",
+  "orthogonalité dans l'espace",
+  "tangente à une sphère",
+  "représentation paramétrique de droite",
+  "vecteur directeur"
+ ],
+ "piege": "Oublier que la tangence exige l'orthogonalité au rayon ΩO (et non au seul point O) et confondre le centre Ω avec l'origine.",
+ "_jetons_sortie": 813
+}

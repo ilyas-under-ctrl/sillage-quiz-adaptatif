@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = Symbol('x')\nPA = Rational(3, 4)\nPB = Rational(3, 8)\nsol = solve(Eq(1 - PB + x, Rational(7, 8)), x)[0]\nreponse = sol / PB\nopts = [Rational(4, 5), Rational(7, 8), Rational(3, 7), Rational(5, 7)]\noption = 4\nfor i in range(4):\n    if opts[i] == reponse:\n        option = i\n",
+ "remarque": "P(A∩B)=1/4 donc P_B(A)=2/3, absent des options : Autre réponse (indice 4)."
+}

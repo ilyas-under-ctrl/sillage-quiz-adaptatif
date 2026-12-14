@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Intégrale sur [n, n+1] supposée divergente comme n·(...) sans compenser",
+   "categorie": "raisonnement",
+   "retour": "Tu as sans doute gardé le facteur $n$ de la primitive $n\\,e^{x/n}$ sans voir qu'il est compensé par $e^{1/n}-1\\to0$. C'est une forme indéterminée $\\infty\\times0$ : utilise la limite usuelle $\\frac{e^h-1}{h}\\to1$.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Prendre e^{1/n}-1→0 sans tenir compte du facteur n",
+   "categorie": "raisonnement",
+   "retour": "Tu as conclu que $e^{1/n}-1\\to0$ rend tout nul, mais $u_n=n\\,(e^{1+1/n}-e)$ : le facteur $n$ compense. Écris $u_n$ avec le taux d'accroissement $\\frac{e^h-1}{h}$ pour lever l'indétermination.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Confondre e^{x/n} avec e^0 ; oublier que x/n tend vers 1",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as probablement fait tendre $\\frac{x}{n}$ vers $0$ alors que sur $[n,n+1]$ on a $\\frac{x}{n}\\to1$. Revois la valeur limite de l'intégrande puis encadre l'intégrale (longueur de l'intervalle : $1$).",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 559
+}

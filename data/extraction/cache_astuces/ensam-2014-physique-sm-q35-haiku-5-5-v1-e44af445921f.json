@@ -1,0 +1,50 @@
+{
+ "type_exercice": "Choc mou entre deux solides (conservation de la quantité de mouvement)",
+ "astuces": [
+  {
+   "nom": "Chute libre et conservation de l'énergie",
+   "description": "Calculer la vitesse acquise par un corps en chute libre à partir de la hauteur de chute, par conservation de l'énergie mécanique (v = racine de 2gh).",
+   "role": "routine",
+   "etape": "Étape 1 : calcul de la vitesse v du marteau avant le choc"
+  },
+  {
+   "nom": "Système isolé pendant un choc",
+   "description": "Pendant un choc bref, les forces extérieures sont négligeables devant les forces internes, donc la quantité de mouvement du système se conserve.",
+   "role": "cle",
+   "etape": "Étape 2 : choix du système {marteau + pile} et hypothèse de conservation"
+  },
+  {
+   "nom": "Choc mou et vitesse commune",
+   "description": "Dans un choc mou, les deux solides restent accrochés et possèdent après le choc une vitesse commune, ce qui réduit la conservation de la quantité de mouvement à une équation scalaire.",
+   "role": "cle",
+   "etape": "Étape 3 : écriture de Mv + m×0 = (M+m)V"
+  },
+  {
+   "nom": "Conservation de la quantité de mouvement",
+   "description": "Écrire que la somme des quantités de mouvement avant le choc est égale à celle après le choc, en tenant compte des vitesses initiales nulles.",
+   "role": "routine",
+   "etape": "Étape 3 : écriture de l'égalité des quantités de mouvement"
+  },
+  {
+   "nom": "Simplification d'un rapport de masses",
+   "description": "Exprimer la vitesse finale comme le produit de la vitesse initiale par le rapport de la masse incidente à la masse totale, puis simplifier la fraction.",
+   "role": "routine",
+   "etape": "Étape 4 : V = M/(M+m) × v = 5/6 v"
+  },
+  {
+   "nom": "Vérification de cohérence physique",
+   "description": "Contrôler qu'une vitesse après un choc mou ne peut pas dépasser celle du projectile incident et qu'elle est nulle seulement si la masse incidente est nulle.",
+   "role": "routine",
+   "etape": "Étape 5 : élimination des propositions A, B et D"
+  }
+ ],
+ "prerequis": [
+  "Énergie mécanique et chute libre",
+  "Quantité de mouvement",
+  "Système isolé et forces extérieures",
+  "Chocs mous et chocs élastiques",
+  "Calcul littéral et fractions"
+ ],
+ "piege": "Oublier que la pile ajoute sa masse à l'ensemble et prendre V = v (ou inverser le rapport M/(M+m) en 6/5), alors que la vitesse finale est réduite par la masse totale.",
+ "_jetons_sortie": 933
+}

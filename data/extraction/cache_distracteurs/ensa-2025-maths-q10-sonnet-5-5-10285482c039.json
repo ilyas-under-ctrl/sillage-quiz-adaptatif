@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "u_1 = 1 pris pour la limite de toute la suite",
+   "categorie": "raisonnement",
+   "retour": "Tu as retenu la valeur du premier terme $u_1=1$ comme limite. Compare plutôt $u_n$ à $\\sqrt{n}$ et regarde ce que devient le terme extérieur $n$ quand $n$ grandit.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Limite finie « classique » devinée sans justification",
+   "categorie": "raisonnement",
+   "retour": "Une limite comme $\\frac{\\pi}{2}$ n'apparaît ici par aucun calcul. Minore $u_n$ par $\\sqrt{n}$ et applique le théorème de comparaison au lieu de deviner une constante.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Racines imbriquées supposées s'écraser vers 0",
+   "categorie": "raisonnement",
+   "retour": "Tu as cru que les racines successives font tendre l'expression vers 0. Or $u_n\\geq 1$ pour tout $n$ puisque $u_n=\\sqrt{n+\\dots}\\geq\\sqrt{n}$, ce qui exclut cette limite.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 441
+}

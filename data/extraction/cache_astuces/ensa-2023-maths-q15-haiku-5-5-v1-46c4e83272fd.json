@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Puissance d'un quotient de nombres complexes, périodicité des puissances de i",
+ "astuces": [
+  {
+   "nom": "Reconnaître un multiple complexe",
+   "description": "Repérer qu'un numérateur est égal à un nombre complexe multiplicatif (souvent un réel ou un imaginaire pur) fois le dénominateur, pour simplifier le quotient.",
+   "role": "cle",
+   "etape": "Étape 1 : factoriser 7-15i par -i dans le quotient"
+  },
+  {
+   "nom": "Puissance d'un produit",
+   "description": "Développer la puissance d'un produit en séparant les facteurs, par exemple (ab)^n = a^n b^n.",
+   "role": "routine",
+   "etape": "Étape 2 : écrire (-i)^2023 = (-1)^2023 i^2023"
+  },
+  {
+   "nom": "Périodicité des puissances de i",
+   "description": "Réduire un exposant entier modulo 4 grâce à i^4 = 1, en effectuant la division euclidienne de l'exposant par 4.",
+   "role": "cle",
+   "etape": "Étape 3 : calculer i^2023 par division euclidienne par 4"
+  },
+  {
+   "nom": "Signe des puissances de -1",
+   "description": "Déterminer le signe d'une puissance de -1 selon la parité de l'exposant.",
+   "role": "routine",
+   "etape": "Étape 2 : (-1)^2023 = -1"
+  }
+ ],
+ "prerequis": [
+  "Nombres complexes, forme algébrique",
+  "Puissances de i",
+  "Division euclidienne",
+  "Puissance d'un produit"
+ ],
+ "piege": "Oublier le signe (-1)^2023 = -1 lors du passage de (-i)^2023 à i^2023, ce qui conduit à l'option B.",
+ "_jetons_sortie": 593
+}

@@ -1,0 +1,25 @@
+{
+ "options": {
+  "0": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  },
+  "2": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Reprends la division $\\mathrm{kg\\cdot m\\cdot s^{-2}} / \\mathrm{m^2\\cdot s^{-2}}$."
+  },
+  "3": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Le kilogramme vient de la force, donc il doit rester au numérateur."
+  },
+  "4": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  }
+ },
+ "_jetons_sortie": 192
+}

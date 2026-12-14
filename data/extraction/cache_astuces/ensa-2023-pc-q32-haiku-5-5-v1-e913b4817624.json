@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Ressort et piste circulaire, condition de décollage de la bille",
+ "astuces": [
+  {
+   "nom": "Hauteur d'un point sur un arc circulaire",
+   "description": "Repérer la hauteur d'un point d'un arc de cercle par rapport à son point bas à l'aide de l'angle que fait le rayon avec la verticale, soit R(1 − cos θ).",
+   "role": "routine",
+   "etape": "Calcul de la hauteur h_B du point B au-dessus de A"
+  },
+  {
+   "nom": "Conservation de l'énergie mécanique",
+   "description": "Sans frottement, et si la réaction de la support ne travaille pas, l'énergie mécanique totale (élastique, cinétique, potentielle de pesanteur) se conserve entre deux états.",
+   "role": "cle",
+   "etape": "Écriture de l'égalité entre l'état initial (ressort comprimé) et le point B"
+  },
+  {
+   "nom": "Condition de décollage par vitesse nulle",
+   "description": "Un mobile reste en contact avec une piste intérieure tant que sa réaction normale est positive ; la condition limite de passage se traduit par une vitesse positive ou nulle au point critique.",
+   "role": "cle",
+   "etape": "Écriture de v_B² ≥ 0 pour obtenir la borne sur k"
+  },
+  {
+   "nom": "Analyse d'homogénéité",
+   "description": "Vérifier que l'expression finale a la dimension attendue (ici une raideur, en N·m⁻¹) pour éliminer les mauvaises propositions.",
+   "role": "routine",
+   "etape": "Élimination de la proposition D"
+  }
+ ],
+ "prerequis": [
+  "Énergie potentielle élastique",
+  "Énergie potentielle de pesanteur",
+  "Conservation de l'énergie mécanique",
+  "Mouvement circulaire sur une piste",
+  "Réaction normale d'un support",
+  "Trigonométrie dans un cercle"
+ ],
+ "piege": "Confondre la longueur de l'arc (Rα) avec la variation d'altitude R(1 − cos α), ou oublier que seule la dénivellation intervient dans l'énergie potentielle.",
+ "_jetons_sortie": 716
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "1. Hypothèse : avant $t=0$, aucun courant ne traverse la bobine. On a donc $i_L(0^-)=0$.\n\n2. Continuité du courant dans une bobine : l'énergie $\\frac{1}{2}Li^2$ ne peut pas varier instantanément, donc $i_L(0^+)=i_L(0^-)=0$. À $t=0^+$, la branche de la bobine (via $K_3$) ne conduit aucun courant : elle se comporte comme un circuit ouvert.\n\n3. Comme $K_2$ est ouvert, la branche du condensateur est également hors circuit.\n\n4. Le générateur ne débite donc que dans $R_1$ en série avec $R_2$ (via $K_4$) :\n$$R_{eq}(0^+)=R_1+R_2=10+30=40\\ \\Omega$$\n\n5. Piège à éviter : la valeur $R_1+\\dfrac{rR_2}{r+R_2}=10+7{,}5=17{,}5\\ \\Omega$ correspond au régime permanent. Dans ce régime, la bobine se comporte comme sa seule résistance $r$ ; ce n'est pas le cas à $t=0^+$.",
+ "option": null,
+ "reponse": "R_{eq}=R_1+R_2=40\\ \\Omega",
+ "valeur_numerique": 40,
+ "confiance": 0.8,
+ "_jetons_sortie": 674
+}

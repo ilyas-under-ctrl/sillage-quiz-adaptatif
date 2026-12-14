@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Circuit étudié.** Avec $K_0$ et $K_2$ fermés et les autres interrupteurs ouverts, la maille unique comporte $E$, $R_1$, $C_1$ et $R_2$ en série. Le même courant $i$ les traverse.\n\n**Étape 2 – Lois utilisées.** On prend le courant $i$ orienté dans le sens de la charge de $C_1$, avec $U_1>0$ pendant la charge. Pour le condensateur, $q=C_1U_1$, donc $i=\\dfrac{dq}{dt}=C_1\\dfrac{dU_1}{dt}$. Pour les résistances, la loi d'Ohm donne $U_{R_1}=R_1 i$ et $U_{R_2}=R_2 i$.\n\n**Étape 3 – Loi des mailles.**\n$$E=R_1 i+U_1+R_2 i=(R_1+R_2)\\,C_1\\frac{dU_1}{dt}+U_1$$\n\n**Étape 4 – Forme canonique.** On pose $\\tau=(R_1+R_2)C_1$, ce qui donne :\n$$\\frac{dU_1}{dt}+\\frac{U_1}{(R_1+R_2)C_1}=\\frac{E}{(R_1+R_2)C_1}$$\n\nC'est l'équation d'un dipôle RC en charge, avec $E=10\\ \\mathrm{V}$. Sa solution est $U_1(t)=E\\left(1-e^{-t/\\tau}\\right)$ si $C_1$ est initialement déchargé.",
+ "option": null,
+ "reponse": "(R_1+R_2)C_1\\frac{dU_1}{dt}+U_1=E",
+ "valeur_numerique": null,
+ "confiance": 0.88,
+ "_jetons_sortie": 935
+}

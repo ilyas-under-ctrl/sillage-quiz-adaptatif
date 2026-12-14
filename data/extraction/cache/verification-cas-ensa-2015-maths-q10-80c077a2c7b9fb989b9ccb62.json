@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx=Symbol('x')\nreponse=simplify(integrate(1/(x**2+3*x+2),(x,0,1)))\nopts=[log(Rational(4,3)),Rational(4,3),log(Rational(5,3)),Rational(5,3)]\noption=None\nfor i in range(4):\n    if abs(N(reponse-opts[i]))<1e-12:\n        option=i\n",
+ "remarque": "L'intégrale vaut ln(4/3), ce qui correspond à l'option 0."
+}

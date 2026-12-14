@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nn = factorial(10)\nreponse = divisor_count(n)\nvaleurs = [20, 207, 270, 10]\noption = valeurs.index(reponse)\n",
+ "remarque": "10! = 2^8·3^4·5^2·7 donne 9·5·3·2 = 270 diviseurs, soit l'option 2."
+}

@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Quantificateurs : valeur de vérité d'une proposition existentielle",
+ "astuces": [
+  {
+   "nom": "Traduction par quantificateur existentiel",
+   "description": "Traduire « certains éléments vérifient une propriété » par « il existe au moins un élément tel que la propriété est vraie », puis écrire la formule avec le symbole ∃.",
+   "role": "routine",
+   "etape": "Écriture de la proposition sous la forme ∃x ∈ ℝ, x > x²"
+  },
+  {
+   "nom": "Factorisation pour étudier une inégalité",
+   "description": "Ramener une inégalité à un membre nul puis factoriser l'expression pour en étudier le signe.",
+   "role": "routine",
+   "etape": "Passage de x > x² à x(1−x) > 0"
+  },
+  {
+   "nom": "Signe d'un trinôme via ses racines",
+   "description": "Déterminer le signe d'un polynôme du second degré à partir de ses racines et du signe de son coefficient dominant.",
+   "role": "routine",
+   "etape": "Résolution de x(1−x) > 0 sur l'intervalle ]0;1["
+  },
+  {
+   "nom": "Un exemple suffit pour une existence",
+   "description": "Pour démontrer qu'une proposition de la forme « il existe » est vraie, il suffit d'exhiber un élément qui vérifie la propriété et de le vérifier.",
+   "role": "cle",
+   "etape": "Choix de x = 1/2 et vérification que 1/2 > 1/4"
+  }
+ ],
+ "prerequis": [
+  "Quantificateurs (∃, ∀)",
+  "Négation d'une proposition quantifiée",
+  "Inégalités dans ℝ",
+  "Factorisation",
+  "Signe d'un trinôme du second degré",
+  "Valeur absolue et ordre dans ℝ"
+ ],
+ "piege": "Supposer que x² ≥ x pour tout réel, alors que sur ]0;1[ on a x² < x ; il faut chercher l'existence d'un contre-exemple au lieu de raisonner pour tous les réels.",
+ "_jetons_sortie": 683
+}

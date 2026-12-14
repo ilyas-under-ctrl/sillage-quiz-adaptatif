@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Équation f(g(x))=α avec f bijective, composition par une bijection de [0,1]",
+ "astuces": [
+  {
+   "nom": "Bijection par théorème de la bijection",
+   "description": "Une fonction continue et strictement monotone sur un intervalle réalise une bijection entre cet intervalle et son image, qui permet de définir une réciproque.",
+   "role": "cle",
+   "etape": "Passage de f continue strictement monotone sur [0,1] à une bijection de [0,1] sur [0,1]"
+  },
+  {
+   "nom": "Injectivité pour ramener à l'antécédent",
+   "description": "Si une fonction est injective, l'égalité de deux images implique l'égalité des antécédents, ce qui permet de résoudre f(u)=α par u=f⁻¹(α).",
+   "role": "routine",
+   "etape": "Réduction de f(x²)=α à x²=f⁻¹(α)"
+  },
+  {
+   "nom": "Bijection de la fonction carré sur [0,1]",
+   "description": "La fonction carré est continue et strictement croissante sur un intervalle positif, donc bijective de cet intervalle sur son image, ce qui donne une racine unique.",
+   "role": "cle",
+   "etape": "Résolution de x²=f⁻¹(α) avec x dans [0,1]"
+  },
+  {
+   "nom": "Élimination de la racine négative par domaine",
+   "description": "Lors de la résolution d'une équation x²=c, la racine négative doit être écartée si elle n'appartient pas à l'intervalle imposé par l'énoncé.",
+   "role": "routine",
+   "etape": "Rejet de -√(f⁻¹(α)) hors de [0,1]"
+  }
+ ],
+ "prerequis": [
+  "Théorème de la bijection",
+  "Fonction réciproque",
+  "Injectivité et surjectivité",
+  "Monotonie et continuité",
+  "Fonction carré et racine carrée",
+  "Composition de fonctions"
+ ],
+ "piege": "Oublier que x² peut prendre la racine négative, ou croire à tort qu'une fonction strictement monotone sur [0,1] donne deux solutions à cause du carré, alors que le domaine [0,1] exclut la racine négative.",
+ "_jetons_sortie": 724
+}

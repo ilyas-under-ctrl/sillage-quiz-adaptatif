@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = symbols('x')\nf = (2*exp(x)+1)/(1-exp(x))\nL = limit(f, x, oo)\nreponse = Eq(Symbol('y'), L)\n",
+ "remarque": "La limite en +oo vaut -2, donc l'asymptote horizontale est y = -2."
+}

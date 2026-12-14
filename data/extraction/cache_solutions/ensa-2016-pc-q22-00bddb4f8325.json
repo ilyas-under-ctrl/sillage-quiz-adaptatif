@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Nombre d'intervalles.** Entre deux crêtes consécutives, la distance est égale à une longueur d'onde $\\lambda$. Entre la 1re et la 5e crête, il y a $5-1=4$ intervalles.\n\n**Étape 2 – Relation avec la distance mesurée.**\n$$4\\lambda = 6\\ \\mathrm{cm}$$\n\n**Étape 3 – Calcul.**\n$$\\lambda = \\frac{6\\ \\mathrm{cm}}{4} = 1{,}5\\ \\mathrm{cm}$$\n\n**Remarque.** La célérité vaut alors $v=\\lambda f = 1{,}5\\times10^{-2}\\ \\mathrm{m}\\times 5\\ \\mathrm{Hz}=7{,}5\\times10^{-2}\\ \\mathrm{m\\cdot s^{-1}}$. Cette valeur n'est pas demandée ici.\n\n**Pièges à éviter.**\n- Diviser par 5 au lieu de 4 donne $1{,}2\\ \\mathrm{cm}$ (option A) : c'est l'erreur classique qui consiste à compter les crêtes au lieu des intervalles.\n- Les options C et D ne correspondent à aucune lecture cohérente de l'énoncé.\n\n**Réponse : B**",
+ "option": 1,
+ "reponse": "\\lambda = 1{,}5\\ \\mathrm{cm}",
+ "valeur_numerique": 1.5,
+ "confiance": 0.95,
+ "_jetons_sortie": 599
+}

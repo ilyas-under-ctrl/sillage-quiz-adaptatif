@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "confusion convexe/concave : signe de $f''$ lu à l'envers",
+   "categorie": "signe",
+   "retour": "Tu affirmes que la courbe est convexe sur $\\mathbb{R}$, mais $f''(x)=(x+1)e^x$ change de signe en $-1$. Vérifie le signe de $f''$ sur $]-\\infty,-1[$ : une courbe est convexe là où $f''\\geq 0$, et tu peux ainsi vérifier si ce résultat tient sur tout l'intervalle.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "confusion concave/convexe : concavité appliquée à tout $\\mathbb{R}$",
+   "categorie": "signe",
+   "retour": "Une courbe n'est concave que là où $f''\\leq 0$. Ici $f''(x)=(x+1)e^x$ est positive pour $x>-1$, donc la courbe n'est pas concave sur tout $\\mathbb{R}$. Refais l'étude du signe de $x+1$ en tenant compte de $e^x>0$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "confusion minimum/maximum : signe de $f'$ inversé en $0$",
+   "categorie": "signe",
+   "retour": "Étudie le signe de $f'(x)=xe^x$ : il est négatif avant $0$ et positif après. Une fonction qui décroît puis croît admet un minimum local, et non un maximum. Vérifie le sens de variation de $f$ autour de $0$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 673
+}

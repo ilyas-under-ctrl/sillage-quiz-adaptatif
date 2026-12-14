@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Retard de propagation d'une onde mécanique progressive",
+ "astuces": [
+  {
+   "nom": "Retard temporel par distance et vitesse",
+   "description": "Le retard d'un point d'un milieu sur la source est le temps mis par l'onde pour parcourir la distance qui les sépare, soit distance divisée par la vitesse de propagation.",
+   "role": "cle",
+   "etape": "Étape 1 et 2 : expression de τ à partir de x = v·τ"
+  },
+  {
+   "nom": "Analyse dimensionnelle de vérification",
+   "description": "Vérifier qu'une expression littérale donne bien un temps, en contrôlant les unités (mètre divisé par mètre par seconde donne des secondes) pour écarter les formules fausses.",
+   "role": "routine",
+   "etape": "Étape 3 : rejet de τ = v·x et τ = x/λ"
+  },
+  {
+   "nom": "Période à partir de la fréquence",
+   "description": "La période d'une onde périodique est l'inverse de sa fréquence, T = 1/f.",
+   "role": "routine",
+   "etape": "Étape 4 : calcul de T = 0,25 s"
+  },
+  {
+   "nom": "Équation horaire d'une onde progressive",
+   "description": "Un point situé à distance x d'une source reproduit le mouvement de la source décalé de son retard, ce qui se traduit par la substitution t remplacé par t − x/v dans l'élongation de la source.",
+   "role": "routine",
+   "etape": "Étape 4 : écriture de z(t) au point M"
+  }
+ ],
+ "prerequis": [
+  "Ondes mécaniques progressives",
+  "Vitesse de propagation",
+  "Période et fréquence",
+  "Retard temporel d'une onde",
+  "Analyse dimensionnelle",
+  "Fonction cosinus et phase"
+ ],
+ "piege": "Confondre le retard avec un produit v·x ou avec x/λ (sans dimension), au lieu d'utiliser τ = x/v.",
+ "_jetons_sortie": 648
+}

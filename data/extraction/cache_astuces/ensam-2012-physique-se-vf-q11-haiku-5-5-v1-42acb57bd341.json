@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Valeur efficace d'une tension sinusoïdale (vrai ou faux)",
+ "astuces": [
+  {
+   "nom": "Définition de la valeur efficace",
+   "description": "La valeur efficace d'un signal périodique est la racine carrée de la moyenne temporelle de son carré sur une période.",
+   "role": "cle",
+   "etape": "Étape 1 : rappel de la définition intégrale"
+  },
+  {
+   "nom": "Positivité d'une racine carrée",
+   "description": "Une moyenne de carrés étant positive ou nulle, sa racine carrée est toujours positive ou nulle, donc une grandeur définie ainsi ne peut pas être négative.",
+   "role": "cle",
+   "etape": "Étape 2 : justification du signe"
+  },
+  {
+   "nom": "Valeur efficace d'un signal sinusoïdal",
+   "description": "Pour une sinusoïde d'amplitude maximale, la valeur efficace vaut l'amplitude divisée par racine de deux, en valeur absolue.",
+   "role": "routine",
+   "etape": "Étape 3 : calcul dans le cas sinusoïdal"
+  },
+  {
+   "nom": "Distinction valeur instantanée et efficace",
+   "description": "Une grandeur instantanée peut changer de signe au cours du temps alors que sa valeur efficace, qui agrège le signal, reste positive.",
+   "role": "routine",
+   "etape": "Étape 4 : identification du piège conceptuel"
+  }
+ ],
+ "prerequis": [
+  "Régime sinusoïdal",
+  "Valeur moyenne d'un signal périodique",
+  "Valeur efficace",
+  "Puissance dissipée dans un résistor"
+ ],
+ "piege": "Confondre la tension instantanée, qui peut être négative, avec la valeur efficace, qui est toujours positive.",
+ "_jetons_sortie": 594
+}

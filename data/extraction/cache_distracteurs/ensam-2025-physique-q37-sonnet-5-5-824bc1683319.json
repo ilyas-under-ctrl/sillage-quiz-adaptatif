@@ -1,0 +1,29 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Sens de l'effet des frottements inversé : croit qu'ils réduisent la vitesse initiale nécessaire",
+   "categorie": "signe",
+   "retour": "Le travail des frottements est négatif : l'énergie dissipée doit être fournie au départ. Relis le théorème de l'énergie cinétique entre $O$ et la lucarne et regarde le signe de $W(\\vec f)$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Néglige les frottements, comme dans le cas idéal de la première partie",
+   "categorie": "hypothese",
+   "retour": "Ici les frottements sont présents, donc l'énergie mécanique n'est plus conservée. Reprends le bilan énergétique avec $W(\\vec f)\\neq 0$ pour comparer $v_{0r}$ à $v_0$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Pense qu'on ne peut pas conclure sans connaître la force de frottement",
+   "categorie": "raisonnement",
+   "retour": "Pas besoin de la valeur de la force : seul le signe de son travail compte. Le théorème de l'énergie cinétique entre deux points fixés permet de comparer les vitesses initiales.",
+   "plausible": true
+  },
+  "4": {
+   "erreur": "Option « aucune réponse » choisie : ne voit pas que l'une des propositions convient",
+   "categorie": "raisonnement",
+   "retour": "Une des propositions précédentes est vraie. Compare $v_{0r}$ et $v_0$ avec le théorème de l'énergie cinétique, sachant que $W(\\vec f)<0$, avant de conclure.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 577
+}

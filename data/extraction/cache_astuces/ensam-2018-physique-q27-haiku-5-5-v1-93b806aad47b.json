@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Hacheur élévateur, phase de charge de la bobine (rampe linéaire du courant)",
+ "astuces": [
+  {
+   "nom": "Configuration du circuit par interrupteurs",
+   "description": "Déterminer, pour chaque phase de fonctionnement, quels interrupteurs sont ouverts ou fermés afin d'identifier les éléments réellement en circuit.",
+   "role": "cle",
+   "etape": "Étape 1 : K1 fermé et K2 ouvert, la bobine seule est reliée au générateur"
+  },
+  {
+   "nom": "Loi des mailles avec bobine",
+   "description": "Appliquer la loi des mailles en exprimant la tension aux bornes d'une bobine idéale par u = L di/dt.",
+   "role": "routine",
+   "etape": "Étape 2 : E = L0 di_L/dt"
+  },
+  {
+   "nom": "Intégration d'une équation différentielle du premier ordre à second membre constant",
+   "description": "Intégrer une dérivée constante par rapport au temps puis fixer la constante avec la condition initiale pour obtenir une fonction affine.",
+   "role": "routine",
+   "etape": "Étape 3 : i_L(t) = E t / L0 + I_m"
+  },
+  {
+   "nom": "Évaluation à un instant donné",
+   "description": "Substituer l'instant de fin de phase dans l'expression obtenue pour obtenir la valeur atteinte.",
+   "role": "routine",
+   "etape": "Étape 4 : calcul de i_L(alpha T)"
+  }
+ ],
+ "prerequis": [
+  "Loi des mailles",
+  "Tension aux bornes d'une bobine idéale",
+  "Équations différentielles du premier ordre",
+  "Hacheur élévateur (boost)",
+  "Conditions initiales"
+ ],
+ "piege": "Ne pas oublier la condition initiale I_m : le courant ne part pas de zéro, et la pente vaut E/L0 uniquement pendant la phase de fermeture de K1.",
+ "_jetons_sortie": 651
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Signe de $X_n$.** On montre par récurrence que $0<X_n<1$. C'est vrai pour $X_0=u_0\\in\\left]\\frac12,1\\right[$. Si $0<X_n<1$, alors $X_{n+1}>0$, car le numérateur et le dénominateur sont positifs.\n\n**Étape 2 — Relation clé.** On calcule $1-X_{n+1}$ :\n$$1-X_{n+1}=\\frac{1+X_nu_{n+1}-X_n-u_{n+1}}{1+X_nu_{n+1}}=\\frac{(1-X_n)(1-u_{n+1})}{1+X_nu_{n+1}}.$$\nComme $1-X_n>0$ et $1-u_{n+1}>0$, on obtient $1-X_{n+1}>0$, donc $X_{n+1}<1$. La récurrence est achevée.\n\n**Étape 3 — Majoration du rapport.** On a $0<1-u_{n+1}<\\frac12$ et $1+X_nu_{n+1}>1$. Donc :\n$$0<1-X_{n+1}<\\tfrac12\\,(1-X_n).$$\n\n**Étape 4 — Conclusion.** Par récurrence, $0<1-X_n<\\left(\\tfrac12\\right)^n(1-u_0)$. Ce majorant tend vers $0$, donc par encadrement $1-X_n\\to0$ :\n$$\\lim_{n\\to+\\infty}X_n=1.$$\n\n**Remarque.** On peut aussi poser $u_n=\\tanh a_n$ avec $a_n>\\operatorname{argth}\\frac12>0$. Alors $X_n=\\tanh\\left(\\sum_{k=0}^n a_k\\right)$, et la somme tend vers $+\\infty$. La convergence de $(u_n)$ n'est d'ailleurs pas nécessaire.",
+ "option": null,
+ "reponse": "1",
+ "valeur_numerique": 1,
+ "confiance": 0.97,
+ "_jetons_sortie": 957
+}

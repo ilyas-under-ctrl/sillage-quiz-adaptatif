@@ -1,0 +1,46 @@
+{
+ "type_exercice": "Dosage redox par permanganate de potassium (concentration massique d'un oxydant)",
+ "astuces": [
+  {
+   "nom": "Équilibrage des demi-équations redox",
+   "description": "Équilibrer chaque demi-équation en atomes (H et O via H2O et H+) puis en charges (électrons), avant de combiner les couples.",
+   "role": "routine",
+   "etape": "1. Demi-équations"
+  },
+  {
+   "nom": "Égalisation du nombre d'électrons échangés",
+   "description": "Multiplier chaque demi-équation par un coefficient pour que le nombre d'électrons cédés égale celui des électrons captés, puis additionner.",
+   "role": "cle",
+   "etape": "2. Équation du dosage"
+  },
+  {
+   "nom": "Relation stœchiométrique à l'équivalence",
+   "description": "À l'équivalence, les quantités de matière des réactifs sont en proportions stœchiométriques, ce qui relie les concentrations, volumes et coefficients.",
+   "role": "cle",
+   "etape": "3. Relation à l'équivalence"
+  },
+  {
+   "nom": "Passage concentration molaire vers massique",
+   "description": "Multiplier la concentration molaire par la masse molaire de l'espèce dosée pour obtenir une concentration massique en g·L⁻¹.",
+   "role": "routine",
+   "etape": "5. Concentration massique"
+  },
+  {
+   "nom": "Calcul de masse molaire moléculaire",
+   "description": "Additionner les masses molaires atomiques des atomes constituant la molécule en tenant compte de leur nombre.",
+   "role": "routine",
+   "etape": "5. Concentration massique"
+  }
+ ],
+ "prerequis": [
+  "Réactions d'oxydo-réduction",
+  "Couples oxydant-réducteur",
+  "Demi-équations électroniques",
+  "Équivalence d'un dosage",
+  "Stœchiométrie",
+  "Concentration molaire et massique",
+  "Masse molaire"
+ ],
+ "piege": "Oublier le rapport stœchiométrique 5/2 entre H2O2 et MnO4⁻ donne environ 12 g·L⁻¹ au lieu de 30 g·L⁻¹.",
+ "_jetons_sortie": 715
+}

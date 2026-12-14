@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Charge d'un condensateur à courant constant : tension et énergie stockée",
+ "astuces": [
+  {
+   "nom": "Charge à courant constant",
+   "description": "Un générateur de courant constant fournit une charge q = I·t pendant la durée t, le condensateur étant supposé initialement déchargé.",
+   "role": "cle",
+   "etape": "Calcul de la charge q accumulée après 10 s"
+  },
+  {
+   "nom": "Relation charge-tension du condensateur",
+   "description": "La charge d'un condensateur est liée à la tension à ses bornes par q = C·U, ce qui permet de déduire la tension à partir de la charge.",
+   "role": "routine",
+   "etape": "Calcul de U_AB = q/C"
+  },
+  {
+   "nom": "Énergie stockée dans un condensateur",
+   "description": "L'énergie électrostatique emmagasinée dans un condensateur s'exprime par W = ½·C·U², équivalente à q²/(2C).",
+   "role": "routine",
+   "etape": "Calcul de l'énergie W_C"
+  },
+  {
+   "nom": "Vérification par expression équivalente",
+   "description": "Recalculer une grandeur par une autre formule équivalente pour contrôler la cohérence du résultat et des unités.",
+   "role": "routine",
+   "etape": "Contrôle de W_C via q²/(2C)"
+  }
+ ],
+ "prerequis": [
+  "Intensité du courant et charge électrique",
+  "Capacité d'un condensateur",
+  "Tension aux bornes d'un condensateur",
+  "Énergie électrostatique d'un condensateur",
+  "Conversion des unités (mA, mF)"
+ ],
+ "piege": "Oublier de convertir les unités (mA et mF en A et F) ou confondre la tension avec une énergie, ce qui conduit aux mauvaises propositions à 2 V.",
+ "_jetons_sortie": 599
+}

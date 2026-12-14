@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Intensité exprimée en mA au lieu de A, avec un facteur 10 de trop",
+   "categorie": "unite",
+   "retour": "Ton calcul $U_R/R = 10/40$ doit donner une valeur en ampères, et tu es parti sur des milliampères. Refais la division $10/40$ et garde l'unité A.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Conversion en mA fausse : 0,25 A pris pour 0,25 mA",
+   "categorie": "unite",
+   "retour": "Tu as bien calculé $10/40$ mais tu as exprimé ce résultat en mA alors qu'il est en ampères. Vérifie l'unité : volts divisés par ohms donnent des ampères.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Division mal faite : 10/4 calculé au lieu de 10/40",
+   "categorie": "calcul",
+   "retour": "Tu as perdu un zéro dans la division, et le résultat est dix fois trop grand. Vérifie que $R=40\\ \\Omega$ et refais $10/40$ ; un courant de plusieurs ampères est irréaliste ici.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 413
+}

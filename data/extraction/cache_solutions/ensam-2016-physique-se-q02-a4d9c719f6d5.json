@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Composition du système.** Le système comprend le disque, la tige, la masse $m$ et le ressort. La tige et le ressort sont sans masse, donc ils n'ont pas d'énergie cinétique. Le disque et la masse $m$ tournent ensemble autour de l'axe $O$, à la même vitesse angulaire $\\dot\\theta$.\n\n**Étape 2 – Disque en rotation autour d'un axe fixe.**\n$$E_{c,\\text{disque}}=\\frac12 J\\dot\\theta^2=\\frac12\\cdot\\frac12 mr^2\\,\\dot\\theta^2=\\frac14 mr^2\\dot\\theta^2$$\n\n**Étape 3 – Masse $m$, assimilée à un point.** D'après la figure, elle est à la distance $l$ de l'axe $O$. Elle décrit donc un cercle de rayon $l$, et sa vitesse vaut $v=l\\dot\\theta$ :\n$$E_{c,m}=\\frac12 m v^2=\\frac12 m l^2\\dot\\theta^2$$\n\n**Étape 4 – Somme.**\n$$E_c=\\frac12\\left(J+ml^2\\right)\\dot\\theta^2=\\frac12 m\\left(l^2+\\frac{r^2}{2}\\right)\\dot\\theta^2$$\n\n**Remarque.** L'énoncé note $m$ à la fois la masse suspendue et celle qui intervient dans $J$. On a gardé cette convention.",
+ "option": null,
+ "reponse": "E_c=\\frac{1}{2}\\left(J+ml^2\\right)\\dot\\theta^2=\\frac{1}{2}m\\left(l^2+\\frac{r^2}{2}\\right)\\dot\\theta^2",
+ "valeur_numerique": null,
+ "confiance": 0.85,
+ "_jetons_sortie": 912
+}

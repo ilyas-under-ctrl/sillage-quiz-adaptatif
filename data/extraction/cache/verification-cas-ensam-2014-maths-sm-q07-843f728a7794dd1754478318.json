@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = Symbol('x', positive=True)\nt = 1/x\nborne_inf = x**2*(t-1)*t/2\nborne_sup = x**2*(t+1)*t/2\nl1 = limit(borne_inf, x, 0)\nl2 = limit(borne_sup, x, 0)\nreponse = l1 if l1 == l2 else None\n",
+ "remarque": "Encadrement de x^2 n(n+1)/2 avec n=E(1/|x|) entre x^2 (t-1)t/2 et x^2 t(t+1)/2, les deux bornes tendent vers 1/2."
+}

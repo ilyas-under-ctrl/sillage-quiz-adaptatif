@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Établissement du courant dans un circuit RL, détermination de la f.é.m. à partir du régime permanent",
+ "astuces": [
+  {
+   "nom": "Régime permanent par annulation de la dérivée",
+   "description": "En régime permanent la grandeur est constante, sa dérivée s'annule, ce qui simplifie l'équation différentielle en relation algébrique.",
+   "role": "cle",
+   "etape": "Annuler di/dt pour obtenir E = (R+r) I_p"
+  },
+  {
+   "nom": "Lecture de l'asymptote sur une courbe",
+   "description": "La valeur limite d'une courbe de réponse temporelle se lit comme ordonnée de son asymptote horizontale.",
+   "role": "routine",
+   "etape": "Lire I_p ≈ 54 mA sur le graphe"
+  },
+  {
+   "nom": "Résistance totale en série",
+   "description": "Dans un circuit série, la résistance totale est la somme des résistances de chaque composant, y compris la résistance interne de la bobine.",
+   "role": "routine",
+   "etape": "Calculer R + r = 240 Ω"
+  },
+  {
+   "nom": "Vérification par la constante de temps",
+   "description": "La constante de temps τ = L/(R+r) permet de vérifier la cohérence de la courbe : à t = τ, l'intensité vaut environ 63 % de sa valeur finale.",
+   "role": "routine",
+   "etape": "Contrôler que la courbe vaut ≈ 0,63 I_p à t ≈ 0,8 ms"
+  }
+ ],
+ "prerequis": [
+  "Équation différentielle du premier ordre",
+  "Régime permanent d'une bobine",
+  "Loi d'Ohm",
+  "Association de résistances en série",
+  "Constante de temps d'un circuit RL",
+  "Lecture graphique"
+ ],
+ "piege": "Oublier la résistance r de la bobine et calculer E = R·I_p au lieu de E = (R+r)·I_p.",
+ "_jetons_sortie": 641
+}

@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Régime permanent d'un condensateur en courant continu (charge RC)",
+ "astuces": [
+  {
+   "nom": "Relation intensité-tension du condensateur",
+   "description": "Le courant traversant un condensateur est proportionnel à la dérivée temporelle de sa tension : i = C du/dt.",
+   "role": "cle",
+   "etape": "Étape 2 : exprimer l'intensité à partir de la tension aux bornes du condensateur"
+  },
+  {
+   "nom": "Régime permanent par annulation de la dérivée",
+   "description": "En régime continu établi, une grandeur devenue constante a une dérivée nulle, ce qui annule le courant dans les dipôles dérivatifs.",
+   "role": "cle",
+   "etape": "Étape 3 : identifier que u_C est constante donc du/dt = 0 et i = 0"
+  },
+  {
+   "nom": "Condensateur équivalent à un interrupteur ouvert",
+   "description": "En régime continu permanent, un condensateur se comporte comme un interrupteur ouvert et ne laisse plus passer de courant.",
+   "role": "routine",
+   "etape": "Étape 4 : conclure que la branche du condensateur est parcourue par un courant nul"
+  },
+  {
+   "nom": "Réponse transitoire exponentielle de charge",
+   "description": "La tension aux bornes d'un condensateur dans un circuit RC soumis à un échelon évolue selon une loi exponentielle de constante de temps tau = RC.",
+   "role": "routine",
+   "etape": "Étape 1 : rappeler l'expression de u_C(t) lors de la charge"
+  }
+ ],
+ "prerequis": [
+  "Circuit RC et réponse à un échelon",
+  "Constante de temps",
+  "Relation i = C du/dt du condensateur",
+  "Régime permanent continu",
+  "Dérivation d'une fonction exponentielle"
+ ],
+ "piege": "Ne pas confondre « condensateur totalement chargé » et « courant nul » avec un raisonnement sur la tension seule : le courant dépend de la dérivée de la tension, pas de sa valeur.",
+ "_jetons_sortie": 685
+}

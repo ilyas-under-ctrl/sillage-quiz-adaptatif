@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Décharge d'un condensateur dans une résistance (circuit RC)",
+ "astuces": [
+  {
+   "nom": "Loi des mailles et loi d'Ohm",
+   "description": "Écrire la loi des mailles sur le circuit fermé puis exprimer la tension aux bornes de la résistance par la loi d'Ohm, en respectant la convention récepteur.",
+   "role": "routine",
+   "etape": "Étape 2 : u_C2 = u_R2 = R2 i2"
+  },
+  {
+   "nom": "Relation courant-tension du condensateur",
+   "description": "Relier le courant traversant un condensateur à la dérivée de sa tension, en tenant compte de l'orientation du courant choisie.",
+   "role": "routine",
+   "etape": "Étape 3 : i2 = -C2 du/dt"
+  },
+  {
+   "nom": "Équation différentielle du premier ordre",
+   "description": "Combiner les relations pour obtenir une équation différentielle linéaire homogène du premier ordre et identifier la constante de temps.",
+   "role": "cle",
+   "etape": "Étape 4 : du/dt + u/(R2 C2) = 0, τ = R2 C2"
+  },
+  {
+   "nom": "Solution par condition initiale",
+   "description": "Écrire la solution générale exponentielle et fixer la constante d'intégration grâce à la continuité de la tension aux bornes d'un condensateur.",
+   "role": "cle",
+   "etape": "Étape 5 : u(t) = u(t0) exp(-(t-t0)/τ)"
+  }
+ ],
+ "prerequis": [
+  "Loi des mailles",
+  "Loi d'Ohm",
+  "Relation intensité-tension d'un condensateur",
+  "Équation différentielle du premier ordre",
+  "Constante de temps d'un circuit RC",
+  "Continuité de la tension aux bornes d'un condensateur"
+ ],
+ "piege": "Ne pas oublier le signe moins dans i2 = -C2 du/dt, dû à l'orientation de i2 opposée à la charge de l'armature, et ne pas confondre l'instant t0 avec l'origine des temps.",
+ "_jetons_sortie": 693
+}

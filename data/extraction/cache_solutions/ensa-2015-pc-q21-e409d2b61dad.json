@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Loi de décroissance.** L'activité suit $A(t)=A_0\\,e^{-\\lambda t}=A_0\\,2^{-t/T}$, où $T$ est la période (demi-vie).\n\n**Étape 2 – Rapport des activités.** Entre la réception et 8 jours plus tard :\n$$\\frac{A_0}{A}=\\frac{16\\times10^{9}\\ \\mathrm{Bq}}{1\\times10^{9}\\ \\mathrm{Bq}}=16=2^{4}.$$\n\n**Étape 3 – Nombre de périodes.** Comme $\\dfrac{A_0}{A}=2^{\\Delta t/T}$, on obtient $\\dfrac{\\Delta t}{T}=4$. Il s'est donc écoulé 4 périodes pendant $\\Delta t=8$ jours.\n\n**Étape 4 – Période.** $T=\\dfrac{8\\ \\text{jours}}{4}=2\\ \\text{jours}$.\n\n**Pièges à éviter.**\n- Les 2 jours d'expédition n'interviennent pas dans le calcul : seul l'intervalle de 8 jours compte.\n- L'option C confond la durée d'observation avec la période.\n\nRéponse : **B**",
+ "option": 1,
+ "reponse": "T = 2\\ \\text{jours}",
+ "valeur_numerique": 2,
+ "confiance": 0.97,
+ "_jetons_sortie": 559
+}

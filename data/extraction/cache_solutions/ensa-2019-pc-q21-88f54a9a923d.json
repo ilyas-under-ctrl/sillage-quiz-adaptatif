@@ -1,0 +1,8 @@
+{
+ "solution": "**Principe :** deuxième loi de Newton, $\\sum\\vec{F}=m\\vec{a}$ : $\\vec{a}$ a la direction et le sens de $\\sum\\vec{F}$. Dans la base de Frenet, la composante tangentielle de $\\vec{a}$ modifie la valeur de la vitesse, la composante normale courbe la trajectoire.\n\n**Situation N°1 :** l'angle entre $\\vec{a}$ et $\\vec{v}$ est inférieur à $90^\\circ$, donc $a_t=\\frac{dv}{dt}>0$ : la vitesse augmente. Le mouvement n'est pas uniforme : A est fausse.\n\n**Situation N°2 :** $\\sum\\vec{F}\\perp\\vec{v}$ donne une accélération normale $a_n=\\frac{v^2}{R}\\neq0$, donc un rayon de courbure $R$ fini. La trajectoire est courbée et ne peut pas être rectiligne (il faudrait $\\sum\\vec{F}$ colinéaire à $\\vec{v}$ ou nulle). B est correcte.\n\n**Situation N°3 :** $\\sum\\vec{F}$ est verticale vers le bas (poids $m\\vec{g}$).\n- Au sommet, seule la composante verticale de la vitesse s'annule ; $v_x=v_0\\cos\\alpha\\neq0$, donc $\\vec{v}\\neq\\vec{0}$ : C est fausse.\n- $\\vec{a}=\\vec{g}$ est dirigé vers le bas, à la montée comme à la descente : D est fausse (piège : confondre le sens de $\\vec{v}$ et celui de $\\vec{a}$).\n\n**Réponse : B**",
+ "option": 1,
+ "reponse": "B",
+ "valeur_numerique": null,
+ "confiance": 0.9,
+ "_jetons_sortie": 1572
+}

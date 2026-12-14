@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — module.** On a $\\left|\\dfrac{b-2i}{a-2i}\\right| = |e^{i\\pi/3}| = 1$, donc $|b-2i| = |a-2i|$, c'est-à-dire $CB = CA$.\n\n**Étape 2 — argument.** On a $\\arg\\left(\\dfrac{b-2i}{a-2i}\\right) = \\dfrac{\\pi}{3}\\ [2\\pi]$. Donc l'angle orienté $(\\overrightarrow{CA},\\overrightarrow{CB})$ vaut $\\dfrac{\\pi}{3}$.\n\n**Étape 3 — nature du triangle.** Le triangle $ABC$ est isocèle en $C$ et son angle au sommet mesure $\\dfrac{\\pi}{3}$. Il est donc **équilatéral** (direct).\n\n**Étape 4 — centre du cercle circonscrit.** Dans un triangle équilatéral, le centre du cercle circonscrit est confondu avec le centre de gravité. Son affixe vaut $\\dfrac{a+b+2i}{3} = 0$, d'après l'hypothèse $a+b+2i=0$. Donc $\\Omega = O$.\n\n**Étape 5 — rayon.** On a $R = \\Omega C = |2i - 0| = 2$.\n\n**Conclusion :** $ABC$ est équilatéral, son cercle circonscrit a pour centre $\\Omega = O$ et pour rayon $R = 2$.",
+ "option": null,
+ "reponse": "ABC\\text{ équilatéral},\\ \\Omega=O,\\ R=2",
+ "valeur_numerique": 2,
+ "confiance": 0.95,
+ "_jetons_sortie": 745
+}

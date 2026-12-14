@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Indépendance des branches.** Le générateur est idéal (résistance négligeable). Après la fermeture de $K$, chaque branche est donc soumise directement à la tension $E$. La branche $R_1$–$L$ évolue indépendamment de la branche $R_2$–$C$.\n\n**Étape 2 – Équation différentielle.** La loi d'additivité des tensions dans la branche 1 donne :\n$$E = R_1 i_1 + L\\frac{di_1}{dt}$$\n\n**Étape 3 – Condition initiale.** La bobine assure la continuité du courant qui la traverse. Comme $i_1 = 0$ avant la fermeture, on a $i_1(0) = 0$.\n\n**Étape 4 – Résolution.** La solution est de la forme $i_1 = A + B\\,e^{-t/\\tau_1}$.\n- En reportant dans l'équation, on obtient $A = \\dfrac{E}{R_1}$ et $\\tau_1 = \\dfrac{L}{R_1}$.\n- La condition $i_1(0) = 0$ impose $B = -\\dfrac{E}{R_1}$.\n\n**Étape 5 – Résultat.**\n$$i_1(t) = \\frac{E}{R_1}\\left(1 - e^{-\\frac{R_1}{L}t}\\right)$$\nEn régime permanent, $i_1$ tend vers $\\dfrac{E}{R_1}$ : la bobine se comporte alors comme un simple fil.",
+ "option": null,
+ "reponse": "i_1(t)=\\frac{E}{R_1}\\left(1-e^{-\\frac{R_1}{L}t}\\right)",
+ "valeur_numerique": null,
+ "confiance": 0.9,
+ "_jetons_sortie": 699
+}

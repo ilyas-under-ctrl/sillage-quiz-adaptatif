@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Loi d'additivité des tensions.** On néglige la résistance, ce que l'énoncé autorise pour le calcul de la période. On note $u_C$ la tension aux bornes du condensateur et $i=C_2\\dfrac{du_C}{dt}$ l'intensité dans le circuit. La loi des mailles donne :\n$$u_C + L\\frac{di}{dt}=0.$$\n\n**Étape 2 – Équation différentielle.** En remplaçant $i$ par son expression, on obtient $L C_2\\dfrac{d^2u_C}{dt^2}+u_C=0$, soit :\n$$\\frac{d^2u_C}{dt^2}+\\frac{1}{LC_2}u_C=0.$$\n\n**Étape 3 – Solution et pulsation propre.** La solution est de la forme $u_C=U_m\\cos\\left(\\frac{2\\pi}{T_0}t+\\varphi\\right)$. En la reportant dans l'équation, on trouve :\n$$\\left(\\frac{2\\pi}{T_0}\\right)^2=\\frac{1}{LC_2},$$\nd'où $T_0=2\\pi\\sqrt{LC_2}$.\n\n**Étape 4 – Vérification dimensionnelle.** On a $[L]=\\mathrm{V\\cdot s/A}$ et $[C]=\\mathrm{A\\cdot s/V}$. Donc $LC$ s'exprime en $\\mathrm{s^2}$ et $\\sqrt{LC}$ en secondes : c'est bien une durée.\n\n**Écarter les autres options.**\n- B : $\\dfrac{2\\pi}{\\sqrt{LC_2}}$ est en $\\mathrm{s^{-1}}$. C'est la pulsation $\\omega_0$ multipliée par $2\\pi$, pas une période.\n- C : $\\sqrt{L/C_2}$ s'exprime en ohms, ce n'est pas un temps.\n- D : le facteur $2\\pi$ est mal placé.\n\nRéponse : **A**",
+ "option": 0,
+ "reponse": "T_0=2\\pi\\sqrt{LC_2}",
+ "valeur_numerique": null,
+ "confiance": 0.99,
+ "_jetons_sortie": 811
+}

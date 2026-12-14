@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Équivalent du numérateur.** On factorise par $\\sqrt{n}$ :\n$$\\ln(1+\\sqrt n)=\\ln\\left(\\sqrt n\\left(1+\\tfrac{1}{\\sqrt n}\\right)\\right)=\\tfrac12\\ln n+\\ln\\left(1+\\tfrac{1}{\\sqrt n}\\right).$$\n\n**Étape 2 — Équivalent du dénominateur.** On factorise par $n^3$ :\n$$\\ln(1+n^3)=3\\ln n+\\ln\\left(1+\\tfrac{1}{n^3}\\right).$$\n\n**Étape 3 — Division par $\\ln n$.** Pour $n\\ge 2$, $\\ln n>0$, donc\n$$u_n=\\frac{\\tfrac12+\\dfrac{\\ln(1+1/\\sqrt n)}{\\ln n}}{3+\\dfrac{\\ln(1+1/n^3)}{\\ln n}}.$$\n\n**Étape 4 — Passage à la limite.** On a $\\ln(1+1/\\sqrt n)\\to 0$, $\\ln(1+1/n^3)\\to 0$ et $\\ln n\\to+\\infty$. Les deux quotients tendent donc vers $0$, d'où\n$$L=\\frac{1/2}{3}=\\frac16.$$\n\n**Étape 5 — Conclusion.** La bonne réponse est **C**.\n\n**Pièges à éviter :**\n- B ($\\sqrt3$) provient d'une confusion entre les exposants.\n- D ($\\tfrac13$) revient à oublier l'exposant $\\tfrac12$ de $\\sqrt n$.\n- A ($1$) revient à traiter le quotient comme une forme $\\tfrac{\\infty}{\\infty}$ égale à $1$.",
+ "option": 2,
+ "reponse": "L=\\dfrac{1}{6}",
+ "valeur_numerique": 0.16666666666666666,
+ "confiance": 0.98,
+ "_jetons_sortie": 760
+}

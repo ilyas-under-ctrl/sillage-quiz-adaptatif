@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Équilibre d'une masse entre deux ressorts en série verticale",
+ "astuces": [
+  {
+   "nom": "Forces algébriques des ressorts",
+   "description": "Écrire la force de rappel d'un ressort comme k(longueur − longueur à vide) projetée sur l'axe, avec un signe qui traduit la direction vers l'extrémité fixée, valable même en compression.",
+   "role": "routine",
+   "etape": "Bilan des forces sur M à l'équilibre"
+  },
+  {
+   "nom": "Équilibre des forces sur un axe",
+   "description": "Projeter la somme des forces sur l'axe considéré et écrire qu'elle est nulle à l'équilibre.",
+   "role": "routine",
+   "etape": "Condition d'équilibre"
+  },
+  {
+   "nom": "Relation géométrique entre longueurs",
+   "description": "Traduire la distance fixe entre les deux points d'attache en une relation linéaire entre les longueurs des éléments qui les relient.",
+   "role": "cle",
+   "etape": "Condition géométrique r1 + r2 = 2a"
+  },
+  {
+   "nom": "Résolution d'un système linéaire à deux inconnues",
+   "description": "Résoudre un système de deux équations linéaires en additionnant et soustrayant les équations pour isoler chaque inconnue.",
+   "role": "routine",
+   "etape": "Résolution du système pour r1 et r2"
+  },
+  {
+   "nom": "Vérification de cohérence physique",
+   "description": "Contrôler le signe et l'ordre de grandeur du résultat en raisonnant qualitativement sur la répartition de la charge.",
+   "role": "routine",
+   "etape": "Vérification du résultat"
+  }
+ ],
+ "prerequis": [
+  "Poids et équilibre d'un point matériel",
+  "Force de rappel d'un ressort (loi de Hooke)",
+  "Longueur à vide d'un ressort",
+  "Résolution de systèmes linéaires",
+  "Projection de vecteurs sur un axe"
+ ],
+ "piege": "Oublier que le ressort du bas tire M vers le bas lorsqu'il est allongé, et écrire deux forces de même signe, ce qui fausse la condition d'équilibre et donne r1 − r2 = −mg/k.",
+ "_jetons_sortie": 734
+}

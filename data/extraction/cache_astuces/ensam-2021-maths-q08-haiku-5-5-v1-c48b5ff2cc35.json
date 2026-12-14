@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Logique propositionnelle, ou exclusif et implication",
+ "astuces": [
+  {
+   "nom": "Contre-exemple par table de vérité",
+   "description": "Pour montrer qu'une implication R ⇒ S est fausse, chercher une valeur de vérité des variables qui rend R vraie et S fausse.",
+   "role": "cle",
+   "etape": "Test de chacune des propositions A, B, C, D par un cas où l'hypothèse est vraie et la conclusion fausse"
+  },
+  {
+   "nom": "Définition du ou exclusif",
+   "description": "Le ou exclusif de deux assertions est vrai exactement quand leurs valeurs de vérité sont différentes.",
+   "role": "cle",
+   "etape": "Évaluation de P ∇ Q dans les cas considérés"
+  },
+  {
+   "nom": "Négation d'une assertion",
+   "description": "Remplacer une assertion par sa négation inverse sa valeur de vérité, ce qui permet de transformer les cas étudiés.",
+   "role": "routine",
+   "etape": "Évaluation de non(P) et non(Q) dans les propositions C et D"
+  },
+  {
+   "nom": "Implication à hypothèse fausse",
+   "description": "Une implication dont l'hypothèse est fausse est vraie quel que soit le reste.",
+   "role": "routine",
+   "etape": "Conclusion que D est toujours vraie"
+  }
+ ],
+ "prerequis": [
+  "Logique propositionnelle",
+  "Ou exclusif",
+  "Implication",
+  "Négation",
+  "Tables de vérité"
+ ],
+ "piege": "Confondre le ou exclusif ∇ avec le ou inclusif, ce qui fait paraître la proposition A vraie.",
+ "_jetons_sortie": 554
+}

@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Signe moins devant ln 2 en combinant les deux intégrales",
+   "categorie": "signe",
+   "retour": "Tu as calculé $1-\\ln 2$ : vérifie le signe de chaque terme. Les deux intégrales $\\int \\frac{dx}{x\\ln x}$ et $\\int \\frac{dx}{x}$ sont positives sur $[e,e^2]$ et s'additionnent, rien ne se soustrait.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Terme $\\frac{1}{x}$ oublié après décomposition",
+   "categorie": "calcul",
+   "retour": "Tu as bien traité $\\frac{1}{x\\ln x}$ mais tu as oublié le second terme issu de la décomposition. Écris $\\frac{1+\\ln x}{x\\ln x}=\\frac{1}{x\\ln x}+\\frac{1}{x}$ et intègre les deux morceaux.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Terme $\\frac{1}{x\\ln x}$ oublié, seul $\\ln x/(x\\ln x)=1/x$ intégré",
+   "categorie": "calcul",
+   "retour": "Tu n'as intégré que $\\frac{1}{x}$ en simplifiant le $\\ln x$ du numérateur, et tu as laissé de côté le terme $\\frac{1}{x\\ln x}$. Pense à la forme $\\frac{u'}{u}$ avec $u=\\ln x$ pour trouver sa primitive.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 557
+}

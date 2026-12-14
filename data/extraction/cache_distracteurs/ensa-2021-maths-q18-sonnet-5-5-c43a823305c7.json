@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Partie imaginaire prise à la place de la partie réelle",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as donné la partie imaginaire du quotient (au signe près) alors que la question porte sur $Re$. Après avoir écrit $\\frac{z_1}{z_2}=\\frac{a+ib}{7}$, relis bien quelle partie on te demande.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Partie imaginaire prise pour la partie réelle, signe inversé",
+   "categorie": "lecture_enonce",
+   "retour": "$\\frac{2\\sqrt6}{7}$ est (au signe près) le coefficient de $i$ dans le quotient, pas sa partie réelle. Identifie bien le terme sans $i$ dans $\\frac{z_1^2}{|z_1|^2}$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Signe oublié dans $z_1^2=1-6-2i\\sqrt6$",
+   "categorie": "signe",
+   "retour": "Revérifie le calcul de $z_1^2=(-1+i\\sqrt6)^2$ : $i^2=-1$, donc la partie réelle est $1-6$, de signe négatif.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 444
+}

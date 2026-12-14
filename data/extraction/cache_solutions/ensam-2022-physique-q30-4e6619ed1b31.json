@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Loi de décroissance.** Le carbone 12 est stable, donc $N_{C12}$ reste constant après la mort. Le carbone 14 suit la loi de décroissance radioactive :\n$$N_{C14}(t)=N_{C14}(0)\\,e^{-\\lambda t},\\qquad \\lambda=\\frac{\\ln 2}{t_{1/2}}.$$\nLe rapport $r$ décroît donc selon la même loi : $r(t)=r_0\\,e^{-\\lambda t}$.\n\n**Étape 2 – Rapport mesuré.**\n$$\\frac{r}{r_0}=\\frac{0{,}125\\cdot10^{-12}}{10^{-12}}=0{,}125=\\frac{1}{8}=\\left(\\frac{1}{2}\\right)^3.$$\n\n**Étape 3 – Nombre de demi-vies.** On a $e^{-\\lambda t}=\\left(\\frac12\\right)^{t/t_{1/2}}$. L'égalité $\\left(\\frac12\\right)^{t/t_{1/2}}=\\left(\\frac12\\right)^3$ donne $t=3\\,t_{1/2}$.\n\nOn retrouve le même résultat par le calcul direct :\n$$t=\\frac{t_{1/2}}{\\ln 2}\\ln\\frac{r_0}{r}=\\frac{t_{1/2}\\ln 8}{\\ln 2}=3\\,t_{1/2}.$$\n\n**Étape 4 – Application numérique.**\n$$t=3\\times 5600\\ \\text{ans}=16\\,800\\ \\text{ans}.$$",
+ "option": null,
+ "reponse": "16800\\ \\text{ans}",
+ "valeur_numerique": 16800,
+ "confiance": 0.97,
+ "_jetons_sortie": 722
+}

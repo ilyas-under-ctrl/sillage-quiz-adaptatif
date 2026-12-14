@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Reste d'une somme de puissances modulo un nombre premier",
+ "astuces": [
+  {
+   "nom": "Petit théorème de Fermat",
+   "description": "Si p est premier, alors pour tout entier k, k^p est congru à k modulo p, ce qui permet de réduire une puissance à l'exposant p en la puissance de base elle-même.",
+   "role": "cle",
+   "etape": "Remplacer chaque k^17 par k modulo 17 car 17 est premier."
+  },
+  {
+   "nom": "Linéarité de la congruence",
+   "description": "Une congruence modulo n se transmet à une somme terme à terme : si a_k est congru à b_k pour chaque k, alors la somme des a_k est congruente à la somme des b_k.",
+   "role": "routine",
+   "etape": "Passer de la somme des k^17 à la somme des k modulo 17."
+  },
+  {
+   "nom": "Somme des entiers consécutifs",
+   "description": "La somme des n premiers entiers vaut n(n+1)/2, formule à appliquer directement.",
+   "role": "routine",
+   "etape": "Calculer 1+2+...+15 = 120."
+  },
+  {
+   "nom": "Reste par division euclidienne",
+   "description": "Pour trouver le reste d'un entier N modulo m, on effectue la division euclidienne de N par m et on retient le reste compris entre 0 et m-1.",
+   "role": "routine",
+   "etape": "Écrire 120 = 7×17 + 1 pour obtenir le reste 1."
+  }
+ ],
+ "prerequis": [
+  "Arithmétique modulaire",
+  "Congruences",
+  "Nombres premiers",
+  "Petit théorème de Fermat",
+  "Division euclidienne",
+  "Somme des entiers consécutifs"
+ ],
+ "piege": "Oublier que le reste doit être compris entre 0 et 16 (donc non négatif) et s'arrêter à 15 au lieu de 16 dans la somme, ce qui change la valeur du reste.",
+ "_jetons_sortie": 642
+}

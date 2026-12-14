@@ -1,0 +1,8 @@
+{
+ "solution": "**1. Élément d'arc.** On dérive les équations paramétriques :\n$$dx=b(1+\\cos\\theta)\\,d\\theta,\\qquad dy=b\\sin\\theta\\,d\\theta.$$\n\n**2. Carré de l'élément d'arc.** On utilise $ds^2=dx^2+dy^2$ :\n$$ds^2=b^2\\left[(1+\\cos\\theta)^2+\\sin^2\\theta\\right]d\\theta^2=2b^2(1+\\cos\\theta)\\,d\\theta^2.$$\n\n**3. Simplification.** Avec $1+\\cos\\theta=2\\cos^2(\\theta/2)$, on obtient $ds^2=4b^2\\cos^2(\\theta/2)\\,d\\theta^2$.\n\nIl faut prendre la racine avec soin. Le point $O$ correspond à $\\theta=0$, et le support décrit sur la figure va de $x=-\\pi b$ à $x=\\pi b$. Il correspond donc à $\\theta\\in[-\\pi,\\pi]$, et non à $[0,2\\pi]$ comme l'indique l'énoncé. Sur cet intervalle, $\\cos(\\theta/2)\\ge 0$. En orientant l'abscisse curviligne dans le sens des $x$ croissants :\n$$ds=2b\\cos(\\theta/2)\\,d\\theta.$$\n\n**4. Intégration.** On intègre depuis $O$ ($\\theta=0$, $S=0$) :\n$$S=\\int_0^{\\theta}2b\\cos\\frac{\\theta'}{2}\\,d\\theta'=4b\\sin\\frac{\\theta}{2}.$$\n\n**5. Vérification.** Le point haut à droite ($\\theta=\\pi$) correspond à $S=4b$. C'est bien la longueur d'une demi-arche de cycloïde de rayon générateur $b$ (la demi-arche mesure $4b$, l'arche complète $8b$).\n\n**Résultat :** $S=4b\\sin(\\theta/2)$, en m si $b$ est en m.",
+ "option": null,
+ "reponse": "S=4b\\sin\\left(\\frac{\\theta}{2}\\right)",
+ "valeur_numerique": null,
+ "confiance": 0.88,
+ "_jetons_sortie": 1064
+}

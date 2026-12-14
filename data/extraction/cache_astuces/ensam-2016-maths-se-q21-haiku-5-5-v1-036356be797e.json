@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Probabilité sur un couple de tirages indépendants avec remise, condition géométrique sur un point",
+ "astuces": [
+  {
+   "nom": "Tirages indépendants avec remise",
+   "description": "Lorsque le jeton est remis après chaque tirage, les lois des deux tirages se calculent séparément et la probabilité d'un couple est le produit des probabilités marginales.",
+   "role": "routine",
+   "etape": "Détermination des lois de a et de b et de la probabilité de chaque couple"
+  },
+  {
+   "nom": "Traduction d'une condition géométrique en équation",
+   "description": "Remplacer l'appartenance d'un point à une courbe par la vérification de son équation en substituant les coordonnées, puis isoler l'inconnue pour déterminer les valeurs admissibles.",
+   "role": "cle",
+   "etape": "Écriture de b² = 12(1 − a²/16) et recherche des valeurs possibles de b pour chaque a"
+  },
+  {
+   "nom": "Élimination des valeurs impossibles",
+   "description": "Pour chaque valeur possible de la première variable, vérifier si le second membre est positif et correspond à une valeur réelle prise par la seconde variable, ce qui élimine les cas sans solution.",
+   "role": "routine",
+   "etape": "Examen de a = 1 (b² non entier admissible, impossible) et de a = 2, 4"
+  },
+  {
+   "nom": "Probabilité d'une réunion d'événements incompatibles",
+   "description": "Lorsque plusieurs cas favorables sont deux à deux incompatibles, la probabilité totale est la somme des probabilités de chaque cas.",
+   "role": "routine",
+   "etape": "Somme P(a=2)P(b=3) + P(a=4)P(b=0)"
+  },
+  {
+   "nom": "Dénombrement pondéré par les répétitions",
+   "description": "Lorsqu'un univers contient des jetons ou issues identiques, il faut pondérer les issues par leur nombre d'occurrences et ne pas supposer l'équiprobabilité des couples distincts.",
+   "role": "cle",
+   "etape": "Utilisation de P(b=3)=2/6 et P(b=0)=1/6 au lieu de 1/6 pour chaque valeur"
+  }
+ ],
+ "prerequis": [
+  "Probabilités conditionnelles et indépendance",
+  "Loi de probabilité d'une variable discrète",
+  "Équation de l'ellipse",
+  "Événements incompatibles",
+  "Résolution d'équations du second degré simples"
+ ],
+ "piege": "Traiter les 9 couples (a,b) comme équiprobables (ce qui donne 2/9) en oubliant que les jetons 3 et 5 sont répétés dans la boîte B.",
+ "_jetons_sortie": 900
+}

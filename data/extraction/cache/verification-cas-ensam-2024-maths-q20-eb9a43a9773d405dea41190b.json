@@ -1,0 +1,4 @@
+{
+ "programme": "z = ((1 + I*sqrt(3))/(1 - I))**20\nreponse = simplify(expand(z))\nreponse = nsimplify(expand_complex(z))",
+ "remarque": "Calcul direct de z avec SymPy puis mise sous forme algébrique avec expand_complex."
+}

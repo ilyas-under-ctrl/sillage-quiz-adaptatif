@@ -1,0 +1,8 @@
+{
+ "solution": "1. On utilise la formule de duplication $\\sin\\theta=2\\sin\\frac\\theta2\\cos\\frac\\theta2$. On a alors :\n$$z=2\\sin\\frac\\theta2\\cos\\frac\\theta2+2i\\sin^2\\frac\\theta2.$$\n\n2. On met en facteur $2\\sin\\frac\\theta2$ :\n$$z=2\\sin\\frac\\theta2\\left(\\cos\\frac\\theta2+i\\sin\\frac\\theta2\\right)=2\\sin\\frac\\theta2\\,e^{i\\theta/2}.$$\n\n3. Cette écriture est une forme trigonométrique, de module $2\\sin\\frac\\theta2$ et d'argument $\\frac\\theta2$, lorsque $\\sin\\frac\\theta2>0$, par exemple pour $\\theta\\in\\,]0,2\\pi[$. L'énoncé ne précise pas l'intervalle de $\\theta$. Si $\\sin\\frac\\theta2<0$, il faudrait écrire $z=-2\\sin\\frac\\theta2\\,e^{i(\\theta/2+\\pi)}$.\n\n4. On écarte les autres propositions :\n- B donne le conjugué de $z$ (erreur de signe sur la partie imaginaire).\n- C inverse les parties réelle et imaginaire.\n- D oublie le facteur $2$.\n- E remplace $\\sin\\frac\\theta2$ par $\\sin\\theta$.\n\nRéponse : A",
+ "option": 0,
+ "reponse": "z=2\\sin\\frac\\theta2\\left(\\cos\\frac\\theta2+i\\sin\\frac\\theta2\\right)",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 763
+}

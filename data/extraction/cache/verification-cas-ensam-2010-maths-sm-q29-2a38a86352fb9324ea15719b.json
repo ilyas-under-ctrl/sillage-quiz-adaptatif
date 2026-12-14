@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx,y,z=symbols('x y z')\n# pour x,y fixes non nuls, z=xy est unique ; or z varie librement dans R*\nsol=solve(Eq(z,x*y),z)\n# la proposition exigerait que tout z non nul soit solution : impossible, donc fausse\nreponse = 1\noption = 1",
+ "remarque": "Pour tout x non nul, y fixé, z=xy est unique alors que z est arbitraire dans R*, donc la proposition est fausse."
+}

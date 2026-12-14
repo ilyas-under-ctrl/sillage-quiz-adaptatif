@@ -1,0 +1,404 @@
+{
+ "rapprochements": [
+  {
+   "id": "ensa-2022-maths-q01",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 2,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Un produit $\\underbrace{1\\cdots1}_{n}^2$ donne un nombre palindrome montant de $1$ à $n$ puis redescendant, pour $n\\le9$ : $11^2=121$, $111^2=12321$, etc. Donc $111111111^2=12345678987654321$. Autre argument : ce produit dépasse $10^{16}$, il a donc au moins 17 chiffres, et seule la proposition C en a 17.",
+   "notes": "Le corrigé recopie l'énoncé avec $111111111\\times1111111111$ dans la liste des questions, mais avec $111111111\\times111111111$ dans la correction. La réponse retenue est cohérente avec le carré."
+  },
+  {
+   "id": "ensa-2022-maths-q02",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 0,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "On a $546=2\\cdot3\\cdot7\\cdot13$ et $840=2^3\\cdot3\\cdot5\\cdot7$, donc $N=2^4\\cdot3^2\\cdot5\\cdot7^2\\cdot13$. Le nombre de diviseurs vaut $(4+1)(2+1)(1+1)(2+1)(1+1)=180$.",
+   "notes": ""
+  },
+  {
+   "id": "ensa-2022-maths-q03",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 3,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "« $f$ est nulle » s'écrit $\\forall x\\in\\mathbb{R},\\ f(x)=0$. Sa négation est $\\exists x\\in\\mathbb{R},\\ f(x)\\neq0$.",
+   "notes": ""
+  },
+  {
+   "id": "ensa-2022-maths-q04",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 1,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Le domaine de l'équation est $]1,+\\infty[$. L'équation équivaut à $2(x^2-1)=2x-1$, soit $2x^2-2x-1=0$, de discriminant $\\Delta=12$. Ses racines sont $x=\\frac{1\\pm\\sqrt3}{2}$. Seule $\\frac{1+\\sqrt3}{2}$ appartient à $]1,+\\infty[$.",
+   "notes": ""
+  },
+  {
+   "id": "ensa-2022-maths-q05",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 3,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "On a $\\frac{u_{k+1}}{u_k}=\\frac{22-k}{k+1}\\cdot\\frac{21}{20}\\ge1 \\iff 21(22-k)\\ge20(k+1)\\iff k\\le\\frac{442}{41}\\approx10{,}8$. La suite $(u_k)$ croît donc jusqu'à $u_{11}$, puis décroît. Le maximum est atteint pour $k=11$.",
+   "notes": "Le corrigé est incohérent : le bandeau indique « Réponse B », mais la conclusion écrite est « k=11, il faut cocher D ». Son raisonnement, fondé sur la seule symétrie des $C_{22}^k$, oublie le facteur $(21/20)^k$. Le résultat $k=11$ est néanmoins juste, comme le confirme l'étude du rapport $u_{k+1}/u_k$. Le corrigé numérote cette question « Question 1 »."
+  },
+  {
+   "id": "ensa-2022-maths-q06",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Question non résolue par le corrigé (énoncé seulement)."
+  },
+  {
+   "id": "ensa-2022-maths-q07",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Question non résolue par le corrigé."
+  },
+  {
+   "id": "ensa-2022-maths-q08",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Question non résolue par le corrigé. L'énoncé recopié dans le corrigé donne l'option C « $a=-\\frac12$ et $b=\\frac12$ », alors que la transcription porte $a=-\\frac13$. À vérifier sur le sujet."
+  },
+  {
+   "id": "ensa-2022-maths-q09",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Question non résolue par le corrigé. Le calcul donne $f'(x)=-\\dfrac{5x^2+x-24}{3\\sqrt{x-1}\\sqrt[3]{(x+2)^5}\\sqrt{(x+3)^5}}$. L'option D transcrite n'a pas le signe moins. Dans le corrigé, les options B, C et D portent $3x^2+x-24$, et l'option D porte le signe $-$. La transcription est à vérifier."
+  },
+  {
+   "id": "ensa-2022-maths-q10",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Question non résolue par le corrigé. Dans l'énoncé recopié par le corrigé, l'option D est $y=\\frac{1}{2e}x-1$, et non $\\frac1e x-1$."
+  },
+  {
+   "id": "ensa-2022-maths-q11",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Question non résolue par le corrigé. Dans le corrigé, les options C et D sont $\\frac\\pi4-1$ et $\\frac\\pi4+1$."
+  },
+  {
+   "id": "ensa-2022-maths-q12",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Question non résolue par le corrigé."
+  },
+  {
+   "id": "ensa-2022-maths-q13",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Question non résolue par le corrigé."
+  },
+  {
+   "id": "ensa-2022-maths-q14",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Question non résolue par le corrigé."
+  },
+  {
+   "id": "ensa-2022-maths-q15",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Question non résolue par le corrigé."
+  },
+  {
+   "id": "ensa-2022-maths-q16",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Question non résolue par le corrigé. Dans le corrigé, la Q16 est une autre question ($\\int_0^1\\sqrt{1-x^2}\\,dx$) : la version du sujet est peut-être différente."
+  },
+  {
+   "id": "ensa-2022-maths-q17",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Question non résolue par le corrigé."
+  },
+  {
+   "id": "ensa-2022-maths-q18",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Question non résolue par le corrigé. Cette question est la Q20 dans le corrigé (numérotation décalée)."
+  },
+  {
+   "id": "ensa-2022-maths-q19",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Question non résolue par le corrigé. Cette question est la Q18 dans le corrigé."
+  },
+  {
+   "id": "ensa-2022-maths-q20",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Question non résolue par le corrigé. Cette question est la Q19 dans le corrigé."
+  },
+  {
+   "id": "ensa-2022-pc-q21",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement."
+  },
+  {
+   "id": "ensa-2022-pc-q22",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement."
+  },
+  {
+   "id": "ensa-2022-pc-q23",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement."
+  },
+  {
+   "id": "ensa-2022-pc-q24",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement."
+  },
+  {
+   "id": "ensa-2022-pc-q25",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement."
+  },
+  {
+   "id": "ensa-2022-pc-q26",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement."
+  },
+  {
+   "id": "ensa-2022-pc-q27",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement."
+  },
+  {
+   "id": "ensa-2022-pc-q28",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement."
+  },
+  {
+   "id": "ensa-2022-pc-q29",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement."
+  },
+  {
+   "id": "ensa-2022-pc-q30",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement."
+  },
+  {
+   "id": "ensa-2022-pc-q31",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement."
+  },
+  {
+   "id": "ensa-2022-pc-q32",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement."
+  },
+  {
+   "id": "ensa-2022-pc-q33",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement."
+  },
+  {
+   "id": "ensa-2022-pc-q34",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement."
+  },
+  {
+   "id": "ensa-2022-pc-q35",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement."
+  },
+  {
+   "id": "ensa-2022-pc-q36",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement."
+  },
+  {
+   "id": "ensa-2022-pc-q37",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement."
+  },
+  {
+   "id": "ensa-2022-pc-q38",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement."
+  },
+  {
+   "id": "ensa-2022-pc-q39",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement."
+  },
+  {
+   "id": "ensa-2022-pc-q40",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement."
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 (forme exponentielle).** Le module vaut $\\left|\\frac12+i\\frac{\\sqrt3}{2}\\right|=\\sqrt{\\frac14+\\frac34}=1$.\nL'argument $\\theta$ vérifie $\\cos\\theta=\\frac12$ et $\\sin\\theta=\\frac{\\sqrt3}{2}$, d'où $\\theta=\\frac{\\pi}{3}$.\nDonc $\\frac12+i\\frac{\\sqrt3}{2}=e^{i\\pi/3}$.\n\n**Étape 2 (formule de Moivre).** $$\\left(e^{i\\pi/3}\\right)^{2023}=e^{i\\frac{2023\\pi}{3}}.$$\n\n**Étape 3 (réduction modulo $2\\pi$).** On a $2023=6\\times 337+1$. Donc\n$$\\frac{2023\\pi}{3}=337\\times 2\\pi+\\frac{\\pi}{3}.$$\nComme $e^{i\\theta}$ est $2\\pi$-périodique, $e^{i\\frac{2023\\pi}{3}}=e^{i\\pi/3}$.\n\n**Étape 4 (forme algébrique).** $e^{i\\pi/3}=\\frac12+i\\frac{\\sqrt3}{2}$ : le nombre est inchangé.\n\n**Options écartées.** B correspond à $e^{2i\\pi/3}$, C à $e^{i\\pi/6}$ et D à $e^{5i\\pi/6}$. Ces résultats proviennent d'une erreur dans le reste de la division de $2023$ par $6$.\n\n**Réponse : A**",
+ "option": 0,
+ "reponse": "\\frac12+i\\frac{\\sqrt3}{2}",
+ "valeur_numerique": null,
+ "confiance": 0.98,
+ "_jetons_sortie": 740
+}

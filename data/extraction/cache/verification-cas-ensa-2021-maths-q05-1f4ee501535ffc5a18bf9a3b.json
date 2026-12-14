@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\ns = sum(Rational(1,3*2**k) for k in range(10))\nopts = [Rational(511,256), Rational(1023,256), Rational(1023,512), Rational(511,1024)]\noption = None\nfor i in range(4):\n    if opts[i]/3 == s:\n        option = i\nreponse = s",
+ "remarque": "Exposant total = 1023/1536 = (1/3)(1023/512), soit l'option 2."
+}

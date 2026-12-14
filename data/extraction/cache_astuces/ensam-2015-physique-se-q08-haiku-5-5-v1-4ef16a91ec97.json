@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Résistance équivalente d'un réseau en échelle, relation de récurrence",
+ "astuces": [
+  {
+   "nom": "Réduction par association série et parallèle",
+   "description": "Remplacer un bloc de résistances en série par leur somme, puis un bloc en parallèle par la formule du produit sur la somme.",
+   "role": "cle",
+   "etape": "Réduction de la branche (2r + R_{n-1}) en parallèle avec r pour obtenir R_n"
+  },
+  {
+   "nom": "Identification de la structure récurrente",
+   "description": "Repérer qu'un réseau de n cellules se ramène à une cellule suivie d'un réseau de n-1 cellules, vu comme une résistance équivalente unique.",
+   "role": "cle",
+   "etape": "Vue du reste du réseau comme une résistance R_{n-1}"
+  },
+  {
+   "nom": "Addition de résistances en série",
+   "description": "Des résistances traversées par le même courant s'ajoutent directement.",
+   "role": "routine",
+   "etape": "Somme r + r + R_{n-1} sur la branche de droite"
+  },
+  {
+   "nom": "Vérification par cas particulier",
+   "description": "Tester la formule récurrente sur les premiers termes (n = 0, 1, 2) pour éliminer les expressions incohérentes.",
+   "role": "routine",
+   "etape": "Contrôle R_1 = 3r/4 et R_2 = 11r/15"
+  }
+ ],
+ "prerequis": [
+  "Association de résistances en série",
+  "Association de résistances en parallèle",
+  "Relation de récurrence",
+  "Loi d'Ohm"
+ ],
+ "piege": "Oublier qu'il y a deux résistances r (haut et bas) dans chaque cellule, ou inverser les formules série et parallèle.",
+ "_jetons_sortie": 580
+}

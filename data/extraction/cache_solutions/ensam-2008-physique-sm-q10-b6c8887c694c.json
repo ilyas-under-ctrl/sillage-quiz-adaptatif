@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Équation du mouvement.** Pour un pendule de torsion, la relation fondamentale de la dynamique en rotation donne $J\\ddot\\theta + C\\theta = 0$. Le mouvement est donc sinusoïdal : $\\theta(t)=\\theta_m\\cos\\left(\\frac{2\\pi}{T}t+\\varphi\\right)$, de période $T=2\\pi\\sqrt{J/C}$.\n\n**Étape 2 – Vitesse angulaire.** En dérivant, $\\dot\\theta(t)=-\\theta_m\\frac{2\\pi}{T}\\sin\\left(\\frac{2\\pi}{T}t+\\varphi\\right)$. Au passage par la position d'équilibre ($\\theta=0$), le sinus vaut $\\pm1$ : la vitesse angulaire y est maximale, $\\dot\\theta_{max}=\\theta_m\\frac{2\\pi}{T}$.\n\n**Étape 3 – Données.** Avec les surcharges, la période est $T_2=2{,}42\\ \\mathrm{s}$. L'amplitude vaut $\\theta_m=90^\\circ=\\frac{\\pi}{2}\\ \\mathrm{rad}$.\n\n**Étape 4 – Application numérique.**\n$$\\dot\\theta_{max}=\\frac{\\pi}{2}\\cdot\\frac{2\\pi}{T_2}=\\frac{\\pi^2}{T_2}=\\frac{9{,}87}{2{,}42}\\approx 4{,}07\\ \\mathrm{rad/s}$$\n\n**Conclusion.** La réponse est **C**.\n\nPièges à éviter :\n- Utiliser $T_1$ au lieu de $T_2$ donne $\\pi^2/1{,}64\\approx 6{,}0\\ \\mathrm{rad/s}$, qui ne figure pas parmi les options.\n- Laisser l'amplitude en degrés au lieu de radians fausse le résultat.",
+ "option": 2,
+ "reponse": "\\dot\\theta_{max}=\\frac{\\pi^2}{T_2}\\approx 4{,}07\\ \\mathrm{rad/s}",
+ "valeur_numerique": 4.07,
+ "confiance": 0.95,
+ "_jetons_sortie": 896
+}

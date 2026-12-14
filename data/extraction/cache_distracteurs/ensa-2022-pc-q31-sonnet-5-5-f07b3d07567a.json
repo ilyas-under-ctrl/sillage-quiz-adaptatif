@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Dérivation oubliée : second membre laissé à E au lieu de 0",
+   "categorie": "raisonnement",
+   "retour": "Pour passer de l'équation en $u_C$ à celle en $i$, il faut dériver, et $E$ étant constante, sa dérivée est nulle. Le second membre ne peut donc pas rester égal à $E$ : refais la dérivation.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Signe de $RC\\frac{du_R}{dt}$ inversé dans l'équation différentielle",
+   "categorie": "signe",
+   "retour": "Vérifie le signe devant $RC\\frac{du_R}{dt}$ : avec un signe « $-$ », $u_R$ croîtrait exponentiellement, ce qui est impossible. Reprends l'équation de $i$ et multiplie par $R$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Équation en $q$ recopiée avec $u_C$ : second membre $CE$ gardé",
+   "categorie": "unite",
+   "retour": "Vérifie l'homogénéité : $u_C$ est une tension, donc le second membre doit être une tension. $CE$ est une charge, donc il ne convient pas ici ; reviens à la loi des mailles.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 451
+}

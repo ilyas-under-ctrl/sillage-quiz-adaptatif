@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Loi de décroissance radioactive.** Le nombre de noyaux non désintégrés à la date $t$ est $$N(t)=N_0\\,e^{-\\lambda t}.$$\n\n**Étape 2 — Définition de la demi-vie.** $t_{1/2}$ est la durée au bout de laquelle la moitié des noyaux initiaux se sont désintégrés : $N(t_{1/2})=\\dfrac{N_0}{2}$.\n\n**Étape 3 — Calcul.** On remplace dans la loi de décroissance :\n$$N_0\\,e^{-\\lambda t_{1/2}}=\\frac{N_0}{2}\\;\\Rightarrow\\; e^{-\\lambda t_{1/2}}=\\frac12\\;\\Rightarrow\\; -\\lambda t_{1/2}=-\\ln 2.$$\n\n**Étape 4 — Résultat.**\n$$t_{1/2}=\\frac{\\ln 2}{\\lambda}.$$\n\n**Application numérique (complément).**\n$$t_{1/2}=\\frac{0{,}693}{4\\times10^{-9}\\ \\mathrm{s^{-1}}}\\approx 1{,}73\\times10^{8}\\ \\mathrm{s}\\approx 5{,}5\\ \\text{ans}.$$",
+ "option": null,
+ "reponse": "t_{1/2}=\\dfrac{\\ln 2}{\\lambda}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 559
+}

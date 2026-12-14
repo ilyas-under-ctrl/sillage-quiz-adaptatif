@@ -1,0 +1,25 @@
+{
+ "options": {
+  "0": {
+   "fuite": true,
+   "type": "option",
+   "extrait": "il faut $\\dot z(0)<0$ : revois le signe de $\\sin\\varphi$"
+  },
+  "2": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  },
+  "3": {
+   "fuite": true,
+   "type": "option",
+   "extrait": "$3\\pi/2$ équivaut à $-\\pi/2$ à $2\\pi$ près et donne $\\dot z(0)>0$ (descente)"
+  },
+  "4": {
+   "fuite": true,
+   "type": "option",
+   "extrait": "Une des propositions respecte à la fois $z(0)=0$ et $\\dot z(0)<0$"
+  }
+ },
+ "_jetons_sortie": 238
+}

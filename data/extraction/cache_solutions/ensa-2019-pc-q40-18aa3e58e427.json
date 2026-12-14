@@ -1,0 +1,8 @@
+{
+ "solution": "**1. Identifier les pôles.**\nÀ l'extérieur de la pile, le courant circule du pôle $+$ vers le pôle $-$. Il va de la demi-pile à l'or vers la demi-pile au cuivre. L'or est donc le pôle $+$ et le cuivre le pôle $-$.\n\n**2. Écrire les demi-équations.**\n- Au pôle $+$ (cathode), il y a réduction : $Au^{3+}_{(aq)} + 3e^- \\rightarrow Au_{(s)}$.\n- Au pôle $-$ (anode), il y a oxydation : $Cu_{(s)} \\rightarrow Cu^{2+}_{(aq)} + 2e^-$.\n\n**3. Obtenir l'équation bilan.**\nIl faut équilibrer les électrons échangés. Le plus petit commun multiple de 3 et 2 est 6. On multiplie donc la réduction par 2 et l'oxydation par 3 :\n$$2Au^{3+}_{(aq)} + 3Cu_{(s)} \\rightarrow 2Au_{(s)} + 3Cu^{2+}_{(aq)}$$\n\n**4. Exprimer le quotient de réaction.**\nLes solides n'interviennent pas dans le quotient de réaction (leur activité vaut 1). On obtient :\n$$Q_i=\\dfrac{[Cu^{2+}]_i^3}{[Au^{3+}]_i^2}$$\n\n**5. Écarter les autres propositions.**\n- B intervertit les coefficients stœchiométriques, piège classique quand on n'équilibre pas les électrons.\n- C oublie les coefficients.\n- D correspond à la réaction dans le sens inverse.\n\n**Réponse : A**",
+ "option": 0,
+ "reponse": "Q_i=\\dfrac{[Cu^{2+}]_i^3}{[Au^{3+}]_i^2}",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 845
+}

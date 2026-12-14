@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Association de condensateurs en série",
+ "astuces": [
+  {
+   "nom": "Loi des inverses en série",
+   "description": "Pour des condensateurs montés en série, la somme des inverses des capacités donne l'inverse de la capacité équivalente.",
+   "role": "cle",
+   "etape": "Étape 1 : écrire 1/Ceq = somme des 1/Ci."
+  },
+  {
+   "nom": "Simplification pour éléments identiques",
+   "description": "Si n condensateurs ont la même capacité C en série, la capacité équivalente vaut C divisée par n.",
+   "role": "routine",
+   "etape": "Étape 2 : passer de 5/C à Ceq = C/5."
+  },
+  {
+   "nom": "Comparaison par ordre de grandeur",
+   "description": "Comparer une capacité équivalente à une capacité donnée en exploitant la positivité des capacités et le signe de la différence.",
+   "role": "routine",
+   "etape": "Étape 3 : comparer C/5 à C."
+  },
+  {
+   "nom": "Distinction série et dérivation",
+   "description": "En série, les capacités se combinent par inverses (elles diminuent), tandis qu'en dérivation elles s'additionnent (elles augmentent).",
+   "role": "cle",
+   "etape": "Étape 4 : écarter A et D par le raisonnement sur le montage."
+  }
+ ],
+ "prerequis": [
+  "condensateur et capacité",
+  "association de condensateurs en série",
+  "association de condensateurs en dérivation",
+  "comparaison d'inégalités"
+ ],
+ "piege": "Confondre l'association en série des condensateurs avec celle des résistances en série (ou avec la dérivation) et répondre 5C.",
+ "_jetons_sortie": 548
+}

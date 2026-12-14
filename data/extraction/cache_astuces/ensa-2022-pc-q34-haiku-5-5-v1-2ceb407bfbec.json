@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Décroissance radioactive, calcul de la période à partir d'un rapport d'activités",
+ "astuces": [
+  {
+   "nom": "Rapport d'activités en puissance de 2",
+   "description": "Écrire le rapport entre deux activités mesurées à des dates différentes comme une puissance de 2 pour en déduire le nombre de périodes écoulées.",
+   "role": "cle",
+   "etape": "Étape 2 : transformer le rapport a0/a en 2^4"
+  },
+  {
+   "nom": "Nombre de périodes écoulées",
+   "description": "Identifier l'exposant de la puissance de 2 comme le nombre entier de périodes contenues dans la durée écoulée, puis diviser la durée par ce nombre.",
+   "role": "cle",
+   "etape": "Étapes 3 et 4 : 4 périodes en 8 jours, donc T = 2 jours"
+  },
+  {
+   "nom": "Loi de décroissance exponentielle",
+   "description": "Utiliser la forme a(t) = a0 · 2^(-t/T) de la loi de décroissance radioactive, équivalente à a0·e^(-λt) avec λ = ln2/T.",
+   "role": "routine",
+   "etape": "Étape 1 : rappel de la loi de décroissance"
+  },
+  {
+   "nom": "Choix de l'origine des temps",
+   "description": "Fixer la date origine à celle de la mesure de référence pour que les durées entrant dans la loi soient bien celles séparant les deux mesures.",
+   "role": "routine",
+   "etape": "Étape 2 : prise de la réception comme origine"
+  }
+ ],
+ "prerequis": [
+  "Loi de décroissance radioactive",
+  "Période radioactive (demi-vie)",
+  "Puissances de 2 et logarithme",
+  "Activité d'un échantillon (becquerel)"
+ ],
+ "piege": "Confondre la durée d'observation (8 jours) avec la période, ou appliquer la décroissance sur 8 jours à partir d'un rapport de 16 comme si c'était 2^8.",
+ "_jetons_sortie": 666
+}

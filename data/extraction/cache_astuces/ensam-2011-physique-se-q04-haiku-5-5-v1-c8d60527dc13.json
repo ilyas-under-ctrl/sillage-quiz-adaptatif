@@ -1,0 +1,51 @@
+{
+ "type_exercice": "Freinage sur plan horizontal avec frottement sec (mouvement uniformément décéléré)",
+ "astuces": [
+  {
+   "nom": "Bilan des forces et projection",
+   "description": "Appliquer la 2e loi de Newton dans un référentiel galiléen et projeter sur les axes : la composante normale donne la réaction, la composante tangentielle donne l'accélération.",
+   "role": "routine",
+   "etape": "Étape 1 : détermination de N puis de l'accélération a"
+  },
+  {
+   "nom": "Loi de Coulomb du frottement",
+   "description": "Le module de la force de frottement est proportionnel à la réaction normale (|T| = μN) et son sens s'oppose au mouvement relatif.",
+   "role": "cle",
+   "etape": "Étape 1 : passage de T à a = -μg"
+  },
+  {
+   "nom": "Équations horaires à accélération constante",
+   "description": "Pour un mouvement à accélération constante, écrire v(t) et x(t) par intégration successive à partir des conditions initiales.",
+   "role": "routine",
+   "etape": "Étape 2 : écriture de v(t) et x(t)"
+  },
+  {
+   "nom": "Condition d'arrêt",
+   "description": "Un solide s'arrête à l'instant où sa vitesse s'annule ; on en déduit la durée du freinage.",
+   "role": "routine",
+   "etape": "Étape 3 : calcul de t1 par v(t1)=0"
+  },
+  {
+   "nom": "Élimination de paramètre",
+   "description": "Substituer l'instant d'arrêt dans la loi horaire pour éliminer le coefficient inconnu et relier directement les grandeurs données.",
+   "role": "cle",
+   "etape": "Étape 4 : élimination de μg pour obtenir t1 en fonction de v0 et d"
+  },
+  {
+   "nom": "Vitesse moyenne sur un mouvement uniforme",
+   "description": "Pour un mouvement uniformément varié entre deux vitesses, la vitesse moyenne vaut la demi-somme des vitesses extrêmes, ce qui permet un contrôle rapide du résultat.",
+   "role": "routine",
+   "etape": "Étape 5 : interprétation et vérification de t1 = 2d/v0"
+  }
+ ],
+ "prerequis": [
+  "Deuxième loi de Newton",
+  "Référentiel galiléen",
+  "Forces de frottement solide (loi de Coulomb)",
+  "Mouvement rectiligne uniformément varié",
+  "Équations horaires",
+  "Vitesse moyenne"
+ ],
+ "piege": "Oublier que la composante normale N vaut mg (pas de mouvement vertical) ou confondre le signe de T avec celui de la vitesse, ce qui fausse le signe de l'accélération.",
+ "_jetons_sortie": 904
+}

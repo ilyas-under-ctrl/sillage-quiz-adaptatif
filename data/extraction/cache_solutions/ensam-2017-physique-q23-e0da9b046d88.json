@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Loi d'additivité des tensions.** Dans le circuit série, on a :\n$$E = u_{bobine} + u_{R'} = r\\,i + L\\frac{di}{dt} + R' i.$$\n\n**Étape 2 – Expression de $i$ en fonction de $u_{R'}$.** D'après la loi d'Ohm, $u_{R'} = R' i$, donc :\n$$i = \\frac{u_{R'}}{R'} \\quad \\text{et} \\quad \\frac{di}{dt} = \\frac{1}{R'}\\frac{du_{R'}}{dt}.$$\n\n**Étape 3 – Substitution.** En remplaçant dans l'équation de l'étape 1 :\n$$\\frac{R'+r}{R'}\\,u_{R'} + \\frac{L}{R'}\\frac{du_{R'}}{dt} = E.$$\n\n**Étape 4 – Forme canonique.** On multiplie les deux membres par $\\dfrac{R'}{R'+r}$ :\n$$u_{R'} + \\frac{L}{R'+r}\\frac{du_{R'}}{dt} = E\\,\\frac{R'}{R'+r}.$$\n\n**Étape 5 – Vérification.** En régime permanent ($\\frac{du_{R'}}{dt}=0$), on obtient $u_{R'} = \\dfrac{ER'}{R'+r} < E$. C'est cohérent avec la figure 2, où $u_{BM}$ tend vers une valeur un peu inférieure à $u_{AM} = E$.\n\n**Pourquoi écarter les autres propositions :**\n- A : le signe moins devant la dérivée est faux.\n- B : elle oublie la résistance $r$ de la bobine.\n- C : le second membre négatif est une erreur de signe.\n\n**Réponse : D**",
+ "option": 3,
+ "reponse": "u_{R'}+\\dfrac{L}{R'+r}\\dfrac{du_{R'}}{dt}=E\\left(\\dfrac{R'}{R'+r}\\right)",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 774
+}

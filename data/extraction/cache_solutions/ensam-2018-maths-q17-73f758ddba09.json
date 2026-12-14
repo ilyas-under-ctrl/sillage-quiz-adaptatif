@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 (cas $a=0$).** On obtient $1-3\\times2^b=1$, donc $3\\times 2^b=0$ : impossible. Ainsi $a\\ge1$.\n\n**Étape 2 (factorisation).** Par la somme géométrique, $7^a-1=(7-1)\\sum_{k=0}^{a-1}7^k=6\\sum_{k=0}^{a-1}7^k$. L'équation $7^a-1=3\\times 2^b$ devient\n$$2\\sum_{k=0}^{a-1}7^k=2^b .$$\nLa somme vaut au moins $1$, donc $b\\ge1$, et l'on peut simplifier par $2$ :\n$$S=\\sum_{k=0}^{a-1}7^k=2^{b-1}.$$\n\n**Étape 3 (parité de $S$).** $S$ est une somme de $a$ nombres impairs, donc $S\\equiv a \\pmod 2$.\n- Si $b=1$ : $S=1$, donc $a=1$. On obtient le couple $(1,1)$.\n- Si $b\\ge2$ : $S$ est pair, donc $a$ est pair. On écrit $a=2c$ avec $c\\ge1$.\n\n**Étape 4 (cas $a=2c$).** En regroupant les termes deux par deux :\n$$S=(1+7)\\sum_{j=0}^{c-1}49^j=8S'.$$\nOn en déduit $S'=2^{b-4}$. Comme $S'\\ge1$, on a $b\\ge4$.\n- Si $S'=1$ : alors $c=1$, d'où $a=2$ et $b=4$. Vérification : $49-3\\times16=1$. On obtient le couple $(2,4)$.\n- Sinon, $S'$ est pair. C'est une somme de $c$ nombres impairs, donc $c$ est pair. En regroupant de nouveau deux par deux, $S'=(1+49)\\sum_j 49^{2j}$. Alors $50=2\\times 5^2$ divise $S'$, et $5$ divise une puissance de $2$ : contradiction.\n\n**Conclusion.** Les seuls couples solutions sont $(1,1)$ et $(2,4)$.",
+ "option": null,
+ "reponse": "(a,b)\\in\\{(1,1),\\,(2,4)\\}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 1194
+}

@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Produit de cosinus en arc double (identité trigonométrique avec duplication)",
+ "astuces": [
+  {
+   "nom": "Formule de duplication du sinus",
+   "description": "Utiliser sin(2x)=2 sin x cos x pour transformer un produit sin x cos x en sin(2x)/2, afin de faire apparaître un angle double.",
+   "role": "cle",
+   "etape": "Étape 1 : transformer sin(π/5)cos(π/5) en ½ sin(2π/5)."
+  },
+  {
+   "nom": "Itération de la duplication",
+   "description": "Appliquer de nouveau la formule de duplication au résultat pour enchaîner les angles doubles et faire disparaître les cosinus restants.",
+   "role": "cle",
+   "etape": "Étape 2 : appliquer la duplication à sin(2π/5)cos(2π/5) pour obtenir ¼ sin(4π/5)."
+  },
+  {
+   "nom": "Symétrie du sinus par rapport à π/2",
+   "description": "Utiliser sin(π−x)=sin x pour ramener un sinus d'angle supérieur à π/2 à un angle plus simple de l'intervalle [0, π/2].",
+   "role": "routine",
+   "etape": "Étape 3 : remplacer sin(4π/5) par sin(π/5)."
+  },
+  {
+   "nom": "Division par un facteur non nul",
+   "description": "Simplifier une égalité par un facteur en vérifiant d'abord qu'il est non nul, par exemple grâce à l'encadrement de l'angle dans ]0, π[.",
+   "role": "routine",
+   "etape": "Étape 4 : diviser par sin(π/5) après avoir vérifié qu'il est non nul."
+  }
+ ],
+ "prerequis": [
+  "Formules de duplication",
+  "Symétrie et périodicité du sinus",
+  "Signe du sinus sur [0, π]",
+  "Produit de cosinus",
+  "Résolution d'équation simple"
+ ],
+ "piege": "Appliquer la duplication une seule fois et conclure trop vite, ce qui donne a = ½ (option A) au lieu de ¼.",
+ "_jetons_sortie": 698
+}

@@ -1,0 +1,11 @@
+{
+ "options": {
+  "C": {
+   "retour": "Ton calcul de $C=\\dfrac{\\tau}{R}$ comporte une erreur de puissance de dix. Reprends d'abord la valeur de $\\tau$ (à partir de la pente, en secondes), puis refais la division en écrivant chaque puissance de dix."
+  },
+  "D": {
+   "retour": "Tu as mal lu l'ordonnée à l'origine du graphe. Retourne sur l'axe vertical, lis la valeur en $t=0$, puis rappelle-toi à quoi elle correspond dans $\\ln(E-u_C)=\\ln E-\\dfrac{t}{\\tau}$ avant de remonter à $E$."
+  }
+ },
+ "_jetons_sortie": 246
+}

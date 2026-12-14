@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Rendement de 12 % oublié : énergie solaire reçue prise pour énergie électrique",
+   "categorie": "formule",
+   "retour": "Tu as calculé l'énergie solaire totale reçue, $4000\\ \\mathrm{W}\\times 43\\,200\\ \\mathrm{s}=172,8\\ \\mathrm{MJ}$, sans appliquer le taux de conversion. N'oublie pas que seule la fraction $\\eta=0{,}12$ de cette énergie devient électrique : multiplie ton résultat par $\\eta$.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Division par 100 au lieu de multiplier par 0,12 (erreur de puissance de dix)",
+   "categorie": "unite",
+   "retour": "Ton résultat semble être l'énergie reçue divisée par 100, ce qui correspond à une erreur sur le pourcentage. Un taux de $12\\ \\%$ se traduit par le facteur $0{,}12$ ; vérifie aussi que tu n'as pas perdu un facteur $10^{6}$ lors de la conversion kJ/MJ.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Puissance électrique ou énergie confondue avec une unité kJ, facteur 1000 oublié",
+   "categorie": "unite",
+   "retour": "Ta valeur est de l'ordre de $10^{4}$ fois trop petite. Refais la conversion : $480\\ \\mathrm{W}\\times 43\\,200\\ \\mathrm{s}\\approx 2{,}07\\times 10^{7}\\ \\mathrm{J}$, soit une énergie en mégajoules et non en kilojoules. Vérifie aussi la conversion des heures en secondes.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 627
+}

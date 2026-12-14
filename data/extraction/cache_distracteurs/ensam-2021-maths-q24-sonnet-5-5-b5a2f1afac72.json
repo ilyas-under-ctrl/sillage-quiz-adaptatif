@@ -1,0 +1,29 @@
+{
+ "options": {
+  "0": {
+   "erreur": "A calculé seulement une probabilité de queue très extrême",
+   "categorie": "raisonnement",
+   "retour": "Ta valeur est bien trop petite : tu as dû ne garder qu'un ou deux termes extrêmes de la somme. « Au moins égal » demande $X\\ge 15$, donc commence la somme à $k=15$ et n'oublie pas les termes $k=15$ et $16$ qui dominent.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "A oublié les termes k=15 et k=16, somme tronquée",
+   "categorie": "raisonnement",
+   "retour": "Tu as sommé trop peu de termes, ou commencé la somme trop haut. La condition est $X\\ge 15$ : le terme $P(X=15)$ est le plus grand et doit être inclus, puis $P(X=16)$, etc.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "A utilisé un nombre de questions différent (20 au lieu de 30)",
+   "categorie": "lecture_enonce",
+   "retour": "Ta valeur correspond à un autre nombre de questions. Vérifie le nombre $n$ de questions de l'épreuve et le seuil associé : « bonnes $\\ge$ fausses » donne $X\\ge n/2$ avec $X\\sim\\mathcal B(n;0{,}2)$.",
+   "plausible": true
+  },
+  "4": {
+   "erreur": "Option de remplissage, aucune erreur typique n'y mène",
+   "categorie": "autre",
+   "retour": "Refais le calcul pas à pas : loi binomiale de paramètre $p=\\frac15$, condition $X\\ge 15$, puis somme des termes $P(X=k)$ pour $k\\ge 15$. Compare ensuite ton résultat aux valeurs proposées.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 632
+}

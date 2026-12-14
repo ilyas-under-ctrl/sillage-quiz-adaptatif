@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Croit qu'un oscilloscope ne mesure que des tensions, jamais un courant",
+   "categorie": "notion",
+   "retour": "Un oscilloscope mesure bien une tension, mais celle-ci peut donner accès au courant. Quelle loi relie la tension aux bornes d'un résistor au courant qui le traverse ?",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Confond tension aux bornes de C et courant ; oublie $I = C\\,du_C/dt$",
+   "categorie": "formule",
+   "retour": "La voie 2 donne la tension du condensateur, proportionnelle à la charge $q$ et non à $I$. Rappelle-toi que $I = \\dfrac{dq}{dt} = C\\dfrac{du_C}{dt}$ : le courant correspond à la dérivée de cette tension.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Pense que les deux voies sont nécessaires pour déduire le courant",
+   "categorie": "raisonnement",
+   "retour": "Une seule des deux voies suffit pour obtenir $I$ : repère laquelle donne directement la tension aux bornes du résistor. Utiliser la voie 2 n'apporte pas de grandeur proportionnelle à $I$, donc ne l'ajoute pas par réflexe.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 468
+}

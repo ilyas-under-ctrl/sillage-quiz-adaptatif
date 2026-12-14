@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Intégrale par parties avec logarithme et racine carrée",
+ "astuces": [
+  {
+   "nom": "Choix de u et v en intégration par parties",
+   "description": "Poser u égal à la fonction qui se simplifie par dérivation (ici le logarithme) et v' égal au reste, puis primitiver v'.",
+   "role": "cle",
+   "etape": "Étape 1 : choix de u(x)=ln x et v'(x)=1/√x"
+  },
+  {
+   "nom": "Formule d'intégration par parties avec crochets",
+   "description": "Appliquer la formule [uv] minus l'intégrale de u'v entre les bornes, en évaluant le terme entre crochets aux bornes.",
+   "role": "routine",
+   "etape": "Étape 2 : écriture de I = [2√x ln x] − ∫ 2√x/x dx"
+  },
+  {
+   "nom": "Simplification des puissances de x",
+   "description": "Simplifier un quotient de puissances de x en utilisant la règle x^a / x^b = x^(a−b) pour obtenir une primitive usuelle.",
+   "role": "routine",
+   "etape": "Étape 4 : simplification de 2√x/x en 2/√x"
+  },
+  {
+   "nom": "Évaluation de valeurs remarquables",
+   "description": "Utiliser les valeurs exactes de l'exponentielle et du logarithme aux bornes, comme ln(e²)=2 et ln 1=0.",
+   "role": "routine",
+   "etape": "Étape 3 : calcul de √(e²)=e, ln(e²)=2 et ln 1=0"
+  },
+  {
+   "nom": "Annulation des termes en e",
+   "description": "Lorsqu'un calcul par parties produit deux termes opposés, vérifier leur annulation pour obtenir une valeur numérique sans paramètre transcendant.",
+   "role": "cle",
+   "etape": "Étape 5 : 4e − (4e − 4) = 4"
+  }
+ ],
+ "prerequis": [
+  "Intégration par parties",
+  "Primitives usuelles (x^a, 1/√x)",
+  "Logarithme népérien",
+  "Fonction racine carrée",
+  "Exponentielle et ln(e²)",
+  "Calcul d'intégrale définie avec crochets"
+ ],
+ "piege": "Oublier de soustraire l'intégrale restante ou se tromper sur la primitive de 1/√x (qui vaut 2√x, non ln x) rend le résultat faux.",
+ "_jetons_sortie": 799
+}

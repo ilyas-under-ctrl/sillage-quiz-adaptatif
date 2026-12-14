@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Double confondu avec le quart : facteur 2 appliqué deux fois",
+   "categorie": "calcul",
+   "retour": "Tu as appliqué deux fois le facteur 2 : $\\frac{U}{R}=\\frac{2U}{L\\omega}$ ne donne pas un facteur 4. Reprends l'égalité et isole $R$ en une seule étape.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Rapport inversé : courant proportionnel à l'impédance au lieu de l'inverse",
+   "categorie": "raisonnement",
+   "retour": "Tu as inversé la proportionnalité : à tension fixée, le courant est inversement proportionnel à l'impédance. Écris $I_R=\\frac{U}{R}$ et $I_L=\\frac{U}{L\\omega}$ puis impose $I_R=2I_L$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Rapport inversé et facteur 2 appliqué deux fois",
+   "categorie": "raisonnement",
+   "retour": "Tu as inversé le sens du rapport des courants et compté le facteur 2 en trop. Le courant est inversement proportionnel à l'impédance : écris $\\frac{U}{R}=2\\frac{U}{L\\omega}$ et résous proprement.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 467
+}

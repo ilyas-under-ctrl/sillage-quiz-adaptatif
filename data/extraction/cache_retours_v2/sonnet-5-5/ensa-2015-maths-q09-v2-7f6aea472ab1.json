@@ -1,0 +1,11 @@
+{
+ "options": {
+  "B": {
+   "retour": "Ton résultat $2+\\frac5e$ a un signe de trop sur le terme en $\\frac1e$ : reprends l'évaluation de chaque crochet en $1$ et en $e$, en gardant le signe de la primitive. Contrôle ensuite ton résultat avec l'encadrement $0\\le\\frac{\\ln x}{x}\\le\\frac1e$ sur $[1,e]$."
+  },
+  "C": {
+   "retour": "Ton résultat $\\frac5e$ ne contient aucun terme constant, alors que la seconde intégration par parties en produit un. Refais les deux intégrations par parties en évaluant soigneusement chaque crochet entre $1$ et $e$, puis compare avec une majoration de l'intégrande sur $[1,e]$."
+  }
+ },
+ "_jetons_sortie": 284
+}

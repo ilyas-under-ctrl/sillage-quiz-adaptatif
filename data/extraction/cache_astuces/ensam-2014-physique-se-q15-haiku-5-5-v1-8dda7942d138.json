@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Circuit RL série en régime transitoire : détermination de la résistance totale",
+ "astuces": [
+  {
+   "nom": "Circuit série équivalent",
+   "description": "Identifier quels dipôles sont parcourus par le même courant lorsque certaines branches sont ouvertes, afin de les regrouper en un circuit série unique.",
+   "role": "cle",
+   "etape": "Étape 1 : isoler le circuit actif avec K1 et K2 fermés, K3 ouvert"
+  },
+  {
+   "nom": "Loi des mailles",
+   "description": "Écrire que la somme des tensions aux bornes des dipôles d'une maille série est égale à la tension délivrée par le générateur.",
+   "role": "routine",
+   "etape": "Étape 2 : écriture E = u_R1 + u_bobine"
+  },
+  {
+   "nom": "Équation différentielle du premier ordre",
+   "description": "Exprimer les tensions aux bornes de la résistance (Ri) et de la bobine (r i + L di/dt), puis diviser par L pour obtenir la forme canonique di/dt + i/τ = E/L.",
+   "role": "routine",
+   "etape": "Étape 3 : mise en équation et division par L"
+  },
+  {
+   "nom": "Identification de la constante de temps",
+   "description": "Identifier la constante de temps τ = L/R en comparant l'équation obtenue à la forme canonique d'un circuit RL, la résistance R étant la somme des résistances en série.",
+   "role": "cle",
+   "etape": "Étape 3 et 4 : identification de τ et conclusion R = R1 + r"
+  }
+ ],
+ "prerequis": [
+  "Circuit RL série",
+  "Loi des mailles",
+  "Équation différentielle du premier ordre",
+  "Constante de temps d'un circuit RL",
+  "Association de résistances en série",
+  "Tension aux bornes d'une bobine (résistance interne et inductance)"
+ ],
+ "piege": "Oublier la résistance interne r de la bobine et ne retenir que R1 ; ou inclure R2 alors que la branche (K3, R2) est ouverte.",
+ "_jetons_sortie": 682
+}

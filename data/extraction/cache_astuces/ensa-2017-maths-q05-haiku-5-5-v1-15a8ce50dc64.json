@@ -1,0 +1,32 @@
+{
+ "type_exercice": "Limite en +∞ d'un quotient, comparaison des ordres de grandeur",
+ "astuces": [
+  {
+   "nom": "Factorisation par le terme dominant",
+   "description": "Pour lever une forme indéterminée à l'infini, on met en facteur le terme de plus haut degré de chaque somme afin de faire apparaître des quantités tendant vers 1.",
+   "role": "cle",
+   "etape": "Factorisation du numérateur par x² puis du dénominateur par x"
+  },
+  {
+   "nom": "Croissance comparée",
+   "description": "Pour x tendant vers +∞, les puissances de x l'emportent sur le logarithme et les exponentielles décroissantes tendent vers 0 lorsqu'elles sont divisées par x.",
+   "role": "routine",
+   "etape": "Justification que ln(x)/x et e^(-x)/x tendent vers 0"
+  },
+  {
+   "nom": "Lecture de l'ordre de grandeur du quotient",
+   "description": "On détermine le comportement du quotient en identifiant la puissance dominante du numérateur et celle du dénominateur, puis en comparant leurs exposants.",
+   "role": "routine",
+   "etape": "Conclusion : numérateur en x², dénominateur en x, donc quotient en x tendant vers +∞"
+  }
+ ],
+ "prerequis": [
+  "Limites usuelles",
+  "Croissance comparée",
+  "Limite d'un produit et d'un quotient",
+  "Fonction logarithme népérien",
+  "Fonction exponentielle"
+ ],
+ "piege": "Croire que numérateur et dénominateur sont du même ordre et conclure à une limite finie égale à 1, alors que le numérateur est en x² et le dénominateur en x.",
+ "_jetons_sortie": 564
+}

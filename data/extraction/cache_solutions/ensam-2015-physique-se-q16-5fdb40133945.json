@@ -1,0 +1,8 @@
+{
+ "solution": "1) Dans un mouvement circulaire, la vitesse est tangente au cercle, donc perpendiculaire au rayon (la corde). Quand la corde est horizontale, la vitesse $\\vec v_0$ de la bille est donc **verticale** (vers le haut ou vers le bas selon le sens de rotation).\n\n2) Après la rupture, la tension disparaît. En négligeant les frottements, la bille n'est soumise qu'à son poids. La deuxième loi de Newton donne $\\vec a = \\vec g$, qui est verticale.\n\n3) La vitesse initiale $\\vec v_0$ et l'accélération $\\vec g$ sont colinéaires (toutes deux verticales). Il n'existe donc aucune composante horizontale de la vitesse : $v_x = 0$ à tout instant.\n\n4) Le mouvement est rectiligne vertical, uniformément varié : $z(t) = -\\frac{1}{2} g t^2 + v_{0z} t + z_0$. La trajectoire est donc une droite (verticale).\n\nPiège classique : répondre « parabolique » (A). Une parabole n'apparaît que si la vitesse initiale possède une composante horizontale, par exemple si la corde casse en un point où elle n'est pas horizontale.\n\nRéponse : C",
+ "option": 2,
+ "reponse": "\\text{droite (verticale)}",
+ "valeur_numerique": null,
+ "confiance": 0.88,
+ "_jetons_sortie": 577
+}

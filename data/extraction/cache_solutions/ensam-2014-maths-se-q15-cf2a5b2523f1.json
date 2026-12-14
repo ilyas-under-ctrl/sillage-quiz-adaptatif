@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Mise sous forme utile.** Comme $5^x>0$ pour tout réel $x$, on divise les deux membres par $5^x$ :\n$$3^x+4^x=5^x \\iff \\left(\\tfrac{3}{5}\\right)^x+\\left(\\tfrac{4}{5}\\right)^x=1.$$\n\n**Étape 2 — Étude de la fonction.** On pose $f(x)=\\left(\\tfrac35\\right)^x+\\left(\\tfrac45\\right)^x$, définie sur $\\mathbb{R}$. On a $a^x=e^{x\\ln a}$, donc :\n$$f'(x)=\\ln\\!\\left(\\tfrac35\\right)\\left(\\tfrac35\\right)^x+\\ln\\!\\left(\\tfrac45\\right)\\left(\\tfrac45\\right)^x<0,$$\ncar $\\ln a<0$ pour $0<a<1$. La fonction $f$ est donc strictement décroissante sur $\\mathbb{R}$.\n\n**Étape 3 — Unicité de la solution.** $f$ est strictement décroissante, donc injective. L'équation $f(x)=1$ admet au plus une solution.\n\n**Étape 4 — Recherche de la solution.** Pour $x=2$ :\n$$f(2)=\\tfrac{9}{25}+\\tfrac{16}{25}=\\tfrac{25}{25}=1.$$\nC'est le triplet pythagoricien $3^2+4^2=5^2$.\n\n**Conclusion.** L'ensemble des solutions est $S=\\{2\\}$.",
+ "option": null,
+ "reponse": "S=\\{2\\}",
+ "valeur_numerique": 2,
+ "confiance": 0.99,
+ "_jetons_sortie": 643
+}

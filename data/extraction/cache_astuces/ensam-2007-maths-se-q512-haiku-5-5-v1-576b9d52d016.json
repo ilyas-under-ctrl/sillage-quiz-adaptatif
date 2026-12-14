@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Probabilité d'un succès au plus tard au n-ième essai (épreuves indépendantes)",
+ "astuces": [
+  {
+   "nom": "Passage à l'événement contraire",
+   "description": "Pour calculer la probabilité d'un événement « au moins un succès » sur plusieurs épreuves, on calcule la probabilité que toutes échouent puis on soustrait de 1.",
+   "role": "cle",
+   "etape": "Étape 2 : calcul de la probabilité que les deux premiers tirs échouent, puis 1 - 0,8²."
+  },
+  {
+   "nom": "Probabilité d'échecs indépendants",
+   "description": "Pour des épreuves indépendantes, la probabilité que toutes réussissent ou échouent est le produit des probabilités individuelles.",
+   "role": "routine",
+   "etape": "Étape 2 : 0,8 × 0,8 = 0,64."
+  },
+  {
+   "nom": "Somme d'événements incompatibles",
+   "description": "Une probabilité de réunion d'événements deux à deux incompatibles est la somme de leurs probabilités, ce qui permet une vérification directe.",
+   "role": "routine",
+   "etape": "Vérification directe : 0,2 + 0,8 × 0,2 = 0,36."
+  }
+ ],
+ "prerequis": [
+  "Événement contraire",
+  "Indépendance de deux événements",
+  "Probabilité d'une réunion d'événements incompatibles",
+  "Probabilités conditionnelles simples (produit)"
+ ],
+ "piege": "Confondre « crever au plus tard au 2e tir » avec « crever exactement au 2e tir » et répondre 0,16.",
+ "_jetons_sortie": 539
+}

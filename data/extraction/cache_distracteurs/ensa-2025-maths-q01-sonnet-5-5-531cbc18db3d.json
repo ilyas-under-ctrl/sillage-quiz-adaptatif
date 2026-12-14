@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Somme de deux termes égaux à 2^2010 mal comptée : une seule puissance",
+   "categorie": "calcul",
+   "retour": "Tu as bien trouvé que chaque terme vaut $2^{2010}$, mais la somme de deux termes identiques vaut $2\\times 2^{2010}$, pas la moitié. Vérifie l'addition des deux puissances.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Formule trigonométrique inventée, sans appliquer Moivre aux puissances",
+   "categorie": "formule",
+   "retour": "Cette expression est de module au plus 2 : elle ne peut pas être la somme de deux puissances 2010-ièmes de nombres de module 2. Écris chaque nombre sous forme exponentielle, puis applique Moivre avec l'exposant 2010.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Formule trigonométrique inventée, module ignoré (exposant 2010 oublié)",
+   "categorie": "formule",
+   "retour": "Ce résultat est de module au plus 2 : tu n'as pas élevé le module $2$ à la puissance 2010. Utilise $z^n=r^n e^{in\\theta}$ pour chaque terme, puis additionne.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 446
+}

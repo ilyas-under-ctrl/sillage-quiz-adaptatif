@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Cercle tangent à trois droites (deux parallèles et une sécante)",
+ "astuces": [
+  {
+   "nom": "Distance entre deux droites parallèles",
+   "description": "La distance entre deux droites parallèles d'équations ax+by+c=0 et ax+by+c'=0 vaut |c-c'|/√(a²+b²), obtenue en ramenant les deux équations à la même forme normalisée.",
+   "role": "cle",
+   "etape": "Étape 1 : calcul du rayon comme demi-distance... en réalité rayon égal à la distance entre les parallèles divisée par 2 (diamètre)"
+  },
+  {
+   "nom": "Lieu équidistant de deux parallèles",
+   "description": "Les points équidistants de deux droites parallèles forment la droite médiane parallèle à celles-ci, située à mi-distance.",
+   "role": "cle",
+   "etape": "Étape 2 : position du centre sur la droite médiane y=2x+4"
+  },
+  {
+   "nom": "Distance point-droite pour tangence",
+   "description": "Un cercle est tangent à une droite lorsque la distance de son centre à cette droite égale son rayon ; on résout l'équation en paramétrant le centre.",
+   "role": "routine",
+   "etape": "Étape 3 : imposer d(Ω,D3)=R et résoudre la valeur absolue"
+  },
+  {
+   "nom": "Résolution d'équation en valeur absolue",
+   "description": "Une équation |f(a)|=k se scinde en deux cas f(a)=k et f(a)=-k, chacun donnant une solution possible.",
+   "role": "routine",
+   "etape": "Étape 3 : résolution de |5a+8|=3"
+  },
+  {
+   "nom": "Vérification des tangences",
+   "description": "Contrôler que le centre trouvé est bien à la distance voulue de chacune des trois droites.",
+   "role": "routine",
+   "etape": "Étape 5 : vérification pour Ω1"
+  }
+ ],
+ "prerequis": [
+  "Équation de droite et forme normale ax+by+c=0",
+  "Distance d'un point à une droite",
+  "Droites parallèles et droite médiane",
+  "Équation cartésienne d'un cercle",
+  "Valeur absolue"
+ ],
+ "piege": "Oublier que la troisième droite donne deux solutions (un cercle de chaque côté) et ne retenir qu'un seul centre, alors que le rayon doit être la moitié de la distance entre les parallèles, non la distance entière.",
+ "_jetons_sortie": 812
+}

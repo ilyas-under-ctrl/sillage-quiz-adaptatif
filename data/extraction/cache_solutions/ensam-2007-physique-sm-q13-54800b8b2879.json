@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Définition du dispositif.** Les bobines de Helmholtz sont deux bobines plates identiques : même rayon $R_b$ et même nombre de spires $N$. Elles sont coaxiales et parcourues par le même courant $I$ dans le même sens.\n\n**Étape 2 — Champ d'une spire sur l'axe.** Pour une spire de rayon $R_b$, le champ sur l'axe vaut :\n$$B(z)=\\frac{\\mu_0 I R_b^2}{2\\,(R_b^2+z^2)^{3/2}}$$\n\n**Étape 3 — Condition d'uniformité.** On place deux spires identiques à une distance $d$ l'une de l'autre, avec des courants de même sens. Les champs s'ajoutent. Le champ total, symétrique, vérifie toujours $\\dfrac{dB}{dz}=0$ au point milieu. On cherche en plus à annuler la dérivée seconde $\\dfrac{d^2B}{dz^2}$ en ce point, pour que le champ soit le plus plat possible. Cette dérivée seconde s'annule lorsque $z=d/2$ satisfait $4z^2=R_b^2$. On obtient donc :\n$$d=R_b$$\nLe champ est alors quasi uniforme dans la région centrale.\n\n**Étape 4 — Examen des propositions.**\n- A est fausse : les deux bobines ont le même rayon.\n- B est fausse : une distance égale au diamètre ($d=2R_b$) est le piège classique de confusion rayon/diamètre.\n- C est fausse : avec des courants de sens contraires, les champs se retranchent et s'annulent au centre (montage anti-Helmholtz, qui crée un gradient de champ et non un champ uniforme).\n- D est juste : la distance entre les bobines est égale à leur rayon.\n\n**Réponse : D**",
+ "option": 3,
+ "reponse": "d = R_{\\text{bobine}}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 726
+}

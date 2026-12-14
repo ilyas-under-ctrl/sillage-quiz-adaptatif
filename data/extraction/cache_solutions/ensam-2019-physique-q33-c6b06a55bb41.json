@@ -1,0 +1,8 @@
+{
+ "solution": "**1. Circuit étudié.** Avec $K_1$ ouvert, la branche du générateur et des deux résistances $R$ en parallèle est coupée. Avec $K_2$ et $K_3$ fermés, il reste une seule maille série. Elle comprend les deux condensateurs en parallèle, la bobine $(L,r)$ et le conducteur ohmique $R$.\n\n**2. Capacité équivalente.** Des condensateurs en parallèle ont des capacités qui s'ajoutent : $C_{eq}=C+C=2C$.\n\n**3. Loi d'additivité des tensions.** En notant $q$ la charge du condensateur équivalent et $i=\\dfrac{dq}{dt}$ :\n$$L\\frac{di}{dt}+(R+r)\\,i+\\frac{q}{2C}=0$$\n\n**4. Équation en $i$.** On dérive par rapport au temps, puis on divise par $L$ :\n$$\\frac{d^2i}{dt^2}+\\frac{R+r}{L}\\frac{di}{dt}+\\frac{1}{2LC}\\,i=0$$\n\n**5. Équation en $U_R$.** Comme $U_R=R\\,i$ avec $R$ constante, il suffit de multiplier par $R$ :\n$$\\frac{d^2U_R}{dt^2}+\\frac{R+r}{L}\\frac{dU_R}{dt}+\\frac{1}{2LC}\\,U_R=0$$\n\n**6. Identification.** En comparant avec l'équation donnée :\n- $2\\lambda=\\dfrac{R+r}{L}$, donc $\\lambda=\\dfrac{R+r}{2L}$ ;\n- $\\dfrac{4\\pi^2}{T_0^2}=\\dfrac{1}{2LC}$, donc $T_0=2\\pi\\sqrt{2LC}$.\n\n**Piège classique :** écrire $2\\pi\\sqrt{LC}$ en oubliant que la capacité équivalente vaut $2C$.",
+ "option": null,
+ "reponse": "T_0 = 2\\pi\\sqrt{2LC}",
+ "valeur_numerique": null,
+ "confiance": 0.88,
+ "_jetons_sortie": 1127
+}

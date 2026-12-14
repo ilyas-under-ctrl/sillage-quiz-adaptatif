@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Ajout de 1 au nombre de diviseurs (confusion avec le diviseur 1)",
+   "categorie": "notion",
+   "retour": "Le produit $(a_1+1)\\cdots(a_k+1)$ compte déjà le diviseur $1$ ; ajouter $1$ en plus n'a aucun sens. Refais le calcul du produit des $(a_i+1)$ sans rien ajouter.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Ajout de 2 au résultat (diviseurs 1 et n comptés en plus)",
+   "categorie": "notion",
+   "retour": "Les diviseurs $1$ et $n$ sont déjà comptés dans la formule $(a_1+1)\\cdots(a_k+1)$. Ne les ajoute pas une seconde fois ; vérifie ton produit.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Ajout de 3 au résultat, sans erreur typique identifiable",
+   "categorie": "autre",
+   "retour": "Cette valeur ne découle d'aucune méthode usuelle. Refais pas à pas la décomposition en facteurs premiers, additionne les exposants, puis applique la formule des diviseurs.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 433
+}

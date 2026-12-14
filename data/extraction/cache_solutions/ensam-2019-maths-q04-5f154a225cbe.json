@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Dérivée de la fonction à intégrer.** Posons $f(x)=\\ln\\left(x+\\sqrt{2+x^2}\\right)$. Par la dérivée de $\\ln u$ :\n$$f'(x)=\\frac{1+\\frac{x}{\\sqrt{2+x^2}}}{x+\\sqrt{2+x^2}}=\\frac{\\frac{\\sqrt{2+x^2}+x}{\\sqrt{2+x^2}}}{x+\\sqrt{2+x^2}}=\\frac{1}{\\sqrt{2+x^2}}.$$\n\n**Étape 2 – Intégration par parties.** On pose $u=f(x)$, donc $u'=\\dfrac{1}{\\sqrt{2+x^2}}$, et $v'=1$, donc $v=x$. Les fonctions $u$ et $v$ sont de classe $C^1$ sur $[0,1]$, d'où :\n$$I=\\Big[x\\ln\\left(x+\\sqrt{2+x^2}\\right)\\Big]_0^1-\\int_0^1\\frac{x}{\\sqrt{2+x^2}}\\,dx.$$\n\n**Étape 3 – Terme entre crochets.** Il vaut $1\\cdot\\ln(1+\\sqrt3)-0=\\ln(1+\\sqrt3)$.\n\n**Étape 4 – Intégrale restante.** Une primitive de $\\dfrac{x}{\\sqrt{2+x^2}}$ est $\\sqrt{2+x^2}$ (forme $\\dfrac{w'}{2\\sqrt w}$ avec $w=2+x^2$). Donc :\n$$\\int_0^1\\frac{x}{\\sqrt{2+x^2}}\\,dx=\\Big[\\sqrt{2+x^2}\\Big]_0^1=\\sqrt3-\\sqrt2.$$\n\n**Étape 5 – Conclusion.**\n$$I=\\ln(1+\\sqrt3)-\\sqrt3+\\sqrt2\\approx 0{,}687.$$",
+ "option": null,
+ "reponse": "\\ln(1+\\sqrt{3})+\\sqrt{2}-\\sqrt{3}",
+ "valeur_numerique": 0.6872,
+ "confiance": 0.97,
+ "_jetons_sortie": 1032
+}

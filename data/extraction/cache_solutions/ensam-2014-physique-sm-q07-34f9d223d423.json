@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Relation force / énergie potentielle.** La force gravitationnelle est conservative et dérive d'une énergie potentielle : $\\vec F = -\\overrightarrow{\\text{grad}}\\,E_p$. Comme la force est radiale et ne dépend que de $r$, on a $E_p = E_p(r)$ et\n$$F_r = -\\frac{dE_p}{dr} = -\\frac{GMm}{r^2}.$$\n\n**Étape 2 – Intégration.** On en déduit\n$$\\frac{dE_p}{dr} = \\frac{GMm}{r^2},$$\nd'où, en intégrant par rapport à $r$ :\n$$E_p(r) = -\\frac{GMm}{r} + C.$$\n\n**Étape 3 – Constante d'intégration.** La convention $E_p(\\infty) = 0$ donne $C = 0$.\n\n**Étape 4 – Résultat.**\n$$E_p(r) = -\\frac{GMm}{r}.$$\n\n**Étape 5 – Vérification par le travail.** On peut retrouver ce résultat avec le travail de la force entre $r$ et l'infini :\n$$W = \\int_r^{\\infty} -\\frac{GMm}{r'^2}\\,dr' = -\\frac{GMm}{r}.$$\nOr $W = E_p(r) - E_p(\\infty) = E_p(r)$, ce qui confirme le résultat.\n\n**Remarque.** $E_p < 0$ traduit le caractère attractif de la gravitation : le vaisseau est lié à l'astre.",
+ "option": null,
+ "reponse": "E_p(r) = -\\dfrac{GMm}{r}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 635
+}

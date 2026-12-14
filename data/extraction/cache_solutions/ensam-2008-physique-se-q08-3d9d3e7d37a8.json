@@ -1,0 +1,8 @@
+{
+ "solution": "**1. Système et forces.** On étudie la bille dans le référentiel terrestre, supposé galiléen. Elle subit son poids $\\vec P$ et la réaction $\\vec R$ du support. Comme il n'y a pas de frottements, $\\vec R$ est perpendiculaire à la trajectoire : elle ne travaille pas. Seul le poids travaille, donc l'énergie mécanique se conserve.\n\n**2. Conservation de l'énergie mécanique.** On prend l'origine de l'énergie potentielle de pesanteur au niveau de $O$. Au départ, la bille est à la hauteur $h$ et sans vitesse ; en $O$, elle est à l'altitude nulle avec la vitesse $v_O$ :\n$$mgh = \\frac{1}{2}mv_O^2 \\quad\\Rightarrow\\quad v_O = \\sqrt{2gh}$$\n\n**3. Application avec $h = 2D$.**\n$$v_O = \\sqrt{2g\\cdot 2D} = \\sqrt{4gD} = 2\\sqrt{gD}$$\nC'est la proposition B.\n\n**4. Pièges à éviter.**\n- La proposition A, $\\sqrt{2gD}$, correspond à $h = D$ : on a oublié que $h = 2D$.\n- La proposition D, $\\sqrt{gD}$, est la vitesse minimale nécessaire au sommet $A$ de la boucle, et non la vitesse en $O$.\n\n**Réponse : B**",
+ "option": 1,
+ "reponse": "v_O = 2\\sqrt{gD}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 647
+}

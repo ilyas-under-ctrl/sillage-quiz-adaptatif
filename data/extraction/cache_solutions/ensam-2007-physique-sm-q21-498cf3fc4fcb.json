@@ -1,0 +1,8 @@
+{
+ "solution": "1) Dans un circuit $RLC$ série en régime sinusoïdal, l'énergie électrique n'est convertie en chaleur que par effet Joule, dans les éléments résistifs. La puissance moyenne dissipée vaut $P = R_{\\text{élément}} I_{\\text{eff}}^2$, où $I_{\\text{eff}}$ est le même courant efficace dans tous les dipôles (montage série).\n\n2) Condensateur idéal : sur une période, il stocke puis restitue intégralement l'énergie $\\frac{1}{2}Cu^2$. Sa puissance moyenne est nulle, donc il ne chauffe pas.\n\n3) Bobine : sa résistance $r$ est négligeable, donc $P_{bobine} = r I_{\\text{eff}}^2 \\approx 0$. L'énergie magnétique $\\frac{1}{2}Li^2$ est elle aussi stockée puis restituée.\n\n4) Résistance : elle reçoit la puissance moyenne $P = R I_{\\text{eff}}^2 = \\dfrac{V^2}{R} > 0$. C'est le seul composant où l'énergie est dissipée en chaleur, donc le seul dont la température s'élève.\n\nConclusion : la résistance est le composant le plus chaud, ce qui correspond à la réponse C.\n\nLes propositions A et B sont fausses, car $L$ et $C$ échangent de l'énergie avec le circuit sans en dissiper. La proposition D est fausse, car la résistance dissipe bien $RI_{\\text{eff}}^2$.",
+ "option": 2,
+ "reponse": "\\text{la résistance } R",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 656
+}

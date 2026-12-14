@@ -1,0 +1,4 @@
+{
+ "programme": "x = Symbol('x', negative=True)\nres = simplify(sqrt(x**2) + x)\n# vraie si sqrt(x^2) = -x pour tout x<0\noption = 0 if res == 0 else 1\nreponse = option",
+ "remarque": "Pour x<0, sqrt(x^2)=|x|=-x, donc la proposition est vraie (la quantification « pour tout x réel, x<0 » est une hypothèse, l'implication reste vraie)."
+}

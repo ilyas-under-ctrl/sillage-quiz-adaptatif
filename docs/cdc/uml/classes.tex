@@ -1,0 +1,56 @@
+% Diagramme de classes : modèle de données
+\begin{tikzpicture}[
+  cls/.style={draw, rectangle split, rectangle split parts=2, text width=3.6cm,
+              align=left, font=\footnotesize, fill=white, inner sep=3pt},
+  rel/.style={draw, thin},
+  comp/.style={draw, thin, {Diamond[fill=black, length=3mm, width=2mm]}-},
+  m/.style={font=\scriptsize, inner sep=1pt}
+]
+  \node[cls] (concours) at (0,0) {\hfil\textbf{Concours}\hfil
+    \nodepart{second} id\\ nom\\ année\\ description};
+  \node[cls] (matiere) at (4.6,0) {\hfil\textbf{Matière}\hfil
+    \nodepart{second} id\\ nom};
+  \node[cls] (chapitre) at (9.2,0) {\hfil\textbf{Chapitre}\hfil
+    \nodepart{second} id\\ nom};
+  \node[cls] (profil) at (4.6,-4.6) {\hfil\textbf{ProfilNiveau}\hfil
+    \nodepart{second} $\hat\theta$\\ SE\\ date};
+  \node[cls] (user) at (0,-4.6) {\hfil\textbf{Utilisateur}\hfil
+    \nodepart{second} id\\ nom\\ e-mail\\ mot\_de\_passe\_hash\\ rôle\\ date\_inscription};
+  \node[cls] (question) at (9.2,-5.2) {\hfil\textbf{Question}\hfil
+    \nodepart{second} id\\ énoncé (LaTeX)\\ type, nb\_options\\ réponse\_correcte\\ explication\\
+      origine (annale / variante)\\ source\_annale, année\\ $a$, $b$, $c$\\ confiance\\
+      statut\_validation\\ forme (A / B / aucune)};
+  \node[cls] (option) at (13.8,-5.2) {\hfil\textbf{Option}\hfil
+    \nodepart{second} id\\ texte\\ est\_correcte};
+  \node[cls] (session) at (0,-10.2) {\hfil\textbf{SessionQuiz}\hfil
+    \nodepart{second} id\\ mode (diagnostic, adaptatif, entraînement, aléatoire, staircase)\\
+      forme\\ début, fin\\ score\\ $\hat\theta$ final};
+  \node[cls] (reponse) at (4.6,-10.2) {\hfil\textbf{Réponse}\hfil
+    \nodepart{second} id\\ réponse\_donnée (vide si « je ne sais pas »)\\ correcte\\ temps\_réponse};
+  \node[cls] (decision) at (4.6,-14.4) {\hfil\textbf{DécisionModèle}\hfil
+    \nodepart{second} id\\ $\hat\theta$, SE\\ confiance\\ date};
+  \node[cls] (correction) at (13.8,-10.6) {\hfil\textbf{CorrectionValidation}\hfil
+    \nodepart{second} id\\ champ\\ valeur\_proposée\\ valeur\_corrigée\\ confiance\\ date};
+
+  % Hiérarchie des contenus
+  \draw[rel] (concours) -- node[m, above, pos=0.22] {1} node[m, above, pos=0.78] {1..*} (matiere);
+  \draw[rel] (matiere) -- node[m, above, pos=0.22] {1} node[m, above, pos=0.78] {1..*} (chapitre);
+  \draw[rel] (chapitre) -- node[m, right, pos=0.12] {1} node[m, right, pos=0.88] {0..*} (question);
+  \draw[comp] (question) -- node[m, above, pos=0.22] {1} node[m, above, pos=0.78] {2..*} (option);
+
+  % Utilisateur et sessions
+  \draw[rel] (user) -- node[m, right, pos=0.12] {1} node[m, right, pos=0.88] {0..*} (session);
+  \draw[comp] (session) -- node[m, above, pos=0.22] {1} node[m, above, pos=0.78] {0..*} (reponse);
+  \draw[rel] (reponse) -- node[m, above, pos=0.22, sloped] {0..*} node[m, above, pos=0.78, sloped] {1} (question);
+  \draw[rel] (session.south) |- node[m, above, pos=0.6] {1} node[m, above, pos=0.93] {0..*} (decision.west);
+  \draw[rel] (decision.east) -| node[m, above, pos=0.1] {0..*} node[m, right, pos=0.95] {1} (question.south);
+
+  % Profil de niveau
+  \draw[rel] (user) -- node[m, above, pos=0.22] {1} node[m, above, pos=0.78] {0..*} (profil);
+  \draw[rel] (profil) -- node[m, above, pos=0.22, sloped] {0..*} node[m, above, pos=0.78, sloped] {1} (chapitre);
+
+  % Registre d'erreurs
+  \draw[rel] (correction) -- node[m, above, pos=0.22, sloped] {0..*} node[m, above, pos=0.78, sloped] {1} (question);
+  \draw[rel] (correction.south) -- ++(0,-5.4) -| node[m, above, pos=0.03] {0..*}
+     node[m, left, pos=0.97] {1 validateur} ($(user.west)+(-0.6,0)$) -- (user.west);
+\end{tikzpicture}

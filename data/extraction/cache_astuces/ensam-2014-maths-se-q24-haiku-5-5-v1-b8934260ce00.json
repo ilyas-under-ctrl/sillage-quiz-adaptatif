@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Équation trigonométrique à tangentes multiples, nombre de solutions sur un intervalle",
+ "astuces": [
+  {
+   "nom": "Valeurs interdites des tangentes",
+   "description": "Repérer les valeurs qui annulent le cosinus d'un des arguments pour exclure les pôles du domaine de définition.",
+   "role": "routine",
+   "etape": "Étape 1 : recensement des valeurs interdites dans l'intervalle"
+  },
+  {
+   "nom": "Monotonie par somme de fonctions croissantes",
+   "description": "Une somme de fonctions strictement croissantes sur un intervalle est strictement croissante, ce qui garantit au plus une racine par intervalle de continuité.",
+   "role": "cle",
+   "etape": "Étape 2 : justification de la stricte croissance de f"
+  },
+  {
+   "nom": "Comptage par théorème des valeurs intermédiaires",
+   "description": "Étudier les limites aux bornes de chaque intervalle de continuité, puis appliquer le théorème des valeurs intermédiaires pour conclure à l'existence et à l'unicité d'une racine.",
+   "role": "cle",
+   "etape": "Étape 4 : limites aux bornes des intervalles intérieurs"
+  },
+  {
+   "nom": "Évaluation aux bornes de l'intervalle",
+   "description": "Calculer la valeur de la fonction à une extrémité de l'intervalle, en réduisant les angles par périodicité, pour déterminer le signe et donc l'existence de racines.",
+   "role": "routine",
+   "etape": "Étape 5 : calcul de f(2π/3) et conclusion sur le dernier intervalle"
+  }
+ ],
+ "prerequis": [
+  "Fonction tangente et périodicité",
+  "Monotonie des fonctions",
+  "Théorème des valeurs intermédiaires",
+  "Limites et pôles de la fonction tangente",
+  "Valeurs remarquables des angles"
+ ],
+ "piege": "Oublier que x=0 est solution ou compter une racine sur le dernier intervalle où f reste négative, ce qui donne une mauvaise réponse.",
+ "_jetons_sortie": 693
+}

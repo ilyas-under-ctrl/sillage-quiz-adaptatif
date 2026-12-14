@@ -1,0 +1,29 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Équivalence jugée fausse, réciproque de la composition mal comprise",
+   "categorie": "raisonnement",
+   "retour": "Tu as cru que la réciproque échoue. Écris $f(y)=f(\\sin(\\arcsin y))$ : comme $\\arcsin y\\to0$ avec $\\arcsin y\\neq0$, on revient bien à l'hypothèse. Vérifie les conditions de composition des limites.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Croire que f(x)+f(2x)→0 force l'existence d'une limite",
+   "categorie": "raisonnement",
+   "retour": "Tu as conclu un peu vite que $f(x)+f(2x)\\to0$ impose une limite. Cherche une fonction vérifiant $f(2x)=-f(x)$, par exemple de signe alterné selon $\\lfloor\\log_2|x|\\rfloor$ : elle n'a pas de limite.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Oubli du signe de f(x) ou de l'étude de f+1/|f|",
+   "categorie": "hypothese",
+   "retour": "Tu doutes de la limite $-1$ : traite d'abord le signe de $f(x)$. Pour $f>0$, on a $f+\\frac1f\\ge2$, donc $f<0$ près de $0$, puis résous $t-\\frac1t=0$ sur les réels négatifs.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Croire que f(x)f(2x)→0 force l'existence d'une limite",
+   "categorie": "raisonnement",
+   "retour": "Un produit qui tend vers $0$ n'impose pas de limite à $f$. Pense à une fonction qui vaut $0$ ou $1$ selon la parité de $\\lfloor\\log_2|x|\\rfloor$ : l'un des deux facteurs est toujours nul, et pourtant $f$ oscille.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 688
+}

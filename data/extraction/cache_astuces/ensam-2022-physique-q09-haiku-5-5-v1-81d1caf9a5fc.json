@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Énergie magnétique d'une bobine dans un circuit RLC libre",
+ "astuces": [
+  {
+   "nom": "Expression de l'énergie magnétique",
+   "description": "L'énergie emmagasinée dans une bobine d'inductance L parcourue par un courant i vaut ½·L·i².",
+   "role": "cle",
+   "etape": "Étape 1 : écriture de E_m en fonction de L et i"
+  },
+  {
+   "nom": "Lecture de la condition initiale",
+   "description": "Repérer dans l'énoncé la valeur de l'intensité à l'instant choisi comme origine des dates pour l'injecter dans l'expression de l'énergie.",
+   "role": "routine",
+   "etape": "Étape 2 : prise en compte de i(0) = 0 A"
+  },
+  {
+   "nom": "Décomposition de l'énergie totale",
+   "description": "Dans un circuit LC ou RLC, l'énergie totale est la somme de l'énergie électrique du condensateur et de l'énergie magnétique de la bobine ; à un instant donné, on déduit l'une de l'autre par soustraction ou par annulation d'un terme.",
+   "role": "cle",
+   "etape": "Étape 4 : interprétation, E_t(0) = E_e(0) puisque E_m(0) = 0"
+  }
+ ],
+ "prerequis": [
+  "Énergie magnétique d'une bobine",
+  "Énergie électrique d'un condensateur",
+  "Énergie totale d'un circuit oscillant",
+  "Lecture graphique d'une courbe"
+ ],
+ "piege": "Lire directement E_t(0) = 31,25 µJ sur la courbe et le prendre pour E_m(0), alors que la courbe donne l'énergie totale et que E_m(0) = 0 car i(0) = 0.",
+ "_jetons_sortie": 590
+}

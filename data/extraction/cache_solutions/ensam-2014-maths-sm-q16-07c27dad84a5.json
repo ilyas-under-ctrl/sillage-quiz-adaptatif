@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Calcul du déterminant (développement selon la première ligne).**\n$$\\det M=-1\\big[(1-m)m-3\\big]-(-1)\\big[m-2\\big]+(-2m)\\big[3-2(1-m)\\big]$$\n\n**Étape 2 – Simplification de chaque terme.**\n- $-\\big[(1-m)m-3\\big]=m^2-m+3$\n- $+(m-2)$\n- $-2m(1+2m)=-2m-4m^2$\n\nEn additionnant :\n$$\\det M=-3m^2-2m+1=-(3m^2+2m-1)=-(3m-1)(m+1).$$\n\n**Étape 3 – Valeurs annulant le déterminant.**\n$\\det M=0 \\iff m=-1$ ou $m=\\frac13$.\n\n**Étape 4 – Conclusion.**\n- La matrice est inversible pour tout $m\\notin\\{-1;\\frac13\\}$.\n- Elle n'est pas inversible exactement pour $m=-1$ et pour un nombre positif, $\\frac13$.\n\n**Remarque sur l'énoncé.** Il est mal formulé : il demande les valeurs pour lesquelles la matrice est « inversible », mais les propositions donnent des valeurs isolées. Elles correspondent donc aux valeurs où la matrice n'est **pas** inversible. Avec cette lecture, la réponse est **C**.\n\n**Options écartées.**\n- D propose $\\frac12$ au lieu de $\\frac13$.\n- A propose une seconde racine négative, alors que $\\frac13>0$.\n- B oublie la seconde racine.",
+ "option": 2,
+ "reponse": "m=-1 \\text{ et } m=\\frac{1}{3}",
+ "valeur_numerique": null,
+ "confiance": 0.85,
+ "_jetons_sortie": 995
+}

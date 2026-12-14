@@ -1,0 +1,14 @@
+{
+ "options": {
+  "A": {
+   "retour": "Ton $A$ est négatif alors que $u_{R'}$ reste du même signe que $E$ : relis ce que devient $u_{R'}(t)$ quand $t\\to\\infty$ et ce que représente alors $A$ par rapport à $U_0'$. Reprends aussi la condition à $t=0$ pour $B$."
+  },
+  "B": {
+   "retour": "Ton $A$ est de signe négatif alors que la tension finale $U_0'$ est celle vers laquelle tend $u_{R'}$ : reprends ce que devient $u_{R'}$ quand $t\\to\\infty$. Teste ensuite ton couple à $t=0$, où la continuité du courant dans la bobine impose la valeur de $u_{R'}(0)$."
+  },
+  "D": {
+   "retour": "Tu n'as pas exploité la condition initiale : la bobine impose la continuité du courant, donc $i(0^+)$ est connu et fixe $u_{R'}(0)=R'\\,i(0)$. Calcule $u_{R'}(0)$ avec ton couple $(A,B)$ et compare."
+  }
+ },
+ "_jetons_sortie": 392
+}

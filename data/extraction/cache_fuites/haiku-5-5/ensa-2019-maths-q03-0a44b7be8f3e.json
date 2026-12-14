@@ -1,0 +1,20 @@
+{
+ "options": {
+  "0": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "reprends la primitive $\\tfrac12\\ln(1+2x)$ et évalue-la aux bornes 0 et 1"
+  },
+  "1": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "tu obtiens $\\ln 3$ au lieu de la bonne valeur"
+  },
+  "3": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "c'est justement le facteur $\\frac1n$ extrait de la somme qui fait apparaître une somme de Riemann de limite non nulle"
+  }
+ },
+ "_jetons_sortie": 208
+}

@@ -1,0 +1,25 @@
+{
+ "options": {
+  "1": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "la courbe monte, donc la pente est positive"
+  },
+  "2": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Sur $[0,6]$, $f$ est négative : l'intégrale est donc une aire signée négative."
+  },
+  "3": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Cet ordre suppose $h''(6)<0$ et $h(6)>0$, deux signes inversés."
+  },
+  "4": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Ici $h(6)$ est le plus grand et $h''(6)$ le plus petit, ce qui inverse tout."
+  }
+ },
+ "_jetons_sortie": 242
+}

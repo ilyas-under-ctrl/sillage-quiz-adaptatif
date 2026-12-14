@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Division par 2 oubliée en résolvant $2I=1+e^{\\pi/2}$",
+   "categorie": "calcul",
+   "retour": "Tu obtiens bien $2I = 1+e^{\\pi/2}$ mais tu t'arrêtes là : l'inconnue est $I$, pas $2I$. Pense à diviser les deux membres par 2.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Erreur de signe dans la seconde intégration par parties",
+   "categorie": "signe",
+   "retour": "Vérifie le signe de $u'=-\\sin x$ dans la seconde intégration par parties et celui du crochet $[e^x\\cos x]_0^{\\pi/2}$. Refais le calcul en notant chaque signe.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Erreur de signe en reportant J dans I, puis division par 2",
+   "categorie": "signe",
+   "retour": "Contrôle les signes quand tu reportes $J$ dans $I=e^{\\pi/2}-J$, puis dans la valeur du crochet $[e^x\\cos x]_0^{\\pi/2}$. Une erreur de signe change complètement la constante obtenue.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 433
+}

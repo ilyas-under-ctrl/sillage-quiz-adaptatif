@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Travail de la force de frottement.** La force $\\vec f=-k\\,\\vec v/\\|\\vec v\\|$ a une intensité constante $k$ et reste opposée au déplacement. Son travail sur le demi-cercle de longueur $\\pi R$ vaut donc :\n$$W(\\vec f)=-k\\,\\pi R=-2\\times\\pi\\times 1=-2\\pi\\ \\mathrm{J}$$\nC'est bien la valeur admise par l'énoncé.\n\n**Étape 2 – Travail du poids.** Le poids est une force conservative : son travail ne dépend que de la variation d'altitude. $B$ est le bas du demi-cercle et $C$ le haut, donc la bille monte de $h=2R=2\\ \\mathrm{m}$ :\n$$W(\\vec P)=-mg\\,(y_C-y_B)=-mg\\cdot 2R=-0{,}5\\times 10\\times 2=-10\\ \\mathrm{J}$$\n\n**Étape 3 – Somme des travaux.**\n$$W=W(\\vec f)+W(\\vec P)=-2\\pi-10\\approx-16{,}28\\ \\mathrm{J}$$\n\n**Remarque.** La réaction normale du support est perpendiculaire à la vitesse : son travail est nul et elle n'intervient pas dans cette somme.",
+ "option": null,
+ "reponse": "W=-(10+2\\pi)\\ \\mathrm{J}\\approx -16{,}28\\ \\mathrm{J}",
+ "valeur_numerique": -16.28,
+ "confiance": 0.9,
+ "_jetons_sortie": 676
+}

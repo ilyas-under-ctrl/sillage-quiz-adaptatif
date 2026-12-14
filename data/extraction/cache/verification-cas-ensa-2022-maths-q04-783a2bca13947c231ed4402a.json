@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = Symbol('x', real=True)\nsols = solve(Eq(2*(x**2-1), 2*x-1), x)\nvalides = [s for s in sols if (s**2-1).evalf() > 0 and (2*s-1).evalf() > 0]\nreponse = valides[0]\nopts = [(1+7*sqrt(3))/2, (1+sqrt(3))/2, (1-sqrt(3))/2, (1+3*sqrt(3))/2]\noption = [i for i in range(4) if simplify(opts[i]-reponse) == 0][0]",
+ "remarque": "Domaine x>1 ; 2x²-2x-1=0 donne x=(1+√3)/2, soit l'option 1."
+}

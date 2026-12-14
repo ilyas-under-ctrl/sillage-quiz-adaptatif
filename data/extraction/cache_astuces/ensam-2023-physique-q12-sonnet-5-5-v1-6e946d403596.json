@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Capacité équivalente d'une association mixte de condensateurs (série et parallèle)",
+ "astuces": [
+  {
+   "nom": "Condensateurs en parallèle",
+   "description": "Des condensateurs montés en parallèle sont soumis à la même tension et leurs capacités s'additionnent.",
+   "role": "routine",
+   "etape": "Regrouper les deux condensateurs du bas : C + C = 2C"
+  },
+  {
+   "nom": "Condensateurs en série",
+   "description": "Pour des condensateurs en série, l'inverse de la capacité équivalente est la somme des inverses des capacités.",
+   "role": "cle",
+   "etape": "Associer 2C en série avec C : 1/Ceq = 1/C + 1/(2C)"
+  },
+  {
+   "nom": "Réduction progressive d'association mixte",
+   "description": "On remplace successivement chaque sous-groupe série ou parallèle par son équivalent, en partant des branches les plus internes, jusqu'à un dipôle unique.",
+   "role": "cle",
+   "etape": "Identifier l'ordre de simplification du schéma"
+  },
+  {
+   "nom": "Vérification par constante de temps",
+   "description": "On identifie τ = R·Ceq dans la charge exponentielle du circuit RC pour contrôler numériquement la valeur de Ceq.",
+   "role": "routine",
+   "etape": "Contrôle numérique : τ = 5 ms, R = 20 Ω, Ceq = 250 µF"
+  }
+ ],
+ "prerequis": [
+  "Association de condensateurs en série",
+  "Association de condensateurs en parallèle",
+  "Charge d'un condensateur dans un circuit RC",
+  "Constante de temps τ = RC",
+  "Loi des mailles"
+ ],
+ "piege": "Confondre les montages : écrire 3C (tout en parallèle) ou C/3 (tout en série) au lieu de traiter l'association mixte.",
+ "_jetons_sortie": 622
+}

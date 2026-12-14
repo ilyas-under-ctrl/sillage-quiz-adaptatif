@@ -1,0 +1,14 @@
+{
+ "options": {
+  "A": {
+   "retour": "Tu as gardé le quantificateur universel tel quel, alors qu'une négation en demande un autre, et tu as remplacé $=0$ par $>0$, qui est plus restrictif que sa négation. Reprends la règle de négation d'un « pour tout », puis demande-toi ce que veut dire « ne pas être égal à $0$ »."
+  },
+  "B": {
+   "retour": "Tu as nié l'égalité mais pas le quantificateur : ta proposition dit que $f$ ne s'annule nulle part, ce qui est bien plus fort que « $f$ n'est pas nulle ». Teste-la avec $f(x)=x$, qui n'est pas la fonction nulle, puis reprends la négation du quantificateur."
+  },
+  "C": {
+   "retour": "Cette proposition est l'énoncé de départ recopié, pas sa négation : tu n'as encore rien nié. Reprends la règle de négation d'une proposition commençant par « pour tout » et applique-la en niant aussi ce qui suit."
+  }
+ },
+ "_jetons_sortie": 359
+}

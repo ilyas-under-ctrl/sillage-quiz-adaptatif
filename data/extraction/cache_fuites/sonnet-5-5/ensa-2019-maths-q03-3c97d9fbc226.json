@@ -1,0 +1,20 @@
+{
+ "options": {
+  "0": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Ne confonds pas $\\frac12\\ln a$ avec $\\sqrt a$ : il manque le logarithme."
+  },
+  "1": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "il faut compenser par un coefficient."
+  },
+  "3": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Écris $u_n$ sous la forme $\\frac1n\\sum f(k/n)$ et reconnais une somme de Riemann."
+  }
+ },
+ "_jetons_sortie": 189
+}

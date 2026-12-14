@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Primitive.** On pose $F(x)=\\int_0^x f(t)\\,dt$. Comme $f$ est continue, $F$ est de classe $C^1$ et $F'=f$. On a $F(0)=0$ et $F\\ge 0$ car $f\\ge 0$.\n\n**Étape 2 — Inégalité différentielle.** L'hypothèse s'écrit $0 \\le F'(x)\\le k\\,F(x)$.\n\n**Étape 3 — Méthode de Grönwall.** On pose $G(x)=e^{-kx}F(x)$. Alors\n$$G'(x)=e^{-kx}\\big(F'(x)-kF(x)\\big)\\le 0,$$\ndonc $G$ est décroissante sur $[0,+\\infty[$. Ainsi $G(x)\\le G(0)=0$, c'est-à-dire $F(x)\\le 0$.\n\n**Étape 4 — Conclusion sur $F$.** Avec $F\\ge 0$, on obtient $F\\equiv 0$.\n\n**Étape 5 — Conclusion sur $f$.** Alors $f=F'\\equiv 0$. Le raisonnement vaut quel que soit le signe de $k$. Si $k\\le 0$, on conclut même directement : $0\\le f\\le kF\\le 0$.\n\nL'affirmation est donc vraie. Réponse : **A**.",
+ "option": 0,
+ "reponse": "\\text{Vrai}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 671
+}

@@ -1,0 +1,11 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Prend un contre-exemple type exponentielle, sans voir F(0)=0 ni l'hypothèse",
+   "categorie": "raisonnement",
+   "retour": "Tu penses sans doute à $f(x)=e^{kx}$, qui vérifie $f'=kf$ ; mais ici $f\\le k\\int_0^x f$, et $\\int_0^0 f=0$ impose $f(0)=0$. Pose $F(x)=\\int_0^x f$ et étudie $e^{-kx}F(x)$ pour voir ce qu'il reste comme solution.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 222
+}

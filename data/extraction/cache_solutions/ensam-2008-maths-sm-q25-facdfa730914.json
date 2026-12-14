@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Mise en équation.** Soit $y$ l'âge actuel de Youssef. On écrit :\n- il y a un an : $y-1=\\overline{ab}=10a+b$, et la mère avait alors $\\overline{ba}=10b+a$ ans ;\n- l'an prochain : $y+1=\\overline{cd}=10c+d$, et le père aura alors $\\overline{dc}=10d+c$ ans.\n\n**Étape 2 – Âges actuels des parents.**\nLa mère a aujourd'hui $m=10b+a+1$ ans et le père $f=10d+c-1$ ans. La condition $m+f=102$ donne :\n$$10(b+d)+(a+c)=102.$$\n\n**Étape 3 – Relation entre les deux âges de Youssef.** On a $\\overline{cd}=\\overline{ab}+2$.\nSi $b\\le 7$, il n'y a pas de retenue : $c=a$ et $d=b+2$. On obtient :\n$$10(2b+2)+2a=102 \\iff 10b+a=41,$$\nd'où $b=4$ et $a=1$.\n\n**Étape 4 – Cas avec retenue.** Si $b\\ge 8$, on a $d=b-8$ et $c=a+1$. L'équation devient $10(2b-8)+2a+1=102$, soit $2(10b+a)=181$. Le membre de gauche est pair et $181$ est impair : c'est impossible.\n\n**Étape 5 – Conclusion.** On a $y-1=14$, donc $y=15$.\n\n**Vérification.**\n- Mère : il y a un an elle avait $41$ ans (l'inverse de $14$) ; elle a donc $42$ ans aujourd'hui.\n- Père : l'an prochain il aura $61$ ans (l'inverse de $16$) ; il a donc $60$ ans aujourd'hui.\n- Somme : $42+60=102$ ✓.\n\nYoussef a donc **15 ans**.",
+ "option": null,
+ "reponse": "15",
+ "valeur_numerique": 15,
+ "confiance": 0.95,
+ "_jetons_sortie": 1150
+}

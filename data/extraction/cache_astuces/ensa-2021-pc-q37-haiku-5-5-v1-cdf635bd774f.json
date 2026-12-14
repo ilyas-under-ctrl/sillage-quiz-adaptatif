@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Identification d'un réactif par synthèse d'un ester (dérivé d'acide réactif)",
+ "astuces": [
+  {
+   "nom": "Nomenclature des esters",
+   "description": "Le nom d'un ester est alcanoate d'alkyle : la partie alcanoate vient de l'acide, la partie alkyle vient de l'alcool, et le nombre de carbones de l'acyle est celui de l'acide.",
+   "role": "cle",
+   "etape": "Étape 1 : identifier l'acide et l'alcool à partir du nom du propanoate d'éthyle"
+  },
+  {
+   "nom": "Dérivés d'acide plus réactifs",
+   "description": "Une estérification directe par un acide carboxylique est lente et limitée ; on utilise à la place un chlorure d'acyle ou un anhydride pour une réaction rapide et totale.",
+   "role": "cle",
+   "etape": "Étape 2 : justifier le choix d'un dérivé réactif plutôt que l'acide"
+  },
+  {
+   "nom": "Écriture de l'équation de réaction",
+   "description": "Écrire la réaction entre le dérivé d'acide et l'alcool en formant l'ester et le sous-produit (HCl pour un chlorure d'acyle).",
+   "role": "routine",
+   "etape": "Étape 3 : équation de la réaction chlorure d'acyle + éthanol"
+  },
+  {
+   "nom": "Élimination par analyse des chaînes carbonées",
+   "description": "Comparer le nombre d'atomes de carbone de la partie acyle de chaque proposition avec celui de l'ester cible pour éliminer les mauvaises réponses.",
+   "role": "routine",
+   "etape": "Élimination des options A, B et C"
+  }
+ ],
+ "prerequis": [
+  "Nomenclature des esters",
+  "Estérification",
+  "Dérivés d'acides carboxyliques (chlorures d'acyle, anhydrides)",
+  "Réaction d'un chlorure d'acyle avec un alcool",
+  "Caractère limité ou total d'une réaction"
+ ],
+ "piege": "Confondre la réaction lente et limitée de l'acide carboxylique avec une réaction rapide et totale, et oublier de vérifier le nombre de carbones de la partie acyle, ce qui fait éliminer à tort l'acide propanoïque ou retenir un dérivé éthanoyle.",
+ "_jetons_sortie": 781
+}

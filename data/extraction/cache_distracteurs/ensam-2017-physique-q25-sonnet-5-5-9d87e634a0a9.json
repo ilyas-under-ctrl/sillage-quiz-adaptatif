@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "A pris négatif : valeur finale confondue avec une valeur négative, B aussi",
+   "categorie": "signe",
+   "retour": "Quand $t\\to\\infty$, l'exponentielle tend vers 0 et $u_{R'}\\to A$ : $A$ doit être la valeur du régime permanent, qui est positive ici. Revois ce que représente $A$, puis déduis $B$ de $u_{R'}(0)=0$.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "A pris négatif (valeur finale mal identifiée), B choisi positif",
+   "categorie": "signe",
+   "retour": "En régime permanent, $u_{R'}\\to A$, donc le signe de $A$ doit être celui de $U_0'$. Vérifie aussi que $A+B$ donne bien $u_{R'}(0)=0$ : ton couple ne le permet pas.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Condition initiale oubliée : $u_{R'}(0)=0$ non utilisée, $B=A$ pris",
+   "categorie": "raisonnement",
+   "retour": "La bobine impose la continuité du courant : $i(0^+)=0$, donc $u_{R'}(0)=0$. Écris $A+B=0$ et non $B=A$ ; ton couple donnerait $u_{R'}(0)=2U_0'$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 487
+}

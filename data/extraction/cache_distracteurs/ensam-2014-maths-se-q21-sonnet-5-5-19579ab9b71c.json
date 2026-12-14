@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Normale (4,3,2) inventée, plan ne contenant même pas C",
+   "categorie": "raisonnement",
+   "retour": "Ton vecteur normal n'est pas colinéaire à $\\overrightarrow{\\Omega C}$, et le plan proposé ne passe pas par $C$ : $4+3-2-5=0$ ? Calcule $\\overrightarrow{\\Omega C}$ puis utilise-le comme normale.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Normale prise égale à (2,2,-1), coordonnées de C mal combinées",
+   "categorie": "raisonnement",
+   "retour": "La normale doit être colinéaire à $\\overrightarrow{\\Omega C}=C-\\Omega$ et non construite à partir des seules coordonnées de $C$. Calcule d'abord le centre $\\Omega$, puis $\\overrightarrow{\\Omega C}$.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Normale (4,2,2) issue de coordonnées de A, B ou C mal exploitées",
+   "categorie": "lecture_enonce",
+   "retour": "Ce vecteur normal ne vient pas du rayon $[\\Omega C]$. Le plan tangent en $C$ est orthogonal à $\\overrightarrow{\\Omega C}$, pas à une direction tirée des points de l'énoncé ; recalcule $\\Omega$ puis $\\overrightarrow{\\Omega C}$.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 532
+}

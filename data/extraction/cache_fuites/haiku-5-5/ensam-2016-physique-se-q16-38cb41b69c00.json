@@ -1,0 +1,20 @@
+{
+ "options": {
+  "0": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Il faut prendre la racine carrée avant d'isoler $R$ : sans elle, tu obtiens $\\frac{G_1}{G_2}-1$ au dénominateur au lieu de $\\sqrt{\\frac{G_1}{G_2}}-1$."
+  },
+  "1": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Reprends $k=\\sqrt{G_1/G_2}=\\frac{R+z_2}{R+z_1}$ : le rapport doit être $G_1/G_2$ et non $G_2/G_1$, et la racine doit porter sur ce rapport."
+  },
+  "3": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Le rapport correct sous la racine est $G_1/G_2$ : avec $G_2/G_1$ tu inverses le sens du rapport des distances $(R+z_2)/(R+z_1)$."
+  }
+ },
+ "_jetons_sortie": 337
+}

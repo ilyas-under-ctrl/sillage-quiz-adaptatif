@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Factoriser.** Avec $x,y\\in\\mathbb{N}$, l'équation s'écrit $(x-y)(x+y)=404$.\n\nComme $404>0$ et $x+y\\ge 0$, on a $x+y>0$ et $x-y>0$. Posons $a=x-y$ et $b=x+y$. Alors $a,b\\in\\mathbb{N}^*$, $a<b$ et $ab=404$. Le cas $a=b$ est exclu car $404$ n'est pas un carré.\n\n**Étape 2 — Condition de parité.** On a $a+b=2x$, donc $a$ et $b$ ont même parité. Ils ne peuvent pas être tous deux impairs, car leur produit $404$ est pair. Ils sont donc tous deux pairs.\n\n**Étape 3 — Couples possibles.** On a $404=2^2\\times 101$, avec $101$ premier. Les couples $(a,b)$ tels que $ab=404$ et $a<b$ sont $(1,404)$, $(2,202)$ et $(4,101)$. Seul $(2,202)$ est formé de deux nombres pairs.\n\n**Étape 4 — Résolution.** Le système $x-y=2$, $x+y=202$ donne $x=\\dfrac{2+202}{2}=102$ et $y=\\dfrac{202-2}{2}=100$.\n\n**Vérification :** $102^2-100^2=10404-10000=404$.\n\n**Conclusion :** l'unique solution est $(x,y)=(102,100)$.",
+ "option": null,
+ "reponse": "(x,y)=(102,100)",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 688
+}

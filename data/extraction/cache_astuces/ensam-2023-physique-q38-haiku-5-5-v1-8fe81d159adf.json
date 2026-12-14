@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Travail d'une force de frottement sur un plan incliné",
+ "astuces": [
+  {
+   "nom": "Projection de la deuxième loi de Newton",
+   "description": "Projeter le principe fondamental de la dynamique sur la normale au support pour en déduire la réaction normale quand il n'y a pas de mouvement dans cette direction.",
+   "role": "routine",
+   "etape": "Calcul de N par projection sur j"
+  },
+  {
+   "nom": "Force perpendiculaire au déplacement",
+   "description": "Une composante de force orthogonale au déplacement ne travaille pas ; seule la composante parallèle au déplacement contribue au travail.",
+   "role": "cle",
+   "etape": "Seule la composante -T i travaille, N j est écartée"
+  },
+  {
+   "nom": "Travail d'une force constante",
+   "description": "Le travail d'une force constante sur un déplacement rectiligne est le produit scalaire de la force par le vecteur déplacement.",
+   "role": "routine",
+   "etape": "Calcul de W_AB(R) = -T·AB"
+  },
+  {
+   "nom": "Relation trigonométrique du plan incliné",
+   "description": "Exprimer la longueur d'un trajet sur un plan incliné à partir du dénivelé et de l'angle de la pente via le sinus.",
+   "role": "routine",
+   "etape": "Calcul de AB = h / sin α"
+  },
+  {
+   "nom": "Théorème de l'énergie cinétique",
+   "description": "La variation d'énergie cinétique entre deux points égale la somme des travaux des forces, ce qui permet de vérifier un travail ou de le déterminer.",
+   "role": "routine",
+   "etape": "Vérification du travail de R par variation d'énergie cinétique"
+  }
+ ],
+ "prerequis": [
+  "Travail d'une force",
+  "Produit scalaire",
+  "Deuxième loi de Newton",
+  "Frottement de glissement (loi de Coulomb)",
+  "Trigonométrie du plan incliné",
+  "Théorème de l'énergie cinétique"
+ ],
+ "piege": "Oublier que la composante normale N ne travaille pas et compter son travail, ou confondre la longueur AB avec la hauteur h, ce qui fausse l'expression du travail.",
+ "_jetons_sortie": 726
+}

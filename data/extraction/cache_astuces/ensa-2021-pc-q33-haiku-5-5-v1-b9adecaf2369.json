@@ -1,0 +1,43 @@
+{
+ "type_exercice": "Décroissance radioactive, durée écoulée à partir d'un rapport d'activités",
+ "astuces": [
+  {
+   "nom": "Loi de décroissance exponentielle",
+   "description": "Une grandeur qui décroît proportionnellement à elle-même suit une loi exponentielle a(t)=a₀e^(−λt), avec λ=ln2/T où T est la période.",
+   "role": "routine",
+   "etape": "Étape 1 : écriture de la loi d'activité"
+  },
+  {
+   "nom": "Isolation du temps par logarithme",
+   "description": "Pour trouver une durée dans une loi exponentielle, on prend le logarithme népérien du rapport a₀/a afin de faire sortir la variable t de l'exposant.",
+   "role": "cle",
+   "etape": "Étape 2 : expression de t en fonction de ln(a₀/a)"
+  },
+  {
+   "nom": "Calcul du rapport des grandeurs",
+   "description": "Pour exploiter les données, on forme le rapport entre la valeur initiale et la valeur finale, ce qui élimine les unités et fait apparaître un nombre sans dimension.",
+   "role": "routine",
+   "etape": "Étape 3 : rapport a₀/a = 10"
+  },
+  {
+   "nom": "Application numérique avec logarithmes donnés",
+   "description": "On remplace les logarithmes et la période par les valeurs fournies dans l'énoncé pour obtenir la durée numérique.",
+   "role": "routine",
+   "etape": "Étape 4 : calcul de t = 46 h"
+  },
+  {
+   "nom": "Vérification par demi-vies",
+   "description": "On estime l'ordre de grandeur attendu en comptant combien de périodes sont nécessaires pour diviser la grandeur par le rapport observé, afin de valider le résultat.",
+   "role": "routine",
+   "etape": "Étape 5 : contrôle de cohérence"
+  }
+ ],
+ "prerequis": [
+  "Loi de décroissance radioactive",
+  "Période radioactive et constante de désintégration",
+  "Fonction exponentielle et logarithme népérien",
+  "Activité d'une source radioactive"
+ ],
+ "piege": "Oublier que la formule fait intervenir ln(2) au dénominateur (t = T/ln2 · ln(a₀/a)) et non T·ln(a₀/a) seul, ce qui fausse complètement la durée.",
+ "_jetons_sortie": 778
+}

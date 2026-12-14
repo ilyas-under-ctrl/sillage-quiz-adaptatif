@@ -1,0 +1,57 @@
+{
+ "type_exercice": "Puissance d'un nombre complexe via forme exponentielle et formule de Moivre",
+ "astuces": [
+  {
+   "nom": "Calcul du module",
+   "description": "Le module d'un complexe a+ib est la racine carrée de a²+b², calculé directement à partir des parties réelle et imaginaire.",
+   "role": "routine",
+   "etape": "Étape 1 : calcul de |w| = 2"
+  },
+  {
+   "nom": "Angles remarquables en radians",
+   "description": "Reconnaître dans des expressions radicales les valeurs de cosinus et sinus d'angles remarquables (π/12, 5π/12) et les réécrire ainsi.",
+   "role": "cle",
+   "etape": "Étape 2 : écriture de √(2∓√3) en 2 sin ou 2 cos d'angles remarquables"
+  },
+  {
+   "nom": "Racine carrée par identité remarquable",
+   "description": "Exprimer une racine carrée de la forme √(a±√b) comme racine d'un carré de la forme (√x ± √y)² pour la simplifier.",
+   "role": "routine",
+   "etape": "Étape 2 : vérification que (√6±√2)²/4 = 2±√3"
+  },
+  {
+   "nom": "Forme exponentielle d'un complexe",
+   "description": "Écrire un complexe de module r et d'argument θ sous la forme r e^{iθ}, à partir de sa forme trigonométrique.",
+   "role": "routine",
+   "etape": "Étape 3 : w = 2e^{-i5π/12}"
+  },
+  {
+   "nom": "Formule de Moivre",
+   "description": "Élever un complexe sous forme exponentielle à une puissance entière revient à élever son module à cette puissance et multiplier son argument par l'exposant.",
+   "role": "cle",
+   "etape": "Étape 4 : z = 2^42 e^{-i35π/2}"
+  },
+  {
+   "nom": "Réduction modulo 2π",
+   "description": "Ramener un argument quelconque dans un intervalle de longueur 2π en lui ajoutant ou retranchant des multiples de 2π, pour identifier l'angle principal.",
+   "role": "routine",
+   "etape": "Étape 5 : -35π/2 ≡ π/2 modulo 2π"
+  },
+  {
+   "nom": "Passage à la forme algébrique",
+   "description": "Remplacer e^{iθ} par cos θ + i sin θ, ou reconnaître les valeurs usuelles (1, i, -1, -i) pour obtenir la forme a+ib.",
+   "role": "routine",
+   "etape": "Conclusion : e^{iπ/2} = i, donc z = 2^42 i"
+  }
+ ],
+ "prerequis": [
+  "Module d'un nombre complexe",
+  "Forme trigonométrique et exponentielle",
+  "Formule de Moivre",
+  "Cercle trigonométrique et angles remarquables",
+  "Réduction d'angles modulo 2π",
+  "Simplification de racines carrées"
+ ],
+ "piege": "Oublier le signe de la partie imaginaire de w (l'argument est négatif, -5π/12) ou mal réduire -35π/2 modulo 2π, ce qui donne un résultat égal à -2^42 i au lieu de 2^42 i.",
+ "_jetons_sortie": 1060
+}

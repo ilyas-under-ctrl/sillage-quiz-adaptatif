@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Loi binomiale, probabilité d'un événement de type seuil (au moins la moitié des réponses correctes)",
+ "astuces": [
+  {
+   "nom": "Modélisation par loi binomiale",
+   "description": "Des épreuves indépendantes à deux issues de même probabilité p, répétées n fois, font suivre le nombre de succès une loi binomiale de paramètres n et p.",
+   "role": "cle",
+   "etape": "Identifier X ~ B(n, p) avec p = 1/5 pour un QCM à 5 propositions dont une seule juste"
+  },
+  {
+   "nom": "Traduction d'une condition en seuil",
+   "description": "Transformer une comparaison entre deux quantités complémentaires (bonnes contre fausses) en une inégalité portant sur une seule variable.",
+   "role": "routine",
+   "etape": "Écrire X ≥ 30 − X, soit X ≥ 15"
+  },
+  {
+   "nom": "Somme des termes dominants",
+   "description": "Calculer la probabilité d'une queue de loi binomiale en sommant les coefficients binomiaux pondérés, et négliger les termes très petits lorsque la somme décroît rapidement.",
+   "role": "routine",
+   "etape": "Sommer P(X=k) pour k de 15 à 30, les termes au-delà de 19 étant négligeables"
+  },
+  {
+   "nom": "Vérification par hypothèse de paramètres",
+   "description": "Lorsque l'énoncé omet des données, tester les valeurs plausibles du contexte et retenir celle qui reproduit l'un des résultats proposés.",
+   "role": "routine",
+   "etape": "Retenir n = 30 questions à 5 propositions car il redonne la valeur C"
+  }
+ ],
+ "prerequis": [
+  "Loi binomiale",
+  "Coefficients binomiaux",
+  "Probabilités conditionnelles et indépendance",
+  "Somme de probabilités d'événements disjoints"
+ ],
+ "piege": "Confondre « au moins autant de bonnes que de fausses » (X ≥ 15) avec « strictement plus » (X ≥ 16), ce qui change sensiblement le résultat, ou oublier que l'énoncé ne donne pas le nombre de questions.",
+ "_jetons_sortie": 731
+}

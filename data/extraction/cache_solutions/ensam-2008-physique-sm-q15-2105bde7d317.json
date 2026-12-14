@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Identifier les courbes.** La masse est en $C$.\n- La courbe 1 est constante, égale à $12\\ \\mathrm{V}$ : c'est $u_{AC}=E$, la tension aux bornes du générateur.\n- La courbe 2 part de $0$ et croît : c'est $u_{BC}=u_R=Ri$, proportionnelle au courant. En effet, à $t=0$ le courant est nul dans la bobine.\n\n**Étape 2 – Régime permanent.** Quand $t\\to\\infty$, l'intensité devient constante et $\\frac{di}{dt}=0$. Le courant atteint alors sa valeur maximale $I_{\\max}$. La courbe 2 tend vers $U_{R,\\max}=10\\ \\mathrm{V}$.\n\n**Étape 3 – Loi d'Ohm aux bornes du conducteur ohmique.**\n$$I_{\\max}=\\frac{U_{R,\\max}}{R}=\\frac{10\\ \\mathrm{V}}{40\\ \\Omega}=0{,}25\\ \\mathrm{A}$$\n\n**Remarque – Piège classique.** Utiliser $E=12\\ \\mathrm{V}$ au lieu de $10\\ \\mathrm{V}$ donnerait $0{,}3\\ \\mathrm{A}$, ce qui est faux. La différence de $2\\ \\mathrm{V}$ correspond à la tension $rI_{\\max}$ aux bornes de la résistance interne de la bobine.\n\n**Pourquoi écarter A, B et C.** Elles correspondent à des erreurs de puissance de 10 ou d'unité (mA au lieu de A).\n\n**Réponse : D**",
+ "option": 3,
+ "reponse": "I_{\\max}=0{,}25\\ \\mathrm{A}",
+ "valeur_numerique": 0.25,
+ "confiance": 0.97,
+ "_jetons_sortie": 694
+}

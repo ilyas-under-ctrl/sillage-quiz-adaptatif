@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "A+u calculé, sans imposer z=0",
+   "categorie": "raisonnement",
+   "retour": "Ajouter $\\vec u$ à $A$ donne $(4,4,4)$, qui est un autre point de la droite (t=1) mais pas dans le plan $(xOy)$. Impose $z=0$ pour trouver le paramètre $t$.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Équation z=0 mal résolue, t=-2 pris",
+   "categorie": "calcul",
+   "retour": "Ce point correspond à $t=-2$, pour lequel $z=1$, pas $0$. Résous $3+t=0$ avec soin, puis reporte $t$ dans $x$ et $y$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Signe de t inversé, puis z mis à 0",
+   "categorie": "signe",
+   "retour": "Tu as pris $t=1$ au lieu de la solution de $3+t=0$, puis forcé $z=0$ sans cohérence : ce point n'est pas sur la droite. Résous $3+t=0$ et vérifie que $\\overrightarrow{AB}$ est colinéaire à $\\vec u$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 428
+}

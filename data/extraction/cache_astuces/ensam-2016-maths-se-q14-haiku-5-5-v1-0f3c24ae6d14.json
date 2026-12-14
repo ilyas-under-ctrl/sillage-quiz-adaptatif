@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Intégrale définie avec substitution t = tan x",
+ "astuces": [
+  {
+   "nom": "Réécriture trigonométrique via la tangente",
+   "description": "Exprimer une fonction trigonométrique (ici sin 2x) en fonction de tan x grâce à une formule de l'angle double ou de la tangente de l'angle moitié, pour faire apparaître la tangente dans l'intégrande.",
+   "role": "cle",
+   "etape": "Étape 1 : écriture de sin 2x = 2tan x/(1+tan²x) et simplification de l'intégrande"
+  },
+  {
+   "nom": "Vérification de convergence en borne",
+   "description": "Étudier le comportement de l'intégrande au voisinage d'une borne singulière par un équivalent simple pour justifier la convergence d'une intégrale impropre.",
+   "role": "routine",
+   "etape": "Étape 2 : équivalent de l'intégrande en 0 et intégrabilité de 1/(2√x)"
+  },
+  {
+   "nom": "Changement de variable par la tangente",
+   "description": "Poser t = tan x pour transformer une intégrale en x en intégrale en t, en utilisant dt = (1+tan²x) dx et en recalculant les bornes.",
+   "role": "cle",
+   "etape": "Étape 3 : substitution t = tan x, dt = (1+tan²x)dx, bornes 0 et 1"
+  },
+  {
+   "nom": "Primitive de puissance fractionnaire",
+   "description": "Intégrer une fonction de la forme 1/√t en reconnaissant une primitive de type √t, puis appliquer la formule de Newton-Leibniz.",
+   "role": "routine",
+   "etape": "Étape 4 : primitive de 1/(2√t) égale à √t et évaluation aux bornes"
+  }
+ ],
+ "prerequis": [
+  "Formules trigonométriques (angle double)",
+  "Intégrales impropres et convergence",
+  "Équivalents au voisinage d'un point",
+  "Changement de variable dans une intégrale",
+  "Primitives usuelles",
+  "Formule de Newton-Leibniz"
+ ],
+ "piege": "Oublier de vérifier la convergence de l'intégrale impropre en 0 avant d'effectuer le calcul, ou oublier de transformer les bornes lors du changement de variable t = tan x.",
+ "_jetons_sortie": 764
+}

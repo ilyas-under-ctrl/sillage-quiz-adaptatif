@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Énergie cinétique d'un point matériel en translation rectiligne",
+ "astuces": [
+  {
+   "nom": "Expression de l'énergie cinétique",
+   "description": "L'énergie cinétique d'un point matériel de masse m en translation vaut la moitié du produit de la masse par le carré de la vitesse.",
+   "role": "routine",
+   "etape": "Étape 1 : définition de E_c"
+  },
+  {
+   "nom": "Vitesse comme dérivée de la position",
+   "description": "Pour un mouvement rectiligne repéré par une abscisse x(t), la vitesse est la dérivée temporelle de x, notée ẋ.",
+   "role": "routine",
+   "etape": "Étape 2 : expression de la vitesse à partir de x(t)"
+  },
+  {
+   "nom": "Substitution dans la formule de cours",
+   "description": "Remplacer la vitesse par son expression en fonction de la coordonnée pour obtenir E_c en fonction de la variable d'état.",
+   "role": "routine",
+   "etape": "Étape 3 : remplacement de v par ẋ"
+  }
+ ],
+ "prerequis": [
+  "Énergie cinétique",
+  "Mouvement rectiligne",
+  "Dérivée par rapport au temps",
+  "Repérage par une abscisse"
+ ],
+ "piege": "Ne pas confondre l'énergie cinétique, qui ne dépend que de m et de ẋ, avec l'énergie potentielle élastique où interviennent les raideurs k1 et k2.",
+ "_jetons_sortie": 488
+}

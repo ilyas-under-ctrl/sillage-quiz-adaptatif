@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Intégrale avec symétrie f(a+b-x)=f(x), changement de variable t=a+b-x",
+ "astuces": [
+  {
+   "nom": "Changement de variable par symétrie",
+   "description": "Poser t = a+b-x pour échanger les bornes et transformer l'intégrale en une forme dont on peut utiliser une propriété de l'intégrande (symétrie).",
+   "role": "cle",
+   "etape": "Étape 1 : substitution t = a+b-x dans J, les bornes s'échangent et dx devient -dt."
+  },
+  {
+   "nom": "Utilisation de la symétrie de l'intégrande",
+   "description": "Remplacer une fonction composée par sa valeur symétrique lorsqu'une hypothèse de symétrie f(c-x)=f(x) est donnée.",
+   "role": "cle",
+   "etape": "Étape 2 : remplacement de f(a+b-t) par f(t)."
+  },
+  {
+   "nom": "Linéarité de l'intégrale",
+   "description": "Décomposer une intégrale d'une combinaison linéaire de fonctions en somme de combinaisons d'intégrales simples.",
+   "role": "routine",
+   "etape": "Étape 2 : séparation de (a+b-t)f(t) en (a+b)f(t) - t f(t)."
+  },
+  {
+   "nom": "Résolution d'équation linéaire en l'intégrale",
+   "description": "Quand une intégrale apparaît des deux côtés d'une égalité, la regrouper et isoler l'inconnue.",
+   "role": "routine",
+   "etape": "Étape 3 : 2J = (a+b)I, puis division par 2."
+  }
+ ],
+ "prerequis": [
+  "Intégrale définie",
+  "Changement de variable dans une intégrale définie",
+  "Linéarité de l'intégrale",
+  "Propriétés de symétrie des fonctions"
+ ],
+ "piege": "Oublier le signe moins de dt = -dx et ne pas inverser les bornes, ce qui fausse le signe de l'intégrale ; ou oublier de remplacer f(a+b-t) par f(t) en utilisant l'hypothèse.",
+ "_jetons_sortie": 700
+}

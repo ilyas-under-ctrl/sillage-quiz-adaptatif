@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Vérification d'appartenance à un ensemble de fonctions défini par une équation fonctionnelle",
+ "astuces": [
+  {
+   "nom": "Vérification directe d'une équation fonctionnelle",
+   "description": "Pour montrer qu'une fonction candidate appartient à un ensemble défini par une équation fonctionnelle, on substitue l'expression explicite dans les deux membres et on compare après simplification.",
+   "role": "cle",
+   "etape": "Étapes 2 et 3 : calcul des deux membres de l'équation pour f(x)=2^{-x^2}"
+  },
+  {
+   "nom": "Règle des puissances de même base",
+   "description": "Le produit de puissances de même base s'écrit comme une puissance de la somme des exposants, ce qui permet de regrouper les facteurs exponentiels.",
+   "role": "routine",
+   "etape": "Étape 2 : regroupement f(x+y)f(x-y)=2^{-[(x+y)^2+(x-y)^2]}"
+  },
+  {
+   "nom": "Identités remarquables pour développer un carré",
+   "description": "Développer (a+b)^2 et (a-b)^2 puis additionner les termes pour simplifier une somme de carrés, les doubles produits s'annulant.",
+   "role": "routine",
+   "etape": "Étape 2 : (x+y)^2+(x-y)^2=2x^2+2y^2"
+  },
+  {
+   "nom": "Vérification des conditions annexes",
+   "description": "Contrôler séparément les conditions de régularité (continuité) et les conditions ponctuelles (signe en 0) imposées par la définition de l'ensemble.",
+   "role": "routine",
+   "etape": "Étape 1 : continuité de f et calcul de f(0)=1"
+  }
+ ],
+ "prerequis": [
+  "Fonctions exponentielles et puissances",
+  "Continuité des fonctions composées",
+  "Équations fonctionnelles",
+  "Identités remarquables"
+ ],
+ "piege": "Oublier de vérifier les conditions annexes (continuité et f(0) ≥ 0) et ne contrôler que l'égalité fonctionnelle, ou se tromper sur le signe de l'exposant lors du développement de (x+y)^2+(x-y)^2.",
+ "_jetons_sortie": 737
+}

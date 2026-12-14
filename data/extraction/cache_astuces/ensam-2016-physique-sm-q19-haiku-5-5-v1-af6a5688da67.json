@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Régime permanent d'un circuit RC (courant dans un condensateur en régime continu)",
+ "astuces": [
+  {
+   "nom": "Condensateur en régime continu",
+   "description": "En régime continu permanent, la tension aux bornes d'un condensateur est constante, donc sa charge ne varie plus et le courant qui le traverse est nul (il se comporte comme un interrupteur ouvert).",
+   "role": "cle",
+   "etape": "Étape 2-3 : passage de i = dq/dt à i = 0 en régime permanent"
+  },
+  {
+   "nom": "Relation courant-charge du condensateur",
+   "description": "Le courant traversant un condensateur est la dérivée temporelle de sa charge, i = dq/dt = C du/dt.",
+   "role": "routine",
+   "etape": "Étape 1 : rappel de i_C1 = dq1/dt = C du_C1/dt"
+  },
+  {
+   "nom": "Analyse du régime permanent",
+   "description": "Après la disparition des régimes transitoires (au bout de quelques constantes de temps τ = RC), toutes les grandeurs d'un circuit alimenté en continu deviennent constantes.",
+   "role": "routine",
+   "etape": "Étape 2 : identification du régime permanent atteint"
+  }
+ ],
+ "prerequis": [
+  "Condensateur : charge, tension, relation i = dq/dt",
+  "Régime transitoire et régime permanent d'un circuit RC",
+  "Constante de temps τ = RC",
+  "Comportement d'un condensateur en régime continu"
+ ],
+ "piege": "Ne pas confondre le régime permanent avec le régime initial : à t=0 le courant n'est pas nul, il ne s'annule qu'en régime permanent.",
+ "_jetons_sortie": 567
+}

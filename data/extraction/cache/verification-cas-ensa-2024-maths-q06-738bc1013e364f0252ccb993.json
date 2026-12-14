@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nt = Symbol('t')\n# cas 0<=t<=1 : (t+1)+(1-t)=2, jamais egal a 1\ne1 = Eq((t+1)+(1-t), 1)\ns1 = [s for s in solve(e1, t)] if e1 != False else []\n# cas t>=1 : 2t=1\ns2 = [s for s in solve(Eq(2*t, 1), t) if s >= 1]\nnb = len(s1) + len(s2)\nreponse = nb\nif nb == 0:\n    option = 3\nelif nb == 1:\n    option = 0\nelif nb == 2:\n    option = 1\nelse:\n    option = 2\n",
+ "remarque": "Avec t=sqrt(x-1), l'équation devient |t+1|+|t-1|=1, impossible car ce terme vaut au moins 2 pour t>=0 : aucune solution."
+}

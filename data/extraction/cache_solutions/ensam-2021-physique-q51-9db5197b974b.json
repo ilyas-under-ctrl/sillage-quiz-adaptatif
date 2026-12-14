@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Équilibre de (S).** Première loi de Newton : $T_1 = Mg$.\n\n**Étape 2 – Équilibre de la poulie.** Théorème des moments par rapport à $(\\Delta)$. Les deux masses $m$ sont symétriques : le centre de gravité est sur l'axe, donc les moments de leurs poids se compensent. La réaction de l'axe a un moment nul. D'où $T_1 r_1 - T_2 r_2 = 0$, soit $T_2 = \\frac{M g\\, r_1}{r_2}$.\n\n**Étape 3 – Équilibre de $(S_0)$.** Le ressort est fixé au sol sous $(S_0)$. S'il est allongé, il tire $(S_0)$ vers le bas avec une force $k\\Delta l_e$. Sur un axe vertical vers le haut : $T_2 - mg - k\\Delta l_e = 0$.\n\n**Étape 4 – Résultat.**\n$$\\Delta l_e = \\frac{g}{k}\\left[\\frac{M r_1}{r_2} - m\\right]$$\nDimension correcte : $\\frac{g}{k}\\times$ masse donne des mètres.\n\n**Options écartées.** A inverse le rapport des rayons, B échange $M$ et $m$, D a la mauvaise dimension.\n\n**Réponse : C**",
+ "option": 2,
+ "reponse": "\\Delta l_e=\\frac{g}{k}\\left[\\frac{Mr_1}{r_2}-m\\right]",
+ "valeur_numerique": null,
+ "confiance": 0.93,
+ "_jetons_sortie": 1396
+}

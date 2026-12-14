@@ -1,0 +1,8 @@
+{
+ "solution": "1. Deux points vibrent en phase lorsque la distance qui les sépare est un multiple entier de la longueur d'onde : $d = k\\lambda$ avec $k \\in \\mathbb{N}^*$.\n2. L'énoncé précise que $d$ est la distance **minimale** pour laquelle $A$ et $B$ vibrent en phase. On a donc $k=1$, soit $\\lambda = d = 51\\ \\mathrm{m}$.\n3. Comme $A$ et $B$ sont en phase, ils ont à chaque instant la même élongation : $y_B(t) = y_A(t)$.\n4. À $t=0$, $A$ est au sommet d'une vague, donc $y_A(0) = +2{,}0\\ \\mathrm{m}$. Il en résulte $y_B(0) = +2{,}0\\ \\mathrm{m}$ : $B$ est lui aussi au sommet d'une vague.\n5. On écarte les autres propositions :\n- « au creux » correspondrait à une opposition de phase, avec $d = \\lambda/2$ ;\n- « en position nulle » correspondrait à une quadrature, avec $d = \\lambda/4$.\n\nRéponse : option 0, au sommet.",
+ "option": 0,
+ "reponse": "\\text{au sommet}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 484
+}

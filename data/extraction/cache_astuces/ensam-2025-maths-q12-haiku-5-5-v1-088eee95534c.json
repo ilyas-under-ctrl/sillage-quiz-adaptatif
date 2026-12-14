@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Intégrale avec facteur polynomial et fonction impaire, intégration par parties",
+ "astuces": [
+  {
+   "nom": "Parité d'un produit",
+   "description": "Le produit d'une fonction impaire et d'une fonction paire est impair, et le produit de deux fonctions impaires est pair ; on en déduit la parité de la fonction produit.",
+   "role": "cle",
+   "etape": "Étape 1 : établir que h est impaire à partir des parités de f et g"
+  },
+  {
+   "nom": "Intégrale d'une fonction impaire",
+   "description": "Sur un intervalle symétrique [-a, a], l'intégrale d'une fonction impaire est nulle.",
+   "role": "routine",
+   "etape": "Étape 1 : annuler l'intégrale de h sur [-3, 3]"
+  },
+  {
+   "nom": "Intégration par parties",
+   "description": "Pour intégrer un produit où l'un des facteurs est une dérivée, on transfère la dérivation sur l'autre facteur en utilisant la formule de l'intégration par parties.",
+   "role": "cle",
+   "etape": "Étape 2 : transformer l'intégrale de (x+5)h'(x) en crochet moins intégrale de h"
+  },
+  {
+   "nom": "Évaluation d'un crochet avec parité",
+   "description": "Lors de l'évaluation d'un crochet, on remplace la valeur en une borne négative par son opposée grâce à la parité de la fonction.",
+   "role": "routine",
+   "etape": "Étape 3 : remplacer h(-3) par -h(3) dans le crochet"
+  }
+ ],
+ "prerequis": [
+  "Parité des fonctions",
+  "Produit de fonctions paires et impaires",
+  "Intégrale sur un intervalle symétrique",
+  "Intégration par parties",
+  "Primitive et dérivée"
+ ],
+ "piege": "Mal évaluer le crochet en oubliant que h(-3) = -h(3), ce qui conduit à une simplification fausse (par exemple 6h(3) au lieu de 10h(3)).",
+ "_jetons_sortie": 671
+}

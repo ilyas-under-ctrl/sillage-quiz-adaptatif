@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Relation de départ.** L'intensité de la force de frottement s'écrit $F = \\alpha v^2$, donc $\\alpha = \\dfrac{F}{v^2}$.\n\n**Étape 2 — Unité d'une force.** D'après la deuxième loi de Newton $F = m a$ : $[F] = \\mathrm{N} = \\mathrm{kg\\cdot m\\cdot s^{-2}}$.\n\n**Étape 3 — Unité de $v^2$.** $[v^2] = \\mathrm{(m\\cdot s^{-1})^2} = \\mathrm{m^2\\cdot s^{-2}}$.\n\n**Étape 4 — Unité de $\\alpha$.**\n$$[\\alpha] = \\frac{\\mathrm{kg\\cdot m\\cdot s^{-2}}}{\\mathrm{m^2\\cdot s^{-2}}} = \\mathrm{kg\\cdot m^{-1}}$$\n\n**Étape 5 — Pièges à écarter.**\n- C ($\\mathrm{kg\\cdot m^{-1}\\cdot s^{2}}$) : les $\\mathrm{s^{-2}}$ du numérateur et du dénominateur se simplifient, il ne reste aucune puissance de seconde.\n- A ($\\mathrm{kg\\cdot m}$) et D ($\\mathrm{m\\cdot kg^{-1}}$) : ce sont des erreurs sur l'exposant du mètre ou du kilogramme.\n\n**Réponse : B**",
+ "option": 1,
+ "reponse": "\\mathrm{kg\\cdot m^{-1}}",
+ "valeur_numerique": null,
+ "confiance": 0.98,
+ "_jetons_sortie": 625
+}

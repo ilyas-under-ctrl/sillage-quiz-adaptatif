@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Vérifier la solution donnée.** Si $y=\\sin^2 x$, alors $y'=2\\sin x\\cos x=\\sin 2x$ et $y''=2\\cos 2x$.\nOn utilise $\\sin^2 x=\\frac{1-\\cos 2x}{2}$ :\n$$y''+4y=2\\cos 2x+2(1-\\cos 2x)=2.$$\nDonc $\\sin^2 x$ est bien une solution particulière de $(E)$.\n\n**Étape 2 — Résoudre l'équation homogène.** L'équation homogène est $y''+4y=0$. Son équation caractéristique $r^2+4=0$ a pour racines $r=\\pm 2i$. Les solutions sont donc $y_h(x)=a\\cos 2x+b\\sin 2x$, avec $a,b\\in\\mathbb{R}$.\n\n**Étape 3 — Écrire la solution générale.** Elle s'obtient en ajoutant la solution particulière à la solution de l'équation homogène :\n$$y(x)=\\sin^2 x+a\\cos 2x+b\\sin 2x.$$\nSa dérivée est $y'(x)=\\sin 2x-2a\\sin 2x+2b\\cos 2x$.\n\n**Étape 4 — Utiliser le point $A$.** La courbe passe par $A(0,\\sqrt2)$, donc $y(0)=\\sqrt2$. Or $y(0)=0+a+0=a$, d'où $a=\\sqrt2$.\n\n**Étape 5 — Utiliser la tangente en $A$.** Le coefficient directeur de la tangente en $A$ vaut $y'(0)=1$. Or $y'(0)=2b$, d'où $b=\\frac12$.\n\n**Conclusion :**\n$$y_0(x)=\\sin^2 x+\\sqrt2\\cos 2x+\\frac12\\sin 2x=\\frac12+\\left(\\sqrt2-\\frac12\\right)\\cos 2x+\\frac12\\sin 2x.$$",
+ "option": null,
+ "reponse": "y_0(x)=\\sin^2 x+\\sqrt{2}\\cos 2x+\\frac{1}{2}\\sin 2x",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 1049
+}

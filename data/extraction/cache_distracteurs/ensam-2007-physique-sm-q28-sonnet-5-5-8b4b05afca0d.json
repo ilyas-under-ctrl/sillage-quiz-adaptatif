@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Aucune erreur typique n'aboutit à cette valeur",
+   "categorie": "autre",
+   "retour": "Cette valeur ne vient pas d'une erreur courante : refais le calcul pas à pas. Convertis $v$ en m/s et $t$ en s, puis utilise $d=\\frac{1}{2}at^2$ avec $a=\\frac{v}{t}$.",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "Aucune erreur typique n'aboutit à cette valeur",
+   "categorie": "autre",
+   "retour": "Cette valeur ne correspond à aucune erreur de conversion ou de formule habituelle : reprends le calcul étape par étape. Calcule d'abord $a=\\frac{v}{t}$ en unités SI, puis la distance parcourue depuis le repos.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Facteur 1/2 oublié : $d=vt$ au lieu de $\\frac{vt}{2}$",
+   "categorie": "formule",
+   "retour": "Tu as calculé $d=v\\,t$, comme si la vitesse était constante et égale à $10$ m/s. Or la vitesse part de $0$ : pour un mouvement uniformément accéléré, $d=\\frac{1}{2}at^2=\\frac{vt}{2}$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 473
+}

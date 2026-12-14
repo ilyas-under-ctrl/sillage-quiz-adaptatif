@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Développement de $e^x$.** Au voisinage de $0$ :\n$$e^x = 1 + x + o(x).$$\n\n**Étape 2 — Développement de $\\cos(\\sqrt x)$.** On part de $\\cos u = 1 - \\dfrac{u^2}{2} + o(u^2)$ et on pose $u=\\sqrt x \\to 0$ quand $x\\to0^+$. Comme $u^2 = x$ :\n$$\\cos(\\sqrt x) = 1 - \\frac{x}{2} + o(x).$$\n\n**Étape 3 — Numérateur.** Par soustraction des deux développements :\n$$e^x - \\cos(\\sqrt x) = x + \\frac{x}{2} + o(x) = \\frac{3}{2}x + o(x).$$\n\n**Étape 4 — Conclusion.** On divise par $x$ :\n$$f(x) = \\frac{3}{2} + o(1) \\xrightarrow[x\\to0^+]{} \\frac{3}{2}.$$\n\n**Méthode sans développement limité.** On écrit\n$$f(x)=\\frac{e^x-1}{x}+\\frac{1-\\cos(\\sqrt x)}{(\\sqrt x)^2}.$$\nLe premier terme tend vers $1$ et le second vers $\\dfrac12$ (limites usuelles), d'où la somme $\\dfrac32$.\n\n**Piège classique :** oublier que $\\cos(\\sqrt x)$ contribue au premier ordre en $x$. Cela conduit à la réponse fausse $1$.",
+ "option": null,
+ "reponse": "\\frac{3}{2}",
+ "valeur_numerique": 1.5,
+ "confiance": 0.98,
+ "_jetons_sortie": 702
+}

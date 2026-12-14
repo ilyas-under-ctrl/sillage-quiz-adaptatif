@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = Symbol('x')\nf = log(x)*exp(x) - cos(x) - 1\nN = 400\na = 1.0\nb = float(pi)\nvals = []\nfor i in range(N+1):\n    t = a + (b-a)*i/N\n    vals.append(float(f.subs(x, t)))\ncnt = 0\nfor i in range(N):\n    if vals[i]*vals[i+1] < 0:\n        cnt += 1\nreponse = cnt\n",
+ "remarque": "f' = e^x(ln x + 1/x) + sin x > 0 sur [1,π], f(1)<0, f(π)>0 donc une seule solution ; le programme compte les changements de signe numériquement."
+}

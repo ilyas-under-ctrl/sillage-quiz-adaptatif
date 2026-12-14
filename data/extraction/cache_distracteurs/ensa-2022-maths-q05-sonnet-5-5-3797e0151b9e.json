@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Rapport mal posé : 8 vient d'un mauvais sens des inégalités",
+   "categorie": "calcul",
+   "retour": "Revois ton inégalité $u_{k+1}>u_k$ : $k=8$ est loin du seuil. Refais le calcul pas à pas en isolant $k$ après avoir multiplié en croix.",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "Mauvais rapport : 22-k remplacé par 21-k ou k+1 par k",
+   "categorie": "formule",
+   "retour": "Vérifie la formule $C_{22}^{k+1}=C_{22}^k\\dfrac{22-k}{k+1}$ : une erreur d'indice sur ce rapport décale le seuil de $k$. Recalcule avec le bon rapport.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "A pris la dernière valeur de k où la suite croît",
+   "categorie": "raisonnement",
+   "retour": "Tu as trouvé $k<10{,}78$ et gardé l'entier juste en dessous. Or $u_{k+1}>u_k$ pour $k=10$ donne $u_{11}>u_{10}$ : cherche l'indice du terme le plus grand, pas celui du dernier $k$ d'où l'on croît.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 458
+}

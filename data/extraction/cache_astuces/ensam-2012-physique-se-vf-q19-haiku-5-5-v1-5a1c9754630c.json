@@ -1,0 +1,32 @@
+{
+ "type_exercice": "Régime transitoire d'un circuit RC, nature de la réponse",
+ "astuces": [
+  {
+   "nom": "Équation différentielle du premier ordre",
+   "description": "Écrire la loi d'additivité des tensions et substituer la relation courant-tension du condensateur pour obtenir une équation différentielle linéaire du premier ordre.",
+   "role": "cle",
+   "etape": "Établissement de RC du_C/dt + u_C = E"
+  },
+  {
+   "nom": "Solution exponentielle monotone",
+   "description": "Une équation différentielle linéaire du premier ordre à coefficients constants a pour solution une exponentielle monotone tendant vers une valeur limite, sans oscillation.",
+   "role": "cle",
+   "etape": "Forme de u_C(t) en charge et en décharge"
+  },
+  {
+   "nom": "Comparaison ordre 1 et ordre 2",
+   "description": "Distinguer le régime d'un circuit du premier ordre, toujours apériodique, de celui d'un circuit du second ordre, qui peut être pseudo-périodique, critique ou apériodique selon l'amortissement.",
+   "role": "routine",
+   "etape": "Conclusion et comparaison avec le circuit RLC"
+  }
+ ],
+ "prerequis": [
+  "Loi d'additivité des tensions",
+  "Relation courant-tension du condensateur",
+  "Équation différentielle du premier ordre",
+  "Régime libre et réponse à un échelon",
+  "Circuit RLC et régimes d'amortissement"
+ ],
+ "piege": "Le mot « toujours » ignore le cas d'une alimentation périodique : en régime forcé, la tension aux bornes du condensateur peut varier périodiquement, et l'énoncé doit être lu comme visant le régime libre ou l'échelon.",
+ "_jetons_sortie": 587
+}

@@ -1,0 +1,20 @@
+{
+ "options": {
+  "0": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  },
+  "1": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "tu dois factoriser par $(k_1+k_2)$"
+  },
+  "3": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "ce qui donne $k_1+k_2$ et non $k_1-k_2$"
+  }
+ },
+ "_jetons_sortie": 137
+}

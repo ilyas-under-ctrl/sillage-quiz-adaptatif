@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Majorer l'écart à 1.** Pour $t\\in[0,1]$ :\n$$1-\\frac{1}{(1+t^n)^2}=\\frac{(1+t^n)^2-1}{(1+t^n)^2}=\\frac{2t^n+t^{2n}}{(1+t^n)^2}.$$\nCette quantité est positive. Comme $(1+t^n)^2\\ge 1$, elle est majorée par $2t^n+t^{2n}$. On a donc :\n$$0\\le 1-\\frac{1}{(1+t^n)^2}\\le 2t^n+t^{2n}.$$\n\n**Étape 2 — Intégrer sur $[0,1]$.** L'intégrale conserve l'ordre, et $\\int_0^1 1\\,dt=1$. On obtient :\n$$0\\le 1-I_n\\le \\int_0^1 (2t^n+t^{2n})\\,dt=\\frac{2}{n+1}+\\frac{1}{2n+1}.$$\n\n**Étape 3 — Conclure par encadrement.** Le majorant $\\frac{2}{n+1}+\\frac{1}{2n+1}$ tend vers $0$ quand $n\\to+\\infty$. D'après le théorème des gendarmes, $1-I_n\\to 0$, donc $\\lim_{n\\to+\\infty} I_n=1$.\n\n**Interprétation.** Pour $t\\in[0,1[$, $t^n\\to 0$, donc l'intégrande tend vers $1$ sur presque tout l'intervalle.\n\n**Options écartées.** Comme $0< I_n\\le 1$ pour tout $n$, les réponses A ($2$) et B ($+\\infty$) sont impossibles. La réponse C ($\\frac14$) est un piège : c'est la valeur de l'intégrande en $t=1$ seulement, un point isolé qui ne compte pas dans l'intégrale.\n\nRéponse : **D**",
+ "option": 3,
+ "reponse": "1",
+ "valeur_numerique": 1,
+ "confiance": 0.98,
+ "_jetons_sortie": 866
+}

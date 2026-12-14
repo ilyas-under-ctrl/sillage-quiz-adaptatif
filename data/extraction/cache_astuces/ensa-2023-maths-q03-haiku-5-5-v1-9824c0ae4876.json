@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Dénombrement de couples d'entiers premiers entre eux de produit donné",
+ "astuces": [
+  {
+   "nom": "Décomposition en facteurs premiers",
+   "description": "Écrire le nombre donné comme produit de puissances de nombres premiers distincts pour faire apparaître la structure du problème.",
+   "role": "routine",
+   "etape": "Étape 1 : écriture de 150 sous la forme 2 × 3 × 5²."
+  },
+  {
+   "nom": "Répartition entière des puissances premières",
+   "description": "Pour que deux facteurs soient premiers entre eux, chaque nombre premier divisant le produit doit figurer entièrement dans l'un ou l'autre facteur, jamais réparti entre les deux.",
+   "role": "cle",
+   "etape": "Étape 2 : justification que 5² ne se sépare pas en 5 × 5 et que chaque puissance va entière à a ou à b."
+  },
+  {
+   "nom": "Dénombrement par produit de choix binaires",
+   "description": "Chaque puissance première admet deux affectations possibles (au premier ou au second facteur), donc le nombre de couples ordonnés vaut 2 élevé au nombre de facteurs premiers distincts.",
+   "role": "routine",
+   "etape": "Étape 3 : calcul de 2³ = 8."
+  },
+  {
+   "nom": "Vérification par énumération explicite",
+   "description": "Lister tous les couples obtenus pour contrôler le dénombrement théorique et détecter une erreur de comptage.",
+   "role": "routine",
+   "etape": "Étape 4 : liste des 8 couples ordonnés."
+  },
+  {
+   "nom": "Prise en compte de l'ordre des couples",
+   "description": "Vérifier si le couple (a,b) est ordonné ou non, car l'ordre change le compte d'un facteur 2 lorsque les éléments sont distincts.",
+   "role": "cle",
+   "etape": "Remarques : distinction de (2,75) et (75,2), piège conduisant à la proposition A."
+  }
+ ],
+ "prerequis": [
+  "Décomposition en facteurs premiers",
+  "Pgcd et nombres premiers entre eux",
+  "Diviseurs d'un entier",
+  "Dénombrement et principe multiplicatif",
+  "Couples ordonnés"
+ ],
+ "piege": "Oublier que le couple est ordonné (compter 4 au lieu de 8) ou admettre les entiers négatifs (compter 16).",
+ "_jetons_sortie": 803
+}

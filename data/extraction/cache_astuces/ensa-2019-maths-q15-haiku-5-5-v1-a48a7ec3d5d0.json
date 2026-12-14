@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Ensemble de points défini par une égalité de produits scalaires (barycentre)",
+ "astuces": [
+  {
+   "nom": "Factorisation par linéarité du produit scalaire",
+   "description": "Regrouper les vecteurs communs à gauche et à droite d'un produit scalaire pour factoriser une expression de la forme u·v − k u·w.",
+   "role": "routine",
+   "etape": "Étape 1 : factoriser $\\overrightarrow{AM}$ dans l'expression."
+  },
+  {
+   "nom": "Barycentre pour réduire une combinaison de vecteurs",
+   "description": "Lorsque la somme des coefficients d'une combinaison linéaire de vecteurs issus de points est non nulle, introduire le barycentre associé pour ramener la combinaison à un seul vecteur $\\overrightarrow{GM}$.",
+   "role": "cle",
+   "etape": "Étape 2 : introduction de G barycentre de (A,1) et (B,−4)."
+  },
+  {
+   "nom": "Relation de Chasles avec un point auxiliaire",
+   "description": "Passer par un point auxiliaire dans une différence de vecteurs pour faire apparaître la relation fondamentale recherchée.",
+   "role": "routine",
+   "etape": "Étape 2 : écriture de $\\overrightarrow{AM}-4\\overrightarrow{BM}$ via G."
+  },
+  {
+   "nom": "Reconnaissance du cercle de diamètre",
+   "description": "L'égalité $\\overrightarrow{MA}\\cdot\\overrightarrow{MG}=0$ caractérise le cercle de diamètre [AG] (avec A distinct de G pour que ce soit un cercle non réduit).",
+   "role": "cle",
+   "etape": "Étape 5 : identification du cercle de diamètre [AG]."
+  },
+  {
+   "nom": "Vérification de non-dégénérescence",
+   "description": "S'assurer que les deux points figurant dans la caractérisation du cercle de diamètre sont distincts, sinon l'ensemble peut dégénérer en un point.",
+   "role": "routine",
+   "etape": "Étape 4 : vérification que G est distinct de A."
+  }
+ ],
+ "prerequis": [
+  "Produit scalaire et linéarité",
+  "Barycentre de points pondérés",
+  "Relation de Chasles",
+  "Cercle de diamètre et produit scalaire nul",
+  "Ensembles de points du plan"
+ ],
+ "piege": "Oublier de vérifier que la somme des coefficients est non nulle (sinon on obtient une droite) ou confondre une égalité (cercle) avec une inégalité (disque).",
+ "_jetons_sortie": 868
+}

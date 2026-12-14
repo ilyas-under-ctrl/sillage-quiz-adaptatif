@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Linéariser les cubes.** On utilise les formules de linéarisation :\n$$\\sin^3 x=\\frac{3\\sin x-\\sin 3x}{4},\\qquad \\cos^3 x=\\frac{3\\cos x+\\cos 3x}{4}.$$\n\n**Étape 2 – Simplifier le membre de gauche.** En remplaçant :\n$$\\sin 3x\\cos^3x+\\sin^3x\\cos 3x=\\frac{3\\sin3x\\cos x+\\sin3x\\cos3x+3\\cos3x\\sin x-\\sin3x\\cos3x}{4}.$$\nLes termes $\\sin3x\\cos3x$ s'annulent. Avec la formule $\\sin(a+b)=\\sin a\\cos b+\\cos a\\sin b$ :\n$$\\sin 3x\\cos^3x+\\sin^3x\\cos 3x=\\frac34\\left(\\sin3x\\cos x+\\cos3x\\sin x\\right)=\\frac34\\sin 4x.$$\n\n**Étape 3 – Résoudre l'équation.** L'équation devient $\\sin 4x=1$. On en déduit :\n$$4x=\\frac{\\pi}{2}+2k\\pi \\iff x=\\frac{\\pi}{8}+\\frac{k\\pi}{2},\\quad k\\in\\mathbb{Z}.$$\n\n**Étape 4 – Compter les solutions dans $[-3,2]$.** On a $\\frac{\\pi}{8}\\approx0{,}393$ et $\\frac{\\pi}{2}\\approx1{,}571$.\n- $k=1$ : $x\\approx1{,}963$, qui convient ;\n- $k=0$ : $x\\approx0{,}393$, qui convient ;\n- $k=-1$ : $x\\approx-1{,}178$, qui convient ;\n- $k=-2$ : $x\\approx-2{,}749$, qui convient ;\n- $k=2$ : $x\\approx3{,}53>2$, à exclure ;\n- $k=-3$ : $x\\approx-4{,}32<-3$, à exclure.\n\nIl y a donc $4$ solutions.\n\n**Piège classique :** oublier la solution $k=1$ ($x\\approx1{,}963$), très proche de la borne $2$, fait répondre à tort $3$ (option B).\n\n**Réponse : A**",
+ "option": 0,
+ "reponse": "4",
+ "valeur_numerique": 4,
+ "confiance": 0.97,
+ "_jetons_sortie": 1251
+}

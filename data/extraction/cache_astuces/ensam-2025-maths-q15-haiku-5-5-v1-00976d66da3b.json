@@ -1,0 +1,32 @@
+{
+ "type_exercice": "Intégrale liée par décomposition de l'intégrande (relation entre intégrales)",
+ "astuces": [
+  {
+   "nom": "Décomposition par ajout-soustraction",
+   "description": "Réécrire le numérateur comme une différence de deux termes, dont l'un fait apparaître le dénominateur, afin de scinder la fraction en deux termes simples.",
+   "role": "cle",
+   "etape": "Étape 1 : écrire 1 = (1+x^4) - x^4 au numérateur, puis simplifier."
+  },
+  {
+   "nom": "Linéarité de l'intégrale",
+   "description": "L'intégrale d'une somme ou d'une différence de fonctions est la somme ou la différence des intégrales, à bornes fixées.",
+   "role": "routine",
+   "etape": "Étape 2 : séparer l'intégrale en ∫1/x^2 dx − A."
+  },
+  {
+   "nom": "Calcul d'intégrale par primitive usuelle",
+   "description": "Déterminer une primitive d'une fonction puissance et appliquer la formule de Newton-Leibniz entre les bornes.",
+   "role": "routine",
+   "etape": "Étape 3 : primitive −1/x de 1/x^2, évaluée entre 1 et 2."
+  }
+ ],
+ "prerequis": [
+  "Intégrale définie",
+  "Linéarité de l'intégrale",
+  "Primitives usuelles",
+  "Formule de Newton-Leibniz",
+  "Fractions rationnelles"
+ ],
+ "piege": "Oublier le signe ou la borne et prendre ∫_1^2 dx/x^2 = 1 au lieu de 1/2, ce qui conduit à la proposition A (1 − A).",
+ "_jetons_sortie": 558
+}

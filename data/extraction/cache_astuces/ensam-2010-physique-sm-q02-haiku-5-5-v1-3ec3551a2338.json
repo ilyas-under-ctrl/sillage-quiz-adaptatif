@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Masse d'un astre à partir de la pesanteur au sol (loi de gravitation universelle)",
+ "astuces": [
+  {
+   "nom": "Égalité poids et attraction gravitationnelle",
+   "description": "Au voisinage d'un astre, le poids d'un corps est égal à la force d'attraction universelle qu'exerce l'astre sur ce corps, ce qui relie l'intensité de la pesanteur à la masse de l'astre.",
+   "role": "cle",
+   "etape": "Étape 1 : écriture de mg0 = G mM/R²"
+  },
+  {
+   "nom": "Simplification par la masse test",
+   "description": "Dans une égalité où un même corps apparaît de part et d'autre, sa masse se simplifie et l'on isole la grandeur recherchée.",
+   "role": "routine",
+   "etape": "Étape 2 : suppression de m et expression de M"
+  },
+  {
+   "nom": "Conversion en unités SI",
+   "description": "Convertir toutes les grandeurs données (distances en km, etc.) dans le Système International avant tout calcul numérique.",
+   "role": "routine",
+   "etape": "Étape 3 : passage de R en mètres puis calcul de R²"
+  },
+  {
+   "nom": "Application numérique et ordre de grandeur",
+   "description": "Effectuer le calcul en notation scientifique et arrondir le résultat au nombre de chiffres significatif justifié par les données.",
+   "role": "routine",
+   "etape": "Étape 4 : calcul de M ≈ 6,0 × 10²⁴ kg"
+  }
+ ],
+ "prerequis": [
+  "Loi d'attraction universelle",
+  "Poids d'un corps et pesanteur",
+  "Notation scientifique",
+  "Conversion d'unités (SI)"
+ ],
+ "piege": "Oublier de convertir le rayon R = 6400 km en mètres, ce qui fausse le résultat d'un facteur 10⁶ (et d'un facteur 10¹² sur R²).",
+ "_jetons_sortie": 646
+}

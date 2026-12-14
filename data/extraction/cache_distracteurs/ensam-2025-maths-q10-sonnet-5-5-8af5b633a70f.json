@@ -1,0 +1,29 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Croit que la suite diverge comme √n au numérateur",
+   "categorie": "raisonnement",
+   "retour": "Tu regardes seulement le numérateur $\\sqrt{n}$ qui tend vers l'infini, sans tenir compte du dénominateur qui croît aussi. Divise par $\\sqrt{n}$ pour étudier la limite et majorer $u_n$.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Conclut à l'absence de monotonie sans étudier $u_{n+1}-u_n$",
+   "categorie": "raisonnement",
+   "retour": "Tu supposes que le numérateur et le dénominateur qui évoluent en même temps rendent la suite irrégulière. Réécris $u_n$ en divisant par $\\sqrt{n}$ et étudie le sens de variation de la forme obtenue.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Pense que le dénominateur plus grand fait décroître la suite",
+   "categorie": "raisonnement",
+   "retour": "Tu vois que le dénominateur augmente et en déduis que le quotient diminue, mais le numérateur augmente aussi. Après division par $\\sqrt{n}$, regarde comment varie $\\sqrt{1+\\frac1n}+1$.",
+   "plausible": true
+  },
+  "4": {
+   "erreur": "Cumule non-bornée et non-monotone sans justification",
+   "categorie": "raisonnement",
+   "retour": "Cette option ne découle d'aucune étude sérieuse de la suite. Majore $u_n$ en comparant $\\sqrt{n+1}+\\sqrt{n}$ à $2\\sqrt{n}$, puis étudie la monotonie en refaisant le calcul pas à pas.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 617
+}

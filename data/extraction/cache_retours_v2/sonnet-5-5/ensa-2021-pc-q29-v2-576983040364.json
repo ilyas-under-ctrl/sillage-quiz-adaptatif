@@ -1,0 +1,11 @@
+{
+ "options": {
+  "C": {
+   "retour": "Ton résultat est entaché d'une erreur d'unité : reprends $d=v\\tau$ en convertissant le retard $\\tau$ de ms en s avant de calculer, puis passe de m à cm en dernier. Contrôle l'ordre de grandeur de $d$ avec la valeur de $v$."
+  },
+  "D": {
+   "retour": "Ta valeur de $d$ vient d'une mauvaise conversion d'unité à la fin du calcul. Refais $d=v\\tau$ avec $\\tau$ en secondes, obtiens $d$ en mètres, puis convertis soigneusement en cm."
+  }
+ },
+ "_jetons_sortie": 227
+}

@@ -1,0 +1,29 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Décalage +1 de f' conservé au lieu de se compenser avec -1",
+   "categorie": "calcul",
+   "retour": "Tu as appliqué $g'(t)=h(t-1)$ sans remplacer correctement $t$ par $x+1$. Calcule $(x+1)-1$ : les deux décalages se compensent, il ne reste aucun $+1$ dans l'argument de $h$.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Dérivée de h au lieu de h ; facteur 2 de la chaîne",
+   "categorie": "formule",
+   "retour": "Ici $f''$ s'obtient en dérivant deux fois, mais chaque dérivation transforme une fonction en une autre (de $f$ vers $g$ puis vers $h$) : $h$ n'est pas dérivée. De plus, on évalue $f''$ en $2x$, on ne dérive pas $x\\mapsto f(2x)$, donc aucun facteur 2 n'apparaît.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Confusion entre f''(2x) et la dérivée seconde de x↦f(2x)",
+   "categorie": "lecture_enonce",
+   "retour": "On demande $f''$ évaluée au point $2x$, pas la dérivée seconde de la fonction $x\\mapsto f(2x)$. Le facteur $2^2=4$ n'apparaît que dans ce second cas ; ici, remplace simplement $x$ par $2x$.",
+   "plausible": true
+  },
+  "4": {
+   "erreur": "Aucune erreur typique n'y mène (option de remplissage)",
+   "categorie": "autre",
+   "retour": "Refais le calcul pas à pas : dérive $f'(x)=g(x+1)$, puis utilise $g'(t)=h(t-1)$ en $t=x+1$. Tu obtiens une expression explicite, donc la bonne réponse figure bien parmi les options.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 676
+}

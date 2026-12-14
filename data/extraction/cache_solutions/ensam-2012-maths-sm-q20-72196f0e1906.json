@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Origine des temps.** On compte les jours à partir du 1er juin 2012 (jour $0$). Le 28 juin correspond au jour $27$.\n\n**Étape 2 – Jours d'observation.** $\\mathcal{A}$ apparaît les jours $51k$ avec $k\\in\\mathbb{N}$. $\\mathcal{B}$ apparaît les jours $27+72m$ avec $m\\in\\mathbb{N}$.\n\n**Étape 3 – Condition de simultanéité.** Il faut trouver le plus petit jour $n=51k$ tel que $51k\\equiv 27\\pmod{72}$. Comme $\\gcd(51,72)=3$ et que $3\\mid 27$, on peut diviser par $3$ :\n$$17k\\equiv 9\\pmod{24}.$$\n\n**Étape 4 – Inverse modulaire.** On a $17\\times17=289=12\\times24+1$, donc $17^{-1}\\equiv17\\pmod{24}$. On en déduit $k\\equiv 17\\times 9=153\\equiv 9\\pmod{24}$. La plus petite solution est $k=9$, d'où $n=51\\times 9=459$.\n\nVérification : $459-27=432=72\\times6$. ✓\n\n**Étape 5 – Conversion en date.** Du 1er juin 2012 au 1er janvier 2013, il y a $30+31+31+30+31+30+31=214$ jours. Il reste $459-214=245$ jours à partir du 1er janvier 2013, qui n'est pas une année bissextile. Le 1er janvier est le 1er jour de l'année, donc on cherche le $246^{e}$ jour de 2013. Les cumuls de fin de mois sont : fin août $=243$ jours. Le $246^{e}$ jour est donc le **3 septembre 2013**.\n\nLes deux corps sont ensuite observables simultanément tous les $\\mathrm{ppcm}(51,72)=1224$ jours.",
+ "option": null,
+ "reponse": "\\text{le 3 septembre 2013 (459 jours après le 1er juin 2012)}",
+ "valeur_numerique": 459,
+ "confiance": 0.88,
+ "_jetons_sortie": 1254
+}

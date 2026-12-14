@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Liaison.** Les ficelles sont inextensibles et tendues. Les trois corps ont donc la même vitesse à chaque instant, et par suite la même accélération $a$.\n\n**Étape 2 – Système global.** On étudie le système $\\{M_1, M_2, M_3\\}$ dans un référentiel terrestre supposé galiléen.\n- Les forces verticales (poids, réactions normales) se compensent.\n- Il n'y a pas de frottements.\n- Les tensions $\\vec{T_1}$ et $\\vec{T_2}$ sont des forces intérieures au système.\n\nLa seule force extérieure horizontale est donc $\\vec F$.\n\n**Étape 3 – Deuxième loi de Newton** projetée sur l'axe horizontal orienté dans le sens de $\\vec F$ :\n$$F = (m_1+m_2+m_3)\\,a \\quad\\Rightarrow\\quad a = \\frac{F}{m_1+m_2+m_3}$$\n\n**Étape 4 – Application numérique.**\n$$a = \\frac{60\\ \\mathrm{N}}{(2+5+8)\\ \\mathrm{kg}} = \\frac{60}{15} = 4\\ \\mathrm{m\\cdot s^{-2}}$$\n\n**Étape 5 – Conclusion.** Les accélérations de $M_1$, $M_2$ et $M_3$ valent $(4,\\ 4,\\ 4)\\ \\mathrm{m\\cdot s^{-2}}$.\n\nLes options A, B et D attribuent des accélérations différentes aux trois corps. C'est impossible, puisque les ficelles inextensibles imposent la même accélération à tous.\n\nRéponse : **C**",
+ "option": 2,
+ "reponse": "(4,\\ 4,\\ 4)\\ \\mathrm{m\\cdot s^{-2}}",
+ "valeur_numerique": 4,
+ "confiance": 0.97,
+ "_jetons_sortie": 712
+}

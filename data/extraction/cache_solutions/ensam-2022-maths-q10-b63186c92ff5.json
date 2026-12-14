@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Fonction associée.** On pose $f(x)=e^{-\\sqrt2x}-\\sqrt2\\,x+\\sqrt3$ sur $\\mathbb{R}^+$. Cette fonction est dérivable comme somme de fonctions dérivables.\n\n**Étape 2 – Sens de variation.** On a\n$$f'(x)=-\\sqrt2\\,e^{-\\sqrt2x}-\\sqrt2=-\\sqrt2\\left(e^{-\\sqrt2x}+1\\right)<0.$$\nDonc $f$ est strictement décroissante sur $\\mathbb{R}^+$.\n\n**Étape 3 – Valeurs aux bornes.**\n- $f(0)=1+\\sqrt3>0$.\n- $\\lim_{x\\to+\\infty}f(x)=-\\infty$, car $e^{-\\sqrt2x}\\to0$ et $-\\sqrt2x\\to-\\infty$.\n\n**Étape 4 – Existence et unicité.** $f$ est continue et strictement décroissante, elle réalise donc une bijection de $\\mathbb{R}^+$ sur $]-\\infty,1+\\sqrt3]$. Cet intervalle contient $0$. D'après le théorème des valeurs intermédiaires (cas strictement monotone), l'équation $f(x)=0$ admet une unique solution $\\alpha$ dans $\\mathbb{R}^+$.\n\n**Étape 5 – Localisation.**\n- $f(1)=e^{-\\sqrt2}-\\sqrt2+\\sqrt3\\approx0{,}243-1{,}414+1{,}732\\approx0{,}56>0$.\n- $f(2)=e^{-2\\sqrt2}-2\\sqrt2+\\sqrt3\\approx0{,}059-2{,}828+1{,}732\\approx-1{,}04<0$.\n\nDonc $\\alpha\\in\\,]1,2[$, et plus précisément $\\alpha\\approx1{,}33$.\n\n**Conclusion :** l'équation admet une unique solution dans $\\mathbb{R}^+$, et cette solution appartient à $]1,2[$.",
+ "option": null,
+ "reponse": "\\text{une unique solution } \\alpha,\\ \\alpha\\in\\,]1,2[\\ (\\alpha\\approx1{,}33)",
+ "valeur_numerique": 1,
+ "confiance": 0.8,
+ "_jetons_sortie": 1258
+}

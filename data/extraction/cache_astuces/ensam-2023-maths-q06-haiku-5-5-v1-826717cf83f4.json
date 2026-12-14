@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Branche infinie en +∞ : direction par limite de f(x)/x",
+ "astuces": [
+  {
+   "nom": "Croissances comparées",
+   "description": "Comparer la vitesse de tendance vers l'infini d'une exponentielle, d'une puissance et d'un logarithme pour lever une forme de type infini ou zéro.",
+   "role": "cle",
+   "etape": "Étape 1 : limite de f(x) en +∞, terme exponentiel dominant"
+  },
+  {
+   "nom": "Limite de f(x)/x",
+   "description": "Calculer le quotient de f(x) par x en +∞ pour déterminer la direction d'une branche infinie et distinguer asymptote oblique et branche parabolique.",
+   "role": "cle",
+   "etape": "Étape 2 : calcul de la limite de f(x)/x"
+  },
+  {
+   "nom": "Décomposition en produit de limites",
+   "description": "Écrire une expression comme produit de facteurs dont on connaît séparément la limite, par exemple x/(1+x) tendant vers 1 pour simplifier une limite.",
+   "role": "routine",
+   "etape": "Étape 1 : traitement du terme ln(x)/(1+x)"
+  },
+  {
+   "nom": "Conclusion sur les branches infinies",
+   "description": "Selon les limites de f(x) et de f(x)/x, identifier asymptote horizontale, asymptote oblique ou branche parabolique de direction donnée.",
+   "role": "routine",
+   "etape": "Étape 3 : conclusion sur la nature de la branche"
+  }
+ ],
+ "prerequis": [
+  "Croissances comparées",
+  "Limites de fonctions",
+  "Asymptotes horizontales et obliques",
+  "Branches paraboliques",
+  "Fonctions logarithme et exponentielle"
+ ],
+ "piege": "Ne pas conclure à une asymptote oblique sans vérifier que f(x)/x tend vers un réel fini ; ici f(x)/x tend vers +∞, d'où une branche parabolique et non une asymptote.",
+ "_jetons_sortie": 664
+}

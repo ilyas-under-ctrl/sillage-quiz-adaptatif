@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Pile électrochimique, avancement de la réaction à partir de l'intensité et de la durée",
+ "astuces": [
+  {
+   "nom": "Demi-équations et équation bilan",
+   "description": "Écrire les demi-équations d'oxydation et de réduction aux électrodes, puis les combiner pour obtenir l'équation bilan en éliminant les électrons.",
+   "role": "routine",
+   "etape": "Étape 1 et 2 : écriture des demi-équations puis de l'équation bilan"
+  },
+  {
+   "nom": "Quantité d'électricité pour courant constant",
+   "description": "Pour un courant d'intensité constante, la quantité d'électricité traversant le circuit vaut le produit de l'intensité par la durée.",
+   "role": "routine",
+   "etape": "Étape 3 : calcul de Q = I·Δt avec conversion des minutes en secondes"
+  },
+  {
+   "nom": "Nombre d'électrons échangés par avancement",
+   "description": "Relier l'avancement de la réaction au nombre de moles d'électrons échangés à partir des coefficients stœchiométriques de l'équation bilan.",
+   "role": "cle",
+   "etape": "Étape 4 : n(e⁻) = 2x d'où le facteur 2 dans la relation avec l'avancement"
+  },
+  {
+   "nom": "Loi de Faraday",
+   "description": "La quantité d'électricité est liée à la quantité de matière d'électrons échangés par la constante de Faraday, Q = n(e⁻)·F.",
+   "role": "cle",
+   "etape": "Étape 4 : passage de Q à l'avancement x par x = Q/(2F)"
+  }
+ ],
+ "prerequis": [
+  "Réactions d'oxydoréduction",
+  "Demi-équations électroniques",
+  "Pile électrochimique et polarité",
+  "Intensité du courant et quantité d'électricité",
+  "Constante de Faraday",
+  "Avancement d'une réaction et stœchiométrie"
+ ],
+ "piege": "Oublier le coefficient stœchiométrique 2 des électrons dans l'équation bilan, ce qui conduit à la proposition B au lieu de C.",
+ "_jetons_sortie": 702
+}

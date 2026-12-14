@@ -1,0 +1,3 @@
+{
+ "programme": "zA = 1 + 4*I\nzB = 2 - I\nzC = -3 - 5*I\nzD = expand(zA + zC - zB)\nreponse = zD\noptions = [2+10*I, -2+10*I, 2-10*I, -2-10*I, -1-10*I]\noption = 5\nfor k in range(5):\n    if simplify(options[k] - zD) == 0:\n        option = k\n"
+}

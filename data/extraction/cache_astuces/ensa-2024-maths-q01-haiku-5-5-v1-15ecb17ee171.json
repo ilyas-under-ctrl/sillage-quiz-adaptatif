@@ -1,0 +1,32 @@
+{
+ "type_exercice": "Dénombrement par périodicité, intersection de deux conditions modulaires",
+ "astuces": [
+  {
+   "nom": "Condition modulaire",
+   "description": "Traduire une condition périodique sur une suite numérotée en une condition de divisibilité sur son indice.",
+   "role": "routine",
+   "etape": "Passer de la couleur (période 3) et du logo (une sur quatre) à des conditions 3 divise n et 4 divise n"
+  },
+  {
+   "nom": "Intersection de multiples via PGCD",
+   "description": "Deux conditions de divisibilité par des entiers premiers entre eux se combinent en divisibilité par leur produit.",
+   "role": "cle",
+   "etape": "Utiliser gcd(3,4)=1 pour conclure que les deux conditions équivalent à 12 divise n"
+  },
+  {
+   "nom": "Comptage de multiples par partie entière",
+   "description": "Le nombre de multiples d'un entier k compris entre 1 et N vaut la partie entière de N/k.",
+   "role": "routine",
+   "etape": "Calculer la partie entière de 100/12 pour obtenir 8 feuilles"
+  }
+ ],
+ "prerequis": [
+  "Arithmétique, divisibilité",
+  "Congruences modulo n",
+  "PGCD et théorème de Gauss",
+  "Partie entière",
+  "Dénombrement"
+ ],
+ "piege": "Compter séparément les feuilles avec logo (25) ou jaunes (33) au lieu de chercher l'intersection des deux conditions, qui donne les multiples de 12.",
+ "_jetons_sortie": 506
+}

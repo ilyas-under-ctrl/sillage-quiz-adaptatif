@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Limite de puissance à exposant tendant vers 0 (forme 1^∞ via équivalent)",
+ "astuces": [
+  {
+   "nom": "Complément à π/2 et cotangente",
+   "description": "Pour une tangente dont l'angle tend vers π/2, exprimer l'angle comme π/2 moins un petit terme puis utiliser tan(π/2 − u) = 1/tan u pour se ramener à une tangente de petit argument.",
+   "role": "cle",
+   "etape": "Étape 1-2 : réécriture de l'angle et passage à 1/tan(π/(2(2x+1)))"
+  },
+  {
+   "nom": "Équivalent de la tangente en 0",
+   "description": "Remplacer tan u par u lorsque u tend vers 0, ce qui donne un équivalent simple de l'expression.",
+   "role": "routine",
+   "etape": "Étape 3 : tan u ~ u avec u = π/(2(2x+1))"
+  },
+  {
+   "nom": "Passage au logarithme et exponentielle",
+   "description": "Écrire une puissance f^g comme exp(g ln f) pour transformer la limite en limite d'un produit, puis étudier l'exposant.",
+   "role": "cle",
+   "etape": "Étape 4 : écriture de la puissance sous forme exponentielle"
+  },
+  {
+   "nom": "Croissances comparées logarithme et polynôme",
+   "description": "Utiliser que ln(x)/x tend vers 0 en +∞ pour lever une indétermination de type (log)/x.",
+   "role": "routine",
+   "etape": "Étape 5 : (1/x) ln(4x/π) → 0"
+  },
+  {
+   "nom": "Continuité de l'exponentielle",
+   "description": "Conclure en appliquant l'exponentielle à la limite de l'exposant, par continuité de exp.",
+   "role": "routine",
+   "etape": "Conclusion : Q9 = e^0 = 1"
+  }
+ ],
+ "prerequis": [
+  "Fonction tangente et ses identités",
+  "Équivalents usuels (tan u ~ u)",
+  "Passage au logarithme et exponentielle",
+  "Croissances comparées",
+  "Continuité de l'exponentielle",
+  "Forme indéterminée 1^∞"
+ ],
+ "piege": "Oublier que l'équivalent de tan n'est valable qu'à l'intérieur du logarithme, c'est-à-dire qu'il faut un équivalent multiplicatif puis passer au ln, car le terme 1/x annule seulement une croissance logarithmique et non une croissance linéaire.",
+ "_jetons_sortie": 838
+}

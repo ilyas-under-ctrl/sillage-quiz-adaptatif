@@ -1,0 +1,20 @@
+{
+ "options": {
+  "0": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  },
+  "2": {
+   "fuite": true,
+   "type": "valeur",
+   "extrait": "Le quotient $\\dfrac{\\sin t}{t}$ garde donc un signe positif, comme le suggère le nombre dérivé de $\\sin$ en $0$."
+  },
+  "3": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "tu reconnais la limite usuelle $\\lim_{t\\to 0}\\dfrac{\\sin t}{t}$, qui existe"
+  }
+ },
+ "_jetons_sortie": 200
+}

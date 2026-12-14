@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Énergie mécanique d'une particule sur un rail circulaire vertical",
+ "astuces": [
+  {
+   "nom": "Choix de l'origine de l'énergie potentielle",
+   "description": "Fixer le niveau de référence de l'énergie potentielle de pesanteur à un point bas simple (par exemple le point le plus bas de la trajectoire) pour que l'expression soit la plus simple possible.",
+   "role": "routine",
+   "etape": "Étape 3 : choix de E_p = 0 au point le plus bas A"
+  },
+  {
+   "nom": "Altitude d'un point d'un cercle",
+   "description": "Exprimer la hauteur d'un point repéré par un angle depuis la verticale basse sur un cercle de rayon R, en décomposant le rayon sur l'axe vertical (z = R(1 - cos θ)).",
+   "role": "routine",
+   "etape": "Étape 3 : calcul de l'altitude z = R(1 - cos θ)"
+  },
+  {
+   "nom": "Vitesse sur une trajectoire circulaire",
+   "description": "Relier la vitesse linéaire à la vitesse angulaire sur une trajectoire circulaire de rayon fixe via v = R·θ̇, puis en déduire l'énergie cinétique.",
+   "role": "cle",
+   "etape": "Étape 2 : calcul de l'énergie cinétique à partir de v = Rθ̇"
+  },
+  {
+   "nom": "Conservation de l'énergie mécanique sans frottement",
+   "description": "Vérifier que les forces de liaison (réaction du support) ne travaillent pas, afin d'affirmer que l'énergie mécanique se conserve et de la relier aux conditions initiales.",
+   "role": "routine",
+   "etape": "Remarque finale : conservation de E_m égale à l'énergie élastique initiale"
+  }
+ ],
+ "prerequis": [
+  "Énergie cinétique",
+  "Énergie potentielle de pesanteur",
+  "Énergie mécanique",
+  "Mouvement circulaire (vitesse angulaire et linéaire)",
+  "Trigonométrie dans le cercle",
+  "Travail des forces de liaison"
+ ],
+ "piege": "Oublier que la particule est sur un cercle et utiliser une altitude mesurée depuis le centre, ou confondre l'angle θ avec un angle mesuré depuis le centre plutôt que depuis la verticale basse, ce qui donne un cos mal placé.",
+ "_jetons_sortie": 802
+}

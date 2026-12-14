@@ -1,0 +1,11 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Implication à hypothèse fausse jugée fausse",
+   "categorie": "notion",
+   "retour": "Tu as confondu la table de vérité de l'implication : $A\\Rightarrow B$ n'est fausse que si $A$ est vraie et $B$ fausse. Ici $p$ est faux, donc l'implication est vraie quelle que soit la valeur de $q$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 153
+}

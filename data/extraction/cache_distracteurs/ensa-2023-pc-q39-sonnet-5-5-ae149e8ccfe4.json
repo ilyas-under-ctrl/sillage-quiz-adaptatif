@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Durée prise égale à 450 s au lieu de 900 s",
+   "categorie": "unite",
+   "retour": "Tu obtiens $0{,}5\\times450$ : la moitié de la durée attendue. Un quart d'heure vaut $15\\times60$ s ; reconvertis soigneusement en secondes avant de multiplier par $I$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Intensité laissée en mA et durée en heures",
+   "categorie": "unite",
+   "retour": "Tu as calculé $500\\times0{,}25$ : $I$ est restée en mA et $\\Delta t$ en heures. Dans $Q=I\\Delta t$, il faut des ampères et des secondes pour obtenir des coulombs.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Durée laissée en heures, intensité en ampères",
+   "categorie": "unite",
+   "retour": "Tu as calculé $0{,}5\\times0{,}25$ : seule l'intensité est convertie, la durée reste en heures. Convertis aussi le quart d'heure en secondes pour que $Q$ soit en coulombs.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 407
+}

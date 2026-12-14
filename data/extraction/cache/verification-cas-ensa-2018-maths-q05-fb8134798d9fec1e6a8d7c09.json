@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\ns = Rational(0)\nfor k in range(1, 1025):\n    s += Rational(1, k)\nreponse = s.evalf(10)\nconds = [s >= 6, s < 6, s == 3, s < 5]\noption = 0\nfor i in range(4):\n    if conds[i]:\n        option = i\n        break\n",
+ "remarque": "H_1024 ≈ 7,509, donc seule l'option 0 (u ≥ 6) est vraie."
+}

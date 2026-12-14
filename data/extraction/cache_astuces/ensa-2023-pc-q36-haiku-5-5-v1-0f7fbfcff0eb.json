@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Décroissance radioactive, durée avant un seuil d'activité",
+ "astuces": [
+  {
+   "nom": "Loi de décroissance exponentielle",
+   "description": "L'activité d'un échantillon radioactif décroît exponentiellement selon A(t)=A0 e^(-λt), avec λ=ln2/T où T est la demi-vie.",
+   "role": "routine",
+   "etape": "Étape 1 : écriture de la loi A(t)=A0 e^(-λt)"
+  },
+  {
+   "nom": "Résolution d'une condition de seuil",
+   "description": "Pour trouver la durée avant qu'une grandeur atteigne un seuil, on pose A(t)=seuil, on simplifie le rapport seuil/A0 et on passe au logarithme népérien.",
+   "role": "cle",
+   "etape": "Étape 2 : écriture de e^(-λt)=3/78=1/26 puis λt=ln 26"
+  },
+  {
+   "nom": "Passage par la constante de temps",
+   "description": "Exprimer la durée en fonction de la demi-vie en remplaçant λ par ln2/T, ce qui donne t = T ln(rapport)/ln2.",
+   "role": "routine",
+   "etape": "Étape 3 : expression t = T ln26 / ln2"
+  },
+  {
+   "nom": "Estimation par nombre de demi-vies",
+   "description": "Vérifier l'ordre de grandeur en comptant le nombre de demi-vies nécessaires : diviser par 2 à chaque T permet d'encadrer le résultat et d'éliminer les réponses aberrantes.",
+   "role": "routine",
+   "etape": "Étape 5 : contrôle de D (10 demi-vies) et encadrement de la réponse"
+  }
+ ],
+ "prerequis": [
+  "Radioactivité",
+  "Loi de décroissance radioactive",
+  "Demi-vie",
+  "Constante radioactive",
+  "Logarithme népérien",
+  "Fonction exponentielle"
+ ],
+ "piege": "Confondre la demi-vie avec la constante de temps τ=1/λ, ce qui fausse le facteur ln2 dans le calcul de la durée.",
+ "_jetons_sortie": 702
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Faire apparaître une somme de Riemann.** On factorise $n$ au dénominateur :\n$$u_n=\\sum_{k=1}^{n}\\frac{1}{n\\left(1+\\frac{2k}{n}\\right)}=\\frac1n\\sum_{k=1}^{n}f\\!\\left(\\frac kn\\right),\\qquad f(x)=\\frac{1}{1+2x}.$$\n\n**Étape 2 — Justifier la convergence.** La fonction $f$ est continue sur $[0,1]$. D'après le théorème des sommes de Riemann, la somme précédente converge vers l'intégrale de $f$ :\n$$\\lim_{n\\to+\\infty}u_n=\\int_0^1\\frac{dx}{1+2x}.$$\n\n**Étape 3 — Calculer l'intégrale.** Une primitive de $\\frac{1}{1+2x}$ est $\\frac12\\ln(1+2x)$. Donc\n$$\\int_0^1\\frac{dx}{1+2x}=\\left[\\tfrac12\\ln(1+2x)\\right]_0^1=\\tfrac12\\ln 3.$$\n\n**Étape 4 — Conclure.** On a $\\tfrac12\\ln 3=\\ln\\sqrt3$. La bonne réponse est donc **C**.\n\n**Pièges à éviter :**\n- La réponse B ($\\ln 3$) vient de l'oubli du facteur $\\tfrac12$ dans la primitive.\n- La réponse D ($0$) est incorrecte : chaque terme tend vers $0$, mais la somme compte $n$ termes, ce qui donne une limite non nulle.",
+ "option": 2,
+ "reponse": "\\ln(\\sqrt{3})",
+ "valeur_numerique": 0.5493,
+ "confiance": 0.97,
+ "_jetons_sortie": 739
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "1) Vitesse initiale : le fil est inextensible et ne glisse pas sur la gorge de la poulie. Juste avant la coupure, la vitesse de la bille est donc égale à la vitesse linéaire d'un point de la gorge :\n$$v_0 = r\\,\\omega_0.$$\nLa vitesse de la bille est continue à la date $t_0$.\n\n2) Système et forces : on étudie la bille (S) après la coupure. Elle n'est soumise qu'à son poids $m\\vec g$ et à la réaction $\\vec R$ de la piste. Comme il n'y a pas de frottement, $\\vec R$ est normale à la piste.\n\n3) Deuxième loi de Newton : on projette sur un axe parallèle à (OA), orienté dans le sens de la montée. Seule la composante du poids parallèle à la piste intervient :\n$$m\\,a = -m g\\sin\\alpha \\quad\\Rightarrow\\quad a = -g\\sin\\alpha.$$\n\n4) Nature du mouvement : l'accélération est constante, donc le mouvement est rectiligne uniformément décéléré. On intègre en prenant l'origine des dates en $t_0$ :\n$$v(t) = v_0 + a\\,(t-t_0) = r\\,\\omega_0 - g\\sin\\alpha\\,(t-t_0).$$\n\n5) Domaine de validité : cette expression vaut pendant toute la montée, c'est-à-dire jusqu'à l'instant où la vitesse s'annule, $t = t_0 + \\dfrac{r\\omega_0}{g\\sin\\alpha}$.",
+ "option": null,
+ "reponse": "v(t)=r\\omega_0-g\\sin\\alpha\\,(t-t_0)",
+ "valeur_numerique": null,
+ "confiance": 0.85,
+ "_jetons_sortie": 780
+}

@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Division par L oubliée devant (r+R)i, seul E divisé",
+   "categorie": "calcul",
+   "retour": "Tu as divisé $E$ par $L$ mais pas le terme $(r+R)\\,i$. Divise chaque terme de $L\\frac{di}{dt}+(r+R)i=E$ par $L$ ; vérifie aussi l'homogénéité : $\\frac{di}{dt}$ est en A/s.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Multiplication par L au lieu de division sur le terme en i",
+   "categorie": "calcul",
+   "retour": "Pour obtenir $\\frac{di}{dt}$ seul, il faut diviser par $L$ et non multiplier : le coefficient de $i$ devient $\\frac{r+R}{L}$, pas $L(r+R)$. Contrôle par les unités : $\\frac{r+R}{L}$ est l'inverse d'un temps.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Second membre E non divisé par L",
+   "categorie": "calcul",
+   "retour": "En divisant l'équation $L\\frac{di}{dt}+(r+R)i=E$ par $L$, tu as oublié le second membre. Il faut diviser tous les termes, y compris $E$ ; sinon $\\frac{di}{dt}$ ne serait pas homogène à $E$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 495
+}

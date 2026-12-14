@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "A cru que le terme (-1)^n oscillant s'annule, ou a comparé la mauvaise puissance de n",
+   "categorie": "raisonnement",
+   "retour": "Le numérateur est d'ordre $n$, comme le dénominateur, donc le quotient ne tend pas vers $0$ : divise par $n$ et regarde ce que devient $(-1)^n$. Une quantité qui oscille entre $1$ et $-1$ ne « s'annule » pas pour autant.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "N'a étudié que les rangs pairs, où (-1)^n vaut 1",
+   "categorie": "raisonnement",
+   "retour": "Tu as remplacé $(-1)^n$ par $1$, ce qui ne vaut que pour $n$ pair. Étudie aussi les rangs impairs : si deux sous-suites ont des limites différentes, que peut-on dire de la suite ?",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "N'a étudié que les rangs impairs, où (-1)^n vaut -1",
+   "categorie": "raisonnement",
+   "retour": "Tu as remplacé $(-1)^n$ par $-1$, ce qui ne vaut que pour $n$ impair. Compare avec la sous-suite des rangs pairs : si les deux limites diffèrent, que conclure sur la suite ?",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 488
+}

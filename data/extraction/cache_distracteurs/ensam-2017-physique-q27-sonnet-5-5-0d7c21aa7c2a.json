@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Confusion avec la résistance totale ou une autre lecture ; aucune erreur nette.",
+   "categorie": "autre",
+   "retour": "Cette valeur ne vient pas d'une lecture évidente du graphe. Refais le calcul pas à pas : relève la tension limite aux bornes du conducteur ohmique, puis applique la loi d'Ohm avec l'intensité en ampères.",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "Bonne valeur numérique mais unité $\\mathrm{m\\Omega}$ au lieu de $\\Omega$.",
+   "categorie": "unite",
+   "retour": "Tu as converti $50\\ \\mathrm{mA}$ en ampères, mais pas l'unité du résultat : $\\frac{11\\ \\mathrm{V}}{0{,}05\\ \\mathrm{A}}$ donne des ohms, pas des milliohms. Vérifie toujours l'unité finale.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Mauvaise lecture du graphe ; aucune erreur typique ne mène à cette valeur.",
+   "categorie": "lecture_enonce",
+   "retour": "Cette valeur ne correspond pas à la lecture de la courbe. Relis la valeur asymptotique de $u_{BM}$ sur la figure 2 puis refais $R'=U_{R'}/I_0'$ pas à pas.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 503
+}

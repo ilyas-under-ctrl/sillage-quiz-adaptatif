@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "A pris l'asymptote de u_BM au lieu de u_AM",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as lu la valeur limite de $u_{R'}$ (courbe qui monte), pas la tension aux bornes du générateur. La f.é.m. correspond à $u_{AM}$, qui est constante : relis-la sur le graphe.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Lecture d'un trait horizontal intermédiaire entre les deux courbes",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as lu un niveau situé entre les deux traits horizontaux voisins. Identifie bien la courbe de $u_{AM}$, constante dès $t=0$, et lis sa graduation précisément.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Lecture au-dessus de la courbe, graduation mal interprétée",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as lu une valeur trop haute sur l'axe vertical. Repère la graduation exacte du trait horizontal de $u_{AM}$ et vérifie qu'elle reste supérieure à la limite de $u_{R'}$ sans la dépasser trop.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 443
+}

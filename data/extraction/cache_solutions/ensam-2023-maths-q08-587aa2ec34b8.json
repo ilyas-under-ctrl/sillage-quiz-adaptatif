@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Équation du plan.** Le plan $(P)$ a pour vecteur normal $\\vec n(2,-1,3)$. Son équation est donc de la forme $2x-y+3z+d'=0$. Comme $O\\in(P)$, on a $d'=0$, d'où :\n$$(P):\\ 2x-y+3z=0.$$\n\n**Étape 2 — Formule de la distance.** La distance d'un point $A(x_A,y_A,z_A)$ au plan $ax+by+cz+d'=0$ est :\n$$d=\\frac{|ax_A+by_A+cz_A+d'|}{\\sqrt{a^2+b^2+c^2}}.$$\n\n**Étape 3 — Numérateur.** Avec $A(1,0,-1)$ :\n$$|2\\times1-0+3\\times(-1)|=|2-3|=|-1|=1.$$\n\n**Étape 4 — Dénominateur.**\n$$\\sqrt{2^2+(-1)^2+3^2}=\\sqrt{4+1+9}=\\sqrt{14}.$$\n\n**Étape 5 — Résultat.**\n$$d=\\frac{1}{\\sqrt{14}}=\\frac{\\sqrt{14}}{14}\\ \\mathrm{cm}\\approx 0{,}267\\ \\mathrm{cm}.$$",
+ "option": null,
+ "reponse": "\\dfrac{\\sqrt{14}}{14}\\ \\mathrm{cm}",
+ "valeur_numerique": 0.2673,
+ "confiance": 0.97,
+ "_jetons_sortie": 657
+}

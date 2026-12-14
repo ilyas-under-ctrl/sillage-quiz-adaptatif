@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nn=Symbol('n', positive=True, integer=True)\nk=Symbol('k', integer=True)\ns=summation(k*(2*(n-k)+1),(k,1,n))\nreponse=factor(simplify(s))\nopts=[n*(n+1)*(2*n+1)/6, n*(n+1)/3, n*(n+2)/3, (n+1)*(n+2)/6]\noption=0\nfor idx in range(4):\n    if simplify(opts[idx]-s)==0:\n        option=idx\n",
+ "remarque": "Le nombre de couples (i,j) avec min = k vaut 2(n-k)+1, d'où la somme n(n+1)(2n+1)/6, qui correspond à l'option 0."
+}

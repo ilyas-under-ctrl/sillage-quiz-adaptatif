@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "A utilisé h = D au lieu de h = 2D",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as calculé $\\sqrt{2gh}$ en remplaçant $h$ par $D$ : relis l'énoncé, la hauteur de départ est $h=2D$. Refais la substitution dans $v_O=\\sqrt{2gh}$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Valeur intermédiaire sans erreur typique identifiable",
+   "categorie": "autre",
+   "retour": "Cette valeur ne découle d'aucune étape naturelle du calcul. Refais pas à pas : conservation de l'énergie mécanique, puis remplace $h$ par $2D$ et simplifie la racine.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Confusion avec la vitesse minimale au sommet A",
+   "categorie": "notion",
+   "retour": "$\\sqrt{gD}$ est un ordre de grandeur lié au passage en $A$, pas la vitesse en $O$. Ici, applique la conservation de l'énergie entre le départ (hauteur $h=2D$) et $O$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 418
+}

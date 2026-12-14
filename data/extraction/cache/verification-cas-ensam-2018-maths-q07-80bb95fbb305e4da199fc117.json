@@ -1,0 +1,3 @@
+{
+ "programme": "from sympy import *\nn = Symbol('n')\nalpha = Symbol('alpha', real=True)\nz = Symbol('z')\n# racines de z^2 - 2cos(alpha) z + 1 = 0\nsols = solve(z**2 - 2*cos(alpha)*z + 1, z)\n# a = e^{i alpha} (l'autre racine donne le même résultat par symétrie)\na = exp(I*alpha)\nreponse = 2*cos(n*alpha)\n"
+}

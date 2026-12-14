@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Valeur exacte de π² utilisée au lieu de l'approximation π² ≈ 10",
+   "categorie": "approximation",
+   "retour": "Avec la valeur exacte de $\\pi$ on obtient $T_0 \\approx 1{,}99$ ms, pas $2{,}04$ ms. Refais le calcul de $T_0=2\\pi\\sqrt{LC}$ pas à pas en suivant la consigne $\\pi^2\\approx 10$ de l'énoncé.",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "Arrondi incohérent ou valeur de remplissage proche de la période",
+   "categorie": "approximation",
+   "retour": "Calcule $T_0^2=4\\pi^2LC$ avec $C=10^{-7}$ F et $\\pi^2\\approx 10$, puis prends la racine carrée. Aucune erreur courante ne mène à $1{,}92$ ms : vérifie chaque étape.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Période arrondie puis fréquence mal calculée : 1/2,25 ms ≠ 400 Hz",
+   "categorie": "calcul",
+   "retour": "Ce couple est incohérent : $f_0$ doit être exactement l'inverse de $T_0$. Recalcule d'abord $T_0=2\\pi\\sqrt{LC}$ proprement, puis $f_0=1/T_0$.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 509
+}

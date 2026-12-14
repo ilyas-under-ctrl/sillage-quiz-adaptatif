@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "racine carrée oubliée sur le rapport des champs",
+   "categorie": "formule",
+   "retour": "Le champ varie en $1/(R+z)^2$, donc le rapport $G_1/G_2$ fait intervenir $\\left(\\frac{R+z_2}{R+z_1}\\right)^2$. Il faut prendre la racine carrée avant d'isoler $R$ : sans elle, tu obtiens $\\frac{G_1}{G_2}-1$ au dénominateur au lieu de $\\sqrt{\\frac{G_1}{G_2}}-1$.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "inversion des rapports et racine carrée oubliée",
+   "categorie": "formule",
+   "retour": "Tu as à la fois inversé le rapport des champs et oublié la racine carrée. Reprends $k=\\sqrt{G_1/G_2}=\\frac{R+z_2}{R+z_1}$ : le rapport doit être $G_1/G_2$ et non $G_2/G_1$, et la racine doit porter sur ce rapport.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "inversion du rapport sous la racine, sans correction du signe de $z$",
+   "categorie": "signe",
+   "retour": "Le rapport correct sous la racine est $G_1/G_2$ : avec $G_2/G_1$ tu inverses le sens du rapport des distances $(R+z_2)/(R+z_1)$. Vérifie quelle distance est au numérateur après avoir écrit $\\sqrt{G_1/G_2}=\\frac{R+z_2}{R+z_1}$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 714
+}

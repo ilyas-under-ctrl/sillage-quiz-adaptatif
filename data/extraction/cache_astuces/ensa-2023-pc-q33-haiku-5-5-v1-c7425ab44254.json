@@ -1,0 +1,50 @@
+{
+ "type_exercice": "Portée d'un projectile lancé depuis une hauteur, après une rampe circulaire",
+ "astuces": [
+  {
+   "nom": "Hauteur de lancement sur arc circulaire",
+   "description": "Pour un point situé sur un arc de cercle repéré par son angle avec la verticale, la différence d'altitude avec le point bas vaut rayon fois un moins cosinus de l'angle.",
+   "role": "routine",
+   "etape": "Calcul de la hauteur h du point de décollage B"
+  },
+  {
+   "nom": "Vitesse tangente à la trajectoire circulaire",
+   "description": "La vitesse en un point d'un mouvement circulaire est tangente au cercle, donc elle fait avec l'horizontale le même angle que le rayon avec la verticale.",
+   "role": "routine",
+   "etape": "Orientation de la vitesse initiale v0 en B"
+  },
+  {
+   "nom": "Chute libre à partir d'une hauteur",
+   "description": "Après le décollage, seul le poids agit : on écrit les équations horaires x(t) et y(t) du mouvement parabolique, l'origine étant prise au sol.",
+   "role": "routine",
+   "etape": "Mise en équations x(t) et y(t) après B"
+  },
+  {
+   "nom": "Racine positive de l'équation de l'impact",
+   "description": "L'instant d'impact sur le sol est la racine positive d'une équation du second degré en t obtenue en annulant l'altitude.",
+   "role": "cle",
+   "etape": "Résolution de y(t)=0 pour obtenir l'instant d'impact"
+  },
+  {
+   "nom": "Simplification par demi-angles",
+   "description": "Les identités 1-cos x = 2 sin²(x/2) et sin x = 2 sin(x/2) cos(x/2) permettent de factoriser et d'exprimer le résultat en demi-angle.",
+   "role": "cle",
+   "etape": "Réécriture de 2gh/(v0² sin²α) en gR/(v0² cos²(α/2))"
+  },
+  {
+   "nom": "Élimination par cas limite",
+   "description": "On vérifie les propositions en faisant tendre une dimension vers zéro (hauteur nulle, rayon nul) pour éliminer les expressions incohérentes.",
+   "role": "routine",
+   "etape": "Comparaison avec les propositions B, C et A"
+  }
+ ],
+ "prerequis": [
+  "Mouvement circulaire uniforme",
+  "Cinématique du mouvement parabolique",
+  "Conservation de l'énergie mécanique",
+  "Trigonométrie (angle double, demi-angle)",
+  "Équation du second degré"
+ ],
+ "piege": "Oublier la hauteur h du point de décollage B et prendre la portée classique v0² sin2α / g, qui suppose un tir depuis le sol.",
+ "_jetons_sortie": 916
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Ressort du bas.** À l'équilibre, $M_2$ est soumise à son poids et à la tension $T_2 = k\\,\\Delta\\ell_2$ du ressort du bas :\n$$k\\,\\Delta\\ell_2 = M_2 g \\;\\Rightarrow\\; \\Delta\\ell_2 = \\frac{M_2 g}{k} = \\frac{1\\times 10}{100} = 0{,}10\\ \\mathrm{m} = 10\\ \\mathrm{cm}.$$\n\n**Étape 2 – Ressort du haut.** On isole le système $\\{M_1, \\text{ressort du bas}, M_2\\}$. Le ressort du bas étant de masse négligeable, le ressort du haut porte le poids total :\n$$k\\,\\Delta\\ell_1 = (M_1+M_2)\\,g \\;\\Rightarrow\\; \\Delta\\ell_1 = \\frac{2\\times 10}{100} = 0{,}20\\ \\mathrm{m} = 20\\ \\mathrm{cm}.$$\n\n**Étape 3 – Conclusion.** Le ressort du haut s'allonge de $20\\ \\mathrm{cm}$ et le ressort du bas de $10\\ \\mathrm{cm}$, avec $g = 10\\ \\mathrm{m\\cdot s^{-2}}$. Avec $g = 9{,}8\\ \\mathrm{m\\cdot s^{-2}}$, on obtiendrait $19{,}6\\ \\mathrm{cm}$, ce qui reste la valeur visée par A.\n\n**Pourquoi écarter les autres options.**\n- B : seul le ressort du haut s'allonge de $20\\ \\mathrm{cm}$.\n- C : le ressort du bas porte $M_2$, il s'allonge donc.\n- D : le ressort du haut porte les deux masses, pas une seule. C'est le piège classique.\n\n**Réponse : A**",
+ "option": 0,
+ "reponse": "\\Delta\\ell_1 = 20\\ \\mathrm{cm}",
+ "valeur_numerique": 0.2,
+ "confiance": 0.93,
+ "_jetons_sortie": 879
+}

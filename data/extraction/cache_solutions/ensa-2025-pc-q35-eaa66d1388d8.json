@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Écart angulaire.** Pour la diffraction par un fil de diamètre $a$, le demi-angle de la tache centrale est $\\theta = \\dfrac{\\lambda}{a}$.\n\n**Étape 2 – Lien avec la tache sur l'écran.** Pour $\\theta$ petit, $\\tan\\theta \\approx \\theta$. On a donc $\\theta \\approx \\dfrac{L_1/2}{D} = \\dfrac{L_1}{2D}$.\n\n**Étape 3 – Expression de $a$.** En égalant les deux expressions de $\\theta$ :\n$$\\frac{\\lambda}{a} = \\frac{L_1}{2D} \\quad\\Rightarrow\\quad a = \\frac{2\\lambda D}{L_1}$$\n\n**Étape 4 – Application numérique.**\n$$a = \\frac{2 \\times 630\\times10^{-9}\\ \\mathrm{m} \\times 1{,}5\\ \\mathrm{m}}{3{,}20\\times10^{-2}\\ \\mathrm{m}} \\approx 5{,}9\\times10^{-5}\\ \\mathrm{m} \\approx 59\\ \\mu\\mathrm{m}$$\n\n**Étape 5 – Conclusion.** La valeur la plus proche est $60\\ \\mu\\mathrm{m}$ : **réponse C**.\n\nPourquoi les autres options sont à écarter : A et B (450 et 550 µm) donnent un ordre de grandeur environ 10 fois trop grand. D (70 µm) est moins proche de 59 µm que C.",
+ "option": 2,
+ "reponse": "a \\approx 60\\ \\mu\\mathrm{m}",
+ "valeur_numerique": 5.9e-05,
+ "confiance": 0.93,
+ "_jetons_sortie": 730
+}

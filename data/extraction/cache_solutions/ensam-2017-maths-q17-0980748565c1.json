@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : modéliser la valeur.** Perdre $10\\%$ par an revient à multiplier la valeur par $0{,}9$ chaque année. Avec une valeur initiale $V_0$, la valeur après $n$ années est $V_n = V_0\\,(0{,}9)^n$ (suite géométrique de raison $0{,}9$).\n\n**Étape 2 : traduire la condition.** La voiture a perdu au moins la moitié de sa valeur lorsque\n$$V_0\\,(0{,}9)^n \\le \\frac{V_0}{2} \\iff (0{,}9)^n \\le 0{,}5.$$\n\n**Étape 3 : passer au logarithme.** La fonction $\\ln$ est croissante, donc $n\\ln(0{,}9) \\le \\ln(0{,}5)$. Comme $\\ln(0{,}9) < 0$, on divise et on change le sens de l'inégalité :\n$$n \\ge \\frac{\\ln(0{,}5)}{\\ln(0{,}9)} \\simeq \\frac{-0{,}69}{-0{,}11} \\simeq 6{,}27.$$\n\n**Étape 4 : conclure.** $n$ est un nombre entier d'années, donc le plus petit entier qui convient est $N = 7$.\n\n**Vérification :** $(0{,}9)^6 \\approx 0{,}53 > 0{,}5$ et $(0{,}9)^7 \\approx 0{,}48 < 0{,}5$.\n\n**Pièges :**\n- Répondre $6$ en tronquant $6{,}27$ : après 6 ans, la voiture n'a pas encore perdu la moitié de sa valeur.\n- Oublier de changer le sens de l'inégalité en divisant par $\\ln(0{,}9) < 0$.\n\nRemarque : si l'on accepte un temps non entier, la valeur exacte est $\\dfrac{\\ln 0{,}5}{\\ln 0{,}9} \\approx 6{,}27$ ans.",
+ "option": null,
+ "reponse": "N = 7 \\text{ ans}",
+ "valeur_numerique": 7,
+ "confiance": 0.8,
+ "_jetons_sortie": 938
+}

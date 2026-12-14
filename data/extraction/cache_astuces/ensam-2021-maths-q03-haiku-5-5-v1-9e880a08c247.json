@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Série télescopique à terme rationnel (décomposition en éléments simples, limite de somme partielle)",
+ "astuces": [
+  {
+   "nom": "Décomposition télescopique",
+   "description": "Écrire un terme rationnel comme différence de deux termes consécutifs d'une même suite, de sorte que la somme se simplifie par télescopage.",
+   "role": "cle",
+   "etape": "Étape 1 : écrire 1/(k(k+1)(k+2)) comme demi-différence de 1/(k(k+1)) et 1/((k+1)(k+2))."
+  },
+  {
+   "nom": "Réduction au même dénominateur",
+   "description": "Vérifier une identité de décomposition en ramenant le membre de droite au même dénominateur que le membre de gauche et en comparant les numérateurs.",
+   "role": "routine",
+   "etape": "Étape 1 : contrôle de l'identité (k+2)-k = 2."
+  },
+  {
+   "nom": "Simplification par télescopage",
+   "description": "Dans une somme de différences u_k - u_{k+1}, les termes intermédiaires s'annulent et seuls le premier et le dernier subsistent.",
+   "role": "cle",
+   "etape": "Étape 2 : passage de la somme à 1/2(u_1 - u_{n+1})."
+  },
+  {
+   "nom": "Passage à la limite d'une somme partielle",
+   "description": "Calculer la limite d'une suite de sommes partielles en faisant tendre le terme restant vers zéro, puis en déduisant la limite de la série.",
+   "role": "routine",
+   "etape": "Étape 3 : (n+1)(n+2) tend vers l'infini, donc la limite vaut 1/4."
+  },
+  {
+   "nom": "Vérification sur un cas particulier",
+   "description": "Contrôler la formule obtenue en l'évaluant pour n = 1 et en la comparant au premier terme de la somme.",
+   "role": "routine",
+   "etape": "Vérification rapide avec n = 1."
+  }
+ ],
+ "prerequis": [
+  "Suites numériques",
+  "Sommes télescopiques",
+  "Décomposition en éléments simples",
+  "Limite d'une suite",
+  "Convergence des séries à termes positifs"
+ ],
+ "piege": "Confondre la valeur du premier terme (1/6) avec la limite de la somme, ou croire à tort que la somme diverge alors que le terme général est en 1/n^3.",
+ "_jetons_sortie": 786
+}

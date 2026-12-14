@@ -1,0 +1,4 @@
+{
+ "programme": "x=Symbol('x', positive=True)\nP=lambda t: 3*t**2+t+1\n# E(P(x)) ~ P(x) et E(x) = x - theta avec theta dans [0,1[ ; on teste la borne x-1/2\nreponse = limit(P(x)/P(x-Rational(1,2)), x, oo)",
+ "remarque": "Pour P non constant, le rapport tend vers 1 car E(P(x)) ~ P(x) et P(E(x)) ~ P(x) ; le programme vérifie sur un exemple."
+}

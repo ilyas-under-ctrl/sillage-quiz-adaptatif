@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Relation courant-tension.** Pour un condensateur de capacité $C$ (convention récepteur), on a $i = C\\,\\dfrac{du_C}{dt}$.\n\n**Étape 2 – Régime sinusoïdal.** On pose $u_C(t) = U_m\\cos(\\omega t)$. Alors :\n$$i(t) = -C\\omega U_m\\sin(\\omega t) = C\\omega U_m\\cos\\left(\\omega t + \\frac{\\pi}{2}\\right).$$\n\n**Étape 3 – Comparaison des phases.** Le courant est en avance de phase de $\\dfrac{\\pi}{2}$ sur la tension. Autrement dit, la tension $u_C$ est en **retard** de $\\dfrac{\\pi}{2}$ sur le courant.\n\n**Étape 4 – Conclusion.** L'affirmation est fausse. Le piège classique est de confondre avec la bobine idéale : pour elle, $u_L = L\\,\\dfrac{di}{dt}$, et c'est la tension qui est en avance de $\\dfrac{\\pi}{2}$ sur le courant.\n\nRéponse : **B (Faux)**.",
+ "option": 1,
+ "reponse": "\\text{Faux : la tension est en retard de } \\frac{\\pi}{2} \\text{ sur le courant}",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 555
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Idée.** En $+\\infty$, $e^x \\to +\\infty$. On factorise donc par $e^x$ au numérateur et au dénominateur pour lever l'indétermination $\\frac{\\infty}{\\infty}$.\n\n**Étape 2 — Factorisation.** Pour $x>0$ :\n$$f(x)=\\frac{e^x\\left(2+e^{-x}\\right)}{e^x\\left(e^{-x}-1\\right)}=\\frac{2+e^{-x}}{e^{-x}-1}.$$\n\n**Étape 3 — Passage à la limite.** On a $\\lim_{x\\to+\\infty}e^{-x}=0$. Par quotient de limites :\n$$\\lim_{x\\to+\\infty}f(x)=\\frac{2+0}{0-1}=-2.$$\n\n**Étape 4 — Conclusion.** La limite est finie et vaut $-2$. La droite d'équation $y=-2$ est donc asymptote horizontale à $C_f$ en $+\\infty$.\n\n**Remarque (position relative).** Pour $x>0$ :\n$$f(x)+2=\\frac{2e^x+1+2-2e^x}{1-e^x}=\\frac{3}{1-e^x}<0,$$\ncar $e^x>1$. La courbe est donc en dessous de l'asymptote.\n\n**Piège à éviter.** En $-\\infty$, la limite est différente : $e^x\\to0$, donc $f(x)\\to\\frac{0+1}{1-0}=1$, d'où l'asymptote $y=1$. Il ne faut pas confondre les deux.",
+ "option": null,
+ "reponse": "y=-2",
+ "valeur_numerique": -2,
+ "confiance": 0.97,
+ "_jetons_sortie": 687
+}

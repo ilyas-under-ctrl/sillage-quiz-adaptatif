@@ -1,0 +1,65 @@
+{
+ "type_exercice": "Intersection d'une sphère et d'un plan (cercle), plan défini par orthogonalité",
+ "astuces": [
+  {
+   "nom": "Plan orthogonal à deux plans",
+   "description": "Un plan perpendiculaire à deux plans a pour vecteur normal le produit vectoriel de leurs vecteurs normaux.",
+   "role": "cle",
+   "etape": "Étape 1 : détermination du vecteur normal de (H) par produit vectoriel"
+  },
+  {
+   "nom": "Équation de plan par point et normal",
+   "description": "Un plan passant par un point connu et de vecteur normal donné s'écrit a(x-x0)+b(y-y0)+c(z-z0)=0.",
+   "role": "routine",
+   "etape": "Étape 1 : écriture de l'équation de (H) à partir de A"
+  },
+  {
+   "nom": "Rayon de la sphère par distance au centre",
+   "description": "Le rayon d'une sphère passant par un point donné est la distance entre le centre et ce point, élevée au carré pour obtenir R².",
+   "role": "routine",
+   "etape": "Étape 2 : calcul de R² = AB²"
+  },
+  {
+   "nom": "Distance d'un point à un plan",
+   "description": "La distance d'un point à un plan est la valeur absolue de l'expression affine du plan évaluée en ce point, divisée par la norme du vecteur normal.",
+   "role": "routine",
+   "etape": "Étape 3 : calcul de la distance de B à (H)"
+  },
+  {
+   "nom": "Position relative sphère-plan",
+   "description": "Un plan coupe une sphère selon un cercle si la distance du centre au plan est strictement inférieure au rayon ; le cercle est un grand cercle si cette distance est nulle.",
+   "role": "cle",
+   "etape": "Étape 3 : comparaison de d et R pour identifier la nature de l'intersection"
+  },
+  {
+   "nom": "Théorème de Pythagore pour le rayon du cercle",
+   "description": "Le rayon du cercle d'intersection vérifie r² = R² − d², où R est le rayon de la sphère et d la distance de son centre au plan.",
+   "role": "routine",
+   "etape": "Étape 4 : calcul du rayon r du cercle"
+  },
+  {
+   "nom": "Projeté orthogonal du centre sur un plan",
+   "description": "Le centre du cercle d'intersection est le projeté orthogonal du centre de la sphère sur le plan, obtenu en cherchant le point de la droite passant par le centre et dirigée par le vecteur normal qui appartient au plan.",
+   "role": "cle",
+   "etape": "Étape 5 : détermination du centre Ω du cercle"
+  },
+  {
+   "nom": "Vérification d'appartenance à un plan",
+   "description": "Pour écarter une proposition, on vérifie que son centre annoncé satisfait l'équation du plan et que son rayon ne dépasse pas celui de la sphère.",
+   "role": "routine",
+   "etape": "Conclusion : élimination de la proposition A"
+  }
+ ],
+ "prerequis": [
+  "Produit vectoriel",
+  "Équation cartésienne d'un plan",
+  "Vecteur normal",
+  "Distance d'un point à un plan",
+  "Équation d'une sphère",
+  "Intersection sphère-plan",
+  "Projeté orthogonal",
+  "Théorème de Pythagore dans l'espace"
+ ],
+ "piege": "Confondre le centre du cercle d'intersection avec le centre de la sphère, ou oublier de vérifier que le centre proposé appartient bien au plan (H).",
+ "_jetons_sortie": 1171
+}

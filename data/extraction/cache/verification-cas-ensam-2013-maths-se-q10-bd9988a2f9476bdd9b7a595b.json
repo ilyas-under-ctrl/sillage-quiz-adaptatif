@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nn=Symbol('n', integer=True, nonnegative=True)\nk=Symbol('k', integer=True, nonnegative=True)\n# nombre de couples de max k : 2k+1\nreponse=factor(simplify(summation(k*(2*k+1),(k,0,n))))",
+ "remarque": "On regroupe les couples selon la valeur de max=k (2k+1 couples), d'où A_n = n(n+1)(4n+5)/6."
+}

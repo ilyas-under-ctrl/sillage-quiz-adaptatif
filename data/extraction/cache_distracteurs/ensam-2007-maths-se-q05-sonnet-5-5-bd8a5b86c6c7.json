@@ -1,0 +1,11 @@
+{
+ "options": {
+  "0": {
+   "erreur": "A non vide supposé ; cas A = ∅ oublié",
+   "categorie": "raisonnement",
+   "retour": "Tu as vu que l'égalité échoue dès que $A$ contient un élément, mais « jamais » exige de tester tous les cas. Regarde ce qui se passe quand $A=\\varnothing$ avant de conclure.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 142
+}

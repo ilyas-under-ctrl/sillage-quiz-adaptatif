@@ -1,0 +1,4 @@
+{
+ "programme": "n = Symbol('n', integer=True, positive=True)\nk = Symbol('k', integer=True, nonnegative=True)\n# télescopage : S_n = ln(2) - ln(n+3)\nSn = log(2) - log(n+3)\nreponse = limit(Sn, n, oo)\n",
+ "remarque": "La somme télescope en ln 2 − ln(n+3), dont la limite est −∞."
+}

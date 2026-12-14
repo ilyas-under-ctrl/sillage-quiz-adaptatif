@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nc = Symbol('c')\nsols = solve(Eq(1 + c + (2*c**2 - 1), 0), c)\nens = set()\nfor s in sols:\n    a = acos(s)\n    ens.add(a)\n    ens.add(-a)\nens = [v for v in ens if v > -pi and v <= pi]\nreponse = FiniteSet(*ens)\n",
+ "remarque": "Solutions: ±π/2 et ±2π/3, soit 4 solutions dans ]-π,π]."
+}

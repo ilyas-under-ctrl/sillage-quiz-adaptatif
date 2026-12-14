@@ -1,0 +1,8 @@
+{
+ "solution": "**1. Forces après C.** Au point C, la bille quitte la piste. Sa vitesse $\\vec v_C$ est horizontale, dirigée vers $-x$. Elle subit son poids $-mg\\,\\vec y$ et la force constante $f\\,\\vec y$, d'intensité $f=2\\ \\mathrm{N}$.\n\n**2. Accélération (2e loi de Newton).** On obtient $a_x=0$ et\n$$a_y=-\\left(g-\\frac{f}{m}\\right)=-\\left(10-\\frac{2}{0{,}5}\\right)=-6\\ \\mathrm{m/s^2}.$$\nLe mouvement est donc uniforme selon $x$ et uniformément varié selon $y$.\n\n**3. Géométrie de la figure.** C est au sommet du demi-cercle, à la hauteur $2R$ et à la verticale de $O'$. D est à la hauteur de $O'$, soit $R$, et à la distance horizontale $d=2R$ de $O'$. De C à D, la bille descend donc de $R$ et se déplace horizontalement de $2R$.\n\n**4. Durée du trajet.** Selon la verticale, avec une vitesse initiale verticale nulle :\n$$R=\\frac12\\left(g-\\frac fm\\right)t^2 \\;\\Rightarrow\\; t=\\sqrt{\\frac{2R}{g-f/m}}=\\sqrt{\\frac{2}{6}}=\\frac{1}{\\sqrt3}\\ \\mathrm{s}.$$\n\n**5. Vitesse en C.** Selon l'horizontale, $2R=v_C\\,t$, d'où\n$$v_C=\\sqrt{2R\\left(g-\\frac fm\\right)}=\\sqrt{2\\times1\\times6}=2\\sqrt3\\approx3{,}46\\ \\mathrm{m/s}.$$\n\n**6. Piège à éviter.** Si l'on oublie la force $f\\,\\vec y$, on trouve $\\sqrt{20}\\approx4{,}47\\ \\mathrm{m/s}$, ce qui est faux.",
+ "option": null,
+ "reponse": "v_C=\\sqrt{2R\\left(g-\\frac{f}{m}\\right)}=2\\sqrt{3}\\approx 3{,}46\\ \\mathrm{m/s}",
+ "valeur_numerique": 3.46,
+ "confiance": 0.8,
+ "_jetons_sortie": 1247
+}

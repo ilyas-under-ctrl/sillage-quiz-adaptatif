@@ -1,0 +1,8 @@
+{
+ "solution": "**Circuit en partie B.** $K_1$ est ouvert et $K_2$ fermé. Le générateur $E$, la bobine $(L,r)$ et le dipôle formé de $C$ en parallèle avec $R$ sont en série.\n\n**Régime permanent ($t\\to\\infty$).** Le courant est constant, donc $\\dfrac{di_L}{dt}=0$. La bobine se comporte alors comme une simple résistance $r$. La tension $u_C$ est elle aussi constante, donc le courant dans le condensateur est nul : $i_C=C\\dfrac{du_C}{dt}=0$.\n\n**Courant dans $R$.** Puisque $i_C=0$, tout le courant de la bobine traverse $R$ : $i_R(\\infty)=i_L(\\infty)$.\n\n**Loi des mailles.**\n$$E=r\\,i_L(\\infty)+R\\,i_L(\\infty)\\ \\Rightarrow\\ i_L(\\infty)=\\frac{E}{R+r}=\\frac{12\\ \\mathrm V}{6\\ \\Omega}=2\\ \\mathrm A$$\n\n**Loi d'Ohm pour $R$.**\n$$u_R(\\infty)=R\\,i_L(\\infty)=5\\ \\Omega\\times 2\\ \\mathrm A=10\\ \\mathrm V$$\n\n**Remarque.** On retrouve les valeurs $u_R(0)=10\\ \\mathrm V$ et $i_L(0)=2\\ \\mathrm A$ données dans la partie A. C'était bien le régime permanent atteint avant la commutation.",
+ "option": null,
+ "reponse": "i_L(\\infty)=\\frac{E}{R+r}=2\\ \\mathrm{A},\\quad u_R(\\infty)=10\\ \\mathrm{V}",
+ "valeur_numerique": 2,
+ "confiance": 0.9,
+ "_jetons_sortie": 860
+}

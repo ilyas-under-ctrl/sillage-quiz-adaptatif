@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Exprimer le périmètre en fonction de $x$.**\nLa surface vaut $100$, donc la largeur est $\\ell = \\dfrac{100}{x}$ avec $x>0$. Le périmètre est donc\n$$P(x) = 2\\left(x + \\frac{100}{x}\\right).$$\n\n**Étape 2 — Calculer la dérivée.**\n$$P'(x) = 2\\left(1 - \\frac{100}{x^2}\\right) = \\frac{2(x^2-100)}{x^2}.$$\n\n**Étape 3 — Étudier le signe de $P'$.**\n- $P'(x) < 0$ pour $0<x<10$ ;\n- $P'(x) > 0$ pour $x>10$.\n\n$P$ est donc décroissante puis croissante, et elle atteint son minimum en $x=10$. Le rectangle optimal est le carré de côté $10$.\n\n**Étape 4 — Calculer la valeur minimale.**\n$$P_m = P(10) = 2(10+10) = 40.$$\n\n**Vérification par l'inégalité arithmético-géométrique :**\n$$x + \\frac{100}{x} \\ge 2\\sqrt{x \\cdot \\frac{100}{x}} = 20,$$\navec égalité si et seulement si $x=10$. On retrouve $P \\ge 40$.\n\n**Résultat :** $P_m = 40$.",
+ "option": null,
+ "reponse": "P_m = 40",
+ "valeur_numerique": 40,
+ "confiance": 0.97,
+ "_jetons_sortie": 602
+}

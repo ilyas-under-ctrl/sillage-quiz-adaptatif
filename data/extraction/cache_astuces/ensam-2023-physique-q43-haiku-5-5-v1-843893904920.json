@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Oscillateur harmonique horizontal à deux ressorts en parallèle, équation différentielle",
+ "astuces": [
+  {
+   "nom": "Position d'équilibre par égalité des tensions",
+   "description": "Écrire que les forces élastiques s'équilibrent à l'équilibre, en tenant compte de la contrainte géométrique imposée par la distance entre les supports.",
+   "role": "routine",
+   "etape": "Étape 2 : détermination de l'équilibre et des longueurs à vide"
+  },
+  {
+   "nom": "Longueurs en fonction de l'abscisse",
+   "description": "Exprimer la longueur de chaque ressort en fonction de l'abscisse du mobile, en ajoutant ou retranchant x selon le côté où se trouve le ressort.",
+   "role": "routine",
+   "etape": "Étape 3 : longueurs l1 et l2 pour une abscisse x"
+  },
+  {
+   "nom": "Projection des tensions sur l'axe",
+   "description": "Projeter les forces de rappel élastiques sur l'axe du mouvement en tenant compte de leur sens (vers l'extrémité fixe du ressort, donc opposé à l'élongation).",
+   "role": "routine",
+   "etape": "Étape 4 : tensions projetées sur (Ox)"
+  },
+  {
+   "nom": "Application de la deuxième loi de Newton",
+   "description": "Appliquer la deuxième loi de Newton sur l'axe, puis annuler les termes constants grâce à la condition d'équilibre pour isoler le terme en x.",
+   "role": "cle",
+   "etape": "Étape 5 : obtention de l'équation m x'' + λx = 0"
+  },
+  {
+   "nom": "Raideurs de ressorts en parallèle",
+   "description": "Lorsque deux ressorts agissent simultanément sur le même point, leurs raideurs s'additionnent pour former la raideur équivalente du système.",
+   "role": "cle",
+   "etape": "Étape 6 : λ = k1 + k2"
+  }
+ ],
+ "prerequis": [
+  "Deuxième loi de Newton",
+  "Force de rappel élastique (loi de Hooke)",
+  "Position d'équilibre",
+  "Équation différentielle de l'oscillateur harmonique",
+  "Association de ressorts en parallèle"
+ ],
+ "piege": "Confondre l'association en parallèle (raideurs qui s'additionnent) avec l'association en série (inverses qui s'additionnent), alors que les deux ressorts sont placés de part et d'autre du mobile.",
+ "_jetons_sortie": 827
+}

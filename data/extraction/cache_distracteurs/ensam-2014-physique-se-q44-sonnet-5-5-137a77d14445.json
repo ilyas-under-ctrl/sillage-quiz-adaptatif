@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Court-circuit mal interprété : on ne garde que deux 3R en parallèle.",
+   "categorie": "raisonnement",
+   "retour": "Vérifie quelles résistances sont réellement reliées entre les deux mêmes nœuds. Après avoir fusionné les nœuds reliés par les fils, compte combien de résistances $3R$ se retrouvent en parallèle.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Une seule résistance 3R supposée court-circuitée, les autres en série.",
+   "categorie": "raisonnement",
+   "retour": "Un fil de court-circuit n'annule pas une seule résistance : il identifie deux nœuds. Redessine le circuit avec les nœuds fusionnés et regarde entre quels points est branchée chaque résistance $3R$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Fils ignorés : toutes les résistances additionnées en série.",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as additionné $R+3R+3R+3R+R$ sans tenir compte des fils. Un fil sans résistance impose le même potentiel à ses deux extrémités : fusionne ces nœuds et redessine le montage.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 434
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**1. Composantes de $\\vec R$.** On a $\\vec R=-T\\vec i+N\\vec j$. Le déplacement $\\overrightarrow{AB}=AB\\,\\vec i$ est parallèle au plan. Seule la composante tangentielle $-T\\vec i$ travaille donc : $N\\vec j$ est perpendiculaire au déplacement.\n\n**2. Calcul de $N$.** Il n'y a pas de mouvement selon $\\vec j$. La deuxième loi de Newton projetée sur $\\vec j$ donne $N-mg\\cos\\alpha=0$, d'où $N=mg\\cos\\alpha$. On en déduit $T=fN=f\\,mg\\cos\\alpha$.\n\n**3. Longueur du trajet.** Le dénivelé vaut $h=AB\\sin\\alpha$, donc $AB=\\dfrac{h}{\\sin\\alpha}$.\n\n**4. Travail de $\\vec R$.** La force tangentielle est constante, donc\n$$W_{AB}(\\vec R)=-T\\cdot AB=-f\\,mg\\cos\\alpha\\,\\frac{h}{\\sin\\alpha}=-\\frac{f\\,m\\,g\\,h}{\\tan\\alpha}.$$\n\n**5. Vérification par le théorème de l'énergie cinétique.** On a $\\tfrac12m(V_B^2-V_A^2)=mgh+W(\\vec R)$, donc $W(\\vec R)=m\\left[\\tfrac12(0{,}5^2-0{,}2^2)-10\\times2\\right]=-19{,}895\\,m$ (en J, avec $m$ en kg). Le travail est négatif, ce qui est cohérent : c'est un travail résistant.\n\n**6. Conséquence pour l'angle.** En égalant les deux expressions, $\\tan\\alpha=\\dfrac{0{,}4\\times20}{19{,}895}\\approx0{,}402$, soit $\\alpha\\approx21{,}9^\\circ$.\n\n**Réponse :** $W_{AB}(\\vec R)=-\\dfrac{f\\,m\\,g\\,h}{\\tan\\alpha}$.",
+ "option": null,
+ "reponse": "W_{AB}(\\vec R)=-\\dfrac{f\\,m\\,g\\,h}{\\tan\\alpha}",
+ "valeur_numerique": null,
+ "confiance": 0.8,
+ "_jetons_sortie": 1156
+}

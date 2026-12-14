@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Dimension d'un sous-espace défini par une équation linéaire (noyau d'une forme linéaire)",
+ "astuces": [
+  {
+   "nom": "Sous-espace défini comme noyau",
+   "description": "Reconnaître qu'un sous-espace défini par des équations linéaires homogènes est le noyau d'une application linéaire, ici une forme linéaire.",
+   "role": "cle",
+   "etape": "Étape 1 : écrire F comme noyau de f"
+  },
+  {
+   "nom": "Rang d'une forme linéaire non nulle",
+   "description": "Une forme linéaire non nulle a un rang égal à 1, puisque son image est un sous-espace non nul de l'espace d'arrivée de dimension 1.",
+   "role": "routine",
+   "etape": "Étape 2 : déterminer le rang de f"
+  },
+  {
+   "nom": "Théorème du rang",
+   "description": "La dimension d'un noyau égale la dimension de l'espace de départ moins le rang de l'application linéaire.",
+   "role": "cle",
+   "etape": "Étape 3 : calcul de dim F par le théorème du rang"
+  },
+  {
+   "nom": "Vérification par base explicite",
+   "description": "Résoudre l'équation pour exprimer une variable en fonction des autres, puis exhiber une famille libre génératrice pour confirmer la dimension.",
+   "role": "routine",
+   "etape": "Étape 4 : vérification avec une base explicite"
+  }
+ ],
+ "prerequis": [
+  "Espaces vectoriels",
+  "Application linéaire",
+  "Noyau et image",
+  "Théorème du rang",
+  "Dimension d'un espace vectoriel",
+  "Base d'un espace vectoriel"
+ ],
+ "piege": "Confondre le nombre d'équations indépendantes avec la dimension : une seule équation non triviale dans R^4 donne un hyperplan de dimension 3, et non 1 ou 4.",
+ "_jetons_sortie": 622
+}

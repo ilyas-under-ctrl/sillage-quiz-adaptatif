@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Direction de la branche parabolique mal déterminée (confusion Ox / Oy)",
+   "categorie": "raisonnement",
+   "retour": "Calcule bien $\\frac{f(x)}{x}=\\frac{e^x-1}{x^2}+\\frac{\\ln x}{x}$ et sa limite en $+\\infty$ avec les croissances comparées. Si cette limite est infinie, la direction est celle de l'axe $(Oy)$, pas celle de $y=0$.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Asymptote oblique conclue sans vérifier que $f(x)/x$ a une limite finie",
+   "categorie": "hypothese",
+   "retour": "Une asymptote oblique exige que $\\frac{f(x)}{x}$ tende vers un réel non nul. Ici, que vaut cette limite ? Si elle est infinie, il n'y a pas d'asymptote oblique.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Comportement en $0^+$ ignoré, on suppose $f>0$ car $e^x-1>0$",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as sans doute regardé seulement $\\frac{e^x-1}{x}>0$ en oubliant $\\ln x$, qui est négatif sur $]0,1[$. Étudie la limite de $f$ en $0^+$ : $\\frac{e^x-1}{x}\\to 1$ et $\\ln x\\to-\\infty$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 537
+}

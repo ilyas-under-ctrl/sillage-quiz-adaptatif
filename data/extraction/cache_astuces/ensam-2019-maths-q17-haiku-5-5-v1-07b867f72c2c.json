@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Suite récurrente homographique, limite par équation de point fixe",
+ "astuces": [
+  {
+   "nom": "Théorème de la limite monotone",
+   "description": "Une suite monotone et bornée converge, ce qui permet d'affirmer l'existence de la limite avant de la calculer.",
+   "role": "routine",
+   "etape": "Étape 1 : justifier la convergence de la suite"
+  },
+  {
+   "nom": "Minoration par le premier terme",
+   "description": "Une suite croissante est minorée par son premier terme, ce qui donne un encadrement de la limite et évite une valeur interdite au dénominateur.",
+   "role": "routine",
+   "etape": "Étape 2 : obtenir ℓ ≥ 1 et ℓ+2 ≠ 0"
+  },
+  {
+   "nom": "Équation de point fixe",
+   "description": "Si une suite définie par a_{n+1}=f(a_n) converge vers ℓ avec f continue, alors ℓ vérifie ℓ=f(ℓ).",
+   "role": "cle",
+   "etape": "Étape 3 : passer à la limite dans la relation de récurrence"
+  },
+  {
+   "nom": "Résolution d'équation polynomiale après chasse aux dénominateurs",
+   "description": "Multiplier une équation rationnelle par le dénominateur non nul pour obtenir une équation polynomiale, puis la résoudre.",
+   "role": "routine",
+   "etape": "Étape 4 : résoudre ℓ²=3"
+  },
+  {
+   "nom": "Sélection par encadrement de la limite",
+   "description": "Parmi les racines de l'équation de point fixe, ne garder que celle compatible avec la minoration obtenue précédemment.",
+   "role": "cle",
+   "etape": "Étape 5 : écarter −√3 car ℓ ≥ 1"
+  }
+ ],
+ "prerequis": [
+  "suites réelles",
+  "limite monotone",
+  "continuité",
+  "passage à la limite dans une inégalité",
+  "équation du second degré"
+ ],
+ "piege": "Oublier de vérifier que la racine retenue est compatible avec les bornes de la suite et garder à tort la solution négative −√3.",
+ "_jetons_sortie": 701
+}

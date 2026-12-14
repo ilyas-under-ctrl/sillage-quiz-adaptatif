@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nt=Symbol('t')\nA=16*sin(t)*cos(t)\nsol=solve(Eq(diff(A,t),0),t)\nvals=[simplify(A.subs(t,s)) for s in sol if s>0 and s<pi/2]\nreponse=max(vals)",
+ "remarque": "Le rectangle de diagonale 4 a une aire maximale de 8 m², atteinte pour le carré."
+}

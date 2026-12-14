@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Condensateur en régime permanent (courant nul en continu)",
+ "astuces": [
+  {
+   "nom": "Condensateur en régime permanent",
+   "description": "En régime continu permanent, la tension aux bornes d'un condensateur est constante, donc l'intensité qui le traverse est nulle : il se comporte comme un interrupteur ouvert.",
+   "role": "cle",
+   "etape": "Passage de i = C du_C/dt à i(∞) = 0 car u_C est constante"
+  },
+  {
+   "nom": "Lien intensité et dérivée de la charge",
+   "description": "L'intensité dans une branche capacitive est la dérivée temporelle de la charge, i = dq/dt, et s'exprime aussi par C du/dt.",
+   "role": "routine",
+   "etape": "Écriture de i = dq/dt = C du_C/dt"
+  },
+  {
+   "nom": "Lecture de la solution asymptotique",
+   "description": "Pour une solution de la forme A + B e^{-t/τ} avec τ > 0, le terme exponentiel s'annule à l'infini, donc la limite de la dérivée est nulle.",
+   "role": "routine",
+   "etape": "Vérification que dq/dt tend vers 0 quand t tend vers l'infini"
+  }
+ ],
+ "prerequis": [
+  "Condensateur et charge q = Cu",
+  "Intensité et dérivée de la charge",
+  "Régime permanent en courant continu",
+  "Équation différentielle du premier ordre RC"
+ ],
+ "piege": "Ne pas confondre le régime permanent avec la tension E : la tension du condensateur est non nulle, mais l'intensité qui le traverse est bien nulle.",
+ "_jetons_sortie": 546
+}

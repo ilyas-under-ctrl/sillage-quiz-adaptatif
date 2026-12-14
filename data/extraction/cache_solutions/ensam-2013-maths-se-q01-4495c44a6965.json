@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : rappel.** La négation d'une proposition $p$ est la proposition $\\neg p$. Elle est vraie exactement quand $p$ est fausse.\n\n**Étape 2 : propriété des entiers naturels.** Par la division euclidienne par $2$, tout $n \\in \\mathbb{N}$ s'écrit $n = 2k$ ou $n = 2k+1$ avec $k \\in \\mathbb{N}$. Les deux cas s'excluent, car le reste est unique. Un entier naturel est donc soit pair, soit impair, jamais les deux.\n\n**Étape 3 : conclusion.** Pour $n \\in \\mathbb{N}$, « $n$ n'est pas pair » équivaut à « $n$ est impair ». Ainsi $q \\Leftrightarrow \\neg p$, et $q$ est bien la négation de $p$.\n\n**Remarque sur l'ambiguïté.** Si l'on lisait $p$ comme la conjonction « $n \\in \\mathbb{N}$ ET $n$ est pair », sa négation formelle serait « $n \\notin \\mathbb{N}$ OU $n$ est impair ». La lecture naturelle de l'énoncé fixe cependant $n \\in \\mathbb{N}$ comme cadre. Dans ce cadre, la réponse est Vrai.\n\nRéponse : **A**.",
+ "option": 0,
+ "reponse": "\\text{Vrai}",
+ "valeur_numerique": null,
+ "confiance": 0.75,
+ "_jetons_sortie": 695
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Symétrie.** Les trois sommets voisins de A, à savoir B, D et E, jouent des rôles identiques. Ils sont donc au même potentiel. De même, les trois sommets voisins de G, à savoir C, F et H, sont au même potentiel. On peut relier entre eux les points de même potentiel par des fils sans modifier le circuit.\n\n**Étape 2 – Premier groupe.** De A partent 3 résistances identiques vers le nœud (B, D, E). Elles sont en parallèle :\n$$R_1=\\frac{R}{3}=\\frac{6}{3}=2\\ \\Omega$$\n\n**Étape 3 – Groupe central.** Entre le nœud (B, D, E) et le nœud (C, F, H), il y a 6 arêtes : BC, BF, DC, DH, EF, EH. Elles sont en parallèle :\n$$R_2=\\frac{R}{6}=\\frac{6}{6}=1\\ \\Omega$$\n\n**Étape 4 – Dernier groupe.** Du nœud (C, F, H) partent 3 résistances vers G, en parallèle :\n$$R_3=\\frac{R}{3}=2\\ \\Omega$$\n\n**Étape 5 – Association en série.** Les trois groupes sont en série :\n$$R_{eq}=R_1+R_2+R_3=\\frac{5R}{6}=2+1+2=5\\ \\Omega$$\n\n**Vérification.** Le cube compte 12 arêtes et on en a bien utilisé $3+6+3=12$.\n\n**Pièges.** Ajouter 3 arêtes en série sur un seul chemin donne $18\\ \\Omega$ (D). Répondre $6\\ \\Omega$ (C) revient à prendre une seule arête.\n\n**Réponse : A**",
+ "option": 0,
+ "reponse": "R_{eq}=\\frac{5R}{6}=5\\ \\Omega",
+ "valeur_numerique": 5,
+ "confiance": 0.97,
+ "_jetons_sortie": 810
+}

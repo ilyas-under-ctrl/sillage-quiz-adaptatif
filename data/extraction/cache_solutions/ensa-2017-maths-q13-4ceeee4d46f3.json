@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : représentation paramétrique de la droite.**\nLa droite passe par $A(1,2,3)$ et a pour vecteur directeur $\\vec u(3,2,1)$. Elle est donc décrite par :\n$$\\begin{cases} x = 1+3t \\\\ y = 2+2t \\\\ z = 3+t \\end{cases} \\quad (t\\in\\mathbb{R})$$\n\n**Étape 2 : équation du plan $(xOy)$.**\nLe plan $(xOy)$ a pour équation $z=0$. Le point d'intersection vérifie donc $3+t=0$, d'où $t=-3$.\n\n**Étape 3 : coordonnées de $B$.**\nOn remplace $t=-3$ dans la représentation paramétrique :\n- $x=1+3(-3)=-8$ ;\n- $y=2+2(-3)=-4$ ;\n- $z=0$.\n\nAinsi $B(-8,-4,0)$.\n\n**Vérification.**\n$\\overrightarrow{AB}=(-9,-6,-3)=-3\\,\\vec u$ : les vecteurs sont colinéaires, donc $B$ est bien sur la droite.\n\n**Options écartées.**\n- A n'est pas dans le plan $(xOy)$, car sa cote vaut $z=4\\neq0$.\n- D correspond à $t=1$, une erreur de signe sur $t$. Ce point n'est d'ailleurs pas sur la droite, car $z=4$ pour $t=1$.\n- B a pour cote $z=1\\neq0$, il n'est donc pas dans le plan $(xOy)$.\n\nRéponse : **C**.",
+ "option": 2,
+ "reponse": "B(-8,-4,0)",
+ "valeur_numerique": null,
+ "confiance": 0.99,
+ "_jetons_sortie": 716
+}

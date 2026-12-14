@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Décomposition de la fraction.** On a $x^4 = (x^2+1)(x^2-1) + 1$. Donc\n$$\\frac{x^4}{x^2+1} = x^2 - 1 + \\frac{1}{x^2+1}.$$\n\n**Étape 2 – Intégration terme à terme.** Une primitive de $\\frac{1}{x^2+1}$ est $\\arctan x$. On obtient :\n$$\\int_0^1\\frac{x^4}{x^2+1}\\,dx = \\left[\\frac{x^3}{3} - x + \\arctan x\\right]_0^1.$$\n\n**Étape 3 – Calcul.** En $x=1$, on a $\\frac{1}{3} - 1 + \\arctan 1 = \\frac{\\pi}{4} - \\frac{2}{3}$. En $x=0$, la primitive vaut $0$.\n\n**Étape 4 – Vérification.** $\\frac{\\pi}{4} - \\frac{2}{3} \\approx 0{,}119$. C'est cohérent : l'intégrande est positive et vérifie $\\frac{x^4}{x^2+1} \\le \\frac{x^4}{1}$, donc l'intégrale est inférieure à $\\int_0^1 x^4\\,dx = \\frac{1}{5}$.\n\n**Options écartées.** A ($\\approx 0{,}785$), B ($\\approx 0{,}667$) et D ($\\approx 1{,}452$) dépassent tous $\\frac{1}{5}$, ils sont donc impossibles. D correspond à une erreur de signe sur le terme $-x$.\n\n**Réponse : C**",
+ "option": 2,
+ "reponse": "\\frac{\\pi}{4}-\\frac{2}{3}",
+ "valeur_numerique": 0.1187,
+ "confiance": 0.99,
+ "_jetons_sortie": 757
+}

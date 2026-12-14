@@ -1,0 +1,8 @@
+{
+ "solution": "1. À courant constant, la charge accumulée est $q = I_0\\,t = 2\\times10^{-3}\\times 10 = 2\\times10^{-2}\\ \\mathrm{C}$ (en supposant le condensateur initialement déchargé).\n\n2. La relation $q = C\\,U_{AB}$ donne la tension :\n$$U_{AB} = \\frac{q}{C} = \\frac{2\\times10^{-2}}{5\\times10^{-3}} = 4\\ \\mathrm{V}$$\n\n3. L'énergie stockée vaut :\n$$W_C = \\frac{1}{2}C\\,U_{AB}^2 = \\frac{1}{2}\\times5\\times10^{-3}\\times 4^2 = 4\\times10^{-2}\\ \\mathrm{J}$$\n\n4. Vérification avec une autre expression : $W_C = \\dfrac{q^2}{2C} = \\dfrac{(2\\times10^{-2})^2}{2\\times5\\times10^{-3}} = 4\\times10^{-2}\\ \\mathrm{J}$. Les deux calculs concordent.\n\n5. Les options A et D (2 V) correspondent à une erreur de conversion des unités ; dans C, la tension et l'énergie sont incompatibles avec $C = 5\\ \\mathrm{mF}$.\n\nRéponse : **B**",
+ "option": 1,
+ "reponse": "U_{AB}=4\\ \\mathrm{V}\\ ;\\ W_C=4\\times10^{-2}\\ \\mathrm{J}",
+ "valeur_numerique": 4,
+ "confiance": 0.97,
+ "_jetons_sortie": 677
+}

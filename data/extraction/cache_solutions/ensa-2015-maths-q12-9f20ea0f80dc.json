@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Composition de $U_2$ après l'ajout.** Au départ, $U_2$ contient 2 boules jaunes et 2 boules vertes. On sait que la boule tirée de $U_1$ est verte et qu'on l'a placée dans $U_2$. L'urne $U_2$ contient donc maintenant 2 jaunes et 3 vertes, soit 5 boules.\n\n**Étape 2 — Calcul de la probabilité.** Le tirage se fait au hasard, donc les boules sont équiprobables. La probabilité conditionnelle cherchée vaut :\n$$P_{E_1}(E_2)=\\frac{\\text{nombre de boules vertes}}{\\text{nombre total de boules}}=\\frac{3}{5}=0{,}60.$$\n\n**Pièges à éviter.**\n- $0{,}33 = \\frac{2}{6}$ ou $\\frac{1}{3}$ : ce résultat oublie la boule ajoutée ou compte mal le total.\n- $0{,}80 = \\frac{4}{5}$ : ce résultat ne correspond à aucune composition possible de l'urne.\n\n**Réponse : A**",
+ "option": 0,
+ "reponse": "\\frac{3}{5}=0{,}60",
+ "valeur_numerique": 0.6,
+ "confiance": 0.97,
+ "_jetons_sortie": 515
+}

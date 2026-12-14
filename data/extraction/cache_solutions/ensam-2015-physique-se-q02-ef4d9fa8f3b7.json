@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Loi d'association en série.** Pour des condensateurs montés en série, les inverses des capacités s'additionnent :\n$$\\frac{1}{C_{eq}}=\\sum_{i}\\frac{1}{C_i}$$\n\n**Étape 2 – Application aux 5 condensateurs identiques.**\n$$\\frac{1}{C_{eq}}=\\frac{5}{C}\\quad\\Longrightarrow\\quad C_{eq}=\\frac{C}{5}$$\n\n**Étape 3 – Comparaison avec $C$.** On a $\\frac{C}{5}<C$ car $C>0$. La capacité équivalente est donc toujours inférieure à $C$. Plus généralement, en série, $C_{eq}$ est inférieure à la plus petite des capacités.\n\n**Étape 4 – Élimination des autres options.**\n- A est fausse : la capacité augmente en dérivation, pas en série.\n- D est fausse : $5C$ est la capacité équivalente en dérivation. C'est le piège classique, qui consiste à confondre avec l'association des résistances en série.\n- B est fausse : $C_{eq}=C/5\\neq C$.\n\n**Réponse : C**",
+ "option": 2,
+ "reponse": "C_{eq}=\\frac{C}{5}<C",
+ "valeur_numerique": null,
+ "confiance": 0.98,
+ "_jetons_sortie": 499
+}

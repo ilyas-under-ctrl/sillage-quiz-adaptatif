@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Équation caractéristique.** On résout $r^2+r+\\frac52=0$. Son discriminant vaut $\\Delta=1-4\\cdot\\frac52=-9<0$. Les racines sont donc complexes conjuguées :\n$$r=\\frac{-1\\pm 3i}{2}=-\\frac12\\pm\\frac32 i.$$\n\n**Étape 2 — Forme générale de la solution.** Pour des racines $\\alpha\\pm i\\beta$ avec $\\alpha=-\\frac12$ et $\\beta=\\frac32$, la solution générale est :\n$$y(x)=e^{-\\frac{x}{2}}\\left(a\\cos\\left(\\tfrac32x\\right)+b\\sin\\left(\\tfrac32x\\right)\\right).$$\n\n**Étape 3 — Condition $y(0)=-4$.** En $x=0$, on a $y(0)=a$, donc $a=-4$.\n\n**Étape 4 — Condition $y'(0)=6$.** En dérivant le produit, on obtient $y'(0)=-\\frac12 a+\\frac32 b=2+\\frac32 b$. L'égalité $2+\\frac32 b=6$ donne $b=\\frac83$.\n\n**Étape 5 — Conclusion.**\n$$y(x)=e^{-\\frac{x}{2}}\\left(-4\\cos\\left(\\tfrac32x\\right)+\\frac83\\sin\\left(\\tfrac32x\\right)\\right).$$\n\n**Options écartées.**\n- A et B ont le facteur $e^{x/2}$ : c'est une erreur de signe sur la partie réelle $\\alpha=-\\frac12$.\n- C a le mauvais signe devant le sinus : elle donnerait $y'(0)=2-4=-2$ au lieu de $6$.\n\nRéponse : **D**",
+ "option": 3,
+ "reponse": "y(x)=e^{-\\frac{x}{2}}\\left(-4\\cos\\left(\\frac32x\\right)+\\frac83\\sin\\left(\\frac32x\\right)\\right)",
+ "valeur_numerique": null,
+ "confiance": 0.98,
+ "_jetons_sortie": 929
+}

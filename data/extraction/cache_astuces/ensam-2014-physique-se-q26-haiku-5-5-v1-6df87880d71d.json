@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Régime permanent d'un circuit RL avec bobine idéale court-circuitant une branche",
+ "astuces": [
+  {
+   "nom": "Bobine en régime permanent",
+   "description": "En régime continu permanent, la dérivée du courant est nulle, donc la tension aux bornes d'une bobine (de résistance interne négligeable) est nulle : elle se comporte comme un fil.",
+   "role": "cle",
+   "etape": "Étape 1 : établir que u_2 = 0 en régime permanent"
+  },
+  {
+   "nom": "Court-circuit par bobine",
+   "description": "Une branche résistive placée en parallèle avec une bobine idéale en régime permanent est court-circuitée : aucun courant ne la traverse.",
+   "role": "cle",
+   "etape": "Étape 2 : conclure que i_3 = 0 car R_2 est court-circuitée"
+  },
+  {
+   "nom": "Loi des mailles",
+   "description": "La somme des tensions le long d'une maille fermée est nulle ; elle permet d'écrire la tension du générateur en fonction des tensions des dipôles.",
+   "role": "routine",
+   "etape": "Étape 3 : écrire E = u_1 + u_2 et en déduire i_1"
+  },
+  {
+   "nom": "Loi d'Ohm",
+   "description": "La tension aux bornes d'un conducteur ohmique est proportionnelle au courant qui le traverse, avec la résistance comme coefficient.",
+   "role": "routine",
+   "etape": "Étapes 2 et 3 : relier courant et tension dans R_1 et R_2"
+  },
+  {
+   "nom": "Loi des nœuds",
+   "description": "La somme des courants entrant dans un nœud est égale à la somme des courants en sortant.",
+   "role": "routine",
+   "etape": "Étape 4 : écrire i_1 = i_2 + i_3 et en déduire i_2"
+  }
+ ],
+ "prerequis": [
+  "Circuit RL en régime permanent",
+  "Inductance d'une bobine",
+  "Loi d'Ohm",
+  "Loi des mailles",
+  "Loi des nœuds"
+ ],
+ "piege": "Croire que la bobine bloque le courant ou la confondre avec un interrupteur ouvert ; en régime permanent elle se comporte comme un fil, donc R_2 est court-circuitée et i_3 = 0.",
+ "_jetons_sortie": 765
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "1) La tension $u_{AM}$ est constante et égale à la f.é.m. du générateur idéal. Sur la figure 2, on lit $E=u_{AM}=12\\ \\mathrm{V}$.\n\n2) La tension $u_{BM}=u_{R'}$ tend vers une valeur limite en régime permanent. Sur la figure 2, on lit $U_{R'}\\approx 11\\ \\mathrm{V}$.\n\n3) En régime permanent, l'intensité vaut $I_0'=50\\ \\mathrm{mA}=5{,}0\\times10^{-2}\\ \\mathrm{A}$. La loi d'Ohm aux bornes du conducteur ohmique s'écrit $U_{R'}=R'I_0'$, d'où :\n$$R'=\\frac{U_{R'}}{I_0'}=\\frac{11\\ \\mathrm{V}}{5{,}0\\times10^{-2}\\ \\mathrm{A}}=220\\ \\Omega$$\n\n4) Vérification : la loi d'additivité des tensions en régime permanent donne $E=(R'+r)I_0'$. On en déduit $r=\\frac{E-U_{R'}}{I_0'}=\\frac{12-11}{0{,}05}=20\\ \\Omega$, valeur cohérente pour une bobine.\n\nLes autres options sont à écarter :\n- B : c'est la bonne valeur numérique avec une erreur d'unité ($\\mathrm{m\\Omega}$ au lieu de $\\Omega$).\n- A et C ne correspondent pas à la lecture du graphe.\n\nRéponse : D.",
+ "option": 3,
+ "reponse": "R' = 220\\ \\Omega",
+ "valeur_numerique": 220,
+ "confiance": 0.93,
+ "_jetons_sortie": 733
+}

@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Limite en un point via nombre dérivé (taux d'accroissement)",
+ "astuces": [
+  {
+   "nom": "Reconnaître un taux d'accroissement",
+   "description": "Une limite de la forme (f(x)-f(a))/(x-a) avec f(a) connu est égale à f'(a) lorsque f est dérivable en a ; il suffit d'identifier f et a.",
+   "role": "cle",
+   "etape": "Étape 1 : poser f(x) et vérifier f(0)=0 pour reconnaître f'(0)"
+  },
+  {
+   "nom": "Dérivée d'une puissance",
+   "description": "Pour une fonction de la forme (u(x))^α, la dérivée vaut α·u'(x)·u(x)^(α-1), ici avec u(x)=1+x et u'=1.",
+   "role": "routine",
+   "etape": "Étape 2 : dériver (1+x)^(1/3) et (1+x)^(1/4)"
+  },
+  {
+   "nom": "Évaluation en un point",
+   "description": "Remplacer la variable par la valeur du point dans l'expression de la dérivée puis simplifier la fraction obtenue.",
+   "role": "routine",
+   "etape": "Étape 3 : calculer f'(0)=1/3-1/4"
+  },
+  {
+   "nom": "Développement limité au premier ordre",
+   "description": "Utiliser (1+x)^α = 1+αx+o(x) pour lire directement la partie linéaire d'une différence de puissances et en déduire la limite par division par x.",
+   "role": "routine",
+   "etape": "Vérification finale par DL"
+  }
+ ],
+ "prerequis": [
+  "Nombre dérivé",
+  "Taux d'accroissement",
+  "Dérivée d'une fonction puissance",
+  "Développement limité d'ordre 1",
+  "Racines et puissances fractionnaires"
+ ],
+ "piege": "Ne pas confondre les exposants 1/3 et 1/4 avec les racines, et oublier de soustraire les deux dérivées (ou écrire 1/3+1/4 au lieu de 1/3-1/4).",
+ "_jetons_sortie": 683
+}

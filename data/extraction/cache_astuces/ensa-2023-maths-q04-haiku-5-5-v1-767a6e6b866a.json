@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Équation polynomiale à coefficients entiers : existence de racines entières",
+ "astuces": [
+  {
+   "nom": "Réduction modulo un entier",
+   "description": "Pour montrer qu'un polynôme à coefficients entiers ne s'annule jamais sur les entiers, on examine sa valeur modulo un entier bien choisi (souvent le diviseur commun des coefficients) afin de montrer qu'elle est non nulle.",
+   "role": "cle",
+   "etape": "Étape 1 et 2 : factoriser par 3 puis constater que f(x) ≡ 1 mod 3 pour tout entier x."
+  },
+  {
+   "nom": "Racine entière divise le terme constant",
+   "description": "Si un polynôme à coefficients entiers unitaire ou entier admet une racine entière, celle-ci divise le coefficient constant ; on ne teste alors qu'un nombre fini de candidats.",
+   "role": "routine",
+   "etape": "Étape 3 : liste des candidats ±1 et ±5 et vérification de chacun."
+  },
+  {
+   "nom": "Substitution numérique directe",
+   "description": "Calculer la valeur du polynôme en chaque candidat pour vérifier s'il s'agit d'une racine.",
+   "role": "routine",
+   "etape": "Étape 3 : calcul de f(1), f(-1), f(5), f(-5)."
+  },
+  {
+   "nom": "Élimination par implication logique",
+   "description": "Lorsqu'une proposition découle d'une autre qui est fausse (ici l'existence d'une racine entière), on élimine toutes les propositions qui la supposent.",
+   "role": "routine",
+   "etape": "Élimination des options A, B et C."
+  }
+ ],
+ "prerequis": [
+  "Polynômes à coefficients entiers",
+  "Congruences modulo n",
+  "Divisibilité dans Z",
+  "Racines d'un polynôme",
+  "Théorème des valeurs intermédiaires (existence d'une racine réelle en degré impair)"
+ ],
+ "piege": "Oublier que la réduction modulo 3 suffit à exclure toutes les racines entières, et tester seulement quelques petites valeurs sans justifier qu'aucune autre n'est possible.",
+ "_jetons_sortie": 724
+}

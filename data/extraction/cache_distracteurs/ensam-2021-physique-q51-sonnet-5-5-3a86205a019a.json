@@ -1,0 +1,29 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Rapport des rayons inversé dans le théorème des moments",
+   "categorie": "formule",
+   "retour": "Tu as écrit $T_2 = Mg\\,r_2/r_1$ au lieu de l'inverse. Reprends l'équilibre des moments : le fil (1) agit au bras de levier $r_1$, le fil (2) au bras $r_2$.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Rôles de M et m échangés dans l'équilibre",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as permuté les masses : c'est (S) de masse $M$ qui fixe la tension $T_1$, et $(S_0)$ de masse $m$ intervient dans son propre équilibre. Reprends l'équilibre de chaque corps séparément.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Facteur $k/g$ au lieu de $g/k$ (dimension fausse)",
+   "categorie": "calcul",
+   "retour": "En isolant $\\Delta l_e$ dans $k\\Delta l_e = T_2 - mg$, tu dois diviser par $k$, pas multiplier. Vérifie la dimension : le résultat doit être une longueur.",
+   "plausible": true
+  },
+  "4": {
+   "erreur": "Aucune erreur typique : option de remplissage",
+   "categorie": "autre",
+   "retour": "Refais le calcul pas à pas : équilibre de (S), moments sur la poulie, équilibre de $(S_0)$ avec la force du ressort. Une expression correcte figure dans la liste.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 554
+}

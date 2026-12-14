@@ -1,0 +1,8 @@
+{
+ "solution": "**Principe.** Un intervalle fermé $[a,b]$ est l'ensemble des points dont la distance à son centre $c=\\dfrac{a+b}{2}$ est au plus son demi-rayon $r=\\dfrac{b-a}{2}$ :\n$$x\\in[a,b] \\iff |x-c|\\le r.$$\n\n**Intervalle $[-3,5]$.**\n- Centre : $c=\\dfrac{-3+5}{2}=1$.\n- Rayon : $r=\\dfrac{5-(-3)}{2}=4$.\n- Donc $x\\in[-3,5]\\iff |x-1|\\le 4$.\n\n**Intervalle $[2,7]$.**\n- Centre : $c=\\dfrac{2+7}{2}=\\dfrac92$.\n- Rayon : $r=\\dfrac{7-2}{2}=\\dfrac52$.\n- Donc $x\\in[2,7]\\iff \\left|x-\\dfrac92\\right|\\le\\dfrac52$.\n- En multipliant par $2$, c'est équivalent à $|2x-9|\\le 5$.\n\n**Vérification.**\n- $|x-1|\\le4 \\iff -4\\le x-1\\le 4 \\iff -3\\le x\\le5$.\n- $|2x-9|\\le5 \\iff -5\\le 2x-9\\le5 \\iff 4\\le 2x\\le 14 \\iff 2\\le x\\le7$.",
+ "option": null,
+ "reponse": "x\\in[-3,5]\\iff |x-1|\\le 4\\ ;\\quad x\\in[2,7]\\iff \\left|x-\\tfrac{9}{2}\\right|\\le\\tfrac{5}{2}\\ (\\text{soit } |2x-9|\\le5)",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 765
+}

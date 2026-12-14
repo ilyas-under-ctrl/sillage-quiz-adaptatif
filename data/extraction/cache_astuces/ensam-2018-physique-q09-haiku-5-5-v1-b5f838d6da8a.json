@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Chute verticale avec frottement visqueux, vitesse limite",
+ "astuces": [
+  {
+   "nom": "Bilan des forces et référentiel",
+   "description": "Identifier le référentiel galiléen puis lister les seules forces qui agissent sur le corps (poids, frottement, poussée négligée).",
+   "role": "routine",
+   "etape": "Étape 1 : choix du référentiel et bilan des forces après détachement"
+  },
+  {
+   "nom": "Application de la deuxième loi de Newton",
+   "description": "Écrire la somme des forces égale à la masse fois l'accélération, puis projeter sur un axe orienté pour obtenir une équation différentielle du premier ordre en la vitesse.",
+   "role": "routine",
+   "etape": "Étape 2 : écriture de l'équation du mouvement projetée"
+  },
+  {
+   "nom": "Régime permanent à accélération nulle",
+   "description": "En régime permanent la vitesse est constante, donc l'accélération s'annule et les forces se compensent ; on égale alors les forces motrices et résistantes.",
+   "role": "cle",
+   "etape": "Étape 3 : annulation de dv/dt et égalité poids-frottement"
+  },
+  {
+   "nom": "Équation différentielle du premier ordre",
+   "description": "Reconnaître que la vitesse vérifie une équation linéaire du premier ordre dont la solution tend vers une valeur limite, de constante de temps m/α.",
+   "role": "routine",
+   "etape": "Remarque finale : rôle de la condition initiale et de la constante de temps"
+  }
+ ],
+ "prerequis": [
+  "Deuxième loi de Newton",
+  "Forces de frottement visqueux",
+  "Chute libre et poids",
+  "Équation différentielle du premier ordre",
+  "Régime permanent et vitesse limite"
+ ],
+ "piege": "Ne pas confondre la vitesse limite avec la vitesse initiale de 0,25 m/s : la vitesse limite ne dépend que de m, g et α, et ne dépend pas des conditions initiales.",
+ "_jetons_sortie": 668
+}

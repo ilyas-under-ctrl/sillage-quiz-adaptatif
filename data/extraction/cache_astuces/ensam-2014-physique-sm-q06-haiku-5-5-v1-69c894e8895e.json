@@ -1,0 +1,32 @@
+{
+ "type_exercice": "Moment cinétique en coordonnées polaires",
+ "astuces": [
+  {
+   "nom": "Définition du moment cinétique",
+   "description": "Le moment cinétique d'un point matériel par rapport à un point fixe O est le produit vectoriel du vecteur position issu de O par la quantité de mouvement.",
+   "role": "routine",
+   "etape": "Étape 1 : écriture de M_O = OA ∧ m v"
+  },
+  {
+   "nom": "Expression de la vitesse en polaires",
+   "description": "Dans la base polaire, la vitesse s'écrit comme la somme de sa composante radiale ṙ e_r et de sa composante orthoradiale r θ̇ e_θ ; une trajectoire circulaire annule la composante radiale.",
+   "role": "routine",
+   "etape": "Étape 3 : v = r θ̇ e_θ car ṙ = 0"
+  },
+  {
+   "nom": "Produit vectoriel dans une base directe",
+   "description": "Les produits vectoriels des vecteurs de base polaire se déduisent de la règle e_r ∧ e_θ = e_z dans une base orthonormée directe, et tout vecteur colinéaire à e_r donne un produit nul.",
+   "role": "cle",
+   "etape": "Étape 4 : e_r ∧ e_θ = e_z, d'où M_O = m r² θ̇ e_z"
+  }
+ ],
+ "prerequis": [
+  "Moment cinétique",
+  "Coordonnées polaires",
+  "Vecteur vitesse en polaires",
+  "Produit vectoriel",
+  "Base orthonormée directe"
+ ],
+ "piege": "Oublier que la vitesse a aussi une composante radiale et que les vecteurs e_r et e_θ ne sont pas constants, ou confondre le signe de e_z avec celui de la base.",
+ "_jetons_sortie": 596
+}

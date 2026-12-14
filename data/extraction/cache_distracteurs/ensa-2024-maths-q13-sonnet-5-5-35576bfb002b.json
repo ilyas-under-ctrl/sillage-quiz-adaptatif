@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Aucune erreur typique ne mène à 20 ; option de remplissage.",
+   "categorie": "autre",
+   "retour": "Cette valeur ne vient d'aucun calcul courant. Décompose $10!$ en facteurs premiers, puis applique $\\prod(\\alpha_i+1)$ pas à pas.",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "Calcul non mené jusqu'au bout ; chiffres de 270 permutés",
+   "categorie": "calcul",
+   "retour": "Ce résultat ressemble à une erreur de calcul dans le produit final. Recompte les exposants de $2$, $3$, $5$, $7$ puis refais soigneusement le produit des $(\\alpha_i+1)$.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "A pris 10 comme le nombre à étudier, pas 10!",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as compté des diviseurs de $10$ ou confondu avec $n=10$, alors que l'énoncé porte sur $10!=1\\times2\\times\\cdots\\times10$. Décompose d'abord $10!$ en facteurs premiers.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 425
+}

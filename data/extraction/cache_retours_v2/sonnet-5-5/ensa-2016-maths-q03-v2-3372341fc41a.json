@@ -1,0 +1,14 @@
+{
+ "options": {
+  "B": {
+   "retour": "Ton choix $t\\in\\mathbb{R}_+$ décrit une situation d'alignement (angle nul entre $\\overrightarrow{AB}$ et $\\overrightarrow{AC}$), pas un angle droit. Reviens à $\\arg(t)\\equiv(\\overrightarrow{AB},\\overrightarrow{AC})$ et demande-toi quel argument traduit deux côtés perpendiculaires."
+  },
+  "C": {
+   "retour": "Ta condition fixe un seul sens d'orientation pour l'angle en $A$. Or un triangle rectangle en $A$ peut être direct ou indirect : réfléchis à ce que ça change pour $\\arg(t)$ et pour la condition nécessaire et suffisante."
+  },
+  "D": {
+   "retour": "Ton choix $t\\in\\mathbb{R}$ traduit que $A$, $B$, $C$ sont alignés, pas que l'angle en $A$ est droit. Repars de $\\arg(t)\\equiv(\\overrightarrow{AB},\\overrightarrow{AC})$ et traduis « perpendiculaires » sur l'argument, puis sur la forme de $t$."
+  }
+ },
+ "_jetons_sortie": 423
+}

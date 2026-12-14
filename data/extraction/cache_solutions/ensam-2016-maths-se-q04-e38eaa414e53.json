@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Racines de l'équation.** Le discriminant réduit vaut $\\Delta' = \\cos^2\\theta - 1 = -\\sin^2\\theta = (i\\sin\\theta)^2$. Les solutions sont donc\n$$x = \\cos\\theta \\pm i\\sin\\theta = e^{\\pm i\\theta}.$$\nOn a donc $a = e^{i\\theta}$ ou $a = e^{-i\\theta}$. Si $\\sin\\theta = 0$, il y a une racine double $a = \\pm 1$, qui reste de la forme $e^{\\pm i\\theta}$.\n\n**Étape 2 — Inverse de $a$.** Le produit des racines vaut $1$ (relation coefficients-racines : $c/a = 1$). On en déduit que $\\frac{1}{a} = \\bar a$. Plus précisément, si $a = e^{i\\varepsilon\\theta}$ avec $\\varepsilon = \\pm 1$, alors $\\frac{1}{a} = e^{-i\\varepsilon\\theta}$.\n\n**Étape 3 — Calcul de la somme.** D'après la formule de Moivre :\n$$a^n + \\frac{1}{a^n} = e^{in\\varepsilon\\theta} + e^{-in\\varepsilon\\theta}.$$\nPar la formule d'Euler, cette somme vaut $2\\cos(n\\varepsilon\\theta)$. Comme le cosinus est pair, on obtient $2\\cos(n\\theta)$.\n\n**Résultat :**\n$$S = a^n + \\frac{1}{a^n} = 2\\cos(n\\theta).$$\n\n**Vérification :** pour $n = 1$, on trouve $a + \\frac{1}{a} = 2\\cos\\theta$, ce qui correspond bien à la somme des racines.",
+ "option": null,
+ "reponse": "2\\cos(n\\theta)",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 798
+}

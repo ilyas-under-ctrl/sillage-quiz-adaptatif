@@ -1,0 +1,51 @@
+{
+ "type_exercice": "Équation exponentielle à exposants variables, passage au logarithme",
+ "astuces": [
+  {
+   "nom": "Condition d'existence des puissances",
+   "description": "Vérifier le domaine où une expression de la forme a^b est définie (base strictement positive) avant toute transformation, et exclure les cas ambigus comme 0^0.",
+   "role": "routine",
+   "etape": "Domaine : x > 0, exclusion de x = 0"
+  },
+  {
+   "nom": "Passage au logarithme népérien",
+   "description": "Appliquer ln aux deux membres strictement positifs d'une égalité pour transformer des puissances en produits, la fonction ln étant injective sur ]0 ; +∞[.",
+   "role": "cle",
+   "etape": "Passage au logarithme : sqrt(x) ln x = (x/2) ln x"
+  },
+  {
+   "nom": "Propriétés des logarithmes",
+   "description": "Utiliser ln(a^b) = b ln a et ln(sqrt(a)) = (1/2) ln a pour ramener les exposants à des facteurs.",
+   "role": "routine",
+   "etape": "Écriture de x ln(sqrt(x)) = (x/2) ln x"
+  },
+  {
+   "nom": "Factorisation et annulation d'un produit",
+   "description": "Mettre en facteur commun pour obtenir un produit nul, puis traiter séparément chaque facteur nul (un produit est nul si et seulement si l'un des facteurs l'est).",
+   "role": "cle",
+   "etape": "Factorisation ln x (sqrt(x) - x/2) = 0, puis deux cas"
+  },
+  {
+   "nom": "Résolution d'équation avec racine carrée",
+   "description": "Poser une équation de la forme sqrt(x) (2 - sqrt(x)) = 0 et utiliser la positivité de la racine pour écarter les solutions parasites.",
+   "role": "routine",
+   "etape": "Second cas : sqrt(x) = 2, donc x = 4"
+  },
+  {
+   "nom": "Vérification des solutions",
+   "description": "Substituer les solutions trouvées dans l'équation d'origine pour confirmer qu'elles conviennent.",
+   "role": "routine",
+   "etape": "Vérification pour x = 1 et x = 4"
+  }
+ ],
+ "prerequis": [
+  "Fonction logarithme népérien",
+  "Fonction exponentielle",
+  "Racine carrée",
+  "Puissances à exposant réel",
+  "Équations produit nul",
+  "Injectivité de la fonction ln"
+ ],
+ "piege": "Oublier que x = 0 n'est pas admissible (0^0 indéfini) ou diviser par ln x au lieu de factoriser, ce qui fait perdre la solution x = 1.",
+ "_jetons_sortie": 891
+}

@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Valeur obtenue par un calcul fautif sans lien clair avec F = f",
+   "categorie": "autre",
+   "retour": "Refais le calcul pas à pas. À vitesse constante, $a=0$ : applique le principe d'inertie sur l'axe du mouvement, sans mélanger l'accélération du départ.",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "Valeur sans lien avec F = f ; probablement un remplissage",
+   "categorie": "autre",
+   "retour": "Refais le raisonnement : une vitesse constante signifie $a=0$, donc la somme des forces est nulle. Compare la force motrice aux seuls frottements.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Frottements comptés deux fois : 2×250 N",
+   "categorie": "raisonnement",
+   "retour": "À vitesse constante, la force motrice n'a pas à s'ajouter aux frottements : $\\sum F=0$ donne $F-f=0$. Écris le bilan des forces sur l'axe du mouvement avant de conclure.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 381
+}

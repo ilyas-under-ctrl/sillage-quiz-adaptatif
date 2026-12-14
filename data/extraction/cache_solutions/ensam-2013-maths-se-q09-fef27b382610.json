@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Domaine.** Les dénominateurs doivent être non nuls : $x\\neq -1$ et $x\\neq 2$.\n\n**Étape 2 – On ramène tout dans un seul membre.** On ne multiplie pas en croix, car le signe des dénominateurs est inconnu. On écrit :\n$$\\frac{2x+1}{x+1}-\\frac{2-3x}{2-x}\\le 0 \\iff \\frac{(2x+1)(2-x)-(2-3x)(x+1)}{(x+1)(2-x)}\\le 0.$$\n\n**Étape 3 – Numérateur.**\n- $(2x+1)(2-x)=-2x^2+3x+2$\n- $(2-3x)(x+1)=-3x^2-x+2$\n\nLa différence vaut $x^2+4x=x(x+4)$. L'inéquation devient :\n$$\\frac{x(x+4)}{(x+1)(2-x)}\\le 0.$$\n\n**Étape 4 – Tableau de signes.** Les valeurs critiques sont $-4,\\ -1,\\ 0,\\ 2$.\n- $x(x+4)$ est négatif sur $]-4,0[$ et positif ailleurs.\n- $(x+1)(2-x)$ est positif sur $]-1,2[$ et négatif ailleurs.\n\nLe quotient est donc :\n- négatif sur $]-\\infty,-4[$ ;\n- positif sur $]-4,-1[$ ;\n- négatif sur $]-1,0[$ ;\n- positif sur $]0,2[$ ;\n- négatif sur $]2,+\\infty[$.\n\n**Étape 5 – Bornes.** Le quotient s'annule en $-4$ et en $0$ : ces valeurs sont incluses. Les valeurs $-1$ et $2$ sont exclues, car elles annulent un dénominateur.\n\n**Vérification.** Pour $x=3$ : $\\frac74\\le 7$, vrai. Pour $x=-5$ : $\\frac94\\le\\frac{17}{7}$, vrai.\n\n**Conclusion :**\n$$S=]-\\infty,-4]\\cup]-1,0]\\cup]2,+\\infty[.$$\n\n**Piège classique :** multiplier en croix sans tenir compte du signe des dénominateurs fausse l'ensemble des solutions.",
+ "option": null,
+ "reponse": "]-\\infty,-4]\\cup]-1,0]\\cup]2,+\\infty[",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 1403
+}

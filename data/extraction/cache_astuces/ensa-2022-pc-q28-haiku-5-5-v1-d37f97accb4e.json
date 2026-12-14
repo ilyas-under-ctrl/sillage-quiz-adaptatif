@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Diffraction par une fente, détermination de la longueur d'onde par lecture graphique de θ = f(1/a)",
+ "astuces": [
+  {
+   "nom": "Relation de diffraction en petits angles",
+   "description": "Pour une fente de largeur a, la demi-ouverture angulaire de la tache centrale vaut θ = λ/a, valable pour de petits angles exprimés en radian.",
+   "role": "cle",
+   "etape": "Écrire la relation théorique θ = λ/a et en déduire que le graphe θ = f(1/a) est une droite de coefficient directeur λ."
+  },
+  {
+   "nom": "Linéarisation par changement de variable",
+   "description": "Tracer la grandeur en fonction de l'inverse d'un paramètre transforme une relation en proportionnalité, dont le coefficient directeur donne la constante recherchée.",
+   "role": "cle",
+   "etape": "Identifier la pente de la droite θ = f(1/a) comme étant λ."
+  },
+  {
+   "nom": "Lecture et calcul d'une pente",
+   "description": "Choisir deux points éloignés et bien placés sur la droite pour calculer le coefficient directeur en tenant compte des unités et des puissances de 10 des axes.",
+   "role": "routine",
+   "etape": "Calculer Δθ/Δ(1/a) à partir des deux points choisis, puis convertir en nanomètres."
+  },
+  {
+   "nom": "Conversion d'unités",
+   "description": "Convertir la longueur d'onde obtenue en mètres vers le nanomètre ou le micromètre pour comparer aux propositions.",
+   "role": "routine",
+   "etape": "Passer de 5,3×10⁻⁷ m à 530 nm."
+  }
+ ],
+ "prerequis": [
+  "Diffraction de la lumière",
+  "Demi-ouverture angulaire de la tache centrale",
+  "Petits angles en radian",
+  "Fonction linéaire et coefficient directeur",
+  "Lecture graphique et puissances de 10"
+ ],
+ "piege": "Confondre θ avec 2θ (l'angle d'ouverture totale), ce qui fausse la pente d'un facteur 2 et conduit à l'option D (0,732 µm).",
+ "_jetons_sortie": 725
+}

@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nn=symbols('n', integer=True, nonnegative=True)\nk=symbols('k', integer=True, nonnegative=True)\nS=summation(1/((2*k+1)*(2*k-1)),(k,0,n))\nreponse=limit(simplify(S),n,oo)\n",
+ "remarque": "Série télescopique : S_n = -1/2 - 1/(2(2n+1)), la limite vaut -1/2 (u_0 = -1)."
+}

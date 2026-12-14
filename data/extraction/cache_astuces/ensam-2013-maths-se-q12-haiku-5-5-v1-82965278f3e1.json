@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Domaine de définition avec radicaux imbriqués (changement de variable)",
+ "astuces": [
+  {
+   "nom": "Conditions d'existence des radicaux",
+   "description": "Pour qu'une racine carrée soit définie, son radicande doit être positif ou nul ; il faut écrire toutes ces conditions, y compris celles des radicaux imbriqués.",
+   "role": "routine",
+   "etape": "Étape 1 : conditions d'existence"
+  },
+  {
+   "nom": "Changement de variable sous le radical",
+   "description": "Poser t égal à la racine d'une expression pour transformer les radicaux imbriqués en polynômes de degré 2 en t, avec la contrainte t supérieur ou égal à 0.",
+   "role": "cle",
+   "etape": "Étape 2 : posage t = racine de (x-1)"
+  },
+  {
+   "nom": "Résolution d'inéquation du second degré",
+   "description": "Déterminer le signe d'un trinôme par ses racines, puis retenir uniquement les solutions compatibles avec la contrainte de positivité de la variable.",
+   "role": "routine",
+   "etape": "Étapes 3 et 4 : trinômes en t"
+  },
+  {
+   "nom": "Intersection d'intervalles de conditions",
+   "description": "Lorsque plusieurs conditions portent sur la même variable, comparer les bornes obtenues pour ne garder que leur intersection.",
+   "role": "cle",
+   "etape": "Étape 5 : comparaison des bornes 2√2-2 et 3√2-3"
+  },
+  {
+   "nom": "Retour à la variable initiale par élévation au carré",
+   "description": "Revenir de la variable auxiliaire à la variable d'origine en élevant au carré une inégalité entre quantités positives, ce qui est licite car la fonction carré est croissante sur les positifs.",
+   "role": "routine",
+   "etape": "Étape 5 : passage de t à x"
+  }
+ ],
+ "prerequis": [
+  "Racine carrée et conditions d'existence",
+  "Trinôme du second degré et signe",
+  "Changement de variable",
+  "Intersection d'intervalles",
+  "Croissance de la fonction carré sur R+"
+ ],
+ "piege": "Oublier la condition x-1 ≥ 0 ou la positivité de t, ou ne pas vérifier que la condition la plus restrictive (le second radical) est bien celle qui impose la borne finale.",
+ "_jetons_sortie": 784
+}

@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Négation d'une proposition quantifiée et valeur de vérité d'une inégalité",
+ "astuces": [
+  {
+   "nom": "Négation d'une proposition quantifiée",
+   "description": "Pour nier une proposition quantifiée, on échange les quantificateurs (∀ devient ∃ et inversement) et on remplace la propriété par sa négation, sans toucher au domaine.",
+   "role": "cle",
+   "etape": "Écriture de la négation de P"
+  },
+  {
+   "nom": "Négation d'une inégalité",
+   "description": "La négation d'une inégalité large est l'inégalité stricte de sens contraire (non(≥) devient <).",
+   "role": "routine",
+   "etape": "Remplacement de ≥ 2 par < 2"
+  },
+  {
+   "nom": "Réduction au même dénominateur",
+   "description": "On étudie le signe d'une différence en la ramenant à une seule fraction pour faire apparaître une forme factorisée.",
+   "role": "routine",
+   "etape": "Calcul de a + 1/a − 2"
+  },
+  {
+   "nom": "Identité remarquable et signe d'un carré",
+   "description": "On reconnaît un carré parfait dans le numérateur ; un carré étant positif, le signe du quotient se déduit de celui du dénominateur.",
+   "role": "cle",
+   "etape": "Écriture de (a−1)²/a et conclusion sur le signe"
+  }
+ ],
+ "prerequis": [
+  "Quantificateurs ∀ et ∃",
+  "Négation d'une proposition",
+  "Identités remarquables",
+  "Signe d'un quotient"
+ ],
+ "piege": "Écrire ≤ 2 au lieu de < 2 dans la négation : la négation de ≥ est la inégalité stricte <.",
+ "_jetons_sortie": 569
+}

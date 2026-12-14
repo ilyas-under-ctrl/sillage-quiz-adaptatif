@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Nombre de cas favorables mal compté (24 au lieu de $3^{20}$)",
+   "categorie": "raisonnement",
+   "retour": "Pour chaque question tu as 3 choix faux, et les 20 questions sont indépendantes : le nombre de grilles toutes fausses est un produit de 20 facteurs, pas un petit nombre comme 24. Refais le dénombrement.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Confusion entre $20^4$ et $4^{20}$ (exposant et base inversés)",
+   "categorie": "formule",
+   "retour": "Tu as inversé la base et l'exposant : 4 choix par question sur 20 questions donne $4^{20}$ grilles, pas $20^4$. Et le numérateur 1 ne compte pas les grilles toutes fausses : reprends la loi binomiale.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Produit $\\frac{1}{4}\\times\\frac{1}{20}$ : calcul sans lien avec la loi binomiale",
+   "categorie": "raisonnement",
+   "retour": "Multiplier $\\frac14$ par $\\frac1{20}$ ne modélise pas la situation. Ici les 20 questions sont indépendantes avec probabilité $\\frac34$ d'être fausses : que vaut cette probabilité sur les 20 questions ?",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 489
+}

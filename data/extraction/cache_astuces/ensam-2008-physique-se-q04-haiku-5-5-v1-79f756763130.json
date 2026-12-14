@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Mouvement rectiligne à accélération constante puis vitesse constante (deux phases)",
+ "astuces": [
+  {
+   "nom": "Vitesse moyenne en accélération constante",
+   "description": "Lorsqu'un mobile part du repos avec une accélération constante, sa vitesse moyenne sur la phase vaut la moitié de la vitesse finale, ce qui relie distance, durée et vitesse finale sans passer par l'accélération.",
+   "role": "cle",
+   "etape": "Étape 1 : écrire d1 = v·t1/2 pour exprimer v en fonction de t1"
+  },
+  {
+   "nom": "Distance, vitesse et durée à vitesse constante",
+   "description": "Sur une phase à vitesse constante, la durée est le quotient de la distance parcourue par la vitesse.",
+   "role": "routine",
+   "etape": "Étape 2 : calculer t2 = d2/v"
+  },
+  {
+   "nom": "Bilan des durées par somme des phases",
+   "description": "La durée totale d'un mouvement en plusieurs phases est la somme des durées de chaque phase, ce qui fournit l'équation à résoudre pour l'inconnue.",
+   "role": "cle",
+   "etape": "Étape 3 : écrire t1 + t2 = 10 s et résoudre pour t1"
+  },
+  {
+   "nom": "Vérification par reconstitution du résultat",
+   "description": "Recalculer la vitesse et la durée de chaque phase à partir de la valeur trouvée, puis vérifier que la somme redonne la donnée de l'énoncé.",
+   "role": "routine",
+   "etape": "Vérification finale"
+  }
+ ],
+ "prerequis": [
+  "Mouvement rectiligne uniformément accéléré",
+  "Vitesse moyenne",
+  "Mouvement rectiligne uniforme",
+  "Équations horaires du mouvement"
+ ],
+ "piege": "Confondre la durée de la phase accélérée avec celle de la phase uniforme (3,333 s), qui est la valeur proposée en D.",
+ "_jetons_sortie": 665
+}

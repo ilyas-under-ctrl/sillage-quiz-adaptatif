@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = Symbol('x')\ng = Symbol('g')\nc = cos(x)\ng1 = c*sqrt(1-c)\nr1 = simplify(diff(g1, x)/g1)\ng2 = -c*sqrt(1-c)\nr2 = simplify(diff(g2, x)/g2)\nformule = sin(x)*(3*c-2)/(2*c*(1-c))\nok = simplify(r1-formule) == 0 and simplify(r2-formule) == 0\nreponse = g*formule\n",
+ "remarque": "g'(x) = g(x)·sin x·(3cos x − 2)/(2cos x(1−cos x)), valable des deux côtés de π/2."
+}

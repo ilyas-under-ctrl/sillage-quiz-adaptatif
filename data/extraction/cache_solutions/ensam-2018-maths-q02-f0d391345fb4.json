@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Décomposition en éléments simples.** Pour tout $k\\in\\mathbb{N}$, on cherche $a$ et $b$ tels que $\\frac{1}{(2k+1)(2k-1)}=\\frac{a}{2k-1}+\\frac{b}{2k+1}$. On trouve $a=\\tfrac12$ et $b=-\\tfrac12$. Vérification : $\\frac12\\cdot\\frac{(2k+1)-(2k-1)}{(2k-1)(2k+1)}=\\frac{1}{(2k-1)(2k+1)}$. Donc\n$$u_k=\\frac12\\left(\\frac{1}{2k-1}-\\frac{1}{2k+1}\\right).$$\n\n**Étape 2 – Somme télescopique.** On pose $v_k=\\frac{1}{2k-1}$. Alors $u_k=\\frac12(v_k-v_{k+1})$, car $v_{k+1}=\\frac{1}{2k+1}$. Les termes intermédiaires s'éliminent :\n$$S_n=\\frac12\\sum_{k=0}^{n}(v_k-v_{k+1})=\\frac12\\,(v_0-v_{n+1})=\\frac12\\left(-1-\\frac{1}{2n+1}\\right).$$\n\n**Étape 3 – Attention au terme $k=0$.** On a $u_0=\\frac{1}{(1)(-1)}=-1$, qui est négatif. Contrôle : $u_0+u_1=-1+\\frac13=-\\frac23$, et la formule donne $\\frac12\\left(-1-\\frac13\\right)=-\\frac23$. La formule est donc correcte.\n\n**Étape 4 – Passage à la limite.** Comme $\\frac{1}{2n+1}\\to 0$, on obtient\n$$Q_2=\\lim_{n\\to\\infty}S_n=-\\frac12.$$\n\n**Piège classique :** commencer la somme à $k=1$, ce qui donne $\\frac12$. On oublie alors le terme $u_0=-1$.",
+ "option": null,
+ "reponse": "-\\frac{1}{2}",
+ "valeur_numerique": -0.5,
+ "confiance": 0.93,
+ "_jetons_sortie": 970
+}

@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\na, b, I, J = symbols('a b I J')\n# changement de variable x -> a+b-x : J = (a+b) I - J\nsol = solve(Eq(J, (a+b)*I - J), J)\nreponse = sol[0]\n",
+ "remarque": "J = (a+b)/2 * I par le changement de variable x -> a+b-x."
+}

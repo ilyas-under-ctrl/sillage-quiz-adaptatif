@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Relation entre activité et volume.** L'activité volumique est l'activité par unité de volume : $A_v = \\dfrac{A_0}{V}$. On en déduit $V = \\dfrac{A_0}{A_v}$.\n\n**Étape 2 – Application numérique.** L'activité à injecter au patient de $70\\ \\mathrm{kg}$ est $A_0 = 78\\ \\mathrm{MBq}$ :\n$$V = \\frac{78\\ \\mathrm{MBq}}{37\\ \\mathrm{MBq\\cdot mL^{-1}}} \\approx 2{,}1\\ \\mathrm{mL}$$\n\n**Étape 3 – Remarque.** La demi-vie n'intervient pas ici, car l'injection est immédiate. La masse du patient sert seulement à fixer la dose $A_0$, déjà donnée.\n\n**Étape 4 – Options écartées.**\n- C ($147{,}5\\ \\mathrm{mL}$) correspond à une erreur de calcul : on a multiplié par la masse, $\\dfrac{78 \\times 70}{37} \\approx 147{,}6\\ \\mathrm{mL}$.\n- D ($70\\ \\mathrm{mL}$) confond le volume avec la masse du patient.\n- B ($1{,}89\\ \\mathrm{mL}$) ne correspond à aucun calcul cohérent.\n\n**Réponse : A**",
+ "option": 0,
+ "reponse": "V = \\frac{A_0}{A_v} \\approx 2{,}1\\ \\mathrm{mL}",
+ "valeur_numerique": 2.1,
+ "confiance": 0.93,
+ "_jetons_sortie": 713
+}

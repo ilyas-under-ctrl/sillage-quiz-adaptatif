@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : développer les deux membres par distributivité.**\nL'intersection est distributive sur la réunion :\n$$(A\\cup B)\\cap C=(A\\cap C)\\cup(B\\cap C).$$\nLa réunion est distributive sur l'intersection :\n$$A\\cup(B\\cap C)=(A\\cup B)\\cap(A\\cup C).$$\nCes deux expressions n'ont aucune raison d'être égales. Par exemple, le membre de droite contient toujours $A$ en entier, alors que le membre de gauche est inclus dans $C$.\n\n**Étape 2 : construire un contre-exemple.**\nPrenons $A=\\{1\\}$ et $B=C=\\emptyset$.\n- Membre de gauche : $(A\\cup B)\\cap C=\\{1\\}\\cap\\emptyset=\\emptyset$.\n- Membre de droite : $A\\cup(B\\cap C)=\\{1\\}\\cup\\emptyset=\\{1\\}$.\n\nOn obtient $\\emptyset\\neq\\{1\\}$, donc l'égalité est fausse en général.\n\n**Étape 3 : remarque.**\nOn a toujours l'inclusion $(A\\cup B)\\cap C\\subset A\\cup(B\\cap C)$. L'égalité a lieu si et seulement si $A\\subset C$. Le piège consiste à « déplacer les parenthèses » comme si l'on avait une associativité mixte entre $\\cup$ et $\\cap$, ce qui n'existe pas.\n\nL'option A est donc à écarter.\n\n**Réponse : B (Faux).**",
+ "option": 1,
+ "reponse": "\\text{Faux}",
+ "valeur_numerique": null,
+ "confiance": 0.99,
+ "_jetons_sortie": 753
+}

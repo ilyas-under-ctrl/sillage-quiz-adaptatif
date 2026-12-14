@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : encadrer le numérateur.** Pour tout réel $x$, on a $-1 \\le \\cos(x^2+x-1) \\le 1$.\n\n**Étape 2 : diviser par $x$.** Pour $x>0$, la division par $x$ conserve le sens des inégalités :\n$$-\\frac{1}{x} \\le \\frac{\\cos(x^2+x-1)}{x} \\le \\frac{1}{x}.$$\n\n**Étape 3 : limites des bornes.** On a $\\lim_{x\\to+\\infty} -\\frac{1}{x} = 0$ et $\\lim_{x\\to+\\infty} \\frac{1}{x} = 0$.\n\n**Étape 4 : théorème des gendarmes.** La fonction est encadrée par deux fonctions qui tendent vers $0$, donc\n$$\\lim_{x\\to+\\infty}\\frac{\\cos(x^2+x-1)}{x}=0.$$\n\n**Piège à éviter :** $\\cos(x^2+x-1)$ n'a pas de limite en $+\\infty$, ce qui pourrait faire choisir « n'a pas de limite ». Mais le quotient a bien une limite : une fonction bornée divisée par une fonction qui tend vers $+\\infty$ tend vers $0$.\n\n**Réponse : option 0.**",
+ "option": 0,
+ "reponse": "0",
+ "valeur_numerique": 0,
+ "confiance": 0.99,
+ "_jetons_sortie": 547
+}

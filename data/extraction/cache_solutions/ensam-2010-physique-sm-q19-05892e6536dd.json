@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Situation.** Le réseau est éclairé sous incidence normale. Deux fentes successives sont distantes du pas $a$.\n\n**Étape 2 – Phase à l'arrivée sur le réseau.** L'onde incidente est plane et parallèle au réseau. Les deux rayons arrivent donc en phase sur les deux fentes : il n'y a aucune différence de marche avant le réseau.\n\n**Étape 3 – Trajets après le réseau.** On mène, depuis la fente supérieure, la perpendiculaire aux rayons diffractés dans la direction $\\theta$. D'après le théorème de Malus et la propriété d'égalité des chemins optiques à travers une lentille (stigmatisme), les chemins optiques de cette perpendiculaire jusqu'au point $M$ sont égaux pour les deux rayons.\n\n**Étape 4 – Calcul de la différence de marche.** La différence de marche se réduit au petit segment situé entre la fente inférieure et le pied de la perpendiculaire. C'est le côté d'un triangle rectangle d'hypoténuse $a$, dont l'angle en ce point vaut $\\theta$ :\n$$\\delta = a\\sin\\theta$$\n\n**Remarque.** Avec une incidence oblique $i$, on aurait $\\delta = a(\\sin\\theta - \\sin i)$. Ici $i = 0$, ce qui donne bien $\\delta = a\\sin\\theta$.",
+ "option": null,
+ "reponse": "\\delta = a\\sin\\theta",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 577
+}

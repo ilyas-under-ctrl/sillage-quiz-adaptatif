@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Conversion mA→A erronée : $I_0$ pris pour $5\\times10^{-2}$ A",
+   "categorie": "unite",
+   "retour": "Vérifie la conversion : $5{,}0\\ \\mathrm{mA}=5{,}0\\times10^{-3}\\ \\mathrm{A}$. Refais ensuite $R=\\dfrac{U}{I_0}$ avec cette valeur et exprime le résultat en $\\mathrm{k\\Omega}$ en divisant par $10^{3}$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Oubli du facteur $10^{3}$ : $5/(5\\times10^{-3})$ lu comme $1\\ \\Omega$",
+   "categorie": "unite",
+   "retour": "Ton calcul $\\dfrac{5}{5\\times10^{-3}}$ donne bien un nombre en ohms, mais il vaut $10^{3}\\ \\Omega$, pas $1\\ \\Omega$. Refais la division en gardant les puissances de dix et convertis le résultat en $\\mathrm{k\\Omega}$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Inversion de la puissance de dix : $R=10^{2}\\ \\Omega$",
+   "categorie": "calcul",
+   "retour": "Refais la division $\\dfrac{5}{5{,}0\\times10^{-3}}$ en traitant séparément les puissances de dix : $\\dfrac{1}{10^{-3}}=10^{3}$, et non $10^{2}$. Vérifie ensuite ton ordre de grandeur en kilo-ohms.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 588
+}

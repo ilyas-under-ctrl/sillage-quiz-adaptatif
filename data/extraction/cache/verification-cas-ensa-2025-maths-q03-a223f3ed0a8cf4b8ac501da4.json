@@ -1,0 +1,4 @@
+{
+ "programme": "z = Symbol('z')\nsols = solve(Eq((z**2+z+1)*(z+1), 1), z)\nnr = [s for s in sols if im(s) != 0]\na = abs(nr[0])\nb = abs(nr[1])\nif simplify(a-b) == 0:\n    option = 0\nelif simplify(a-b) > 0:\n    option = 1\nelse:\n    option = 2\nreponse = option",
+ "remarque": "Les racines non réelles sont -1±i, de même module sqrt(2), donc l'option 0."
+}

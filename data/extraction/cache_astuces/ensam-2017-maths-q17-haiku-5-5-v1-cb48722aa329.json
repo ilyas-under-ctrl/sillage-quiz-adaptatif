@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Décroissance exponentielle discrète, recherche d'un seuil par logarithme",
+ "astuces": [
+  {
+   "nom": "Modélisation par suite géométrique",
+   "description": "Traduire une diminution en pourcentage constant par une multiplication répétée par un facteur de raison égale à 1 moins le taux, puis écrire le terme général.",
+   "role": "routine",
+   "etape": "Étape 1 : écrire V_n = V_0 (0,9)^n"
+  },
+  {
+   "nom": "Passage au logarithme dans une inégalité",
+   "description": "Pour résoudre une inégalité où l'inconnue est en exposant, appliquer le logarithme (fonction croissante) pour ramener l'exposant à un facteur multiplicatif.",
+   "role": "cle",
+   "etape": "Étape 3 : n ln(0,9) ≤ ln(0,5)"
+  },
+  {
+   "nom": "Changement de sens d'une inégalité",
+   "description": "Lorsqu'on divise les deux membres d'une inégalité par un nombre strictement négatif, le sens de l'inégalité s'inverse.",
+   "role": "cle",
+   "etape": "Étape 3 : division par ln(0,9) < 0"
+  },
+  {
+   "nom": "Arrondi à l'entier supérieur",
+   "description": "Lorsque le nombre d'années doit être un entier et que la condition est une inégalité de type n ≥ x, retenir le plus petit entier supérieur ou égal à x.",
+   "role": "routine",
+   "etape": "Étape 4 : passer de 6,27 à N = 7"
+  },
+  {
+   "nom": "Vérification numérique encadrante",
+   "description": "Contrôler la réponse en testant les entiers voisins dans la condition initiale pour s'assurer que le seuil est bien atteint.",
+   "role": "routine",
+   "etape": "Vérification : (0,9)^6 > 0,5 et (0,9)^7 < 0,5"
+  }
+ ],
+ "prerequis": [
+  "suites géométriques",
+  "fonction logarithme népérien",
+  "propriétés du logarithme (ln a^n = n ln a)",
+  "inégalités et sens de variation",
+  "arrondi d'un nombre à l'entier supérieur"
+ ],
+ "piege": "Tronquer 6,27 à 6 ans au lieu de prendre l'entier supérieur 7, ou oublier de changer le sens de l'inégalité en divisant par ln(0,9) négatif.",
+ "_jetons_sortie": 802
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Lire la période.** Pour la voie 1, deux maxima consécutifs sont séparés d'environ $5$ divisions (lecture approximative sur la figure). Avec un balayage de $1\\ \\mathrm{ms/div}$ :\n$$T = 5\\times 1\\ \\mathrm{ms} = 5\\times10^{-3}\\ \\mathrm{s}$$\nd'où $f = 1/T = 200\\ \\mathrm{Hz}$.\n\n**Étape 2 – Formule.** La longueur d'onde est la distance parcourue par l'onde pendant une période : $\\lambda = v\\,T$.\n\n**Étape 3 – Application numérique.**\n$$\\lambda = 340\\ \\mathrm{m\\cdot s^{-1}}\\times 5\\times10^{-3}\\ \\mathrm{s} = 1{,}7\\ \\mathrm{m}$$\n\n**Étape 4 – Autres options.** A ($1{,}7\\ \\mathrm{mm}$) vient d'une erreur de conversion des ms ; B ($1700\\ \\mathrm{m}$) revient à prendre $T = 5\\ \\mathrm{s}$ ; D ($17\\ \\mathrm{m}$) est faux d'un facteur 10.\n\nRéponse : **C**",
+ "option": 2,
+ "reponse": "\\lambda = 1{,}7\\ \\mathrm{m}",
+ "valeur_numerique": 1.7,
+ "confiance": 0.9,
+ "_jetons_sortie": 1269
+}

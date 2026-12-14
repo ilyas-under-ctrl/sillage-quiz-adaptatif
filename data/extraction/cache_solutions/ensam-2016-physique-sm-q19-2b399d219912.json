@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Comportement d'un condensateur.** Le courant dans un condensateur vaut $i_{C1}=\\dfrac{dq_1}{dt}=C\\,\\dfrac{du_{C1}}{dt}$.\n\n**Étape 2 – Définition du régime permanent.** Le circuit ne contient que des sources continues (générateur $E$), des résistances et des condensateurs. En régime permanent, toutes les grandeurs électriques sont constantes. En particulier, la tension $u_{C1}$ et la charge $q_1$ ne varient plus : $\\dfrac{dq_1}{dt}=0$.\n\n**Étape 3 – Conséquence.** On en déduit $i_{C1}=\\dfrac{dq_1}{dt}=0$. En régime continu établi, un condensateur se comporte comme un interrupteur ouvert.\n\n**Étape 4 – Remarque sur le montage.** Ce résultat ne dépend pas du détail du schéma avec $K_1$, $K_2$, $K_3$ en position (1). Le condensateur $C_1$ peut se décharger dans $C_2$ à travers $R_1$ et $R_2$, ou bien être relié au générateur. Dans les deux cas, l'évolution des charges s'arrête au bout de quelques constantes de temps, et le courant s'annule.\n\n**Résultat :** $i_{C1}=0\\ \\text{A}$.",
+ "option": null,
+ "reponse": "i_{C1}=0\\ \\text{A}",
+ "valeur_numerique": 0,
+ "confiance": 0.93,
+ "_jetons_sortie": 688
+}

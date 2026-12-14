@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Vrai ou Faux : comparaison de la résistance équivalente en série",
+ "astuces": [
+  {
+   "nom": "Loi d'association en série",
+   "description": "Pour des dipôles en série traversés par le même courant, les tensions s'additionnent, donc les résistances s'additionnent.",
+   "role": "cle",
+   "etape": "Étape 1 : calcul de R_eq = R_1 + R_2"
+  },
+  {
+   "nom": "Positivité d'une résistance",
+   "description": "Une résistance de conducteur ohmique étant strictement positive, ajouter une résistance augmente strictement la valeur totale.",
+   "role": "routine",
+   "etape": "Étape 2 : justification de R_2 > 0 pour obtenir R_eq > R_1"
+  },
+  {
+   "nom": "Comparaison à la plus grande valeur",
+   "description": "Pour établir qu'une somme dépasse un de ses termes, on compare la somme au terme maximal en utilisant la positivité de l'autre terme.",
+   "role": "routine",
+   "etape": "Étape 2 : encadrement R_eq > max(R_1, R_2)"
+  }
+ ],
+ "prerequis": [
+  "Loi d'Ohm",
+  "Association de conducteurs ohmiques en série",
+  "Association en parallèle",
+  "Tension électrique et intensité du courant"
+ ],
+ "piege": "Confondre l'association en série (R_eq somme, donc supérieure à la plus grande) avec l'association en parallèle (R_eq inférieure à la plus petite).",
+ "_jetons_sortie": 498
+}

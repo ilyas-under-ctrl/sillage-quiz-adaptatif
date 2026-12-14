@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Repère.** On oriente $x$ le long du plan, vers la poulie, c'est-à-dire dans le sens du mouvement. On note $a=\\ddot x$. Le fil ne glisse pas et est inextensible, donc $M_2$ descend avec la même accélération $a$. La poulie tourne avec $\\dot\\omega = a/R$. On note $T_1$ la tension du brin côté $M_1$, $T_2$ celle du brin côté $M_2$, et $T$ la composante tangentielle de la réaction du plan sur $M_1$.\n\n**Étape 2 – Bloc $M_1$ (2e loi de Newton).**\n- Projection normale au plan : $N = Mg\\cos\\alpha$, donc $|T| = \\mu Mg\\cos\\alpha$.\n- Projection sur $x$ : $Ma = Mg\\sin\\alpha + T_1 - \\mu Mg\\cos\\alpha$.\n\n**Étape 3 – Bloc $M_2$ (2e loi de Newton, axe vertical descendant).**\n$$Ma = Mg - T_2$$\n\n**Étape 4 – Poulie (théorème du moment cinétique par rapport à l'axe).**\n$$J\\dfrac{a}{R} = (T_2 - T_1)R$$\nAvec $J = \\dfrac{MR^2}{2}$, on obtient $T_2 - T_1 = \\dfrac{Ma}{2}$.\n\n**Étape 5 – Accélération.** On additionne les trois équations pour éliminer $T_1$ et $T_2$ :\n$$\\left(2M + \\dfrac{M}{2}\\right)a = Mg\\,(1 + \\sin\\alpha - \\mu\\cos\\alpha)$$\nd'où\n$$a = \\dfrac{2g}{5}\\,(1 + \\sin\\alpha - \\mu\\cos\\alpha)$$\nCette accélération est constante.\n\n**Étape 6 – Équation horaire.** Le mouvement est rectiligne uniformément accéléré. On intègre deux fois avec $x(0)=0$ et $\\dot x(0)=0$ :\n$$x(t) = \\dfrac{1}{2}a\\,t^2 = \\dfrac{g}{5}\\,(1 + \\sin\\alpha - \\mu\\cos\\alpha)\\,t^2$$",
+ "option": null,
+ "reponse": "x(t)=\\dfrac{g}{5}\\left(1+\\sin\\alpha-\\mu\\cos\\alpha\\right)t^2",
+ "valeur_numerique": null,
+ "confiance": 0.85,
+ "_jetons_sortie": 1252
+}

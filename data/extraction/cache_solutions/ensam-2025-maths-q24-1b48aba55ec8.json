@@ -1,0 +1,8 @@
+{
+ "solution": "L'énoncé est incomplet : l'équation fonctionnelle vérifiée par $f$ (contexte commun de l'exercice) n'est pas fournie. On ne peut donc pas calculer $f(2025)$ de façon rigoureuse.\n\nLe choix suivant n'est qu'une hypothèse, fondée sur la forme des propositions :\n\n1. L'indication « poser $x=y=1$ » sert d'habitude à obtenir $f(1)$, puis à montrer que $f$ est constante (ou à exprimer $f(x)$ à l'aide de $f(1)$).\n2. Parmi les options, $2025$, $\\ln 2025$ et $\\frac{1}{\\ln 2025}$ sont les pièges classiques d'une fonction de type identité ou logarithme. Les deux constantes possibles sont $1$ et $\\frac{1}{\\sqrt{2}}$.\n3. Une valeur aussi particulière que $\\frac{1}{\\sqrt{2}}$ viendrait typiquement d'une relation du type $2f(1)^2=1$ avec $f>0$. On aurait alors $f(1)=\\frac{1}{\\sqrt{2}}$, puis $f(x)=f(1)$ pour tout $x$.\n\nHypothèse retenue : D, avec une faible certitude. Pour une correction fiable, il faut l'équation fonctionnelle de l'énoncé.",
+ "option": 3,
+ "reponse": "\\frac{1}{\\sqrt{2}}",
+ "valeur_numerique": 0.7071,
+ "confiance": 0.2,
+ "_jetons_sortie": 1807
+}

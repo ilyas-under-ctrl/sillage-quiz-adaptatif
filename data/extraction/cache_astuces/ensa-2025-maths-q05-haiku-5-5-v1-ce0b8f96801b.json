@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Maximum d'un produit de distances sur le cercle unité",
+ "astuces": [
+  {
+   "nom": "Produit de distances en module",
+   "description": "Écrire un produit de distances de points à un point variable comme le module d'un produit de différences complexes.",
+   "role": "routine",
+   "etape": "Étape 1 : transformer p(M) en |(z-1)(z+1)(z-i)(z+i)|"
+  },
+  {
+   "nom": "Factorisation par identités remarquables",
+   "description": "Regrouper les facteurs conjugués (z-a)(z+a)=z²-a² pour simplifier un produit de facteurs linéaires en polynôme plus simple.",
+   "role": "routine",
+   "etape": "Étape 2 : obtenir z⁴-1 à partir de (z²-1)(z²+1)"
+  },
+  {
+   "nom": "Module d'un nombre sur le cercle unité",
+   "description": "Pour |z|=1, les puissances de z ont un module égal à 1, ce qui simplifie les majorations.",
+   "role": "routine",
+   "etape": "Étape 3 : utiliser |z⁴|=1"
+  },
+  {
+   "nom": "Majoration par inégalité triangulaire",
+   "description": "Majorer le module d'une différence par la somme des modules pour obtenir une borne uniforme.",
+   "role": "cle",
+   "etape": "Étape 3 : |z⁴-1| ≤ |z⁴|+1 = 2"
+  },
+  {
+   "nom": "Vérification de l'égalité de la borne",
+   "description": "Exhiber un point où la majoration devient égalité pour prouver que le supremum est atteint et vaut exactement la borne.",
+   "role": "cle",
+   "etape": "Étape 4 : choisir z tel que z⁴=-1, soit z=e^{iπ/4}"
+  }
+ ],
+ "prerequis": [
+  "Nombres complexes et module",
+  "Interprétation géométrique du module (distance)",
+  "Inégalité triangulaire",
+  "Identités remarquables",
+  "Cercle unité et forme exponentielle",
+  "Supremum et maximum d'une fonction continue sur un compact"
+ ],
+ "piege": "Confondre majorant et maximum : il faut aussi montrer que la borne 2 est effectivement atteinte (z⁴=-1), sinon on ne peut pas conclure m=2.",
+ "_jetons_sortie": 761
+}

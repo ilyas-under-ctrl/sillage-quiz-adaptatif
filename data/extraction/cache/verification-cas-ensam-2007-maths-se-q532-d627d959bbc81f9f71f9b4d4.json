@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nn = Integer(200)\ncounts = [58, 49, 52, 41]\nreponse = sum((Rational(c, 200) - Rational(1, 4))**2 for c in counts)",
+ "remarque": "Calcul exact de d^2 à partir des fréquences c/200 par rapport à 1/4."
+}

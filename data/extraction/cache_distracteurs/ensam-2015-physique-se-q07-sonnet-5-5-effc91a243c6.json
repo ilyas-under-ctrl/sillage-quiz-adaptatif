@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Courant pris pour la grandeur qui part du maximum",
+   "categorie": "notion",
+   "retour": "Tu as retenu la grandeur la plus naturelle du circuit RLC, sans regarder la valeur initiale. La bobine impose la continuité du courant : que vaut $i(0^+)$ alors que $i(0^-)=0$ ? Compare avec la courbe qui part d'un maximum.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Tension résistance confondue avec tension condensateur",
+   "categorie": "notion",
+   "retour": "Tu as pris $u_R$ pour la grandeur observée. Or $u_R=R\\,i$ est proportionnelle au courant : calcule sa valeur à $t=0$ et compare à la courbe qui part d'un maximum.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Énergie de la bobine prise pour la grandeur oscillante",
+   "categorie": "raisonnement",
+   "retour": "Tu as pensé à l'énergie échangée, mais $\\frac{1}{2}Li^2$ est toujours positive et nulle à $t=0$. Compare avec l'oscillogramme : part-il de $0$ et reste-t-il positif ?",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 439
+}

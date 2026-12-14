@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Demi-équation à la cathode.** L'ion aluminium est réduit selon $\\mathrm{Al^{3+}} + 3e^- \\rightarrow \\mathrm{Al}$. Il faut donc 3 moles d'électrons pour former 1 mole d'aluminium : $n(\\mathrm{Al}) = \\dfrac{n(e^-)}{3}$.\n\n**Étape 2 – Quantité d'électricité.** On convertit la durée en secondes : $t = 70\\times3600 = 2{,}52\\times10^{5}\\ \\mathrm{s}$. Alors\n$$Q = I\\,t = 700 \\times 2{,}52\\times10^{5} = 1{,}764\\times10^{8}\\ \\mathrm{C}$$\n\n**Étape 3 – Quantité d'électrons.** Avec $Q = n(e^-)\\,F$ :\n$$n(e^-) = \\frac{1{,}764\\times10^{8}}{96500} \\approx 1828\\ \\mathrm{mol}$$\n\n**Étape 4 – Quantité d'aluminium.**\n$$n(\\mathrm{Al}) = \\frac{1828}{3} \\approx 609{,}3\\ \\mathrm{mol}$$\n\n**Étape 5 – Masse d'aluminium.**\n$$m = n(\\mathrm{Al})\\,M_{Al} = 609{,}3 \\times 27 \\approx 1{,}645\\times10^{4}\\ \\mathrm{g} \\approx 16\\ \\mathrm{kg}$$\n\n**Conclusion.** La réponse est **B**.\n\n**Pièges à éviter.**\n- Utiliser 2 électrons par atome d'Al au lieu de 3 donnerait environ 24,7 kg, ce qui fait penser à tort à D.\n- Oublier de convertir les heures en secondes fausse tout le calcul.",
+ "option": 1,
+ "reponse": "m \\approx 16\\ \\mathrm{kg}",
+ "valeur_numerique": 16.45,
+ "confiance": 0.95,
+ "_jetons_sortie": 855
+}

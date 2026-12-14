@@ -1,0 +1,8 @@
+{
+ "solution": "1. On convertit la vitesse finale : $v = 72\\ \\mathrm{km/h} = \\dfrac{72}{3{,}6} = 20\\ \\mathrm{m/s}$.\n2. On fait le bilan des forces sur le camion : le poids $\\vec P$, la réaction normale $\\vec R$ et la force motrice $\\vec F$. Les frottements sont négligés.\n3. La route est horizontale et $\\vec P$ et $\\vec R$ sont perpendiculaires au déplacement. Leurs travaux sont donc nuls.\n4. On applique le théorème de l'énergie cinétique entre $t=0$ et $t=40\\ \\mathrm{s}$ :\n$$\\Delta E_c = W(\\vec F) + W(\\vec P) + W(\\vec R) = W(\\vec F).$$\n5. Le camion part sans vitesse initiale, donc $E_{c,0} = 0$. On obtient :\n$$W = \\tfrac12 m v^2 - 0 = \\tfrac12 \\times 15000 \\times 20^2 = 3\\times10^6\\ \\mathrm{J}.$$\n6. Vérification par le principe fondamental de la dynamique : $a = \\dfrac{20}{40} = 0{,}5\\ \\mathrm{m/s^2}$, donc $F = ma = 7500\\ \\mathrm{N}$. La distance parcourue est $d = \\tfrac12 a t^2 = 400\\ \\mathrm{m}$. On retrouve $W = F\\,d = 3\\times10^6\\ \\mathrm{J}$.\n\nPiège : garder $v$ en km/h donnerait un résultat faux.",
+ "option": null,
+ "reponse": "W = 3\\times10^{6}\\ \\mathrm{J}",
+ "valeur_numerique": 3000000,
+ "confiance": 0.97,
+ "_jetons_sortie": 723
+}

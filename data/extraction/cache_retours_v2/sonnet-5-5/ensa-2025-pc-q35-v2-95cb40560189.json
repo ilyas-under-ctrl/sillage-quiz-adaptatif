@@ -1,0 +1,11 @@
+{
+ "options": {
+  "A": {
+   "retour": "Ta valeur est d'un ordre de grandeur trop élevé : une puissance de dix a dérapé dans ta conversion. Reprends $\\lambda$ et $L_1$ en mètres, un par un, puis recalcule $a=\\frac{2\\lambda D}{L_1}$ en gardant les puissances de dix écrites."
+  },
+  "B": {
+   "retour": "Ta valeur est d'un ordre de grandeur trop élevé : vérifie la conversion de $\\lambda$ (nm) et de $L_1$ (cm) en mètres. Refais l'application numérique pas à pas, puis exprime $a$ en $\\mu\\mathrm{m}$."
+  }
+ },
+ "_jetons_sortie": 249
+}

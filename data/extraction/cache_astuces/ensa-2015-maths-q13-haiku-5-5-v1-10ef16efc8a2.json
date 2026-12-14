@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Urnes en chaîne, probabilité du n-ième tirage par probabilités totales",
+ "astuces": [
+  {
+   "nom": "Formule des probabilités totales",
+   "description": "Pour calculer la probabilité d'un événement, on le décompose selon un système complet d'événements (A et son contraire) et on somme les produits probabilité de chaque cas fois probabilité conditionnelle de l'événement sachant ce cas.",
+   "role": "cle",
+   "etape": "Étape 3 : calcul de P_2 à partir de E_1 et de son contraire"
+  },
+  {
+   "nom": "Probabilités conditionnelles en composition d'urne",
+   "description": "Après un ajout ou un retrait de boule, on recalcule la composition réelle de l'urne (nombre total de boules modifié) avant d'appliquer la définition d'une probabilité conditionnelle.",
+   "role": "cle",
+   "etape": "Étape 2 : composition de U_2 après l'ajout de la boule tirée de U_1"
+  },
+  {
+   "nom": "Calcul de probabilité par équiprobabilité",
+   "description": "Dans une situation d'équiprobabilité, la probabilité d'un événement est le rapport entre le nombre de cas favorables et le nombre de cas possibles.",
+   "role": "routine",
+   "etape": "Étape 1 : probabilité de tirer une boule verte dans U_1"
+  },
+  {
+   "nom": "Probabilité de l'événement contraire",
+   "description": "La probabilité de l'événement contraire s'obtient par différence avec 1, ce qui permet de construire le système complet d'événements.",
+   "role": "routine",
+   "etape": "Étape 1 : calcul de P(non E_1)"
+  }
+ ],
+ "prerequis": [
+  "Probabilités conditionnelles",
+  "Formule des probabilités totales",
+  "Système complet d'événements",
+  "Événement contraire",
+  "Équiprobabilité et dénombrement"
+ ],
+ "piege": "Oublier que la boule ajoutée porte l'urne U_2 à 5 boules et compter 4 boules au moment du tirage.",
+ "_jetons_sortie": 684
+}

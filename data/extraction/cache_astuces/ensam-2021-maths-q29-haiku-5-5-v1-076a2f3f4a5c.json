@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Suite logique de nombres en tableau, relation entre colonnes",
+ "astuces": [
+  {
+   "nom": "Recherche d'une relation entre colonnes",
+   "description": "Tester sur les lignes connues une relation algébrique simple liant les colonnes (somme, différence, produit, multiple) jusqu'à ce qu'elle soit vérifiée sur toutes les lignes.",
+   "role": "cle",
+   "etape": "Identifier c = 2(b − a) à partir des trois premières lignes"
+  },
+  {
+   "nom": "Vérification sur toutes les lignes",
+   "description": "Contrôler qu'une relation candidate est valable sur l'ensemble des lignes données avant de l'appliquer à l'inconnue.",
+   "role": "routine",
+   "etape": "Vérifier les trois lignes complètes avant de conclure"
+  },
+  {
+   "nom": "Application à la ligne inconnue",
+   "description": "Appliquer la relation trouvée aux valeurs connues de la ligne incomplète pour déterminer le terme manquant.",
+   "role": "routine",
+   "etape": "Calculer 2(578 − 400) = 356"
+  },
+  {
+   "nom": "Élimination des distracteurs",
+   "description": "Rejeter les propositions qui ne satisfont pas la relation identifiée, ce qui permet de choisir sans calcul complet pour chacune.",
+   "role": "routine",
+   "etape": "Écarter B, C et D"
+  }
+ ],
+ "prerequis": [
+  "Calcul numérique élémentaire",
+  "Opérations sur les entiers",
+  "Résolution d'une équation du premier degré",
+  "Raisonnement par vérification"
+ ],
+ "piege": "Se contenter d'une relation qui n'est vérifiée que sur une ou deux lignes, ou confondre la différence avec la somme ou le produit, sans tester toutes les lignes.",
+ "_jetons_sortie": 607
+}

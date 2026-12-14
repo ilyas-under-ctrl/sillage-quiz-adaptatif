@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Circuit RL en régime transitoire, loi d'additivité des tensions et identification des courbes à t=0",
+ "astuces": [
+  {
+   "nom": "Loi d'additivité des tensions",
+   "description": "Dans une maille, la somme des tensions aux bornes des dipôles en série est égale à la tension délivrée par le générateur, à chaque instant.",
+   "role": "cle",
+   "etape": "Écriture E = u_R1 + u_bobine à chaque instant"
+  },
+  {
+   "nom": "Continuité du courant dans une bobine",
+   "description": "L'intensité traversant une bobine ne peut pas varier brusquement : juste après une commutation elle reste nulle si elle était nulle, donc la tension aux bornes d'une résistance en série est nulle.",
+   "role": "cle",
+   "etape": "Identification : à t=0, u_R1 = 0 et toute la tension E est aux bornes de la bobine"
+  },
+  {
+   "nom": "Lecture de la valeur initiale d'une courbe",
+   "description": "Lire sur un graphe la valeur à l'instant initial pour en déduire la valeur d'une grandeur constante de la maille.",
+   "role": "routine",
+   "etape": "Lecture de la tension u_bobine(0) = 10 V"
+  },
+  {
+   "nom": "Vérification en régime permanent",
+   "description": "En régime permanent la bobine se comporte comme une résistance r, et la somme des tensions de la maille doit rester égale à la force électromotrice.",
+   "role": "routine",
+   "etape": "Contrôle 8 V + 2 V = 10 V, puis calcul de I et r"
+  }
+ ],
+ "prerequis": [
+  "Loi des mailles",
+  "Bobine et auto-induction",
+  "Régime transitoire d'un circuit RL",
+  "Continuité de l'intensité dans une bobine",
+  "Régime permanent",
+  "Loi d'Ohm"
+ ],
+ "piege": "Associer naïvement la courbe qui décroît à la tension aux bornes de R1 ; à t=0 le courant est nul, donc c'est la bobine qui porte toute la tension E.",
+ "_jetons_sortie": 689
+}

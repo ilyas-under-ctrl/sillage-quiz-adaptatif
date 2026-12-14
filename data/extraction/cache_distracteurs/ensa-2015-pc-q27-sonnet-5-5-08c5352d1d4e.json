@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Puissances de dix fausses : 1,3e-4 m converti en 13 nm",
+   "categorie": "unite",
+   "retour": "Revois ta conversion : $1{,}3\\times10^{-4}\\ \\mathrm{m}$ ne vaut pas quelques dizaines de nanomètres, car $1\\ \\mathrm{nm}=10^{-9}\\ \\mathrm{m}$. Écris la valeur en mètres puis convertis soigneusement.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Mauvaise conversion m en cm : décalage d'une puissance de dix",
+   "categorie": "unite",
+   "retour": "Ta valeur numérique est bonne mais l'unité est fausse : $1\\ \\mathrm{cm}=10^{-2}\\ \\mathrm{m}$, donc $1{,}3\\times10^{-4}\\ \\mathrm{m}$ doit se convertir avec soin. Vérifie le nombre de zéros.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Conversion en µm avec mauvais exposant (10^-6 vs 10^-4)",
+   "categorie": "unite",
+   "retour": "Tu as converti le résultat en mètres avec un exposant faux : $1\\ \\mu\\mathrm{m}=10^{-6}\\ \\mathrm{m}$, et ton résultat en mètres a pour exposant $-4$. Compare bien les puissances de dix.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 524
+}

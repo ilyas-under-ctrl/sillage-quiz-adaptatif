@@ -1,0 +1,11 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Inversion de l'ordre des quantificateurs (∃x avant ∀y,z)",
+   "categorie": "raisonnement",
+   "retour": "Tu as probablement pris $x=z/y$, qui dépend de $y$ et $z$. Or ici $x$ est choisi avant $y$ et $z$ et doit convenir pour tous : essaie de le tester avec deux valeurs de $z$ différentes.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 165
+}

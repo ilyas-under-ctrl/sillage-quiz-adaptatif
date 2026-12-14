@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Circuit étudié.** Avec $k_1$ en position (1) et $k_2$ en position (1), le générateur $E$ charge, à travers $R_1$, les condensateurs $C_1$ et $C_2$ placés en parallèle. Ces deux condensateurs équivalent à un seul condensateur de capacité $C$. Aucun autre résistor n'est dans la maille : on a un circuit RC série $(R_1, C)$.\n\n**Étape 2 – Équation différentielle.** La loi d'additivité des tensions donne $u_{R_1}+u_C=E$. Avec $u_{R_1}=R_1 i$ et $i=C\\dfrac{du_C}{dt}$, on obtient :\n$$R_1C\\,\\frac{du_C}{dt}+u_C=E.$$\nLa constante de temps est donc $\\tau=R_1C$.\n\n**Étape 3 – Application numérique.** Avec la valeur imposée $C=5\\ \\mu\\mathrm{F}$ :\n$$\\tau=100\\ \\Omega\\times5\\times10^{-6}\\ \\mathrm{F}=5\\times10^{-4}\\ \\mathrm{s}=0{,}5\\ \\mathrm{ms}.$$\n\n**Remarque.** En toute rigueur, deux condensateurs de $10\\ \\mu\\mathrm{F}$ en parallèle donnent $C=C_1+C_2=20\\ \\mu\\mathrm{F}$. L'énoncé impose toutefois $C=5\\ \\mu\\mathrm{F}$, et c'est cette valeur qui est utilisée ici.",
+ "option": null,
+ "reponse": "\\tau = R_1 C = 0{,}5\\ \\mathrm{ms}",
+ "valeur_numerique": 0.5,
+ "confiance": 0.9,
+ "_jetons_sortie": 837
+}

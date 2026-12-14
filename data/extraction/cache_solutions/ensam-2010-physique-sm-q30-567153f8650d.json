@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Loi d'évolution.** Pendant la décharge dans $R$, la loi d'additivité des tensions donne $u_C + Ri = 0$ avec $i = C\\,\\dfrac{du_C}{dt}$. On obtient l'équation différentielle\n$$RC\\,\\frac{du_C}{dt} + u_C = 0.$$\nAvec la condition initiale $u_C(0)=U$, sa solution est\n$$u_C(t) = U\\,e^{-t/\\tau}.$$\n\n**Étape 2 – Constante de temps.**\n$$\\tau = RC = 100\\times10^{3}\\ \\Omega \\times 100\\times10^{-6}\\ \\mathrm{F} = 10\\ \\mathrm{s}.$$\n\n**Étape 3 – Application à $t = 10\\ \\mathrm{s}$.** On a $t = \\tau$, donc\n$$u_{C10} = U\\,e^{-1} = 1000\\ \\mathrm{V}\\times 0{,}368 \\approx 368\\ \\mathrm{V}.$$\n\n**Remarque.** À $t=\\tau$, le condensateur a perdu environ 63 % de sa tension initiale : il en conserve environ 37 %.",
+ "option": null,
+ "reponse": "u_{C10}=1000\\,e^{-1}\\approx 368\\ \\mathrm{V}",
+ "valeur_numerique": 367.9,
+ "confiance": 0.95,
+ "_jetons_sortie": 587
+}

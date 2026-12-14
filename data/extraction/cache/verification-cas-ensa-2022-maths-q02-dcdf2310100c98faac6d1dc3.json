@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nn = 546*840\nreponse = divisor_count(n)\nlst = [180, 181, 182, 183]\noption = lst.index(reponse)\n",
+ "remarque": "546*840 = 2^4*3^2*5*7^2*13, soit 180 diviseurs positifs (option 0)."
+}

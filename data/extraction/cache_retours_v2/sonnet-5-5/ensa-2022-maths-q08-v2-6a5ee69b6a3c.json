@@ -1,0 +1,15 @@
+{
+ "options": {
+  "A": {
+   "retour": "Ta limite à droite, $2$, est fausse : l'erreur vient du calcul de $\\lim_{x\\to0^+}\\frac{\\ln(1+x)-x}{x^2}$. Écris le développement limité de $\\ln(1+x)$ à l'ordre 2, vérifie que le terme en $x$ s'annule dans le numérateur, puis simplifie par $x^2$ en surveillant le signe et le coefficient.",
+   "}": null
+  },
+  "B": {
+   "retour": "Ta limite à droite, $1$, vient d'une mauvaise mémorisation du coefficient d'ordre 2 dans le développement de $\\ln(1+x)$ : revérifie-le en dérivant $\\ln(1+x)$ deux fois. Demande-toi aussi si $a$ intervient vraiment dans $\\lim_{x\\to0^-}f(x)$ et dans $f(0)$ avant de lui imposer une valeur."
+  },
+  "C": {
+   "retour": "Deux erreurs : le signe de ta limite à droite est à revoir (reprends soigneusement le coefficient d'ordre 2 du développement de $\\ln(1+x)$ et son signe), et la continuité en $0$ ne fixe pas $a$ ; cette condition relèverait de la dérivabilité, qui n'est pas demandée."
+  }
+ },
+ "_jetons_sortie": 471
+}

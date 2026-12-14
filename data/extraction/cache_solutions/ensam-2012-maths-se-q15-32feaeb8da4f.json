@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : cas $x\\ge 0$.** On a $f(x)=x+3\\ge 3$. On applique donc la première branche de $g$ :\n$$g(f(x))=2(x+3)+1=2x+7.$$\n\n**Étape 2 : cas $x<0$.** On a $f(x)=x^2>0$. Il faut comparer $x^2$ à $3$ pour savoir quelle branche de $g$ utiliser.\n\n**Étape 3 : sous-cas $x\\le-\\sqrt3$.** Pour $x<0$, $x^2\\ge 3 \\iff x\\le -\\sqrt3$. Alors $g(f(x))=2x^2+1$.\n\n**Étape 4 : sous-cas $-\\sqrt3<x<0$.** Alors $x^2<3$, donc $g(f(x))=x^2$.\n\n**Conclusion :**\n$$(g\\circ f)(x)=\\begin{cases}2x^2+1 & \\text{si } x\\le-\\sqrt3\\\\ x^2 & \\text{si } -\\sqrt3<x<0\\\\ 2x+7 & \\text{si } x\\ge 0\\end{cases}$$\n\n**Piège classique :** pour $x<0$, ne pas appliquer directement la branche « $x<3$ » de $g$. C'est la valeur $f(x)=x^2$ qu'on compare à $3$, et non $x$ lui-même.",
+ "option": null,
+ "reponse": "(g\\circ f)(x)=\\begin{cases}2x^2+1 & \\text{si } x\\le-\\sqrt3\\\\ x^2 & \\text{si } -\\sqrt3<x<0\\\\ 2x+7 & \\text{si } x\\ge 0\\end{cases}",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 803
+}

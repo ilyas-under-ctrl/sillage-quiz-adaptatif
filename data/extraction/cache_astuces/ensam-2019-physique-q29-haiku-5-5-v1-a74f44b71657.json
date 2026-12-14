@@ -1,0 +1,51 @@
+{
+ "type_exercice": "Circuit RC du premier ordre, équation différentielle de la tension aux bornes du condensateur (dipôles équivalents)",
+ "astuces": [
+  {
+   "nom": "Association de condensateurs en parallèle",
+   "description": "Des condensateurs montés en parallèle s'additionnent : la capacité équivalente est la somme des capacités.",
+   "role": "routine",
+   "etape": "Étape 2 : remplacer les deux condensateurs C par C_eq = 2C"
+  },
+  {
+   "nom": "Association de résistances en parallèle",
+   "description": "Des résistances montées en parallèle se combinent par la formule de l'inverse de la résistance équivalente.",
+   "role": "routine",
+   "etape": "Étape 2 : remplacer les deux résistances R par R_eq = R/2"
+  },
+  {
+   "nom": "Isolement de la branche sans courant",
+   "description": "Une branche ouverte par un interrupteur ne est parcourue par aucun courant et peut être ignorée dans l'analyse de la maille.",
+   "role": "cle",
+   "etape": "Étape 1 : K3 ouvert, la branche avec R et la bobine est éliminée du circuit"
+  },
+  {
+   "nom": "Loi des mailles en régime transitoire",
+   "description": "Dans une maille série, la somme des tensions aux bornes des dipôles égale la force électromotrice du générateur.",
+   "role": "cle",
+   "etape": "Étape 3 : écriture E = R_eq i + U_C"
+  },
+  {
+   "nom": "Relation courant-tension du condensateur",
+   "description": "Le courant traversant un condensateur est égal à la dérivée par rapport au temps de sa charge, soit C dU/dt en convention récepteur.",
+   "role": "routine",
+   "etape": "Étape 4 : expression de i en fonction de dU_C/dt"
+  },
+  {
+   "nom": "Forme canonique d'une équation différentielle du premier ordre",
+   "description": "Diviser par le coefficient de la dérivée pour faire apparaître la constante de temps tau et le second membre.",
+   "role": "routine",
+   "etape": "Étape 5 : mise sous la forme dU_C/dt + U_C/(RC) = E/(RC)"
+  }
+ ],
+ "prerequis": [
+  "Condensateur et relation i = C du/dt",
+  "Association de condensateurs en parallèle",
+  "Association de résistances en parallèle",
+  "Loi des mailles",
+  "Équation différentielle du premier ordre",
+  "Constante de temps d'un circuit RC"
+ ],
+ "piege": "Oublier que les deux condensateurs en parallèle donnent 2C et que les deux résistances en parallèle donnent R/2, ce qui conduit à une constante de temps RC et non 2RC ou RC/2.",
+ "_jetons_sortie": 900
+}

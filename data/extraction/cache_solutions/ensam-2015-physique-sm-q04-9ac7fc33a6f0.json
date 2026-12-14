@@ -1,0 +1,8 @@
+{
+ "solution": "**Hypothèses.** Le fil est inextensible et ne glisse pas sur la poulie. On note $a$ l'accélération commune : $M_1$ descend le plan vers la poulie et $M_2$ descend verticalement. L'accélération angulaire de la poulie est donc $\\ddot\\theta = a/R$. On note $T_1$ la tension du brin attaché à $M_1$ et $T_2$ celle du brin attaché à $M_2$.\n\n**1) PFD sur $M_1$, projeté sur l'axe du plan, sans frottement :**\n$$M_1 a = M_1 g\\sin\\alpha - T_1$$\n\n**2) PFD sur $M_2$, projeté sur la verticale descendante :**\n$$M_2 a = M_2 g - T_2$$\n\n**3) Théorème du moment cinétique pour la poulie par rapport à (Oy).** $T_2$ entraîne la rotation et $T_1$ la freine :\n$$J\\frac{a}{R} = (T_2 - T_1)R \\;\\Rightarrow\\; \\frac{J}{R^2}a = T_2 - T_1$$\n\n**4) Accélération.** On additionne les trois équations, ce qui élimine $T_1$ et $T_2$ :\n$$a = g\\,\\frac{(M_1\\sin\\alpha + M_2)R^2}{(M_1+M_2)R^2 + J}$$\n\n**5) Tensions.** On reporte $a$ dans les équations 1 et 2 :\n$$T_1 = M_1(g\\sin\\alpha - a) = \\frac{M_1 g\\,[J\\sin\\alpha - M_2R^2(1-\\sin\\alpha)]}{(M_1+M_2)R^2+J}$$\n$$T_2 = M_2(g - a) = \\frac{M_2 g\\,[J + M_1R^2(1-\\sin\\alpha)]}{(M_1+M_2)R^2+J}$$\n\n**6) Remarques.**\n- On vérifie que $T_2 - T_1 = \\dfrac{J}{R^2}a$ : les tensions des deux brins sont différentes parce que la poulie a une inertie.\n- Le fil ne reste tendu ($T_1>0$) que si $J\\sin\\alpha > M_2R^2(1-\\sin\\alpha)$. Si cette condition n'est pas vérifiée, le modèle « fil tendu » n'est plus valable.",
+ "option": null,
+ "reponse": "T_1=\\frac{M_1 g\\,[J\\sin\\alpha - M_2R^2(1-\\sin\\alpha)]}{(M_1+M_2)R^2+J},\\quad T_2=\\frac{M_2 g\\,[J + M_1R^2(1-\\sin\\alpha)]}{(M_1+M_2)R^2+J}",
+ "valeur_numerique": null,
+ "confiance": 0.8,
+ "_jetons_sortie": 1772
+}

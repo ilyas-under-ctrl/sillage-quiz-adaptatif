@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Équation fonctionnelle avec substitution x ↦ 1/x",
+ "astuces": [
+  {
+   "nom": "Substitution par l'involution x ↦ 1/x",
+   "description": "Remplacer la variable par son inverse, en vérifiant d'abord que cette transformation est une bijection du domaine sur lui-même, pour obtenir une deuxième équation liant les mêmes inconnues.",
+   "role": "cle",
+   "etape": "Étape 1 : on écrit la relation en x et en 1/x."
+  },
+  {
+   "nom": "Système linéaire à deux inconnues",
+   "description": "Traiter les valeurs f(x) et f(1/x) comme deux inconnues d'un système linéaire 2×2 et le résoudre par combinaison des équations pour éliminer l'une d'elles.",
+   "role": "cle",
+   "etape": "Étape 2 : calcul de 3×(2)−(1) pour éliminer f(1/x)."
+  },
+  {
+   "nom": "Vérification par réciproque",
+   "description": "Après avoir trouvé une expression candidate, la reporter dans l'équation initiale pour s'assurer qu'elle la satisfait réellement et conclure à l'existence.",
+   "role": "routine",
+   "etape": "Étape 3 : vérification que f(x)+3f(1/x)=x²."
+  },
+  {
+   "nom": "Calcul algébrique sur fractions rationnelles",
+   "description": "Manipuler les puissances négatives et les fractions pour réduire et simplifier l'expression obtenue.",
+   "role": "routine",
+   "etape": "Étape 2 et 3 : réduction de 8f(x) et simplification de la réciproque."
+  }
+ ],
+ "prerequis": [
+  "Équations fonctionnelles",
+  "Bijection et composition d'applications",
+  "Systèmes linéaires 2×2",
+  "Calcul sur les fractions rationnelles et puissances"
+ ],
+ "piege": "Oublier de vérifier la réciproque : la méthode de substitution fournit une unique candidate, mais il faut contrôler qu'elle vérifie bien l'équation d'origine pour tout x non nul.",
+ "_jetons_sortie": 700
+}

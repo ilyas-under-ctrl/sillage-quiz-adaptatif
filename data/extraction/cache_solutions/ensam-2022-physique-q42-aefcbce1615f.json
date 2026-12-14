@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Vitesse du câble en $M$.** Le câble s'enroule sans glisser sur la poulie motrice de rayon $R_t$. La vitesse du point $M$ vaut donc $\\dot x = R_t\\,\\omega$. On en déduit $x = R_t\\,\\varphi$, où $\\varphi$ est l'angle total dont a tourné la poulie motrice.\n\n**Étape 2 – Angle total de rotation.** On a $\\varphi=\\int_0^8 \\omega\\,dt$, c'est-à-dire l'aire sous le trapèze de la Fig.3 :\n$$\\varphi = \\tfrac12\\omega_t(1) + \\omega_t(7-1) + \\tfrac12\\omega_t(8-7) = 7\\,\\omega_t = 7\\times 4\\pi = 28\\pi\\ \\text{rad}$$\n\n**Étape 3 – Déplacement de $M$.**\n$$x = R_t\\,\\varphi = 0{,}2\\times 28\\pi = 5{,}6\\pi\\ \\text{m}\\approx 17{,}6\\ \\text{m}$$\n\n**Étape 4 – Hauteur de montée de la masse.** La poulie mobile $B$ impose la relation $x=2y$. Donc :\n$$h = \\frac{x}{2} = 2{,}8\\pi\\ \\text{m}\\approx 8{,}80\\ \\text{m}$$\n\n**Piège classique :** oublier le facteur 2 dû à la poulie mobile, ce qui donne $17{,}6\\ \\text{m}$.",
+ "option": null,
+ "reponse": "h = 2{,}8\\pi \\approx 8{,}80\\ \\text{m}",
+ "valeur_numerique": 8.796,
+ "confiance": 0.88,
+ "_jetons_sortie": 804
+}

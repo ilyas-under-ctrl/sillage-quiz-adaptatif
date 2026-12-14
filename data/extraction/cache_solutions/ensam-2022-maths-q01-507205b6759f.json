@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Écriture de $S_n$.** Pour $n\\geq 1$ :\n$$S_n=\\sum_{k=1}^{n}\\frac{n}{n^2+k}.$$\nLa somme comporte $n$ termes.\n\n**Étape 2 — Encadrement de chaque terme.** Pour $1\\le k\\le n$, on a $n^2+1\\le n^2+k\\le n^2+n$. La fonction inverse est décroissante sur $]0,+\\infty[$, donc :\n$$\\frac{n}{n^2+n}\\le \\frac{n}{n^2+k}\\le \\frac{n}{n^2+1}.$$\n\n**Étape 3 — Sommation des $n$ inégalités.**\n$$\\frac{n^2}{n^2+n}\\le S_n\\le \\frac{n^2}{n^2+1}.$$\n\n**Étape 4 — Limites des bornes.** On divise numérateur et dénominateur par $n^2$ :\n$$\\frac{n^2}{n^2+n}=\\frac{1}{1+\\frac1n}\\xrightarrow[n\\to+\\infty]{}1, \\qquad \\frac{n^2}{n^2+1}=\\frac{1}{1+\\frac1{n^2}}\\xrightarrow[n\\to+\\infty]{}1.$$\n\n**Étape 5 — Conclusion.** Les deux bornes tendent vers la même limite. D'après le théorème des gendarmes :\n$$\\lim_{n\\to+\\infty}S_n=1.$$",
+ "option": null,
+ "reponse": "1",
+ "valeur_numerique": 1,
+ "confiance": 0.98,
+ "_jetons_sortie": 682
+}

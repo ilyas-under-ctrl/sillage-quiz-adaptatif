@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Dériver la relation donnée.** On part de $f'(x)=g(x+1)$. La fonction $g$ est dérivable, donc $f'$ l'est aussi. Par la dérivée d'une composée avec $u(x)=x+1$, où $u'(x)=1$ :\n$$f''(x)=1\\cdot g'(x+1)=g'(x+1).$$\n\n**Étape 2 — Utiliser la seconde relation.** On a $g'(t)=h(t-1)$ pour tout réel $t$. On l'applique en $t=x+1$ :\n$$g'(x+1)=h\\big((x+1)-1\\big)=h(x).$$\nDonc $f''(x)=h(x)$ pour tout $x\\in\\mathbb{R}$.\n\n**Étape 3 — Évaluer en $2x$.** La relation vaut pour tout réel, donc on remplace simplement $x$ par $2x$ :\n$$f''(2x)=h(2x).$$\n\n**Piège à éviter.** On calcule ici $f''$ évaluée en $2x$, et non la dérivée seconde de $x\\mapsto f(2x)$. Cette dernière vaudrait $4f''(2x)=4h(2x)$, ce qui correspond à l'option D, qui est donc fausse. L'option B ($2h'(2x)$) et l'option A (décalage en $2x+1$) viennent d'une mauvaise application de la dérivée composée.\n\n**Réponse : C**",
+ "option": 2,
+ "reponse": "h(2x)",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 631
+}

@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Formule valable seulement en A reprise pour tout θ",
+   "categorie": "raisonnement",
+   "retour": "Cette expression correspond au cas particulier $\\theta=0$. En un point quelconque, la vitesse a diminué : utilise le théorème de l'énergie cinétique entre A et M pour trouver $v^2$ avant d'écrire la 2e loi de Newton.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Perte d'énergie cinétique oubliée : terme -2g absent",
+   "categorie": "formule",
+   "retour": "Tu as oublié que le mobile monte de $r(1-\\cos\\theta)$ et perd de la vitesse. Remplace $v^2$ par $v_A^2-2gr(1-\\cos\\theta)$ dans $T-mg\\cos\\theta=mv^2/r$ et développe soigneusement.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Signe de v_A²/r inversé dans l'expression finale",
+   "categorie": "signe",
+   "retour": "Vérifie le signe du terme $v_A^2/r$ : la force centripète $m v^2/r$ s'ajoute à la composante du poids dans $T-mg\\cos\\theta=mv^2/r$. Test : en $\\theta=0$, T doit être supérieure à $mg$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 478
+}

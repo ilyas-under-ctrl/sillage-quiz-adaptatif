@@ -1,0 +1,29 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Dénominateur d - h_C seul : h_A oublié, mais d+h_A-h_C devient 3 puis v0² mal calculé",
+   "categorie": "raisonnement",
+   "retour": "Vérifie ton calcul : $v_0^2=\\dfrac{g_0 d^2}{d+h_A-h_C}$ avec $d=6$ m. Refais-le pas à pas en gardant bien tous les termes du dénominateur.",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "Dénominateur d + h_A - h_C",
+   "categorie": "autre",
+   "retour": "",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Hauteur de départ h_A oubliée : dénominateur d - h_C = 2,95",
+   "categorie": "hypothese",
+   "retour": "Le ballon part de A à la hauteur $h_A$, pas de l'origine O. Reprends la condition $y(d)=h_C$ en gardant le terme $+h_A$ dans l'équation de la trajectoire.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Dénominateur d - h_A + h_C ou d² mal utilisé, v0² = 128 environ",
+   "categorie": "signe",
+   "retour": "Refais le calcul pas à pas : dans $h_C=-\\dfrac{g_0d^2}{v_0^2}+d+h_A$, isole $v_0^2$ en faisant attention aux signes de $h_A$ et $h_C$.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 505
+}

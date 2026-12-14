@@ -1,0 +1,181 @@
+{
+ "fichiers": [
+  {
+   "sortie": "data/questions/ensa/ensa-2017-pc.json",
+   "sujet": {
+    "concours": "ENSA",
+    "annee": 2017,
+    "matiere": "physique-chimie",
+    "fichiers": [
+     "ensa-physique-chimie-2017.pdf"
+    ],
+    "tache": "ensa-2017-pc",
+    "remarque": "Transcription par agent, à valider. Lot 2/2 : page 5 (Q37 à Q40). Aucun corrigé : toutes les réponses ont été résolues par le modèle.",
+    "ignorees": [],
+    "manquantes": []
+   },
+   "questions": [
+    {
+     "id": "ensa-2017-pc-q37",
+     "concours": "ENSA",
+     "annee": 2017,
+     "matiere": "chimie",
+     "chapitre": "C04",
+     "filiere": null,
+     "origine": "annale",
+     "source": {
+      "fichier": "ensa-physique-chimie-2017.pdf",
+      "page": 5,
+      "question_originale": "Q37"
+     },
+     "groupe": null,
+     "contexte": null,
+     "depend_de": null,
+     "enonce": "On considère la pile plomb-zinc, qui débite dans le sens spontané :\n$$\\text{borne } - \\quad \\mathrm{Zn_{(s)}/Zn^{2+}_{sol}}\\ \\|\\ \\mathrm{Pb^{2+}_{sol}/Pb_{(s)}} \\quad \\text{borne } +$$\nChaque électrode a une masse $m=100\\ \\mathrm{g}$. Les solutions de chaque demi-pile ont une concentration en cations métalliques $C=0{,}2\\ \\mathrm{mol\\cdot L^{-1}}$ et un volume $V=200\\ \\mathrm{mL}$. Pendant combien de temps la pile peut-elle débiter un courant électrique d'intensité constante $I=0{,}8\\ \\mathrm{A}$ ?\n\nDonnées : $1\\ F=96500\\ \\mathrm{C\\cdot mol^{-1}}$ (un faraday équivaut à 96500 coulombs par mole d'électrons) ; $M_{Pb}=207\\ \\mathrm{g\\cdot mol^{-1}}$ et $M_{Zn}=65{,}4\\ \\mathrm{g\\cdot mol^{-1}}$.\n\nLa pile peut débiter ce courant pendant environ :",
+     "type": "qcm",
+     "options": [
+      "$2{,}65\\ \\mathrm{h}$",
+      "$2{,}70\\ \\mathrm{h}$",
+      "$2{,}75\\ \\mathrm{h}$",
+      "$2{,}60\\ \\mathrm{h}$"
+     ],
+     "bonne_reponse": 1,
+     "reponse": null,
+     "reponse_numerique": null,
+     "tolerance": null,
+     "unite": null,
+     "provenance_reponse": "modele",
+     "explication": "Le réactif limitant est $\\mathrm{Pb^{2+}}$ : $n=CV=0{,}04\\ \\mathrm{mol}$, alors que $n(\\mathrm{Zn})=100/65{,}4\\approx1{,}53\\ \\mathrm{mol}$. On a $n(e^-)=2n=0{,}08\\ \\mathrm{mol}$, donc $Q=0{,}08\\times96500=7720\\ \\mathrm{C}$. On en déduit $\\Delta t=Q/I=9650\\ \\mathrm{s}\\approx2{,}68\\ \\mathrm{h}$, soit environ $2{,}70\\ \\mathrm{h}$.",
+     "difficulte_estimee": 3,
+     "figure": null,
+     "confiance_extraction": 0.75,
+     "langue": "fr",
+     "forme": null,
+     "statut": "a_valider",
+     "annotateur": "agent-claude",
+     "notes": "réponse incertaine : la valeur calculée est 2,68 h, plus proche de 2,70 h (B) que de 2,65 h (A)."
+    },
+    {
+     "id": "ensa-2017-pc-q38",
+     "concours": "ENSA",
+     "annee": 2017,
+     "matiere": "chimie",
+     "chapitre": "C05",
+     "filiere": null,
+     "origine": "annale",
+     "source": {
+      "fichier": "ensa-physique-chimie-2017.pdf",
+      "page": 5,
+      "question_originale": "Q38"
+     },
+     "groupe": null,
+     "contexte": null,
+     "depend_de": null,
+     "enonce": "La production industrielle de l'aluminium s'effectue par électrolyse à partir d'oxyde d'aluminium extrait de la bauxite, selon l'équation bilan :\n$$2\\mathrm{Al_2O_3}+3\\mathrm{C}\\rightarrow4\\mathrm{Al}+3\\mathrm{CO_2}$$\nQuelle masse d'aluminium obtient-on si un courant d'intensité $I=700\\ \\mathrm{A}$ traverse le bac à électrolyse pendant $t=70\\ \\mathrm{h}$ ?\n\nDonnées : $M_{Al}=27\\ \\mathrm{g\\cdot mol^{-1}}$ ; $1\\ F=96500\\ \\mathrm{C\\cdot mol^{-1}}$.",
+     "type": "qcm",
+     "options": [
+      "$m=12\\ \\mathrm{kg}$",
+      "$m=16\\ \\mathrm{kg}$",
+      "$m=20\\ \\mathrm{kg}$",
+      "$m=24\\ \\mathrm{kg}$"
+     ],
+     "bonne_reponse": 1,
+     "reponse": null,
+     "reponse_numerique": null,
+     "tolerance": null,
+     "unite": null,
+     "provenance_reponse": "modele",
+     "explication": "La demi-équation de réduction est $\\mathrm{Al^{3+}}+3e^-\\rightarrow\\mathrm{Al}$. On a $n(e^-)=It/F=700\\times70\\times3600/96500\\approx1828\\ \\mathrm{mol}$. Donc $n(\\mathrm{Al})=n(e^-)/3\\approx609\\ \\mathrm{mol}$ et $m\\approx609\\times27\\approx16{,}4\\ \\mathrm{kg}$, soit environ $16\\ \\mathrm{kg}$.",
+     "difficulte_estimee": 2,
+     "figure": null,
+     "confiance_extraction": 0.9,
+     "langue": "fr",
+     "forme": null,
+     "statut": "a_valider",
+     "annotateur": "agent-claude",
+     "notes": "Le sujet écrit « Kg » pour les kilogrammes."
+    },
+    {
+     "id": "ensa-2017-pc-q39",
+     "concours": "ENSA",
+     "annee": 2017,
+     "matiere": "chimie",
+     "chapitre": "C04",
+     "filiere": null,
+     "origine": "annale",
+     "source": {
+      "fichier": "ensa-physique-chimie-2017.pdf",
+      "page": 5,
+      "question_originale": "Q39"
+     },
+     "groupe": null,
+     "contexte": null,
+     "depend_de": null,
+     "enonce": "$20\\ \\mathrm{mL}$ d'une solution d'acide chlorhydrique sont mis en présence de $0{,}1\\ \\mathrm{g}$ de zinc. On recueille, en fin de réaction, $11{,}4\\ \\mathrm{cm^3}$ de dihydrogène gazeux, mesurés dans les conditions normales de température et de pression (C.N.T.P.). On sépare ensuite le zinc restant dans la solution. L'équation bilan de la réaction d'oxydoréduction est :\n$$2\\mathrm{H^+_{(aq)}}+\\mathrm{Zn_{(s)}}\\rightarrow\\mathrm{H_{2(gaz)}}+\\mathrm{Zn^{2+}_{(aq)}}$$\nDonnées : le volume molaire des gaz dans les C.N.T.P. vaut $V_m=22{,}4\\ \\mathrm{L\\cdot mol^{-1}}$ ; $M_{Zn}=65{,}4\\ \\mathrm{g\\cdot mol^{-1}}$.\n\nLa masse du zinc restant est proche de :",
+     "type": "qcm",
+     "options": [
+      "$55\\ \\mathrm{mg}$",
+      "$60\\ \\mathrm{mg}$",
+      "$65\\ \\mathrm{mg}$",
+      "$70\\ \\mathrm{mg}$"
+     ],
+     "bonne_reponse": 2,
+     "reponse": null,
+     "reponse_numerique": null,
+     "tolerance": null,
+     "unite": null,
+     "provenance_reponse": "modele",
+     "explication": "On a $n(\\mathrm{H_2})=11{,}4\\times10^{-3}/22{,}4\\approx5{,}09\\times10^{-4}\\ \\mathrm{mol}$, ce qui est aussi la quantité de zinc consommé. La masse consommée vaut $5{,}09\\times10^{-4}\\times65{,}4\\approx33{,}3\\ \\mathrm{mg}$. Il reste donc $100-33{,}3\\approx66{,}7\\ \\mathrm{mg}$, soit environ $65\\ \\mathrm{mg}$.",
+     "difficulte_estimee": 2,
+     "figure": null,
+     "confiance_extraction": 0.85,
+     "langue": "fr",
+     "forme": null,
+     "statut": "a_valider",
+     "annotateur": "agent-claude",
+     "notes": "La valeur calculée est 66,7 mg ; la proposition la plus proche est 65 mg. Chapitre approché : réaction d'oxydoréduction (stœchiométrie)."
+    },
+    {
+     "id": "ensa-2017-pc-q40",
+     "concours": "ENSA",
+     "annee": 2017,
+     "matiere": "chimie",
+     "chapitre": "C04",
+     "filiere": null,
+     "origine": "annale",
+     "source": {
+      "fichier": "ensa-physique-chimie-2017.pdf",
+      "page": 5,
+      "question_originale": "Q40"
+     },
+     "groupe": null,
+     "contexte": null,
+     "depend_de": null,
+     "enonce": "L'eau de javel est fabriquée en solution aqueuse selon la réaction d'équation bilan :\n$$\\mathrm{Cl_{2(gaz)}}+2\\mathrm{OH^-_{(aq)}}\\rightarrow\\mathrm{ClO^-_{(aq)}}+\\mathrm{Cl^-_{(aq)}}+\\mathrm{H_2O_{(liq)}}$$\nLe degré chlorométrique (°Chl) d'une eau de javel est le volume de dichlore gazeux qui a été utilisé pour en préparer un litre, mesuré dans les C.N.T.P. (où le volume molaire des gaz vaut $V_m=22{,}4\\ \\mathrm{L\\cdot mol^{-1}}$). Autrement dit, c'est le volume de dichlore introduit dans un litre d'eau de javel.\n\nCalculer d'abord le volume de dichlore qui a été nécessaire pour préparer un berlingot de $250\\ \\mathrm{mL}$ d'eau de javel à 48 °Chl. En déduire les concentrations en ions hypochlorite $\\mathrm{ClO^-}$ et en ions chlorure $\\mathrm{Cl^-}$ de cette eau de javel. Elles sont plus proches de la valeur :",
+     "type": "qcm",
+     "options": [
+      "$2{,}05\\ \\mathrm{mol\\cdot L^{-1}}$",
+      "$2{,}15\\ \\mathrm{mol\\cdot L^{-1}}$",
+      "$2{,}25\\ \\mathrm{mol\\cdot L^{-1}}$",
+      "$1{,}95\\ \\mathrm{mol\\cdot L^{-1}}$"
+     ],
+     "bonne_reponse": 1,
+     "reponse": null,
+     "reponse_numerique": null,
+     "tolerance": null,
+     "unite": null,
+     "provenance_reponse": "modele",
+     "explication": "48 °Chl correspond à $48\\ \\mathrm{L}$ de $\\mathrm{Cl_2}$ par litre, donc $12\\ \\mathrm{L}$ pour $250\\ \\mathrm{mL}$. On a $n(\\mathrm{Cl_2})=12/22{,}4\\approx0{,}536\\ \\mathrm{mol}$, et l'équation donne $n(\\mathrm{ClO^-})=n(\\mathrm{Cl^-})=n(\\mathrm{Cl_2})$. D'où $[\\mathrm{ClO^-}]=[\\mathrm{Cl^-}]=0{,}536/0{,}250\\approx2{,}14\\ \\mathrm{mol\\cdot L^{-1}}$, soit environ $2{,}15\\ \\mathrm{mol\\cdot L^{-1}}$.",
+     "difficulte_estimee": 2,
+     "figure": null,
+     "confiance_extraction": 0.9,
+     "langue": "fr",
+     "forme": null,
+     "statut": "a_valider",
+     "annotateur": "agent-claude",
+     "notes": "Chapitre approché : stœchiométrie d'une réaction d'oxydoréduction (dismutation du dichlore)."
+    }
+   ]
+  }
+ ]
+}

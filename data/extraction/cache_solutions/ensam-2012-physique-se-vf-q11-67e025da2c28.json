@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Définition.** La valeur efficace d'une tension $u(t)$ de période $T$ est la racine carrée de la moyenne de son carré :\n$$U_{\\text{eff}}=\\sqrt{\\frac{1}{T}\\int_0^T u^2(t)\\,dt}$$\n\n**Étape 2 — Signe.** Le carré $u^2(t)$ est toujours positif ou nul, donc sa valeur moyenne l'est aussi. Une racine carrée est positive ou nulle. Donc $U_{\\text{eff}}\\geq 0$.\n\n**Étape 3 — Cas sinusoïdal.** Pour $u(t)=U_m\\cos(\\omega t+\\varphi)$, on obtient $U_{\\text{eff}}=\\dfrac{|U_m|}{\\sqrt{2}}$, qui est positive. Exemple : avec $U_m = 311\\ \\text{V}$, on trouve $U_{\\text{eff}} \\approx 220\\ \\text{V}$.\n\n**Étape 4 — Piège à éviter.** C'est la valeur instantanée $u(t)$ qui peut être négative, pas la valeur efficace. Physiquement, la valeur efficace est la tension continue qui dissiperait la même puissance moyenne dans un résistor : c'est une grandeur positive.\n\nL'affirmation est donc fausse. Réponse : **B**.",
+ "option": 1,
+ "reponse": "\\text{Faux}",
+ "valeur_numerique": null,
+ "confiance": 0.98,
+ "_jetons_sortie": 557
+}

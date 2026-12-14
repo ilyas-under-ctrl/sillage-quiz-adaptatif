@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Dérivée d'une fonction réciproque en un point",
+ "astuces": [
+  {
+   "nom": "Antécédent par élévation au carré",
+   "description": "Pour trouver l'antécédent d'une valeur donnée par une fonction contenant une racine, on résout l'équation après élévation au carré, en vérifiant la condition de signe imposée par le membre de gauche.",
+   "role": "routine",
+   "etape": "Étape 1 : recherche de x tel que f(x)=1, élimination de x=-1 par la condition 2x+1>0"
+  },
+  {
+   "nom": "Dérivée d'une fonction racine carrée",
+   "description": "On dérive une fonction de la forme racine de u en utilisant la formule (√u)' = u'/(2√u), puis on applique la règle du quotient.",
+   "role": "routine",
+   "etape": "Étape 2 : calcul de la dérivée de f via v(x)=√(x²+x+1)"
+  },
+  {
+   "nom": "Stricte monotonie pour bijectivité",
+   "description": "Une fonction dérivable de dérivée strictement positive est strictement croissante, donc bijective sur son image, et sa réciproque est dérivable là où la dérivée ne s'annule pas.",
+   "role": "routine",
+   "etape": "Étape 2 : justification de l'existence et de la dérivabilité de g"
+  },
+  {
+   "nom": "Formule de dérivée de la réciproque",
+   "description": "La dérivée de la réciproque en y vaut l'inverse de la dérivée de f en l'antécédent g(y), soit g'(y)=1/f'(g(y)).",
+   "role": "cle",
+   "etape": "Étape 4 : calcul de g'(1)=1/f'(0)"
+  }
+ ],
+ "prerequis": [
+  "Dérivation et règle du quotient",
+  "Dérivée d'une racine carrée (composée)",
+  "Bijection et fonction réciproque",
+  "Dérivée de la fonction réciproque",
+  "Résolution d'équations avec racines carrées"
+ ],
+ "piege": "Oublier de vérifier la condition de signe après élévation au carré (ici 2x+1>0), ce qui conduirait à retenir à tort x=-1, et donc à calculer f'(-1) au lieu de f'(0).",
+ "_jetons_sortie": 742
+}

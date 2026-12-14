@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Négation d'une proposition quantifiée (parité de fonction)",
+ "astuces": [
+  {
+   "nom": "Négation d'un quantificateur universel",
+   "description": "La négation de « pour tout x, P(x) » est « il existe x tel que non P(x) », le quantificateur change et la propriété est niée.",
+   "role": "cle",
+   "etape": "Écrire la négation de p : il existe x dans D tel que f(-x) différent de f(x)."
+  },
+  {
+   "nom": "Contre-exemples pour invalider une équivalence",
+   "description": "Pour montrer que deux propositions ne sont pas logiquement opposées, on cherche une fonction (ou un objet) pour laquelle elles sont toutes deux vraies ou toutes deux fausses.",
+   "role": "cle",
+   "etape": "Tester la fonction nulle (vraie pour p et q) et f(x)=x+1 (fausse pour p et q)."
+  },
+  {
+   "nom": "Distinction contraire et négation",
+   "description": "Le contraire d'une propriété (être impaire) n'est pas sa négation (ne pas être paire) : la négation est la seule proposition exactement opposée à la première.",
+   "role": "routine",
+   "etape": "Conclure que q n'est pas la négation de p."
+  }
+ ],
+ "prerequis": [
+  "Quantificateurs universel et existentiel",
+  "Négation d'une proposition",
+  "Fonction paire et fonction impaire",
+  "Domaine de définition symétrique"
+ ],
+ "piege": "Confondre « non paire » avec « impaire » : une fonction peut n'être ni paire ni impaire, comme x+1.",
+ "_jetons_sortie": 533
+}

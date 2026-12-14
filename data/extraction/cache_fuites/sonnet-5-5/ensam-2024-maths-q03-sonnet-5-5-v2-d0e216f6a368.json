@@ -1,0 +1,34 @@
+{
+ "options": {
+  "0": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  },
+  "2": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Chaque facteur $(1+kx)$, pour $k$ de $1$ à $n$, apporte son $k$ ; compte bien tous les facteurs.",
+   "note": "Indique que f'(0) = somme des k de 1 à n, d'où n(n+1)/2 par évaluation immédiate."
+  },
+  "3": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "la dérivée de $f$ en $0$ est une somme. Regarde le terme en $x$ du développement : on prend $kx$ dans un seul facteur et $1$ dans les autres.",
+   "note": "Donne f'(0)=somme des k, la formule de Gauss suit immédiatement."
+  },
+  "4": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "La dérivée en $0$ s'obtient en sommant les coefficients $k$ des $n$ facteurs.",
+   "note": "Donne la somme 1+...+n ; reste une évaluation immédiate."
+  },
+  "5": {
+   "fuite": true,
+   "type": "option",
+   "extrait": "sers-toi de la somme des $n$ premiers entiers. Une des propositions proposées convient.",
+   "note": "Indique que f'(0)=somme des n premiers entiers et qu'une proposition convient, excluant F."
+  }
+ },
+ "_jetons_sortie": 482
+}

@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Inverse de R pris : conductance 1/R au lieu de R",
+   "categorie": "unite",
+   "retour": "Ta valeur a la dimension d'une conductance (siemens), pas d'une résistance. Vérifie l'unité de $\\sqrt{C/L}$, puis isole $R$ et non $1/R$ dans $\\lambda=1$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Condition du circuit série (R = 2√(L/C)) appliquée au parallèle",
+   "categorie": "notion",
+   "retour": "Tu as repris la formule du RLC série. En parallèle, $\\lambda=\\frac{1}{2RC\\omega_0}$ : $R$ est au dénominateur, donc résous $\\lambda=1$ pour cette expression.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Série et inversion : 2√(C/L) sans vérifier l'unité",
+   "categorie": "formule",
+   "retour": "Tu cumules la confusion avec le cas série et une inversion de $L$ et $C$. Résous $\\frac{1}{2RC\\omega_0}=1$ en remplaçant $\\omega_0$, puis contrôle l'homogénéité du résultat.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 441
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Hypothèse sur le montage.** On admet qu'avec $K_1$, $K_2$ et $K_3$ en position (1), le générateur est hors circuit. Il reste une seule maille fermée formée de $C_1$, $R_1$, $R_2$ et $C_2$. Cette lecture de la figure n'est pas vérifiable en détail.\n\n1. **Conservation de la charge.** Les armatures reliées entre elles forment un ensemble isolé. Leur charge totale se conserve : $q_1(t)+q_2(t)=q_0$ à tout instant.\n\n2. **État final.** En régime permanent, le courant est nul, donc les tensions aux bornes des résistances aussi. La loi des mailles impose alors $\\dfrac{q_1}{C}=\\dfrac{q_2}{C}$, soit $q_1=q_2=\\dfrac{q_0}{2}$.\n\n3. **Énergie initiale.** Seul $C_1$ est chargé :\n$$E_i=\\frac{q_0^2}{2C}$$\n\n4. **Énergie finale.** Les deux condensateurs portent chacun $q_0/2$ :\n$$E_f=2\\times\\frac{(q_0/2)^2}{2C}=\\frac{q_0^2}{4C}$$\n\n5. **Bilan énergétique.** L'énergie perdue par les condensateurs est dissipée par effet Joule dans $R_1$ et $R_2$ :\n$$w=E_i-E_f=\\frac{q_0^2}{4C}$$\n\nCe résultat ne dépend pas de $R$ : la moitié de l'énergie initiale est dissipée, quelle que soit la valeur des résistances.",
+ "option": null,
+ "reponse": "w=\\dfrac{q_0^2}{4C}",
+ "valeur_numerique": null,
+ "confiance": 0.88,
+ "_jetons_sortie": 908
+}

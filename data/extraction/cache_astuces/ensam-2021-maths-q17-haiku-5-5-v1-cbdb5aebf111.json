@@ -1,0 +1,43 @@
+{
+ "type_exercice": "Limite en 0 de la forme 1^∞ (passage par l'exponentielle et développement limité)",
+ "astuces": [
+  {
+   "nom": "Passage à l'exponentielle",
+   "description": "Pour une limite de la forme u^v, réécrire u^v = exp(v ln u) afin de ramener le calcul à la limite d'un exposant.",
+   "role": "cle",
+   "etape": "Étape 1 : transformation de la forme 1^∞ en exponentielle"
+  },
+  {
+   "nom": "Développement limité du sinus",
+   "description": "Utiliser le développement limité d'une fonction usuelle au voisinage de 0 (ici sin x = x − x³/6 + o(x³)) pour évaluer un quotient à l'ordre nécessaire.",
+   "role": "cle",
+   "etape": "Étape 2 : développement de sin x / x à l'ordre x²"
+  },
+  {
+   "nom": "Développement limité du logarithme",
+   "description": "Pour u tendant vers 0, ln(1+u) = u + o(u) ; on l'applique à un terme de la forme 1 + u pour obtenir le logarithme au bon ordre.",
+   "role": "routine",
+   "etape": "Étape 3 : logarithme de sin x / x"
+  },
+  {
+   "nom": "Division par la puissance de l'équivalent",
+   "description": "Diviser l'exposant par le terme qui le fait tendre vers l'infini ou vers 0 pour identifier la limite finie de l'exposant.",
+   "role": "routine",
+   "etape": "Étape 4 : limite de (1/x²) ln(sin x / x)"
+  },
+  {
+   "nom": "Continuité de l'exponentielle",
+   "description": "Passer la limite à l'intérieur de l'exponentielle grâce à la continuité de exp sur R.",
+   "role": "routine",
+   "etape": "Étape 5 : conclusion par continuité de exp"
+  }
+ ],
+ "prerequis": [
+  "Forme indéterminée 1^∞",
+  "Développements limités usuels (sin, ln(1+u))",
+  "Fonction exponentielle et logarithme",
+  "Croissances comparées et o(·)"
+ ],
+ "piege": "Conclure trop vite que 1^∞ = 1 ; le terme en x³ du sinus (−x³/6) doit être pris en compte pour obtenir l'exposant −1/6.",
+ "_jetons_sortie": 769
+}

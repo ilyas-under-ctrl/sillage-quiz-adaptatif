@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Loi de décroissance.** L'activité décroît exponentiellement :\n$$a(t)=a_0\\,e^{-\\lambda t},\\qquad \\lambda=\\frac{\\ln 2}{t_{1/2}}.$$\n\n**Étape 2 — Expression de la durée.** On isole $t$ :\n$$\\frac{a_0}{a}=e^{\\lambda t}\\;\\Rightarrow\\; t=\\frac{t_{1/2}}{\\ln 2}\\,\\ln\\!\\left(\\frac{a_0}{a}\\right).$$\n\n**Étape 3 — Rapport des activités.**\n$$\\frac{a_0}{a}=\\frac{10^{16}\\ \\mathrm{Bq}}{10^{15}\\ \\mathrm{Bq}}=10,\\qquad \\text{donc } \\ln(10)=2{,}3.$$\n\n**Étape 4 — Application numérique.** Avec $t_{1/2}=14\\ \\mathrm{h}$ et $\\ln 2=0{,}7$ :\n$$t=\\frac{14\\ \\mathrm{h}}{0{,}7}\\times 2{,}3=20\\ \\mathrm{h}\\times 2{,}3=46\\ \\mathrm{h}.$$\n\n**Étape 5 — Contrôle de cohérence.** Une division de l'activité par 10 correspond à un peu plus de 3 demi-vies ($2^3=8<10$). On s'attend donc à un peu plus de $3\\times14=42\\ \\mathrm{h}$, ce qui est bien le cas.\n\n**Options écartées.** La proposition C ($44\\ \\mathrm{h}$) ne correspond pas aux valeurs de logarithmes imposées. Les propositions A et B donnent des durées trop courtes.\n\nRéponse : **D**",
+ "option": 3,
+ "reponse": "t = 46\\ \\mathrm{h}",
+ "valeur_numerique": 46,
+ "confiance": 0.97,
+ "_jetons_sortie": 784
+}

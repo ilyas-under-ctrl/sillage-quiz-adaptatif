@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Oubli du travail de F ou de la masse ; calcul de vitesse sans énergie",
+   "categorie": "formule",
+   "retour": "Tu obtiens une valeur très faible : vérifie que le théorème de l'énergie cinétique tient compte du travail de $\\vec F$ sur $AB$, soit $F\\cdot AB$, et non seulement de la chute de hauteur. Refais $V_D^2 = \\frac{2F\\cdot AB}{m} - 2g\\,a(1-\\cos\\alpha)$ pas à pas.",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "Oubli du facteur 2 dans $\\frac{1}{2}mV^2$ ou de $2g$ dans la hauteur",
+   "categorie": "formule",
+   "retour": "Si tu écris $V_D^2 = \\frac{F\\cdot AB}{m} - g\\,a(1-\\cos\\alpha)$, tu as perdu un facteur 2 : repars de $\\frac12 mV_D^2 = F\\cdot AB - mg\\,h_D$ et multiplie par $2/m$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Prise de $\\cos\\alpha$ au lieu de $1-\\cos\\alpha$ pour la hauteur, ou arrondi de $V_D^2$",
+   "categorie": "formule",
+   "retour": "Pour la hauteur de $D$ au-dessus de $C$, on a $h_D = a(1-\\cos\\alpha)$ : vérifie que tu n'as pas gardé $a\\cos\\alpha$, ce qui donnerait une hauteur négative à retravailler. Refais l'application numérique avec $\\cos 60^\\circ = 0{,}5$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 628
+}

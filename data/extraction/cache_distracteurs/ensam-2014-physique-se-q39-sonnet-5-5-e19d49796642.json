@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Généralise le cas du résistor à tout dipôle",
+   "categorie": "raisonnement",
+   "retour": "Tu as retenu $Z=R$, qui n'est vrai que pour un résistor pur. L'énoncé parle d'un dipôle quelconque : pense à la bobine ($Z=L\\omega$) et au condensateur ($Z=\\frac{1}{C\\omega}$).",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Généralise le cas de la bobine à tout dipôle",
+   "categorie": "raisonnement",
+   "retour": "$Z=L\\omega$ croît avec $N$ seulement pour une bobine idéale. Compare avec le condensateur et le circuit RLC série, où $Z$ ne croît pas toujours.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Généralise le cas du condensateur à tout dipôle",
+   "categorie": "raisonnement",
+   "retour": "$Z=\\frac{1}{C\\omega}$ décroît avec $N$ seulement pour un condensateur. Pour un dipôle RLC série, $Z$ diminue puis augmente après la résonance : ce n'est pas valable en général.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 425
+}

@@ -1,0 +1,29 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Aucune erreur typique ne mène à cette valeur",
+   "categorie": "autre",
+   "retour": "Cette valeur ne découle d'aucune erreur courante : refais le calcul pas à pas avec $\\frac{1}{2}kx^2=\\frac{1}{2}mv^2$, en convertissant $x$ en mètres et $m$ en kilogrammes.",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "",
+   "categorie": "autre",
+   "retour": "",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Aucune erreur typique ne mène à cette valeur",
+   "categorie": "autre",
+   "retour": "Cette valeur ne vient pas d'une erreur courante : reprends $v = x\\sqrt{k/m}$ et vérifie chaque conversion ($x$ en m, $m$ en kg) puis le calcul de $\\sqrt{k/m}$.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Aucune erreur typique ne mène à cette valeur",
+   "categorie": "autre",
+   "retour": "Cette valeur ne correspond à aucune erreur courante : refais le calcul pas à pas à partir de la conservation de l'énergie, sans oublier de simplifier le facteur $\\frac{1}{2}$ des deux côtés.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 1135
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Formule de l'angle double.** On pose $\\theta=\\dfrac{\\pi}{2^n-1}$, avec $\\sin\\theta\\neq0$. Comme $\\sin(2x)=2\\sin x\\cos x$, on a pour tout $k$ :\n$$\\cos(2^k\\theta)=\\frac{\\sin(2^{k+1}\\theta)}{2\\sin(2^k\\theta)}.$$\n\n**Étape 2 — Produit télescopique.** En multipliant ces égalités pour $k=0,\\dots,n-1$, les facteurs intermédiaires se simplifient :\n$$P_n=\\prod_{k=0}^{n-1}\\cos(2^k\\theta)=\\frac{\\sin(2^n\\theta)}{2^n\\sin\\theta}.$$\n\n**Étape 3 — Simplification de $\\sin(2^n\\theta)$.** On a $(2^n-1)\\theta=\\pi$, donc $2^n\\theta=\\pi+\\theta$. D'où :\n$$\\sin(2^n\\theta)=\\sin(\\pi+\\theta)=-\\sin\\theta.$$\n\n**Étape 4 — Valeur exacte du produit.** En remplaçant dans l'expression de l'étape 2 :\n$$P_n=-\\frac{1}{2^n}.$$\n\n**Étape 5 — Passage à la limite.** Comme $2^n\\to+\\infty$, on obtient $\\displaystyle\\lim_{n\\to+\\infty}P_n=0$.\n\n**Pourquoi les autres options sont fausses.** On a $|P_n|=2^{-n}\\le1$, ce qui exclut $+\\infty$ (C) et $1$ (B). La limite existe bel et bien, ce qui exclut D.\n\n**Réponse : A**",
+ "option": 0,
+ "reponse": "0",
+ "valeur_numerique": 0,
+ "confiance": 0.98,
+ "_jetons_sortie": 820
+}

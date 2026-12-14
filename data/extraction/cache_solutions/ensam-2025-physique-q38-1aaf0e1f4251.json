@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Système et référentiel.** On étudie le cascadeur (S) dans un référentiel terrestre supposé galiléen. Sur la piste $AB$, il subit deux forces :\n- son poids $\\vec P = m\\vec g$ ;\n- la réaction $\\vec R$ de la piste, normale à la piste puisque les frottements sont négligés.\n\n**Étape 2 – Deuxième loi de Newton.**\n$$m\\vec a = \\vec P + \\vec R$$\n\n**Étape 3 – Projection sur l'axe $Ax$.** L'axe $Ax$ est parallèle à la piste et orienté vers le bas de la pente. Le poids fait l'angle $\\frac{\\pi}{2}-\\beta$ avec cet axe, donc $P_x = mg\\sin\\beta$. La réaction est perpendiculaire à la piste, donc $R_x = 0$. On obtient :\n$$m a_x = mg\\sin\\beta \\;\\Rightarrow\\; a_x = g\\sin\\beta$$\n\n**Étape 4 – Projection sur l'axe $Ay$.** Le mouvement est rectiligne le long de $Ax$ : la coordonnée $y$ reste constante. Donc $a_y = 0$. Cela traduit $R = mg\\cos\\beta$.\n\n**Étape 5 – Conclusion.** $(a_x, a_y) = (g\\sin\\beta,\\ 0)$, ce qui correspond à la proposition D.\n\n**Options écartées :**\n- A suppose que la pente est verticale ($\\beta = 90°$).\n- B oublie la réaction de la piste.\n- C confond sinus et cosinus, et se trompe aussi de signe.",
+ "option": 3,
+ "reponse": "(a_x,a_y)=(g\\sin\\beta,\\ 0)",
+ "valeur_numerique": null,
+ "confiance": 0.88,
+ "_jetons_sortie": 765
+}

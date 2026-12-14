@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Diffraction de Fraunhofer par une fente, largeur de la tache centrale",
+ "astuces": [
+  {
+   "nom": "Écart angulaire de la première extinction",
+   "description": "Pour une fente de largeur a éclairée par une onde de longueur d'onde λ, l'angle entre l'axe et la première extinction vaut θ = λ/a, à condition que l'écart angulaire soit petit.",
+   "role": "cle",
+   "etape": "Étape 1 : détermination de l'écart angulaire θ = λ/a."
+  },
+  {
+   "nom": "Approximation des petits angles",
+   "description": "Lorsque l'angle est petit, tan θ ≈ θ (en radians), ce qui relie directement une distance sur l'écran à la distance d'observation.",
+   "role": "routine",
+   "etape": "Étape 2 : passage de tan θ à θ pour écrire la relation géométrique."
+  },
+  {
+   "nom": "Largeur totale de la tache centrale",
+   "description": "La tache centrale étant symétrique, sa largeur totale vaut le double de la demi-largeur mesurée depuis le centre, ce qui impose un facteur 2 dans la relation géométrique.",
+   "role": "cle",
+   "etape": "Étape 3 : expression de L = 2λD/a à partir de la demi-largeur L/2."
+  },
+  {
+   "nom": "Application numérique avec conversion d'unités",
+   "description": "Convertir toutes les grandeurs en unités SI (mètres) avant d'effectuer le calcul, puis exprimer le résultat dans l'unité demandée par les propositions.",
+   "role": "routine",
+   "etape": "Étape 4 : calcul numérique avec λ en nm, a en mm et D en m convertis en mètres."
+  }
+ ],
+ "prerequis": [
+  "Diffraction de Fraunhofer",
+  "Fente de Young et fente simple",
+  "Écart angulaire",
+  "Approximation des petits angles",
+  "Conversion d'unités"
+ ],
+ "piege": "Oublier le facteur 2 entre la demi-largeur et la largeur totale de la tache centrale, ce qui donne une valeur deux fois trop petite.",
+ "_jetons_sortie": 708
+}

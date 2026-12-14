@@ -1,0 +1,8 @@
+{
+ "solution": "L'énoncé fourni est incomplet : l'équation dont dépend $k$ n'est pas reproduite. On ne peut donc pas trancher avec certitude ; l'option B ci-dessous est seulement une hypothèse.\n\n**Méthode générale.**\n1. On ramène l'équation à la forme $x^2+y^2+ax+by+c=0$. Si $x^2$ et $y^2$ ont un coefficient commun $\\lambda(k)$, on divise par ce coefficient, ce qui impose $\\lambda(k)\\neq 0$.\n2. On complète les carrés : $$\\left(x+\\frac a2\\right)^2+\\left(y+\\frac b2\\right)^2=\\frac{a^2+b^2}{4}-c.$$\n3. L'équation représente un cercle de rayon strictement positif si et seulement si $$R^2=\\frac{a^2+b^2}{4}-c>0.$$\n4. On étudie le signe de $R^2$, qui est ici une expression en $k$, à l'aide d'un tableau de signes.\n\n**Lien avec les propositions.**\n- Si $R^2$ est du signe de $(k+4)(k-1)(k+1)$, on obtient $-4<k<-1$ ou $k>1$ : c'est la proposition B.\n- Si $R^2$ est du signe de $k(k^2-1)$, ce qui arrive typiquement après une division par $k$, on obtient $-1<k<0$ ou $k>1$ : c'est la proposition E.\n- Les propositions C et D ne retiennent qu'une partie des solutions d'une inéquation du type $k^2>1$.\n\nSans l'équation, aucune option ne peut être justifiée rigoureusement. B est retenue à titre indicatif, sans justification possible.",
+ "option": 1,
+ "reponse": "-4<k<-1 \\text{ ou } k>1 \\text{ (énoncé incomplet)}",
+ "valeur_numerique": null,
+ "confiance": 0.3,
+ "_jetons_sortie": 1799
+}

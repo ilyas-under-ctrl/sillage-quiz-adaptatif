@@ -1,0 +1,8 @@
+{
+ "solution": "**1. Circuit étudié.** Quand $k_2$ est en position (2), le condensateur $C_2$, chargé sous $u_{C_2}(t_0)=10\\ \\mathrm{V}$, se décharge dans le conducteur ohmique $R_2$. On a donc un circuit RC série en décharge.\n\n**2. Constante de temps.** Pour un dipôle RC, la constante de temps vaut $$\\tau = R_2\\,C_2.$$ Avec les valeurs de l'énoncé, $\\tau = 100 \\times 10\\times10^{-6} = 1\\ \\mathrm{ms}$.\n\n**3. Condition imposée.** On veut $\\tau' = 10\\ \\mathrm{ms}$, donc $$R_2 = \\frac{\\tau'}{C_2} = \\frac{10\\times10^{-3}\\ \\mathrm{s}}{10\\times10^{-6}\\ \\mathrm{F}} = 1000\\ \\Omega.$$\n\n**4. Résultat.** $R_2 = 1\\ \\mathrm{k\\Omega}$. Il faut donc une résistance dix fois plus grande que la valeur actuelle de $100\\ \\Omega$.\n\n**Piège d'unités :** $10\\ \\mu\\mathrm{F} = 10^{-5}\\ \\mathrm{F}$ et $10\\ \\mathrm{ms} = 10^{-2}\\ \\mathrm{s}$.",
+ "option": null,
+ "reponse": "R_2 = 1\\ \\mathrm{k\\Omega}",
+ "valeur_numerique": 1,
+ "confiance": 0.9,
+ "_jetons_sortie": 769
+}

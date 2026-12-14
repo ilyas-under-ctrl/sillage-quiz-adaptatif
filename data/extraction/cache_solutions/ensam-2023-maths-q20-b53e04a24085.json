@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Forme de la limite.** Quand $x\\to1^-$, on a $\\ln x\\to0^-$, donc $\\dfrac{2}{\\ln x}\\to-\\infty$ et le numérateur $e^{2/\\ln x}\\to0^+$.\nLe dénominateur vérifie $\\sqrt{x}-1\\to0^-$. On obtient la forme indéterminée $\\dfrac{0}{0}$.\n\n**Étape 2 — Changement de variable.** On pose $t=\\ln x$, donc $x=e^t$ avec $t\\to0^-$. Alors $\\sqrt{x}-1=e^{t/2}-1$.\n\n**Étape 3 — Équivalent du dénominateur.** D'après la limite usuelle $\\lim_{u\\to0}\\dfrac{e^u-1}{u}=1$, on a $\\dfrac{e^{t/2}-1}{t/2}\\to1$.\nOn écrit donc :\n$$f(x)=\\frac{e^{2/t}}{t/2}\\cdot\\frac{t/2}{e^{t/2}-1}=\\frac{2}{t}e^{2/t}\\cdot\\frac{t/2}{e^{t/2}-1}.$$\n\n**Étape 4 — Croissances comparées.** On pose $u=\\dfrac{1}{t}$, donc $u\\to-\\infty$. Alors $\\dfrac{2}{t}e^{2/t}=2u\\,e^{2u}$.\nOr $\\lim_{u\\to-\\infty}u\\,e^{2u}=0$ (croissances comparées), donc ce facteur tend vers $0$.\n\n**Étape 5 — Conclusion.** Le second facteur tend vers $1$, d'où :\n$$\\lim_{x\\to1^-}f(x)=0\\cdot1=0.$$\nLa limite vaut $0$, atteinte par valeurs négatives ($0^-$), car le numérateur est positif et le dénominateur négatif.",
+ "option": null,
+ "reponse": "0",
+ "valeur_numerique": 0,
+ "confiance": 0.95,
+ "_jetons_sortie": 919
+}

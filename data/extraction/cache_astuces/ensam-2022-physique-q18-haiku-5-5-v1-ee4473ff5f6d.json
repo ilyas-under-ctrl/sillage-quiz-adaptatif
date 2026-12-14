@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Vitesse de la lumière dans un milieu d'indice donné",
+ "astuces": [
+  {
+   "nom": "Définition de l'indice de réfraction",
+   "description": "L'indice d'un milieu transparent est le rapport de la vitesse de la lumière dans le vide à sa vitesse dans le milieu, n = c/v, d'où v = c/n.",
+   "role": "cle",
+   "etape": "Étape 1 : écrire n = c/v et en déduire v = c/n."
+  },
+  {
+   "nom": "Application numérique avec puissance de 10",
+   "description": "Diviser la valeur numérique par le facteur sans dimension puis réécrire le résultat en notation scientifique avec la bonne unité.",
+   "role": "routine",
+   "etape": "Étape 2 : calcul de 3·10^8 / 2,418 ≈ 1,24·10^8 m/s."
+  },
+  {
+   "nom": "Vérification de cohérence physique",
+   "description": "Contrôler que la vitesse obtenue est inférieure à c lorsque l'indice est supérieur à 1, et que la donnée inutile (longueur d'onde, fréquence) n'intervient pas.",
+   "role": "routine",
+   "etape": "Remarques finales : v < c et λ_0 non nécessaire."
+  }
+ ],
+ "prerequis": [
+  "Indice de réfraction",
+  "Vitesse de la lumière dans le vide",
+  "Notation scientifique",
+  "Propagation de la lumière dans un milieu transparent"
+ ],
+ "piege": "Ne pas utiliser la longueur d'onde ou la fréquence donnée dans l'énoncé : la fréquence reste inchangée lors du passage dans le diamant, et la formule directe v = c/n suffit.",
+ "_jetons_sortie": 569
+}

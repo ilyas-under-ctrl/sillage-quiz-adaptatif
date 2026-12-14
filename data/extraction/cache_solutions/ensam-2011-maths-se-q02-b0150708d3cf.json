@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Domaine.** Pour $x>1$, on a $x-1>0$, donc $\\ln(x-1)$ est bien défini.\n\n**Étape 2 — Condition sur le dénominateur.** L'expression $\\dfrac{x-1}{\\ln(x-1)}$ n'est définie que si $\\ln(x-1)\\neq 0$. Or $\\ln(x-1)=0 \\iff x-1=1 \\iff x=2$, et $2>1$.\n\n**Étape 3 — Contre-exemple.** Pour $x=2$, l'expression vaut $\\dfrac{1}{\\ln 1}=\\dfrac{1}{0}$ : elle n'est pas définie, donc n'appartient pas à $\\mathbb{R}$.\n\n**Conclusion.** L'assertion « pour tout $x>1$ » est fausse. Réponse : **B**.\n\nPiège : vérifier que $\\ln(x-1)$ existe ne suffit pas, il faut aussi que le dénominateur soit non nul.",
+ "option": 1,
+ "reponse": "\\text{Faux (contre-exemple : } x=2,\\ \\ln(1)=0)",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 472
+}

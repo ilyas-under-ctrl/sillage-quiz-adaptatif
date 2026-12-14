@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Confusion entre garçons et filles dans le calcul des effectifs",
+   "categorie": "lecture_enonce",
+   "retour": "Vérifie que tu utilises bien les garçons, soit $1-p$ dans chaque club, et pas les filles. Recompte les garçons club par club, puis divise par leur total.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Rapport 42/(42+36+...) mal calculé : mauvais total de garçons",
+   "categorie": "calcul",
+   "retour": "Ton total de garçons semble faux. Refais les trois produits $60\\times0{,}7$, $90\\times0{,}4$, $150\\times0{,}28$, additionne-les, puis divise l'effectif du club Environnement par ce total.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Probabilité inversée : P(garçon | Environnement) ou part des filles",
+   "categorie": "notion",
+   "retour": "Tu as sans doute confondu $P_G(E)$ avec $P_E(G)$ ou raisonné sur les filles. Ici, on se place dans l'ensemble des garçons et on cherche la part du club Environnement.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 414
+}

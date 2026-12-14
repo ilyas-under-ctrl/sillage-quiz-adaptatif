@@ -1,0 +1,8 @@
+{
+ "solution": "La matrice s'écrit $M_m = A - mI_3$ avec $A=\\begin{pmatrix}1&-3&4\\\\4&-7&8\\\\6&-7&7\\end{pmatrix}$. Elle n'est pas inversible si et seulement si $\\det(A-mI_3)=0$, c'est-à-dire si $m$ est une valeur propre de $A$.\n\n**Étape 1 : invariants de $A$.**\n- Trace : $\\operatorname{tr}A = 1-7+7 = 1$.\n- Somme des mineurs principaux d'ordre 2 :\n  - $(1)(-7)-(-3)(4) = 5$ ;\n  - $(1)(7)-(4)(6) = -17$ ;\n  - $(-7)(7)-(8)(-7) = 7$.\n  \n  Leur somme vaut $5-17+7=-5$.\n- Déterminant, développé selon la première ligne :\n$$\\det A = 1\\cdot(-49+56) +3\\cdot(28-48) +4\\cdot(-28+42) = 7-60+56 = 3.$$\n\n**Étape 2 : polynôme caractéristique.**\nPour une matrice $3\\times3$, $\\chi_A(\\lambda)=\\lambda^3-(\\operatorname{tr}A)\\lambda^2+(\\text{somme des mineurs})\\lambda-\\det A$, donc\n$$\\chi_A(\\lambda)=\\lambda^3-\\lambda^2-5\\lambda-3.$$\n\n**Étape 3 : factorisation.**\n$\\lambda=-1$ est racine car $-1-1+5-3=0$. On factorise :\n$$\\chi_A(\\lambda)=(\\lambda+1)(\\lambda^2-2\\lambda-3)=(\\lambda+1)^2(\\lambda-3).$$\n\n**Étape 4 : conclusion.**\n$M_m$ n'est pas inversible si et seulement si $m\\in\\{-1,\\,3\\}$.\n\n**Pourquoi écarter les autres propositions.**\nLa proposition B est incomplète : elle oublie $m=3$. Les propositions A et C contiennent chacune une valeur fausse, $2$ et $-3$. On vérifie par exemple que $\\chi_A(-3)=-27-9+15-3=-24\\neq0$, donc $M_{-3}$ est inversible.\n\nRéponse : **D**.",
+ "option": 3,
+ "reponse": "m\\in\\{-1,\\,3\\}",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 1320
+}

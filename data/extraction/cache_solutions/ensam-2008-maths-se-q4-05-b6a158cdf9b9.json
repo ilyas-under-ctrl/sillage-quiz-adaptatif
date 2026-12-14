@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Règle utilisée.** Pour $u$ dérivable et strictement positive, on a $\\left(u\\ln u\\right)' = u'\\ln u + u\\cdot\\frac{u'}{u} = u'(\\ln u + 1)$.\n\n**Étape 2 — Premier terme.** Avec $u(x)=x+1$, on a $u'(x)=1$ et $u(x)>0$ sur $]1,+\\infty[$. Donc :\n$$\\big((x+1)\\ln(x+1)\\big)' = \\ln(x+1)+1.$$\n\n**Étape 3 — Second terme.** Avec $v(x)=x-1$, on a $v'(x)=1$ et $v(x)>0$ pour $x>1$. Donc :\n$$\\big((x-1)\\ln(x-1)\\big)' = \\ln(x-1)+1.$$\n\n**Étape 4 — Différence.** Les constantes $1$ s'éliminent :\n$$g'(x) = \\ln(x+1)+1-\\ln(x-1)-1 = \\ln(x+1)-\\ln(x-1).$$\n\n**Étape 5 — Simplification.** On utilise $\\ln a - \\ln b = \\ln\\frac{a}{b}$ pour $a,b>0$ :\n$$g'(x)=\\ln\\left(\\frac{x+1}{x-1}\\right).$$\n\n**Remarque.** Pour $x>1$, on a $\\frac{x+1}{x-1}>1$, donc $g'(x)>0$ : la fonction $g$ est strictement croissante sur $]1,+\\infty[$.",
+ "option": null,
+ "reponse": "g'(x)=\\ln\\left(\\frac{x+1}{x-1}\\right)",
+ "valeur_numerique": null,
+ "confiance": 0.98,
+ "_jetons_sortie": 705
+}

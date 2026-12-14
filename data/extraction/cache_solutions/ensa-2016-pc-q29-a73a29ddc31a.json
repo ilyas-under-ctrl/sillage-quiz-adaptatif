@@ -1,0 +1,8 @@
+{
+ "solution": "1) Pour de petites oscillations, la période propre d'un pendule simple vaut $$T = 2\\pi\\sqrt{\\frac{l}{g}}.$$\n\n2) La longueur $l$ est la même sur la Terre et sur la Lune. Seul $g$ change, donc on fait le rapport des deux périodes : $$\\frac{T_L}{T_0} = \\sqrt{\\frac{g_0}{g_L}} = \\sqrt{6}.$$\n\n3) Application numérique : $$T_L = T_0\\sqrt{6} = 2\\sqrt{6}\\ \\mathrm{s} \\approx 4{,}90\\ \\mathrm{s}.$$ La période augmente, ce qui est logique car la pesanteur lunaire est plus faible.\n\n4) Aucune proposition ne correspond :\n- A ($\\approx 0{,}87\\ \\mathrm{s}$) et B ($\\approx 1{,}73\\ \\mathrm{s}$) sont inférieures à $T_0$, ce qui est impossible puisque $g_L < g_0$.\n- C ($2\\sqrt{3} \\approx 3{,}46\\ \\mathrm{s}$) correspondrait à $g_L = g_0/3$, et non à $g_0/6$.\n- D ($3\\sqrt{3} \\approx 5{,}20\\ \\mathrm{s}$) est proche de $4{,}90\\ \\mathrm{s}$ mais n'est pas égale à $2\\sqrt{6}$.\n\nLes propositions semblent erronées ou incomplètes (la bonne réponse figurait sans doute dans une option manquante). La valeur correcte est $T_L = 2\\sqrt{6}\\ \\mathrm{s}$.",
+ "option": null,
+ "reponse": "T_L = 2\\sqrt{6}\\ \\mathrm{s} \\approx 4{,}90\\ \\mathrm{s}",
+ "valeur_numerique": 4.899,
+ "confiance": 0.85,
+ "_jetons_sortie": 1001
+}

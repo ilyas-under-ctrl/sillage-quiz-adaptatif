@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Valeur de remplissage, aucune erreur typique n'y mène",
+   "categorie": "autre",
+   "retour": "Cette valeur ne découle pas d'une erreur courante : refais le calcul pas à pas. Calcule $Q=I\\Delta t$ sur $86400\\ \\mathrm{s}$, puis $n(e^-)=Q/F$, le lien avec $n(\\mathrm{Cl_2})$ via la demi-équation, et enfin $V=nV_m$.",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "Valeur de remplissage, aucune erreur typique n'y mène",
+   "categorie": "autre",
+   "retour": "Aucune erreur classique ne conduit à cette valeur : reprends le calcul étape par étape. Vérifie la durée en secondes, la constante de Faraday, le rapport entre électrons et gaz formé, puis $V=nV_m$.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Valeur proche du bon résultat, sans erreur typique identifiée",
+   "categorie": "approximation",
+   "retour": "Cette valeur est proche mais ne vient d'aucune erreur courante : refais le calcul sans arrondir trop tôt. Conserve $Q=3{,}888\\times10^{9}\\ \\mathrm{C}$ et $F=96500\\ \\mathrm{C\\cdot mol^{-1}}$, puis compare ton résultat final aux propositions.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 520
+}

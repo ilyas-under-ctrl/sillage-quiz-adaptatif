@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Équation du circuit.** Dans un circuit LC idéal (sans résistance), la loi d'additivité des tensions s'écrit $u_C + u_L = 0$.\n\nOn utilise $u_C = \\dfrac{q}{C}$ et $u_L = L\\dfrac{di}{dt} = L\\dfrac{d^2q}{dt^2}$, avec $i = \\dfrac{dq}{dt}$. On obtient l'équation différentielle :\n$$\\frac{d^2q}{dt^2} + \\frac{1}{LC}\\,q = 0$$\n\n**Étape 2 – Pulsation propre.** C'est l'équation d'un oscillateur harmonique, de solution $q(t) = Q_m\\cos(\\omega_0 t + \\varphi)$. En la reportant dans l'équation, on trouve :\n$$\\omega_0^2 = \\frac{1}{LC}$$\n\n**Étape 3 – Période propre.** On utilise $T_0 = \\dfrac{2\\pi}{\\omega_0}$, d'où :\n$$T_0 = 2\\pi\\sqrt{LC}$$\n\n**Vérification d'homogénéité.** $L$ s'exprime en $\\mathrm{V\\cdot s/A}$ et $C$ en $\\mathrm{A\\cdot s/V}$. Le produit $LC$ s'exprime donc en $\\mathrm{s^2}$, et $\\sqrt{LC}$ en secondes.\n\n**Remarque.** Dans le montage de la Fig. 6, la résistance $R_2$ amortit les oscillations. La pseudo-période reste alors proche de $T_0$ si l'amortissement est faible.",
+ "option": null,
+ "reponse": "T_0 = 2\\pi\\sqrt{LC}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 676
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Avant le premier choc.** La chute est libre et sans frottement, donc l'énergie mécanique se conserve. L'énergie cinétique juste avant l'impact vaut $E_c = mg z_0$, en mesurant les altitudes par rapport au point où la balle touche le sol.\n\n**Étape 2 – Effet d'un choc.** La balle perd la moitié de son énergie cinétique. Juste après le choc, il lui reste $E_c' = \\frac{1}{2}mg z_0$.\n\n**Étape 3 – Remontée.** L'énergie mécanique se conserve de nouveau. Au sommet, la vitesse est nulle, d'où $mg z_1 = \\frac{1}{2} mg z_0$, soit $z_1 = \\frac{z_0}{2}$.\n\n**Étape 4 – Récurrence.** Le même raisonnement s'applique à chaque rebond : $z_{n} = \\frac{z_{n-1}}{2}$. La suite $(z_n)$ est donc géométrique de raison $\\frac{1}{2}$ :\n$$z_n = \\frac{z_0}{2^n}$$\n\n**Remarque sur le rayon $r$.** Si l'on repère l'altitude du centre de la balle, il faut remplacer $z$ par $z-r$ dans les calculs. Les propositions ne font pas intervenir $r$ : on mesure donc les hauteurs à partir de la position de contact avec le sol.\n\n**Élimination des autres options.**\n- A : la hauteur ne peut pas augmenter, car la balle perd de l'énergie.\n- C et D : elles ne sont pas homogènes à une longueur (présence de $z_0^n$).\n\nRéponse : **B**",
+ "option": 1,
+ "reponse": "z_n=\\frac{z_0}{2^n}",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 776
+}

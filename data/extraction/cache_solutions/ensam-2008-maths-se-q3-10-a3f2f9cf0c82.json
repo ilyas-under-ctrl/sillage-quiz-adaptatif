@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : calcul de $I_1$.** Sur $[\\pi/6,\\pi/3]$, on a $\\sin x>0$. Une primitive de $\\dfrac{\\cos x}{\\sin x}$ est $\\ln(\\sin x)$, car $\\dfrac{u'}{u}$ s'intègre en $\\ln|u|$. Donc\n$$I_1=\\ln\\left(\\sin\\frac{\\pi}{3}\\right)-\\ln\\left(\\sin\\frac{\\pi}{6}\\right)=\\ln\\frac{\\sqrt3/2}{1/2}=\\ln\\sqrt3.$$\n\n**Étape 2 : calcul de $I_2$.** Sur $[\\pi/6,\\pi/3]$, on a $\\cos x>0$. Une primitive de $\\dfrac{\\sin x}{\\cos x}$ est $-\\ln(\\cos x)$. Donc\n$$I_2=-\\ln\\left(\\cos\\frac{\\pi}{3}\\right)+\\ln\\left(\\cos\\frac{\\pi}{6}\\right)=\\ln\\frac{\\sqrt3/2}{1/2}=\\ln\\sqrt3.$$\n\n**Étape 3 : vérification par changement de variable.** Posons $t=\\frac{\\pi}{2}-x$, donc $dx=-dt$. Les bornes $\\frac{\\pi}{6}$ et $\\frac{\\pi}{3}$ deviennent $\\frac{\\pi}{3}$ et $\\frac{\\pi}{6}$, et $\\dfrac{\\cos x}{\\sin x}$ devient $\\dfrac{\\sin t}{\\cos t}$. Le signe moins s'annule avec l'inversion des bornes, d'où $I_1=I_2$ directement.\n\n**Conclusion :** $I_1=I_2=\\ln\\sqrt3=\\frac12\\ln 3$. L'affirmation est vraie, réponse **A**.",
+ "option": 0,
+ "reponse": "I_1=I_2=\\tfrac{1}{2}\\ln 3",
+ "valeur_numerique": 0.5493,
+ "confiance": 0.98,
+ "_jetons_sortie": 923
+}

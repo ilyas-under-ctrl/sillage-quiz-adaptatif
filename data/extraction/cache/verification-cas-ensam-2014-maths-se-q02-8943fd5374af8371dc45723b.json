@@ -1,0 +1,4 @@
+{
+ "programme": "x = Symbol('x')\ny = Symbol('y')\n# Le système équivaut à cos x * sin x = 1/2, soit sin(2x) = 1\nxs = solveset(Eq(sin(2*x), 1), x, Interval(0, 2*pi))\nsols = []\nfor a in xs:\n    c = simplify(sqrt(2) - sin(a))\n    ys = solveset(Eq(cos(y), c), y, Interval(0, 2*pi))\n    for b in ys:\n        # vérification dans le système initial\n        if simplify(sqrt(2)*cos(a) - cos(a)*cos(b) - Rational(1, 2)) == 0 and simplify(sin(a) + cos(b) - sqrt(2)) == 0:\n            sols.append((a, b))\nreponse = FiniteSet(*sols)",
+ "remarque": "En substituant cos y = √2 - sin x dans la première équation, on obtient sin 2x = 1, d'où x = π/4 (x = 5π/4 donne cos y > 1) et y = π/4 ou 7π/4."
+}

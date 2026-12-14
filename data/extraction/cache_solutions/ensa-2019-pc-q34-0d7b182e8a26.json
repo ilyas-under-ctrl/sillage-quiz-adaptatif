@@ -1,0 +1,8 @@
+{
+ "solution": "1) Dans le circuit (b), le générateur parfait impose directement $u = E$ aux bornes de $R$ et de $C$, montés en parallèle. Il n'y a aucune résistance en série avec le condensateur.\n\n2) Juste avant la fermeture, le condensateur est déchargé : $u_C(0^-) = 0$. Juste après, la maille impose $u_C(0^+) = E$. La tension aux bornes de $C$ subit donc une discontinuité.\n\n3) Le courant dans le condensateur vaut $i_C = C\\dfrac{du_C}{dt}$. Un saut fini de $u_C$ en une durée nulle donne $\\dfrac{du_C}{dt} \\to \\infty$. Le condensateur reçoit instantanément la charge $q = CE$ : c'est une impulsion de courant.\n\n4) Le courant débité par le générateur vaut $i = \\dfrac{E}{R} + i_C$. À la fermeture, il tend donc vers l'infini. Une fois le condensateur chargé, $i_C = 0$ et $i = \\dfrac{E}{R}$ (constante).\n\n5) Options écartées :\n- B ($E/R$) ne décrit que le régime établi après l'impulsion, pas l'instant de la fermeture ;\n- C ($\\tau = RC$) est le piège classique : cette loi exponentielle vaut pour le circuit série (a), pas ici, car il n'y a pas de résistance en série avec $C$ ;\n- A ($i = 0$) est incompatible avec la charge du condensateur.\n\nRéponse : D.",
+ "option": 3,
+ "reponse": "i(t)\\to\\infty",
+ "valeur_numerique": null,
+ "confiance": 0.65,
+ "_jetons_sortie": 878
+}

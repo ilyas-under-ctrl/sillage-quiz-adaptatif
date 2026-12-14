@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Loi d'additivité des tensions.** Le conducteur ohmique et le condensateur sont en série :\n$$u_C = u_{R_S} + u_{C_S}.$$\n\n**Étape 2 – Loi d'Ohm.** Avec les conventions récepteur de la figure, $u_{R_S} = R_S\\,I$. Comme $I$ est constant, $u_{R_S}$ est constante.\n\n**Étape 3 – Relation du condensateur.** Le courant de charge s'écrit $I = \\dfrac{dq}{dt} = C_S\\,\\dfrac{du_{C_S}}{dt}$, donc :\n$$\\frac{du_{C_S}}{dt} = \\frac{I}{C_S}.$$\n\n**Étape 4 – Dérivation.** On dérive la relation de l'étape 1 par rapport au temps. Le terme $R_S I$ est constant, sa dérivée est nulle :\n$$\\frac{du_C}{dt} = \\frac{du_{C_S}}{dt} = \\frac{I}{C_S}.$$\n\n**Étape 5 – Cohérence avec le graphe.** Le second membre $\\dfrac{I}{C_S}$ est constant, donc $u_C(t)$ est une fonction affine du temps. C'est bien une droite sur la figure 2.b.\n\n- La pente se lit entre $(0\\ \\mathrm{s} ;\\ \\tfrac{5}{3}\\ \\mathrm{V})$ et $(4\\ \\mathrm{s} ;\\ 1{,}8\\ \\mathrm{V})$ :\n$$\\frac{1{,}8-\\tfrac{5}{3}}{4} = \\frac{1}{30}\\ \\mathrm{V\\cdot s^{-1}}.$$\n- On en déduit $C_S = \\dfrac{I}{\\text{pente}} = \\dfrac{100\\ \\mathrm{A}}{\\tfrac{1}{30}\\ \\mathrm{V\\cdot s^{-1}}} = 3000\\ \\mathrm{F}$.\n- Le saut de tension à $t=0$ vaut $R_S I = u_1 - u_0 = \\tfrac{5}{3} - 1{,}55 \\approx 0{,}117\\ \\mathrm{V}$, d'où $R_S \\approx 1{,}17\\ \\mathrm{m\\Omega}$.\n\n**Résultat :**\n$$\\frac{du_C}{dt} = \\frac{I}{C_S}.$$",
+ "option": null,
+ "reponse": "\\frac{du_C}{dt}=\\frac{I}{C_S}",
+ "valeur_numerique": null,
+ "confiance": 0.85,
+ "_jetons_sortie": 1235
+}

@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "ln(10) remplacé par 1,6 (ln 5) au lieu de 2,3",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as pris une mauvaise valeur de logarithme : le rapport $a_0/a$ vaut $10$, donc c'est $\\ln(10)$ qu'il faut utiliser, pas $\\ln(5)$. Reprends le calcul avec la bonne valeur dans $t=\\frac{t_{1/2}}{\\ln 2}\\ln\\frac{a_0}{a}$.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Rapport d'activités pris égal à 7 : ln(7)=2 utilisé",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as choisi un mauvais logarithme parmi ceux donnés. Le rapport $a_0/a=10^{16}/10^{15}$ vaut $10$ ; remplace ce rapport dans $t=\\frac{t_{1/2}}{\\ln 2}\\ln\\frac{a_0}{a}$ et lis bien la valeur de $\\ln(10)$ donnée.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Aucune erreur typique ne mène à cette valeur",
+   "categorie": "autre",
+   "retour": "Cette valeur est proche du résultat mais ne correspond à aucune erreur courante. Refais le calcul pas à pas : $\\lambda=\\ln 2/t_{1/2}$, puis $t=\\frac{1}{\\lambda}\\ln\\frac{a_0}{a}$ avec les valeurs de logarithmes imposées.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 593
+}

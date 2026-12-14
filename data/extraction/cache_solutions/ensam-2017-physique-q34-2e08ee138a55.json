@@ -1,0 +1,8 @@
+{
+ "solution": "1) En régime de décharge, la loi d'additivité des tensions donne $u_C + Ri = 0$ avec $i = C_1\\dfrac{du_C}{dt}$. On obtient l'équation $RC_1\\dfrac{dU_{AB}}{dt} + U_{AB} = 0$.\n\n2) On injecte $U_{AB} = A + Be^{-t/RC_1}$ dans l'équation : $-Be^{-t/RC_1} + A + Be^{-t/RC_1} = 0$. Il reste $A = 0\\ \\mathrm{V}$. C'est cohérent : le condensateur finit totalement déchargé quand $t\\to\\infty$.\n\n3) La condition initiale donne $U_{AB}(0) = U_0 = 1{,}6\\ \\mathrm{V}$, car la tension aux bornes d'un condensateur est continue. Donc $A + B = U_0$, soit $B = 1{,}6\\ \\mathrm{V}$.\n\n4) Ainsi $U_{AB} = 1{,}6\\,e^{-t/RC_1}$ (en V), et $(A,B) = (0\\ \\mathrm{V};\\ 1{,}6\\ \\mathrm{V})$.\n\nLes options A, C et D correspondent à une charge, avec une tension finale de $1{,}6\\ \\mathrm{V}$, ou à une tension constante. Elles ne conviennent pas pour une décharge.\n\nRéponse : B",
+ "option": 1,
+ "reponse": "(A,B)=(0\\ \\mathrm{V};\\ 1{,}6\\ \\mathrm{V})",
+ "valeur_numerique": null,
+ "confiance": 0.93,
+ "_jetons_sortie": 671
+}

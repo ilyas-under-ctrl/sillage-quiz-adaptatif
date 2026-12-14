@@ -1,0 +1,32 @@
+{
+ "type_exercice": "Implication logique avec hypothèse toujours fausse (vrai/faux)",
+ "astuces": [
+  {
+   "nom": "Table de vérité de l'implication",
+   "description": "Une implication P ⇒ Q n'est fausse que si P est vraie et Q fausse ; elle est vraie dès que l'hypothèse P est fausse.",
+   "role": "cle",
+   "etape": "Étape 1 — rappel de la règle de l'implication"
+  },
+  {
+   "nom": "Positivité du carré",
+   "description": "Le carré d'un réel est toujours positif ou nul, ce qui permet de savoir qu'une inégalité du type carré strictement négatif est impossible.",
+   "role": "routine",
+   "etape": "Étape 2 — x² ≥ 0 donc l'hypothèse est fausse"
+  },
+  {
+   "nom": "Quantificateur universel sur une implication",
+   "description": "Pour démontrer qu'une proposition ∀x, P(x) ⇒ Q(x) est vraie, il suffit de vérifier l'implication pour chaque valeur de x ; si P(x) est toujours fausse, la proposition est vraie.",
+   "role": "cle",
+   "etape": "Étape 3 — conclusion sur le quantificateur ∀x"
+  }
+ ],
+ "prerequis": [
+  "Logique propositionnelle",
+  "Implication",
+  "Quantificateurs",
+  "Positivité du carré d'un réel",
+  "Inégalités dans R"
+ ],
+ "piege": "Juger la conclusion x < 0 (fausse pour x = 1) au lieu de l'hypothèse, alors qu'une implication à hypothèse toujours fausse est toujours vraie.",
+ "_jetons_sortie": 548
+}

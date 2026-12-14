@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Dénombrement : arrangements sans répétition",
+ "astuces": [
+  {
+   "nom": "Reconnaître un arrangement",
+   "description": "Choisir p éléments distincts parmi n, en tenant compte de l'ordre, correspond à un arrangement de p éléments parmi n.",
+   "role": "cle",
+   "etape": "Étape 1 : modélisation d'une formule comme suite ordonnée de 4 villes distinctes parmi 6."
+  },
+  {
+   "nom": "Formule de l'arrangement",
+   "description": "Le nombre d'arrangements A_n^p vaut n!/(n-p)!, soit le produit des p premiers facteurs décroissants à partir de n.",
+   "role": "routine",
+   "etape": "Étape 3 : calcul de A_6^4 = 6!/2! = 360."
+  },
+  {
+   "nom": "Distinguer ordre et combinaison",
+   "description": "Quand l'ordre compte, on utilise arrangements ; quand il ne compte pas, on utilise combinaisons, qui divisent par p!.",
+   "role": "cle",
+   "etape": "Remarque finale : comparaison avec la combinaison C_6^4 = 15 pour justifier le choix de l'arrangement."
+  }
+ ],
+ "prerequis": [
+  "Principe multiplicatif",
+  "Factorielle",
+  "Arrangements",
+  "Combinaisons"
+ ],
+ "piege": "Oublier que l'ordre des villes compte et compter 15 combinaisons au lieu de 360 arrangements.",
+ "_jetons_sortie": 496
+}

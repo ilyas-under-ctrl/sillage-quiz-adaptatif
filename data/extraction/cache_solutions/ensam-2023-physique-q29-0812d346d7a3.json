@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Bilan des forces pendant la montée.** On applique la deuxième loi de Newton selon $(Oz)$ orienté vers le haut. Le poids vaut $-mg$. Le frottement s'oppose à la vitesse, qui est dirigée vers le haut pendant la montée ; il vaut donc $-f$. On obtient :\n$$m\\ddot z = -mg - f \\Rightarrow \\ddot z = -\\left(g + \\frac{f}{m}\\right)$$\n\n**Étape 2 – Valeur de la décélération.**\n$$a = g + \\frac{f}{m} = 10 + \\frac{0{,}5}{0{,}2} = 12{,}5\\ \\mathrm{m/s^2}$$\nLe mouvement de montée est rectiligne uniformément décéléré.\n\n**Étape 3 – Hauteur de montée.** Au point $A$, la vitesse est nulle. On utilise la relation indépendante du temps $v_A^2 - V_0^2 = -2a\\,h$ :\n$$h = \\frac{V_0^2}{2a} = \\frac{10^2}{2\\times 12{,}5} = 4\\ \\mathrm{m}$$\n\n**Étape 4 – Vérification par l'énergie.** D'après le théorème de l'énergie cinétique :\n$$0 - \\tfrac12 mV_0^2 = -(mg+f)h \\Rightarrow h = \\frac{\\tfrac12 \\times 0{,}2 \\times 100}{2 + 0{,}5} = \\frac{10}{2{,}5} = 4\\ \\mathrm{m}$$\n\n**Comparaison.** Sans frottement, on aurait $h = V_0^2/(2g) = 5\\ \\mathrm{m}$. Le frottement réduit donc la hauteur atteinte.",
+ "option": null,
+ "reponse": "h = 4\\ \\mathrm{m}",
+ "valeur_numerique": 4,
+ "confiance": 0.97,
+ "_jetons_sortie": 776
+}

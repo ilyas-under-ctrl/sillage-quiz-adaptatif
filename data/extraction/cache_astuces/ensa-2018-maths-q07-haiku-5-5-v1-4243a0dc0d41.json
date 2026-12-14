@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Fonction continue vérifiant une équation fonctionnelle de dilatation",
+ "astuces": [
+  {
+   "nom": "Itération de la relation fonctionnelle",
+   "description": "Appliquer répétitivement une relation de la forme f(ax)=f(x) pour obtenir f(x)=f(x/a^n) pour tout entier n.",
+   "role": "cle",
+   "etape": "Étape 1 : obtenir f(x)=f(x/2^n) par récurrence"
+  },
+  {
+   "nom": "Passage à la limite par continuité",
+   "description": "Faire tendre n vers l'infini dans une suite de points convergeant vers un point de continuité, puis utiliser la continuité pour transférer la limite à la valeur de f.",
+   "role": "cle",
+   "etape": "Étape 2 : u_n=x/2^n tend vers 0 et f(u_n) tend vers f(0)"
+  },
+  {
+   "nom": "Unicité de la limite",
+   "description": "Une suite constante a une unique limite ; deux expressions de cette limite sont donc égales, ce qui permet de conclure à une égalité entre valeurs de la fonction.",
+   "role": "routine",
+   "etape": "Étape 3 : f(x)=f(0) pour tout x"
+  },
+  {
+   "nom": "Élimination des propositions par contre-exemple",
+   "description": "Vérifier qu'une fonction constante ne peut pas être strictement monotone, ce qui élimine les propositions de monotonie stricte.",
+   "role": "routine",
+   "etape": "Étape 4 : écarter B et C"
+  }
+ ],
+ "prerequis": [
+  "Continuité en un point",
+  "Suites et limites",
+  "Récurrence",
+  "Unicité de la limite",
+  "Fonctions monotones"
+ ],
+ "piege": "Ne pas confondre « périodique de période 2 » (vraie mais non caractéristique) avec la réponse exacte « constante » ; la continuité en 0 est indispensable, car sans elle la conclusion tombe.",
+ "_jetons_sortie": 652
+}

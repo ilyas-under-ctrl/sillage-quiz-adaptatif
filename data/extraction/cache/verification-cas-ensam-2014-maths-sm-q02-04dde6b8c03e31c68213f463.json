@@ -1,0 +1,4 @@
+{
+ "programme": "x,y=symbols('x y')\nxs=solveset(Eq(sin(2*x),1),x,Interval(0,2*pi))\nres=[]\nfor a in xs:\n    c=sqrt(2)-sin(a)\n    # verification de la 1re equation: cos x*(sqrt2-cos y)=1/2 equivaut a cos x sin x=1/2\n    ys=solveset(Eq(cos(y),c),y,Interval(0,2*pi))\n    for b in ys:\n        if simplify(sqrt(2)*cos(a)-cos(a)*cos(b)-Rational(1,2))==0 and simplify(sin(a)+cos(b)-sqrt(2))==0:\n            res.append((a,b))\nreponse=FiniteSet(*res)",
+ "remarque": "La 1re équation donne sin x cos x = 1/2, donc x=π/4 ou 5π/4 ; seul π/4 est compatible, d'où y=π/4 ou 7π/4."
+}

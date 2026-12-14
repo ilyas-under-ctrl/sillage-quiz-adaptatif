@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Calcul avec 99 % disparus au lieu de 99,9 %",
+   "categorie": "lecture_enonce",
+   "retour": "Relis le pourcentage : si 99,9 % ont disparu, quelle fraction de $m_0$ reste-t-il ? Avec une autre fraction, $t_d$ vaut $\\frac{2\\ln 10}{\\ln 2}\\,t_{1/2}\\approx 184$ ans, donc ce n'est pas cela ; refais le calcul pas à pas.",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "Aucune erreur typique n'y mène ; valeur de remplissage",
+   "categorie": "autre",
+   "retour": "Pose $m(t_d)/m_0=10^{-3}$, puis $t_d=\\frac{3\\ln 10}{\\ln 2}\\,t_{1/2}$ et applique les valeurs numériques imposées par l'énoncé, en refaisant le calcul pas à pas.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Valeurs exactes des logarithmes utilisées au lieu des données",
+   "categorie": "approximation",
+   "retour": "Tu as calculé avec les valeurs exactes de $\\ln 2$ et $\\ln 10$ au lieu de celles fournies par l'énoncé. Utilise $\\ln 2=0{,}7$ et $\\ln 10=2{,}3$ : l'écart modifie le résultat et change l'option la plus proche.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 532
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "On cherche une assertion fausse pour les quatre combinaisons de valeurs de vérité de $P$ et $Q$. On rappelle que $(P\\Rightarrow Q)\\equiv(\\text{non}(P)\\text{ ou }Q)$.\n\n**A :** $(\\text{non}P\\text{ ou }Q)\\text{ ou }(\\text{non}Q\\text{ ou }P)$ contient $Q\\text{ ou non}Q$, qui est toujours vrai. C'est donc une tautologie, toujours vraie.\n\n**B :** $(P\\text{ et non}(Q))$ est exactement $\\text{non}(P\\Rightarrow Q)$. L'assertion s'écrit donc $R\\text{ ou non}(R)$ avec $R=(P\\Rightarrow Q)$, et elle est toujours vraie.\n\n**C :** on a $(\\text{non}P\\Leftrightarrow\\text{non}Q)\\equiv(P\\Leftrightarrow Q)$. L'assertion équivaut donc à $P\\Leftrightarrow Q$. Elle est vraie si $P$ et $Q$ ont la même valeur de vérité, fausse sinon. Elle n'est donc pas toujours fausse.\n\n**D :** $P\\text{ ou }(\\text{non}P\\text{ ou }Q)$ contient $P\\text{ ou non}P$, qui est toujours vrai. C'est une tautologie.\n\n**Conclusion :** aucune des assertions A, B, C, D n'est toujours fausse. Le piège est B, qui ressemble à une contradiction mais est en réalité une tautologie de la forme $R\\text{ ou non}R$.\n\nRéponse : **E**.",
+ "option": 4,
+ "reponse": "\\text{Autre réponse}",
+ "valeur_numerique": null,
+ "confiance": 0.92,
+ "_jetons_sortie": 757
+}

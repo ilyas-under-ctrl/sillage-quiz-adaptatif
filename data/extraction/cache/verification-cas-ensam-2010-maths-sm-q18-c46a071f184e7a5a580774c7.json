@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = Rational(1)\nn = 1\nden = log(n*x)\nif den == 0:\n    option = 1\nelse:\n    option = 0\nreponse = option\n",
+ "remarque": "Pour n=1 et x=1, ln(nx)=0 donc le quotient n'est pas défini : la proposition (c) est fausse."
+}

@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Volume de révolution autour de l'axe des abscisses, intégration par parties",
+ "astuces": [
+  {
+   "nom": "Formule du volume de révolution",
+   "description": "Le volume engendré par la rotation d'une courbe y=f(x) autour de l'axe des abscisses entre deux bornes s'obtient par π fois l'intégrale de f(x)² sur l'intervalle, en prenant soin de convertir les unités du repère en cm³.",
+   "role": "routine",
+   "etape": "Étape 1 : mise en place de V=π∫f(x)² dx et calcul de f(x)²"
+  },
+  {
+   "nom": "Simplification du carré par exponentielles",
+   "description": "Élever au carré une expression contenant une racine et une exponentielle fait disparaître la racine et regroupe les puissances d'exponentielle au numérateur et au dénominateur.",
+   "role": "routine",
+   "etape": "Étape 1 : passage de f(x)² à x e^x/(e^x+1)²"
+  },
+  {
+   "nom": "Intégration par parties",
+   "description": "Pour une intégrale d'un produit d'un polynôme (ou fonction simple) par une fonction dont la primitive est connue, on pose u la partie qui se simplifie en dérivant et v' la partie dont on connaît une primitive.",
+   "role": "cle",
+   "etape": "Étape 2 : intégration par parties avec u=x et v'=e^x/(e^x+1)²"
+  },
+  {
+   "nom": "Primitive par réécriture en e^{-x}",
+   "description": "Pour intégrer 1/(e^x+1), on multiplie le numérateur et le dénominateur par e^{-x} afin de faire apparaître une forme u'/u dont la primitive est un logarithme.",
+   "role": "cle",
+   "etape": "Étape 3 : calcul de ∫dx/(e^x+1) par la forme -ln(1+e^{-x})"
+  },
+  {
+   "nom": "Regroupement des termes constants et logarithmiques",
+   "description": "Après calcul des crochets, on regroupe les termes rationnels et logarithmiques pour obtenir une écriture compacte de la valeur exacte.",
+   "role": "routine",
+   "etape": "Étape 4 : regroupement en e/(e+1) + ln(2/(e+1))"
+  }
+ ],
+ "prerequis": [
+  "Volume de révolution",
+  "Intégrale définie",
+  "Intégration par parties",
+  "Dérivée et primitive de l'exponentielle",
+  "Primitives de fonctions logarithmiques (u'/u)",
+  "Propriétés du logarithme"
+ ],
+ "piege": "Oublier d'élever f au carré dans la formule du volume, ou oublier de multiplier par π et de convertir les unités en cm³.",
+ "_jetons_sortie": 905
+}

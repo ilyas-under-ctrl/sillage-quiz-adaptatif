@@ -1,0 +1,51 @@
+{
+ "type_exercice": "Étude d'une fonction avec exponentielle de l'inverse, extremum sur un intervalle par changement de variable",
+ "astuces": [
+  {
+   "nom": "Changement de variable t=1/x",
+   "description": "Poser t égal à l'inverse de la variable pour transformer une expression en e^(1/x) en fonction plus simple d'une seule variable, dont on étudie les limites et les variations.",
+   "role": "cle",
+   "etape": "Étude de la proposition C : passage de x<0 à t=1/x<0 pour réécrire e^(1/x)/x² sous la forme g(t)=t²e^t."
+  },
+  {
+   "nom": "Croissances comparées",
+   "description": "Pour déterminer la limite d'un produit d'une puissance par une exponentielle, utiliser que la fonction exponentielle l'emporte sur toute puissance en l'infini.",
+   "role": "routine",
+   "etape": "Proposition A : limite de t³e^t quand t tend vers moins l'infini, égale à 0."
+  },
+  {
+   "nom": "Dérivabilité à gauche par taux d'accroissement",
+   "description": "Tester la dérivabilité en un point en écrivant le taux d'accroissement à gauche et en calculant sa limite.",
+   "role": "routine",
+   "etape": "Proposition A : calcul de (f_m(x)-m)/x quand x tend vers 0 par valeurs négatives."
+  },
+  {
+   "nom": "Étude de variations par dérivée",
+   "description": "Calculer la dérivée d'une fonction du type polynôme fois exponentielle, la factoriser pour obtenir le signe, puis dresser le tableau de variations afin de repérer le maximum.",
+   "role": "cle",
+   "etape": "Étude de g'(t)=t(t+2)e^t, signe et maximum atteint en t=-2."
+  },
+  {
+   "nom": "Symétrie de courbes par transformation de fonction",
+   "description": "Relier les courbes de f et de -f ou de f(-x) en comparant les expressions, pour identifier la symétrie (axe des abscisses ou des ordonnées).",
+   "role": "routine",
+   "etape": "Proposition B : comparaison de f_{-m} avec -f_m, conclusion sur l'axe des abscisses."
+  },
+  {
+   "nom": "Multiplication par constante positive et extremum",
+   "description": "Une multiplication par une constante strictement positive conserve le sens de variation, donc les extrema se transportent en multipliant par cette constante.",
+   "role": "routine",
+   "etape": "Passage de g à f_m pour m>0 : le maximum de f_m est m fois celui de l'expression en g, ajouté à m."
+  }
+ ],
+ "prerequis": [
+  "Dérivabilité à gauche et taux d'accroissement",
+  "Croissances comparées",
+  "Fonction exponentielle et ses limites",
+  "Dérivée d'un produit",
+  "Tableau de variations et extremums sur un intervalle",
+  "Symétrie de courbes (axes des abscisses et des ordonnées)"
+ ],
+ "piege": "Confondre la symétrie par rapport à l'axe des abscisses (f_{-m}=-f_m) avec celle par rapport à l'axe des ordonnées (f_{-m}(x)=f_m(-x)), ou oublier que le maximum sur ]-∞,0] doit inclure la valeur en 0 et le comportement aux bornes.",
+ "_jetons_sortie": 1118
+}

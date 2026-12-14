@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Nombre 35 obtenu sans piste claire ; formule mal appliquée",
+   "categorie": "calcul",
+   "retour": "Refais le calcul pas à pas : détermine d'abord l'équation de $(BC)$, vérifie-la avec $B$ et $C$, puis remplace les coordonnées de $A$ avec soin, en gardant les signes.",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "Numérateur $6x_A - y_A - 17$ mal calculé : 12-6 puis 17 oublié",
+   "categorie": "calcul",
+   "retour": "Tu as calculé $6\\times 2 - 6 = 6$ et oublié de retrancher la constante $17$ dans $|ax_A+by_A+c|$. Reprends la formule en écrivant tous les termes du numérateur.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Mauvaise équation de droite : constante fausse dans le numérateur",
+   "categorie": "calcul",
+   "retour": "Ton numérateur vaut $1$, ce qui vient d'une constante $c$ erronée dans l'équation de $(BC)$. Vérifie ton équation en testant les coordonnées de $B$ et de $C$ avant d'appliquer la formule.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 447
+}

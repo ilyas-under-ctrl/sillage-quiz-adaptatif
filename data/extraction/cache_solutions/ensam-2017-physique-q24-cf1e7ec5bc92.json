@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Loi d'additivité des tensions.** Le circuit est série : générateur, conducteur ohmique $R'$, bobine $(L, r)$. On a donc :\n$$E = u_{R'} + u_L = R' i + r i + L\\frac{di}{dt}.$$\n\n**Étape 2 — Forme canonique.** On divise par $(R'+r)$ :\n$$\\frac{L}{R'+r}\\,\\frac{di}{dt} + i = \\frac{E}{R'+r}.$$\nC'est une équation du premier ordre de la forme $\\tau \\dfrac{di}{dt} + i = I_0$.\n\n**Étape 3 — Identification.** On lit :\n$$\\tau = \\frac{L}{R'+r} \\qquad \\text{et} \\qquad I_0 = \\frac{E}{R'+r}.$$\nVérification d'homogénéité : $L/R$ s'exprime en $\\mathrm{H}/\\Omega = \\mathrm{s}$. C'est bien un temps.\n\n**Étape 4 — Choix de l'option.** La réponse correcte est **B**.\n\n**Pourquoi écarter les autres options :**\n- **A** et **D** n'utilisent qu'une partie de la résistance du circuit. Le piège consiste à oublier $R'$ ou la résistance interne $r$ de la bobine.\n- **C** est l'inverse de $\\tau$. Elle a la dimension de $\\mathrm{s}^{-1}$ et ne peut donc pas être une constante de temps.",
+ "option": 1,
+ "reponse": "\\tau=\\dfrac{L}{R'+r}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 617
+}

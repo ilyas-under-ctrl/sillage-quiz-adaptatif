@@ -1,0 +1,15 @@
+{
+ "options": {
+  "A": {
+   "retour": "Ta valeur, $10\\ \\mathrm{V}$, est celle où la courbe 2 se stabilise : or cette courbe mesure la tension aux bornes du seul conducteur ohmique, $u_R=Ri$. Identifie quelle tension chaque voie de l'oscilloscope mesure par rapport à la masse $C$, puis demande-toi laquelle représente l'alimentation du dipôle $AC$."
+  },
+  "C": {
+   "options": null,
+   "retour": "Ton $2\\ \\mathrm{V}$ correspond à la tension aux bornes de la bobine en régime permanent, pas à celle de la source. Écris la loi d'additivité des tensions sur le dipôle $AC$ et demande-toi ce que $E$ représente dans cette relation."
+  },
+  "D": {
+   "retour": "Tu as sans doute confondu $E$ avec la valeur de départ d'une courbe : $u_R$ est nulle à $t=0$ parce que $i(0)=0$, mais cela ne dit rien de la tension imposée par le générateur. Reviens à ce que mesure chaque voie de l'oscilloscope et à ce que le générateur maintient entre $A$ et la masse après fermeture de $K$."
+  }
+ },
+ "_jetons_sortie": 433
+}

@@ -1,0 +1,734 @@
+{
+ "rapprochements": [
+  {
+   "id": "ensam-2022-maths-q01",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$1$",
+   "reponse_numerique": 1,
+   "reponse_corrige": null,
+   "explication": "Pour $1\\le k\\le n$ : $\\dfrac{n}{n^2+n}\\le\\dfrac{n}{n^2+k}\\le\\dfrac{n}{n^2+1}$. En sommant sur $k$ : $\\dfrac{n^2}{n^2+n}\\le S_n\\le\\dfrac{n^2}{n^2+1}$. Les deux bornes tendent vers $1$, donc par encadrement $\\lim S_n=1$ (option B du sujet).",
+   "notes": "Le corrigé coche B (limite 1)."
+  },
+  {
+   "id": "ensam-2022-maths-q02",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$d=\\dfrac{2\\sqrt3}{3}\\ \\mathrm{cm}$",
+   "reponse_numerique": 1.1547,
+   "reponse_corrige": null,
+   "explication": "$(D)$ passe par $B(1,-1,0)$ et a pour vecteur directeur $\\vec u(2,1,1)$. On a $\\overrightarrow{BA}(0,-1,-1)$ et $\\overrightarrow{BA}\\wedge\\vec u=(0,-2,2)$. Donc $d=\\dfrac{\\|\\overrightarrow{BA}\\wedge\\vec u\\|}{\\|\\vec u\\|}=\\dfrac{2\\sqrt2}{\\sqrt6}=\\dfrac{2\\sqrt3}{3}$ cm.",
+   "notes": "Le corrigé coche D."
+  },
+  {
+   "id": "ensam-2022-maths-q03",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "le cercle de centre $\\Omega(3i)$ et de rayon $\\sqrt2$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "On a $\\bar z+3i=\\overline{z-3i}$, donc la condition s'écrit $(z-3i)\\overline{(z-3i)}=|z-3i|^2=2$. Ainsi $\\Omega M=\\sqrt2$ avec $\\Omega(3i)$ : $A$ est le cercle de centre $\\Omega$ et de rayon $\\sqrt2$.",
+   "notes": "Le corrigé coche C."
+  },
+  {
+   "id": "ensam-2022-maths-q04",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$n!$",
+   "reponse_numerique": null,
+   "reponse_corrige": "C ($n$)",
+   "explication": "Pour chaque $k$, $\\dfrac{f(kx)}{kx}\\to f'(0)=1$ quand $x\\to0$. Donc $\\dfrac{\\prod_{k=1}^n f(kx)}{x^n}=\\prod_{k=1}^n k\\,\\dfrac{f(kx)}{kx}\\to\\prod_{k=1}^n k=n!$.",
+   "notes": "désaccord corrigé : le corrigé annonce « cocher C » (soit $n$), alors que son propre calcul aboutit à $n!$, qui est l'option B. La bonne réponse est $n!$ ; la lettre C du corrigé est une erreur."
+  },
+  {
+   "id": "ensam-2022-maths-q05",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé, qui ne traite que Q01 à Q04."
+  },
+  {
+   "id": "ensam-2022-maths-q06",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé."
+  },
+  {
+   "id": "ensam-2022-maths-q07",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé."
+  },
+  {
+   "id": "ensam-2022-maths-q08",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé."
+  },
+  {
+   "id": "ensam-2022-maths-q09",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé."
+  },
+  {
+   "id": "ensam-2022-maths-q10",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé."
+  },
+  {
+   "id": "ensam-2022-maths-q11",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé."
+  },
+  {
+   "id": "ensam-2022-maths-q12",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé."
+  },
+  {
+   "id": "ensam-2022-maths-q13",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé."
+  },
+  {
+   "id": "ensam-2022-maths-q14",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé."
+  },
+  {
+   "id": "ensam-2022-maths-q15",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé."
+  },
+  {
+   "id": "ensam-2022-maths-q16",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé."
+  },
+  {
+   "id": "ensam-2022-maths-q17",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé."
+  },
+  {
+   "id": "ensam-2022-maths-q18",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé."
+  },
+  {
+   "id": "ensam-2022-maths-q19",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé."
+  },
+  {
+   "id": "ensam-2022-maths-q20",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé."
+  },
+  {
+   "id": "ensam-2022-maths-q21",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé."
+  },
+  {
+   "id": "ensam-2022-maths-q22",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé."
+  },
+  {
+   "id": "ensam-2022-maths-q23",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé."
+  },
+  {
+   "id": "ensam-2022-maths-q24",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé."
+  },
+  {
+   "id": "ensam-2022-maths-q25",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé."
+  },
+  {
+   "id": "ensam-2022-physique-q01",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement : ne couvre pas la physique."
+  },
+  {
+   "id": "ensam-2022-physique-q02",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement : ne couvre pas la physique."
+  },
+  {
+   "id": "ensam-2022-physique-q03",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement : ne couvre pas la physique."
+  },
+  {
+   "id": "ensam-2022-physique-q04",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement : ne couvre pas la physique."
+  },
+  {
+   "id": "ensam-2022-physique-q05",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement : ne couvre pas la physique."
+  },
+  {
+   "id": "ensam-2022-physique-q06",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement : ne couvre pas la physique."
+  },
+  {
+   "id": "ensam-2022-physique-q07",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement : ne couvre pas la physique."
+  },
+  {
+   "id": "ensam-2022-physique-q08",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement : ne couvre pas la physique."
+  },
+  {
+   "id": "ensam-2022-physique-q09",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement : ne couvre pas la physique."
+  },
+  {
+   "id": "ensam-2022-physique-q10",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement : ne couvre pas la physique."
+  },
+  {
+   "id": "ensam-2022-physique-q11",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement : ne couvre pas la physique."
+  },
+  {
+   "id": "ensam-2022-physique-q12",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement : ne couvre pas la physique."
+  },
+  {
+   "id": "ensam-2022-physique-q13",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement : ne couvre pas la physique."
+  },
+  {
+   "id": "ensam-2022-physique-q14",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement : ne couvre pas la physique."
+  },
+  {
+   "id": "ensam-2022-physique-q15",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement : ne couvre pas la physique."
+  },
+  {
+   "id": "ensam-2022-physique-q16",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement : ne couvre pas la physique."
+  },
+  {
+   "id": "ensam-2022-physique-q17",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement : ne couvre pas la physique."
+  },
+  {
+   "id": "ensam-2022-physique-q18",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement : ne couvre pas la physique."
+  },
+  {
+   "id": "ensam-2022-physique-q19",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement : ne couvre pas la physique."
+  },
+  {
+   "id": "ensam-2022-physique-q20",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement : ne couvre pas la physique."
+  },
+  {
+   "id": "ensam-2022-physique-q21",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement : ne couvre pas la physique."
+  },
+  {
+   "id": "ensam-2022-physique-q22",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement : ne couvre pas la physique."
+  },
+  {
+   "id": "ensam-2022-physique-q23",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement : ne couvre pas la physique."
+  },
+  {
+   "id": "ensam-2022-physique-q24",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement : ne couvre pas la physique."
+  },
+  {
+   "id": "ensam-2022-physique-q25",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement : ne couvre pas la physique."
+  },
+  {
+   "id": "ensam-2022-physique-q26",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement : ne couvre pas la physique."
+  },
+  {
+   "id": "ensam-2022-physique-q27",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement : ne couvre pas la physique."
+  },
+  {
+   "id": "ensam-2022-physique-q28",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement : ne couvre pas la physique."
+  },
+  {
+   "id": "ensam-2022-physique-q29",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement : ne couvre pas la physique."
+  },
+  {
+   "id": "ensam-2022-physique-q30",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement : ne couvre pas la physique."
+  },
+  {
+   "id": "ensam-2022-physique-q31",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement : ne couvre pas la physique."
+  },
+  {
+   "id": "ensam-2022-physique-q32",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement : ne couvre pas la physique."
+  },
+  {
+   "id": "ensam-2022-physique-q33",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement : ne couvre pas la physique."
+  },
+  {
+   "id": "ensam-2022-physique-q34",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement : ne couvre pas la physique."
+  },
+  {
+   "id": "ensam-2022-physique-q35",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement : ne couvre pas la physique."
+  },
+  {
+   "id": "ensam-2022-physique-q36",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement : ne couvre pas la physique."
+  },
+  {
+   "id": "ensam-2022-physique-q37",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement : ne couvre pas la physique."
+  },
+  {
+   "id": "ensam-2022-physique-q38",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement : ne couvre pas la physique."
+  },
+  {
+   "id": "ensam-2022-physique-q39",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement : ne couvre pas la physique."
+  },
+  {
+   "id": "ensam-2022-physique-q40",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement : ne couvre pas la physique."
+  },
+  {
+   "id": "ensam-2022-physique-q41",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement : ne couvre pas la physique."
+  },
+  {
+   "id": "ensam-2022-physique-q42",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement : ne couvre pas la physique."
+  },
+  {
+   "id": "ensam-2022-physique-q43",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement : ne couvre pas la physique."
+  },
+  {
+   "id": "ensam-2022-physique-q44",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement : ne couvre pas la physique."
+  },
+  {
+   "id": "ensam-2022-physique-q45",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement : ne couvre pas la physique."
+  },
+  {
+   "id": "ensam-2022-physique-q46",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement : ne couvre pas la physique."
+  },
+  {
+   "id": "ensam-2022-physique-q47",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement : ne couvre pas la physique."
+  },
+  {
+   "id": "ensam-2022-physique-q48",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Corrigé de mathématiques uniquement : ne couvre pas la physique."
+  }
+ ]
+}

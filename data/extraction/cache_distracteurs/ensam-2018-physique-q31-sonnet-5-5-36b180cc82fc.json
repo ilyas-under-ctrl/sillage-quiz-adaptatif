@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Facteur 1/2 oublié : C·U² au lieu de ½CU²",
+   "categorie": "formule",
+   "retour": "Tu as calculé $C_2U^2$ : l'énergie d'un condensateur s'écrit $\\varepsilon=\\frac{1}{2}C U^2$. Reprends la formule avec son facteur $\\frac{1}{2}$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Mauvais facteur : ¼ au lieu de ½ devant C·U²",
+   "categorie": "formule",
+   "retour": "Avec $\\frac{1}{4}C_2U^2$ tu obtiens cette valeur, mais le coefficient de l'énergie d'un condensateur est $\\frac{1}{2}$. Revois la formule ; elle vient de $\\int u\\,dq$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Tension non élevée au carré : ½·C·U",
+   "categorie": "formule",
+   "retour": "Tu as calculé $\\frac{1}{2}C_2U$ : la tension intervient au carré dans l'énergie. Refais le calcul avec $U^2=400\\ \\mathrm{V^2}$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 432
+}

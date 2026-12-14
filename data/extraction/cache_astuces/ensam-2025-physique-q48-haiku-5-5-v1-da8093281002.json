@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Circuit RL série alimenté par échelon de tension, équation différentielle de la tension aux bornes de la bobine",
+ "astuces": [
+  {
+   "nom": "Loi d'additivité des tensions",
+   "description": "Écrire la loi des mailles en exprimant la somme des tensions du circuit série en fonction de la tension aux bornes de la bobine et de l'intensité.",
+   "role": "routine",
+   "etape": "Étape 2 : écriture de E = U_L + R_3 i"
+  },
+  {
+   "nom": "Modèle de la bobine réelle",
+   "description": "Représenter une bobine réelle comme une résistance interne en série avec une inductance pure, et écrire sa tension comme r i + L di/dt.",
+   "role": "routine",
+   "etape": "Étape 3 : expression de U_L en fonction de i"
+  },
+  {
+   "nom": "Élimination de l'intensité",
+   "description": "Exprimer l'intensité en fonction de la tension aux bornes de la bobine puis la substituer dans l'autre relation pour obtenir une équation ne contenant plus que U_L.",
+   "role": "cle",
+   "etape": "Étape 4 : substitution de i et mise sous forme différentielle"
+  },
+  {
+   "nom": "Identification par analyse dimensionnelle",
+   "description": "Identifier les coefficients d'une équation différentielle linéaire en comparant leurs dimensions avec celles des grandeurs qu'ils multiplient.",
+   "role": "cle",
+   "etape": "Étape 5 : identification de g et h et vérification du piège"
+  }
+ ],
+ "prerequis": [
+  "Loi des mailles",
+  "Bobine réelle (résistance interne et inductance)",
+  "Équation différentielle du premier ordre",
+  "Analyse dimensionnelle",
+  "Régime transitoire d'un circuit RL"
+ ],
+ "piege": "Inverser les coefficients g et h (proposition C, (r, L)) ; l'analyse dimensionnelle permet de vérifier que g doit être une inductance.",
+ "_jetons_sortie": 659
+}

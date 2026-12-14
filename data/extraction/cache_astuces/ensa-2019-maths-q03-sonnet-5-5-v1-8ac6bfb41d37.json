@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Limite d'une suite définie par une somme, somme de Riemann",
+ "astuces": [
+  {
+   "nom": "Factorisation par n",
+   "description": "Factoriser n au dénominateur pour mettre chaque terme de la somme sous la forme (1/n) f(k/n).",
+   "role": "cle",
+   "etape": "Écrire u_n = (1/n) Σ f(k/n) avec f(x) = 1/(1+2x)"
+  },
+  {
+   "nom": "Somme de Riemann",
+   "description": "Reconnaître une somme de Riemann associée à une fonction continue sur [0,1] et passer à la limite vers l'intégrale correspondante.",
+   "role": "cle",
+   "etape": "Conclure que u_n tend vers l'intégrale de f sur [0,1]"
+  },
+  {
+   "nom": "Primitive de type 1/(ax+b)",
+   "description": "Intégrer une fraction du type 1/(ax+b) à l'aide du logarithme, sans oublier le facteur 1/a.",
+   "role": "routine",
+   "etape": "Calculer l'intégrale de 1/(1+2x) entre 0 et 1"
+  },
+  {
+   "nom": "Propriété du logarithme",
+   "description": "Transformer un multiple de ln en ln d'une racine pour retrouver la forme d'une proposition.",
+   "role": "routine",
+   "etape": "Écrire (1/2) ln 3 = ln √3"
+  }
+ ],
+ "prerequis": [
+  "Sommes de Riemann",
+  "Intégrale d'une fonction continue",
+  "Primitives usuelles",
+  "Fonction logarithme"
+ ],
+ "piege": "Oublier le facteur 1/2 dans la primitive (réponse ln 3), ou conclure que la limite est 0 parce que chaque terme tend vers 0.",
+ "_jetons_sortie": 587
+}

@@ -1,0 +1,29 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Charge confondue avec la décharge : i(0) pris égal à i(∞)",
+   "categorie": "notion",
+   "retour": "Cette forme décroît de $i(\\infty)$ vers $0$ : c'est la rupture du courant. Ici on ferme le circuit à partir d'un état de repos. Applique la continuité du courant dans la bobine pour trouver $i(0^+)$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Régime de décharge avec i(0) non nul, courant à la rupture",
+   "categorie": "notion",
+   "retour": "Tu décris l'extinction du courant, avec un courant initial non nul qui décroît vers $0$. Or la bobine n'est parcourue par aucun courant avant $t=0$ et $i$ est continu. Résous $\\frac{di}{dt}+\\frac{i}{\\tau'}=\\frac{E_{th}}{L}$ avec $i(0)=0$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Valeur finale remplacée par i(0) dans la forme de charge",
+   "categorie": "raisonnement",
+   "retour": "Tu as gardé la bonne forme en $1-e^{-t/\\tau'}$, mais le facteur devant doit être la valeur atteinte en régime permanent, pas la valeur initiale. Avec $i(0)=0$, ton expression donnerait un courant toujours nul. Cherche $i(\\infty)$ en posant $\\frac{di}{dt}=0$.",
+   "plausible": true
+  },
+  "4": {
+   "erreur": "Doute sur la forme, alors qu'un RL établit son courant exponentiellement",
+   "categorie": "raisonnement",
+   "retour": "Écris la loi des mailles avec $E_{th}$, $R_{th}+R_L$ et $L\\frac{di}{dt}$, puis résous l'équation différentielle avec $i(0)=0$. Compare ensuite le résultat aux propositions.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 687
+}

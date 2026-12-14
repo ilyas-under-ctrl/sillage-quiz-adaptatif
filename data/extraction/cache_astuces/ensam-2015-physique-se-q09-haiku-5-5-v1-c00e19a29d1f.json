@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Résistance équivalente d'un réseau symétrique (cube), entre deux sommets opposés",
+ "astuces": [
+  {
+   "nom": "Symétrie et points équipotentiels",
+   "description": "Repérer les nœuds ayant le même rôle par symétrie du circuit, les considérer au même potentiel et les relier sans changer la résistance équivalente.",
+   "role": "cle",
+   "etape": "Étape 1 : regroupement de B, D, E puis de C, F, H"
+  },
+  {
+   "nom": "Résistances en parallèle",
+   "description": "N résistances identiques reliant deux mêmes nœuds se combinent en R/N.",
+   "role": "routine",
+   "etape": "Étapes 2, 3 et 4 : calcul de R1, R2 et R3"
+  },
+  {
+   "nom": "Association en série",
+   "description": "Des dipôles successifs traversés par le même chemin s'additionnent.",
+   "role": "routine",
+   "etape": "Étape 5 : somme des trois groupes"
+  },
+  {
+   "nom": "Vérification par comptage des arêtes",
+   "description": "Vérifier que toutes les arêtes du réseau ont été utilisées exactement une fois dans le découpage.",
+   "role": "routine",
+   "etape": "Vérification finale"
+  }
+ ],
+ "prerequis": [
+  "Association de résistances en série",
+  "Association de résistances en parallèle",
+  "Symétrie d'un circuit",
+  "Points équipotentiels"
+ ],
+ "piege": "Additionner les six arêtes ou prendre une seule arête au lieu de traiter les groupes en parallèle et en série, ce qui donne 18 Ω ou 6 Ω.",
+ "_jetons_sortie": 539
+}

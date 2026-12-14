@@ -1,0 +1,32 @@
+{
+ "type_exercice": "Quantité d'électricité en électrolyse à intensité constante",
+ "astuces": [
+  {
+   "nom": "Conversion d'unités vers le SI",
+   "description": "Convertir l'intensité en ampères et la durée en secondes avant tout calcul de charge électrique.",
+   "role": "cle",
+   "etape": "Conversion de 500 mA en 0,500 A et de un quart d'heure en 900 s"
+  },
+  {
+   "nom": "Charge électrique à intensité constante",
+   "description": "Pour un courant d'intensité constante, la quantité d'électricité est le produit de l'intensité par la durée : Q = I·Δt.",
+   "role": "routine",
+   "etape": "Calcul Q = 0,500 × 900 = 450 C"
+  },
+  {
+   "nom": "Vérification par la loi de Faraday",
+   "description": "Calculer la quantité d'électrons échangés Q/F et la comparer à la quantité de réactif disponible pour s'assurer que l'électrolyse peut durer toute la période.",
+   "role": "routine",
+   "etape": "Vérification que n(e⁻) ≈ 4,66×10⁻³ mol est inférieure à n(Fe³⁺) = 5,00×10⁻³ mol"
+  }
+ ],
+ "prerequis": [
+  "Intensité du courant électrique",
+  "Quantité d'électricité",
+  "Constante de Faraday",
+  "Conversion d'unités",
+  "Électrolyse"
+ ],
+ "piege": "Oublier de convertir la durée en secondes ou l'intensité en ampères, ce qui donne des résultats faux comme 125 ou 0,125.",
+ "_jetons_sortie": 528
+}

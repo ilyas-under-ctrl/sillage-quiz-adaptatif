@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nf = Rational(48,100)\ng = 1 - f\np_f = 1 - Rational(60,100)\np_g = Rational(20,100)\nreponse = f*p_f + g*p_g",
+ "remarque": "Formule des probabilités totales : 0,48*0,4 + 0,52*0,2 = 0,296 = 37/125."
+}

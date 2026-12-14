@@ -1,0 +1,32 @@
+{
+ "type_exercice": "Association de ressorts en série et en parallèle, raideur équivalente",
+ "astuces": [
+  {
+   "nom": "Association de ressorts en série",
+   "description": "Des ressorts placés bout à bout transmettent la même tension et leurs allongements s'additionnent, donc l'inverse de la raideur équivalente est la somme des inverses des raideurs.",
+   "role": "cle",
+   "etape": "Étape 1 : calcul de la raideur k12 de k1 et k2 en série"
+  },
+  {
+   "nom": "Association de ressorts en parallèle",
+   "description": "Des ressorts fixés au même point mobile subissent le même déplacement et leurs forces de rappel s'ajoutent, donc leurs raideurs s'additionnent.",
+   "role": "cle",
+   "etape": "Étape 3 : addition des forces de rappel de part et d'autre de M, soit k12 + k3"
+  },
+  {
+   "nom": "Force de rappel par écart à l'équilibre",
+   "description": "Pour un point mobile déplacé de x à partir de sa position d'équilibre, chaque ressort exerce une force proportionnelle à x et opposée au déplacement, dont on déduit la raideur totale.",
+   "role": "routine",
+   "etape": "Étape 2 : écriture des forces -k12·x et -k3·x exercées sur M"
+  }
+ ],
+ "prerequis": [
+  "Loi de Hooke",
+  "Ressorts en série",
+  "Ressorts en parallèle",
+  "Raideur équivalente",
+  "Force de rappel élastique"
+ ],
+ "piege": "Confondre les associations : les ressorts k1 et k2 sont en série entre eux, mais leur ensemble est en parallèle avec k3 vis-à-vis de M, et il ne faut pas tout additionner ou tout mettre en série.",
+ "_jetons_sortie": 591
+}

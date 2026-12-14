@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx=Symbol('x')\nf=x*log(exp(x)-1)\nf2=simplify(diff(f,x,2))\ng=2*exp(x)-2-x\n# g>0 sur ]0,oo[ donc f''>0 : f convexe, l'option 1 (concave) est fausse\n# g(-ln2)<0 et g(0)=0, g(-10)>0 : f'' change de signe sur ]-oo,0[, donc point d'inflexion\nv=g.subs(x,-log(2))\nassert v<0\noption=1\nreponse=option",
+ "remarque": "f''(x)=e^x(2e^x-2-x)/(e^x-1)^2>0 sur ]0,+∞[, donc f est convexe et non concave : l'affirmation 1 est la mauvaise."
+}

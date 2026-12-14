@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Circuit RL : identification des tensions aux bornes de la bobine et de la résistance à partir des courbes",
+ "astuces": [
+  {
+   "nom": "Continuité du courant dans une bobine",
+   "description": "L'intensité traversant une bobine ne peut pas varier brusquement, donc elle vaut zéro juste après la fermeture d'un circuit qui était ouvert.",
+   "role": "cle",
+   "etape": "Calcul de u_R1(0) et u_bob(0) à t=0+"
+  },
+  {
+   "nom": "Régime permanent d'une bobine",
+   "description": "En régime permanent continu, la dérivée du courant est nulle, donc la bobine se comporte comme une simple résistance interne.",
+   "role": "routine",
+   "etape": "Calcul de I0 et des tensions limites en régime permanent"
+  },
+  {
+   "nom": "Loi des mailles et additivité des tensions",
+   "description": "La somme des tensions aux bornes des dipôles en série est égale à la tension du générateur, ce qui permet de déduire une tension à partir de l'autre.",
+   "role": "routine",
+   "etape": "Vérification 2+8=10 V=E et déduction de u_bob"
+  },
+  {
+   "nom": "Lecture des courbes par valeurs initiales et finales",
+   "description": "Identifier chaque courbe en comparant son point de départ et son point d'arrivée aux valeurs théoriques attendues.",
+   "role": "routine",
+   "etape": "Association y1 à la bobine et y2 à R1"
+  }
+ ],
+ "prerequis": [
+  "Circuit RL en régime transitoire",
+  "Continuité de l'intensité dans une bobine",
+  "Loi des mailles",
+  "Régime permanent continu",
+  "Loi d'Ohm"
+ ],
+ "piege": "Ne pas associer y1 à la tension aux bornes de R1 à cause de l'ordre des propositions : la tension aux bornes de R1 est proportionnelle au courant et part de zéro, alors que y1 part de 10 V.",
+ "_jetons_sortie": 658
+}

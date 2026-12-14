@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Duplication appliquée une seule fois, facteur 1/2 gardé",
+   "categorie": "raisonnement",
+   "retour": "Tu t'es arrêté après une seule duplication : il reste un produit $\\sin\\cos$ avec l'angle $\\frac{2\\pi}{5}$. Applique la formule $\\sin 2x=2\\sin x\\cos x$ une seconde fois, puis utilise $\\sin(\\pi-x)=\\sin x$.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Valeur de remplissage, aucune erreur typique n'y mène",
+   "categorie": "autre",
+   "retour": "Cette valeur ne découle d'aucune étape naturelle du calcul. Refais-le pas à pas : deux duplications successives, puis $\\sin\\left(\\frac{4\\pi}{5}\\right)=\\sin\\left(\\frac{\\pi}{5}\\right)$, et simplifie.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Confusion de $\\frac{\\pi}{5}$ avec le dénominateur du résultat",
+   "categorie": "notion",
+   "retour": "Le $5$ de l'angle $\\frac{\\pi}{5}$ n'apparaît pas dans le résultat : les angles disparaissent à la simplification. Compte plutôt les facteurs $\\frac12$ introduits par chaque duplication.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 508
+}

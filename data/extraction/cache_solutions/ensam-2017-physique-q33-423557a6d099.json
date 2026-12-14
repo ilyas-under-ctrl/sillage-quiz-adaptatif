@@ -1,0 +1,8 @@
+{
+ "solution": "1. On oriente le courant $i$ dans la maille avec la convention récepteur pour le condensateur : $i = C_1\\dfrac{dU_{AB}}{dt}$, car $q_A = C_1U_{AB}$ et $i = \\dfrac{dq_A}{dt}$.\n2. Le résistor est parcouru par le même courant (circuit série fermé par $K$). Loi d'Ohm : $u_R = Ri = RC_1\\dfrac{dU_{AB}}{dt}$.\n3. Loi d'additivité des tensions dans la maille, sans générateur : $u_R + U_{AB} = 0$.\n4. D'où $$RC_1\\frac{dU_{AB}}{dt} + U_{AB} = 0$$ dont la solution $U_{AB} = U_0e^{-t/(RC_1)}$ décroît bien vers 0 (décharge).\n5. A est écartée : le signe « $-$ » donnerait une exponentielle croissante, physiquement absurde. B et D sont écartées : elles ne sont pas homogènes, car $RC_1$ est un temps qui doit multiplier la dérivée.\n\nRéponse : C",
+ "option": 2,
+ "reponse": "RC_1\\frac{dU_{AB}}{dt}+U_{AB}=0",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 1138
+}

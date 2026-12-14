@@ -1,0 +1,25 @@
+{
+ "options": {
+  "0": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  },
+  "2": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "si $F(x)\\sim \\dfrac{e^{x^2}}{2x}$, alors $\\ln F(x)=x^2-\\ln(2x)+o(1)$. Divise par $x^2$ et regarde le terme dominant"
+  },
+  "3": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  },
+  "4": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  }
+ },
+ "_jetons_sortie": 201
+}

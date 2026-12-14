@@ -1,0 +1,51 @@
+{
+ "type_exercice": "Étude de parité d'une fonction logarithmique avec racine carrée",
+ "astuces": [
+  {
+   "nom": "Domaine par positivité de la racine",
+   "description": "Vérifier qu'une expression sous racine carrée est toujours positive et qu'un argument de logarithme est strictement positif avant de conclure sur le domaine de définition.",
+   "role": "routine",
+   "etape": "Étape 1 : justifier que x + √(1+x²) > 0 pour tout réel x, donc D_f = ℝ"
+  },
+  {
+   "nom": "Expression conjuguée",
+   "description": "Multiplier une somme contenant une racine carrée par sa quantité conjuguée pour faire apparaître une différence de carrés et simplifier l'expression.",
+   "role": "cle",
+   "etape": "Étape 2 : multiplier (√(1+x²) − x) par (√(1+x²) + x) pour obtenir 1"
+  },
+  {
+   "nom": "Parité par transformation de f(−x)",
+   "description": "Calculer f(−x) et la comparer à f(x) pour déterminer si la fonction est paire (f(−x)=f(x)) ou impaire (f(−x)=−f(x)), après avoir vérifié que le domaine est symétrique par rapport à 0.",
+   "role": "routine",
+   "etape": "Étape 2 : écrire f(−x) = −f(x) et conclure que f est impaire"
+  },
+  {
+   "nom": "Propriété du logarithme d'un inverse",
+   "description": "Utiliser ln(1/a) = −ln(a) pour transformer le logarithme d'un quotient en opposé du logarithme.",
+   "role": "routine",
+   "etape": "Étape 2 : passer de ln(1/(x+√(1+x²))) à −f(x)"
+  },
+  {
+   "nom": "Dérivée d'un logarithme composé",
+   "description": "Dériver ln(u) en utilisant u'/u, puis simplifier la fraction obtenue, souvent en reconnaissant une dérivée connue.",
+   "role": "routine",
+   "etape": "Étape 3 : calcul de f'(x) = 1/√(1+x²)"
+  },
+  {
+   "nom": "Point d'inflexion par changement de signe de f''",
+   "description": "Un point d'inflexion correspond à un changement de signe de la dérivée seconde ; il faut donc étudier où f'' s'annule et change de signe, et non seulement où elle s'annule.",
+   "role": "cle",
+   "etape": "Étape 3 : f''(x) = −x/(1+x²)^{3/2} change de signe seulement en 0, donc le point d'inflexion est O(0,0)"
+  }
+ ],
+ "prerequis": [
+  "Domaine de définition d'une fonction logarithme",
+  "Propriétés algébriques du logarithme népérien",
+  "Fonctions paires et impaires",
+  "Dérivation des fonctions composées",
+  "Dérivée seconde et points d'inflexion",
+  "Identités remarquables et quantité conjuguée"
+ ],
+ "piege": "Confondre un point où f'' s'annule avec un point d'inflexion : il faut un changement de signe de f'', et ici le seul candidat est x = 0, pas x = 1/2.",
+ "_jetons_sortie": 1052
+}

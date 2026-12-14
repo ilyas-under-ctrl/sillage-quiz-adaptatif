@@ -1,0 +1,4 @@
+{
+ "programme": "x = Symbol('x')\nn = Symbol('n', positive=True)\nintegrande = simplify(x**n/(1+x**n) + 1/(1+x**n))\nreponse = integrate(integrande, (x, 0, 1))",
+ "remarque": "La somme des intégrandes vaut 1, donc I_n + J_n = 1 pour tout n."
+}

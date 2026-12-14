@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Décharge d'un condensateur RC, linéarisation par logarithme et détermination de la capacité",
+ "astuces": [
+  {
+   "nom": "Linéarisation par logarithme",
+   "description": "Prendre le logarithme d'une loi exponentielle pour la transformer en fonction affine dont la pente donne la constante de temps.",
+   "role": "cle",
+   "etape": "Passage de u_AB(t) à ln(U0/u_AB) = t/τ"
+  },
+  {
+   "nom": "Lecture de pente sur graphe",
+   "description": "Calculer la pente d'une droite à partir de deux points lus sur le graphique, en prenant le rapport des différences d'ordonnées et d'abscisses.",
+   "role": "routine",
+   "etape": "Calcul de k = (2-1)/(10-5) = 0,2 s⁻¹"
+  },
+  {
+   "nom": "Constante de temps et capacité",
+   "description": "Relier la constante de temps d'un circuit RC à la capacité par τ = RC, puis isoler la capacité.",
+   "role": "cle",
+   "etape": "Calcul de τ = 5 s puis C = τ/R"
+  },
+  {
+   "nom": "Conversion des unités préfixées",
+   "description": "Convertir les préfixes (kΩ, mF, µF) en unités de base avant d'effectuer le calcul numérique.",
+   "role": "routine",
+   "etape": "Conversion de R = 1 kΩ en 10³ Ω"
+  }
+ ],
+ "prerequis": [
+  "Circuit RC",
+  "Décharge d'un condensateur",
+  "Constante de temps",
+  "Fonction logarithme népérien",
+  "Lecture graphique et pente d'une droite",
+  "Préfixes des unités"
+ ],
+ "piege": "Oublier de convertir le kilo-ohm en 10³ Ω, ce qui conduit aux mauvaises puissances de 10 (options B, C, D).",
+ "_jetons_sortie": 621
+}

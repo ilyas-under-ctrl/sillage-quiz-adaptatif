@@ -1,0 +1,14 @@
+{
+ "options": {
+  "A": {
+   "retour": "Ton intégrale $\\int_1^2\\frac{dx}{x^2}$ est mal évaluée : tu as pris $1$. Reprends la primitive de $x^{-2}$ et soigne l'évaluation aux deux bornes, en particulier le signe du terme en $x=1$."
+  },
+  "C": {
+   "retour": "Ce résultat ne dépend pas de $A$, alors que l'énoncé demande de s'appuyer sur $A$. Cherche à écrire $\\frac{x^{-2}}{1+x^4}$ à l'aide de $\\frac{x^2}{1+x^4}$ en jouant sur le numérateur, puis utilise la linéarité."
+  },
+  "D": {
+   "retour": "Tu as inversé le sens de la différence entre $A$ et l'autre intégrale. Reprends ta décomposition en vérifiant quel terme est retranché, puis contrôle le signe : l'intégrande de départ est positif sur $[1,2]$, donc son intégrale aussi."
+  }
+ },
+ "_jetons_sortie": 357
+}

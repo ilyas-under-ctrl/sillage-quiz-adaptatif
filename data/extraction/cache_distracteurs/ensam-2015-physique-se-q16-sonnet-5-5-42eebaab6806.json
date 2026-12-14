@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Réflexe « chute libre donc parabole », sans projeter la vitesse initiale",
+   "categorie": "raisonnement",
+   "retour": "Une parabole demande une vitesse initiale non colinéaire à $\\vec g$. Détermine la direction de $\\vec v_0$ quand la corde est horizontale, puis compare-la à celle du poids.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Croit que la bille garde sa trajectoire circulaire après la rupture",
+   "categorie": "notion",
+   "retour": "Le mouvement circulaire est maintenu par la tension de la corde. Une fois celle-ci disparue, quelles forces agissent encore sur la bille ?",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Option de remplissage : le mouvement après rupture est parfaitement prévisible",
+   "categorie": "autre",
+   "retour": "Le mouvement est déterminé par la deuxième loi de Newton et les conditions initiales. Refais l'étude pas à pas : direction de $\\vec v_0$, puis forces après la rupture.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 388
+}

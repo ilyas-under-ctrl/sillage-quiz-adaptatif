@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Formule du condensateur plan.**\nPour un condensateur plan d'armatures de surface $S$, séparées par un diélectrique d'épaisseur $e$ et de permittivité $\\varepsilon = \\varepsilon_0\\varepsilon_r$, la capacité vaut :\n$$C = \\frac{\\varepsilon S}{e}$$\n\n**Étape 2 — Influence de l'épaisseur.**\nÀ $S$ et $\\varepsilon$ fixés, $C$ est inversement proportionnelle à $e$. Quand l'épaisseur $e$ diminue, la capacité $C$ augmente. Par exemple, diviser $e$ par 2 double $C$.\n\n**Étape 3 — Interprétation physique.**\nPour une même tension $U$, des armatures plus proches donnent un champ plus intense : $E = U/e$. Le condensateur stocke alors une charge plus grande : $Q = CU$.\n\n**Étape 4 — Conclusion.**\nL'affirmation est donc vraie : réponse **A**.\n\nLa proposition B serait le piège de confondre avec la résistance d'un conducteur, $R = \\rho L/S$, qui augmente avec la longueur.",
+ "option": 0,
+ "reponse": "\\text{Vrai : } C=\\dfrac{\\varepsilon S}{e}",
+ "valeur_numerique": null,
+ "confiance": 0.93,
+ "_jetons_sortie": 579
+}

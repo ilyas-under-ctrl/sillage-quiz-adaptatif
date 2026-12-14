@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Confusion minimum/maximum en lisant le tableau de variations",
+   "categorie": "signe",
+   "retour": "Relis le sens de variation autour de $x=\\pm1$ : un extremum où $f'$ passe de $-$ à $+$ est un minimum, pas un maximum. Pense aussi aux limites en $0$ et en $\\pm\\infty$, qui valent $+\\infty$.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Symétrie vue, mais minimums pris pour des maximums",
+   "categorie": "signe",
+   "retour": "Tu as bien vu que $f$ est paire et qu'il y a deux extremums, mais regarde le signe de $f'$ de part et d'autre : il passe de $-$ à $+$. Que vaut $f(x)$ quand $x\\to0$ ou $x\\to\\pm\\infty$ ? Cela exclut un maximum.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Parité oubliée : un seul extremum retenu en $x=1$",
+   "categorie": "raisonnement",
+   "retour": "Tu as trouvé le bon type d'extremum mais tu n'en comptes qu'un. $f$ est paire et $\\mathbb{R}^*$ est formé de deux intervalles : étudie aussi le signe de $f'$ sur les réels négatifs.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 483
+}

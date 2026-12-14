@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Équation différentielle d'un condensateur alimenté par source de courant constante (association RC série)",
+ "astuces": [
+  {
+   "nom": "Loi d'additivité des tensions",
+   "description": "Dans une association en série, la tension globale est la somme des tensions aux bornes de chaque dipôle.",
+   "role": "routine",
+   "etape": "Étape 1 : écrire u_C = u_R + u_C du montage série."
+  },
+  {
+   "nom": "Loi d'Ohm pour un conducteur ohmique",
+   "description": "La tension aux bornes d'une résistance est proportionnelle à l'intensité qui la traverse (u = R·i).",
+   "role": "routine",
+   "etape": "Étape 2 : exprimer u_RS = R_S·I."
+  },
+  {
+   "nom": "Relation courant-tension du condensateur",
+   "description": "Le courant traversant un condensateur est égal à C fois la dérivée de sa tension, soit i = C·du/dt.",
+   "role": "cle",
+   "etape": "Étape 3 : relier I à du_CS/dt par I = C_S·du_CS/dt."
+  },
+  {
+   "nom": "Dérivation d'une tension constante",
+   "description": "La dérivée par rapport au temps d'une grandeur constante est nulle, ce qui permet de supprimer les termes constants dans une équation.",
+   "role": "routine",
+   "etape": "Étape 4 : dériver la relation d'additivité, le terme R_S·I disparaît."
+  },
+  {
+   "nom": "Lecture de pente sur un graphe affine",
+   "description": "La pente d'une droite se calcule à partir de deux points lus sur le graphe, et sert à identifier un paramètre physique.",
+   "role": "routine",
+   "etape": "Étape 5 : calculer la pente entre (0 s ; 5/3 V) et (4 s ; 1,8 V) puis en déduire C_S."
+  }
+ ],
+ "prerequis": [
+  "Association de dipôles en série",
+  "Loi d'Ohm",
+  "Relation intensité-tension du condensateur",
+  "Équation différentielle du premier ordre",
+  "Lecture graphique d'une pente",
+  "Source de courant constante"
+ ],
+ "piege": "Oublier que le saut de tension à t=0 provient de R_S·I et non de la charge du condensateur, ou confondre la pente avec C_S au lieu de I/C_S.",
+ "_jetons_sortie": 773
+}

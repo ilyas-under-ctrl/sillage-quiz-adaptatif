@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Confond variation du courant et absence de terme inductif",
+   "categorie": "notion",
+   "retour": "Si le courant change de valeur, alors $\\frac{di}{dt}\\neq 0$ et le terme $L\\frac{di}{dt}$ apparaît dans $u$. Demande-toi quand ce terme s'annule pour que $u=ri$.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Associe changement de tension et loi d'Ohm",
+   "categorie": "notion",
+   "retour": "Que la tension change de valeur ne dit rien sur le terme $L\\frac{di}{dt}$ : c'est la variation du courant qui compte. Regarde si $i$ est constant ou non.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Prend le régime variable pour un régime où seule $r$ agit",
+   "categorie": "notion",
+   "retour": "En régime variable, $\\frac{di}{dt}\\neq 0$, donc $u = ri + L\\frac{di}{dt}$ contient un terme inductif. La bobine n'est alors pas équivalente à un simple conducteur ohmique.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 406
+}

@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Pont diviseur de tension et tension de Thévenin",
+ "astuces": [
+  {
+   "nom": "Ouverture des interrupteurs pour Thévenin",
+   "description": "Pour déterminer la tension de Thévenin, on ouvre les interrupteurs qui déconnectent la charge et on calcule la tension à vide entre les bornes de sortie.",
+   "role": "cle",
+   "etape": "Étape 1 : isoler le circuit à vide en ouvrant K2 et K3"
+  },
+  {
+   "nom": "Diviseur de tension en série",
+   "description": "Des résistances montées en série étant parcourues par le même courant, la tension aux bornes de l'une vaut la tension totale multipliée par son rapport à la résistance équivalente.",
+   "role": "cle",
+   "etape": "Étape 3 : appliquer la formule V1 = E·R1/(R1+R2)"
+  },
+  {
+   "nom": "Traduction des rapports entre résistances",
+   "description": "Exprimer chaque résistance en fonction d'une grandeur de référence à partir des relations données par l'énoncé avant tout calcul.",
+   "role": "routine",
+   "etape": "Étape 2 : déterminer R1, R2 et R numériquement"
+  },
+  {
+   "nom": "Application numérique du diviseur",
+   "description": "Remplacer les valeurs dans la formule du diviseur de tension et effectuer le calcul.",
+   "role": "routine",
+   "etape": "Étape 4 : calcul de V1 = 15 × 200/300"
+  }
+ ],
+ "prerequis": [
+  "Loi d'Ohm",
+  "Association de résistances en série",
+  "Diviseur de tension",
+  "Générateur de Thévenin",
+  "Circuits en régime continu"
+ ],
+ "piege": "Inverser R1 et R2 dans le diviseur de tension (donne 5 V) ou oublier qu'une partie de la tension est dissipée dans R2.",
+ "_jetons_sortie": 625
+}

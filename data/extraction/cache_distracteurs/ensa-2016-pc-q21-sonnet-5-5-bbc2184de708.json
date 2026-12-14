@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Valeur de remplissage, ou arrondi vers le bas",
+   "categorie": "approximation",
+   "retour": "Refais le calcul pas à pas : $\\tau = n\\,b$ puis $v = d/\\tau$, en gardant $d$ en mètres et $\\tau$ en secondes. Compare ton résultat à toutes les propositions et choisis la plus proche.",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "Valeur de remplissage, ou arrondi vers le bas",
+   "categorie": "approximation",
+   "retour": "Calcule $\\tau = n\\,b$ en ms puis $v = d/\\tau$ avec les bonnes unités. Garde les chiffres sans arrondir trop tôt, puis choisis la proposition la plus proche du résultat.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Valeur connue du son (340) choisie sans calculer",
+   "categorie": "raisonnement",
+   "retour": "Tu as retenu la valeur du cours au lieu de celle de la mesure. Calcule $v = d/(n\\,b)$ et prends la proposition la plus proche de ce résultat, même si une autre te semble plus familière.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 425
+}

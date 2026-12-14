@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Module pris en sin θ et angle 3θ perdu",
+   "categorie": "raisonnement",
+   "retour": "Ici $z=\\cos\\theta\\,e^{i\\theta}$, donc c'est $\\cos^3\\theta$ qui apparaît au dénominateur, pas $\\sin^3\\theta$. Et Moivre fait apparaître $\\cos 3\\theta$, pas $\\cos\\theta$ : refais la factorisation puis la puissance $-3$.",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "Partie imaginaire prise avec sin θ au dénominateur",
+   "categorie": "lecture_enonce",
+   "retour": "Tu écris un $\\sin 3\\theta$, qui est lié à la partie imaginaire, alors que l'on demande la partie réelle ; de plus le module est $\\cos\\theta$, donc le dénominateur est en $\\cos^3\\theta$. Refais $z^{-3}=\\frac{e^{-3i\\theta}}{\\cos^3\\theta}$ et lis bien la partie réelle.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Moivre non appliqué, sin θ gardé au numérateur",
+   "categorie": "formule",
+   "retour": "Tu gardes $\\sin\\theta$ au numérateur sans passer par $e^{-3i\\theta}$ : l'angle doit être multiplié par $-3$ avec la formule de Moivre. Le dénominateur $\\cos^3\\theta$ est bon, mais le numérateur doit venir de $\\cos(-3\\theta)$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 577
+}

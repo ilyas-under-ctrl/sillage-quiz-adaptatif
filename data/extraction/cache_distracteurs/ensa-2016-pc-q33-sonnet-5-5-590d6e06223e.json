@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "A₀ = λN₀ avec λ = t½/ln2 inversé : t½ au dénominateur",
+   "categorie": "formule",
+   "retour": "Tu as inversé la relation entre $\\lambda$ et $t_{1/2}$ : $\\lambda = \\dfrac{\\ln 2}{t_{1/2}}$, donc $N_0 = \\dfrac{A_0}{\\lambda}$ fait apparaître $t_{1/2}$ au numérateur. Vérifie aussi l'homogénéité de ton résultat.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Facteur ln 2 oublié dans λ = ln2/t½",
+   "categorie": "formule",
+   "retour": "Tu as utilisé $N_0 = A_0\\,t_{1/2}$ en oubliant le $\\ln 2$ : la constante radioactive vaut $\\lambda = \\dfrac{\\ln 2}{t_{1/2}}$, pas $\\dfrac{1}{t_{1/2}}$. Reprends $A_0 = \\lambda N_0$ avec la bonne expression de $\\lambda$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Mauvaise formule : t½ au dénominateur et ln2 multiplié (24·7)",
+   "categorie": "formule",
+   "retour": "Tu as multiplié par $\\ln 2$ au lieu de diviser et placé $t_{1/2}$ au dénominateur. Repars de $N_0 = \\dfrac{A_0}{\\lambda}$ avec $\\lambda = \\dfrac{\\ln 2}{t_{1/2}}$, et contrôle l'homogénéité du résultat.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 610
+}

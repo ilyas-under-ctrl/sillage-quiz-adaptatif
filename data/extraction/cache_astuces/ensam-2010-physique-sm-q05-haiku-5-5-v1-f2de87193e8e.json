@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Mouvement circulaire uniforme d'un satellite (vitesse orbitale)",
+ "astuces": [
+  {
+   "nom": "Principe fondamental de la dynamique",
+   "description": "Appliquer la deuxième loi de Newton en identifiant le référentiel galiléen et les seules forces agissantes, puis en déduire l'accélération du mouvement.",
+   "role": "routine",
+   "etape": "Étapes 1 et 2 : système, référentiel géocentrique et égalité a = g"
+  },
+  {
+   "nom": "Projection dans la base de Frenet",
+   "description": "Décomposer l'accélération en composante tangentielle (dv/dt) et normale (v²/r) pour un mouvement sur une trajectoire circulaire.",
+   "role": "cle",
+   "etape": "Étape 3 : projection sur tangente et normale, conclusion sur le caractère uniforme"
+  },
+  {
+   "nom": "Égalisation accélération normale et champ",
+   "description": "Égaler l'accélération centripète v²/r à l'intensité du champ de pesanteur à la distance considérée pour en extraire la vitesse.",
+   "role": "cle",
+   "etape": "Étape 4 : résolution de v²/(R+z) = g pour obtenir v"
+  },
+  {
+   "nom": "Vérification par loi de gravitation",
+   "description": "Vérifier l'homogénéité et la cohérence du résultat en le réécrivant avec la constante de gravitation et la masse du corps attracteur.",
+   "role": "routine",
+   "etape": "Étape 5 : passage à v = sqrt(GM/(R+z))"
+  }
+ ],
+ "prerequis": [
+  "Loi d'attraction universelle",
+  "Champ de pesanteur à altitude z",
+  "Deuxième loi de Newton",
+  "Repère de Frenet",
+  "Mouvement circulaire uniforme",
+  "Accélération centripète"
+ ],
+ "piege": "Le rayon de la trajectoire est R+z (distance au centre de la Terre), et non l'altitude z.",
+ "_jetons_sortie": 660
+}

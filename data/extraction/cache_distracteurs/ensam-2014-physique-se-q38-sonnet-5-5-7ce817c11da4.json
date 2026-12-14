@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Confond valeur affichée et amplitude lue sur l'oscilloscope",
+   "categorie": "notion",
+   "retour": "Tu confonds la valeur maximale $U_m$, que l'on lit sur l'oscilloscope, avec la grandeur affichée par le voltmètre en mode AC. Rappelle-toi le lien $U_m = U\\sqrt{2}$ : ces deux grandeurs sont différentes.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Option de remplissage : minimum jamais affiché par un voltmètre",
+   "categorie": "notion",
+   "retour": "Aucun appareil de mesure courant ne donne la valeur minimale d'une tension sinusoïdale, qui vaut $-U_m$. Demande-toi quelle grandeur a un sens physique stable et utile en énergie, puis refais le raisonnement pas à pas.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Confond valeur instantanée et valeur mesurée par le voltmètre",
+   "categorie": "notion",
+   "retour": "La valeur instantanée $u(t)$ change à chaque instant, un voltmètre ne peut pas afficher une valeur stable pour elle. Elle se visualise à l'oscilloscope ; le voltmètre donne une grandeur moyennée liée à la puissance dissipée.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 478
+}

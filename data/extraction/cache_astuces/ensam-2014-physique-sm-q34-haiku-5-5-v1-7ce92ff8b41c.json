@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Chute libre depuis le repos, vitesse au choc par théorème de l'énergie cinétique",
+ "astuces": [
+  {
+   "nom": "Conservation de l'énergie mécanique",
+   "description": "En l'absence de frottements, l'énergie mécanique d'un solide en chute libre se conserve ; la variation d'énergie cinétique égale le travail du poids.",
+   "role": "cle",
+   "etape": "Étape 1 : identifier que seul le poids travaille, donc que l'énergie mécanique se conserve."
+  },
+  {
+   "nom": "Théorème de l'énergie cinétique",
+   "description": "La variation d'énergie cinétique d'un solide entre deux instants est égale à la somme des travaux des forces qui s'exercent sur lui.",
+   "role": "cle",
+   "etape": "Étape 2 : écrire ½Mv² − 0 = Mgh pour relier la vitesse à la hauteur de chute."
+  },
+  {
+   "nom": "Travail du poids",
+   "description": "Le travail du poids d'un solide qui descend d'une hauteur h vaut mgh, positif, indépendamment de la trajectoire.",
+   "role": "routine",
+   "etape": "Étape 2 : calculer W(P) = Mgh."
+  },
+  {
+   "nom": "Simplification par la masse",
+   "description": "Lorsque la masse apparaît dans chaque terme d'une égalité énergétique, elle se simplifie et la vitesse est indépendante de la masse.",
+   "role": "routine",
+   "etape": "Étape 2 : simplifier M pour obtenir v = √(2gh)."
+  },
+  {
+   "nom": "Application numérique avec racine carrée",
+   "description": "Substituer les valeurs numériques dans une formule littérale puis extraire la racine carrée en arrondissant au bon nombre de chiffres significatifs.",
+   "role": "routine",
+   "etape": "Étape 3 : calculer √(2 × 9,81 × 2) ≈ 6,26 m/s."
+  }
+ ],
+ "prerequis": [
+  "Énergie cinétique",
+  "Travail du poids",
+  "Théorème de l'énergie cinétique",
+  "Conservation de l'énergie mécanique",
+  "Chute libre"
+ ],
+ "piege": "Oublier le facteur 2 dans v = √(2gh) (donne √(gh) ≈ 4,42 m/s) ou utiliser g = 10 m/s² au lieu de 9,81 m/s² imposé par l'énoncé.",
+ "_jetons_sortie": 811
+}

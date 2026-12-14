@@ -1,0 +1,20 @@
+{
+ "options": {
+  "0": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "$\\Delta t = d\\left(\\frac{1}{v_{eau}} - \\frac{1}{v_{fonte}}\\right)$"
+  },
+  "1": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Tu as divisé par 2 un résultat qui n'a pas besoin de l'être"
+  },
+  "3": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Tu as doublé la distance comme pour un aller-retour, alors que chaque onde ne parcourt que $d$ une seule fois."
+  }
+ },
+ "_jetons_sortie": 213
+}

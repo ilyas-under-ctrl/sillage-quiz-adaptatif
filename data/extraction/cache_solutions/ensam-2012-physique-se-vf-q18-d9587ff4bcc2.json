@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Relation courant-tension.** Pour un condensateur en convention récepteur, on a $q = C\\,u_C$, donc\n$$i = \\frac{dq}{dt} = C\\,\\frac{du_C}{dt}.$$\n\n**Étape 2 — Charge par un échelon de tension $E$ (dipôle RC).** La tension aux bornes du condensateur vaut\n$$u_C(t) = E\\left(1 - e^{-t/\\tau}\\right), \\quad \\tau = RC.$$\nOn en déduit le courant :\n$$i(t) = \\frac{E}{R}\\,e^{-t/\\tau}.$$\n\n**Étape 3 — Régime permanent.** Lorsque le condensateur est totalement chargé ($t \\gg 5\\tau$), on a $u_C = E$ constante. Donc $\\frac{du_C}{dt} = 0$, et par conséquent $i = 0$.\n\n**Étape 4 — Interprétation.** En régime permanent continu, un condensateur chargé se comporte comme un interrupteur ouvert. Remarque : aucun courant ne traverse réellement l'isolant entre les armatures. Le « courant dans la branche » est le courant de charge, et il s'annule à la fin de la charge.\n\n**Conclusion :** l'affirmation est vraie. Réponse **A**.",
+ "option": 0,
+ "reponse": "\\text{Vrai}",
+ "valeur_numerique": null,
+ "confiance": 0.88,
+ "_jetons_sortie": 604
+}

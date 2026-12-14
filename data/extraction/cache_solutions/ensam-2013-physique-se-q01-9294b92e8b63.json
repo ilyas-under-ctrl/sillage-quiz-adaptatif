@@ -1,0 +1,8 @@
+{
+ "solution": "**1) Position de P.** Le bras OP fait l'angle $\\theta$ avec l'axe $Ox$ :\n$$\\overrightarrow{OP}=R\\cos\\theta\\,\\vec i+R\\sin\\theta\\,\\vec j.$$\n\n**2) Expression de $\\sin\\beta$.** Le piston Q est sur l'axe $Ox$, donc son ordonnée est nulle. La distance de P à l'axe $Ox$ se calcule de deux façons :\n- depuis O, avec le bras : $R\\sin\\theta$ ;\n- depuis Q, avec la tige inclinée de $\\beta$ sur $Ox$ : $l\\sin\\beta$.\n\nOn a donc $R\\sin\\theta=l\\sin\\beta$. C'est aussi la loi des sinus dans le triangle OPQ : $\\dfrac{R}{\\sin\\beta}=\\dfrac{l}{\\sin\\theta}$. D'où :\n$$\\sin\\beta=\\varepsilon\\sin\\theta.$$\n\n**3) Projection sur $Ox$.** On écrit $\\overrightarrow{OQ}=\\overrightarrow{OP}+\\overrightarrow{PQ}$ et on projette sur $\\vec i$ :\n$$x=R\\cos\\theta+l\\cos\\beta.$$\n\n**4) Expression de $\\cos\\beta$.** On a $\\beta\\in[0,\\pi/2[$ car $R<l$ : la tige reste au-dessus de P. Donc $\\cos\\beta\\ge 0$ et :\n$$\\cos\\beta=\\sqrt{1-\\varepsilon^2\\sin^2\\theta}.$$\n\n**5) Position du piston.**\n$$x(t)=R\\cos\\theta(t)+\\sqrt{l^2-R^2\\sin^2\\theta(t)}.$$\n\n**Vérification aux positions extrêmes.**\n- Pour $\\theta=0$ : $x=R+l$, point mort haut.\n- Pour $\\theta=\\pi$ : $x=l-R$, point mort bas.\n\nOn retrouve bien la descente du piston sur $[0,\\pi]$.",
+ "option": null,
+ "reponse": "\\sin\\beta=\\varepsilon\\sin\\theta,\\quad x(t)=R\\cos\\theta(t)+\\sqrt{l^2-R^2\\sin^2\\theta(t)}",
+ "valeur_numerique": null,
+ "confiance": 0.93,
+ "_jetons_sortie": 1108
+}

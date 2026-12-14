@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = symbols('x', positive=True)\nf = 2*log(x)/(x*(1+log(x)**2))\nopts = [log(1+log(x)**2), log(x)**2, 2*log(1+log(x)**2), x*log(x)/(log(x)+1)]\noption = None\nfor i in range(4):\n    g = opts[i]\n    if simplify(diff(g, x) - f) == 0 and simplify(g.subs(x, 1)) == 0:\n        option = i\nreponse = opts[option]\n",
+ "remarque": "Avec u=ln x, la primitive est ln(1+u^2), nulle en x=1 : option 0."
+}

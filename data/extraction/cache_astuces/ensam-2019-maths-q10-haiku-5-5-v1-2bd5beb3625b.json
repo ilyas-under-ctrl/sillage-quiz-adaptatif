@@ -1,0 +1,46 @@
+{
+ "type_exercice": "Aire maximale d'un rectangle inscrit dans un triangle rectangle isocèle",
+ "astuces": [
+  {
+   "nom": "Repérage par les côtés de l'angle droit",
+   "description": "Placer le sommet de l'angle droit à l'origine et les autres sommets sur les axes pour exprimer les coordonnées des points en fonction d'une seule longueur.",
+   "role": "routine",
+   "etape": "Étape 1 : choix du repère orthonormé avec A à l'origine"
+  },
+  {
+   "nom": "Équation de la droite support d'un côté",
+   "description": "Déterminer l'équation cartésienne de la droite passant par deux sommets à partir de leurs coordonnées (par exemple sous la forme x/p + y/q = 1 pour une droite coupant les axes).",
+   "role": "routine",
+   "etape": "Étape 1 : équation de l'hypoténuse (BC)"
+  },
+  {
+   "nom": "Paramétrage par une variable unique",
+   "description": "Traduire la condition d'inscription (un sommet sur un côté) par une relation entre les coordonnées, afin de ramener l'aire à une fonction d'une seule variable.",
+   "role": "cle",
+   "etape": "Étape 2 : relation x + y = a qui permet d'écrire y en fonction de x"
+  },
+  {
+   "nom": "Maximisation d'une fonction du second degré",
+   "description": "Étudier le signe de la dérivée d'un trinôme pour trouver son extremum, ou utiliser le sommet de la parabole ; le maximum d'un produit de deux quantités de somme constante est atteint quand elles sont égales.",
+   "role": "cle",
+   "etape": "Étape 4 : annulation de S'(x) en x = a/2"
+  },
+  {
+   "nom": "Substitution numérique finale",
+   "description": "Remplacer la valeur numérique de la longueur donnée dans l'expression littérale obtenue et simplifier la racine carrée au carré.",
+   "role": "routine",
+   "etape": "Étape 5 : calcul de S_m avec a = 2√2"
+  }
+ ],
+ "prerequis": [
+  "Repère orthonormé",
+  "Équation d'une droite",
+  "Aire d'un rectangle",
+  "Fonction polynôme du second degré",
+  "Dérivation et étude de variations",
+  "Maximum d'un trinôme",
+  "Calcul avec racines carrées"
+ ],
+ "piege": "Oublier que le sommet J doit appartenir à l'hypoténuse et non librement au plan, ce qui conduit à une fonction à deux variables indépendantes au lieu d'une seule.",
+ "_jetons_sortie": 850
+}

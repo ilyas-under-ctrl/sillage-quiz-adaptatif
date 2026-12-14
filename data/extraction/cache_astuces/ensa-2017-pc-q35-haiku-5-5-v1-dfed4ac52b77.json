@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Deux ondes à célérités différentes, retard entre deux signaux",
+ "astuces": [
+  {
+   "nom": "Durée de parcours à célérité constante",
+   "description": "Pour un mouvement à vitesse constante, la durée de parcours d'une distance est le quotient de cette distance par la célérité.",
+   "role": "routine",
+   "etape": "Écriture de t_fonte et t_eau en fonction de d"
+  },
+  {
+   "nom": "Différence de temps de trajet",
+   "description": "Lorsque deux ondes parcourent la même distance à des célérités différentes, l'écart de leurs dates d'arrivée est la différence des deux durées de parcours, qui se factorise par la distance.",
+   "role": "cle",
+   "etape": "Expression de Δt en fonction de d et des deux célérités"
+  },
+  {
+   "nom": "Isolement d'une grandeur dans une formule",
+   "description": "Réarranger une relation littérale pour exprimer l'inconnue recherchée en fonction des grandeurs connues avant tout calcul numérique.",
+   "role": "routine",
+   "etape": "Expression littérale de d"
+  },
+  {
+   "nom": "Application numérique avec unités",
+   "description": "Remplacer les grandeurs par leurs valeurs en veillant à la cohérence des unités du système international et à la simplification des unités.",
+   "role": "routine",
+   "etape": "Calcul final de d"
+  }
+ ],
+ "prerequis": [
+  "Mouvement uniforme",
+  "Célérité d'une onde sonore",
+  "Relation distance-vitesse-temps",
+  "Propagation des ondes mécaniques dans différents milieux",
+  "Calcul littéral"
+ ],
+ "piege": "Oublier que les deux ondes ont le même trajet d et écrire Δt = d/v (en confondant avec un seul trajet), ce qui conduit à d = v_eau·Δt ≈ 1050 m, valeur absente des propositions.",
+ "_jetons_sortie": 627
+}

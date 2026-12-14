@@ -1,0 +1,21 @@
+{
+ "options": {
+  "0": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  },
+  "2": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Écris $\\frac{x-1}{x+3}=1-\\frac{4}{x+3}$ puis utilise $\\ln(1-u)\\sim -u$ avec $u=\\frac{4}{x+3}$ et refais le produit avec $x+2$.",
+   "note": "the equivalent given makes exponent -> -4 by one immediate product, so answer follows"
+  },
+  "3": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  }
+ },
+ "_jetons_sortie": 215
+}

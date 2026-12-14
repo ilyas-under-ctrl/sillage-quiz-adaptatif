@@ -1,0 +1,11 @@
+{
+ "options": {
+  "A": {
+   "retour": "Ta mantisse est juste, mais le préfixe est faux : tu as converti en millifarads un résultat qui n'en est pas un. Reprends la puissance de dix de ton résultat en farads et compare-la soigneusement à la définition de chaque préfixe (m, µ, n)."
+  },
+  "D": {
+   "retour": "Ta mantisse est correcte, mais ton ordre de grandeur est décalé d'une puissance de dix. Refais l'application numérique en convertissant d'abord la période en secondes, puis en suivant les puissances de dix à chaque étape (carré, division)."
+  }
+ },
+ "_jetons_sortie": 216
+}

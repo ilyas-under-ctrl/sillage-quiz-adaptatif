@@ -1,0 +1,17 @@
+{
+ "options": {
+  "B": {
+   "retour": "Ton $1$ vient sans doute d'un quotient du type $n/n$ : mais ici le numérateur ne ressemble pas à $n$. Demande-toi entre quelles valeurs fixes $\\sin^2 n-\\cos^3 n$ reste compris, puis regarde ce que devient l'encadrement une fois divisé par $n$.",
+   "reponse_fuite": ""
+  },
+  "C": {
+   "retour": "Le signe du numérateur n'est pas la bonne question : ce qui compte, c'est s'il peut devenir grand en valeur absolue. Cherche un encadrement de $\\sin^2 n-\\cos^3 n$ à l'aide de $\\sin^2 n$ et $\\cos^3 n$, puis divise-le par $n>0$.",
+   "reponse_fuite": ""
+  },
+  "D": {
+   "retour": "Ne conclus pas à la forme « quelque chose sur $n$ » sans regarder ce « quelque chose » : comment se comporte $\\sin^2 n-\\cos^3 n$ quand $n$ grandit ? Encadre-le par deux constantes, divise par $n$, puis applique le théorème des gendarmes.",
+   "reponse_fuite": ""
+  }
+ },
+ "_jetons_sortie": 429
+}

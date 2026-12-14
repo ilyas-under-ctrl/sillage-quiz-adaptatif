@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Divisibilité d'un polynôme par une puissance de (X-a), multiplicité d'une racine",
+ "astuces": [
+  {
+   "nom": "Test de racine par évaluation",
+   "description": "Évaluer le polynôme en un point candidat pour vérifier qu'il en est une racine.",
+   "role": "routine",
+   "etape": "Étape 1 : calcul de P(1) = 0"
+  },
+  {
+   "nom": "Caractérisation par les dérivées",
+   "description": "Un nombre a est racine d'ordre k d'un polynôme si et seulement si P(a) = P'(a) = ... = P^(k-1)(a) = 0 et P^(k)(a) ≠ 0.",
+   "role": "cle",
+   "etape": "Étapes 2 et 3 : calcul de P'(1) puis P''(1) pour fixer la multiplicité exacte"
+  },
+  {
+   "nom": "Factorisation par le facteur (X-a)^k",
+   "description": "Factoriser le polynôme par (X-a)^k en identifiant le quotient, dont on vérifie la valeur en a.",
+   "role": "routine",
+   "etape": "Étape 4 : écriture P = (X-1)^2 Q et vérification de Q(1)"
+  }
+ ],
+ "prerequis": [
+  "Racine d'un polynôme",
+  "Dérivées successives",
+  "Multiplicité d'une racine",
+  "Divisibilité des polynômes"
+ ],
+ "piege": "Vérifier seulement P(1)=0 ne suffit pas : il faut aller jusqu'à la dérivée seconde pour établir la multiplicité exacte 2 et ne pas confondre divisibilité par (X-1)^2 et par (X-1)^3.",
+ "_jetons_sortie": 561
+}

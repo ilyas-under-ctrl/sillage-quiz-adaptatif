@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx=Symbol('x')\nf=sqrt(x-1)/(Rational(1,1)*(x+2)**Rational(2,3)*(x+3)**Rational(3,2))\nd=diff(f,x)\nden=sqrt(x-1)*(x+2)**Rational(5,3)*(x+3)**Rational(5,2)\nopts=[(5*x**2-x-12)/den,(3*x**2+x-24)/den,(2*x**2+x-24)/(2*den),(5*x**2+x-24)/(3*den)]\noption=None\nfor i in range(4):\n    ok=True\n    for v in [2,3,5]:\n        if abs(N((d-opts[i]).subs(x,v)))>1e-9:\n            ok=False\n    if ok:\n        option=i\nreponse=simplify(d*den)\n",
+ "remarque": "Calcul à la main : f' = -(5x²+x-24)/(3·...) ; le signe négatif ne correspond à aucune option, option peut rester None."
+}

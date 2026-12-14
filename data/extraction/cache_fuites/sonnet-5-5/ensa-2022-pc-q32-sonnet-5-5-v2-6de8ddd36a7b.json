@@ -1,0 +1,20 @@
+{
+ "options": {
+  "1": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  },
+  "2": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Ton $E$ est correct, mais ta capacité est dix fois trop petite."
+  },
+  "3": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Ta valeur de $C$ est cohérente, mais l'ordonnée à l'origine a été mal lue"
+  }
+ },
+ "_jetons_sortie": 154
+}

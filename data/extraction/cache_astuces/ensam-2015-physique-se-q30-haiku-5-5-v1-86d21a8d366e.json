@@ -1,0 +1,40 @@
+{
+ "type_exercice": "Circuit RL-C, décharge d'un condensateur dans une bobine (oscillations libres non amorties, court-circuit de la résistance)",
+ "astuces": [
+  {
+   "nom": "Court-circuit par interrupteur fermé",
+   "description": "Un interrupteur fermé placé en parallèle d'un dipôle le court-circuite : la tension à ses bornes est nulle et le courant passe entièrement par l'interrupteur.",
+   "role": "cle",
+   "etape": "Étape 1 : analyse de la modification du circuit quand K5 est fermé"
+  },
+  {
+   "nom": "Équation différentielle d'un circuit LC",
+   "description": "Dans une maille contenant un condensateur et une bobine idéale, la loi des tensions combinée à i = C du/dt donne une équation d'oscillateur harmonique en la tension du condensateur.",
+   "role": "cle",
+   "etape": "Étape 3 : écriture de la loi d'additivité des tensions et obtention de l'équation différentielle"
+  },
+  {
+   "nom": "Identification de la pulsation propre",
+   "description": "Une équation du type y'' + ω0² y = 0 indique un oscillateur harmonique de pulsation propre ω0, dont on déduit la fréquence f = ω0/(2π).",
+   "role": "routine",
+   "etape": "Étape 4 : identification de ω0 puis calcul de f0"
+  },
+  {
+   "nom": "Comparaison au cas amorti",
+   "description": "La présence d'une résistance dans la maille rend les oscillations amorties et diminue légèrement la pseudo-fréquence par rapport à la fréquence propre sans résistance.",
+   "role": "routine",
+   "etape": "Étape 6 : comparaison avec le cas où K5 est ouvert"
+  }
+ ],
+ "prerequis": [
+  "Court-circuit",
+  "Loi d'additivité des tensions",
+  "Bobine idéale (u = L di/dt)",
+  "Condensateur (i = C du/dt)",
+  "Oscillateur harmonique",
+  "Pulsation propre et fréquence",
+  "Oscillations libres amorties"
+ ],
+ "piege": "Oublier que K5 court-circuite R3, et donc croire que les oscillations sont amorties alors qu'elles ne le sont pas dans ce cas.",
+ "_jetons_sortie": 750
+}

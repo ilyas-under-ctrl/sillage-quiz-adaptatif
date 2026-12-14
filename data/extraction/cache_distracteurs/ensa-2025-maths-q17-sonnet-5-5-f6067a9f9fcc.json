@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Signe de l'ordonnée de Ω mal recopié (−2 devenu +2), centre jamais vérifié dans (P)",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as lu $y_\\Omega=2$ au lieu de $-2$ pour le centre de la sphère. Le centre du cercle est le projeté orthogonal de $\\Omega$ sur $(P)$ : calcule d'abord la distance de $\\Omega$ au plan, puis vérifie que le point proposé appartient bien à $(P)$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Conclut à la tangence sans calculer la distance de Ω au plan",
+   "categorie": "raisonnement",
+   "retour": "Pour qu'un plan soit tangent, il faut $d(\\Omega,(P))=R$, et le point de tangence doit être dans $(P)$. Calcule cette distance avec la formule, puis teste si $(2;2;3)$ vérifie l'équation du plan.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Conclut à la tangence sans calculer la distance de Ω au plan",
+   "categorie": "raisonnement",
+   "retour": "Un point de la sphère ne suffit pas pour une tangence : il faut $d(\\Omega,(P))=R$. Calcule cette distance, puis vérifie si $(2;0;-3)$ est dans $(P)$ en remplaçant dans l'équation.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 518
+}

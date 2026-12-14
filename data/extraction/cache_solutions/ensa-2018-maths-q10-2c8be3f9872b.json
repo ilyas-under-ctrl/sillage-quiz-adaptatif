@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Intégration par parties.** On pose $u=\\ln(x^2+1)$ et $v'=x^2$. On a alors $u'=\\dfrac{2x}{x^2+1}$ et $v=\\dfrac{x^3}{3}$.\n$$I=\\left[\\frac{x^3}{3}\\ln(x^2+1)\\right]_0^{\\sqrt3}-\\frac23\\int_0^{\\sqrt3}\\frac{x^4}{x^2+1}\\,dx$$\n\n**Étape 2 – Terme entre crochets.** En $x=\\sqrt3$ : $\\dfrac{3\\sqrt3}{3}\\ln 4=2\\sqrt3\\ln2$. En $x=0$, le terme est nul.\n\n**Étape 3 – Division euclidienne.** On écrit $x^4=(x^2+1)(x^2-1)+1$, d'où :\n$$\\frac{x^4}{x^2+1}=x^2-1+\\frac{1}{x^2+1}$$\n\n**Étape 4 – Calcul de l'intégrale restante.**\n$$\\int_0^{\\sqrt3}\\frac{x^4}{x^2+1}\\,dx=\\left[\\frac{x^3}{3}-x+\\arctan x\\right]_0^{\\sqrt3}=\\sqrt3-\\sqrt3+\\frac{\\pi}{3}=\\frac{\\pi}{3}$$\n\n**Étape 5 – Conclusion.**\n$$I=2\\sqrt3\\ln2-\\frac23\\cdot\\frac{\\pi}{3}=2\\left(\\sqrt3\\ln2-\\frac{\\pi}{9}\\right)\\approx1{,}703$$\n\nLa réponse est la **C**.\n\nPiège classique : écrire $\\ln 4=\\ln 2$ au lieu de $2\\ln2$, ou oublier le facteur $2$ venant de la dérivée de $\\ln(x^2+1)$. Ces erreurs conduisent aux options A ou D.",
+ "option": 2,
+ "reponse": "2\\left(\\sqrt3\\ln2-\\frac{\\pi}{9}\\right)",
+ "valeur_numerique": 1.703,
+ "confiance": 0.97,
+ "_jetons_sortie": 1153
+}

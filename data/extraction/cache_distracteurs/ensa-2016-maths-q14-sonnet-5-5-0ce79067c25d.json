@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Dérivable en 0 confondu avec dérivée continue en 0",
+   "categorie": "raisonnement",
+   "retour": "Que $f'(0)$ existe ne suffit pas pour que $f'$ soit continue en 0 : il faut comparer $f'(0)$ à la limite de $f'(x)$ quand $x\\to0$. Étudie le terme $\\cos\\left(\\frac1x\\right)$ de $f'(x)$ pour $x\\neq0$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "A cru que $f'$ a une limite car $2x\\sin(1/x)\\to0$",
+   "categorie": "hypothese",
+   "retour": "Tu as vu que $2x\\sin\\left(\\frac1x\\right)\\to0$, mais tu as oublié le terme $-\\cos\\left(\\frac1x\\right)$ qui oscille. Teste deux suites tendant vers 0, comme $\\frac1{2n\\pi}$ et $\\frac1{(2n+1)\\pi}$, et compare les limites de $f'$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Dérivée de $\\sin(1/x)$ mal gérée, divergence supposée infinie",
+   "categorie": "notion",
+   "retour": "Divergence ne veut pas dire limite infinie. Ici $f'(x)=2x\\sin\\left(\\frac1x\\right)-\\cos\\left(\\frac1x\\right)$ reste bornée près de 0, elle oscille sans tendre vers l'infini.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 558
+}

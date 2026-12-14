@@ -1,0 +1,11 @@
+{
+ "options": {
+  "A": {
+   "retour": "Tu as trouvé que la suite est constante, donc $r=0$, mais tu as oublié que $q$ compte aussi dans la somme $q+r$. Détermine la valeur de $q$ à partir de la condition arithmétique, puis additionne les deux."
+  },
+  "E": {
+   "retour": "Ici, les deux hypothèses (géométrique et arithmétique) imposent des contraintes très fortes. Écris $v_1-v_0=v_2-v_1$ avec $v_n=v_0q^n$ et vois ce que tu peux en tirer pour $q$ et $r$."
+  }
+ },
+ "_jetons_sortie": 216
+}

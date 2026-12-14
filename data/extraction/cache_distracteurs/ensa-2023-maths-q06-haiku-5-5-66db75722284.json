@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "confondre la forme $\\infty\\times 0$ et conclure que le produit tend vers 0",
+   "categorie": "raisonnement",
+   "retour": "Tu as conclu que le produit tend vers $0$ parce que $\\sin(e^{-x})\\to 0$, en oubliant que $e^{x}\\to+\\infty$ : on a une forme indéterminée $\\infty\\times 0$. Réécris $e^{x}\\sin(e^{-x})$ avec $t=e^{-x}$ pour faire apparaître $\\dfrac{\\sin t}{t}$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "signe négatif issu d'une erreur sur $\\sin$ ou $\\cos$",
+   "categorie": "signe",
+   "retour": "Vérifie le signe : pour $t$ proche de $0$ avec $t>0$, $\\sin t$ est positif et du même signe que $t$. Le quotient $\\dfrac{\\sin t}{t}$ garde donc un signe positif, comme le suggère le nombre dérivé de $\\sin$ en $0$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "croire qu'une forme indéterminée implique l'absence de limite",
+   "categorie": "hypothese",
+   "retour": "Une forme indéterminée ne signifie pas que la limite n'existe pas : après le changement de variable $t=e^{-x}$, tu reconnais la limite usuelle $\\lim_{t\\to 0}\\dfrac{\\sin t}{t}$, qui existe. Refais l'étape de réécriture pour voir la limite apparaître.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 579
+}

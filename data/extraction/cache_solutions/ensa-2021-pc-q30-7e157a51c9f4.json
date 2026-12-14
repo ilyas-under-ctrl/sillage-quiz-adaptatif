@@ -1,0 +1,8 @@
+{
+ "solution": "1. En régime permanent ($t\\to\\infty$), l'intensité est constante, donc $\\dfrac{di}{dt}=0$. L'équation différentielle devient :\n$$\\frac{R+r}{L}I_p=\\frac{E}{L}\\Rightarrow E=(R+r)\\,I_p$$\n2. Lecture graphique : la courbe tend vers l'asymptote $I_p\\approx 54\\ \\mathrm{mA}=0{,}054\\ \\mathrm{A}$ (entre 54 et 55 mA).\n3. Application numérique :\n$$E=(200+40)\\times0{,}054=240\\times0{,}054\\approx 13{,}0\\ \\mathrm{V}$$\n4. Vérification : $\\tau=\\dfrac{L}{R+r}=\\dfrac{0{,}2}{240}\\approx0{,}83\\ \\mathrm{ms}$. À $t\\approx0{,}8\\ \\mathrm{ms}$, la courbe vaut environ $0{,}63\\,I_p\\approx34\\ \\mathrm{mA}$, ce qui est cohérent.\n5. A et B correspondraient à $I_p\\approx 50$ ou $52\\ \\mathrm{mA}$, et D à $I_p\\approx58\\ \\mathrm{mA}$, valeurs incompatibles avec l'asymptote. Piège classique : oublier $r$ et calculer $E=R\\,I_p$.\n\nRéponse : C",
+ "option": 2,
+ "reponse": "E\\approx 13{,}0\\ \\mathrm{V}",
+ "valeur_numerique": 13.0,
+ "confiance": 0.8,
+ "_jetons_sortie": 1498
+}

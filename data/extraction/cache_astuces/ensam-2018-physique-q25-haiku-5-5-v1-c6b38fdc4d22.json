@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Régime permanent d'un circuit RL avec condensateur (bobine assimilée à une résistance)",
+ "astuces": [
+  {
+   "nom": "Régime permanent en continu",
+   "description": "En régime continu établi, la dérivée d'un courant ou d'une tension est nulle, donc la bobine se comporte comme une résistance et le condensateur comme un interrupteur ouvert.",
+   "role": "cle",
+   "etape": "Passage à t→∞ : di_L/dt = 0 et i_C = 0"
+  },
+  {
+   "nom": "Loi des mailles",
+   "description": "Écrire que la somme des tensions le long d'une maille fermée est nulle, en remplaçant chaque dipôle par sa relation tension-courant.",
+   "role": "routine",
+   "etape": "E = r i_L(∞) + R i_L(∞)"
+  },
+  {
+   "nom": "Loi d'Ohm",
+   "description": "Calculer la tension aux bornes d'une résistance à partir du courant qui la traverse : u = R i.",
+   "role": "routine",
+   "etape": "u_R(∞) = R i_L(∞)"
+  },
+  {
+   "nom": "Conservation du courant dans une branche",
+   "description": "Lorsqu'un condensateur ne laisse plus passer de courant, tout le courant de la branche circule dans les dipôles en série restants.",
+   "role": "routine",
+   "etape": "i_R(∞) = i_L(∞) car i_C = 0"
+  }
+ ],
+ "prerequis": [
+  "Circuit RL en régime permanent",
+  "Condensateur en régime continu",
+  "Bobine à résistance interne",
+  "Loi des mailles",
+  "Loi d'Ohm"
+ ],
+ "piege": "Oublier la résistance interne r de la bobine dans la loi des mailles, ce qui donnerait i_L(∞) = E/R = 2,4 A au lieu de 2 A.",
+ "_jetons_sortie": 615
+}

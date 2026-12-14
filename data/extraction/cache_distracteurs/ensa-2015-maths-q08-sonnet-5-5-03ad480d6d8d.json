@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Coefficient 1/2 au lieu de 1/3 et signe + à la borne",
+   "categorie": "formule",
+   "retour": "Avec $u=10-3e^x$, on a $u'=-3e^x$ : le facteur devant la primitive vient de ce $-3$, pas d'un $\\frac12$. Ensuite l'intégrale vaut $F(1)-F(0)$, donc le terme en $0$ se soustrait.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Dérivée de $10-3e^x$ mal calculée : $e^x$ au lieu de $3e^x$ dans la borne",
+   "categorie": "calcul",
+   "retour": "Au moment d'évaluer la primitive en $x=1$, le dénominateur est $10-3e^1$, avec le coefficient $3$ conservé devant l'exponentielle. Relis ton évaluation en $1$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Facteur 1/3 oublié et borne inférieure ignorée",
+   "categorie": "raisonnement",
+   "retour": "Tu t'es arrêté à $\\frac{1}{u(1)}$ : il manque le facteur $\\frac13$ issu de $u'=-3e^x$ et la soustraction de la valeur en $x=0$. Calcule $F(1)-F(0)$ complètement.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 482
+}

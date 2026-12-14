@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Aucune erreur typique : valeur proche de la bonne, simple remplissage",
+   "categorie": "autre",
+   "retour": "Cette valeur ne découle d'aucun calcul courant. Refais pas à pas : $n(\\mathrm{Cl_2})=V/V_m$, puis $c=n/V_{solution}$ avec les bons volumes.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Aucune erreur typique : valeur proche de la bonne, simple remplissage",
+   "categorie": "autre",
+   "retour": "Cette valeur ne s'obtient par aucune erreur classique. Refais le calcul : $c=48/22{,}4$, car la concentration ne dépend pas du volume du berlingot.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Aucune erreur typique : valeur proche de la bonne, simple remplissage",
+   "categorie": "autre",
+   "retour": "Cette valeur n'est atteinte par aucune erreur courante. Reprends le calcul : $n(\\mathrm{Cl_2})$ puis les quantités de $\\mathrm{ClO^-}$ et $\\mathrm{Cl^-}$ via les coefficients stœchiométriques, enfin divise par le volume de solution.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 450
+}

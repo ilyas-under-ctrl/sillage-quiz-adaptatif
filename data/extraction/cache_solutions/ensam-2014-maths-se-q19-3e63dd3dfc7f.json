@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Composition de la boîte.** Les 14 lettres de « SAHARA MAROCAIN » se répartissent ainsi : $S:1$, $A:5$, $H:1$, $R:2$, $M:1$, $O:1$, $C:1$, $I:1$, $N:1$. On vérifie : $1+5+1+2+1+1+1+1+1=14$.\n\n**Étape 2 – Univers.** L'ordre des lettres est quelconque. On peut donc assimiler le tirage successif sans remise à un tirage simultané de 5 jetons parmi 14, tous équiprobables :\n$$\\text{Card}(\\Omega)=\\binom{14}{5}=2002.$$\n\n**Étape 3 – Cas favorables.** Le mot « SMARA » demande 1 S, 1 M, 2 A et 1 R. On choisit :\n- le S : $\\binom11=1$ façon ;\n- le M : $\\binom11=1$ façon ;\n- 2 A parmi 5 : $\\binom52=10$ façons ;\n- 1 R parmi 2 : $\\binom21=2$ façons.\n\nD'où $\\text{Card}(E)=1\\times1\\times10\\times2=20$.\n\n**Étape 4 – Probabilité.**\n$$P(E)=\\frac{20}{2002}=\\frac{10}{1001}.$$\n\n**Étape 5 – Les autres options.**\n- A ($\\frac1{6006}$) oublie de tenir compte des différents jetons A et R possibles.\n- C suppose un tirage avec remise ($14^5$ au dénominateur), ce qui est faux ici.\n\nRéponse : **B**.",
+ "option": 1,
+ "reponse": "\\frac{10}{1001}",
+ "valeur_numerique": 0.00999,
+ "confiance": 0.95,
+ "_jetons_sortie": 904
+}

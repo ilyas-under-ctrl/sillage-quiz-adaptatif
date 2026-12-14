@@ -1,0 +1,25 @@
+{
+ "options": {
+  "1": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  },
+  "2": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "$b_n$ est coincé entre $\\frac{n^2}{4}$ et $\\frac{(n+1)^2}{4}$"
+  },
+  "3": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  },
+  "4": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "les discriminants $(n+1)^2-4b_n$ et $n^2-4b_n$ donnent deux bornes pour $b_n$"
+  }
+ },
+ "_jetons_sortie": 211
+}

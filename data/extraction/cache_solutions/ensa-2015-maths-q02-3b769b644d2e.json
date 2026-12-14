@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Écrire le minimum comme un comptage.** Pour $i,j\\ge 1$, $\\mathrm{Min}(i,j)$ est le nombre d'entiers $k\\ge1$ tels que $k\\le i$ et $k\\le j$. On a donc\n$$\\mathrm{Min}(i,j)=\\sum_{k=1}^{n}\\mathbf{1}_{\\{k\\le i\\}}\\,\\mathbf{1}_{\\{k\\le j\\}}.$$\n\n**Étape 2 — Intervertir les sommes.** Les sommes sont finies, on peut donc les permuter :\n$$S=\\sum_{k=1}^{n}\\Big(\\sum_{i=1}^{n}\\mathbf{1}_{\\{k\\le i\\}}\\Big)\\Big(\\sum_{j=1}^{n}\\mathbf{1}_{\\{k\\le j\\}}\\Big).$$\n\n**Étape 3 — Calculer chaque facteur.** Pour $k$ fixé, il y a $n-k+1$ indices $i$ tels que $k\\le i\\le n$. Donc\n$$S=\\sum_{k=1}^{n}(n-k+1)^2.$$\n\n**Étape 4 — Changer d'indice.** On pose $m=n-k+1$, qui parcourt $1,\\dots,n$ :\n$$S=\\sum_{m=1}^{n}m^2=\\frac{n(n+1)(2n+1)}{6}.$$\n\n**Étape 5 — Vérification pour $n=2$.** Les quatre minimums sont $1,1,1,2$, de somme $5$. La formule donne $\\frac{2\\cdot3\\cdot5}{6}=5$, ce qui concorde.\n\n**Écarter les autres options.** Pour $n=2$, B donne $2$, C donne $\\frac{8}{3}$ (non entier) et D donne $2$. Aucune ne vaut $5$.\n\n**Réponse : A**",
+ "option": 0,
+ "reponse": "\\frac{n(n+1)(2n+1)}{6}",
+ "valeur_numerique": null,
+ "confiance": 0.98,
+ "_jetons_sortie": 976
+}

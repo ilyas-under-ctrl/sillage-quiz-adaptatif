@@ -1,0 +1,29 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Conclut à la non-dérivabilité sans calculer la limite du taux d'accroissement",
+   "categorie": "raisonnement",
+   "retour": "Vérifier la continuité en $0$ ne suffit pas pour conclure. Calcule la limite de $\\frac{f(x)-f(0)}{x}$ avec un développement limité à l'ordre 1 : elle existe et est finie.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Confond le coefficient en $x^2$ du DL avec la limite de $f''$",
+   "categorie": "calcul",
+   "retour": "Regarde le développement limité de $f$ : le terme en $x^2$ est nul. Or $f''(0)$ vaut $2$ fois ce coefficient, donc revois ce que cela implique pour $\\lim f''$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Confond asymptote horizontale et branche parabolique en $-\\infty$",
+   "categorie": "notion",
+   "retour": "Calcule $\\lim_{x\\to-\\infty} f(x)$ : si elle est finie, la courbe a une asymptote horizontale. Une branche parabolique suppose que $f(x)$ tend vers l'infini.",
+   "plausible": true
+  },
+  "4": {
+   "erreur": "Aucune erreur typique : option de remplissage, une proposition est vraie",
+   "categorie": "autre",
+   "retour": "Reprends les propositions une à une : développe $f$ en $0$ avec un DL, étudie la limite en $-\\infty$, puis vérifie chaque affirmation pas à pas.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 558
+}

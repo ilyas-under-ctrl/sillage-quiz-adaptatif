@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — À gauche de 1.** Pour $0 \\le x < 1$, on a $E(x) = 0$, donc $f(x) = x$. Ainsi $$\\lim_{x \\to 1^-} f(x) = 1.$$\n\n**Étape 2 — À droite de 1.** Pour $1 \\le x < 2$, on a $E(x) = 1$, donc $f(x) = x + 1$. Ainsi $$\\lim_{x \\to 1^+} f(x) = 2.$$ On a aussi $f(1) = 1 + 1 = 2$.\n\n**Étape 3 — Conclusion.** Les limites à gauche et à droite sont différentes ($1 \\neq 2$). La fonction $f$ n'admet donc pas de limite en $1$. Elle est continue à droite en $1$, mais pas à gauche.",
+ "option": null,
+ "reponse": "\\lim_{x\\to1^-}f(x)=1,\\ \\lim_{x\\to1^+}f(x)=2 \\text{ : pas de limite en } 1",
+ "valeur_numerique": null,
+ "confiance": 0.9,
+ "_jetons_sortie": 480
+}

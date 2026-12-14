@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Mesure du courant dans un circuit RC série à l'oscilloscope à deux voies",
+ "astuces": [
+  {
+   "nom": "Repérer la masse commune",
+   "description": "Identifier le point relié à la masse de l'oscilloscope pour savoir que chaque voie mesure la tension entre sa borne et ce point.",
+   "role": "cle",
+   "etape": "Interpréter ce que mesure chaque voie à partir de la masse au point commun"
+  },
+  {
+   "nom": "Loi d'Ohm",
+   "description": "Relier la tension aux bornes d'un conducteur ohmique au courant qui le traverse par u = R i, pour déduire le courant d'une tension mesurée.",
+   "role": "cle",
+   "etape": "Exprimer I = u1/R à partir de la voie 1"
+  },
+  {
+   "nom": "Relation charge-courant du condensateur",
+   "description": "Utiliser q = C u et i = dq/dt pour montrer que la tension aux bornes d'un condensateur n'est pas proportionnelle au courant mais à la charge.",
+   "role": "routine",
+   "etape": "Écarter la voie 2 car u_C est proportionnelle à q et non à I"
+  },
+  {
+   "nom": "Élimination des propositions",
+   "description": "Confronter chaque proposition au résultat établi pour écarter celles qui sont incompatibles.",
+   "role": "routine",
+   "etape": "Éliminer A, C et D"
+  }
+ ],
+ "prerequis": [
+  "Loi d'Ohm",
+  "Relation q = C u et i = dq/dt",
+  "Fonctionnement d'un oscilloscope (masse, voies)",
+  "Dipôles R et C en série"
+ ],
+ "piege": "Croire que la voie 2 donne aussi le courant, alors que la tension aux bornes du condensateur est proportionnelle à la charge, pas au courant.",
+ "_jetons_sortie": 587
+}

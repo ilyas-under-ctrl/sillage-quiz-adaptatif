@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Masse de la pile oubliée : on écrit Mv = MV",
+   "categorie": "lecture_enonce",
+   "retour": "Après le choc, la pile est entraînée avec le marteau : c'est la masse totale du système qui se déplace. Écris la quantité de mouvement après le choc avec $(M+m)$ et non avec $M$ seule.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Confond choc mou et arrêt total ; quantité de mouvement non conservée",
+   "categorie": "notion",
+   "retour": "Pendant un choc très bref, les forces extérieures sont négligeables, donc la quantité de mouvement se conserve : l'énoncé te le demande. Avant le choc elle vaut $Mv \\neq 0$, elle ne peut pas devenir nulle.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Rapport des masses inversé : (M+m)/M au lieu de M/(M+m)",
+   "categorie": "calcul",
+   "retour": "En isolant $V$ dans $Mv=(M+m)V$, tu divises par $(M+m)$ : le rapport est inversé dans ton résultat. Vérifie aussi que l'ensemble, plus lourd que le marteau seul, ne peut pas aller plus vite que lui.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 458
+}

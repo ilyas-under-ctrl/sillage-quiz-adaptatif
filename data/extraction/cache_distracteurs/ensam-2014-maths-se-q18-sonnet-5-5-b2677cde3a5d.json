@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Asymptote horizontale confondue avec une asymptote oblique",
+   "categorie": "notion",
+   "retour": "Calcule la limite de $f(x)$ en $+\\infty$ : elle est finie. Une limite finie donne une asymptote horizontale ; pour une asymptote oblique, il faudrait $\\frac{f(x)}{x}$ tendant vers une limite non nulle.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Continuité à gauche de e supposée sans calculer la limite",
+   "categorie": "hypothese",
+   "retour": "Une demi-tangente suppose d'abord que $f$ soit continue de ce côté. Étudie la limite de l'exposant $\\frac{1+\\ln x}{1-\\ln x}$ quand $x\\to e^-$ : que vaut $f(x)$ alors ?",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Tangente verticale conclue par erreur à droite de e",
+   "categorie": "calcul",
+   "retour": "Calcule le taux d'accroissement $\\frac{f(x)-f(e)}{x-e}$ à droite de $e$ : l'exponentielle tend vers $0$ bien plus vite que $x-e$ (croissances comparées). Ta limite n'est pas infinie ; regarde sa valeur.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 471
+}

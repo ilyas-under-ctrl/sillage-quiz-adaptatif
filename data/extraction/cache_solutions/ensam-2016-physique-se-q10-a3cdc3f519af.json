@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : repérage.** On place l'origine en $O$, avec l'axe $Ox$ selon $\\overrightarrow{OC}$ (horizontal) et l'axe $Oy$ vertical ascendant. Le point $M$ a pour coordonnées $(r\\cos\\theta,\\ r\\sin\\theta)$. On utilise la base polaire $(\\vec e_r,\\vec e_\\theta)$ avec $\\vec e_\\theta=(-\\sin\\theta,\\ \\cos\\theta)$.\n\n**Étape 2 : accélération.** Le mouvement est circulaire de rayon $r$ constant. On a donc $\\vec v=r\\dot\\theta\\,\\vec e_\\theta$ et $\\vec a=-r\\dot\\theta^2\\,\\vec e_r+r\\ddot\\theta\\,\\vec e_\\theta$.\n\n**Étape 3 : forces.** Le skieur subit son poids $\\vec P=-mg\\,\\vec e_y$ et la réaction normale $\\vec R=R\\,\\vec e_r$. Il n'y a pas de frottement, donc pas de composante tangentielle de $\\vec R$.\n\n**Étape 4 : projection de la 2e loi de Newton sur $\\vec e_\\theta$.** Comme $\\vec R\\perp\\vec e_\\theta$, seul le poids intervient :\n$$m r\\ddot\\theta=\\vec P\\cdot\\vec e_\\theta=-mg\\cos\\theta$$\nd'où :\n$$\\ddot\\theta+\\frac{g}{r}\\cos\\theta=0$$\n\n**Étape 5 : intégrale première (contrôle par l'énergie).** L'énergie mécanique se conserve, car $\\vec R$ ne travaille pas.\n- Entre $A$ et $B$, la dénivellation est $l\\sin\\alpha$, donc $v_B^2=2gl\\sin\\alpha$.\n- Entre $B$ (altitude $r\\sin\\theta_0$) et $M$ (altitude $r\\sin\\theta$) :\n$$r^2\\dot\\theta^2=2gl\\sin\\alpha+2gr(\\sin\\theta_0-\\sin\\theta)$$\n\nEn dérivant cette relation par rapport au temps, on retrouve bien $\\ddot\\theta+\\frac{g}{r}\\cos\\theta=0$.",
+ "option": null,
+ "reponse": "\\ddot\\theta+\\frac{g}{r}\\cos\\theta=0 \\quad\\text{(soit } \\dot\\theta^2=\\frac{2g}{r^2}\\left[l\\sin\\alpha+r(\\sin\\theta_0-\\sin\\theta)\\right]\\text{)}",
+ "valeur_numerique": null,
+ "confiance": 0.8,
+ "_jetons_sortie": 1552
+}

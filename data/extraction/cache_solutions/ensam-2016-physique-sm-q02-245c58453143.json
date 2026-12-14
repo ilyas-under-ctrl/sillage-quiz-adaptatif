@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Longueur du ressort.** Le point $O$ est la projection de $A$ sur la tige, donc le triangle $AOM$ est rectangle en $O$. Par Pythagore :\n$$AM = \\sqrt{h^2+x^2}.$$\n\n**Étape 2 – Énergie potentielle élastique.** L'allongement du ressort vaut $\\Delta l = \\sqrt{h^2+x^2}-l_0$, d'où\n$$E_{p,el} = \\tfrac12 k\\left(\\sqrt{h^2+x^2}-l_0\\right)^2 + C.$$\n\n**Étape 3 – Énergie potentielle de pesanteur.** La tige est horizontale, donc l'altitude de $M$ ne dépend pas de $x$. Cette énergie est constante ; elle est absorbée dans la constante $C$.\n\n**Étape 4 – Choix de la constante.** La condition $E_P(0)=0$ donne $C=-\\tfrac12 k(h-l_0)^2$. On obtient\n$$E_P(x)=\\tfrac12 k\\left[\\left(\\sqrt{h^2+x^2}-l_0\\right)^2-(h-l_0)^2\\right].$$\n\n**Étape 5 – Forme développée.** En développant les deux carrés, les termes $h^2$ et $l_0^2$ se simplifient :\n$$E_P(x)=\\tfrac12 k x^2 - k\\,l_0\\left(\\sqrt{h^2+x^2}-h\\right).$$\nL'énergie s'exprime en joules (J).",
+ "option": null,
+ "reponse": "E_P(x)=\\frac{1}{2}kx^2-k\\,l_0\\left(\\sqrt{h^2+x^2}-h\\right)",
+ "valeur_numerique": null,
+ "confiance": 0.88,
+ "_jetons_sortie": 869
+}

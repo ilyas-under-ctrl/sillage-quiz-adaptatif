@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : réécrire $\\sin 2x$ avec $\\tan x$.** On utilise la formule classique\n$$\\sin 2x=\\frac{2\\tan x}{1+\\tan^2 x}.$$\nL'intégrande devient\n$$\\frac{\\sqrt{\\tan x}}{\\sin 2x}=\\frac{\\sqrt{\\tan x}\\,(1+\\tan^2 x)}{2\\tan x}=\\frac{1+\\tan^2 x}{2\\sqrt{\\tan x}}.$$\n\n**Étape 2 : vérifier la convergence en $0$.** Au voisinage de $0$, on a $\\tan x\\sim x$, donc l'intégrande est équivalente à $\\frac{1}{2\\sqrt{x}}$. Cette fonction est intégrable en $0$, donc l'intégrale converge.\n\n**Étape 3 : changement de variable $t=\\tan x$.** On a $dt=(1+\\tan^2 x)\\,dx$. Pour $x=0$, $t=0$, et pour $x=\\frac{\\pi}{4}$, $t=1$. Donc\n$$Lt=\\int_0^1\\frac{dt}{2\\sqrt t}.$$\n\n**Étape 4 : calcul.** Une primitive de $\\frac{1}{2\\sqrt t}$ est $\\sqrt t$. Donc\n$$Lt=\\big[\\sqrt t\\,\\big]_0^1=1-0=1.$$",
+ "option": null,
+ "reponse": "1",
+ "valeur_numerique": 1,
+ "confiance": 0.97,
+ "_jetons_sortie": 759
+}

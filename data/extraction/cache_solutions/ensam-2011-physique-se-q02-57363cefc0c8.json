@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Bilan des forces.** Le solide est soumis à deux forces : son poids $\\vec P = -mg\\,\\vec y$ et la réaction du sol $\\vec R = N\\vec y + T\\vec x$. Le mouvement se fait selon $+\\vec x$ et $T$ s'oppose au mouvement, donc $T = -\\mu N$.\n\n**Étape 2 – Deuxième loi de Newton (PFD).** Dans le référentiel galiléen : $m\\vec a = \\vec P + \\vec R$.\n- Selon $Oy$, il n'y a pas de mouvement vertical : $0 = N - mg$, d'où $N = mg$.\n- Selon $Ox$ : $ma = T = -\\mu mg$, d'où $a = -\\mu g$.\n\n**Étape 3 – Nature du mouvement.** L'accélération est constante : le mouvement est rectiligne uniformément décéléré.\n\n**Étape 4 – Relation indépendante du temps.** On utilise $v^2 - v_0^2 = 2a\\,\\Delta x$. Le solide s'arrête ($v = 0$) après la distance $\\Delta x = d$ :\n$$0 - v_0^2 = -2\\mu g d \\quad\\Longrightarrow\\quad \\mu = \\frac{v_0^2}{2gd}$$\n\nLe théorème de l'énergie cinétique donne le même résultat : $0 - \\tfrac12 m v_0^2 = -\\mu mg\\,d$.\n\n**Étape 5 – Application numérique.**\n$$\\mu = \\frac{(10\\ \\mathrm{m/s})^2}{2\\times 10\\ \\mathrm{m/s^2}\\times 50\\ \\mathrm{m}} = \\frac{100}{1000} = 0{,}1$$\n\n$\\mu$ est sans dimension.",
+ "option": null,
+ "reponse": "\\mu = \\frac{v_0^2}{2gd} = 0{,}1",
+ "valeur_numerique": 0.1,
+ "confiance": 0.97,
+ "_jetons_sortie": 752
+}

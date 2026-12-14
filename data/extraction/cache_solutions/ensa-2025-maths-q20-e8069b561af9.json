@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Modèle.** Les $n$ jets sont mutuellement indépendants, car le dé n'a pas de mémoire. Chaque face a la probabilité $\\dfrac{1}{6}$.\n\n**Étape 2 — Indépendance.** Soit $A$ l'événement « le premier jet donne 2 » et $B$ l'événement « le second jet donne un nombre $\\le 3$ ». Comme $A$ et $B$ sont indépendants, $P(A\\cap B)=P(A)\\,P(B)$. On en déduit :\n$$p_n = P_A(B)=\\frac{P(A\\cap B)}{P(A)}=P(B).$$\n\n**Étape 3 — Calcul.** Les faces favorables pour $B$ sont $1, 2, 3$, soit 3 cas sur 6 :\n$$p_n=\\frac{3}{6}=\\frac{1}{2}.$$\n\n**Étape 4 — Limite.** La suite $(p_n)$ est constante : elle ne dépend pas de $n$. Donc $p=\\lim_{n\\to+\\infty}p_n=\\dfrac{1}{2}$.\n\n**Pièges.** Le nombre de jets $n$ n'intervient pas dans le calcul. La valeur $\\dfrac{1}{6}$ (C) correspond à la probabilité d'une seule face, pas à celle de trois faces. Les valeurs $\\dfrac{1}{3}$ (B) et $0$ (D) ne correspondent à aucun calcul correct.\n\n**Réponse : A**",
+ "option": 0,
+ "reponse": "p=\\dfrac{1}{2}",
+ "valeur_numerique": 0.5,
+ "confiance": 0.93,
+ "_jetons_sortie": 717
+}

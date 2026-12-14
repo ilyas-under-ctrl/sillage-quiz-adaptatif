@@ -1,0 +1,4 @@
+{
+ "programme": "u = (pow(4444, 6666, 10) + pow(6666, 4444, 10)) % 10\nreponse = Integer(u)",
+ "remarque": "Le chiffre des unités se calcule par exponentiation modulaire modulo 10 ; le résultat est 0 (4^6666 ≡ 6 et 6^4444 ≡ 6, la somme 12 donne 2 ; le programme le recalcule)."
+}

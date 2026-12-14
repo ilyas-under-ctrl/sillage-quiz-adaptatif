@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Forces appliquées.** La particule subit trois forces : son poids $\\vec P$ ($P = 4\\ \\mathrm{N}$), la force $\\vec F_1$ et la réaction $\\vec R$ de la piste.\n\n**Étape 2 – Travail de $\\vec F_1$.** La force $\\vec F_1$ est constante en norme et en direction (horizontale). Son travail ne dépend donc que du déplacement horizontal entre $P_1$ et $P_2$, qui vaut $\\Delta x = 6\\ \\mathrm{m}$ (le rayon) :\n$$W(\\vec F_1) = F_1\\,\\Delta x = \\frac{47}{6}\\times 6 = 47\\ \\mathrm{J}$$\n\n**Étape 3 – Travail du poids.** La particule monte de $h = 6\\ \\mathrm{m}$ : $P_1$ est 6 m sous $O$, et $P_2$ est à la hauteur de $O$. Le travail du poids est résistant :\n$$W(\\vec P) = -P\\,h = -4\\times 6 = -24\\ \\mathrm{J}$$\n\n**Étape 4 – Travail de la réaction.** La piste est lisse, donc $\\vec R$ est normale à la trajectoire. Elle est perpendiculaire au déplacement à chaque instant, d'où $W(\\vec R) = 0$.\n\n**Étape 5 – Somme des travaux.**\n$$\\sum W = 47 - 24 + 0 = 23\\ \\mathrm{J}$$\n\n**Élimination des autres options.**\n- B ($71\\ \\mathrm{J}$) : on a ajouté le travail du poids au lieu de le retrancher, ce qui revient à oublier qu'il est résistant à la montée.\n- C ($47\\sqrt2\\ \\mathrm{J}$) : on a utilisé la longueur de la corde $P_1P_2 = 6\\sqrt2\\ \\mathrm{m}$ au lieu de la seule projection horizontale du déplacement.\n- D ($-23\\ \\mathrm{J}$) : erreur de signe.\n\n**Réponse : A**",
+ "option": 0,
+ "reponse": "23\\ \\mathrm{J}",
+ "valeur_numerique": 23,
+ "confiance": 0.95,
+ "_jetons_sortie": 921
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : probabilité dans $U_1$.** L'urne $U_1$ contient 3 boules jaunes et 2 vertes, soit 5 boules. Donc $P_1 = P(E_1) = \\dfrac{2}{5} = 0{,}4$ et $P(\\overline{E_1}) = \\dfrac{3}{5} = 0{,}6$.\n\n**Étape 2 : composition de $U_2$ après l'ajout.** L'urne $U_2$ contient au départ 2 jaunes et 2 vertes. On y ajoute la boule tirée de $U_1$, donc elle contient alors 5 boules :\n- si $E_1$ est réalisé (boule verte ajoutée) : 3 vertes sur 5, d'où $P_{E_1}(E_2) = \\dfrac{3}{5}$ ;\n- si $\\overline{E_1}$ est réalisé (boule jaune ajoutée) : 2 vertes sur 5, d'où $P_{\\overline{E_1}}(E_2) = \\dfrac{2}{5}$.\n\n**Étape 3 : formule des probabilités totales.** On utilise le système complet $\\{E_1, \\overline{E_1}\\}$ :\n$$P_2 = P(E_1)\\,P_{E_1}(E_2) + P(\\overline{E_1})\\,P_{\\overline{E_1}}(E_2) = \\frac{2}{5}\\cdot\\frac{3}{5} + \\frac{3}{5}\\cdot\\frac{2}{5} = \\frac{12}{25} = 0{,}48.$$\n\n**Piège à éviter :** l'urne $U_2$ contient 5 boules et non 4 au moment du tirage. Oublier la boule ajoutée conduit à des valeurs fausses.\n\nRéponse : **C**",
+ "option": 2,
+ "reponse": "\\frac{12}{25}=0{,}48",
+ "valeur_numerique": 0.48,
+ "confiance": 0.98,
+ "_jetons_sortie": 812
+}

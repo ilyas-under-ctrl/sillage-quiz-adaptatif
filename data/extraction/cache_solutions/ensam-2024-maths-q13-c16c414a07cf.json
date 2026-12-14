@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Forme indéterminée.** En $x=1$, on a $\\sqrt[4]{20-4}-2=\\sqrt[4]{16}-2=0$ et $2+1-3=0$. La limite est donc de la forme $\\frac{0}{0}$.\n\n**Étape 2 — Taux d'accroissement.** Posons $f(x)=(20x^2-4)^{1/4}$ et $g(x)=2x^2+x-3$. On a $f(1)=2$ et $g(1)=0$. On écrit alors :\n$$\\frac{f(x)-f(1)}{g(x)-g(1)}=\\frac{\\frac{f(x)-f(1)}{x-1}}{\\frac{g(x)-g(1)}{x-1}}\\xrightarrow[x\\to1]{}\\frac{f'(1)}{g'(1)},$$\nà condition que $g'(1)\\neq0$ (définition du nombre dérivé).\n\n**Étape 3 — Calcul de $f'(1)$.** Par dérivation d'une composée :\n$$f'(x)=\\frac14(20x^2-4)^{-3/4}\\cdot 40x.$$\nEn $x=1$, comme $16^{3/4}=8$ :\n$$f'(1)=\\frac14\\cdot\\frac18\\cdot40=\\frac54.$$\n\n**Étape 4 — Calcul de $g'(1)$.** On a $g'(x)=4x+1$, donc $g'(1)=5\\neq0$.\n\n**Étape 5 — Conclusion.**\n$$\\ell=\\frac{5/4}{5}=\\frac14.$$\n\n**Remarque.** On peut vérifier par factorisation : $g(x)=(x-1)(2x+3)$, et le numérateur est équivalent à $\\frac54(x-1)$ au voisinage de $1$. On retrouve $\\ell=\\frac{5/4}{5}=\\frac14$.\n\nRéponse : **D**.",
+ "option": 3,
+ "reponse": "\\ell=\\frac14",
+ "valeur_numerique": 0.25,
+ "confiance": 0.98,
+ "_jetons_sortie": 878
+}

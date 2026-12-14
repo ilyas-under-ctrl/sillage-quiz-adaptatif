@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Racine cubique de nombre composé, identité de Cardan et équation cubique",
+ "astuces": [
+  {
+   "nom": "Pose de variables auxiliaires",
+   "description": "Introduire des notations intermédiaires pour les quantités répétées afin de simplifier l'écriture d'une expression complexe.",
+   "role": "routine",
+   "etape": "Poser s, a et b pour alléger les calculs"
+  },
+  {
+   "nom": "Multiplicativité de la racine cubique",
+   "description": "Le produit de deux racines cubiques est la racine cubique du produit, ce qui permet de simplifier un produit de radicaux.",
+   "role": "cle",
+   "etape": "Calcul de ab en étape 2"
+  },
+  {
+   "nom": "Identité de Cardan pour une différence de racines cubiques",
+   "description": "Développer (a-b)^3 = a^3 - b^3 - 3ab(a-b) pour transformer une expression en radicaux en une équation polynomiale sur la différence.",
+   "role": "cle",
+   "etape": "Obtention de l'équation en λ à l'étape 3"
+  },
+  {
+   "nom": "Factorisation par racine évidente",
+   "description": "Repérer une racine entière évidente d'un polynôme de degré 3, puis factoriser par le binôme correspondant pour ramener à un trinôme.",
+   "role": "routine",
+   "etape": "Factorisation de λ^3+5λ-6 par (λ-1)"
+  },
+  {
+   "nom": "Discriminant d'un trinôme",
+   "description": "Étudier le signe du discriminant pour montrer qu'un trinôme n'a pas de racine réelle.",
+   "role": "routine",
+   "etape": "Étude de λ^2+λ+6 en étape 4"
+  }
+ ],
+ "prerequis": [
+  "Racines cubiques réelles",
+  "Identités remarquables",
+  "Produit remarquable (a-b)^3",
+  "Équations polynomiales de degré 3",
+  "Factorisation par racine évidente",
+  "Discriminant d'un trinôme du second degré"
+ ],
+ "piege": "Oublier le terme -3ab(a-b) dans le développement de (a-b)^3, ou penser que λ^3 = 6 sans l'identité de Cardan.",
+ "_jetons_sortie": 727
+}

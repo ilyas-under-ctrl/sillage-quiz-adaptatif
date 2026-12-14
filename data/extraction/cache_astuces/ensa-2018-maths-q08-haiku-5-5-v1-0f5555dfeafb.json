@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Limite d'un quotient avec taux d'accroissement déguisé",
+ "astuces": [
+  {
+   "nom": "Ajout-soustraction de terme",
+   "description": "Ajouter et retrancher un même terme au numérateur pour faire apparaître une différence de la forme f(x)-f(a) ou x-a.",
+   "role": "cle",
+   "etape": "Étape 1 : ajouter et retrancher af(a) au numérateur pour séparer les deux blocs."
+  },
+  {
+   "nom": "Reconnaissance du taux d'accroissement",
+   "description": "Identifier dans une expression un quotient (f(x)-f(a))/(x-a) et le remplacer par la limite f'(a) grâce à la dérivabilité.",
+   "role": "cle",
+   "etape": "Étape 3 : passage à la limite du taux d'accroissement égal à f'(a)."
+  },
+  {
+   "nom": "Factorisation par le dénominateur",
+   "description": "Diviser chaque terme du numérateur par le facteur x-a pour simplifier le quotient avant de passer à la limite.",
+   "role": "routine",
+   "etape": "Étape 2 : division par x-a pour x différent de a."
+  },
+  {
+   "nom": "Vérification sur fonction test",
+   "description": "Tester la formule obtenue sur une fonction polynomiale simple dont le calcul explicite est aisé, afin de valider signes et coefficients.",
+   "role": "routine",
+   "etape": "Étape 4 : vérification avec f(x)=x^2."
+  }
+ ],
+ "prerequis": [
+  "Dérivabilité en un point",
+  "Nombre dérivé comme limite du taux d'accroissement",
+  "Opérations sur les limites",
+  "Calcul algébrique sur les fractions"
+ ],
+ "piege": "Oublier le facteur a devant le taux d'accroissement ou se tromper de signe lors de la séparation du numérateur.",
+ "_jetons_sortie": 619
+}

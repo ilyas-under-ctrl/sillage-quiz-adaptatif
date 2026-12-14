@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Limite en 0+ avec numérateur oscillant et dénominateur tendant vers 0",
+ "astuces": [
+  {
+   "nom": "Linéarisation par identité trigonométrique",
+   "description": "Remplacer un carré de cosinus par 1 moins le carré du sinus pour ramener toute l'expression à une fonction polynomiale d'une seule variable trigonométrique bornée.",
+   "role": "routine",
+   "etape": "Étape 1 : réécriture du numérateur en fonction de s = sin t"
+  },
+  {
+   "nom": "Minoration par borne d'un trinôme",
+   "description": "Pour une fonction polynomiale d'une variable bornée, déterminer son minimum en étudiant la concavité du trinôme et en évaluant ses valeurs aux bornes de l'intervalle.",
+   "role": "cle",
+   "etape": "Étape 2 : minoration du numérateur par 2 sur [-1,1]"
+  },
+  {
+   "nom": "Comparaison par minoration",
+   "description": "Quand une quantité oscille sans limite, la minorer par une constante strictement positive suffit à conclure, par encadrement avec une fonction de limite connue.",
+   "role": "cle",
+   "etape": "Étape 4 : comparaison avec 2/(x+√x) et passage à la limite"
+  },
+  {
+   "nom": "Limite de la racine et des puissances en 0+",
+   "description": "Reconnaître qu'une somme de puissances positives de x tend vers 0 par valeurs strictement positives, ce qui donne une limite infinie de l'inverse.",
+   "role": "routine",
+   "etape": "Étape 3 : étude du dénominateur x+√x → 0+"
+  }
+ ],
+ "prerequis": [
+  "Limites et comparaison",
+  "Limite d'une fonction composée",
+  "Identité trigonométrique sin²+cos²=1",
+  "Étude du signe et extremums d'un trinôme",
+  "Limite de l'inverse d'une quantité tendant vers 0+"
+ ],
+ "piege": "Le numérateur oscille sans avoir de limite ; il faut le minorer par une constante positive au lieu de chercher sa limite.",
+ "_jetons_sortie": 704
+}

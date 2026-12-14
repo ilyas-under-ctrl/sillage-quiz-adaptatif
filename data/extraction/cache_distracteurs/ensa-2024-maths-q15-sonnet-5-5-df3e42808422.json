@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Aucune erreur typique ne mène à cette valeur",
+   "categorie": "autre",
+   "retour": "Refais le calcul pas à pas : trouve chaque racine, puis calcule $|z|^2=a^2+b^2$ pour chacune avant d'additionner.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Aucune erreur typique ne mène à cette valeur",
+   "categorie": "autre",
+   "retour": "Refais le calcul pas à pas : détermine les deux racines, puis calcule $a^2+b^2$ pour chacune et additionne.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Aucune erreur typique ne mène à cette valeur",
+   "categorie": "autre",
+   "retour": "Refais le calcul pas à pas : résous l'équation, puis calcule $|z_1|^2$ et $|z_2|^2$ séparément avant de les additionner.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 756
+}

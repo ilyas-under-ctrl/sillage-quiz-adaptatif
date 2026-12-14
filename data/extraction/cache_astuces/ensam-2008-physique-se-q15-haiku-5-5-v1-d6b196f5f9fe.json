@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Régime transitoire d'un circuit RL, constante de temps et propriétés de la bobine",
+ "astuces": [
+  {
+   "nom": "Constante de temps d'un circuit RL",
+   "description": "Pour un circuit série comportant une bobine et une résistance, la constante de temps vaut le rapport de l'inductance à la résistance totale, et ne dépend pas de la tension d'alimentation.",
+   "role": "cle",
+   "etape": "Étape 2 : identifier que τ = L/(R+r) et qu'elle est indépendante de E."
+  },
+  {
+   "nom": "Équation différentielle de la bobine",
+   "description": "La tension aux bornes d'une bobine réelle s'écrit comme la somme d'un terme inductif proportionnel à la dérivée du courant et d'un terme résistif proportionnel au courant, ce qui montre que c'est l'intensité qui ne peut pas varier brusquement.",
+   "role": "routine",
+   "etape": "Étape 1 : justifier que la bobine s'oppose aux variations du courant et non de la tension."
+  },
+  {
+   "nom": "Lecture de tension sur un oscillogramme",
+   "description": "Repérer quel point du circuit est relié à chaque voie de l'oscilloscope, la tension mesurée étant toujours celle entre ce point et la masse.",
+   "role": "routine",
+   "etape": "Étape 3 : identifier que la voie A mesure la tension aux bornes de R et non celle de la bobine."
+  },
+  {
+   "nom": "Expression de l'énergie magnétique",
+   "description": "L'énergie stockée dans une bobine est donnée par une formule quadratique en l'intensité du courant qui la traverse.",
+   "role": "routine",
+   "etape": "Étape 4 : vérifier que l'énergie est proportionnelle au carré de i et non à sa racine carrée."
+  }
+ ],
+ "prerequis": [
+  "Circuit RL en régime transitoire",
+  "Constante de temps",
+  "Tension aux bornes d'une bobine réelle",
+  "Énergie magnétique d'une bobine",
+  "Lecture d'oscillogramme"
+ ],
+ "piege": "Confondre la voie A, qui mesure la tension aux bornes de R, avec la tension aux bornes de la bobine, et croire à tort que la bobine s'oppose aux variations de tension plutôt qu'à celles du courant.",
+ "_jetons_sortie": 779
+}

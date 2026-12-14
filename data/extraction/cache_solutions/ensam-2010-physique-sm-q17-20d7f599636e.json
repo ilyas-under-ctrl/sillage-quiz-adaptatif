@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Contexte.** Le contexte commun (ressort et solide S) ne sert pas pour cette question, qui porte uniquement sur l'onde à la surface de l'eau.\n\n**Étape 2 – Célérité de l'onde.** Pendant une période $T$, l'onde parcourt une longueur d'onde $\\lambda$. On a donc $$v=\\frac{\\lambda}{T}.$$\n\n**Étape 3 – Retard du point L.** Le milieu de propagation reproduit en L le mouvement de la source P avec un retard $\\tau$, égal au temps mis par l'onde pour parcourir la distance $d$ : $$\\tau=\\frac{d}{v}=\\frac{d\\,T}{\\lambda}.$$\n\n**Étape 4 – Propriété du retard.** On a $y_L(t)=y_P(t-\\tau)$. L'élongation $A$ prise par P à l'instant $t_0$ est donc retrouvée en L à l'instant $t_1$ tel que $t_1-\\tau=t_0$.\n\n**Étape 5 – Résultat.** $$t_1=t_0+\\frac{d\\,T}{\\lambda}.$$\n\n**Remarque.** Le mouvement est périodique, donc cette même élongation se retrouve aussi en L aux instants $t_1+nT$. L'instant demandé, directement lié à la propagation, est $t_1=t_0+\\dfrac{dT}{\\lambda}$.",
+ "option": null,
+ "reponse": "t_1=t_0+\\frac{d\\,T}{\\lambda}",
+ "valeur_numerique": null,
+ "confiance": 0.85,
+ "_jetons_sortie": 736
+}

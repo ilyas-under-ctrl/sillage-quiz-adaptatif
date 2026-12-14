@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Position de la valeur cible.** Posons $m=\\alpha f(0)+(1-\\alpha)f(1)$ avec $\\alpha\\in]0,1[$. C'est un barycentre à coefficients strictement positifs de $f(0)$ et $f(1)$. En effet, $m-f(0)=(1-\\alpha)\\big(f(1)-f(0)\\big)$ et $m-f(1)=\\alpha\\big(f(0)-f(1)\\big)$. Comme $f(0)\\neq f(1)$, ces deux différences sont non nulles et de signes opposés. Donc $m$ est strictement compris entre $f(0)$ et $f(1)$.\n\n**Étape 2 — Condition suffisante.** On suppose $f$ continue sur $[0,1]$. Le théorème des valeurs intermédiaires s'applique alors. Puisque $m$ est entre $f(0)$ et $f(1)$, il existe $x_\\alpha\\in[0,1]$ tel que $f(x_\\alpha)=m$.\n\n**Étape 3 — On exclut les bornes.** On a $m\\neq f(0)$ et $m\\neq f(1)$ d'après l'étape 1. Donc $x_\\alpha\\neq 0$ et $x_\\alpha\\neq 1$, c'est-à-dire $x_\\alpha\\in]0,1[$.\n\n**Conclusion.** Une condition suffisante est que $f$ soit continue sur $[0,1]$.\n\n**Remarque.** Cette condition n'est pas nécessaire. Toute fonction vérifiant la propriété des valeurs intermédiaires convient aussi, par exemple une fonction dérivée (théorème de Darboux).",
+ "option": null,
+ "reponse": "f \\text{ continue sur } [0,1]",
+ "valeur_numerique": null,
+ "confiance": 0.9,
+ "_jetons_sortie": 815
+}

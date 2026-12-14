@@ -1,0 +1,32 @@
+{
+ "type_exercice": "Argument d'un nombre complexe, puissances de complexes simples",
+ "astuces": [
+  {
+   "nom": "Puissance par carré intermédiaire",
+   "description": "Calculer le carré d'un complexe, puis élever le résultat au carré pour obtenir une puissance quatrième, en utilisant i² = -1.",
+   "role": "routine",
+   "etape": "Calcul de (1+i)^4 et (i-1)^4 via (1+i)^2 puis (2i)^2"
+  },
+  {
+   "nom": "Simplification par i² = -1",
+   "description": "Réduire les puissances de i dans les développements en remplaçant i² par -1 pour obtenir une forme algébrique réelle ou a+bi.",
+   "role": "cle",
+   "etape": "Réduction de (1+i)^2 = 2i et (2i)^2 = -4"
+  },
+  {
+   "nom": "Argument d'un réel négatif",
+   "description": "Un nombre réel strictement négatif a pour argument π modulo 2π ; un réel positif a pour argument 0 modulo 2π.",
+   "role": "cle",
+   "etape": "Identification de l'argument de Z = -4"
+  }
+ ],
+ "prerequis": [
+  "Nombres complexes",
+  "Forme algébrique",
+  "Puissances de i",
+  "Argument et module",
+  "Forme trigonométrique"
+ ],
+ "piege": "Oublier que i² = -1 conduit à croire que (1+i)^4 ou (i-1)^4 est positif, ce qui donne à tort un argument nul.",
+ "_jetons_sortie": 497
+}

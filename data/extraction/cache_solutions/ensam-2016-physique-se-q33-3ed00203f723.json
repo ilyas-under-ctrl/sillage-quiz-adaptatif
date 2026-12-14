@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Admittance du dipôle.** Pour des dipôles en parallèle, les admittances s'ajoutent :\n$$\\underline{Y}=\\frac{1}{R}+\\frac{1}{jL\\omega}+jC\\omega=\\frac{1}{R}+j\\left(C\\omega-\\frac{1}{L\\omega}\\right).$$\n\n**Étape 2 — Pulsation $\\omega=\\omega_0=\\dfrac{1}{\\sqrt{LC}}$.** On a $C\\omega_0=\\dfrac{C}{\\sqrt{LC}}=\\sqrt{\\dfrac{C}{L}}$ et $\\dfrac{1}{L\\omega_0}=\\dfrac{\\sqrt{LC}}{L}=\\sqrt{\\dfrac{C}{L}}$.\n\n**Étape 3 — Simplification.** Ces deux termes sont égaux, donc la partie imaginaire s'annule : les courants dans $L$ et dans $C$ se compensent exactement (résonance). Il reste $\\underline{Y}=\\dfrac{1}{R}$.\n\n**Étape 4 — Impédance.**\n$$Z=\\frac{1}{\\underline{Y}}=R.$$\n\n**Élimination des autres propositions :**\n- C ($0$) et D ($\\infty$) : ce sont des pièges. $Z=\\infty$ correspondrait au circuit $LC$ parallèle seul, sans $R$. $Z=0$ correspond à la résonance d'un circuit série.\n- B ($1/\\sqrt{LC}$) : c'est une pulsation, homogène à des $\\text{rad}\\cdot\\text{s}^{-1}$, et non une impédance en $\\Omega$.\n\n**Réponse : A**",
+ "option": 0,
+ "reponse": "Z = R",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 759
+}

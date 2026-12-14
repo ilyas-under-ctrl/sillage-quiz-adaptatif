@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "remplace $t$ par $nt_{1/2}$ pas à pas",
+   "note": "Reprendre N(t)=N0 e^{-λt} avec λ=ln2/t_{1/2} et substituer donne immédiatement N0 e^{-n ln2}=N0/2^n; l'étape est quasi complète."
+  },
+  "1": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Refais le calcul de l'exposant $-\\lambda n t_{1/2}$ puis simplifie $e^{-n\\ln 2}$.",
+   "note": "Donne e^{-n ln 2} qui conduit en une évaluation à 2^{-n}."
+  },
+  "2": {
+   "fuite": true,
+   "type": "valeur",
+   "extrait": "on multiplie $n$ fois par $\\frac12$, ce qui donne une puissance et non un produit $2n$",
+   "note": "Indique qu'on obtient une puissance de 1/2, soit N0/2^n, éliminant D et désignant B."
+  }
+ },
+ "_jetons_sortie": 359
+}

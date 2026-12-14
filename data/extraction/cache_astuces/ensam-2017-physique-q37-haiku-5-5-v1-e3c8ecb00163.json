@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Équation différentielle d'un circuit RLC série en oscillations libres",
+ "astuces": [
+  {
+   "nom": "Loi des mailles en convention récepteur",
+   "description": "Écrire que la somme algébrique des tensions aux bornes des dipôles d'une maille série est nulle, en tenant compte de la résistance interne de la bobine.",
+   "role": "routine",
+   "etape": "Étape 1 : écriture de u_C + u_bobine = 0 avec u_bobine = r i + L di/dt"
+  },
+  {
+   "nom": "Relation courant-tension du condensateur",
+   "description": "Exprimer l'intensité comme dérivée de la charge q = C u, puis la dérivée de l'intensité en fonction de la dérivée seconde de la tension.",
+   "role": "cle",
+   "etape": "Étape 2 : passage de i et di/dt à des dérivées de U_AB"
+  },
+  {
+   "nom": "Substitution dans la loi des mailles",
+   "description": "Remplacer les grandeurs intermédiaires par leur expression en fonction de la grandeur recherchée pour obtenir une équation différentielle en une seule inconnue.",
+   "role": "routine",
+   "etape": "Étape 3 : obtention de LC d²u/dt² + rC du/dt + u = 0"
+  },
+  {
+   "nom": "Mise sous forme canonique",
+   "description": "Diviser l'équation par le coefficient de la dérivée seconde pour faire apparaître les coefficients standard de l'oscillateur amorti.",
+   "role": "routine",
+   "etape": "Étape 4 : division par LC_2"
+  },
+  {
+   "nom": "Analyse dimensionnelle",
+   "description": "Vérifier l'homogénéité de l'équation : chaque terme doit avoir la même dimension, les coefficients devant la tension ayant pour unité l'inverse d'un temps au carré ou d'un temps.",
+   "role": "routine",
+   "etape": "Étape 5 : contrôle des unités de r/L et 1/(LC)"
+  }
+ ],
+ "prerequis": [
+  "Circuit RLC série",
+  "Bobine à résistance interne",
+  "Condensateur et charge q = Cu",
+  "Intensité comme dérivée de la charge",
+  "Équation différentielle du second ordre",
+  "Analyse dimensionnelle"
+ ],
+ "piege": "Oublier la résistance interne r de la bobine ou inverser le rapport r/L (ou L/r) et conclure à une mauvaise proposition, alors que le signe de 1/(LC) doit rester positif pour obtenir des oscillations.",
+ "_jetons_sortie": 844
+}

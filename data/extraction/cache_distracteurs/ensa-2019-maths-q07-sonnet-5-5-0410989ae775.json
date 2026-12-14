@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Facteur $a$ au lieu de $a^2$ : $dx=a\\cos t\\,dt$ oublié",
+   "categorie": "calcul",
+   "retour": "En posant $x=a\\sin t$, tu dois remplacer aussi $dx=a\\cos t\\,dt$ : il apparaît deux facteurs $a$, pas un seul. Vérifie l'homogénéité : une aire varie comme $a^2$.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Réponse non homogène à une aire, sans calcul menant à elle",
+   "categorie": "autre",
+   "retour": "Cette expression varie comme $a$, alors qu'une intégrale de longueur par longueur est une aire en $a^2$. Refais le calcul pas à pas avec $x=a\\sin t$ et $\\cos^2 t=\\frac{1+\\cos 2t}{2}$.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Aire du disque entier au lieu du quart de disque",
+   "categorie": "raisonnement",
+   "retour": "Tu as retrouvé l'aire du disque complet. Or $y=\\sqrt{a^2-x^2}$ avec $x\\in[0,a]$ ne décrit qu'une partie du cercle : regarde dans quel quadrant on se trouve.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 471
+}

@@ -1,0 +1,29 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Confond le ou exclusif avec le ou inclusif",
+   "categorie": "notion",
+   "retour": "Tu as traité $\\nabla$ comme un « ou » ordinaire. Teste le cas où $P$ et $Q$ sont toutes deux vraies : « $P$ ou $Q$ » est vraie, mais $P\\,\\nabla\\,Q$ exige qu'une seule le soit.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Cas P, Q fausses non testé ; équivalence ou/exclusif supposée",
+   "categorie": "raisonnement",
+   "retour": "Tu as oublié de chercher un contre-exemple à l'implication. Essaie $P$ et $Q$ fausses : l'hypothèse est vraie, mais $P\\,\\nabla\\,Q$ demande qu'exactement une des deux soit vraie.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Croit que la négation de P et Q préserve le ou exclusif",
+   "categorie": "raisonnement",
+   "retour": "Si $P$ et $Q$ sont vraies, ce que valent $\\text{non}(P)$ et $\\text{non}(Q)$ ? Ces deux valeurs sont identiques, donc le « ou exclusif » ne peut pas être vrai.",
+   "plausible": true
+  },
+  "4": {
+   "erreur": "Rejette D à tort ; vérification incomplète de l'implication",
+   "categorie": "raisonnement",
+   "retour": "Revois ta vérification de chaque proposition : une implication n'est fausse que si l'hypothèse est vraie et la conclusion fausse. Examine l'unique cas où l'hypothèse de l'une d'elles est vraie.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 606
+}

@@ -1,0 +1,11 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Confond « apériodique » avec « sans régime forcé périodique » (GBF)",
+   "categorie": "hypothese",
+   "retour": "Tu as sans doute pensé à un circuit RC alimenté par un GBF, où $u_C$ devient périodique. Ici, c'est la réponse libre ou à un échelon qui est visée : l'équation $RC\\\\,\\\\dfrac{du_C}{dt}+u_C=E$ est du premier ordre. Regarde si sa solution peut osciller.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 199
+}

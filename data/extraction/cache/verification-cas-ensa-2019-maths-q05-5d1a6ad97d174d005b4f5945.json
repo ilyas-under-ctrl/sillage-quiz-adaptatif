@@ -1,0 +1,4 @@
+{
+ "programme": "x = Symbol('x')\nk = symbols('k', integer=True)\nsol = solveset(sin(6*x), x, Interval.Ropen(0, 2*pi))\nsolset = set(simplify(s) for s in sol)\ndef famille(expr):\n    s = set()\n    for i in range(-30, 31):\n        v = expr.subs(k, i)\n        v = v - 2*pi*floor(v/(2*pi))\n        s.add(simplify(v))\n    return s\nopts = [pi/2 + 2*k*pi, -pi/6 + 2*k*pi, k*pi/3, k*pi/6]\noption = None\nfor idx in range(4):\n    if famille(opts[idx]) == solset:\n        option = idx\nreponse = option",
+ "remarque": "cos^4+sin^4 = 1 - sin^2(6x)/2, donc sin(6x)=0 et x = k*pi/6 (option 3)."
+}

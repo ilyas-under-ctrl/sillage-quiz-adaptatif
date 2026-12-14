@@ -1,0 +1,8 @@
+{
+ "solution": "1) Pour une fente de largeur $a$, le premier minimum de diffraction est dans la direction $\\theta$ telle que $\\theta \\approx \\dfrac{\\lambda}{a}$ (petits angles, $\\theta$ en rad).\n\n2) Sur l'écran, la demi-largeur de la tache centrale vérifie $\\tan\\theta \\approx \\theta = \\dfrac{d/2}{D}$. On en déduit $$\\frac{d}{2D}=\\frac{\\lambda}{a}\\;\\Rightarrow\\; d=\\frac{2\\lambda D}{a}.$$ La formule de A ($d=\\frac{2aD}{\\lambda}$) est donc fausse : $a$ et $\\lambda$ sont inversés.\n\n3) Application numérique pour C, avec $a=3\\times10^{-5}\\ \\mathrm{m}$, $d=6\\times10^{-2}\\ \\mathrm{m}$ et $D=1{,}5\\ \\mathrm{m}$ : $$\\lambda=\\frac{a\\,d}{2D}=\\frac{3\\times10^{-5}\\times 6\\times10^{-2}}{2\\times1{,}5}=6\\times10^{-7}\\ \\mathrm{m}=600\\ \\mathrm{nm}.$$ La proposition C est exacte.\n\n4) D : $\\theta=\\lambda/a$ est une fonction décroissante de $a$, et non croissante. D est fausse.\n\n5) Remarque : B est elle aussi physiquement exacte, puisque $d=2\\lambda D/a$ diminue quand $a$ augmente. L'énoncé, qui demande une seule bonne réponse, est donc ambigu. Le calcul numérique de C, qui tombe exactement sur $600\\ \\mathrm{nm}$, semble être la réponse attendue.\n\nRéponse retenue : C (en sachant que B est également vraie).",
+ "option": 2,
+ "reponse": "\\lambda = \\frac{a d}{2D} = 600\\ \\mathrm{nm}",
+ "valeur_numerique": 6e-07,
+ "confiance": 0.5,
+ "_jetons_sortie": 1257
+}

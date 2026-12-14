@@ -1,0 +1,46 @@
+{
+ "type_exercice": "Solide glissant sur un plan horizontal avec frottement, accélération par la deuxième loi de Newton",
+ "astuces": [
+  {
+   "nom": "Bilan des forces et référentiel galiléen",
+   "description": "Choisir le système, le référentiel galiléen et recenser toutes les forces agissant sur le solide (poids, réaction du support).",
+   "role": "routine",
+   "etape": "Étape 1-2 : système, référentiel et bilan des forces"
+  },
+  {
+   "nom": "Projection de la deuxième loi de Newton",
+   "description": "Écrire la somme vectorielle des forces égale à m fois l'accélération, puis la projeter sur chaque axe du repère.",
+   "role": "cle",
+   "etape": "Étape 3 : projection sur Oy puis sur Ox"
+  },
+  {
+   "nom": "Frottement opposé au mouvement",
+   "description": "La composante tangentielle de la réaction s'oppose au sens du mouvement relatif et vaut en module mu fois la composante normale (loi de Coulomb).",
+   "role": "cle",
+   "etape": "Étape 2-3 : écriture T = -mu N"
+  },
+  {
+   "nom": "Équilibre vertical et composante normale",
+   "description": "Lorsque le mouvement est horizontal, l'accélération verticale est nulle et la réaction normale compense le poids.",
+   "role": "routine",
+   "etape": "Étape 3 : projection sur Oy donnant N = mg"
+  },
+  {
+   "nom": "Nature du mouvement via signe de l'accélération",
+   "description": "Comparer le signe de l'accélération constante au signe de la vitesse pour dire si le mouvement accélère ou ralentit, puis établir les équations horaires.",
+   "role": "routine",
+   "etape": "Étape 5 : conclusion sur le mouvement retardé"
+  }
+ ],
+ "prerequis": [
+  "deuxième loi de Newton",
+  "référentiel galiléen",
+  "bilan des forces",
+  "réaction du support",
+  "frottement de glissement (loi de Coulomb)",
+  "mouvement rectiligne uniformément varié",
+  "équations horaires"
+ ],
+ "piege": "Ne pas oublier que la réaction normale vaut mg seulement parce que le mouvement est horizontal, et que le signe de T est négatif car il s'oppose au mouvement.",
+ "_jetons_sortie": 758
+}

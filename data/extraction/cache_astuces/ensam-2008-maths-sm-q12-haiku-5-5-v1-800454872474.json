@@ -1,0 +1,43 @@
+{
+ "type_exercice": "Ensembles : déduction d'égalité par distributivité et absorption",
+ "astuces": [
+  {
+   "nom": "Absorption de l'union par l'intersection",
+   "description": "Pour un ensemble X inclus dans X ∪ Y, on a X = X ∩ (X ∪ Y), ce qui permet de remplacer X ∪ Y par une autre expression égale.",
+   "role": "routine",
+   "etape": "Étape 2 : écrire B = B ∩ (A ∪ B) puis substituer A ∪ C"
+  },
+  {
+   "nom": "Distributivité de l'intersection sur l'union",
+   "description": "X ∩ (Y ∪ Z) = (X ∩ Y) ∪ (X ∩ Z), utilisée pour développer une intersection avec une union afin de faire apparaître des intersections déjà connues.",
+   "role": "routine",
+   "etape": "Étape 3 : développer B ∩ (A ∪ C)"
+  },
+  {
+   "nom": "Remplacement par égalité d'intersections",
+   "description": "Si deux ensembles ont la même intersection avec un troisième, on peut remplacer l'un par l'autre dans une expression donnée.",
+   "role": "cle",
+   "etape": "Étape 4 : remplacer B ∩ A par A ∩ C"
+  },
+  {
+   "nom": "Factorisation par la distributivité inverse",
+   "description": "Reconnaître dans une union d'intersections le facteur commun C pour écrire (A ∩ C) ∪ (B ∩ C) = C ∩ (A ∪ B).",
+   "role": "cle",
+   "etape": "Étape 4 : factoriser C pour obtenir B = C ∩ (A ∪ B)"
+  },
+  {
+   "nom": "Raisonnement par double inclusion ou chaîne d'égalités",
+   "description": "Établir l'égalité de deux ensembles en enchaînant des égalités ensemblistes plutôt qu'en travaillant élément par élément.",
+   "role": "routine",
+   "etape": "Conclusion de la chaîne B = C"
+  }
+ ],
+ "prerequis": [
+  "Opérations ensemblistes (union, intersection)",
+  "Distributivité de ∩ sur ∪ et de ∪ sur ∩",
+  "Absorption",
+  "Inclusion et égalité d'ensembles"
+ ],
+ "piege": "Une seule des deux hypothèses ne suffit pas : il faut utiliser à la fois l'égalité des intersections avec A et celle des unions avec A, et penser à fournir un contre-exemple pour montrer que l'une seule est insuffisante.",
+ "_jetons_sortie": 852
+}

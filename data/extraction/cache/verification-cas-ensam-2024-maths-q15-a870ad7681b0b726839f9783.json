@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = Symbol('x')\nreponse = integrate(expand((x**3-5*x)**13), (x, -7, 7))\noption = 2 if reponse == 0 else 5",
+ "remarque": "La fonction est impaire sur un intervalle symétrique, donc l'intégrale vaut 0 (option 2)."
+}

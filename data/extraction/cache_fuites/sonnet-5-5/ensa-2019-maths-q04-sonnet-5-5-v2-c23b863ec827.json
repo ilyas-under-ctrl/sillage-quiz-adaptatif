@@ -1,0 +1,20 @@
+{
+ "options": {
+  "0": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "$I$ passe à gauche avec le signe $+$, donc $2I=\\sqrt5+4J$"
+  },
+  "1": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Le terme $\\frac{\\sqrt5}{2}$ vient du crochet $x\\sqrt{4+x^2}$ de l'intégration par parties, ce n'est pas un logarithme."
+  },
+  "2": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "tu obtiens $\\frac{\\sqrt5}{2}$, pas $\\frac52$. Contrôle aussi le signe de ce terme dans $2I=\\ldots$."
+  }
+ },
+ "_jetons_sortie": 256
+}

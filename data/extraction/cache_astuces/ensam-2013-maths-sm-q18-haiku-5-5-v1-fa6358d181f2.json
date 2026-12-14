@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Équation fonctionnelle polynomiale, comparaison des degrés et identification des coefficients",
+ "astuces": [
+  {
+   "nom": "Cas du polynôme nul",
+   "description": "Traiter à part le polynôme nul, qui vérifie toujours l'égalité, puis supposer le polynôme non nul de degré n fixé.",
+   "role": "routine",
+   "etape": "Étape 1 : écarter P = 0 et supposer P non nul de degré n"
+  },
+  {
+   "nom": "Degrés des dérivées",
+   "description": "Une dérivée première diminue le degré d'un polynôme de 1 et une dérivée seconde de 2, ce qui permet de calculer le degré d'un produit de dérivées.",
+   "role": "routine",
+   "etape": "Étape 2 et 3 : degré de P' et P'' et de leur produit"
+  },
+  {
+   "nom": "Comparaison des degrés",
+   "description": "Égaler le degré du membre de gauche, obtenu par composition, au degré du membre de droite pour obtenir une équation sur n et déterminer le degré possible.",
+   "role": "cle",
+   "etape": "Étape 3 : n = 2n − 3 donc n = 3"
+  },
+  {
+   "nom": "Identification des coefficients",
+   "description": "Écrire le polynôme avec des coefficients inconnus, développer les deux membres et égaler terme à terme les coefficients de même degré pour obtenir un système.",
+   "role": "cle",
+   "etape": "Étape 4 et 5 : résolution du système sur a, b, c, d"
+  },
+  {
+   "nom": "Vérification directe de la solution",
+   "description": "Substituer la solution trouvée dans l'équation d'origine pour contrôler l'égalité et éliminer les éventuelles erreurs de calcul.",
+   "role": "routine",
+   "etape": "Étape 6 : vérification de P = 4/9 t^3"
+  }
+ ],
+ "prerequis": [
+  "Degré d'un polynôme",
+  "Dérivées successives d'un polynôme",
+  "Composition de polynômes",
+  "Identification des coefficients d'un polynôme",
+  "Résolution d'un système polynomial simple"
+ ],
+ "piege": "Oublier de traiter le polynôme nul, ou ne pas exclure a = 0 avant de diviser l'équation en t^3, ce qui fait perdre la solution nulle ou introduit une fausse solution.",
+ "_jetons_sortie": 782
+}

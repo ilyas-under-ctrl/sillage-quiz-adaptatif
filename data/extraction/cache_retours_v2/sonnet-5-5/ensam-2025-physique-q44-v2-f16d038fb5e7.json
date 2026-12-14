@@ -1,0 +1,17 @@
+{
+ "options": {
+  "A": {
+   "retour": "Ta maille ne fait intervenir que $R_1$ et $C$ : tu as oublié que les deux résistances $R_2$, montées en parallèle, sont en série avec ce dipôle. Reprends la loi des mailles en y faisant figurer leur résistance équivalente, puis exprime le courant du générateur avec la loi des nœuds."
+  },
+  "C": {
+   "retour": "Ton coefficient ne ressemble pas à ce que donne une loi des mailles : vérifie d'abord l'homogénéité de tes expressions. Recalcule la résistance équivalente de deux résistances $R_2$ en parallèle, puis écris la maille et identifie les coefficients avec soin."
+  },
+  "D": {
+   "retour": "Tu as la bonne structure : $e$ est une somme de deux termes. L'erreur vient de la mise au même dénominateur, où tu as échangé les rôles de $R_1$ et $R_2$. Reprends terme à terme les facteurs manquants avant de réduire."
+  },
+  "E": {
+   "retour": "Une des propositions est bien correcte : le calcul mène à un couple $(e,f)$ précis. Écris la loi des nœuds pour $R_1$ et $C$, puis la loi des mailles avec la résistance équivalente des deux $R_2$ en parallèle, et mets sous forme canonique."
+  }
+ },
+ "_jetons_sortie": 469
+}

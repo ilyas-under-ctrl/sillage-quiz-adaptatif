@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Asymptote horizontale en +\\infty, forme \\frac{\\infty}{\\infty} avec exponentielle",
+ "astuces": [
+  {
+   "nom": "Factorisation par le terme dominant",
+   "description": "Pour lever une indétermination \\frac{\\infty}{\\infty}, factoriser numérateur et dénominateur par le terme qui tend le plus vite vers l'infini, puis simplifier.",
+   "role": "cle",
+   "etape": "Étape 2 : factorisation de numérateur et dénominateur par e^x"
+  },
+  {
+   "nom": "Limite de l'exponentielle inverse",
+   "description": "Utiliser que e^{-x} tend vers 0 quand x tend vers +\\infty, pour passer à la limite dans une expression écrite avec e^{-x}.",
+   "role": "routine",
+   "etape": "Étape 3 : passage à la limite de e^{-x}"
+  },
+  {
+   "nom": "Limite d'un quotient",
+   "description": "La limite d'un quotient est le quotient des limites, à condition que la limite du dénominateur soit non nulle.",
+   "role": "routine",
+   "etape": "Étape 3 : calcul de la limite de la fraction"
+  },
+  {
+   "nom": "Position relative courbe-asymptote",
+   "description": "Étudier le signe de f(x) - L, où L est la limite finie, pour déterminer si la courbe est au-dessus ou en dessous de l'asymptote.",
+   "role": "routine",
+   "etape": "Remarque : signe de f(x)+2"
+  }
+ ],
+ "prerequis": [
+  "Asymptote horizontale",
+  "Limites en l'infini",
+  "Fonction exponentielle",
+  "Formes indéterminées",
+  "Limite d'un quotient",
+  "Position relative d'une courbe et de son asymptote"
+ ],
+ "piege": "Confondre l'asymptote en +\\infty (y=-2) avec celle en -\\infty (y=1), car le comportement de e^x change radicalement.",
+ "_jetons_sortie": 649
+}

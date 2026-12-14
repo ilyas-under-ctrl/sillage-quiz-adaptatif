@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "A pris égal à U_0, puis B égal à U_0 sans vérifier la condition initiale",
+   "categorie": "raisonnement",
+   "retour": "Avec $A=1{,}6$ et $B=1{,}6$, on aurait $U_{AB}(0)=3{,}2\\ \\mathrm{V}$, ce qui contredit la condition initiale. Injecte la solution dans l'équation différentielle pour trouver $A$, puis utilise $U_{AB}(0)$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Équation de charge utilisée : tension finale 1,6 V, B = -1,6 V",
+   "categorie": "notion",
+   "retour": "Ce couple donne $U_{AB}(0)=0$ et $U_{AB}(\\infty)=1{,}6\\ \\mathrm{V}$ : c'est une charge. Ici le condensateur est initialement chargé puis se décharge dans $R$ sans générateur : que vaut $U_{AB}$ quand $t\\to\\infty$ ?",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "A confondu avec U_0 et B pris nul : tension constante",
+   "categorie": "raisonnement",
+   "retour": "Avec $B=0$, la tension resterait constante et le condensateur ne se déchargerait jamais. Injecte la solution dans $RC_1\\dfrac{dU_{AB}}{dt}+U_{AB}=0$ : cela impose la valeur de $A$ ; $B$ vient ensuite de $U_{AB}(0)$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 556
+}

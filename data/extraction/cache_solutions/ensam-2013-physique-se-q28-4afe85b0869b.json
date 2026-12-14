@@ -1,0 +1,8 @@
+{
+ "solution": "Hypothèse : on suppose que $C_2$ est aussi chargé à $5\\ \\mathrm{V}$ à $t_0$. L'énoncé ne donne que $u_{C_1}(t_0)$, mais $C_1$ et $C_2$ sont reliés au même nœud. Si cette hypothèse est fausse, le résultat change.\n\n1. Le circuit : $k_1$ en (3), $k_2$ en (1) et $k_3$ en (1). Les condensateurs $C_1$ et $C_2$ sont en parallèle et branchés sur $L_1$ et $L_2$ en série. C'est un circuit $LC$ idéal, sans résistance.\n\n2. Grandeurs équivalentes : $C=C_1+C_2=20\\ \\mu\\mathrm{F}$ et $L=L_1+L_2=100\\ \\mathrm{mH}$.\n\n3. Énergie initiale, avec $u_C(t_0)=5\\ \\mathrm{V}$ et $i(t_0)=0$ : $$\\mathcal{E}=\\tfrac12 C u_C^2=\\tfrac12\\times20\\times10^{-6}\\times5^2=2{,}5\\times10^{-4}\\ \\mathrm{J}=0{,}25\\ \\mathrm{mJ}$$\n\n4. Conservation de l'énergie : sans résistance, l'énergie totale se conserve. Elle est entièrement magnétique quand le courant est maximal : $$\\tfrac12 L I_m^2=\\mathcal{E}\\Rightarrow I_m^2=\\frac{2\\mathcal{E}}{L}=\\frac{5\\times10^{-4}}{0{,}1}=5\\times10^{-3}\\ \\mathrm{A^2}$$\n\n5. Énergie dans $L_1$ (même courant) : $$\\mathcal{E}_{L_1,max}=\\tfrac12 L_1 I_m^2=\\tfrac12\\times0{,}05\\times5\\times10^{-3}=1{,}25\\times10^{-4}\\ \\mathrm{J}=0{,}125\\ \\mathrm{mJ}$$ C'est la moitié de l'énergie totale, car $L_1=L/2$.\n\nAutres cas possibles : si l'on ignorait $C_2$, on trouverait $0{,}0625\\ \\mathrm{mJ}$. Si $C_2$ était initialement déchargé, le partage des charges réduirait l'énergie disponible, et on trouverait $0{,}03125\\ \\mathrm{mJ}$.",
+ "option": null,
+ "reponse": "0{,}125\\ \\mathrm{mJ}",
+ "valeur_numerique": 0.125,
+ "confiance": 0.55,
+ "_jetons_sortie": 2544
+}

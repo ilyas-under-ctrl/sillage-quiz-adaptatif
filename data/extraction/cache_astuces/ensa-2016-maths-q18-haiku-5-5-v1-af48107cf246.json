@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Intégrale avec logarithme au dénominateur, forme u'/u",
+ "astuces": [
+  {
+   "nom": "Décomposition en somme de fractions",
+   "description": "Séparer une fraction dont le numérateur est une somme en une somme de fractions plus simples, pour intégrer chaque terme séparément.",
+   "role": "routine",
+   "etape": "Étape 1 : séparer l'intégrande en deux termes"
+  },
+  {
+   "nom": "Reconnaissance de la forme u'/u",
+   "description": "Reconnaître dans l'intégrande une dérivée logarithmique u'/u, dont une primitive est ln|u|, en identifiant u et sa dérivée u'.",
+   "role": "cle",
+   "etape": "Étape 2 : primitive de 1/(x ln x) en ln(ln x)"
+  },
+  {
+   "nom": "Primitive usuelle de 1/x",
+   "description": "Utiliser la primitive classique ln|x| de la fonction inverse et évaluer la différence aux bornes.",
+   "role": "routine",
+   "etape": "Étape 3 : intégrale de 1/x valant 1"
+  },
+  {
+   "nom": "Linéarité de l'intégrale",
+   "description": "L'intégrale d'une somme est la somme des intégrales, ce qui permet de recombiner les résultats partiels.",
+   "role": "routine",
+   "etape": "Étape 4 : sommation des deux résultats"
+  }
+ ],
+ "prerequis": [
+  "Primitives usuelles",
+  "Dérivée du logarithme",
+  "Propriétés du logarithme",
+  "Intégrale définie et formule de Newton-Leibniz",
+  "Linéarité de l'intégrale"
+ ],
+ "piege": "Oublier l'un des deux termes après la décomposition, ou oublier que ln(ln e) = ln 1 = 0 lors de l'évaluation aux bornes.",
+ "_jetons_sortie": 611
+}

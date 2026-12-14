@@ -1,0 +1,8 @@
+{
+ "solution": "**1. Point de départ.** Le point $B$ est à l'altitude $z_B = 1{,}6 + 0{,}4 = 2{,}0\\ \\mathrm{m}$, à l'abscisse $x = 0$. La balle part de $B$ avec la vitesse $\\vec v_1$ inclinée de $\\alpha$ sur l'horizontale.\n\n**2. Équations horaires.** On néglige l'air, donc seul le poids agit. La deuxième loi de Newton donne $\\vec a = \\vec g$. On en déduit :\n$$x = v_1\\cos\\alpha\\, t, \\qquad z = -\\tfrac12 g t^2 + v_1\\sin\\alpha\\, t + 2.$$\n\n**3. Équation de la trajectoire.** On élimine $t$ et on utilise $\\frac{1}{\\cos^2\\alpha} = 1+\\tan^2\\alpha$ :\n$$z = -\\frac{g x^2}{2v_1^2}\\,(1+\\tan^2\\alpha) + x\\tan\\alpha + 2.$$\n\n**4. Condition de réception.** L'adversaire reçoit la balle en $x = D + L = 20\\ \\mathrm{m}$, à la hauteur $z = H = 2{,}6\\ \\mathrm{m}$.\nOn calcule d'abord $\\frac{g x^2}{2v_1^2} = \\frac{10 \\times 400}{2 \\times 400} = 5\\ \\mathrm{m}$.\nEn posant $u = \\tan\\alpha$ :\n$$2{,}6 = -5(1+u^2) + 20u + 2 \\iff u^2 - 4u + 1{,}12 = 0.$$\n\n**5. Résolution.** Le discriminant vaut $\\Delta = 16 - 4{,}48 = 11{,}52$, d'où $\\sqrt{\\Delta} \\approx 3{,}39$. Les solutions sont :\n$$u = \\frac{4 \\pm 3{,}39}{2}, \\quad \\text{soit } u_1 \\approx 0{,}30 \\text{ (tir tendu) et } u_2 \\approx 3{,}70 \\text{ (tir en cloche)}.$$\nLa plus grande valeur de l'angle correspond à $\\tan\\alpha \\approx 3{,}7$, la plus proche de $3{,}5$.\n\n**6. Options écartées.** A ($0{,}5$) est la plus proche de la petite racine $\\approx 0{,}30$, qui donne le plus petit angle et non le plus grand. B ($1{,}5$) et C ($2{,}5$) ne sont solutions de rien.\n\n**Réponse : D**",
+ "option": 3,
+ "reponse": "\\tan(\\alpha)\\approx 3{,}7 \\approx 3{,}5",
+ "valeur_numerique": 3.7,
+ "confiance": 0.9,
+ "_jetons_sortie": 1337
+}

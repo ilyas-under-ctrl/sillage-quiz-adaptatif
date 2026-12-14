@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Domaine de définition ignoré : dérivabilité à gauche supposée",
+   "categorie": "hypothese",
+   "retour": "Avant d'étudier la dérivabilité, détermine l'ensemble de définition : que vaut $e^x-1$ pour $x<0$ ? La racine est-elle définie à gauche de 0 ?",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Limite $\\frac{e^x-1}{x}\\to1$ retenue, terme en racine négligé",
+   "categorie": "raisonnement",
+   "retour": "Tu as sans doute conclu avec la limite usuelle $\\frac{e^x-1}{x}\\to1$ en oubliant le terme $\\frac{2\\sqrt{e^x-1}}{x}$. Étudie sa limite en $0^+$ : elle est infinie, donc le taux d'accroissement n'a pas de limite finie.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Sens de la demi-tangente verticale inversé",
+   "categorie": "signe",
+   "retour": "Tu as vu la tangente verticale mais pas son sens. Regarde le signe de la limite du taux d'accroissement et compare $f(x)$ à $f(0)=1$ pour $x>0$ proche de 0.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 458
+}

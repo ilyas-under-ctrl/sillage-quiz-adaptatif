@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Condition de continuité.** $f$ est continue en $0$ si et seulement si $\\lim_{x\\to0^-}f(x)=\\lim_{x\\to0^+}f(x)=f(0)$.\n\n**Étape 2 – Valeur et limite à gauche.** Pour $x\\le0$, $f(x)=ax+b$. Donc $f(0)=b$ et $\\lim_{x\\to0^-}f(x)=b$, quel que soit $a$.\n\n**Étape 3 – Limite à droite.** Le développement limité usuel en $0$ donne\n$$\\ln(1+x)=x-\\frac{x^2}{2}+o(x^2).$$\nPar conséquent :\n$$\\frac{\\ln(1+x)-x}{x^2}=-\\frac12+o(1)\\xrightarrow[x\\to0^+]{}-\\frac12.$$\n\n**Étape 4 – Conclusion.** La continuité en $0$ équivaut à $b=-\\dfrac12$. Le réel $a$ est quelconque, car il n'intervient ni dans $f(0)$ ni dans les limites. La bonne réponse est donc la proposition D.\n\n**Pourquoi écarter les autres options.**\n- A et B oublient le signe moins ou le facteur $\\frac12$ du développement limité.\n- C impose à tort une valeur de $a$ : cela relèverait d'une condition de dérivabilité, pas de continuité. De plus, $b=\\frac12$ a le mauvais signe.\n\nRéponse : **D**",
+ "option": 3,
+ "reponse": "a\\in\\mathbb{R} \\text{ et } b=-\\frac{1}{2}",
+ "valeur_numerique": -0.5,
+ "confiance": 0.98,
+ "_jetons_sortie": 702
+}

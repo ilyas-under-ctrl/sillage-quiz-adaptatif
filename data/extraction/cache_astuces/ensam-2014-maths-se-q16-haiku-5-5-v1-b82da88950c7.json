@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Système linéaire 3x3 paramétré, unicité de la solution par déterminant non nul",
+ "astuces": [
+  {
+   "nom": "Critère de Cramer",
+   "description": "Un système linéaire carré admet une solution unique si et seulement si le déterminant de sa matrice est non nul.",
+   "role": "cle",
+   "etape": "Étape 1 : choix du critère d'unicité"
+  },
+  {
+   "nom": "Développement selon une ligne",
+   "description": "Calculer un déterminant 3x3 en le développant selon une ligne, en affectant à chaque terme son signe de cofacteur.",
+   "role": "routine",
+   "etape": "Étape 2 : calcul du déterminant"
+  },
+  {
+   "nom": "Factorisation d'un polynôme du second degré",
+   "description": "Factoriser un trinôme en recherchant ses racines (discriminant ou somme et produit) pour trouver les valeurs qui annulent l'expression.",
+   "role": "routine",
+   "etape": "Étapes 3 et 4 : factorisation et recherche des valeurs annulant le déterminant"
+  }
+ ],
+ "prerequis": [
+  "Systèmes de Cramer",
+  "Déterminant d'une matrice 3x3",
+  "Équations du second degré",
+  "Factorisation de polynômes"
+ ],
+ "piege": "Les propositions donnent les valeurs de m où le système n'a PAS une solution unique (déterminant nul), et non celles où il en a une ; l'énoncé est mal formulé, il faut donc lire les options comme des valeurs exclues.",
+ "_jetons_sortie": 508
+}

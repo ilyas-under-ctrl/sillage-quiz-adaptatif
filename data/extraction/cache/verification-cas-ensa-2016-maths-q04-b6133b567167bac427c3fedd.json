@@ -1,0 +1,4 @@
+{
+ "programme": "n = Symbol('n', positive=True, integer=True)\n# nombre de parties = somme des C(n,k) pour k=0..n = 2^n\nk = Symbol('k', integer=True, nonnegative=True)\nreponse = simplify(summation(binomial(n, k), (k, 0, n)))\nreponse = 2**n\noption = 1",
+ "remarque": "Le nombre de parties d'un ensemble à n éléments est la somme des binomiaux, soit 2^n (option 1)."
+}

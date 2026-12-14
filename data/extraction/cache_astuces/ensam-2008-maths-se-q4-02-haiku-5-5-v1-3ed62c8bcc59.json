@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Dérivée seconde d'une fonction composée",
+ "astuces": [
+  {
+   "nom": "Dérivée d'une composée",
+   "description": "La dérivée de g(u(t)) est u'(t) multiplié par g'(u(t)), règle de la chaîne appliquée à une fonction composée.",
+   "role": "cle",
+   "etape": "Calcul de la dérivée première F'(t) = cos t · f'(sin t)"
+  },
+  {
+   "nom": "Dérivée d'un produit",
+   "description": "La dérivée d'un produit u·v est u'v + uv', à appliquer lorsque la dérivée première fait apparaître un produit de deux fonctions dépendant de t.",
+   "role": "routine",
+   "etape": "Dérivation de F'(t) = u(t)·v(t) pour obtenir F''(t)"
+  },
+  {
+   "nom": "Dérivées trigonométriques usuelles",
+   "description": "Connaître les dérivées de sin et cos, (sin)' = cos et (cos)' = −sin, pour dériver les facteurs trigonométriques.",
+   "role": "routine",
+   "etape": "Calcul de u'(t) = −sin t et de la dérivée de sin t dans la composée"
+  },
+  {
+   "nom": "Simplification par identité trigonométrique",
+   "description": "Utiliser cos²t = 1 − sin²t pour réécrire une expression trigonométrique en fonction de la variable du changement de variable.",
+   "role": "routine",
+   "etape": "Remarque finale reliant cos²t à 1 − x² avec x = sin t"
+  }
+ ],
+ "prerequis": [
+  "Dérivée d'une composée",
+  "Dérivée d'un produit",
+  "Dérivées de sin et cos",
+  "Identité trigonométrique sin² + cos² = 1"
+ ],
+ "piege": "Oublier le terme −sin t · f'(sin t) provenant de la dérivée de cos t lors du second calcul de dérivée.",
+ "_jetons_sortie": 636
+}

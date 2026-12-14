@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Dénominateur 2 au lieu de 4 : facteur 1/2 oublié",
+   "categorie": "calcul",
+   "retour": "Chaque partie imaginaire contient un facteur $\\frac12$ ; en les multipliant, le dénominateur devient le produit des deux dénominateurs. Revérifie le dénominateur de ton produit.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Dénominateur 2 et signe faux dans (1+m)(1-m)",
+   "categorie": "calcul",
+   "retour": "Tu as cumulé deux fautes : un dénominateur mal calculé et un signe faux dans le produit $(1+m)(1-m)$. Rappelle-toi $(a+b)(a-b)=a^2-b^2$ et le produit $\\frac12\\times\\frac12$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Signe faux : (1+m)(1+m) ou (1+m)(1-m) mal développé",
+   "categorie": "signe",
+   "retour": "Le dénominateur 4 est correct, mais le numérateur a un signe faux. Écris bien $\\mathrm{Im}(z_2)$ avec le signe de $m$ issu de $(1-i)m$, puis développe $(1+m)(1-m)$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 459
+}

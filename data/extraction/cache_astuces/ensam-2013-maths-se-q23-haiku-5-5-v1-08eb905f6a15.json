@@ -1,0 +1,33 @@
+{
+ "type_exercice": "Minimum d'une somme de carrés sous contrainte linéaire",
+ "astuces": [
+  {
+   "nom": "Substitution de la contrainte linéaire",
+   "description": "Exprimer une variable en fonction de l'autre à l'aide de la contrainte linéaire, puis remplacer dans l'expression à optimiser pour la ramener à une fonction d'une seule variable.",
+   "role": "routine",
+   "etape": "Étape 1 : écrire x = 5 - 2y et remplacer dans x² + y²"
+  },
+  {
+   "nom": "Forme canonique du trinôme",
+   "description": "Factoriser le coefficient du terme en carré puis compléter le carré pour faire apparaître une somme d'un carré nul-minimal et d'une constante, ce qui donne directement le minimum.",
+   "role": "cle",
+   "etape": "Étape 2 : écrire f(y) = 5(y-2)² + 5 et conclure f ≥ 5"
+  },
+  {
+   "nom": "Interprétation géométrique par distance",
+   "description": "Interpréter x² + y² comme le carré de la distance à l'origine et la contrainte comme une droite, afin de calculer la distance d'un point à une droite par la formule classique.",
+   "role": "routine",
+   "etape": "Étape 3 : calculer la distance de O à la droite x + 2y - 5 = 0 et élever au carré"
+  }
+ ],
+ "prerequis": [
+  "Substitution dans une expression",
+  "Développement et factorisation d'un trinôme",
+  "Forme canonique du second degré",
+  "Carré d'une expression, positivité d'un carré",
+  "Distance d'un point à une droite",
+  "Produit scalaire ou norme dans le plan"
+ ],
+ "piege": "Oublier de calculer la valeur de l'autre variable au point d'optimum, ou confondre le minimum de x² + y² avec la distance (et donc prendre √5 au lieu de 5).",
+ "_jetons_sortie": 631
+}

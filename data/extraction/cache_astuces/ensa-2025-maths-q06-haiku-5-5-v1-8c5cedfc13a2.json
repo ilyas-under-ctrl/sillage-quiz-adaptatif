@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Congruence modulo n : réduction d'une puissance par cycle de l'exposant",
+ "astuces": [
+  {
+   "nom": "Réduction de la base modulo n",
+   "description": "Remplacer la base d'une puissance par son reste dans la division euclidienne par le modulo, ce qui est licite par compatibilité des congruences avec les puissances.",
+   "role": "routine",
+   "etape": "Étape 1 : ramener 2025 à 2 modulo 7"
+  },
+  {
+   "nom": "Recherche d'un cycle de puissances",
+   "description": "Calculer les premières puissances d'un entier modulo n jusqu'à obtenir la congruence à 1, afin d'identifier la période de la suite des puissances.",
+   "role": "cle",
+   "etape": "Étape 2 : trouver 2^3 ≡ 1 mod 7"
+  },
+  {
+   "nom": "Réduction de l'exposant par la période",
+   "description": "Écrire l'exposant comme multiple de la période pour ramener la puissance à une puissance de 1 modulo n.",
+   "role": "cle",
+   "etape": "Étape 3 : écrire 2025 = 3 × 675"
+  },
+  {
+   "nom": "Conclusion par puissance de la congruence",
+   "description": "Élever la congruence équivalente à 1 à la puissance voulue puis lire le reste dans l'ensemble {0,…,n−1}.",
+   "role": "routine",
+   "etape": "Étape 4 : (2^3)^675 ≡ 1 mod 7"
+  }
+ ],
+ "prerequis": [
+  "Division euclidienne",
+  "Congruences modulo n",
+  "Compatibilité des congruences avec les puissances",
+  "Restes dans {0,…,n−1}"
+ ],
+ "piege": "Réduire la base sans traiter l'exposant conduit à répondre 2 (option B) au lieu de 1.",
+ "_jetons_sortie": 606
+}

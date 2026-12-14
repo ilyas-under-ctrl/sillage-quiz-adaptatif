@@ -1,0 +1,8 @@
+{
+ "solution": "**1. Impédance d'une bobine.** Une bobine réelle a une inductance $L$ et une résistance interne $r$. Elle se comporte comme $r$ et $L$ en série, d'où :\n$$Z = \\sqrt{r^2 + (L\\omega)^2}, \\qquad \\omega = 2\\pi N$$\n\n**2. Effet de la fréquence.** Quand la fréquence $N$ augmente, la pulsation $\\omega = 2\\pi N$ augmente. Le terme $L\\omega$ augmente donc, et $Z$ aussi.\n\n**3. Cas de la bobine idéale.** Si $r = 0$, on a $Z = L\\omega = 2\\pi L N$, qui est proportionnelle à la fréquence. L'impédance augmente donc là aussi.\n\n**4. Conclusion.** L'affirmation est vraie : réponse **A**.\n\nPiège à éviter : ne pas confondre avec le condensateur, dont l'impédance $Z = \\dfrac{1}{C\\omega}$ diminue quand la fréquence augmente.",
+ "option": 0,
+ "reponse": "\\text{Vrai}",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 494
+}

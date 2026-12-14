@@ -1,0 +1,32 @@
+{
+ "type_exercice": "Régime continu permanent : équivalence d'un condensateur et d'une bobine",
+ "astuces": [
+  {
+   "nom": "Relation courant-tension du condensateur",
+   "description": "Exprimer le courant traversant un condensateur à partir de la dérivée temporelle de sa tension aux bornes, i = C du/dt.",
+   "role": "cle",
+   "etape": "Étape 1 : écriture de i = C du_C/dt"
+  },
+  {
+   "nom": "Annulation de la dérivée en régime permanent",
+   "description": "En régime continu permanent, les grandeurs sont constantes, donc leurs dérivées temporelles sont nulles, ce qui permet de conclure sur le courant ou la tension.",
+   "role": "cle",
+   "etape": "Étape 2 : du_C/dt = 0 donc i = 0"
+  },
+  {
+   "nom": "Équivalence des dipôles en régime continu",
+   "description": "Remplacer chaque dipôle réactif par son équivalent en régime continu : le condensateur devient un interrupteur ouvert, la bobine un fil (court-circuit).",
+   "role": "routine",
+   "etape": "Étape 3 : identification du condensateur à un circuit ouvert"
+  }
+ ],
+ "prerequis": [
+  "Condensateur idéal",
+  "Bobine idéale",
+  "Régime continu permanent",
+  "Dérivée temporelle",
+  "Loi d'Ohm généralisée"
+ ],
+ "piege": "Confondre le condensateur (circuit ouvert en continu) avec la bobine (court-circuit en continu).",
+ "_jetons_sortie": 511
+}

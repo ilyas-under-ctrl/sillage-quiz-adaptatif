@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Réciproque d'une fonction bijective, calcul de l'antécédent par résolution d'équation",
+ "astuces": [
+  {
+   "nom": "Bijectivité par monotonie et limites",
+   "description": "Pour définir une fonction réciproque, montrer que la fonction est continue, strictement monotone et calculer ses limites aux bornes de son ensemble de définition afin d'établir qu'elle réalise une bijection sur l'intervalle image.",
+   "role": "routine",
+   "etape": "Étape 1 : justification que h est bijective de R sur R"
+  },
+  {
+   "nom": "Antécédent par résolution d'équation",
+   "description": "Pour calculer f^{-1}(y), résoudre l'équation f(x)=y, en utilisant l'injectivité pour garantir l'unicité de la solution.",
+   "role": "cle",
+   "etape": "Étape 3 : résolution de h(x)=0 à partir de la définition de l'image réciproque"
+  },
+  {
+   "nom": "Élimination du logarithme par exponentielle",
+   "description": "Pour résoudre ln(u)=c, passer à l'exponentielle pour obtenir u=e^c, ce qui transforme l'équation logarithmique en équation algébrique.",
+   "role": "routine",
+   "etape": "Étape 3 : passage de ln(x+√(x²+1))=0 à x+√(x²+1)=1"
+  },
+  {
+   "nom": "Condition de signe après élévation au carré",
+   "description": "Lors de la mise au carré d'une équation contenant une racine carrée, vérifier que le membre situé de l'autre côté de l'égalité est positif, afin d'éliminer les solutions parasites.",
+   "role": "routine",
+   "etape": "Étape 3 : contrainte 1-x ≥ 0 avant élévation au carré"
+  },
+  {
+   "nom": "Vérification directe de la solution",
+   "description": "Remplacer la valeur trouvée dans la fonction d'origine pour confirmer qu'elle donne bien l'image attendue.",
+   "role": "routine",
+   "etape": "Étape 4 : calcul de h(0)=ln 1=0"
+  }
+ ],
+ "prerequis": [
+  "Fonction réciproque",
+  "Bijection et monotonie",
+  "Limites de fonctions",
+  "Dérivée d'une fonction composée",
+  "Fonction logarithme népérien",
+  "Équations avec racines carrées"
+ ],
+ "piege": "Confondre h^{-1}(0) avec 1/h(0) ou avec la valeur de h en 0 ; ou oublier de vérifier la condition 1-x≥0 après élévation au carré.",
+ "_jetons_sortie": 857
+}

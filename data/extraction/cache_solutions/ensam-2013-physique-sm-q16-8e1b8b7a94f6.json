@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Circuit étudié.** Avec $k_1$ et $k_2$ en position (1), le générateur $E$ alimente, à travers $R_1$, les condensateurs $C_1$ et $C_2$ montés en parallèle. Ces deux condensateurs équivalent à un seul condensateur de capacité $C = C_1 + C_2$. On a donc un circuit $RC$ série en charge.\n\n**Étape 2 – Loi d'additivité des tensions.**\n$$E = R_1 i_1 + u_C \\quad \\text{avec} \\quad i_1 = C\\frac{du_C}{dt}$$\n\n**Étape 3 – Solution.** Les condensateurs étant déchargés à $t=0$ :\n$$u_C(t) = E\\left(1 - e^{-t/\\tau}\\right), \\qquad \\tau = R_1 C$$\nd'où\n$$i_1(t) = \\frac{E}{R_1}\\, e^{-t/\\tau}$$\n\n**Étape 4 – Régime permanent.** Lorsque $t \\to \\infty$, $u_C$ tend vers une constante, égale à $E = 10\\ \\mathrm{V}$. Sa dérivée s'annule, donc $i_1 = C\\dfrac{du_C}{dt} = 0$. En régime permanent, un condensateur chargé se comporte comme un interrupteur ouvert.\n\n**Résultat :** $i_1 = 0\\ \\mathrm{A}$.\n\n**Piège à éviter :** la valeur $E/R_1$ correspond au courant initial, à $t=0^+$, et non au courant en régime permanent.",
+ "option": null,
+ "reponse": "i_1 = 0\\ \\mathrm{A}",
+ "valeur_numerique": 0,
+ "confiance": 0.95,
+ "_jetons_sortie": 669
+}

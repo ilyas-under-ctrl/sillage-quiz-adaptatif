@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = Symbol('x', positive=True)\nn = Symbol('n', positive=True, integer=True)\n# Pour x dans [0,1], 0 <= ln(1+x) <= ln 2, donc 0 <= I_n <= ln2/(n+1)\nborne = log(2)/(n+1)\nreponse = limit(borne, n, oo)\n# Verification numerique pour n grand\nval = Integral(x**200*log(1+x), (x, 0, 1)).evalf(20)\n",
+ "remarque": "Par encadrement 0 ≤ I_n ≤ ln2/(n+1), la limite est 0."
+}

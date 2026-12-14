@@ -1,0 +1,32 @@
+{
+ "type_exercice": "Énergie mécanique d'une particule sur un cercle vertical",
+ "astuces": [
+  {
+   "nom": "Repérage angulaire et vitesse tangentielle",
+   "description": "Repérer la position d'un point sur un cercle par un angle et exprimer sa vitesse comme v = R|θ̇| grâce à la tangente au cercle.",
+   "role": "routine",
+   "etape": "Étape 1 : repérage de la particule et expression de la vitesse"
+  },
+  {
+   "nom": "Énergie potentielle de pesanteur avec origine choisie",
+   "description": "Calculer la hauteur d'un point sur un cercle à partir du centre et du rayon, puis en déduire l'énergie potentielle de pesanteur relative à l'origine imposée.",
+   "role": "cle",
+   "etape": "Étape 3 : énergie potentielle de pesanteur"
+  },
+  {
+   "nom": "Conservation de l'énergie mécanique",
+   "description": "Sans frottement, la réaction du support ne travaille pas, donc la somme de l'énergie cinétique et potentielle reste constante et s'écrit comme somme des deux termes.",
+   "role": "routine",
+   "etape": "Étape 4 : somme E_c + E_p"
+  }
+ ],
+ "prerequis": [
+  "Énergie cinétique",
+  "Énergie potentielle de pesanteur",
+  "Mouvement circulaire et vitesse angulaire",
+  "Conservation de l'énergie mécanique",
+  "Trigonométrie"
+ ],
+ "piege": "Oublier que l'énergie mécanique contient l'énergie cinétique, donc que l'expression doit faire intervenir θ̇ même si l'énoncé ne le liste pas.",
+ "_jetons_sortie": 559
+}

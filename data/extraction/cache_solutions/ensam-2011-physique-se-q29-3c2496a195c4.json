@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Circuit LC idéal.** Après la charge, le condensateur se décharge dans la bobine. Pour obtenir les oscillations propres, on néglige la résistance $R_2$ : le circuit LC est alors sans pertes.\n\n**Étape 2 – Loi d'additivité des tensions.** On écrit $u_C + u_L = 0$, avec $u_L = L\\frac{di}{dt}$ et $i = C\\frac{du_C}{dt}$. On en déduit :\n$$LC\\frac{d^2u_C}{dt^2} + u_C = 0 \\iff \\frac{d^2u_C}{dt^2} + \\frac{1}{LC}u_C = 0$$\n\n**Étape 3 – Solution de l'équation.** C'est l'équation d'un oscillateur harmonique de pulsation propre $\\omega_0 = \\frac{1}{\\sqrt{LC}}$. La solution s'écrit $u_C(t) = U_m\\cos(\\omega_0 t + \\varphi)$.\n\n**Étape 4 – Période propre.** On utilise $T_0 = \\frac{2\\pi}{\\omega_0}$, d'où :\n$$T_0 = 2\\pi\\sqrt{LC}$$\nLa période s'exprime en secondes si $L$ est en henrys (H) et $C$ en farads (F).\n\n**Remarque.** Avec $R_2 \\neq 0$, le régime est pseudo-périodique et sa pseudo-période est légèrement supérieure à $T_0$.",
+ "option": null,
+ "reponse": "T_0 = 2\\pi\\sqrt{LC}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 614
+}

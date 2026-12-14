@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Domaine.** L'énoncé ne précise pas l'ensemble de définition. On note $\\psi : I \\to \\mathbb{R}$, où $I$ est le domaine de $\\psi$, par exemple $I=\\mathbb{R}$.\n\n**Étape 2 – Stricte décroissance.** Par définition, $\\psi$ est strictement décroissante sur $I$ si deux réels de $I$ rangés dans un ordre ont des images rangées dans l'ordre contraire, au sens strict :\n$$\\forall (x,y)\\in I^2,\\ x<y \\Rightarrow \\psi(x)>\\psi(y).$$\n\n**Étape 3 – Positivité.** En français, « positive » signifie « à valeurs $\\geq 0$ » :\n$$\\forall x\\in I,\\ \\psi(x)\\geq 0.$$\n\n**Étape 4 – Conjonction.** Le « et » de l'énoncé se traduit par la conjonction $\\wedge$ des deux propositions. Comme les deux sont universelles, on peut les regrouper sous un seul quantificateur :\n$$\\forall (x,y)\\in I^2,\\ \\big(x<y \\Rightarrow \\psi(x)>\\psi(y)\\big)\\ \\wedge\\ \\psi(x)\\geq 0.$$\nCe regroupement est correct : $x$ parcourt tout $I$, donc la condition $\\psi(x)\\geq 0$ est bien imposée pour tout $x$.\n\n**Remarque.** Si le corrigé attendu entend « positive » au sens strict, il suffit de remplacer $\\psi(x)\\geq 0$ par $\\psi(x)>0$.",
+ "option": null,
+ "reponse": "\\big(\\forall (x,y)\\in I^2,\\ x<y \\Rightarrow \\psi(x)>\\psi(y)\\big)\\ \\wedge\\ \\big(\\forall x\\in I,\\ \\psi(x)\\geq 0\\big)",
+ "valeur_numerique": null,
+ "confiance": 0.8,
+ "_jetons_sortie": 942
+}

@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Probabilités conditionnelles, intersection d'événements par formule des probabilités composées",
+ "astuces": [
+  {
+   "nom": "Probabilité de l'événement contraire",
+   "description": "Utiliser P(A) = 1 − P(non A) pour passer d'une probabilité donnée à sa complémentaire, notamment pour une probabilité conditionnelle.",
+   "role": "routine",
+   "etape": "Étape 1 et étape 2 : calcul de P(B) et de P_B(R) à partir des taux d'acceptation."
+  },
+  {
+   "nom": "Formule des probabilités composées",
+   "description": "Calculer la probabilité d'une intersection par P(A ∩ B) = P(A) × P_A(B), en multipliant la probabilité de la condition par la probabilité conditionnelle.",
+   "role": "cle",
+   "etape": "Étape 3 : P(B ∩ R) = P(B) × P_B(R)."
+  },
+  {
+   "nom": "Distinguer probabilité conditionnelle inversée",
+   "description": "Ne pas confondre P_A(B) et P_B(A) : la probabilité d'une intersection est la même dans les deux sens, mais la probabilité conditionnelle change.",
+   "role": "routine",
+   "etape": "Mise en garde : ne pas calculer P_R(B) à la place de P(B ∩ R)."
+  }
+ ],
+ "prerequis": [
+  "probabilités conditionnelles",
+  "événement contraire",
+  "formule des probabilités composées",
+  "lecture d'un arbre pondéré"
+ ],
+ "piege": "Confondre la probabilité d'avoir une pièce bonne et rejetée P(B ∩ R) avec la probabilité qu'une pièce rejetée soit bonne P_R(B).",
+ "_jetons_sortie": 577
+}

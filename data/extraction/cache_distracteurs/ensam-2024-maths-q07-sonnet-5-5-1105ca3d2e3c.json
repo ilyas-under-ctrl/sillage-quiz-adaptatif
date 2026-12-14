@@ -1,0 +1,35 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Somme de 1 à 15 mal calculée ou reste de 120 faussé",
+   "categorie": "calcul",
+   "retour": "Revois ta somme $\\frac{15\\times 16}{2}$ puis ta division de ce nombre par $17$ : un reste de $2$ ne vient pas de la bonne combinaison. Refais chaque étape pas à pas.",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "Somme prise jusqu'à 16 au lieu de 15 (terme $16^{17}$ ajouté)",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as sans doute additionné aussi $16^{17}$, alors que la somme s'arrête à $15$. Avec $16$ termes on aurait $\\frac{16\\times17}{2}$, multiple de $17$, mais ici il faut compter $15$ termes.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Reste négatif, ou $120\\equiv -2$ confondu avec un reste",
+   "categorie": "notion",
+   "retour": "Un reste de division euclidienne par $17$ vérifie $0\\le r<17$ : il n'est jamais négatif. Ramène ta congruence dans cet intervalle.",
+   "plausible": true
+  },
+  "4": {
+   "erreur": "Reste négatif, en confondant $16\\equiv -1$ avec le reste final",
+   "categorie": "notion",
+   "retour": "Un reste de division euclidienne est toujours dans $[0,17[$, donc jamais négatif. Écrire $\\equiv -1$ est correct pour une congruence, mais ce n'est pas un reste.",
+   "plausible": true
+  },
+  "5": {
+   "erreur": "Réponse hors choix, sans erreur typique menant là",
+   "categorie": "autre",
+   "retour": "Applique le petit théorème de Fermat pour remplacer chaque $k^{17}$ par $k$, puis calcule la somme et son reste modulo $17$. Vérifie que ton résultat figure parmi les propositions précises.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 705
+}

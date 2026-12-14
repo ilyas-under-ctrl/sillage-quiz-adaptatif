@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 (principe).** Le chiffre des unités d'une somme ou d'un produit ne dépend que des chiffres des unités des termes. On travaille donc modulo $10$.\n\n**Étape 2 (premier terme).** On a $4444 \\equiv 4 \\pmod{10}$. Les puissances de $4$ alternent :\n- $4^1 = 4$ ;\n- $4^2 = 16 \\equiv 6 \\pmod{10}$ ;\n- $4^3 \\equiv 4$, et ainsi de suite.\n\nLe chiffre des unités de $4^n$ vaut donc $6$ si $n$ est pair, $4$ si $n$ est impair. Comme $6666$ est pair, $4444^{6666} \\equiv 6 \\pmod{10}$.\n\n**Étape 3 (second terme).** On a $6666 \\equiv 6 \\pmod{10}$. Or $6 \\times 6 = 36 \\equiv 6$, donc par récurrence $6^n \\equiv 6 \\pmod{10}$ pour tout $n \\geq 1$. Ainsi $6666^{4444} \\equiv 6 \\pmod{10}$.\n\n**Étape 4 (somme).** $$4444^{6666}+6666^{4444} \\equiv 6+6 = 12 \\equiv 2 \\pmod{10}.$$\n\n**Conclusion :** $u = 2$.",
+ "option": null,
+ "reponse": "2",
+ "valeur_numerique": 2,
+ "confiance": 0.99,
+ "_jetons_sortie": 592
+}

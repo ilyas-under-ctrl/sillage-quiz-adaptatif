@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Système linéaire à deux équations et inconnues entières bornées",
+ "astuces": [
+  {
+   "nom": "Mise en équations par comptage",
+   "description": "Traduire une condition sur un ensemble d'objets de plusieurs types en un système d'équations portant sur le nombre d'objets conservés de chaque type.",
+   "role": "routine",
+   "etape": "Étape 1 : introduire a, b, c et écrire la somme des effectifs puis la somme pondérée"
+  },
+  {
+   "nom": "Élimination d'une inconnue par combinaison",
+   "description": "Soustraire un multiple adapté d'une équation à l'autre pour annuler une inconnue et obtenir une relation plus simple entre les autres.",
+   "role": "cle",
+   "etape": "Étape 2 : retrancher 3 fois la première équation à la seconde pour éliminer a"
+  },
+  {
+   "nom": "Recherche de solutions entières bornées",
+   "description": "Encadrer une inconnue entière à partir des bornes imposées aux autres variables pour réduire l'ensemble des cas possibles à une liste finie et les tester.",
+   "role": "cle",
+   "etape": "Étape 3 : encadrer 5c à partir de 0 ≤ b ≤ 7, puis examiner les valeurs entières de c"
+  },
+  {
+   "nom": "Vérification de la solution",
+   "description": "Réinjecter les valeurs trouvées dans les conditions initiales pour s'assurer qu'elles sont toutes satisfaites.",
+   "role": "routine",
+   "etape": "Étape 4 : calculer 3+3+3+4+4+8+8+8 et vérifier qu'on obtient 41"
+  }
+ ],
+ "prerequis": [
+  "Systèmes d'équations linéaires",
+  "Combinaisons linéaires d'équations",
+  "Nombres entiers et encadrements",
+  "Dénombrement élémentaire"
+ ],
+ "piege": "Oublier de vérifier les bornes 0 ≤ a, b, c ≤ 7 (le nombre de chiffres disponibles de chaque sorte) et conclure à tort à partir d'une solution entière qui ne respecte pas ces contraintes, ou confondre chiffres conservés et chiffres éliminés.",
+ "_jetons_sortie": 737
+}

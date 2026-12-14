@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Négation.** On nie la proposition en deux temps :\n- le quantificateur $\\forall$ devient $\\exists$ ;\n- l'inégalité $\\geq$ devient $<$.\n\nLe domaine $\\mathbb{R}_+^*$ ne change pas. On obtient :\n$$\\overline{P} :\\ \\exists a\\in\\mathbb{R}_+^*,\\ a+\\frac{1}{a}<2.$$\n\n**Étape 2 — Valeur de vérité.** Soit $a>0$. On réduit au même dénominateur :\n$$a+\\frac{1}{a}-2=\\frac{a^2-2a+1}{a}=\\frac{(a-1)^2}{a}.$$\n\n**Étape 3 — Signe.** Un carré est positif : $(a-1)^2\\geq 0$. Et $a>0$ par hypothèse. Le quotient est donc positif, d'où $a+\\frac{1}{a}\\geq 2$ pour tout $a>0$. L'égalité a lieu uniquement pour $a=1$.\n\n**Conclusion.** $P$ est vraie, donc $\\overline{P}$ est fausse.\n\n**Piège classique :** écrire $\\leq 2$ au lieu de $<2$ dans la négation. La négation de $\\geq$ est la négation stricte $<$.",
+ "option": null,
+ "reponse": "\\overline{P}:\\ \\exists a\\in\\mathbb{R}_+^*,\\ a+\\frac{1}{a}<2\\ ;\\ P \\text{ est vraie}",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 673
+}

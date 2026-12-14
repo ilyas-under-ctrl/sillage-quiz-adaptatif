@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Intégrale définie, symétrie par changement de variable x ↦ π/2 − x",
+ "astuces": [
+  {
+   "nom": "Changement de variable par complémentaire",
+   "description": "Poser t = a − x pour exploiter une symétrie de la fonction (ici sinus et cosinus s'échangent) et faire apparaître une seconde expression de la même intégrale.",
+   "role": "cle",
+   "etape": "Étape 1 : substitution t = π/2 − x, échange des bornes et des fonctions sin et cos"
+  },
+  {
+   "nom": "Variable muette",
+   "description": "Le nom de la variable d'intégration n'influence pas la valeur de l'intégrale, donc deux intégrales qui ne diffèrent que par le nom de la variable sont égales.",
+   "role": "routine",
+   "etape": "Étape 2 : identification de M avec L"
+  },
+  {
+   "nom": "Somme d'intégrales et simplification",
+   "description": "Additionner l'intégrale et son image par symétrie, par linéarité, pour que l'intégrande se simplifie en une fonction constante.",
+   "role": "cle",
+   "etape": "Étape 3 : L + M = ∫ 1 dx"
+  },
+  {
+   "nom": "Vérification de la continuité de l'intégrande",
+   "description": "S'assurer que le dénominateur ne s'annule pas sur l'intervalle d'intégration avant de manipuler l'intégrale.",
+   "role": "routine",
+   "etape": "Étape 3 : justification que le dénominateur ne s'annule pas"
+  }
+ ],
+ "prerequis": [
+  "Changement de variable dans une intégrale définie",
+  "Linéarité de l'intégrale",
+  "Propriétés trigonométriques (sin(π/2 − t) = cos t)",
+  "Intégrale d'une constante",
+  "Variable muette"
+ ],
+ "piege": "Oublier d'échanger les bornes lors du changement de variable t = π/2 − x, ou croire qu'il faut calculer directement une primitive de cette fraction de racines carrées, alors que la symétrie donne la réponse immédiatement.",
+ "_jetons_sortie": 688
+}

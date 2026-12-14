@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Limite à l'infini, forme indéterminée ∞−∞ avec racine carrée",
+ "astuces": [
+  {
+   "nom": "Expression conjuguée",
+   "description": "Pour lever une forme ∞−∞ impliquant une racine carrée, multiplier et diviser par la quantité conjuguée afin de faire apparaître une différence de carrés au numérateur.",
+   "role": "cle",
+   "etape": "Étape 2 : multiplication par n + √(n²+12n+35)"
+  },
+  {
+   "nom": "Développement d'un produit de binômes",
+   "description": "Développer un produit de deux binômes de la forme (x+a)(x+b) pour obtenir un trinôme sous forme développée.",
+   "role": "routine",
+   "etape": "Étape 1 : (n+5)(n+7) = n²+12n+35"
+  },
+  {
+   "nom": "Factorisation par le terme de plus haut degré",
+   "description": "Factoriser numérateur et dénominateur par la plus haute puissance de n, en tenant compte du signe de n pour simplifier la racine (√(n²) = n).",
+   "role": "cle",
+   "etape": "Étape 3 : factorisation par n avec n > 0"
+  },
+  {
+   "nom": "Passage à la limite par quotient",
+   "description": "Remplacer chaque terme de la forme c/n^k par 0 quand n tend vers l'infini, puis calculer le quotient des limites obtenues.",
+   "role": "routine",
+   "etape": "Étape 4 : numérateur → −12, dénominateur → 2"
+  }
+ ],
+ "prerequis": [
+  "Limites à l'infini",
+  "Formes indéterminées",
+  "Racine carrée et quantité conjuguée",
+  "Développement et factorisation",
+  "Limite d'un quotient"
+ ],
+ "piege": "Oublier que √(n²) = n seulement si n > 0, ou se tromper de signe dans le numérateur après la multiplication par la quantité conjuguée (ce qui donne 6 au lieu de −6).",
+ "_jetons_sortie": 656
+}

@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\np, q = symbols('p q')\nsols = solve([2*p**2 + q, q**2 + p*q + q], [p, q], dict=True)\nres = []\nfor s in sols:\n    if s[p] != 0 and s[q] != 0:\n        res.append((s[p], s[q]))\nreponse = FiniteSet(*res)\n",
+ "remarque": "Le système 2p²+q=0 et q(q+p+1)=0 avec q≠0 donne les couples (1,-2) et (-1/2,-1/2)."
+}

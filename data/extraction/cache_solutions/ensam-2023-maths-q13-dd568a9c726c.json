@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : se placer modulo 3.**\nSi $(x,y)\\in\\mathbb{Z}^2$ est solution, alors $x^2 = 8 + 3y^2$. Comme $3y^2\\equiv 0 \\pmod 3$ et $8\\equiv 2 \\pmod 3$, on obtient $x^2 \\equiv 2 \\pmod 3$.\n\n**Étape 2 : lister les carrés modulo 3.**\nTout entier vérifie $x\\equiv 0$, $1$ ou $2 \\pmod 3$, d'où :\n- si $x\\equiv 0$, alors $x^2\\equiv 0$ ;\n- si $x\\equiv 1$, alors $x^2\\equiv 1$ ;\n- si $x\\equiv 2$, alors $x^2\\equiv 4\\equiv 1$.\n\nUn carré est donc toujours congru à $0$ ou $1$ modulo $3$, jamais à $2$.\n\n**Étape 3 : conclure.**\nLa congruence $x^2\\equiv 2 \\pmod 3$ est impossible. L'équation $x^2-3y^2=8$ n'admet donc **aucune solution** dans $\\mathbb{Z}^2$.\n\n**Remarque :** ne pas confondre avec une équation de Pell-Fermat comme $x^2-3y^2=1$, qui admet une infinité de solutions. Ici, le second membre $8$ rend l'équation impossible modulo $3$.",
+ "option": null,
+ "reponse": "\\text{aucune solution : } \\{(x,y)\\in\\mathbb{Z}^2 \\mid x^2-3y^2=8\\}=\\emptyset",
+ "valeur_numerique": 0,
+ "confiance": 0.95,
+ "_jetons_sortie": 719
+}

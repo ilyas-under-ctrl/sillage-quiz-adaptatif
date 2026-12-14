@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Écart angulaire.** Pour la diffraction par une fente de largeur $l$, la première extinction (frange sombre) se trouve dans la direction de demi-angle $\\theta$ tel que :\n$$\\theta \\approx \\dfrac{\\lambda}{l}$$\n(approximation des petits angles, $\\theta$ en radians).\n\n**Étape 2 – Géométrie.** La tache centrale, de largeur $L$, est vue depuis la fente sous l'angle $2\\theta$. Dans le triangle rectangle formé par la fente, le centre de la tache et une frange sombre :\n$$\\tan\\theta = \\dfrac{L/2}{D}$$\n\n**Étape 3 – Approximation des petits angles.** Comme $\\tan\\theta \\approx \\theta$, on obtient $\\dfrac{L}{2D} = \\dfrac{\\lambda}{l}$.\n\n**Étape 4 – Résultat.**\n$$L = \\dfrac{2\\lambda D}{l}$$\n\n**Étape 5 – Vérification dimensionnelle.** $\\lambda D/l$ est bien homogène à une longueur. Ce n'est pas le cas des propositions C et D. B est homogène mais physiquement fausse : la tache doit s'élargir quand $l$ diminue.\n\n**Réponse : A**",
+ "option": 0,
+ "reponse": "L = 2\\dfrac{\\lambda D}{l}",
+ "valeur_numerique": null,
+ "confiance": 0.98,
+ "_jetons_sortie": 556
+}

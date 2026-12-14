@@ -1,0 +1,86 @@
+% Diagramme de cas d'utilisation
+\begin{tikzpicture}[
+  uc/.style={draw, ellipse, text width=3.3cm, align=center, inner sep=0pt,
+             minimum height=1cm, font=\small, fill=white},
+  assoc/.style={draw, thin},
+  incl/.style={draw, dashed, -{Stealth[length=2mm]}, thin},
+  lbl/.style={font=\tiny, fill=white, inner sep=1pt},
+  actor/.pic={
+    \draw[thick] (0,0.62) circle (0.17);
+    \draw[thick] (0,0.45)--(0,0) (-0.3,0.28)--(0.3,0.28)
+                 (0,0)--(-0.22,-0.4) (0,0)--(0.22,-0.4);
+  }
+]
+  % Limite du système
+  \draw[rounded corners=4pt] (0.2,0.9) rectangle (11.8,-18.8);
+  \node[font=\bfseries\small, anchor=north] at (6,0.85) {Plateforme de préparation aux concours};
+
+  % Candidat
+  \node[uc] (c1) at (3,-0.4)   {S'inscrire};
+  \node[uc] (c2) at (3,-1.75)  {Gérer son profil};
+  \node[uc] (c3) at (3,-3.1)   {Passer le test diagnostique (forme A ou B)};
+  \node[uc] (c4) at (3,-4.45)  {Passer une évaluation adaptative};
+  \node[uc] (c5) at (3,-5.8)   {S'entraîner sur ses chapitres faibles};
+  \node[uc] (c6) at (3,-7.15)  {Passer une annale complète};
+  \node[uc] (c7) at (3,-8.5)   {Consulter le tableau de bord};
+  \node[uc] (c8) at (3,-9.85)  {Signaler une question, donner un retour};
+
+  % Administrateur
+  \node[uc] (a1) at (3,-11.6)  {Importer des questions};
+  \node[uc] (a2) at (3,-12.95) {Gérer les utilisateurs et les rôles};
+  \node[uc] (a3) at (3,-14.3)  {Gérer concours, matières, chapitres};
+  \node[uc] (a4) at (3,-15.65) {Activer un mode baseline};
+  \node[uc] (a5) at (3,-17)    {Lancer le recalibrage};
+  \node[uc] (a6) at (9,-18)    {Consulter les statistiques globales};
+
+  % Validateur
+  \node[uc] (v1) at (9,-0.4)   {Valider la file de questions (HITL)};
+  \node[uc] (v2) at (9,-1.75)  {Corriger difficulté, chapitre ou réponse};
+  \node[uc] (v3) at (9,-3.1)   {Valider les variantes};
+  \node[uc] (v4) at (9,-4.45)  {Consulter le registre d'erreurs};
+
+  % Cas internes
+  \node[uc] (i1) at (9,-6.6)   {Consulter la correction et l'explication};
+  \node[uc] (i2) at (9,-9.0)   {Estimer le niveau $\theta$};
+  \node[uc] (i3) at (9,-10.9)  {Sélectionner la question suivante};
+  \node[uc] (i4) at (9,-15.4)  {Calibrer les difficultés};
+
+  % Acteurs
+  \pic at (-1.6,-4.9)  {actor};
+  \node[font=\small, anchor=east] at (-2.0,-4.7)  {Candidat};
+  \coordinate (A-cand) at (-1.25,-4.62);
+
+  \pic at (-1.6,-14.6) {actor};
+  \node[font=\small, anchor=east] at (-2.0,-14.4) {Administrateur};
+  \coordinate (A-adm) at (-1.25,-14.32);
+
+  \pic at (13.6,-2.2)  {actor};
+  \node[font=\small, align=left, anchor=west] at (14.0,-2.0) {Validateur\\(enseignant)};
+  \coordinate (A-val) at (13.25,-1.92);
+
+  \pic at (13.6,-11.5) {actor};
+  \node[font=\small, align=left, anchor=west] at (14.0,-11.3) {\guillemotleft système\guillemotright\\Microservice IA};
+  \coordinate (A-ia) at (13.25,-11.22);
+
+  % Légende
+  \node[font=\footnotesize, align=left, anchor=north west, draw, fill=white]
+    at (6.6,-12.4) {Flèches pointillées : \guillemotleft include\guillemotright,\\sauf vers « Corriger » : \guillemotleft extend\guillemotright};
+
+  % Associations
+  \foreach \u in {c1,c2,c3,c4,c5,c6,c7,c8} \draw[assoc] (A-cand) -- (\u.west);
+  \foreach \u in {a1,a2,a3,a4,a5} \draw[assoc] (A-adm) -- (\u.west);
+  \draw[assoc] (A-adm) .. controls (-0.5,-18.6) and (5,-18.6) .. (a6.west);
+  \foreach \u in {v1,v2,v3,v4} \draw[assoc] (A-val) -- (\u.east);
+  \foreach \u in {i2,i3,i4} \draw[assoc] (A-ia) -- (\u.east);
+
+  % Inclusions
+  \draw[incl] (c4.east) -- (i1.west);
+  \draw[incl] (c5.east) -- (i1.west);
+  \draw[incl] (c6.east) -- (i1.west);
+  \draw[incl] (c3.east) -- (i2.west);
+  \draw[incl] (c4.east) -- (i2.west);
+  \draw[incl] (c4.east) -- (i3.west);
+  \draw[incl] (c5.east) -- (i3.west);
+  \draw[incl] (a5.east) -- node[lbl, sloped, pos=0.5] {\guillemotleft include\guillemotright} (i4.west);
+  \draw[incl] (c8.east) -- (v2.south west);
+\end{tikzpicture}

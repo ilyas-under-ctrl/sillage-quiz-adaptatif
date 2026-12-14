@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Injectivité supposée sans chercher deux antécédents distincts d'une même image",
+   "categorie": "raisonnement",
+   "retour": "Tu as conclu à l'injectivité sans la tester. Pour la réfuter, il suffit de trouver deux réels distincts de même image : essaie $x$ et $\\frac{1}{x}$.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Image de f prise égale à ℝ sans l'encadrer",
+   "categorie": "notion",
+   "retour": "Tu as supposé que $f$ atteint toutes les valeurs réelles sans étudier son image. Calcule $1-f(x)$ et $1+f(x)$ pour encadrer $f(x)$ et voir quelles valeurs sont atteintes.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Injectivité affirmée à tort, surjectivité correctement réfutée",
+   "categorie": "raisonnement",
+   "retour": "Tu as vu que l'image est bornée, mais tu as admis l'injectivité sans la vérifier. Compare $f(2)$ et $f\\left(\\tfrac12\\right)$ : que constates-tu ?",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 420
+}

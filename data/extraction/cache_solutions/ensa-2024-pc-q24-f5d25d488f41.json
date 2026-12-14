@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Équations horaires.** Sans frottement, le PFD donne $\\vec a=\\vec g$. Avec l'origine en O et $\\alpha=45^\\circ$ :\n$$x=v_0'\\cos\\alpha\\, t,\\qquad z=-\\tfrac12 g t^2+v_0'\\sin\\alpha\\, t$$\n\n**Étape 2 – Équation de la trajectoire.** On élimine $t=\\dfrac{x}{v_0'\\cos\\alpha}$ :\n$$z=-\\frac{g\\,x^2}{2v_0'^2\\cos^2\\alpha}+x\\tan\\alpha$$\nAvec $\\cos^2 45^\\circ=\\tfrac12$ et $\\tan 45^\\circ=1$ :\n$$z=-\\frac{g\\,x^2}{v_0'^2}+x$$\n\n**Étape 3 – Condition de passage « juste au sommet ».** Le centre G de la balle (rayon $r=2\\ \\mathrm{cm}$) doit passer à l'altitude\n$$z_G=h+r=9{,}98+0{,}02=10\\ \\mathrm{m}$$\npour l'abscisse $x=d=15\\ \\mathrm{m}$.\n\n**Étape 4 – Calcul de $v_0'$.**\n$$10=15-\\frac{10\\times15^2}{v_0'^2}\\;\\Rightarrow\\;\\frac{2250}{v_0'^2}=5\\;\\Rightarrow\\;v_0'^2=450\\ \\mathrm{m^2\\cdot s^{-2}}$$\nd'où $v_0'=\\sqrt{450}=15\\sqrt2\\approx 21{,}2\\ \\mathrm{m\\cdot s^{-1}}$.\n\n**Étape 5 – Pourquoi tenir compte du rayon.** C'est le rayon de la balle qui rend la valeur « exacte ». En l'oubliant (prendre $z=h=9{,}98\\ \\mathrm{m}$), on obtient $v_0'^2=2250/5{,}02\\approx 448{,}2\\ \\mathrm{m^2\\cdot s^{-2}}$, qui ne donne pas une valeur ronde.\n\n**Étape 6 – Options écartées.** Les options A, C et D donnent des vitesses trop faibles : la balle retombe avant d'atteindre l'arbre ou le heurte.\n\n**Réponse : B**",
+ "option": 1,
+ "reponse": "v_0'=15\\sqrt{2}\\ \\mathrm{m\\cdot s^{-1}}",
+ "valeur_numerique": 21.21,
+ "confiance": 0.93,
+ "_jetons_sortie": 1230
+}

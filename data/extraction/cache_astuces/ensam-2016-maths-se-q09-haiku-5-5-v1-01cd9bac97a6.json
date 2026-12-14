@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Limite de somme de taux d'accroissement en un point (dérivabilité)",
+ "astuces": [
+  {
+   "nom": "Ré-écriture en taux d'accroissement",
+   "description": "Multiplier et diviser par un même facteur pour faire apparaître un quotient (f(u)-f(0))/u à partir de la valeur nulle en un point où la fonction s'annule.",
+   "role": "cle",
+   "etape": "Étape 1 : écrire f(x/j)/x comme (1/j)·(f(x/j)-f(0))/(x/j)"
+  },
+  {
+   "nom": "Limite de la dérivée par changement de variable",
+   "description": "Poser u tendant vers 0 dans un quotient de type (f(u)-f(0))/u pour reconnaître la définition de la dérivée en ce point.",
+   "role": "cle",
+   "etape": "Étape 2 : passer à la limite quand x→0 pour obtenir f'(0)/j"
+  },
+  {
+   "nom": "Limite d'une somme finie",
+   "description": "Lorsque le nombre de termes est fixe, la limite d'une somme est la somme des limites.",
+   "role": "routine",
+   "etape": "Étape 3 : sommer les k limites individuelles"
+  }
+ ],
+ "prerequis": [
+  "Dérivabilité en un point",
+  "Définition du nombre dérivé par taux d'accroissement",
+  "Limite d'une fonction composée",
+  "Somme finie et linéarité de la limite"
+ ],
+ "piege": "Oublier le facteur 1/j et répondre k·f'(0) au lieu de f'(0)·somme des 1/j.",
+ "_jetons_sortie": 528
+}

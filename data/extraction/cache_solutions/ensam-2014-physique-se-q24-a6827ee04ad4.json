@@ -1,0 +1,8 @@
+{
+ "solution": "**1. Loi des nœuds.** On a $i_1=i_2+i_3$. La bobine et $R_2$ sont en parallèle, elles ont donc la même tension $u_2$. Comme la résistance de la bobine est négligeable, $u_2=L_1\\dfrac{di_2}{dt}$. La loi d'Ohm pour $R_2$ donne $i_3=\\dfrac{u_2}{R_2}=\\dfrac{L_1}{R_2}\\dfrac{di_2}{dt}$.\n\n**2. Loi des mailles.** Dans la maille ($E$, $R_1$, bobine) : $E=R_1 i_1+u_2$. En remplaçant $i_1$ et $u_2$ :\n$$E=R_1 i_2+\\frac{R_1L_1}{R_2}\\frac{di_2}{dt}+L_1\\frac{di_2}{dt}$$\n\n**3. Équation différentielle.** On regroupe les termes en $\\dfrac{di_2}{dt}$ :\n$$\\frac{L_1(R_1+R_2)}{R_1R_2}\\frac{di_2}{dt}+i_2=\\frac{E}{R_1}$$\nOn pose la constante de temps $\\tau=\\dfrac{L_1(R_1+R_2)}{R_1R_2}$.\n\n**4. Solution.** La solution générale est $i_2=A+Be^{-t/\\tau}$.\n- En régime permanent, $\\dfrac{di_2}{dt}=0$, donc $A=\\dfrac{E}{R_1}$.\n- La condition initiale $i_2(0)=0$ impose $B=-\\dfrac{E}{R_1}$.\n\nD'où :\n$$i_2(t)=\\frac{E}{R_1}\\left(1-e^{-t/\\tau}\\right)$$\n\n**5. Application numérique.** $\\tau=\\dfrac{10\\times10^{-3}\\ \\mathrm{H}\\times 20\\ \\Omega}{100\\ \\Omega^2}=2\\times10^{-3}\\ \\mathrm{s}=2\\ \\mathrm{ms}$.\n\nOn obtient donc $i_2(t)=\\dfrac{E}{10}\\left(1-e^{-500\\,t}\\right)$, avec $i_2$ en A, $E$ en V et $t$ en s.",
+ "option": null,
+ "reponse": "i_2(t)=\\frac{E}{R_1}\\left(1-e^{-t/\\tau}\\right),\\quad \\tau=\\frac{L_1(R_1+R_2)}{R_1R_2}=2\\ \\mathrm{ms}",
+ "valeur_numerique": null,
+ "confiance": 0.85,
+ "_jetons_sortie": 1258
+}

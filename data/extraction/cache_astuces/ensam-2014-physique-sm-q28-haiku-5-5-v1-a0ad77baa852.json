@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Résistance équivalente d'un circuit en régime permanent (bobine assimilée à sa résistance)",
+ "astuces": [
+  {
+   "nom": "Régime permanent d'une bobine",
+   "description": "En régime continu permanent, le courant dans une bobine est constant, donc la tension à ses bornes d'auto-induction est nulle et la bobine se comporte comme sa seule résistance interne.",
+   "role": "cle",
+   "etape": "Étape 2 : remplacer la bobine par sa résistance interne r"
+  },
+  {
+   "nom": "Branches ouvertes ou fermées",
+   "description": "Un interrupteur ouvert coupe la branche correspondante du circuit ; seules les branches fermées participent à la résistance équivalente vue par la source.",
+   "role": "routine",
+   "etape": "Étape 1 : identifier les branches actives selon l'état des interrupteurs"
+  },
+  {
+   "nom": "Association de résistances en parallèle",
+   "description": "Deux résistances en parallèle se combinent en produit sur somme, R = R_a R_b / (R_a + R_b).",
+   "role": "routine",
+   "etape": "Étape 3 : calcul de r en parallèle avec R_2"
+  },
+  {
+   "nom": "Association de résistances en série",
+   "description": "Des résistances en série s'additionnent pour donner la résistance équivalente vue par la source.",
+   "role": "routine",
+   "etape": "Étape 4 : ajouter R_1 à la résistance parallèle"
+  }
+ ],
+ "prerequis": [
+  "Régime permanent continu",
+  "Bobine idéale et résistance interne d'une bobine",
+  "Association de résistances en série et en parallèle",
+  "Interrupteurs et branches d'un circuit"
+ ],
+ "piege": "Oublier la résistance interne r de la bobine et la remplacer par un court-circuit ou par une branche ignorée, alors qu'en régime permanent elle reste présente.",
+ "_jetons_sortie": 628
+}

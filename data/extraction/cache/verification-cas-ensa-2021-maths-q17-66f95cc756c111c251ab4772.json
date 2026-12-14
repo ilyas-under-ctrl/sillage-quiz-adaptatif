@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx, y = symbols('x y', real=True)\nz = x + I*y\neq = expand(z*conjugate(z) + 4*I*z - (-3 + 4*I))\nsol = solve([re(eq), im(eq)], [x, y], dict=True)\ns = sol[0]\na = s[x]\nb = s[y]\nreponse = a*b\ntests = [a*b == 2, a*b == 1, a+b == 2, a == 0]\noption = tests.index(True)\n",
+ "remarque": "u = 1+2i, donc Re·Im = 2 : option 0."
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : itérer la relation.** On applique $f(2x)=f(x)$ en $x/2$, ce qui donne $f(x)=f\\left(\\frac{x}{2}\\right)$. Par récurrence, pour tout $x\\in\\mathbb{R}$ et tout $n\\in\\mathbb{N}$ : $$f(x)=f\\left(\\frac{x}{2^n}\\right).$$\n\n**Étape 2 : passer à la limite.** On fixe $x$. La suite $u_n=\\frac{x}{2^n}$ tend vers $0$ quand $n\\to+\\infty$. Comme $f$ est continue en $0$, on a $f(u_n)\\to f(0)$.\n\n**Étape 3 : conclure.** La suite $\\left(f(u_n)\\right)$ est constante, égale à $f(x)$. Sa limite est donc $f(x)$, et par unicité de la limite $f(x)=f(0)$ pour tout $x$. Ainsi, $f$ est constante.\n\n**Étape 4 : écarter les autres propositions.** Une fonction constante n'est ni strictement croissante ni strictement décroissante, ce qui exclut B et C. Elle est bien périodique de période $2$, mais aussi de n'importe quelle période. D est donc vraie mais moins précise : la caractérisation exacte est « constante ».\n\nRéponse : **A**",
+ "option": 0,
+ "reponse": "f \\text{ est constante}",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 582
+}

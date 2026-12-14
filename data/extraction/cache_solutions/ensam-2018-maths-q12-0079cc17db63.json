@@ -1,0 +1,8 @@
+{
+ "solution": "**1. Solution générale.** L'équation caractéristique est $r^2-4r+20=0$. Son discriminant vaut $\\Delta=16-80=-64$. Les racines sont donc $r=2\\pm 4i$, et :\n$$y(t)=e^{2t}\\left(A\\cos 4t+B\\sin 4t\\right).$$\n\n**2. Condition initiale.** $y(0)=A=2$.\n\n**3. Intégrale du terme en cosinus.** Une primitive de $e^{2t}\\cos 4t$ est $\\dfrac{e^{2t}(2\\cos 4t+4\\sin 4t)}{20}$. Comme $\\cos 4\\pi=1$ et $\\sin 4\\pi=0$ :\n$$\\int_0^\\pi e^{2t}\\cos 4t\\,dt=\\frac{2e^{2\\pi}-2}{20}=\\frac{e^{2\\pi}-1}{10}.$$\n\n**4. Intégrale du terme en sinus.** On applique la formule donnée avec $a=2$ et $b=4$ :\n$$\\int_0^\\pi e^{2t}\\sin 4t\\,dt=-\\frac{4e^{2\\pi}\\cdot 1-0-4}{20}=-\\frac{e^{2\\pi}-1}{5}.$$\n\n**5. Condition intégrale.**\n$$2\\cdot\\frac{e^{2\\pi}-1}{10}-B\\,\\frac{e^{2\\pi}-1}{5}=0\\iff\\frac{e^{2\\pi}-1}{5}(1-B)=0\\iff B=1.$$\nDonc $y(t)=e^{2t}(2\\cos 4t+\\sin 4t)$.\n\n**6. Valeur demandée.** Comme $\\cos 2\\pi=1$ et $\\sin 2\\pi=0$ :\n$$y\\left(\\tfrac{\\pi}{2}\\right)=e^{\\pi}(2\\cos 2\\pi+\\sin 2\\pi)=2e^{\\pi}\\approx 46{,}28.$$",
+ "option": null,
+ "reponse": "2e^{\\pi}",
+ "valeur_numerique": 46.28,
+ "confiance": 0.97,
+ "_jetons_sortie": 1163
+}

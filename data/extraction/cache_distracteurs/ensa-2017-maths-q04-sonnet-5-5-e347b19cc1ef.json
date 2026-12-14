@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Numérateur jugé « tendre vers 0 » par compensation avec le dénominateur",
+   "categorie": "raisonnement",
+   "retour": "Tu as sans doute annulé $n$ avec $(-1)^n$ au numérateur, ce qui n'a pas de sens : $(-1)^n$ reste borné alors que $n$ tend vers l'infini. Factorise par $n$ en haut et en bas, puis regarde la limite de $\\frac{(-1)^n}{n}$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Limite du quotient prise comme 1+1 ou somme des deux limites",
+   "categorie": "raisonnement",
+   "retour": "Tu as probablement fait « $n$ sur $n$ plus $(-1)^n$ sur $(-1)^n$ » ou ajouté les termes au lieu de former le quotient. Factorise par $n$, utilise $\\frac{(-1)^n}{n}\\to 0$ et calcule le quotient des limites.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Aucune erreur typique ne mène à 3",
+   "categorie": "autre",
+   "retour": "Cette valeur ne découle d'aucune erreur courante. Refais le calcul pas à pas : factorise par $n$, puis étudie la limite de $\\frac{(-1)^n}{n}$ par encadrement.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 490
+}

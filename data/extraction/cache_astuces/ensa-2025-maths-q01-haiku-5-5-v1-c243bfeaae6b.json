@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Puissance d'un nombre complexe via forme exponentielle (Moivre) et somme de conjugués",
+ "astuces": [
+  {
+   "nom": "Forme exponentielle d'un complexe",
+   "description": "Écrire un nombre complexe sous la forme module fois exponentielle de i argument, en calculant son module puis son argument.",
+   "role": "cle",
+   "etape": "Étape 1 : passage de -1+i√3 à 2e^{i2π/3}"
+  },
+  {
+   "nom": "Formule de Moivre",
+   "description": "Élever un nombre complexe écrit sous forme exponentielle à une puissance entière revient à élever le module à cette puissance et à multiplier l'argument par l'exposant.",
+   "role": "cle",
+   "etape": "Étape 2 : calcul de (2e^{i2π/3})^2010"
+  },
+  {
+   "nom": "Réduction modulo 2π",
+   "description": "Simplifier un argument en retirant les multiples entiers de 2π pour identifier la valeur de l'exponentielle.",
+   "role": "routine",
+   "etape": "Étape 2 : 1340π = 670×2π donne exponentielle égale à 1"
+  },
+  {
+   "nom": "Conjugué d'un complexe",
+   "description": "Le conjugué d'un nombre complexe a le même module et un argument opposé, et la conjugaison commute avec les puissances entières.",
+   "role": "routine",
+   "etape": "Étape 3 : second terme obtenu comme conjugué du premier"
+  }
+ ],
+ "prerequis": [
+  "Module d'un nombre complexe",
+  "Argument d'un nombre complexe",
+  "Forme exponentielle",
+  "Formule de Moivre",
+  "Conjugaison complexe",
+  "Puissances et exposants"
+ ],
+ "piege": "Oublier que le second terme est le conjugué du premier et le traiter autrement, ou mal réduire l'argument 2010×2π/3 et conclure à une erreur de facteur (choix A).",
+ "_jetons_sortie": 644
+}

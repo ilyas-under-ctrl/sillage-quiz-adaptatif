@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Caractérisation complexe d'un triangle équilatéral",
+ "astuces": [
+  {
+   "nom": "Rotation de centre un sommet",
+   "description": "Un triangle est équilatéral si un sommet est l'image d'un autre par une rotation de centre le troisième sommet et d'angle plus ou moins pi/3, ce qui s'écrit en complexes a - b = e^{i pi/3}(c - b).",
+   "role": "cle",
+   "etape": "Traduire la condition équilatérale par la relation a - b = e^{i pi/3}(c - b)."
+  },
+  {
+   "nom": "Valeurs exactes de l'exponentielle",
+   "description": "Remplacer l'exponentielle e^{i theta} par sa forme algébrique exacte pour les angles usuels (cos et sin de pi/3 ou pi/6).",
+   "role": "routine",
+   "etape": "Écrire e^{i pi/3} = (1 + i sqrt3)/2 puis calculer 1 - e^{i pi/3}."
+  },
+  {
+   "nom": "Isoler l'affixe d'un point",
+   "description": "Développer la relation complexe puis isoler l'affixe recherchée pour obtenir une écriture de la forme a = alpha b + beta c.",
+   "role": "routine",
+   "etape": "Exprimer a en fonction de b et c, puis multiplier par 2."
+  },
+  {
+   "nom": "Test de la somme des coefficients",
+   "description": "Une combinaison a = alpha b + beta c ne traduit une relation géométrique invariante par translation que si alpha + beta = 1 (ou 2 après multiplication), ce qui permet d'éliminer rapidement les mauvaises propositions.",
+   "role": "cle",
+   "etape": "Vérifier que la somme des coefficients vaut 2 pour éliminer B, C et D."
+  }
+ ],
+ "prerequis": [
+  "Forme exponentielle et algébrique d'un complexe",
+  "Rotation dans le plan complexe",
+  "Caractérisation des triangles équilatéraux",
+  "Angles orientés et module d'un complexe"
+ ],
+ "piege": "Confondre la condition de rotation avec un simple signe : les propositions C et D ne diffèrent de A que par des signes, et une erreur de signe sur e^{i pi/3} ou sur son conjugué conduit à une relation qui n'est pas barycentrique.",
+ "_jetons_sortie": 781
+}

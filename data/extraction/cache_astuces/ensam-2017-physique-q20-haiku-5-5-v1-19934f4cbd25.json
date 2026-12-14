@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Mouvement sur une piste circulaire, équation différentielle en θ",
+ "astuces": [
+  {
+   "nom": "Base de Frenet",
+   "description": "Projeter la deuxième loi de Newton sur le vecteur tangentiel de la base de Frenet, qui annule la composante de la réaction normale à la trajectoire circulaire.",
+   "role": "cle",
+   "etape": "Projection de la relation fondamentale de la dynamique sur τ (étape 5)"
+  },
+  {
+   "nom": "Accélération tangentielle sur un cercle",
+   "description": "Sur une trajectoire circulaire de rayon R, la vitesse s'écrit Rθ̇ et la composante tangentielle de l'accélération vaut Rθ̈.",
+   "role": "routine",
+   "etape": "Expression de a_τ en fonction de θ̈ (étape 3)"
+  },
+  {
+   "nom": "Composante tangentielle du poids",
+   "description": "Pour un solide sur un cercle repéré par un angle à partir de la verticale, la projection du poids sur la tangente vaut mg sin de cet angle, avec un signe selon l'orientation.",
+   "role": "routine",
+   "etape": "Calcul de P_τ = mg sinθ (étape 4)"
+  },
+  {
+   "nom": "Réaction normale sans travail",
+   "description": "La réaction normale d'une piste lisse est perpendiculaire au déplacement et ne contribue pas à la composante tangentielle de la dynamique.",
+   "role": "routine",
+   "etape": "Justification que R_τ = 0 (étape 4)"
+  }
+ ],
+ "prerequis": [
+  "Deuxième loi de Newton",
+  "Base de Frenet",
+  "Mouvement circulaire",
+  "Vitesse et accélération angulaires",
+  "Projection de forces",
+  "Poids d'un solide"
+ ],
+ "piege": "Ne pas confondre le signe de l'équation : ici θ̈ = +(g/R) sinθ (et non −), car le poids éloigne la bille de la position d'équilibre au sommet, qui est instable.",
+ "_jetons_sortie": 676
+}

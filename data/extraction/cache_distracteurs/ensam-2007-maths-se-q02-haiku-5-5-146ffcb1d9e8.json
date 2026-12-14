@@ -1,0 +1,11 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Confusion sur la table de vérité de l'implication, la croyant fausse si p est faux",
+   "categorie": "raisonnement",
+   "retour": "Vérifie la table de vérité de $A\\Rightarrow B$ : elle n'est fausse que si $A$ est vraie et $B$ est fausse. Ici $p$ est faux, donc l'hypothèse de l'implication principale n'est pas réalisée : relis ce que cela implique pour $(*)$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 183
+}

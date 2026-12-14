@@ -1,0 +1,29 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Signe du terme -2X² du quotient mal retenu",
+   "categorie": "signe",
+   "retour": "En soustrayant $X^3B$, le terme en $X^5$ du reste partiel est $-2X^5$, donc le quotient suivant est $-2X^2$ : surveille le signe lors de la soustraction.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Signe de -5b perdu dans le terme constant de R",
+   "categorie": "signe",
+   "retour": "Le terme constant de $R$ vient de $5-(5-b)\\cdot b$ ; vérifie le signe du produit $-5b$ lors de la soustraction.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Somme des coefficients de Q : signe de (5-b) inversé",
+   "categorie": "signe",
+   "retour": "Calcule $Q(1)$ avec $Q=X^3-2X^2+(5-b)$ : tu dois obtenir $1-2+5-b$ ; regarde le signe du dernier terme.",
+   "plausible": true
+  },
+  "4": {
+   "erreur": "Proposition fourre-tout, une autre option est correcte",
+   "categorie": "autre",
+   "retour": "Refais la division pas à pas et calcule $R(1)$ : l'une des propositions donnée correspond exactement au résultat.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 464
+}

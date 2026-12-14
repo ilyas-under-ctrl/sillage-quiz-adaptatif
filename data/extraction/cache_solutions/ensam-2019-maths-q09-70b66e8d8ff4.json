@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Forme indéterminée.** Au point $x=1$, on a $1-e^{0}=0$ et $1\\cdot\\cos\\left(\\frac{\\pi}{2}\\right)=0$. On obtient donc une forme indéterminée $\\frac{0}{0}$.\n\n**Étape 2 — Changement de variable.** On pose $h=x-1$, de sorte que $h\\to0$ quand $x\\to1$.\n\n**Étape 3 — Numérateur.** On utilise la limite usuelle $\\lim\\limits_{h\\to0}\\dfrac{e^{h}-1}{h}=1$. On en déduit $\\dfrac{1-e^{h}}{h}\\to-1$.\n\n**Étape 4 — Dénominateur.** D'après la formule $\\cos\\left(\\frac{\\pi}{2}+a\\right)=-\\sin a$ :\n$$\\cos\\left(\\frac{\\pi}{2}(1+h)\\right)=-\\sin\\left(\\frac{\\pi h}{2}\\right).$$\nCar $\\lim\\limits_{u\\to0}\\dfrac{\\sin u}{u}=1$, on obtient :\n$$\\frac{\\cos\\left(\\frac{\\pi}{2}x\\right)}{h}\\to-\\frac{\\pi}{2}.$$\n\n**Étape 5 — Réécriture de $f$.** On divise le numérateur et le dénominateur par $h$ :\n$$f(x)=\\frac{\\dfrac{1-e^{h}}{h}}{(1+h)\\,\\dfrac{\\cos\\left(\\frac{\\pi}{2}x\\right)}{h}}.$$\n\n**Étape 6 — Passage à la limite.** Le facteur $1+h$ tend vers $1$, donc :\n$$f(x)\\to\\frac{-1}{1\\cdot\\left(-\\frac{\\pi}{2}\\right)}=\\frac{2}{\\pi}.$$\n\n**Conclusion :** $\\lim\\limits_{x\\to1}f(x)=\\dfrac{2}{\\pi}$.",
+ "option": null,
+ "reponse": "\\dfrac{2}{\\pi}",
+ "valeur_numerique": 0.6366,
+ "confiance": 0.97,
+ "_jetons_sortie": 963
+}

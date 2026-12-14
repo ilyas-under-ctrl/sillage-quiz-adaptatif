@@ -1,0 +1,8 @@
+{
+ "solution": "**1) Demi-équations.** À l'anode, on a l'oxydation $2\\mathrm{Cl^-} \\to \\mathrm{Cl_2} + 2e^-$. À la cathode, on a la réduction $2\\mathrm{H_2O} + 2e^- \\to \\mathrm{H_2} + 2\\mathrm{HO^-}$. Chaque mole de gaz correspond donc à 2 moles d'électrons : $n(\\mathrm{Cl_2}) = n(\\mathrm{H_2}) = \\dfrac{n(e^-)}{2}$. C'est pourquoi les deux volumes sont égaux.\n\n**2) Quantité d'électricité en un jour.** On prend $\\Delta t = 24\\times3600 = 86400\\ \\mathrm{s}$ :\n$$Q = I\\,\\Delta t = 4{,}5\\times10^{4}\\times 86400 = 3{,}888\\times10^{9}\\ \\mathrm{C}$$\n\n**3) Quantité d'électrons.**\n$$n(e^-) = \\frac{Q}{F} = \\frac{3{,}888\\times10^{9}}{96500} \\approx 4{,}03\\times10^{4}\\ \\mathrm{mol}$$\n\n**4) Quantité de chaque gaz.**\n$$n(\\mathrm{Cl_2}) = n(\\mathrm{H_2}) = \\frac{n(e^-)}{2} \\approx 2{,}01\\times10^{4}\\ \\mathrm{mol}$$\n\n**5) Volume de chaque gaz.**\n$$V = n\\,V_m \\approx 2{,}01\\times10^{4}\\times 30 \\approx 6{,}0\\times10^{5}\\ \\mathrm{L} \\approx 604\\ \\mathrm{m^3}$$\n\n**Conclusion.** La valeur la plus proche est $600\\ \\mathrm{m^3}$, soit la réponse **D**.\n\n**Remarques.** La tension $U = 3{,}8\\ \\mathrm{V}$ ne sert pas ici : elle intervient seulement dans un calcul d'énergie. Oublier le facteur 2 dans $n = n(e^-)/2$ donnerait environ $1200\\ \\mathrm{m^3}$, valeur absente des propositions.",
+ "option": 3,
+ "reponse": "V \\approx 6{,}0\\times10^{2}\\ \\mathrm{m^3}",
+ "valeur_numerique": 604,
+ "confiance": 0.95,
+ "_jetons_sortie": 1013
+}

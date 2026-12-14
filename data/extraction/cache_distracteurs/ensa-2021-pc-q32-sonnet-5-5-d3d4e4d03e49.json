@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Puissance de dix perdue en calculant 5/123 × 6×10^23",
+   "categorie": "calcul",
+   "retour": "Ton résultat est dix fois trop petit : vérifie le calcul de $\\frac{30\\times10^{23}}{123}$ en écrivant bien $30\\times10^{23}=3\\times10^{24}$. Refais la mise en puissance de dix pas à pas.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "A donné la moitié de N0, nombre restant après une période",
+   "categorie": "notion",
+   "retour": "Cette valeur est à peu près la moitié du nombre initial : tu as confondu le nombre initial avec le nombre d'atomes restants après une période. On demande ici $N_0=\\frac{m_0}{M}N_A$, sans aucune décroissance.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Calcul N = m/M × N_A mal mené : 5×6×10^23/ (valeur trop petite)",
+   "categorie": "calcul",
+   "retour": "Ton résultat dépasse la moitié du nombre d'Avogadro, soit plus d'une demi-mole, ce qui est impossible pour $5$ g avec $M=123$ g/mol. Calcule d'abord $n_0=\\frac{m_0}{M}$ (environ $0{,}04$ mol) puis multiplie par $N_A$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 497
+}

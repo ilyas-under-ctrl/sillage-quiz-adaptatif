@@ -1,0 +1,29 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Tension de la source prise directement aux bornes de R1",
+   "categorie": "raisonnement",
+   "retour": "Tu as oublié que $R_2$ est en série avec $R_1$ : elle absorbe une partie de la tension. Applique le diviseur de tension $E\\frac{R_1}{R_1+R_2}$ au lieu de prendre $E$ en entier.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "R1 et R2 supposées égales dans le diviseur",
+   "categorie": "lecture_enonce",
+   "retour": "Relis la relation $R_1=2R_2=2R=200\\ \\Omega$ : $R_1$ n'est pas égale à $R_2$. Calcule d'abord $R_2$, puis refais le diviseur de tension.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "R1 et R2 inversées dans la formule du diviseur",
+   "categorie": "formule",
+   "retour": "Dans le diviseur, la tension aux bornes de $R_1$ s'obtient avec $R_1$ au numérateur, pas $R_2$. Vérifie quelle résistance est aux bornes de laquelle tu cherches la tension.",
+   "plausible": true
+  },
+  "4": {
+   "erreur": "Aucune erreur typique ne mène à « Aucune »",
+   "categorie": "autre",
+   "retour": "Une des valeurs proposées est correcte : refais le calcul pas à pas avec le diviseur de tension en série, sans abandonner trop vite.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 528
+}

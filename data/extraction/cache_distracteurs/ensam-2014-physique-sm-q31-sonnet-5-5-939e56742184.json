@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Phase uniforme calculée avec Δt = 7 s au lieu de 3 s",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as appliqué la vitesse constante sur toute la durée depuis $t=0$. Or le mouvement uniforme ne dure que de $t=4$ s à $t=7$ s : calcule d'abord la position à $t=4$ s, puis ajoute $v\\,\\Delta t$ avec le bon $\\Delta t$.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Position initiale $x_0=10$ m oubliée dans le calcul",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as oublié la position de départ de la particule. Dans $x=x_0+v_0t+\\tfrac12at^2$, le terme $x_0$ est donné dans l'énoncé : ajoute-le à ton résultat.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Vitesse constante de 8 m/s appliquée depuis t=0, avec x0 ajouté",
+   "categorie": "raisonnement",
+   "retour": "Tu as additionné la distance parcourue pendant la phase accélérée et celle d'un mouvement uniforme calculé sur une durée erronée. La phase uniforme ne dure que de $t=4$ s à $t=7$ s : refais le calcul pas à pas en découpant les deux phases.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 503
+}

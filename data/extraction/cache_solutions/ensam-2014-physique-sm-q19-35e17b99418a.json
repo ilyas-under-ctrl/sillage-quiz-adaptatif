@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Circuit étudié.** Avec $K_1$ et $K_3$ fermés, et $K_2$ et $K_4$ ouverts, seule la branche de la bobine est alimentée. Le circuit est un circuit série : générateur $E$, résistance $R_1$, bobine $(L, r)$. Le courant $i_1$ qui traverse $R_1$ est donc le même que celui qui traverse la bobine.\n\n**Étape 2 – Hypothèse sur l'état initial.** L'énoncé ne précise pas l'état avant $t=0$. On suppose qu'avant le basculement des interrupteurs, la branche de la bobine était ouverte. Le courant dans la bobine est alors nul : $i(0^-)=0$.\n\n**Étape 3 – Continuité du courant dans une bobine.** L'énergie magnétique $\\mathcal{E}_m=\\frac{1}{2}Li^2$ ne peut pas varier instantanément. Le courant dans une bobine est donc continu : $i(0^+)=i(0^-)=0$.\n\n**Étape 4 – Conclusion.** $$i_1(0^+)=0\\ \\mathrm{A}$$ La bobine s'oppose à l'établissement du courant. Le courant croît ensuite jusqu'à la valeur du régime permanent : $I_0=\\dfrac{E}{R_1+r}=\\dfrac{10}{20}=0{,}5\\ \\mathrm{A}$.\n\n**Piège à éviter :** répondre $0{,}5\\ \\mathrm{A}$. Cette valeur est celle du régime permanent ($t\\to\\infty$), pas celle de l'instant $t=0^+$.",
+ "option": null,
+ "reponse": "i_1(0^+)=0\\ \\mathrm{A}",
+ "valeur_numerique": 0,
+ "confiance": 0.8,
+ "_jetons_sortie": 836
+}

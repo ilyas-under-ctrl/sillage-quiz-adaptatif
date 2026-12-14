@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Diviseur de tension dans un pont de résistances alimenté par un générateur à travers une résistance série",
+ "astuces": [
+  {
+   "nom": "Identification des branches actives",
+   "description": "Repérer les interrupteurs ouverts pour supprimer les branches non parcourues par un courant et simplifier le circuit avant calcul.",
+   "role": "routine",
+   "etape": "Étape 1 : élimination de R6 et de la branche Rc//C"
+  },
+  {
+   "nom": "Association de résistances en parallèle",
+   "description": "Remplacer deux branches en parallèle par une résistance équivalente égale au produit divisé par la somme des résistances.",
+   "role": "cle",
+   "etape": "Étape 3 : résistance équivalente R_CD entre C et D"
+  },
+  {
+   "nom": "Diviseur de tension",
+   "description": "Calculer la tension aux bornes d'une résistance en série avec d'autres éléments en multipliant la tension totale par le rapport de la résistance à la somme totale.",
+   "role": "cle",
+   "etape": "Étape 4 : tension V_CD à partir de E, R5 et R_CD"
+  },
+  {
+   "nom": "Détermination de résistances à partir de rapports",
+   "description": "Exprimer chaque résistance inconnue à partir d'une résistance de référence grâce aux relations de proportionnalité données dans l'énoncé.",
+   "role": "routine",
+   "etape": "Étape 2 : valeurs de R2, R3, R4 à partir de R1"
+  }
+ ],
+ "prerequis": [
+  "Loi d'Ohm",
+  "Association de résistances en série et en parallèle",
+  "Diviseur de tension",
+  "Ouverture et fermeture d'interrupteurs dans un circuit"
+ ],
+ "piege": "Oublier la chute de tension dans R5 et prendre V_CD égal à E (15 V), en négligeant la résistance en série avec le pont.",
+ "_jetons_sortie": 624
+}

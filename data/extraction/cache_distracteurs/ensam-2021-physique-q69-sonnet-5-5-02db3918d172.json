@@ -1,0 +1,29 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Axe orienté vers le bas, v pris comme norme de la vitesse",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as projeté comme si l'axe pointait vers le bas, avec $v$ positif. Or l'énoncé impose $\\vec e_z$ vers le haut : le poids vaut $-mg$ et $v<0$ pendant la chute.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Poids pris positif avec frottement orienté vers le haut",
+   "categorie": "signe",
+   "retour": "Tu as mis le poids du côté positif alors que $\\vec e_z$ est orienté vers le haut. Reprends le signe du poids projeté sur cet axe.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Frottement projeté avec le mauvais signe (négatif)",
+   "categorie": "signe",
+   "retour": "Tu as orienté le frottement dans le sens de $\\vec e_z$ négatif, comme le poids. Pendant la chute, il s'oppose au mouvement donc il est dirigé vers le haut.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Aucune réponse : l'une des propositions est correcte",
+   "categorie": "raisonnement",
+   "retour": "Refais la projection de la 2e loi de Newton sur $\\vec e_z$ en plaçant bien les signes du poids et du frottement. Tu retrouveras une des équations proposées.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 512
+}

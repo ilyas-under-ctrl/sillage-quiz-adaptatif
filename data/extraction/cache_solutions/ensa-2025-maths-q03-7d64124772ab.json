@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Domaine.** L'équation n'a de sens que si $z \\neq -1$.\n\n**Étape 2 – Mise sous forme polynomiale.** Pour $z\\neq -1$, on multiplie par $z+1$ :\n$$(z^2+z+1)(z+1)=1 \\iff z^3+2z^2+2z+1=1 \\iff z(z^2+2z+2)=0.$$\n\n**Étape 3 – Résolution.**\n- $z=0$ est une solution réelle. Elle vérifie bien $z\\neq-1$.\n- Pour $z^2+2z+2=0$, le discriminant vaut $\\Delta=4-8=-4=(2i)^2$. On obtient donc $z=\\dfrac{-2\\pm 2i}{2}=-1\\pm i$. Ces valeurs sont différentes de $-1$, donc elles conviennent.\n\n**Étape 4 – Solutions non réelles.**\n$$z_1=-1+i,\\qquad z_2=-1-i=\\overline{z_1}.$$\n\n**Étape 5 – Propriétés utiles** (elles dépendent de ce que demandait la fin de la question) :\n- d'après les relations de Viète, $z_1+z_2=-2$ et $z_1z_2=2$ ;\n- $z_1^2+z_2^2=(z_1+z_2)^2-2z_1z_2=4-4=0$ ;\n- $|z_1|=|z_2|=\\sqrt2$, avec $z_1=\\sqrt2\\,e^{i3\\pi/4}$ et $z_2=\\sqrt2\\,e^{-i3\\pi/4}$ ;\n- comme $z_1^2=-2i$, on a $z_1^4=(-2i)^2=-4$, et de même $z_2^4=-4$.\n\n**Remarque :** l'énoncé est incomplet, car la phrase « On a : » n'est suivie d'aucune proposition. Je donne donc les solutions $z_1$, $z_2$ et leurs propriétés principales.",
+ "option": null,
+ "reponse": "z_1=-1+i,\\ z_2=-1-i\\ (z_1+z_2=-2,\\ z_1z_2=2,\\ z_1^2+z_2^2=0)",
+ "valeur_numerique": null,
+ "confiance": 0.5,
+ "_jetons_sortie": 1200
+}

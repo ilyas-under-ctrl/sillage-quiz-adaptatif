@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : action de $A$ sur la base canonique.** Les colonnes de $A$ donnent :\n$$Ae_1=e_2,\\quad Ae_2=e_3,\\quad Ae_3=2e_1.$$\n\n**Étape 2 : calcul de $A^2$.** On applique $A$ deux fois :\n$$A^2e_1=e_3,\\quad A^2e_2=2e_1,\\quad A^2e_3=2e_2,$$\nd'où\n$$A^2=\\begin{pmatrix}0&2&0\\\\0&0&2\\\\1&0&0\\end{pmatrix}.$$\n\n**Étape 3 : calcul de $A^3$.** On applique $A$ une troisième fois :\n$$A^3e_1=2e_1,\\quad A^3e_2=2e_2,\\quad A^3e_3=2e_3.$$\nDonc $A^3=2I$.\n\n**Étape 4 : conséquence sur l'inversibilité.** De $A^3=2I$ on tire $A\\cdot\\frac12A^2=\\frac12A^2\\cdot A=I$. Donc $A$ est inversible et $A^{-1}=\\frac12A^2$.\n\nOn peut vérifier avec le déterminant. En développant selon la première ligne, $\\det A=2\\begin{vmatrix}1&0\\\\0&1\\end{vmatrix}=2\\neq0$.\n\n**Étape 5 : élimination des autres propositions.**\n- A est fausse, car $A^3=2I$.\n- B est fausse, car $\\det A=2\\neq0$.\n- C est fausse, car $A^3-2I=0$ est une combinaison linéaire nulle à coefficients non tous nuls : la famille $\\{I,A^3\\}$ est liée.\n\n**Réponse : D**",
+ "option": 3,
+ "reponse": "A^{-1}=\\frac12A^2",
+ "valeur_numerique": null,
+ "confiance": 0.98,
+ "_jetons_sortie": 1499
+}

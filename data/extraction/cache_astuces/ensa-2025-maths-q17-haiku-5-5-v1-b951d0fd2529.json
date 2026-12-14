@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Intersection plan-sphère : nature (cercle, tangence) et rayon",
+ "astuces": [
+  {
+   "nom": "Distance d'un point à un plan",
+   "description": "Calculer la distance d'un point à un plan par la formule |ax0+by0+cz0+d|/√(a²+b²+c²) pour la comparer au rayon.",
+   "role": "cle",
+   "etape": "Étape 1 : calcul de d(Ω,(P))"
+  },
+  {
+   "nom": "Comparaison distance et rayon",
+   "description": "Selon que la distance du centre au plan est inférieure, égale ou supérieure au rayon, le plan coupe la sphère suivant un cercle, est tangent, ou ne la rencontre pas.",
+   "role": "cle",
+   "etape": "Étape 3 : identification de l'intersection en cercle"
+  },
+  {
+   "nom": "Rayon du cercle d'intersection",
+   "description": "Le rayon du cercle d'intersection d'un plan et d'une sphère vaut √(R²−d²), où d est la distance du centre au plan.",
+   "role": "routine",
+   "etape": "Étape 3 : calcul de r = √(R²−d²)"
+  },
+  {
+   "nom": "Test d'appartenance d'un point à un plan",
+   "description": "Vérifier qu'un point appartient à un plan en substituant ses coordonnées dans l'équation du plan.",
+   "role": "routine",
+   "etape": "Étape 4 : élimination de B"
+  }
+ ],
+ "prerequis": [
+  "Équation cartésienne d'un plan",
+  "Équation d'une sphère",
+  "Distance d'un point à un plan",
+  "Position relative d'un plan et d'une sphère",
+  "Section plane d'une sphère"
+ ],
+ "piege": "Ne pas confondre tangence (d = R) et plan sécant contenant le centre (d = 0) : ici le plan passe par Ω, donc il coupe la sphère suivant un grand cercle.",
+ "_jetons_sortie": 636
+}

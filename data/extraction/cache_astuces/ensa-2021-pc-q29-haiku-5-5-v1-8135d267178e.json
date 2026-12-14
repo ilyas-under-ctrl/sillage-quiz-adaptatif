@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Onde sonore : retard temporel entre deux récepteurs (oscillogrammes, distance minimale)",
+ "astuces": [
+  {
+   "nom": "Lecture de la période sur oscillogramme",
+   "description": "Mesurer la période en comptant le nombre de divisions entre deux maxima successifs et la multiplier par la base de temps.",
+   "role": "routine",
+   "etape": "Calcul de T = 5 div × 1 ms/div"
+  },
+  {
+   "nom": "Mesure du retard entre deux signaux",
+   "description": "Lire le décalage temporel τ entre deux signaux sinusoïdaux de même fréquence en comparant la position de leurs maxima, puis le convertir en durée avec la base de temps.",
+   "role": "cle",
+   "etape": "Lecture de τ = 1 div × 1 ms/div"
+  },
+  {
+   "nom": "Distance et retard de propagation",
+   "description": "Relier la distance entre deux récepteurs au retard temporel par d = v(τ + kT), la distance minimale correspondant à k = 0, soit d = v·τ.",
+   "role": "cle",
+   "etape": "Passage de τ à d_min = v·τ"
+  },
+  {
+   "nom": "Application numérique avec conversion d'unités",
+   "description": "Effectuer le produit vitesse × durée puis convertir les mètres en centimètres.",
+   "role": "routine",
+   "etape": "340 m/s × 1 ms = 0,34 m = 34 cm"
+  }
+ ],
+ "prerequis": [
+  "Période et fréquence d'un signal sinusoïdal",
+  "Lecture d'un oscillogramme (base de temps, sensibilité)",
+  "Retard temporel et déphasage",
+  "Célérité du son dans l'air",
+  "Propagation d'une onde progressive"
+ ],
+ "piege": "Mal lire le décalage (demi-division au lieu d'une division) ou oublier la conversion ms → s et m → cm, ce qui donne 17 cm, 1,7 cm ou 3,40 cm.",
+ "_jetons_sortie": 659
+}

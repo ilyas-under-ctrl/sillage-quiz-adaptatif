@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Lecture de $U_{BM}$ confondue avec la valeur $U_{AM}$ ou oubli de $R_0$",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as pris $I = 250\\ \\mathrm{mA}$ : vérifie quelle tension mesure $Y_2$ (aux bornes de $R_0$ seulement) et utilise bien $I = U_{BM}/R_0$ avec $R_0 = 45\\ \\Omega$. Refais la division en lisant l'asymptote de $(C_2)$ sur la grille.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Division par $R_0$ corrigée à tort, ou tension asymptotique surestimée à $13{,}5\\ \\mathrm{V}$",
+   "categorie": "calcul",
+   "retour": "Tu obtiens $I = 300\\ \\mathrm{mA}$ : refais le calcul $I = U_{BM}/R_0$ en partant de l'asymptote lue sur $(C_2)$ (environ $9\\ \\mathrm{V}$) et vérifie la division $9/45$ pas à pas.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Prise en compte de $r_0$ en série avec $R_0$ dans $U_{BM}$, ou mauvaise lecture d'échelle",
+   "categorie": "formule",
+   "retour": "Tu trouves $I = 350\\ \\mathrm{mA}$ : $U_{BM}$ n'est aux bornes que de $R_0$, donc $I = U_{BM}/R_0$ et non $U_{BM}/(R_0+r_0)$ ; reprends la lecture de l'asymptote sur $(C_2)$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 617
+}

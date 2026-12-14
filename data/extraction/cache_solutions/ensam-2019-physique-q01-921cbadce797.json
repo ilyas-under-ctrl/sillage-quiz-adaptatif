@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Nature du mouvement.** On applique la deuxième loi de Newton au camion dans un référentiel terrestre supposé galiléen. Le poids $\\vec P$ et la réaction $\\vec R$ de la route se compensent, car il n'y a pas de frottements. On obtient donc $\\vec F = m\\vec a$. La force $\\vec F$ étant constante, l'accélération est constante : le mouvement est rectiligne uniformément varié.\n\n**Étape 2 – Conversion de la vitesse.** $$v = 72\\ \\mathrm{km/h} = \\frac{72}{3{,}6} = 20\\ \\mathrm{m/s}$$\n\n**Étape 3 – Loi des vitesses.** Pour un mouvement uniformément varié partant sans vitesse initiale, $v(t) = \\gamma\\, t$. D'où :\n$$\\gamma = \\frac{v}{t} = \\frac{20\\ \\mathrm{m/s}}{40\\ \\mathrm{s}} = 0{,}5\\ \\mathrm{m/s^2}$$\n\n**Piège à éviter :** diviser directement $72$ par $40$ sans convertir en m/s donnerait $1{,}8$, qui n'est pas en m/s².\n\n**Résultat :** $\\gamma = 0{,}5\\ \\mathrm{m/s^2}$.",
+ "option": null,
+ "reponse": "\\gamma = 0{,}5\\ \\mathrm{m/s^2}",
+ "valeur_numerique": 0.5,
+ "confiance": 0.98,
+ "_jetons_sortie": 568
+}

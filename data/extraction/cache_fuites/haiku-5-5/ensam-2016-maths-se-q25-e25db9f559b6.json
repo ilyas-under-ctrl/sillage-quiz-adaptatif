@@ -1,0 +1,20 @@
+{
+ "options": {
+  "1": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "l'écart vaut $11-8=3$, pas $2$"
+  },
+  "2": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Recalcule $?_{haut}+3=21$ en isolant l'inconnue"
+  },
+  "3": {
+   "fuite": true,
+   "type": "option",
+   "extrait": "les valeurs $18$ et $9$ vérifient toutes les flèches"
+  }
+ },
+ "_jetons_sortie": 161
+}

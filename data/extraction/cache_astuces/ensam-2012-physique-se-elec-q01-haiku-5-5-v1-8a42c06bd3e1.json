@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Charge d'un condensateur dans un circuit RC série (équation différentielle en u_C)",
+ "astuces": [
+  {
+   "nom": "Identification du circuit équivalent",
+   "description": "Repérer, parmi les branches fermées par les interrupteurs, celles qui forment réellement le circuit étudié et ignorer les autres.",
+   "role": "routine",
+   "etape": "Étape 1 : isoler la branche générateur–R1–C"
+  },
+  {
+   "nom": "Loi des mailles en convention récepteur",
+   "description": "Écrire que la somme des tensions aux bornes des dipôles d'une maille, orientés de la même façon, est égale à la force électromotrice.",
+   "role": "cle",
+   "etape": "Étape 2 : écrire u_R1 + u_C = E"
+  },
+  {
+   "nom": "Relation charge-tension du condensateur",
+   "description": "Utiliser q = C·u et i = dq/dt pour relier le courant à la dérivée de la tension aux bornes d'un condensateur.",
+   "role": "cle",
+   "etape": "Étape 3 : exprimer i = C du_C/dt"
+  },
+  {
+   "nom": "Mise sous forme canonique d'une équation différentielle du premier ordre",
+   "description": "Diviser par le coefficient de la dérivée pour faire apparaître la constante de temps τ et le second membre.",
+   "role": "routine",
+   "etape": "Étape 5 : diviser par R1·C et identifier τ = R1·C"
+  }
+ ],
+ "prerequis": [
+  "Loi des mailles",
+  "Loi d'Ohm",
+  "Condensateur (q = Cu)",
+  "Intensité comme dérivée de la charge",
+  "Équation différentielle du premier ordre",
+  "Constante de temps d'un circuit RC"
+ ],
+ "piege": "Ne pas oublier la convention d'orientation des tensions (récepteur pour R1 et C) : un changement de signe de u_C donnerait une équation différente.",
+ "_jetons_sortie": 640
+}

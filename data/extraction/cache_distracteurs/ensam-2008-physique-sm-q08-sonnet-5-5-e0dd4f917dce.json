@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Une seule surcharge comptée : J' = m(L/2)² au lieu de 2m(L/2)²",
+   "categorie": "lecture_enonce",
+   "retour": "Relis l'énoncé : il y a une surcharge à chaque extrémité, donc deux masses. Le moment d'inertie ajouté doit compter les deux, alors vérifie $J'$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Distance prise égale à L au lieu de L/2 pour les masses",
+   "categorie": "formule",
+   "retour": "Les masses sont aux extrémités de la barre, mais l'axe passe par son milieu : la distance à l'axe est $L/2$ et non $L$. Recalcule $J'=2md^2$ avec la bonne distance.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Mauvaise puissance de dix sur le résultat final",
+   "categorie": "unite",
+   "retour": "Ton ordre de grandeur est faux d'un facteur 10 : reprends le calcul de $J'$ et de $J$ en vérifiant chaque puissance de dix, avec la masse en kg ($50\\ \\mathrm{g}=0{,}05\\ \\mathrm{kg}$).",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 438
+}

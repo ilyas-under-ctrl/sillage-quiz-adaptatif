@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nl = Symbol('l')\nsols = solve(Eq(l**3, l**2 + 2*l), l)\n# la suite est croissante et u0 = 1/2, donc la limite est >= 1/2\ncands = [s for s in sols if s >= Rational(1, 2)]\nreponse = cands[0]",
+ "remarque": "Les points fixes sont 0, 2 et -1 ; la suite est croissante à partir de 1/2 et majorée par 2, donc sa limite est 2."
+}

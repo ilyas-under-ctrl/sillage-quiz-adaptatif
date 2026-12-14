@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Onde stationnaire, détermination d'une distance par écart de fréquences de résonance",
+ "astuces": [
+  {
+   "nom": "Identification du ventre de vibration",
+   "description": "Reconnaître dans une onde stationnaire les ventres et les nœuds, et savoir qu'un ventre imposé à une extrémité fixe la condition aux limites.",
+   "role": "routine",
+   "etape": "Nature de l'onde : le fond est un ventre, donc le capteur voit aussi un ventre"
+  },
+  {
+   "nom": "Distance entre ventres consécutifs",
+   "description": "Deux ventres consécutifs sont séparés de λ/2, ce qui donne la quantification des fréquences de résonance fn = n v/(2d).",
+   "role": "cle",
+   "etape": "Condition entre deux ventres : d = nλ/2 et fn = n v/(2d)"
+  },
+  {
+   "nom": "Écart constant entre fréquences successives",
+   "description": "Pour une corde ou une colonne fermée aux deux extrémités, les fréquences propres successives sont en progression arithmétique de raison v/(2L) ; cet écart permet de remonter à la longueur sans connaître n.",
+   "role": "cle",
+   "etape": "Écart de fréquence Δf = f' − f = v/(2d)"
+  },
+  {
+   "nom": "Application numérique et vérification de l'entier",
+   "description": "Remplacer les valeurs numériques puis vérifier que le rang n = f/Δf obtenu est bien un entier, ce qui valide le modèle.",
+   "role": "routine",
+   "etape": "Calcul d = 15 m, puis contrôle n = 22 entier"
+  }
+ ],
+ "prerequis": [
+  "Ondes stationnaires",
+  "Ventre et nœud de vibration",
+  "Célérité et longueur d'onde",
+  "Fréquences propres d'une cavité",
+  "Relation λ = v/f"
+ ],
+ "piege": "Oublier le facteur 2 de l'aller-retour (distance entre ventres λ/2) conduit à d = v/Δf = 30 m, réponse D fausse.",
+ "_jetons_sortie": 689
+}

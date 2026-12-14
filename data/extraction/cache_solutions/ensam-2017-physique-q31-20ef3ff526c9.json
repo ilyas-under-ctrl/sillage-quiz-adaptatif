@@ -1,0 +1,8 @@
+{
+ "solution": "1. Dans le circuit RL série, l'établissement du courant est caractérisé par la constante de temps $\\tau = \\dfrac{L}{R_{tot}}$, avec $R_{tot} = R' + r$ (résistance totale du circuit, l'ampèremètre ayant une résistance négligeable).\n\n2. Le régime permanent est pratiquement atteint au bout d'une durée $\\Delta t \\approx 5\\tau$. Pour qu'il soit atteint plus tard, il faut donc augmenter $\\tau$.\n\n3. Avec la nouvelle résistance $R''$, la constante de temps devient $\\tau'' = \\dfrac{L}{R''+r}$. La condition s'écrit :\n$$\\tau'' > \\tau \\iff \\frac{L}{R''+r} > \\frac{L}{R'+r} \\iff R''+r < R'+r \\iff R'' < R'.$$\n\n4. Il faut donc diminuer la résistance du conducteur ohmique.\n\nLes autres options ne conviennent pas : $R''>R'$ (B) et $R''=2R'$ (D) diminuent $\\tau$, donc raccourcissent le régime transitoire ; $R''=R'$ (C) ne change rien. Le piège classique est de croire qu'une résistance plus grande « freine » davantage l'établissement du courant.\n\nRéponse : A",
+ "option": 0,
+ "reponse": "R''<R'",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 602
+}

@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Accélération en coordonnées polaires sur un cercle (base de Frenet)",
+ "astuces": [
+  {
+   "nom": "Position sur un cercle",
+   "description": "Écrire le vecteur position d'un point en mouvement circulaire comme rayon constant multiplié par le vecteur unitaire radial qui tourne avec l'angle.",
+   "role": "routine",
+   "etape": "Étape 1 : écriture de O'S = R n"
+  },
+  {
+   "nom": "Dérivées des vecteurs unitaires",
+   "description": "Utiliser les relations dn/dt = θ̇ τ et dτ/dt = -θ̇ n pour dériver des vecteurs de base tournants.",
+   "role": "cle",
+   "etape": "Étape 2 : dérivées de n et τ"
+  },
+  {
+   "nom": "Dérivation de la vitesse",
+   "description": "Dériver le vecteur vitesse par rapport au temps en appliquant la règle du produit et les dérivées de la base mobile.",
+   "role": "cle",
+   "etape": "Étape 4 : calcul de l'accélération"
+  },
+  {
+   "nom": "Identification par composantes",
+   "description": "Projeter l'accélération sur la base de Frenet et identifier les composantes normale et tangentielle à partir de l'écriture imposée.",
+   "role": "routine",
+   "etape": "Étape 5 : identification de a_n et a_t"
+  }
+ ],
+ "prerequis": [
+  "Cinématique du point",
+  "Mouvement circulaire",
+  "Base de Frenet",
+  "Vecteur vitesse et accélération",
+  "Dérivation d'un vecteur unitaire tournant"
+ ],
+ "piege": "Oublier que la dérivée de τ n'est pas nulle : la composante normale provient du terme -θ̇ n de dτ/dt, et son signe négatif donne a_n = Rθ̇² comptée positivement vers O'.",
+ "_jetons_sortie": 619
+}

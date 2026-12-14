@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : se ramener à un taux d'accroissement.** On a $f(0)=\\left(\\frac{-1+0}{1+0}\\right)^2=1$. Pour $x\\neq0$, l'égalité $f(x)=x\\,g(x)+1$ donne\n$$g(x)=\\frac{f(x)-1}{x}=\\frac{f(x)-f(0)}{x-0}.$$\nDonc $\\lim_{x\\to0}g(x)=f'(0)$, puisque $f$ est dérivable en $0$.\n\n**Étape 2 : dériver la fonction intérieure.** On pose $h(x)=\\frac{\\sin x-1}{\\sin x+1}$, de sorte que $f=h^2$. La formule de dérivée d'un quotient donne\n$$h'(x)=\\frac{\\cos x(\\sin x+1)-(\\sin x-1)\\cos x}{(\\sin x+1)^2}=\\frac{2\\cos x}{(1+\\sin x)^2}.$$\nEn $0$ : $h(0)=-1$ et $h'(0)=2$.\n\n**Étape 3 : dériver $f$.** Par la dérivée d'un carré, $f'=2h\\,h'$. Donc\n$$f'(0)=2\\times(-1)\\times2=-4.$$\n\n**Conclusion :** $\\lim_{x\\to0}g(x)=-4$, réponse D.\n\n**Piège classique :** on obtient $4$ (option A) si l'on oublie le signe de $h(0)=-1$.",
+ "option": 3,
+ "reponse": "-4",
+ "valeur_numerique": -4,
+ "confiance": 0.97,
+ "_jetons_sortie": 753
+}

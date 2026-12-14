@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Confond condition nécessaire et condition suffisante (sens de l'implication).",
+   "categorie": "raisonnement",
+   "retour": "Tu as inversé le sens de l'implication : tout réussir garantirait presque l'admission (suffisant), mais ce n'est pas obligatoire pour être admis. Teste : un candidat admis avec des erreurs est-il possible ? Alors la condition n'est pas nécessaire.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Prend un seuil de réussite supposé pour une condition obligatoire.",
+   "categorie": "hypothese",
+   "retour": "Tu supposes un seuil officiel de 25 % d'erreurs qui n'est pas fixé : l'admission dépend du classement et du nombre de places. Une condition nécessaire doit être vérifiée par tout candidat admis, sans hypothèse inventée.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Suppose une note minimale de 50 % comme condition obligatoire.",
+   "categorie": "hypothese",
+   "retour": "Rien n'impose 50 % de bonnes réponses : on est admis selon son rang, pas selon un pourcentage fixe. Demande-toi si chaque admis doit forcément vérifier cette condition, sans y ajouter de règle imaginée.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 465
+}

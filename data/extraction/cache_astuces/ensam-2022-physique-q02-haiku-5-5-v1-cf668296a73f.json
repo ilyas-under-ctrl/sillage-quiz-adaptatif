@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Circuit RC à condensateurs en parallèle et série, équation différentielle du premier ordre",
+ "astuces": [
+  {
+   "nom": "Association de condensateurs en série",
+   "description": "Deux condensateurs en série ont une capacité équivalente égale à l'inverse de la somme des inverses de leurs capacités, soit C/2 pour deux capacités identiques.",
+   "role": "routine",
+   "etape": "Étape 2 : réduction de la branche à deux condensateurs en série"
+  },
+  {
+   "nom": "Association de condensateurs en parallèle",
+   "description": "Des condensateurs en parallèle soumis à la même tension ont des capacités qui s'ajoutent, ce qui donne la capacité équivalente totale.",
+   "role": "routine",
+   "etape": "Étape 2 : addition de la capacité C et de la capacité équivalente C/2"
+  },
+  {
+   "nom": "Loi des nœuds avec condensateurs",
+   "description": "Le courant total entrant dans un nœud se partage en courants dans les branches, chaque courant de condensateur valant C dU/dt, ce qui permet d'exprimer le courant total en fonction de la capacité équivalente.",
+   "role": "cle",
+   "etape": "Étape 3 : écriture de i = (3C/2) du/dt"
+  },
+  {
+   "nom": "Loi d'additivité des tensions",
+   "description": "Dans une maille comportant un générateur, une résistance et un condensateur, la somme des tensions aux bornes des dipôles égale la force électromotrice, ce qui conduit à l'équation différentielle du circuit.",
+   "role": "cle",
+   "etape": "Étape 4 : écriture de E = Ri + u et obtention de l'équation différentielle"
+  },
+  {
+   "nom": "Identification de l'équation différentielle",
+   "description": "Comparer l'équation obtenue à la forme imposée par l'énoncé pour en déduire la constante demandée.",
+   "role": "routine",
+   "etape": "Étape 5 : identification de beta"
+  }
+ ],
+ "prerequis": [
+  "Condensateur et relation i = C du/dt",
+  "Association de condensateurs en série et en parallèle",
+  "Loi des nœuds",
+  "Loi des mailles, additivité des tensions",
+  "Équation différentielle du premier ordre RC"
+ ],
+ "piege": "Oublier que la branche à deux condensateurs en série se réduit à C/2 et l'ajouter en parallèle au condensateur C, au lieu de sommer des capacités en série comme des résistances.",
+ "_jetons_sortie": 826
+}

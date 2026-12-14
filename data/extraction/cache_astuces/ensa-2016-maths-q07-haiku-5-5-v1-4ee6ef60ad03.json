@@ -1,0 +1,43 @@
+{
+ "type_exercice": "Injectivité et surjectivité d'une fonction rationnelle",
+ "astuces": [
+  {
+   "nom": "Contre-exemple par deux antécédents",
+   "description": "Pour réfuter l'injectivité, trouver deux valeurs distinctes ayant la même image, souvent par une symétrie de la formule.",
+   "role": "cle",
+   "etape": "Étape 1 : calcul de f(2) et f(1/2), égales à 4/5"
+  },
+  {
+   "nom": "Symétrie x et 1/x",
+   "description": "Repérer qu'une fonction rationnelle est invariante par une transformation x ↦ 1/x, ce qui fournit des paires de valeurs à même image.",
+   "role": "routine",
+   "etape": "Étape 1 : vérification générale de f(1/x) = f(x)"
+  },
+  {
+   "nom": "Encadrement de l'image par signe de carrés",
+   "description": "Déterminer l'image d'une fonction en étudiant le signe de 1 ± f(x) à l'aide d'une écriture sous forme de carré divisé par une quantité positive.",
+   "role": "cle",
+   "etape": "Étape 2 : 1 - f(x) et 1 + f(x) sont positifs, donc image contenue dans [-1, 1]"
+  },
+  {
+   "nom": "Contre-exemple de surjectivité",
+   "description": "Pour réfuter la surjectivité, exhiber une valeur du codomaine sans antécédent, par exemple une valeur hors de l'image encadrée.",
+   "role": "routine",
+   "etape": "Étape 2 : 2 n'a pas d'antécédent"
+  },
+  {
+   "nom": "Élimination des propositions contradictoires",
+   "description": "Dans un QCM, utiliser les contre-exemples trouvés pour éliminer les propositions incompatibles entre elles.",
+   "role": "routine",
+   "etape": "Étape 3 : élimination de A, B et D"
+  }
+ ],
+ "prerequis": [
+  "Fonctions injectives et surjectives",
+  "Image d'une fonction",
+  "Fonctions rationnelles",
+  "Signe d'un carré"
+ ],
+ "piege": "Se contenter de dériver f et de conclure à l'injectivité sans voir que f n'est pas monotone sur R, ou croire que f est surjective car c'est une fraction rationnelle.",
+ "_jetons_sortie": 761
+}

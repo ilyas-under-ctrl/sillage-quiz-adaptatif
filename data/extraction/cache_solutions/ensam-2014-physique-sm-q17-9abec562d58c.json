@@ -1,0 +1,8 @@
+{
+ "solution": "**1) Circuit équivalent.** Avec $K_1$ et $K_2$ fermés et $K_3$, $K_4$ ouverts, il reste un circuit série $E$, $R_1$, $C$. Le condensateur se charge à travers $R_1$ avec la constante de temps :\n$$\\tau = R_1 C = 10 \\times 200\\times10^{-9} = 2\\times10^{-6}\\ \\mathrm{s}$$\n\n**2) Loi de charge.** On suppose le condensateur initialement déchargé. La solution de l'équation différentielle $\\tau\\,\\dfrac{du_C}{dt} + u_C = E$ est :\n$$u_C(t) = E\\left(1 - e^{-t/\\tau}\\right)$$\n\n**3) Instant $t_1$ où $u_C = 0{,}05\\,E$.**\n$$e^{-t_1/\\tau} = 0{,}95 \\Rightarrow t_1 = \\tau \\ln\\frac{1}{0{,}95}$$\n\n**4) Instant $t_2$ où $u_C = 0{,}95\\,E$.**\n$$e^{-t_2/\\tau} = 0{,}05 \\Rightarrow t_2 = \\tau \\ln 20$$\n\n**5) Durée cherchée.**\n$$\\Delta t = t_2 - t_1 = \\tau \\ln(20 \\times 0{,}95) = \\tau \\ln 19$$\n\n**6) Application numérique.**\n$$\\Delta t = 2\\times10^{-6} \\times 2{,}944 \\approx 5{,}89\\times10^{-6}\\ \\mathrm{s} \\approx 5{,}9\\ \\mu\\mathrm{s}$$",
+ "option": null,
+ "reponse": "\\Delta t = R_1 C \\ln 19 \\approx 5{,}9\\times10^{-6}\\ \\mathrm{s}",
+ "valeur_numerique": 5.89e-06,
+ "confiance": 0.88,
+ "_jetons_sortie": 911
+}

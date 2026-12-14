@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Circuit étudié.** Avec $K_1$ et $K_3$ fermés et $K_2$, $K_4$ ouverts, seule la branche de la bobine est alimentée. Le circuit se réduit donc à un circuit série : générateur $E$, résistance $R_1$, bobine $(L, r)$.\n\n**Étape 2 – Comportement de la bobine en régime permanent.** Le courant est alors constant, donc $\\dfrac{di_1}{dt}=0$. La tension aux bornes de la bobine devient :\n$$u_L = L\\frac{di_1}{dt} + r\\,i_1 = r\\,i_1$$\nLa bobine se comporte comme sa seule résistance interne $r$.\n\n**Étape 3 – Loi d'additivité des tensions.** Dans la maille :\n$$E = R_1 i_1 + r\\,i_1 \\quad\\Rightarrow\\quad i_1 = \\frac{E}{R_1 + r}$$\n\n**Étape 4 – Application numérique.**\n$$i_1 = \\frac{10\\ \\mathrm{V}}{10\\ \\Omega + 10\\ \\Omega} = 0{,}5\\ \\mathrm{A}$$\n\n**Piège à éviter :** oublier la résistance interne $r$ conduirait à $i_1 = E/R_1 = 1\\ \\mathrm{A}$, ce qui est faux.",
+ "option": null,
+ "reponse": "i_1 = \\frac{E}{R_1 + r} = 0{,}5\\ \\mathrm{A}",
+ "valeur_numerique": 0.5,
+ "confiance": 0.93,
+ "_jetons_sortie": 648
+}

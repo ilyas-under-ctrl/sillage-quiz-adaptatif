@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Erreur de mesure d'une résistance, montage ampèremètre aval (courte dérivation)",
+ "astuces": [
+  {
+   "nom": "Loi des nœuds",
+   "description": "Le courant total dans une branche qui se divise est la somme des courants dans les branches en parallèle.",
+   "role": "cle",
+   "etape": "Écrire I = I_R + I_V pour le courant mesuré par l'ampèremètre"
+  },
+  {
+   "nom": "Résistance équivalente de deux dipôles en parallèle",
+   "description": "La résistance équivalente de deux résistances en dérivation est le produit divisé par la somme, et elle est toujours inférieure à la plus petite des deux.",
+   "role": "cle",
+   "etape": "Calculer R_mes = R R_V / (R + R_V) et constater R_mes < R"
+  },
+  {
+   "nom": "Loi d'Ohm pour un dipôle",
+   "description": "Le rapport de la tension aux bornes d'un dipôle sur le courant qui le traverse donne sa résistance apparente.",
+   "role": "routine",
+   "etape": "Former R_mes = U/I à partir des mesures"
+  },
+  {
+   "nom": "Analyse des positions de l'ampèremètre et du voltmètre",
+   "description": "Identifier si le voltmètre mesure exactement la tension aux bornes du dipôle étudié ou si l'ampèremètre est inclus dans la mesure de tension, pour localiser la source d'erreur.",
+   "role": "cle",
+   "etape": "Constater que U est mesurée exactement et que seul I est surestimé"
+  }
+ ],
+ "prerequis": [
+  "Loi d'Ohm",
+  "Loi des nœuds",
+  "Association de résistances en parallèle",
+  "Résistance interne d'un voltmètre et d'un ampèremètre",
+  "Erreurs de mesure, montages amont et aval"
+ ],
+ "piege": "Confondre les deux montages (amont et aval) et attribuer l'erreur à U alors que, dans ce montage, la tension est mesurée exactement et seul le courant est surestimé.",
+ "_jetons_sortie": 681
+}

@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "confusion avec une dérivée décalée de 1 sans justification",
+   "categorie": "calcul",
+   "retour": "Tu as ajouté ou retranché $1$ à $f'(0)$ sans raison : en reprenant l'étape où l'on pose $y=0$ dans la relation dérivée, le terme $f'(x)\\cdot 1$ n'apporte aucune constante supplémentaire. Refais la substitution $y=0$ pas à pas et vérifie ce que devient le membre de droite $f'(y)$.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "ajout de 1/2 issu d'une confusion avec le développement de 2f(0)",
+   "categorie": "formule",
+   "retour": "Un $\\frac{1}{2}$ n'apparaît nulle part dans la démarche : il semble venir d'une mauvaise lecture de $f(0)(1+f(0)^2)=0$ ou d'un facteur 2 mal simplifié. Reprends le calcul de $f'(x)$ à l'étape 3 et vérifie chaque coefficient, sans introduire de facteur parasite.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "soustraction de 1/2 par erreur de facteur sur le terme f(0)=2f(0)",
+   "categorie": "calcul",
+   "retour": "Le coefficient $\\frac12$ ne provient d'aucune étape valide : il faudrait diviser $2f(0)$ par $4f(0)$, ce qui n'est pas une opération du raisonnement. Reprends la dérivation de la relation par rapport à $y$ puis la substitution $y=0$, et vérifie qu'aucun coefficient fractionnaire n'intervient.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 604
+}

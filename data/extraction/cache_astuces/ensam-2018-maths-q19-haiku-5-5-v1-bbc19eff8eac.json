@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Volume d'un tétraèdre par produit mixte",
+ "astuces": [
+  {
+   "nom": "Volume par produit mixte",
+   "description": "Le volume d'un tétraèdre s'obtient comme un sixième de la valeur absolue du produit mixte de trois vecteurs issus d'un même sommet.",
+   "role": "cle",
+   "etape": "Étape 1 : écriture de la formule du volume"
+  },
+  {
+   "nom": "Calcul des coordonnées de vecteurs",
+   "description": "Un vecteur reliant deux points s'obtient en soustrayant les coordonnées de l'origine à celles de l'extrémité.",
+   "role": "routine",
+   "etape": "Étape 2 : coordonnées de DA, DB, DC"
+  },
+  {
+   "nom": "Produit vectoriel en coordonnées",
+   "description": "Les composantes d'un produit vectoriel se calculent par les déterminants 2×2 extraits des deux vecteurs, avec les signes alternés.",
+   "role": "routine",
+   "etape": "Étape 3 : calcul de DB ∧ DC"
+  },
+  {
+   "nom": "Produit scalaire avec produit vectoriel",
+   "description": "Le produit mixte se calcule en faisant le produit scalaire du troisième vecteur avec le produit vectoriel des deux autres.",
+   "role": "routine",
+   "etape": "Étape 4 : produit mixte DA·(DB ∧ DC)"
+  }
+ ],
+ "prerequis": [
+  "Coordonnées d'un vecteur dans l'espace",
+  "Produit vectoriel",
+  "Produit mixte",
+  "Produit scalaire",
+  "Volume d'un tétraèdre"
+ ],
+ "piege": "Oublier la valeur absolue ou le facteur 1/6 : on obtient alors un volume négatif ou le volume du parallélépipède (37) au lieu du tétraèdre.",
+ "_jetons_sortie": 617
+}

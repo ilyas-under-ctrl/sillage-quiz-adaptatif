@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Champ magnétique au centre d'un solénoïde long",
+ "astuces": [
+  {
+   "nom": "Formule du solénoïde long",
+   "description": "Le champ magnétique uniforme à l'intérieur d'un solénoïde long s'obtient par le théorème d'Ampère : B = μ0·n·I, où n est le nombre de spires par unité de longueur.",
+   "role": "cle",
+   "etape": "Étape 1 : choix de la formule B = μ0·(N/l)·I"
+  },
+  {
+   "nom": "Nombre de spires par unité de longueur",
+   "description": "Pour passer du nombre total de spires à la densité linéique, on divise le nombre de spires par la longueur de la bobine.",
+   "role": "routine",
+   "etape": "Étape 2 : calcul de n = N/l = 500 spires/m"
+  },
+  {
+   "nom": "Puissances de dix en notation scientifique",
+   "description": "Exprimer les grandeurs en notation scientifique et simplifier les facteurs 10^(-7) et 10^(-4) pour obtenir un ordre de grandeur précis.",
+   "role": "routine",
+   "etape": "Étape 3 : application numérique B = 4π×10^(-4) T ≈ 1,3 mT"
+  },
+  {
+   "nom": "Conversion des unités du champ",
+   "description": "Convertir le résultat en tesla vers les sous-multiples (mT, µT) demandés par les propositions, en vérifiant l'ordre de grandeur.",
+   "role": "routine",
+   "etape": "Étape 3 : conversion 1,26×10^(-3) T en 1,3 mT"
+  },
+  {
+   "nom": "Vérification par ordre de grandeur",
+   "description": "Comparer le résultat aux propositions pour repérer les écarts d'un facteur 10 ou 1000 dus à une erreur de puissance de dix.",
+   "role": "routine",
+   "etape": "Étape 4 : élimination des options A, B et C"
+  }
+ ],
+ "prerequis": [
+  "Champ magnétique créé par un solénoïde",
+  "Théorème d'Ampère",
+  "Perméabilité magnétique du vide",
+  "Densité linéique de spires",
+  "Notation scientifique et conversion d'unités"
+ ],
+ "piege": "Oublier de diviser le nombre de spires par la longueur (utiliser N au lieu de N/l) ou confondre les préfixes mT et µT, ce qui donne un résultat faux d'un facteur 1000.",
+ "_jetons_sortie": 807
+}

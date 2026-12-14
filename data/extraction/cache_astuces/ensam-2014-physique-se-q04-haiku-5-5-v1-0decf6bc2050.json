@@ -1,0 +1,32 @@
+{
+ "type_exercice": "Vitesse en coordonnées polaires (dérivation de la base mobile)",
+ "astuces": [
+  {
+   "nom": "Dérivée des vecteurs de base polaires",
+   "description": "Dans le référentiel fixe, la dérivée temporelle de la base polaire mobile s'obtient à partir de la rotation de l'angle polaire : d e_r/dt = θ̇ e_θ et d e_θ/dt = −θ̇ e_r.",
+   "role": "cle",
+   "etape": "Étape 2 : calcul des dérivées de e_r et e_θ dans R"
+  },
+  {
+   "nom": "Dérivation d'un vecteur position",
+   "description": "Pour exprimer la vitesse d'un point repéré par un vecteur position en base mobile, on dérive le produit des coordonnées par les vecteurs de base, en appliquant la règle du produit.",
+   "role": "routine",
+   "etape": "Étape 3 : dérivation de OM = r e_r"
+  },
+  {
+   "nom": "Composantes radiale et orthoradiale",
+   "description": "La vitesse en coordonnées polaires se décompose en une composante radiale ṙ e_r liée à la variation de distance et une composante orthoradiale r θ̇ e_θ liée à la rotation.",
+   "role": "routine",
+   "etape": "Étape 4 : identification du résultat final"
+  }
+ ],
+ "prerequis": [
+  "Cinématique du point",
+  "Coordonnées polaires",
+  "Dérivation d'un vecteur dans un référentiel",
+  "Référentiel galiléen et référentiel tournant",
+  "Base polaire"
+ ],
+ "piege": "Confondre la vitesse dans le référentiel tournant R_s (seulement ṙ e_r) avec la vitesse dans le référentiel fixe R, qui comporte aussi la composante r θ̇ e_θ.",
+ "_jetons_sortie": 609
+}

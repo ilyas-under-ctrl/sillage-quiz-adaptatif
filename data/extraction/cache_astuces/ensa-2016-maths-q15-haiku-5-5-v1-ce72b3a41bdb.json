@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Limite de la forme 1^∞ (puissance à exposant infini)",
+ "astuces": [
+  {
+   "nom": "Passage à l'exponentielle du logarithme",
+   "description": "Écrire une expression de la forme u^v comme exp(v·ln u) pour se ramener à une limite de produit dans l'exposant, lorsque la base est strictement positive.",
+   "role": "cle",
+   "etape": "Étape 2 : réécriture de la puissance sous forme exponentielle"
+  },
+  {
+   "nom": "Limite usuelle du logarithme en 1",
+   "description": "Utiliser lim_{u→0} ln(1+u)/u = 1 (ou sa variante ln(1−u)/u → −1) pour traiter un logarithme dont l'argument tend vers 1.",
+   "role": "cle",
+   "etape": "Étape 3 : évaluation de la limite usuelle avec u = 4/(x+3)"
+  },
+  {
+   "nom": "Décomposition en fraction de référence",
+   "description": "Réécrire un quotient de polynômes équivalents à 1 sous la forme 1 − a/(x+b) pour faire apparaître un infinitésimal de référence.",
+   "role": "routine",
+   "etape": "Étape 2 : écriture de (x−1)/(x+3) = 1 − 4/(x+3)"
+  },
+  {
+   "nom": "Calcul de limite par produit",
+   "description": "Calculer la limite d'un produit en séparant les facteurs dont les limites sont connues, puis en appliquant la règle des limites d'un produit.",
+   "role": "routine",
+   "etape": "Étape 4 : limite de l'exposant 4(x+2)/(x+3) puis produit avec −1"
+  },
+  {
+   "nom": "Continuité de l'exponentielle",
+   "description": "Passer la limite à travers la fonction exponentielle, qui est continue, pour obtenir la limite de e^{g(x)} à partir de celle de g(x).",
+   "role": "routine",
+   "etape": "Étape 5 : conclusion par continuité de exp"
+  }
+ ],
+ "prerequis": [
+  "Formes indéterminées",
+  "Logarithme népérien",
+  "Fonction exponentielle",
+  "Limites usuelles",
+  "Continuité",
+  "Équivalents et développements"
+ ],
+ "piege": "Conclure directement que la limite vaut 1 parce que la base tend vers 1, alors que 1^∞ est une forme indéterminée qu'il faut lever.",
+ "_jetons_sortie": 801
+}

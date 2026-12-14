@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Pendule de torsion, vitesse angulaire maximale à l'équilibre",
+ "astuces": [
+  {
+   "nom": "Équation différentielle de torsion",
+   "description": "La relation fondamentale de la dynamique en rotation donne une équation différentielle linéaire du second ordre dont la solution est sinusoïdale, de période 2π√(J/C).",
+   "role": "routine",
+   "etape": "Écriture de J θ'' + C θ = 0 et de la période"
+  },
+  {
+   "nom": "Vitesse maximale au passage à l'équilibre",
+   "description": "Pour un mouvement sinusoïdal d'amplitude θm et de pulsation ω, la vitesse angulaire est maximale au passage par la position centrale et vaut θm·ω.",
+   "role": "cle",
+   "etape": "Passage par θ=0 où la vitesse vaut θm·2π/T"
+  },
+  {
+   "nom": "Conversion des angles en radians",
+   "description": "Toute amplitude angulaire doit être exprimée en radians avant d'être injectée dans une formule cinématique.",
+   "role": "routine",
+   "etape": "Conversion de 90° en π/2 rad"
+  },
+  {
+   "nom": "Choix de la période pertinente",
+   "description": "Identifier dans l'énoncé la configuration (avec ou sans surcharges) correspondant à la situation étudiée et utiliser la période associée.",
+   "role": "routine",
+   "etape": "Utilisation de T2 car les surcharges sont présentes"
+  }
+ ],
+ "prerequis": [
+  "Dynamique de rotation",
+  "Pendule de torsion",
+  "Mouvement sinusoïdal",
+  "Vitesse angulaire",
+  "Conversion degrés-radians"
+ ],
+ "piege": "Utiliser la période T1 (sans surcharges) au lieu de T2, ou laisser l'amplitude en degrés au lieu de radians.",
+ "_jetons_sortie": 619
+}

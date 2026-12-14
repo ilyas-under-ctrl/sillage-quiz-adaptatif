@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Signe faux sur la partie réelle : $\\sqrt{2}-\\sqrt{6}$ au lieu de $\\sqrt{2}+\\sqrt{6}$",
+   "categorie": "signe",
+   "retour": "Revois le signe du terme $i\\sqrt{6}\\times(-2i)$ : avec $i^2=-1$, il devient $+2\\sqrt{6}$ et non $-2\\sqrt{6}$. Refais le développement de $(\\sqrt{2}+i\\sqrt{6})(2-2i)$ en suivant bien les signes.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Termes en $\\sqrt{3}$ perdus, on garde seulement $1+i$",
+   "categorie": "calcul",
+   "retour": "Tu as oublié les termes en $\\sqrt{6}$ lors du développement du numérateur, ou tu les as confondus avec $\\sqrt{2}$. Développe $(\\sqrt{2}+i\\sqrt{6})(2-2i)$ terme à terme, puis vérifie que $|Z|=\\frac{|z_1|}{|z_2|}$ est cohérent avec ton résultat.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Termes en $\\sqrt{3}$ perdus et signe de la partie imaginaire inversé",
+   "categorie": "calcul",
+   "retour": "Ton résultat ne contient plus de $\\sqrt{3}$ : les produits croisés avec $\\sqrt{6}$ ont disparu, et le signe de la partie imaginaire est aussi à revoir. Développe soigneusement $(\\sqrt{2}+i\\sqrt{6})(2-2i)$ puis contrôle le module de $Z$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 629
+}

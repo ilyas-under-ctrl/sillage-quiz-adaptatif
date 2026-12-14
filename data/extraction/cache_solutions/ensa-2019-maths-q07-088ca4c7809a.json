@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Changement de variable.** On pose $x=a\\sin t$ avec $t\\in[0,\\tfrac{\\pi}{2}]$. On a alors $dx=a\\cos t\\,dt$ et, comme $\\cos t\\ge 0$ sur cet intervalle :\n$$\\sqrt{a^2-x^2}=a\\cos t.$$\n\n**Étape 2 — Nouvelle intégrale.**\n$$I=\\int_0^{\\pi/2} a^2\\cos^2 t\\,dt.$$\n\n**Étape 3 — Linéarisation.** On utilise $\\cos^2 t=\\dfrac{1+\\cos 2t}{2}$ :\n$$I=\\frac{a^2}{2}\\left[t+\\frac{\\sin 2t}{2}\\right]_0^{\\pi/2}=\\frac{a^2}{2}\\cdot\\frac{\\pi}{2}=\\frac{\\pi a^2}{4}.$$\n\n**Étape 4 — Vérification géométrique.** $y=\\sqrt{a^2-x^2}$ décrit le quart de cercle de rayon $a$ situé dans le premier quadrant. L'aire correspondante vaut $\\dfrac{\\pi a^2}{4}$, ce qui confirme le calcul.\n\n**Pièges à éviter.** Les options A et B sont homogènes à une longueur, alors qu'une aire varie comme $a^2$. L'option C est l'aire du disque entier, et non celle d'un quart.\n\n**Réponse : D**",
+ "option": 3,
+ "reponse": "\\frac{\\pi a^2}{4}",
+ "valeur_numerique": null,
+ "confiance": 0.99,
+ "_jetons_sortie": 624
+}

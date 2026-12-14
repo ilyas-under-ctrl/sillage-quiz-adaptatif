@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Signe de la composante en x du vecteur normal inversé",
+   "categorie": "signe",
+   "retour": "Ton vecteur normal $(-1,-1,1)$ n'est pas orthogonal à $\\overrightarrow{IK}\\left(\\tfrac12,\\tfrac12,0\\right)$ : son produit scalaire avec ce vecteur ne vaut pas 0. Refais le produit vectoriel $\\overrightarrow{IJ}\\wedge\\overrightarrow{IK}$ en soignant les signes, puis calcule $d$ avec $I$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Signe de x inversé et constante d mal déterminée",
+   "categorie": "signe",
+   "retour": "Les coefficients $(-1,-1,1)$ viennent d'une erreur de signe dans le produit vectoriel, et $d$ ne vérifie pas l'équation pour $I\\left(\\tfrac12,0,0\\right)$. Vérifie ton équation en remplaçant les coordonnées de $I$, $J$ et $K$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Erreur de signe sur la composante en y du produit vectoriel",
+   "categorie": "signe",
+   "retour": "Avec $(1,1,-1)$, le produit scalaire avec $\\overrightarrow{IK}\\left(\\tfrac12,\\tfrac12,0\\right)$ vaut $1\\neq 0$ : ce vecteur n'est pas normal au plan. Dans le produit vectoriel, la composante en $y$ s'obtient avec un signe moins ; recalcule-la.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 587
+}

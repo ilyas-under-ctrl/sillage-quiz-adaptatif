@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Confond la grandeur continue de la bobine : tension au lieu de l'intensité",
+   "categorie": "notion",
+   "retour": "Tu as appliqué à la tension ce qui vaut pour l'intensité. Pour une bobine, c'est $i$ qui est continue (énergie $\\frac{1}{2}Li^2$), alors que $u_L = L\\frac{di}{dt}+ri$ peut sauter.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Oublie que $u_R=Ri$ suit les sauts de l'intensité",
+   "categorie": "raisonnement",
+   "retour": "Avec $u_R = R\\,i$, la tension recopie les variations de $i$ : si $i$ saute (charge d'un condensateur, fermeture d'un circuit RL), $u_R$ saute aussi. Aucune énergie stockée ne l'oblige à être continue.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Croit la tension d'un interrupteur continue, sans penser à la fermeture",
+   "categorie": "lecture_enonce",
+   "retour": "Pense à ce qui se passe quand on ferme l'interrupteur : sa tension passe brusquement de la valeur $E$ à $0$. Un interrupteur n'accumule aucune énergie, donc rien n'impose la continuité.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 475
+}

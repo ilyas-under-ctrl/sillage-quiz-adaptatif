@@ -1,0 +1,11 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Pense qu'un contre-exemple existe, ou oublie une des continuités",
+   "categorie": "raisonnement",
+   "retour": "Tu as sans doute cru que la relation $f(x^2)=f(x)$ ne suffit pas à forcer $f$ constante. Itère-la : $f(x)=f(x^{1/2^n})$ avec $x^{1/2^n}\\to 1$, puis utilise la continuité en $1$, et celle en $0$ pour raccorder $f(0)$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 196
+}

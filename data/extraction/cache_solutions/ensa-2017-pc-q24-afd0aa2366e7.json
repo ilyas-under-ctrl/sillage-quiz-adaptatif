@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Vérification de l'équation.** Conservation du nombre de masse : $1+235 = 140+94+2 = 236$. Conservation du nombre de charge : $0+92 = 54+38+0 = 92$. L'équation est équilibrée.\n\n**Étape 2 – Expression de l'énergie libérée.** Un neutron libre a une énergie de liaison nulle. L'énergie libérée est donc la différence entre les énergies de liaison des produits et celle du réactif :\n$$E_D = E_\\ell(\\mathrm{Xe}) + E_\\ell(\\mathrm{Sr}) - E_\\ell(\\mathrm{U})$$\navec $E_\\ell = A \\times \\dfrac{E_\\ell}{A}$.\n\n**Étape 3 – Énergies de liaison des produits.** Les deux noyaux ont la même énergie de liaison par nucléon :\n$$E_\\ell(\\mathrm{Xe}) + E_\\ell(\\mathrm{Sr}) = (140+94)\\times 8{,}5 = 234 \\times 8{,}5 = 1989\\ \\mathrm{MeV}$$\n\n**Étape 4 – Énergie de liaison de l'uranium.**\n$$E_\\ell(\\mathrm{U}) = 235 \\times 7{,}6 = 1786\\ \\mathrm{MeV}$$\n\n**Étape 5 – Application numérique.**\n$$E_D = 1989 - 1786 = 203\\ \\mathrm{MeV}$$\nLa valeur la plus proche est $205\\ \\mathrm{MeV}$ (écart de $2\\ \\mathrm{MeV}$, contre $3\\ \\mathrm{MeV}$ pour $200\\ \\mathrm{MeV}$).\n\n**Piège classique.** Il ne faut pas compter $236$ nucléons du côté des produits : les neutrons libres n'ont pas d'énergie de liaison. On obtiendrait sinon $236\\times 8{,}5 - 235 \\times 7{,}6 = 220\\ \\mathrm{MeV}$, ce qui ne correspond à aucune option.\n\n**Réponse : B**",
+ "option": 1,
+ "reponse": "E_D \\approx 203\\ \\mathrm{MeV} \\approx 205\\ \\mathrm{MeV}",
+ "valeur_numerique": 203,
+ "confiance": 0.88,
+ "_jetons_sortie": 1002
+}

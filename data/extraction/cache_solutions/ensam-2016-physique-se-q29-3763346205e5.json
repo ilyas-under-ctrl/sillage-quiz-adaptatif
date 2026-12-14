@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Admittance du dipôle.** Les trois branches sont en parallèle, donc leurs admittances s'additionnent :\n$$\\underline{Y}=\\frac{1}{R}+\\frac{1}{jL\\omega}+jC\\omega=\\frac{1}{R}+j\\left(C\\omega-\\frac{1}{L\\omega}\\right).$$\n\n**Étape 2 – Cas $\\omega=\\omega_0$.** Avec $\\omega_0=\\frac{1}{\\sqrt{LC}}$, on a $LC\\omega_0^2=1$, donc $C\\omega_0=\\frac{1}{L\\omega_0}$. Les admittances de $L$ et de $C$ sont opposées et la partie imaginaire s'annule :\n$$\\underline{Y}=\\frac{1}{R}.$$\n\n**Étape 3 – Impédance équivalente.**\n$$\\underline{Z}=\\frac{1}{\\underline{Y}}=R.$$\nÀ la résonance, l'ensemble $L\\parallel C$ (supposé idéal) se comporte comme un circuit ouvert, d'impédance infinie. Il ne reste que la résistance.\n\n**Étape 4 – Élimination des autres propositions.**\n- B est une pulsation (en $\\mathrm{rad\\cdot s^{-1}}$), pas une impédance.\n- C : une impédance nulle correspond au circuit RLC série idéal sans résistance.\n- D : une impédance infinie correspond au seul bloc $L\\parallel C$, sans tenir compte de $R$.\n\nRéponse : **A**",
+ "option": 0,
+ "reponse": "Z = R",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 691
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Caractérisation du centre.** $\\Omega$ est le centre du cercle circonscrit, donc il est équidistant des trois sommets : $|w-a|=|w-b|=|w-c|$.\n\n**Étape 2 — Coordonnées.** Posons $w=x+iy$. Les points sont $A(2,0)$, $B(3,\\sqrt3)$ et $C(0,2\\sqrt3)$.\n\n**Étape 3 — Égalité $\\Omega A=\\Omega B$.** On développe $(x-2)^2+y^2=(x-3)^2+(y-\\sqrt3)^2$. Les termes $x^2$ et $y^2$ s'éliminent : $-4x+4=-6x+9-2\\sqrt3\\,y+3$. On obtient $2x+2\\sqrt3\\,y=8$, soit $x+\\sqrt3\\,y=4$.\n\n**Étape 4 — Égalité $\\Omega A=\\Omega C$.** On développe $(x-2)^2+y^2=x^2+(y-2\\sqrt3)^2$. Il vient $-4x+4=-4\\sqrt3\\,y+12$, soit $-x+\\sqrt3\\,y=2$.\n\n**Étape 5 — Résolution du système.**\n- En additionnant les deux équations : $2\\sqrt3\\,y=6$, donc $y=\\sqrt3$.\n- On reporte dans $x+\\sqrt3\\,y=4$ : $x=4-3=1$.\n\nAinsi $w=1+i\\sqrt3$.\n\n**Étape 6 — Vérification.** On calcule les trois distances :\n- $|w-a|=|-1+i\\sqrt3|=2$ ;\n- $|w-b|=|-2|=2$ ;\n- $|w-c|=|1-i\\sqrt3|=2$.\n\nLe rayon vaut donc $2$ cm.\n\n**Options écartées.** Les autres propositions sont des erreurs de signe : par exemple, pour $1-i\\sqrt3$, on trouve $|w-c|=|1-3i\\sqrt3|\\neq 2$.\n\n**Réponse : B**",
+ "option": 1,
+ "reponse": "w=1+i\\sqrt3",
+ "valeur_numerique": null,
+ "confiance": 0.98,
+ "_jetons_sortie": 925
+}

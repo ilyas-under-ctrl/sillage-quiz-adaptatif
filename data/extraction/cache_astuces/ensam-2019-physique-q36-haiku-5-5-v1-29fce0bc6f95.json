@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Désintégrations successives, lois de Soddy (détermination de x et y)",
+ "astuces": [
+  {
+   "nom": "Conservation du nombre de masse",
+   "description": "Lors d'une réaction nucléaire, la somme des nombres de masse A est identique avant et après la réaction ; les particules sans masse nucléaire (électron) ont A = 0.",
+   "role": "cle",
+   "etape": "Étape 2 : 238 = 206 + 4x, d'où x"
+  },
+  {
+   "nom": "Conservation du nombre de charge",
+   "description": "Lors d'une réaction nucléaire, la somme des nombres de charge Z est identique avant et après, en tenant compte du signe de la charge portée par chaque particule émise.",
+   "role": "cle",
+   "etape": "Étape 3 : 92 = 82 + 2x - y, d'où y"
+  },
+  {
+   "nom": "Vérification par double bilan",
+   "description": "Reporter les valeurs trouvées dans les deux équations de conservation pour contrôler la cohérence du résultat.",
+   "role": "routine",
+   "etape": "Étape 4 : vérification de A et de Z"
+  }
+ ],
+ "prerequis": [
+  "Radioactivité alpha",
+  "Radioactivité bêta moins",
+  "Lois de Soddy",
+  "Écriture symbolique d'un noyau (A, Z)"
+ ],
+ "piege": "Oublier le signe -1 de la charge de l'électron émis, ce qui conduit à y = -6, valeur absurde.",
+ "_jetons_sortie": 492
+}

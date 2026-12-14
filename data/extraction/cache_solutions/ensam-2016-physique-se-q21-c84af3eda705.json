@@ -1,0 +1,8 @@
+{
+ "solution": "**Hypothèse de lecture de la figure :** les deux générateurs ont leur borne positive en haut, du côté de $A$. Le signe de $B$ en dépend.\n\n1. **Condition initiale.** En position (1), le condensateur est chargé sous la tension $E$. Avec l'orientation retenue, $u_{AB}=E$, donc $q(0)=CE$, où $q$ est la charge de l'armature reliée à $A$.\n\n2. **Circuit après basculement.** En position (2), la maille contient le générateur $(3E,r)$, le condensateur et le conducteur ohmique $R$. La loi d'additivité des tensions donne :\n$$3E=(R+r)\\,i+\\frac{q}{C},\\qquad i=\\frac{dq}{dt}$$\nsoit\n$$(R+r)C\\,\\frac{dq}{dt}+q=3CE.$$\n\n3. **Identification avec $q(t)=A+Be^{-t/\\tau}$.** En reportant cette forme dans l'équation :\n$$A+B e^{-t/\\tau}\\left(1-\\frac{(R+r)C}{\\tau}\\right)=3CE\\quad\\forall t.$$\nCette égalité impose $\\tau=(R+r)C$ et $A=3CE$. On retrouve que $A$ est la charge finale, en régime permanant, sous la tension $3E$.\n\n4. **Constante $B$.** La condition initiale $q(0)=A+B=CE$ donne :\n$$B=CE-3CE=-2CE.$$\n\n5. **Résultat.** On obtient $q(t)=3CE-2CE\\,e^{-t/[(R+r)C]}$.",
+ "option": null,
+ "reponse": "A=3CE,\\quad B=-2CE",
+ "valeur_numerique": null,
+ "confiance": 0.75,
+ "_jetons_sortie": 1088
+}

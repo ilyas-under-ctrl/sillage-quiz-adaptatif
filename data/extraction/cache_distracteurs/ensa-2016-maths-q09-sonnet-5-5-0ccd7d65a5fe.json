@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Base et exposant inversés : 20^4 au lieu de 4^20",
+   "categorie": "formule",
+   "retour": "Tu as inversé les rôles : chaque question offre 4 choix, et il y a 20 questions. Demande-toi combien de choix tu as à chaque question, puis combien de fois tu répètes ce choix.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Produit 20×4×10 sans justification, aucun dénombrement n'y mène",
+   "categorie": "raisonnement",
+   "retour": "Cette valeur ne vient d'aucun dénombrement naturel de ce problème. Reprends : pour la question 1 tu as combien de choix, pour la 2 combien, et que fais-tu de ces nombres de choix indépendants ?",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Multiplie 4×20 au lieu de répéter 20 fois le produit par 4",
+   "categorie": "raisonnement",
+   "retour": "Tu as fait $4\\times 20$, ce qui revient à additionner 4 choix vingt fois. Les choix de questions différentes se combinent : on multiplie les possibilités, ce qui donne une puissance et non un simple produit.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 429
+}

@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Pulsation propre confondue avec son carré, et signe moins",
+   "categorie": "formule",
+   "retour": "Le coefficient de $i$ doit être $\\omega_0^2$ et non $\\omega_0$ : il faut le carré de $\\frac{1}{\\sqrt{LC}}$. Vérifie aussi le signe : une solution sinusoïdale exige un signe « + ».",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Signe du terme en i erroné (loi des mailles mal orientée)",
+   "categorie": "signe",
+   "retour": "Le coefficient $\\frac{1}{LC}$ est correct, mais le signe « − » conduit à des exponentielles, pas à des oscillations. Reprends $u_C+u_L=0$ avec $u_L=L\\frac{di}{dt}$ et la convention de signes.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Coefficient L/C au lieu de 1/(LC) après division par L",
+   "categorie": "calcul",
+   "retour": "Après avoir divisé par $L$ dans $L\\frac{d^2i}{dt^2}+\\frac{i}{C}=0$, le coefficient n'est pas $\\frac{L}{C}$. Refais la division et contrôle l'homogénéité : le coefficient doit valoir l'inverse d'un temps au carré.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 487
+}

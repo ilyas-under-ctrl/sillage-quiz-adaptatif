@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = Symbol('x')\nexpr = (cos(Rational(2,3)*x) - sqrt(3)*sin(2*x - pi/3)) / cos(2*x)\nreponse = simplify(limit(expr, x, pi/4))\nopts = [Rational(11,3), Rational(10,6), Rational(10,3), Rational(11,6)]\noption = None\nfor i in range(4):\n    if simplify(reponse - opts[i]) == 0:\n        option = i\n",
+ "remarque": "Forme 0/0 en pi/4, limite calculée par SymPy puis comparée aux options."
+}

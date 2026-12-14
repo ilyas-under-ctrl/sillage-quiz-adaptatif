@@ -1,0 +1,8 @@
+{
+ "solution": "1. Au repère choisi : en $x=0$, les deux ressorts sont à leur longueur à vide. On prend l'énergie potentielle élastique nulle dans cet état.\n\n2. Énergie potentielle élastique d'un ressort de raideur $k$ dont la déformation (allongement ou raccourcissement) vaut $\\Delta \\ell$ :\n$$E_p = \\frac{1}{2}k\\,(\\Delta \\ell)^2$$\n\n3. Ressort $R_1$ (fixé au mur de gauche) : si la masse se déplace de $x(t)$, $R_1$ s'allonge de $\\Delta \\ell_1 = x(t)$. Donc :\n$$E_{p1} = \\frac{1}{2}k_1\\,x^2(t)$$\n\n4. Ressort $R_2$ (fixé au mur de droite) : il se raccourcit d'autant, $\\Delta \\ell_2 = -x(t)$. Le carré fait disparaître le signe :\n$$E_{p2} = \\frac{1}{2}k_2\\,x^2(t)$$\n\n5. Énergie potentielle totale du système :\n$$E_p = \\frac{1}{2}(k_1+k_2)\\,x^2(t)$$\nLe système se comporte comme un ressort unique de raideur $k_1+k_2$.",
+ "option": null,
+ "reponse": "E_{p1}=\\frac{1}{2}k_1x^2(t)\\ ;\\ E_{p2}=\\frac{1}{2}k_2x^2(t)",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 579
+}

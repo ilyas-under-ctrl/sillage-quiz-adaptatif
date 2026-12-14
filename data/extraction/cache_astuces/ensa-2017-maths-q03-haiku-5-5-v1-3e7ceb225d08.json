@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Arctangente : combinaison linéaire d'arctangentes par formules d'addition",
+ "astuces": [
+  {
+   "nom": "Formule de duplication de la tangente",
+   "description": "Calculer la tangente du double d'un angle à partir de la tangente de cet angle, via tan 2x = 2tan x / (1 - tan² x).",
+   "role": "routine",
+   "etape": "Étape 2 : calcul de tan(2a) avec a = Arctan(1/3)"
+  },
+  {
+   "nom": "Formule d'addition de la tangente",
+   "description": "Exprimer la tangente d'une somme d'angles à partir des tangentes de chaque angle, via tan(x+y) = (tan x + tan y)/(1 - tan x tan y).",
+   "role": "routine",
+   "etape": "Étape 3 : calcul de tan(2a+b)"
+  },
+  {
+   "nom": "Localisation de l'angle par encadrement",
+   "description": "Encadrer l'angle obtenu dans un intervalle où la fonction tangente est injective pour lever l'ambiguïté sur la valeur de l'angle à partir de sa tangente.",
+   "role": "cle",
+   "etape": "Étape 4 : montrer que 2a+b appartient à ]0, π/2["
+  },
+  {
+   "nom": "Identification par tangente sur intervalle monotone",
+   "description": "Sur un intervalle où la tangente est strictement croissante, une valeur donnée de tangente correspond à un unique angle, reconnu grâce aux valeurs remarquables.",
+   "role": "cle",
+   "etape": "Étape 5 : tan(θ)=1 sur ]0, π/2[ donne θ = π/4"
+  }
+ ],
+ "prerequis": [
+  "Fonction Arctan et ses propriétés",
+  "Formules de duplication de la tangente",
+  "Formule d'addition de la tangente",
+  "Valeurs remarquables de la tangente",
+  "Monotonie de la fonction tangente sur ]-π/2, π/2["
+ ],
+ "piege": "Se contenter de tan(2a+b)=1 et choisir π/4 sans vérifier l'intervalle : la tangente est π-périodique, donc il faut localiser l'angle dans ]0, π/2[ pour exclure les autres solutions.",
+ "_jetons_sortie": 744
+}

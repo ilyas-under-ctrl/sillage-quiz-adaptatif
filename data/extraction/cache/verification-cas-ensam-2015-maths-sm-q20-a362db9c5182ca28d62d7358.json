@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\n# (1,0) dans D => 1 dans A, 0 dans B ; (0,1) dans D => 0 dans A, 1 dans B\n# donc (1,1) serait dans A x B, mais 1+1 > 1\nhors = (1**2 + 1**2) > 1\nif hors:\n    option = 2\nelse:\n    option = 3\nreponse = option\n",
+ "remarque": "P est fausse car (1,0) et (0,1) dans D forceraient (1,1) dans A×B, or (1,1) n'est pas dans D."
+}

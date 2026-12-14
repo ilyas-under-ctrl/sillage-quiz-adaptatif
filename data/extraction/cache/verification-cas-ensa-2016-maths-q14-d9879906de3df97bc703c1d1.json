@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = Symbol('x')\nh = Symbol('h')\nf = x**2*sin(1/x)\nfp = diff(f, x)\nd0 = limit(h**2*sin(1/h)/h, h, 0)\nL = limit(fp, x, 0)\n# f' continue en 0 si L est un nombre fini égal à d0\ncontinue_ = (L == d0)\nif continue_:\n    option = 1\nelse:\n    option = 0\nreponse = option\n",
+ "remarque": "f'(0)=0 mais f'(x)=2x sin(1/x)-cos(1/x) n'a pas de limite en 0, donc f' n'est pas continue en 0 (option 0)."
+}

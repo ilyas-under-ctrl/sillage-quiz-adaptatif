@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Équation à conjugué, résolution dans C puis partie réelle d'un quotient",
+ "astuces": [
+  {
+   "nom": "Forme algébrique et identification",
+   "description": "Poser z = x + iy, développer chaque membre et identifier parties réelle et imaginaire pour obtenir un système en x et y.",
+   "role": "routine",
+   "etape": "Étapes 1 et 2 : écriture de l'équation sous forme réelle et annulation de la partie imaginaire"
+  },
+  {
+   "nom": "Factorisation du produit imaginaire",
+   "description": "Factoriser la partie imaginaire pour obtenir un produit de facteurs nuls, ce qui donne plusieurs cas à examiner séparément.",
+   "role": "routine",
+   "etape": "Étape 2 : factorisation 2y(x+1)=0 et découpage en cas"
+  },
+  {
+   "nom": "Discriminant d'une équation du second degré réelle",
+   "description": "Calculer le discriminant d'un trousseau réel pour vérifier l'existence ou l'absence de racines réelles, et écarter les cas impossibles.",
+   "role": "routine",
+   "etape": "Étape 3 : cas y=0 rejeté car discriminant négatif"
+  },
+  {
+   "nom": "Quotient via module et conjugué",
+   "description": "Écrire 1/z2 comme z2 barre sur le module au carré, et exploiter le fait que z2 est le conjugué de z1 pour simplifier un quotient de nombres complexes.",
+   "role": "cle",
+   "etape": "Étape 5 : réécriture de z1/z2 en z1²/|z1|²"
+  },
+  {
+   "nom": "Partie réelle d'un quotient complexe",
+   "description": "Développer le numérateur complexe sous forme algébrique, diviser par le module au carré réel, puis lire la partie réelle du résultat.",
+   "role": "routine",
+   "etape": "Étape 5 : calcul de z1² puis lecture de la partie réelle"
+  }
+ ],
+ "prerequis": [
+  "Nombres complexes : forme algébrique",
+  "Conjugué et module d'un complexe",
+  "Équation du second degré à discriminant négatif",
+  "Racines complexes conjuguées",
+  "Partie réelle et partie imaginaire"
+ ],
+ "piege": "Ne pas confondre la partie réelle du quotient avec sa partie imaginaire (qui donne les valeurs ±2√6/7 des options A et B) et soigner le signe négatif.",
+ "_jetons_sortie": 812
+}

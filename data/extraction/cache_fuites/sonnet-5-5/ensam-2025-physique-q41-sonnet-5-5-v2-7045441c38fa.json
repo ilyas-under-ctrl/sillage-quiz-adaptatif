@@ -1,0 +1,25 @@
+{
+ "options": {
+  "1": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "$\\alpha$ est mesuré avec la verticale, donc $v_{0x'}=v_0\\sin\\alpha$."
+  },
+  "2": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "le sens de $\\vec g$ vers le bas avec $(Oy')$ vers le haut, qui impose $a'<0$."
+  },
+  "3": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "$b'=\\frac{v_{0y'}}{v_{0x'}}$ avec $\\alpha$ mesuré par rapport à la verticale."
+  },
+  "4": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  }
+ },
+ "_jetons_sortie": 255
+}

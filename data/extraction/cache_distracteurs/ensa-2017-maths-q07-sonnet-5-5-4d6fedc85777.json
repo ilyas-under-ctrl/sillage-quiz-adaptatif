@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Moyenne des dérivées à gauche et à droite, ou continuité confondue avec dérivabilité",
+   "categorie": "raisonnement",
+   "retour": "Tu as conclu que $f'(0)=0$, peut-être en faisant la moyenne de $-1$ et $1$ ou parce que $0$ est le minimum de $f$. Une dérivée n'existe que si les dérivées à gauche et à droite sont égales : ici elles diffèrent.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Seule la dérivée à droite est considérée, avec $|x|=x$ pour $x>0$",
+   "categorie": "hypothese",
+   "retour": "Tu as calculé le taux d'accroissement uniquement pour $x>0$, où $|x|=x$. Il faut aussi étudier la limite en $0^-$ et vérifier que les deux limites coïncident avant de conclure.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Seule la dérivée à gauche est considérée, avec $|x|=-x$ pour $x<0$",
+   "categorie": "hypothese",
+   "retour": "Tu as utilisé seulement le cas $x<0$, où $|x|=-x$ et le taux vaut $-1$. Compare avec la limite en $0^+$ : une dérivée en un point suppose l'égalité des deux limites.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 480
+}

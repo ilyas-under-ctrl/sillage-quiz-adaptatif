@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Décalage de 1 : valeur voisine sans erreur typique identifiable",
+   "categorie": "autre",
+   "retour": "Cette valeur n'est atteinte par aucune erreur courante : refais le calcul pas à pas. Pose $u=n^2+3n$ avec $n=101$ et vérifie chaque addition.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Remplissage proche de la bonne valeur, sans erreur typique identifiable",
+   "categorie": "autre",
+   "retour": "Aucune erreur classique ne mène à cette valeur : reprends le calcul depuis le début. Regroupe $n(n+3)$ et $(n+1)(n+2)$, puis calcule $n^2+3n+1$ avec soin.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Valeur voisine, sans erreur typique identifiable",
+   "categorie": "autre",
+   "retour": "Cette valeur ne découle d'aucune erreur courante : refais le calcul pas à pas. Après avoir trouvé le carré parfait, n'oublie pas de diviser la racine par $5$.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 400
+}

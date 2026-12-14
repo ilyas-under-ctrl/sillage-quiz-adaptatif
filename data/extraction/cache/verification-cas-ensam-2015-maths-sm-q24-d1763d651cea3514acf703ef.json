@@ -1,0 +1,4 @@
+{
+ "programme": "x = Symbol('x')\ns = solveset(cos(x)**4 + sin(x)**4 - 1, x, Interval(-pi, pi))\nn = len(s)\nreponse = n\nif n == 8:\n    option = 1\nelif n == 4:\n    option = 2\nelif n == 0:\n    option = 3\nelse:\n    option = None",
+ "remarque": "Les solutions sont x = kπ/2, soit 5 solutions dans [-π,π] ; aucune option ne correspond exactement (4 serait la plus proche si l'intervalle était semi-ouvert)."
+}

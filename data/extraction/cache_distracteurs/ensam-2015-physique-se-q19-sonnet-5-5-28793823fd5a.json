@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Travail du poids ajouté au lieu d'être retranché : 47+24",
+   "categorie": "signe",
+   "retour": "Entre $P_1$ et $P_2$ la masse monte : le poids s'oppose au déplacement, son travail est donc négatif. Reprends le signe de $W(\\vec P)=-Ph$ avant de faire la somme.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Déplacement pris égal à la corde $6\\sqrt2$ au lieu de la projection horizontale",
+   "categorie": "formule",
+   "retour": "$\\vec F_1$ étant horizontale, son travail est $F_1\\times\\Delta x$ avec $\\Delta x$ la seule composante horizontale du déplacement, pas la longueur de la corde $P_1P_2$. De plus, tu dois encore ajouter le travail du poids.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Signe global inversé sur la somme des travaux",
+   "categorie": "signe",
+   "retour": "Tu as la bonne valeur absolue mais le mauvais signe : compare les travaux moteur de $\\vec F_1$ et résistant du poids, et vois lequel l'emporte.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 432
+}

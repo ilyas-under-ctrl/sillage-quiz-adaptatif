@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : choix de l'intégration par parties.** On pose $u(x)=x$, d'où $u'(x)=1$. On pose $v'(x)=\\cos^4x\\sin x$. Comme $(\\cos^5x)'=-5\\cos^4x\\sin x$, on prend $v(x)=-\\dfrac{\\cos^5x}{5}$. Les fonctions $u$ et $v$ sont de classe $C^1$ sur $[0,\\frac{\\pi}{2}]$.\n\n**Étape 2 : application de la formule.**\n$$Q_{10}=\\left[-\\frac{x\\cos^5x}{5}\\right]_0^{\\pi/2}+\\frac15\\int_0^{\\pi/2}\\cos^5x\\,dx.$$\nLe crochet est nul. En $\\frac{\\pi}{2}$, $\\cos\\frac{\\pi}{2}=0$. En $0$, le facteur $x$ vaut $0$.\n\n**Étape 3 : calcul de $\\int_0^{\\pi/2}\\cos^5x\\,dx$.** On écrit $\\cos^5x=(1-\\sin^2x)^2\\cos x$. On pose $t=\\sin x$, donc $dt=\\cos x\\,dx$ :\n$$\\int_0^{1}(1-2t^2+t^4)\\,dt=1-\\frac23+\\frac15=\\frac{8}{15}.$$\n\n**Étape 4 : conclusion.**\n$$Q_{10}=\\frac15\\cdot\\frac{8}{15}=\\frac{8}{75}\\approx 0{,}1067.$$",
+ "option": null,
+ "reponse": "\\frac{8}{75}",
+ "valeur_numerique": 0.10667,
+ "confiance": 0.97,
+ "_jetons_sortie": 915
+}

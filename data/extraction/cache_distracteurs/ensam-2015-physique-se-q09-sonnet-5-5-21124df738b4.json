@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Somme 2+1+2 faussée, ou 6+6+3 : groupes mal associés",
+   "categorie": "calcul",
+   "retour": "Aucune association usuelle ne donne ce résultat. Refais le calcul pas à pas : détermine chaque groupe de résistances en parallèle ($R/3$, $R/6$, $R/3$), puis additionne-les en série.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Une seule arête prise comme résistance équivalente",
+   "categorie": "raisonnement",
+   "retour": "Tu as pris la résistance d'une seule arête, comme si le courant n'empruntait qu'un chemin. Compte les arêtes de chaque groupe en parallèle ($3$, $6$, $3$) : elles réduisent la résistance de chaque étage.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Chemin unique de 3 arêtes en série, parallèles ignorés",
+   "categorie": "raisonnement",
+   "retour": "Tu as additionné $3\\times 6$ le long d'un seul chemin, en oubliant les arêtes parallèles. Utilise l'égalité de potentiel des sommets voisins pour regrouper les résistances en parallèle à chaque étage.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 443
+}

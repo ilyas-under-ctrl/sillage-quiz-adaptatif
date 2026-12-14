@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Mouvement dans le champ de pesanteur, projectile lancé d'une hauteur initiale, portée au sol",
+ "astuces": [
+  {
+   "nom": "Décomposition du mouvement en x et z",
+   "description": "Projeter la vitesse initiale sur les axes horizontal et vertical, puis écrire séparément les équations horaires de chaque composante, le mouvement horizontal étant uniforme et le vertical uniformément accéléré.",
+   "role": "routine",
+   "etape": "Calcul des composantes v1x et v1z et écriture de x(t) et z(t)"
+  },
+  {
+   "nom": "Équation cartésienne de la trajectoire",
+   "description": "Éliminer le temps entre les équations horaires pour exprimer l'altitude z en fonction de l'abscisse x, ce qui permet ensuite de traiter directement la condition d'impact au sol.",
+   "role": "cle",
+   "etape": "Élimination de t pour obtenir z(x)"
+  },
+  {
+   "nom": "Condition d'impact au sol",
+   "description": "La balle touche le sol lorsque son altitude s'annule ; on résout alors l'équation du second degré en x et on retient la racine positive, la seule physiquement acceptable.",
+   "role": "routine",
+   "etape": "Résolution de z = 0 et choix de la racine positive"
+  },
+  {
+   "nom": "Prise en compte de l'altitude initiale",
+   "description": "Lorsque le point de départ n'est pas au niveau du sol, il faut intégrer la hauteur initiale dans l'expression de z(t) comme constante additive.",
+   "role": "cle",
+   "etape": "Ajout du terme constant 2 m dans z(t)"
+  }
+ ],
+ "prerequis": [
+  "Deuxième loi de Newton",
+  "Chute libre",
+  "Mouvement uniforme et uniformément accéléré",
+  "Projection d'un vecteur vitesse",
+  "Équation du second degré",
+  "Équation de la trajectoire d'un projectile"
+ ],
+ "piege": "Oublier la hauteur initiale de 2 m et utiliser la formule de portée à altitude nulle v1² sin2α / g, qui donne 22,5 m (proposition A) au lieu de 24 m.",
+ "_jetons_sortie": 729
+}

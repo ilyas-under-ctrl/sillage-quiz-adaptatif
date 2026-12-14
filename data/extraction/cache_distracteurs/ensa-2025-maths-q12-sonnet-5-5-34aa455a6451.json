@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Confond limite de $\\cos$ avec valeur en $\\frac{\\pi}{2}$ ; pas de lien avec l'entier pair",
+   "categorie": "raisonnement",
+   "retour": "Tu as sans doute conclu sans exploiter l'hypothèse. Écris $a^n=2k_n-b^n$ avec $k_n$ entier, puis utilise la $2\\pi$-périodicité du cosinus et étudie $b^n$ quand $n\\to+\\infty$.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "A pris $(3+\\sqrt5)^n$ pour un entier impair, donnant $\\cos(\\text{impair}\\,\\pi)$",
+   "categorie": "hypothese",
+   "retour": "L'hypothèse dit que $a^n+b^n$ est un entier pair, donc $a^n$ est proche d'un entier pair, pas impair. Or $\\cos(2k\\pi - x)=\\cos x$ : regarde alors ce que devient $x=b^n\\pi$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Valeur parasite sans lien avec le calcul ; aucune erreur typique n'y mène",
+   "categorie": "autre",
+   "retour": "Cette valeur ne découle d'aucun calcul naturel ici. Reprends pas à pas : écris $a^n=2k_n-b^n$, simplifie le cosinus et calcule la limite de $b^n$ puis du cosinus.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 531
+}

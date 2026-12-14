@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Vitesse d'un point matériel sur piste sans frottement par conservation de l'énergie mécanique",
+ "astuces": [
+  {
+   "nom": "Conservation de l'énergie mécanique",
+   "description": "Lorsque les seules forces qui travaillent sont conservatives (poids) et que la réaction du support ne travaille pas, l'énergie mécanique totale reste constante entre deux positions.",
+   "role": "cle",
+   "etape": "Écriture de mgh = ½mV² + mgz entre A et M"
+  },
+  {
+   "nom": "Énergie potentielle de pesanteur",
+   "description": "Choisir une origine de l'altitude puis exprimer l'énergie potentielle de pesanteur mgz en fonction de l'altitude du point considéré.",
+   "role": "routine",
+   "etape": "Choix de z=0 en O et I, puis calcul de E_p en A"
+  },
+  {
+   "nom": "Repérage géométrique de l'altitude",
+   "description": "Exprimer l'altitude d'un point repéré par un angle sur un cercle à partir du centre, en projetant le rayon sur la verticale, puis vérifier les valeurs particulières de l'angle.",
+   "role": "routine",
+   "etape": "Calcul de z_M = a(1-cosθ) à partir du centre C"
+  },
+  {
+   "nom": "Isolement de la vitesse",
+   "description": "Extraire la norme de la vitesse d'une relation d'énergie en multipliant par 2 et en divisant par la masse, puis en prenant la racine positive.",
+   "role": "routine",
+   "etape": "Passage de l'égalité énergétique à V_M"
+  }
+ ],
+ "prerequis": [
+  "Énergie cinétique",
+  "Énergie potentielle de pesanteur",
+  "Conservation de l'énergie mécanique",
+  "Forces de liaison sans travail",
+  "Trigonométrie dans le cercle"
+ ],
+ "piege": "Mesurer θ depuis la verticale descendante (et non horizontale) conduit à z = a(1−cosθ) ; confondre l'origine de l'altitude ou oublier la hauteur h en A fausse l'expression.",
+ "_jetons_sortie": 702
+}

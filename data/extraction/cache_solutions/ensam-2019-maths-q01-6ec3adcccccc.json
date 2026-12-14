@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : reconnaître une suite géométrique.** $S_n$ est la somme des $n+1$ premiers termes de la suite géométrique de premier terme $1$ et de raison $q = 1-\\alpha$.\n\n**Étape 2 : situer la raison.** Comme $\\alpha \\in\\, ]0,1[$, on a $q = 1-\\alpha \\in\\, ]0,1[$. En particulier $q \\neq 1$.\n\n**Étape 3 : appliquer la formule de la somme géométrique.** Pour $q \\neq 1$ :\n$$S_n = \\frac{1-q^{n+1}}{1-q} = \\frac{1-(1-\\alpha)^{n+1}}{\\alpha}.$$\n\n**Étape 4 : passer à la limite.** Puisque $0 < q < 1$, on a $\\lim_{n\\to+\\infty} q^{n+1} = 0$, c'est-à-dire $(1-\\alpha)^{n+1} \\to 0$.\n\n**Étape 5 : conclure.**\n$$\\lim_{n\\to+\\infty} S_n = \\frac{1}{\\alpha}.$$",
+ "option": null,
+ "reponse": "\\dfrac{1}{\\alpha}",
+ "valeur_numerique": null,
+ "confiance": 0.99,
+ "_jetons_sortie": 517
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "On examine les $2^3=8$ choix possibles de $(Q_1,Q_2,Q_3)$ :\n\n1. $\\forall x\\,\\forall y\\,\\forall z,\\ x=yz$ : faux. Par exemple $x=1,\\ y=z=0$ donne $1\\neq 0$.\n2. $\\forall x\\,\\forall y\\,\\exists z,\\ x=yz$ : faux. Avec $x=1,\\ y=0$, on a $yz=0\\neq1$ quel que soit $z$.\n3. $\\forall x\\,\\exists y\\,\\forall z,\\ x=yz$ : faux. Pour $x=1$, il faudrait $yz=1$ pour tout $z$, impossible avec $z=0$.\n4. $\\forall x\\,\\exists y\\,\\exists z,\\ x=yz$ : **vrai**. Il suffit de prendre $y=x$ et $z=1$.\n5. $\\exists x\\,\\forall y\\,\\forall z,\\ x=yz$ : faux. $yz$ n'est pas constant : $0\\cdot0=0$ alors que $1\\cdot1=1$.\n6. $\\exists x\\,\\forall y\\,\\exists z,\\ x=yz$ : **vrai**. On prend $x=0$ puis $z=0$.\n7. $\\exists x\\,\\exists y\\,\\forall z,\\ x=yz$ : **vrai**. On prend $x=0$ et $y=0$.\n8. $\\exists x\\,\\exists y\\,\\exists z,\\ x=yz$ : **vrai**. Par exemple $x=y=z=0$.\n\nL'expression $(***)$ est donc vraie dans $4$ cas et non dans un seul : l'affirmation est fausse.\n\nRéponse : B.",
+ "option": 1,
+ "reponse": "\\text{Faux}",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 964
+}

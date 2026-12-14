@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Phase d'accélération (MRUV, départ arrêté).** Le coureur part de $v_0 = 0$ et atteint la vitesse $v$ après une durée $t_1$. La distance parcourue vaut\n$$d_1 = \\frac{v\\,t_1}{2} = 50\\ \\mathrm{m} \\quad\\Rightarrow\\quad t_1 = \\frac{100}{v}.$$\n\n**Étape 2 – Phase uniforme.** Il parcourt les 50 m restants à vitesse constante $v$ pendant une durée $t_2$ :\n$$d_2 = v\\,t_2 = 50\\ \\mathrm{m} \\quad\\Rightarrow\\quad t_2 = \\frac{50}{v}.$$\n\n**Étape 3 – Durée totale.** La course dure 10 s, donc\n$$t_1 + t_2 = \\frac{150}{v} = 10\\ \\mathrm{s} \\quad\\Rightarrow\\quad v = 15\\ \\mathrm{m/s}.$$\nOn en déduit $t_1 = \\dfrac{100}{15} \\approx 6{,}67\\ \\mathrm{s}$.\n\n**Étape 4 – Accélération.** Pour un mouvement uniformément accéléré, $v^2 = 2\\,a\\,d_1$, d'où\n$$a = \\frac{v^2}{2d_1} = \\frac{15^2}{2\\times 50} = 2{,}25\\ \\mathrm{m/s^2}.$$\nVérification : $a = \\dfrac{v}{t_1} = \\dfrac{15}{6{,}67} = 2{,}25\\ \\mathrm{m/s^2}$.\n\n**Piège à éviter.** Il ne faut pas supposer 5 s par moitié de course. La phase d'accélération dure deux fois plus longtemps que la phase uniforme, car la vitesse moyenne y vaut $v/2$.\n\nRéponse : **B**.",
+ "option": 1,
+ "reponse": "a = 2{,}25\\ \\mathrm{m/s^2}",
+ "valeur_numerique": 2.25,
+ "confiance": 0.97,
+ "_jetons_sortie": 893
+}

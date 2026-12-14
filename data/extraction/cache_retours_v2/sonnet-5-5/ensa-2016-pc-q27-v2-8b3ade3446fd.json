@@ -1,0 +1,12 @@
+{
+ "options": {
+  "B": {
+   "retour": "Ton expression de $v$ n'a pas la dimension d'une vitesse : vérifie son homogénéité avec les unités de $g_0$, $R_T$ et $h$. Reprends la deuxième loi de Newton en remplaçant $GM_T$ par $g_0R_T^2$, puis isole $v^2$ en faisant attention à la place de chaque terme.",
+   "_note": ""
+  },
+  "C": {
+   "retour": "Ton $v$ a la dimension de la racine d'une accélération, pas d'une vitesse : il reste un carré de $(R_T+h)$ sous ta racine. Reprends la simplification entre la force de gravitation et l'accélération centripète $\\frac{v^2}{R_T+h}$ et compte soigneusement les puissances de $(R_T+h)$."
+  }
+ },
+ "_jetons_sortie": 288
+}

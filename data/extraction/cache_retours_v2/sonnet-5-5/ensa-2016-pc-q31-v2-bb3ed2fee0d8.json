@@ -1,0 +1,8 @@
+{
+ "options": {
+  "C": {
+   "retour": "Ton $0{,}40\\ \\mu\\mathrm{g}$ vient d'un calcul de l'exponentielle mal mené avec les valeurs approchées de $\\ln 2$. Reprends $m=m_0\\,e^{-\\lambda t}$ avec $\\lambda=\\frac{\\ln 2}{t_{1/2}}$, calcule d'abord $\\lambda t$ comme un multiple de $\\ln 2$, puis simplifie l'exponentielle sans passer par une valeur décimale."
+  }
+ },
+ "_jetons_sortie": 202
+}

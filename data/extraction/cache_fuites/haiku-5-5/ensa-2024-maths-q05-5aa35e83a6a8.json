@@ -1,0 +1,20 @@
+{
+ "options": {
+  "0": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Passe à la limite dans $(1-u_n)u_{n+1}\\ge\\frac14$ et résous $(1-\\ell)\\ell=\\frac14$ pour trouver $\\ell$."
+  },
+  "1": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "avec $(1-u_n)u_{n+1}>\\frac14\\ge(1-u_n)u_n$ et $1-u_n>0$, on obtient $u_{n+1}>u_n$"
+  },
+  "3": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  }
+ },
+ "_jetons_sortie": 227
+}

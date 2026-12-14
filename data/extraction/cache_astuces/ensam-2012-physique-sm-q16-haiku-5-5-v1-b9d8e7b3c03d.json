@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Charge d'un condensateur dans un dipôle RC (équation différentielle)",
+ "astuces": [
+  {
+   "nom": "Loi d'additivité des tensions",
+   "description": "Dans une maille fermée, la somme des tensions aux bornes des dipôles est égale à la tension du générateur, en tenant compte des conventions d'orientation.",
+   "role": "cle",
+   "etape": "Écriture de u_R1 + u_C = E dans la maille générateur–R–C"
+  },
+  {
+   "nom": "Loi d'Ohm",
+   "description": "La tension aux bornes d'un conducteur ohmique est proportionnelle à l'intensité qui le traverse, selon la convention récepteur.",
+   "role": "routine",
+   "etape": "Remplacement de u_R1 par R1·i"
+  },
+  {
+   "nom": "Relation charge-tension du condensateur",
+   "description": "La charge d'un condensateur vaut q = C·u_C, et l'intensité du courant est la dérivée de la charge par rapport au temps.",
+   "role": "cle",
+   "etape": "Passage de i à C·du_C/dt"
+  },
+  {
+   "nom": "Mise sous forme canonique",
+   "description": "Diviser l'équation par le coefficient de la dérivée pour faire apparaître la constante de temps et le second membre.",
+   "role": "routine",
+   "etape": "Écriture de du_C/dt + u_C/(R1C) = E/(R1C)"
+  },
+  {
+   "nom": "Analyse en régime permanent",
+   "description": "En régime permanent la dérivée s'annule, ce qui permet de déterminer la valeur finale de la tension et de vérifier la cohérence de l'équation.",
+   "role": "routine",
+   "etape": "Vérification u_C = E en régime permanent"
+  }
+ ],
+ "prerequis": [
+  "Loi d'additivité des tensions",
+  "Loi d'Ohm",
+  "Condensateur : q = Cu",
+  "Intensité comme dérivée de la charge",
+  "Équation différentielle du premier ordre",
+  "Constante de temps RC"
+ ],
+ "piege": "Bien orienter le courant et utiliser la convention récepteur pour le condensateur, sinon le signe de la relation entre i et du_C/dt est faux.",
+ "_jetons_sortie": 730
+}

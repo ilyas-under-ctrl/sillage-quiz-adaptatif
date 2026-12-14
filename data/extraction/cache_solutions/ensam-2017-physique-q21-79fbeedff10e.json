@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Position.** La bille décrit un cercle de centre $O'$ et de rayon $R$ constant :\n$$\\overrightarrow{O'S}=R\\,\\vec n,$$\noù $\\vec n$ est le vecteur unitaire dirigé de $O'$ vers la bille. Il tourne avec l'angle $\\theta$.\n\n**Étape 2 – Dérivée des vecteurs unitaires.** On prend $\\vec\\tau$ dans le sens des $\\theta$ croissants. Pour une base polaire, on a :\n$$\\frac{d\\vec n}{dt}=\\dot\\theta\\,\\vec\\tau \\qquad \\text{et} \\qquad \\frac{d\\vec\\tau}{dt}=-\\dot\\theta\\,\\vec n.$$\n\n**Étape 3 – Vitesse.** Comme $R$ est constant :\n$$\\vec v=\\frac{d\\overrightarrow{O'S}}{dt}=R\\dot\\theta\\,\\vec\\tau.$$\n\n**Étape 4 – Accélération.** On dérive $\\vec v$ en utilisant l'étape 2 :\n$$\\vec a=\\frac{d\\vec v}{dt}=R\\ddot\\theta\\,\\vec\\tau+R\\dot\\theta\\,\\frac{d\\vec\\tau}{dt}=R\\ddot\\theta\\,\\vec\\tau-R\\dot\\theta^2\\,\\vec n.$$\n\n**Étape 5 – Identification.** On compare avec l'écriture imposée $\\vec a=-a_n\\vec n+a_t\\vec\\tau$ :\n$$a_n=R\\dot\\theta^2=\\frac{v^2}{R}, \\qquad a_t=R\\ddot\\theta.$$\n\n**Remarque.** $a_n>0$ : l'accélération normale est bien dirigée vers le centre $O'$, selon $-\\vec n$.",
+ "option": null,
+ "reponse": "a_n=R\\dot\\theta^2,\\quad a_t=R\\ddot\\theta",
+ "valeur_numerique": null,
+ "confiance": 0.93,
+ "_jetons_sortie": 888
+}

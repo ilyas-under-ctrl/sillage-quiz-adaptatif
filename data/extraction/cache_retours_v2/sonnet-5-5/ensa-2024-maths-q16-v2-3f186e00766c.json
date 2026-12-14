@@ -1,0 +1,11 @@
+{
+ "options": {
+  "A": {
+   "retour": "Ton résultat correspond à un $Z$ réel positif, donc un signe a été perdu en route. Reprends le carré de $2i$ en appliquant soigneusement $i^2=-1$, puis refais de même pour $(i-1)^4$ avant de conclure sur le signe de $Z$."
+  },
+  "C": {
+   "retour": "Un argument de $\\frac{\\pi}{2}$ suppose un imaginaire pur, ce qui laisse penser que tu as gardé un facteur $i$ en fin de calcul. Reprends les puissances en les ramenant à des carrés successifs et regarde si la partie imaginaire de $Z$ subsiste vraiment."
+  }
+ },
+ "_jetons_sortie": 246
+}

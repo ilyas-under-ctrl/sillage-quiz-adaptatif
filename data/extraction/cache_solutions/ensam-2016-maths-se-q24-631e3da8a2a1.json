@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : se ramener à une seule fonction.** On utilise la formule de duplication $\\cos(2x)=1-2\\sin^2 x$. L'équation devient\n$$\\sin x = 1-2\\sin^2 x \\iff 2\\sin^2 x+\\sin x-1=0.$$\n\n**Étape 2 : résoudre l'équation du second degré.** On pose $s=\\sin x$, avec $s\\in[-1,1]$. On obtient $2s^2+s-1=0$.\n- Le discriminant vaut $\\Delta=1+8=9$.\n- Les racines sont $s=\\frac{-1\\pm3}{4}$, soit $s=\\frac12$ ou $s=-1$.\n- Les deux valeurs appartiennent à $[-1,1]$, elles sont donc acceptables.\n\n**Étape 3 : cas $\\sin x=\\frac12$.** Dans $[0,2\\pi]$, on trouve $x=\\frac{\\pi}{6}$ et $x=\\frac{5\\pi}{6}$.\n\n**Étape 4 : cas $\\sin x=-1$.** Dans $[0,2\\pi]$, on trouve uniquement $x=\\frac{3\\pi}{2}$.\n\n**Étape 5 : conclusion.** Les solutions sont $\\left\\{\\frac{\\pi}{6},\\frac{5\\pi}{6},\\frac{3\\pi}{2}\\right\\}$, soit **3 solutions**.\n\n**Piège à éviter :** $\\sin x=-1$ ne donne qu'une seule solution dans $[0,2\\pi]$, et non deux. C'est ce qui exclut la réponse D.\n\nRéponse : **C**",
+ "option": 2,
+ "reponse": "3",
+ "valeur_numerique": 3,
+ "confiance": 0.97,
+ "_jetons_sortie": 768
+}

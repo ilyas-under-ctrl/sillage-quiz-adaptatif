@@ -1,0 +1,33 @@
+# API principale (Django). Versions alignées sur l'environnement de développement (.venv).
+Django==5.2.19
+asgiref==3.13.0
+sqlparse==0.6.1
+tzdata==2026.6
+djangorestframework==3.18.3
+djangorestframework_simplejwt==5.5.1
+PyJWT==2.15.1
+drf-spectacular==0.30.0
+inflection==0.5.1
+jsonschema==4.26.0
+jsonschema-specifications==2025.9.1
+referencing==0.37.0
+rpds-py==2026.9.1
+attrs==26.1.0
+PyYAML==6.0.4
+uritemplate==4.2.0
+django-cors-headers==4.9.0
+dj-database-url==3.1.2
+httpx==0.28.1
+# Tuteur IA (Claude Haiku)
+anthropic==2.14.0
+httpcore==1.0.9
+h11==0.16.0
+anyio==4.16.0
+certifi==2026.11.20
+idna==3.20
+typing_extensions==4.16.0
+psycopg==3.3.9
+psycopg-binary==3.3.9
+# Serveur WSGI de production (absent du .venv, utilisé seulement dans l'image Docker)
+gunicorn==27.0.1
+packaging==26.4

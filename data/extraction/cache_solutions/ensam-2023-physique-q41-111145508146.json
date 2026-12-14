@@ -1,0 +1,8 @@
+{
+ "solution": "**1) Contrainte géométrique.** $M$ est un point matériel et les supports sont distants de $d$. On a donc $l_{e1}+l_{e2}=d=60\\ \\mathrm{cm}$.\n\nComme $2l_0=40\\ \\mathrm{cm}<d$, les deux ressorts sont allongés à l'équilibre. Leurs allongements valent $\\Delta l_1=l_{e1}-l_0$ et $\\Delta l_2=l_{e2}-l_0$, avec $\\Delta l_1+\\Delta l_2=d-2l_0=20\\ \\mathrm{cm}$.\n\n**2) Condition d'équilibre.** On projette les forces sur $(Ox)$. Le poids et la réaction du support sont verticaux, donc il ne reste que les tensions des ressorts. Le ressort 1 tire $M$ vers $S_1$, le ressort 2 tire $M$ vers $S_2$ :\n$$-k_1(l_{e1}-l_0)+k_2(l_{e2}-l_0)=0 \\Rightarrow k_1\\Delta l_1=k_2\\Delta l_2$$\n\n**3) Résolution.** On a $100\\,\\Delta l_1=300\\,\\Delta l_2$, donc $\\Delta l_1=3\\Delta l_2$. En reportant dans la somme : $4\\Delta l_2=20\\ \\mathrm{cm}$, d'où $\\Delta l_2=5\\ \\mathrm{cm}$ et $\\Delta l_1=15\\ \\mathrm{cm}$.\n\n**4) Longueurs à l'équilibre.**\n$$l_{e1}=20+15=35\\ \\mathrm{cm},\\qquad l_{e2}=20+5=25\\ \\mathrm{cm}$$\n\n**Vérification.** $35+25=60\\ \\mathrm{cm}=d$. Le ressort le plus raide ($k_2$) est le moins allongé, ce qui est cohérent.",
+ "option": null,
+ "reponse": "(l_{e1},l_{e2})=(35\\ \\mathrm{cm},\\ 25\\ \\mathrm{cm})",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 984
+}

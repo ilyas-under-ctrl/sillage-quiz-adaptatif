@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Circuit étudié.** Avec $K_1$ et $K_2$ fermés, $K_3$ et $K_4$ ouverts, seules deux branches fonctionnent : le générateur $E$ et la branche $R_1$–$C$. On obtient un circuit série $(E, R_1, C)$ : c'est la charge du condensateur.\n\n**Étape 2 – Loi d'additivité des tensions (loi des mailles).** En convention récepteur pour $R_1$ et $C$ :\n$$u_{R_1} + u_C = E.$$\nOn suppose, d'après le sens des flèches de la figure (peu lisible), que $u_C$ tend vers $+E$ en fin de charge.\n\n**Étape 3 – Loi d'Ohm et relation du condensateur.**\n- Loi d'Ohm : $u_{R_1} = R_1\\, i$.\n- Pour le condensateur : $q = C\\,u_C$, donc $i = \\dfrac{dq}{dt} = C\\,\\dfrac{du_C}{dt}$.\n\n**Étape 4 – Substitution.** On remplace $u_{R_1}$ dans la loi des mailles :\n$$R_1 C\\,\\frac{du_C}{dt} + u_C = E.$$\n\n**Étape 5 – Forme canonique.** On divise par $R_1 C$ :\n$$\\frac{du_C}{dt} + \\frac{1}{R_1 C}\\,u_C = \\frac{E}{R_1 C}.$$\nLa constante de temps est $\\tau = R_1 C$.",
+ "option": null,
+ "reponse": "\\frac{du_C}{dt} + \\frac{1}{R_1 C}u_C = \\frac{E}{R_1 C}",
+ "valeur_numerique": null,
+ "confiance": 0.9,
+ "_jetons_sortie": 750
+}

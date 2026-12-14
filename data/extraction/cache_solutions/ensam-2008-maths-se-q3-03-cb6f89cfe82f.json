@@ -1,0 +1,8 @@
+{
+ "solution": "Soit $C$ la capacité d'un car.\n\n1. **Nombre de touristes au départ.** Les sept cars sont pleins aux deux tiers : $7\\times\\frac{2}{3}C=\\frac{14}{3}C$.\n\n2. **Touristes restants.** Un quart descend de chaque car, il en reste les trois quarts : $\\frac{3}{4}\\times\\frac{14}{3}C=\\frac{7}{2}C$.\n\n3. **Les trois quarts des restants.** On calcule $\\frac{3}{4}\\times\\frac{7}{2}C=\\frac{21}{8}C=2{,}625\\,C$.\n\n4. **Comparaison avec la capacité de trois cars.** Trois cars offrent $3C=\\frac{24}{8}C$ places. Comme $\\frac{21}{8}C\\le\\frac{24}{8}C$, ces touristes tiennent dans trois cars, qui sont alors remplis aux $\\frac{7}{8}$.\n\n5. **Conclusion.** Avec cette lecture de l'énoncé, l'affirmation est vraie : réponse A.\n\n**Remarque sur l'énoncé.** Il est ambigu. Si l'on comprenait « tous les touristes restants tiennent dans trois cars », ce serait faux, car $\\frac{7}{2}C>3C$. La lecture littérale (« les trois quarts des restants ») donne A.",
+ "option": 0,
+ "reponse": "\\text{Vrai}",
+ "valeur_numerique": null,
+ "confiance": 0.6,
+ "_jetons_sortie": 1085
+}

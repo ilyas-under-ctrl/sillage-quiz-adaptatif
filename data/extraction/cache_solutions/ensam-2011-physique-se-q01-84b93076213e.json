@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Système et référentiel.** On étudie le solide de masse $m$ dans le référentiel terrestre, supposé galiléen.\n\n**Étape 2 — Bilan des forces.**\n- le poids $\\vec P = -mg\\,\\vec y$ ;\n- la réaction du sol $\\vec R = N\\vec y + T\\vec x$.\n\nLe mouvement se fait dans le sens positif de $Ox$. La composante $T$ s'oppose au mouvement, donc $T = -\\mu N$.\n\n**Étape 3 — Deuxième loi de Newton.** On écrit $\\vec P + \\vec R = m\\vec\\gamma$ et on la projette sur les deux axes.\n- Sur $Oy$ : le mouvement est horizontal, donc $\\gamma_y = 0$. On obtient $N - mg = 0$, soit $N = mg$.\n- Sur $Ox$ : $T = m\\gamma$, soit $-\\mu N = m\\gamma$.\n\n**Étape 4 — Expression de l'accélération.** En remplaçant $N$ par $mg$ :\n$$\\gamma = -\\mu g$$\nL'accélération est indépendante de la masse $m$.\n\n**Étape 5 — Nature du mouvement.**\n- $\\gamma$ est constante et négative.\n- $\\gamma$ est de signe opposé à la vitesse $v_0 > 0$ : $\\gamma\\,v < 0$.\n- La trajectoire est rectiligne (axe $Ox$).\n\nLe mouvement est donc **rectiligne uniformément décéléré (retardé)** jusqu'à l'arrêt. Ses équations horaires sont $v(t) = v_0 - \\mu g t$ et $x(t) = -\\tfrac12 \\mu g t^2 + v_0 t$.",
+ "option": null,
+ "reponse": "\\gamma = -\\mu g \\text{ : mouvement rectiligne uniformément retardé}",
+ "valeur_numerique": null,
+ "confiance": 0.93,
+ "_jetons_sortie": 738
+}

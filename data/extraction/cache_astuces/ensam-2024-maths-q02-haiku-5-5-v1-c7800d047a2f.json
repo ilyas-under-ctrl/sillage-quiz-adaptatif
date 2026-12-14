@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Dérivée d'une fonction réciproque",
+ "astuces": [
+  {
+   "nom": "Formule de la dérivée de la réciproque",
+   "description": "Si f est bijective et dérivable, la dérivée de sa réciproque g en x vaut 1 divisé par f' évaluée en g(x).",
+   "role": "cle",
+   "etape": "Passage de g'(x) à 1/f'(g(x))"
+  },
+  {
+   "nom": "Substitution de l'antécédent",
+   "description": "Remplacer la variable de la dérivée de f par g(x) pour exprimer la dérivée de la réciproque en fonction de g.",
+   "role": "routine",
+   "etape": "Calcul de f'(g(x)) = 1 + 1/g(x)"
+  },
+  {
+   "nom": "Dérivation de la fonction logarithme",
+   "description": "Utiliser que la dérivée de ln t vaut 1/t, puis que la dérivée de t + ln t vaut 1 + 1/t.",
+   "role": "routine",
+   "etape": "Calcul de f'(t) = (t+1)/t"
+  },
+  {
+   "nom": "Positivité pour la dérivabilité",
+   "description": "Vérifier que la dérivée de f ne s'annule pas sur le domaine pour garantir la dérivabilité de la réciproque.",
+   "role": "routine",
+   "etape": "Justification que f'(t) > 0 donc g dérivable"
+  },
+  {
+   "nom": "Simplification de fraction rationnelle",
+   "description": "Inverser une fraction de la forme (a+b)/a en a/(a+b) et réduire l'expression obtenue.",
+   "role": "routine",
+   "etape": "Obtention de g'(x) = g(x)/(g(x)+1)"
+  }
+ ],
+ "prerequis": [
+  "Dérivabilité",
+  "Fonction réciproque",
+  "Fonction logarithme népérien",
+  "Dérivée d'une somme",
+  "Bijection et stricte monotonie"
+ ],
+ "piege": "Oublier d'inverser la dérivée : f'(g(x)) = (g(x)+1)/g(x) est la mauvaise réponse (option B), alors que g'(x) en est l'inverse.",
+ "_jetons_sortie": 709
+}

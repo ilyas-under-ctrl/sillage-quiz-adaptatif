@@ -1,0 +1,43 @@
+{
+ "type_exercice": "Somme double avec maximum de deux indices",
+ "astuces": [
+  {
+   "nom": "Regroupement par valeur du maximum",
+   "description": "Pour compter les couples dont le maximum vaut k, on soustrait le nombre de couples dont le maximum est inférieur ou égal à k-1 à celui des couples dont le maximum est inférieur ou égal à k.",
+   "role": "cle",
+   "etape": "Étape 1 : compter les couples de maximum k par différence (k+1)^2 - k^2 = 2k+1"
+  },
+  {
+   "nom": "Réécriture de la somme double en somme simple",
+   "description": "Une somme double dont le terme ne dépend que d'un indice regroupé se ramène à une somme simple pondérée par le nombre d'occurrences de chaque valeur.",
+   "role": "cle",
+   "etape": "Étape 2 : écrire A_n comme somme de k(2k+1) sur k"
+  },
+  {
+   "nom": "Linéarité et formules de sommes usuelles",
+   "description": "On décompose une somme de polynômes en combinaison linéaire de sommes de puissances d'entiers, puis on applique les formules classiques.",
+   "role": "routine",
+   "etape": "Étape 3 : substitution des formules de somme de k et k^2"
+  },
+  {
+   "nom": "Réduction au même dénominateur",
+   "description": "Pour simplifier une expression rationnelle en n, on met les fractions au même dénominateur puis on factorise.",
+   "role": "routine",
+   "etape": "Étape 4 : simplification finale en n(n+1)(4n+5)/6"
+  },
+  {
+   "nom": "Vérification sur une petite valeur",
+   "description": "Pour valider une formule trouvée, on compare son résultat avec un calcul direct pour une valeur simple de n.",
+   "role": "routine",
+   "etape": "Vérification pour n=1 (somme directe égale à 3)"
+  }
+ ],
+ "prerequis": [
+  "Sommes de Σk et Σk^2",
+  "Couples d'indices et produit cartésien",
+  "Calcul fractionnaire",
+  "Raisonnement par regroupement de termes"
+ ],
+ "piege": "Confondre le nombre de couples de maximum k avec k ou k+1 au lieu de 2k+1, en oubliant que le carré {0,...,k}^2 contient des couples de maximum inférieur à k.",
+ "_jetons_sortie": 773
+}

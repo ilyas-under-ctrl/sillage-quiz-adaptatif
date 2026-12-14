@@ -1,0 +1,14 @@
+{
+ "options": {
+  "B": {
+   "retour": "Ton $\\frac{1}{u-1}$ ressemble à un quotient issu de la formule de la somme géométrique, mais celle-ci s'applique à la somme complète avec ses termes jusqu'à $u^4$. Repars de cette somme complète, calcule sa valeur grâce à $u^5=1$, et vois ce qui change quand on l'écrit sans son dernier terme."
+  },
+  "E": {
+   "retour": "Rien dans le calcul ne fait apparaître un dénominateur $u+1$ ni ce signe moins : ta forme n'est pas justifiée. Reprends depuis la somme géométrique complète et vérifie chaque transformation avant de passer à la suivante."
+  },
+  "F": {
+   "retour": "Ce n'est pas parce que ton résultat n'est pas écrit comme les propositions qu'il est « autre » : il faut le transformer. Rappelle-toi que $u^5=1$ permet de réécrire une puissance de $u$ comme un inverse, puis compare à nouveau."
+  }
+ },
+ "_jetons_sortie": 362
+}

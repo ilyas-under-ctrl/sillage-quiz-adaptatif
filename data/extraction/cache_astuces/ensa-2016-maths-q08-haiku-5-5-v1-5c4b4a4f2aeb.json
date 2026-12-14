@@ -1,0 +1,32 @@
+{
+ "type_exercice": "Nombre de diviseurs d'une factorielle (formule de Legendre)",
+ "astuces": [
+  {
+   "nom": "Formule de Legendre",
+   "description": "L'exposant d'un nombre premier p dans n! s'obtient en sommant les parties entières de n/p^k pour k ≥ 1, jusqu'à ce que p^k dépasse n.",
+   "role": "cle",
+   "etape": "Étape 1 : calcul de l'exposant de chaque premier p ≤ 15 dans 15!"
+  },
+  {
+   "nom": "Décomposition en facteurs premiers",
+   "description": "Écrire un entier comme produit de puissances de nombres premiers distincts à partir des exposants trouvés.",
+   "role": "routine",
+   "etape": "Étape 2 : écriture de 15! = 2^11 · 3^6 · 5^3 · 7^2 · 11 · 13"
+  },
+  {
+   "nom": "Dénombrement des diviseurs par produit",
+   "description": "Si n = ∏ p_i^{α_i}, le nombre de diviseurs positifs de n vaut ∏(α_i + 1).",
+   "role": "cle",
+   "etape": "Étape 3 : produit (11+1)(6+1)(3+1)(2+1)(1+1)(1+1)"
+  }
+ ],
+ "prerequis": [
+  "Nombres premiers",
+  "Factorielle",
+  "Partie entière",
+  "Décomposition en facteurs premiers",
+  "Diviseurs d'un entier"
+ ],
+ "piege": "Oublier les puissances supérieures de p dans la formule de Legendre (par exemple ne prendre que n/p pour p = 2 et omettre n/4, n/8), ce qui fausse les exposants et donc le nombre de diviseurs.",
+ "_jetons_sortie": 577
+}

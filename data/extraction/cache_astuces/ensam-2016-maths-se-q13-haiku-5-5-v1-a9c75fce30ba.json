@@ -1,0 +1,52 @@
+{
+ "type_exercice": "Intégrale définie à borne variable, limite en une borne (changement de variable t = tan(u/2))",
+ "astuces": [
+  {
+   "nom": "Changement de variable en tangente de l'angle moitié",
+   "description": "Poser t = tan(u/2) pour transformer une fraction en sin et cos en fraction rationnelle en t, en utilisant sin u = 2t/(1+t²), cos u = (1−t²)/(1+t²) et du = 2dt/(1+t²).",
+   "role": "cle",
+   "etape": "Étape 1 : passage de la variable u à la variable t"
+  },
+  {
+   "nom": "Simplification de l'intégrande rationnelle",
+   "description": "Réduire au même dénominateur l'expression rationnelle obtenue, factoriser le numérateur puis simplifier avec le jacobien du changement de variable.",
+   "role": "routine",
+   "etape": "Étape 2 : simplification de l'intégrande en dt/(t(t+1))"
+  },
+  {
+   "nom": "Décomposition en éléments simples",
+   "description": "Écrire une fraction rationnelle de degré inférieur sous forme de somme de fractions simples pour en obtenir une primitive logarithmique.",
+   "role": "routine",
+   "etape": "Étape 3 : recherche de la primitive ln|t/(t+1)|"
+  },
+  {
+   "nom": "Transformation des bornes d'intégration",
+   "description": "Convertir les bornes de la variable initiale en bornes de la nouvelle variable, en étudiant le comportement limite lorsque la borne tend vers une valeur où le changement de variable n'est plus défini.",
+   "role": "routine",
+   "etape": "Étape 4 : bornes t = 1 et t → +∞"
+  },
+  {
+   "nom": "Passage à la limite d'une primitive",
+   "description": "Calculer la limite de la primitive évaluée en une borne, en se ramenant à une limite usuelle, pour obtenir la valeur de l'intégrale impropre ou de la limite.",
+   "role": "routine",
+   "etape": "Étape 5 : limite quand t → +∞ de ln(t/(t+1))"
+  },
+  {
+   "nom": "Vérification de la continuité de l'intégrande",
+   "description": "Vérifier que le dénominateur ne s'annule pas sur l'intervalle, ce qui permet d'identifier la limite à une simple évaluation de l'intégrale à la borne limite.",
+   "role": "routine",
+   "etape": "Vérification finale de cohérence en x = π"
+  }
+ ],
+ "prerequis": [
+  "Formules de l'angle moitié",
+  "Dérivée de la fonction tangente",
+  "Intégrale et primitives",
+  "Décomposition en éléments simples",
+  "Fonction logarithme népérien",
+  "Limites et passage à la limite",
+  "Intégrales impropres"
+ ],
+ "piege": "Oublier que le changement de variable n'est valable que sur [π/2, π[ (tan(u/2) diverge en π) et traiter la borne π comme une valeur ordinaire au lieu de calculer une limite.",
+ "_jetons_sortie": 1002
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : équations horaires.** Le repère est celui de la figure : $Ox$ vertical vers le haut, $Oy$ horizontal. La balle n'est soumise qu'à son poids. La deuxième loi de Newton donne $\\vec a=\\vec g$, avec $a_x=-g$ et $a_y=0$. À $t=0$, on a $x_0=H$, $y_0=0$ et $\\vec v_0$ horizontale. On en déduit :\n$$y(t)=v_0\\,t,\\qquad x(t)=H-\\tfrac12 g t^2$$\n\n**Étape 2 : hauteur du centre d'inertie au passage du filet.** Le centre passe à $35\\ \\mathrm{cm}$ au-dessus du filet. Donc à $t_1$ :\n$$x(t_1)=h+0{,}35=0{,}90+0{,}35=1{,}25\\ \\mathrm{m}$$\n\n**Étape 3 : calcul de $t_1$.**\n$$H-\\tfrac12 g t_1^2=1{,}25 \\;\\Rightarrow\\; \\tfrac12\\cdot 10\\cdot t_1^2=2{,}25-1{,}25=1\\ \\mathrm{m}$$\n$$t_1^2=\\frac{2\\times 1}{10}=\\frac15\\ \\mathrm{s^2} \\;\\Rightarrow\\; t_1=\\frac{1}{\\sqrt5}=\\frac{\\sqrt5}{5}\\ \\mathrm{s}\\approx 0{,}447\\ \\mathrm{s}$$\n\n**Étape 4 : vitesse correspondante.** Au filet, $y(t_1)=D$, donc :\n$$v_0=\\frac{D}{t_1}=\\frac{10}{\\sqrt5/5}=10\\sqrt5\\ \\mathrm{m\\cdot s^{-1}}\\approx 22{,}4\\ \\mathrm{m\\cdot s^{-1}}$$\n\n**Piège à éviter :** utiliser la seule hauteur du filet ($0{,}90\\ \\mathrm{m}$), soit une chute de $1{,}35\\ \\mathrm{m}$, en oubliant les $35\\ \\mathrm{cm}$ de marge. On obtiendrait alors $t_1=\\sqrt{0{,}27}\\ \\mathrm{s}$, qui ne figure pas parmi les propositions.\n\nRéponse : **D**",
+ "option": 3,
+ "reponse": "t_1=\\frac{\\sqrt5}{5}\\ \\mathrm{s}",
+ "valeur_numerique": 0.447,
+ "confiance": 0.93,
+ "_jetons_sortie": 1175
+}

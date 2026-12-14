@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Équation polynomiale de degré 4 ramenée au second degré par regroupement et changement de variable, produit des racines par relations de Viète",
+ "astuces": [
+  {
+   "nom": "Regroupement de facteurs symétriques",
+   "description": "Associer les facteurs linéaires de façon à obtenir deux produits de trinômes ayant le même terme en x² et en x, afin de faire apparaître une expression commune.",
+   "role": "cle",
+   "etape": "Étape 1 : regrouper (x-7)(x+6) et (x-5)(x+4)"
+  },
+  {
+   "nom": "Changement de variable",
+   "description": "Poser une nouvelle inconnue égale à l'expression commune pour transformer une équation de degré 4 en équation du second degré.",
+   "role": "cle",
+   "etape": "Étape 2 : poser y = x² - x"
+  },
+  {
+   "nom": "Résolution du second degré par discriminant réduit",
+   "description": "Calculer le discriminant réduit d'une équation du second degré pour en déduire ses racines.",
+   "role": "routine",
+   "etape": "Étape 3 : résoudre y² - 62y + 232 = 0"
+  },
+  {
+   "nom": "Étude du signe du discriminant",
+   "description": "Vérifier que chaque équation quadratique obtenue admet des racines réelles en contrôlant le signe de son discriminant.",
+   "role": "routine",
+   "etape": "Étape 4 : discriminants de x² - x - 58 et x² - x - 4"
+  },
+  {
+   "nom": "Relations de Viète",
+   "description": "Exprimer le produit des racines d'un polynôme unitaire à partir de son terme constant, sans calculer les racines explicitement.",
+   "role": "cle",
+   "etape": "Étape 5 : produit des quatre racines"
+  }
+ ],
+ "prerequis": [
+  "Second degré et discriminant",
+  "Factorisation et développement",
+  "Changement de variable",
+  "Relations de Viète",
+  "Résolution d'équations polynomiales"
+ ],
+ "piege": "Confondre le second membre 608 avec le terme constant du polynôme développé, qui vaut en réalité 840 - 608 = 232.",
+ "_jetons_sortie": 702
+}

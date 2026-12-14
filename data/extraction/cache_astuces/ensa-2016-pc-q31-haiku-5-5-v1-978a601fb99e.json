@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Décroissance radioactive, calcul de la masse restante à partir de la demi-vie",
+ "astuces": [
+  {
+   "nom": "Loi de décroissance exponentielle",
+   "description": "Une quantité radioactive décroît exponentiellement avec le temps, et la masse restante s'obtient à partir de la masse initiale et de la constante de désintégration.",
+   "role": "cle",
+   "etape": "Étape 1 : écriture de m(t) = m0 e^{-λt}"
+  },
+  {
+   "nom": "Lien demi-vie et constante",
+   "description": "La constante de désintégration se relie à la demi-vie par λ = ln2 / t_1/2, ce qui permet de passer de l'une à l'autre.",
+   "role": "routine",
+   "etape": "Étape 1 : réécriture de la loi avec la demi-vie"
+  },
+  {
+   "nom": "Comptage des demi-vies écoulées",
+   "description": "Diviser la durée écoulée par la demi-vie donne le nombre entier de divisions par deux subies par la masse.",
+   "role": "cle",
+   "etape": "Étape 2 : calcul de t1 / t_1/2 = 2"
+  },
+  {
+   "nom": "Calcul de la fraction restante",
+   "description": "Après n demi-vies, la quantité restante vaut la quantité initiale multipliée par (1/2) puissance n.",
+   "role": "routine",
+   "etape": "Étape 3 : m0 (1/2)^2 = 0,25 µg"
+  }
+ ],
+ "prerequis": [
+  "Radioactivité",
+  "Loi de décroissance radioactive",
+  "Demi-vie",
+  "Constante de désintégration",
+  "Puissances et logarithme népérien"
+ ],
+ "piege": "Confondre une seule demi-vie (18 jours) avec la durée totale, et ne diviser la masse que par 2 au lieu de le faire pour chaque demi-vie écoulée.",
+ "_jetons_sortie": 622
+}

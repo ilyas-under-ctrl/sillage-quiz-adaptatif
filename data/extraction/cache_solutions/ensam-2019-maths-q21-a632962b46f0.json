@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Écriture exponentielle.** Pour $x>0$, on a $f(x)=x^x=e^{x\\ln x}$. La fonction $f$ est dérivable sur $]0,+\\infty[$ comme composée de fonctions dérivables.\n\n**Étape 2 — Dérivée.** On pose $u(x)=x\\ln x$. Alors $u'(x)=\\ln x+x\\cdot\\frac{1}{x}=\\ln x+1$. D'où :\n$$f'(x)=(\\ln x+1)\\,e^{x\\ln x}=(\\ln x+1)\\,x^x.$$\n\n**Étape 3 — Signe de la dérivée.** Comme $x^x>0$, le signe de $f'(x)$ est celui de $\\ln x+1$. On a $\\ln x+1=0 \\iff x=e^{-1}=\\frac{1}{e}$.\n- Sur $]0,\\frac1e[$, $f'(x)<0$ : $f$ est décroissante.\n- Sur $]\\frac1e,+\\infty[$, $f'(x)>0$ : $f$ est croissante.\n\n**Étape 4 — Minimum.** La fonction $f$ atteint donc son minimum global en $x=\\frac1e$ :\n$$f\\left(\\tfrac1e\\right)=e^{\\frac1e\\ln\\frac1e}=e^{-\\frac1e}\\approx 0{,}692.$$\n\n**Remarque.** On a $\\lim_{x\\to0^+}f(x)=e^0=1$, car $x\\ln x\\to0$. Cette limite est bien supérieure à $e^{-1/e}$, ce qui confirme que le minimum est global.",
+ "option": null,
+ "reponse": "e^{-1/e}",
+ "valeur_numerique": 0.6922,
+ "confiance": 0.97,
+ "_jetons_sortie": 770
+}

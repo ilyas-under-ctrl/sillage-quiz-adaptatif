@@ -1,0 +1,30 @@
+{
+ "type_exercice": "Dénombrement avec répétitions, présence d'un chiffre fixé une seule fois",
+ "astuces": [
+  {
+   "nom": "Choix de la position",
+   "description": "Pour placer exactement k occurrences d'un élément parmi n positions, choisir d'abord leur emplacement par un coefficient binomial.",
+   "role": "routine",
+   "etape": "Étape 1 : choix de la place du chiffre 1 parmi les 4 positions"
+  },
+  {
+   "nom": "Tirages avec répétition",
+   "description": "Lorsque p positions sont remplies indépendamment dans un ensemble de m valeurs autorisées avec répétitions permises, le nombre de possibilités est m puissance p.",
+   "role": "cle",
+   "etape": "Étape 2 : les trois autres positions, 8 valeurs possibles chacune, soit 8^3"
+  },
+  {
+   "nom": "Principe multiplicatif",
+   "description": "Pour des choix successifs et indépendants, le nombre total de configurations est le produit des nombres de choix de chaque étape.",
+   "role": "routine",
+   "etape": "Étape 3 : multiplication 4 x 8^3 = 2048"
+  }
+ ],
+ "prerequis": [
+  "Principe multiplicatif",
+  "Coefficients binomiaux",
+  "Dénombrement avec répétitions (p-uplets)"
+ ],
+ "piege": "Confondre « exactement un 1 » avec « au moins un 1 » et compter les codes contenant au moins un 1 (9^4 - 8^4 = 2465) au lieu de ceux qui en contiennent exactement un.",
+ "_jetons_sortie": 525
+}

@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Somme double de polynômes en deux indices, développement puis sommes de référence",
+ "astuces": [
+  {
+   "nom": "Développement du carré",
+   "description": "Développer le carré d'une somme (a+b)^2 = a^2 + b^2 + 2ab pour séparer la somme double en termes simples à sommer.",
+   "role": "cle",
+   "etape": "Étape 1 : développement de (i+j)^2 en trois sommes doubles"
+  },
+  {
+   "nom": "Sommes de référence",
+   "description": "Utiliser les formules classiques de la somme des k et de la somme des k^2 pour un intervalle d'entiers.",
+   "role": "routine",
+   "etape": "Étape 2 : calcul de la somme des k et de la somme des k^2 de 1 à 10"
+  },
+  {
+   "nom": "Sommation d'un terme indépendant",
+   "description": "Un terme qui ne dépend que d'un indice est répété autant de fois que la somme sur l'autre indice compte de valeurs.",
+   "role": "cle",
+   "etape": "Étape 3 : somme de i^2 sur j, multipliée par 10"
+  },
+  {
+   "nom": "Factorisation d'une somme double",
+   "description": "Une somme double de produits séparables ij se factorise en produit de deux sommes simples.",
+   "role": "routine",
+   "etape": "Étape 4 : terme croisé transformé en produit de deux sommes simples"
+  }
+ ],
+ "prerequis": [
+  "Sommes finies",
+  "Somme double",
+  "Somme des entiers",
+  "Somme des carrés des entiers",
+  "Développement d'une identité remarquable"
+ ],
+ "piege": "Oublier le facteur 10 issu de la répétition du terme i^2 sur j, ou le facteur 2 du double produit.",
+ "_jetons_sortie": 573
+}

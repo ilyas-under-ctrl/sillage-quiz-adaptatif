@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Dérivée en 0 d'un produit de facteurs affines",
+ "astuces": [
+  {
+   "nom": "Dérivée d'un produit",
+   "description": "Dériver un produit de fonctions en appliquant la formule de Leibniz : chaque facteur est dérivé à tour de rôle, les autres étant conservés.",
+   "role": "routine",
+   "etape": "Étape 4 : écriture de f'(x) comme somme sur k"
+  },
+  {
+   "nom": "Évaluation en un point annulant les variables",
+   "description": "Pour calculer la dérivée d'un produit en un point, les facteurs dont la valeur au point vaut 1 se simplifient et ne laissent que la somme des coefficients linéaires.",
+   "role": "cle",
+   "etape": "Étape 4 : en x=0, chaque produit restant vaut 1, donc f'(0)=somme de k"
+  },
+  {
+   "nom": "Somme des entiers consécutifs",
+   "description": "Calculer la somme 1+2+...+n par la formule n(n+1)/2.",
+   "role": "routine",
+   "etape": "Étape 5 : calcul de la somme finale"
+  }
+ ],
+ "prerequis": [
+  "Dérivée d'un produit",
+  "Développement limité au premier ordre",
+  "Somme des entiers",
+  "Notation produit et somme"
+ ],
+ "piege": "Confondre le coefficient de x (somme des k) avec le terme de plus haut degré (n!), ou décaler l'indice de la somme.",
+ "_jetons_sortie": 484
+}

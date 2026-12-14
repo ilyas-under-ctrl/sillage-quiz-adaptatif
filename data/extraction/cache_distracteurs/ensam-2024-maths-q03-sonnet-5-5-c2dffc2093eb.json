@@ -1,0 +1,35 @@
+{
+ "options": {
+  "0": {
+   "erreur": "A confondu f(0)=1 avec f'(0), valeur de la fonction et non de la dérivée",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as donné la valeur de $f(0)$, pas celle de $f'(0)$. Dérive le produit (dérivée d'un produit de $n$ facteurs) puis évalue en $0$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Somme des entiers de 1 à n-1 au lieu de 1 à n",
+   "categorie": "calcul",
+   "retour": "Ta somme s'arrête à $n-1$ : un terme manque. Chaque facteur $(1+kx)$, pour $k$ de $1$ à $n$, apporte son $k$ ; compte bien tous les facteurs.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "A pris le produit des k au lieu de leur somme",
+   "categorie": "raisonnement",
+   "retour": "Tu as multiplié les coefficients $k$ alors que la dérivée de $f$ en $0$ est une somme. Regarde le terme en $x$ du développement : on prend $kx$ dans un seul facteur et $1$ dans les autres.",
+   "plausible": true
+  },
+  "4": {
+   "erreur": "Produit des entiers de 1 à n+1, erreur de borne et de somme/produit",
+   "categorie": "formule",
+   "retour": "Tu as confondu somme et produit, et la borne $n+1$ n'a pas lieu d'être ici. La dérivée en $0$ s'obtient en sommant les coefficients $k$ des $n$ facteurs.",
+   "plausible": false
+  },
+  "5": {
+   "erreur": "Aucune erreur typique ; option de remplissage",
+   "categorie": "autre",
+   "retour": "Refais le calcul pas à pas : développe $f$ au premier ordre ou utilise la dérivée d'un produit, puis sers-toi de la somme des $n$ premiers entiers. Une des propositions proposées convient.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 690
+}

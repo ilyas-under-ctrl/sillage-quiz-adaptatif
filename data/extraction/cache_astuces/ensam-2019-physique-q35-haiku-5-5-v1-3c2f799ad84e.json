@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Loi de décroissance radioactive, nombre de noyaux restants en fonction de la demi-vie",
+ "astuces": [
+  {
+   "nom": "Loi exponentielle de décroissance",
+   "description": "Une population de noyaux radioactifs décroît exponentiellement : N(t) = N_0 e^{-λt}, λ étant la constante radioactive.",
+   "role": "routine",
+   "etape": "Étape 1 : écriture de la loi N(t) = N_0 e^{-λt}"
+  },
+  {
+   "nom": "Lien demi-vie et constante radioactive",
+   "description": "La demi-vie est le temps au bout duquel la moitié des noyaux initiaux a disparu ; en écrivant N(t_1/2) = N_0/2, on relie la constante à la demi-vie par λ = ln2 / t_1/2.",
+   "role": "cle",
+   "etape": "Étape 2 : détermination de λ à partir de N(t_1/2) = N_0/2"
+  },
+  {
+   "nom": "Réécriture en puissance de 2",
+   "description": "Substituer λ dans l'exponentielle puis utiliser e^{ln2} = 2 pour exprimer la loi avec une base 2 et l'exposant t/t_1/2.",
+   "role": "routine",
+   "etape": "Étape 3 : substitution et simplification de l'exponentielle"
+  },
+  {
+   "nom": "Vérification par valeurs remarquables",
+   "description": "Contrôler la formule en calculant N aux instants multiples de la demi-vie et vérifier qu'elle donne la moitié, le quart, etc. du nombre initial.",
+   "role": "routine",
+   "etape": "Étape 4 : contrôle à t = t_1/2 et t = 2t_1/2"
+  }
+ ],
+ "prerequis": [
+  "Loi de décroissance radioactive",
+  "Constante radioactive",
+  "Demi-vie",
+  "Fonction exponentielle et logarithme népérien",
+  "Propriétés des puissances"
+ ],
+ "piege": "Confondre la demi-vie avec la constante radioactive et écrire λ = t_1/2 ou oublier le ln 2 dans l'expression de λ.",
+ "_jetons_sortie": 709
+}

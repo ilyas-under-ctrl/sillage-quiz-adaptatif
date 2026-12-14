@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx, y = symbols('x y')\nf = (5 - 2*y)**2 + y**2\nsol = solve(diff(f, y), y)\nreponse = simplify(f.subs(y, sol[0]))\n",
+ "remarque": "Minimum de x^2+y^2 sous x+2y=5 : carré de la distance de l'origine à la droite, soit 5, atteint en (1,2)."
+}

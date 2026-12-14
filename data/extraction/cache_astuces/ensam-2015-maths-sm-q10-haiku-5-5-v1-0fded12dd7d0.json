@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Limite de suite par sommes de Riemann",
+ "astuces": [
+  {
+   "nom": "Factorisation du terme dominant",
+   "description": "Factoriser le terme de plus haut degré au dénominateur pour faire apparaître une expression de la forme g(k/n) multipliée par un facteur en 1/n.",
+   "role": "routine",
+   "etape": "Étape 1 : mise sous forme de Riemann, on factorise n² au dénominateur"
+  },
+  {
+   "nom": "Identification de la fonction de Riemann",
+   "description": "Reconnaître dans une somme de la forme (1/n)·Σ f(k/n) la fonction f sur l'intervalle [0,1], avec pas 1/n et points k/n.",
+   "role": "cle",
+   "etape": "Étape 2 : identification de f(x)=1/(1+x²) sur [0,1]"
+  },
+  {
+   "nom": "Passage à la limite par sommes de Riemann",
+   "description": "Pour une fonction continue sur un segment [a,b], la somme de Riemann (b-a)/n·Σ f(a+k(b-a)/n) converge vers l'intégrale de f sur [a,b].",
+   "role": "cle",
+   "etape": "Étape 3 : passage à la limite vers l'intégrale de f sur [0,1]"
+  },
+  {
+   "nom": "Primitive usuelle de l'arc tangente",
+   "description": "Utiliser la primitive usuelle d'une fraction de la forme 1/(1+x²), à savoir arctan, puis évaluer aux bornes.",
+   "role": "routine",
+   "etape": "Étape 4 : calcul de l'intégrale, primitive arctan puis évaluation entre 0 et 1"
+  }
+ ],
+ "prerequis": [
+  "Sommes de Riemann",
+  "Intégrale définie",
+  "Primitives usuelles",
+  "Fonction arctan",
+  "Continuité et théorème de convergence des sommes de Riemann"
+ ],
+ "piege": "Oublier de factoriser correctement n² (ou confondre le facteur 1/n avec n) et ne pas reconnaître que le pas est 1/n, ce qui fait perdre l'identification de l'intégrale.",
+ "_jetons_sortie": 716
+}

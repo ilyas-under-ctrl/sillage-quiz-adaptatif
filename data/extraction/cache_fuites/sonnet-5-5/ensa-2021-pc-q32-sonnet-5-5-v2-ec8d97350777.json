@@ -1,0 +1,20 @@
+{
+ "options": {
+  "0": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "vérifie le calcul de $\\frac{30\\times10^{23}}{123}$ en écrivant bien $30\\times10^{23}=3\\times10^{24}$"
+  },
+  "1": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Cette valeur est à peu près la moitié du nombre initial"
+  },
+  "3": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Calcule d'abord $n_0=\\frac{m_0}{M}$ (environ $0{,}04$ mol) puis multiplie par $N_A$."
+  }
+ },
+ "_jetons_sortie": 221
+}

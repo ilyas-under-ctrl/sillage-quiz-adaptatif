@@ -1,0 +1,11 @@
+{
+ "options": {
+  "1": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Itère-la : $f(x)=f(x^{1/2^n})$ avec $x^{1/2^n}\\to 1$, puis utilise la continuité en $1$, et celle en $0$ pour raccorder $f(0)$.",
+   "explication": "Le retour déroule presque toute la preuve que f est constante (f(x)=f(1) par continuité en 1, f(0) raccordé par continuité en 0), donc l'élève peut conclure que c'est Vrai en une évaluation immédiate."
+  }
+ },
+ "_jetons_sortie": 201
+}

@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Puissance prise égale à 20 mW (conversion de mW erronée, facteur 10)",
+   "categorie": "unite",
+   "retour": "Ton résultat est dix fois trop grand : vérifie la conversion de la puissance, $2\\ \\mathrm{mW}=2\\times10^{-3}\\ \\mathrm{W}$ et pas $2\\times10^{-2}\\ \\mathrm{W}$. Refais $N=P/E$ avec la puissance en watts.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Facteur 10 en trop sur λ ou sur la puissance (puissance de dix mal gérée)",
+   "categorie": "unite",
+   "retour": "Ton résultat est dix fois trop petit : contrôle les puissances de dix, en particulier $\\lambda_0=630\\ \\mathrm{nm}=6{,}3\\times10^{-7}\\ \\mathrm{m}$ et $P=2\\times10^{-3}\\ \\mathrm{W}$. Un décalage d'une puissance de dix dans l'énergie $E=hc/\\lambda_0$ suffit à te tromper.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Facteur 100 : λ pris en 6,3×10⁻⁹ m ou erreur de puissance de dix",
+   "categorie": "unite",
+   "retour": "Ton résultat est cent fois trop grand : une conversion a été faite avec une mauvaise puissance de dix, par exemple $1\\ \\mathrm{nm}=10^{-9}\\ \\mathrm{m}$ appliqué à $630\\ \\mathrm{nm}$ sans écrire $6{,}3\\times10^{2}$. Recalcule l'énergie d'un photon $E=hc/\\lambda_0$ en mètres, puis $N=P/E$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 658
+}

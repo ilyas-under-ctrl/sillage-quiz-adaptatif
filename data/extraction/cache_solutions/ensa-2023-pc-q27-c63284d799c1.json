@@ -1,0 +1,8 @@
+{
+ "solution": "1. À la résonance d'intensité d'un circuit RLC série, les réactances s'annulent : $L\\omega_0=\\dfrac{1}{C\\omega_0}$. L'impédance est alors minimale et vaut $Z=R$, donc l'intensité efficace est maximale : $I_0=\\dfrac{U}{R}$.\n2. Lecture de la courbe : le maximum est $I_0\\approx 5{,}0\\ \\mathrm{mA}=5{,}0\\times10^{-3}\\ \\mathrm{A}$, atteint pour $f_0\\approx 1000\\ \\mathrm{Hz}$.\n3. On en déduit : $$R=\\frac{U}{I_0}=\\frac{5\\ \\mathrm{V}}{5{,}0\\times10^{-3}\\ \\mathrm{A}}=1{,}0\\times10^{3}\\ \\Omega=1\\ \\mathrm{k\\Omega}$$\n4. Piège à éviter : A ($0{,}01\\ \\mathrm{k\\Omega}=10\\ \\Omega$) et C ($1\\ \\Omega$) correspondent à une conversion oubliée ou erronée des milliampères en ampères.\n\nRéponse : B.",
+ "option": 1,
+ "reponse": "R = 1\\ \\mathrm{k\\Omega}",
+ "valeur_numerique": 1000,
+ "confiance": 0.95,
+ "_jetons_sortie": 577
+}

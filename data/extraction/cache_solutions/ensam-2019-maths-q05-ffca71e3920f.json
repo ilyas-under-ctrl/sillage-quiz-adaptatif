@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Position relative des courbes.** Sur $\\left[\\tfrac12,1\\right]$, on a $x^3\\le 1$. Comme $x>0$, cela équivaut à $x^2\\le \\dfrac1x$. L'hyperbole est donc au-dessus de la parabole sur tout l'intervalle.\n\n**Étape 2 – Expression de l'aire.** L'aire d'un domaine compris entre deux courbes est l'intégrale de la différence « courbe du haut moins courbe du bas » :\n$$\\mathcal A=\\int_{1/2}^{1}\\left(\\frac1x-x^2\\right)dx\\ \\text{u.a.}$$\n\n**Étape 3 – Primitive.** Une primitive de $x\\mapsto \\dfrac1x-x^2$ sur $]0,+\\infty[$ est $x\\mapsto \\ln x-\\dfrac{x^3}{3}$.\n\n**Étape 4 – Calcul.**\n$$\\mathcal A=\\left[\\ln x-\\frac{x^3}{3}\\right]_{1/2}^{1}=\\left(0-\\frac13\\right)-\\left(-\\ln 2-\\frac1{24}\\right)=\\ln 2-\\frac{7}{24}.$$\n\n**Étape 5 – Unité.** L'unité d'aire vaut $1\\ \\text{cm}\\times1\\ \\text{cm}=1\\ \\text{cm}^2$. Donc :\n$$\\mathcal A=\\left(\\ln 2-\\frac{7}{24}\\right)\\ \\text{cm}^2\\approx 0{,}40\\ \\text{cm}^2.$$",
+ "option": null,
+ "reponse": "\\ln 2-\\dfrac{7}{24}\\ \\text{cm}^2",
+ "valeur_numerique": 0.4015,
+ "confiance": 0.97,
+ "_jetons_sortie": 814
+}

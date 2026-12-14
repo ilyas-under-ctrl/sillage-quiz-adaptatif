@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Association de bobines en série (inductance équivalente)",
+ "astuces": [
+  {
+   "nom": "Identification de l'association",
+   "description": "Repérer, à partir de la position des interrupteurs et du trajet du courant, si les dipôles sont traversés par le même courant (série) ou soumis à la même tension (parallèle).",
+   "role": "routine",
+   "etape": "Étape 1 : repérage des bobines L1 et L2 parcourues par le même courant"
+  },
+  {
+   "nom": "Additivité des tensions en série",
+   "description": "Pour des dipôles en série, la tension totale est la somme des tensions aux bornes de chaque dipôle, et les inductances s'ajoutent lorsqu'il n'y a pas de couplage magnétique.",
+   "role": "cle",
+   "etape": "Étape 2 : écriture de uL1 + uL2 = L di/dt"
+  },
+  {
+   "nom": "Inductance équivalente en série",
+   "description": "Pour n bobines en série sans couplage, l'inductance équivalente est la somme des inductances, par analogie avec les résistances en série.",
+   "role": "routine",
+   "etape": "Étape 3 : L = L1 + L2 puis application numérique"
+  }
+ ],
+ "prerequis": [
+  "Bobine idéale et relation u = L di/dt",
+  "Association de dipôles en série et en parallèle",
+  "Inductance équivalente",
+  "Couplage magnétique (mutuelle inductance)"
+ ],
+ "piege": "Appliquer la formule des condensateurs en série (1/L = 1/L1 + 1/L2) ou confondre avec le parallèle, ce qui donne 25 mH au lieu de 100 mH.",
+ "_jetons_sortie": 550
+}

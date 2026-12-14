@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Loi binomiale après tirage simultané avec remise, comptage par combinaisons",
+ "astuces": [
+  {
+   "nom": "Inventaire des multiplicités",
+   "description": "Recenser le nombre d'exemplaires de chaque lettre (ou objet) d'un mot ou d'une population avant de dénombrer.",
+   "role": "routine",
+   "etape": "Compter les lettres de « SAHARA MAROCAIN » (5 A, 2 R, une fois chacune pour les autres)."
+  },
+  {
+   "nom": "Dénombrement par combinaisons",
+   "description": "Compter les tirages simultanés favorables en multipliant les combinaisons qui choisissent, dans chaque catégorie, le nombre voulu d'éléments.",
+   "role": "cle",
+   "etape": "Calcul des 20 cas favorables $\\binom{1}{1}\\binom{1}{1}\\binom{5}{2}\\binom{2}{1}$ sur $\\binom{14}{5}$ tirages possibles."
+  },
+  {
+   "nom": "Reconnaissance de loi binomiale",
+   "description": "Identifier qu'une répétition de n épreuves indépendantes de même probabilité de succès suit une loi binomiale de paramètres n et p.",
+   "role": "cle",
+   "etape": "Les 3 tirages avec remise donnent $Y\\sim\\mathcal{B}(3,\\frac{10}{1001})$."
+  },
+  {
+   "nom": "Probabilité binomiale ponctuelle",
+   "description": "Calculer $P(X=k)$ pour une loi binomiale, en utilisant la coefficient binomial et les puissances de p et 1-p.",
+   "role": "routine",
+   "etape": "Pour $Y=3$, la probabilité vaut $p^3$ car le coefficient $\\binom{3}{3}$ vaut 1."
+  }
+ ],
+ "prerequis": [
+  "Combinaisons et dénombrement",
+  "Équiprobabilité",
+  "Indépendance d'épreuves répétées",
+  "Loi binomiale",
+  "Puissances et fractions"
+ ],
+ "piege": "Oublier que le nom contient 5 A et 2 R, ou ne pas voir que la probabilité ponctuelle se réduit à $p^3$ puisque $\\binom{3}{3}=1$.",
+ "_jetons_sortie": 764
+}

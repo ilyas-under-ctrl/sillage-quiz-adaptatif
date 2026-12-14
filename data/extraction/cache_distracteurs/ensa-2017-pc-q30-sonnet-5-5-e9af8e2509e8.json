@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Valeur sans lien avec un calcul typique (ordre de grandeur)",
+   "categorie": "autre",
+   "retour": "Cette valeur ne découle d'aucune erreur courante : refais le calcul pas à pas. Écris $y(x)$ pour $\\alpha=45^\\circ$, remplace $x$ par la distance du filet, puis retranche la hauteur du filet.",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "Rayon du ballon (10 cm) pris pour la hauteur ; valeur de remplissage",
+   "categorie": "lecture_enonce",
+   "retour": "Ne confonds pas $h'$ avec le rayon $a=10$ cm donné dans l'énoncé. Calcule $y$ en $x=10$ m avec l'équation de la trajectoire, puis fais $y-h$.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Rayon du ballon retranché alors que la question porte sur le centre",
+   "categorie": "lecture_enonce",
+   "retour": "L'énoncé demande la hauteur du centre d'inertie au-dessus du filet : le rayon $a$ ne doit pas être retranché. Ici $h'=y-h$ directement.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 433
+}

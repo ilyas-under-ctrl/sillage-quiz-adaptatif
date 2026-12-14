@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Réduire l'étude à une période.** Soit $T>0$ une période de $f$. Pour tout $x\\in\\mathbb{R}$, on pose $n=\\lfloor x/T\\rfloor$ et $y=x-nT\\in[0,T]$. Par périodicité, $f(x)=f(y)$. Donc $f(\\mathbb{R})=f([0,T])$.\n\n**Étape 2 — Utiliser la continuité.** $f$ est continue sur le segment $[0,T]$. D'après le théorème des bornes, elle y est bornée : il existe $M\\ge 0$ tel que $|f(y)|\\le M$ pour tout $y\\in[0,T]$.\n\n**Étape 3 — Conclure.** Par l'étape 1, on a donc $|f(x)|\\le M$ pour tout $x\\in\\mathbb{R}$. Toute fonction continue et périodique est bornée.\n\n**Étape 4 — Contre-exemple explicite.** La fonction $\\sin$ est continue, $2\\pi$-périodique et vérifie $|\\sin x|\\le 1$. Elle n'est donc pas non bornée.\n\nL'affirmation est fausse : réponse B.\n\nRemarque : sans continuité, une fonction périodique peut ne pas être bornée. Par exemple, $\\tan$ prolongée par $0$ aux points $\\frac{\\pi}{2}+k\\pi$ est $\\pi$-périodique mais non bornée. C'est l'hypothèse de continuité qui garantit le caractère borné.",
+ "option": 1,
+ "reponse": "\\text{Faux}",
+ "valeur_numerique": null,
+ "confiance": 0.98,
+ "_jetons_sortie": 611
+}

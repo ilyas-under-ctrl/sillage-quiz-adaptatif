@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Limite d'une suite somme, encadrement puis somme télescopique",
+ "astuces": [
+  {
+   "nom": "Encadrement par monotonie de l'exponentielle",
+   "description": "Lorsqu'une exponentielle dépend d'un indice variable borné, on encadre son argument puis on applique la croissance de exp pour obtenir un encadrement du facteur.",
+   "role": "cle",
+   "etape": "Étape 1 : passer de 0 < k/n² ≤ 1/n à 1 ≤ e^{k/n²} ≤ e^{1/n}."
+  },
+  {
+   "nom": "Minoration par multiplication de termes positifs",
+   "description": "Si les termes d'une somme sont positifs, on peut multiplier chaque terme par un encadrement de facteur et sommer les inégalités pour encadrer la somme.",
+   "role": "routine",
+   "etape": "Étape 2 : encadrer u_n entre la somme des ln(1+1/k) et e^{1/n} fois cette même somme."
+  },
+  {
+   "nom": "Somme télescopique du logarithme",
+   "description": "Une différence de logarithmes ln(f(k+1)) - ln(f(k)) se somme en se simplifiant d'un terme à l'autre, ce qui donne une somme égale à la différence des bornes extrêmes.",
+   "role": "cle",
+   "etape": "Étape 3 : écrire ln(1+1/k) = ln(k+1) - ln k et simplifier la somme en ln(n+1)."
+  },
+  {
+   "nom": "Théorème de comparaison pour les limites infinies",
+   "description": "Si une suite est minorée par une suite tendant vers +∞, alors elle tend aussi vers +∞.",
+   "role": "routine",
+   "etape": "Étape 4 : u_n ≥ ln(n+1) → +∞, donc u_n → +∞."
+  }
+ ],
+ "prerequis": [
+  "Croissance de la fonction exponentielle",
+  "Propriétés du logarithme (ln(a/b) = ln a - ln b)",
+  "Sommes télescopiques",
+  "Théorème de comparaison pour les limites infinies",
+  "Équivalents de suites"
+ ],
+ "piege": "Reconnaître à tort une somme de Riemann et chercher une intégrale : le facteur ln(1+1/k) n'est pas de la forme (1/n) f(k/n), donc il faut encadrer et télescoper.",
+ "_jetons_sortie": 794
+}

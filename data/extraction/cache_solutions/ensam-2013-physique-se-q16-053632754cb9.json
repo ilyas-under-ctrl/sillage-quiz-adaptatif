@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Identifier le montage.** Avec $k_1$ en position (1) et $k_2$ en position (1), les armatures supérieures de $C_1$ et de $C_2$ sont reliées au même nœud. Ce nœud est relié à $R_1$, donc au générateur. Leurs armatures inférieures sont reliées à la masse commune. Les deux condensateurs ont donc la même tension à leurs bornes : ils sont en parallèle.\n\n**Étape 2 – Loi d'association en parallèle.** Les charges s'ajoutent : $q = q_1 + q_2 = (C_1 + C_2)\\,u$. La capacité équivalente vaut donc :\n$$C = C_1 + C_2$$\n\n**Étape 3 – Application numérique.**\n$$C = 10\\ \\mu\\mathrm{F} + 10\\ \\mu\\mathrm{F} = 20\\ \\mu\\mathrm{F}$$\n\n**Piège à éviter :** la formule $\\frac{1}{C} = \\frac{1}{C_1} + \\frac{1}{C_2}$ concerne l'association en série. Elle donnerait $5\\ \\mu\\mathrm{F}$, ce qui est faux ici.",
+ "option": null,
+ "reponse": "C = 20\\ \\mu\\mathrm{F}",
+ "valeur_numerique": 20,
+ "confiance": 0.95,
+ "_jetons_sortie": 502
+}

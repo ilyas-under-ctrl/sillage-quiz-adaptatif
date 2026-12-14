@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Supercondensateur : saut de tension par résistance série, identification de R_S",
+ "astuces": [
+  {
+   "nom": "Additivité des tensions en série",
+   "description": "Dans un circuit série traversé par un même courant, la tension totale est la somme des tensions aux bornes de chaque dipôle.",
+   "role": "routine",
+   "etape": "Étape 1 : écriture de u_C = u_RS + u_CS"
+  },
+  {
+   "nom": "Continuité de la tension du condensateur",
+   "description": "La tension aux bornes d'un condensateur ne peut pas varier brutalement, alors que le courant, lui, peut changer de valeur instantanément.",
+   "role": "cle",
+   "etape": "Étape 3 : u_CS(0+) = u_0 juste après l'instant de mise sous courant"
+  },
+  {
+   "nom": "Lecture du saut de tension sur un graphe",
+   "description": "Un saut vertical d'une courbe u(t) à un instant donné correspond à la chute instantanée de tension aux bornes d'une résistance parcourue par un courant qui s'établit brusquement.",
+   "role": "cle",
+   "etape": "Étape 3 : lecture de u_1 à t = 0+ sur la figure 2.b"
+  },
+  {
+   "nom": "Loi d'Ohm pour une résistance",
+   "description": "La tension aux bornes d'une résistance est égale au produit de la résistance par l'intensité du courant qui la traverse.",
+   "role": "routine",
+   "etape": "Étape 1 : u_RS = R_S I"
+  },
+  {
+   "nom": "Calcul avec fractions et ordres de grandeur",
+   "description": "Soustraire deux nombres rationnels exacts avant d'appliquer la division pour garder une expression exacte, puis donner l'approximation décimale.",
+   "role": "routine",
+   "etape": "Étape 5 : calcul de u_1 - u_0 puis de R_S"
+  }
+ ],
+ "prerequis": [
+  "Loi d'Ohm",
+  "Additivité des tensions",
+  "Condensateur : continuité de la tension",
+  "Régime transitoire, conditions initiales",
+  "Lecture graphique"
+ ],
+ "piege": "Confondre la pente de la droite (qui vaut I/C_S et donne C_S) avec la résistance R_S, qui se lit dans le saut vertical initial.",
+ "_jetons_sortie": 765
+}

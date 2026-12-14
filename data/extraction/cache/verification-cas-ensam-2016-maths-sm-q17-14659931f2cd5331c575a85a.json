@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nm = Symbol('m')\nM = Matrix([[1-m,-3,4],[4,-7-m,8],[6,-7,7-m]])\nsol = set(solve(M.det(), m))\nreponse = FiniteSet(*sol)\nif sol == {-1, 2}:\n    option = 0\nelif sol == {-1}:\n    option = 1\nelif sol == {-1, -3}:\n    option = 2\nelse:\n    option = 3\n",
+ "remarque": "On résout det(M)=0 en m et on compare l'ensemble des solutions aux options proposées."
+}

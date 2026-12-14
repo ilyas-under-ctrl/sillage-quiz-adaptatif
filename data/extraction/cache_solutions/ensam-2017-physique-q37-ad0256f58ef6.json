@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Loi d'additivité des tensions.** Le circuit série comprend le condensateur et la bobine $(L,r)$. En convention récepteur pour les deux dipôles :\n$$u_C+u_{bobine}=0 \\quad\\Rightarrow\\quad U_{AB}+r\\,i+L\\dfrac{di}{dt}=0$$\n\n**Étape 2 – Relation courant–tension du condensateur.** On a $q=C_2U_{AB}$, donc :\n$$i=\\dfrac{dq}{dt}=C_2\\dfrac{dU_{AB}}{dt}, \\qquad \\dfrac{di}{dt}=C_2\\dfrac{d^2U_{AB}}{dt^2}$$\n\n**Étape 3 – Substitution.** On remplace $i$ et $\\dfrac{di}{dt}$ dans la loi des mailles :\n$$LC_2\\dfrac{d^2U_{AB}}{dt^2}+rC_2\\dfrac{dU_{AB}}{dt}+U_{AB}=0$$\n\n**Étape 4 – Forme canonique.** On divise par $LC_2$ :\n$$\\dfrac{d^2U_{AB}}{dt^2}+\\dfrac{r}{L}\\dfrac{dU_{AB}}{dt}+\\dfrac{1}{LC_2}U_{AB}=0$$\n\n**Étape 5 – Contrôle d'homogénéité.** $\\dfrac{r}{L}$ s'exprime en $\\mathrm{s^{-1}}$ et $\\dfrac{1}{LC_2}$ en $\\mathrm{s^{-2}}$. Les trois termes ont donc bien la même dimension.\n\n**Pourquoi écarter les autres propositions :**\n- A : le coefficient $\\dfrac{L}{r}$ est inversé (il a la dimension d'un temps, pas d'un $\\mathrm{s^{-1}}$).\n- B : le coefficient $LC_2$ (en $\\mathrm{s^2}$) n'est pas homogène.\n- C : le signe $-$ devant $\\dfrac{1}{LC_2}$ conduirait à des solutions divergentes, et non à des oscillations.\n\nRéponse : **D**",
+ "option": 3,
+ "reponse": "\\dfrac{d^2U_{AB}}{dt^2}+\\dfrac{r}{L}\\dfrac{dU_{AB}}{dt}+\\dfrac{1}{LC_2}U_{AB}=0",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 940
+}

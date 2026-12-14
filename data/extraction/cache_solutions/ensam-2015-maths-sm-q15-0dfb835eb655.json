@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : réduire $10^{100}$.** On écrit $100 = 3\\times 33 + 1$, donc $10^{100} = 10^{3\\times 33}\\times 10$. D'après l'hypothèse $10^{3n}\\equiv 1\\,[27]$ appliquée avec $n=33$ :\n$$10^{100}\\equiv 1\\times 10 \\equiv 10\\,[27].$$\n\n**Étape 2 : réduire $100^{10}$.** On a $100^{10} = (10^2)^{10} = 10^{20}$. Comme $20 = 3\\times 6 + 2$, on obtient $10^{20} = 10^{3\\times 6}\\times 10^2$. L'hypothèse avec $n=6$ donne :\n$$100^{10}\\equiv 10^2 = 100\\,[27].$$\nOr $100 = 3\\times 27 + 19$, donc $100^{10}\\equiv 19\\,[27]$.\n\n**Étape 3 : additionner.** La congruence est compatible avec l'addition, d'où :\n$$10^{100}+100^{10}\\equiv 10+19 = 29\\,[27].$$\nComme $29 = 27 + 2$, on a $10^{100}+100^{10}\\equiv 2\\,[27]$.\n\n**Conclusion :** puisque $0\\le 2<27$, le reste de la division euclidienne est $r=2$.",
+ "option": null,
+ "reponse": "r=2",
+ "valeur_numerique": 2,
+ "confiance": 0.98,
+ "_jetons_sortie": 637
+}

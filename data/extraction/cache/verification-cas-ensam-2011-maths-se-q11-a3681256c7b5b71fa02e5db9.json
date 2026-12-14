@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nP1 = Matrix([-8, 5])\nP2 = Matrix([6, 11])\nP = P1 + Rational(2, 3) * (P2 - P1)\nreponse = (P[0], P[1])",
+ "remarque": "Point situé aux 2/3 de P1 vers P2 : P = P1 + (2/3)(P2 - P1) = (4/3, 9)."
+}

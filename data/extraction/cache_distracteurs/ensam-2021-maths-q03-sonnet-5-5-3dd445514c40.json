@@ -1,0 +1,29 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Confond la limite du terme général avec celle de la somme",
+   "categorie": "raisonnement",
+   "retour": "Tu as vu que le terme général $\\frac{1}{n(n+1)(n+2)}$ tend vers $0$, mais la question porte sur la somme. Or elle est croissante et vaut déjà $\\frac16$ dès $n=1$, donc sa limite ne peut pas être $0$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Prend seulement le premier terme de la somme",
+   "categorie": "lecture_enonce",
+   "retour": "$\\frac16$ n'est que le premier terme $\\frac{1}{1\\times2\\times3}$. Il faut sommer tous les termes : décompose le terme général en différence télescopique et fais le passage à la limite.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Croit que la somme infinie diverge",
+   "categorie": "raisonnement",
+   "retour": "Ce n'est pas parce qu'on ajoute une infinité de termes positifs que la somme tend vers $+\\infty$. Ici le terme général est en $\\frac{1}{n^3}$, ce qui assure la convergence ; décompose-le pour calculer la limite.",
+   "plausible": true
+  },
+  "4": {
+   "erreur": "Aucune erreur typique ne mène à « Autre réponse »",
+   "categorie": "autre",
+   "retour": "Cette option est une option de remplissage : refais le calcul pas à pas. Écris $\\frac{1}{k(k+1)(k+2)}$ comme différence de deux termes consécutifs et fais le télescopage avant de passer à la limite.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 578
+}

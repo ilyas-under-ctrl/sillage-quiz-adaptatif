@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Calculer le carré.** On utilise l'identité remarquable :\n$$(1+i)^2 = 1 + 2i + i^2 = 1 + 2i - 1 = 2i.$$\n\n**Étape 2 — Monter à la puissance 8.** On écrit $(1+i)^8 = \\big((1+i)^2\\big)^4$, d'où :\n$$(1+i)^8 = (2i)^4 = 2^4\\, i^4 = 16 \\times 1 = 16.$$\nOn a utilisé $i^4 = (i^2)^2 = (-1)^2 = 1$.\n\n**Étape 3 — Conclure.** On écrit $(1+i)^9 = (1+i)^8(1+i)$, d'où :\n$$(1+i)^9 = 16(1+i) = 16 + 16i.$$\n\n**Vérification par la forme exponentielle.** On a $1+i = \\sqrt{2}\\,e^{i\\pi/4}$, donc $(1+i)^9 = 2^{9/2}e^{i9\\pi/4}$.\n- Module : $2^{9/2} = 16\\sqrt{2}$.\n- Argument : $\\frac{9\\pi}{4} = 2\\pi + \\frac{\\pi}{4}$, donc on retrouve l'angle $\\frac{\\pi}{4}$.\n\nAinsi $(1+i)^9 = 16\\sqrt{2}\\left(\\frac{\\sqrt{2}}{2} + i\\frac{\\sqrt{2}}{2}\\right) = 16 + 16i$, ce qui confirme le résultat.\n\nPar identification de la partie réelle et de la partie imaginaire : $a = 16$ et $b = 16$.",
+ "option": null,
+ "reponse": "a=16,\\ b=16",
+ "valeur_numerique": null,
+ "confiance": 0.99,
+ "_jetons_sortie": 734
+}

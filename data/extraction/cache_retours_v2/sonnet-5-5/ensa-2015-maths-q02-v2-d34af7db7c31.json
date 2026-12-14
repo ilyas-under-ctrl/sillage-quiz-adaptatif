@@ -1,0 +1,14 @@
+{
+ "options": {
+  "B": {
+   "retour": "Ta formule est de degré 2, alors que la somme porte sur $n^2$ termes dont la plupart sont supérieurs à 1 : l'ordre de grandeur attendu est plus élevé. Revois la formule du cours donnant la somme des carrés des $m$ premiers entiers : ton expression semble en être une version altérée."
+  },
+  "C": {
+   "retour": "Ta formule est de degré 2, ce qui ne peut pas convenir pour une somme de $n^2$ termes dont la plupart dépassent 1. Teste-la pour $n=1$ puis $n=2$ en écrivant explicitement les termes $\\mathrm{Min}(i,j)$, et cherche d'où viendrait une telle expression."
+  },
+  "D": {
+   "retour": "Ta formule semble sous-estimer la somme. Pour $n=2$, écris les quatre valeurs de $\\mathrm{Min}(i,j)$, additionne-les et compare avec ce que donne ta formule ; puis compte, pour chaque $k$, les couples $(i,j)$ avec $\\mathrm{Min}(i,j)\\ge k$."
+  }
+ },
+ "_jetons_sortie": 400
+}

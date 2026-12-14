@@ -1,0 +1,43 @@
+{
+ "type_exercice": "Intégrale définie par symétrie des bornes (changement de variable t = a − x)",
+ "astuces": [
+  {
+   "nom": "Changement de variable symétrique",
+   "description": "Poser t = a + b − x pour échanger les bornes et faire apparaître la même intégrale avec les rôles de deux fonctions permutés.",
+   "role": "cle",
+   "etape": "Poser t = π/2 − x, échange de sin et cos"
+  },
+  {
+   "nom": "Relations de cofonction",
+   "description": "Utiliser sin(π/2 − t) = cos t et cos(π/2 − t) = sin t pour transformer l'intégrande.",
+   "role": "routine",
+   "etape": "Réécriture de l'intégrande après changement de variable"
+  },
+  {
+   "nom": "Variable d'intégration muette",
+   "description": "Le nom de la variable d'intégration n'influe pas sur la valeur de l'intégrale, ce qui permet d'identifier deux intégrales écrites avec des lettres différentes.",
+   "role": "routine",
+   "etape": "Identification de L avec M"
+  },
+  {
+   "nom": "Intégrale associée complémentaire",
+   "description": "Introduire une intégrale jumelle dont la somme avec l'intégrale cherchée simplifie le numérateur et le dénominateur, donnant une intégrale triviale.",
+   "role": "cle",
+   "etape": "Calcul de L + M = ∫ 1 dx"
+  },
+  {
+   "nom": "Résolution par égalité L = M",
+   "description": "Combiner L = M et L + M = valeur connue pour en déduire 2L et conclure.",
+   "role": "routine",
+   "etape": "Conclusion 2L = π/2"
+  }
+ ],
+ "prerequis": [
+  "Changement de variable dans une intégrale",
+  "Linéarité de l'intégrale",
+  "Formules de trigonométrie (angles complémentaires)",
+  "Continuité et intégrabilité sur un segment"
+ ],
+ "piege": "Oublier d'échanger les bornes (ou le signe de dx) lors du changement de variable, ou ne pas vérifier que le dénominateur ne s'annule pas.",
+ "_jetons_sortie": 696
+}

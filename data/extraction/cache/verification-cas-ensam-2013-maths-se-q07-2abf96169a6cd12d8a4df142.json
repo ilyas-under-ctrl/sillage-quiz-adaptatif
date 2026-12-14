@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\n# sin(x) dans [-1,1]; il faut sin x = pi/2+2k*pi\nsol = [k for k in range(-50, 51) if abs(pi/2 + 2*k*pi) <= 1]\nreponse = EmptySet if len(sol) == 0 else None\n",
+ "remarque": "sin x est dans [-1,1] alors que sin y = 1 exige y = pi/2 + 2k pi, de valeur absolue > 1 ; l'ensemble est vide."
+}

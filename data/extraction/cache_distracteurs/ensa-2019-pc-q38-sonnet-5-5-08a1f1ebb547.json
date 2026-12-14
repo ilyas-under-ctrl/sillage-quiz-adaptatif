@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Inversion de $D$ et $l$ dans la formule de la largeur",
+   "categorie": "formule",
+   "retour": "Tu as échangé $l$ et $D$ : la relation $\\theta=\\lambda/l$ place $l$ au dénominateur, et $L/2=D\\tan\\theta$ place $D$ au numérateur. Vérifie aussi que la tache s'élargit quand la fente se rétrécit.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Formule mal retenue, $\\lambda$ au dénominateur",
+   "categorie": "formule",
+   "retour": "Ton expression n'est pas homogène à une longueur : $lD/\\lambda$ est sans dimension fois une longueur au carré sur une longueur, soit un mauvais assemblage. Repars de $\\theta=\\lambda/l$ et de $L/2=D\\tan\\theta$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Formule sans cohérence dimensionnelle, aucune erreur typique",
+   "categorie": "formule",
+   "retour": "Cette expression n'est pas homogène à une longueur ($D/(\\lambda l)$ a pour dimension l'inverse d'une longueur). Refais le calcul pas à pas : $\\theta=\\lambda/l$, puis $L/2=D\\tan\\theta\\approx D\\theta$.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 492
+}

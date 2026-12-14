@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\na = Symbol('a', positive=True)\nx = Symbol('x', positive=True)\nh = log(x)/log(a) - log(a)/log(x)\nx0 = 1/a\nhp = diff(h, x).subs(x, x0)\nreponse = simplify(1/hp)\n",
+ "remarque": "h s'annule en x=1/a, h'(1/a)=2a/ln a, donc (h^{-1})'(0)=ln(a)/(2a)."
+}

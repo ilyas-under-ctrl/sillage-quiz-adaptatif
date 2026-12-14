@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Circuit RL en régime transitoire, établissement du courant dans une bobine",
+ "astuces": [
+  {
+   "nom": "Mise en équation par loi des mailles",
+   "description": "Appliquer la loi des mailles au circuit après commutation pour obtenir l'équation différentielle du premier ordre en courant.",
+   "role": "routine",
+   "etape": "Écriture de E = L di/dt + r i à partir du circuit après fermeture de K1"
+  },
+  {
+   "nom": "Constante de temps d'un circuit RL",
+   "description": "Identifier la constante de temps d'un circuit RL série comme le rapport inductance sur résistance totale de la maille.",
+   "role": "cle",
+   "etape": "Relation τ = L/r permettant de déduire L à partir de τ"
+  },
+  {
+   "nom": "Régime permanent par annulation de la dérivée",
+   "description": "En régime permanent, la dérivée du courant est nulle, ce qui donne la valeur asymptotique du courant.",
+   "role": "cle",
+   "etape": "Calcul de A = E/r en faisant tendre t vers l'infini"
+  },
+  {
+   "nom": "Continuité du courant dans une bobine",
+   "description": "Le courant traversant une bobine ne peut pas varier brusquement, on utilise donc sa valeur à t=0+ comme condition initiale.",
+   "role": "routine",
+   "etape": "Détermination de B à partir de i_L(0) = A + B"
+  },
+  {
+   "nom": "Forme générale de la solution exponentielle",
+   "description": "La solution d'une équation différentielle linéaire du premier ordre s'écrit comme somme d'une constante et d'un terme exponentiel décroissant.",
+   "role": "routine",
+   "etape": "Utilisation de i_L(t) = A + B e^{-t/τ} pour poser le problème"
+  }
+ ],
+ "prerequis": [
+  "Circuit RL série",
+  "Loi des mailles",
+  "Équation différentielle du premier ordre",
+  "Constante de temps",
+  "Régime permanent",
+  "Continuité du courant dans une bobine"
+ ],
+ "piege": "Oublier la résistance interne r de la bobine dans la maille, ce qui fausse à la fois A (E/r et non E/R) et la constante de temps τ = L/r.",
+ "_jetons_sortie": 738
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Réécrire le numérateur.** On pose $t=\\frac1x$ et $s=\\sin t\\in[-1,1]$. Comme $\\cos^2 t = 1-\\sin^2 t$ :\n$$N=2\\cos^2 t-\\sin t+3 = 5-2s^2-s.$$\n\n**Étape 2 – Minorer le numérateur.** La fonction $f(s)=5-2s^2-s$ est un trinôme à coefficient dominant négatif, donc concave. Sur $[-1,1]$, son minimum est atteint en une borne : $f(1)=2$ et $f(-1)=4$. Ainsi $N\\ge 2$ pour tout $x>0$.\n\n**Étape 3 – Étudier le dénominateur.** Quand $x\\to0^+$, on a $x+\\sqrt{x}\\to0^+$ et $x+\\sqrt x>0$.\n\n**Étape 4 – Conclure par comparaison.** Pour $x>0$ :\n$$\\frac{N}{x+\\sqrt x}\\ \\ge\\ \\frac{2}{x+\\sqrt x}\\ \\xrightarrow[x\\to0^+]{}\\ +\\infty.$$\nLa limite cherchée vaut donc $+\\infty$.\n\n**Piège à éviter.** Le numérateur n'a pas de limite, car il oscille. Il est cependant minoré par une constante strictement positive, ce qui suffit à conclure. B, C et D sont donc à écarter.\n\nRéponse : **A**",
+ "option": 0,
+ "reponse": "+\\infty",
+ "valeur_numerique": null,
+ "confiance": 0.98,
+ "_jetons_sortie": 755
+}

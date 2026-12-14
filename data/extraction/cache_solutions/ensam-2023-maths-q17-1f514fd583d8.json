@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Modéliser.** Une formule est une suite ordonnée de 4 villes distinctes, choisies parmi les 6 proposées. On suppose que l'ordre de visite compte : « Fès puis Rabat » n'est pas le même circuit que « Rabat puis Fès ». L'énoncé ne le précise pas, mais c'est la lecture habituelle d'un circuit touristique.\n\n**Étape 2 — Outil de dénombrement.** On choisit 4 éléments distincts, sans répétition et avec ordre, parmi 6. C'est un arrangement :\n$$A_n^p=\\frac{n!}{(n-p)!}.$$\n\n**Étape 3 — Calcul.**\n$$N=A_6^4=\\frac{6!}{2!}=6\\times5\\times4\\times3=360.$$\n\n**Remarque (piège).** Si l'ordre de visite ne comptait pas, on aurait $\\binom{6}{4}=15$ formules. Mais un circuit ordonné en jours successifs distingue l'ordre des villes. On retient donc $N=360$.",
+ "option": null,
+ "reponse": "N = A_6^4 = 360",
+ "valeur_numerique": 360,
+ "confiance": 0.75,
+ "_jetons_sortie": 555
+}

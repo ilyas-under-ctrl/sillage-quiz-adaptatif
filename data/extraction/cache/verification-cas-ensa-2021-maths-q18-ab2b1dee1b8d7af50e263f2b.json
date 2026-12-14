@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx,y=symbols('x y', real=True)\nz=x+I*y\nexpr=expand(z**2-2*conjugate(z)+3)\nsols=solve([re(expr),im(expr)],[x,y],dict=True)\nz1=sols[0][x]+I*sols[0][y]\nz2=sols[1][x]+I*sols[1][y]\nreponse=nsimplify(simplify(re(simplify(z1/z2))))\noption=3",
+ "remarque": "Les solutions sont -1±i√6, conjuguées, et la partie réelle du rapport vaut -5/7 (option 3)."
+}

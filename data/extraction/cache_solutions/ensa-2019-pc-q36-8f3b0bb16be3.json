@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Comportement en régime permanent continu.**\nLes grandeurs ne varient plus : $\\dfrac{du}{dt}=0$ et $\\dfrac{di}{dt}=0$.\n- Le condensateur a un courant $i_C=C\\dfrac{du_C}{dt}=0$ : il se comporte comme un interrupteur ouvert.\n- La bobine idéale a une tension $u_L=L\\dfrac{di}{dt}=0$ : elle se comporte comme un fil (court-circuit).\n\n**Étape 2 — Dipôle $R_2 \\parallel L$.**\nLa bobine court-circuite $R_2$. La tension aux bornes de cet ensemble est donc nulle : $u_{R_2}=u_L=0$, et le courant dans $R_2$ est nul.\n\n**Étape 3 — Loi des mailles.**\nLe dipôle ($R_1 \\parallel C$) est en série avec ($R_2 \\parallel L$). On écrit :\n$$E=u_{R_1}+u_L=u_{R_1}+0$$\ndonc $u_{R_1}=E$.\n\n**Étape 4 — Vérification.**\nLe courant traverse $R_1$ (pas $C$) puis $L$ :\n$$I=\\dfrac{E}{R_1}$$\nOn retrouve bien $u_{R_1}=R_1 I=E$.\n\n**Pièges à éviter :**\n- B correspond à un diviseur de tension où l'on oublie que $L$ court-circuite $R_2$.\n- A serait vrai si l'on confondait les rôles de $C$ et $L$ (on croirait alors que $C$ court-circuite $R_1$).\n- D n'est même pas homogène à une tension.\n\nRéponse : **C**",
+ "option": 2,
+ "reponse": "u_{R_1}=E",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 762
+}

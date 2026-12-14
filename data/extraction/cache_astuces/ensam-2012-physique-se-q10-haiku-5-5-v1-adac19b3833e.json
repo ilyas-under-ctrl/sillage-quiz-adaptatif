@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Théorème du moment cinétique sur un solide en rotation autour d'axe fixe, transmission par courroie",
+ "astuces": [
+  {
+   "nom": "Théorème du moment cinétique",
+   "description": "Pour un solide en rotation autour d'un axe fixe, la somme algébrique des moments des forces extérieures par rapport à cet axe égale le moment d'inertie multiplié par l'accélération angulaire.",
+   "role": "cle",
+   "etape": "écriture du PFD en rotation sur la roue : I_r ω̇_R = T_R − F_m R"
+  },
+  {
+   "nom": "Moments nuls des liaisons d'axe",
+   "description": "Les forces dont la droite d'action coupe l'axe de rotation (réactions d'axe, poids du solide centré sur l'axe) ont un moment nul par rapport à cet axe et sont donc omises.",
+   "role": "routine",
+   "etape": "bilan des moments par rapport à Δ"
+  },
+  {
+   "nom": "Transmission de couple par courroie sans glissement",
+   "description": "Dans une transmission par courroie inextensible sans glissement, la puissance se conserve : le couple se transforme selon le rapport des vitesses angulaires, soit T_e ω_m = T_R ω_R.",
+   "role": "cle",
+   "etape": "passage de T_e à T_R via T_e = G·T_R"
+  },
+  {
+   "nom": "Isolement du terme recherché",
+   "description": "Réarranger l'égalité issue du théorème du moment cinétique pour exprimer la force recherchée en fonction des autres grandeurs.",
+   "role": "routine",
+   "etape": "expression finale de F_m"
+  }
+ ],
+ "prerequis": [
+  "Principe fondamental de la dynamique en rotation",
+  "Moment d'une force par rapport à un axe",
+  "Moment d'inertie",
+  "Transmission par courroie et rapport de vitesses",
+  "Puissance d'un couple"
+ ],
+ "piege": "Oublier que T_R (couple sur la roue) diffère de T_e (couple moteur) : il faut diviser par G, et ne pas confondre le sens du moment de F_m, qui s'oppose à la rotation.",
+ "_jetons_sortie": 716
+}

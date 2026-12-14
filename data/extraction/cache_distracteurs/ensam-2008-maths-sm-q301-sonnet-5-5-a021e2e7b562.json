@@ -1,0 +1,11 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Quantificateurs mal lus : y choisi après x, ou z vu comme un quotient",
+   "categorie": "raisonnement",
+   "retour": "Tu as sans doute pensé qu'on peut toujours « diviser » $x$ par $y$, ou choisir $y$ après $x$. Ici $y$ est quelconque et imposé avant $z$, et $z$ doit rester dans $\\mathbb{N}$ : teste avec $x=1$ et $y=2$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 186
+}

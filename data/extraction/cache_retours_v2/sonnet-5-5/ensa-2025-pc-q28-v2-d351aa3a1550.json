@@ -1,0 +1,11 @@
+{
+ "options": {
+  "A": {
+   "retour": "Ta valeur $\\sqrt{5}\\ \\mathrm{rad\\cdot s^{-1}}$ revient à prendre $L$ deux fois trop grand dans $\\omega_{min}=\\sqrt{g/L}$ : relis l'énoncé, convertis la longueur du fil en mètres, puis refais l'application numérique."
+  },
+  "D": {
+   "retour": "Ta valeur $\\dfrac{\\sqrt{5}}{2}\\ \\mathrm{rad\\cdot s^{-1}}$ est trop petite : le facteur $\\tfrac12$ n'est pas dans $\\omega_{min}=\\sqrt{g/L}$, donc il vient d'un calcul de $g/L$ ou de la racine à reprendre. Refais ce calcul pas à pas, en convertissant $L$ en mètres, puis simplifie la racine."
+  }
+ },
+ "_jetons_sortie": 322
+}

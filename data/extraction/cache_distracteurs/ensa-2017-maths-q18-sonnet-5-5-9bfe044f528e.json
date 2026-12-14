@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Module du quotient pris comme produit des modules ou carrés mal manipulés",
+   "categorie": "formule",
+   "retour": "Le module d'un quotient est le quotient des modules, pas leur produit. Recalcule $|z_1|$ et $|z_2|$ puis divise-les.",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "Confusion entre module et module au carré, ou division des parties réelle et imaginaire",
+   "categorie": "formule",
+   "retour": "Vérifie la formule $|a+ib|=\\sqrt{a^2+b^2}$ pour $z_1$ et $z_2$, puis fais le quotient des deux modules. Refais le calcul pas à pas.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Module de z_1 mal calculé ou valeur prise sans rapport",
+   "categorie": "calcul",
+   "retour": "Aucune erreur courante ne mène à cette valeur : refais le calcul pas à pas. Calcule $|z_1|$ et $|z_2|$ séparément, puis compare-les avant de diviser.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 388
+}

@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Équation différentielle linéaire du second ordre à coefficients constants, solution particulière avec conditions initiales",
+ "astuces": [
+  {
+   "nom": "Vérification d'une solution particulière",
+   "description": "Substituer la fonction donnée et ses dérivées dans l'équation pour vérifier qu'elle la satisfait.",
+   "role": "routine",
+   "etape": "Étape 1 : vérification de y_p(x)=x-1"
+  },
+  {
+   "nom": "Équation caractéristique",
+   "description": "Associer à l'équation homogène ay''+by'+cy=0 le polynôme caractéristique ar^2+br+c et en déduire la forme des solutions selon le signe du discriminant.",
+   "role": "cle",
+   "etape": "Étape 2 : résolution de r^2+2r+1=0, racine double r=-1"
+  },
+  {
+   "nom": "Solution générale par superposition",
+   "description": "La solution générale d'une équation linéaire avec second membre est la somme de la solution homogène générale et d'une solution particulière.",
+   "role": "routine",
+   "etape": "Étape 3 : y = y_h + y_p"
+  },
+  {
+   "nom": "Traduction géométrique en conditions initiales",
+   "description": "Traduire une propriété géométrique (passage par un point, tangente donnée) en un système de conditions sur y(x0) et y'(x0).",
+   "role": "cle",
+   "etape": "Étape 4 : y(0)=0 et y'(0)=0"
+  },
+  {
+   "nom": "Détermination des constantes par dérivation",
+   "description": "Calculer y' pour obtenir la seconde équation, puis résoudre le système linéaire en les constantes d'intégration.",
+   "role": "routine",
+   "etape": "Étape 5 : calcul de b puis de a"
+  }
+ ],
+ "prerequis": [
+  "équations différentielles linéaires d'ordre 2",
+  "équation caractéristique",
+  "racine double et forme des solutions homogènes",
+  "solution générale d'une équation avec second membre",
+  "dérivation et dérivée d'un produit",
+  "interprétation géométrique de la tangente"
+ ],
+ "piege": "Confondre la tangente horizontale (y'(0)=0) avec la courbe elle-même, ou oublier de dériver le terme (ax+b)e^{-x} en appliquant correctement la règle du produit.",
+ "_jetons_sortie": 763
+}

@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Bobine et résistance en série, relation entre tensions mesurées à l'oscilloscope",
+ "astuces": [
+  {
+   "nom": "Orientation des tensions et convention",
+   "description": "Identifier le sens du courant commun puis repérer si chaque tension est en convention récepteur ou générateur avant d'écrire la loi correspondante.",
+   "role": "cle",
+   "etape": "Étape 2 et 3 : écriture de u_b en convention récepteur et de u_R avec le signe imposé par le branchement de l'oscilloscope"
+  },
+  {
+   "nom": "Relation tension-courant de la bobine",
+   "description": "Aux bornes d'une bobine de résistance négligeable, la tension est proportionnelle à la dérivée temporelle du courant qui la traverse.",
+   "role": "routine",
+   "etape": "Étape 2 : écriture de u_b = L di/dt"
+  },
+  {
+   "nom": "Loi d'Ohm avec signe",
+   "description": "Exprimer la tension aux bornes d'un conducteur ohmique en fonction du courant qui le traverse, en tenant compte du sens de la mesure.",
+   "role": "routine",
+   "etape": "Étape 3 : relation u_R = -R i"
+  },
+  {
+   "nom": "Dérivation d'une relation linéaire",
+   "description": "Dériver une relation linéaire entre grandeurs pour obtenir une équation liant une tension à la dérivée temporelle de l'autre.",
+   "role": "routine",
+   "etape": "Étape 4 : substitution de i dans u_b = L di/dt"
+  },
+  {
+   "nom": "Contrôle d'homogénéité",
+   "description": "Vérifier la cohérence dimensionnelle d'une relation : L/R est un temps et doit donc accompagner une dérivée temporelle.",
+   "role": "routine",
+   "etape": "Étape 5 : élimination de la proposition B"
+  }
+ ],
+ "prerequis": [
+  "Loi d'Ohm",
+  "Tension aux bornes d'une bobine",
+  "Convention récepteur et générateur",
+  "Dérivée temporelle",
+  "Analyse dimensionnelle",
+  "Usage de l'oscilloscope avec masse commune"
+ ],
+ "piege": "Ne pas oublier le signe moins : la voie Y2 mesure la tension de la résistance en sens inverse du courant, ce qui impose u_R = -Ri.",
+ "_jetons_sortie": 781
+}

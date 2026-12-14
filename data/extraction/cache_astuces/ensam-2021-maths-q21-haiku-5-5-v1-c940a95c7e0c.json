@@ -1,0 +1,51 @@
+{
+ "type_exercice": "Suite d'intégrales, encadrement et théorème des gendarmes",
+ "astuces": [
+  {
+   "nom": "Primitive usuelle de 1/cos²",
+   "description": "Reconnaître une fonction dont la primitive est immédiate (tangente pour 1/cos², inverse du cosinus pour sin/cos²) afin de calculer l'intégrale sans méthode lourde.",
+   "role": "routine",
+   "etape": "calcul de u_0 et de u_1 par primitives directes"
+  },
+  {
+   "nom": "Reconnaissance de forme dérivée",
+   "description": "Repérer qu'une fonction intégrée est de la forme u'/u² ou u' · (dérivée connue) pour écrire directement une primitive.",
+   "role": "routine",
+   "etape": "calcul de u_1 à partir de la dérivée de 1/cos x"
+  },
+  {
+   "nom": "Monotonie par comparaison des puissances",
+   "description": "Pour une suite définie par une intégrale de f(x)^n, comparer f(x)^{n+1} et f(x)^n sur l'intervalle (où 0 ≤ f ≤ 1) puis utiliser la positivité de l'intégrale pour conclure à la monotonie.",
+   "role": "cle",
+   "etape": "étude de la monotonie de la suite (écarter A)"
+  },
+  {
+   "nom": "Majoration uniforme puis intégration",
+   "description": "Majorer l'intégrande par une quantité indépendante de la variable mais multipliée par la puissance de n, puis intégrer l'inégalité pour obtenir un majorant de la suite qui tend vers 0.",
+   "role": "cle",
+   "etape": "encadrement 0 ≤ u_n ≤ (√2/2)^n"
+  },
+  {
+   "nom": "Théorème des gendarmes",
+   "description": "Lorsqu'une suite est encadrée par deux suites dont la limite commune est connue, conclure à la convergence vers cette limite.",
+   "role": "routine",
+   "etape": "passage à la limite, u_n → 0"
+  },
+  {
+   "nom": "Test de non-géométricité par quotients",
+   "description": "Une suite est géométrique si et seulement si le quotient de deux termes consécutifs est constant ; calculer deux quotients successifs et les comparer suffit pour réfuter.",
+   "role": "routine",
+   "etape": "écarter C en comparant u_1/u_0 et u_2/u_1"
+  }
+ ],
+ "prerequis": [
+  "Primitives usuelles",
+  "Intégrale et positivité",
+  "Intégration par linéarité et identité trigonométrique",
+  "Suites monotones",
+  "Théorème des gendarmes",
+  "Suites géométriques"
+ ],
+ "piege": "Ne pas confondre la décroissance de la suite avec une éventuelle croissance : il faut vérifier le signe de u_{n+1}-u_n, et ne pas conclure à la géométricité à partir des seuls premiers termes sans les comparer.",
+ "_jetons_sortie": 972
+}

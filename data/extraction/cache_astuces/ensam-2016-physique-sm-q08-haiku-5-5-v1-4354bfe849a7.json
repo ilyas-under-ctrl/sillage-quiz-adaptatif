@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Abscisse curviligne sur une courbe paramétrée (cycloïde)",
+ "astuces": [
+  {
+   "nom": "Élément d'arc par dérivées",
+   "description": "Calculer dx et dy en dérivant les équations paramétriques, puis ds² = dx² + dy² pour obtenir l'élément d'arc.",
+   "role": "routine",
+   "etape": "Calcul de dx, dy puis de ds²"
+  },
+  {
+   "nom": "Formule de duplication du cosinus",
+   "description": "Transformer 1 + cos θ en 2cos²(θ/2) pour simplifier une racine carrée de somme de carrés trigonométriques.",
+   "role": "cle",
+   "etape": "Simplification de ds² en 4b²cos²(θ/2)dθ²"
+  },
+  {
+   "nom": "Choix du signe de la racine",
+   "description": "Lors de la racine carrée d'un carré, déterminer le signe sur l'intervalle de paramètre correspondant à la portion de courbe étudiée, en tenant compte de l'orientation de l'abscisse curviligne.",
+   "role": "cle",
+   "etape": "Passage de ds à 2b cos(θ/2)dθ"
+  },
+  {
+   "nom": "Intégration à partir d'une origine",
+   "description": "Intégrer l'élément d'arc entre le point d'origine de l'abscisse curviligne (S = 0) et le point courant, avec primitive usuelle.",
+   "role": "routine",
+   "etape": "Calcul de S = 4b sin(θ/2)"
+  },
+  {
+   "nom": "Vérification par cas particulier",
+   "description": "Contrôler le résultat en calculant l'abscisse curviligne en un point remarquable connu (sommet, demi-arche) et comparer à une longueur attendue.",
+   "role": "routine",
+   "etape": "Vérification au point θ = π"
+  }
+ ],
+ "prerequis": [
+  "Courbes paramétrées",
+  "Dérivation",
+  "Abscisse curviligne",
+  "Formules trigonométriques (duplication)",
+  "Intégrale et primitives usuelles",
+  "Cycloïde"
+ ],
+ "piege": "Ne pas oublier le signe de la racine carrée : sur l'intervalle de paramètre [0, 2π] de l'énoncé, cos(θ/2) change de signe, il faut donc raisonner sur le bon intervalle (ici [−π, π]) pour écrire ds = 2b cos(θ/2) dθ.",
+ "_jetons_sortie": 808
+}

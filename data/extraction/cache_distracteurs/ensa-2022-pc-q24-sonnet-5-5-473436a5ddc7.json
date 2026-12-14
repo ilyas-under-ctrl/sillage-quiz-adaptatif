@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Allongement pris comme l_0 - l_e : signe inversé",
+   "categorie": "signe",
+   "retour": "Tu as inversé la différence : le ressort est étiré, donc son allongement est positif. Vérifie le signe de $\\sin\\alpha$ avec ton expression : il doit être positif.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Tangente utilisée à la place du sinus, signe inversé",
+   "categorie": "formule",
+   "retour": "Tu as projeté avec la tangente et inversé la différence. Projette le poids sur l'axe parallèle à la planche : sa composante est en $\\sin\\alpha$, et l'allongement est $l_e-l_0$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Longueur du ressort au lieu de son allongement",
+   "categorie": "lecture_enonce",
+   "retour": "Dans la loi de Hooke, la tension dépend de l'allongement $l_e-l_0$, pas de la longueur totale $l_e$. Reprends l'expression de $T$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 379
+}

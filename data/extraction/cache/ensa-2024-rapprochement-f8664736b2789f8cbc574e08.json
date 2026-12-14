@@ -1,0 +1,404 @@
+{
+ "rapprochements": [
+  {
+   "id": "ensa-2024-maths-q01",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 0,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "La feuille n° $n$ est jaune si $3\\mid n$ (cycle bleu, vert, jaune). Elle porte le logo si $4\\mid n$ (une feuille sur quatre à partir de la 4e). Comme $3$ et $4$ sont premiers entre eux, $n$ est un multiple de $12$ avec $1\\le n\\le100$ : $n\\in\\{12,24,\\dots,96\\}$, soit $8$ candidats.",
+   "notes": "Le corrigé liste par erreur 86 au lieu de 96 parmi les multiples de 12, mais conclut bien à 8."
+  },
+  {
+   "id": "ensa-2024-maths-q02",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 0,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "On a $n(n+1)(n+2)(n+3)+1=(n(n+3)+1)^2$. Avec $n=101$ : $\\sqrt{101\\times102\\times103\\times104+1}=101\\times104+1=10505$. Donc $N=\\frac{10505}{5}=2101$.",
+   "notes": ""
+  },
+  {
+   "id": "ensa-2024-maths-q03",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 3,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "On écrit $u_n=\\frac{(-1)^n+\\frac1n}{1+\\frac{1}{\\sqrt n}}$. Alors $u_{2n}\\to1$ et $u_{2n+1}\\to-1$. Les deux sous-suites ont des limites différentes, donc la suite n'a pas de limite.",
+   "notes": "Le corrigé conclut par (D) dans sa 1re méthode. Sa 2e méthode se termine par « (B) », mais il s'agit d'une coquille : son raisonnement conclut lui aussi que la suite n'a pas de limite."
+  },
+  {
+   "id": "ensa-2024-maths-q04",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Le corrigé publié s'arrête au QCM 3 ; la suite est de la publicité."
+  },
+  {
+   "id": "ensa-2024-maths-q05",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": ""
+  },
+  {
+   "id": "ensa-2024-maths-q06",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": ""
+  },
+  {
+   "id": "ensa-2024-maths-q07",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": ""
+  },
+  {
+   "id": "ensa-2024-maths-q08",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": ""
+  },
+  {
+   "id": "ensa-2024-maths-q09",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": ""
+  },
+  {
+   "id": "ensa-2024-maths-q10",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": ""
+  },
+  {
+   "id": "ensa-2024-maths-q11",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": ""
+  },
+  {
+   "id": "ensa-2024-maths-q12",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": ""
+  },
+  {
+   "id": "ensa-2024-maths-q13",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": ""
+  },
+  {
+   "id": "ensa-2024-maths-q14",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": ""
+  },
+  {
+   "id": "ensa-2024-maths-q15",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": ""
+  },
+  {
+   "id": "ensa-2024-maths-q16",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": ""
+  },
+  {
+   "id": "ensa-2024-maths-q17",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": ""
+  },
+  {
+   "id": "ensa-2024-maths-q18",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": ""
+  },
+  {
+   "id": "ensa-2024-maths-q19",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": ""
+  },
+  {
+   "id": "ensa-2024-maths-q20",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": ""
+  },
+  {
+   "id": "ensa-2024-pc-q21",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Épreuve de physique-chimie, non couverte par ce corrigé de mathématiques."
+  },
+  {
+   "id": "ensa-2024-pc-q22",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non couverte par ce corrigé de mathématiques."
+  },
+  {
+   "id": "ensa-2024-pc-q23",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non couverte par ce corrigé de mathématiques."
+  },
+  {
+   "id": "ensa-2024-pc-q24",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non couverte par ce corrigé de mathématiques."
+  },
+  {
+   "id": "ensa-2024-pc-q25",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non couverte par ce corrigé de mathématiques."
+  },
+  {
+   "id": "ensa-2024-pc-q26",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non couverte par ce corrigé de mathématiques."
+  },
+  {
+   "id": "ensa-2024-pc-q27",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non couverte par ce corrigé de mathématiques."
+  },
+  {
+   "id": "ensa-2024-pc-q28",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non couverte par ce corrigé de mathématiques."
+  },
+  {
+   "id": "ensa-2024-pc-q29",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non couverte par ce corrigé de mathématiques."
+  },
+  {
+   "id": "ensa-2024-pc-q30",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non couverte par ce corrigé de mathématiques."
+  },
+  {
+   "id": "ensa-2024-pc-q31",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non couverte par ce corrigé de mathématiques."
+  },
+  {
+   "id": "ensa-2024-pc-q32",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non couverte par ce corrigé de mathématiques."
+  },
+  {
+   "id": "ensa-2024-pc-q33",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non couverte par ce corrigé de mathématiques."
+  },
+  {
+   "id": "ensa-2024-pc-q34",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non couverte par ce corrigé de mathématiques."
+  },
+  {
+   "id": "ensa-2024-pc-q35",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non couverte par ce corrigé de mathématiques."
+  },
+  {
+   "id": "ensa-2024-pc-q36",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non couverte par ce corrigé de mathématiques."
+  },
+  {
+   "id": "ensa-2024-pc-q37",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non couverte par ce corrigé de mathématiques."
+  },
+  {
+   "id": "ensa-2024-pc-q38",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non couverte par ce corrigé de mathématiques."
+  },
+  {
+   "id": "ensa-2024-pc-q39",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non couverte par ce corrigé de mathématiques."
+  },
+  {
+   "id": "ensa-2024-pc-q40",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non couverte par ce corrigé de mathématiques."
+  }
+ ]
+}

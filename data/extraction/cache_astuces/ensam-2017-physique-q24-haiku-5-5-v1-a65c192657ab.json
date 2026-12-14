@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Circuit RL série, constante de temps et établissement du courant",
+ "astuces": [
+  {
+   "nom": "Loi des mailles en régime transitoire",
+   "description": "Écrire la loi d'additivité des tensions le long de la maille, en exprimant chaque tension (résistive, inductive, générateur) en fonction du courant et de sa dérivée.",
+   "role": "routine",
+   "etape": "Étape 1 : écriture de E = u_R' + u_L avec u_L = L di/dt"
+  },
+  {
+   "nom": "Mise sous forme canonique du premier ordre",
+   "description": "Diviser l'équation différentielle par le coefficient de la résistance totale pour la ramener à la forme τ di/dt + i = I0, ce qui fait apparaître la constante de temps.",
+   "role": "cle",
+   "etape": "Étape 2 : division par (R'+r) pour obtenir la forme τ di/dt + i = E/(R'+r)"
+  },
+  {
+   "nom": "Analyse dimensionnelle de la constante de temps",
+   "description": "Vérifier qu'une expression candidate pour une constante de temps est homogène à un temps, par exemple en contrôlant que L/R s'exprime en secondes.",
+   "role": "routine",
+   "etape": "Étape 3 : contrôle que L/(R'+r) est homogène à une durée"
+  },
+  {
+   "nom": "Élimination des propositions par cohérence",
+   "description": "Écarter les options qui omettent une résistance du circuit ou qui ne sont pas homogènes à un temps.",
+   "role": "routine",
+   "etape": "Étape 4 : rejet de A, D (résistance incomplète) et C (inverse d'un temps)"
+  }
+ ],
+ "prerequis": [
+  "Loi d'additivité des tensions",
+  "Bobine : tension u_L = L di/dt et résistance interne r",
+  "Équation différentielle du premier ordre",
+  "Constante de temps d'un circuit RL",
+  "Analyse dimensionnelle"
+ ],
+ "piege": "Oublier la résistance interne r de la bobine ou la résistance R' du conducteur ohmique, ce qui conduit à L/r ou L/R' au lieu de L/(R'+r).",
+ "_jetons_sortie": 724
+}

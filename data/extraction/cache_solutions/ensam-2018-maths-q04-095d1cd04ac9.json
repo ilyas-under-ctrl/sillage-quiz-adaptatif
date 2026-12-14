@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : domaine.** $f(x)$ est définie si $\\frac{e^x-3}{e^{2x}+7}>0$. Comme $e^{2x}+7>0$, il faut $e^x>3$, soit $x>\\ln 3$. Le voisinage de $+\\infty$ est donc bien dans le domaine.\n\n**Étape 2 : écriture de $f$.** On factorise par $e^x$ au numérateur et par $e^{2x}$ au dénominateur, puis on utilise $\\ln(ab)=\\ln a+\\ln b$ :\n$$f(x)=\\ln\\frac{e^x(1-3e^{-x})}{e^{2x}(1+7e^{-2x})}=-x+\\ln(1-3e^{-x})-\\ln(1+7e^{-2x}).$$\n\n**Étape 3 : limite de $f$.** Quand $x\\to+\\infty$, on a $e^{-x}\\to0$ et $e^{-2x}\\to0$. Les deux logarithmes tendent donc vers $\\ln 1=0$, et $\\lim_{x\\to+\\infty}f(x)=-\\infty$. La courbe admet une branche infinie.\n\n**Étape 4 : coefficient directeur.**\n$$\\frac{f(x)}{x}=-1+\\frac{\\ln(1-3e^{-x})-\\ln(1+7e^{-2x})}{x}\\to-1.$$\n\n**Étape 5 : ordonnée à l'origine.**\n$$f(x)-(-x)=\\ln(1-3e^{-x})-\\ln(1+7e^{-2x})\\to0.$$\n\n**Conclusion :** $(C_f)$ admet au voisinage de $+\\infty$ une asymptote oblique d'équation $y=-x$.",
+ "option": null,
+ "reponse": "\\text{Asymptote oblique } y=-x \\text{ au voisinage de } +\\infty",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 870
+}

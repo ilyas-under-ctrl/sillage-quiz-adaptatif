@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Négation de quantificateurs et valeur de vérité d'une proposition",
+ "astuces": [
+  {
+   "nom": "Négation d'un quantificateur",
+   "description": "Pour nier une proposition quantifiée, on échange chaque quantificateur (∃ devient ∀ et inversement) et on nie la relation portant sur les variables.",
+   "role": "cle",
+   "etape": "Traduction de « aucun entier n'est supérieur à tous les autres » en ∀n, ∃m, m>n"
+  },
+  {
+   "nom": "Témoin pour une existence",
+   "description": "Pour prouver une proposition de la forme ∀x, ∃y, on construit explicitement un y dépendant de x qui vérifie la relation voulue.",
+   "role": "routine",
+   "etape": "Choix de m = n+1 pour tout entier n"
+  },
+  {
+   "nom": "Ordre des quantificateurs",
+   "description": "Intervertir deux quantificateurs de types différents (∀ et ∃) modifie le sens d'une proposition ; il faut vérifier l'ordre initial avant de conclure.",
+   "role": "cle",
+   "etape": "Distinction entre ∀n∃m et ∃m∀n dans le piège final"
+  }
+ ],
+ "prerequis": [
+  "Logique des quantificateurs",
+  "Négation d'une proposition",
+  "Ensemble des entiers relatifs",
+  "Relation d'ordre sur Z"
+ ],
+ "piege": "Nier « aucun » en gardant le même quantificateur, ou inverser l'ordre des quantificateurs, ce qui change le sens et la valeur de vérité.",
+ "_jetons_sortie": 528
+}

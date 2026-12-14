@@ -1,0 +1,11 @@
+{
+ "options": {
+  "A": {
+   "retour": "Une racine $n$-ième de $N_0$ ne correspond à aucune loi de décroissance : elle ne dépend même pas de la demi-vie. Repars de $N(t)=N_0e^{-\\lambda t}$ et utilise la définition de $t_{1/2}$ pour exprimer $\\lambda$."
+  },
+  "C": {
+   "retour": "Ton exposant contient un 2 là où il devrait apparaître la constante radioactive $\\lambda$ liée à $t_{1/2}$ : le facteur $\\ln 2$ a disparu. Réécris $\\lambda$ à partir de la définition de la demi-vie, calcule l'exposant en remplaçant $t$ par $nt_{1/2}$, puis simplifie l'exponentielle."
+  }
+ },
+ "_jetons_sortie": 280
+}

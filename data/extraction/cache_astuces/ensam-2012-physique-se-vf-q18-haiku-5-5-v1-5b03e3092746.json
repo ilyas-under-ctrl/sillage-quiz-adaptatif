@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Régime permanent continu d'un condensateur (charge RC)",
+ "astuces": [
+  {
+   "nom": "Relation courant-tension du condensateur",
+   "description": "Le courant traversant un condensateur est proportionnel à la dérivée de sa tension par rapport au temps, avec la capacité comme coefficient.",
+   "role": "routine",
+   "etape": "Étape 1 : écrire i = C du_C/dt à partir de q = C u_C."
+  },
+  {
+   "nom": "Réponse d'un circuit RC à un échelon",
+   "description": "La tension aux bornes d'un condensateur qui se charge à travers une résistance suit une exponentielle croissante de constante de temps RC vers la tension d'alimentation.",
+   "role": "routine",
+   "etape": "Étape 2 : donner u_C(t) puis en déduire i(t) par dérivation."
+  },
+  {
+   "nom": "Analyse en régime permanent continu",
+   "description": "Une fois le régime établi, les grandeurs sont constantes, donc leurs dérivées sont nulles et le condensateur se comporte comme un interrupteur ouvert.",
+   "role": "cle",
+   "etape": "Étape 3 : pour t très grand devant τ, u_C est constante donc i = 0."
+  }
+ ],
+ "prerequis": [
+  "Condensateur et relation q = Cu",
+  "Intensité comme dérivée de la charge",
+  "Dipôle RC et constante de temps",
+  "Régime permanent continu"
+ ],
+ "piege": "Confondre « condensateur chargé » avec « courant nul pendant toute la charge » : le courant est maximal au début (E/R) et ne s'annule qu'en régime permanent.",
+ "_jetons_sortie": 549
+}

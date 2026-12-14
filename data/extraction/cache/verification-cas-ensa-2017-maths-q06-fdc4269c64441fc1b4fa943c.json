@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = Symbol('x')\nreponse = limit((x**3 + x**2 - x - 1)/(x**3 - 3*x - 2), x, -1)\noption = [Rational(1,2), Rational(1,4), Rational(2,3), Rational(3,2)].index(reponse)",
+ "remarque": "Après factorisation par (x+1)^2, la limite vaut (x-1)/(x-2) en -1, soit 2/3 (option 2)."
+}

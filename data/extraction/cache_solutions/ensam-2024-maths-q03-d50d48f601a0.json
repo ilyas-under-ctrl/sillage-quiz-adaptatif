@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Méthode.** On écrit $f(x)=\\prod_{k=1}^{n}(1+kx)$. Au voisinage de $0$, on développe ce produit au premier ordre. Le coefficient de $x$ vaut $f'(0)$ (développement limité ou formule de Taylor).\n\n**Étape 2 — Terme constant.** On prend le terme $1$ dans chaque facteur, ce qui donne $1$. Donc $f(0)=1$.\n\n**Étape 3 — Terme en $x$.** On choisit $kx$ dans un seul facteur et $1$ dans tous les autres. On obtient :\n$$f(x)=1+(1+2+\\cdots+n)\\,x+o(x).$$\n\n**Étape 4 — Vérification par la dérivée d'un produit.** On a\n$$f'(x)=\\sum_{k=1}^{n} k\\prod_{j\\neq k}(1+jx).$$\nEn $x=0$, chaque produit vaut $1$, donc $f'(0)=\\sum_{k=1}^{n}k$.\n\n**Étape 5 — Somme des entiers.**\n$$f'(0)=\\sum_{k=1}^{n}k=\\dfrac{n(n+1)}{2}.$$\n\n**Étape 6 — Pièges à écarter.**\n- La réponse C correspond à une erreur d'indice : elle donne la somme de $0$ à $n-1$.\n- La réponse D, $n!$, est le coefficient du terme de plus haut degré $x^n$, et non celui de $x$.\n\n**Réponse : B.**",
+ "option": 1,
+ "reponse": "\\dfrac{n(n+1)}{2}",
+ "valeur_numerique": null,
+ "confiance": 0.98,
+ "_jetons_sortie": 636
+}

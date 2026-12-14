@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Charge d'un condensateur à courant constant, détermination de la capacité",
+ "astuces": [
+  {
+   "nom": "Relation courant-tension du condensateur",
+   "description": "Pour un condensateur, l'intensité du courant est proportionnelle à la dérivée de la tension à ses bornes : i = C du/dt.",
+   "role": "cle",
+   "etape": "Étape 1 : écrire i = C du_C/dt avec i = I constant"
+  },
+  {
+   "nom": "Intégration à courant constant",
+   "description": "Intégrer une dérivée constante avec la condition initiale donne une évolution linéaire de la tension en fonction du temps.",
+   "role": "routine",
+   "etape": "Étape 2 : intégrer pour obtenir u_C(t) = (I/C) t"
+  },
+  {
+   "nom": "Isolement de la grandeur recherchée",
+   "description": "Exprimer la grandeur inconnue en fonction des mesures à un instant donné par une relation linéaire.",
+   "role": "routine",
+   "etape": "Étape 3 : exprimer C = I t_0 / U_0"
+  },
+  {
+   "nom": "Application numérique avec unités",
+   "description": "Remplacer les grandeurs par leurs valeurs numériques en vérifiant la cohérence des unités du résultat.",
+   "role": "routine",
+   "etape": "Étape 4 : calculer C = 100 × 52 / 2 = 2600 F"
+  }
+ ],
+ "prerequis": [
+  "Intensité et charge électrique",
+  "Relation q = Cu",
+  "Condensateur en régime de charge",
+  "Intégration d'une équation différentielle simple",
+  "Ordres de grandeur des supercondensateurs"
+ ],
+ "piege": "Oublier la condition initiale u_C(0)=0 ou confondre la relation i = C du/dt avec u = Ri, ce qui conduit à une mauvaise expression de la capacité.",
+ "_jetons_sortie": 620
+}

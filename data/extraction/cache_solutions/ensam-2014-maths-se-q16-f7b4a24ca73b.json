@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Critère.** Un système linéaire carré admet une solution unique si et seulement si le déterminant de sa matrice est non nul (système de Cramer).\n\n**Étape 2 – Calcul du déterminant.** On développe selon la première ligne :\n$$\\Delta=\\begin{vmatrix}-1&-1&-2m\\\\1&1-m&1\\\\2&3&m\\end{vmatrix}=-1\\big[(1-m)m-3\\big]+1\\cdot(m-2)-2m\\big[3-2(1-m)\\big]$$\n\n**Étape 3 – Simplification.**\n$$\\Delta=(m^2-m+3)+(m-2)-2m(1+2m)=-3m^2-2m+1=-(3m-1)(m+1)$$\n\n**Étape 4 – Valeurs qui annulent $\\Delta$.** $\\Delta=0 \\iff m=-1$ ou $m=\\frac13$.\n\n**Étape 5 – Conclusion.** Le système admet une solution unique si et seulement si $m\\neq-1$ et $m\\neq\\frac13$.\n\n**Remarque sur l'énoncé.** La formulation est ambiguë : les propositions donnent en réalité les valeurs **exclues**, c'est-à-dire celles où le système n'est pas de Cramer. Ces valeurs sont $-1$ et un nombre positif, $\\frac13$.\n\n**Options écartées.**\n- D : la valeur $\\frac12$ est fausse.\n- A : la seconde valeur, $\\frac13$, n'est pas négative.\n- B : il manque la valeur $\\frac13$.\n\n**Réponse : C**",
+ "option": 2,
+ "reponse": "m\\neq -1 \\text{ et } m\\neq \\frac{1}{3}",
+ "valeur_numerique": null,
+ "confiance": 0.85,
+ "_jetons_sortie": 1009
+}

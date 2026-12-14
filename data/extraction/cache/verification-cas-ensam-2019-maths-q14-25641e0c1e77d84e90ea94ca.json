@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx=Symbol('x')\nf=sin(x)+x-1\na=f.subs(x,0)\nb=N(f.subs(x,pi/6),30)\nd=diff(f,x)\n# f' = cos x + 1 > 0 sur l'intervalle (sauf en pi), donc f strictement croissante\nif a<0 and b>0:\n    reponse=1\nelse:\n    reponse=0\n",
+ "remarque": "f est strictement croissante, f(0)=-1<0 et f(pi/6)≈0.0236>0, donc une seule solution."
+}

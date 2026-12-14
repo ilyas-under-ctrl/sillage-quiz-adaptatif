@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Régime transitoire d'un circuit RL série, influence de la résistance sur la constante de temps",
+ "astuces": [
+  {
+   "nom": "Constante de temps d'un circuit RL",
+   "description": "La constante de temps d'un circuit RL série vaut L divisé par la résistance totale du circuit, bobine comprise.",
+   "role": "cle",
+   "etape": "Calcul de τ = L/(R'+r) dans le circuit initial"
+  },
+  {
+   "nom": "Durée du régime transitoire en 5τ",
+   "description": "Le régime permanent est pratiquement atteint après une durée d'environ cinq constantes de temps, de sorte que la durée du transitoire est proportionnelle à τ.",
+   "role": "routine",
+   "etape": "Lien entre la durée d'établissement du régime permanent et τ"
+  },
+  {
+   "nom": "Comparaison de grandeurs par inégalité",
+   "description": "Pour comparer deux constantes de temps, on écrit la condition sur τ, on inverse les fractions à numérateur commun puis on simplifie par les termes communs.",
+   "role": "cle",
+   "etape": "Résolution de τ'' > τ conduisant à R'' < R'"
+  },
+  {
+   "nom": "Effet d'une résistance sur la constante de temps",
+   "description": "Une résistance plus grande dans un circuit RL diminue la constante de temps, donc raccourcit le régime transitoire ; l'inverse est vrai pour une résistance plus petite.",
+   "role": "routine",
+   "etape": "Élimination des options B, C et D"
+  }
+ ],
+ "prerequis": [
+  "Circuit RL série",
+  "Constante de temps",
+  "Régime transitoire et régime permanent",
+  "Inductance et résistance d'une bobine",
+  "Association de résistances en série"
+ ],
+ "piege": "Croire qu'une résistance plus grande ralentit l'établissement du courant, alors qu'elle raccourcit la constante de temps τ = L/R.",
+ "_jetons_sortie": 642
+}

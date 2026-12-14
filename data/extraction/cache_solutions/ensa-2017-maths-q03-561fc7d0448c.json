@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1.** On pose $a=\\mathrm{Arctan}\\frac{1}{3}$ et $b=\\mathrm{Arctan}\\frac{1}{7}$. On cherche $2a+b$.\n\n**Étape 2.** On calcule $\\tan(2a)$ avec la formule de duplication $\\tan 2a=\\dfrac{2\\tan a}{1-\\tan^2 a}$ :\n$$\\tan(2a)=\\frac{2/3}{1-1/9}=\\frac{2/3}{8/9}=\\frac{3}{4}.$$\n\n**Étape 3.** On applique la formule d'addition $\\tan(x+y)=\\dfrac{\\tan x+\\tan y}{1-\\tan x\\tan y}$ :\n$$\\tan(2a+b)=\\frac{\\frac34+\\frac17}{1-\\frac34\\cdot\\frac17}=\\frac{25/28}{25/28}=1.$$\n\n**Étape 4.** On localise l'angle. Comme $\\frac13<\\frac{1}{\\sqrt3}$ et que $\\mathrm{Arctan}$ est croissante, on a $0<a<\\frac{\\pi}{6}$, donc $0<2a<\\frac{\\pi}{3}$. De même $\\frac17<\\frac{1}{\\sqrt3}$ donne $0<b<\\frac{\\pi}{6}$. Ainsi $0<2a+b<\\frac{\\pi}{2}$.\n\n**Étape 5.** Sur $\\left]0,\\frac{\\pi}{2}\\right[$, le seul angle de tangente $1$ est $\\frac{\\pi}{4}$. Donc $2a+b=\\frac{\\pi}{4}$.\n\n**Les autres options sont exclues :** $\\tan\\frac{\\pi}{3}=\\sqrt3$, $\\tan\\frac{\\pi}{6}=\\frac{1}{\\sqrt3}$, et $\\tan\\frac{\\pi}{2}$ n'est pas définie. Aucune de ces valeurs ne vaut $1$.\n\n**Réponse : C**",
+ "option": 2,
+ "reponse": "\\frac{\\pi}{4}",
+ "valeur_numerique": 0.7853981634,
+ "confiance": 0.99,
+ "_jetons_sortie": 1003
+}

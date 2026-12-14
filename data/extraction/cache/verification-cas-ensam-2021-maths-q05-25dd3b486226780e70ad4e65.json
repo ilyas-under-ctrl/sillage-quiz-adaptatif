@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\na, b, z = symbols('a b z')\nj = Rational(-1, 2) + sqrt(3)/2*I\nP = z**3 - 3*a*b*z + a**3 + b**3\nopts = [\n    (-a-b, -a*j+b*j**2, -a*j**2-b*j),\n    (-a-b, -a*j-b*j**2, -a*j**2-b*j),\n    (-a*j-b*j**2, -a*j**2+b*j, -a-b),\n    (a*j-b*j**2, -a-b, a*j**2-b*j),\n]\noption = 4\nfor k in range(4):\n    ok = True\n    for r in opts[k]:\n        if simplify(expand(P.subs(z, r))) != 0:\n            ok = False\n    if ok:\n        option = k\n        break\nreponse = option\n",
+ "remarque": "Teste chaque option en substituant les racines dans le polynôme ; l'option 1 est attendue."
+}

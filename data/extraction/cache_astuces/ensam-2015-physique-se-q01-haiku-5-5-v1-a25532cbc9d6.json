@@ -1,0 +1,36 @@
+{
+ "type_exercice": "Mouvement rectiligne uniformément accéléré entre deux portes optiques",
+ "astuces": [
+  {
+   "nom": "Équations horaires du MRUA",
+   "description": "Écrire la vitesse et la position en fonction du temps pour un mouvement à accélération constante, en choisissant l'origine des dates au passage devant une porte.",
+   "role": "routine",
+   "etape": "Étape 1 : mise en place de v(t) et x(t)"
+  },
+  {
+   "nom": "Lecture des conditions aux instants clés",
+   "description": "Traduire le passage devant une porte à un instant donné en une équation sur la vitesse ou la position, en exploitant la durée écoulée entre deux positions connues.",
+   "role": "cle",
+   "etape": "Étapes 2 et 3 : vitesse en PO2 et distance d entre les portes"
+  },
+  {
+   "nom": "Substitution pour éliminer une inconnue",
+   "description": "Combiner deux équations à deux inconnues en remplaçant l'une d'elles par son expression tirée d'une autre équation.",
+   "role": "cle",
+   "etape": "Étape 4 : élimination de γT pour obtenir v1"
+  },
+  {
+   "nom": "Vérification par retour en arrière",
+   "description": "Contrôler un résultat en repartant de l'autre extrémité du mouvement et en retrouvant la même relation.",
+   "role": "routine",
+   "etape": "Vérification finale"
+  }
+ ],
+ "prerequis": [
+  "Mouvement rectiligne uniformément varié",
+  "Équations horaires de la vitesse et de la position",
+  "Résolution de systèmes d'équations linéaires"
+ ],
+ "piege": "Confondre la vitesse v1 devant PO1 avec la vitesse initiale nulle au point de lâcher, et oublier que l'origine des dates est choisie au passage devant PO1.",
+ "_jetons_sortie": 606
+}

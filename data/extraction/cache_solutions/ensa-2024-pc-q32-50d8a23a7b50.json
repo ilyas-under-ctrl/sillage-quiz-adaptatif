@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Tension finale.** En régime permanent, le courant est nul. La tension aux bornes de $R$ est donc nulle, et le condensateur est chargé sous $u = E$. La courbe donne l'asymptote $u = 5\\ \\mathrm{V}$, donc $E = 5\\ \\mathrm{V}$.\n\n**Étape 2 — Formule de l'énergie.** L'énergie emmagasinée dans un condensateur de capacité $C$ sous la tension $u$ est :\n$$W = \\frac{1}{2}C u^2$$\n\n**Étape 3 — Application numérique.** Avec $C = 1\\ \\mu\\mathrm{F} = 10^{-6}\\ \\mathrm{F}$ et $u = 5\\ \\mathrm{V}$ :\n$$W = \\frac{1}{2}\\times 10^{-6}\\ \\mathrm{F}\\times (5\\ \\mathrm{V})^2 = 12{,}5\\times 10^{-6}\\ \\mathrm{J} = 12{,}5\\ \\mu\\mathrm{J}$$\n\n**Élimination des autres options.**\n- B et D proviennent d'une erreur de conversion de la capacité : $1\\ \\mu\\mathrm{F}$ vaut $10^{-6}\\ \\mathrm{F}$, et non $1\\ \\mathrm{F}$ ni $10^{-3}\\ \\mathrm{F}$.\n- A correspondrait à un condensateur déchargé, ce qui n'est pas le cas en fin de charge.\n\n**Réponse : C**",
+ "option": 2,
+ "reponse": "W=12{,}5\\ \\mu\\mathrm{J}",
+ "valeur_numerique": 1.25e-05,
+ "confiance": 0.93,
+ "_jetons_sortie": 725
+}

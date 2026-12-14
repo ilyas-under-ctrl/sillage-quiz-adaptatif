@@ -1,0 +1,4 @@
+{
+ "programme": "x = Symbol('x')\nf = x*(x+1)*(x+2)*(x+3)\nd = diff(f, x)\nr = real_roots(Poly(d, x))\nn = len(set(r))\nreponse = n\noption = 0 if n == 3 else (1 if n > 100 else (2 if n == 0 else (3 if n == 1 else (4 if n == 2 else 5))))",
+ "remarque": "f' est de degré 3 et Rolle donne 3 racines réelles distinctes, donc option 0."
+}

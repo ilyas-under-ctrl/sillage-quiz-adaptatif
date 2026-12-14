@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Limite d'une suite d'intégrales par encadrement",
+ "astuces": [
+  {
+   "nom": "Encadrement de l'intégrande",
+   "description": "Encadrer la fonction intégrée entre deux fonctions simples (positives, monotones) grâce aux bornes de l'intervalle d'intégration.",
+   "role": "cle",
+   "etape": "Étape 1 : 0 ≤ ln(1+x) ≤ ln 2 sur [0,1]"
+  },
+  {
+   "nom": "Intégration d'une inégalité",
+   "description": "Intégrer une inégalité entre fonctions sur un intervalle dont les bornes sont dans le bon ordre, ce qui conserve l'ordre des intégrales.",
+   "role": "routine",
+   "etape": "Étape 2 : majoration de I_n par ln2/(n+1)"
+  },
+  {
+   "nom": "Théorème des gendarmes",
+   "description": "Si une suite est comprise entre deux suites de même limite, elle converge vers cette limite commune.",
+   "role": "cle",
+   "etape": "Étape 3 : passage à la limite par encadrement"
+  },
+  {
+   "nom": "Calcul d'intégrale de monôme",
+   "description": "Calculer l'intégrale d'une puissance de x sur un segment en utilisant la primitive x^(n+1)/(n+1).",
+   "role": "routine",
+   "etape": "Étape 2 : ∫_0^1 x^n dx = 1/(n+1)"
+  }
+ ],
+ "prerequis": [
+  "Intégrale et positivité",
+  "Monotonie de la fonction ln",
+  "Intégrales de fonctions puissances",
+  "Limite d'une suite de référence 1/n",
+  "Théorème des gendarmes"
+ ],
+ "piege": "Oublier que ln(1+x) est borné sur [0,1] (majorer par ln 2) et tenter une intégration par parties inutilement, ou conclure à tort que l'intégrale tend vers une valeur non nulle.",
+ "_jetons_sortie": 647
+}

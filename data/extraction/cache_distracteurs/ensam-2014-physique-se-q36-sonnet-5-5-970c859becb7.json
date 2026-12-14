@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Grandeur homogène à une vitesse, pas à une vitesse angulaire",
+   "categorie": "formule",
+   "retour": "Vérifie l'homogénéité : $\\sqrt{gl\\sin\\varphi}$ s'exprime en m/s, alors que $\\omega$ s'exprime en rad/s. Reprends l'équilibre des moments et la condition $\\cos\\varphi<1$ pour trouver une expression en $\\sqrt{g/l}$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "A donné $\\cos\\varphi$ comme réponse, sans imposer $\\cos\\varphi<1$",
+   "categorie": "raisonnement",
+   "retour": "Cette expression est celle de $\\cos\\varphi$ à l'équilibre, pas une vitesse angulaire (et elle dépend de $\\omega$ elle-même). Impose $\\cos\\varphi<1$ pour que les boules s'écartent, puis isole $\\omega$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Expression sans signification physique, de dimension s², mal construite",
+   "categorie": "formule",
+   "retour": "Regarde les dimensions : $\\frac{l}{g}\\cos\\varphi$ est en s², pas en rad/s. Refais l'équilibre des moments, isole $\\cos\\varphi$ puis utilise $\\cos\\varphi<1$ pour obtenir $\\omega$.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 522
+}

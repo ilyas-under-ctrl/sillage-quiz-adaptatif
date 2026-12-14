@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Règle de L'Hôpital appliquée une seule fois, puis 0/0 mal géré",
+   "categorie": "raisonnement",
+   "retour": "Vérifie ce que donne la dérivée du numérateur et du dénominateur en $-1$ : l'un des deux s'annule encore, donc le quotient n'est pas déterminé. Factorise plutôt par $(x+1)^2$ pour lever l'indétermination.",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "Facteur $(x+1)$ simplifié une seule fois ; valeur numérique mal évaluée",
+   "categorie": "calcul",
+   "retour": "Après avoir simplifié par $(x+1)$, tu retrouves encore $0$ au numérateur et au dénominateur : il faut factoriser une seconde fois. Refais la factorisation complète, puis évalue le quotient simplifié en $x=-1$.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Quotient inversé : dénominateur sur numérateur",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as inversé les deux facteurs restants après simplification. Reprends la forme factorisée $\\frac{(x+1)^2(\\ldots)}{(x+1)^2(\\ldots)}$ et vérifie quel facteur est au numérateur et lequel au dénominateur.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 485
+}

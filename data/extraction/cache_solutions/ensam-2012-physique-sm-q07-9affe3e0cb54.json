@@ -1,0 +1,8 @@
+{
+ "solution": "**1. Système et axe.** On étudie la roue motrice seule, en rotation autour de son axe fixe $\\Delta$. Son moment d'inertie est $I_r$ et son accélération angulaire $\\dot\\omega_R$, comptée positivement dans le sens de rotation de la figure (sens horaire, la moto avançant vers la droite).\n\n**2. Bilan des moments par rapport à $\\Delta$.**\n- Le couple transmis par la courroie vaut $T_R$. Il est moteur, donc positif.\n- Le poids et la réaction de l'axe passent par $\\Delta$ : leur moment est nul.\n- La réaction normale du sol est portée par une droite qui passe par l'axe : son moment est nul.\n- La force tangentielle $F_m$ s'applique au point de contact, à la distance $R$ de l'axe, et est dirigée vers l'avant. Elle tend à faire tourner la roue en sens inverse. Son moment vaut donc $-F_m R$.\n\n**3. Principe fondamental de la dynamique en rotation.**\n$$I_r\\,\\dot\\omega_R = T_R - F_m R$$\n\n**4. Couple transmis par la courroie.** D'après la relation admise $T_e = G\\,T_R$, on a $T_R = \\dfrac{T_e}{G}$.\n\n**5. Expression de $F_m$.** En reportant dans l'équation du point 3 :\n$$F_m = \\frac{1}{R}\\left(\\frac{T_e}{G} - I_r\\,\\dot\\omega_R\\right)$$\n\nUne partie du couple moteur sert à accélérer la rotation de la roue. L'autre partie est transmise au sol sous forme de la force motrice $F_m$.",
+ "option": null,
+ "reponse": "F_m=\\frac{1}{R}\\left(\\frac{T_e}{G}-I_r\\,\\dot\\omega_R\\right)",
+ "valeur_numerique": null,
+ "confiance": 0.85,
+ "_jetons_sortie": 901
+}

@@ -1,0 +1,52 @@
+{
+ "type_exercice": "Intégrale de Wallis (puissance impaire du cosinus)",
+ "astuces": [
+  {
+   "nom": "Factorisation d'un cosinus impair",
+   "description": "Pour une puissance impaire de cos, extraire un facteur cos et transformer le reste en puissance de sin grâce à cos² = 1 − sin².",
+   "role": "cle",
+   "etape": "Étape 1 : réécriture de (cos x)^7 en (1 − sin²x)³ cos x"
+  },
+  {
+   "nom": "Changement de variable trigonométrique",
+   "description": "Poser t = sin x pour transformer une intégrale de la forme ∫ f(sin x) cos x dx en intégrale d'une fonction polynomiale, en adaptant les bornes.",
+   "role": "cle",
+   "etape": "Étape 2 : substitution t = sin x et nouvelles bornes 0 à 1"
+  },
+  {
+   "nom": "Développement par la formule du binôme",
+   "description": "Développer une puissance entière d'un binôme pour obtenir une somme de monômes faciles à intégrer.",
+   "role": "routine",
+   "etape": "Étape 3 : développement de (1 − t²)³"
+  },
+  {
+   "nom": "Intégration terme à terme d'un polynôme",
+   "description": "Primitiver chaque monôme puissance et évaluer la primitive aux bornes.",
+   "role": "routine",
+   "etape": "Étape 4 : calcul de la primitive et évaluation entre 0 et 1"
+  },
+  {
+   "nom": "Relation de récurrence de Wallis",
+   "description": "Utiliser la relation W_n = (n−1)/n · W_{n−2} pour calculer les intégrales de puissances du cosinus, et les vérifier.",
+   "role": "routine",
+   "etape": "Étape 5 : vérification de W_7 par récurrence"
+  },
+  {
+   "nom": "Élimination par positivité et parité",
+   "description": "Exclure une valeur d'intégrale nulle si l'intégrande est strictement positive, et exclure les facteurs π si la puissance est impaire.",
+   "role": "routine",
+   "etape": "Élimination des propositions B, D et A"
+  }
+ ],
+ "prerequis": [
+  "Intégrales de fonctions trigonométriques",
+  "Identité trigonométrique cos² + sin² = 1",
+  "Changement de variable en intégrale",
+  "Formule du binôme de Newton",
+  "Primitives de fonctions polynomiales",
+  "Intégrales de Wallis",
+  "Positivité de l'intégrale"
+ ],
+ "piege": "Confondre les puissances paires et impaires de cos : seule une puissance impaire permet le changement de variable t = sin x et ne fait pas apparaître π.",
+ "_jetons_sortie": 884
+}

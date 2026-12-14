@@ -1,0 +1,32 @@
+{
+ "type_exercice": "Quantificateurs, contre-exemple sur les entiers naturels",
+ "astuces": [
+  {
+   "nom": "Négation d'une proposition quantifiée",
+   "description": "Pour réfuter une proposition universelle-existentielle, on écrit sa négation (le ∀ devient ∃, le ∃ devient ∀, la conclusion est niée) puis on cherche un objet qui la vérifie.",
+   "role": "cle",
+   "etape": "Étape 2 : écriture de la négation de l'énoncé"
+  },
+  {
+   "nom": "Contre-exemple numérique",
+   "description": "Une seule valeur qui rend la proposition fausse suffit à la réfuter ; on choisit des valeurs simples (0, 1, petits entiers) pour tester la condition.",
+   "role": "cle",
+   "etape": "Étape 3 et 4 : choix de x=1, y=2 puis y=0"
+  },
+  {
+   "name": "",
+   "nom": "Étude par cas sur les entiers",
+   "description": "Pour montrer qu'une équation n'a pas de solution entière, on examine séparément les cas z=0 puis z≥1 et on compare les bornes.",
+   "role": "routine",
+   "etape": "Étape 3 : vérification que 2z ≠ 1 pour tout z"
+  }
+ ],
+ "prerequis": [
+  "Quantificateurs universel et existentiel",
+  "Négation d'une proposition",
+  "Ensemble des entiers naturels",
+  "Divisibilité dans N"
+ ],
+ "piege": "Ne pas inverser l'ordre des quantificateurs : ici y est universel avant z, donc la proposition exige que tout entier divise tout entier, ce qui est faux.",
+ "_jetons_sortie": 551
+}

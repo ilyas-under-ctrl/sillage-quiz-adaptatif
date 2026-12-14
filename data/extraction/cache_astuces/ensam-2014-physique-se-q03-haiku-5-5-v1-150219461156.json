@@ -1,0 +1,32 @@
+{
+ "type_exercice": "Projection d'un vecteur fixe dans une base polaire mobile",
+ "astuces": [
+  {
+   "nom": "Expression des vecteurs polaires",
+   "description": "Exprimer les vecteurs de la base polaire mobile dans la base cartésienne fixe à l'aide de l'angle orienté entre les deux bases.",
+   "role": "routine",
+   "etape": "Étape 1 : écriture de e_r et e_θ dans (i, j)"
+  },
+  {
+   "nom": "Projection par produits scalaires",
+   "description": "Décomposer un vecteur dans une base orthonormée en calculant ses produits scalaires avec chacun des vecteurs de la base.",
+   "role": "cle",
+   "etape": "Étape 2 : calcul de j·e_r et j·e_θ puis reconstruction de j"
+  },
+  {
+   "nom": "Vérification par position particulière",
+   "description": "Contrôler le résultat en l'évaluant pour une valeur simple de l'angle où la géométrie est évidente.",
+   "role": "routine",
+   "etape": "Vérification pour θ = -π/2"
+  }
+ ],
+ "prerequis": [
+  "Base polaire",
+  "Changement de base orthonormée",
+  "Produit scalaire",
+  "Trigonométrie",
+  "Orientation d'un angle"
+ ],
+ "piege": "Ne pas inverser les signes de sin et cos ou modifier la formule à cause du fait que θ est négatif : le signe est déjà porté par θ.",
+ "_jetons_sortie": 477
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : valeur en 0.** Avec $x=y=0$ : $f(0)=f(0)^2$. Comme $f(0)\\neq 0$ (car $f$ est à valeurs dans $\\mathbb{R}^*$), on obtient $f(0)=1$.\n\n**Étape 2 : parité.** Avec $x=0$ : $f(-y)=f(0)f(y)=f(y)$. Donc $f$ est paire.\n\n**Étape 3 : conclusion.** Pour tout $x$, on écrit $x=2x-x$, ce qui donne $f(x)=f(2x)f(x)$. Comme $f(x)\\neq 0$, on en déduit $f(2x)=1$ pour tout $x\\in\\mathbb{R}$. Or tout réel $t$ s'écrit $t=2\\cdot\\frac{t}{2}$, donc $f(t)=1$ pour tout $t$.\n\n**Étape 4 : vérification.** Pour $f\\equiv 1$ : $f(x-y)=1=1\\cdot 1=f(x)f(y)$.\n\nDonc $f$ est la fonction constante égale à $1$.",
+ "option": null,
+ "reponse": "f(x)=1 \\text{ pour tout } x\\in\\mathbb{R}",
+ "valeur_numerique": 1,
+ "confiance": 0.95,
+ "_jetons_sortie": 821
+}

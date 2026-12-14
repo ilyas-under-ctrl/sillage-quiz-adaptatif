@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Impédance d'un dipôle en régime sinusoïdal et dépendance en fréquence",
+ "astuces": [
+  {
+   "nom": "Impédance complexe des dipôles élémentaires",
+   "description": "Exprimer l'impédance d'un résistor, d'une bobine et d'un condensateur en fonction de la pulsation pour connaître leur comportement fréquentiel.",
+   "role": "cle",
+   "etape": "Étape 2 : comparer résistor, bobine et condensateur"
+  },
+  {
+   "nom": "Impédance d'un dipôle RLC série",
+   "description": "Utiliser la formule générale de l'impédance d'un circuit série combinant résistance, inductance et capacité, en tenant compte de la réactance.",
+   "role": "routine",
+   "etape": "Étape 3 : formule de Z pour le dipôle RLC série"
+  },
+  {
+   "nom": "Analyse de variation d'une fonction",
+   "description": "Étudier le sens de variation d'une grandeur en fonction d'un paramètre pour déterminer si elle est croissante, décroissante ou non monotone.",
+   "role": "routine",
+   "etape": "Étape 3 : variations de Z avec la fréquence"
+  },
+  {
+   "nom": "Phénomène de résonance",
+   "description": "Identifier la fréquence de résonance où la réactance s'annule et où l'impédance d'un circuit RLC série atteint son minimum.",
+   "role": "cle",
+   "etape": "Étape 3 : détermination de N_0 et de Z = R"
+  },
+  {
+   "nom": "Généralisation à partir d'un cas particulier",
+   "description": "Vérifier qu'une affirmation valable pour un cas particulier ne peut pas être étendue à tous les dipôles sans justification.",
+   "role": "routine",
+   "etape": "Étape 4 : conclusion et élimination des propositions A, B, C"
+  }
+ ],
+ "prerequis": [
+  "Régime sinusoïdal",
+  "Impédance d'un dipôle",
+  "Résistor, bobine et condensateur en régime sinusoïdal",
+  "Circuit RLC série",
+  "Résonance d'intensité",
+  "Pulsation et fréquence"
+ ],
+ "piege": "Choisir B ou C en raisonnant sur le seul condensateur ou la seule bobine, alors que la nature du dipôle n'est pas précisée et que Z peut être non monotone.",
+ "_jetons_sortie": 777
+}

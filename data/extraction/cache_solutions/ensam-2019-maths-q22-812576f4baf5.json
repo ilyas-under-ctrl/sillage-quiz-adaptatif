@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Majoration.** Pour tous réels $x$ et $y$, on a $\\cos(x)\\le 1$ et $\\sin(y)\\le 1$, donc $\\cos(x)+\\sin(y)\\le 2$.\n\n**Étape 2 — Réduction à une égalité.** L'inéquation $\\cos(x)+\\sin(y)\\ge 2$ équivaut donc à $\\cos(x)+\\sin(y)=2$.\n\n**Étape 3 — Cas d'égalité.** Une somme de deux nombres, chacun inférieur ou égal à $1$, vaut $2$ si et seulement si chacun vaut $1$ :\n$$\\cos(x)=1 \\quad\\text{et}\\quad \\sin(y)=1.$$\n\n**Étape 4 — Résolution.**\n- $\\cos(x)=1 \\iff x=2k\\pi$, avec $k\\in\\mathbb{Z}$.\n- $\\sin(y)=1 \\iff y=\\dfrac{\\pi}{2}+2l\\pi$, avec $l\\in\\mathbb{Z}$.\n\n**Conclusion.**\n$$S=\\left\\{\\left(2k\\pi,\\ \\frac{\\pi}{2}+2l\\pi\\right)\\ :\\ (k,l)\\in\\mathbb{Z}^2\\right\\}$$",
+ "option": null,
+ "reponse": "S=\\left\\{\\left(2k\\pi,\\ \\frac{\\pi}{2}+2l\\pi\\right) : (k,l)\\in\\mathbb{Z}^2\\right\\}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 679
+}

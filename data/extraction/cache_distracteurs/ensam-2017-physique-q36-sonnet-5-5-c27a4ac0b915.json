@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "A vu la périodicité des oscillations sans voir la décroissance de l'amplitude",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as remarqué que la courbe se répète, mais regarde les maxima : ils diminuent. Un régime strictement périodique exige une amplitude constante, ce qui supposerait une résistance nulle.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Confusion entre régime apériodique et oscillations amorties",
+   "categorie": "notion",
+   "retour": "Le régime apériodique est un retour à zéro sans aucune oscillation, alors que la courbe change de signe à plusieurs reprises. Distingue bien amortissement faible (avec oscillations) et amortissement fort (sans oscillation).",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Terme « permanent » pris pour un régime d'oscillations libres",
+   "categorie": "notion",
+   "retour": "Le terme « régime permanent » (ou établi) ne décrit pas un type d'oscillations libres d'un circuit $RLC$. Ici l'amplitude varie au cours du temps : réfléchis à la classification des régimes libres (périodique, pseudo-périodique, apériodique).",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 437
+}

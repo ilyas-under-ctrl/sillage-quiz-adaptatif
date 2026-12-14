@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Poser la fonction intérieure.** On pose $u(x) = x + \\sqrt{1+x^2}$. On a $\\sqrt{1+x^2} > \\sqrt{x^2} = |x| \\geq -x$, donc $u(x) > 0$ pour tout réel $x$. Ainsi $u(x) \\in \\mathbb{R}^*$ : la composée $F = h \\circ u$ est bien définie et dérivable sur $\\mathbb{R}$.\n\n**Étape 2 — Dériver $u$.** Par la dérivée de $\\sqrt{v}$, qui vaut $\\dfrac{v'}{2\\sqrt{v}}$ :\n$$u'(x) = 1 + \\frac{2x}{2\\sqrt{1+x^2}} = \\frac{\\sqrt{1+x^2} + x}{\\sqrt{1+x^2}} = \\frac{u(x)}{\\sqrt{1+x^2}}.$$\n\n**Étape 3 — Appliquer la dérivée d'une composée.** On a $F'(x) = u'(x)\\, h'(u(x))$, avec $h'(u(x)) = \\dfrac{1}{u(x)}$. D'où :\n$$F'(x) = \\frac{u'(x)}{u(x)} = \\frac{1}{\\sqrt{1+x^2}}.$$\n\n**Conclusion :** $F'(x) = \\dfrac{1}{\\sqrt{1+x^2}}$ pour tout $x \\in \\mathbb{R}$.\n\n**Remarque :** $F$ correspond, à une constante près, à $\\ln\\left(x+\\sqrt{1+x^2}\\right)$, c'est-à-dire à $\\operatorname{argsh}(x)$.",
+ "option": null,
+ "reponse": "F'(x)=\\dfrac{1}{\\sqrt{1+x^2}}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 803
+}

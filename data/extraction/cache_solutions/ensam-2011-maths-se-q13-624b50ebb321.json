@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Cas de deux ensembles.** Pour deux ensembles finis $A$ et $B$ :\n$$\\mathrm{card}(A\\cup B)=\\mathrm{card}(A)+\\mathrm{card}(B)-\\mathrm{card}(A\\cap B).$$\nLes éléments communs sont comptés deux fois dans la somme, d'où la soustraction.\n\n**Étape 2 — Regroupement.** On pose $A=E\\cup F$ et $B=G$. On obtient :\n$$\\mathrm{card}(E\\cup F\\cup G)=\\mathrm{card}(E\\cup F)+\\mathrm{card}(G)-\\mathrm{card}\\big((E\\cup F)\\cap G\\big).$$\n\n**Étape 3 — Calcul de $\\mathrm{card}(E\\cup F)$.** D'après l'étape 1 :\n$$\\mathrm{card}(E\\cup F)=\\mathrm{card}(E)+\\mathrm{card}(F)-\\mathrm{card}(E\\cap F).$$\n\n**Étape 4 — Distributivité.** L'intersection est distributive sur la réunion :\n$$(E\\cup F)\\cap G=(E\\cap G)\\cup(F\\cap G).$$\nDe plus, $(E\\cap G)\\cap(F\\cap G)=E\\cap F\\cap G$. On applique encore l'étape 1 :\n$$\\mathrm{card}\\big((E\\cup F)\\cap G\\big)=\\mathrm{card}(E\\cap G)+\\mathrm{card}(F\\cap G)-\\mathrm{card}(E\\cap F\\cap G).$$\n\n**Étape 5 — Conclusion.** En substituant les résultats des étapes 3 et 4 dans l'étape 2 :\n$$\\mathrm{card}(E\\cup F\\cup G)=\\mathrm{card}E+\\mathrm{card}F+\\mathrm{card}G-\\mathrm{card}(E\\cap F)-\\mathrm{card}(E\\cap G)-\\mathrm{card}(F\\cap G)+\\mathrm{card}(E\\cap F\\cap G).$$\n\n**Piège classique :** oublier le terme $+\\mathrm{card}(E\\cap F\\cap G)$. Un élément commun aux trois ensembles est compté 3 fois, puis retiré 3 fois. Il faut donc le rajouter une fois.",
+ "option": null,
+ "reponse": "\\mathrm{card}(E\\cup F\\cup G)=\\mathrm{card}E+\\mathrm{card}F+\\mathrm{card}G-\\mathrm{card}(E\\cap F)-\\mathrm{card}(E\\cap G)-\\mathrm{card}(F\\cap G)+\\mathrm{card}(E\\cap F\\cap G)",
+ "valeur_numerique": null,
+ "confiance": 0.99,
+ "_jetons_sortie": 1068
+}

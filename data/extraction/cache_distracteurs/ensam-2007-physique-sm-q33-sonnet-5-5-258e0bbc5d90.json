@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Hauteur de chute prise comme r(1-cosθ) ; sinθ ou autre mélange",
+   "categorie": "formule",
+   "retour": "Vérifie la hauteur de chute : A est au niveau de O, donc M est à la profondeur $r\\cos\\theta$ sous A. Reprends la conservation de l'énergie avec cette hauteur, puis la projection de Newton sur la normale.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Réaction confondue avec le poids mg",
+   "categorie": "notion",
+   "retour": "Tu as donné le poids $mg$, qui est une autre force. La réaction du support doit compenser la composante normale du poids et fournir aussi la force centripète $mv^2/r$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Valeur sans lien avec un calcul typique (ex. 3mg/6 ou cos oublié)",
+   "categorie": "autre",
+   "retour": "Cette valeur ne correspond à aucune erreur courante. Refais le calcul pas à pas : conservation de l'énergie pour $v_M^2$, puis deuxième loi de Newton sur l'axe normal.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 416
+}

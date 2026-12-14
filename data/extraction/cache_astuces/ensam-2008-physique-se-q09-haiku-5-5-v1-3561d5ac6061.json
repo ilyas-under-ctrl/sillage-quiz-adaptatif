@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Conservation de l'énergie mécanique sur piste avec boucle verticale",
+ "astuces": [
+  {
+   "nom": "Conservation de l'énergie mécanique",
+   "description": "Lorsque les frottements sont négligés et que la réaction du support ne travaille pas, l'énergie mécanique totale se conserve entre deux points, ce qui relie les vitesses aux altitudes.",
+   "role": "cle",
+   "etape": "Égalité des énergies mécaniques entre le lâcher et le point A"
+  },
+  {
+   "nom": "Lecture de l'altitude du point",
+   "description": "Repérer correctement l'altitude de chaque point par rapport au niveau de référence choisi, en particulier celle du sommet d'une boucle, qui n'est pas celle du bas de la piste.",
+   "role": "routine",
+   "etape": "Attribution de l'altitude D au point A"
+  },
+  {
+   "nom": "Isolement de la vitesse au carré",
+   "description": "Résoudre la relation énergétique pour le carré de la vitesse puis simplifier la masse et substituer la relation géométrique entre les grandeurs.",
+   "role": "routine",
+   "etape": "Calcul de v_A^2 puis de v_A"
+  },
+  {
+   "nom": "Vérification de la condition de contact",
+   "description": "Appliquer la deuxième loi de Newton selon la normale au sommet d'une boucle pour vérifier que la réaction du support reste positive, c'est-à-dire que le mobile ne quitte pas la piste.",
+   "role": "routine",
+   "etape": "Contrôle que la bille reste sur le cercle en A"
+  }
+ ],
+ "prerequis": [
+  "Énergie mécanique",
+  "Énergie potentielle de pesanteur",
+  "Théorème de l'énergie cinétique",
+  "Deuxième loi de Newton",
+  "Mouvement circulaire",
+  "Réaction d'un support"
+ ],
+ "piege": "Confondre la hauteur de lâcher avec celle du point A et utiliser h au lieu de h − D, ce qui conduit à la vitesse 2√(gD) de l'option B.",
+ "_jetons_sortie": 688
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "1) Système : le corps (S) de masse $m$, étudié dans le référentiel terrestre supposé galiléen. On projette sur l'axe vertical $\\vec e_z$ orienté vers le haut, comme le demande l'énoncé. On note $v = v_z$ la coordonnée algébrique de la vitesse sur cet axe. Pendant la chute, $v<0$.\n\n2) Forces appliquées :\n- le poids $\\vec P = -mg\\,\\vec e_z$ ;\n- la force de frottement, opposée au mouvement. Le corps descend, donc elle est dirigée vers le haut : $\\vec f = +\\alpha v^2\\,\\vec e_z$.\n\n3) Deuxième loi de Newton projetée sur $\\vec e_z$ :\n$$m\\frac{dv}{dt} = -mg + \\alpha v^2$$\n\n4) On divise par $m$ et on réarrange :\n$$\\frac{dv}{dt} - \\frac{\\alpha}{m}v^2 = -g$$\n\n5) Vérification : à la vitesse limite, $\\frac{dv}{dt}=0$, d'où $v^2 = \\frac{mg}{\\alpha}$, ce qui est cohérent.\n\n6) Options écartées :\n- A n'est valable que si $v$ désigne la norme de la vitesse, avec un axe orienté vers le bas. Cela contredit l'orientation imposée de $\\vec e_z$. L'énoncé dit « vitesse $v$ » sans préciser s'il s'agit d'une norme ou d'une coordonnée : c'est la seule ambiguïté, d'où une confiance modérée.\n- B et C comportent une erreur de signe sur l'un des deux termes.\n\nRéponse : D",
+ "option": 3,
+ "reponse": "\\frac{dv}{dt}-\\frac{\\alpha}{m}v^2=-g",
+ "valeur_numerique": null,
+ "confiance": 0.68,
+ "_jetons_sortie": 932
+}

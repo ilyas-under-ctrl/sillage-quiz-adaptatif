@@ -1,0 +1,20 @@
+{
+ "options": {
+  "0": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Ta branche série comporte deux résistances $r$ et la résistance du reste du réseau, sans coefficient 3 devant $R_{n-1}$. Recompte les résistances en série puis écris $\\frac{r\\,R'}{r+R'}$ avec $R'$ correct."
+  },
+  "1": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Additionne les résistances en série de la branche (haut, bas, reste du réseau), puis applique le produit sur la somme avec $r$."
+  },
+  "2": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "la ligne du haut et celle du bas portent chacune une résistance, et $R_{n-1}$ n'a pas de coefficient."
+  }
+ },
+ "_jetons_sortie": 274
+}

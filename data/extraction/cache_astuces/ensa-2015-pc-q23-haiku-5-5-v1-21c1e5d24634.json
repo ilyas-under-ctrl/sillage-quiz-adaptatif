@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Énergie libérée par désintégration β⁻ (défaut de masse)",
+ "astuces": [
+  {
+   "nom": "Équation de désintégration β⁻",
+   "description": "Appliquer la conservation de A et de Z pour déterminer le noyau fils et la particule émise lors d'une désintégration β⁻ (émission d'un électron, Z augmente de 1).",
+   "role": "routine",
+   "etape": "Étape 1 : écriture de l'équation et identification du baryum 137"
+  },
+  {
+   "nom": "Tri des données utiles",
+   "description": "Repérer, parmi les masses fournies, celles des seuls noyaux et particules intervenant dans la réaction, et écarter les distracteurs.",
+   "role": "routine",
+   "etape": "Étape 1 : élimination des masses du xénon et du baryum 132 et 138"
+  },
+  {
+   "nom": "Prise en compte de la masse de l'électron",
+   "description": "Vérifier si la masse émise (électron) doit être retranchée du défaut de masse selon le type de masses fournies (noyaux ou atomes) et en tenir compte.",
+   "role": "cle",
+   "etape": "Étape 3 : calcul du défaut de masse Δm"
+  },
+  {
+   "nom": "Calcul du défaut de masse",
+   "description": "Calculer la différence entre la masse du noyau père et la somme des masses des produits de désintégration.",
+   "role": "routine",
+   "etape": "Étape 3 : Δm = m(Cs) − m(Ba) − m(e)"
+  },
+  {
+   "nom": "Conversion masse-énergie en MeV",
+   "description": "Appliquer la relation d'Einstein E = Δm·c² en utilisant la correspondance 1 u = 931,5 MeV/c² ou la valeur fournie par l'énoncé pour convertir en MeV.",
+   "role": "cle",
+   "etape": "Étape 4 : calcul de l'énergie libérée"
+  }
+ ],
+ "prerequis": [
+  "Radioactivité β⁻",
+  "Lois de conservation (A et Z)",
+  "Défaut de masse",
+  "Relation d'Einstein E = mc²",
+  "Unité de masse atomique et conversion en MeV"
+ ],
+ "piege": "Oublier de retrancher la masse de l'électron émis (donne 1,25 MeV au lieu de 0,69 MeV), en supposant implicitement des masses atomiques au lieu de masses nucléaires.",
+ "_jetons_sortie": 795
+}

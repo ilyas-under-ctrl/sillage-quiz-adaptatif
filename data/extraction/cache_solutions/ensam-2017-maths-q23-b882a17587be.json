@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Factorisation.** On écrit l'équation sous la forme $(x-y)(x+y)=p$, avec $x,y\\in\\mathbb{N}$.\n\n**Étape 2 – Signes.** On a $x+y\\ge 0$ et $p>0$. Donc $x+y>0$ et $x-y>0$. Les deux facteurs sont des entiers naturels non nuls, avec $x-y\\le x+y$ puisque $y\\ge 0$.\n\n**Étape 3 – Primalité.** Comme $p$ est premier, ses seuls diviseurs positifs sont $1$ et $p$. Puisque $x-y\\le x+y$, on obtient nécessairement :\n$$x-y=1,\\qquad x+y=p.$$\n\n**Étape 4 – Résolution du système.** En additionnant puis en soustrayant les deux équations :\n$$x=\\frac{p+1}{2},\\qquad y=\\frac{p-1}{2}.$$\nCes nombres sont entiers car $p\\ge 3$ premier est impair.\n\n**Étape 5 – Vérification.**\n$$\\left(\\frac{p+1}{2}\\right)^2-\\left(\\frac{p-1}{2}\\right)^2=\\frac{(p+1)^2-(p-1)^2}{4}=\\frac{4p}{4}=p.$$\n\n**Conclusion.** L'équation admet une unique solution dans $\\mathbb{N}^2$ :\n$$(x,y)=\\left(\\frac{p+1}{2},\\frac{p-1}{2}\\right).$$",
+ "option": null,
+ "reponse": "S=\\left\\{\\left(\\frac{p+1}{2},\\frac{p-1}{2}\\right)\\right\\}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 751
+}

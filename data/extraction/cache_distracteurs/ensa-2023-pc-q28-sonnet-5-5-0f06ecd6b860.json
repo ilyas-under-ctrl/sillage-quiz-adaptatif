@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Bande passante lue trop étroite (environ 100 Hz)",
+   "categorie": "lecture_enonce",
+   "retour": "Avec $Q=f_0/\\Delta f$, trouver $10$ revient à lire $\\Delta f\\approx 100$ Hz, ce qui est trop étroit. Relis bien les deux fréquences où $I=I_0/\\sqrt2\\approx 3{,}55$ mA sur la courbe.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Seuil $I_0/2$ utilisé au lieu de $I_0/\\sqrt2$",
+   "categorie": "formule",
+   "retour": "Le seuil de la bande passante est $I_0/\\sqrt2$ et non $I_0/2=2{,}5$ mA. Ce seuil trop bas donne une bande trop large, donc un $Q$ trop faible : refais la lecture à $3{,}55$ mA.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Bande passante lue un peu trop étroite (environ 110 Hz)",
+   "categorie": "lecture_enonce",
+   "retour": "Pour obtenir ce $Q$, il faut $\\Delta f\\approx 110$ Hz, valeur trop faible. Relis $f_1$ et $f_2$ sur la courbe à la hauteur exacte $I_0/\\sqrt2$, sans les rapprocher du pic.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 506
+}

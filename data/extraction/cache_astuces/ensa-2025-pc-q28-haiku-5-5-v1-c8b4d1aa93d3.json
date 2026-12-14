@@ -1,0 +1,52 @@
+{
+ "type_exercice": "Pendule conique, condition de décollement de l'axe de rotation",
+ "astuces": [
+  {
+   "nom": "Référentiel galiléen et bilan des forces",
+   "description": "Choisir un référentiel galiléen et faire le bilan des forces s'exerçant sur le point matériel (poids, tension du fil).",
+   "role": "routine",
+   "etape": "Étape 1 : étude dans le référentiel terrestre avec poids et tension"
+  },
+  {
+   "nom": "Mouvement circulaire uniforme et accélération centripète",
+   "description": "Pour un mouvement circulaire uniforme de rayon r et de vitesse angulaire ω, l'accélération est centripète et vaut r ω².",
+   "role": "routine",
+   "etape": "Étape 2 : expression de l'accélération a = L sin α ω²"
+  },
+  {
+   "nom": "Projection de la deuxième loi de Newton",
+   "description": "Appliquer la deuxième loi de Newton et projeter la relation vectorielle sur la direction radiale et sur la verticale.",
+   "role": "routine",
+   "etape": "Étape 3 : projections radiale et verticale"
+  },
+  {
+   "nom": "Élimination de la tension",
+   "description": "Combiner les projections pour éliminer l'inconnue tension et obtenir une relation entre l'angle et la vitesse angulaire.",
+   "role": "cle",
+   "etape": "Étape 4 : relation cos α = g/(L ω²)"
+  },
+  {
+   "nom": "Condition de validité de l'angle",
+   "description": "Traduire l'exigence d'un angle réel (cos α < 1) pour en déduire une vitesse angulaire seuil.",
+   "role": "cle",
+   "etape": "Étape 5 : seuil ω_min = racine de g/L"
+  },
+  {
+   "nom": "Application numérique avec simplification de racine",
+   "description": "Remplacer les grandeurs numériques puis simplifier la racine carrée sous sa forme exacte.",
+   "role": "routine",
+   "etape": "Étape 6 : calcul de ω_min = 2√5"
+  }
+ ],
+ "prerequis": [
+  "Deuxième loi de Newton",
+  "Mouvement circulaire uniforme",
+  "Accélération centripète",
+  "Projection de forces",
+  "Pendule conique",
+  "Trigonométrie (cosinus, sinus)",
+  "Calcul de racines carrées"
+ ],
+ "piege": "Oublier le facteur 2 de la longueur ou confondre le rayon du cercle L sin α avec la longueur L, ce qui conduit à la proposition A (√5).",
+ "_jetons_sortie": 837
+}

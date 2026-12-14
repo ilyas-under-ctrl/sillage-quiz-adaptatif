@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Fonction définie par une intégrale à paramètre, monotonie et limite à l'infini",
+ "astuces": [
+  {
+   "nom": "Comparaison d'intégrandes",
+   "description": "Pour étudier le sens de variation d'une intégrale dépendant d'un paramètre, comparer les intégrandes point par point puis conclure par croissance de l'intégrale.",
+   "role": "cle",
+   "etape": "Étape 2 : sens de variation de f"
+  },
+  {
+   "nom": "Encadrement de l'intégrande",
+   "description": "Majorer ou minorer l'intégrande par une fonction simple indépendante de la variable d'intégration, puis intégrer l'encadrement pour borner l'intégrale.",
+   "role": "cle",
+   "etape": "Étape 3 : encadrement de f(t)"
+  },
+  {
+   "nom": "Théorème des gendarmes",
+   "description": "Si une fonction est encadrée entre deux fonctions de même limite, elle admet cette même limite.",
+   "role": "routine",
+   "etape": "Étape 4 : calcul de la limite en +∞"
+  },
+  {
+   "nom": "Positivité de l'intégrale",
+   "description": "Une intégrale d'une fonction strictement positive sur un intervalle à bornes croissantes est strictement positive, ce qui exclut certaines limites.",
+   "role": "routine",
+   "etape": "Étape 1 : signe de f, élimination de B"
+  }
+ ],
+ "prerequis": [
+  "Intégrale de Riemann",
+  "Croissance et positivité de l'intégrale",
+  "Monotonie par comparaison",
+  "Théorème des gendarmes",
+  "Limite de 1/t en +∞",
+  "Fonction sinus positive sur [0,1]"
+ ],
+ "piege": "Croire que f est croissante parce que le dénominateur augmente avec t : c'est l'inverse, le dénominateur grand donne un quotient petit, donc f décroît.",
+ "_jetons_sortie": 628
+}

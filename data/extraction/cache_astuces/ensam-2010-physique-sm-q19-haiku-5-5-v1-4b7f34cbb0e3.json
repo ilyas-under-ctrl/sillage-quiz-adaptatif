@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Réseau par transmission, différence de marche entre rayons diffractés",
+ "astuces": [
+  {
+   "nom": "Différence de marche d'un réseau",
+   "description": "Pour deux fentes successives séparées par le pas, la différence de marche des rayons diffractés dans une direction donnée se lit dans le triangle rectangle formé par le pas et la perpendiculaire aux rayons diffractés.",
+   "role": "cle",
+   "etape": "Étape 4 : calcul de δ dans le triangle rectangle d'hypoténuse a"
+  },
+  {
+   "nom": "Rayons incidents en phase",
+   "description": "Une onde plane arrivant parallèlement à la surface d'un réseau atteint toutes les fentes en phase, donc l'incidence ne crée pas de différence de marche si elle est normale.",
+   "role": "routine",
+   "etape": "Étape 2 : onde incidente en phase sur les fentes"
+  },
+  {
+   "nom": "Stigmatisme et égalité des chemins optiques",
+   "description": "Une lentille mince rend les chemins optiques égaux entre le plan d'entrée et le point image, de sorte que seul le segment avant la lentille compte dans la différence de marche.",
+   "role": "routine",
+   "etape": "Étape 3 : égalité des chemins optiques jusqu'en M"
+  },
+  {
+   "nom": "Théorème de Malus",
+   "description": "Les rayons d'une même direction sont orthogonaux à un même front d'onde, ce qui permet de tracer la perpendiculaire commune pour mesurer les trajets.",
+   "role": "routine",
+   "etape": "Étape 3 : tracé de la perpendiculaire aux rayons diffractés"
+  }
+ ],
+ "prerequis": [
+  "diffraction par réseau",
+  "différence de marche",
+  "chemin optique",
+  "stigmatisme de la lentille convergente",
+  "trigonométrie du triangle rectangle"
+ ],
+ "piege": "Oublier le terme en sinus de l'incidence (ici nul) ou confondre la différence de marche avec la différence de chemin géométrique sans tenir compte des chemins égaux après la lentille.",
+ "_jetons_sortie": 702
+}

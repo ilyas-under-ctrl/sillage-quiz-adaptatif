@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Vitesse en $t_1$.** La phase 1 est un mouvement uniformément accéléré partant du repos : $v(t)=\\gamma_1 t$. Donc\n$$v_1=\\gamma_1 t_1=1\\ \\mathrm{m/s^2}\\times 6\\ \\mathrm{s}=6\\ \\mathrm{m/s}.$$\n\n**Étape 2 – Durée de la phase 2.** L'accélération est constante, donc $v=v_1+\\gamma_2\\,\\Delta t_2$. On en déduit\n$$\\Delta t_2=\\frac{v-v_1}{\\gamma_2}=\\frac{12-6}{1{,}5}=4\\ \\mathrm{s}.$$\n\n**Étape 3 – Instant $t_2$.** $t_2=t_1+\\Delta t_2=6+4=10\\ \\mathrm{s}$.\n\n**Étape 4 – Instant $t_3$.** Le freinage dure $6\\ \\mathrm{s}$ et se termine à $T=40\\ \\mathrm{s}$. Donc\n$$t_3=T-6=40-6=34\\ \\mathrm{s}.$$\nLa phase 3 dure donc $\\Delta t_3=34-10=24\\ \\mathrm{s}$.",
+ "option": null,
+ "reponse": "v(t_1)=6\\ \\mathrm{m/s},\\quad t_2=10\\ \\mathrm{s},\\quad t_3=34\\ \\mathrm{s}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 676
+}

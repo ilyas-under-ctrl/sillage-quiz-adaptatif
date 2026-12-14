@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Équation du circuit.** Pour un dipôle RL soumis à un échelon de tension $E$, la loi d'additivité des tensions donne :\n$$E = Ri + L\\frac{di}{dt} \\iff \\frac{L}{R}\\frac{di}{dt} + i = \\frac{E}{R}$$\n\n**Étape 2 – Constante de temps.** Par identification avec la forme canonique $\\tau\\frac{di}{dt} + i = I_0$, on obtient :\n$$\\tau = \\frac{L}{R}$$\nVérification de l'unité : $[L]/[R] = \\dfrac{\\text{V}\\cdot\\text{s}\\cdot\\text{A}^{-1}}{\\text{V}\\cdot\\text{A}^{-1}} = \\text{s}$.\n\n**Étape 3 – Conclusion.** À inductance $L$ fixée, $\\tau = L \\times \\dfrac{1}{R}$. Si l'on double $R$, $\\tau$ est divisé par 2. La constante de temps est donc inversement proportionnelle à la résistance totale du circuit : l'affirmation est **vraie**.\n\n**Remarque.** Si la bobine a une résistance interne $r$, la résistance à prendre en compte est la résistance totale : $\\tau = \\dfrac{L}{R + r}$.\n\n**Piège classique.** Pour un dipôle RC, on a au contraire $\\tau = RC$, qui est proportionnelle à $R$. Il ne faut pas confondre les deux cas.\n\n**Réponse : A**",
+ "option": 0,
+ "reponse": "\\text{Vrai : } \\tau = \\frac{L}{R}",
+ "valeur_numerique": null,
+ "confiance": 0.8,
+ "_jetons_sortie": 765
+}

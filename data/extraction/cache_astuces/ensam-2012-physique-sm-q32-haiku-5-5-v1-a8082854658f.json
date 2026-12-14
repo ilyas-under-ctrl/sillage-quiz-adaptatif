@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Circuit RC, régime transitoire, intensité initiale (vrai ou faux)",
+ "astuces": [
+  {
+   "nom": "Loi d'additivité des tensions",
+   "description": "Dans un circuit série, la somme des tensions aux bornes des dipôles est égale à la f.é.m. du générateur.",
+   "role": "routine",
+   "etape": "Écrire E = u_R + u_C à la fermeture de l'interrupteur"
+  },
+  {
+   "nom": "Continuité de la tension aux bornes du condensateur",
+   "description": "La tension aux bornes d'un condensateur ne peut pas varier brusquement ; sa valeur juste après l'instant initial est égale à celle juste avant.",
+   "role": "cle",
+   "etape": "Poser u_C(0+) = u_C(0-) = 0 car le condensateur est initialement déchargé"
+  },
+  {
+   "nom": "Loi d'Ohm à l'instant initial",
+   "description": "Calculer l'intensité dans une résistance à partir de la tension à ses bornes, en appliquant la loi d'Ohm à un instant donné.",
+   "role": "routine",
+   "etape": "Calculer i(0+) = (E - u_C(0+))/R = E/R"
+  },
+  {
+   "nom": "Distinction condensateur et bobine",
+   "description": "Savoir que le condensateur impose la continuité de la tension, alors que la bobine impose la continuité de l'intensité.",
+   "role": "cle",
+   "etape": "Éviter de conclure à une intensité nulle initiale comme pour un circuit RL"
+  }
+ ],
+ "prerequis": [
+  "Circuit RC série",
+  "Loi des mailles",
+  "Loi d'Ohm",
+  "Condensateur et continuité de la tension",
+  "Régime transitoire",
+  "Bobine et continuité de l'intensité"
+ ],
+ "piege": "Confondre avec la bobine : pour le condensateur c'est la tension qui est continue, l'intensité peut être discontinue et vaut E/R à l'instant initial.",
+ "_jetons_sortie": 658
+}

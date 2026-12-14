@@ -1,0 +1,20 @@
+{
+ "options": {
+  "0": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Teste d'autres valeurs, par exemple $x=y=z=\\frac12$, et cherche une majoration valable pour tout le cube."
+  },
+  "1": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Tu as inversé le sens de l'inégalité."
+  },
+  "2": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "la majoration $t(1-t)\\le\\frac14$ est atteinte en $t=\\frac12$. Calcule $\\alpha$ pour $x=y=z=\\frac12$ et vérifie si l'inégalité est stricte ou large."
+  }
+ },
+ "_jetons_sortie": 237
+}

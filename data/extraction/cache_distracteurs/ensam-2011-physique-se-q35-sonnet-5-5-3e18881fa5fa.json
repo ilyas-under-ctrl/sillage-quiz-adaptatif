@@ -1,0 +1,11 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Confusion entre association en série et en parallèle des condensateurs",
+   "categorie": "notion",
+   "retour": "Tu as sans doute appliqué la loi du parallèle, $C_{eq}=C_1+C_2$, à l'association en série. En série, ce sont les inverses qui s'additionnent : $\\frac{1}{C_{eq}}=\\frac{1}{C_1}+\\frac{1}{C_2}$. Compare ensuite $\\frac{1}{C_{eq}}$ à $\\frac{1}{C_1}$ puis à $\\frac{1}{C_2}$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 231
+}

@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nn = Symbol('n', positive=True)\nu = sqrt(n)/(sqrt(n+1)+sqrt(n))\nL = limit(u, n, oo)\nvals = [u.subs(n, k) for k in range(0, 30)]\ncroiss = all(N(vals[i+1]-vals[i]) > 0 for i in range(29))\ndecr = all(N(vals[i+1]-vals[i]) < 0 for i in range(29))\nif L.is_finite and croiss:\n    option = 3\nelif L.is_finite and decr:\n    option = 2\nelse:\n    option = 1\nreponse = L",
+ "remarque": "u_n = 1/(1+sqrt(1+1/n)) est croissante et converge vers 1/2, donc bornée et croissante (option 3)."
+}

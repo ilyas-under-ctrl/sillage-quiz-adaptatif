@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Équilatéral choisi sans calculer les longueurs des côtés",
+   "categorie": "raisonnement",
+   "retour": "Tu as conclu sans vérifier les longueurs. Calcule $IJ^2$, $IK^2$ et $JK^2$ avec les coordonnées : sont-elles égales ?",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Angle droit placé en J, sommet opposé au côté le plus long",
+   "categorie": "raisonnement",
+   "retour": "Calcule $\\overrightarrow{JI}\\cdot\\overrightarrow{JK}$ : est-il nul ? Compare aussi les trois carrés des longueurs : le plus grand côté est l'hypoténuse, il est opposé à l'angle droit.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Angle droit placé en K sans calculer le produit scalaire",
+   "categorie": "raisonnement",
+   "retour": "Calcule $\\overrightarrow{KI}\\cdot\\overrightarrow{KJ}$ avec les coordonnées de $I$, $J$, $K$ : obtiens-tu bien $0$ ? Teste Pythagore pour repérer le sommet de l'angle droit.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 441
+}

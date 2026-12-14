@@ -1,0 +1,4 @@
+{
+ "programme": "# Une fonction discontinue en un point n'y est pas dérivable (dérivable implique continue).\n# Les autres options ne sont pas des conséquences : une fonction constante est continue,\n# et une fonction discontinue peut être non périodique (ex. partie entière).\noption = 1\nreponse = None",
+ "remarque": "Il s'agit d'une question de logique (dérivable implique continue, donc discontinue implique non dérivable), sans calcul SymPy ; l'option retenue est l'indice 1."
+}

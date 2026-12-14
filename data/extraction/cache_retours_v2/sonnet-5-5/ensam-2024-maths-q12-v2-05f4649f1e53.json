@@ -1,0 +1,14 @@
+{
+ "options": {
+  "D": {
+   "retour": "Tu t'arrêtes à une seule racine : ta factorisation de $f'$ semble incomplète, ou tu as oublié qu'un facteur peut en fournir plusieurs. Reprends chaque facteur de $f'$ et étudie séparément ses zéros réels."
+  },
+  "E": {
+   "retour": "Tu as compté une racine de trop peu : reprends ton dénombrement des zéros de $f'$ en examinant chaque facteur un par un. Pense aussi à utiliser le théorème de Rolle entre des zéros consécutifs de $f$ pour contrôler ton résultat."
+  },
+  "F": {
+   "retour": "Aucune des autres pistes n'est nécessaire ici : la réponse est un nombre précis de solutions. Pour le trouver, applique le théorème de Rolle entre les zéros de $f$, puis demande-toi ce que le degré de $f'$ impose comme borne supérieure."
+  }
+ },
+ "_jetons_sortie": 329
+}

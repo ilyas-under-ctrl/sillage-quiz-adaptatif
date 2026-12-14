@@ -1,0 +1,8 @@
+{
+ "solution": "1) Une bobine réelle est modélisée par une inductance $L$ en série avec une résistance interne $r$. En convention récepteur, la tension à ses bornes s'écrit :\n$$u = r\\,i + L\\,\\frac{di}{dt}$$\n\n2) Si le courant est constant ($i = I_0$), alors $\\frac{di}{dt} = 0$, et il reste :\n$$u = r\\,I_0$$\n\n3) Cette tension n'est nulle que si $r = 0$ (bobine idéale) ou si $I_0 = 0$. Le mot « forcément » rend donc l'affirmation fausse dans le cas général.\n\n4) Piège classique : seul le terme inductif $L\\,\\frac{di}{dt}$ s'annule en régime permanent. La chute de tension ohmique $r\\,i$ due à la résistance interne demeure.\n\nRéponse : B (Faux).",
+ "option": 1,
+ "reponse": "\\text{Faux}",
+ "valeur_numerique": null,
+ "confiance": 0.85,
+ "_jetons_sortie": 440
+}

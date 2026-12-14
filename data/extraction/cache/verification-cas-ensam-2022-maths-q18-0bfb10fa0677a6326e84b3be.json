@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nt=symbols('t')\na=exp(2*I*pi/5)\nal=a+a**4\nb=a**2+a**3\ns=simplify(expand_complex(al+b))\np=simplify(expand_complex(al*b))\nsols=solve(t**2-s*t+p,t)\nal_val=[x for x in sols if x.evalf()>0][0]\nc=simplify(al_val/2)\nreponse=(s,p,c)",
+ "remarque": "Somme -1, produit -1, donc cos(2π/5)=(√5-1)/4."
+}

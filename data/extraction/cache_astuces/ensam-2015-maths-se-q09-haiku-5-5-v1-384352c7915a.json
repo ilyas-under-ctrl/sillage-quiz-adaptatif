@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Primitive de la forme u'/u avec condition initiale",
+ "astuces": [
+  {
+   "nom": "Reconnaître la forme u'/u",
+   "description": "Identifier dans l'expression à primitiver un quotient dont le numérateur est la dérivée du dénominateur, ce qui donne directement une primitive logarithmique.",
+   "role": "cle",
+   "etape": "Étape 1 : poser u(x)=ln x et voir que 1/(x ln x) = u'/u"
+  },
+  {
+   "nom": "Primitive logarithmique de u'/u",
+   "description": "Une primitive de u'/u sur un intervalle où u est strictement positive est ln(u), à une constante additive près.",
+   "role": "routine",
+   "etape": "Étape 2 : écrire F(x)=ln(ln x)+C sur ]1,+∞["
+  },
+  {
+   "nom": "Détermination de la constante d'intégration",
+   "description": "Utiliser la valeur imposée en un point pour fixer la constante C dans la famille des primitives.",
+   "role": "routine",
+   "etape": "Étape 3 : calculer F(e) et imposer F(e)=1 pour obtenir C=1"
+  },
+  {
+   "nom": "Vérification par dérivation",
+   "description": "Dériver la primitive trouvée pour vérifier qu'elle redonne bien la fonction de départ.",
+   "role": "routine",
+   "etape": "Étape 4 : contrôler que F'(x)=1/(x ln x)"
+  }
+ ],
+ "prerequis": [
+  "Primitives",
+  "Fonction logarithme népérien",
+  "Dérivée de ln(u)",
+  "Constante d'intégration et condition initiale",
+  "Domaine de définition de ln"
+ ],
+ "piege": "Oublier que ln(x) doit être strictement positif sur ]1,+∞[ pour que ln(ln x) soit défini, ou oublier la constante d'intégration avant d'imposer la condition F(e)=1.",
+ "_jetons_sortie": 636
+}

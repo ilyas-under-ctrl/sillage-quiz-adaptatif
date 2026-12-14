@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nS = set()\nfor k in range(-30, 30):\n    for r in (Rational(1,4) + Rational(k,2), Rational(1,42) + Rational(2*k,7), Rational(5,42) + Rational(2*k,7)):\n        if -1 < r < 0:\n            S.add(r)\nreponse = len(S)\n",
+ "remarque": "Factorisation cos2x(2sin7x-1)=0, comptage des solutions distinctes en multiples de pi dans ]-1,0[."
+}

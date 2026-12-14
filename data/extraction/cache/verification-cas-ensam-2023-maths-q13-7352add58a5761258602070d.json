@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nresidus = set()\nfor x in range(3):\n    residus.add((x*x) % 3)\nimpossible = (8 % 3) not in residus\nsols = []\nfor x in range(-200, 201):\n    for y in range(-200, 201):\n        if x*x - 3*y*y == 8:\n            sols.append((x, y))\nif impossible:\n    reponse = 0\nelse:\n    reponse = len(sols)\n",
+ "remarque": "Modulo 3, x^2 vaut 2, ce qui est impossible : aucune solution entière (0 solution)."
+}

@@ -1,0 +1,11 @@
+{
+ "options": {
+  "B": {
+   "retour": "Un facteur borné ne force la limite à $0$ que si l'autre facteur tend vers $0$, ce qui n'est pas le cas de $\\ln x$ en $0^+$. Pose-toi la question de ce que devient le produit quand le premier facteur reste dans un intervalle $[a,b]$ sans jamais s'annuler."
+  },
+  "D": {
+   "retour": "Ta limite $+\\infty$ vient d'un oubli de signe : regarde le signe de $\\ln x$ pour $x$ proche de $0^+$. Pour comparer, souviens-toi qu'on ne multiplie pas une inégalité par un nombre négatif sans en inverser le sens."
+  }
+ },
+ "_jetons_sortie": 249
+}

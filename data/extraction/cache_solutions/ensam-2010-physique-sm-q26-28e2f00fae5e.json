@@ -1,0 +1,8 @@
+{
+ "solution": "1. Lors de la désexcitation du niveau $E_n$ ($n\\geq2$) vers le niveau fondamental $E_1=-E_0$, l'atome émet un photon. Par conservation de l'énergie, l'énergie du photon est égale à la différence d'énergie entre les deux niveaux :\n$$\\Delta E = E_n - E_1.$$\n2. On calcule cette différence avec $E_n=-\\dfrac{E_0}{n^2}$ :\n$$\\Delta E = -\\frac{E_0}{n^2}+E_0 = E_0\\left(1-\\frac{1}{n^2}\\right)=E_0\\,\\frac{n^2-1}{n^2}.$$\nOn a bien $\\Delta E>0$ puisque $n\\geq2$.\n3. D'après la relation de Planck-Einstein, l'énergie d'un photon de longueur d'onde $\\lambda$ s'écrit :\n$$\\Delta E = h\\nu = \\frac{hc}{\\lambda}.$$\n4. On égale les deux expressions de $\\Delta E$ et on isole $\\lambda$ :\n$$\\frac{hc}{\\lambda}=E_0\\,\\frac{n^2-1}{n^2}\\;\\Longrightarrow\\;\\lambda=\\frac{n^2\\,hc}{(n^2-1)\\,E_0}.$$\n5. Vérification numérique pour $n=2$ (raie Lyman $\\alpha$). On convertit d'abord $E_0$ en joules : $E_0=13{,}6\\times1{,}602\\times10^{-19}\\ \\mathrm{J}$. On obtient alors :\n$$\\lambda=\\frac{4}{3}\\times\\frac{6{,}62\\times10^{-34}\\ \\mathrm{J\\cdot s}\\times2{,}998\\times10^{8}\\ \\mathrm{m\\cdot s^{-1}}}{13{,}6\\times1{,}602\\times10^{-19}\\ \\mathrm{J}}\\approx1{,}21\\times10^{-7}\\ \\mathrm{m}\\approx121\\ \\mathrm{nm}.$$\nCette longueur d'onde se situe dans l'ultraviolet, ce qui est cohérent avec la série de Lyman.",
+ "option": null,
+ "reponse": "\\lambda=\\dfrac{n^2\\,h\\,c}{(n^2-1)\\,E_0}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 960
+}

@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Régime permanent d'un circuit RL série, loi d'Ohm et loi d'additivité des tensions",
+ "astuces": [
+  {
+   "nom": "Lecture graphique du régime permanent",
+   "description": "Repérer sur le graphe de la tension aux bornes d'un dipôle la valeur asymptotique atteinte en régime permanent, où la dérivée temporelle s'annule.",
+   "role": "routine",
+   "etape": "lecture de E et de U_R' sur la figure 2"
+  },
+  {
+   "nom": "Régime permanent d'une bobine",
+   "description": "En régime permanent continu, la bobine se comporte comme une simple résistance, son terme de dérivée disparaît et seule sa résistance interne intervient.",
+   "role": "cle",
+   "etape": "simplification de l'équation différentielle pour relier I0', E, R' et r"
+  },
+  {
+   "nom": "Loi d'Ohm aux bornes d'un conducteur ohmique",
+   "description": "La tension aux bornes d'un conducteur ohmique est égale au produit de sa résistance par l'intensité qui le traverse.",
+   "role": "routine",
+   "etape": "calcul de R' à partir de U_R' et de I0'"
+  },
+  {
+   "nom": "Vérification par additivité des tensions",
+   "description": "Dans un circuit série, la f.é.m. du générateur est égale à la somme des tensions aux bornes des dipôles, ce qui permet de contrôler la cohérence des valeurs obtenues.",
+   "role": "routine",
+   "etape": "calcul de r et vérification de cohérence"
+  }
+ ],
+ "prerequis": [
+  "circuit RL série",
+  "régime permanent",
+  "loi d'Ohm",
+  "loi d'additivité des tensions",
+  "lecture graphique",
+  "conversion d'unités"
+ ],
+ "piege": "Confondre milliohm et ohm : la valeur 220 mΩ (option B) provient d'une erreur d'unité sur le rapport 11 V / 50 mA.",
+ "_jetons_sortie": 651
+}

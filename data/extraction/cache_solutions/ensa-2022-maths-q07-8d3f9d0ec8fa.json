@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Développer le produit.**\n$(n+5)(n+7)=n^2+12n+35$.\nOn a donc une forme indéterminée $\\infty-\\infty$.\n\n**Étape 2 — Multiplier par la quantité conjuguée.**\n$$n-\\sqrt{n^2+12n+35}=\\frac{n^2-(n^2+12n+35)}{n+\\sqrt{n^2+12n+35}}=\\frac{-12n-35}{n+\\sqrt{n^2+12n+35}}.$$\n\n**Étape 3 — Factoriser par $n$** (avec $n>0$, donc $\\sqrt{n^2}=n$) :\n$$\\frac{n\\left(-12-\\frac{35}{n}\\right)}{n\\left(1+\\sqrt{1+\\frac{12}{n}+\\frac{35}{n^2}}\\right)}.$$\n\n**Étape 4 — Passer à la limite.**\nQuand $n\\to+\\infty$, le numérateur tend vers $-12$ et le dénominateur vers $1+1=2$.\nLa limite vaut donc $\\dfrac{-12}{2}=-6$.\n\n**Remarque.** Le signe est négatif car $\\sqrt{(n+5)(n+7)}>n$. Cela écarte l'option C ($6$), qui correspond à une erreur de signe.\n\n**Réponse : B**",
+ "option": 1,
+ "reponse": "-6",
+ "valeur_numerique": -6,
+ "confiance": 0.99,
+ "_jetons_sortie": 632
+}

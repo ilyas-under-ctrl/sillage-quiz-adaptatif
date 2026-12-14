@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Équilibre d'oxydoréduction en solution, avancement volumique et constante K",
+ "astuces": [
+  {
+   "nom": "Bilan de matière avec réactif en excès",
+   "description": "Écrire l'avancement volumique x et exprimer les concentrations finales à partir de la concentration initiale et de x, en tenant compte du fait qu'un réactif est en excès.",
+   "role": "routine",
+   "etape": "1. Bilan de matière"
+  },
+  {
+   "nom": "Solides exclus de la constante",
+   "description": "Les espèces solides (métaux purs) ont une activité égale à 1 et n'apparaissent pas dans l'expression du quotient de réaction ni de la constante d'équilibre.",
+   "role": "cle",
+   "etape": "2. Constante d'équilibre"
+  },
+  {
+   "nom": "Résolution d'une équation rationnelle en avancement",
+   "description": "Mettre la relation K = x/(C−x) sous forme linéaire pour isoler l'inconnue x, soit x = KC/(1+K).",
+   "role": "routine",
+   "etape": "3. Résolution"
+  },
+  {
+   "nom": "Contrôle de cohérence des concentrations",
+   "description": "Vérifier que les concentrations trouvées sont positives et inférieures à la concentration initiale, et que la somme des espèces dissoutes est cohérente avec la conservation de la matière.",
+   "role": "cle",
+   "etape": "5. Options écartées"
+  }
+ ],
+ "prerequis": [
+  "Avancement volumique",
+  "Tableau d'avancement",
+  "Constante d'équilibre et quotient de réaction",
+  "Activité des solides et liquides purs",
+  "Réactif limitant et réactif en excès",
+  "Résolution d'équations du premier degré"
+ ],
+ "piege": "Oublier que les solides (Sn, Pb) n'entrent pas dans l'expression de K, ou confondre le rapport [Sn2+]/[Pb2+] avec l'avancement x lui-même.",
+ "_jetons_sortie": 648
+}

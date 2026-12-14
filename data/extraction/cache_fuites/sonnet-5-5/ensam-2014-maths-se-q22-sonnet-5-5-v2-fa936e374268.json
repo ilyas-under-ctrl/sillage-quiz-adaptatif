@@ -1,0 +1,20 @@
+{
+ "options": {
+  "0": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  },
+  "1": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "$u_n=n\\,(e^{1+1/n}-e)$"
+  },
+  "2": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "sur $[n,n+1]$ on a $\\frac{x}{n}\\to1$"
+  }
+ },
+ "_jetons_sortie": 720
+}

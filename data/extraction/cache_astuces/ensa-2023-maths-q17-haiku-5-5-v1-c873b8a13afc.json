@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Équation différentielle linéaire d'ordre 2 à coefficients constants avec conditions initiales",
+ "astuces": [
+  {
+   "nom": "Équation caractéristique",
+   "description": "Associer à une équation différentielle linéaire homogène à coefficients constants son équation polynomiale en r, obtenue en remplaçant y'' par r² et y' par r.",
+   "role": "routine",
+   "etape": "Étape 1 : écrire r² − 7r + 12 = 0"
+  },
+  {
+   "nom": "Forme générale selon le discriminant",
+   "description": "Selon le signe du discriminant (racines réelles distinctes, double ou complexes), écrire la solution générale sous la forme correspondante.",
+   "role": "routine",
+   "etape": "Étape 3 : y = a e^{3x} + b e^{4x}"
+  },
+  {
+   "nom": "Détermination des constantes par conditions initiales",
+   "description": "Dériver la solution générale puis résoudre le système linéaire formé par les valeurs de y et y' en un point pour trouver les constantes.",
+   "role": "cle",
+   "etape": "Étape 4 : résoudre a + b = 0 et 3a + 4b = 1"
+  },
+  {
+   "nom": "Vérification par substitution",
+   "description": "Contrôler la solution trouvée en recalculant les conditions initiales à partir de l'expression finale.",
+   "role": "routine",
+   "etape": "Étape 5 : vérifier f(0) = 0 et f'(0) = 1"
+  }
+ ],
+ "prerequis": [
+  "Équations différentielles linéaires d'ordre 2 à coefficients constants",
+  "Équation caractéristique",
+  "Discriminant d'un trinôme",
+  "Fonction exponentielle et sa dérivée",
+  "Système linéaire à deux inconnues"
+ ],
+ "piege": "Une erreur de signe sur les racines de l'équation caractéristique (par exemple écrire e^{-4x} au lieu de e^{4x}) conduit à une fausse proposition ; il faut bien vérifier que chaque exposant est une racine de r² − 7r + 12 = 0.",
+ "_jetons_sortie": 691
+}

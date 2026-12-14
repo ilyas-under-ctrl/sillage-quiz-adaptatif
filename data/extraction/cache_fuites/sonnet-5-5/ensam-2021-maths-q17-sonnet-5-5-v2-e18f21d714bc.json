@@ -1,0 +1,25 @@
+{
+ "options": {
+  "0": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Rappelle-toi qu'il vaut $-\\frac{x^3}{3!}$ : calcule bien la factorielle avant de diviser par $x$."
+  },
+  "2": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "le terme en $x^3$ est $-\\frac{x^3}{3!}$, pas un autre coefficient."
+  },
+  "3": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "le terme en $x^3$ est $-\\frac{x^3}{3!}$."
+  },
+  "4": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  }
+ },
+ "_jetons_sortie": 234
+}

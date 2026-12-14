@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Mouvement vertical avec frottement constant (montée)",
+ "astuces": [
+  {
+   "nom": "Bilan des forces et signe",
+   "description": "Projeter la deuxième loi de Newton sur l'axe orienté, en donnant à chaque force le signe de sa composante, la force de frottement s'opposant toujours à la vitesse.",
+   "role": "cle",
+   "etape": "Étape 1 : écriture de m z'' = -mg - f"
+  },
+  {
+   "nom": "Accélération constante",
+   "description": "Lorsque les forces sont constantes, le mouvement est uniformément accéléré ; on en déduit la valeur constante de l'accélération à partir de la somme des forces divisée par la masse.",
+   "role": "routine",
+   "etape": "Étape 2 : calcul de a = g + f/m"
+  },
+  {
+   "nom": "Relation vitesse-position indépendante du temps",
+   "description": "Utiliser v² - v0² = 2aΔx pour relier vitesse initiale, vitesse finale et distance parcourue sans passer par le temps.",
+   "role": "cle",
+   "etape": "Étape 3 : calcul de h = V0²/(2a) avec vitesse nulle en A"
+  },
+  {
+   "nom": "Théorème de l'énergie cinétique",
+   "description": "La variation d'énergie cinétique est égale à la somme des travaux des forces, les forces constantes travaillant comme produit force × déplacement algébrique.",
+   "role": "routine",
+   "etape": "Étape 4 : vérification de h par le travail des forces"
+  }
+ ],
+ "prerequis": [
+  "Deuxième loi de Newton",
+  "Poids et force de frottement",
+  "Mouvement rectiligne uniformément varié",
+  "Relation vitesse-position",
+  "Théorème de l'énergie cinétique",
+  "Travail d'une force constante"
+ ],
+ "piege": "Oublier que le frottement s'oppose à la vitesse et le compter dans le même sens que le poids pendant la descente, ou garder l'accélération g sans ajouter f/m.",
+ "_jetons_sortie": 669
+}

@@ -1,0 +1,40 @@
+{
+ "type_exercice": "Somme de puissances et inverses des racines d'une équation du second degré (forme de Moivre)",
+ "astuces": [
+  {
+   "nom": "Racines complexes conjuguées",
+   "description": "Résoudre une équation du second degré à discriminant négatif en identifiant les racines sous la forme exponentielle d'un module 1 à l'aide du discriminant réduit.",
+   "role": "cle",
+   "etape": "Étape 1 : détermination de a = e^{±iθ} à partir du discriminant réduit"
+  },
+  {
+   "nom": "Produit des racines égal à 1",
+   "description": "Utiliser la relation coefficients-racines (produit égal à c/a) pour en déduire que l'inverse d'une racine est égal à l'autre racine.",
+   "role": "cle",
+   "etape": "Étape 2 : écriture de 1/a sous forme exponentielle"
+  },
+  {
+   "nom": "Formule de Moivre et d'Euler",
+   "description": "Élever une exponentielle complexe à une puissance entière puis regrouper deux conjugués pour obtenir un cosinus.",
+   "role": "routine",
+   "etape": "Étape 3 : passage de e^{inθ}+e^{-inθ} à 2cos(nθ)"
+  },
+  {
+   "nom": "Vérification par cas n=1",
+   "description": "Contrôler le résultat général sur la plus petite valeur de l'indice en le comparant à la relation coefficients-racines.",
+   "role": "routine",
+   "etape": "Vérification finale pour n = 1"
+  }
+ ],
+ "prerequis": [
+  "Nombres complexes",
+  "Forme exponentielle",
+  "Formule de Moivre",
+  "Formules d'Euler",
+  "Équation du second degré dans C",
+  "Relations coefficients-racines",
+  "Parité du cosinus"
+ ],
+ "piege": "Oublier que le discriminant est négatif (ou nul) et que les racines sont complexes conjuguées de module 1, ce qui permet d'écrire l'inverse comme le conjugué ; ne pas traiter le cas de la racine double.",
+ "_jetons_sortie": 673
+}

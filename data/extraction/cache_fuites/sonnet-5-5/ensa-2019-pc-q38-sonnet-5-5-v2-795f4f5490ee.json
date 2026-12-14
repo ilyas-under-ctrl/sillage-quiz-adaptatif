@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "la relation $\\theta=\\lambda/l$ place $l$ au dénominateur, et $L/2=D\\tan\\theta$ place $D$ au numérateur",
+   "explication": "Le retour donne les deux relations et la place de l et D, d'où $L=2\\lambda D/l$ immédiatement."
+  },
+  "2": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Repars de $\\theta=\\lambda/l$ et de $L/2=D\\tan\\theta$.",
+   "explication": "Il donne les deux relations clés ; une substitution immédiate donne $2\\lambda D/l$."
+  },
+  "3": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "$\\theta=\\lambda/l$, puis $L/2=D\\tan\\theta\\approx D\\theta$",
+   "explication": "Il fournit toute la chaîne de calcul, il ne reste qu'à substituer pour obtenir $2\\lambda D/l$."
+  }
+ },
+ "_jetons_sortie": 363
+}

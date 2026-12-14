@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Changement de variable.** Posons $I=\\int_{1/\\alpha}^{\\alpha}\\frac{\\ln x}{1+x^2}\\,dx$ et $x=\\frac{1}{t}$. Alors $dx=-\\frac{dt}{t^2}$.\n\nLes bornes s'échangent : $x=\\frac1\\alpha \\Rightarrow t=\\alpha$ et $x=\\alpha \\Rightarrow t=\\frac1\\alpha$.\n\n**Étape 2 — Transformation de l'intégrande.** On a $\\ln x=-\\ln t$ et\n$$\\frac{1}{1+\\frac{1}{t^2}}\\cdot\\frac{1}{t^2}=\\frac{1}{t^2+1}.$$\n\n**Étape 3 — Calcul.**\n$$I=\\int_{\\alpha}^{1/\\alpha}\\frac{-\\ln t}{1+1/t^2}\\left(-\\frac{dt}{t^2}\\right)=\\int_{\\alpha}^{1/\\alpha}\\frac{\\ln t}{1+t^2}\\,dt=-\\int_{1/\\alpha}^{\\alpha}\\frac{\\ln t}{1+t^2}\\,dt=-I.$$\n\n**Étape 4 — Conclusion.** De $I=-I$ on tire $2I=0$, donc $I=0$, pour tout $\\alpha>0$.\n\n**Remarque.** On pouvait s'en douter : pour $\\alpha=1$, les bornes sont égales et l'intégrale vaut $0$. Or les options A, B et D ne s'annulent pas toutes en $\\alpha=1$ : D donne $\\frac{\\pi}{2}\\neq 0$. Pour $\\alpha\\neq 1$, A et B sont également fausses, puisque $I=0$ quel que soit $\\alpha$.\n\n**Réponse : C**",
+ "option": 2,
+ "reponse": "0",
+ "valeur_numerique": 0,
+ "confiance": 0.98,
+ "_jetons_sortie": 757
+}

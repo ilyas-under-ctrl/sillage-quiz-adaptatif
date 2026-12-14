@@ -1,0 +1,57 @@
+{
+ "type_exercice": "Suite récurrente linéaire d'ordre 2 via changement de variable matriciel, limite",
+ "astuces": [
+  {
+   "nom": "Passage à l'inverse pour linéariser",
+   "description": "Poser une nouvelle suite égale à l'inverse de la suite donnée transforme une relation de moyenne harmonique en relation linéaire.",
+   "role": "cle",
+   "etape": "Étape 1 : passage à v_n = 1/u_n, obtention de v_{n+2} = (v_{n+1}+v_n)/2"
+  },
+  {
+   "nom": "Écriture matricielle d'une récurrence linéaire",
+   "description": "Une récurrence linéaire d'ordre 2 s'écrit V_{n+1} = A V_n avec V_n le vecteur des deux termes consécutifs, d'où V_n = A^{n-1} V_1.",
+   "role": "routine",
+   "etape": "Étape 1 : écriture V_{n+1} = A V_n puis V_n = P D^{n-1} P^{-1} V_1"
+  },
+  {
+   "nom": "Diagonalisation et puissances de matrice",
+   "description": "Si A = P D P^{-1} avec D diagonale, alors A^k = P D^k P^{-1}, ce qui ramène le calcul des puissances aux puissances des valeurs propres.",
+   "role": "cle",
+   "etape": "Étape 1 : utilisation de la décomposition P D^{n-1} P^{-1} fournie"
+  },
+  {
+   "nom": "Inverse d'une matrice 2x2",
+   "description": "Pour une matrice 2x2 inversible, l'inverse s'obtient via la formule faisant intervenir la comatrice divisée par le déterminant.",
+   "role": "routine",
+   "etape": "Étape 2 : calcul de P^{-1} à partir de det P = -3"
+  },
+  {
+   "nom": "Limite d'une puissance de valeur propre de module inférieur à 1",
+   "description": "Si une valeur propre a un module strictement inférieur à 1, sa puissance tend vers 0 et la composante associée disparaît à la limite.",
+   "role": "routine",
+   "etape": "Étape 3 : (-1/2)^{n-1} tend vers 0"
+  },
+  {
+   "nom": "Continuité de la fonction inverse",
+   "description": "Si une suite converge vers une limite non nulle, la suite de ses inverses converge vers l'inverse de la limite.",
+   "role": "routine",
+   "etape": "Étape 5 : passage de v_n à u_n = 1/v_n"
+  },
+  {
+   "nom": "Invariant de récurrence",
+   "description": "Une combinaison linéaire adéquate des termes d'une suite récurrente linéaire reste constante, ce qui permet de déterminer la limite sans calcul complet.",
+   "role": "routine",
+   "etape": "Vérification : quantité v_{n+1} + v_n/2 invariante"
+  }
+ ],
+ "prerequis": [
+  "Suites récurrentes linéaires d'ordre 2",
+  "Calcul matriciel et diagonalisation",
+  "Inverse d'une matrice 2x2",
+  "Limite d'une suite géométrique",
+  "Continuité de la fonction inverse",
+  "Limites de suites et opérations sur les limites"
+ ],
+ "piege": "Oublier que la limite de u_n est l'inverse de celle de v_n (et non la limite de v_n elle-même), ou négliger de vérifier que la limite de v_n est strictement positive avant d'inverser.",
+ "_jetons_sortie": 1145
+}

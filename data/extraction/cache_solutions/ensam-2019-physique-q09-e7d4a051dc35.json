@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Accélération.** Le projectile n'est soumis qu'à son poids (frottements négligés). La deuxième loi de Newton donne $m\\vec a = m\\vec g$, donc $\\vec a = \\vec g = -g\\,\\vec k$.\n\n**Étape 2 – Vitesse.** On intègre en tenant compte de $\\vec V_0 = V_0\\cos\\alpha\\,\\vec i + V_0\\sin\\alpha\\,\\vec k$ :\n$$V_x = V_0\\cos\\alpha \\quad (\\text{constante}), \\qquad V_z = -g\\,t + V_0\\sin\\alpha.$$\n\n**Étape 3 – Au sommet S.** La trajectoire atteint sa hauteur maximale, donc la composante verticale de la vitesse s'annule : $V_z(S) = 0$. Il ne reste que la composante horizontale :\n$$V_S = V_0\\cos\\alpha.$$\n\n**Étape 4 – Application numérique.**\n$$V_S = 100\\times\\cos 30^\\circ = 100\\times\\frac{\\sqrt3}{2} = 50\\sqrt3 \\approx 86{,}6\\ \\mathrm{m/s}.$$\n\n**Piège à éviter :** la vitesse au sommet n'est pas nulle. Seule sa composante verticale s'annule.",
+ "option": null,
+ "reponse": "V_S = V_0\\cos\\alpha = 50\\sqrt{3}\\approx 86{,}6\\ \\mathrm{m/s}",
+ "valeur_numerique": 86.6,
+ "confiance": 0.97,
+ "_jetons_sortie": 652
+}

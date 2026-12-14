@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Suite récurrente u_{n+1}=f(u_n), limite par point fixe avec minoration",
+ "astuces": [
+  {
+   "nom": "Minoration par récurrence",
+   "description": "Montrer par récurrence qu'une suite reste supérieure ou égale à une constante, en utilisant la monotonie de la fonction f sur l'intervalle concerné.",
+   "role": "routine",
+   "etape": "Étape 1 : prouver u_n ≥ 1/4 par récurrence"
+  },
+  {
+   "nom": "Convergence monotone bornée",
+   "description": "Une suite monotone et bornée converge ; on en déduit l'existence d'une limite finie et on encadre cette limite par les bornes connues.",
+   "role": "cle",
+   "etape": "Étape 2 : justifier la convergence et encadrer ℓ entre 1/4 et 1/2"
+  },
+  {
+   "nom": "Passage à la limite dans la relation de récurrence",
+   "description": "Si la suite converge vers ℓ et que f est continue, la limite ℓ vérifie l'équation de point fixe ℓ = f(ℓ).",
+   "role": "cle",
+   "etape": "Étape 3 : écrire ℓ = ℓ² + 3/16"
+  },
+  {
+   "nom": "Résolution d'équation du second degré",
+   "description": "Résoudre une équation quadratique en calculant le discriminant puis les deux racines.",
+   "role": "routine",
+   "etape": "Étape 4 : calcul du discriminant et des racines 3/4 et 1/4"
+  },
+  {
+   "nom": "Sélection de la racine par encadrement",
+   "description": "Parmi les racines du point fixe, retenir celle compatible avec l'encadrement de la limite obtenu précédemment.",
+   "role": "routine",
+   "etape": "Étape 5 : rejeter 3/4 car ℓ ≤ 1/2"
+  }
+ ],
+ "prerequis": [
+  "suites récurrentes",
+  "raisonnement par récurrence",
+  "suites monotones bornées",
+  "continuité et passage à la limite",
+  "équation du second degré"
+ ],
+ "piege": "Oublier de vérifier l'encadrement de la limite et retenir la racine 3/4 du point fixe, alors que la suite décroît depuis 1/2 et ne peut pas tendre vers une valeur supérieure à 1/2.",
+ "_jetons_sortie": 766
+}

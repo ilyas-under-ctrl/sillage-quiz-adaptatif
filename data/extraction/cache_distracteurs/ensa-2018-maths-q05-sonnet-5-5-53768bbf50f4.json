@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Mauvais sens de l'inégalité obtenue par le télescopage",
+   "categorie": "signe",
+   "retour": "Tu as inversé le sens de l'inégalité : chaque bloc $u_{2^{j+1}}-u_{2^j}$ est minoré par $\\frac12$, pas majoré. Relis le sens de $\\frac1k\\ge\\frac1{2n}$ et refais la somme.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Aucune erreur typique ne mène à la valeur 3",
+   "categorie": "autre",
+   "retour": "Calcule $u_4$ et $u_8$ : la suite dépasse déjà 2 vers $n=4$ et ne cesse de croître. Refais la minoration pas à pas.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Oubli du terme $u_1=1$ puis majoration au lieu de minoration",
+   "categorie": "raisonnement",
+   "retour": "Tu as reconnu la valeur $5$ issue des 10 blocs de $\\frac12$, mais c'est une minorité : $u_{2^{10}}-u_1\\ge5$ est une minoration, et il faut ajouter $u_1$. Reprends le sens de l'inégalité et le terme initial.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 454
+}

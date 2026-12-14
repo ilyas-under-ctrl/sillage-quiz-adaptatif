@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Facteur de qualité d'un circuit RLC série en résonance d'intensité (courbe de résonance)",
+ "astuces": [
+  {
+   "nom": "Lecture de la résonance",
+   "description": "Repérer sur la courbe I(f) la fréquence de résonance f0 et l'intensité maximale I0 correspondante.",
+   "role": "routine",
+   "etape": "Lecture de f0 ≈ 1000 Hz et I0 ≈ 5 mA"
+  },
+  {
+   "nom": "Bande passante à -3 dB",
+   "description": "La bande passante est délimitée par les fréquences où l'intensité vaut I0/√2 ; le critère est I0/√2 et non I0/2.",
+   "role": "cle",
+   "etape": "Calcul de I0/√2 ≈ 3,55 mA puis lecture de f1 et f2"
+  },
+  {
+   "nom": "Facteur de qualité par largeur de bande",
+   "description": "Le facteur de qualité d'un circuit résonant est le rapport de la fréquence de résonance à la largeur de bande, Q = f0/Δf.",
+   "role": "cle",
+   "etape": "Calcul de Q = f0/(f2 − f1) ≈ 7"
+  },
+  {
+   "nom": "Lecture graphique avec tolérance",
+   "description": "Estimer les abscisses d'intersection d'une courbe avec un niveau horizontal et tenir compte de l'incertitude de lecture.",
+   "role": "routine",
+   "etape": "Lecture de f1 ≈ 930 Hz et f2 ≈ 1075 Hz"
+  }
+ ],
+ "prerequis": [
+  "Circuit RLC série",
+  "Résonance d'intensité",
+  "Bande passante à -3 dB",
+  "Facteur de qualité",
+  "Lecture de courbe de résonance",
+  "Valeur efficace"
+ ],
+ "piege": "Prendre I0/2 au lieu de I0/√2 pour délimiter la bande passante, ce qui fausse la largeur Δf et donc Q.",
+ "_jetons_sortie": 660
+}

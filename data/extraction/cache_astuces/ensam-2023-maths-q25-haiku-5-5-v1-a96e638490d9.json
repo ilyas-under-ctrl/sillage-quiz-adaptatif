@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Optimisation d'une surface sous contrainte de volume (boîte parallélépipédique)",
+ "astuces": [
+  {
+   "nom": "Mise en équation sous contrainte",
+   "description": "Exprimer la contrainte (volume fixé) par une relation entre les variables, puis éliminer une variable pour ramener la quantité à optimiser à une fonction d'une seule variable.",
+   "role": "cle",
+   "etape": "Étape 1 : relation y·h = 8 issue du volume, puis substitution de h dans la surface"
+  },
+  {
+   "nom": "Décomposition de l'aire totale",
+   "description": "Calculer l'aire totale en additionnant l'aire de chaque face (fond, faces latérales, faces sans couvercle), en tenant compte des faces identiques.",
+   "role": "routine",
+   "etape": "Étape 2 : S = 4y + 8h + 2yh"
+  },
+  {
+   "nom": "Étude de fonction par dérivée",
+   "description": "Dériver la fonction à optimiser, chercher les points où la dérivée s'annule, puis déterminer la nature de l'extremum par le signe de la dérivée.",
+   "role": "cle",
+   "etape": "Étapes 4 et 5 : S'(y) = 4 - 64/y², annulation en y = 4, signe pour conclure à un minimum"
+  },
+  {
+   "nom": "Calcul de la valeur optimale",
+   "description": "Reporter la valeur optimale des variables dans les expressions pour obtenir les dimensions et la valeur minimale demandées.",
+   "role": "routine",
+   "etape": "Étape 6 : h = 2 cm puis S_min = 48 cm²"
+  }
+ ],
+ "prerequis": [
+  "Volume du parallélépipède rectangle",
+  "Aire totale d'un parallélépipède",
+  "Dérivation de fonctions rationnelles",
+  "Signe de la dérivée et variations d'une fonction",
+  "Extremum local et global sur un intervalle ouvert"
+ ],
+ "piege": "Oublier qu'il s'agit d'une boîte ouverte sur le dessus (ne pas compter de couvercle) ou confondre la hauteur h avec la largeur y de la base dans la substitution.",
+ "_jetons_sortie": 724
+}

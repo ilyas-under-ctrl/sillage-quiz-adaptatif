@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Étude locale d'une fonction prolongée par continuité, dérivabilité en un point via développement limité",
+ "astuces": [
+  {
+   "nom": "Changement de variable linéaire",
+   "description": "Poser une nouvelle variable proportionnelle à x pour ramener une expression exponentielle à une forme standard connue.",
+   "role": "routine",
+   "etape": "poser t = x ln 2 pour réécrire 2^x - 1 en e^t - 1"
+  },
+  {
+   "nom": "Développement limité de l'exponentielle",
+   "description": "Utiliser le développement limité classique de e^t - 1 au voisinage de 0 pour simplifier une expression.",
+   "role": "routine",
+   "etape": "écrire e^t - 1 = t(1 + t/2 + t²/6 + t³/24 + o(t³))"
+  },
+  {
+   "nom": "Inversion de développement limité",
+   "description": "Obtenir le développement limité d'un inverse en utilisant 1/(1+u) = 1 - u + u² - u³ + o(u³).",
+   "role": "cle",
+   "etape": "inverser la parenthèse pour obtenir 1/(e^t - 1) puis f(x) en 0"
+  },
+  {
+   "nom": "Dérivabilité via développement limité",
+   "description": "Lire la dérivée en un point comme le coefficient du terme de degré 1 du développement limité au voisinage de ce point, après vérification de la continuité.",
+   "role": "cle",
+   "etape": "identifier f'(0) comme coefficient de x dans le DL de f"
+  },
+  {
+   "nom": "Étude de limite à l'infini",
+   "description": "Déterminer le comportement asymptotique d'une fonction en -∞ en examinant la limite de chaque terme.",
+   "role": "routine",
+   "etape": "calculer la limite de f en -∞ pour identifier une asymptote horizontale"
+  }
+ ],
+ "prerequis": [
+  "Développements limités",
+  "Fonction exponentielle",
+  "Continuité en un point",
+  "Dérivabilité en un point",
+  "Branches infinies",
+  "Dérivées successives"
+ ],
+ "piege": "Confondre une dérivée seconde en 0 avec la limite de f'' : il faut lire les coefficients du DL, et un coefficient nul en x² annule la limite de f''.",
+ "_jetons_sortie": 745
+}

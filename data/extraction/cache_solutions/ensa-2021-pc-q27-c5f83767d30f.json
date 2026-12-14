@@ -1,0 +1,8 @@
+{
+ "solution": "1) Équation différentielle : dans le circuit LC idéal, $u_C+u_L=0$ avec $u_L=L\\frac{di}{dt}$ et $i=\\frac{dq}{dt}$. En dérivant une fois, on obtient $\\frac{d^2i}{dt^2}+\\frac{1}{LC}\\,i=0$.\n\n2) Période propre : en injectant $i(t)=I_m\\cos\\left(\\frac{2\\pi}{T_0}t+\\varphi\\right)$ dans l'équation, on trouve $\\left(\\frac{2\\pi}{T_0}\\right)^2=\\frac{1}{LC}$, d'où $T_0=2\\pi\\sqrt{LC}$.\n\n3) Lecture graphique : d'après les graduations (« 2 » et « 6 »), une division horizontale vaut environ $2\\ \\mathrm{ms}$. La courbe part de 0 en décroissant et repasse par 0 en décroissant environ 5 divisions plus loin. On en déduit $T_0\\approx 10\\ \\mathrm{ms}=10^{-2}\\ \\mathrm{s}$. Cette lecture reste approximative, car le quadrillage de la figure est déformé.\n\n4) Calcul de $L$ :\n$$L=\\frac{T_0^2}{4\\pi^2 C}=\\frac{(10^{-2})^2}{4\\times 10\\times 5\\times10^{-6}}=\\frac{10^{-4}}{2\\times10^{-4}}=0{,}5\\ \\mathrm{H}$$\n\n5) Vérification par les autres options : $L=0{,}05\\ \\mathrm{H}$ donnerait $T_0\\approx 3{,}2\\ \\mathrm{ms}$, et $L=5\\ \\mathrm{mH}$ donnerait $T_0\\approx 1\\ \\mathrm{ms}$. Aucune de ces valeurs n'est compatible avec la courbe.\n\nRéponse : A",
+ "option": 0,
+ "reponse": "L=0{,}5\\ \\mathrm{H}",
+ "valeur_numerique": 0.5,
+ "confiance": 0.75,
+ "_jetons_sortie": 1587
+}

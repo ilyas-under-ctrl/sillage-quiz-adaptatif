@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Chemins sur grille, dénombrement par mots et combinaisons",
+ "astuces": [
+  {
+   "nom": "Codage du chemin par un mot",
+   "description": "Traduire un parcours sur une grille en un mot dont chaque lettre code un type de déplacement, en imposant le nombre de chaque lettre.",
+   "role": "cle",
+   "etape": "Étape 1 : un chemin est un mot de p lettres D et q lettres H"
+  },
+  {
+   "nom": "Combinaisons pour positions de lettres",
+   "description": "Un mot à lettres de deux types est déterminé par le choix des positions d'une des deux lettres, ce qui se compte par un coefficient binomial.",
+   "role": "cle",
+   "etape": "Étape 2 : choisir les q places des H parmi p+q, soit C(p+q, q)"
+  },
+  {
+   "nom": "Vérification sur petit cas",
+   "description": "Contrôler une formule de dénombrement en l'appliquant à de petites valeurs et en listant explicitement les objets comptés.",
+   "role": "routine",
+   "etape": "Étape 3 : cas p=q=2 donnant 6 chemins"
+  },
+  {
+   "nom": "Distinction avec mots libres",
+   "description": "Ne pas confondre le nombre de mots de longueur donnée sur un alphabet (puissance) avec le nombre de mots ayant une composition imposée (coefficient binomial).",
+   "role": "routine",
+   "etape": "Étape 4 : écarter 2^(p+q) qui ne fixe pas le nombre de pas"
+  }
+ ],
+ "prerequis": [
+  "Combinaisons et coefficients binomiaux",
+  "Dénombrement de mots",
+  "Factorielle",
+  "Symétrie des coefficients binomiaux"
+ ],
+ "piege": "Confondre le nombre de mots de longueur p+q (2^(p+q)) avec les mots ayant exactement p lettres D et q lettres H, qui sont comptés par un coefficient binomial.",
+ "_jetons_sortie": 651
+}

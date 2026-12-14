@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Factoriser.** Par linéarité du produit scalaire :\n$$\\overrightarrow{AM}\\cdot\\overrightarrow{AM}-4\\overrightarrow{AM}\\cdot\\overrightarrow{BM}=\\overrightarrow{AM}\\cdot\\left(\\overrightarrow{AM}-4\\overrightarrow{BM}\\right).$$\n\n**Étape 2 — Réduire $\\overrightarrow{AM}-4\\overrightarrow{BM}$.** La somme des coefficients vaut $1-4=-3\\neq 0$. On introduit donc le barycentre $G$ de $(A,1)$ et $(B,-4)$, c'est-à-dire $G=\\dfrac{4B-A}{3}$. Il vérifie $\\overrightarrow{GA}-4\\overrightarrow{GB}=\\vec 0$.\n\nEn passant par $G$ (relation de Chasles) :\n$$\\overrightarrow{AM}-4\\overrightarrow{BM}=-3\\,\\overrightarrow{MG}=3\\,\\overrightarrow{GM}.$$\n\n**Étape 3 — Nouvelle forme de la condition.** L'équation devient :\n$$3\\,\\overrightarrow{AM}\\cdot\\overrightarrow{GM}=0 \\iff \\overrightarrow{MA}\\cdot\\overrightarrow{MG}=0.$$\n\n**Étape 4 — Vérifier que $A$ et $G$ sont distincts.** On a $G=A \\iff 4B-A=3A \\iff A=B$, ce qui est exclu. Donc $G\\neq A$.\n\n**Étape 5 — Conclure.** L'ensemble des points $M$ tels que $\\overrightarrow{MA}\\cdot\\overrightarrow{MG}=0$ est le cercle de diamètre $[AG]$. Son centre est le milieu de $[AG]$ et son rayon vaut $\\dfrac{AG}{2}=\\dfrac{2}{3}AB$.\n\n**Options écartées :**\n- Une droite (A) apparaîtrait seulement si la somme des coefficients était nulle.\n- Un disque (D) correspondrait à une inégalité, pas à une égalité.\n- Une demi-droite (C) ne peut pas provenir d'une équation de ce type.\n\nRéponse : **B**.",
+ "option": 1,
+ "reponse": "\\text{Un cercle (de diamètre } [AG],\\ G=\\tfrac{4B-A}{3})",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 1129
+}

@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Pile électrochimique : polarité, sens des électrons et des ions",
+ "astuces": [
+  {
+   "nom": "Sens conventionnel du courant",
+   "description": "Dans le circuit extérieur, le courant va de la borne positive vers la borne négative, les électrons circulant en sens inverse.",
+   "role": "cle",
+   "etape": "Étape 1 et 2 : déduire la polarité des électrodes et le sens des électrons"
+  },
+  {
+   "nom": "Oxydation à l'anode, réduction à la cathode",
+   "description": "Au pôle négatif (anode) a lieu l'oxydation, qui libère des électrons ; au pôle positif (cathode) a lieu la réduction, qui consomme des électrons.",
+   "role": "cle",
+   "etape": "Étape 3 : identifier anode, cathode et type de réaction à chaque électrode"
+  },
+  {
+   "nom": "Migration des ions dans la pile",
+   "description": "Dans la pile, les cations migrent vers la cathode et les anions vers l'anode, le pont salin assurant la fermeture du circuit.",
+   "role": "routine",
+   "etape": "Étape 4 : déterminer le sens de déplacement des cations"
+  },
+  {
+   "nom": "Élimination des propositions fausses",
+   "description": "Vérifier chaque proposition en la confrontant aux conclusions sur la polarité, les réactions et les migrations, puis retenir l'unique affirmation exacte.",
+   "role": "routine",
+   "etape": "Étapes 2 à 4 : écarter B, C et D"
+  }
+ ],
+ "prerequis": [
+  "Pile électrochimique",
+  "Couples redox",
+  "Oxydation et réduction",
+  "Anode et cathode",
+  "Sens du courant et des électrons",
+  "Pont salin et migration des ions"
+ ],
+ "piege": "Confondre le sens de migration des cations dans la pile (vers la cathode) avec leur sens dans le circuit extérieur, ou inverser la polarité en oubliant que le courant part du pôle positif.",
+ "_jetons_sortie": 661
+}

@@ -1,0 +1,4 @@
+{
+ "programme": "alpha = Symbol('alpha', positive=True)\nq = 1 - alpha\n# serie geometrique de raison q, avec |q|<1 car alpha dans ]0,1[\nreponse = simplify(1/(1 - q))",
+ "remarque": "Série géométrique de raison 1-α dans ]0,1[, la somme tend vers 1/α."
+}

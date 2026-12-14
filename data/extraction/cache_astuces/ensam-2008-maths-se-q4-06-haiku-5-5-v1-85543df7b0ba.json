@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Intégrale d'une fonction logarithmique par primitive de ln et changement de variable",
+ "astuces": [
+  {
+   "nom": "Linéarité de l'intégrale",
+   "description": "Décomposer l'intégrale d'une différence de fonctions en différence d'intégrales, après avoir vérifié que chacune est bien définie sur l'intervalle.",
+   "role": "routine",
+   "etape": "Étape 1 : séparation du logarithme du quotient en deux logarithmes"
+  },
+  {
+   "nom": "Primitive par intégration par parties",
+   "description": "Déterminer une primitive d'une fonction logarithmique en intégrant par parties avec la dérivée de la variable comme facteur, ce qui donne une primitive de la forme u ln u − u.",
+   "role": "cle",
+   "etape": "Étape 2 : obtention de la primitive u ln u − u de ln"
+  },
+  {
+   "nom": "Changement de variable affine",
+   "description": "Poser une nouvelle variable égale à une fonction affine de x pour simplifier l'argument du logarithme, et transformer les bornes en conséquence.",
+   "role": "routine",
+   "etape": "Étapes 3 et 4 : substitution u = x+1 puis u = x−1 avec mise à jour des bornes"
+  },
+  {
+   "nom": "Évaluation par primitive aux bornes",
+   "description": "Calculer la différence de la primitive entre les bornes supérieure et inférieure, puis simplifier en regroupant les termes en ln 2 et ln 3.",
+   "role": "routine",
+   "etape": "Étapes 3 à 5 : évaluation de [u ln u − u] et simplification finale"
+  }
+ ],
+ "prerequis": [
+  "Intégrale définie",
+  "Primitives",
+  "Fonction logarithme népérien",
+  "Intégration par parties",
+  "Changement de variable",
+  "Propriétés algébriques du logarithme"
+ ],
+ "piege": "Oublier de vérifier que x+1 et x−1 sont strictement positifs sur [2,3] avant de séparer le logarithme, ou faire une erreur de signe sur la primitive évaluée en 1 où ln 1 = 0.",
+ "_jetons_sortie": 707
+}

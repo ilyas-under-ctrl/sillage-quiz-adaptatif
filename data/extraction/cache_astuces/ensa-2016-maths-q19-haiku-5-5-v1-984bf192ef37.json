@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Intégrale d'un produit polynôme × trigonométrique, double intégration par parties",
+ "astuces": [
+  {
+   "nom": "Intégration par parties",
+   "description": "Pour une intégrale d'un produit, poser u dérivable qui se simplifie en dérivant et v' facile à primitiver, puis appliquer la formule ∫u v' = [u v] − ∫u' v.",
+   "role": "cle",
+   "etape": "Étape 1 : intégration par parties avec u = x² et v' = sin(πx)"
+  },
+  {
+   "nom": "Itération d'intégration par parties",
+   "description": "Quand la partie restante contient encore un facteur polynomial, réappliquer l'intégration par parties pour faire baisser le degré jusqu'à obtenir une intégrale élémentaire.",
+   "role": "cle",
+   "etape": "Étape 2 : seconde intégration par parties sur ∫x cos(πx) dx"
+  },
+  {
+   "nom": "Primitives trigonométriques usuelles",
+   "description": "Connaître les primitives de sin et cos et évaluer les crochets en utilisant les valeurs remarquables de sin et cos aux bornes (multiples de π).",
+   "role": "routine",
+   "etape": "Étape 3 : calcul de ∫sin(πx) dx et évaluation des crochets"
+  },
+  {
+   "nom": "Contrôle de signe par encadrement",
+   "description": "Vérifier le résultat en étudiant le signe de la fonction intégrée sur l'intervalle, puis en estimant numériquement la valeur de l'intégrale pour éliminer les mauvaises propositions.",
+   "role": "routine",
+   "etape": "Vérification finale : positivité de l'intégrale et valeur approchée"
+  }
+ ],
+ "prerequis": [
+  "Intégration par parties",
+  "Primitives des fonctions sin et cos",
+  "Calcul de primitives et intégrales définies",
+  "Valeurs remarquables de sin et cos"
+ ],
+ "piege": "Mal gérer le signe de cos(π) = −1 dans les crochets, ou oublier le terme issu du premier crochet, ce qui conduit aux propositions B, C ou D.",
+ "_jetons_sortie": 713
+}

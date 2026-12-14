@@ -1,0 +1,9 @@
+banque,modele,portee,n_items,n_reponses,succes,chance,bande_info,plancher,plafond,sans_reponse,tronque,relance,jetons_moyens,lettre_max,lettre_max_or,spearman,ic_bas,ic_haut,reference
+annales,Qwen3-0.6B,tout,60,180,0.3,0.2433,0.5167,0.4167,0.0667,0.0056,0.0944,0.1056,203.4389,0.2737,0.35,-0.1122,-0.3803,0.1608,difficulte_annotee
+annales,Qwen3-1.7B-bnb-4bit,tout,10,28,0.5,0.25,0.3,0.3,0.4,0.0,0.2143,0.2143,276.4643,0.3571,0.4,-0.8081,-0.9682,-0.3142,difficulte_annotee
+xes3g5m,Qwen3-0.6B,tout,60,180,0.2667,0.1444,0.25,0.6,0.15,0.0111,0.0,0.0667,43.8,0.3636,0.4333,0.1485,-0.0911,0.37,taux_reel
+xes3g5m,Qwen3-0.6B,qcm,30,,0.4556,0.2889,0.4,0.3333,0.2667,,,,,,,0.1825,-0.1744,0.5341,taux_reel
+xes3g5m,Qwen3-0.6B,numerique,30,,0.0778,0.0,0.1,0.8667,0.0333,,,,,,,0.1694,-0.0864,0.4137,taux_reel
+xes3g5m,Qwen3-1.7B-bnb-4bit,tout,60,180,0.6056,0.1444,0.2167,0.2667,0.5167,0.0056,0.1111,0.1056,165.4278,0.3483,0.4333,0.4115,0.1841,0.6066,taux_reel
+xes3g5m,Qwen3-1.7B-bnb-4bit,qcm,30,,0.6556,0.2889,0.2333,0.2,0.5667,,,,,,,0.3943,0.0361,0.6717,taux_reel
+xes3g5m,Qwen3-1.7B-bnb-4bit,numerique,30,,0.5556,0.0,0.2,0.3333,0.4667,,,,,,,0.4185,0.0821,0.7006,taux_reel

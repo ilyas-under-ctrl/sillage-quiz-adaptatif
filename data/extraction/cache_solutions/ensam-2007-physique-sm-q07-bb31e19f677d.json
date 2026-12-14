@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Longueur du ressort.** Le ressort relie le point fixe $O$ à l'anneau $M$ et reste enfilé sur la tige. Sa longueur est donc $\\ell = OM = r$.\n\n**Étape 2 – Allongement.** L'allongement algébrique par rapport à la longueur à vide est $\\Delta\\ell = r - L_0$.\n\n**Étape 3 – Loi de Hooke.** La force élastique est portée par l'axe du ressort, c'est-à-dire par $\\vec u$. Elle s'oppose à la déformation, avec une intensité $k|r-L_0|$ :\n$$\\vec F_e = -k\\,(r-L_0)\\,\\vec u$$\n\n**Étape 4 – Vérification du sens.**\n- Si $r>L_0$, le ressort est étiré : la force est dirigée vers $O$ (composante selon $\\vec u$ négative), il tire l'anneau.\n- Si $r<L_0$, le ressort est comprimé : la force est dirigée selon $+\\vec u$, il repousse l'anneau.\n\n**Piège classique :** écrire $-kr\\,\\vec u$ en oubliant la longueur à vide $L_0$, ou se tromper de signe.",
+ "option": null,
+ "reponse": "\\vec F_e=-k\\,(r-L_0)\\,\\vec u",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 552
+}

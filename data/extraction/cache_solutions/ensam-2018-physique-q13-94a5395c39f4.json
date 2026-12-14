@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Lecture du graphe.** Sur $[20\\,\\mathrm s, 25\\,\\mathrm s]$, la vitesse passe de $v(20)=10\\,\\mathrm{m/s}$ à $v(25)=20\\,\\mathrm{m/s}$. Le graphe est un segment de droite : le mouvement est rectiligne uniformément varié, donc $v(t)=at+b$.\n\n**Étape 2 – Accélération.** C'est la pente du segment :\n$$a=\\frac{\\Delta v}{\\Delta t}=\\frac{20-10}{25-20}=2\\,\\mathrm{m/s^2}$$\n\n**Étape 3 – Ordonnée à l'origine.** On utilise le point $v(20)=10\\,\\mathrm{m/s}$ :\n$$2\\times 20+b=10 \\Rightarrow b=-30\\,\\mathrm{m/s}$$\n\n**Étape 4 – Vérification.** À $t=25\\,\\mathrm s$ : $v=2\\times25-30=20\\,\\mathrm{m/s}$, ce qui est conforme au graphe.\n\n**Conclusion :** l'équation est $v=2t-30$ (avec $v$ en m/s et $t$ en s), réponse **C**.\n\n**Piège à éviter :** les options A, B et D ont la bonne pente, mais elles supposent une origine des dates en début d'étape. Elles ne vérifient pas $v(20)=10\\,\\mathrm{m/s}$. Par exemple, B donne $v(20)=50\\,\\mathrm{m/s}$.",
+ "option": 2,
+ "reponse": "v=2t-30",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 719
+}

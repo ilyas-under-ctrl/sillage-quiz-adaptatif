@@ -1,0 +1,43 @@
+{
+ "type_exercice": "Équation avec radicaux imbriqués, carrés parfaits et valeur absolue",
+ "astuces": [
+  {
+   "nom": "Changement de variable de radical",
+   "description": "Poser t égal à la racine carrée d'une expression pour la remplacer par une variable positive et exprimer les autres termes en fonction de t.",
+   "role": "routine",
+   "etape": "Étape 1 : poser t = √(x−1) et écrire x = t²+1."
+  },
+  {
+   "nom": "Reconnaissance de carré parfait",
+   "description": "Repérer qu'une expression de la forme a² ± 2ab + b² s'écrit (a ± b)² pour simplifier un radical imbriqué.",
+   "role": "cle",
+   "etape": "Étape 2 : écrire x ± 2√(x−1) sous la forme (t ± 1)²."
+  },
+  {
+   "nom": "Racine carrée d'un carré",
+   "description": "Utiliser √(a²) = |a| pour supprimer le radical, en tenant compte du signe de a.",
+   "role": "cle",
+   "etape": "Étape 3 : transformer l'équation en |t+1| + |t−1| = 1."
+  },
+  {
+   "nom": "Discussion par intervalles de valeur absolue",
+   "description": "Étudier le signe des expressions sous valeur absolue pour traiter l'équation par cas sur des intervalles distincts.",
+   "role": "routine",
+   "etape": "Étape 4 : distinguer les cas 0 ≤ t < 1 et t ≥ 1."
+  },
+  {
+   "nom": "Vérification de l'existence de solutions par minoration",
+   "description": "Minorer le membre de gauche d'une équation pour montrer qu'il ne peut pas atteindre la valeur demandée, ce qui conclut à l'absence de solution.",
+   "role": "routine",
+   "etape": "Étape 5 : montrer que le membre de gauche est toujours supérieur ou égal à 2."
+  }
+ ],
+ "prerequis": [
+  "Racine carrée et domaine de définition",
+  "Identités remarquables",
+  "Valeur absolue",
+  "Résolution d'équations par discussion selon les intervalles"
+ ],
+ "piege": "Oublier que √(a²) = |a| et non a, ce qui conduit à résoudre une fausse équation et peut faire croire à tort qu'il existe une solution.",
+ "_jetons_sortie": 766
+}

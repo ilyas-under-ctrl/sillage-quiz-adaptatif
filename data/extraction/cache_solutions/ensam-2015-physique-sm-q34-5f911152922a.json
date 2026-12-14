@@ -1,0 +1,8 @@
+{
+ "solution": "1. La masse de l'oscilloscope est placée au point commun entre $R$ et $C$. Chaque voie mesure donc la tension entre sa borne et ce point commun.\n2. La voie 1 est reliée à l'autre borne de $R$. Elle affiche la tension aux bornes du résistor : $u_1 = u_R$.\n3. D'après la loi d'Ohm, $u_R = R\\,I$, donc $I = \\dfrac{u_1}{R}$. Le courant est proportionnel à la mesure de la voie 1, avec le coefficient $\\dfrac{1}{R}$.\n4. La voie 2 est reliée à l'autre borne de $C$. Elle affiche la tension aux bornes du condensateur, au signe près : $u_2 = -u_C$. Or $u_C = \\dfrac{q}{C}$ est proportionnelle à la charge $q$ et non au courant, puisque $I = \\dfrac{dq}{dt} = C\\dfrac{du_C}{dt}$.\n5. On écarte donc C et D : la voie 2 donne accès à la dérivée du courant, pas à une grandeur proportionnelle à $I$. On écarte aussi A, puisque la voie 1 permet de déduire $I$.\n\nRéponse : B",
+ "option": 1,
+ "reponse": "I = \\frac{u_{1}}{R}",
+ "valeur_numerique": null,
+ "confiance": 0.9,
+ "_jetons_sortie": 587
+}

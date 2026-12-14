@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Coefficient de n pris égal à 1 au lieu de a au numérateur",
+   "categorie": "calcul",
+   "retour": "Ton numérateur a perdu le facteur $a$ devant $n$ : en revenant à $u_n=\\frac{1}{b}\\left(a+\\frac{b}{v_n}\\right)$, développe et mets sur le même dénominateur sans simplifier trop vite. Vérifie aussi avec $n=1$ : tu dois trouver $u_1=1$ pour tout $a,b$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Signe du terme en n et du numérateur inversé",
+   "categorie": "signe",
+   "retour": "Tu as changé un signe en inversant $v_n=\\frac{b}{bu_n-a}$ ou en calculant la raison $\\frac{b^2}{b^2-a^2}$. Teste ton résultat avec $n=0$ : tu dois retrouver $u_0=\\frac{b}{a}$, et avec $n=1$ tu dois obtenir $u_1=1$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Facteur b oublié devant n au dénominateur",
+   "categorie": "calcul",
+   "retour": "Ton dénominateur n'a pas le facteur $b$ devant $n$ : reprends $v_n=\\frac{b(bn+a)}{b^2-a^2}$ puis inverse proprement pour exprimer $u_n$. Vérifie avec $n=1$ : $u_1$ doit valoir $1$ quels que soient $a,b$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 561
+}

@@ -1,0 +1,11 @@
+{
+ "options": {
+  "A": {
+   "retour": "Ton expression place $t_{1/2}$ au dénominateur, ce qui vient d'un mauvais lien entre la constante radioactive $\\lambda$ et la demi-vie. Reprends la définition de $\\lambda$ en fonction de $t_{1/2}$ et de $\\ln 2$, puis vérifie l'homogénéité de ton résultat : une masse doit s'exprimer en g."
+  },
+  "D": {
+   "retour": "Ton expression multiplie par $\\ln 2$ et place $t_{1/2}$ au dénominateur : le lien entre $\\lambda$ et $t_{1/2}$ est mal exploité. Reprends la définition de $\\lambda$, isole $N_0$ à partir de l'activité initiale, puis contrôle l'homogénéité de ton résultat."
+  }
+ },
+ "_jetons_sortie": 294
+}

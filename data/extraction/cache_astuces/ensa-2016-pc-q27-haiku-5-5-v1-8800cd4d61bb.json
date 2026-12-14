@@ -1,0 +1,47 @@
+{
+ "type_exercice": "Satellite en orbite circulaire autour de la Terre : vitesse et période",
+ "astuces": [
+  {
+   "nom": "Référentiel géocentrique galiléen",
+   "description": "Étudier le mouvement d'un satellite dans le référentiel lié au centre de la planète, supposé galiléen, et n'appliquer que la force de gravitation.",
+   "role": "routine",
+   "etape": "Étape 1 : choix du référentiel"
+  },
+  {
+   "nom": "Relation poids-gravitation à la surface",
+   "description": "Exprimer la constante GM en identifiant le poids à la force de gravitation au niveau du sol, afin d'éliminer les constantes non fournies.",
+   "role": "cle",
+   "etape": "Étape 2 : lien avec g0"
+  },
+  {
+   "nom": "Deuxième loi de Newton en mouvement circulaire",
+   "description": "Égaler la force centripète (accélération v²/r) à la force gravitationnelle pour obtenir la vitesse d'un mouvement circulaire uniforme.",
+   "role": "cle",
+   "etape": "Étape 3 et 4 : deuxième loi de Newton, vitesse linéaire"
+  },
+  {
+   "nom": "Période à partir de la vitesse",
+   "description": "Calculer la période comme le rapport de la circonférence de l'orbite à la vitesse linéaire.",
+   "role": "routine",
+   "etape": "Étape 5 : période"
+  },
+  {
+   "nom": "Analyse dimensionnelle des expressions",
+   "description": "Vérifier l'homogénéité d'une expression littérale pour éliminer les propositions dont la dimension ne correspond pas à une vitesse ou à un temps.",
+   "role": "routine",
+   "etape": "Étape 7 : élimination des propositions"
+  }
+ ],
+ "prerequis": [
+  "Loi de la gravitation universelle",
+  "Poids et champ de pesanteur",
+  "Deuxième loi de Newton",
+  "Mouvement circulaire uniforme",
+  "Accélération centripète",
+  "Période et vitesse linéaire",
+  "Analyse dimensionnelle",
+  "Troisième loi de Kepler"
+ ],
+ "piege": "Confondre la distance au centre (R_T+h) avec l'altitude h, ou écrire v avec (R_T+h)^2 au lieu de (R_T+h) sous la racine, ce qui donne une expression de dimension incorrecte.",
+ "_jetons_sortie": 784
+}

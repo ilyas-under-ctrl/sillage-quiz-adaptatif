@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Limite de u_n/n à partir de la limite de u_{n+1}-u_n",
+ "astuces": [
+  {
+   "nom": "Somme télescopique",
+   "description": "Écrire une suite comme son premier terme plus la somme de ses différences successives.",
+   "role": "cle",
+   "etape": "Étape 1 : exprimer u_n comme u_0 plus la somme des v_k"
+  },
+  {
+   "nom": "Lemme de Cesàro",
+   "description": "La moyenne arithmétique des termes d'une suite convergente tend vers la même limite que la suite.",
+   "role": "cle",
+   "etape": "Étape 3 : passer de la somme divisée par n à la limite de la moyenne"
+  },
+  {
+   "nom": "Division par n pour faire apparaître une moyenne",
+   "description": "Diviser une somme de n termes par n pour la transformer en moyenne arithmétique.",
+   "role": "routine",
+   "etape": "Étape 2 : diviser u_n par n"
+  },
+  {
+   "nom": "Vérification sur un exemple",
+   "description": "Tester la conclusion sur une suite simple qui satisfait l'hypothèse pour confirmer la limite trouvée.",
+   "role": "routine",
+   "etape": "Vérification : u_n = 2n"
+  }
+ ],
+ "prerequis": [
+  "Suites réelles",
+  "Limite d'une suite",
+  "Sommes télescopiques",
+  "Lemme de Cesàro",
+  "Limites et quotients"
+ ],
+ "piege": "Confondre la divergence de u_n vers +∞ avec la limite de u_n/n, qui reste finie et égale à la limite des différences.",
+ "_jetons_sortie": 526
+}

@@ -1,0 +1,32 @@
+{
+ "type_exercice": "Lancer vertical sans frottement, conservation de l'énergie mécanique",
+ "astuces": [
+  {
+   "nom": "Conservation de l'énergie mécanique",
+   "description": "Lorsque seules des forces conservatives (poids) agissent, l'énergie mécanique somme de l'énergie cinétique et de l'énergie potentielle de pesanteur reste constante et permet de relier les vitesses en deux points.",
+   "role": "cle",
+   "etape": "étape 2 à 4 : écrire l'égalité des énergies mécaniques en O à l'aller et au retour"
+  },
+  {
+   "nom": "Énergie potentielle de pesanteur",
+   "description": "Pour un axe orienté vers le haut, l'énergie potentielle de pesanteur vaut mgz, à une constante près choisie nulle au niveau de référence.",
+   "role": "routine",
+   "etape": "étape 2 : expression de Ep en fonction de z, avec z=0 en O"
+  },
+  {
+   "nom": "Vérification par chute libre",
+   "description": "Déterminer la hauteur maximale par conservation de l'énergie puis retrouver la vitesse à la descente par la relation de chute libre v² = 2gh afin de contrôler le résultat.",
+   "role": "routine",
+   "etape": "étape 5 : contrôle de la vitesse de retour à partir de la hauteur du sommet"
+  }
+ ],
+ "prerequis": [
+  "Énergie cinétique",
+  "Énergie potentielle de pesanteur",
+  "Conservation de l'énergie mécanique",
+  "Forces conservatives",
+  "Chute libre verticale"
+ ],
+ "piege": "Ne pas confondre la norme de la vitesse, qui est conservée, avec le vecteur vitesse, qui change de sens au retour ; la question porte sur la norme.",
+ "_jetons_sortie": 594
+}

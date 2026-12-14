@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nt = Symbol('t')\nreponse = integrate(t**3*cos(t**2), t)",
+ "remarque": "Primitive calculée par SymPy, valable à une constante près ; elle vaut (t^2 sin t^2 + cos t^2)/2."
+}

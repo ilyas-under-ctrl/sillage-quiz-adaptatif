@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Loi des mailles.** Pour un circuit RC série soumis à un échelon de tension $E$ :\n$$E = u_R + u_C = R\\,i + u_C.$$\n\n**Étape 2 – Continuité de la tension aux bornes du condensateur.** La tension $u_C = q/C$ est continue, car la charge ne peut pas varier instantanément. Le condensateur étant initialement déchargé, on a $u_C(0^+) = u_C(0^-) = 0$.\n\n**Étape 3 – Intensité au début de la charge.** On en déduit :\n$$i(0^+) = \\frac{E - u_C(0^+)}{R} = \\frac{E}{R} \\neq 0.$$\nL'intensité est maximale à l'instant initial. Elle décroît ensuite selon $i(t) = \\frac{E}{R}e^{-t/(RC)}$.\n\n**Étape 4 – Interprétation.** C'est justement parce que le condensateur est déchargé que l'intensité est non nulle et maximale : sa tension est nulle, donc toute la tension $E$ se retrouve aux bornes de $R$. Il ne faut pas confondre la continuité de $u_C$ avec une prétendue continuité de $i$, qui n'est valable que pour une bobine. Ici, $i$ passe brusquement de $0$ à $E/R$.\n\n**Conclusion :** l'affirmation est vraie. Réponse : **A**.",
+ "option": 0,
+ "reponse": "\\text{Vrai : } i(0^+) = \\frac{E}{R} \\neq 0",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 622
+}

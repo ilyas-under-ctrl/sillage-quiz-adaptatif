@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Circuit étudié.** Avec $K_1$ fermé et $K_2$, $K_3$ ouverts, la branche contenant $R$ est déconnectée. Le générateur $E$ alimente donc seulement $R_2$ et $R_1$, montés en série. La tension à vide entre $A$ et $D$ est la tension de Thévenin : $E_{th}=V_1$.\n\n**Étape 2 – Valeurs des résistances.** D'après $R_1=2R_2=2R=200\\ \\Omega$, on obtient $R_1=200\\ \\Omega$ et $R_2=R=100\\ \\Omega$.\n\n**Étape 3 – Diviseur de tension.** Les deux résistances en série sont parcourues par le même courant, donc :\n$$V_1=E\\,\\frac{R_1}{R_1+R_2}$$\n\n**Étape 4 – Application numérique.**\n$$V_1=15\\times\\frac{200}{200+100}=10\\ \\mathrm{V}$$\nDonc $E_{th}=10\\ \\mathrm{V}$.\n\n**Pièges à éviter.**\n- Échanger $R_1$ et $R_2$ dans la formule donne $5\\ \\mathrm{V}$ (option D).\n- Prendre $R_1=R_2$ donne $7{,}5\\ \\mathrm{V}$ (option C).\n- Oublier la chute de tension dans $R_2$ donne $15\\ \\mathrm{V}$ (option A).\n\n**Réponse : B**",
+ "option": 1,
+ "reponse": "V_1=E_{th}=10\\ \\mathrm{V}",
+ "valeur_numerique": 10,
+ "confiance": 0.95,
+ "_jetons_sortie": 703
+}

@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = Symbol('x', nonnegative=True)\ng = 1/(1+x) + log(1+x)\ndp = simplify(diff(g, x))\n# dp = x/(1+x)**2 >= 0 sur [0, oo[ : g croissante\nreponse = g.subs(x, 0)\n",
+ "remarque": "g'(x)=x/(1+x)^2 ≥ 0, donc g est croissante et son minimum vaut g(0)=1."
+}

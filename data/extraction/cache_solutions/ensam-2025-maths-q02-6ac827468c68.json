@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Dérivées de $h$.** Si $f$ est continue, alors $h(x)=\\int_0^x f(t)\\,dt$ est la primitive de $f$ qui s'annule en $0$. On a donc $h'(x)=f(x)$ et $h''(x)=f'(x)$ (l'énoncé indique que $f$ est dérivable).\n\n**Étape 2 – Signe de $h(6)$.** D'après le graphe, $f(t)\\le 0$ sur $[0,6]$, et $f$ est non nulle sur une partie de cet intervalle (minimum $\\approx -4$). Donc $h(6)=\\int_0^6 f(t)\\,dt<0$. L'aire entre la courbe et l'axe vaut environ $14$, d'où $h(6)\\approx -14$.\n\n**Étape 3 – Valeur de $h'(6)$.** On a $h'(6)=f(6)=0$, car la courbe coupe l'axe des abscisses en $x=6$.\n\n**Étape 4 – Signe de $h''(6)$.** On a $h''(6)=f'(6)$. Or $f$ est strictement croissante au voisinage de $6$ : elle passe de valeurs négatives à des valeurs positives. Donc $h''(6)>0$.\n\n**Conclusion.** On obtient $h(6)<0=h'(6)<h''(6)$. La bonne réponse est **A**.\n\n**À écarter.** B à E inversent au moins deux de ces signes. Le piège classique est de confondre $h(6)$, qui est une aire signée et vaut environ $-14$, avec $f(6)=0$.",
+ "option": 0,
+ "reponse": "h(6)<h'(6)<h''(6)",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 739
+}

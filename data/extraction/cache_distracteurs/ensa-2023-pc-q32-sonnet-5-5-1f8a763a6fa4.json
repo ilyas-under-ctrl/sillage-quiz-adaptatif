@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Longueur d'arc $R\\alpha$ prise pour la hauteur gagnée",
+   "categorie": "formule",
+   "retour": "Tu as utilisé la longueur de l'arc $R\\alpha$ comme dénivelé. L'énergie potentielle ne dépend que de la variation d'altitude : exprime la hauteur de B avec $R$ et $\\cos\\alpha$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Hauteur $R(1+\\cos\\alpha)$ et facteur 2 oublié",
+   "categorie": "signe",
+   "retour": "Ta hauteur de B comporte $1+\\cos\\alpha$ : vérifie la géométrie, le centre est à $R$ au-dessus de A et B est sous ce centre. Pense aussi au facteur $\\frac{1}{2}$ de l'énergie du ressort, qui doit apparaître dans $k$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Résultat non homogène à une raideur, formule mal isolée",
+   "categorie": "calcul",
+   "retour": "Vérifie l'homogénéité : $k$ s'exprime en N/m, ce qui n'est pas le cas de ton expression. Refais l'isolement de $k$ dans $\\frac{1}{2}kd^2 = mgh_B$ : $d^2$ doit rester au dénominateur et $R$ au numérateur.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 505
+}

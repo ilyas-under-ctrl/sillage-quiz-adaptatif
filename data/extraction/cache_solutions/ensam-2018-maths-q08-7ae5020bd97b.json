@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Condition géométrique.** Trois nombres non nuls $a$, $\\lambda$, $b$ sont, dans cet ordre, trois termes consécutifs d'une suite géométrique si et seulement si $\\frac{\\lambda}{a}=\\frac{b}{\\lambda}$. Cela équivaut à $\\lambda^2=ab$.\n\n**Étape 2 – Formes exponentielles.** On a $a=i\\sqrt3=\\sqrt3\\,e^{i\\pi/2}$. Comme $\\frac12+i\\frac{\\sqrt3}{2}=e^{i\\pi/3}$, on a aussi $b=\\sqrt3\\,e^{i\\pi/3}$.\n\n**Étape 3 – Produit.** Les modules se multiplient et les arguments s'ajoutent :\n$$ab=3\\,e^{i(\\pi/2+\\pi/3)}=3\\,e^{i5\\pi/6}.$$\n\n**Étape 4 – Résolution de $\\lambda^2=ab$.** Avec $\\lambda=re^{i\\theta}$, on obtient $r^2e^{2i\\theta}=3e^{i5\\pi/6}$. Donc :\n- $r^2=3$, et comme $r>0$, $r=\\sqrt3$ ;\n- $2\\theta\\equiv\\frac{5\\pi}{6}\\ [2\\pi]$, donc $\\theta\\equiv\\frac{5\\pi}{12}\\ [\\pi]$.\n\n**Étape 5 – Condition sur $\\theta$.** Les deux candidats sont $\\frac{5\\pi}{12}$ et $\\frac{17\\pi}{12}$. Seul $\\frac{5\\pi}{12}$ appartient à $]0,\\pi[$.\n\n**Conclusion.** $r=\\sqrt3$ et $\\theta=\\frac{5\\pi}{12}$, soit $\\lambda=\\sqrt3\\,e^{i5\\pi/12}$.",
+ "option": null,
+ "reponse": "r=\\sqrt{3},\\quad \\theta=\\frac{5\\pi}{12}",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 941
+}

@@ -1,0 +1,11 @@
+{
+ "options": {
+  "0": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Teste le cas d'une fonction croissante et d'une décroissante, par exemple $e^x$ et $-x$, et regarde la somme.",
+   "raison": "Le retour fournit le contre-exemple (e^x et -x) ; l'élève n'a qu'à évaluer que la somme n'est pas monotone pour conclure Faux. Il précise aussi que la propriété ne vaut que pour même sens de variation."
+  }
+ },
+ "_jetons_sortie": 175
+}

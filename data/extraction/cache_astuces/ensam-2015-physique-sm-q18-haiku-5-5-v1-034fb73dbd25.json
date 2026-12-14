@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Vitesse d'une particule en coordonnées cartésiennes (dérivation des coordonnées et module)",
+ "astuces": [
+  {
+   "nom": "Dérivation des coordonnées",
+   "description": "La composante de la vitesse selon un axe est la dérivée par rapport au temps de la coordonnée correspondante.",
+   "role": "routine",
+   "etape": "Calcul de V_x = dx/dt et V_y = dy/dt"
+  },
+  {
+   "nom": "Évaluation à un instant donné",
+   "description": "Remplacer le temps par la valeur de l'instant demandé dans les expressions des composantes de la vitesse.",
+   "role": "routine",
+   "etape": "Calcul de V_x et V_y à t = 2 s"
+  },
+  {
+   "nom": "Module par Pythagore",
+   "description": "Le module d'un vecteur dont les composantes sont connues dans une base orthonormée vaut la racine de la somme des carrés des composantes.",
+   "role": "cle",
+   "etape": "Calcul de ||V|| = sqrt(V_x² + V_y²)"
+  }
+ ],
+ "prerequis": [
+  "Cinématique du point",
+  "Vecteur vitesse",
+  "Dérivation des fonctions polynomiales",
+  "Norme d'un vecteur dans un repère orthonormé"
+ ],
+ "piege": "Oublier de dériver correctement le terme en t³ (qui donne 3t²) ou confondre la vitesse avec la position, et prendre V_y à t = 0 au lieu de t = 2 s.",
+ "_jetons_sortie": 500
+}

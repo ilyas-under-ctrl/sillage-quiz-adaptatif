@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Division euclidienne de polynômes",
+ "astuces": [
+  {
+   "nom": "Division euclidienne itérative",
+   "description": "Diviser le terme de plus haut degré du reste partiel par le terme dominant du diviseur, soustraire le produit correspondant, et répéter jusqu'à obtenir un reste de degré strictement inférieur à celui du diviseur.",
+   "role": "cle",
+   "etape": "Étapes 2 à 5 : obtention successive des termes X^3, -2X^2, -14X et -63 du quotient"
+  },
+  {
+   "nom": "Écriture des coefficients nuls",
+   "description": "Compléter le polynôme dividende par des coefficients nuls pour chaque degré absent afin de ne pas commettre d'erreur d'alignement lors des soustractions.",
+   "role": "routine",
+   "etape": "Préparation de la division : écriture de A avec le terme en X^3 de coefficient nul"
+  },
+  {
+   "nom": "Vérification par évaluation aux racines du diviseur",
+   "description": "Factoriser le diviseur en produit de facteurs du premier degré, puis vérifier que le reste prend les mêmes valeurs que le dividende aux racines de ce diviseur.",
+   "role": "routine",
+   "etape": "Étape 6 : contrôle du reste en X=1 et X=4"
+  }
+ ],
+ "prerequis": [
+  "Division euclidienne des polynômes",
+  "Degré d'un polynôme",
+  "Factorisation d'un trinôme du second degré",
+  "Évaluation d'un polynôme en un point"
+ ],
+ "piege": "S'arrêter trop tôt ou oublier un terme nul du dividende (coefficient de X^3 absent), ce qui décale toutes les soustractions suivantes.",
+ "_jetons_sortie": 578
+}

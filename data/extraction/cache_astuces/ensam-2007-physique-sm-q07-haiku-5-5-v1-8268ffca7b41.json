@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Force élastique d'un ressort enfilé sur une tige (loi de Hooke vectorielle)",
+ "astuces": [
+  {
+   "nom": "Longueur du ressort par la position",
+   "description": "Dans un ressort dont une extrémité est fixe et l'autre mobile, la longueur du ressort est la distance entre ces deux points, lue à partir des coordonnées de la position mobile.",
+   "role": "routine",
+   "etape": "Étape 1 : le ressort va de O à M, donc sa longueur vaut r."
+  },
+  {
+   "nom": "Allongement algébrique",
+   "description": "L'allongement est la différence entre la longueur courante et la longueur à vide, comptée algébriquement pour distinguer étirement et compression.",
+   "role": "routine",
+   "etape": "Étape 2 : calcul de r - L0."
+  },
+  {
+   "nom": "Loi de Hooke vectorielle",
+   "description": "La force élastique est colinéaire à l'axe du ressort, dirigée en sens opposé à l'allongement, d'intensité proportionnelle à l'allongement ; on l'écrit en multipliant -k par l'allongement algébrique et le vecteur unitaire de l'axe.",
+   "role": "cle",
+   "etape": "Étape 3 : écriture F_e = -k(r - L0) u."
+  },
+  {
+   "nom": "Contrôle du sens physique",
+   "description": "Vérifier que le signe de la force correspond bien à un rappel vers la position d'équilibre, dans les cas d'étirement et de compression.",
+   "role": "routine",
+   "etape": "Étape 4 : analyse des cas r > L0 et r < L0."
+  }
+ ],
+ "prerequis": [
+  "Loi de Hooke",
+  "Force élastique d'un ressort",
+  "Repérage en coordonnées polaires dans le plan",
+  "Vecteur unitaire radial",
+  "Longueur à vide d'un ressort"
+ ],
+ "piege": "Oublier la longueur à vide L0 et écrire -k r u au lieu de -k (r - L0) u, ou se tromper de signe sur la force.",
+ "_jetons_sortie": 683
+}

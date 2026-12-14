@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "confusion entre vibrations en phase et opposition de phase",
+   "categorie": "raisonnement",
+   "retour": "Tu as pris la distance $d=\\lambda$ pour une opposition de phase, qui correspond à $d=\\lambda/2$. Deux points séparés d'une longueur d'onde entière vibrent en phase : vérifie ce que $\\tau=d/v$ vaut ici.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "décalage d'un quart de période pris pour $\\lambda/4$",
+   "categorie": "formule",
+   "retour": "Tu obtiens un retard d'un quart de période, ce qui donnerait une position nulle. Or le retard calculé est $\\tau=d/v$ avec $d=\\lambda$ : refais le calcul de $\\tau$ en fonction de $T$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "conclusion sans calcul du retard entre A et B",
+   "categorie": "raisonnement",
+   "retour": "Tu ne peux pas conclure sans comparer les phases : calcule le retard $\\tau=d/v$ de $B$ sur $A$, puis exprime $y_B(0)=y_A(-\\tau)$. La situation est déterminée par les données.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 447
+}

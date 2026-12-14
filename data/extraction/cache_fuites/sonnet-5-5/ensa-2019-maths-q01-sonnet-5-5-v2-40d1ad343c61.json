@@ -1,0 +1,20 @@
+{
+ "options": {
+  "1": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Ton numérateur a perdu le facteur $a$ devant $n$"
+  },
+  "2": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "tu dois retrouver $u_0=\\frac{b}{a}$, et avec $n=1$ tu dois obtenir $u_1=1$"
+  },
+  "3": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Ton dénominateur n'a pas le facteur $b$ devant $n$ : reprends $v_n=\\frac{b(bn+a)}{b^2-a^2}$"
+  }
+ },
+ "_jetons_sortie": 221
+}

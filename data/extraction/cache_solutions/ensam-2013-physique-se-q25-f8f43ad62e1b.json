@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Circuit étudié.** Avec $k_4$ en position (1), le fil supérieur relie directement la borne positive du générateur à la branche « bobine $L_3$ + conducteur ohmique $R_3$ ». Cette branche se referme sur la ligne de masse. On obtient un circuit série $E$, $L_3$, $R_3$, c'est-à-dire un dipôle $RL$ soumis à un échelon de tension.\n\n**Étape 2 – Loi d'additivité des tensions.**\n$$E = u_{L_3} + u_{R_3} = L_3\\frac{di_3}{dt} + R_3\\, i_3$$\n\n**Étape 3 – Régime permanent.** En régime permanent, le courant est constant, donc $\\frac{di_3}{dt}=0$. La bobine, de résistance interne négligeable, se comporte alors comme un simple fil : $u_{L_3}=0$. On en déduit :\n$$I_3 = \\frac{E}{R_3}$$\n\n**Étape 4 – Application numérique.**\n$$I_3 = \\frac{10\\ \\mathrm{V}}{100\\ \\Omega} = 0{,}1\\ \\mathrm{A} = 100\\ \\mathrm{mA}$$\n\n**Remarque.** La valeur de $L_3$ n'intervient que dans la durée du régime transitoire, avec $\\tau = L_3/R_3 = 1\\ \\mathrm{ms}$. Elle ne modifie pas la valeur du courant en régime permanent.",
+ "option": null,
+ "reponse": "I_3 = \\frac{E}{R_3} = 100\\ \\mathrm{mA}",
+ "valeur_numerique": 100,
+ "confiance": 0.9,
+ "_jetons_sortie": 756
+}

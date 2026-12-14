@@ -1,0 +1,8 @@
+{
+ "solution": "1. On dérive les coordonnées pour obtenir la vitesse : $v_x=\\dfrac{dx}{dt}=-4\\ \\mathrm{cm/s}$ et $v_y=\\dfrac{dy}{dt}=-3+3t^2$.\n\n2. À $t=2\\ \\mathrm{s}$ : $v_x=-4\\ \\mathrm{cm/s}$ et $v_y=-3+12=9\\ \\mathrm{cm/s}$. Le vecteur $\\vec v=(-4\\,;\\,9)$ est dans le deuxième quadrant. Son angle $\\theta$ avec $(Ox)$ vérifie donc $\\dfrac{\\pi}{2}<\\theta<\\pi$.\n\n3. On a $\\tan\\theta=\\dfrac{v_y}{v_x}=-\\dfrac{9}{4}$. Pour un vecteur du deuxième quadrant, il faut ajouter $\\pi$ à l'arctangente : $\\theta=\\pi+\\arctan\\left(-\\dfrac{9}{4}\\right)=\\pi-\\arctan\\left(\\dfrac{9}{4}\\right)$.\n\n4. Pour $a>0$, on a $\\arctan(a)+\\arctan(1/a)=\\dfrac{\\pi}{2}$. Donc $\\arctan(9/4)=\\dfrac{\\pi}{2}-\\arctan(4/9)$.\n\n5. On en déduit $\\theta=\\pi-\\dfrac{\\pi}{2}+\\arctan(4/9)=\\dfrac{\\pi}{2}+\\arctan(4/9)\\approx 1{,}99\\ \\mathrm{rad}$.\n\nÉlimination des autres options : B et C correspondent à des vecteurs proches de l'axe $(Ox)$, donc à des angles du premier ou du quatrième quadrant. D est un angle inférieur à $\\pi/2$, ce qui suppose $v_x>0$ : c'est le piège de l'oubli du signe de $v_x$.\n\nRéponse : A",
+ "option": 0,
+ "reponse": "\\dfrac{\\pi}{2}+\\arctan(4/9)",
+ "valeur_numerique": 1.989,
+ "confiance": 0.95,
+ "_jetons_sortie": 963
+}

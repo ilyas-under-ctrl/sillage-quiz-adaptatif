@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Relation entre courant et tension.** Pour un condensateur, $i_C = C\\,\\dfrac{du_C}{dt}$ (convention récepteur).\n\n**Étape 2 – Régime permanent.** Le générateur impose une tension continue $E = 10\\ \\mathrm{V}$. Quand le condensateur est totalement chargé, la tension $u_C$ ne varie plus. On a donc $\\dfrac{du_C}{dt} = 0$.\n\n**Étape 3 – Conclusion.** $$i_C = C\\times 0 = 0\\ \\mathrm{A}$$\n\nEn régime continu permanent, un condensateur chargé se comporte comme un interrupteur ouvert : aucun courant ne le traverse.\n\nRemarque : ce résultat ne dépend pas des valeurs de $R_1$, $R_2$ ou $C$, ni du détail de la figure. Il suffit que le régime permanent soit atteint.",
+ "option": null,
+ "reponse": "i_C = 0\\ \\mathrm{A}",
+ "valeur_numerique": 0,
+ "confiance": 0.95,
+ "_jetons_sortie": 438
+}

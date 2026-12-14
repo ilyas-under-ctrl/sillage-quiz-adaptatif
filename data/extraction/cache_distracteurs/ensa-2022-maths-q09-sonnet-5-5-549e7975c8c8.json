@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Mauvais numérateur et dénominateur commun mal géré (coefficient 3 perdu)",
+   "categorie": "calcul",
+   "retour": "Ton numérateur ne correspond pas à $3(x+2)(x+3)-4(x-1)(x+3)-9(x-1)(x+2)$ sur le dénominateur $6(x-1)(x+2)(x+3)$. Reprends la réduction au même dénominateur terme par terme et développe soigneusement.",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "Coefficients de la dérivée logarithmique mal combinés, facteur 3 oublié",
+   "categorie": "calcul",
+   "retour": "Vérifie les coefficients $\\frac12,\\ -\\frac23,\\ -\\frac32$ de ta dérivée logarithmique, puis le développement des produits au numérateur. Pense aussi à simplifier la fraction finale par le facteur commun.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Numérateur faux, développement erroné des termes avec coefficient 9",
+   "categorie": "calcul",
+   "retour": "Ton numérateur et ton coefficient au dénominateur sont incohérents avec la mise au même dénominateur $6(x-1)(x+2)(x+3)$. Refais chaque développement et regarde ce qui se factorise.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 478
+}

@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Période d'une somme de fonctions trigonométriques",
+ "astuces": [
+  {
+   "nom": "Période d'un terme sinus ou cosinus",
+   "description": "La fonction x ↦ sin(ax) ou cos(ax) a pour période 2π/|a|.",
+   "role": "routine",
+   "etape": "Étape 1 : calcul de la période de chaque terme"
+  },
+  {
+   "nom": "Plus petit multiple commun des périodes",
+   "description": "Une somme de fonctions périodiques admet pour période un multiple commun de leurs périodes, le plus petit étant candidat naturel.",
+   "role": "cle",
+   "etape": "Étape 2 : 4π est une période commune de f"
+  },
+  {
+   "nom": "Parité pour isoler les conditions",
+   "description": "Évaluer une fonction périodique en T et en −T, puis exploiter la parité de cos (paire) et de sin (impaire) pour séparer les conditions sur sin(T/2) et cos T.",
+   "role": "cle",
+   "etape": "Étape 3 : recherche de la plus petite période"
+  },
+  {
+   "nom": "Contre-exemple numérique",
+   "description": "Pour écarter une valeur candidate, choisir un point particulier et vérifier que l'égalité f(x+T)=f(x) échoue.",
+   "role": "routine",
+   "etape": "Étape 4 : élimination de T = 2π"
+  }
+ ],
+ "prerequis": [
+  "Fonctions périodiques",
+  "Période de sin(ax) et cos(ax)",
+  "Parité des fonctions sin et cos",
+  "Plus petit multiple commun"
+ ],
+ "piege": "Croire que la période de la somme est le produit ou la moyenne des périodes, ou s'arrêter à 2π sans vérifier qu'elle est bien une période de la somme.",
+ "_jetons_sortie": 590
+}

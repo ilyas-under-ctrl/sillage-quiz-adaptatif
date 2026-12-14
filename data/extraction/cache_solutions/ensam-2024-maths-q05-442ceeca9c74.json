@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Somme géométrique.** Comme $u^5=1$ et $u\\neq 1$, la formule de la somme géométrique donne :\n$$1+u+u^2+u^3+u^4=\\frac{1-u^5}{1-u}=\\frac{1-1}{1-u}=0.$$\n\n**Étape 2 — Isoler la somme cherchée.** On en déduit :\n$$1+u+u^2+u^3=-u^4.$$\n\n**Étape 3 — Exprimer $u^4$ en fonction de $u$.** On a $u^5=1$, donc $u\\neq 0$ et $u\\cdot u^4=1$, c'est-à-dire $u^4=\\dfrac{1}{u}$.\n\n**Étape 4 — Conclusion.**\n$$1+u+u^2+u^3=-\\frac{1}{u}.$$\n\n**Piège à éviter :** la réponse A, $\\dfrac{1}{u}$, correspond à un oubli du signe moins issu de la somme nulle.\n\n**Réponse : C**",
+ "option": 2,
+ "reponse": "-\\frac{1}{u}",
+ "valeur_numerique": null,
+ "confiance": 0.98,
+ "_jetons_sortie": 508
+}

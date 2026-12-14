@@ -1,0 +1,51 @@
+{
+ "type_exercice": "Circuit RL série en régime transitoire, réponse à un échelon de tension (établissement du courant)",
+ "astuces": [
+  {
+   "nom": "Loi des mailles en régime transitoire",
+   "description": "Écrire la loi d'additivité des tensions du circuit série, en exprimant chaque tension aux bornes des dipôles en fonction du courant et de sa dérivée.",
+   "role": "routine",
+   "etape": "Étape 1 : écriture de E = u_L3 + u_R3"
+  },
+  {
+   "nom": "Continuité du courant dans une bobine",
+   "description": "Le courant traversant une bobine ne peut pas subir de discontinuité ; sa valeur initiale est donc celle juste avant la commutation, souvent nulle.",
+   "role": "cle",
+   "etape": "Étape 2 : détermination de la condition initiale i(0)=0"
+  },
+  {
+   "nom": "Résolution d'équation différentielle du premier ordre",
+   "description": "Résoudre une équation différentielle linéaire du premier ordre à coefficients constants avec une condition initiale, en identifiant la solution particulière (régime permanent) et la solution homogène exponentielle.",
+   "role": "cle",
+   "etape": "Étape 3 : expression de i_3(t)"
+  },
+  {
+   "nom": "Relation tension-courant de la bobine",
+   "description": "Exprimer la tension aux bornes d'une bobine idéale à partir de la dérivée temporelle du courant qui la traverse.",
+   "role": "routine",
+   "etape": "Étape 4 : calcul de u_L3(t) = L·di/dt"
+  },
+  {
+   "nom": "Constante de temps d'un circuit RL",
+   "description": "Identifier la constante de temps tau = L/R d'un circuit RL série, qui gouverne la vitesse de décroissance exponentielle.",
+   "role": "routine",
+   "etape": "Application numérique : τ = L3/R3 = 1 ms"
+  },
+  {
+   "nom": "Vérification par cas limites",
+   "description": "Contrôler le résultat en vérifiant sa valeur à t=0 et son comportement en régime permanent (la bobine se comporte alors comme un fil).",
+   "role": "routine",
+   "etape": "Étape 5 : vérification de u_L3(0)=E et u_L3→0"
+  }
+ ],
+ "prerequis": [
+  "Circuit RL série",
+  "Loi d'additivité des tensions",
+  "Continuité du courant dans une bobine",
+  "Équation différentielle du premier ordre",
+  "Constante de temps",
+  "Relation u = L di/dt"
+ ],
+ "piege": "Ne pas oublier que la tension aux bornes de la bobine vaut E à l'instant initial (et non zéro) : c'est le courant qui est nul à t=0, pas la tension.",
+ "_jetons_sortie": 909
+}

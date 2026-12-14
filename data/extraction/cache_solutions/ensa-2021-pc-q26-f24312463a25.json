@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Loi d'additivité des tensions.** Le circuit est un circuit LC idéal (résistance négligeable). On a donc :\n$$u_C + u_L = 0 \\quad\\Rightarrow\\quad \\frac{q}{C} + L\\frac{di}{dt} = 0.$$\n\n**Étape 2 – Dérivation par rapport au temps.** On dérive cette relation et on utilise $i = \\frac{dq}{dt}$ :\n$$\\frac{1}{C}\\,i + L\\frac{d^2 i}{dt^2} = 0.$$\n\n**Étape 3 – Forme canonique.** On divise par $L$ :\n$$\\frac{d^2 i}{dt^2} + \\frac{1}{LC}\\,i = 0.$$\nC'est l'équation d'un oscillateur harmonique de pulsation propre $\\omega_0 = \\frac{1}{\\sqrt{LC}}$. Elle est cohérente avec la courbe sinusoïdale non amortie de la figure.\n\n**Étape 4 – Élimination des autres options.**\n- B : le signe « − » donnerait des solutions exponentielles, pas des oscillations.\n- A : le coefficient est $\\frac{1}{\\sqrt{LC}}$, qui n'est pas homogène à $\\omega_0^2$ ; de plus le signe est faux.\n- D : $\\frac{L}{C}$ n'a pas la dimension de l'inverse d'un temps au carré.\n\n**Réponse : C**",
+ "option": 2,
+ "reponse": "\\frac{d^2i}{dt^2}+\\frac{1}{LC}i=0",
+ "valeur_numerique": null,
+ "confiance": 0.98,
+ "_jetons_sortie": 621
+}

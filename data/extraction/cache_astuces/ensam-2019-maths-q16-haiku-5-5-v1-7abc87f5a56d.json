@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Étude de variations d'une fonction somme (inverse et logarithme) et minimum sur un intervalle",
+ "astuces": [
+  {
+   "nom": "Dérivée d'un inverse",
+   "description": "Dériver une fonction de la forme 1/u en utilisant (1/u)' = -u'/u^2.",
+   "role": "routine",
+   "etape": "Étape 1 : calcul de g'(x) pour le terme 1/(1+x)"
+  },
+  {
+   "nom": "Dérivée du logarithme composé",
+   "description": "Dériver ln(u) en utilisant (ln u)' = u'/u, avec u strictement positive sur l'intervalle.",
+   "role": "routine",
+   "etape": "Étape 1 : dérivation du terme ln(1+x)"
+  },
+  {
+   "nom": "Mise au même dénominateur",
+   "description": "Réduire une somme de fractions au même dénominateur pour factoriser le numérateur et faire apparaître son signe.",
+   "role": "cle",
+   "etape": "Étape 1 : passage de -1/(1+x)^2 + 1/(1+x) à x/(1+x)^2"
+  },
+  {
+   "nom": "Signe de la dérivée et variations",
+   "description": "Étudier le signe du numérateur de la dérivée sur l'intervalle, le dénominateur étant strictement positif, pour en déduire le sens de variation.",
+   "role": "cle",
+   "etape": "Étapes 2 et 3 : signe de g'(x) puis conclusion sur la croissance"
+  },
+  {
+   "nom": "Minimum d'une fonction croissante",
+   "description": "Une fonction croissante sur un intervalle fermé atteint son minimum à la borne inférieure de l'intervalle.",
+   "role": "routine",
+   "etape": "Étape 5 : identification du minimum en x = 0"
+  }
+ ],
+ "prerequis": [
+  "Dérivabilité et dérivée d'une somme",
+  "Dérivée de l'inverse et du logarithme",
+  "Fonction logarithme népérien",
+  "Signe d'une dérivée et sens de variation",
+  "Minimum et maximum d'une fonction sur un intervalle",
+  "Limite en +∞"
+ ],
+ "piege": "Oublier que la croissance sur [0,+∞[ impose de vérifier que le minimum est atteint en la borne 0, et non en +∞ ni en une valeur interne ; ou se tromper dans la dérivée de 1/(1+x) en omettant le signe moins.",
+ "_jetons_sortie": 807
+}

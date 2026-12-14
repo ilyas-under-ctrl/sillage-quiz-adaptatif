@@ -1,0 +1,11 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Croit que l'ordre des termes ou la structure d'implications emboîtées change la valeur logique",
+   "categorie": "raisonnement",
+   "retour": "Tu as dû être gêné par la différence d'écriture : une implication d'un côté, des « ou » de l'autre. Transforme chaque implication avec $(a\\Rightarrow b)\\Leftrightarrow(\\mathrm{non}(a)\\ \\text{ou}\\ b)$, puis rappelle-toi que « ou » est commutatif et associatif.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 206
+}

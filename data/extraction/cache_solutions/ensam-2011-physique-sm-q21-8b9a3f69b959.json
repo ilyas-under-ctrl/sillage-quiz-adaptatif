@@ -1,0 +1,8 @@
+{
+ "solution": "1. En position (2), le circuit est la maille $(C_2, L)$ avec une bobine supposée idéale ($r=0$), ce que confirme la courbe non amortie de la Fig.5. Cette hypothèse s'appuie sur le contexte, le schéma (Fig.4) n'étant pas fourni. Loi des mailles : $u_L=u_{C_2}$.\n2. On oriente $i$ dans le sens de la décharge : $i=-C_2\\dfrac{du_{C_2}}{dt}$ pour le condensateur et $u_L=L\\dfrac{di}{dt}$ pour la bobine idéale.\n3. On combine : $$u_L=L\\frac{d}{dt}\\left(-C_2\\frac{du_{C_2}}{dt}\\right)=-LC_2\\frac{d^2u_{C_2}}{dt^2}.$$\n4. Comme $u_{C_2}=u_L$ : $$\\frac{d^2u_L}{dt^2}+\\frac{1}{LC_2}\\,u_L=0$$\n5. C'est un oscillateur harmonique de pulsation propre $\\omega_0=\\dfrac{1}{\\sqrt{LC_2}}$ et de période propre $T_0=2\\pi\\sqrt{LC_2}$, cohérent avec la tension sinusoïdale de la Fig.5.",
+ "option": null,
+ "reponse": "\\frac{d^2u_L}{dt^2}+\\frac{1}{LC_2}u_L=0",
+ "valeur_numerique": null,
+ "confiance": 0.85,
+ "_jetons_sortie": 1506
+}

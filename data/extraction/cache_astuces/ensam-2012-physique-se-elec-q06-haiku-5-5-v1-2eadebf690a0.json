@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Régime permanent d'un dipôle RL, détermination d'une résistance par lecture graphique",
+ "astuces": [
+  {
+   "nom": "Lecture de l'asymptote",
+   "description": "Relever la valeur limite vers laquelle tend la grandeur mesurée sur le graphe, en tenant compte de l'échelle verticale.",
+   "role": "routine",
+   "etape": "Lecture de la valeur finale du courant I0 = 4 × 0,1 A"
+  },
+  {
+   "nom": "Bobine en régime permanent",
+   "description": "En régime permanent continu, la dérivée du courant est nulle, donc la tension aux bornes d'une bobine de résistance négligeable est nulle : la bobine se comporte comme un fil.",
+   "role": "cle",
+   "etape": "Annulation de u_L puisque di/dt = 0"
+  },
+  {
+   "nom": "Loi des mailles en régime permanent",
+   "description": "Écrire la loi des mailles sur le circuit une fois le régime stationnaire atteint et en déduire la grandeur recherchée par la loi d'Ohm.",
+   "role": "cle",
+   "etape": "E = R2 I0 donc R2 = E / I0"
+  },
+  {
+   "nom": "Application numérique avec unités",
+   "description": "Effectuer le quotient des valeurs en veillant aux unités SI et au nombre de chiffres significatifs.",
+   "role": "routine",
+   "etape": "R2 = 10 / 0,4 = 25 Ω"
+  }
+ ],
+ "prerequis": [
+  "Dipôle RL et régime permanent",
+  "Loi d'Ohm",
+  "Loi des mailles",
+  "Lecture graphique avec échelles",
+  "Tension aux bornes d'une bobine"
+ ],
+ "piege": "Oublier que la bobine n'introduit aucune chute de tension en régime permanent et lire la valeur du courant sur une mauvaise échelle (4 divisions à 0,1 A/div donnent 0,4 A, non 4 A).",
+ "_jetons_sortie": 654
+}

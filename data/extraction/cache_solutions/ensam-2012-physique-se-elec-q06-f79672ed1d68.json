@@ -1,0 +1,8 @@
+{
+ "solution": "Hypothèse : la Fig.1 n'étant pas fournie, on suppose qu'avec $K_1$ et $K_3$ fermés le circuit est un dipôle RL série alimenté par $E$, constitué de $R_2$ et de la bobine idéale $L$ (la question ne fait intervenir que $R_2$).\n\n1. Lecture de la valeur finale : le courant tend vers l'asymptote horizontale à 4 divisions, soit $I_0 = 4\\times 0{,}1 = 0{,}4\\ \\mathrm{A}$.\n\n2. En régime permanent, $\\dfrac{di_L}{dt}=0$, donc $u_L = L\\dfrac{di_L}{dt}=0$ (bobine de résistance négligeable).\n\n3. Loi des mailles : $E = R_2 I_0 + 0$, donc $R_2 = \\dfrac{E}{I_0}$.\n\n4. Application numérique : $$R_2 = \\frac{10\\ \\mathrm{V}}{0{,}4\\ \\mathrm{A}} = 25\\ \\Omega$$\n\n5. Remarque : la tangente à l'origine coupe l'asymptote à 2 divisions, donc $\\tau = 20\\ \\mathrm{ms}$ et $L=\\tau R_2 = 0{,}5\\ \\mathrm{H}$.",
+ "option": null,
+ "reponse": "R_2 = 25\\ \\Omega",
+ "valeur_numerique": 25,
+ "confiance": 0.8,
+ "_jetons_sortie": 1286
+}

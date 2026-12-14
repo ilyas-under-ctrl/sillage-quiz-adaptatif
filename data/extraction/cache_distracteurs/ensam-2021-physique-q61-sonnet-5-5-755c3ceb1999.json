@@ -1,0 +1,29 @@
+{
+ "options": {
+  "0": {
+   "erreur": "A pris la valeur lue de T² comme réponse",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as recopié la valeur lue dans le tableau : c'est une période au carré, exprimée en $\\mathrm{s^2}$, pas une pulsation. Il faut ensuite utiliser $\\omega = \\dfrac{2\\pi}{T}$ pour obtenir $\\omega$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Inversion de chiffres, aucune erreur de méthode identifiée",
+   "categorie": "calcul",
+   "retour": "Cette valeur ressemble à une inversion de chiffres. Refais le calcul $\\omega=\\sqrt{4\\pi^2/T^2}$ avec soin, étape par étape, en vérifiant ta racine carrée.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Aucune erreur typique ne mène à cette valeur",
+   "categorie": "autre",
+   "retour": "Aucune erreur courante ne mène à cette valeur. Refais le calcul pas à pas : lis $T^2$ pour $l^2=400\\ \\mathrm{cm^2}$, calcule $\\omega^2=4\\pi^2/T^2$ avec $\\pi^2=10$, puis prends la racine carrée.",
+   "plausible": false
+  },
+  "4": {
+   "erreur": "Réponse « Aucune » choisie à tort",
+   "categorie": "raisonnement",
+   "retour": "Une des valeurs proposées est correcte. Refais le calcul de $\\omega$ à partir de $T^2$ lu dans le tableau avant d'écarter les propositions.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 588
+}

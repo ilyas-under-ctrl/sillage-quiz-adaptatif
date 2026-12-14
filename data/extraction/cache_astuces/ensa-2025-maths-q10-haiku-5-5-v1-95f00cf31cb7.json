@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Suite définie par radicaux imbriqués, limite par minoration",
+ "astuces": [
+  {
+   "nom": "Minoration par terme extrême",
+   "description": "Pour une expression imbriquée positive, on minore en supprimant les termes intérieurs positifs (ou nuls) pour obtenir une quantité plus simple dont la limite est connue.",
+   "role": "cle",
+   "etape": "Étape 1 : u_n ≥ √n car le radical intérieur est positif"
+  },
+  {
+   "nom": "Théorème de comparaison à l'infini",
+   "description": "Si une suite est minorée par une suite tendant vers +∞, alors elle tend aussi vers +∞.",
+   "role": "routine",
+   "etape": "Étape 2 : passage à la limite par comparaison"
+  },
+  {
+   "nom": "Encadrement par récurrence",
+   "description": "Démontrer par récurrence un majorant simple d'une suite définie par récurrence, pour obtenir un encadrement précis et un équivalent.",
+   "role": "routine",
+   "etape": "Remarque : preuve que u_n ≤ n puis équivalent en √n"
+  },
+  {
+   "nom": "Exclusion par limite finie impossible",
+   "description": "Pour éliminer les réponses à limite finie, vérifier qu'un terme de la suite croît sans borne et que la structure interdit une limite finie.",
+   "role": "routine",
+   "etape": "Pièges : élimination des options A, B, D"
+  }
+ ],
+ "prerequis": [
+  "Fonction racine carrée et sa croissance",
+  "Théorème de comparaison des limites",
+  "Limite de la suite racine de n",
+  "Raisonnement par récurrence",
+  "Équivalents de suites"
+ ],
+ "piege": "Penser qu'une suite de radicaux imbriqués converge (comme √(c+√(c+…))) alors que le terme extérieur n tend vers l'infini, ce qui force la divergence.",
+ "_jetons_sortie": 627
+}

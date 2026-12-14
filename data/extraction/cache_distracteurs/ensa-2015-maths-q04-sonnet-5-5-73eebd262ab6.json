@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Remplace sin(n) par 1 et oublie le dénominateur 3",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as ignoré le dénominateur $3$ : la base est $\\frac{\\sin(n)}{3}$, pas $\\sin(n)$. Majore $|\\sin(n)|$ par $1$ et regarde la base obtenue : est-elle de valeur absolue strictement inférieure à $1$ ?",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Prend la borne 1/3 comme limite au lieu de la majoration",
+   "categorie": "raisonnement",
+   "retour": "Tu as confondu la base majorée par $\\frac13$ avec la limite de la suite. La puissance $n$ change tout : que devient $q^n$ quand $|q|<1$ ?",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Aucune erreur typique ; valeur de remplissage",
+   "categorie": "autre",
+   "retour": "Cette valeur ne découle d'aucun calcul courant ici. Refais pas à pas : encadre $|\\sin(n)|$, puis étudie la suite géométrique qui majore ta suite.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 427
+}

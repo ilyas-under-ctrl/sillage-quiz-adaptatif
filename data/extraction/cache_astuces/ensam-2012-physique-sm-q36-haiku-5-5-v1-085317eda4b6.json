@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Valeur efficace d'une grandeur sinusoïdale (vrai ou faux)",
+ "astuces": [
+  {
+   "nom": "Définition de la valeur efficace",
+   "description": "La valeur efficace est la racine carrée de la moyenne temporelle du carré du signal, donc elle est toujours positive ou nulle.",
+   "role": "cle",
+   "etape": "Rappel de la définition de U_eff (étape 1)"
+  },
+  {
+   "nom": "Moyenne du carré d'un cosinus",
+   "description": "Pour un signal sinusoïdal, la moyenne de cos² sur une période vaut 1/2, ce qui donne une valeur efficace égale à l'amplitude divisée par racine de 2.",
+   "role": "routine",
+   "etape": "Calcul de U_eff dans le cas sinusoïdal (étape 2)"
+  },
+  {
+   "nom": "Positivité d'une racine carrée",
+   "description": "Une racine carrée ne peut jamais être strictement négative, ce qui permet de conclure sur le signe d'une grandeur définie comme racine.",
+   "role": "cle",
+   "etape": "Conclusion sur le signe de la valeur efficace (étape 3)"
+  },
+  {
+   "nom": "Distinction valeur instantanée et efficace",
+   "description": "Une grandeur alternative change de signe au cours du temps alors que sa valeur efficace, qui agrège le signal, reste positive.",
+   "role": "routine",
+   "etape": "Identification de la source de confusion (étape 3)"
+  }
+ ],
+ "prerequis": [
+  "Régime sinusoïdal",
+  "Valeur efficace",
+  "Moyenne temporelle",
+  "Racine carrée",
+  "Trigonométrie (cos²)"
+ ],
+ "piege": "Confondre la valeur instantanée, qui peut être négative, avec la valeur efficace, qui est toujours positive.",
+ "_jetons_sortie": 612
+}

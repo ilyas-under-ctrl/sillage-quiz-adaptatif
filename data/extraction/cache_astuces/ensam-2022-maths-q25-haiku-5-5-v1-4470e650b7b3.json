@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Aire maximale d'un rectangle inscrit dans un demi-cercle",
+ "astuces": [
+  {
+   "nom": "Modélisation par repère centré",
+   "description": "Placer le centre du cercle à l'origine avec le diamètre sur l'axe des abscisses pour écrire l'équation du cercle sous forme explicite.",
+   "role": "routine",
+   "etape": "Étape 1 – Modélisation"
+  },
+  {
+   "nom": "Paramétrage symbolique par symétrie",
+   "description": "Exploiter la symétrie de la figure pour exprimer les coordonnées des sommets à l'aide d'une seule variable, puis en déduire les dimensions du rectangle.",
+   "role": "cle",
+   "etape": "Étape 2 – Paramétrage du rectangle"
+  },
+  {
+   "nom": "Dérivée d'un produit",
+   "description": "Dériver une fonction de la forme u·v en appliquant la formule (uv)' = u'v + uv', puis réduire l'expression au même dénominateur.",
+   "role": "routine",
+   "etape": "Étape 3 – Étude de la fonction"
+  },
+  {
+   "nom": "Étude du signe de la dérivée",
+   "description": "Déterminer le signe de la dérivée à partir du signe de son numérateur pour dresser les variations et repérer l'extremum.",
+   "role": "cle",
+   "etape": "Étape 3 – Étude de la fonction"
+  },
+  {
+   "nom": "Vérification par paramétrage trigonométrique",
+   "description": "Poser x = cos θ et y = sin θ pour transformer l'aire en une expression trigonométrique dont le maximum se lit directement.",
+   "role": "routine",
+   "etape": "Vérification rapide"
+  }
+ ],
+ "prerequis": [
+  "Équation du cercle",
+  "Dérivation d'un produit",
+  "Dérivée d'une racine carrée",
+  "Étude de variations d'une fonction",
+  "Extremums",
+  "Formules trigonométriques (sin 2θ)"
+ ],
+ "piege": "Confondre le diamètre (2 cm) avec le rayon et prendre R = 2 cm au lieu de R = 1 cm.",
+ "_jetons_sortie": 701
+}

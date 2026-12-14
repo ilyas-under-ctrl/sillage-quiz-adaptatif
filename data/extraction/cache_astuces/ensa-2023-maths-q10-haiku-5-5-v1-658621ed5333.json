@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Intégrale définie à bornes inverses, symétrie par changement de variable x=1/t",
+ "astuces": [
+  {
+   "nom": "Changement de variable x=1/t",
+   "description": "Substituer l'inverse de la variable pour transformer une intégrale en une copie de la même intégrale avec bornes échangées, afin d'exploiter une relation de symétrie.",
+   "role": "cle",
+   "etape": "Étape 1 : poser x=1/t, avec dx=-dt/t^2 et échange des bornes."
+  },
+  {
+   "nom": "Simplification de l'intégrande par identité",
+   "description": "Réécrire la fonction transformée à l'aide d'une identité algébrique simple (par exemple 1/(1+1/t^2)·1/t^2 = 1/(1+t^2)) pour faire apparaître la forme initiale.",
+   "role": "routine",
+   "etape": "Étape 2 : transformer l'intégrande et le logarithme ln x = -ln t."
+  },
+  {
+   "nom": "Équation d'intégrale par auto-symétrie",
+   "description": "Lorsque le changement de variable ramène l'intégrale à son opposée, poser I = -I et conclure que I = 0.",
+   "role": "cle",
+   "etape": "Étapes 3-4 : obtenir I = -I puis conclure I = 0."
+  },
+  {
+   "nom": "Test de cas particulier pour éliminer les réponses",
+   "description": "Évaluer les propositions pour une valeur particulière du paramètre (par exemple égalité des bornes) afin d'écarter les options incompatibles avec le résultat.",
+   "role": "routine",
+   "etape": "Remarque finale : contrôle en alpha=1 pour écarter A, B et D."
+  }
+ ],
+ "prerequis": [
+  "Changement de variable dans une intégrale définie",
+  "Intégrale et échange des bornes",
+  "Logarithme népérien (ln(1/x) = -ln x)",
+  "Primitives usuelles (arctan)",
+  "Intégrale d'une fonction impaire sur un intervalle symétrique"
+ ],
+ "piege": "Oublier le signe moins de dx=-dt/t^2 ou de ln(1/t)=-ln t, ce qui fausse la relation I=-I, ou chercher une primitive (arctan) au lieu d'utiliser la symétrie.",
+ "_jetons_sortie": 767
+}

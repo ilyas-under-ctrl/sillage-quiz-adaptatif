@@ -1,0 +1,8 @@
+{
+ "solution": "1) Concentration apportée en acide : $C=\\dfrac{n_0}{V}=\\dfrac{1{,}5\\times10^{-3}\\ \\mathrm{mol}}{0{,}500\\ \\mathrm{L}}=3{,}0\\times10^{-3}\\ \\mathrm{mol\\cdot L^{-1}}$.\n\n2) À l'équilibre, $\\mathrm{pH}=5$, donc $[\\mathrm{H_3O^+}]_{eq}=10^{-\\mathrm{pH}}=1{,}0\\times10^{-5}\\ \\mathrm{mol\\cdot L^{-1}}$.\n\n3) D'après le tableau d'avancement, on néglige l'autoprotolyse de l'eau. On obtient alors $[\\mathrm{A^-}]_{eq}=[\\mathrm{H_3O^+}]_{eq}=10^{-5}\\ \\mathrm{mol\\cdot L^{-1}}$ et $[\\mathrm{HA}]_{eq}=C-10^{-5}=2{,}99\\times10^{-3}\\ \\mathrm{mol\\cdot L^{-1}}$.\n\n4) La constante d'équilibre s'écrit :\n$$K=\\frac{[\\mathrm{A^-}]_{eq}[\\mathrm{H_3O^+}]_{eq}}{[\\mathrm{HA}]_{eq}}=\\frac{(10^{-5})^2}{2{,}99\\times10^{-3}}\\approx3{,}3\\times10^{-8}$$\n\n5) Ce résultat correspond à la proposition B. La proposition C ($3{,}33\\times10^{-11}$) provient d'une erreur d'un facteur $10^{3}$ : on a oublié de convertir les mmol en mol, ou on a divisé par $n_0$ au lieu de $C$.\n\nRéponse : B",
+ "option": 1,
+ "reponse": "K\\approx3{,}33\\times10^{-8}",
+ "valeur_numerique": 3.33e-08,
+ "confiance": 0.95,
+ "_jetons_sortie": 843
+}

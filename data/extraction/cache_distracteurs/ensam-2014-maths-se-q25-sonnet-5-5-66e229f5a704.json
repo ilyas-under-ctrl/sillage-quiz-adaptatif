@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Chaque cosinus tend vers 1, donc le produit tend vers 1",
+   "categorie": "raisonnement",
+   "retour": "Tu passes à la limite facteur par facteur, mais le nombre de facteurs croît avec $n$ : c'est une forme indéterminée $1^{\\infty}$. Cherche plutôt à calculer le produit exactement avec la formule de l'angle double.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Croit que le produit de nombreux facteurs explose vers l'infini",
+   "categorie": "raisonnement",
+   "retour": "Chaque facteur est un cosinus, donc de valeur absolue au plus $1$ : le produit ne peut pas dépasser $1$ en valeur absolue. Une limite infinie est impossible ici.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Pense que le produit oscille ou ne converge pas",
+   "categorie": "raisonnement",
+   "retour": "Ne conclus pas à l'absence de limite sans avoir calculé le produit. Avec $\\sin(2x)=2\\sin x\\cos x$, le produit se télescope en une expression explicite en $n$ dont tu peux étudier le comportement.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 433
+}

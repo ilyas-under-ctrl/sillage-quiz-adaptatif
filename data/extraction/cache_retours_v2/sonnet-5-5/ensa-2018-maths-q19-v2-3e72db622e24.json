@@ -1,0 +1,14 @@
+{
+ "options": {
+  "A": {
+   "retour": "Ton facteur $3^n$ rattache le 3 aux bonnes réponses, alors que $3$ est le nombre de mauvais choix possibles pour une question. Pour chaque puissance de ton expression, demande-toi à quel type de question (réussie ou ratée) elle se rapporte."
+  },
+  "C": {
+   "retour": "Ton coefficient $\\binom{20}{3}$ ne dépend pas de $n$, alors qu'il doit compter les façons de placer les bonnes réponses parmi les 20 questions ; ton dénominateur $20^4$ n'a pas non plus de justification. Reprends le schéma de Bernoulli : $p$, $q$, puis les puissances de chaque issue."
+  },
+  "D": {
+   "retour": "Ton coefficient $\\binom{20}{3}$ est fixe et ton dénominateur $80$ est arbitraire : rien ne les justifie dans cette situation. Identifie la loi suivie par le nombre de bonnes réponses, puis écris sa formule avec les bons paramètres."
+  }
+ },
+ "_jetons_sortie": 370
+}

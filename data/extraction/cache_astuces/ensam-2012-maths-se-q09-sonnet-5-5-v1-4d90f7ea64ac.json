@@ -1,0 +1,49 @@
+{
+ "type_exercice": "Angle géométrique entre deux vecteurs dans le plan (produit scalaire)",
+ "astuces": [
+  {
+   "nom": "Coordonnées d'un vecteur",
+   "description": "Obtenir les composantes d'un vecteur en soustrayant les coordonnées de l'origine à celles de l'extrémité.",
+   "role": "routine",
+   "etape": "Calcul de AB et AC"
+  },
+  {
+   "nom": "Produit scalaire en coordonnées",
+   "description": "Calculer le produit scalaire de deux vecteurs en additionnant les produits de leurs composantes respectives.",
+   "role": "cle",
+   "etape": "Calcul de AB·AC = 1"
+  },
+  {
+   "nom": "Formule du cosinus de l'angle",
+   "description": "Exprimer le cosinus de l'angle entre deux vecteurs comme le quotient du produit scalaire par le produit des normes.",
+   "role": "cle",
+   "etape": "Obtention de cos(BAC) = √2/10"
+  },
+  {
+   "nom": "Norme d'un vecteur",
+   "description": "Calculer la longueur d'un vecteur par la racine de la somme des carrés de ses composantes.",
+   "role": "routine",
+   "etape": "Calcul de AB et AC"
+  },
+  {
+   "nom": "Déterminant pour le sinus",
+   "description": "Utiliser le déterminant de deux vecteurs pour obtenir le sinus de l'angle, puis la tangente par quotient avec le produit scalaire.",
+   "role": "routine",
+   "etape": "Vérification par la tangente"
+  },
+  {
+   "nom": "Arc cosinus ou arc tangente",
+   "description": "Exprimer un angle non remarquable à l'aide d'une fonction trigonométrique réciproque, en tenant compte du signe du cosinus.",
+   "role": "routine",
+   "etape": "Conclusion arccos / arctan"
+  }
+ ],
+ "prerequis": [
+  "Produit scalaire",
+  "Norme d'un vecteur",
+  "Déterminant de deux vecteurs",
+  "Fonctions arccos et arctan"
+ ],
+ "piege": "Oublier que le déterminant donne un signe (angle orienté) : l'angle géométrique se prend en valeur absolue du sinus, et il faut vérifier que le cosinus positif donne bien un angle aigu.",
+ "_jetons_sortie": 756
+}

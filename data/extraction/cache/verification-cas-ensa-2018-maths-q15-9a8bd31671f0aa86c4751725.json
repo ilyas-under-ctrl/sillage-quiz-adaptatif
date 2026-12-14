@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nI=Matrix([Rational(1,2),0,0])\nJ=Matrix([0,Rational(1,2),1])\nK=Matrix([1,Rational(1,2),0])\nF=Matrix([1,0,1])\nD=Matrix([0,1,0])\nn=(J-I).cross(K-I)\nt=symbols('t')\nP=F+t*(D-F)\nsol=solve(n.dot(P-I),t)\nM=P.subs(t,sol[0])\nreponse=tuple(M)\nopts=[(Rational(1,2),Rational(1,2),Rational(1,2)),(Rational(1,2),0,Rational(1,2)),(Rational(1,2),Rational(1,2),0),(1,1,0)]\noption=opts.index(reponse)\n",
+ "remarque": "Repère A origine, F=(1,0,1), D=(0,1,0); intersection de la droite (FD) avec le plan (IJK) calculée via le vecteur normal."
+}

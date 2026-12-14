@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Confond sinus d'un multiple de π avec la valeur maximale",
+   "categorie": "notion",
+   "retour": "Ici l'argument est proche d'un multiple pair de $\\pi$ et non de $\\frac{\\pi}{2}$. Réécris $(3+\\sqrt5)^n\\pi$ à l'aide de $S_n$ et de $(3-\\sqrt5)^n\\pi$, puis calcule la limite du sinus.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Confond sinus d'un multiple de π avec la valeur −1",
+   "categorie": "notion",
+   "retour": "Le sinus vaut $-1$ près de $-\\frac{\\pi}{2}$ modulo $2\\pi$, pas près de $0$ modulo $2\\pi$. Après réduction modulo $2\\pi$, regarde vers quelle valeur tend l'argument du sinus.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Conclut que (3+√5)^n π tend vers +∞ donc le sinus aussi",
+   "categorie": "raisonnement",
+   "retour": "Un sinus reste toujours dans $[-1,1]$, donc il ne peut pas tendre vers $+\\infty$ même si l'argument diverge. Utilise la périodicité pour ramener l'argument vers une quantité qui converge.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 487
+}

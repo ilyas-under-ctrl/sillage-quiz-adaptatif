@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Circuit RC série, charge d'un condensateur : équations différentielles",
+ "astuces": [
+  {
+   "nom": "Loi des mailles en convention récepteur",
+   "description": "Écrire que la somme des tensions aux bornes des dipôles en série est égale à la tension du générateur, en orientant chaque tension dans le sens récepteur.",
+   "role": "cle",
+   "etape": "Étape 1 : écriture de u_R + u_C = E"
+  },
+  {
+   "nom": "Relations courant-charge-tension du condensateur",
+   "description": "Utiliser i = dq/dt, q = C·u_C et u_R = R·i pour exprimer toutes les grandeurs à partir d'une seule inconnue.",
+   "role": "routine",
+   "etape": "Étape 2 : remplacement de u_R et passage à u_C"
+  },
+  {
+   "nom": "Multiplication par la capacité",
+   "description": "Multiplier une équation en tension par la capacité pour obtenir l'équation équivalente en charge q.",
+   "role": "routine",
+   "etape": "Étape 3 : obtention de l'équation en q"
+  },
+  {
+   "nom": "Dérivation de l'équation différentielle",
+   "description": "Dériver une équation différentielle linéaire à second membre constant pour obtenir l'équation homogène vérifiée par le courant ou une autre grandeur.",
+   "role": "cle",
+   "etape": "Étape 4 : équation en i, second membre nul"
+  },
+  {
+   "nom": "Analyse d'homogénéité dimensionnelle",
+   "description": "Vérifier que chaque terme d'une équation a la même dimension physique (tension, charge, courant) pour détecter une erreur de second membre.",
+   "role": "routine",
+   "etape": "Étape 2 : rejet de la proposition D (CE au lieu de E)"
+  }
+ ],
+ "prerequis": [
+  "Loi des mailles",
+  "Condensateur : q = C·u",
+  "Intensité : i = dq/dt",
+  "Loi d'Ohm",
+  "Équation différentielle du premier ordre",
+  "Analyse dimensionnelle"
+ ],
+ "piege": "Confondre les seconds membres : l'équation en u_C a pour second membre E, celle en q a pour second membre CE, et celles en i et u_R ont un second membre nul (la dérivation fait disparaître E).",
+ "_jetons_sortie": 759
+}

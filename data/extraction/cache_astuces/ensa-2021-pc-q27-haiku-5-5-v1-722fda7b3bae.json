@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Oscillations libres d'un circuit LC, détermination de l'inductance à partir de la période",
+ "astuces": [
+  {
+   "nom": "Équation différentielle du circuit LC",
+   "description": "Écrire la loi des mailles dans un circuit LC idéal (uC + uL = 0), exprimer uL = L di/dt et i = dq/dt, puis dériver pour obtenir une équation d'oscillateur harmonique en i.",
+   "role": "routine",
+   "etape": "1) établir d²i/dt² + i/(LC) = 0"
+  },
+  {
+   "nom": "Identification de la pulsation propre",
+   "description": "Injecter la solution sinusoïdale dans l'équation différentielle d'un oscillateur harmonique pour relier la pulsation (donc la période) aux constantes du circuit.",
+   "role": "cle",
+   "etape": "2) trouver (2π/T0)² = 1/(LC), donc T0 = 2π√(LC)"
+  },
+  {
+   "nom": "Lecture de la période sur une courbe",
+   "description": "Repérer deux passages successifs par la même valeur dans le même sens sur la courbe et convertir le nombre de divisions en durée à l'aide de l'échelle horizontale.",
+   "role": "routine",
+   "etape": "3) lire T0 ≈ 10 ms sur le graphe"
+  },
+  {
+   "nom": "Isolement de l'inductance",
+   "description": "Inverser la relation période-constantes du circuit pour exprimer l'inductance en fonction de la période mesurée et de la capacité, puis effectuer l'application numérique avec les puissances de 10 soigneusement traitées.",
+   "role": "routine",
+   "etape": "4) L = T0²/(4π²C) = 0,5 H avec π² = 10"
+  },
+  {
+   "nom": "Vérification de cohérence par les ordres de grandeur",
+   "description": "Calculer la période que donnerait chaque proposition et écarter celles qui sont incompatibles avec la lecture graphique.",
+   "role": "routine",
+   "etape": "5) éliminer 0,05 H et 5 mH"
+  }
+ ],
+ "prerequis": [
+  "Circuit LC idéal",
+  "Loi des mailles et lien tension-courant d'une bobine",
+  "Oscillateur harmonique et équation différentielle",
+  "Période propre et pulsation propre",
+  "Lecture graphique d'une période",
+  "Puissances de 10 et application numérique"
+ ],
+ "piege": "Confondre la période T0 avec la pulsation ω0 ou oublier le facteur 2π dans T0 = 2π√(LC), ce qui fausse la valeur de L d'un facteur 4π² (environ 40).",
+ "_jetons_sortie": 878
+}

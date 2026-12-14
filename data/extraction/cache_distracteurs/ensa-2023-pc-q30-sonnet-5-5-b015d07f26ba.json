@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Travail écrit q(U2-U1) : différence de potentiel prise dans le mauvais sens",
+   "categorie": "signe",
+   "retour": "Le travail de la force électrique vaut $q(V_{départ}-V_{arrivée})$, ici de $P_1$ vers $P_2$. Revois l'ordre de $U_1$ et $U_2$ : un ion positif est accéléré vers les potentiels décroissants.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Facteur 2 oublié (1/2 mv² mal isolé) et signe de la tension inversé",
+   "categorie": "formule",
+   "retour": "Dans $\\tfrac12 mv^2 = q\\,\\Delta U$, quand tu isoles $v^2$ le facteur $\\tfrac12$ devient un facteur $2$ au numérateur. Vérifie aussi l'ordre de $U_1$ et $U_2$ dans le travail.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Racine carrée oubliée : v² confondu avec v",
+   "categorie": "calcul",
+   "retour": "Ton expression correspond à $v^2$ : après avoir isolé $v^2$ dans le théorème de l'énergie cinétique, il faut encore prendre la racine carrée. Contrôle l'homogénéité : le résultat doit être une vitesse.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 485
+}

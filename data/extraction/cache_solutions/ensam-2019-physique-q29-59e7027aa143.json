@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Circuit étudié.** $K_1$ et $K_2$ sont fermés et $K_3$ est ouvert. La branche contenant la résistance $R$ (tension $U_R$) et la bobine n'est donc parcourue par aucun courant. Le générateur alimente en série l'association des deux condensateurs et l'association des deux résistances $R$ en parallèle.\n\n**Étape 2 – Dipôles équivalents.**\n- Deux condensateurs identiques en parallèle : $C_{eq}=C+C=2C$.\n- Deux résistances identiques en parallèle : $\\dfrac{1}{R_{eq}}=\\dfrac{1}{R}+\\dfrac{1}{R}$, d'où $R_{eq}=\\dfrac{R}{2}$.\n\n**Étape 3 – Loi d'additivité des tensions** dans la maille : $$E=R_{eq}\\,i+U_C=\\frac{R}{2}\\,i+U_C$$\n\n**Étape 4 – Relation courant–tension du condensateur équivalent** (convention récepteur) : $$i=\\frac{dq}{dt}=C_{eq}\\frac{dU_C}{dt}=2C\\frac{dU_C}{dt}$$\n\n**Étape 5 – Substitution.** $$E=\\frac{R}{2}\\cdot 2C\\frac{dU_C}{dt}+U_C=RC\\frac{dU_C}{dt}+U_C$$ On obtient : $$\\frac{dU_C}{dt}+\\frac{1}{RC}\\,U_C=\\frac{E}{RC}$$\n\n**Étape 6 – Remarque.** La constante de temps vaut $\\tau=R_{eq}C_{eq}=\\dfrac{R}{2}\\cdot 2C=RC$. Avec $R=20\\ \\Omega$, on a $\\tau=20\\,C$ (en s, pour $C$ en F).",
+ "option": null,
+ "reponse": "\\frac{dU_C}{dt}+\\frac{1}{RC}U_C=\\frac{E}{RC}",
+ "valeur_numerique": null,
+ "confiance": 0.85,
+ "_jetons_sortie": 1050
+}

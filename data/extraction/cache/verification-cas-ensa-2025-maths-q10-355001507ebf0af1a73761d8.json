@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nn = symbols('n', positive=True)\n# u_n >= sqrt(n) car tous les termes sous les radicaux sont positifs\nreponse = limit(sqrt(n), n, oo)\noption = 2\n",
+ "remarque": "u_n >= sqrt(n) tend vers +infini, donc L = +infini (option 2)."
+}

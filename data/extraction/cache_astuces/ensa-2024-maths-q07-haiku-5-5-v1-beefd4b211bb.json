@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Équation exponentielle se ramenant à une équation du second degré (changement de variable t=e^x) avec paramètre",
+ "astuces": [
+  {
+   "nom": "Changement de variable exponentielle",
+   "description": "Poser t = e^x (avec t > 0) pour transformer une équation en e^{2x} et e^x en équation polynomiale de degré 2, puis ne retenir que les racines strictement positives.",
+   "role": "cle",
+   "etape": "Étape 1 : poser t = e^x et obtenir t^2 - 2mt + 1 = 0"
+  },
+  {
+   "nom": "Discriminant d'un trinôme paramétré",
+   "description": "Calculer le discriminant du trinôme en fonction du paramètre pour déterminer selon ses valeurs le nombre de racines réelles.",
+   "role": "routine",
+   "etape": "Étape 2 : calcul de Delta = 4(m^2 - 1) et étude de son signe"
+  },
+  {
+   "nom": "Relations de Viète",
+   "description": "Utiliser la somme et le produit des racines d'un trinôme pour déterminer leurs signes sans les calculer explicitement.",
+   "role": "cle",
+   "etape": "Étapes 4 et 6 : signes des racines à partir de la somme 2m et du produit 1"
+  },
+  {
+   "nom": "Retour à la variable par logarithme",
+   "description": "Revenir à l'inconnue x à partir des racines positives t grâce à x = ln t, et exploiter ln(t1 t2) = ln t1 + ln t2 pour relier les solutions.",
+   "role": "routine",
+   "etape": "Étape 6 : x1 = ln t1, x2 = ln t2 et x1 + x2 = 0"
+  }
+ ],
+ "prerequis": [
+  "Fonction exponentielle",
+  "Fonction logarithme népérien",
+  "Trinôme du second degré",
+  "Discriminant",
+  "Relations coefficients-racines (Viète)",
+  "Signe d'un trinôme"
+ ],
+ "piege": "Oublier de vérifier que les racines du trinôme sont strictement positives avant de les écrire x = ln t, car une racine négative ou nulle ne donne aucune solution de (E_m).",
+ "_jetons_sortie": 722
+}

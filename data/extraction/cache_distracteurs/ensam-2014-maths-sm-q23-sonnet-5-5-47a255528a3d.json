@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Une contrainte de trop retranchée : 4-3 au lieu de 4-2",
+   "categorie": "raisonnement",
+   "retour": "Tu as compté trop de contraintes indépendantes. Ici il n'y a que deux équations ; paramètre les solutions et compte les paramètres libres, puis vérifie que la famille obtenue est libre.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Une seule équation prise en compte : 4-1 = 3",
+   "categorie": "lecture_enonce",
+   "retour": "Tu n'as retenu qu'une des deux équations, par exemple $x+y+z+t=0$. Les deux conditions doivent être vérifiées en même temps : combine-les et compte les paramètres libres restants.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Réponse « aucune » choisie sans calculer la dimension",
+   "categorie": "raisonnement",
+   "retour": "Refais le calcul pas à pas : résous le système, exprime $y$ puis $t$ en fonction de deux paramètres et détermine une base de $E$ ; compare ensuite avec les propositions.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 402
+}

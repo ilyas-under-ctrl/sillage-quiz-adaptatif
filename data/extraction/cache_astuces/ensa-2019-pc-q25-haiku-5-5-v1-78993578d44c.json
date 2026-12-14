@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Équilibre d'un mobile entre deux ressorts en série horizontale",
+ "astuces": [
+  {
+   "nom": "Relation géométrique entre longueurs",
+   "description": "Exprimer la longueur totale imposée par les supports fixes comme la somme des longueurs des éléments placés entre eux, pour éliminer une inconnue.",
+   "role": "routine",
+   "etape": "Écrire l_1 + l_2 = d pour exprimer l_2 en fonction de l_1"
+  },
+  {
+   "nom": "Équilibre des tensions opposées",
+   "description": "À l'équilibre sans frottement, les forces élastiques exercées sur un mobile par deux ressorts en opposition s'égalent en valeur, ce qui donne une égalité entre les produits raideur × allongement.",
+   "role": "cle",
+   "etape": "Écrire k_1(l_1 - l_0) = k_2(l_2 - l_0)"
+  },
+  {
+   "nom": "Résolution d'équation linéaire",
+   "description": "Regrouper les termes en l'inconnue d'un côté et isoler cette inconnue dans une équation du premier degré.",
+   "role": "routine",
+   "etape": "Isoler l_1 dans (k_1 + k_2) l_1 = (k_1 - k_2) l_0 + k_2 d"
+  },
+  {
+   "nom": "Analyse d'homogénéité et de cas limite",
+   "description": "Vérifier la réponse par l'analyse dimensionnelle et en testant un cas particulier simple (symétrie) pour éliminer les propositions incohérentes.",
+   "role": "routine",
+   "etape": "Contrôler l'homogénéité et le cas k_1 = k_2 pour écarter A, B et D"
+  }
+ ],
+ "prerequis": [
+  "Loi de Hooke",
+  "Force élastique d'un ressort",
+  "Condition d'équilibre d'un point matériel",
+  "Longueur à vide d'un ressort",
+  "Résolution d'équations linéaires",
+  "Analyse dimensionnelle"
+ ],
+ "piege": "Oublier que le ressort R_2 s'allonge de l_2 - l_0 avec l_2 = d - l_1, et non avec une longueur fixe, ou confondre les signes des forces élastiques opposées.",
+ "_jetons_sortie": 742
+}

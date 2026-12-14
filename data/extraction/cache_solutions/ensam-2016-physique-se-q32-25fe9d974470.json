@@ -1,0 +1,8 @@
+{
+ "solution": "1) Un voltmètre se branche en dérivation, aux bornes du dipôle dont on mesure la tension.\n2) Pour ne pas perturber le circuit, il doit dériver un courant quasi nul : $i_V = \\dfrac{U}{R_V} \\approx 0$. Il faut donc que $R_V$ soit très grande devant les résistances du circuit.\n3) Un voltmètre réel, par exemple numérique, a une résistance interne d'environ $10\\ \\mathrm{M\\Omega}$. C'est donc une résistance de forte valeur, supérieure à $1\\ \\mathrm{M\\Omega}$.\n4) Le voltmètre idéal aurait une résistance infinie, comme un interrupteur ouvert. Un appareil réel n'y parvient pas, puisqu'il doit être traversé par un faible courant pour mesurer. La proposition B décrit donc un modèle limite, pas le comportement de l'appareil. Elle reste défendable si l'on raisonne sur le voltmètre idéal : l'énoncé est légèrement ambigu, mais la précision $>1\\ \\mathrm{M\\Omega}$ de D indique que c'est le modèle réel qui est attendu.\n5) Les propositions A et C (résistance nulle ou faible) correspondent à l'ampèremètre, branché en série. C'est le piège classique de confusion entre les deux appareils.\n\nRéponse : D",
+ "option": 3,
+ "reponse": "\\text{une résistance de forte valeur } (>1\\ \\mathrm{M\\Omega})",
+ "valeur_numerique": null,
+ "confiance": 0.75,
+ "_jetons_sortie": 697
+}

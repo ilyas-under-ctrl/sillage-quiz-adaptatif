@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Dérivée de $f$.** On applique la règle $(uv)'=u'v+uv'$ avec $u(x)=-(x^2+3x+1)$ et $v(x)=e^x$ :\n$$f'(x)=-(2x+3)e^x-(x^2+3x+1)e^x.$$\n\n**Étape 2 — Calcul de $f'-f$.** On a $-f(x)=+(x^2+3x+1)e^x$. Ce terme annule le second terme de $f'(x)$, donc :\n$$f'(x)-f(x)=-(2x+3)e^x.$$\n\n**Étape 3 — Comparaison avec le second membre.** L'équation demande $y'-y=(2x+3)e^x$. Or $-(2x+3)e^x\\neq(2x+3)e^x$ dès que $2x+3\\neq 0$. Par exemple en $x=0$ : $f'(0)-f(0)=-3$, alors que le second membre vaut $3$.\n\n**Étape 4 — Conclusion.** $f$ n'est pas solution de l'équation, à cause d'une erreur de signe. C'est la fonction $-f$, soit $x\\mapsto(x^2+3x+1)e^x$, qui est solution.\n\nPiège classique : ne vérifier que la « forme » $(2x+3)e^x$ sans contrôler le signe, ce qui conduit à répondre A à tort.\n\nRéponse : **B**",
+ "option": 1,
+ "reponse": "\\text{Faux}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 644
+}

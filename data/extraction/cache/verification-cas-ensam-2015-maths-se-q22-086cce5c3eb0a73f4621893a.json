@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = Symbol('x')\nP = Poly(x**5 + 3*x**3 + 4*x - 5, x)\nn = P.count_roots(0, 1)\nreponse = n\noption = 0 if n == 1 else (1 if n == 2 else (2 if n == 0 else 3))\n",
+ "remarque": "P est strictement croissante avec P(0)=-5<0 et P(1)=3>0, donc exactement une racine dans [0,1]."
+}

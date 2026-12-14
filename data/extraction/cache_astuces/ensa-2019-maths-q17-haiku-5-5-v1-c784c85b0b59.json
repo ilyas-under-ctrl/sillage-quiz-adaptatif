@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Chiffre des unités d'une puissance (arithmétique modulaire)",
+ "astuces": [
+  {
+   "nom": "Réduction modulo 10",
+   "description": "Remplacer la base par son reste modulo 10 pour ramener le calcul du chiffre des unités à une puissance plus petite.",
+   "role": "routine",
+   "etape": "Étape 1 : 23 ≡ 3 (mod 10)"
+  },
+  {
+   "nom": "Cycle des puissances modulo n",
+   "description": "Calculer les premières puissances d'un entier modulo n jusqu'à retomber sur 1 (ou sur un reste déjà vu) pour identifier la période.",
+   "role": "cle",
+   "etape": "Étape 2 : 3^4 ≡ 1 (mod 10), période 4"
+  },
+  {
+   "nom": "Réduction de l'exposant par division euclidienne",
+   "description": "Écrire l'exposant sous la forme q × période + r pour ne garder que le reste r, qui détermine la puissance utile.",
+   "role": "routine",
+   "etape": "Étape 3 : 2019 = 4 × 504 + 3"
+  },
+  {
+   "nom": "Compatibilité des congruences avec les puissances",
+   "description": "Si a ≡ b (mod n), alors a^k ≡ b^k (mod n), ce qui permet de simplifier les puissances dans une congruence.",
+   "role": "routine",
+   "etape": "Étape 4 : 3^2019 = (3^4)^504 × 3^3 ≡ 27 ≡ 7 (mod 10)"
+  }
+ ],
+ "prerequis": [
+  "Division euclidienne",
+  "Congruences modulo n",
+  "Propriétés des puissances",
+  "Chiffre des unités d'un entier"
+ ],
+ "piege": "Confondre les restes : un reste de 1, 2 ou 0 dans la division de l'exposant mène aux réponses 3, 9 ou 1, alors que le reste correct ici est 3.",
+ "_jetons_sortie": 644
+}

@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Circuit RLC série libre : influence de la résistance sur la pseudo-période",
+ "astuces": [
+  {
+   "nom": "Équation différentielle du circuit RLC",
+   "description": "Appliquer la loi des mailles au circuit série libre pour obtenir une équation différentielle linéaire du second ordre à coefficients constants.",
+   "role": "routine",
+   "etape": "Écriture de l'équation avec la résistance interne r"
+  },
+  {
+   "nom": "Pseudo-période en régime pseudo-périodique",
+   "description": "Identifier le régime faiblement amorti et exprimer la pseudo-période à partir de la pulsation propre et du coefficient d'amortissement.",
+   "role": "cle",
+   "etape": "Expression de T en fonction de r, L et C"
+  },
+  {
+   "nom": "Approximation du faible amortissement",
+   "description": "Négliger le terme d'amortissement devant la pulsation propre pour retrouver la période propre : l'amortissement agit surtout sur l'amplitude.",
+   "role": "cle",
+   "etape": "Conclusion T ≈ T0 lorsque r/(2L) ≪ ω0"
+  },
+  {
+   "nom": "Interprétation de la formulation de l'énoncé",
+   "description": "Repérer que des tournures comme « on peut considérer » appellent une réponse fondée sur l'approximation usuelle du cours plutôt que sur une lecture stricte.",
+   "role": "routine",
+   "etape": "Choix entre Vrai (approximation) et Faux (lecture stricte)"
+  }
+ ],
+ "prerequis": [
+  "Circuit RLC série libre",
+  "Régimes pseudo-périodique, critique et apériodique",
+  "Période propre d'un circuit LC",
+  "Amortissement des oscillations électriques"
+ ],
+ "piege": "Répondre Faux en lisant strictement l'énoncé alors que la pseudo-période dépend légèrement de r, au lieu de reconnaître l'approximation du faible amortissement.",
+ "_jetons_sortie": 652
+}

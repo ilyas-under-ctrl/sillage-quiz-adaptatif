@@ -1,0 +1,40 @@
+{
+ "type_exercice": "Puissance d'un nombre complexe de module 1 (forme exponentielle, Moivre)",
+ "astuces": [
+  {
+   "nom": "Forme exponentielle d'un complexe de module 1",
+   "description": "Un complexe de module 1 s'écrit cos θ + i sin θ = e^{iθ}, où θ est son argument, déterminé à partir des valeurs de cos et sin.",
+   "role": "routine",
+   "etape": "Étape 1 : identifier le module et l'argument du complexe donné"
+  },
+  {
+   "nom": "Formule de Moivre",
+   "description": "Pour un complexe mis sous forme exponentielle, (e^{iθ})^n = e^{inθ}, ce qui ramène une puissance élevée à un simple produit d'argument.",
+   "role": "routine",
+   "etape": "Étape 2 : élever le complexe à la puissance 2023"
+  },
+  {
+   "nom": "Réduction modulo 2π",
+   "description": "Comme e^{iθ} est 2π-périodique, on remplace un argument par son reste modulo 2π, obtenu par division euclidienne du coefficient par la période de l'exponentielle.",
+   "role": "cle",
+   "etape": "Étape 3 : écrire 2023π/3 = 337×2π + π/3 pour se ramener à un angle compris dans [0, 2π["
+  },
+  {
+   "nom": "Conversion exponentielle vers algébrique",
+   "description": "Revenir à la forme a + ib en utilisant cos θ pour la partie réelle et sin θ pour la partie imaginaire.",
+   "role": "routine",
+   "etape": "Étape 4 : écrire e^{iπ/3} = 1/2 + i√3/2"
+  }
+ ],
+ "prerequis": [
+  "Module d'un nombre complexe",
+  "Argument d'un nombre complexe",
+  "Forme exponentielle",
+  "Formule de Moivre",
+  "Périodicité de l'exponentielle complexe",
+  "Division euclidienne",
+  "Valeurs remarquables de cos et sin"
+ ],
+ "piege": "Oublier de réduire l'argument modulo 2π, ou faire une erreur sur le reste de la division de 2023 par 6, ce qui conduit à un autre angle comme 2π/3 ou π/6.",
+ "_jetons_sortie": 742
+}

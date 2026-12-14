@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Décharge d'un condensateur dans une résistance (circuit RC)",
+ "astuces": [
+  {
+   "nom": "Équation différentielle par additivité des tensions",
+   "description": "Écrire la loi des mailles en reliant la tension aux bornes du condensateur et celle de la résistance, puis remplacer le courant par C du/dt pour obtenir une équation différentielle du premier ordre.",
+   "role": "cle",
+   "etape": "Étape 1 : mise en équation RC du_C/dt + u_C = 0"
+  },
+  {
+   "nom": "Solution exponentielle avec condition initiale",
+   "description": "Résoudre l'équation différentielle homogène du premier ordre sous la forme exponentielle décroissante et fixer la constante avec la tension initiale.",
+   "role": "routine",
+   "etape": "Étape 1 : u_C(t) = U e^{-t/τ}"
+  },
+  {
+   "nom": "Calcul de la constante de temps",
+   "description": "Déterminer la constante de temps comme produit de la résistance par la capacité, en veillant à la cohérence des unités (préfixes k, µ).",
+   "role": "routine",
+   "etape": "Étape 2 : τ = RC = 10 s"
+  },
+  {
+   "nom": "Évaluation à un instant multiple de tau",
+   "description": "Substituer la valeur du temps dans l'expression exponentielle en exprimant t en fonction de τ pour simplifier le calcul numérique.",
+   "role": "routine",
+   "etape": "Étape 3 : t = τ donc u = U e^{-1}"
+  }
+ ],
+ "prerequis": [
+  "Loi des mailles",
+  "Relation courant-tension du condensateur",
+  "Équation différentielle du premier ordre",
+  "Constante de temps d'un circuit RC",
+  "Conversion des préfixes (k, µ) et unités SI"
+ ],
+ "piege": "Oublier de convertir 100 kΩ et 100 µF en unités SI avant de calculer τ, ce qui donne un facteur 10^6 d'erreur ; ou confondre la constante de temps avec la durée de décharge complète.",
+ "_jetons_sortie": 689
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "1) Charge électrique transportée pendant $\\Delta t = 1\\ \\mathrm{h} = 3600\\ \\mathrm{s}$, à courant constant : $Q = I\\,\\Delta t$.\n\n2) Relation avec la quantité d'électrons : $Q = n(e^-)\\,F$. On en déduit $$n(e^-) = \\frac{I\\,\\Delta t}{F}.$$\n\n3) Application numérique avec la valeur de l'énoncé, $I = 400\\ \\mathrm{A}$ :\n$$n(e^-) = \\frac{400 \\times 3600}{96500} \\approx 14{,}9\\ \\mathrm{mol}.$$\nAucune proposition ne correspond à ce résultat.\n\n4) Les propositions sont de l'ordre de $10^{-2}\\ \\mathrm{mol}$, soit environ 1000 fois moins. L'intensité du sujet original est donc très probablement $I = 400\\ \\mathrm{mA} = 0{,}400\\ \\mathrm{A}$ (coquille sur l'unité). On obtient alors :\n$$n(e^-) = \\frac{0{,}400\\ \\mathrm{A} \\times 3600\\ \\mathrm{s}}{96500\\ \\mathrm{C\\cdot mol^{-1}}} \\approx 1{,}49\\times10^{-2}\\ \\mathrm{mol} \\approx 1{,}5\\times10^{-2}\\ \\mathrm{mol}.$$\n\n5) Les autres options ne correspondent pas : A vaut la moitié du résultat, C le double, D le triple. Ce sont des confusions possibles avec le nombre d'électrons échangés par ion $\\mathrm{Cu^{2+}}$, qui n'intervient pas dans ce calcul.\n\nRéponse : B (en interprétant $I = 400\\ \\mathrm{mA}$).",
+ "option": 1,
+ "reponse": "n(e^-)=\\frac{I\\Delta t}{F}\\approx 1{,}5\\times10^{-2}\\ \\mathrm{mol}",
+ "valeur_numerique": 0.0149,
+ "confiance": 0.8,
+ "_jetons_sortie": 901
+}

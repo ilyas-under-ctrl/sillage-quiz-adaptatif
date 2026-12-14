@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Croit que le « -5 » apporte un facteur 5 commun",
+   "categorie": "raisonnement",
+   "retour": "Tu vois le $-5$ et tu conclus que $5$ divise l'expression, mais il faut aussi que $5$ divise $3^{123}$, ce qui est faux. Calcule $3^{123}$ modulo $5$ avec la périodicité des puissances de $3$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Suppose un facteur 5 commun, puis un 5² sans justification",
+   "categorie": "raisonnement",
+   "retour": "Tu supposes $5$ commun puis tu montes à $5^2$ sans vérifier. Teste d'abord si $5$ divise $3^{123}-5$ en étudiant $3^{123}$ modulo $5$ ; si ce n'est pas le cas, aucune puissance de $5$ ne convient.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Pense que 125 divise l'expression, donc PGCD = 125",
+   "categorie": "raisonnement",
+   "retour": "Tu conclus que $125$ divise $3^{123}-5$ sans le démontrer. Pour que le PGCD soit $125$, il faudrait déjà que $5$ divise ce nombre : vérifie-le avec $3^{123}$ modulo $5$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 479
+}

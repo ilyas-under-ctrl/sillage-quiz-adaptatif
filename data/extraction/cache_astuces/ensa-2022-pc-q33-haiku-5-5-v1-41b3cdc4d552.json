@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Ondes sonores stationnaires, mise en phase de deux signaux par déplacement du récepteur",
+ "astuces": [
+  {
+   "nom": "Condition de mise en phase",
+   "description": "Deux signaux de même fréquence sont en phase lorsque la distance parcourue vaut un nombre entier de longueurs d'onde, et deux positions en phase consécutives sont séparées d'une longueur d'onde.",
+   "role": "cle",
+   "etape": "Étape 1 : relation d = kλ et écart λ entre positions consécutives"
+  },
+  {
+   "nom": "Élimination d'une inconnue par addition",
+   "description": "Écrire deux relations contenant la même inconnue auxiliaire et les additionner pour l'éliminer et isoler la grandeur recherchée.",
+   "role": "cle",
+   "etape": "Étape 4 : addition de M1M2 et M1M3 pour éliminer x"
+  },
+  {
+   "nom": "Comptage des positions successives",
+   "description": "Compter le nombre d'intervalles de longueur d'onde entre une position de référence et la n-ième mise en phase rencontrée dans un sens donné.",
+   "role": "routine",
+   "etape": "Étapes 2 et 3 : expressions de M1M2 et M1M3 en fonction de x et λ"
+  },
+  {
+   "nom": "Vérification de cohérence",
+   "description": "Reporter la valeur trouvée dans les relations de départ pour vérifier que toutes les mesures sont compatibles entre elles.",
+   "role": "routine",
+   "etape": "Étape 5 : contrôle de x = λ et des distances 2λ et 3λ"
+  }
+ ],
+ "prerequis": [
+  "Ondes mécaniques progressives",
+  "Longueur d'onde et célérité",
+  "Déphasage et concordance de phase",
+  "Interférence et différence de marche"
+ ],
+ "piege": "Supposer que la distance mesurée correspond directement à k·λ (par exemple diviser 1,36 par 2 ou 2,04 par 4) sans tenir compte du fait que M1 n'est pas forcément une position en phase.",
+ "_jetons_sortie": 689
+}

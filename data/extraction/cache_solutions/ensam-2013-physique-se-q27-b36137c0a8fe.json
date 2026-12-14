@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Repérer l'association.** Avec $k_1$ en position (3) et $k_3$ en position (1), le courant traverse successivement $L_1$ puis $L_2$. Les deux bobines sont donc parcourues par le même courant $i$ : elles sont en série.\n\n**Étape 2 – Additivité des tensions.** Les résistances internes sont négligeables et l'on suppose qu'il n'y a pas de couplage magnétique entre les bobines (aucune mutuelle n'est donnée). Alors :\n$$u_{L_1}+u_{L_2}=L_1\\frac{di}{dt}+L_2\\frac{di}{dt}=(L_1+L_2)\\frac{di}{dt}=L\\frac{di}{dt}$$\n\n**Étape 3 – Inductance équivalente.** On en déduit $L=L_1+L_2$.\n\n**Application numérique :**\n$$L=50\\ \\mathrm{mH}+50\\ \\mathrm{mH}=100\\ \\mathrm{mH}$$\n\n**Piège à éviter :** ne pas appliquer la règle des condensateurs ($\\frac{1}{L}=\\frac{1}{L_1}+\\frac{1}{L_2}$), qui donnerait $25\\ \\mathrm{mH}$. Pour des bobines, cette formule correspond à une association en parallèle.",
+ "option": null,
+ "reponse": "L = L_1 + L_2 = 100\\ \\mathrm{mH}",
+ "valeur_numerique": 100,
+ "confiance": 0.95,
+ "_jetons_sortie": 652
+}

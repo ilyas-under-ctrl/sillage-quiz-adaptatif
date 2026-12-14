@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Quotient de réaction initial d'une pile (sens du courant, bilan redox)",
+ "astuces": [
+  {
+   "nom": "Identification des pôles par le sens du courant",
+   "description": "Le courant circule extérieurement du pôle positif (cathode, siège de la réduction) vers le pôle négatif (anode, siège de l'oxydation), ce qui permet de désigner l'électrode qui réduit et celle qui s'oxyde.",
+   "role": "cle",
+   "etape": "Étape 1 : déduire que l'or est le pôle + et le cuivre le pôle -"
+  },
+  {
+   "nom": "Écriture des demi-équations redox",
+   "description": "Écrire la réduction à la cathode et l'oxydation à l'anode à partir des couples oxydant/réducteur donnés.",
+   "role": "routine",
+   "etape": "Étape 2 : écrire Au3+ + 3e- → Au et Cu → Cu2+ + 2e-"
+  },
+  {
+   "nom": "Équilibrage des électrons par PPCM",
+   "description": "Multiplier chaque demi-équation par un entier tel que le nombre d'électrons échangés soit identique, en utilisant le plus petit commun multiple des charges échangées, puis additionner.",
+   "role": "cle",
+   "etape": "Étape 3 : multiplier par 2 et 3 pour obtenir l'équation bilan à 6 électrons"
+  },
+  {
+   "nom": "Quotient de réaction sans solides",
+   "description": "Dans l'expression du quotient de réaction, les espèces solides (activité égale à 1) n'apparaissent pas, et chaque concentration est élevée à la puissance de son coefficient stœchiométrique dans l'équation bilan, les produits au numérateur et les réactifs au dénominateur.",
+   "role": "routine",
+   "etape": "Étape 4 : écrire Qi = [Cu2+]i^3 / [Au3+]i^2"
+  }
+ ],
+ "prerequis": [
+  "Piles électrochimiques et sens du courant",
+  "Demi-équations redox et couples oxydant/réducteur",
+  "Équilibrage des équations d'oxydoréduction",
+  "Quotient de réaction",
+  "Activité des solides"
+ ],
+ "piege": "Inverser les coefficients stœchiométriques (choisir B) ou oublier de les équilibrer, ou confondre le sens de la réaction spontanée avec le sens d'écriture du quotient.",
+ "_jetons_sortie": 804
+}

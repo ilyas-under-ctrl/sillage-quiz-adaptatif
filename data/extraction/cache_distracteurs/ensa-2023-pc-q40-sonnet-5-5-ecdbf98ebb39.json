@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Division par 2 en trop sur la quantité de dichlore",
+   "categorie": "formule",
+   "retour": "Tu as divisé une seconde fois par 2. Revois la demi-équation $2\\mathrm{Cl^-}\\to\\mathrm{Cl_2}+2e^-$ : le facteur 2 ne doit intervenir qu'une seule fois entre $n(e^-)$ et $n(\\mathrm{Cl_2})$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Aucune erreur typique ne mène à cette valeur",
+   "categorie": "autre",
+   "retour": "Cette valeur ne correspond à aucune erreur courante. Refais le calcul pas à pas : $Q=I\\Delta t$, $n(e^-)=Q/\\mathcal{F}$, $n(\\mathrm{Cl_2})$, puis $V=nRT/P$, en vérifiant les unités.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Facteur 2 oublié : n(Cl2)=n(e-)",
+   "categorie": "formule",
+   "retour": "Tu as pris autant de moles de $\\mathrm{Cl_2}$ que d'électrons échangés. Or la formation d'une mole de $\\mathrm{Cl_2}$ à l'anode libère $2$ moles d'électrons : écris la demi-équation pour trouver le bon rapport.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 504
+}

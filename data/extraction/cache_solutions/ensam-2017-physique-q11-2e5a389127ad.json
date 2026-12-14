@@ -1,0 +1,8 @@
+{
+ "solution": "**1. Système et forces.** On étudie la poulie (P) en rotation autour de l'axe fixe $(\\Delta)$. Son poids et la réaction de l'axe ont un moment nul par rapport à $(\\Delta)$. D'après l'énoncé, le seul moment non nul est celui du couple de freinage $\\mathcal{M}_c<0$, constant.\n\n**2. Relation fondamentale de la dynamique en rotation.**\n$$J_\\Delta\\,\\ddot\\theta=\\mathcal{M}_c \\quad\\Rightarrow\\quad \\ddot\\theta=\\frac{\\mathcal{M}_c}{2mr^2}=\\text{cte}<0$$\nLe mouvement est donc uniformément décéléré.\n\n**3. Vitesse angulaire.** En intégrant avec $\\omega(t_0)=\\omega_0$ :\n$$\\omega(t)=\\omega_0+\\frac{\\mathcal{M}_c}{2mr^2}(t-t_0)$$\n\n**4. Arrêt.** La poulie s'arrête à $t_1$, quand $\\omega(t_1)=0$ :\n$$\\Delta t=t_1-t_0=-\\frac{2mr^2\\,\\omega_0}{\\mathcal{M}_c}$$\n\n**5. Vérification.** Comme $\\mathcal{M}_c<0$, on obtient bien $\\Delta t>0$. Il ne faut pas oublier le signe « $-$ » : sans lui, la durée serait négative.",
+ "option": null,
+ "reponse": "\\Delta t=-\\dfrac{2mr^2\\omega_0}{\\mathcal{M}_c}",
+ "valeur_numerique": null,
+ "confiance": 0.93,
+ "_jetons_sortie": 780
+}

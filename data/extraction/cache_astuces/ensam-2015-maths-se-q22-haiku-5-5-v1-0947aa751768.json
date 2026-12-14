@@ -1,0 +1,33 @@
+{
+ "type_exercice": "Nombre de racines d'une fonction polynomiale sur un intervalle (théorème de la bijection)",
+ "astuces": [
+  {
+   "nom": "Étude de monotonie par la dérivée",
+   "description": "Calculer la dérivée et déterminer son signe pour établir la stricte monotonie d'une fonction sur un intervalle.",
+   "role": "cle",
+   "etape": "Étape 1 : calcul de P' et démonstration que P' > 0, donc P strictement croissante"
+  },
+  {
+   "nom": "Évaluation aux bornes de l'intervalle",
+   "description": "Calculer les valeurs de la fonction aux extrémités de l'intervalle pour repérer un changement de signe.",
+   "role": "routine",
+   "etape": "Étape 2 : calcul de P(0) et P(1)"
+  },
+  {
+   "nom": "Théorème de la bijection",
+   "description": "Une fonction continue et strictement monotone sur un intervalle prend chaque valeur comprise entre ses bornes exactement une fois, ce qui donne l'unicité de la solution d'une équation.",
+   "role": "cle",
+   "etape": "Étape 3 : application à l'équation P(x)=0 sur ]0,1["
+  }
+ ],
+ "prerequis": [
+  "Continuité",
+  "Dérivabilité et dérivée d'un polynôme",
+  "Monotonie d'une fonction",
+  "Théorème des valeurs intermédiaires",
+  "Théorème de la bijection",
+  "Équations polynomiales et racines"
+ ],
+ "piege": "Un changement de signe garantit l'existence d'une racine, mais seule la stricte monotonie assure son unicité ; sans étudier la dérivée, on ne peut pas exclure plusieurs points d'intersection.",
+ "_jetons_sortie": 573
+}

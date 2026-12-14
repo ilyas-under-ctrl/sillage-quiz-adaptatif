@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Centre et rayon de la sphère.** Le centre $\\Omega$ est le milieu de $[AB]$ :\n$$\\Omega\\left(\\frac{-1+7}{2},\\frac{1-5}{2},\\frac{1+5}{2}\\right)=(3,-2,3).$$\nOn a $\\overrightarrow{AB}=(8,-6,4)$, donc $AB=\\sqrt{64+36+16}=\\sqrt{116}$. Le rayon vaut $r=\\frac{AB}{2}=\\sqrt{29}$.\n\n**Étape 2 – Vérifier que $C$ appartient à $S$.** On a $\\overrightarrow{\\Omega C}=(1-3,\\,1+2,\\,-1-3)=(-2,3,-4)$. Donc $\\Omega C^2=4+9+16=29=r^2$, et $C\\in S$.\n\n**Étape 3 – Vecteur normal.** Le plan tangent en $C$ est orthogonal au rayon $[\\Omega C]$. On peut donc prendre comme vecteur normal $\\vec n=-\\overrightarrow{\\Omega C}=(2,-3,4)$.\n\n**Étape 4 – Équation du plan.** Elle s'écrit $2x-3y+4z+d=0$. Comme $C$ appartient au plan : $2-3-4+d=0$, d'où $d=5$.\n\nLe plan tangent est donc $2x-3y+4z+5=0$.\n\n**Pourquoi écarter les autres options :** les vecteurs normaux de B, C et D ne sont pas colinéaires à $\\overrightarrow{\\Omega C}$.\n\n**Réponse : A**",
+ "option": 0,
+ "reponse": "2x-3y+4z+5=0",
+ "valeur_numerique": null,
+ "confiance": 0.98,
+ "_jetons_sortie": 829
+}

@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Probabilité d'au moins un succès, lancers indépendants",
+ "astuces": [
+  {
+   "nom": "Passage à l'événement contraire",
+   "description": "Pour calculer la probabilité qu'au moins un événement se réalise, calculer la probabilité qu'aucun ne se réalise, puis retrancher de 1.",
+   "role": "cle",
+   "etape": "Étape 2 : écrire P comme 1 moins la probabilité de manquer tous les lancers"
+  },
+  {
+   "nom": "Probabilité de l'événement contraire",
+   "description": "Utiliser P(contraire de A) = 1 - P(A) pour obtenir la probabilité d'échec de chaque épreuve.",
+   "role": "routine",
+   "etape": "Étape 3 : calcul des probabilités d'échec 0,6 ; 0,5 ; 0,3"
+  },
+  {
+   "nom": "Produit pour événements indépendants",
+   "description": "Pour des événements indépendants, la probabilité de leur intersection est le produit de leurs probabilités.",
+   "role": "cle",
+   "etape": "Étape 4 : multiplication des trois probabilités d'échec"
+  }
+ ],
+ "prerequis": [
+  "Événement contraire",
+  "Indépendance d'événements",
+  "Probabilité d'une intersection",
+  "Probabilité d'une union"
+ ],
+ "piege": "Additionner les probabilités des trois lancers (0,4 + 0,5 + 0,7) au lieu de passer par l'événement contraire et le produit, ce qui donne un résultat supérieur à 1.",
+ "_jetons_sortie": 511
+}

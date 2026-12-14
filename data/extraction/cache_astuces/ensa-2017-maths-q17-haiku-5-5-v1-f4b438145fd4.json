@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Forme algébrique d'un quotient de nombres complexes",
+ "astuces": [
+  {
+   "nom": "Multiplication par le conjugué",
+   "description": "Pour mettre un quotient de complexes sous forme algébrique, on multiplie le numérateur et le dénominateur par le conjugué du dénominateur afin de rendre ce dernier réel.",
+   "role": "cle",
+   "etape": "Étape 1 : multiplication du haut et du bas par le conjugué de z2 = 2-2i"
+  },
+  {
+   "nom": "Module au carré d'un complexe",
+   "description": "Le produit d'un complexe par son conjugué vaut le carré de son module, qui est une quantité réelle positive calculée avec la somme des carrés des parties réelle et imaginaire.",
+   "role": "routine",
+   "etape": "Étape 2 : calcul du dénominateur |z2|^2 = 8"
+  },
+  {
+   "nom": "Développement avec i² = -1",
+   "description": "On développe le produit de deux complexes comme un produit de binômes, puis on remplace i² par -1 et on regroupe les parties réelle et imaginaire.",
+   "role": "routine",
+   "etape": "Étape 3 : développement du numérateur"
+  },
+  {
+   "nom": "Factorisation par racine carrée",
+   "description": "On écrit une racine carrée produit, par exemple √6 = √2·√3, puis on met en facteur la racine commune pour simplifier l'expression.",
+   "role": "routine",
+   "etape": "Étape 4 : factorisation par √2"
+  },
+  {
+   "nom": "Vérification par le module",
+   "description": "Le module d'un quotient est le quotient des modules, ce qui permet de contrôler le résultat obtenu en comparant les modules de part et d'autre.",
+   "role": "routine",
+   "etape": "Étape 5 : contrôle par |Z| = |z1|/|z2| = 1"
+  }
+ ],
+ "prerequis": [
+  "Nombres complexes",
+  "Conjugué d'un complexe",
+  "Module d'un complexe",
+  "Forme algébrique",
+  "Racines carrées"
+ ],
+ "piege": "Oublier de conjuguer le dénominateur, ou commettre une erreur de signe sur la partie imaginaire lors du développement, ce qui conduit à la proposition B.",
+ "_jetons_sortie": 747
+}

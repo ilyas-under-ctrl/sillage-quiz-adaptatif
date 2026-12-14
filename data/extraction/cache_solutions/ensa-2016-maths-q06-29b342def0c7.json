@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : décrire un chemin.** Pour aller de $(0,0)$ à $(p,q)$, il faut faire exactement $p$ pas vers la droite (D) et $q$ pas vers le haut (H). Un chemin est donc un mot de longueur $p+q$ formé de $p$ lettres D et de $q$ lettres H.\n\n**Étape 2 : dénombrer.** Un tel mot est entièrement déterminé par les positions des $q$ lettres H parmi les $p+q$ places. Le nombre de façons de choisir $q$ places parmi $p+q$ est :\n$$N = C_{p+q}^{q} = \\frac{(p+q)!}{p!\\,q!} = C_{p+q}^{p}.$$\n\n**Étape 3 : vérification sur un cas simple.** Pour $p=q=2$, on trouve $C_4^2 = 6$ chemins : DDHH, DHDH, DHHD, HDDH, HDHD, HHDD.\n\n**Étape 4 : écarter les autres propositions.**\n- D : $2^{p+q}$ compte tous les mots de longueur $p+q$, sans imposer exactement $p$ pas à droite et $q$ pas en haut. C'est le piège classique.\n- B et C : elles ne correspondent à aucun dénombrement de ce problème. Pour $p=q=2$, C donne $C_4^2 \\cdot 1$… plus précisément $C_{pq}^{q} = C_4^2 = 6$ coïncide par hasard, mais pour $p=3,\\ q=2$ on obtient $C_6^2 = 15 \\neq C_5^2 = 10$.\n\nRéponse : **A**",
+ "option": 0,
+ "reponse": "C_{p+q}^{q}",
+ "valeur_numerique": null,
+ "confiance": 0.98,
+ "_jetons_sortie": 648
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Condition d'existence.** La décomposition proposée suppose $m\\neq 2$. Sinon, le dénominateur devient $(X+2)^3$ et la forme donnée ne convient plus.\n\n**Étape 2 — Coefficient $a$.** On multiplie par $(X+m)$, puis on pose $X=-m$ :\n$$a=\\frac{3-m}{(2-m)^2}.$$\n\n**Étape 3 — Coefficient $c$.** On multiplie par $(X+2)^2$, puis on pose $X=-2$ :\n$$c=\\frac{-2+3}{-2+m}=\\frac{1}{m-2}.$$\n\n**Étape 4 — Relation entre $a$ et $b$.** On multiplie par $X$ et on fait tendre $X$ vers $+\\infty$. Le degré du numérateur est inférieur de 2 à celui du dénominateur, donc $X\\,F_m(X)\\to 0$. Par ailleurs, $X\\left(\\frac{a}{X+m}+\\frac{b}{X+2}+\\frac{c}{(X+2)^2}\\right)\\to a+b$. On en déduit $a+b=0$, soit $b=-a$.\n\n**Étape 5 — Somme demandée.**\n$$a+b+c=c=\\frac{1}{m-2}=-\\frac{1}{2-m}.$$\n\n**Vérification pour $m=0$.** On trouve $a=\\frac34$, $b=-\\frac34$, $c=-\\frac12$. En $X=-1$ : $F_0(-1)=\\frac{2}{(-1)(1)}=-2$. Le membre de droite donne $-\\frac34-\\frac34-\\frac12=-2$. La décomposition est correcte, et la somme vaut $-\\frac12=\\frac{1}{0-2}$.\n\n**Conclusion.** Aucune des propositions A, B, C, D ne convient. La proposition C est le piège classique : erreur de signe, puisque $\\frac{1}{2-m}$ est l'opposé du bon résultat.\n\nRéponse : **E**",
+ "option": 4,
+ "reponse": "a+b+c=\\frac{1}{m-2}",
+ "valeur_numerique": null,
+ "confiance": 0.93,
+ "_jetons_sortie": 1224
+}

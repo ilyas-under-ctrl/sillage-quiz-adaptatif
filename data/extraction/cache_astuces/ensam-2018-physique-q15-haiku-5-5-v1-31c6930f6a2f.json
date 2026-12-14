@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Mouvement circulaire sur rail intérieur, réaction normale en un point",
+ "astuces": [
+  {
+   "nom": "Bilan des forces et normale",
+   "description": "Identifier les forces s'exerçant sur le mobile et repérer que la réaction du support est normale à la trajectoire, dirigée vers le centre.",
+   "role": "routine",
+   "etape": "Étape 1 – bilan des forces"
+  },
+  {
+   "nom": "Théorème de l'énergie cinétique",
+   "description": "Relier la vitesse en un point à celle en un autre point à partir du travail des forces, la réaction normale ne travaillant pas.",
+   "role": "cle",
+   "etape": "Étape 2 – vitesse en M"
+  },
+  {
+   "nom": "Projection de la deuxième loi de Newton sur la normale",
+   "description": "Projeter la somme des forces sur la direction normale à la trajectoire et l'égaler à la masse fois l'accélération normale v²/r.",
+   "role": "cle",
+   "etape": "Étape 3 – projection sur la normale"
+  },
+  {
+   "nom": "Substitution de la vitesse dans l'expression de la force",
+   "description": "Remplacer le carré de la vitesse, obtenu par conservation de l'énergie, dans la relation dynamique pour exprimer la force en fonction de la position angulaire.",
+   "role": "routine",
+   "etape": "Étape 4 – expression de T"
+  },
+  {
+   "nom": "Vérification aux cas limites",
+   "description": "Contrôler le résultat en évaluant l'expression à une position particulière où la valeur est connue directement.",
+   "role": "routine",
+   "etape": "Étape 5 – vérification en A"
+  }
+ ],
+ "prerequis": [
+  "Forces et deuxième loi de Newton",
+  "Mouvement circulaire, accélération normale",
+  "Théorème de l'énergie cinétique",
+  "Travail du poids, énergie potentielle de pesanteur",
+  "Réaction d'un support sans frottement"
+ ],
+ "piege": "Oublier la variation d'altitude le long du rail : la force en M n'est pas celle obtenue en A, car la vitesse diminue en s'élevant (terme -2g).",
+ "_jetons_sortie": 711
+}

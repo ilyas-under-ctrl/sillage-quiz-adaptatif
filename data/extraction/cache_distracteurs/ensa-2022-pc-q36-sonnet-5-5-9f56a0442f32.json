@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Chaîne principale de 2 carbones au lieu de la plus longue (4)",
+   "categorie": "raisonnement",
+   "retour": "Tu as choisi une chaîne trop courte (éthanol) et traité le reste comme des substituants. La chaîne principale doit être la plus longue chaîne carbonée contenant le carbone qui porte $\\mathrm{OH}$ : compte-la.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Nomenclature d'alcane avec « hydroxy » en préfixe",
+   "categorie": "notion",
+   "retour": "Tu as nommé la molécule comme un alcane substitué. Un groupe $\\mathrm{OH}$ sur un carbone saturé est la fonction alcool : elle se traduit par le suffixe « -ol », pas par le préfixe « hydroxy ».",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Chaîne principale de 3 carbones, deux méthyles en substituants",
+   "categorie": "raisonnement",
+   "retour": "Tu as retenu une chaîne de 3 carbones (propan-1-ol) avec deux méthyles sur le carbone 1. Vérifie que la chaîne principale est bien la plus longue : en comptant jusqu'au bout, elle compte un carbone de plus. De plus, un carbone porteur de $\\mathrm{OH}$ et de deux méthyles ne peut pas être le carbone 1 d'une chaîne.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 518
+}

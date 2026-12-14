@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Étude de convexité et point d'inflexion d'une fonction exponentielle",
+ "astuces": [
+  {
+   "nom": "Dérivée d'un produit",
+   "description": "Dériver un produit de deux fonctions en utilisant la formule (uv)' = u'v + uv'.",
+   "role": "routine",
+   "etape": "calcul de f'(x) puis de f''(x)"
+  },
+  {
+   "nom": "Signe de la dérivée seconde",
+   "description": "Étudier le signe de la dérivée seconde, en isolant le facteur exponentiel strictement positif pour ne retenir que le signe du polynôme restant.",
+   "role": "cle",
+   "etape": "détermination des intervalles de convexité et de concavité"
+  },
+  {
+   "nom": "Point d'inflexion",
+   "description": "Un point d'inflexion est un point où la dérivée seconde s'annule en changeant de signe ; on vérifie ensuite l'ordonnée en calculant l'image de cette abscisse par f.",
+   "role": "cle",
+   "etape": "identification du point d'inflexion A(-1, -2/e)"
+  },
+  {
+   "nom": "Extremum local via signe de la dérivée",
+   "description": "Un extremum local se détecte par le changement de signe de la dérivée première en un point critique, et non par la simple annulation de celle-ci.",
+   "role": "routine",
+   "etape": "analyse de la proposition C (minimum et non maximum en 0)"
+  }
+ ],
+ "prerequis": [
+  "dérivation d'un produit",
+  "dérivée de l'exponentielle",
+  "convexité et concavité",
+  "point d'inflexion",
+  "extremum local",
+  "signe d'une fonction affine"
+ ],
+ "piege": "Confondre minimum et maximum local : f' s'annule en 0 mais change de signe de négatif à positif, ce qui donne un minimum, pas un maximum.",
+ "_jetons_sortie": 605
+}

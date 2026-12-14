@@ -1,0 +1,4 @@
+{
+ "programme": "p = Symbol('p')\nx, y = symbols('x y')\nsol = solve([x - y - 1, x + y - p], [x, y], dict=True)[0]\nreponse = (simplify(sol[x]), simplify(sol[y]))\n",
+ "remarque": "Factorisation (x-y)(x+y)=p avec p premier impair, donc x-y=1 et x+y=p, soit x=(p+1)/2 et y=(p-1)/2."
+}

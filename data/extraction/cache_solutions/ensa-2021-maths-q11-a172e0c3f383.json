@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : taux d'accroissement en $0$.** Pour $x\\neq0$, on a $f(0)=0$, donc :\n$$\\frac{f(x)-f(0)}{x-0}=\\frac{x^2+x^3\\cos(1/x)}{x}=x+x^2\\cos\\left(\\frac1x\\right).$$\n\n**Étape 2 : encadrement.** Comme $|\\cos(1/x)|\\le 1$, on a $\\left|x^2\\cos(1/x)\\right|\\le x^2$. Or $x^2\\to0$ quand $x\\to0$. Par le théorème des gendarmes, $x^2\\cos(1/x)\\to0$.\n\n**Étape 3 : limite.** On a aussi $x\\to0$. Donc le taux d'accroissement tend vers $0$. Ainsi $f$ est dérivable en $0$ et $f'(0)=0$.\n\n**Bilan :** l'option A est fausse, et l'option C est fausse : $2$ est la dérivée de $x^2$ en $x=1$, pas en $0$. L'option D est également fausse : le facteur $\\cos(1/x)$, qui n'a pas de limite en $0$, est multiplié par $x^2$, qui l'écrase.\n\n**Réponse : B**",
+ "option": 1,
+ "reponse": "f'(0)=0",
+ "valeur_numerique": 0,
+ "confiance": 0.98,
+ "_jetons_sortie": 518
+}

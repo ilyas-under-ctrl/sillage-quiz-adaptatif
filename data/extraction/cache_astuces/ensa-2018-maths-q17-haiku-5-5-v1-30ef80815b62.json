@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Dénombrement : principe multiplicatif sur des choix indépendants",
+ "astuces": [
+  {
+   "nom": "Principe multiplicatif",
+   "description": "Lorsqu'une suite de choix successifs et indépendants est effectuée, le nombre total de configurations est le produit des nombres de choix à chaque étape.",
+   "role": "cle",
+   "etape": "Étape 2 : 4 choix pour chacune des 20 questions, donc 4 × ... × 4 = 4^20"
+  },
+  {
+   "nom": "Modélisation par liste ordonnée",
+   "description": "Représenter un remplissage de grille comme un n-uplet dont chaque coordonnée prend ses valeurs dans l'ensemble des choix possibles à cette position.",
+   "role": "routine",
+   "etape": "Étape 1 : la grille est un 20-uplet (r_1, ..., r_20) avec r_i dans {1,2,3,4}"
+  },
+  {
+   "nom": "Puissance comme produit répété",
+   "description": "Écrire un produit de facteurs identiques sous forme de puissance, en identifiant la base (nombre de choix) et l'exposant (nombre d'étapes).",
+   "role": "routine",
+   "etape": "Étape 2 : passage du produit de 20 facteurs égaux à 4 à la puissance 4^20"
+  }
+ ],
+ "prerequis": [
+  "Principe multiplicatif",
+  "Dénombrement des applications",
+  "Puissances",
+  "Ordre de grandeur"
+ ],
+ "piege": "Inverser la base et l'exposant (20^4 au lieu de 4^20), ou additionner les choix au lieu de les multiplier.",
+ "_jetons_sortie": 543
+}

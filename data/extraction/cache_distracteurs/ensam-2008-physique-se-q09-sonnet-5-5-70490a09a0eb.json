@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Aucune erreur typique ne mène à $v_A^2=2{,}25\\,gD$",
+   "categorie": "autre",
+   "retour": "Cette valeur ne découle pas d'une erreur courante. Refais le calcul pas à pas : écris la conservation de l'énergie entre le point de départ et $A$, en plaçant bien $A$ à l'altitude $D$.",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "Énergie potentielle en A oubliée : chute jusqu'à O au lieu de A",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as appliqué $v^2=2gh$, ce qui donne la vitesse en $O$ (bas de la boucle). Or $A$ est à l'altitude $D$ au-dessus de $O$ : il reste de l'énergie potentielle $mgD$ à retrancher.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Aucune erreur typique ne mène à $v_A^2=9\\,gD$",
+   "categorie": "autre",
+   "retour": "Cette valeur ne vient pas d'une erreur classique. Reprends la conservation de l'énergie mécanique : $mgh=mgD+\\frac12 mv_A^2$, puis isole $v_A$ avec $h=2D$.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 462
+}

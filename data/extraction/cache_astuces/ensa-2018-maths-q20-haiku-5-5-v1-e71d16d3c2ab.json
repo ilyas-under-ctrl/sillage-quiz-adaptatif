@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Loi binomiale : probabilité d'un seuil sur un nombre de succès (QCM au hasard)",
+ "astuces": [
+  {
+   "nom": "Reconnaître une loi binomiale",
+   "description": "Identifier une répétition de n épreuves indépendantes à deux issues de probabilités constantes, et en déduire que le nombre de succès suit une loi binomiale de paramètres n et p.",
+   "role": "cle",
+   "etape": "Étape 1 : modèle des 20 réponses indépendantes, X suit B(20, 1/4)"
+  },
+  {
+   "nom": "Probabilité d'une configuration à k succès",
+   "description": "Calculer la probabilité d'un événement exactement k fois réalisé comme produit d'un coefficient binomial (choix des positions) par p^k q^(n-k).",
+   "role": "routine",
+   "etape": "Étape 2 : calcul de P(A_n) = C(20,n)(1/4)^n(3/4)^(20-n)"
+  },
+  {
+   "nom": "Probabilité d'une réunion disjointe",
+   "description": "Une probabilité de type « au moins k » ou « au plus k » est la somme des probabilités des valeurs entières correspondantes, les événements élémentaires étant incompatibles.",
+   "role": "routine",
+   "etape": "Étape 3 : sommation de n = 6 à 20"
+  },
+  {
+   "nom": "Vérifier le dénominateur et le sens de l'inégalité",
+   "description": "Contrôler que le dénominateur correspond au nombre total de issues équiprobables et que les bornes de la somme traduisent bien « au moins » ou « au plus ».",
+   "role": "routine",
+   "etape": "Étape 4 : élimination de B, C, D"
+  }
+ ],
+ "prerequis": [
+  "Probabilités conditionnelles et indépendance",
+  "Loi binomiale",
+  "Coefficients binomiaux",
+  "Additivité des probabilités d'événements incompatibles",
+  "Dénombrement des issues"
+ ],
+ "piege": "Confondre « au moins 6 » avec « au plus 6 » (bornes 0 à 6 au lieu de 6 à 20), ou prendre 20^4 comme dénominateur au lieu de 4^20 le nombre total de grilles.",
+ "_jetons_sortie": 742
+}

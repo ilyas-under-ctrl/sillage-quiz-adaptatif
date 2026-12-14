@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = symbols('x')\nreponse = sqrt(2)*log(sqrt(2)-1)\n# verification numerique\nval = Integral(1/(x**2-2), (x, -1, 1)).evalf()\n",
+ "remarque": "I = √2·ln(√2−1) ≈ −1.2465, obtenu par décomposition en éléments simples."
+}

@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Dénominateur 1+tan x tan y, signe faux : tan = ∞",
+   "categorie": "formule",
+   "retour": "Dans la formule d'addition, le dénominateur est $1-\\tan x\\tan y$ et non $1+\\tan x\\tan y$. Vérifie le signe : ici, $1-\\frac34\\cdot\\frac17$ ne s'annule pas.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Aucune erreur typique ne mène à cette valeur",
+   "categorie": "autre",
+   "retour": "Cette valeur ne découle d'aucune erreur courante. Refais le calcul pas à pas : $\\tan(2a)$, puis $\\tan(2a+b)$, et cherche l'angle correspondant dans $]0,\\frac{\\pi}{2}[$.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Confond tan = 1/√3 avec tan = 1, ou oublie le facteur 2",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as peut-être pris $\\frac13$ proche de $\\frac1{\\sqrt3}$ pour conclure sur l'angle, ou oublié le facteur 2 sur le premier terme. Calcule exactement $\\tan(2a+b)$ puis cherche l'angle dont la tangente vaut cette valeur.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 491
+}

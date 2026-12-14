@@ -1,0 +1,8 @@
+{
+ "solution": "1. Tirages indépendants (avec remise). Lois : $P(a=1)=P(a=2)=P(a=4)=\\frac13$ ; $P(b=0)=\\frac16$, $P(b=3)=\\frac26$, $P(b=5)=\\frac36$.\n2. $M(a,b)$ est sur l'ellipse ssi $\\frac{a^2}{16}+\\frac{b^2}{12}=1$, soit $b^2=12\\left(1-\\frac{a^2}{16}\\right)$.\n3. $a=1$ : $b^2=12\\cdot\\frac{15}{16}=11{,}25$, impossible. $a=2$ : $b^2=12\\cdot\\frac{12}{16}=9$, donc $b=3$ (possible). $a=4$ : $b^2=0$, donc $b=0$ (possible).\n4. Cas incompatibles, tirages indépendants :\n$$P=P(a=2)P(b=3)+P(a=4)P(b=0)=\\frac13\\cdot\\frac26+\\frac13\\cdot\\frac16=\\frac{3}{18}=\\frac16$$\n5. Piège : compter les 9 couples distincts comme équiprobables donnerait $\\frac29$ ; il faut tenir compte des jetons répétés dans B.\nRéponse : A",
+ "option": 0,
+ "reponse": "\\frac{1}{6}",
+ "valeur_numerique": 0.1667,
+ "confiance": 0.95,
+ "_jetons_sortie": 1341
+}

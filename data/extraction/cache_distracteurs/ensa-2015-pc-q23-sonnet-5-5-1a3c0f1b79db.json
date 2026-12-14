@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Mauvaise combinaison des masses, aucun calcul typique n'y mène",
+   "categorie": "autre",
+   "retour": "Refais le calcul pas à pas : écris l'équation de désintégration, identifie le noyau fils, puis calcule $\\Delta m = m(\\mathrm{Cs}) - m(\\mathrm{Ba}) - m(e)$ avant de convertir en MeV.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Masse de l'électron émis oubliée dans le défaut de masse",
+   "categorie": "formule",
+   "retour": "Tu as calculé $m(\\mathrm{Cs}) - m(\\mathrm{Ba})$ sans tenir compte de l'électron émis. Avec les masses de noyaux, la particule $\\beta^-$ emportée doit être retranchée dans $\\Delta m$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Mauvais noyau fils (Ba-138), équation de désintégration non conservée",
+   "categorie": "lecture_enonce",
+   "retour": "Vérifie la conservation du nombre de masse $A$ : le noyau fils d'une désintégration $\\beta^-$ a le même $A$ que le noyau père. Choisis le bon baryum parmi les données.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 459
+}

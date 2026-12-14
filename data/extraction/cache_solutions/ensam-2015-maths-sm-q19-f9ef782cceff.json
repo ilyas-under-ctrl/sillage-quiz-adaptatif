@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — $B$ est une base de $E$.** Par définition, tout $f\\in E$ s'écrit $f=b\\,f_1+a\\,f_2$, donc $B$ engendre $E$. Montrons que $B$ est libre. Si $\\alpha f_1+\\beta f_2=0$, alors $(\\alpha+\\beta x)e^{2x}=0$ pour tout $x$. Comme $e^{2x}\\neq 0$, on obtient $\\alpha+\\beta x=0$ pour tout $x$, d'où $\\alpha=\\beta=0$. Donc $B$ est une base de $E$, et l'option A est fausse.\n\n**Étape 2 — Primitive de l'intégrande.** On cherche une primitive de la forme $(\\lambda t+\\mu)e^{2t}$. On dérive avec la formule $(uv)'=u'v+uv'$ :\n$$\\left(\\tfrac{t}{2}e^{2t}\\right)'=\\tfrac12 e^{2t}+t\\,e^{2t}=\\left(t+\\tfrac12\\right)e^{2t}.$$\n\n**Étape 3 — Calcul de $g$.**\n$$g(x)=\\left[\\tfrac{t}{2}e^{2t}\\right]_0^x=\\tfrac{x}{2}e^{2x}-0=\\tfrac12\\,x e^{2x}.$$\n\n**Étape 4 — Coordonnées de $g$.** On a $g=0\\cdot f_1+\\tfrac12 f_2$. Donc $g\\in E$ (l'option B est fausse), et ses coordonnées dans $B$ sont $\\left(0,\\tfrac12\\right)$.\n\nL'option D, qui donne $(0,1)$, correspond à l'oubli du facteur $\\tfrac12$ venant de la dérivée de $e^{2t}$.\n\n**Réponse : C**",
+ "option": 2,
+ "reponse": "g=\\frac12 f_2,\\ \\text{coordonnées } \\left(0,\\frac12\\right)",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 912
+}

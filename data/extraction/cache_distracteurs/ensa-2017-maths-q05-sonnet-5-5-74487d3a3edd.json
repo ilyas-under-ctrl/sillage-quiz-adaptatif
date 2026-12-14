@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Terme dominant $x^2$ du numérateur mal repéré, ou $xe^{-x}\\to 0$ appliqué à tout le numérateur",
+   "categorie": "raisonnement",
+   "retour": "Tu as conclu à une limite nulle, comme si le numérateur tendait vers $0$ ou était négligeable. Seul $xe^{-x}$ tend vers $0$ ; compare le terme restant du numérateur au dénominateur avec les puissances de $x$.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Numérateur et dénominateur crus du même ordre de grandeur (rapport des termes dominants)",
+   "categorie": "raisonnement",
+   "retour": "Tu as supposé que numérateur et dénominateur croissent au même rythme. Compare leurs termes dominants : $x^2$ au numérateur, $x$ au dénominateur ; que devient leur rapport ?",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Signe du dénominateur $x-\\ln x$ mal évalué (cru négatif)",
+   "categorie": "signe",
+   "retour": "Le signe $-\\infty$ suppose un quotient négatif. Étudie le signe de chaque terme : numérateur et dénominateur sont positifs, car $\\frac{\\ln x}{x}\\to 0$ implique $x-\\ln x\\sim x>0$.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 493
+}

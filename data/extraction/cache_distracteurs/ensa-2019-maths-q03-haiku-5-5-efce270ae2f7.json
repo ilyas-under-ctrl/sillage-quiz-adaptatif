@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Confusion de la limite avec une racine carrée de 3 (valeur de $\\ln$ mal transcrite)",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as probablement confondu $\\tfrac12\\ln 3$ avec une racine carrée. Reprends la primitive $\\tfrac12\\ln(1+2x)$ et évalue-la aux bornes 0 et 1 sans changer la nature de la quantité obtenue.",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "Oubli du facteur $\\tfrac12$ dans la primitive de $\\frac{1}{1+2x}$",
+   "categorie": "formule",
+   "retour": "Vérifie la dérivée de $\\ln(1+2x)$ : elle vaut $\\frac{2}{1+2x}$, donc la primitive de $\\frac{1}{1+2x}$ doit être multipliée par $\\tfrac12$. Sans ce facteur, tu obtiens $\\ln 3$ au lieu de la bonne valeur.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Chaque terme tend vers $0$, donc la somme tend vers $0$",
+   "categorie": "raisonnement",
+   "retour": "Ne conclus pas que la somme tend vers $0$ parce que chaque terme tend vers $0$ : la somme compte $n$ termes. C'est justement le facteur $\\frac1n$ extrait de la somme qui fait apparaître une somme de Riemann de limite non nulle.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 543
+}

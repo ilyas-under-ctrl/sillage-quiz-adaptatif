@@ -1,0 +1,32 @@
+{
+ "type_exercice": "Probabilité conditionnelle par effectifs (tableau croisé)",
+ "astuces": [
+  {
+   "nom": "Complément du pourcentage",
+   "description": "Pour obtenir un effectif complémentaire à partir d'un pourcentage, multiplier l'effectif total par (1 − taux).",
+   "role": "routine",
+   "etape": "Calcul du nombre de garçons dans chaque club (étape 1)"
+  },
+  {
+   "nom": "Décomposition en réunion disjointe",
+   "description": "Lorsque les événements sont deux à deux incompatibles, l'effectif total d'un sous-ensemble est la somme des effectifs de ses parties.",
+   "role": "routine",
+   "etape": "Total des garçons comme somme des trois clubs (étape 2)"
+  },
+  {
+   "nom": "Probabilité conditionnelle par rapport d'effectifs",
+   "description": "En situation d'équiprobabilité, la probabilité conditionnelle P_B(A) se calcule comme le rapport entre l'effectif de A ∩ B et l'effectif de B.",
+   "role": "cle",
+   "etape": "Passage de P(E∩G)/P(G) à 42/120 (étape 3)"
+  }
+ ],
+ "prerequis": [
+  "Probabilités conditionnelles",
+  "Équiprobabilité",
+  "Pourcentages",
+  "Événements incompatibles",
+  "Formule P_B(A) = P(A∩B)/P(B)"
+ ],
+ "piege": "Diviser par l'effectif total (300) au lieu de diviser par le nombre de garçons (120), ce qui donne P(E∩G) = 0,14 au lieu de la probabilité conditionnelle.",
+ "_jetons_sortie": 550
+}

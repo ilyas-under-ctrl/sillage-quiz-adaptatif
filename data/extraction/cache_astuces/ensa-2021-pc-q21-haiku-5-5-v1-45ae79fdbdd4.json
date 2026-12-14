@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Projectile horizontal, passage par un point imposé (vitesse initiale)",
+ "astuces": [
+  {
+   "nom": "Équations horaires par Newton",
+   "description": "Appliquer la deuxième loi de Newton en négligeant les frottements pour obtenir l'accélération, puis intégrer pour écrire les coordonnées en fonction du temps.",
+   "role": "routine",
+   "etape": "Étape 1 : équations horaires x(t) et y(t)"
+  },
+  {
+   "nom": "Élimination du temps",
+   "description": "Remplacer le temps par son expression tirée de la coordonnée horizontale pour obtenir l'équation cartésienne de la trajectoire.",
+   "role": "cle",
+   "etape": "Étape 2 : équation de la trajectoire x(y)"
+  },
+  {
+   "nom": "Traduction géométrique des conditions",
+   "description": "Convertir une position relative à un obstacle (hauteur au-dessus d'un filet, distance horizontale) en coordonnées absolues dans le repère choisi.",
+   "role": "cle",
+   "etape": "Étape 3 : cote x au niveau du filet"
+  },
+  {
+   "nom": "Résolution de l'équation en vitesse",
+   "description": "Isoler la vitesse initiale au carré dans la relation de trajectoire puis extraire la racine positive et simplifier le radical.",
+   "role": "routine",
+   "etape": "Étape 4 : calcul de v0"
+  }
+ ],
+ "prerequis": [
+  "Deuxième loi de Newton",
+  "Chute libre",
+  "Mouvement uniforme",
+  "Équation de la trajectoire d'un projectile",
+  "Repère et conditions initiales",
+  "Simplification de radicaux"
+ ],
+ "piege": "Oublier d'ajouter la hauteur du filet et les 35 cm, et calculer la descente à partir du mauvais niveau (2,25 − 0,35 au lieu de 2,25 − 1,25).",
+ "_jetons_sortie": 635
+}

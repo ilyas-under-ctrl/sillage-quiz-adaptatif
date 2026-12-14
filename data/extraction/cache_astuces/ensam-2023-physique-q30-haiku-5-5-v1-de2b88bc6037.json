@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Mouvement vertical avec frottement constant, retour au point de départ",
+ "astuces": [
+  {
+   "nom": "Théorème de l'énergie cinétique",
+   "description": "La variation d'énergie cinétique entre deux instants est égale à la somme des travaux des forces appliquées, ce qui permet de relier vitesses et déplacements sans résoudre les équations du mouvement.",
+   "role": "cle",
+   "etape": "Montée de O à A et descente de A à O"
+  },
+  {
+   "nom": "Sens du frottement selon la vitesse",
+   "description": "Une force de frottement s'oppose toujours au vecteur vitesse, son sens s'inverse donc entre la montée et la descente.",
+   "role": "cle",
+   "etape": "Choix du signe de f à la montée puis à la descente"
+  },
+  {
+   "nom": "Travail des forces constantes",
+   "description": "Le travail d'une force constante le long d'un déplacement vertical vaut la force multipliée par le déplacement algébrique, positif si la force est dans le sens du mouvement.",
+   "role": "routine",
+   "etape": "Calcul des travaux du poids et du frottement"
+  },
+  {
+   "nom": "Élimination d'une inconnue intermédiaire",
+   "description": "Quand une grandeur intermédiaire (ici une hauteur) apparaît dans deux équations, on l'exprime à partir de l'une puis on la remplace dans l'autre pour obtenir la relation finale.",
+   "role": "routine",
+   "etape": "Substitution de h dans l'expression de V'_0"
+  },
+  {
+   "nom": "Vérification par cohérence physique",
+   "description": "Un résultat avec frottement doit donner une vitesse finale inférieure à la vitesse initiale, puisque l'énergie mécanique diminue.",
+   "role": "routine",
+   "etape": "Comparaison V'_0 < V_0 et application numérique"
+  }
+ ],
+ "prerequis": [
+  "Théorème de l'énergie cinétique",
+  "Travail d'une force constante",
+  "Poids et force de frottement",
+  "Énergie mécanique",
+  "Chute verticale"
+ ],
+ "piege": "Garder le frottement dans le même sens à la montée et à la descente alors qu'il s'oppose toujours à la vitesse et change donc de sens.",
+ "_jetons_sortie": 743
+}

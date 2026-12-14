@@ -1,0 +1,46 @@
+{
+ "type_exercice": "Fonction définie par morceaux, primitive à borne variable (intégrale fonction de sa borne)",
+ "astuces": [
+  {
+   "nom": "Intégrabilité par discontinuités finies",
+   "description": "Une fonction bornée n'ayant qu'un nombre fini de points de discontinuité est intégrable, et modifier sa valeur en un nombre fini de points ne change pas l'intégrale.",
+   "role": "routine",
+   "etape": "Étape 1 : justifier l'intégrabilité et ignorer les valeurs ponctuelles f(0) et f(2)"
+  },
+  {
+   "nom": "Primitive par reconnaissance de la forme u'e^u",
+   "description": "Reconnaître dans l'intégrande la dérivée d'une fonction composée de la forme u'·e^u, dont une primitive est e^u, à un facteur constant près.",
+   "role": "cle",
+   "etape": "Étape 2 : primitiver t e^{t^2} en (1/2) e^{t^2}"
+  },
+  {
+   "nom": "Primitive par reconnaissance de la forme u'/u",
+   "description": "Reconnaître une fraction de la forme u'/u avec u strictement positive, dont une primitive est ln(u).",
+   "role": "cle",
+   "etape": "Étape 3 : primitiver 2t/(1+t^2) en ln(1+t^2)"
+  },
+  {
+   "nom": "Relation de Chasles pour intégrales",
+   "description": "Découper l'intervalle d'intégration aux points de changement d'expression de la fonction pour additionner les intégrales partielles.",
+   "role": "routine",
+   "etape": "Étape 3 : écrire F(x) = F(2) + intégrale de 2 à x"
+  },
+  {
+   "nom": "Continuité de l'intégrale à borne variable",
+   "description": "Une fonction définie comme intégrale de sa borne supérieure est continue ; vérifier la coïncidence des expressions aux points de raccord permet de contrôler le résultat.",
+   "role": "routine",
+   "etape": "Étape 4 : vérifier la coïncidence des deux expressions en x = 2"
+  }
+ ],
+ "prerequis": [
+  "Intégrale définie",
+  "Primitives usuelles",
+  "Dérivée d'une fonction composée",
+  "Logarithme et exponentielle",
+  "Relation de Chasles",
+  "Fonctions définies par morceaux",
+  "Continuité de la fonction intégrale"
+ ],
+ "piege": "Oublier de calculer F(2) par la première expression avant d'appliquer Chasles, ou confondre les intervalles de validité des deux formules de F.",
+ "_jetons_sortie": 853
+}

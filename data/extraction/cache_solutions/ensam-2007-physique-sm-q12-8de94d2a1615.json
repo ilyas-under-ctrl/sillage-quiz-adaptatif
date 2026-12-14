@@ -1,0 +1,8 @@
+{
+ "solution": "1) Pour que la trajectoire soit un cercle, la force magnétique doit être perpendiculaire à la vitesse et rester dans le plan de la trajectoire. Il faut donc $\\vec B \\perp \\vec V$, c'est-à-dire $\\vec B$ perpendiculaire au plan du cercle. On écarte A et B : avec $\\vec B$ dans le plan, la force de Lorentz sortirait du plan et l'électron ne décrirait pas ce cercle.\n\n2) La force subie par l'électron, de charge $q=-e$, est la force de Lorentz :\n$$\\vec F = -e\\,\\vec V\\wedge\\vec B$$\nElle est centripète : elle est dirigée vers le centre du cercle.\n\n3) La lecture de la figure n'est pas certaine : on comprend que la flèche, en bas à droite du cercle, pointe vers le haut. Le mouvement serait donc dans le sens antihoraire. Ce sens de parcours décide entre C et D.\n\n4) Plaçons-nous au point le plus bas du cercle. En sens antihoraire, la vitesse y est $\\vec V = V\\,\\vec u_x$ (vers la droite). Le centre est au-dessus, donc la force doit valoir $\\vec F = F\\,\\vec u_y$.\n\n5) Essayons $\\vec B = B\\,\\vec u_z$ (sortant du plan). On a $\\vec u_x\\wedge\\vec u_z = -\\vec u_y$, d'où :\n$$\\vec F = -eVB\\,(\\vec u_x\\wedge\\vec u_z) = +eVB\\,\\vec u_y$$\nLa force est bien dirigée vers le centre. Le champ est donc sortant ($\\odot$) : schéma d).\n\n6) Piège classique : appliquer la règle de la main droite comme pour une charge positive. Cela donne le champ entrant (C), qui correspondrait au sens horaire. Si la flèche de la figure indiquait en réalité le sens horaire, la bonne réponse serait C.\n\nRéponse : D",
+ "option": 3,
+ "reponse": "\\vec B \\text{ perpendiculaire au plan, sortant } (\\odot)",
+ "valeur_numerique": null,
+ "confiance": 0.6,
+ "_jetons_sortie": 1233
+}

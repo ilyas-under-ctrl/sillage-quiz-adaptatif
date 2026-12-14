@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Dérivée.** $f$ est dérivable sur $\\mathbb{R}^*$ car $u(x)=x^2+\\frac{1}{x^2}>0$. On a $(\\ln u)'=\\frac{u'}{u}$, avec $u'(x)=2x-\\frac{2}{x^3}=\\frac{2(x^4-1)}{x^3}$. Donc\n$$f'(x)=\\frac{2(x^4-1)}{x^3\\left(x^2+\\frac{1}{x^2}\\right)}.$$\n\n**Étape 2 — Signe de $f'$.** Le facteur $x^2+\\frac{1}{x^2}$ est strictement positif. Le signe de $f'(x)$ est donc celui de $\\frac{x^4-1}{x^3}$ :\n- sur $]-\\infty,-1[$ : $x^4-1>0$ et $x^3<0$, donc $f'<0$ ;\n- sur $]-1,0[$ : $x^4-1<0$ et $x^3<0$, donc $f'>0$ ;\n- sur $]0,1[$ : $x^4-1<0$ et $x^3>0$, donc $f'<0$ ;\n- sur $]1,+\\infty[$ : $x^4-1>0$ et $x^3>0$, donc $f'>0$.\n\n**Étape 3 — Extremums.** $f'$ s'annule en changeant de signe de $-$ à $+$ en $x=-1$ et en $x=1$. Ce sont donc deux minimums locaux, de valeur $f(\\pm1)=\\ln 2$.\n\n**Étape 4 — Vérification.** D'après l'inégalité $a^2+b^2\\ge 2ab$, on a $x^2+\\frac{1}{x^2}\\ge 2$, avec égalité si et seulement si $x^2=1$. Comme $\\ln$ est croissante, $f(x)\\ge\\ln 2$, ce qui confirme les deux minimums.\n\n**Étape 5 — Absence de maximum.** On a $\\lim_{x\\to 0}f(x)=+\\infty$ et $\\lim_{x\\to\\pm\\infty}f(x)=+\\infty$. Aucun point ne donne de maximum local, ce qui écarte A et B.\n\nLe piège de C est d'oublier que $f$ est paire : le minimum en $x=1$ a son symétrique en $x=-1$, car $\\mathbb{R}^*$ est formé de deux intervalles.\n\n**Réponse : D**",
+ "option": 3,
+ "reponse": "\\text{Deux minimums locaux en } x=\\pm1 \\text{, de valeur } \\ln 2",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 1249
+}

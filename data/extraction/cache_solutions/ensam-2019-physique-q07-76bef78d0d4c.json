@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Mouvement sans frottement.** Le camion part sans vitesse initiale et la force résultante est constante, donc le mouvement est rectiligne uniformément accéléré. On a $d=\\frac12 a\\,\\Delta t^2$, d'où $a=\\dfrac{2d}{\\Delta t^2}$.\n\n**Étape 2 – Deuxième loi de Newton sans frottement.** On projette sur l'axe du mouvement, orienté vers le haut de la pente :\n$$F-mg\\sin\\alpha=m\\,a=\\frac{2md}{\\Delta t^2}.$$\n\n**Étape 3 – Mouvement avec frottements.** La force $\\vec f$ est constante, donc le mouvement reste uniformément accéléré. On a $d=\\frac12 a'\\,\\Delta t'^2$, d'où $a'=\\dfrac{2d}{\\Delta t'^2}$.\n\n**Étape 4 – Deuxième loi de Newton avec frottements.** La projection donne :\n$$F-mg\\sin\\alpha-f=m\\,a'=\\frac{2md}{\\Delta t'^2}.$$\n\n**Étape 5 – Élimination de $F$.** On soustrait les deux équations ($F$ est la même dans les deux cas) :\n$$f=m(a-a')=2md\\left(\\frac{1}{\\Delta t^2}-\\frac{1}{\\Delta t'^2}\\right).$$\n\n**Vérification.** On a bien $f>0$ puisque $\\Delta t'>\\Delta t$.\n\n**Résultat :** $f=2md\\left(\\dfrac{1}{\\Delta t^2}-\\dfrac{1}{\\Delta t'^2}\\right)$.",
+ "option": null,
+ "reponse": "f=2md\\left(\\frac{1}{\\Delta t^{2}}-\\frac{1}{\\Delta t'^{2}}\\right)",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 891
+}

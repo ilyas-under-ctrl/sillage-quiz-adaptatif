@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Système poulies-masses, accélération par conservation de l'énergie mécanique",
+ "astuces": [
+  {
+   "nom": "Conservation de l'énergie mécanique",
+   "description": "En l'absence de frottements et avec fils inextensibles, l'énergie mécanique totale d'un système est constante, ce qui permet d'écrire dEm/dt = 0.",
+   "role": "cle",
+   "etape": "Étape 1 : justifier que Em se conserve"
+  },
+  {
+   "nom": "Dérivation d'une énergie en fonction du temps",
+   "description": "Dériver une expression d'énergie cinétique quadratique en la vitesse et linéaire en la position pour obtenir une équation différentielle du mouvement.",
+   "role": "routine",
+   "etape": "Étape 2 : calcul de dEm/dt"
+  },
+  {
+   "nom": "Simplification par la vitesse non nulle",
+   "description": "Lorsque la vitesse est non nulle, on peut diviser l'équation par la vitesse pour isoler l'accélération.",
+   "role": "routine",
+   "etape": "Étape 3 : obtention de l'accélération"
+  },
+  {
+   "nom": "Vérification par bilan énergétique",
+   "description": "Recalculer l'énergie cinétique (translation et rotation avec roulement sans glissement du fil, v = ωR) et l'énergie potentielle pour retrouver l'expression donnée de Em.",
+   "role": "routine",
+   "etape": "Vérification finale"
+  }
+ ],
+ "prerequis": [
+  "Énergie cinétique d'un solide en rotation",
+  "Moment d'inertie",
+  "Liaison fil inextensible et relation v = ωR",
+  "Énergie potentielle de pesanteur",
+  "Conservation de l'énergie mécanique",
+  "Dérivation d'une fonction composée"
+ ],
+ "piege": "Oublier que la poulie tourne avec la même vitesse angulaire pour les deux poulies identiques et compter deux fois l'énergie cinétique du corps C1, ou confondre le signe de la variation d'altitude de C2 (il monte quand C1 descend).",
+ "_jetons_sortie": 691
+}

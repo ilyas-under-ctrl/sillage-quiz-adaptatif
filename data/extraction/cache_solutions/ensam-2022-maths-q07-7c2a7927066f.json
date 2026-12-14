@@ -1,0 +1,8 @@
+{
+ "solution": "1) **Minoration par $\\frac14$.** Par récurrence : on a $u_0=\\frac12\\ge\\frac14$. Si $u_n\\ge\\frac14$, alors $u_n^2\\ge\\frac1{16}$, donc $u_{n+1}=u_n^2+\\frac3{16}\\ge\\frac1{16}+\\frac3{16}=\\frac14$.\n\n2) **Convergence.** La suite est décroissante (donné) et minorée par $\\frac14$. Elle converge donc vers une limite $\\ell$ avec $\\frac14\\le\\ell\\le u_0=\\frac12$.\n\n3) **Équation du point fixe.** La fonction $f(x)=x^2+\\frac3{16}$ est continue. En passant à la limite dans $u_{n+1}=f(u_n)$, on obtient $\\ell=\\ell^2+\\frac3{16}$, soit $\\ell^2-\\ell+\\frac3{16}=0$.\n\n4) **Résolution.** Le discriminant vaut $\\Delta=1-\\frac34=\\frac14$, donc $\\ell=\\dfrac{1\\pm\\frac12}{2}$, c'est-à-dire $\\ell=\\frac34$ ou $\\ell=\\frac14$.\n\n5) **Choix de la racine.** Comme $\\ell\\le\\frac12$, la valeur $\\frac34$ est exclue. On ne peut pas viser $\\frac34$ en partant de $\\frac12$ avec une suite qui décroît. Donc $\\ell=\\frac14$.",
+ "option": null,
+ "reponse": "\\frac{1}{4}",
+ "valeur_numerique": 0.25,
+ "confiance": 0.97,
+ "_jetons_sortie": 800
+}

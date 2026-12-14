@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Mouvement vertical dans le champ de pesanteur, instant du sommet",
+ "astuces": [
+  {
+   "nom": "Bilan des forces et référentiel",
+   "description": "Identifier le système, le référentiel galiléen et les forces appliquées, en négligeant celles qui sont précisées absentes (frottements).",
+   "role": "routine",
+   "etape": "Étape 1 : bilan, seul le poids agit"
+  },
+  {
+   "nom": "Deuxième loi de Newton",
+   "description": "Appliquer la deuxième loi de Newton pour en déduire l'accélération à partir de la somme des forces, avec la projection sur un axe orienté.",
+   "role": "routine",
+   "etape": "Étape 2 : accélération a = g, soit a_z = -g"
+  },
+  {
+   "nom": "Intégration avec condition initiale",
+   "description": "Intégrer l'accélération en fonction du temps et fixer la constante d'intégration à l'aide de la vitesse initiale.",
+   "role": "routine",
+   "etape": "Étape 3 : expression de v_z(t)"
+  },
+  {
+   "nom": "Condition d'extremum de hauteur",
+   "description": "Au maximum d'altitude, la vitesse verticale s'annule : on résout v(t)=0 pour obtenir l'instant recherché.",
+   "role": "cle",
+   "etape": "Étape 4 : v_z(t_m)=0 donne t_m = v_0/g"
+  }
+ ],
+ "prerequis": [
+  "Deuxième loi de Newton",
+  "Référentiel galiléen",
+  "Poids et champ de pesanteur",
+  "Chute libre et mouvement uniformément accéléré",
+  "Équations horaires de la vitesse"
+ ],
+ "piege": "Confondre l'instant du sommet (v_0/g) avec la durée totale de vol (2v_0/g), qui vaut 10 s ici.",
+ "_jetons_sortie": 610
+}

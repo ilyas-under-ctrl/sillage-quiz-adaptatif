@@ -1,0 +1,58 @@
+{
+ "type_exercice": "Équation diophantienne ax+by=c (Bézout)",
+ "astuces": [
+  {
+   "nom": "Algorithme d'Euclide",
+   "description": "Calculer le PGCD de deux entiers par divisions euclidiennes successives jusqu'à obtenir un reste nul.",
+   "role": "routine",
+   "etape": "Calcul du PGCD de 198 et 216"
+  },
+  {
+   "nom": "Condition de Bézout",
+   "description": "Une équation ax+by=c admet des solutions entières si et seulement si le PGCD de a et b divise c.",
+   "role": "cle",
+   "etape": "Vérification que 18 divise 36 puis division de l'équation par 18"
+  },
+  {
+   "nom": "Simplification par le PGCD",
+   "description": "Diviser tous les coefficients de l'équation par leur PGCD commun pour obtenir une équation aux coefficients premiers entre eux.",
+   "role": "routine",
+   "etape": "Passage de 198x+216y=36 à 11x+12y=2"
+  },
+  {
+   "nom": "Solution particulière par inspection",
+   "description": "Trouver à vue un couple d'entiers vérifiant l'équation réduite, en tâtonnant sur des petites valeurs ou en utilisant une identité de Bézout.",
+   "role": "routine",
+   "etape": "Choix du couple (-2, 2)"
+  },
+  {
+   "nom": "Lemme de Gauss",
+   "description": "Si un entier divise un produit et est premier avec l'un des facteurs, alors il divise l'autre facteur.",
+   "role": "cle",
+   "etape": "Déduction que 12 divise x+2 à partir de 12 | 11(x+2)"
+  },
+  {
+   "nom": "Paramétrage de la solution générale",
+   "description": "Déduire toutes les solutions de l'équation à partir d'une solution particulière en posant la différence des coordonnées sous forme de multiples des coefficients.",
+   "role": "cle",
+   "etape": "Écriture x+2=12k puis y=2-11k"
+  },
+  {
+   "nom": "Vérification par réciproque",
+   "description": "Substituer la forme générale paramétrée dans l'équation pour vérifier qu'elle est bien satisfaite pour tout entier k.",
+   "role": "routine",
+   "etape": "Contrôle de 11(-2+12k)+12(2-11k)=2"
+  }
+ ],
+ "prerequis": [
+  "PGCD",
+  "Algorithme d'Euclide",
+  "Théorème de Bézout",
+  "Lemme de Gauss",
+  "Nombres premiers entre eux",
+  "Divisibilité dans Z",
+  "Équations diophantiennes"
+ ],
+ "piege": "Oublier de diviser le second membre et les coefficients par le PGCD (18) avant d'appliquer le lemme de Gauss, ou ne pas vérifier que le PGCD divise 36 avant de conclure à l'existence de solutions.",
+ "_jetons_sortie": 942
+}

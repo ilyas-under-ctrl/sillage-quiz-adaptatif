@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Circuit RC série, constante de temps",
+ "astuces": [
+  {
+   "nom": "Équation différentielle du circuit RC",
+   "description": "Écrire la loi des mailles en remplaçant la tension aux bornes du résistor par R fois l'intensité, puis l'intensité par la capacité fois la dérivée de la tension aux bornes du condensateur.",
+   "role": "cle",
+   "etape": "Étape 2 : obtention de R1 C du_C/dt + u_C = E"
+  },
+  {
+   "nom": "Association de condensateurs en parallèle",
+   "description": "Remplacer des condensateurs en dérivation par un condensateur équivalent dont la capacité est la somme des capacités.",
+   "role": "routine",
+   "etape": "Étape 1 : identification du condensateur équivalent C"
+  },
+  {
+   "nom": "Identification de la constante de temps",
+   "description": "Lire la constante de temps d'un circuit RC série comme le produit de la résistance par la capacité.",
+   "role": "routine",
+   "etape": "Étape 2 : τ = R1 C"
+  },
+  {
+   "nom": "Application numérique avec conversion d'unités",
+   "description": "Substituer les valeurs numériques en unités SI puis convertir le résultat dans l'unité demandée.",
+   "role": "routine",
+   "etape": "Étape 3 : τ = 100 × 5×10⁻⁶ s = 0,5 ms"
+  }
+ ],
+ "prerequis": [
+  "Loi des mailles",
+  "Relation courant-tension du condensateur",
+  "Circuit RC et constante de temps",
+  "Association de condensateurs en parallèle",
+  "Conversion d'unités"
+ ],
+ "piege": "Deux condensateurs de 10 µF en parallèle donnent 20 µF et non 5 µF ; ici la valeur imposée par l'énoncé (5 µF) doit être utilisée telle quelle.",
+ "_jetons_sortie": 615
+}

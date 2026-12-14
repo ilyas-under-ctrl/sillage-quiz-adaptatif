@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nA=Matrix([1,2])\nB=Matrix([-2,1])\nC=Matrix([0,4])\nu=B-A\nv=C-A\nc=simplify(u.dot(v)/(sqrt(u.dot(u))*sqrt(v.dot(v))))\nreponse=acos(c)",
+ "remarque": "L'angle vaut arccos(sqrt(2)/10), soit environ 1,43 rad."
+}

@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Durée totale du vol donnée à la place du temps de montée",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as calculé le temps pour revenir au sol (montée puis descente, $2v_0/g$). On te demande l'instant du sommet, où $v_z=0$ : résous $v_0-gt=0$.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Division par $2g$ : facteur 1/2 de $\\frac{1}{2}gt^2$ mal utilisé",
+   "categorie": "formule",
+   "retour": "Tu as sans doute mis un facteur $\\frac{1}{2}$ qui n'a pas sa place ici : il appartient à la loi horaire de position, pas à la vitesse. Pose $v_z(t)=v_0-gt=0$ et résous.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Aucune erreur typique : valeur de remplissage, ou addition des vitesses",
+   "categorie": "autre",
+   "retour": "Cette valeur ne découle d'aucune étape de raisonnement courante. Refais le calcul pas à pas : écris $v_z(t)=v_0-gt$, impose $v_z=0$ et vérifie l'unité du résultat.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 444
+}

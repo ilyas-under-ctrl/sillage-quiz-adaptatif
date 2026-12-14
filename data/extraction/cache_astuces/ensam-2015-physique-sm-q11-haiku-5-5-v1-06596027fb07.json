@@ -1,0 +1,32 @@
+{
+ "type_exercice": "Mouvement circulaire vertical, condition de contact au sommet d'une boucle",
+ "astuces": [
+  {
+   "nom": "Projection de la 2e loi de Newton",
+   "description": "Appliquer la deuxième loi de Newton dans le référentiel galiléen et la projeter sur la normale dirigée vers le centre du cercle pour relier les forces à l'accélération centripète.",
+   "role": "routine",
+   "etape": "Écriture de mg + N = m v0²/R au sommet"
+  },
+  {
+   "nom": "Condition de contact à la réaction nulle",
+   "description": "Un solide reste guidé par un rail tant que la réaction normale est positive ; la vitesse minimale correspond au cas limite où cette réaction s'annule.",
+   "role": "cle",
+   "etape": "Passage de N ≥ 0 à v0² ≥ gR et au cas limite N = 0"
+  },
+  {
+   "nom": "Conservation de l'énergie mécanique",
+   "description": "En l'absence de frottements, l'énergie mécanique se conserve ; elle permet de relier les vitesses en deux points de la trajectoire à différentes hauteurs.",
+   "role": "routine",
+   "etape": "Remarque finale : calcul de la vitesse au point bas"
+  }
+ ],
+ "prerequis": [
+  "Deuxième loi de Newton",
+  "Mouvement circulaire uniforme, accélération centripète",
+  "Réaction normale d'un support",
+  "Conservation de l'énergie mécanique",
+  "Référentiel galiléen"
+ ],
+ "piege": "Ne pas confondre la condition de contact (N ≥ 0 au sommet) avec une condition sur la vitesse de passage au point bas ; la réaction peut s'annuler au sommet même si la masse est encore guidée ailleurs.",
+ "_jetons_sortie": 589
+}

@@ -1,0 +1,56 @@
+{
+ "type_exercice": "Inéquation rationnelle, tableau de signes",
+ "astuces": [
+  {
+   "nom": "Ramener à zéro",
+   "description": "Pour comparer deux fractions, passer tous les termes dans un seul membre afin d'obtenir un quotient comparé à zéro.",
+   "role": "cle",
+   "etape": "Étape 2 : passage de A ≤ B à A − B ≤ 0"
+  },
+  {
+   "nom": "Réduction au même dénominateur",
+   "description": "Mettre une différence de deux fractions sous la forme d'une seule fraction en réduisant au même dénominateur.",
+   "role": "routine",
+   "etape": "Étape 2 : écriture du quotient unique"
+  },
+  {
+   "nom": "Développement et réduction",
+   "description": "Développer chaque produit puis réduire les termes semblables pour simplifier le numérateur.",
+   "role": "routine",
+   "etape": "Étape 3 : calcul du numérateur"
+  },
+  {
+   "nom": "Factorisation du numérateur",
+   "description": "Mettre en facteur le monôme commun pour obtenir un produit de facteurs du premier degré dont les racines sont lisibles.",
+   "role": "routine",
+   "etape": "Étape 3 : x² + 4x = x(x+4)"
+  },
+  {
+   "nom": "Tableau de signes",
+   "description": "Dresser le tableau de signes de chaque facteur affine selon ses racines, puis en déduire le signe du quotient par la règle des signes.",
+   "role": "cle",
+   "etape": "Étape 4 : signe du quotient sur chaque intervalle"
+  },
+  {
+   "nom": "Bornes incluses ou exclues",
+   "description": "Inclure les racines du numérateur (inégalité large) et exclure les valeurs annulant un dénominateur.",
+   "role": "routine",
+   "etape": "Étape 5 : statut de −4, −1, 0 et 2"
+  },
+  {
+   "nom": "Vérification numérique",
+   "description": "Tester une valeur dans chaque intervalle trouvé pour contrôler le signe de l'inégalité d'origine.",
+   "role": "routine",
+   "etape": "Vérification finale"
+  }
+ ],
+ "prerequis": [
+  "Domaine de définition d'une fraction rationnelle",
+  "Signe d'un trinôme et d'un produit de facteurs affines",
+  "Tableau de signes",
+  "Inéquations quotient",
+  "Développement et factorisation"
+ ],
+ "piege": "Multiplier en croix sans tenir compte du signe des dénominateurs, ce qui fausse l'ensemble des solutions, et oublier d'exclure les valeurs annulant un dénominateur.",
+ "_jetons_sortie": 857
+}

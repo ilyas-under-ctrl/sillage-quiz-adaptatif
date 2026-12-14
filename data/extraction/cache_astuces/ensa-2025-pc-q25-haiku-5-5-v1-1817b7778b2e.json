@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Lanceur à ressort, conservation de l'énergie mécanique (vitesse maximale au retour à la longueur naturelle)",
+ "astuces": [
+  {
+   "nom": "Conservation de l'énergie mécanique",
+   "description": "Si seules des forces conservatives (ici la force élastique) travaillent et que les autres forces sont négligées, l'énergie mécanique totale se conserve entre deux instants.",
+   "role": "cle",
+   "etape": "Égalité entre l'énergie élastique initiale et l'énergie cinétique finale (étape 4)"
+  },
+  {
+   "nom": "Énergie potentielle élastique",
+   "description": "Un ressort de raideur k comprimé ou étiré d'une longueur x emmagasine l'énergie (1/2)kx², où x est la déformation par rapport à la longueur naturelle.",
+   "role": "cle",
+   "etape": "Calcul de l'énergie initiale du ressort comprimé (étape 2)"
+  },
+  {
+   "nom": "Vitesse maximale lors de la détente",
+   "description": "La vitesse d'un solide relié à un ressort est maximale au passage par la position d'équilibre du ressort (longueur naturelle), où toute l'énergie élastique est convertie en énergie cinétique.",
+   "role": "routine",
+   "etape": "Identification de l'instant où la vitesse est maximale (étape 3)"
+  },
+  {
+   "nom": "Conversion d'unités",
+   "description": "Convertir les grammes en kilogrammes et les centimètres en mètres avant tout calcul numérique dans le Système international.",
+   "role": "routine",
+   "etape": "Passage de 5 g et 3 cm en SI (étape 5)"
+  },
+  {
+   "nom": "Simplification de racine carrée",
+   "description": "Écrire un nombre sous la racine comme produit d'un carré parfait et d'un facteur simple pour simplifier le résultat.",
+   "role": "routine",
+   "etape": "Simplification de √(6×10⁴) en 100√6 (étape 5)"
+  }
+ ],
+ "prerequis": [
+  "Énergie cinétique",
+  "Énergie potentielle élastique",
+  "Conservation de l'énergie mécanique",
+  "Force de rappel d'un ressort",
+  "Conversion d'unités (SI)",
+  "Calcul avec racines carrées"
+ ],
+ "piege": "Oublier de convertir 5 g en 5×10⁻³ kg (ou 3 cm en 0,03 m) fausse complètement le résultat, ce qui explique les options proposées.",
+ "_jetons_sortie": 827
+}

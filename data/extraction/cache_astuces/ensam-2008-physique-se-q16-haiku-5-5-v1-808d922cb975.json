@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Régime permanent d'un circuit RL, intensité finale par loi d'Ohm",
+ "astuces": [
+  {
+   "nom": "Régime permanent de la bobine",
+   "description": "En régime permanent continu, la dérivée du courant est nulle, donc la bobine se comporte comme une simple résistance.",
+   "role": "cle",
+   "etape": "Étape 1 : choix de la loi, di/dt = 0"
+  },
+  {
+   "nom": "Lecture de la tension asymptotique",
+   "description": "Lire sur l'oscillogramme la valeur vers laquelle tend la tension mesurée aux bornes d'un composant en régime permanent.",
+   "role": "routine",
+   "etape": "Étape 2 : lecture de U_R = 9 V sur la voie A"
+  },
+  {
+   "nom": "Loi d'Ohm",
+   "description": "Calculer l'intensité dans un conducteur ohmique à partir de sa tension à ses bornes et de sa résistance.",
+   "role": "routine",
+   "etape": "Étape 3 : I = U_R / R"
+  },
+  {
+   "nom": "Vérification par la loi de Pouillet",
+   "description": "Retrouver la résistance interne d'un dipôle à partir de l'intensité finale et de la f.é.m. pour contrôler la cohérence du résultat.",
+   "role": "routine",
+   "etape": "Étape 4 : contrôle par I = E/(R+r)"
+  },
+  {
+   "nom": "Conversion d'unités",
+   "description": "Convertir correctement une intensité exprimée en ampères vers les milliampères en tenant compte de la puissance de 10.",
+   "role": "routine",
+   "etape": "Étape 3 : passage de A à mA"
+  }
+ ],
+ "prerequis": [
+  "circuit RL",
+  "régime permanent",
+  "loi d'Ohm",
+  "loi de Pouillet",
+  "oscilloscope à mémoire",
+  "conversion d'unités"
+ ],
+ "piege": "Oublier la résistance r de la bobine dans le calcul (E/R au lieu de E/(R+r)) ou se tromper de puissance de 10 lors de la conversion en milliampères.",
+ "_jetons_sortie": 693
+}

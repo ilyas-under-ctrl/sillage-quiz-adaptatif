@@ -1,0 +1,20 @@
+{
+ "options": {
+  "0": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Avec $v_0^2=\\dfrac{gD^2}{2h'}$ où $h'$ est cette descente, vérifie bien le facteur 2 et la valeur de $h'$ dans la formule."
+  },
+  "2": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Vérifie la formule $x=H-\\dfrac{g\\,y^2}{2v_0^2}$ : le $\\tfrac12$ provient de $\\tfrac12 g t^2$. Ne l'oublie pas en isolant $v_0^2$, puis refais la racine carrée."
+  },
+  "3": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Attention au calcul de $v_0^2=\\dfrac{gD^2}{2}$ : avec $g=10$ et $D=10$, le numérateur vaut $1000$ et non $1800$. Refais la division puis la racine."
+  }
+ },
+ "_jetons_sortie": 337
+}

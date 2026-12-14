@@ -1,0 +1,8 @@
+{
+ "solution": "On fixe $x$ et on itère la relation $f(t^2)=f(t)$ pour se ramener à $0$ ou à $1$, où $f$ est continue.\n\n**Cas $x>0$.** En appliquant la relation à $t=x^{1/2^{n+1}}$, on obtient par récurrence $f(x)=f\\left(x^{1/2^n}\\right)$ pour tout $n\\in\\mathbb{N}$. Or $x^{1/2^n}=e^{\\frac{\\ln x}{2^n}}\\to 1$ quand $n\\to+\\infty$. Par continuité en $1$, $f(x)=f(1)$.\n\n**Cas $0<x<1$.** On a aussi $f(x)=f\\left(x^{2^n}\\right)$ pour tout $n$, et $x^{2^n}\\to 0$. Par continuité en $0$, $f(x)=f(0)$. Comme $f(x)=f(1)$ par le cas précédent, on obtient $f(0)=f(1)$.\n\n**Cas $x<0$.** On a $f(x)=f(x^2)$ avec $x^2>0$, donc $f(x)=f(1)$.\n\n**Conclusion.** Pour tout réel $x$, $f(x)=f(1)$ : $f$ est constante. L'assertion est **Vraie**.\n\nLes deux continuités servent : celle en $1$ traite tous les $x\\neq0$, celle en $0$ raccorde la valeur $f(0)$. L'option « Faux » est donc à écarter.",
+ "option": 0,
+ "reponse": "\\text{Vrai}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 742
+}

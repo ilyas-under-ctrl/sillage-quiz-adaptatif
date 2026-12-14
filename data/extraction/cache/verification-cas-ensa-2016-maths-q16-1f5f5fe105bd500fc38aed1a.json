@@ -1,0 +1,4 @@
+{
+ "programme": "s = Symbol('s')\nnum = 2*(1-s**2) - s + 3\nm = Min(num.subs(s, 1), num.subs(s, -1))\n# minimum du numérateur sur [-1,1] (parabole concave) est aux bords\nif m > 0:\n    reponse = oo\n    option = 0\nelse:\n    reponse = None\n    option = None\n",
+ "remarque": "Le numérateur est au moins 2 et le dénominateur tend vers 0+, donc la limite est +∞."
+}

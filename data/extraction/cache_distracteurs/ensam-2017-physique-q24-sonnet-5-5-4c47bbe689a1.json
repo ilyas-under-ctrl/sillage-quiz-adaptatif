@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Seule la résistance de la bobine est prise en compte, R' oubliée",
+   "categorie": "lecture_enonce",
+   "retour": "Tu n'as retenu que la résistance $r$ de la bobine. Le circuit est en série : la constante de temps fait intervenir la résistance totale, donc aussi $R'$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Rapport inversé : R/L au lieu de L/R",
+   "categorie": "formule",
+   "retour": "Tu as inversé le rapport. Vérifie l'homogénéité : $L/R$ est en $\\mathrm{H}/\\Omega=\\mathrm{s}$, alors que ton expression s'exprime en $\\mathrm{s}^{-1}$ et ne peut pas être un temps.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Seule R' est prise en compte, résistance r de la bobine oubliée",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as oublié que la bobine possède une résistance interne $r$. Dans l'équation $E=R'i+ri+L\\frac{di}{dt}$, les deux résistances s'additionnent au coefficient de $i$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 431
+}

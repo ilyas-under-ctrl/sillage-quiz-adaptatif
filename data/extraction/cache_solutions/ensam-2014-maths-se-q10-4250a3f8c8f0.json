@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Signe de $g$.** Sur $]0,\\pi[\\setminus\\{\\frac{\\pi}{2}\\}$, on a $\\cos x\\neq 0$ et $1-\\cos x>0$, donc $g(x)>0$. On peut donc utiliser la dérivée logarithmique : $\\dfrac{g'(x)}{g(x)}=\\big(\\ln g\\big)'(x)$.\n\n**Étape 2 — Logarithme.** On a\n$$\\ln g(x)=\\ln|\\cos x|+\\tfrac12\\ln(1-\\cos x).$$\nCette fonction est dérivable, car $\\cos x\\neq0$ et $1-\\cos x>0$ sur ce domaine.\n\n**Étape 3 — Dérivation.** On utilise $(\\ln|u|)'=\\dfrac{u'}{u}$ :\n$$\\frac{g'(x)}{g(x)}=\\frac{-\\sin x}{\\cos x}+\\frac12\\cdot\\frac{\\sin x}{1-\\cos x}.$$\n\n**Étape 4 — Mise au même dénominateur.**\n$$\\frac{g'(x)}{g(x)}=\\frac{-2\\sin x(1-\\cos x)+\\sin x\\cos x}{2\\cos x(1-\\cos x)}=\\frac{\\sin x\\,(3\\cos x-2)}{2\\cos x\\,(1-\\cos x)}.$$\n\n**Étape 5 — Conclusion.**\n$$g'(x)=\\frac{\\sin x\\,(3\\cos x-2)}{2\\cos x\\,(1-\\cos x)}\\,g(x).$$\nForme équivalente, avec $\\dfrac{\\sin x}{1-\\cos x}=\\cot\\dfrac{x}{2}$ :\n$$g'(x)=\\left(\\tfrac12\\cot\\tfrac{x}{2}-\\tan x\\right)g(x).$$\n\n**Remarque.** Le point $\\frac{\\pi}{2}$ est exclu parce que $|\\cos x|$ n'y est pas dérivable : les dérivées à gauche et à droite sont différentes.",
+ "option": null,
+ "reponse": "g'(x)=\\frac{\\sin x\\,(3\\cos x-2)}{2\\cos x\\,(1-\\cos x)}\\,g(x)",
+ "valeur_numerique": null,
+ "confiance": 0.88,
+ "_jetons_sortie": 1222
+}

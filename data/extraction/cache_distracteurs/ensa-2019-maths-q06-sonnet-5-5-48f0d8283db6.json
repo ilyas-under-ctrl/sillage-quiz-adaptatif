@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Croit que a = b car les deux radicandes se ressemblent",
+   "categorie": "raisonnement",
+   "retour": "Les deux radicandes $\\frac{7\\pm3\\sqrt5}{2}$ ne sont pas égaux : le premier est strictement plus grand que le second. Comme la racine quatrième est croissante, $a>b$, donc la différence ne peut pas être nulle.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Mauvais coefficient dans le binôme, par exemple -4ab(a²+b²) pris pour -2",
+   "categorie": "formule",
+   "retour": "Revois le développement de $(a-b)^4$ : le terme central est $-4ab(a^2+b^2)$, avec un coefficient 4 (ligne $1,4,6,4,1$ du triangle de Pascal). Refais le calcul en utilisant $ab=1$ et $a^2+b^2=3$ et vérifie ce que vaut $\\lambda^4$.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Confond a²+b² = 3 avec λ, ou oublie la puissance 4",
+   "categorie": "lecture_enonce",
+   "retour": "La valeur $3$ est celle de $a^2+b^2$, qui n'est qu'une étape intermédiaire, pas celle de $\\lambda$. Termine le développement de $(a-b)^4$ pour obtenir $\\lambda^4$, puis déduis $\\lambda$ en tenant compte de son signe.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 537
+}

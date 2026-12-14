@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "confusion entre $\\sin(n)$ et $n$ : base prise égale à 1",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as remplacé $\\sin(n)$ par $1$ ; or $\\sin(n)$ oscille entre $-1$ et $1$ sans limite, et sa valeur absolue est seulement majorée. Reprends le calcul en gardant $\\left|\\frac{\\sin(n)}{3}\\right|\\le\\frac13$ au lieu d'une valeur fixe.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "prise de la base $\\frac{1}{3}$ comme limite, sans exposant $n$",
+   "categorie": "raisonnement",
+   "retour": "Tu obtiens $\\frac13$ en ne gardant que la base, mais l'exposant $n$ tend vers l'infini et fait disparaître la valeur de la base. Pense à la suite géométrique $\\left(\\frac13\\right)^n$ qui tend vers $0$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "majoration $\\frac{|\\sin(n)|}{3}\\le\\frac{2}{3}$ mal appliquée, en prenant $|\\sin(n)|\\le 2$",
+   "categorie": "formule",
+   "retour": "Tu utilises une majoration erronée de $|\\sin(n)|$ : on a seulement $|\\sin(n)|\\le 1$, donc la base est majorée par $\\frac13$, non par $\\frac23$. Refais l'encadrement avec $|\\sin(n)|\\le 1$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 578
+}

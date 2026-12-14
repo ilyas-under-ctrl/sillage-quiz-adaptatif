@@ -1,0 +1,11 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Quantificateurs inversés : lit « il existe m, pour tout n, m>n »",
+   "categorie": "raisonnement",
+   "retour": "Tu as sans doute écrit $\\exists m,\\ \\forall n,\\ m>n$ : l'ordre des quantificateurs change tout. Ici, pour chaque entier $n$ donné, cherche un $m$ qui dépend de $n$ et vérifie $m>n$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 173
+}

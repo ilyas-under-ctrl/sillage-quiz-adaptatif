@@ -1,0 +1,53 @@
+{
+ "type_exercice": "Étude de variations d'une fonction logarithme, extremums locaux sur R*",
+ "astuces": [
+  {
+   "nom": "Dérivée d'un logarithme composé",
+   "description": "Dériver ln(u) en utilisant (ln u)' = u'/u, après avoir vérifié que u est strictement positive sur le domaine.",
+   "role": "routine",
+   "etape": "Étape 1 : calcul de f'(x)"
+  },
+  {
+   "nom": "Signe d'une dérivée par facteurs",
+   "description": "Factoriser la dérivée, isoler les facteurs de signe constant, puis étudier le signe du reste sur chaque intervalle du domaine.",
+   "role": "routine",
+   "etape": "Étape 2 : tableau de signes de f'"
+  },
+  {
+   "nom": "Extremum par changement de signe de la dérivée",
+   "description": "Un point où la dérivée s'annule en changeant de signe est un extremum local ; le type (maximum ou minimum) se lit dans le sens du changement de signe.",
+   "role": "cle",
+   "etape": "Étape 3 : identification des minimums en x = ±1"
+  },
+  {
+   "nom": "Minoration par inégalité de moyennes",
+   "description": "Utiliser a² + b² ≥ 2ab pour minorer une somme de carrés et obtenir la valeur minimale, ce qui sert de contrôle de l'étude de variations.",
+   "role": "routine",
+   "etape": "Étape 4 : vérification de la valeur minimale"
+  },
+  {
+   "nom": "Étude des limites aux bornes du domaine",
+   "description": "Calculer les limites aux bornes ouvertes du domaine de définition pour exclure l'existence de maximums locaux.",
+   "role": "routine",
+   "etape": "Étape 5 : absence de maximum"
+  },
+  {
+   "nom": "Exploitation de la parité",
+   "description": "Repérer qu'une fonction paire a ses extremums symétriques par rapport à l'axe des ordonnées, ce qui permet de dénombrer les extremums sur un domaine non connexe.",
+   "role": "routine",
+   "etape": "Étape 3 et piège : passage de x = 1 à x = -1"
+  }
+ ],
+ "prerequis": [
+  "Dérivation de fonctions composées",
+  "Logarithme népérien et sa croissance",
+  "Signe d'une fonction rationnelle",
+  "Tableau de variations",
+  "Extremums locaux",
+  "Limites en l'infini et en 0",
+  "Parité d'une fonction",
+  "Inégalité a² + b² ≥ 2ab"
+ ],
+ "piege": "Oublier que R* est formé de deux intervalles et que f étant paire, chaque minimum en x = 1 a son symétrique en x = -1, ce qui donne deux minimums et non un.",
+ "_jetons_sortie": 906
+}

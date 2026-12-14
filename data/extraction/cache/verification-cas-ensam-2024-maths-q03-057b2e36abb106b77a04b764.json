@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nn = Symbol('n', positive=True, integer=True)\nx = Symbol('x')\nk = Symbol('k', integer=True)\n# f'(0) = somme des k pour k=1..n, car f(0)=1 et f'/f = somme k/(1+kx)\nreponse = simplify(summation(k, (k, 1, n)))\nreponse = factor(reponse)\n# option 1 : n(n+1)/2\noption = 1 if simplify(reponse - n*(n+1)/2) == 0 else 5",
+ "remarque": "Par dérivée logarithmique, f'(0)=f(0)·Σk/(1+0)=Σk=n(n+1)/2, option 1."
+}

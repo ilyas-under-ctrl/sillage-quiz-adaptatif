@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Système et référentiel.** On étudie le satellite de masse $m$ dans le référentiel géocentrique, supposé galiléen. La seule force qui s'exerce est son poids $\\vec P = m\\vec g$, dirigé vers le centre de la Terre. Sa norme est $mg = m g_0\\dfrac{R^2}{(R+z)^2}$.\n\n**Étape 2 – Deuxième loi de Newton.** On écrit $m\\vec a = m\\vec g$, donc $\\vec a = \\vec g$. L'accélération est centripète.\n\n**Étape 3 – Projection dans la base de Frenet.** La trajectoire est un cercle de rayon $r = R+z$.\n- Selon la tangente : $a_t = \\dfrac{dv}{dt} = 0$, donc le mouvement est uniforme.\n- Selon la normale : $a_n = \\dfrac{v^2}{R+z} = g$.\n\n**Étape 4 – Expression de la vitesse.** On remplace $g$ par son expression :\n$$\\frac{v^2}{R+z} = g_0\\frac{R^2}{(R+z)^2} \\;\\Rightarrow\\; v^2 = \\frac{g_0R^2}{R+z}.$$\nOn obtient donc :\n$$v = R\\sqrt{\\frac{g_0}{R+z}}.$$\n\n**Étape 5 – Vérification.** Avec $g_0R^2 = GM$, on retrouve la formule classique $v = \\sqrt{\\dfrac{GM}{R+z}}$. Cette vitesse ne dépend pas de la masse $m$ du satellite.\n\n**Piège à éviter :** le rayon de l'orbite est $R+z$ et non $z$.",
+ "option": null,
+ "reponse": "v=R\\sqrt{\\dfrac{g_0}{R+z}}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 699
+}

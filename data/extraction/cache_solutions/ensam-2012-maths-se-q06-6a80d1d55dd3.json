@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Structure de la fonction.** On pose $u(x)=\\left(f(x^2)\\right)^2$, donc $g(x)=e^{u(x)}$. On applique la règle de dérivation des fonctions composées : $(e^{u})'=u'\\,e^{u}$.\n\n**Étape 2 — Dérivée de $x\\mapsto f(x^2)$.** La fonction $x\\mapsto x^2$ est dérivable et $f$ est dérivable sur $\\mathbb{R}$. Par composition :\n$$\\left(f(x^2)\\right)'=2x\\,f'(x^2).$$\n\n**Étape 3 — Dérivée de $u$.** On utilise $(v^2)'=2v\\,v'$ avec $v(x)=f(x^2)$ :\n$$u'(x)=2f(x^2)\\cdot 2x\\,f'(x^2)=4x\\,f(x^2)\\,f'(x^2).$$\n\n**Étape 4 — Conclusion.** On remplace dans $g'(x)=u'(x)\\,e^{u(x)}$ :\n$$g'(x)=4x\\,f(x^2)\\,f'(x^2)\\,\\exp\\left(\\left(f(x^2)\\right)^2\\right).$$\n\n**Piège classique :** ne pas oublier le facteur $2x$, qui vient de la dérivée de $x^2$ à l'intérieur de $f$.",
+ "option": null,
+ "reponse": "g'(x)=4x\\,f(x^2)\\,f'(x^2)\\,\\exp\\left(\\left(f(x^2)\\right)^2\\right)",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 695
+}

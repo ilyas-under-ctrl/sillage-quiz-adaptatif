@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : la fréquence est conservée.** La fréquence est imposée par la source. Elle ne change pas quand l'onde passe d'un milieu à un autre :\n$$f=\\frac{c}{\\lambda_0}=\\frac{3\\cdot10^8\\ \\mathrm{m\\cdot s^{-1}}}{624\\cdot10^{-9}\\ \\mathrm{m}}\\approx4{,}81\\cdot10^{14}\\ \\mathrm{Hz}\\approx481\\ \\mathrm{THz}.$$\n\n**Étape 2 : vitesse dans le diamant.** Par définition de l'indice de réfraction, $v=\\dfrac{c}{n}$.\n\n**Étape 3 : nouvelle longueur d'onde.** On utilise $\\lambda=\\dfrac{v}{f}$, ce qui donne\n$$\\lambda=\\frac{c/n}{c/\\lambda_0}=\\frac{\\lambda_0}{n}.$$\n\n**Étape 4 : application numérique.**\n$$\\lambda=\\frac{624\\ \\mathrm{nm}}{2{,}418}\\approx258\\ \\mathrm{nm}.$$\n\n**Conclusion :** la longueur d'onde diminue. Elle est divisée par $n$ et passe de $624\\ \\mathrm{nm}$ à environ $258\\ \\mathrm{nm}$. La fréquence, elle, reste égale à environ $481\\ \\mathrm{THz}$.\n\n**Piège classique :** croire que la fréquence change, ou multiplier par $n$ au lieu de diviser.",
+ "option": null,
+ "reponse": "\\lambda=\\dfrac{\\lambda_0}{n}\\approx 258\\ \\mathrm{nm}",
+ "valeur_numerique": 2.58e-07,
+ "confiance": 0.88,
+ "_jetons_sortie": 821
+}

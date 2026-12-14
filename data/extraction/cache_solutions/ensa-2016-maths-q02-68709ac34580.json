@@ -1,0 +1,8 @@
+{
+ "solution": "1) Les points sont distincts, donc $b\\neq a$ et $t$ est bien défini. De plus $c\\neq a$, donc $t\\neq 0$.\n\n2) Par interprétation géométrique d'un quotient, $\\arg t \\equiv (\\overrightarrow{AB},\\overrightarrow{AC}) \\pmod{2\\pi}$.\n\n3) $A, B, C$ sont alignés si et seulement si les vecteurs $\\overrightarrow{AB}$ et $\\overrightarrow{AC}$ sont colinéaires, c'est-à-dire $(\\overrightarrow{AB},\\overrightarrow{AC})\\equiv 0 \\pmod{\\pi}$.\n\n4) Cette condition sur l'argument équivaut à $t\\in\\mathbb{R}^*$, soit $t\\in\\mathbb{R}$ puisque $t\\neq0$ :\n$$A,B,C \\text{ alignés} \\iff \\frac{c-a}{b-a}\\in\\mathbb{R}.$$\n\n5) On écarte les autres options :\n- B ($t\\in\\mathbb{R}_+$) n'est qu'une condition suffisante. Elle correspond à $C$ sur la demi-droite $[AB)$ ; le cas où $A$ est entre $B$ et $C$ donne $t<0$.\n- A ($t\\in i\\mathbb{R}$) caractérise $(AB)\\perp(AC)$, c'est-à-dire un triangle rectangle en $A$.\n- C ($t\\in i\\mathbb{R}_+$) est un cas particulier de cette perpendicularité, donc ne convient pas non plus.\n\nRéponse : **D**",
+ "option": 3,
+ "reponse": "t\\in\\mathbb{R}",
+ "valeur_numerique": null,
+ "confiance": 0.98,
+ "_jetons_sortie": 669
+}

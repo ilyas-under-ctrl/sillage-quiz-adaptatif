@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Déphasage tension-courant aux bornes d'un condensateur en régime sinusoïdal",
+ "astuces": [
+  {
+   "nom": "Relation courant-tension du condensateur",
+   "description": "Exprimer le courant traversant un condensateur comme la dérivée temporelle de la tension à ses bornes, multipliée par la capacité (convention récepteur).",
+   "role": "cle",
+   "etape": "Étape 1 : écriture de i = C du/dt"
+  },
+  {
+   "nom": "Dérivation d'un signal sinusoïdal",
+   "description": "Dériver une fonction cosinus en utilisant la règle de dérivation et la transformation sin(x) = cos(x + π/2) pour faire apparaître le déphasage.",
+   "role": "routine",
+   "etape": "Étape 2 : calcul de i(t) à partir de u_C(t) = U_m cos(ωt)"
+  },
+  {
+   "nom": "Comparaison des phases",
+   "description": "Identifier quel signal est en avance ou en retard en comparant les arguments des cosinus (le signe du déphasage indique l'avance ou le retard).",
+   "role": "cle",
+   "etape": "Étape 3 : comparaison des phases du courant et de la tension"
+  },
+  {
+   "nom": "Comparaison bobine-condensateur",
+   "description": "Distinguer le déphasage du condensateur de celui de la bobine idéale pour éviter la confusion sur le sens d'avance ou de retard.",
+   "role": "routine",
+   "etape": "Étape 4 : conclusion et mise en garde"
+  }
+ ],
+ "prerequis": [
+  "Condensateur et capacité",
+  "Relation i = C du/dt",
+  "Régime sinusoïdal forcé",
+  "Dérivation des fonctions trigonométriques",
+  "Déphasage entre grandeurs sinusoïdales",
+  "Bobine idéale"
+ ],
+ "piege": "Confondre le condensateur avec la bobine : aux bornes du condensateur c'est le courant qui est en avance de π/2 sur la tension, l'inverse de la bobine.",
+ "_jetons_sortie": 677
+}

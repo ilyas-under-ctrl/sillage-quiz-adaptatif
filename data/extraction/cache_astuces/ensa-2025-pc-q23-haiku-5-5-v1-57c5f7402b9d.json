@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Projectile lancé depuis une hauteur initiale, condition d'atteinte d'une cible (équation de trajectoire)",
+ "astuces": [
+  {
+   "nom": "Équations horaires du mouvement parabolique",
+   "description": "Projeter la deuxième loi de Newton sur les axes avec une accélération constante uniquement due au poids, puis intégrer deux fois en tenant compte des conditions initiales de position et de vitesse.",
+   "role": "routine",
+   "etape": "Écriture de x(t) et z(t) à partir du point B"
+  },
+  {
+   "nom": "Équation cartésienne de la trajectoire",
+   "description": "Éliminer le temps entre les équations horaires et utiliser l'identité 1/cos²θ = 1 + tan²θ pour obtenir z en fonction de x sous forme polynomiale en tan θ.",
+   "role": "cle",
+   "etape": "Obtention de z(x) en fonction de tan α"
+  },
+  {
+   "nom": "Traduction d'une condition de passage en équation",
+   "description": "Imposer les coordonnées du point d'arrivée imposé par l'énoncé dans l'équation de la trajectoire pour obtenir une équation algébrique en l'inconnue recherchée.",
+   "role": "cle",
+   "etape": "Mise en équation avec x = D + L et z = H"
+  },
+  {
+   "nom": "Résolution d'une équation du second degré",
+   "description": "Calculer le discriminant, en déduire les deux racines et interpréter chacune physiquement (tir tendu ou tir en cloche) pour retenir la valeur demandée.",
+   "role": "routine",
+   "etape": "Calcul de u1 et u2 puis choix de la plus grande valeur d'angle"
+  }
+ ],
+ "prerequis": [
+  "Deuxième loi de Newton",
+  "Mouvement uniformément accéléré (chute libre)",
+  "Équation de la trajectoire d'un projectile",
+  "Trigonométrie (tan, cos², identité 1+tan²)",
+  "Résolution d'équation du second degré"
+ ],
+ "piege": "Les deux racines de l'équation en tan α sont physiquement valables ; il faut retenir la plus grande valeur de l'angle (tir en cloche, tan α ≈ 3,7) et non la plus petite, et ne pas oublier la hauteur initiale de 2 m dans l'équation de z.",
+ "_jetons_sortie": 781
+}

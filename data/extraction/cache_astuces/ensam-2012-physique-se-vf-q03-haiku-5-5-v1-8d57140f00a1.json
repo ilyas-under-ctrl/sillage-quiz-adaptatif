@@ -1,0 +1,32 @@
+{
+ "type_exercice": "Période propre d'un circuit LC, influence de la capacité",
+ "astuces": [
+  {
+   "nom": "Équation différentielle de l'oscillateur",
+   "description": "Appliquer la loi d'additivité des tensions aux éléments du circuit pour obtenir une équation différentielle du second ordre de la forme ẍ + ω0² x = 0.",
+   "role": "routine",
+   "etape": "Étape 1 : écriture de l'équation du circuit LC"
+  },
+  {
+   "nom": "Identification de la pulsation propre",
+   "description": "Identifier la pulsation propre comme le coefficient de la grandeur non dérivée dans l'équation d'oscillateur harmonique, puis en déduire la période T0 = 2π/ω0.",
+   "role": "cle",
+   "etape": "Étapes 1 et 2 : passage de l'équation à ω0 puis à T0"
+  },
+  {
+   "nom": "Analyse de variation par fonction monotone",
+   "description": "Étudier l'effet d'un paramètre sur une grandeur en repérant la dépendance fonctionnelle (ici racine carrée) et son sens de variation strict.",
+   "role": "routine",
+   "etape": "Étape 3 : étude de l'effet de C sur T0"
+  }
+ ],
+ "prerequis": [
+  "Circuit LC idéal",
+  "Oscillateur harmonique",
+  "Pulsation propre et période",
+  "Équation différentielle du second ordre",
+  "Fonction racine carrée et monotonie"
+ ],
+ "piege": "Confondre la période propre T0 (qui augmente avec C) avec la fréquence propre f0 (qui diminue quand C augmente).",
+ "_jetons_sortie": 540
+}

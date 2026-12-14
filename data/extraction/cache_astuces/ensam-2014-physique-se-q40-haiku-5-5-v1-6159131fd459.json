@@ -1,0 +1,32 @@
+{
+ "type_exercice": "Bobine en régime permanent, assimilation à un conducteur ohmique",
+ "astuces": [
+  {
+   "nom": "Équation électrique de la bobine",
+   "description": "Écrire la tension aux bornes d'une bobine réelle comme somme d'un terme ohmique et d'un terme inductif proportionnel à la dérivée de l'intensité.",
+   "role": "cle",
+   "etape": "Écriture de u = r i + L di/dt"
+  },
+  {
+   "nom": "Annulation de la dérivée en régime permanent",
+   "description": "En courant continu, l'intensité est constante donc sa dérivée s'annule, ce qui élimine le terme inductif de l'équation électrique.",
+   "role": "cle",
+   "etape": "Passage à di/dt = 0 et obtention de u = r i"
+  },
+  {
+   "nom": "Élimination par analyse des propositions",
+   "description": "Vérifier pour chaque proposition si la condition décrite annule ou non le terme inductif, afin de rejeter les réponses où la dérivée de l'intensité reste non nulle.",
+   "role": "routine",
+   "etape": "Examen des propositions A, B et D"
+  }
+ ],
+ "prerequis": [
+  "Loi d'Ohm",
+  "Bobine et auto-induction",
+  "Régime permanent et régime variable",
+  "Dérivée d'une fonction",
+  "Équation électrique d'une bobine réelle"
+ ],
+ "piege": "Confondre la tension aux bornes avec la variation du courant : une bobine n'est ohmique que lorsque l'intensité ne varie plus, et non lorsque la tension varie.",
+ "_jetons_sortie": 524
+}

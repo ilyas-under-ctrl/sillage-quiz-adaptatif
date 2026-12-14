@@ -1,0 +1,32 @@
+{
+ "type_exercice": "Décroissance radioactive, calcul de la période à partir de deux activités",
+ "astuces": [
+  {
+   "nom": "Loi de décroissance exponentielle",
+   "description": "L'activité d'un échantillon radioactif décroît exponentiellement avec le temps, A(t) = A0 · 2^(-t/T), où T est la période.",
+   "role": "routine",
+   "etape": "Étape 1 : écriture de la loi de décroissance"
+  },
+  {
+   "nom": "Rapport d'activités en puissance de 2",
+   "description": "Lorsque le rapport des activités d'un même échantillon est une puissance entière de 2, on identifie directement le nombre de périodes écoulées.",
+   "role": "cle",
+   "etape": "Étape 2 : reconnaître 16 = 2^4"
+  },
+  {
+   "nom": "Durée divisée par le nombre de périodes",
+   "description": "La période s'obtient en divisant la durée écoulée entre les deux mesures par le nombre de périodes trouvé.",
+   "role": "routine",
+   "etape": "Étape 4 : calcul de T = 8/4"
+  }
+ ],
+ "prerequis": [
+  "Radioactivité",
+  "Loi de décroissance radioactive",
+  "Période radioactive (demi-vie)",
+  "Puissances de 2",
+  "Activité d'un échantillon (becquerel)"
+ ],
+ "piege": "Ne pas confondre la durée d'observation (8 jours) avec la période, et ne pas tenir compte à tort des 2 jours d'expédition qui n'interviennent pas dans le calcul.",
+ "_jetons_sortie": 511
+}

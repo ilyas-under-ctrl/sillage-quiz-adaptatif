@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\na=symbols('a',positive=True)\nx=symbols('x',positive=True)\nexpr=(sqrt(x)-sqrt(a)-sqrt(x-a))/sqrt(x**2-a**2)\nreponse=simplify(limit(expr,x,a,'+'))\nopts=[-1/sqrt(2*a),-1/sqrt(a),1/sqrt(a),-2/sqrt(a)]\noption=None\nfor i in range(4):\n    if simplify(reponse-opts[i])==0:\n        option=i\n",
+ "remarque": "Avec x=a+h, le numérateur ~ -sqrt(h) et le dénominateur ~ sqrt(2a h), d'où -1/sqrt(2a), option 0."
+}

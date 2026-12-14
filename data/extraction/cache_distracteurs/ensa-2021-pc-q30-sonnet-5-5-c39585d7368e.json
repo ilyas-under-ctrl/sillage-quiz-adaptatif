@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Lecture de l'asymptote à 50 mA au lieu de 54 mA",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as lu une intensité en régime permanent trop faible (autour de 50 mA) : $12{,}0/240=50$ mA. Relis l'asymptote de la courbe : elle se situe un peu au-dessus de 50 mA.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Lecture de l'asymptote à environ 52 mA au lieu de 54 mA",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as lu $I_p\\approx 52$ mA, car $12{,}5/240\\approx 52$ mA. Regarde plus précisément où la courbe se stabilise sur le graphe : elle est un peu plus haute.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Lecture de l'asymptote vers 58 mA, trop haute",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as pris $I_p\\approx 58$ mA, puisque $14{,}0/240\\approx 58$ mA. L'asymptote est plus basse : relis la graduation de l'axe des ordonnées en tenant compte de l'échelle.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 448
+}

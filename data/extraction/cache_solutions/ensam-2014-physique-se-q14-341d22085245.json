@@ -1,0 +1,8 @@
+{
+ "solution": "1) Loi d'additivité des tensions dans la maille ($K_1$, $R_1$, $K_2$, bobine ; $K_3$ ouvert) : $$E = u_{R_1} + u_{\\text{bobine}}$$ Cette relation est vraie à chaque instant.\n\n2) Identification des courbes : à $t=0$, l'intensité est nulle, car la bobine s'oppose à l'établissement brusque du courant. Donc $u_{R_1}=R_1 i=0$ et toute la tension $E$ se retrouve aux bornes de la bobine.\n- La courbe qui part de $0$ et monte vers $8\\ \\mathrm{V}$ est donc $u_{R_1}$.\n- La courbe qui part de $10\\ \\mathrm{V}$ et décroît vers $2\\ \\mathrm{V}$ est donc $u_{\\text{bobine}}$.\nLes étiquettes $y_1$ et $y_2$ de l'énoncé semblent inversées par rapport à cette analyse. Cela ne change pas le résultat, puisque seule la somme intervient.\n\n3) À $t=0$ : $E = 0 + 10\\ \\mathrm{V} = 10\\ \\mathrm{V}$.\n\n4) Vérification en régime permanent : $E = 8\\ \\mathrm{V} + 2\\ \\mathrm{V} = 10\\ \\mathrm{V}$. On en déduit aussi $I = \\dfrac{8}{10} = 0{,}8\\ \\mathrm{A}$ et $r = \\dfrac{2}{0{,}8} = 2{,}5\\ \\Omega$.\n\nConclusion : $E = 10\\ \\mathrm{V}$.",
+ "option": null,
+ "reponse": "E = 10\\ \\mathrm{V}",
+ "valeur_numerique": 10,
+ "confiance": 0.93,
+ "_jetons_sortie": 892
+}

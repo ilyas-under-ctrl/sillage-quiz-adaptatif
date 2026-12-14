@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = Symbol('x')\na = Symbol('a', nonnegative=True)\n# exemple : f(t)=t ; résolution de x^2 = a avec x dans [0,1]\nsols = solve(Eq(x**2, a), x)\nadmissibles = [s for s in sols if s.is_nonnegative]\nn = len(admissibles)\noption = 2 if n == 1 else 4\nreponse = n\n",
+ "remarque": "f est bijective de [0,1] sur [0,1], donc t=f^{-1}(alpha) est unique et x=sqrt(t) aussi : une solution unique (option 2)."
+}

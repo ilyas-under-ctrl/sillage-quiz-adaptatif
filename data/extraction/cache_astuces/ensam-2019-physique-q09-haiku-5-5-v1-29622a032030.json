@@ -1,0 +1,50 @@
+{
+ "type_exercice": "Tir balistique dans le plan vertical, vitesse au sommet de la trajectoire",
+ "astuces": [
+  {
+   "nom": "Accélération égale au poids",
+   "description": "En l'absence de frottements, l'accélération d'un projectile est égale au vecteur champ de pesanteur, dirigé vers le bas.",
+   "role": "routine",
+   "etape": "Étape 1 : appliquer la deuxième loi de Newton"
+  },
+  {
+   "nom": "Décomposition de la vitesse initiale",
+   "description": "Projeter le vecteur vitesse initiale sur les axes horizontal et vertical à l'aide de son angle avec l'horizontale.",
+   "role": "routine",
+   "etape": "Étape 2 : écrire les composantes de V0 et les intégrer"
+  },
+  {
+   "nom": "Conservation de la composante horizontale",
+   "description": "En l'absence de force horizontale, la composante horizontale de la vitesse reste constante au cours du mouvement.",
+   "role": "cle",
+   "etape": "Étape 2 : identifier V_x = V0 cos α constante"
+  },
+  {
+   "nom": "Condition de sommet de trajectoire",
+   "description": "Au sommet de la trajectoire, la composante verticale de la vitesse s'annule, ce qui permet de déterminer l'instant ou la position du sommet.",
+   "role": "cle",
+   "etape": "Étape 3 : poser V_z = 0 au sommet S"
+  },
+  {
+   "nom": "Calcul de module à partir des composantes",
+   "description": "Le module d'un vecteur se déduit de ses composantes orthogonales, ici la vitesse est réduite à sa seule composante horizontale.",
+   "role": "routine",
+   "etape": "Étape 3 : écrire V_S = V0 cos α"
+  },
+  {
+   "nom": "Application numérique avec angles remarquables",
+   "description": "Évaluer le cosinus d'un angle remarqué et simplifier le résultat exact avant l'arrondi.",
+   "role": "routine",
+   "etape": "Étape 4 : calcul de 100 × √3/2"
+  }
+ ],
+ "prerequis": [
+  "Deuxième loi de Newton",
+  "Chute libre",
+  "Projection de vecteurs",
+  "Mouvement parabolique",
+  "Angles remarquables"
+ ],
+ "piege": "La vitesse au sommet n'est pas nulle : seule sa composante verticale s'annule, il ne reste que la composante horizontale V0 cos α.",
+ "_jetons_sortie": 804
+}

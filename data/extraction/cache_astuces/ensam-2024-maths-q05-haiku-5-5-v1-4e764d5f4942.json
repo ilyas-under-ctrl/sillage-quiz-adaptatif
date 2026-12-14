@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Somme de puissances de racines de l'unité",
+ "astuces": [
+  {
+   "nom": "Somme géométrique finie",
+   "description": "Pour q différent de 1, la somme des puissances successives de q vaut (1 - q^(n+1)) / (1 - q), ce qui permet de calculer une somme partielle en fermée.",
+   "role": "cle",
+   "etape": "Étape 1 : calcul de 1+u+u^2+u^3+u^4 = (1-u^5)/(1-u) = 0"
+  },
+  {
+   "nom": "Racine de l'unité annulant la somme",
+   "description": "Si q^n = 1 avec q différent de 1, la somme de toutes les puissances q^0 à q^(n-1) est nulle, ce qui permet de la retirer d'une expression.",
+   "role": "cle",
+   "etape": "Étape 2 : déduction 1+u+u^2+u^3 = -u^4"
+  },
+  {
+   "nom": "Inverse via équation de l'unité",
+   "description": "Si z^n = 1, alors z est non nul et son inverse vaut z^(n-1), ce qui permet d'exprimer une puissance comme l'inverse d'une autre.",
+   "role": "routine",
+   "etape": "Étape 3 : u^4 = 1/u car u^5 = 1"
+  }
+ ],
+ "prerequis": [
+  "Somme géométrique",
+  "Racines de l'unité",
+  "Puissances complexes",
+  "Inverse d'un nombre complexe"
+ ],
+ "piege": "Oublier le signe moins issu de la somme nulle et répondre 1/u (proposition A) au lieu de -1/u.",
+ "_jetons_sortie": 532
+}

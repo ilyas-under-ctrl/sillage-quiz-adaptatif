@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Équation différentielle linéaire d'ordre 2 à coefficients constants, racines complexes, avec condition intégrale",
+ "astuces": [
+  {
+   "nom": "Équation caractéristique",
+   "description": "Associer à une équation différentielle linéaire homogène à coefficients constants son polynôme caractéristique, dont les racines déterminent la forme des solutions.",
+   "role": "routine",
+   "etape": "Écriture de r^2-4r+20=0 et calcul du discriminant"
+  },
+  {
+   "nom": "Solutions à racines complexes",
+   "description": "Lorsque le discriminant est négatif, écrire la solution générale sous la forme e^{αt}(A cos βt + B sin βt) à partir des racines α ± iβ.",
+   "role": "cle",
+   "etape": "Passage de r=2±4i à y(t)=e^{2t}(A cos 4t+B sin 4t)"
+  },
+  {
+   "nom": "Détermination des constantes par conditions",
+   "description": "Utiliser la condition initiale pour fixer une constante et une condition intégrale, linéaire en les constantes, pour fixer la seconde.",
+   "role": "routine",
+   "etape": "Calcul de A=2 par y(0)=2, puis de B par la condition intégrale"
+  },
+  {
+   "nom": "Primitives de exponentielle fois trigonométrique",
+   "description": "Calculer une intégrale de la forme ∫e^{at}cos(bt) ou ∫e^{at}sin(bt) en utilisant la primitive connue ou la formule fournie, puis évaluer aux bornes.",
+   "role": "cle",
+   "etape": "Calcul des intégrales de e^{2t}cos 4t et e^{2t}sin 4t sur [0,π]"
+  },
+  {
+   "nom": "Évaluation de trigonométrie aux multiples de π",
+   "description": "Simplifier cos et sin en des multiples entiers de π ou de π/2 pour obtenir la valeur numérique finale.",
+   "role": "routine",
+   "etape": "Calcul de cos 2π, sin 2π pour obtenir y(π/2)"
+  }
+ ],
+ "prerequis": [
+  "Équations différentielles linéaires d'ordre 2 à coefficients constants",
+  "Équation caractéristique",
+  "Racines complexes et forme trigonométrique des solutions",
+  "Intégration par parties et primitives exponentielle-trigonométriques",
+  "Trigonométrie aux multiples de π"
+ ],
+ "piege": "Oublier que la condition intégrale porte sur y entière et non sur y' ou y(0), et se tromper de signe ou de facteur 1/20 dans les primitives de e^{2t}cos 4t et e^{2t}sin 4t.",
+ "_jetons_sortie": 894
+}

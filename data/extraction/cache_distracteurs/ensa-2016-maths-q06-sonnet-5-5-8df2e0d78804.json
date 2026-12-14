@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Facteur q parasite et p+p écrit à la place de p+q",
+   "categorie": "formule",
+   "retour": "Tu as mélangé la formule : le nombre de places à choisir se fait parmi $p+q$ pas au total, pas parmi $p+p$, et aucun facteur $q$ ne s'ajoute. Pense à choisir directement les positions des pas vers le haut dans le mot de longueur $p+q$.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "A pris le nombre de points du rectangle, $pq$, comme nombre total de pas",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as pris $pq$ pour la longueur du chemin, mais un chemin compte exactement $p$ pas à droite et $q$ pas vers le haut, soit $p+q$ pas. Recompte le nombre total d'étapes avant de choisir parmi elles.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Compté tous les mots de longueur $p+q$ en D ou H, sans contrainte",
+   "categorie": "raisonnement",
+   "retour": "Tu comptes deux choix à chaque étape, mais le chemin doit finir en $(p,q)$ : il faut exactement $p$ pas à droite et $q$ pas vers le haut. Compte seulement les mots respectant cette contrainte, en choisissant les positions d'un type de pas.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 496
+}

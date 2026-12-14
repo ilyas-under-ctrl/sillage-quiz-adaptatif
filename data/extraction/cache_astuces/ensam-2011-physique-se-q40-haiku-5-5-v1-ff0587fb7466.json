@@ -1,0 +1,33 @@
+{
+ "type_exercice": "Vrai ou faux sur puissances en régime sinusoïdal (active, apparente, facteur de puissance)",
+ "astuces": [
+  {
+   "nom": "Relation puissance active et apparente",
+   "description": "En régime sinusoïdal, la puissance active est le produit de la puissance apparente par le cosinus du déphasage, ce qui impose P = S cos φ.",
+   "role": "cle",
+   "etape": "Étape 2 : écrire P = S cos φ et en déduire P ≤ S"
+  },
+  {
+   "nom": "Majoration par le cosinus",
+   "description": "Le cosinus d'un angle réel étant compris entre -1 et 1, le produit d'une grandeur positive par ce cosinus est majoré par cette grandeur.",
+   "role": "routine",
+   "etape": "Étape 2 : utiliser |cos φ| ≤ 1 pour conclure P ≤ S"
+  },
+  {
+   "nom": "Cas d'égalité selon la nature du dipôle",
+   "description": "L'égalité entre puissance active et apparente correspond à un déphasage nul, donc à un dipôle purement résistif.",
+   "role": "routine",
+   "etape": "Étape 3 : identifier le cas P = S avec cos φ = 1"
+  }
+ ],
+ "prerequis": [
+  "Régime sinusoïdal",
+  "Puissance active",
+  "Puissance apparente",
+  "Déphasage tension-courant",
+  "Facteur de puissance",
+  "Dipôles R, L, C"
+ ],
+ "piege": "Inverser les rôles : c'est la puissance apparente qui majore la puissance active, et non l'inverse.",
+ "_jetons_sortie": 529
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Système et hypothèses.** On étudie la balle, assimilée à un point matériel, dans le référentiel terrestre supposé galiléen. On néglige la résistance de l'air : la balle n'est soumise qu'à son poids. Elle est lancée verticalement de $A$ et atteint son altitude maximale en $B$, avec $AB = 0{,}4\\ \\mathrm{m}$. En $B$, sa vitesse verticale est nulle : $v_B = 0$.\n\n**Étape 2 – Théorème de l'énergie cinétique entre $A$ et $B$.** Seul le poids travaille. Comme la balle monte, son travail est résistant : $W(\\vec P) = -mg\\,AB$. On a donc\n$$\\tfrac12 m v_B^2 - \\tfrac12 m v_0^2 = -mg\\,AB.$$\n\n**Étape 3 – Expression littérale.** Avec $v_B = 0$, on obtient\n$$v_0 = \\sqrt{2g\\,AB}.$$\n\n**Étape 4 – Application numérique.**\n$$v_0 = \\sqrt{2\\times 10\\times 0{,}4} = \\sqrt{8} = 2\\sqrt{2}\\ \\mathrm{m\\cdot s^{-1}} \\approx 2{,}83\\ \\mathrm{m\\cdot s^{-1}}.$$\n\n**Étape 5 – Piège à éviter.** Il ne faut pas utiliser l'altitude de $B$ par rapport au sol, soit $1{,}6 + 0{,}4 = 2\\ \\mathrm{m}$. On trouverait alors $v_0 = \\sqrt{40}\\ \\mathrm{m\\cdot s^{-1}}$, qui n'est pas proposée. La bonne hauteur est la montée depuis $A$, soit $0{,}4\\ \\mathrm{m}$.\n\n**Réponse : B**",
+ "option": 1,
+ "reponse": "v_0 = 2\\sqrt{2}\\ \\mathrm{m\\cdot s^{-1}}",
+ "valeur_numerique": 2.828,
+ "confiance": 0.97,
+ "_jetons_sortie": 824
+}

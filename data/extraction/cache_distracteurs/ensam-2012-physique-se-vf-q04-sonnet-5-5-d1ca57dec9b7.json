@@ -1,0 +1,11 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Lecture stricte : T dépend de r, approximation faible amortissement ignorée",
+   "categorie": "hypothese",
+   "retour": "Tu as raison que la pseudo-période dépend formellement de $r$, mais l'énoncé dit « on peut considérer ». Compare le terme correctif $\\left(\\frac{r}{2L}\\right)^2$ à $\\omega_0^2$ : que devient $T$ quand l'amortissement est faible ?",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 182
+}

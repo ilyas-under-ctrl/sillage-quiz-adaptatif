@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Retard entre les deux signaux.**\nLe décalage horizontal sur l'écran est $n = 6$ div. Le coefficient de balayage est $b = 0{,}25\\ \\mathrm{ms/div}$. On en déduit :\n$$\\tau = n\\,b = 6\\times 0{,}25 = 1{,}5\\ \\mathrm{ms} = 1{,}5\\times10^{-3}\\ \\mathrm{s}$$\n\n**Étape 2 – Interprétation du retard.**\nLes récepteurs $A$ et $B$ sont distants de $d$. La salve atteint donc le récepteur le plus éloigné avec un retard $\\tau$. Pendant ce retard, l'onde a parcouru la distance $d$. Ainsi :\n$$v = \\frac{d}{\\tau}$$\n\n**Étape 3 – Application numérique.**\n$$v = \\frac{0{,}50\\ \\mathrm{m}}{1{,}5\\times10^{-3}\\ \\mathrm{s}} \\approx 333\\ \\mathrm{m\\cdot s^{-1}}$$\n\n**Étape 4 – Choix de la proposition.**\nLa valeur la plus proche de $333\\ \\mathrm{m\\cdot s^{-1}}$ est $335\\ \\mathrm{m\\cdot s^{-1}}$, avec un écart d'environ $2\\ \\mathrm{m\\cdot s^{-1}}$. La proposition D ($340\\ \\mathrm{m\\cdot s^{-1}}$) est la valeur « connue » de la vitesse du son. Elle est pourtant plus éloignée du résultat de la mesure, avec un écart d'environ $7\\ \\mathrm{m\\cdot s^{-1}}$ : c'est le piège à éviter.\n\nRéponse : **C**",
+ "option": 2,
+ "reponse": "v=\\frac{d}{n\\,b}\\approx 333\\ \\mathrm{m\\cdot s^{-1}}\\approx 335\\ \\mathrm{m\\cdot s^{-1}}",
+ "valeur_numerique": 333.3,
+ "confiance": 0.9,
+ "_jetons_sortie": 867
+}

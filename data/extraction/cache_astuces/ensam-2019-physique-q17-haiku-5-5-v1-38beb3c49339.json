@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Équilibre d'un système poulies solidaires et plan incliné avec ressort",
+ "astuces": [
+  {
+   "nom": "Équilibre d'un corps suspendu",
+   "description": "Un corps en équilibre vertical a une tension de fil égale à son poids, par la condition de somme des forces nulle.",
+   "role": "routine",
+   "etape": "Équilibre du corps (A) : T1 = m1 g"
+  },
+  {
+   "nom": "Théorème des moments sur un axe fixe",
+   "description": "Pour un solide en rotation autour d'un axe fixe, à l'équilibre la somme des moments des forces par rapport à cet axe est nulle, ce qui relie les tensions aux rayons d'enroulement.",
+   "role": "cle",
+   "etape": "Équilibre des poulies solidaires : T1 R1 = T2 R2"
+  },
+  {
+   "nom": "Projection des forces sur la pente",
+   "description": "Sur un plan incliné sans frottement, on projette la somme des forces sur la direction de la pente, en décomposant le poids par sin de l'angle d'inclinaison et en tenant compte du sens de la force élastique.",
+   "role": "routine",
+   "etape": "Équilibre du corps (B) projeté sur (O'x)"
+  },
+  {
+   "nom": "Loi de Hooke à l'équilibre",
+   "description": "À l'équilibre, la force exercée par un ressort est égale à sa constante de raideur multipliée par son allongement par rapport à la longueur à vide.",
+   "role": "routine",
+   "etape": "Terme k Δl0 dans l'équilibre de (B)"
+  }
+ ],
+ "prerequis": [
+  "Équilibre d'un point matériel",
+  "Théorème des moments",
+  "Solide en rotation autour d'un axe fixe",
+  "Projection d'une force sur un plan incliné",
+  "Loi de Hooke",
+  "Tension d'un fil idéal"
+ ],
+ "piege": "Supposer que les tensions des deux fils sont égales alors que les poulies ont des rayons différents ; c'est le théorème des moments qui relie T1 et T2.",
+ "_jetons_sortie": 687
+}

@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Inéquation trigonométrique à deux variables par majoration",
+ "astuces": [
+  {
+   "nom": "Majoration par les bornes du cosinus et du sinus",
+   "description": "Majorer une somme de fonctions trigonométriques par la somme de leurs maxima, qui valent 1 pour cos et sin.",
+   "role": "cle",
+   "etape": "Étape 1 : cos(x) ≤ 1 et sin(y) ≤ 1, donc la somme est ≤ 2."
+  },
+  {
+   "nom": "Réduction à une égalité par majoration",
+   "description": "Si une quantité est majorée par une constante et doit l'atteindre ou la dépasser, l'inégalité se réduit à une égalité.",
+   "role": "cle",
+   "etape": "Étape 2 : l'inéquation équivaut à cos(x) + sin(y) = 2."
+  },
+  {
+   "nom": "Égalité d'une somme de termes bornés",
+   "description": "Une somme de termes majorés par 1 vaut le maximum possible si et seulement si chaque terme vaut son maximum.",
+   "role": "routine",
+   "etape": "Étape 3 : cos(x) = 1 et sin(y) = 1."
+  },
+  {
+   "nom": "Résolution d'équations trigonométriques élémentaires",
+   "description": "Résoudre cos(t) = 1 ou sin(t) = 1 en utilisant la période et les valeurs remarquables du cercle trigonométrique.",
+   "role": "routine",
+   "etape": "Étape 4 : x = 2kπ et y = π/2 + 2lπ."
+  }
+ ],
+ "prerequis": [
+  "Bornes de cos et sin",
+  "Équations trigonométriques élémentaires",
+  "Périodicité des fonctions trigonométriques",
+  "Inégalités et majoration",
+  "Couples de solutions dans R²"
+ ],
+ "piege": "Croire que l'inéquation admet des solutions en dehors des cas d'égalité, ou oublier que x et y doivent atteindre leur maximum simultanément, ce qui donne des couples et non des valeurs isolées.",
+ "_jetons_sortie": 686
+}

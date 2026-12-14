@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Dérivées successives de fonctions liées par des relations fonctionnelles (dérivée d'une composée)",
+ "astuces": [
+  {
+   "nom": "Dérivation d'une composée affine",
+   "description": "Dériver f(ax+b) fait apparaître le facteur a de la dérivée interne, donc la dérivée de g(x+1) vaut g'(x+1).",
+   "role": "routine",
+   "etape": "Étape 1 : dérivation de f'(x)=g(x+1) pour obtenir f''(x)"
+  },
+  {
+   "nom": "Réécriture par substitution dans une relation",
+   "description": "Remplacer la variable d'une relation vérifiée pour tout réel par une expression du type t+1 pour exprimer une quantité en termes d'une autre fonction.",
+   "role": "cle",
+   "etape": "Étape 2 : application de g'(t)=h(t-1) en t=x+1 pour obtenir h(x)"
+  },
+  {
+   "nom": "Substitution de la variable dans une égalité de fonctions",
+   "description": "Une égalité vraie pour tout réel reste vraie quand on remplace la variable par une expression quelconque, ici 2x.",
+   "role": "routine",
+   "etape": "Étape 3 : passage de f''(x)=h(x) à f''(2x)=h(2x)"
+  }
+ ],
+ "prerequis": [
+  "dérivée d'une composée",
+  "dérivées successives",
+  "fonctions dérivables sur R",
+  "substitution de variable dans une égalité fonctionnelle"
+ ],
+ "piege": "Confondre f''(2x) avec la dérivée seconde de x↦f(2x), qui vaut 4f''(2x) et conduit à la fausse option D.",
+ "_jetons_sortie": 561
+}

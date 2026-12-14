@@ -1,0 +1,8 @@
+{
+ "solution": "1) En régime sinusoïdal, l'impédance d'un dipôle est $Z=\\dfrac{U_{eff}}{I_{eff}}$. En général, elle dépend de la pulsation $\\omega=2\\pi N$.\n\n2) Cas des dipôles élémentaires :\n- résistor : $Z=R$, indépendante de $N$ ;\n- bobine idéale : $Z=L\\omega=2\\pi N L$, qui augmente avec $N$ ;\n- condensateur : $Z=\\dfrac{1}{C\\omega}=\\dfrac{1}{2\\pi N C}$, qui diminue avec $N$.\n\n3) Pour un dipôle $RLC$ série, on a $$Z=\\sqrt{R^2+\\left(L\\omega-\\frac{1}{C\\omega}\\right)^2}.$$ $Z$ diminue jusqu'à la résonance ($N_0=\\frac{1}{2\\pi\\sqrt{LC}}$, où $Z=R$), puis augmente. Elle n'est donc ni toujours croissante ni toujours décroissante.\n\n4) Conclusion : pour un dipôle quelconque, la seule affirmation générale est que $Z$ varie avec la fréquence. A n'est vraie que pour un résistor pur, B que pour une bobine, C que pour un condensateur.\n\nRemarque : l'énoncé ne précise pas la nature du dipôle. La réponse retenue suppose donc un dipôle quelconque.\n\nRéponse : D",
+ "option": 3,
+ "reponse": "Z \\text{ varie avec la fréquence } N",
+ "valeur_numerique": null,
+ "confiance": 0.6,
+ "_jetons_sortie": 801
+}

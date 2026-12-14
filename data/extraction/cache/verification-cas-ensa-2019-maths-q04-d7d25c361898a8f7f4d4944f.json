@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = symbols('x')\nval = integrate(sqrt(4 + x**2), (x, 0, 1))\nopts = [\n    log((3 + sqrt(5)) / 2) - sqrt(5) / 2,\n    log((3 + sqrt(5)) / 2) - log(sqrt(5) / 2),\n    log((3 + sqrt(5)) / 2) - Rational(5, 2),\n    log((3 + sqrt(5)) / 2) + sqrt(5) / 2,\n]\noption = 0\nfor i in range(4):\n    if abs(N(opts[i] - val)) < 1e-9:\n        option = i\nreponse = simplify(val)\n",
+ "remarque": "La valeur est ln((3+√5)/2)+√5/2, soit l'option 3."
+}

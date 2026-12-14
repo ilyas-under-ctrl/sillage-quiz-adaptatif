@@ -1,0 +1,8 @@
+{
+ "solution": "1) Repérage de la position : O' est le centre de la piste et B son sommet, donc $O'B$ est verticale ascendante. Pour une position repérée par l'angle $\\theta$ entre $O'B$ et $O'S$, on a $O'S = R$.\n\n2) Altitude de la bille : on projette $\\overrightarrow{O'S}$ sur la verticale ascendante passant par O'. L'altitude de la bille au-dessus du plan horizontal de référence (passant par O') vaut :\n$$z = R\\cos\\theta$$\n\n3) Énergie potentielle de pesanteur : on utilise $E_p = mgz + C$. On a $C = 0$, car $E_p = 0$ pour $z = 0$ (plan passant par O'). D'où :\n$$E_p = mgR\\cos\\theta$$\n\n4) Vérifications :\n- au point B ($\\theta = 0$), $E_p = mgR$ : la bille est au sommet, à la hauteur $R$ au-dessus de O' ;\n- pour $\\theta = \\pi/2$, $E_p = 0$ : la bille est au niveau du plan de référence.",
+ "option": null,
+ "reponse": "E_p = mgR\\cos\\theta",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 498
+}

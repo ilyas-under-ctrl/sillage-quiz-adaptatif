@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Croire qu'un oscilloscope ne mesure que des tensions, donc aucun courant",
+   "categorie": "notion",
+   "retour": "Tu oublies que la loi d'Ohm lie tension et courant : aux bornes de $R$, $u_R = R\\,I$, donc une mesure de tension donne directement $I$. Relis le rôle de la voie 1.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Confusion entre courant et tension aux bornes du condensateur, $u_C$ proportionnelle à $I$",
+   "categorie": "notion",
+   "retour": "Tu associes le courant à la tension aux bornes de $C$, or $u_C = q/C$ dépend de la charge. Le courant est $I = C\\,du_C/dt$, une dérivée, pas une grandeur proportionnelle. La voie 2 ne donne pas $I$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Supposer que les deux voies sont nécessaires et que $I$ combine $u_1$ et $u_2$",
+   "categorie": "raisonnement",
+   "retour": "Tu cherches à combiner les deux voies, mais la voie 1 seule suffit : $u_1 = u_R = R\\,I$. Ajouter la voie 2 n'apporte rien de proportionnel à $I$ ici.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 472
+}

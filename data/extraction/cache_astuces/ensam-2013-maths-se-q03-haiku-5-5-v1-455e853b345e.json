@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Négation d'une proposition (vrai ou faux)",
+ "astuces": [
+  {
+   "nom": "Négation d'une proposition",
+   "description": "La négation d'une proposition est vraie exactement lorsque la proposition initiale est fausse, et inversement.",
+   "role": "cle",
+   "etape": "Étape 2 : écrire ¬p, la négation de p"
+  },
+  {
+   "nom": "Contraire versus négation",
+   "description": "Deux propositions contraires ne peuvent pas être vraies simultanément mais peuvent être fausses ensemble ; seule la négation impose qu'exactement une des deux soit vraie.",
+   "role": "cle",
+   "etape": "Étape 3 : comparer q avec ¬p et tester un cas où p et q sont toutes deux fausses"
+  },
+  {
+   "nom": "Contre-exemple",
+   "description": "Pour montrer qu'une implication ou une équivalence est fausse, on exhibe un cas concret qui la contredit.",
+   "role": "routine",
+   "etape": "Étape 3 : Ali Rbati ou Fassi rend p et q fausses simultanément"
+  }
+ ],
+ "prerequis": [
+  "Logique propositionnelle",
+  "Négation d'une proposition",
+  "Implication et équivalence logique",
+  "Contre-exemple"
+ ],
+ "piege": "Confondre la négation avec une proposition simplement incompatible (contraire) : « Ali est Casablancais » n'est pas la négation de « Ali est Meknassi » car les deux peuvent être fausses.",
+ "_jetons_sortie": 499
+}

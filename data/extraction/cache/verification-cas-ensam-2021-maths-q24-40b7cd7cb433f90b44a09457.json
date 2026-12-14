@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\np = Rational(1, 4)\nn = 30\nreponse = sum(binomial(n, k) * p**k * (1 - p)**(n - k) for k in range(15, n + 1))\nvals = [2.05e-8, 5.88e-6, 2.3e-4, 2.7e-3]\nv = float(reponse)\noption = 4\nfor i in range(4):\n    if abs(v - vals[i]) / vals[i] < 0.02:\n        option = i\n",
+ "remarque": "Hypothèse : 30 questions à 4 choix avec une seule bonne réponse, X suit B(30,1/4) et on calcule P(X>=15)."
+}

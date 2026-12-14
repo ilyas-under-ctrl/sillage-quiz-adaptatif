@@ -1,0 +1,8 @@
+{
+ "solution": "On suppose $\\deg P = n \\ge 1$ et on note $a_n>0$ son coefficient dominant. Pour $P$ constant égal à $c>0$, la limite vaudrait $E(c)/c$, qui ne fait pas 1 si $c$ n'est pas entier : l'énoncé sous-entend donc un polynôme non constant.\n\n**Étape 1 (numérateur).** Pour tout réel $t$, on a $t-1 < E(t) \\le t$. Comme $a_n>0$, $P(x)\\to+\\infty$ quand $x\\to+\\infty$. Pour $x$ grand, $P(x)>0$ et :\n$$1-\\frac{1}{P(x)} < \\frac{E(P(x))}{P(x)} \\le 1.$$\nPar encadrement, $\\dfrac{E(P(x))}{P(x)} \\to 1$.\n\n**Étape 2 (dénominateur).** De $x-1<E(x)\\le x$ on tire $\\dfrac{E(x)}{x}\\to 1$, donc $E(x)\\sim x$. Un polynôme est équivalent à son terme dominant en $+\\infty$, d'où :\n$$P(E(x)) \\sim a_n\\,E(x)^n \\sim a_n x^n \\sim P(x).$$\nAinsi $\\dfrac{P(E(x))}{P(x)} \\to 1$.\n\n**Étape 3 (conclusion).** On écrit\n$$\\frac{E(P(x))}{P(E(x))} = \\frac{E(P(x))}{P(x)} \\cdot \\frac{P(x)}{P(E(x))}.$$\nChaque facteur tend vers $1$, donc $Q6 = 1$.",
+ "option": null,
+ "reponse": "1",
+ "valeur_numerique": 1,
+ "confiance": 0.9,
+ "_jetons_sortie": 855
+}

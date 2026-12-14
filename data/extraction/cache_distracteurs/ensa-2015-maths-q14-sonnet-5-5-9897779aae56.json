@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Dénominateur 5 oublié : numérateurs seuls gardés, 1-P_n développé",
+   "categorie": "calcul",
+   "retour": "Tu as oublié de diviser par 5, le nombre de boules de l'urne $U_{n+1}$. Écris $P_{n+1}=\\frac{3P_n+2(1-P_n)}{5}$ puis ne perds pas le dénominateur ; une probabilité reste toujours $\\le 1$.",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "Dénominateur 5 oublié et coefficient de P_n mal simplifié",
+   "categorie": "calcul",
+   "retour": "Après la formule des probabilités totales, tu as perdu le facteur $\\frac15$ et mal regroupé les termes en $P_n$. Refais $\\frac35P_n+\\frac25(1-P_n)$ pas à pas en gardant le dénominateur.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Dénominateur 5 non conservé, coefficient de P_n erroné",
+   "categorie": "calcul",
+   "retour": "En réduisant $\\frac35P_n+\\frac25(1-P_n)$, tu as laissé tomber le dénominateur 5 et mal regroupé. Réduis au même dénominateur, puis vérifie que $P_{n+1}$ reste entre 0 et 1.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 491
+}

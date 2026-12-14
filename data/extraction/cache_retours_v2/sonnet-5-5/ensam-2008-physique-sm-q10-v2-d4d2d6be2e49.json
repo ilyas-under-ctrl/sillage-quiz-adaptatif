@@ -1,0 +1,11 @@
+{
+ "options": {
+  "A": {
+   "retour": "Ta valeur vient d'une amplitude mal convertie en radians : $90^\\circ$ ne vaut pas $0{,}5$ rad. Reprends la conversion degrés → radians (un tour complet fait $360^\\circ$), puis réutilise $\\dot\\theta_{max}=\\theta_m\\frac{2\\pi}{T_2}$."
+  },
+  "B": {
+   "retour": "Ta valeur vient d'une amplitude mal convertie en radians : tu as associé $90^\\circ$ à un angle trop grand. Compare $90^\\circ$ à un demi-tour et à un tour complet pour retrouver la bonne valeur en radians, puis refais l'application numérique."
+  }
+ },
+ "_jetons_sortie": 257
+}

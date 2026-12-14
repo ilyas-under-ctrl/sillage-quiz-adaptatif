@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = Symbol('x')\nf = (2*exp(x)+1)/(1-exp(x))\nm = limit(f/x, x, oo)\np = limit(f - m*x, x, oo)\nreponse = p",
+ "remarque": "La pente est nulle (limite de f/x = 0), donc l'asymptote horizontale est y = -2 ; reponse contient la valeur -2 de y."
+}

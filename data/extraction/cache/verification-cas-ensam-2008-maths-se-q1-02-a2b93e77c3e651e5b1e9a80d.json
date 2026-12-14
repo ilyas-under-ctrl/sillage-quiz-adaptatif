@@ -1,0 +1,4 @@
+{
+ "programme": "x = Symbol('x')\ndef f(t):\n    return (t**2-1)*log(Abs((1+t)/(1-t)))\npoints = [Rational(1,2), Rational(2,3), 3, Rational(5,2), Rational(1,7)]\nrapports = [simplify(f(-p)/f(p)) for p in points]\nreponse = rapports[0] if all(r == rapports[0] for r in rapports) else None",
+ "remarque": "f(-x)/f(x) = -1 en plusieurs points, donc f est impaire (la réponse -1 code l'imparité)."
+}

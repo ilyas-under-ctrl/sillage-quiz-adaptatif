@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Condition sur $\\sin x$.** On pose $t = \\sin x$. Comme $x$ est réel, on a $t \\in [-1, 1]$.\n\n**Étape 2 — Résolution de $\\sin t = 1$.** On a $\\sin t = 1 \\iff t = \\dfrac{\\pi}{2} + 2k\\pi$ avec $k \\in \\mathbb{Z}$.\n\n**Étape 3 — Confrontation avec $[-1,1]$.**\n- Pour $k = 0$ : $t = \\dfrac{\\pi}{2} \\approx 1{,}57 > 1$, donc $t \\notin [-1,1]$.\n- Pour $k \\geq 1$ : $t \\geq \\dfrac{5\\pi}{2} > 1$.\n- Pour $k \\leq -1$ : $t \\leq -\\dfrac{3\\pi}{2} < -1$.\n\nAucune valeur de la forme $\\dfrac{\\pi}{2} + 2k\\pi$ n'appartient donc à $[-1,1]$.\n\n**Étape 4 — Conclusion.** L'équation $\\sin(\\sin x) = 1$ n'a aucune solution réelle. Plus précisément, la fonction $\\sin$ est strictement croissante sur $[-1,1] \\subset \\left[-\\dfrac{\\pi}{2}, \\dfrac{\\pi}{2}\\right]$. On a donc toujours $\\sin(\\sin x) \\leq \\sin 1 \\approx 0{,}84 < 1$.\n\n$$S = \\varnothing$$",
+ "option": null,
+ "reponse": "\\varnothing",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 700
+}

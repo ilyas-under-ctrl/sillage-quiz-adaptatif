@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Dérivée n-ième d'un produit exponentielle × trigonométrique",
+ "astuces": [
+  {
+   "nom": "Passage en complexe par partie imaginaire",
+   "description": "Écrire une fonction trigonométrique comme partie imaginaire (ou réelle) d'une exponentielle complexe pour transformer un produit en une seule exponentielle.",
+   "role": "cle",
+   "etape": "Étape 1 : écriture de sin x comme Im(e^{ix}) et regroupement en Im(e^{(1+i)x})"
+  },
+  {
+   "nom": "Dérivée n-ième de l'exponentielle complexe",
+   "description": "La dérivée n-ième de e^{ax} vaut a^n e^{ax}, valable pour a complexe, et la dérivation commute avec la partie réelle ou imaginaire.",
+   "role": "routine",
+   "etape": "Étape 2 : dérivation de Im(e^{(1+i)x}) en Im((1+i)^n e^{(1+i)x})"
+  },
+  {
+   "nom": "Mise du complexe sous forme exponentielle",
+   "description": "Écrire un nombre complexe a+ib sous forme module-argument puis élever à la puissance n en utilisant la formule de Moivre.",
+   "role": "routine",
+   "etape": "Étape 3 : 1+i = √2 e^{iπ/4} et calcul de (1+i)^n"
+  },
+  {
+   "nom": "Extraction de la partie imaginaire",
+   "description": "Identifier la partie imaginaire d'une exponentielle complexe e^{iθ} multipliée par un réel, soit un sinus, pour obtenir la forme réelle finale.",
+   "role": "routine",
+   "etape": "Étape 4 : passage de l'exponentielle complexe à un sinus"
+  },
+  {
+   "nom": "Vérification sur un cas particulier",
+   "description": "Tester la formule générale obtenue pour une petite valeur de n en la comparant au calcul direct de la dérivée.",
+   "role": "routine",
+   "etape": "Vérification pour n = 1"
+  }
+ ],
+ "prerequis": [
+  "Nombres complexes et forme exponentielle",
+  "Formule de Moivre",
+  "Dérivée n-ième de l'exponentielle",
+  "Linéarité de la dérivation",
+  "Partie réelle et imaginaire"
+ ],
+ "piege": "Oublier que le facteur 2^{n/2} et le décalage nπ/4 dépendent de n, ou tenter une dérivation directe sans passer en complexe, qui devient rapidement inextricable.",
+ "_jetons_sortie": 842
+}

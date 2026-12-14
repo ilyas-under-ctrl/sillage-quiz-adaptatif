@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Masse consommée doublée (coefficient 2 de H+ appliqué au zinc)",
+   "categorie": "formule",
+   "retour": "Tu as appliqué le coefficient 2 des ions $\\mathrm{H^+}$ au zinc, ce qui double la masse consommée. Relis l'équation : le rapport entre $\\mathrm{Zn}$ et $\\mathrm{H_2}$ est de 1 pour 1.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Calcul fautif de la masse consommée, pas de piste claire",
+   "categorie": "calcul",
+   "retour": "Cette valeur ne découle d'aucune erreur courante. Refais pas à pas : $n(\\mathrm{H_2})=V/V_m$, puis $n(\\mathrm{Zn})$ consommé, puis $m=nM$, et soustrais de la masse initiale.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Masse consommée sous-estimée d'environ moitié (facteur 1/2 sur n(Zn))",
+   "categorie": "formule",
+   "retour": "Il semble que tu aies divisé la quantité de zinc consommé par 2, comme si 2 mol de $\\mathrm{H_2}$ se formaient par mole de $\\mathrm{Zn}$. Vérifie la stœchiométrie de l'équation : 1 mol de $\\mathrm{Zn}$ donne 1 mol de $\\mathrm{H_2}$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 531
+}

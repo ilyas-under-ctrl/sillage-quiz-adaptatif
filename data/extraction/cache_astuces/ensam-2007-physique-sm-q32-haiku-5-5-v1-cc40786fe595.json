@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Vitesse en un point d'une piste circulaire sans frottement (théorème de l'énergie cinétique)",
+ "astuces": [
+  {
+   "nom": "Théorème de l'énergie cinétique",
+   "description": "La variation d'énergie cinétique entre deux points est égale au travail des forces appliquées ; une force normale à la trajectoire ne travaille pas.",
+   "role": "cle",
+   "etape": "Écriture de l'égalité entre énergie cinétique en M et travail du poids entre A et M"
+  },
+  {
+   "nom": "Conservation de l'énergie mécanique",
+   "description": "Sans frottement, la somme de l'énergie cinétique et de l'énergie potentielle de pesanteur reste constante le long de la trajectoire.",
+   "role": "routine",
+   "etape": "Alternative équivalente à l'écriture du travail du poids"
+  },
+  {
+   "nom": "Dénivellation par projection trigonométrique",
+   "description": "Pour un point repéré par un angle sur un cercle de rayon donné, la hauteur relative à un axe se calcule par projection du rayon sur la verticale, à l'aide du cosinus de l'angle.",
+   "role": "cle",
+   "etape": "Calcul de la hauteur h = r cos θ de M sous le niveau de O"
+  },
+  {
+   "nom": "Vérification aux cas limites",
+   "description": "Contrôler l'expression obtenue en testant les valeurs extrêmes de l'angle pour s'assurer de la cohérence physique du résultat.",
+   "role": "routine",
+   "etape": "Contrôle en A (θ = 90°, v = 0) et en B (θ = 0)"
+  }
+ ],
+ "prerequis": [
+  "Théorème de l'énergie cinétique",
+  "Travail du poids",
+  "Action normale d'une piste (ne travaille pas)",
+  "Trigonométrie dans le cercle",
+  "Énergie potentielle de pesanteur"
+ ],
+ "piege": "Confondre l'angle θ mesuré depuis le point bas B avec une hauteur comptée depuis B, ce qui conduit à l'expression 2gr(1 − cos θ) au lieu de 2gr cos θ.",
+ "_jetons_sortie": 713
+}

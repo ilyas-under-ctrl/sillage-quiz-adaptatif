@@ -1,0 +1,14 @@
+{
+ "options": {
+  "B": {
+   "retour": "Ta valeur est hors de portée : sur $[0,1]$, l'intégrande est positive et petite, car $\\frac{x}{(x+1)^2}\\le\\frac14$ et $e^x\\le e$, ce qui borne l'intégrale. Refais le calcul en cherchant une primitive adaptée au dénominateur $(x+1)^2$."
+  },
+  "C": {
+   "retour": "Rien dans le calcul ne produit $e^{-2}$ : l'intégrande contient $e^x$ et est positive sur $[0,1]$. Compare ta valeur à un encadrement simple de l'intégrande, puis cherche une primitive en pensant à la dérivée d'un quotient."
+  },
+  "D": {
+   "retour": "Ta valeur est bien trop grande : l'intégrande reste petite sur un intervalle de longueur $1$, donc l'intégrale aussi. Fais d'abord un encadrement de $\\frac{xe^x}{(x+1)^2}$ pour juger l'ordre de grandeur, puis reprends le calcul avec la formule de dérivation d'un quotient."
+  }
+ },
+ "_jetons_sortie": 393
+}

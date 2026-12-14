@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Mouvement d'une particule chargée dans un champ magnétique uniforme après accélération",
+ "astuces": [
+  {
+   "nom": "Théorème de l'énergie cinétique",
+   "description": "Le travail de la force électrique entre deux points égale la variation d'énergie cinétique, ce qui donne la vitesse acquise par une particule accélérée par une tension.",
+   "role": "cle",
+   "etape": "Étape 1 : calcul de la vitesse V à partir de la relation (1)"
+  },
+  {
+   "nom": "Rayon de Larmor en champ magnétique",
+   "description": "Une particule de vitesse perpendiculaire à un champ magnétique uniforme décrit un cercle de rayon mv/(|q|B), obtenu en égalant la force de Lorentz à la force centripète.",
+   "role": "cle",
+   "etape": "Étape 2 : expression du rayon R à partir de la relation (2)"
+  },
+  {
+   "nom": "Dépendance du champ d'une bobine au courant",
+   "description": "Le champ magnétique créé par une bobine est proportionnel au courant qui la traverse, donc à courant fixé le champ reste constant.",
+   "role": "routine",
+   "etape": "Étape 3 : identification de B constant puisque I est fixé"
+  },
+  {
+   "nom": "Analyse de variation par proportionnalité",
+   "description": "Réécrire la grandeur étudiée comme un produit de facteurs constants et d'une puissance de la variable pour en déduire le sens de variation.",
+   "role": "routine",
+   "etape": "Étape 4 : R proportionnel à racine de U, donc R diminue quand U diminue"
+  }
+ ],
+ "prerequis": [
+  "Théorème de l'énergie cinétique",
+  "Force de Lorentz",
+  "Mouvement circulaire uniforme",
+  "Champ magnétique des bobines de Helmholtz",
+  "Rapport e/m de l'électron"
+ ],
+ "piege": "Confondre la dépendance du rayon en U (proportionnelle à racine de U) avec une relation inverse, ce qui conduit à répondre que le rayon augmente.",
+ "_jetons_sortie": 691
+}

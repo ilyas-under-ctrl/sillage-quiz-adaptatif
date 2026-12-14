@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Période propre.** Le circuit LC est non amorti, car la résistance est négligeable. La tension aux bornes du condensateur est sinusoïdale, de période propre :\n$$T_0 = 2\\pi\\sqrt{LC}$$\n\n**Étape 2 – Expression de $L$.** En élevant au carré, $T_0^2 = 4\\pi^2 LC$, d'où :\n$$L = \\frac{T_0^2}{4\\pi^2 C}$$\n\n**Étape 3 – Application numérique avec le circuit 1.** On a $T_0 = 0{,}8\\ \\mathrm{ms} = 8\\times10^{-4}\\ \\mathrm{s}$ et $C = 0{,}1\\ \\mu\\mathrm{F} = 10^{-7}\\ \\mathrm{F}$ :\n$$L = \\frac{(8\\times10^{-4}\\ \\mathrm{s})^2}{4\\pi^2\\times10^{-7}\\ \\mathrm{F}} = \\frac{6{,}4\\times10^{-7}}{3{,}95\\times10^{-6}} \\approx 0{,}16\\ \\mathrm{H}$$\n\n**Étape 4 – Remarque.** L'amplitude $U_{max} = 6\\ \\mathrm{V}$ n'intervient pas : la période propre ne dépend que de $L$ et de $C$.",
+ "option": null,
+ "reponse": "L=\\frac{T_0^2}{4\\pi^2 C}\\approx 0{,}16\\ \\mathrm{H}",
+ "valeur_numerique": 0.162,
+ "confiance": 0.92,
+ "_jetons_sortie": 709
+}

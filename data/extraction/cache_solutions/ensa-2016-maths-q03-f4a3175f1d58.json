@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Interprétation géométrique de $t$.** Comme $a,b,c$ sont distincts, $t=\\frac{c-a}{b-a}$ est défini et non nul. On a :\n$$|t|=\\frac{AC}{AB}, \\qquad \\arg(t)\\equiv(\\overrightarrow{AB},\\overrightarrow{AC})\\ [2\\pi].$$\n\n**Étape 2 — Traduction de l'angle droit.** Le triangle $ABC$ est rectangle en $A$ si et seulement si $(\\overrightarrow{AB},\\overrightarrow{AC})\\equiv\\frac{\\pi}{2}\\ [\\pi]$. Cela signifie $\\arg(t)\\equiv\\pm\\frac{\\pi}{2}\\ [2\\pi]$.\n\n**Étape 3 — Conclusion.** Un complexe non nul d'argument $\\pm\\frac{\\pi}{2}$ est un imaginaire pur. Comme $t\\neq 0$ est automatique, on obtient :\n$$ABC \\text{ rectangle en } A \\iff t\\in i\\mathbb{R}.$$\n\n**Pourquoi écarter les autres options :**\n- C ($t\\in i\\mathbb{R}_+$) est un piège : cette condition impose l'orientation $(\\overrightarrow{AB},\\overrightarrow{AC})=+\\frac{\\pi}{2}$. Elle est suffisante mais pas nécessaire, car le cas $-\\frac{\\pi}{2}$ est oublié.\n- B ($t\\in\\mathbb{R}_+$) et D ($t\\in\\mathbb{R}$) traduisent l'alignement de $A,B,C$, et non un angle droit.\n\nRéponse : **A**",
+ "option": 0,
+ "reponse": "t\\in i\\mathbb{R}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 774
+}

@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Signe du +1 final inversé ou mal traité dans la limite",
+   "categorie": "signe",
+   "retour": "Revois le signe de la constante : après avoir levé la forme indéterminée, la limite vaut $0-0$ plus la constante de l'énoncé, avec son signe $+$. Refais la somme des trois limites sans changer de signe.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Confond $\\ln(x+1)$ avec $\\ln 2$, évalué en $x=1$ au lieu de $0$",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as évalué $\\ln(x+1)$ en $x=1$ alors qu'on étudie la limite quand $x\\to 0^+$. En $0$, $x+1\\to 1$ et $\\ln 1=0$ : recalcule chaque terme en $0$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "A oublié la constante $+1$ ; ne garde que $x\\ln x$ et $\\ln(x+1)$",
+   "categorie": "calcul",
+   "retour": "Tu as bien trouvé que $\\frac{x\\ln x}{x+1}\\to 0$ et $\\ln(x+1)\\to 0$, mais tu as oublié le terme constant $+1$ de $f(x)$. Il reste dans la limite finale : ajoute-le.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 494
+}

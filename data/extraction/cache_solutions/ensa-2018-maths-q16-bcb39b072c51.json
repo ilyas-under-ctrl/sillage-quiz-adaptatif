@@ -1,0 +1,8 @@
+{
+ "solution": "1) Dans le repère orthonormé $(A,\\overrightarrow{AB},\\overrightarrow{AD},\\overrightarrow{AE})$, on a $A(0,0,0)$, $B(1,0,0)$, $C(1,1,0)$, $D(0,1,0)$, $E(0,0,1)$ et $H(0,1,1)$.\n\n2) Les coordonnées d'un milieu sont les demi-sommes des coordonnées des extrémités :\n- $I$ milieu de $[AB]$ : $I\\left(\\tfrac12,0,0\\right)$ ;\n- $J$ milieu de $[EH]$ : $J\\left(0,\\tfrac12,1\\right)$ ;\n- $K$ milieu de $[BC]$ : $K\\left(1,\\tfrac12,0\\right)$.\n\n3) On en déduit les vecteurs issus de $I$ : $\\overrightarrow{IJ}\\left(-\\tfrac12,\\tfrac12,1\\right)$ et $\\overrightarrow{IK}\\left(\\tfrac12,\\tfrac12,0\\right)$.\n\n4) Le repère étant orthonormé, le produit scalaire se calcule avec les coordonnées :\n$$\\overrightarrow{IJ}\\cdot\\overrightarrow{IK}=-\\tfrac14+\\tfrac14+0=0.$$\nLes vecteurs sont orthogonaux, donc le triangle est rectangle en $I$.\n\n5) Vérification par Pythagore : $IJ^2=\\tfrac14+\\tfrac14+1=\\tfrac32$, $IK^2=\\tfrac14+\\tfrac14=\\tfrac12$ et $JK^2=1+0+1=2$. On a bien $IJ^2+IK^2=\\tfrac32+\\tfrac12=2=JK^2$.\n\n6) Les trois longueurs sont différentes, donc le triangle n'est pas équilatéral (A est faux). L'hypoténuse est $[JK]$, donc l'angle droit n'est ni en $J$ ni en $K$ (B et C sont faux).\n\nRéponse : D",
+ "option": 3,
+ "reponse": "\\text{Rectangle en } I",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 1030
+}

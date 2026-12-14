@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Courant nul : bobine seule considérée, branche R oubliée",
+   "categorie": "raisonnement",
+   "retour": "Tu as appliqué la continuité du courant à la bobine seule, mais le courant du générateur est la somme des courants des deux branches. Que vaut le courant dans $R$, soumise à la tension $E$ dès $t=0$ ?",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Réponse de circuit RL série appliquée au montage parallèle",
+   "categorie": "notion",
+   "retour": "Tu as utilisé le résultat d'un circuit $R$, $L$ en série, mais ici $R$ et $L$ sont en parallèle, directement sous $E$. Écris la loi des nœuds et la tension aux bornes de chaque branche.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Divergence retenue au lieu de la valeur instantanée",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as retenu la tendance à long terme de la bobine idéale, alors que la question porte sur la valeur de $i$ dès la fermeture de $K$. Calcule $i_R + i_L$ à $t=0^+$ en utilisant la continuité du courant dans la bobine.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 443
+}

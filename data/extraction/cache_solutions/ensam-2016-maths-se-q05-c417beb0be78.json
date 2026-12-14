@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Condition d'existence.** $\\tan(X)$ est définie si et seulement si $X\\neq \\frac{\\pi}{2}+k\\pi$, avec $k\\in\\mathbb{Z}$. On pose $t=\\frac{\\pi}{6}x$. Il faut donc $\\pi\\sin t\\neq \\frac{\\pi}{2}+k\\pi$, c'est-à-dire $\\sin t\\neq \\frac12+k$.\n\n**Étape 2 – Valeurs interdites possibles.** Comme $\\sin t\\in[-1,1]$, seules les valeurs $\\frac12$ (pour $k=0$) et $-\\frac12$ (pour $k=-1$) peuvent être atteintes. Les autres, comme $\\frac32$, sont hors de $[-1,1]$.\n\n**Étape 3 – Regroupement.** $\\sin t=\\pm\\frac12 \\iff \\sin^2 t=\\frac14 \\iff \\frac{1-\\cos 2t}{2}=\\frac14 \\iff \\cos 2t=\\frac12$.\n\n**Étape 4 – Résolution.** $\\cos 2t=\\frac12 \\iff 2t=\\pm\\frac{\\pi}{3}+2k\\pi \\iff t=\\pm\\frac{\\pi}{6}+k\\pi$.\n\n**Étape 5 – Retour à $x$.** On a $\\frac{\\pi}{6}x=\\pm\\frac{\\pi}{6}+k\\pi \\iff x=\\pm1+6k$, avec $k\\in\\mathbb{Z}$.\n\n**Conclusion.**\n$$D=\\mathbb{R}\\setminus\\{6k-1,\\ 6k+1 \\mid k\\in\\mathbb{Z}\\}$$\n\n**Vérification.** Pour $x=1$ : $\\sin\\frac{\\pi}{6}=\\frac12$, donc l'argument de la tangente vaut $\\frac{\\pi}{2}$, qui est bien interdit.",
+ "option": null,
+ "reponse": "D=\\mathbb{R}\\setminus\\{6k\\pm1 \\mid k\\in\\mathbb{Z}\\}",
+ "valeur_numerique": null,
+ "confiance": 0.93,
+ "_jetons_sortie": 1143
+}

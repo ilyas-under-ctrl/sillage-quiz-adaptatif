@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Bilan des forces.** On étudie la bille dans le référentiel galiléen $R$. La poussée d'Archimède et le frottement sont négligés, donc la seule force est le poids $\\vec P = m\\vec g = -mg\\,\\vec z$.\n\n**Étape 2 – Accélération.** Le principe fondamental de la dynamique donne $m\\vec\\gamma = m\\vec g$, soit $\\vec\\gamma = \\vec g = -g\\,\\vec z$. Projeté sur l'axe ascendant $(Oz)$ : $\\gamma = \\ddot z = -g$. C'est une chute libre.\n\n**Étape 3 – Vitesse.** On intègre une première fois : $\\dot z(t) = -g\\,t + v_0$. La bille est lâchée sans vitesse initiale, donc $\\dot z(0) = 0$, d'où $v_0 = 0$ et $\\dot z(t) = -g\\,t$.\n\n**Étape 4 – Position.** On intègre une seconde fois : $z(t) = -\\dfrac{1}{2}g\\,t^2 + z_0$. La bille part de la hauteur $h$, donc $z(0) = h$, d'où $z_0 = h$.\n\n**Résultat :**\n$$\\gamma = -g \\quad ; \\quad z(t) = h - \\frac{1}{2}g\\,t^2$$\n\n**Piège de signe :** l'axe $(Oz)$ est ascendant. L'accélération vaut donc $-g$ et non $+g$, et la cote $z$ diminue au cours du temps.",
+ "option": null,
+ "reponse": "\\gamma=-g\\,;\\quad z(t)=h-\\frac{1}{2}g\\,t^{2}",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 659
+}

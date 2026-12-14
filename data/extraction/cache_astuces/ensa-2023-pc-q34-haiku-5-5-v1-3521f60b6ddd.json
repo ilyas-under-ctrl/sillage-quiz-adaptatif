@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Écho sonar, mesure de distance par aller-retour",
+ "astuces": [
+  {
+   "nom": "Durée totale depuis le début de l'émission",
+   "description": "Lorsque le signal émis a une durée non nulle et qu'un délai est imposé après sa fin, la durée utile à prendre en compte se compte depuis le début de l'émission : durée d'émission plus délai.",
+   "role": "cle",
+   "etape": "Calcul de Δt_min = 1 ms + 0,5 ms = 1,5 ms"
+  },
+  {
+   "nom": "Division par deux de l'aller-retour",
+   "description": "Une onde qui se propage jusqu'à un obstacle puis revient parcourt une distance double de celle qui sépare l'émetteur de l'obstacle ; la distance cherchée est donc la moitié du produit vitesse × durée.",
+   "role": "cle",
+   "etape": "Passage de 2h = v·Δt à h = v·Δt/2"
+  },
+  {
+   "nom": "Application numérique avec conversion d'unités",
+   "description": "Convertir les durées en secondes avant d'appliquer la relation distance = vitesse × temps, puis effectuer le calcul numérique et l'arrondi.",
+   "role": "routine",
+   "etape": "h_min = 1500 × 1,5·10⁻³ / 2 = 1,125 m ≈ 1,13 m"
+  }
+ ],
+ "prerequis": [
+  "Mouvement uniforme",
+  "Vitesse de propagation d'une onde",
+  "Conversion d'unités (ms en s)",
+  "Notion d'écho"
+ ],
+ "piege": "Oublier de diviser par 2 la distance parcourue en aller-retour, ou ne compter que le délai de 0,5 ms en négligeant la durée de l'impulsion émise.",
+ "_jetons_sortie": 590
+}

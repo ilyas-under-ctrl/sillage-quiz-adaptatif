@@ -1,0 +1,12 @@
+{
+ "options": {
+  "B": {
+   "retour": "Ton expression se comporte comme une pulsation (en $\\mathrm{s^{-1}}$) et non comme une période : tu as mélangé $T_0$ et $\\omega_0$. Rappelle-toi d'abord ce que vaut $\\omega_0$ d'après l'équation différentielle, puis reviens à la relation qui lie $T_0$ à $\\omega_0$ et vérifie l'unité obtenue.",
+   "}": null
+  },
+  "D": {
+   "retour": "Tu as bien identifié le produit $LC_2$ sous la racine, mais la place de $2\\pi$ est fausse. Revois la relation entre période et pulsation propre, puis teste ton expression : un facteur $2\\pi$ au dénominateur donne-t-il une période plausible pour ce circuit ?"
+  }
+ },
+ "_jetons_sortie": 290
+}

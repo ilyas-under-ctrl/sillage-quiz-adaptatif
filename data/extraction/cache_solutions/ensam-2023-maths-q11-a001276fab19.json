@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : valeur en 0.** Avec $x=y=0$ : $f(0)=f(0)^2$. Comme $f(0)\\neq 0$ (car $f$ est à valeurs dans $\\mathbb{R}^*$), on obtient $f(0)=1$.\n\n**Étape 2 : carré de $f$.** Avec $x=y$ : $f(0)=f(x)^2$, donc $f(x)^2=1$ pour tout $x$. Il en résulte que $\\dfrac{1}{f(y)}=f(y)$ pour tout $y$.\n\n**Étape 3 : relation d'addition.** On applique la relation au couple $(x+y,\\,y)$ :\n$$f(x)=f\\big((x+y)-y\\big)=f(x+y)\\,f(y).$$\nEn divisant par $f(y)$ et en utilisant l'étape 2, on obtient $f(x+y)=f(x)f(y)$.\n\n**Étape 4 : comparaison.** On a donc à la fois $f(x+y)=f(x)f(y)$ et $f(x-y)=f(x)f(y)$. Par conséquent $f(x+y)=f(x-y)$ pour tous $x,y$.\n\n**Étape 5 : conclusion.** Pour $t\\in\\mathbb{R}$, on prend $x=y=\\dfrac t2$ : $f(t)=f(0)=1$.\n\n**Vérification.** La fonction constante égale à $1$ convient, puisque $1=1\\times 1$.\n\nDonc $f$ est la fonction constante $f(x)=1$ pour tout $x\\in\\mathbb{R}$.",
+ "option": null,
+ "reponse": "f(x)=1 \\text{ pour tout } x\\in\\mathbb{R}",
+ "valeur_numerique": 1,
+ "confiance": 0.97,
+ "_jetons_sortie": 961
+}

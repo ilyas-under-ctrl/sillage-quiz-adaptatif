@@ -1,0 +1,24 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Signe de la partie imaginaire inversé (conjugué du centre)",
+   "categorie": "signe",
+   "retour": "Tu as obtenu le conjugué du centre : le signe de $y$ est faux. Reporte $y$ dans $x+\\sqrt3\\,y=4$ et vérifie que $|w-c|=|w-a|$ avec ton résultat.",
+   "plausible": true
+  },
+  "1": null,
+  "2": {
+   "erreur": "Signe de la partie réelle inversé",
+   "categorie": "signe",
+   "retour": "La partie réelle a le mauvais signe : relis le développement de $|w-a|^2=|w-b|^2$. Teste ton point : $|w-a|$ doit être égal à $|w-b|$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Les deux signes inversés (opposé du centre)",
+   "categorie": "signe",
+   "retour": "Tu obtiens l'opposé du centre : les deux signes sont faux. Le centre est du côté des points A, B, C, donc vérifie ton point avec $|w-a|=|w-b|$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 389
+}

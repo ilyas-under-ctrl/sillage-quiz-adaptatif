@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Loi d'additivité des tensions.** L'interrupteur est en position (1). On applique la loi des mailles en convention récepteur pour $R$ et $C$ :\n$$u_R + u_C = E \\quad\\text{avec}\\quad u_R = Ri,\\qquad i = \\dfrac{dq}{dt} = C\\dfrac{du_C}{dt}.$$\n\n**Étape 2 – Équation en $u_C$.** On remplace $u_R$ par $RC\\dfrac{du_C}{dt}$ :\n$$u_C + RC\\dfrac{du_C}{dt} = E.$$\nLe second membre vaut $E$ et non $CE$. La proposition D est donc fausse : elle n'est pas homogène, car le membre de gauche est une tension et $CE$ est une charge.\n\n**Étape 3 – Équation en $q$.** On utilise $q = Cu_C$ et on multiplie l'équation de l'étape 2 par $C$ :\n$$q + RC\\dfrac{dq}{dt} = CE.$$\nC'est exactement la proposition A, qui est juste.\n\n**Étape 4 – Équation en $i$.** On dérive l'équation de l'étape 2 par rapport au temps. Comme $E$ est constante, sa dérivée est nulle :\n$$\\dfrac{du_C}{dt} + RC\\dfrac{d^2u_C}{dt^2} = 0.$$\nOn multiplie par $C$ et on utilise $i = C\\dfrac{du_C}{dt}$ :\n$$i + RC\\dfrac{di}{dt} = 0.$$\nLa proposition B est donc fausse : le second membre doit être $0$, et non $E$.\n\n**Étape 5 – Équation en $u_R$.** On multiplie l'équation de l'étape 4 par $R$, avec $u_R = Ri$ :\n$$u_R + RC\\dfrac{du_R}{dt} = 0.$$\nLa proposition C contient une erreur de signe : avec un signe « $-$ », la solution croîtrait exponentiellement, ce qui est physiquement absurde.\n\n**Conclusion.** La seule équation sans erreur est la **réponse A**.",
+ "option": 0,
+ "reponse": "q + RC\\dfrac{dq}{dt} = CE",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 975
+}

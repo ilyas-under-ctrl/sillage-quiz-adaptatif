@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Système et référentiel.** On étudie la bille dans le référentiel terrestre, supposé galiléen. Après son détachement, elle n'est soumise qu'à deux forces : son poids $\\vec P = m\\vec g$ et le frottement visqueux $\\vec f = -\\alpha\\vec v$. La poussée d'Archimède est négligée.\n\n**Étape 2 – Deuxième loi de Newton.** $m\\dfrac{d\\vec v}{dt} = m\\vec g - \\alpha\\vec v$. On projette sur un axe vertical orienté vers le bas :\n$$\\frac{dv}{dt} + \\frac{\\alpha}{m}v = g.$$\n\n**Étape 3 – Régime permanent.** Lorsque la vitesse limite est atteinte, la vitesse est constante, donc $\\dfrac{dv}{dt}=0$. Le poids et le frottement se compensent alors : $\\alpha v_l = mg$.\n\n**Étape 4 – Résultat.**\n$$v_l = \\frac{mg}{\\alpha}.$$\n\n**Remarque.** La vitesse au moment du détachement, $0{,}25\\ \\mathrm{m\\cdot s^{-1}}$, n'intervient pas dans $v_l$. Elle fixe seulement la condition initiale du régime transitoire, de constante de temps $\\tau = m/\\alpha$.",
+ "option": null,
+ "reponse": "v_l=\\dfrac{mg}{\\alpha}",
+ "valeur_numerique": null,
+ "confiance": 0.93,
+ "_jetons_sortie": 630
+}

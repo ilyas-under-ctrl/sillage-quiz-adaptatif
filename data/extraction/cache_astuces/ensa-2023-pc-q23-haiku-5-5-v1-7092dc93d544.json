@@ -1,0 +1,58 @@
+{
+ "type_exercice": "Circuit RC, charge du condensateur et constante de temps",
+ "astuces": [
+  {
+   "nom": "Constante de temps RC",
+   "description": "Dans un circuit RC série, la constante de temps vaut le produit de la résistance par la capacité, tau = RC, et elle fixe l'échelle de temps de la charge.",
+   "role": "routine",
+   "etape": "Calcul de tau à l'étape 1"
+  },
+  {
+   "nom": "Durée de charge complète en 5τ",
+   "description": "La charge d'un condensateur est considérée comme terminée après environ cinq constantes de temps, car la tension atteint plus de 99 % de sa valeur finale.",
+   "role": "cle",
+   "etape": "Comparaison de t à 5τ dans la proposition A"
+  },
+  {
+   "nom": "Expression de la tension de charge",
+   "description": "La tension aux bornes du condensateur lors de la charge suit u_C(t) = E(1 - exp(-t/tau)), ce qui permet d'évaluer sa valeur à un instant donné.",
+   "role": "routine",
+   "etape": "Calcul de u_C à t = 2τ dans la proposition A"
+  },
+  {
+   "nom": "Loi d'additivité des tensions",
+   "description": "Dans une maille, la somme des tensions aux bornes des dipôles en série est égale à la tension délivrée par le générateur, ce qui relie u_R et u_C.",
+   "role": "routine",
+   "etape": "Écriture de u_R + u_C = E à l'étape 4"
+  },
+  {
+   "nom": "Équation différentielle par dérivation",
+   "description": "En dérivant la relation d'additivité et en utilisant la loi i = C du_C/dt avec u_R = Ri, on obtient une équation différentielle du premier ordre à coefficients constants.",
+   "role": "cle",
+   "etape": "Obtention de l'équation sur u_R à l'étape 4"
+  },
+  {
+   "nom": "Branchement de l'oscilloscope à la masse",
+   "description": "Pour visualiser la tension aux bornes d'un dipôle à l'oscilloscope, la masse doit être placée sur une borne du dipôle et la voie sur l'autre, en tenant compte du point commun à la masse.",
+   "role": "routine",
+   "etape": "Analyse du branchement dans la proposition B"
+  },
+  {
+   "nom": "Circuit ouvert et courant nul",
+   "description": "Lorsqu'un interrupteur est ouvert, la maille est coupée et l'intensité est nulle ; après un régime permanent atteint, le condensateur ne laisse plus passer de courant.",
+   "role": "routine",
+   "etape": "Analyse de l'ouverture de K dans la proposition D"
+  }
+ ],
+ "prerequis": [
+  "Circuit RC série",
+  "Constante de temps",
+  "Charge et décharge d'un condensateur",
+  "Loi des mailles",
+  "Équation différentielle du premier ordre",
+  "Oscilloscope et masse",
+  "Régime permanent"
+ ],
+ "piege": "Confondre la constante de temps tau (ou 2tau) avec la durée de charge complète, qui vaut environ 5tau.",
+ "_jetons_sortie": 1025
+}

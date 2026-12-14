@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Ressorts $k_1$ et $k_2$ en série.** Ils sont bout à bout entre le mur gauche et $M$ : ils transmettent la même tension $T$, et leurs allongements s'additionnent :\n$$x = x_1 + x_2 = \\frac{T}{k_1} + \\frac{T}{k_2}.$$\nOn en déduit la raideur équivalente :\n$$\\frac{1}{k_{12}} = \\frac{1}{k_1} + \\frac{1}{k_2} \\quad\\Rightarrow\\quad k_{12} = \\frac{k_1 k_2}{k_1 + k_2}.$$\n\n**Étape 2 – Comportement de chaque côté de $M$.** On écarte $M$ de $x$ vers la droite, à partir de l'équilibre :\n- l'ensemble de gauche s'allonge de $x$ et exerce la force $-k_{12}\\,x$ ;\n- le ressort $k_3$ se comprime de $x$ et exerce aussi une force dirigée vers la gauche, $-k_3\\,x$.\n\n**Étape 3 – Force de rappel totale.** Les deux forces s'ajoutent :\n$$F = -\\left(k_{12} + k_3\\right)x.$$\nLes deux blocs agissent donc « en parallèle » sur $M$, et leurs raideurs s'additionnent.\n\n**Étape 4 – Raideur équivalente.**\n$$k_{eq} = k_3 + \\frac{k_1 k_2}{k_1 + k_2}.$$\n\n**Élimination des autres options.**\n- A est faux : on a traité les trois ressorts comme s'ils étaient tous en parallèle.\n- B et C sont faux : on y a associé en série la mauvaise paire de ressorts.\n\n**Réponse : D**",
+ "option": 3,
+ "reponse": "k_3+\\frac{k_1k_2}{k_1+k_2}",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 723
+}

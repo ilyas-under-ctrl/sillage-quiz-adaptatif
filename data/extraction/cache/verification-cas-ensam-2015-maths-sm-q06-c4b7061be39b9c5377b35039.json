@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = Symbol('x')\nf = (exp(x**2) - cos(x)) / (2*x**2)\nreponse = limit(f, x, 0)",
+ "remarque": "Développements limités : e^{x²}-cos x ~ x² + x²/2 = 3x²/2, donc la limite vaut 3/4."
+}

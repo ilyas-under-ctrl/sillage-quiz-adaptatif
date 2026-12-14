@@ -1,0 +1,4 @@
+{
+ "programme": "def rev(n):\n    r = 0\n    while n > 0:\n        r = r*10 + n % 10\n        n //= 10\n    return r\nsols = [y for y in range(2, 60) if rev(y-1) + rev(y+1) == 102]\nreponse = sols[0] if len(sols) == 1 else tuple(sols)\n",
+ "remarque": "Énumération : somme des âges des parents = rev(y-1)+1 + rev(y+1)-1 = 102, avec y l'âge de Youssef."
+}

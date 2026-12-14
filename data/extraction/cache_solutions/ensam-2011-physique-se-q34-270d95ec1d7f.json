@@ -1,0 +1,8 @@
+{
+ "solution": "1. Deux tensions de même fréquence s'écrivent $u_1=U_{1m}\\cos(\\omega t+\\varphi_1)$ et $u_2=U_{2m}\\cos(\\omega t+\\varphi_2)$. Leur déphasage est $\\Delta\\varphi=\\varphi_1-\\varphi_2$.\n2. Une phase n'est définie qu'à $2\\pi$ près, car $\\cos(x+2\\pi)=\\cos x$. On choisit donc conventionnellement $\\Delta\\varphi\\in\\,]-\\pi,\\pi]$.\n3. Dans cet intervalle, $|\\Delta\\varphi|$ ne peut pas dépasser $\\pi$ rad. Un déphasage de $\\frac{3\\pi}{2}$, par exemple, équivaut à $-\\frac{\\pi}{2}$.\n4. La valeur maximale $|\\Delta\\varphi|=\\pi$ rad correspond aux deux tensions en opposition de phase : $u_2$ est nulle quand $u_1$ l'est, et maximale quand $u_1$ est minimale.\n5. Piège à éviter : ne pas confondre avec le déphasage tension–intensité dans un dipôle RLC passif, qui vérifie $|\\varphi|\\le\\frac{\\pi}{2}$. Ce n'est pas la situation de l'énoncé, qui compare deux tensions quelconques.\n6. L'affirmation est donc vraie, en admettant la convention usuelle de l'intervalle $]-\\pi,\\pi]$, que l'énoncé ne précise pas.\n\nRéponse : A",
+ "option": 0,
+ "reponse": "\\text{Vrai}",
+ "valeur_numerique": null,
+ "confiance": 0.72,
+ "_jetons_sortie": 821
+}

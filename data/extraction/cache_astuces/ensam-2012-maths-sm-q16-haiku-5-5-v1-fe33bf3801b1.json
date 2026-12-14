@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Somme des carrés par télescopage de l'identité cubique",
+ "astuces": [
+  {
+   "nom": "Sommation télescopique",
+   "description": "Additionner membre à membre une famille d'égalités de la forme f(k+1)-f(k) : les termes intermédiaires s'annulent et il ne reste que les bornes.",
+   "role": "cle",
+   "etape": "Étape 2 : somme du membre de gauche, qui se réduit à (n+1)^3 - 1"
+  },
+  {
+   "nom": "Sommes de puissances usuelles",
+   "description": "Remplacer les sommes de la forme somme de k, somme de 1 par leurs expressions classiques en fonction de n.",
+   "role": "routine",
+   "etape": "Étape 3 : calcul de la somme de k et de la somme de 1 dans le membre de droite"
+  },
+  {
+   "nom": "Factorisation par un facteur commun",
+   "description": "Mettre en évidence un facteur commun à tous les termes d'une expression pour la simplifier et faire apparaître une forme factorisée.",
+   "role": "routine",
+   "etape": "Étape 4 : factorisation par (n+1) pour isoler S_n"
+  },
+  {
+   "nom": "Isolation de l'inconnue",
+   "description": "Regrouper les termes contenant la somme cherchée d'un côté de l'égalité, puis diviser par le coefficient devant cette somme.",
+   "role": "routine",
+   "etape": "Étape 4 : passage de 3S_n à S_n"
+  },
+  {
+   "nom": "Vérification sur un cas particulier",
+   "description": "Contrôler une formule obtenue en la testant sur une petite valeur de n où la somme se calcule directement.",
+   "role": "routine",
+   "etape": "Vérification finale avec n = 2"
+  }
+ ],
+ "prerequis": [
+  "Identités remarquables",
+  "Sommes télescopiques",
+  "Somme des entiers consécutifs",
+  "Sommes de suites usuelles",
+  "Factorisation",
+  "Raisonnement par vérification"
+ ],
+ "piege": "Oublier que la somme des 1 vaut n (et non 1), ou mal développer (n+1)^3 - 1 lors de l'isolation de S_n.",
+ "_jetons_sortie": 717
+}

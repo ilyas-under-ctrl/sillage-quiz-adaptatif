@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Lecture de $\\tau$.** Pour la charge d'un condensateur, $u(t)=E\\left(1-e^{-t/\\tau}\\right)$ avec $\\tau=RC$. La tangente à l'origine a pour pente $\\dfrac{E}{\\tau}$. Elle coupe donc l'asymptote $u=E$ à l'instant $t=\\tau$.\n\nSur la courbe, l'asymptote est $u=E=5\\ \\mathrm{V}$. La tangente à l'origine la coupe à $t=100\\ \\mu\\mathrm{s}$. On en déduit :\n$$\\tau = 100\\ \\mu\\mathrm{s} = 1{,}0\\times10^{-4}\\ \\mathrm{s}$$\n\n**Étape 2 – Calcul de $R$.** Avec $\\tau = RC$ :\n$$R=\\frac{\\tau}{C}=\\frac{1{,}0\\times10^{-4}\\ \\mathrm{s}}{1{,}0\\times10^{-6}\\ \\mathrm{F}}=100\\ \\Omega$$\n\n**Étape 3 – Écarter les autres options.**\n- B ($100\\ \\mathrm{k\\Omega}$) correspond à une erreur de conversion des microsecondes ou des microfarads (facteur $10^3$).\n- C ($500\\ \\mathrm{k\\Omega}$) et D ($500\\ \\Omega$) viennent d'une lecture erronée de $\\tau$ : $500\\ \\mu\\mathrm{s}$ est la durée approximative de la charge complète ($\\approx 5\\tau$), pas $\\tau$.\n\n**Réponse : A**",
+ "option": 0,
+ "reponse": "R=100\\ \\Omega",
+ "valeur_numerique": 100,
+ "confiance": 0.88,
+ "_jetons_sortie": 798
+}

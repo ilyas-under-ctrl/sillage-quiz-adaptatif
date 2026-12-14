@@ -1,0 +1,29 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Sens du mouvement inversé : signe de la vitesse à t=0 mal lu",
+   "categorie": "signe",
+   "retour": "Tu as bien trouvé que (S) passe par l'équilibre à $t=0$, mais le sens du mouvement compte : (S) monte à $t=0$, donc $\\dot z(0)<0$. Vérifie le signe de $\\dot z(t)=-z_m\\omega\\sin(\\omega t+\\varphi)$ pour $\\varphi=-\\pi/2$ : que vaut $\\dot z(0)$ ?",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Phase $\\pi/4$ prise au lieu de $\\pi/2$ (confusion avec un angle de référence)",
+   "categorie": "calcul",
+   "retour": "À $t=0$ le mobile passe par sa position d'équilibre, donc $z(0)=z_m\\cos\\varphi$ doit être nul. Avec $\\varphi=\\pi/4$, on obtient $z(0)=5\\cos(\\pi/4)\\neq0$ : reprends la condition $z(0)=0$ pour trouver $\\varphi$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Phase $3\\pi/2$ retenue : signe de la vitesse initiale inversé",
+   "categorie": "signe",
+   "retour": "$3\\pi/2$ est équivalent à $-\\pi/2$ modulo $2\\pi$ : la position $z(0)=0$ est bien respectée, mais pas le sens du mouvement. Calcule $\\dot z(0)=-z_m\\omega\\sin\\varphi$ et compare avec le sens réel de (S) à $t=0$.",
+   "plausible": true
+  },
+  "4": {
+   "erreur": "Refus de répondre alors que l'amplitude et la phase sont déductibles des conditions initiales",
+   "categorie": "raisonnement",
+   "retour": "Les conditions initiales suffisent : l'amplitude vient du lâcher sans vitesse initiale à $5\\ \\mathrm{cm}$, et la phase de $z(0)=0$ combinée au sens de la vitesse. Reprends ces deux conditions pour conclure.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 783
+}

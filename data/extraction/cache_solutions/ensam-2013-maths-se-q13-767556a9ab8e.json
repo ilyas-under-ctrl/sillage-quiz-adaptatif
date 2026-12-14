@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Hypothèses.** Soit $f$ croissante (au sens large) sur $\\mathbb{R}$ et périodique de période $T>0$. On a donc $f(x+T)=f(x)$ pour tout réel $x$.\n\n**Étape 2 — Encadrement sur une période.** Soit $x\\in\\mathbb{R}$ et $t\\in[0,T]$. On a $x\\le x+t\\le x+T$. Comme $f$ est croissante :\n$$f(x)\\le f(x+t)\\le f(x+T)=f(x).$$\nDonc $f(x+t)=f(x)$ : $f$ est constante sur $[x,x+T]$.\n\n**Étape 3 — Extension à $\\mathbb{R}$.** Soient $a<b$ deux réels. Comme $f$ est croissante, $f(a)\\le f(b)$. Il existe un entier $n$ tel que $b-nT\\in[a,a+T]$. Par périodicité et d'après l'étape 2 :\n$$f(b)=f(b-nT)=f(a).$$\nAinsi $f$ prend la même valeur en tout point : $f$ est constante.\n\n**Étape 4 — Réciproque.** Une fonction constante est croissante au sens large et périodique (tout réel $T>0$ est une période). Elle convient donc.\n\n**Remarque.** Si « croissante » est pris au sens strict, aucune fonction ne convient. En effet, $f(x)<f(x+T)=f(x)$ est impossible.\n\n**Conclusion.** Les fonctions cherchées sont les fonctions constantes : $f(x)=c$ avec $c\\in\\mathbb{R}$.",
+ "option": null,
+ "reponse": "f(x)=c \\text{ (fonctions constantes), } c\\in\\mathbb{R}",
+ "valeur_numerique": null,
+ "confiance": 0.93,
+ "_jetons_sortie": 795
+}

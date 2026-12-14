@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Charge d'un condensateur à travers une résistance (circuit RC série), constante de temps",
+ "astuces": [
+  {
+   "nom": "Loi des mailles et équation différentielle",
+   "description": "Appliquer la loi d'additivité des tensions dans un circuit série et exprimer le courant par la dérivée de la tension aux bornes du condensateur pour obtenir une équation différentielle du premier ordre.",
+   "role": "routine",
+   "etape": "Écriture de E = u_R + u_C puis RC du_C/dt + u_C = E"
+  },
+  {
+   "nom": "Solution de la réponse à un échelon",
+   "description": "Résoudre une équation différentielle du premier ordre avec second membre constant en tenant compte de la condition initiale, pour obtenir une exponentielle croissante vers la valeur finale.",
+   "role": "routine",
+   "etape": "Expression u_C(t) = E(1 - e^{-t/τ}) avec u_C(0) = 0"
+  },
+  {
+   "nom": "Constante de temps et valeur à 63 %",
+   "description": "Reconnaître que, pour une réponse exponentielle du premier ordre, l'atteinte de 63 % de la valeur finale correspond à un instant égal à la constante de temps τ.",
+   "role": "cle",
+   "etape": "Identifier 1 - e^{-1} ≈ 0,63 donc t = τ"
+  },
+  {
+   "nom": "Conversion des préfixes d'unités",
+   "description": "Convertir correctement les préfixes (kilo, micro, milli) avant de calculer un produit de grandeurs, puis exprimer le résultat dans l'unité demandée.",
+   "role": "routine",
+   "etape": "Calcul de τ = 10^4 × 10^{-6} = 10^{-2} s = 10 ms"
+  }
+ ],
+ "prerequis": [
+  "Circuit RC série",
+  "Équation différentielle du premier ordre",
+  "Charge et tension d'un condensateur",
+  "Loi d'additivité des tensions",
+  "Constante de temps",
+  "Conversion des préfixes SI"
+ ],
+ "piege": "Confondre les préfixes (k, µ, m) lors du calcul de τ = RC, ce qui conduit à 1 ms, 100 ms ou 1000 ms au lieu de 10 ms.",
+ "_jetons_sortie": 755
+}

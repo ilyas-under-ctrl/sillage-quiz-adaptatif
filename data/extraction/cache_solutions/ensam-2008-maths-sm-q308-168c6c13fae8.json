@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : continuité et condition en 0.** La fonction $f(x)=2^{-x^2}=e^{-x^2\\ln 2}$ est continue sur $\\mathbb{R}$. De plus $f(0)=2^0=1\\ge 0$.\n\n**Étape 2 : membre de gauche.** On utilise $a^u a^v=a^{u+v}$ :\n$$f(x+y)f(x-y)=2^{-\\left[(x+y)^2+(x-y)^2\\right]}.$$\nOr $(x+y)^2+(x-y)^2=2x^2+2y^2$ (les doubles produits s'annulent). Donc\n$$f(x+y)f(x-y)=2^{-2x^2-2y^2}.$$\n\n**Étape 3 : membre de droite.**\n$$(f(x)f(y))^2=\\left(2^{-x^2-y^2}\\right)^2=2^{-2x^2-2y^2}.$$\n\n**Étape 4 : conclusion.** Les deux membres sont égaux pour tout $(x,y)\\in\\mathbb{R}^2$. La fonction vérifie donc toutes les conditions définissant $F$, et la proposition est vraie.\n\nRéponse : **A**",
+ "option": 0,
+ "reponse": "\\text{Vrai}",
+ "valeur_numerique": null,
+ "confiance": 0.98,
+ "_jetons_sortie": 607
+}

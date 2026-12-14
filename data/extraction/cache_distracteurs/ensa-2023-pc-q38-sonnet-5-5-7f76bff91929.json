@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Confusion entre K et le taux d'avancement ou un autre rapport",
+   "categorie": "formule",
+   "retour": "Ton résultat ne s'obtient pas avec l'expression correcte de la constante d'équilibre. Écris $K=\\dfrac{[\\mathrm{A^-}][\\mathrm{H_3O^+}]}{[\\mathrm{HA}]}$ avec les concentrations à l'équilibre, puis refais le calcul pas à pas.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Concentration en mmol/L non convertie ou divisée par n0",
+   "categorie": "unite",
+   "retour": "Tu as un facteur $10^{3}$ de trop au dénominateur : $C=n_0/V$ doit être calculée en $\\mathrm{mol\\cdot L^{-1}}$, donc convertis les mmol en mol avant de diviser par $V$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Concentrations mal calculées, pH mal exploité",
+   "categorie": "calcul",
+   "retour": "Cette valeur est bien trop grande pour un acide faible à $\\mathrm{pH}=5$. Vérifie que $[\\mathrm{H_3O^+}]=10^{-\\mathrm{pH}}$ et que tu élèves bien ce terme au carré au numérateur, puis refais le calcul pas à pas.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 500
+}

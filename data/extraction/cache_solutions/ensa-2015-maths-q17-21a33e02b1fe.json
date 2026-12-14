@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Caractérisation.** Le centre $\\Omega$ du cercle circonscrit au triangle $ABC$ est l'unique point équidistant de $A$, $B$ et $C$. Il suffit donc de vérifier quelle proposition donne $|a-w|=|b-w|=|c-w|$.\n\n**Étape 2 — Test de $w=1+i\\sqrt3$** (avec $|x+iy|=\\sqrt{x^2+y^2}$) :\n$$|a-w|=|1-i\\sqrt3|=\\sqrt{1+3}=2,$$\n$$|b-w|=|2|=2,$$\n$$|c-w|=|-1+i\\sqrt3|=\\sqrt{1+3}=2.$$\nLes trois distances sont égales. Donc $\\Omega$ a pour affixe $w=1+i\\sqrt3$, et le rayon du cercle vaut $R=2$ cm.\n\n**Étape 3 — Vérification par les médiatrices.**\n- $A(2,0)$ et $B(3,\\sqrt3)$ ont pour milieu $\\left(\\tfrac52,\\tfrac{\\sqrt3}{2}\\right)$ et pour vecteur directeur $(1,\\sqrt3)$. La médiatrice de $[AB]$ a donc pour équation $x+\\sqrt3\\,y=4$.\n- $A(2,0)$ et $C(0,2\\sqrt3)$ ont pour milieu $(1,\\sqrt3)$ et pour vecteur directeur $(-2,2\\sqrt3)$. La médiatrice de $[AC]$ a donc pour équation $-x+\\sqrt3\\,y=2$.\n\nEn additionnant les deux équations : $2\\sqrt3\\,y=6$, d'où $y=\\sqrt3$, puis $x=1$. On retrouve bien $w=1+i\\sqrt3$.\n\n**Étape 4 — Les autres options.** Les propositions 0, 2 et 3 sont des conjugués ou des opposés de la bonne réponse (pièges de signe). Par exemple, pour $w=1-i\\sqrt3$, on a $|b-w|=|2+2i\\sqrt3|=4\\neq 2$.\n\n**Réponse : option 1.**",
+ "option": 1,
+ "reponse": "1+i\\sqrt3",
+ "valeur_numerique": null,
+ "confiance": 0.98,
+ "_jetons_sortie": 944
+}

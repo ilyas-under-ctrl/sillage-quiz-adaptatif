@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Intégrale de fraction rationnelle, division polynomiale puis arctan",
+ "astuces": [
+  {
+   "nom": "Division polynomiale préalable",
+   "description": "Réécrire une fraction rationnelle dont le degré du numérateur est supérieur ou égal à celui du dénominateur en effectuant la division euclidienne, pour obtenir une partie polynomiale et un reste de degré inférieur.",
+   "role": "cle",
+   "etape": "Étape 1 : écriture de x^4 = (x^2+1)(x^2-1) + 1"
+  },
+  {
+   "nom": "Primitive de l'arctangente",
+   "description": "Reconnaître que 1/(1+x^2) admet pour primitive arctan(x) et l'utiliser pour intégrer les termes de la forme 1/(1+x^2).",
+   "role": "routine",
+   "etape": "Étape 2 : intégration du terme 1/(x^2+1)"
+  },
+  {
+   "nom": "Intégration terme à terme",
+   "description": "Intégrer séparément chaque terme d'une somme de fonctions élémentaires en recollant les primitives dans un crochet évalué entre les bornes.",
+   "role": "routine",
+   "etape": "Étape 2 et 3 : calcul du crochet entre 0 et 1"
+  },
+  {
+   "nom": "Encadrement par majoration de l'intégrande",
+   "description": "Vérifier la plausibilité d'un résultat d'intégrale en majorant l'intégrande par une fonction plus simple dont l'intégrale est connue, pour écarter les réponses impossibles.",
+   "role": "routine",
+   "etape": "Étape 4 : contrôle de cohérence par comparaison à 1/5"
+  }
+ ],
+ "prerequis": [
+  "division euclidienne des polynômes",
+  "primitives usuelles",
+  "primitive de 1/(1+x^2) et arctan",
+  "calcul intégral et intégrale définie",
+  "valeurs remarquables de arctan"
+ ],
+ "piege": "Oublier le terme constant +1 de la division euclidienne ou se tromper de signe sur le terme -x, ce qui conduit à la proposition D.",
+ "_jetons_sortie": 703
+}

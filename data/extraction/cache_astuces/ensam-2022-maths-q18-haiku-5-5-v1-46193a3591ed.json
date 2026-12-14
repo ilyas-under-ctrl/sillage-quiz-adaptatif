@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Racines de l'unité, somme et produit de racines, cosinus d'un angle remarquable",
+ "astuces": [
+  {
+   "nom": "Utilisation de la relation des racines de l'unité",
+   "description": "Exploiter le fait qu'une racine n-ième de l'unité vérifie a^n = 1 pour réduire les puissances d'un développement.",
+   "role": "cle",
+   "etape": "Étape 2 : réduction de a^6 et a^7 grâce à a^5 = 1 dans le calcul du produit"
+  },
+  {
+   "nom": "Somme et produit des racines",
+   "description": "Deux nombres de somme S et de produit P sont les racines de l'équation X^2 - SX + P = 0.",
+   "role": "cle",
+   "etape": "Étape 3 : construction de l'équation du second degré X^2 + X - 1 = 0"
+  },
+  {
+   "nom": "Expression d'un cosinus par conjugaison",
+   "description": "Pour un complexe de module 1, z + conjugué(z) = 2 Re(z), ce qui donne 2 cos(θ) lorsque z = e^{iθ}.",
+   "role": "routine",
+   "etape": "Étape 4 : écriture de alpha comme 2 cos(2π/5) puisque a^4 est le conjugué de a"
+  },
+  {
+   "nom": "Détermination du signe par encadrement d'angle",
+   "description": "Situer l'angle dans un intervalle où le cosinus a un signe connu pour choisir la racine correcte d'une équation du second degré.",
+   "role": "cle",
+   "etape": "Étape 4 : choix de la racine positive pour alpha grâce à 2π/5 dans ]0, π/2["
+  },
+  {
+   "nom": "Résolution d'une équation du second degré",
+   "description": "Calculer le discriminant puis appliquer la formule des racines pour résoudre un trinôme à coefficients réels.",
+   "role": "routine",
+   "etape": "Étape 3 : calcul des racines (-1 ± √5)/2"
+  }
+ ],
+ "prerequis": [
+  "Racines n-ièmes de l'unité",
+  "Forme exponentielle d'un complexe",
+  "Conjugaison complexe",
+  "Relations entre coefficients et racines (somme et produit)",
+  "Équation du second degré",
+  "Cosinus des angles remarquables"
+ ],
+ "piege": "Oublier de diviser par 2 en passant de alpha = 2cos(2π/5) à cos(2π/5), et répondre (√5-1)/2 au lieu de (√5-1)/4.",
+ "_jetons_sortie": 832
+}

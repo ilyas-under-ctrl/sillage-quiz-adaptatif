@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Amplitude.** La houle a une amplitude de $2{,}0\\ \\mathrm{m}$. L'élongation de $A$ varie donc entre $-2\\ \\mathrm{m}$ et $+2\\ \\mathrm{m}$. Cela élimine les représentations 2 et 4, dont l'amplitude vaut $1\\ \\mathrm{m}$.\n\n**Étape 2 – Condition initiale.** À $t=0$, l'objet $A$ est au sommet d'une vague. Il faut donc $y(0)=+Y_m=+2\\ \\mathrm{m}$. Le mouvement s'écrit\n$$y_A(t)=Y_m\\cos\\left(\\frac{2\\pi}{T}t\\right).$$\nLa représentation 1 part de $y(0)=0$ : elle est écartée. La représentation 3 part bien de $y(0)=2\\ \\mathrm{m}$.\n\n**Étape 3 – Vérification de la période.** Sur la représentation 3, le maximum suivant apparaît vers $t\\approx 9\\ \\mathrm{s}$. C'est cohérent avec $T=9{,}1\\ \\mathrm{s}$.\n\n**Conclusion.** C'est la représentation 3 qui correspond au mouvement de $A$.\n\nPiège : la représentation 1 a la bonne amplitude mais commence à $y=0$, et non au sommet d'une vague.\n\nRéponse : **C**",
+ "option": 2,
+ "reponse": "\\text{Représentation 3}",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 665
+}

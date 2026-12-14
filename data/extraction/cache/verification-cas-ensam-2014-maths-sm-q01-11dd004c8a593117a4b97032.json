@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nn = Symbol('n', positive=True)\nbas = n*n/sqrt(n**4+n)\nhaut = n*n/sqrt(n**4+1)\nl1 = limit(bas, n, oo)\nl2 = limit(haut, n, oo)\nreponse = l1 if l1 == l2 else None\n",
+ "remarque": "Encadrement : n termes entre n/sqrt(n^4+n) et n/sqrt(n^4+1), les deux bornes tendent vers 1."
+}

@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nA = Matrix([1,-2,-1])\nP = Matrix([1,-1,0])\nu = Matrix([2,1,1])\nc = (P-A).cross(u)\nreponse = simplify(sqrt(c.dot(c))/sqrt(u.dot(u)))\n",
+ "remarque": "Distance = |AP x u|/|u| = 2*sqrt(3)/3 cm."
+}

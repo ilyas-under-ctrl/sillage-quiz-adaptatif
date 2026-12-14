@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Mouvement en deux phases : accélération constante puis vitesse uniforme",
+ "astuces": [
+  {
+   "nom": "Vitesse moyenne en accélération constante",
+   "description": "Lors d'un mouvement uniformément accéléré partant du repos, la vitesse moyenne est égale à la moitié de la vitesse finale.",
+   "role": "cle",
+   "etape": "Étape 1 : exprimer la durée de la phase accélérée en fonction de v"
+  },
+  {
+   "nom": "Durée à partir de distance et vitesse",
+   "description": "Pour un mouvement à vitesse moyenne connue, la durée s'obtient en divisant la distance parcourue par la vitesse moyenne.",
+   "role": "routine",
+   "etape": "Étapes 1 et 2 : calcul de t1 et t2"
+  },
+  {
+   "nom": "Équation de la durée totale",
+   "description": "La somme des durées des différentes phases d'un mouvement est égale à la durée totale imposée par l'énoncé, ce qui fournit une équation à une inconnue.",
+   "role": "cle",
+   "etape": "Étape 3 : écrire t1 + t2 = 10 s et résoudre pour v"
+  },
+  {
+   "nom": "Vérification par recalcul des durées",
+   "description": "Recalculer chaque durée avec la valeur trouvée et vérifier que leur somme redonne la donnée de l'énoncé.",
+   "role": "routine",
+   "etape": "Vérification finale"
+  }
+ ],
+ "prerequis": [
+  "Mouvement rectiligne uniformément accéléré",
+  "Mouvement rectiligne uniforme",
+  "Vitesse moyenne",
+  "Relation distance-vitesse-temps"
+ ],
+ "piege": "Confondre la vitesse moyenne de la course (10 m/s) avec la vitesse de la phase uniforme, ou supposer que les deux phases durent chacune 5 s.",
+ "_jetons_sortie": 625
+}

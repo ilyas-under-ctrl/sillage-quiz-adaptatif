@@ -1,0 +1,8 @@
+{
+ "solution": "1) Quand $k_2$ est en position (3), l'armature supérieure de $C_2$ est reliée à celle de $C_3$. Les armatures inférieures sont reliées au fil commun. Les deux condensateurs sont donc montés en parallèle et isolés du reste du circuit.\n\n2) Conservation de la charge : aucune charge ne quitte l'ensemble des deux armatures reliées, d'où\n$$Q_2+Q_3=Q_2(t_0)+Q_3(t_0).$$\n\n3) En régime permanent, le courant est nul et les deux condensateurs ont la même tension :\n$$\\frac{Q_2}{C_2}=\\frac{Q_3}{C_3}\\;\\Rightarrow\\;Q_2=\\frac{C_2}{C_3}\\,Q_3.$$\n\n4) On reporte dans la conservation :\n$$Q_3\\left(1+\\frac{C_2}{C_3}\\right)=Q_2(t_0)+Q_3(t_0).$$\n\n5) D'où\n$$Q_3=\\frac{C_3\\,\\big(Q_2(t_0)+Q_3(t_0)\\big)}{C_2+C_3}.$$\n\nRemarque : c'est la charge qui se conserve, et non l'énergie. Une partie de l'énergie est dissipée pendant la redistribution des charges.",
+ "option": null,
+ "reponse": "Q_3=\\dfrac{C_3\\left(Q_2(t_0)+Q_3(t_0)\\right)}{C_2+C_3}",
+ "valeur_numerique": null,
+ "confiance": 0.9,
+ "_jetons_sortie": 811
+}

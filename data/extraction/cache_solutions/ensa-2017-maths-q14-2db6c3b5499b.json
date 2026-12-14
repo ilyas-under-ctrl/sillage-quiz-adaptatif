@@ -1,0 +1,8 @@
+{
+ "solution": "La page qui décrit l'expérience aléatoire n'est pas visible : la correction ci-dessous repose sur une reconstitution probable de l'énoncé, à vérifier sur le sujet original.\n\n1) Hypothèse : $32 = 2^5$ issues équiprobables correspondent à $5$ lancers d'une pièce équilibrée. On suppose que le coût du repas dépend du nombre $X$ de « succès » (par exemple de piles), à raison de $50$ DH par succès.\n\n2) Sous cette hypothèse, les lancers sont indépendants et de probabilité de succès $\\frac12$, donc $X$ suit la loi binomiale $\\mathcal{B}\\left(5,\\tfrac12\\right)$ :\n$$P(X=k)=\\binom{5}{k}\\left(\\tfrac12\\right)^5=\\frac{\\binom{5}{k}}{32}.$$\n\n3) Un coût de $150$ DH correspond alors à $X=3$, car $3\\times 50=150$ DH. Le nombre d'issues favorables est\n$$\\binom{5}{3}=\\frac{5\\times4\\times3}{3\\times2\\times1}=10.$$\n\n4) D'où\n$$P(\\text{coût}=150\\text{ DH})=\\frac{10}{32}.$$\n\n5) Si l'hypothèse est juste, les valeurs $11$, $9$ et $12$ ne sont pas des coefficients binomiaux $\\binom{5}{k}$ ; elles proviennent d'erreurs de dénombrement.\n\nRéponse retenue : B.",
+ "option": 1,
+ "reponse": "\\dfrac{10}{32}",
+ "valeur_numerique": 0.3125,
+ "confiance": 0.4,
+ "_jetons_sortie": 1365
+}

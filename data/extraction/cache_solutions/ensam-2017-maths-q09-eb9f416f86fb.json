@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Réécrire la fraction.** Pour $x>0$ :\n$$\\frac{e^x+1}{e^x-1}=\\frac{(e^x-1)+2}{e^x-1}=1+\\frac{2}{e^x-1}.$$\nDonc $f(x)=x+1+\\dfrac{2}{e^x-1}$.\n\n**Étape 2 — Limite en $+\\infty$.** On a $e^x\\to+\\infty$, donc $\\dfrac{2}{e^x-1}\\to 0$. Par somme, $\\displaystyle\\lim_{x\\to+\\infty}f(x)=+\\infty$. Il y a donc une branche infinie.\n\n**Étape 3 — Rechercher une asymptote oblique.** On calcule l'écart à la droite $y=x+1$ :\n$$f(x)-(x+1)=\\frac{2}{e^x-1}\\xrightarrow[x\\to+\\infty]{}0.$$\nLa droite d'équation $y=x+1$ est donc asymptote oblique à $C_f$ au voisinage de $+\\infty$.\n\n**Étape 4 — Position relative.** Pour $x>0$, on a $e^x-1>0$, donc $f(x)-(x+1)>0$. La courbe $C_f$ est au-dessus de son asymptote.\n\n**Conclusion :** au voisinage de $+\\infty$, $C_f$ admet la droite $y=x+1$ comme asymptote oblique.",
+ "option": null,
+ "reponse": "C_f \\text{ admet la droite } y=x+1 \\text{ comme asymptote oblique au voisinage de } +\\infty",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 693
+}

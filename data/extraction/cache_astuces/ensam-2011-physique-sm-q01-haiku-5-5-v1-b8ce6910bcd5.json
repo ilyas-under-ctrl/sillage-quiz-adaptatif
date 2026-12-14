@@ -1,0 +1,33 @@
+{
+ "type_exercice": "Équilibre dynamique d'un système vertical à vitesse constante, puissance de la traction",
+ "astuces": [
+  {
+   "nom": "Isolement du système et bilan des forces",
+   "description": "Choisir un système pertinent, identifier toutes les forces qui s'exercent sur lui (poids, tensions, frottements) et leur direction et sens.",
+   "role": "routine",
+   "etape": "Étape 1 : bilan des forces sur {ascenseur + charge}"
+  },
+  {
+   "nom": "Principe d'inertie en mouvement uniforme",
+   "description": "Si le mouvement est rectiligne uniforme dans un référentiel galiléen, la somme vectorielle des forces est nulle ; on la projette sur un axe orienté.",
+   "role": "cle",
+   "etape": "Étape 2 : somme des forces nulle, projection verticale"
+  },
+  {
+   "nom": "Puissance d'une force colinéaire à la vitesse",
+   "description": "La puissance d'une force constante vaut le produit scalaire force-vitesse, soit le produit des normes lorsque force et vitesse sont colinéaires et de même sens.",
+   "role": "routine",
+   "etape": "Étape 4 : calcul de P1 = T v"
+  }
+ ],
+ "prerequis": [
+  "Principe fondamental de la dynamique",
+  "Principe d'inertie",
+  "Poids d'un corps",
+  "Forces de frottement",
+  "Puissance d'une force",
+  "Projection d'un vecteur sur un axe"
+ ],
+ "piege": "Oublier la force de frottement f dans le bilan des forces, ce qui conduit à T = (M+m)g et à une puissance de 54 kW au lieu de 66 kW.",
+ "_jetons_sortie": 556
+}

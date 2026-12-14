@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Facteur 1/2 de trop : division par 2 du résultat final",
+   "categorie": "formule",
+   "retour": "Ton résultat vaut la moitié du bon : tu as sans doute divisé par 2 en trop (par exemple en prenant 5/4 au lieu de 5/2). Reprends l'équation-bilan $2\\,\\mathrm{MnO_4^-}+5\\,\\mathrm{H_2O_2}$ et écris $n(\\mathrm{H_2O_2})/5=n(\\mathrm{MnO_4^-})/2$ avec soin.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Coefficients stœchiométriques 5/2 oubliés (rapport 1:1)",
+   "categorie": "formule",
+   "retour": "Tu as traité la réaction comme si $n(\\mathrm{H_2O_2})=n(\\mathrm{MnO_4^-})$. Équilibre les électrons échangés (5 pour $\\mathrm{MnO_4^-}$, 2 pour $\\mathrm{H_2O_2}$) pour trouver le bon rapport entre les quantités de matière.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Rapport stœchiométrique inversé : 2/5 au lieu de 5/2",
+   "categorie": "raisonnement",
+   "retour": "Tu as appliqué $2/5$ au lieu de $5/2$. À l'équivalence, $n(\\mathrm{H_2O_2})/5=n(\\mathrm{MnO_4^-})/2$ : il y a plus de moles de $\\mathrm{H_2O_2}$ que de $\\mathrm{MnO_4^-}$, vérifie le sens de ton rapport avec l'équation-bilan.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 1073
+}

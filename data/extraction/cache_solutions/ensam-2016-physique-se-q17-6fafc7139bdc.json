@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : le circuit avec $K$ en (1).** Le point $A$ (armature supérieure du condensateur) est relié à la branche de droite. Celle-ci contient le générateur idéal $E$ et la résistance $R$. La maille est donc : condensateur, générateur $E$, résistance $R$, retour en $B$.\n\n**Étape 2 : le régime permanant.** Le condensateur est complètement chargé, donc le courant dans la maille est nul : $i=\\dfrac{dq}{dt}=0$.\n\n**Étape 3 : la tension aux bornes de $R$.** D'après la loi d'Ohm, $u_R=Ri=0$.\n\n**Étape 4 : la loi des mailles.** Elle donne $u_C+u_R=E$, d'où $u_C=E$. Le condensateur est bien chargé sous la tension $E$, comme l'indique l'énoncé.\n\n**Étape 5 : la charge.** On utilise la relation $q=C\\,u_C$ :\n$$Q_0=C\\,E$$",
+ "option": null,
+ "reponse": "Q_0 = CE",
+ "valeur_numerique": null,
+ "confiance": 0.88,
+ "_jetons_sortie": 531
+}

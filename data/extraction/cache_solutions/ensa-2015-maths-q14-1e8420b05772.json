@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Composition de $U_{n+1}$ au moment du tirage.** Pour $n\\ge1$, l'urne $U_{n+1}$ contient au départ 2 boules jaunes et 2 boules vertes. On y ajoute la boule tirée de $U_n$. Elle contient donc 5 boules au moment du tirage.\n\n**Étape 2 – Probabilités conditionnelles.**\n- Si $E_n$ est réalisé (boule verte ajoutée), $U_{n+1}$ contient 3 vertes sur 5 boules : $P(E_{n+1}\\mid E_n)=\\dfrac35$.\n- Si $\\overline{E_n}$ est réalisé (boule jaune ajoutée), $U_{n+1}$ contient 2 vertes sur 5 boules : $P(E_{n+1}\\mid \\overline{E_n})=\\dfrac25$.\n\n**Étape 3 – Formule des probabilités totales**, avec le système complet $(E_n,\\overline{E_n})$ :\n$$P_{n+1}=\\frac35P_n+\\frac25(1-P_n)=\\frac{P_n+2}{5}.$$\n\n**Étape 4 – Conclusion.** On obtient $5P_{n+1}=2+P_n$, c'est la proposition D.\n\n**Pourquoi écarter les autres options.** Les relations A, B et C donneraient $P_{n+1}>1$, ce qui est impossible pour une probabilité.\n\nRéponse : **D**",
+ "option": 3,
+ "reponse": "5P_{n+1}=2+P_n",
+ "valeur_numerique": null,
+ "confiance": 0.98,
+ "_jetons_sortie": 691
+}

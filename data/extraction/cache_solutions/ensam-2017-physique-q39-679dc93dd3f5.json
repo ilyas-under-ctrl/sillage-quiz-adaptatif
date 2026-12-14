@@ -1,0 +1,8 @@
+{
+ "solution": "**1. Période propre**\nLa résistance est faible, donc les oscillations sont pseudo-périodiques. Leur pseudo-période est pratiquement égale à la période propre :\n$$T_0=2\\pi\\sqrt{L\\,C_2}$$\n\n**2. Lecture de la figure 6**\nJ'ai estimé les positions des minima à partir de l'image. Ils se situent environ à $t\\approx 2{,}5$ ; $7{,}5$ ; $12{,}5$ ; $17{,}5$ ; $22{,}5\\ \\mathrm{ms}$. L'écart entre deux minima successifs donne :\n$$T_0\\approx 5\\ \\mathrm{ms}=5\\times10^{-3}\\ \\mathrm{s}$$\n\n**3. Expression de la capacité**\nOn élève au carré l'expression de $T_0$ :\n$$C_2=\\frac{T_0^2}{4\\pi^2 L}$$\n\n**4. Application numérique**\n$$C_2=\\frac{(5\\times10^{-3})^2}{4\\pi^2\\times 1}=\\frac{2{,}5\\times10^{-5}}{39{,}48}\\approx 6{,}33\\times10^{-7}\\ \\mathrm{F}=0{,}633\\ \\mathrm{\\mu F}$$\n\n**5. Pourquoi écarter les autres options**\nOn vérifie la période que donnerait chaque valeur :\n- $0{,}633\\ \\mathrm{mF}$ donnerait $T_0\\approx 158\\ \\mathrm{ms}$ ;\n- $6{,}33\\ \\mathrm{\\mu F}$ donnerait $T_0\\approx 15{,}8\\ \\mathrm{ms}$ ;\n- $0{,}633\\ \\mathrm{nF}$ donnerait $T_0\\approx 0{,}16\\ \\mathrm{ms}$.\n\nAucune de ces périodes ne correspond aux 5 oscillations environ visibles en 25 ms. C'est un piège sur les préfixes d'unités.\n\n**Réponse : option (b), $C_2=0{,}633\\ \\mathrm{\\mu F}$.**",
+ "option": 1,
+ "reponse": "C_2=0{,}633\\ \\mu\\mathrm{F}",
+ "valeur_numerique": 6.33e-07,
+ "confiance": 0.9,
+ "_jetons_sortie": 1278
+}

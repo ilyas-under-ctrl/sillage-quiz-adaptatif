@@ -1,0 +1,14 @@
+{
+ "options": {
+  "A": {
+   "retour": "Ton exposant $-\\frac17$ vient d'un mauvais coefficient dans le terme en $x^3$ de $\\sin x$. Reprends la formule de Taylor pour le terme d'ordre 3, calcule soigneusement la factorielle au dénominateur, puis refais la division par $x$ et le passage au logarithme."
+  },
+  "C": {
+   "retour": "Ton exposant $-\\frac15$ vient d'un mauvais coefficient dans le terme en $x^3$ de $\\sin x$. Revérifie le dénominateur de ce terme à partir de la formule générale du développement de $\\sin x$ (termes impairs, avec des factorielles), puis refais la suite du calcul."
+  },
+  "D": {
+   "retour": "Ton exposant $-\\frac14$ vient d'un dénominateur incorrect dans le terme en $x^3$ de $\\sin x$ : ce n'est pas un carré ni une puissance, c'est une factorielle. Reprends la formule de Taylor à l'ordre 3 et refais le calcul."
+  }
+ },
+ "_jetons_sortie": 375
+}

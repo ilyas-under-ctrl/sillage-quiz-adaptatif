@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Équilibre d'un point entre deux ressorts en série fixés à des supports distants",
+ "astuces": [
+  {
+   "nom": "Contrainte géométrique de longueur",
+   "description": "Exprimer que la somme des longueurs des ressorts reliés à un point intermédiaire est égale à la distance entre les deux supports fixes.",
+   "role": "routine",
+   "etape": "Écriture de l'égalité l_e1 + l_e2 = d"
+  },
+  {
+   "nom": "Vérification du régime d'allongement",
+   "description": "Comparer la distance entre supports au double de la longueur à vide pour déterminer si les ressorts sont allongés ou comprimés à l'équilibre.",
+   "role": "routine",
+   "etape": "Comparaison de d = 60 cm avec 2l_0 = 40 cm"
+  },
+  {
+   "nom": "Équilibre des forces élastiques opposées",
+   "description": "Projeter les forces sur l'axe en tenant compte du poids et de la réaction normales à l'axe, puis écrire que les tensions des deux ressorts se compensent, soit k_1 Δl_1 = k_2 Δl_2.",
+   "role": "cle",
+   "etape": "Condition d'équilibre sur (Ox) donnant k_1 Δl_1 = k_2 Δl_2"
+  },
+  {
+   "nom": "Résolution d'un système linéaire à deux inconnues",
+   "description": "Résoudre le système formé par la relation de compatibilité géométrique et la relation d'équilibre des forces pour obtenir les grandeurs inconnues.",
+   "role": "routine",
+   "etape": "Résolution de Δl_1 = 3Δl_2 et Δl_1 + Δl_2 = 20 cm"
+  },
+  {
+   "nom": "Vérification par cohérence physique",
+   "description": "Contrôler le résultat par la somme des longueurs et par l'ordre des allongements, le ressort le plus raide s'allongeant le moins.",
+   "role": "routine",
+   "etape": "Vérification 35 + 25 = 60 cm et cohérence avec k_2 > k_1"
+  }
+ ],
+ "prerequis": [
+  "Loi de Hooke et force de rappel élastique",
+  "Équilibre d'un point matériel",
+  "Projection des forces sur un axe",
+  "Ressorts en série et longueur à vide",
+  "Système d'équations linéaires"
+ ],
+ "piege": "Oublier que les ressorts peuvent être allongés ou comprimés selon d, et écrire la somme des longueurs sans tenir compte de l'allongement de chaque ressort par rapport à l_0.",
+ "_jetons_sortie": 853
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "1) **Sans frottements.** La seule force est le poids. La trajectoire est donc une parabole :\n$$z=\\tan\\alpha\\,x-\\frac{g}{2v_{0x}^2}x^2.$$\nOn impose le passage par $(8\\ \\mathrm{m};2\\ \\mathrm{m})$ et par $(20\\ \\mathrm{m};2{,}44\\ \\mathrm{m})$. On trouve $\\tan\\alpha\\approx0{,}335$ et $v_{0x}^2\\approx469\\ \\mathrm{m^2/s^2}$. On en déduit $v_{0x}\\approx21{,}7\\ \\mathrm{m/s}$, $v_{0z}\\approx7{,}3\\ \\mathrm{m/s}$ et $v_0\\approx22{,}8\\ \\mathrm{m/s}$.\n\n2) **Avec frottements.** La force de frottement de l'air est opposée à la vitesse. Son travail est négatif : $W(\\vec f)<0$.\n\n3) **Théorème de l'énergie cinétique entre $O$ et la lucarne $B$ :**\n$$\\tfrac12 m v_B^2-\\tfrac12 m v_{0r}^2=-mgh_2+W(\\vec f).$$\nOn obtient donc\n$$v_{0r}^2=v_B^2+2gh_2+\\frac{2|W(\\vec f)|}{m}.$$\nLe ballon doit atteindre le même point et conserver une vitesse suffisante pour franchir les $20\\ \\mathrm{m}$. Il doit donc partir avec une énergie cinétique plus grande pour compenser l'énergie dissipée.\n\n4) **Point de vue de la composante horizontale.** Sans frottements, $v_x$ est constante. Avec frottements, $v_x$ diminue au cours du vol. Pour parcourir la même distance horizontale en passant au-dessus du mur et sous la barre, il faut donc une vitesse initiale plus élevée.\n\n**Conclusion :** $v_{0r}>v_0$. Réponse A.\n\nL'option C correspond au cas sans frottements. L'option B inverse l'effet dissipatif des frottements.",
+ "option": 0,
+ "reponse": "v_{0r}>v_0",
+ "valeur_numerique": null,
+ "confiance": 0.85,
+ "_jetons_sortie": 1172
+}

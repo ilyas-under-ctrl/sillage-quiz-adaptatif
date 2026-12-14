@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 (inégalité clé).** Pour tout réel $x$, on a $x(1-x)=\\frac14-\\left(x-\\frac12\\right)^2\\le \\frac14$. L'égalité n'a lieu que pour $x=\\frac12$.\n\n**Étape 2 (monotonie).** D'après l'énoncé et l'étape 1 :\n$$(1-u_n)u_{n+1}>\\frac14\\ge (1-u_n)u_n.$$\nComme $u_n\\in]0,1[$, on a $1-u_n>0$. On peut donc diviser par $1-u_n$ sans changer le sens de l'inégalité : $u_{n+1}>u_n$. La suite est strictement croissante.\n\n**Étape 3 (convergence).** La suite est croissante et majorée par $1$. Elle converge donc vers une limite $\\ell\\in]0,1]$, avec $\\ell\\ge u_0>0$.\n\n**Étape 4 (valeur de la limite).** On passe à la limite dans l'inégalité large $(1-u_n)u_{n+1}\\ge\\frac14$ :\n$$(1-\\ell)\\,\\ell\\ge\\frac14.$$\nOr $(1-\\ell)\\ell\\le\\frac14$ d'après l'étape 1. On a donc l'égalité, ce qui impose $\\left(\\ell-\\frac12\\right)^2=0$, soit $\\ell=\\frac12$.\n\n**Conclusion.** $(u_n)$ est croissante et converge vers $\\frac12$ : réponse **C**.\n\n**Options écartées.**\n- A est fausse : une suite croissante qui part de $u_0>0$ ne peut pas tendre vers $\\frac14$ si $u_0>\\frac14$. De plus, $\\frac14$ est la valeur maximale du produit $x(1-x)$, pas la limite de la suite.\n- B est fausse : la suite est croissante, pas décroissante.\n- D est fausse : la suite est monotone et bornée, donc elle converge.",
+ "option": 2,
+ "reponse": "(u_n)\\ \\text{croissante et}\\ \\lim u_n=\\frac12",
+ "valeur_numerique": 0.5,
+ "confiance": 0.97,
+ "_jetons_sortie": 974
+}

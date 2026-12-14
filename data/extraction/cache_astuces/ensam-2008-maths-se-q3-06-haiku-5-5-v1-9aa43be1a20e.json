@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Vrai ou faux : bijectivité sans continuité ni monotonie (contre-exemple)",
+ "astuces": [
+  {
+   "nom": "Contre-exemple par fonction définie par morceaux",
+   "description": "Pour réfuter ou établir une propriété générale, construire une fonction définie par morceaux qui satisfait la propriété tout en violant les hypothèses supposées nécessaires.",
+   "role": "cle",
+   "etape": "Étape 1 : définition de f par morceaux (1/x sur R*, 0 en 0)"
+  },
+  {
+   "nom": "Bijection involutive",
+   "description": "Vérifier qu'une fonction est bijective en montrant qu'elle est sa propre réciproque, c'est-à-dire que f∘f est l'identité.",
+   "role": "routine",
+   "etape": "Étape 2 : calcul de f∘f = Id"
+  },
+  {
+   "nom": "Étude de continuité par limite latérale",
+   "description": "Montrer qu'une fonction n'est pas continue en un point en calculant une limite à gauche ou à droite qui diverge ou diffère de la valeur en ce point.",
+   "role": "routine",
+   "etape": "Étape 3 : limite en 0+ infinie"
+  },
+  {
+   "nom": "Réfutation de monotonie par comparaison de valeurs",
+   "description": "Pour écarter la monotonie croissante ou décroissante, trouver deux points dont l'ordre des images contredit celui imposé par la monotonie.",
+   "role": "routine",
+   "etape": "Étape 4 : comparaison f(-1), f(1), f(2)"
+  },
+  {
+   "nom": "Distinction condition suffisante et nécessaire",
+   "description": "Ne pas confondre un théorème donnant une condition suffisante (continuité et monotonie implique bijectivité) avec une condition nécessaire.",
+   "role": "routine",
+   "etape": "Piège : analyse du théorème de bijection"
+  }
+ ],
+ "prerequis": [
+  "Fonctions bijectives et réciproque",
+  "Composition de fonctions",
+  "Continuité en un point et limites latérales",
+  "Monotonie d'une fonction",
+  "Théorème de la bijection continue et monotone"
+ ],
+ "piege": "Croire que la bijectivité impose la continuité ou la monotonie, en confondant la condition suffisante du théorème de la bijection avec une condition nécessaire.",
+ "_jetons_sortie": 779
+}

@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Intégrale définie par parties avec polynôme et exponentielle",
+ "astuces": [
+  {
+   "nom": "Intégration par parties",
+   "description": "Pour une intégrale d'un produit d'une fonction polynomiale par une exponentielle, dériver le polynôme et primitiver l'exponentielle, puis appliquer la formule du produit intégré.",
+   "role": "cle",
+   "etape": "Étape 1 : poser u(t)=t-1 et v'(t)=e^{-t}, puis écrire I = [uv] - ∫u'v"
+  },
+  {
+   "nom": "Calcul de primitive exponentielle",
+   "description": "Primitiver une exponentielle de la forme e^{at} en divisant par le coefficient a, ici a=-1.",
+   "role": "routine",
+   "etape": "Étape 2 : calcul de ∫_0^x e^{-t} dt = 1 - e^{-x}"
+  },
+  {
+   "nom": "Évaluation d'un crochet",
+   "description": "Calculer la différence entre la valeur de la primitive en la borne supérieure et en la borne inférieure.",
+   "role": "routine",
+   "etape": "Étape 2 : calcul du terme crochet entre 0 et x"
+  },
+  {
+   "nom": "Vérification par dérivation",
+   "description": "Contrôler un résultat de primitive en dérivant la fonction candidate et en vérifiant qu'elle retrouve l'intégrande.",
+   "role": "routine",
+   "etape": "Vérification : dérivée de -t e^{-t} égale à (t-1)e^{-t}"
+  }
+ ],
+ "prerequis": [
+  "Intégration par parties",
+  "Primitives usuelles",
+  "Fonction exponentielle",
+  "Intégrale définie et théorème fondamental de l'analyse",
+  "Dérivation d'un produit"
+ ],
+ "piege": "Oublier le signe moins de la primitive de e^{-t} (qui vaut -e^{-t}) ou mal évaluer le crochet en 0, ce qui fausse le terme constant.",
+ "_jetons_sortie": 665
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Dérivée de $f$.** La fonction $t\\mapsto \\dfrac{\\ln t}{1+t^2}$ est continue sur $]0,+\\infty[$. Par le théorème fondamental de l'analyse, $f$ est dérivable sur $]0,+\\infty[$ et\n$$f'(x)=\\frac{\\ln x}{1+x^2}.$$\n\n**Étape 2 — Dérivée de $x\\mapsto f\\left(\\frac1x\\right)$.** On applique la dérivée d'une composée, avec $\\left(\\frac1x\\right)'=-\\frac{1}{x^2}$ :\n$$\\left[f\\left(\\tfrac1x\\right)\\right]'=-\\frac{1}{x^2}\\,f'\\left(\\tfrac1x\\right)=-\\frac{1}{x^2}\\cdot\\frac{\\ln(1/x)}{1+\\frac{1}{x^2}}.$$\n\n**Étape 3 — Simplification.** On utilise $\\ln(1/x)=-\\ln x$ et $1+\\frac{1}{x^2}=\\frac{x^2+1}{x^2}$ :\n$$\\left[f\\left(\\tfrac1x\\right)\\right]'=-\\frac{1}{x^2}\\cdot\\frac{-x^2\\ln x}{x^2+1}=\\frac{\\ln x}{1+x^2}.$$\n\n**Étape 4 — Conclusion.** Par différence des deux dérivées :\n$$g'(x)=\\frac{\\ln x}{1+x^2}-\\frac{\\ln x}{1+x^2}=0.$$\n\n**Remarque.** $g$ est donc constante sur l'intervalle $]0,+\\infty[$. Comme $g(1)=f(1)-f(1)=0$, on obtient $f(x)=f\\left(\\frac1x\\right)$ pour tout $x>0$.",
+ "option": null,
+ "reponse": "g'(x)=0",
+ "valeur_numerique": 0,
+ "confiance": 0.97,
+ "_jetons_sortie": 918
+}

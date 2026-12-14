@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : calcul de $(1+i)^4$.** On a $(1+i)^2 = 1 + 2i + i^2 = 2i$. Donc $(1+i)^4 = (2i)^2 = 4i^2 = -4$.\n\n**Étape 2 : calcul de $(i-1)^4$.** On a $(i-1)^2 = i^2 - 2i + 1 = -2i$. Donc $(i-1)^4 = (-2i)^2 = 4i^2 = -4$.\n\n**Étape 3 : calcul de $Z$.**\n$$Z = \\frac{1}{2}\\left[(-4) + (-4)\\right] = -4.$$\n\n**Étape 4 : argument.** $Z$ est un réel strictement négatif. Sa forme trigonométrique est donc $Z = 4\\,(\\cos\\pi + i\\sin\\pi)$, d'où $\\arg(Z) \\equiv \\pi\\ [2\\pi]$.\n\n**Pièges à éviter :**\n- L'option A ($0$) correspond à un réel positif : c'est l'erreur qu'on fait en oubliant que $i^2 = -1$.\n- Les options B et C ne conviennent pas, car $Z$ n'a pas de partie imaginaire.\n\n**Réponse : D.**",
+ "option": 3,
+ "reponse": "\\pi\\ [2\\pi]",
+ "valeur_numerique": 3.14159,
+ "confiance": 0.99,
+ "_jetons_sortie": 589
+}

@@ -1,0 +1,57 @@
+{
+ "type_exercice": "Plan tangent à une sphère en un point donné",
+ "astuces": [
+  {
+   "nom": "Centre comme milieu d'un diamètre",
+   "description": "Si un segment joignant deux points de la sphère passe par son centre, ce segment est un diamètre et le centre est son milieu.",
+   "role": "cle",
+   "etape": "1) calcul de Ω milieu de [AB]"
+  },
+  {
+   "nom": "Rayon via la moitié du diamètre",
+   "description": "Le rayon est égal à la moitié de la distance entre les extrémités d'un diamètre, soit R² = AB²/4.",
+   "role": "routine",
+   "etape": "2) calcul de R² = 11"
+  },
+  {
+   "nom": "Vérification d'appartenance à la sphère",
+   "description": "Un point appartient à la sphère si la distance au centre au carré est égale au carré du rayon.",
+   "role": "routine",
+   "etape": "3) contrôle que C ∈ S (ΩC² = 11)"
+  },
+  {
+   "nom": "Normale au plan tangent par le rayon",
+   "description": "Le plan tangent en un point d'une sphère est perpendiculaire au rayon issu de ce point, donc le vecteur du rayon est normal au plan.",
+   "role": "cle",
+   "etape": "4) vecteur ΩC normal au plan tangent"
+  },
+  {
+   "nom": "Équation de plan par point et normale",
+   "description": "Un plan passant par un point P et de vecteur normal n(a,b,c) a pour équation a(x−x_P)+b(y−y_P)+c(z−z_P)=0, à développer ensuite.",
+   "role": "routine",
+   "etape": "4) écriture et développement de l'équation du plan"
+  },
+  {
+   "nom": "Contrôle par substitution du point",
+   "description": "Vérifier qu'un plan obtenu contient bien le point de tangence en remplaçant ses coordonnées dans l'équation.",
+   "role": "routine",
+   "etape": "5) vérification avec C(1,5,4)"
+  },
+  {
+   "nom": "Élimination par colinéarité des normales",
+   "description": "Pour comparer des plans, deux vecteurs normaux colinéaires caractérisent des plans parallèles ; un vecteur normal non colinéaire à celui attendu exclut la proposition.",
+   "role": "routine",
+   "etape": "Élimination des propositions A, B, D"
+  }
+ ],
+ "prerequis": [
+  "Produit scalaire et orthogonalité",
+  "Milieu d'un segment dans l'espace",
+  "Distance entre deux points de l'espace",
+  "Équation de sphère de centre et rayon donnés",
+  "Plan défini par un point et un vecteur normal",
+  "Plan tangent à une sphère"
+ ],
+ "piege": "Confondre le centre de la sphère avec un point quelconque de [AB] ou oublier que le rayon (et non le diamètre) intervient dans R² ; oublier de vérifier que le point de contact appartient bien à la sphère.",
+ "_jetons_sortie": 969
+}

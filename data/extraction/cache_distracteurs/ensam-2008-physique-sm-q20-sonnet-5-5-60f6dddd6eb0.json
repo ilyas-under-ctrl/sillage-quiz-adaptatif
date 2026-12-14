@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Triangle positif choisi sans tenir compte du signe de i",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as retenu une courbe qui ne change jamais de signe, alors que le courant $i(t)$ devient négatif. Compare le signe et la forme de $u_{BC}=R\\,i(t)$ avec ceux de $i(t)$ sur toute la période.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Somme Ri + L di/dt prise pour la tension aux bornes de R",
+   "categorie": "notion",
+   "retour": "Cette courbe correspond à la tension de l'ensemble bobine + résistance. Or $u_{BC}$ est uniquement la tension aux bornes du conducteur ohmique : seul le terme $R\\,i$ intervient.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Créneau de u_AB = L di/dt attribué à u_BC",
+   "categorie": "notion",
+   "retour": "Le créneau est la tension aux bornes de la bobine ($L\\,\\frac{di}{dt}$), pas de la résistance. Entre $B$ et $C$, la loi d'Ohm $u=R\\,i$ donne une tension proportionnelle à $i$, pas à sa dérivée.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 458
+}

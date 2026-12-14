@@ -1,0 +1,8 @@
+{
+ "solution": "1. Système : le point S, de masse $m=0{,}6\\ \\mathrm{kg}$, entre A et B. Il est soumis à son poids $\\vec P$ et à la réaction $\\vec R$ de la piste.\n\n2. Sur AB, les frottements sont négligeables. $\\vec R$ est donc normale à la trajectoire, et son travail est nul : $W(\\vec R)=0$.\n\n3. Le travail du poids ne dépend que de la dénivellation. A est au niveau de O et B est à la distance $r$ sous O, donc la dénivellation vaut $h=r$ :\n$$W_{A\\to B}(\\vec P)=mgr$$\n\n4. On applique le théorème de l'énergie cinétique entre A ($v_A=0$) et B :\n$$\\tfrac12 m v_B^2-0=mgr \\;\\Rightarrow\\; v_B=\\sqrt{2gr}$$\nLa masse n'intervient pas.\n\n5. Application numérique :\n$$v_B=\\sqrt{2\\times 10\\ \\mathrm{m/s^2}\\times 0{,}15\\ \\mathrm{m}}=\\sqrt{3}\\ \\mathrm{m/s}\\approx 1{,}73\\ \\mathrm{m/s}$$\n\n6. Les autres valeurs ne correspondent pas à $\\sqrt{2gr}$ avec $r$ en mètres. Le piège classique est d'oublier de convertir $15\\ \\mathrm{cm}$ en $0{,}15\\ \\mathrm{m}$.\n\nRéponse : D",
+ "option": 3,
+ "reponse": "v_B=\\sqrt{2gr}\\approx 1{,}73\\ \\mathrm{m/s}",
+ "valeur_numerique": 1.73,
+ "confiance": 0.97,
+ "_jetons_sortie": 713
+}

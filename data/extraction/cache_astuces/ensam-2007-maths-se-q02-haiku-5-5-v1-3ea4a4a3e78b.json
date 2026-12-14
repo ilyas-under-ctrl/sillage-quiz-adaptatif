@@ -1,0 +1,30 @@
+{
+ "type_exercice": "Logique propositionnelle, valeur de vérité d'une implication imbriquée",
+ "astuces": [
+  {
+   "nom": "Table de vérité de l'implication",
+   "description": "Une implication A ⇒ B n'est fausse que si A est vraie et B est fausse ; elle est vraie dès que l'hypothèse A est fausse.",
+   "role": "cle",
+   "etape": "Étape 2 : l'hypothèse p est fausse, donc l'implication externe est vraie"
+  },
+  {
+   "nom": "Négation d'une disjonction",
+   "description": "Une disjonction est fausse si et seulement si ses deux membres sont faux.",
+   "role": "routine",
+   "etape": "Étape 1 : (p ou r) fausse implique p faux et r faux"
+  },
+  {
+   "nom": "Vérification par cas",
+   "description": "Contrôler la valeur d'une expression composée en évaluant les sous-expressions dans le cas retenu pour confirmer le résultat.",
+   "role": "routine",
+   "etape": "Étape 3 : vérification avec r faux et non(r) vrai"
+  }
+ ],
+ "prerequis": [
+  "Connecteurs logiques (et, ou, non)",
+  "Table de vérité de l'implication",
+  "Négation d'une disjonction"
+ ],
+ "piege": "Croire qu'une implication avec hypothèse fausse est fausse, ou oublier que la proposition (*) reste vraie quelle que soit la valeur de q.",
+ "_jetons_sortie": 475
+}

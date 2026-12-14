@@ -1,0 +1,8 @@
+{
+ "solution": "1. Le signal modulé présente deux échelles de temps : une variation rapide, la porteuse, et une variation lente de l'amplitude, l'enveloppe ou signal modulant.\n2. On lit la période de l'enveloppe. Les maxima d'amplitude sont proches de $t\\approx 25\\ \\mu s$ et $t\\approx 125\\ \\mu s$, donc $T_s\\approx 100\\ \\mu s$, soit $f_s=\\dfrac{1}{T_s}\\approx 10\\ \\mathrm{kHz}$. C'est la fréquence du modulant, pas celle de la porteuse.\n3. On compte les oscillations rapides. On lit environ 4 pics entre $0$ et $20\\ \\mu s$, et environ 20 oscillations par période d'enveloppe de $100\\ \\mu s$. La période de la porteuse vaut donc $T_p\\approx \\dfrac{100\\ \\mu s}{20}=5\\ \\mu s$.\n4. La fréquence de la porteuse est $f_p=\\dfrac{1}{T_p}=\\dfrac{1}{5\\times10^{-6}\\ \\mathrm{s}}=2\\times10^{5}\\ \\mathrm{Hz}=200\\ \\mathrm{kHz}$.\n5. On écarte les autres options. A ($10\\ \\mathrm{kHz}$) est la fréquence du signal modulant, c'est le piège classique. B et D ne correspondent pas au nombre d'oscillations visibles sur le chronogramme.\n\nRéponse : C",
+ "option": 2,
+ "reponse": "f_p = 200\\ \\mathrm{kHz}",
+ "valeur_numerique": 200000,
+ "confiance": 0.85,
+ "_jetons_sortie": 804
+}

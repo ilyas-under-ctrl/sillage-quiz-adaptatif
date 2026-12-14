@@ -1,0 +1,14 @@
+{
+ "options": {
+  "B": {
+   "retour": "Ton résultat est faux : le signe du dénominateur est mal géré quand tu mets $\\frac{m}{k-m}-1$ au même dénominateur. Refais ce calcul pas à pas, en soignant le numérateur et en l'inversant correctement à la fin, puis teste ta formule avec $a_4=\\frac{5}{3}$."
+  },
+  "C": {
+   "retour": "Il y a une erreur de signe dans la simplification de $\\frac{m}{k-m}-1$ : reprends la mise au même dénominateur en distribuant bien le signe moins sur $k-m$. Puis contrôle ta formule sur un cas simple, $a_4=\\frac{5}{3}$, qui doit redonner $a_2$."
+  },
+  "D": {
+   "retour": "Ton expression est celle d'un quotient qui n'a pas été inversé : à la dernière étape, tu dois calculer $1$ divisé par une fraction. Rappelle-toi que diviser par $\\frac{x}{y}$ revient à multiplier par $\\frac{y}{x}$, puis vérifie sur $a_4=\\frac{5}{3}$."
+  }
+ },
+ "_jetons_sortie": 405
+}

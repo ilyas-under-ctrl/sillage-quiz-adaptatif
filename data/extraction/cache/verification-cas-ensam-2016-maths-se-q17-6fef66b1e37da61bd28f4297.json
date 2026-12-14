@@ -1,0 +1,3 @@
+{
+ "programme": "from sympy import *\nm = Symbol('m')\nM = Matrix([[1-m,-3,4],[4,-7-m,8],[6,-7,7-m]])\nd = factor(M.det())\nsols = FiniteSet(*solve(d, m))\nreponse = sols\nif sols == FiniteSet(-1, 2):\n    option = 0\nelif sols == FiniteSet(-1):\n    option = 1\nelif sols == FiniteSet(-1, -3):\n    option = 2\nelse:\n    option = 3\n"
+}

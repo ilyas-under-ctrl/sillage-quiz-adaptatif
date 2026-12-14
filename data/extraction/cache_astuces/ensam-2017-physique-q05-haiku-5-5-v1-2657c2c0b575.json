@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Équilibre d'un solide sur plan incliné relié à un ressort par une poulie",
+ "astuces": [
+  {
+   "nom": "Projection sur l'axe de la pente",
+   "description": "Projeter la condition d'équilibre des forces sur l'axe parallèle au plan incliné, où la réaction normale n'intervient pas.",
+   "role": "cle",
+   "etape": "Équilibre de la bille (S) : projection sur (Ox')"
+  },
+  {
+   "nom": "Théorème des moments à l'équilibre",
+   "description": "Un solide en rotation autour d'un axe fixe est en équilibre si la somme algébrique des moments des forces par rapport à cet axe est nulle ; les forces passant par l'axe n'ont pas de moment.",
+   "role": "cle",
+   "etape": "Équilibre de la poulie (P) : somme des moments par rapport à (Δ)"
+  },
+  {
+   "nom": "Tension constante d'un fil sans masse",
+   "description": "Un fil inextensible de masse négligeable transmet la même tension de part et d'autre d'une poulie sans frottement.",
+   "role": "routine",
+   "etape": "Passage de la tension F du fil à la tension du ressort"
+  },
+  {
+   "nom": "Loi de Hooke à l'équilibre",
+   "description": "La force exercée par un ressort de raideur k et d'allongement Δl vaut k·Δl en intensité.",
+   "role": "routine",
+   "etape": "Expression de la tension du ressort kΔl"
+  }
+ ],
+ "prerequis": [
+  "Équilibre d'un point matériel",
+  "Réaction normale et plan incliné",
+  "Théorème des moments pour un solide en rotation",
+  "Loi de Hooke",
+  "Tension d'un fil idéal et poulie"
+ ],
+ "piege": "Oublier que le fil transmet la même tension de chaque côté de la poulie, ou appliquer le théorème des moments sans préciser l'axe de rotation et les forces qui ne créent pas de moment.",
+ "_jetons_sortie": 651
+}

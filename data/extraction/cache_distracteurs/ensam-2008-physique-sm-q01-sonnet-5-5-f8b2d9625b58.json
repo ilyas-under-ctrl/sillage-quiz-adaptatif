@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Aucune erreur typique ne mène à 60 m",
+   "categorie": "autre",
+   "retour": "Cette valeur ne découle d'aucun calcul courant. Refais le calcul pas à pas : à l'altitude maximale, la vitesse est nulle, donc $\\frac{1}{2}mv_0^2 = mgh$.",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "Facteur 2 oublié et $v_0^2$ remplacé par $v_0\\cdot 2$",
+   "categorie": "formule",
+   "retour": "Tu as sans doute utilisé $h=\\frac{v_0}{g}\\times 2\\,$ ou une formule mal retenue. Repars de la conservation de l'énergie : $h=\\frac{v_0^2}{2g}$, avec la vitesse au carré.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Aucune erreur typique ne mène à 80 m",
+   "categorie": "autre",
+   "retour": "Cette valeur ne correspond à aucune erreur courante. Refais le calcul pas à pas avec $h=\\frac{v_0^2}{2g}$ en veillant à bien élever la vitesse au carré avant de diviser.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 435
+}

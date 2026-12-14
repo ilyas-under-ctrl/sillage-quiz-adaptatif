@@ -1,0 +1,24 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Croit que doubler x impose une croissance de f",
+   "categorie": "raisonnement",
+   "retour": "La relation $f(2x)=f(x)$ ne compare pas des valeurs ordonnées de façon croissante : elle dit que $f$ prend la même valeur en $x$ et $2x$. Itère-la en $x/2^n$ et utilise la continuité en $0$.",
+   "plausible": true
+  },
+  "2": {
+   "error": "",
+   "erreur": "Confond f(2x)=f(x) avec une décroissance de f",
+   "categorie": "raisonnement",
+   "retour": "Une égalité $f(2x)=f(x)$ n'est jamais une inégalité stricte, donc $f$ ne peut pas être strictement décroissante. Itère la relation pour comparer $f(x)$ et $f(x/2^n)$, puis passe à la limite.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Lit 2x comme x+2 : périodicité confondue avec homothétie",
+   "categorie": "notion",
+   "retour": "La période demande $f(x+T)=f(x)$, alors que ici on a $f(2x)=f(x)$ : c'est un changement d'échelle, pas une translation. Cherche plutôt ce que donne $f(x/2^n)$ quand $n\\to+\\infty$ avec la continuité en $0$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 477
+}

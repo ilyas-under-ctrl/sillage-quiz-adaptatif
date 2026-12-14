@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Hypothèses.** Le coureur part du repos ($v_0=0$). Phase 1 : mouvement uniformément accéléré sur $d_1=50\\ \\mathrm{m}$, pendant $t_1$, jusqu'à la vitesse $v$. Phase 2 : mouvement uniforme à la vitesse $v$ sur $d_2=50\\ \\mathrm{m}$, pendant $t_2$. On a $t_1+t_2=10\\ \\mathrm{s}$.\n\n**Étape 2 – Phase accélérée.** Pour un mouvement uniformément accéléré partant du repos, la vitesse moyenne vaut $\\frac{v}{2}$. Donc $d_1=\\frac{v\\,t_1}{2}$, d'où $t_1=\\frac{2d_1}{v}=\\frac{100}{v}$.\n\n**Étape 3 – Phase uniforme.** On a $d_2=v\\,t_2$, d'où $t_2=\\frac{50}{v}$.\n\n**Étape 4 – Durée totale.** $t_1+t_2=\\frac{150}{v}=10\\ \\mathrm{s}$, donc $v=15\\ \\mathrm{m/s}$ et $t_1=\\frac{100}{15}\\approx 6{,}67\\ \\mathrm{s}$.\n\n**Étape 5 – Accélération.** On utilise la relation $v^2=2a\\,d_1$ :\n$$a=\\frac{v^2}{2d_1}=\\frac{15^2}{2\\times 50}=2{,}25\\ \\mathrm{m/s^2}$$\nVérification : $a=\\frac{v}{t_1}=\\frac{15}{6{,}67}\\approx 2{,}25\\ \\mathrm{m/s^2}$.\n\n**Piège à éviter.** Il ne faut pas supposer que chaque phase dure $5\\ \\mathrm{s}$. La phase accélérée dure en réalité deux fois plus longtemps que la phase uniforme.\n\n**Réponse : B**",
+ "option": 1,
+ "reponse": "a = 2{,}25\\ \\mathrm{m/s^2}",
+ "valeur_numerique": 2.25,
+ "confiance": 0.97,
+ "_jetons_sortie": 953
+}

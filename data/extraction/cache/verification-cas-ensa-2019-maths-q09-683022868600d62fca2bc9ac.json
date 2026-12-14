@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\np = Rational(3,10)*Rational(2,9) + Rational(7,10)*Rational(3,9)\nreponse = p\nopts = [Rational(17,90), Rational(15,90), Rational(19,90), Rational(13,90)]\noption = None\nfor i in range(4):\n    if opts[i] == p:\n        option = i\n",
+ "remarque": "La probabilité exacte vaut 3/10 = 27/90, qui ne figure dans aucune des options proposées."
+}

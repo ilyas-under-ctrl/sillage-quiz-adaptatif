@@ -1,0 +1,8 @@
+{
+ "solution": "1. Le point $M$ décrit un cercle de centre $O$ et de rayon $a$ constant : $\\overrightarrow{OM}=a\\,\\vec e_r$.\n\n2. On utilise les dérivées des vecteurs de la base polaire : $\\dfrac{d\\vec e_r}{dt}=\\dot\\theta\\,\\vec e_\\theta$ et $\\dfrac{d\\vec e_\\theta}{dt}=-\\dot\\theta\\,\\vec e_r$.\n\n3. Vitesse : $\\vec v(M)=\\dfrac{d\\overrightarrow{OM}}{dt}=a\\dot\\theta\\,\\vec e_\\theta$, car $a$ est constant.\n\n4. Accélération : on dérive le produit $a\\dot\\theta\\,\\vec e_\\theta$, ce qui donne\n$$\\vec a(M)=a\\ddot\\theta\\,\\vec e_\\theta+a\\dot\\theta\\,\\frac{d\\vec e_\\theta}{dt}=-a\\dot\\theta^2\\,\\vec e_r+a\\ddot\\theta\\,\\vec e_\\theta$$\n\n5. Par identification avec $\\vec a(M)=c\\dot\\theta^2\\vec e_r+d\\ddot\\theta\\vec e_\\theta$ : $c=-a$ et $d=a$.\n\nPiège classique : l'accélération normale (centripète) est dirigée vers le centre $O$, donc selon $-\\vec e_r$. Écrire $c=+a$ est une erreur de signe.",
+ "option": null,
+ "reponse": "(c,d)=(-a,\\,a)",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 685
+}

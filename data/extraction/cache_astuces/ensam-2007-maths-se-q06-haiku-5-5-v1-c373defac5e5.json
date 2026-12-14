@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Divisibilité d'un polynôme par un binôme (critère de la valeur en la racine)",
+ "astuces": [
+  {
+   "nom": "Critère de divisibilité par (x-a)",
+   "description": "Un polynôme P est divisible par (x-a) si et seulement si P(a)=0 ; un facteur de la forme (a-x) se ramène à (x-a) au signe près.",
+   "role": "cle",
+   "etape": "Étape 1 : ramener (2-x) à (x-2) et énoncer le critère"
+  },
+  {
+   "nom": "Calcul de la valeur d'un polynôme",
+   "description": "Évaluer un polynôme en un réel donné en substituant puis en effectuant les calculs de puissances, produits et sommes.",
+   "role": "routine",
+   "etape": "Étape 2 : calcul de P(2)"
+  },
+  {
+   "nom": "Vérification par factorisation",
+   "description": "Factoriser P par le binôme trouvé puis développer le produit pour contrôler l'égalité avec le polynôme initial.",
+   "role": "routine",
+   "etape": "Étape 4 : factorisation et contrôle par développement"
+  }
+ ],
+ "prerequis": [
+  "Polynômes",
+  "Division euclidienne de polynômes",
+  "Racine d'un polynôme",
+  "Factorisation"
+ ],
+ "piege": "Le signe moins de (2-x) n'affecte pas la divisibilité : il change seulement le signe du quotient.",
+ "_jetons_sortie": 472
+}

@@ -1,0 +1,46 @@
+{
+ "type_exercice": "Hauteur d'un triangle dans l'espace, triangle rectangle repéré par des vecteurs orthogonaux",
+ "astuces": [
+  {
+   "nom": "Coordonnées d'un vecteur",
+   "description": "Calculer les coordonnées d'un vecteur reliant deux points par différence des coordonnées de l'arrivée et du départ.",
+   "role": "routine",
+   "etape": "Étape 1 : calcul de BA et BC"
+  },
+  {
+   "nom": "Produit scalaire nul",
+   "description": "Deux vecteurs non nuls sont orthogonaux si et seulement si leur produit scalaire est nul, ce qui permet de conclure à un angle droit.",
+   "role": "cle",
+   "etape": "Étape 2 : BA·BC = 0, triangle rectangle en B"
+  },
+  {
+   "nom": "Hauteur issue du sommet d'angle droit",
+   "description": "Dans un triangle rectangle, la hauteur issue du sommet de l'angle droit est le côté adjacent lui-même, de sorte que son pied est ce sommet.",
+   "role": "cle",
+   "etape": "Étape 3 : h = AB car le pied est B"
+  },
+  {
+   "nom": "Norme d'un vecteur",
+   "description": "La norme d'un vecteur de coordonnées (x,y,z) dans un repère orthonormé est la racine carrée de la somme de ses carrés.",
+   "role": "routine",
+   "etape": "Étape 3 : calcul de AB"
+  },
+  {
+   "nom": "Vérification par l'aire",
+   "description": "Calculer l'aire d'un triangle par la norme du produit vectoriel, puis retrouver une hauteur via l'aire et la base correspondante.",
+   "role": "routine",
+   "etape": "Étape 4 : contrôle de h par l'aire"
+  }
+ ],
+ "prerequis": [
+  "Coordonnées de vecteurs",
+  "Produit scalaire",
+  "Orthogonalité",
+  "Triangle rectangle",
+  "Norme d'un vecteur",
+  "Produit vectoriel",
+  "Aire d'un triangle"
+ ],
+ "piege": "Confondre la hauteur issue de A avec la médiane ou supposer que le pied de la hauteur n'est pas B alors que l'angle en B est droit.",
+ "_jetons_sortie": 742
+}

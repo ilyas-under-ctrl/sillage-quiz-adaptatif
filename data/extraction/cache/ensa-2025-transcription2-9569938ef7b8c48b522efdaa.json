@@ -1,0 +1,300 @@
+{
+ "fichiers": [
+  {
+   "sortie": "data/questions/ensa/ensa-2025-pc.json",
+   "sujet": {
+    "concours": "ENSA",
+    "annee": 2025,
+    "matiere": "physique-chimie",
+    "fichiers": [
+     "ensa-2025-image-09-att9460.jpg"
+    ],
+    "tache": "ensa-2025",
+    "remarque": "Transcription par agent, à valider. Lot 2/2 : page 4/4 du sujet (fin de la partie physique-chimie, Q34 à Q40). Le corrigé ne couvre que les maths : aucune réponse n'a été rapprochée d'un corrigé. Q34 commence sur la page précédente : seule la fin de l'énoncé est visible.",
+    "ignorees": [],
+    "manquantes": []
+   },
+   "questions": [
+    {
+     "id": "ensa-2025-pc-q34",
+     "concours": "ENSA",
+     "annee": 2025,
+     "matiere": "physique",
+     "chapitre": "P02",
+     "filiere": null,
+     "origine": "annale",
+     "source": {
+      "fichier": "ensa-2025-image-09-att9460.jpg",
+      "page": 1,
+      "question_originale": "Q34"
+     },
+     "groupe": null,
+     "contexte": null,
+     "depend_de": null,
+     "enonce": "La valeur de la nouvelle largeur $L_2$ de la tâche centrale qui sera observée est plus proche de :",
+     "type": "qcm",
+     "options": [
+      "$L_2 = 1{,}50\\ \\mathrm{cm}$",
+      "$L_2 = 2\\ \\mathrm{cm}$",
+      "$L_2 = 2{,}5\\ \\mathrm{cm}$",
+      "$L_2 = 3\\ \\mathrm{cm}$"
+     ],
+     "bonne_reponse": 2,
+     "provenance_reponse": "modele",
+     "explication": "La question précédente (non visible sur cette page) fixe les données de diffraction. La largeur de la tâche centrale est donnée par $L = \\dfrac{2\\lambda D}{a}$ : une modification de $D$ ou de $a$ multiplie $L$ par le même rapport que celui de l'énoncé initial.",
+     "difficulte_estimee": 3,
+     "figure": null,
+     "confiance_extraction": 0.3,
+     "langue": "fr",
+     "forme": null,
+     "statut": "a_valider",
+     "annotateur": "agent-claude",
+     "notes": "Énoncé incomplet : seule la fin de la question est visible (début sur la page précédente). Données de l'expérience absentes de cette image : réponse incertaine, choix non vérifiable. Numéro Q34 déduit de la suite (Q35 juste après)."
+    },
+    {
+     "id": "ensa-2025-pc-q35",
+     "concours": "ENSA",
+     "annee": 2025,
+     "matiere": "physique",
+     "chapitre": "P02",
+     "filiere": null,
+     "origine": "annale",
+     "source": {
+      "fichier": "ensa-2025-image-09-att9460.jpg",
+      "page": 1,
+      "question_originale": "Q35"
+     },
+     "groupe": null,
+     "contexte": null,
+     "depend_de": null,
+     "enonce": "Quelle est la valeur du diamètre du cheveu utilisé ?\\\\La valeur du diamètre du cheveu utilisé est plus proche de :",
+     "type": "qcm",
+     "options": [
+      "$a = 450\\ \\mu\\mathrm{m}$",
+      "$a = 550\\ \\mu\\mathrm{m}$",
+      "$a = 60\\ \\mu\\mathrm{m}$",
+      "$a = 70\\ \\mu\\mathrm{m}$"
+     ],
+     "bonne_reponse": 3,
+     "provenance_reponse": "modele",
+     "explication": "Le diamètre d'un cheveu humain est de l'ordre de $50$ à $100\\ \\mu\\mathrm{m}$. Les propositions à $450$ et $550\\ \\mu\\mathrm{m}$ sont trop grandes, et la proposition à $60\\ \\mu\\mathrm{m}$ est moins probable que $70\\ \\mu\\mathrm{m}$ compte tenu des valeurs usuelles.",
+     "difficulte_estimee": 3,
+     "figure": null,
+     "confiance_extraction": 0.5,
+     "langue": "fr",
+     "forme": null,
+     "statut": "a_valider",
+     "annotateur": "agent-claude",
+     "notes": "Réponse incertaine : la formule de diffraction (et les mesures de la question précédente) ne sont pas visibles sur cette page. Choix D fondé sur l'ordre de grandeur du diamètre d'un cheveu. Groupe d'exercice non déterminé (exercice précédant l'exercice 7)."
+    },
+    {
+     "id": "ensa-2025-pc-q36",
+     "concours": "ENSA",
+     "annee": 2025,
+     "matiere": "physique",
+     "chapitre": "P03",
+     "filiere": null,
+     "origine": "annale",
+     "source": {
+      "fichier": "ensa-2025-image-09-att9460.jpg",
+      "page": 1,
+      "question_originale": "Q36"
+     },
+     "groupe": "ensa-2025-pc-ex7",
+     "contexte": "On considère deux isotopes radioactifs de l'iode utilisés en médecine : l'iode $131$ de demi-vie $8{,}1$ jours et l'iode $123$ de demi-vie $13\\ \\mathrm{h}$.\n\nOn dispose de deux échantillons de masse identique $m = 10\\ \\mathrm{g}$ pour les deux isotopes.\n\nDonnées : $\\ln(2)=0{,}7$, $\\ln(3)=1{,}1$, $\\ln(5)=1{,}6$, $\\ln(7)=2$, $\\ln(10)=2{,}3$ ; nombre d'Avogadro $N_A = 6\\cdot10^{23}\\ \\mathrm{mol^{-1}}$.",
+     "depend_de": null,
+     "enonce": "Quelles sont les activités initiales de l'iode $A_0(I_{131})$ et $A_0(I_{123})$ des deux isotopes ?\\\\Les activités initiales des deux isotopes de l'iode sont plus proches de :",
+     "type": "qcm",
+     "options": [
+      "$A_0(I_{131}) = 10^{16}\\ \\mathrm{Bq}$, $A_0(I_{123}) = 10^{17}\\ \\mathrm{Bq}$",
+      "$A_0(I_{131}) = 10^{17}\\ \\mathrm{Bq}$, $A_0(I_{123}) = 10^{16}\\ \\mathrm{Bq}$",
+      "$A_0(I_{131}) = 10^{17}\\ \\mathrm{Bq}$, $A_0(I_{123}) = 10^{18}\\ \\mathrm{Bq}$",
+      "$A_0(I_{131}) = 10^{16}\\ \\mathrm{Bq}$, $A_0(I_{123}) = 10^{18}\\ \\mathrm{Bq}$"
+     ],
+     "bonne_reponse": 3,
+     "provenance_reponse": "modele",
+     "explication": "$A_0 = \\lambda N_0$ avec $\\lambda = \\dfrac{\\ln 2}{T}$ et $N_0 = \\dfrac{m}{M}N_A$.\n- Iode 131 : $T = 8{,}1\\times 24\\times 3600 \\approx 7{,}0\\times10^5\\ \\mathrm{s}$, $\\lambda \\approx 1{,}0\\times10^{-6}\\ \\mathrm{s^{-1}}$, $N_0 = \\dfrac{10}{131}\\cdot 6\\cdot10^{23}\\approx 4{,}6\\times10^{22}$, soit $A_0 \\approx 4{,}6\\times10^{16}\\ \\mathrm{Bq}$.\n- Iode 123 : $T = 4{,}68\\times10^4\\ \\mathrm{s}$, $\\lambda \\approx 1{,}5\\times10^{-5}\\ \\mathrm{s^{-1}}$, $N_0 \\approx 4{,}9\\times10^{22}$, soit $A_0 \\approx 7{,}3\\times10^{17}\\ \\mathrm{Bq}$.\nLa proposition la plus proche est donc $10^{16}\\ \\mathrm{Bq}$ pour l'iode 131 et $10^{18}\\ \\mathrm{Bq}$ pour l'iode 123.",
+     "difficulte_estimee": 3,
+     "figure": null,
+     "confiance_extraction": 0.8,
+     "langue": "fr",
+     "forme": null,
+     "statut": "a_valider",
+     "annotateur": "agent-claude",
+     "notes": "Pour l'iode 131, $4{,}6\\times10^{16}$ est proche de $10^{16}$ en valeur linéaire et de $10^{17}$ en échelle logarithmique ; le choix retenu suit la lecture linéaire (plus proche de $10^{16}$)."
+    },
+    {
+     "id": "ensa-2025-pc-q37",
+     "concours": "ENSA",
+     "annee": 2025,
+     "matiere": "physique",
+     "chapitre": "P03",
+     "filiere": null,
+     "origine": "annale",
+     "source": {
+      "fichier": "ensa-2025-image-09-att9460.jpg",
+      "page": 1,
+      "question_originale": "Q37"
+     },
+     "groupe": "ensa-2025-pc-ex7",
+     "contexte": "On considère deux isotopes radioactifs de l'iode utilisés en médecine : l'iode $131$ de demi-vie $8{,}1$ jours et l'iode $123$ de demi-vie $13\\ \\mathrm{h}$.\n\nOn dispose de deux échantillons de masse identique $m = 10\\ \\mathrm{g}$ pour les deux isotopes.\n\nDonnées : $\\ln(2)=0{,}7$, $\\ln(3)=1{,}1$, $\\ln(5)=1{,}6$, $\\ln(7)=2$, $\\ln(10)=2{,}3$ ; nombre d'Avogadro $N_A = 6\\cdot10^{23}\\ \\mathrm{mol^{-1}}$.",
+     "depend_de": "ensa-2025-pc-q36",
+     "enonce": "Au bout de combien de temps les activités des deux isotopes de l'iode sont-elles égales ?\\\\Le temps au bout duquel les activités des deux isotopes de l'iode sont égales est proche de :",
+     "type": "qcm",
+     "options": [
+      "Une journée et demi",
+      "Deux journées",
+      "Trois journées",
+      "Trois journées et demi"
+     ],
+     "bonne_reponse": 1,
+     "provenance_reponse": "modele",
+     "explication": "Égalité des activités : $A_{01}e^{-\\lambda_1 t} = A_{02}e^{-\\lambda_2 t}$, donc $t = \\dfrac{\\ln(A_{02}/A_{01})}{\\lambda_2-\\lambda_1}$.\nAvec $A_{02}/A_{01}\\approx 16$, $\\ln 16 \\approx 2{,}8$ et $\\lambda_2-\\lambda_1 \\approx 1{,}4\\times10^{-5}\\ \\mathrm{s^{-1}}$, on obtient $t \\approx 2\\times10^{5}\\ \\mathrm{s}$, soit environ $2{,}3$ jours.",
+     "difficulte_estimee": 4,
+     "figure": null,
+     "confiance_extraction": 0.8,
+     "langue": "fr",
+     "forme": null,
+     "statut": "a_valider",
+     "annotateur": "agent-claude",
+     "notes": "Réponse calculée à partir de la réponse de Q36 (choix D de Q36)."
+    },
+    {
+     "id": "ensa-2025-pc-q38",
+     "concours": "ENSA",
+     "annee": 2025,
+     "matiere": "chimie",
+     "chapitre": "C05",
+     "filiere": null,
+     "origine": "annale",
+     "source": {
+      "fichier": "ensa-2025-image-09-att9460.jpg",
+      "page": 1,
+      "question_originale": "Q38"
+     },
+     "groupe": "ensa-2025-pc-ex8",
+     "contexte": "On veut argenter une assiette métallique de surface totale $200\\ \\mathrm{cm^2}$ en couvrant sa surface avec une couche mince d'argent de masse $m$ et d'épaisseur $20\\ \\mu\\mathrm{m}$. Pour atteindre cet objectif, on réalise une électrolyse dont l'assiette constitue l'une des 2 électrodes. La deuxième électrode est une tige en platine inattaquable dans les conditions de l'expérience (Figure 8). Les deux électrodes sont reliées par un générateur. L'électrolyse utilisée est une solution aqueuse de nitrate d'argent $\\left(\\mathrm{Ag^+_{(aq)}}+\\mathrm{NO_{3(aq)}^-}\\right)$ de volume $200\\ \\mathrm{mL}$.\n\nSeuls les couples $\\mathrm{Ag^+_{(aq)}/Ag_{(s)}}$ et $\\mathrm{O_{2(g)}/H_2O_{(l)}}$ interviennent dans cette électrolyse.\n\nDonnées : masse volumique de l'argent $\\rho_{Ag}=10{,}5\\ \\mathrm{g\\cdot cm^{-3}}$ ; masse molaire de l'argent $M_{Ag}=108\\ \\mathrm{g\\cdot mol^{-1}}$ ; volume molaire dans les conditions de l'expérience $V_M = 25\\ \\mathrm{L\\cdot mol^{-1}}$ ; $1\\ \\mathrm{F} = 96500\\ \\mathrm{C\\cdot mol^{-1}}$.",
+     "depend_de": null,
+     "enonce": "Quelle est la concentration molaire initiale minimale de la solution de nitrate d'argent nécessaire pour réaliser le dépôt sur la surface de l'assiette d'une couche mince de masse d'argent $m$ ?\\\\La concentration molaire initiale minimale est plus proche de :",
+     "type": "qcm",
+     "options": [
+      "$1{,}7\\cdot10^{-1}\\ \\mathrm{mol\\cdot L^{-1}}$",
+      "$1{,}9\\cdot10^{-1}\\ \\mathrm{mol\\cdot L^{-1}}$",
+      "$2{,}1\\cdot10^{-1}\\ \\mathrm{mol\\cdot L^{-1}}$",
+      "$2{,}5\\cdot10^{-1}\\ \\mathrm{mol\\cdot L^{-1}}$"
+     ],
+     "bonne_reponse": 1,
+     "provenance_reponse": "modele",
+     "explication": "Volume de la couche : $V = 200\\ \\mathrm{cm^2}\\times 2\\times10^{-3}\\ \\mathrm{cm} = 0{,}40\\ \\mathrm{cm^3}$, donc $m = 10{,}5\\times0{,}40 \\approx 4{,}2\\ \\mathrm{g}$ et $n(\\mathrm{Ag}) = \\dfrac{4{,}2}{108}\\approx 3{,}9\\times10^{-2}\\ \\mathrm{mol}$.\nAvec $V_{sol} = 0{,}200\\ \\mathrm{L}$ : $C = \\dfrac{3{,}9\\times10^{-2}}{0{,}200}\\approx 1{,}9\\times10^{-1}\\ \\mathrm{mol\\cdot L^{-1}}$.",
+     "difficulte_estimee": 3,
+     "figure": {
+      "page": "data/pages/ensa-2025-image-09-att9460/p01.png",
+      "bbox": [
+       0.68,
+       0.43,
+       0.96,
+       0.67
+      ],
+      "description": "Figure 8 : montage d'électrolyse avec générateur G, électrode en platine et assiette (cathode) plongée dans la solution de nitrate d'argent."
+     },
+     "confiance_extraction": 0.85,
+     "langue": "fr",
+     "forme": null,
+     "statut": "a_valider",
+     "annotateur": "agent-claude",
+     "notes": "Le volume « zooml » lu dans le sujet est interprété comme 200 mL, cohérent avec la surface et le volume de la couche."
+    },
+    {
+     "id": "ensa-2025-pc-q39",
+     "concours": "ENSA",
+     "annee": 2025,
+     "matiere": "chimie",
+     "chapitre": "C05",
+     "filiere": null,
+     "origine": "annale",
+     "source": {
+      "fichier": "ensa-2025-image-09-att9460.jpg",
+      "page": 1,
+      "question_originale": "Q39"
+     },
+     "groupe": "ensa-2025-pc-ex8",
+     "contexte": "On veut argenter une assiette métallique de surface totale $200\\ \\mathrm{cm^2}$ en couvrant sa surface avec une couche mince d'argent de masse $m$ et d'épaisseur $20\\ \\mu\\mathrm{m}$. Pour atteindre cet objectif, on réalise une électrolyse dont l'assiette constitue l'une des 2 électrodes. La deuxième électrode est une tige en platine inattaquable dans les conditions de l'expérience (Figure 8). Les deux électrodes sont reliées par un générateur. L'électrolyse utilisée est une solution aqueuse de nitrate d'argent $\\left(\\mathrm{Ag^+_{(aq)}}+\\mathrm{NO_{3(aq)}^-}\\right)$ de volume $200\\ \\mathrm{mL}$.\n\nSeuls les couples $\\mathrm{Ag^+_{(aq)}/Ag_{(s)}}$ et $\\mathrm{O_{2(g)}/H_2O_{(l)}}$ interviennent dans cette électrolyse.\n\nDonnées : masse volumique de l'argent $\\rho_{Ag}=10{,}5\\ \\mathrm{g\\cdot cm^{-3}}$ ; masse molaire de l'argent $M_{Ag}=108\\ \\mathrm{g\\cdot mol^{-1}}$ ; volume molaire dans les conditions de l'expérience $V_M = 25\\ \\mathrm{L\\cdot mol^{-1}}$ ; $1\\ \\mathrm{F} = 96500\\ \\mathrm{C\\cdot mol^{-1}}$.",
+     "depend_de": "ensa-2025-pc-q38",
+     "enonce": "Sachant que le générateur débite une intensité de courant constante $I = 2\\ \\mathrm{A}$ pendant la durée $\\Delta t$ de fonctionnement de l'électrolyse.\\\\La durée $\\Delta t$ de fonctionnement de l'électrolyse est plus proche de :",
+     "type": "qcm",
+     "options": [
+      "6 minutes",
+      "20 minutes",
+      "30 minutes",
+      "35 minutes"
+     ],
+     "bonne_reponse": 2,
+     "provenance_reponse": "modele",
+     "explication": "Quantité d'électricité : $Q = n(\\mathrm{e^-})\\,F = n(\\mathrm{Ag})\\,F \\approx 3{,}9\\times10^{-2}\\times 96500 \\approx 3{,}8\\times10^{3}\\ \\mathrm{C}$.\nAvec $Q = I\\,\\Delta t$ : $\\Delta t = \\dfrac{3{,}8\\times10^{3}}{2}\\approx 1{,}9\\times10^{3}\\ \\mathrm{s}\\approx 31\\ \\mathrm{min}$.",
+     "difficulte_estimee": 3,
+     "figure": {
+      "page": "data/pages/ensa-2025-image-09-att9460/p01.png",
+      "bbox": [
+       0.68,
+       0.43,
+       0.96,
+       0.67
+      ],
+      "description": "Figure 8 : montage d'électrolyse avec générateur G, électrode en platine et assiette (cathode) plongée dans la solution de nitrate d'argent."
+     },
+     "confiance_extraction": 0.85,
+     "langue": "fr",
+     "forme": null,
+     "statut": "a_valider",
+     "annotateur": "agent-claude",
+     "notes": ""
+    },
+    {
+     "id": "ensa-2025-pc-q40",
+     "concours": "ENSA",
+     "annee": 2025,
+     "matiere": "chimie",
+     "chapitre": "C05",
+     "filiere": null,
+     "origine": "annale",
+     "source": {
+      "fichier": "ensa-2025-image-09-att9460.jpg",
+      "page": 1,
+      "question_originale": "Q40"
+     },
+     "groupe": "ensa-2025-pc-ex8",
+     "contexte": "On veut argenter une assiette métallique de surface totale $200\\ \\mathrm{cm^2}$ en couvrant sa surface avec une couche mince d'argent de masse $m$ et d'épaisseur $20\\ \\mu\\mathrm{m}$. Pour atteindre cet objectif, on réalise une électrolyse dont l'assiette constitue l'une des 2 électrodes. La deuxième électrode est une tige en platine inattaquable dans les conditions de l'expérience (Figure 8). Les deux électrodes sont reliées par un générateur. L'électrolyse utilisée est une solution aqueuse de nitrate d'argent $\\left(\\mathrm{Ag^+_{(aq)}}+\\mathrm{NO_{3(aq)}^-}\\right)$ de volume $200\\ \\mathrm{mL}$.\n\nSeuls les couples $\\mathrm{Ag^+_{(aq)}/Ag_{(s)}}$ et $\\mathrm{O_{2(g)}/H_2O_{(l)}}$ interviennent dans cette électrolyse.\n\nDonnées : masse volumique de l'argent $\\rho_{Ag}=10{,}5\\ \\mathrm{g\\cdot cm^{-3}}$ ; masse molaire de l'argent $M_{Ag}=108\\ \\mathrm{g\\cdot mol^{-1}}$ ; volume molaire dans les conditions de l'expérience $V_M = 25\\ \\mathrm{L\\cdot mol^{-1}}$ ; $1\\ \\mathrm{F} = 96500\\ \\mathrm{C\\cdot mol^{-1}}$.",
+     "depend_de": "ensa-2025-pc-q39",
+     "enonce": "Quelle est le volume de dioxygène formé pendant la durée de fonctionnement de l'électrolyse ?\\\\Le volume de dioxygène formé pendant la durée de fonctionnement de l'électrolyse est plus proche de :",
+     "type": "qcm",
+     "options": [
+      "210 mL",
+      "220 mL",
+      "240 mL",
+      "250 mL"
+     ],
+     "bonne_reponse": 2,
+     "provenance_reponse": "modele",
+     "explication": "À l'anode, $2\\,\\mathrm{H_2O} \\rightarrow \\mathrm{O_2} + 4\\,\\mathrm{H^+} + 4\\,\\mathrm{e^-}$, donc $n(\\mathrm{O_2}) = \\dfrac{n(\\mathrm{e^-})}{4}\\approx \\dfrac{3{,}9\\times10^{-2}}{4}\\approx 9{,}7\\times10^{-3}\\ \\mathrm{mol}$.\n$V(\\mathrm{O_2}) = 25\\times 9{,}7\\times10^{-3}\\approx 0{,}24\\ \\mathrm{L} = 240\\ \\mathrm{mL}$.",
+     "difficulte_estimee": 3,
+     "figure": {
+      "page": "data/pages/ensa-2025-image-09-att9460/p01.png",
+      "bbox": [
+       0.68,
+       0.43,
+       0.96,
+       0.67
+      ],
+      "description": "Figure 8 : montage d'électrolyse avec générateur G, électrode en platine et assiette (cathode) plongée dans la solution de nitrate d'argent."
+     },
+     "confiance_extraction": 0.85,
+     "langue": "fr",
+     "forme": null,
+     "statut": "a_valider",
+     "annotateur": "agent-claude",
+     "notes": "Le dégagement de dioxygène se fait à l'électrode de platine (anode), la quantité d'électricité étant celle calculée dans Q39."
+    }
+   ]
+  }
+ ]
+}

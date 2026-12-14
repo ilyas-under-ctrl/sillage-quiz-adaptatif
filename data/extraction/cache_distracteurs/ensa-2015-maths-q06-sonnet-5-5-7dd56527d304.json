@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Limite usuelle appliquée sans les coefficients 10 et 7, puis résultat mal conclu",
+   "categorie": "formule",
+   "retour": "Tu as appliqué $\\lim \\frac{e^u-1}{u}=1$ sans tenir compte de $u=10x$ et $u=7x$ : il faut faire apparaître les facteurs $10$ et $7$. Calcule le nombre dérivé en $0$ de $f(x)=e^{10x}-e^{7x}$ avec la dérivée d'une composée.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Aucune erreur typique n'aboutit à cette valeur",
+   "categorie": "autre",
+   "retour": "Cette valeur ne découle d'aucun calcul courant. Refais le calcul pas à pas : écris le quotient comme différence de deux taux d'accroissement en $0$ et détermine la limite de chacun.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Addition des coefficients au lieu de la différence, ou confusion avec l'exposant",
+   "categorie": "calcul",
+   "retour": "Vérifie le signe entre les deux termes : on a $e^{10x}-e^{7x}$, donc les limites $10$ et $7$ se soustraient. Reprends la décomposition en $\\frac{e^{10x}-1}{x}-\\frac{e^{7x}-1}{x}$.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 500
+}

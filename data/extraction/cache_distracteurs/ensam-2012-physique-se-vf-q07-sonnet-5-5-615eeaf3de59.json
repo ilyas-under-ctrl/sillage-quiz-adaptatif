@@ -1,0 +1,11 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Confond continuité de u_C avec continuité de i, ou le condensateur déchargé avec un interrupteur ouvert",
+   "categorie": "notion",
+   "retour": "Tu transposes la continuité de $u_C$ à l'intensité $i$ : seule $u_C$ est continue. À $t=0^+$, $u_C=0$ donc toute la tension $E$ est aux bornes de $R$ ; applique la loi des mailles pour calculer $i(0^+)$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 187
+}

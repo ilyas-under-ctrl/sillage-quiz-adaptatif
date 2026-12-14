@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Dosage acido-basique, calcul de la masse d'un soluté dissous",
+ "astuces": [
+  {
+   "nom": "Réaction de dosage acide fort-base forte",
+   "description": "Identifier la réaction de neutralisation entre l'acide et la base, en ions spectateurs écartés, pour en déduire la stœchiométrie.",
+   "role": "routine",
+   "etape": "Écriture de H3O+ + OH- → 2 H2O"
+  },
+  {
+   "nom": "Relation d'équivalence",
+   "description": "À l'équivalence, les quantités de matière des réactifs sont en proportions stœchiométriques, ce qui donne une égalité entre produits concentration-volume des deux espèces.",
+   "role": "cle",
+   "etape": "Écriture de C_A V_E = C_B V_B"
+  },
+  {
+   "nom": "Calcul de concentration par dilution inverse",
+   "description": "Isoler une concentration inconnue à partir de la relation d'équivalence et des volumes mesurés.",
+   "role": "routine",
+   "etape": "Calcul de C_B = 0,1 × 16 / 20 = 8×10^-2 mol/L"
+  },
+  {
+   "nom": "Quantité de matière à partir de la concentration",
+   "description": "Obtenir le nombre de moles d'un soluté dans un volume donné en multipliant la concentration par le volume exprimé en litres.",
+   "role": "routine",
+   "etape": "Calcul de n = 8×10^-2 × 0,250 = 2×10^-2 mol"
+  },
+  {
+   "nom": "Conversion masse-quantité de matière",
+   "description": "Déterminer la masse d'un solide à partir de sa quantité de matière et de sa masse molaire calculée à partir de la classification périodique.",
+   "role": "routine",
+   "etape": "Calcul de m = 2×10^-2 × 56 = 1,12 g"
+  }
+ ],
+ "prerequis": [
+  "Réaction acide-base et stœchiométrie",
+  "Équivalence d'un dosage",
+  "Concentration molaire et quantité de matière",
+  "Masse molaire moléculaire",
+  "Conversion d'unités (mL en L)"
+ ],
+ "piege": "Oublier de convertir les mL en L (facteur 10^3 ou 10 selon l'étape) conduit aux mauvaises propositions B, C ou D.",
+ "_jetons_sortie": 764
+}

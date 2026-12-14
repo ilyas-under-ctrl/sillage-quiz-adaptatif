@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Référentiel et forces.** On étudie une boule dans le référentiel tournant lié à l'arbre, à la vitesse angulaire $\\omega$. Elle décrit un cercle de rayon $r = l\\sin\\varphi$. Elle subit :\n- son poids $m\\vec g$, vertical ;\n- la force du bras, dirigée selon la barre puisque la masse du bras est négligeable et la liaison est un pivot ;\n- la force d'inertie centrifuge $m\\omega^2 r = m\\omega^2 l\\sin\\varphi$, horizontale et vers l'extérieur.\n\n**Étape 2 – Condition d'équilibre.** On écrit l'équilibre des moments par rapport au pivot ; le moment de la force du bras y est nul. Les deux moments restants doivent se compenser :\n$$m\\omega^2 l\\sin\\varphi \\cdot l\\cos\\varphi = m g \\cdot l\\sin\\varphi.$$\n\n**Étape 3 – Solutions possibles.** Cette égalité donne soit $\\sin\\varphi = 0$, soit\n$$\\cos\\varphi = \\frac{g}{l\\omega^2}.$$\nLe cas $\\sin\\varphi = 0$ correspond aux boules pendantes le long de l'arbre : le régulateur ne fonctionne pas.\n\n**Étape 4 – Condition de fonctionnement.** Pour que les boules s'écartent ($\\varphi \\neq 0$), il faut $\\cos\\varphi < 1$, donc :\n$$\\frac{g}{l\\omega^2} < 1 \\iff \\omega > \\sqrt{\\frac{g}{l}}.$$\nOn en déduit $\\omega_{\\min} = \\sqrt{\\dfrac{g}{l}}$.\n\n**Étape 5 – Élimination des autres options.**\n- C : $\\dfrac{g}{l\\omega^2}$ est l'expression de $\\cos\\varphi$, pas une vitesse angulaire.\n- A : $\\sqrt{gl\\sin\\varphi}$ a la dimension d'une vitesse (m/s), pas d'une vitesse angulaire.\n- D : $\\dfrac{l}{g}\\cos\\varphi$ a la dimension d'un temps au carré (s²), pas de rad/s.\n\n**Réponse : B**",
+ "option": 1,
+ "reponse": "\\omega_{\\min}=\\sqrt{\\dfrac{g}{l}}",
+ "valeur_numerique": null,
+ "confiance": 0.93,
+ "_jetons_sortie": 1014
+}

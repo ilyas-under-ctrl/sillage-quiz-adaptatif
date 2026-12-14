@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nA=Matrix([2,-3,-3])\nB=Matrix([3,-2,2])\nC=Matrix([1,1,0])\nD=Matrix([-1,0,-1])\nM=Matrix.hstack(B-A,C-A,D-A)\nreponse=Abs(M.det())/6",
+ "remarque": "Volume du tétraèdre = |det(AB,AC,AD)|/6 = 37/6."
+}

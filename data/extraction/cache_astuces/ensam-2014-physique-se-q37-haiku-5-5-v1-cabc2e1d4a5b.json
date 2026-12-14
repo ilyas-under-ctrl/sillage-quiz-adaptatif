@@ -1,0 +1,50 @@
+{
+ "type_exercice": "Régulateur de Watt, mouvement circulaire uniforme d'un pendule conique",
+ "astuces": [
+  {
+   "nom": "Référentiel galiléen et accélération centripète",
+   "description": "Dans un référentiel galiléen, un point en mouvement circulaire uniforme a une accélération dirigée vers le centre de la trajectoire, de norme ω²r.",
+   "role": "routine",
+   "etape": "Bilan des forces et expression de l'accélération (étape 2)"
+  },
+  {
+   "nom": "Géométrie du rayon de trajectoire",
+   "description": "Le rayon d'un cercle décrit par une masse suspendue à une tige inclinée par rapport à l'axe vertical s'exprime par la longueur de la tige multipliée par le sinus de l'angle avec la verticale.",
+   "role": "routine",
+   "etape": "Expression géométrique du rayon r = l sin φ (étape 1)"
+  },
+  {
+   "nom": "Projections de la deuxième loi de Newton",
+   "description": "Projeter la relation fondamentale de la dynamique sur la verticale (équilibre) et sur le rayon (force centripète) pour obtenir un système de deux équations.",
+   "role": "routine",
+   "etape": "Équations verticale et horizontale (étape 3)"
+  },
+  {
+   "nom": "Élimination de l'inconnue de tension",
+   "description": "Diviser ou combiner les deux équations de projection pour éliminer la tension de la barre et obtenir une relation directe entre l'angle, la pulsation et la gravité.",
+   "role": "cle",
+   "etape": "Obtention de cos φ = g/(lω²) (étape 4)"
+  },
+  {
+   "nom": "Identité trigonométrique fondamentale",
+   "description": "Utiliser sin²θ = 1 − cos²θ pour exprimer une grandeur géométrique en fonction du cosinus seul.",
+   "role": "routine",
+   "etape": "Calcul de r à partir de cos φ (étape 5)"
+  },
+  {
+   "nom": "Analyse dimensionnelle",
+   "description": "Vérifier qu'une expression littérale est homogène et que les paramètres présents (masse, pulsation, gravité, longueur) sont cohérents avec la grandeur demandée.",
+   "role": "cle",
+   "etape": "Élimination des propositions A, B et C (étape 6)"
+  }
+ ],
+ "prerequis": [
+  "Mouvement circulaire uniforme",
+  "Deuxième loi de Newton",
+  "Projection de vecteurs",
+  "Trigonométrie",
+  "Homogénéité et analyse dimensionnelle"
+ ],
+ "piege": "Oublier que le rayon vaut l sin φ et non l, ou confondre la longueur du bras avec le rayon de la trajectoire, ce qui conduit à éliminer à tort la bonne réponse ou à choisir une expression non homogène.",
+ "_jetons_sortie": 942
+}

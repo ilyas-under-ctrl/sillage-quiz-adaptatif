@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Minoration d'une suite harmonique par encadrement de blocs et somme télescopique",
+ "astuces": [
+  {
+   "nom": "Minoration de blocs par le terme minimal",
+   "description": "Pour minorer une somme de n termes, remplacer chaque terme par la plus petite valeur qu'il peut prendre sur le bloc, ce qui donne n fois cette borne.",
+   "role": "cle",
+   "etape": "Étape 1 : chaque 1/k avec n<k≤2n est ≥ 1/(2n), donc u_{2n}-u_n ≥ 1/2."
+  },
+  {
+   "nom": "Substitution de puissances de deux",
+   "description": "Appliquer une inégalité valable pour tout entier n au cas particulier n = 2^j afin d'obtenir une famille d'inégalités indexée par j.",
+   "role": "routine",
+   "etape": "Étape 2 : remplacer n par 2^j pour obtenir u_{2^{j+1}}-u_{2^j} ≥ 1/2."
+  },
+  {
+   "nom": "Sommation télescopique d'inégalités",
+   "description": "Sommer des inégalités de la forme v_{j+1}-v_j ≥ c : les termes intermédiaires se simplifient et on obtient une minoration de v_N - v_0 par N fois c.",
+   "role": "cle",
+   "etape": "Étape 3 : sommer j=0 à 9 pour obtenir u_{2^{10}} - u_1 ≥ 5."
+  },
+  {
+   "nom": "Calcul de la valeur initiale de la suite",
+   "description": "Évaluer le premier terme de la suite pour conclure à partir de la minoration de la différence.",
+   "role": "routine",
+   "etape": "Étape 4 : u_1 = 1, donc u_{2^{10}} ≥ 6."
+  }
+ ],
+ "prerequis": [
+  "Suite harmonique",
+  "Sommes finies",
+  "Somme télescopique",
+  "Inégalités et encadrement",
+  "Raisonnement par comparaison des termes"
+ ],
+ "piege": "Confondre minoration et égalité : la valeur exacte de u_{2^{10}} n'est pas 3 ni inférieure à 6, il faut seulement borner la somme par le bas.",
+ "_jetons_sortie": 739
+}

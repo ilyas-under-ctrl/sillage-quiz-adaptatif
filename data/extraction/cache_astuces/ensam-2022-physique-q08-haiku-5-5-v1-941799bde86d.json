@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Circuit RLC série, détermination de L et C à partir de l'énergie initiale et de la période propre",
+ "astuces": [
+  {
+   "nom": "Extremum de tension par courant nul",
+   "description": "Si le courant est nul à un instant donné, la dérivée de la tension du condensateur y est nulle, donc la tension y est extrémale.",
+   "role": "cle",
+   "etape": "Étape 1 : identifier que u(0) vaut la tension maximale"
+  },
+  {
+   "nom": "Énergie du condensateur",
+   "description": "L'énergie électrique emmagasinée dans un condensateur vaut la moitié de sa capacité multipliée par le carré de sa tension.",
+   "role": "routine",
+   "etape": "Étape 2 : calcul de C à partir de E_e(0) et u(0)"
+  },
+  {
+   "nom": "Période propre d'un oscillateur LC",
+   "description": "La période propre d'un circuit LC série vaut T0 = 2π√(LC), et on peut en isoler L ou C.",
+   "role": "cle",
+   "etape": "Étape 3 : isoler L à partir de T0 et C"
+  },
+  {
+   "nom": "Assimilation pseudopériode et période propre",
+   "description": "Lorsque l'amortissement est faible ou que l'énoncé l'indique, la pseudopériode est confondue avec la période propre pour remonter aux paramètres L et C.",
+   "role": "routine",
+   "etape": "Étape 3 : passage de la pseudopériode à T0"
+  }
+ ],
+ "prerequis": [
+  "Circuit RLC série",
+  "Énergie d'un condensateur",
+  "Période propre d'un oscillateur LC",
+  "Pseudopériode et amortissement",
+  "Dérivée d'une tension et courant dans un condensateur"
+ ],
+ "piege": "Ne pas supposer que u(0) = E ou oublier que la tension maximale n'est atteinte à t=0 que parce que i(0)=0 ; confondre la pseudopériode avec la période propre sans le signaler.",
+ "_jetons_sortie": 661
+}

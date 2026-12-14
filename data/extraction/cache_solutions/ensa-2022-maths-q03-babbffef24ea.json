@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : traduire la proposition.** « $f$ est la fonction nulle » s'écrit avec un quantificateur universel :\n$$\\forall x\\in\\mathbb{R},\\ f(x)=0.$$\n\n**Étape 2 : appliquer la règle de négation.** La négation de $\\forall x,\\ P(x)$ est $\\exists x,\\ \\text{non}\\,P(x)$. On remplace donc le quantificateur et on nie l'égalité :\n$$\\exists x\\in\\mathbb{R},\\ f(x)\\neq 0.$$\nAutrement dit, $f$ n'est pas nulle dès qu'elle prend une valeur non nulle en au moins un point.\n\n**Étape 3 : écarter les autres propositions.**\n- **A** est un piège : elle oublie de changer le quantificateur et exclut en plus les valeurs négatives.\n- **B** est aussi un piège : $f$ peut n'être nulle nulle part sans que cela soit nécessaire. Par exemple, $f(x)=x$ n'est pas la fonction nulle, mais $f(0)=0$.\n- **C** est la proposition elle-même, pas sa négation.\n\n**Réponse : D**",
+ "option": 3,
+ "reponse": "\\exists x\\in\\mathbb{R},\\ f(x)\\neq0",
+ "valeur_numerique": null,
+ "confiance": 0.99,
+ "_jetons_sortie": 512
+}

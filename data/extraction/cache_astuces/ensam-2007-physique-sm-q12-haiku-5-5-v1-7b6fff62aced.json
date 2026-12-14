@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Force de Lorentz sur une charge négative, orientation du champ magnétique pour une trajectoire circulaire",
+ "astuces": [
+  {
+   "nom": "Trajectoire circulaire et champ perpendiculaire",
+   "description": "Pour qu'une particule chargée décrive un cercle dans un champ magnétique uniforme, la vitesse doit être perpendiculaire au champ, donc le champ est perpendiculaire au plan de la trajectoire.",
+   "role": "routine",
+   "etape": "élimination des schémas A et B (champ dans le plan)"
+  },
+  {
+   "nom": "Force de Lorentz centripète",
+   "description": "La force magnétique qui agit sur une particule chargée est centripète : elle est dirigée vers le centre de la trajectoire circulaire.",
+   "role": "cle",
+   "etape": "identification de la direction de la force au point le plus bas du cercle"
+  },
+  {
+   "nom": "Signe de la charge dans la force de Lorentz",
+   "description": "Pour une charge négative, la force s'écrit avec le signe moins, donc son sens est opposé à celui qu'on obtiendrait pour une charge positive dans le même champ.",
+   "role": "cle",
+   "etape": "écriture de F = -e V ∧ B pour l'électron et choix entre B entrant et sortant"
+  },
+  {
+   "nom": "Produit vectoriel par repère orthonormé",
+   "description": "Calculer le produit vectoriel de deux vecteurs unitaires orthogonaux à l'aide de la règle d'orientation du repère direct (u_x ∧ u_z = -u_y).",
+   "role": "routine",
+   "etape": "calcul de V ∧ B au point le plus bas du cercle"
+  }
+ ],
+ "prerequis": [
+  "Force de Lorentz",
+  "Produit vectoriel",
+  "Mouvement circulaire uniforme",
+  "Orientation d'un repère direct",
+  "Charge de l'électron négative"
+ ],
+ "piege": "Oublier le signe négatif de la charge de l'électron et choisir le champ comme pour une charge positive (réponse C au lieu de D).",
+ "_jetons_sortie": 692
+}

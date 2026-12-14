@@ -1,0 +1,8 @@
+{
+ "solution": "1) Loi de décroissance radioactive : le nombre de noyaux restants est $N(t)=N_0e^{-\\lambda t}$.\n\n2) L'activité est $A=-\\dfrac{dN}{dt}=\\lambda N$. On en déduit $A(t)=\\lambda N_0e^{-\\lambda t}=A_0e^{-\\lambda t}$, avec $A_0=\\lambda N_0$ l'activité à la réception ($t=0$).\n\n3) On prend le logarithme népérien des deux membres : $$\\ln(A)=\\ln(A_0)-\\lambda t$$\n\n4) Vérification avec le graphe : $\\ln(A)$ est une fonction affine de $t$, de pente $-\\lambda$ et d'ordonnée à l'origine $\\ln(A_0)$. Cela correspond bien à la droite décroissante observée.\n\n5) Contrôle de cohérence : la pente lue sur le graphe vaut $\\dfrac{16{,}6-17{,}1}{7-3}=-0{,}125\\ \\mathrm{an^{-1}}$, soit $\\lambda\\approx\\dfrac{0{,}125}{3{,}15\\times10^{7}\\ \\mathrm{s}}\\approx4\\times10^{-9}\\ \\mathrm{s^{-1}}$. On retrouve la valeur de l'énoncé.",
+ "option": null,
+ "reponse": "\\ln(A)=-\\lambda t+\\ln(A_0)",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 563
+}

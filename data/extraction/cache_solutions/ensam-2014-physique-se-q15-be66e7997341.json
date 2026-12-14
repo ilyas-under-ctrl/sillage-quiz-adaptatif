@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : circuit étudié.** Avec $K_1$ et $K_2$ fermés et $K_3$ ouvert, la branche $(K_3, R_2)$ ne conduit pas. Le générateur, $R_1$ et la bobine $(L,r)$ forment donc un seul circuit série, parcouru par le même courant $i$.\n\n**Étape 2 : loi d'additivité des tensions.**\n$$E = u_{R_1} + u_{bobine} = R_1 i + r i + L\\frac{di}{dt}$$\n\n**Étape 3 : équation différentielle.** En divisant par $L$ :\n$$\\frac{di}{dt} + \\frac{R_1 + r}{L}\\, i = \\frac{E}{L}$$\nPar identification avec la forme $\\dfrac{di}{dt} + \\dfrac{1}{\\tau} i = \\dfrac{E}{L}$, on obtient $\\tau = \\dfrac{L}{R_1 + r}$.\n\n**Étape 4 : conclusion.** Comme $\\tau = \\dfrac{L}{R}$, la résistance totale du circuit est\n$$R = R_1 + r$$",
+ "option": null,
+ "reponse": "R = R_1 + r",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 713
+}

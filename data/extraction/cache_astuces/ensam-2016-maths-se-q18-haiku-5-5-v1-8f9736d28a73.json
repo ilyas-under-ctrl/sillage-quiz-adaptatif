@@ -1,0 +1,46 @@
+{
+ "type_exercice": "Étude de fonction avec valeur absolue et logarithme : tangente et position relative",
+ "astuces": [
+  {
+   "nom": "Simplification par exponentielle du logarithme",
+   "description": "Simplifier e^{ln u} en u (en tenant compte du signe ou de la valeur absolue) avant toute étude de la fonction.",
+   "role": "cle",
+   "etape": "Simplification de f(x) en |x| e^{x^2-x}"
+  },
+  {
+   "nom": "Taux d'accroissement en un point",
+   "description": "Étudier l'existence d'une tangente en un point en calculant la limite du taux d'accroissement à droite et à gauche, pour distinguer point anguleux et point régulier.",
+   "role": "cle",
+   "etape": "Étude de la tangente en (0,0)"
+  },
+  {
+   "nom": "Comparaison par signe de l'exposant",
+   "description": "Pour comparer une fonction à une droite sur un intervalle, déterminer le signe de l'exposant pour majorer ou minorer le facteur exponentiel par 1.",
+   "role": "routine",
+   "etape": "Position de C_f par rapport à y=x sur [0,1]"
+  },
+  {
+   "nom": "Dérivation d'un produit",
+   "description": "Dériver un produit de deux fonctions en appliquant la formule (uv)' = u'v + uv' puis factoriser la dérivée.",
+   "role": "routine",
+   "etape": "Calcul de f'(x) pour x>0"
+  },
+  {
+   "nom": "Lecture de la pente en un point",
+   "description": "La pente de la tangente en un point est la valeur de la dérivée en ce point ; vérifier aussi l'ordonnée du point sur la courbe.",
+   "role": "routine",
+   "etape": "Calcul de f'(1) et vérification de f(1)"
+  }
+ ],
+ "prerequis": [
+  "Fonction exponentielle",
+  "Fonction logarithme népérien",
+  "Valeur absolue",
+  "Dérivabilité et taux d'accroissement",
+  "Tangente à une courbe",
+  "Dérivée d'un produit",
+  "Position relative de deux courbes"
+ ],
+ "piege": "Oublier la valeur absolue en écrivant e^{ln|x|} = x, ce qui fausse le signe de f sur les x négatifs et la discussion en 0.",
+ "_jetons_sortie": 753
+}

@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Oscillations libres d'un circuit LC, équation différentielle de la tension aux bornes de la bobine",
+ "astuces": [
+  {
+   "nom": "Loi des mailles sur LC",
+   "description": "Dans une maille condensateur-bobine, la tension aux bornes de la bobine est égale à celle aux bornes du condensateur, en orientant les grandeurs de façon cohérente.",
+   "role": "routine",
+   "etape": "Écrire u_L = u_C2 à partir de la loi des mailles"
+  },
+  {
+   "nom": "Relations courant-tension des dipôles",
+   "description": "Exprimer le courant par la dérivée de la charge du condensateur (i = C du/dt, avec signe selon l'orientation) et la tension de la bobine idéale par u = L di/dt.",
+   "role": "routine",
+   "etape": "Écrire i = -C2 du_C2/dt puis u_L = L di/dt"
+  },
+  {
+   "nom": "Élimination du courant par dérivation",
+   "description": "Combiner les relations dipôle en dérivant l'une par rapport au temps pour éliminer la variable intermédiaire du courant et obtenir une relation entre une seule tension et sa dérivée seconde.",
+   "role": "cle",
+   "etape": "Obtenir u_L = -LC2 d²u_C2/dt²"
+  },
+  {
+   "nom": "Forme canonique de l'oscillateur harmonique",
+   "description": "Reconnaître une équation de la forme y'' + ω0² y = 0 et en déduire la pulsation propre ω0 = 1/√(LC) et la période propre associée.",
+   "role": "cle",
+   "etape": "Identifier ω0 = 1/√(LC2) et vérifier la cohérence avec la sinusoïde de la figure"
+  },
+  {
+   "nom": "Lecture graphique d'une sinusoïde",
+   "description": "Déterminer la période d'un signal sinusoïdal à partir de l'échelle temporelle du graphe, en repérant la distance entre deux maxima ou deux passages par zéro.",
+   "role": "routine",
+   "etape": "Vérifier la période sur la figure 5 avec l'échelle de 1 ms"
+  }
+ ],
+ "prerequis": [
+  "Condensateur : relation i = C du/dt",
+  "Bobine idéale : relation u = L di/dt",
+  "Loi des mailles",
+  "Oscillateur harmonique et pulsation propre",
+  "Lecture graphique d'oscillogramme"
+ ],
+ "piege": "Oublier que la décharge impose un signe moins sur le courant (orientation), ce qui change le signe devant LC2 et donne une équation fausse ; ou supposer à tort un amortissement alors que la courbe est non amortie (bobine idéale, r = 0).",
+ "_jetons_sortie": 908
+}

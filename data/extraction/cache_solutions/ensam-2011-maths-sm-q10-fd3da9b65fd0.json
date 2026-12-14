@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Traduire « même signe ».** Deux réels $a$ et $b$ ont le même signe (au sens large) si et seulement si $ab \\geq 0$. Si $a$ et $b$ sont tous deux positifs ou tous deux négatifs, alors $ab \\geq 0$. Si l'un est nul, $ab = 0$.\n\n**Étape 2 — Quantificateur sur les trois réels.** « Étant donnés trois réels » signifie que la propriété vaut pour tout triplet. On utilise donc $\\forall (x,y,z)\\in\\mathbb{R}^3$.\n\n**Étape 3 — Traduire « au moins deux ».** Parmi trois réels, il n'y a que trois paires possibles : $(x,y)$, $(y,z)$ et $(x,z)$. « Au moins deux de même signe » signifie qu'au moins une de ces paires convient. On relie les trois conditions par des « ou ».\n\n**Étape 4 — Proposition obtenue.**\n$$\\forall (x,y,z)\\in\\mathbb{R}^3,\\quad (xy\\geq 0)\\ \\vee\\ (yz\\geq 0)\\ \\vee\\ (xz\\geq 0).$$\n\n**Remarque — pourquoi c'est vrai.** Il n'y a que deux signes possibles pour trois nombres. Par le principe des tiroirs, deux d'entre eux ont forcément le même signe.\n\n**Variante.** On peut aussi écrire : $\\forall (x,y,z)\\in\\mathbb{R}^3,\\ \\exists (a,b)\\in\\{x,y,z\\}^2$, avec $a$ et $b$ deux éléments distincts du triplet (positions différentes), tel que $ab\\geq 0$.",
+ "option": null,
+ "reponse": "\\forall (x,y,z)\\in\\mathbb{R}^3,\\ (xy\\geq 0)\\ \\vee\\ (yz\\geq 0)\\ \\vee\\ (xz\\geq 0)",
+ "valeur_numerique": null,
+ "confiance": 0.85,
+ "_jetons_sortie": 847
+}

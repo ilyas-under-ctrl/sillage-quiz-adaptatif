@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Reste d'une puissance modulo n via periodicite de la puissance",
+ "astuces": [
+  {
+   "nom": "Division euclidienne de l'exposant",
+   "description": "Écrire l'exposant sous la forme q×p + s, où p est la période connue, pour ramener la puissance à une puissance de petit exposant.",
+   "role": "cle",
+   "etape": "Étape 1 : écrire 100 = 3×33 + 1 pour extraire 10^{99} ≡ 1"
+  },
+  {
+   "nom": "Congruence d'une puissance par périodicité",
+   "description": "Si a^p ≡ 1 modulo n, alors a^{pq+s} ≡ a^s modulo n pour tout entier q.",
+   "role": "cle",
+   "etape": "Étapes 1 et 2 : remplacer 10^{99} et 10^{18} par 1 modulo 27"
+  },
+  {
+   "nom": "Réécriture d'une puissance en puissance d'une base",
+   "description": "Transformer une puissance d'un nombre en puissance d'un autre (par exemple (10^2)^k = 10^{2k}) pour faire apparaître la période.",
+   "role": "routine",
+   "etape": "Étape 2 : écrire 100^{10} = 10^{20}"
+  },
+  {
+   "nom": "Compatibilité de la congruence avec l'addition",
+   "description": "Si a ≡ a' et b ≡ b' modulo n, alors a+b ≡ a'+b' modulo n ; on peut donc réduire chaque terme séparément puis additionner.",
+   "role": "routine",
+   "etape": "Étape 3 : additionner 10 et 19 modulo 27"
+  },
+  {
+   "nom": "Reste de la division euclidienne",
+   "description": "Réduire le résultat final modulo n pour obtenir le reste compris entre 0 et n-1.",
+   "role": "routine",
+   "etape": "Conclusion : 29 ≡ 2 modulo 27, avec 0 ≤ 2 < 27"
+  }
+ ],
+ "prerequis": [
+  "Congruences modulo n",
+  "Division euclidienne",
+  "Compatibilité des congruences avec l'addition et la multiplication",
+  "Propriétés des puissances",
+  "Arithmétique modulaire"
+ ],
+ "piege": "Oublier de réduire 100 modulo 27 (il vaut 19, pas 100) ou confondre 100^{10} avec 10^{100}, alors que ce sont deux termes différents.",
+ "_jetons_sortie": 803
+}

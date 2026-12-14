@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Terme maximal d'un développement binomial (suite des u_k = C_n^k a^{n-k} b^k)",
+ "astuces": [
+  {
+   "nom": "Rapport de termes consécutifs",
+   "description": "Calculer le quotient u_{k+1}/u_k en utilisant la relation C_n^{k+1} = C_n^k (n-k)/(k+1) pour comparer deux termes successifs d'une suite binomiale.",
+   "role": "cle",
+   "etape": "Étape 1 : calcul de u_{k+1}/u_k"
+  },
+  {
+   "nom": "Comparaison à 1 par inégalité",
+   "description": "Traduire u_{k+1} > u_k par une inégalité sur k, les termes étant strictement positifs, puis résoudre cette inéquation linéaire en k.",
+   "role": "routine",
+   "etape": "Étape 2 : étude du sens de variation"
+  },
+  {
+   "nom": "Passage du seuil réel à l'entier",
+   "description": "Lire la valeur seuil réelle obtenue pour k et en déduire l'indice entier où la suite cesse de croître, en vérifiant le terme suivant.",
+   "role": "cle",
+   "etape": "Étape 3 : conclusion et vérification"
+  }
+ ],
+ "prerequis": [
+  "Formule du binôme de Newton",
+  "Coefficients binomiaux et relation de Pascal/rapport",
+  "Suites numériques et sens de variation",
+  "Inéquations du premier degré"
+ ],
+ "piege": "S'arrêter au dernier indice où la suite croît (k = 10) au lieu de prendre le terme suivant (k = 11), qui est le maximum.",
+ "_jetons_sortie": 544
+}

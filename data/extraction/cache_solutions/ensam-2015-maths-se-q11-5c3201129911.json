@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Encadrement de l'intégrande.** Pour $x\\in[0,1]$, on a $1\\le 1+x\\le 2$. La fonction $\\ln$ est croissante, donc $0\\le \\ln(1+x)\\le \\ln 2$. Comme $x^n\\ge 0$, on obtient :\n$$0\\le x^n\\ln(1+x)\\le x^n\\ln 2.$$\n\n**Étape 2 — Intégration de l'encadrement.** On intègre sur $[0,1]$ ; les bornes sont dans le bon ordre, donc l'intégrale conserve l'ordre (positivité de l'intégrale) :\n$$0\\le I_n\\le \\ln 2\\int_0^1 x^n\\,dx=\\frac{\\ln 2}{n+1}.$$\n\n**Étape 3 — Passage à la limite.** On a $\\dfrac{\\ln 2}{n+1}\\to 0$ quand $n\\to+\\infty$. D'après le théorème des gendarmes :\n$$\\lim_{n\\to+\\infty} I_n=0.$$\n\n*Remarque :* une intégration par parties donne un résultat plus précis, $I_n\\sim\\dfrac{\\ln 2}{n}$, qui confirme que la limite est nulle.",
+ "option": null,
+ "reponse": "0",
+ "valeur_numerique": 0,
+ "confiance": 0.98,
+ "_jetons_sortie": 560
+}

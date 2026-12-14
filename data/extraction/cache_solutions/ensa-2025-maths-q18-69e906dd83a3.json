@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Univers.** On lance deux fois une pièce équilibrée. L'univers est $\\Omega=\\{PP,PF,FP,FF\\}$. Les 4 issues sont équiprobables, chacune de probabilité $\\frac14$.\n\n**Étape 2 — Événements.** On note :\n- $A$ : « deux fois face », soit $A=\\{FF\\}$, donc $P(A)=\\frac14$ ;\n- $B$ : « le premier jet donne face », soit $B=\\{FF,FP\\}$, donc $P(B)=\\frac12$.\n\n**Étape 3 — Intersection.** Comme $A\\subset B$, on a $A\\cap B=A$, d'où $P(A\\cap B)=\\frac14$.\n\n**Étape 4 — Probabilité conditionnelle.** Par définition :\n$$p=P_B(A)=\\frac{P(A\\cap B)}{P(B)}=\\frac{1/4}{1/2}=\\frac12.$$\n\nAutre lecture : les deux jets sont indépendants. Sachant que le premier jet a donné face, il reste seulement à obtenir face au second jet, ce qui arrive avec la probabilité $\\frac12$.\n\n**Options écartées.**\n- C ($\\frac14$) est un piège : c'est la probabilité non conditionnelle de $FF$.\n- B ($\\frac13$) correspond à la condition « au moins un face », qui donne l'ensemble $\\{FF,FP,PF\\}$. Ce n'est pas la condition posée ici.\n\nRéponse : **A**.",
+ "option": 0,
+ "reponse": "p = \\dfrac{1}{2}",
+ "valeur_numerique": 0.5,
+ "confiance": 0.97,
+ "_jetons_sortie": 633
+}

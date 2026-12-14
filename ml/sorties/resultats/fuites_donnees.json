@@ -1,0 +1,75 @@
+{
+ "train": {
+  "exemples": 1515,
+  "questions": 375,
+  "fuites": 455,
+  "taux_fuite": 0.3,
+  "par_source": {
+   "v1": 1118,
+   "v2": 397
+  }
+ },
+ "val": {
+  "exemples": 268,
+  "questions": 67,
+  "fuites": 84,
+  "taux_fuite": 0.313,
+  "par_source": {
+   "v1": 196,
+   "v2": 72
+  }
+ },
+ "dev": {
+  "exemples": 144,
+  "questions": 49,
+  "fuites": 60,
+  "taux_fuite": 0.417,
+  "par_source": {
+   "or": 144
+  }
+ },
+ "test": {
+  "exemples": 144,
+  "questions": 50,
+  "fuites": 64,
+  "taux_fuite": 0.444,
+  "par_source": {
+   "or": 144
+  }
+ },
+ "train_v1": {
+  "exemples": 1118,
+  "questions": 375,
+  "fuites": 403,
+  "taux_fuite": 0.36,
+  "par_source": {
+   "v1": 1118
+  }
+ },
+ "train_v2": {
+  "exemples": 397,
+  "questions": 230,
+  "fuites": 52,
+  "taux_fuite": 0.131,
+  "par_source": {
+   "v2": 397
+  }
+ },
+ "questions_retirees_par_groupe": 190,
+ "bruit_argent_sur_dev": {
+  "claude-sonnet-5-5": {
+   "n": 142,
+   "precision": 0.7872340425531915,
+   "rappel": 0.6271186440677966,
+   "f1": 0.6981132075471698,
+   "kappa": 0.521986114033242
+  },
+  "claude-haiku-5-5": {
+   "n": 144,
+   "precision": 0.6666666666666666,
+   "rappel": 0.5333333333333333,
+   "f1": 0.5925925925925926,
+   "kappa": 0.35294117647058815
+  }
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "options": {
+  "0": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  },
+  "1": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Remplace $v^2$ par $v_A^2-2gr(1-\\cos\\theta)$ dans $T-mg\\cos\\theta=mv^2/r$ et développe soigneusement.",
+   "justification": "Donne les deux étapes clés; il ne reste qu'à développer pour obtenir T = m(g(3cosθ-2)+v_A²/r)."
+  },
+  "2": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  }
+ },
+ "_jetons_sortie": 216
+}

@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Module oublié : seule la partie argument $e^{i500\\pi}=1$ retenue",
+   "categorie": "raisonnement",
+   "retour": "Tu as retenu uniquement le facteur de rotation $e^{i500\\pi}=1$ en oubliant que $|1+i|=\\sqrt2\\neq1$. Une puissance élève aussi le module : écris $(1+i)^{2000}=(\\sqrt2)^{2000}\\times e^{i500\\pi}$.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Module pris égal à 2 au lieu de $\\sqrt2$, d'où $2^{2000}$",
+   "categorie": "formule",
+   "retour": "Tu as pris $|1+i|=2$ alors que $|1+i|=\\sqrt{1^2+1^2}=\\sqrt2$. Recalcule le module, puis $(\\sqrt2)^{2000}$, et exprime le résultat en puissance de $4$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Aucune erreur typique ; exposant $200$ non justifiable",
+   "categorie": "autre",
+   "retour": "Cette valeur ne découle d'aucun calcul courant. Refais pas à pas : calcule $(1+i)^2$, puis élève ce résultat à la puissance $1000$ et simplifie $i^{1000}$.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 491
+}

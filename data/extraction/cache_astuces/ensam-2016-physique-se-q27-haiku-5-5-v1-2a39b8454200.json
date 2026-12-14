@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Partage de charge entre condensateurs en parallèle après connexion",
+ "astuces": [
+  {
+   "nom": "Charge d'un condensateur sous tension",
+   "description": "Un condensateur relié directement à un générateur de tension acquiert la charge Q = C·U, la tension de ses bornes étant celle du générateur.",
+   "role": "routine",
+   "etape": "Position 1 : calcul de la charge initiale Q0 = C1·E"
+  },
+  {
+   "nom": "Conservation de la charge isolée",
+   "description": "Lorsqu'un circuit de condensateurs est isolé de tout générateur, la charge totale portée par ses armatures reliées se conserve lors d'un transfert.",
+   "role": "cle",
+   "etape": "Position 2 : écriture de Q1 + Q2 = Q0"
+  },
+  {
+   "nom": "Association de condensateurs en parallèle",
+   "description": "Des condensateurs en parallèle ont la même tension à leurs bornes et une capacité équivalente égale à la somme de leurs capacités.",
+   "role": "cle",
+   "etape": "Calcul de la tension commune U = Q0/(C1+C2)"
+  },
+  {
+   "nom": "Vérification par conservation globale",
+   "description": "Vérifier que les charges trouvées pour chaque condensateur additionnent bien la charge totale initiale.",
+   "role": "routine",
+   "etape": "Contrôle Q1 + Q2 = 10 µC"
+  }
+ ],
+ "prerequis": [
+  "Charge d'un condensateur (Q = CU)",
+  "Condensateurs en parallèle",
+  "Conservation de la charge électrique",
+  "Régime transitoire de partage de charge"
+ ],
+ "piege": "Confondre la charge de C1 avec celle de C2 (la réponse B) ou oublier que la charge totale se conserve et que la tension finale est commune aux deux condensateurs.",
+ "_jetons_sortie": 614
+}

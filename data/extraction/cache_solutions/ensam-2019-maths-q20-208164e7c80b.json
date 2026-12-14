@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Vecteurs normaux.**\nLe plan $(P)$ a pour vecteur normal $\\vec n_1=(1,-1,-1)$.\nLe plan $(Q)$ a pour vecteur normal $\\vec n_2=(2,1,-1)$.\nCes vecteurs ne sont pas colinéaires, car $\\frac{1}{2}\\neq\\frac{-1}{1}$. Les plans sont donc sécants selon une droite $(D)$.\n\n**Étape 2 — Un point de la droite.**\nLes deux équations ont un second membre nul, donc $O(0,0,0)$ appartient aux deux plans. On a donc $O\\in(D)$.\n\n**Étape 3 — Vecteur directeur.**\nLa droite $(D)$ est orthogonale à $\\vec n_1$ et à $\\vec n_2$. Un vecteur directeur est donc leur produit vectoriel :\n$$\\vec u=\\vec n_1\\wedge\\vec n_2=\\big((-1)(-1)-(-1)(1),\\;(-1)(2)-(1)(-1),\\;(1)(1)-(-1)(2)\\big)=(2,-1,3).$$\n\n**Étape 4 — Vérification.**\nOn vérifie que $\\vec u$ est bien orthogonal aux deux normales :\n- $\\vec u\\cdot\\vec n_1=2+1-3=0$ ;\n- $\\vec u\\cdot\\vec n_2=4-1-3=0$.\n\n**Conclusion.**\nL'intersection de $(P)$ et $(Q)$ est la droite passant par $O$, dirigée par $\\vec u(2,-1,3)$ :\n$$(P)\\cap(Q)=\\{(2t,-t,3t)\\,/\\,t\\in\\mathbb R\\}.$$",
+ "option": null,
+ "reponse": "(P)\\cap(Q)=D(O,\\vec u(2,-1,3)) : \\begin{cases}x=2t\\\\ y=-t\\\\ z=3t\\end{cases},\\ t\\in\\mathbb{R}",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 978
+}

@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Produit d'une somme géométrique finie par (1-q), somme télescopique",
+ "astuces": [
+  {
+   "nom": "Distributivité du produit",
+   "description": "Développer un produit d'une somme par un binôme en distribuant chaque terme de la somme sur le binôme.",
+   "role": "routine",
+   "etape": "Étape 1 : développement du produit en deux sommes"
+  },
+  {
+   "nom": "Télescopage",
+   "description": "Dans une différence de deux sommes décalées d'un rang, les termes communs s'annulent deux à deux et il ne reste que les extrémités.",
+   "role": "cle",
+   "etape": "Étape 2 : annulation des termes q à q^n"
+  },
+  {
+   "nom": "Identification des termes restants",
+   "description": "Après télescopage, repérer le premier terme de la première somme et le dernier terme de la seconde pour écrire le résultat, en vérifiant le rang de l'exposant.",
+   "role": "routine",
+   "etape": "Étape 3 : écriture du résultat 1 - q^(n+1)"
+  }
+ ],
+ "prerequis": [
+  "Distributivité",
+  "Sommes finies",
+  "Suites géométriques",
+  "Somme géométrique"
+ ],
+ "piege": "Oublier que le dernier terme de la seconde somme est q^(n+1) et écrire q^n dans le résultat final.",
+ "_jetons_sortie": 439
+}

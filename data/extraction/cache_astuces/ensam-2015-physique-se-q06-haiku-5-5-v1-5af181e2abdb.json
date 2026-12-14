@@ -1,0 +1,32 @@
+{
+ "type_exercice": "Capacité d'un condensateur chargé à courant constant",
+ "astuces": [
+  {
+   "nom": "Charge à courant constant",
+   "description": "Lorsqu'un courant constant traverse un condensateur initialement déchargé, la charge accumulée vaut le produit de l'intensité par la durée : q = I·t.",
+   "role": "cle",
+   "etape": "Calcul de la charge q = I·t = 1×10⁻² C"
+  },
+  {
+   "nom": "Relation charge-tension du condensateur",
+   "description": "La charge portée par les armatures d'un condensateur est proportionnelle à la tension à ses bornes, le coefficient de proportionnalité étant la capacité : q = C·U.",
+   "role": "cle",
+   "etape": "Passage de q à C par C = q/U"
+  },
+  {
+   "nom": "Conversion d'unités SI",
+   "description": "Ramener toutes les grandeurs en unités du système international (A, s, V, F) avant le calcul, puis convertir le résultat dans l'unité demandée par les propositions.",
+   "role": "routine",
+   "etape": "Conversion du résultat 1×10⁻³ F en 1 mF"
+  }
+ ],
+ "prerequis": [
+  "Intensité du courant électrique",
+  "Charge électrique",
+  "Capacité d'un condensateur",
+  "Relation q = CU",
+  "Puissances de 10 et conversion d'unités"
+ ],
+ "piege": "Oublier le facteur 2 de l'intensité (qui donne 5 mF) ou se tromper d'une puissance de 10 dans la conversion des unités, en confondant mA et A ou mF et F.",
+ "_jetons_sortie": 529
+}

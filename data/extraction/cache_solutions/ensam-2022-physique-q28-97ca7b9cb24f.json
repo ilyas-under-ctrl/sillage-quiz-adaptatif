@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Trajet parcouru.** L'écho est entendu après un aller-retour : le son va de la source à l'obstacle (distance $d$), puis revient (distance $d$). La distance totale parcourue est donc $2d$.\n\n**Étape 2 – Relation avec la durée.** L'onde se propage à vitesse constante $v$. Pendant la durée $\\Delta t$ entre l'émission et la réception de l'écho, on a :\n$$2d = v\\,\\Delta t \\quad\\Longrightarrow\\quad d = \\frac{v\\,\\Delta t}{2}$$\n\n**Étape 3 – Application numérique.**\n$$d = \\frac{340\\ \\mathrm{m\\cdot s^{-1}} \\times 0{,}3\\ \\mathrm{s}}{2} = \\frac{102\\ \\mathrm{m}}{2} = 51\\ \\mathrm{m}$$\n\n**Piège classique :** oublier le facteur 2 de l'aller-retour donne $102\\ \\mathrm{m}$, ce qui est faux.\n\n**Réponse :** $d = 51\\ \\mathrm{m}$.",
+ "option": null,
+ "reponse": "d = 51\\ \\mathrm{m}",
+ "valeur_numerique": 51,
+ "confiance": 0.97,
+ "_jetons_sortie": 503
+}

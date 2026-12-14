@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : décomposer la fraction.** La division euclidienne donne $z^2+z+1=(z-1)(z+2)+3$. Donc, pour $z\\neq 1$ :\n$$\\frac{z^2+z+1}{z-1}=z+2+\\frac{3}{z-1}.$$\n\n**Étape 2 : partie imaginaire de $\\frac{3}{z-1}$.** Avec $z-1=(x-1)+iy$, on multiplie par le conjugué :\n$$\\frac{3}{z-1}=\\frac{3\\big((x-1)-iy\\big)}{(x-1)^2+y^2}.$$\nSa partie imaginaire vaut donc $-\\dfrac{3y}{(x-1)^2+y^2}$.\n\n**Étape 3 : écrire la condition « réel ».** Un complexe est réel si et seulement si sa partie imaginaire est nulle. Comme $\\mathrm{Im}(z+2)=y$, la condition s'écrit :\n$$\\mathrm{Im}\\left(\\frac{z^2+z+1}{z-1}\\right)=y-\\frac{3y}{(x-1)^2+y^2}=y\\left(1-\\frac{3}{(x-1)^2+y^2}\\right)=0.$$\n\n**Étape 4 : utiliser $z\\notin\\mathbb{R}$.** Cette hypothèse signifie $y\\neq 0$. On peut donc diviser par $y$ :\n$$(x-1)^2+y^2=3.$$\n\n**Conclusion.** Le point d'affixe $z$ est sur le cercle de centre $\\Omega(1;0)$ et de rayon $\\sqrt3$. Il faut en retirer les deux points de l'axe réel, d'affixes $1\\pm\\sqrt3$, pour respecter $y\\neq 0$.",
+ "option": null,
+ "reponse": "(x-1)^2+y^2=3 \\text{ avec } y\\neq 0",
+ "valeur_numerique": null,
+ "confiance": 0.93,
+ "_jetons_sortie": 883
+}

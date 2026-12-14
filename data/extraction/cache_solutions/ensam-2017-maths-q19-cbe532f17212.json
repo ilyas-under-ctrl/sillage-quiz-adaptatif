@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : notations.** On note $C$ l'événement « l'arbre est un cèdre » et $M$ l'événement « l'arbre est malade ».\nL'énoncé donne :\n- $P(C)=0{,}3$, donc $P(\\overline{C})=0{,}7$ ;\n- $P_C(M)=0{,}1$ et $P_{\\overline{C}}(M)=0{,}2$.\n\n**Étape 2 : probabilités d'être sain dans chaque groupe.** On passe à l'événement contraire :\n$$P_C(\\overline{M})=1-0{,}1=0{,}9 \\qquad P_{\\overline{C}}(\\overline{M})=1-0{,}2=0{,}8$$\n\n**Étape 3 : formule des probabilités totales.** Les événements $C$ et $\\overline{C}$ forment une partition de l'univers, donc :\n$$P(\\overline{M})=P(C)\\,P_C(\\overline{M})+P(\\overline{C})\\,P_{\\overline{C}}(\\overline{M})$$\n\n**Étape 4 : application numérique.**\n$$P(\\overline{M})=0{,}3\\times0{,}9+0{,}7\\times0{,}8=0{,}27+0{,}56=0{,}83$$\n\n**Vérification.** On calcule directement la probabilité d'être malade : $P(M)=0{,}3\\times0{,}1+0{,}7\\times0{,}2=0{,}03+0{,}14=0{,}17$. On retrouve bien $1-0{,}17=0{,}83$.\n\n**Conclusion.** La probabilité d'avoir un arbre sain est $P=0{,}83$.",
+ "option": null,
+ "reponse": "P=0{,}83",
+ "valeur_numerique": 0.83,
+ "confiance": 0.97,
+ "_jetons_sortie": 705
+}

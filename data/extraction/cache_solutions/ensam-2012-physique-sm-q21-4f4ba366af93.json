@@ -1,0 +1,8 @@
+{
+ "solution": "1) Avec $K_1$ et $K_3$ fermés, et $K_2$, $K_4$ ouverts, le générateur alimente seulement la branche $R_2$–$L$. On a donc un dipôle RL soumis à un échelon de tension $E$.\n\n2) Loi des mailles : $E = R_2\\,i_L + L\\dfrac{di_L}{dt}$, car la bobine a une résistance négligeable.\n\n3) En régime permanent, $i_L$ est constant, donc $\\dfrac{di_L}{dt}=0$. La bobine se comporte comme un fil et $I_0 = \\dfrac{E}{R_2}$.\n\n4) Lecture de la figure 2 : le palier du courant se situe à $4$ divisions. Avec $0{,}1\\ \\mathrm{A}$ par division, $I_0 = 4\\times 0{,}1 = 0{,}4\\ \\mathrm{A}$.\n\n5) On en déduit $$R_2 = \\frac{E}{I_0} = \\frac{10\\ \\mathrm{V}}{0{,}4\\ \\mathrm{A}} = 25\\ \\Omega.$$",
+ "option": null,
+ "reponse": "R_2 = 25\\ \\Omega",
+ "valeur_numerique": 25,
+ "confiance": 0.88,
+ "_jetons_sortie": 616
+}

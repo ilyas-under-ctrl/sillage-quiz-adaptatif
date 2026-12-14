@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Limite en 0 par développements limités, forme indéterminée 0/0",
+ "astuces": [
+  {
+   "nom": "Développement limité de l'exponentielle",
+   "description": "Remplacer une exponentielle au voisinage de 0 par son développement limité d'ordre 1 (e^u = 1 + u + o(u)).",
+   "role": "routine",
+   "etape": "Étape 1 : développement de e^x en 0"
+  },
+  {
+   "nom": "Composition de développements limités",
+   "description": "Obtenir le développement limité de cos(√u) en substituant √u à la variable dans le développement connu de cos, puis en exploitant u² = x pour simplifier.",
+   "role": "cle",
+   "etape": "Étape 2 : développement de cos(√x) en 0"
+  },
+  {
+   "nom": "Simplification par la puissance qui annule le terme",
+   "description": "Utiliser l'identité entre la variable substituée et son carré pour ramener le terme de degré 2 au degré 1 et identifier l'ordre réel du développement.",
+   "role": "routine",
+   "etape": "Étape 2 : passage de u² à x"
+  },
+  {
+   "nom": "Soustraction des développements et division par la variable",
+   "description": "Soustraire les développements limités du numérateur, identifier le terme de plus bas degré, puis diviser par le dénominateur pour lire la limite.",
+   "role": "routine",
+   "etape": "Étapes 3 et 4 : numérateur puis conclusion"
+  },
+  {
+   "nom": "Décomposition en limites usuelles",
+   "description": "Réécrire la fonction comme somme de quotients dont les limites sont connues (accroissement de l'exponentielle, cosinus sur carré), une méthode alternative sans développement limité.",
+   "role": "routine",
+   "etape": "Méthode sans développement limité"
+  }
+ ],
+ "prerequis": [
+  "Développements limités usuels (exp, cos)",
+  "Limites usuelles (e^x - 1)/x et (1 - cos u)/u²",
+  "Forme indéterminée 0/0",
+  "Composition de fonctions",
+  "Notation o(·)"
+ ],
+ "piege": "Négliger le terme en x provenant de cos(√x) : il contribue au premier ordre, et oublier le x/2 conduit à la réponse fausse 1.",
+ "_jetons_sortie": 745
+}

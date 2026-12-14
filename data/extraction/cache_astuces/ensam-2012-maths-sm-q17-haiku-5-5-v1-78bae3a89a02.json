@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Limite d'une somme de parties entières, encadrement et théorème des gendarmes",
+ "astuces": [
+  {
+   "nom": "Encadrement de la partie entière",
+   "description": "Utiliser la définition de la partie entière pour encadrer E(kx) entre kx−1 et kx, ce qui ramène la somme à une quantité dont on connaît le comportement.",
+   "role": "cle",
+   "etape": "Étape 1 : encadrement de E(kx) pour tout entier k"
+  },
+  {
+   "nom": "Sommation d'une suite arithmétique",
+   "description": "Calculer la somme des premiers entiers par la formule classique de la somme des k, pour transformer les bornes en expressions polynomiales en n.",
+   "role": "routine",
+   "etape": "Étape 2 : sommation de k=1 à n"
+  },
+  {
+   "nom": "Division par une puissance de n",
+   "description": "Diviser les inégalités par n² (strictement positif) pour faire apparaître une expression de la forme constante fois (n+1)/n, dont la limite est évidente.",
+   "role": "routine",
+   "etape": "Étape 3 : division par n²"
+  },
+  {
+   "nom": "Théorème des gendarmes",
+   "description": "Lorsqu'une quantité est comprise entre deux expressions tendant vers la même limite, elle tend vers cette limite.",
+   "role": "cle",
+   "etape": "Étape 4 : passage à la limite"
+  }
+ ],
+ "prerequis": [
+  "Partie entière",
+  "Inégalités et encadrements",
+  "Somme des premiers entiers",
+  "Limites de suites",
+  "Théorème des gendarmes"
+ ],
+ "piege": "Oublier que E(kx) n'est pas égal à kx mais seulement encadré par kx−1 et kx, et donc négliger le terme −n lors de la sommation (il est pourtant négligeable devant n² à la limite).",
+ "_jetons_sortie": 614
+}

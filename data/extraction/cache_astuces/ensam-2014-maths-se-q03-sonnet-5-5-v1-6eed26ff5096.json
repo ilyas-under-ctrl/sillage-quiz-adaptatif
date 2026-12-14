@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Puissance d'un nombre complexe, forme algébrique via Moivre",
+ "astuces": [
+  {
+   "nom": "Calcul du module",
+   "description": "Calculer le module d'un complexe à partir de la somme des carrés de ses parties réelle et imaginaire, en exploitant les simplifications entre radicaux.",
+   "role": "routine",
+   "etape": "Module de w égal à 2"
+  },
+  {
+   "nom": "Reconnaître cosinus et sinus remarquables",
+   "description": "Identifier les racines imbriquées comme des valeurs de cosinus et sinus d'angles remarquables (15°, 75°), en vérifiant que leur carré redonne l'expression sous la racine.",
+   "role": "cle",
+   "etape": "Écrire les racines comme 2 sin(π/12) et 2 cos(π/12)"
+  },
+  {
+   "nom": "Passage en forme exponentielle",
+   "description": "Mettre le complexe sous la forme r e^{iθ} en factorisant le module et en identifiant cosinus et sinus de l'argument.",
+   "role": "routine",
+   "etape": "w = 2 e^{-i5π/12}"
+  },
+  {
+   "nom": "Formule de Moivre",
+   "description": "Élever à une puissance n en élevant le module à la puissance n et en multipliant l'argument par n.",
+   "role": "cle",
+   "etape": "Calcul de w^42"
+  },
+  {
+   "nom": "Réduction modulo 2π",
+   "description": "Ramener un grand argument à un angle de référence en retirant des multiples de 2π pour lire la forme algébrique.",
+   "role": "routine",
+   "etape": "-35π/2 congru à π/2 modulo 2π"
+  }
+ ],
+ "prerequis": [
+  "Module d'un nombre complexe",
+  "Forme trigonométrique et exponentielle",
+  "Formule de Moivre",
+  "Valeurs de cos et sin de π/12",
+  "Congruences d'angles modulo 2π"
+ ],
+ "piege": "Oublier le signe moins de la partie imaginaire (argument -5π/12) ou se tromper dans la réduction de l'argument modulo 2π.",
+ "_jetons_sortie": 695
+}

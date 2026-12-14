@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Limite usuelle t ln t confondue avec ln(1)=1 ou valeur 1",
+   "categorie": "notion",
+   "retour": "Tu as sans doute confondu $\\ln 1$ avec $1$ ou une limite usuelle avec une valeur. Ici $\\ln x \\to 0^+$ et $\\ln(\\ln x)\\to -\\infty$ : pose $t=\\ln x$ et applique les croissances comparées.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Signe de ln(ln x) oublié : produit pris comme positif",
+   "categorie": "signe",
+   "retour": "Pour $t\\to0^+$, $\\ln t$ tend vers $-\\infty$ et non $+\\infty$. De plus c'est une forme indéterminée $0\\times\\infty$ : il faut la lever par croissances comparées.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Forme indéterminée 0×(−∞) tranchée en faveur de l'infini",
+   "categorie": "raisonnement",
+   "retour": "Tu as retenu que $\\ln(\\ln x)\\to-\\infty$ sans tenir compte du facteur $\\ln x\\to0$ : c'est une forme indéterminée. Pose $t=\\ln x$ et utilise $\\lim_{t\\to0^+}t\\ln t$ (croissances comparées).",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 500
+}

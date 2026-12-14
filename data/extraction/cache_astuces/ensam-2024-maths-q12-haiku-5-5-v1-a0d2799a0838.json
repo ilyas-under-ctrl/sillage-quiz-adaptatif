@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Nombre de racines de la dérivée d'un polynôme factorisé",
+ "astuces": [
+  {
+   "nom": "Théorème de Rolle",
+   "description": "Entre deux zéros distincts d'une fonction dérivable, sa dérivée s'annule au moins une fois sur l'intervalle qui les sépare.",
+   "role": "cle",
+   "etape": "Étape 1 : minoration du nombre de zéros de f' par les zéros de f"
+  },
+  {
+   "nom": "Majoration par le degré",
+   "description": "Un polynôme non nul de degré n possède au plus n racines réelles distinctes ; la dérivée d'un polynôme de degré n est de degré n-1.",
+   "role": "cle",
+   "etape": "Étape 2 : majoration du nombre de solutions de f' = 0"
+  },
+  {
+   "nom": "Dérivation d'une fonction composée",
+   "description": "Pour une fonction de la forme g(u(x)), on dérive en multipliant la dérivée de g évaluée en u(x) par u'(x).",
+   "role": "routine",
+   "etape": "Étape 3 : calcul explicite de f'(x) via le changement u = x^2+3x"
+  },
+  {
+   "nom": "Changement de variable par substitution",
+   "description": "Poser une expression polynomiale u(x) pour réécrire une fonction plus simplement avant de dériver ou résoudre.",
+   "role": "routine",
+   "etape": "Étape 3 : écriture de f sous la forme u(u+2)"
+  },
+  {
+   "nom": "Résolution d'un trinôme par discriminant",
+   "description": "Un trinôme du second degré a deux racines réelles distinctes si son discriminant est strictement positif, et les racines s'obtiennent par la formule (-b ± √Δ)/2a.",
+   "role": "routine",
+   "etape": "Étape 3 : résolution de x^2+3x+1 = 0"
+  }
+ ],
+ "prerequis": [
+  "Théorème de Rolle",
+  "Dérivation de polynômes",
+  "Dérivation de fonctions composées",
+  "Degré d'un polynôme et nombre de racines",
+  "Résolution d'équations du second degré",
+  "Factorisation de polynômes"
+ ],
+ "piege": "Oublier que la racine -3/2 du facteur linéaire compte, ou croire qu'un trinôme de discriminant positif n'a qu'une racine, ce qui conduit à répondre E (deux solutions).",
+ "_jetons_sortie": 794
+}

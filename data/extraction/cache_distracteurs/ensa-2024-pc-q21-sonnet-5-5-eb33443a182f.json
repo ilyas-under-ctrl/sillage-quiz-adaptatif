@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Confusion eV et keV : préfixe kilo ajouté à tort",
+   "categorie": "unite",
+   "retour": "Ton calcul de $E=h\\nu$ est sans doute juste, mais vérifie l'unité finale : après division par $1{,}6\\times10^{-19}$ tu obtiens des eV, pas des keV. Ne rajoute pas de facteur $10^{3}$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Visible (400-800 nm) confondu avec l'infrarouge",
+   "categorie": "notion",
+   "retour": "Revois les domaines du spectre : l'infrarouge correspond à $\\lambda>800\\ \\mathrm{nm}$. Replace $648\\ \\mathrm{nm}$ par rapport aux bornes du visible et de l'infrarouge.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Énergie du photon comparée à 13,6 eV sans la calculer",
+   "categorie": "raisonnement",
+   "retour": "Calcule l'énergie du photon : $E=hc/\\lambda$ puis convertis en eV avec $1\\ \\mathrm{eV}=1{,}6\\times10^{-19}\\ \\mathrm{J}$. Compare ensuite ce résultat à $13{,}6\\ \\mathrm{eV}$, énergie d'ionisation de l'hydrogène.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 499
+}

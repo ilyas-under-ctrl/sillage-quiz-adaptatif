@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Signe de x faux : vecteur (1,1,-1) au lieu de (-1,1,-1)",
+   "categorie": "signe",
+   "retour": "Revois le calcul de $\\overrightarrow{FD}=D-F$ composante par composante : la première composante est $0-1$, donc négative. Avec ton vecteur, la droite ne passe pas par $F$ : vérifie en testant ce point.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Signe de y faux : (-1,-1,-1) au lieu de (-1,1,-1)",
+   "categorie": "signe",
+   "retour": "Pour $y$, tu dois faire $y_D-y_F=1-0$, ce qui est positif. Un signe erroné sur une seule composante change la direction de la droite : contrôle en remplaçant $t$ pour retrouver $F$ et $D$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Signe de x faux : vecteur (1,1,-1) au lieu de (-1,1,-1)",
+   "categorie": "signe",
+   "retour": "Revois le calcul de $\\overrightarrow{FD}=D-F$ composante par composante : la première composante est $0-1$, donc négative. Avec ton vecteur, la droite ne passe pas par $F$ : vérifie en testant ce point.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 456
+}

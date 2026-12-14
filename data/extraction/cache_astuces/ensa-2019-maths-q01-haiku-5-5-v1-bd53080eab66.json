@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Suite récurrente homographique se ramenant à une suite arithmétique par changement de variable",
+ "astuces": [
+  {
+   "nom": "Point fixe de l'homographie",
+   "description": "Repérer le point fixe d'une suite définie par une homographie u_{n+1}=(αu_n+β)/(γu_n+δ) et l'utiliser pour construire la suite auxiliaire adaptée.",
+   "role": "cle",
+   "etape": "Étape 1 : vérifier que a/b est point fixe, ce qui motive le choix de v_n."
+  },
+  {
+   "nom": "Changement de variable en suite arithmétique",
+   "description": "Poser une suite auxiliaire v_n=f(u_n) dont la relation de récurrence devient affine (arithmétique), puis en déduire v_n par la formule v_0+nr.",
+   "role": "cle",
+   "etape": "Étapes 2 à 4 : calcul de v_0, de la raison r, puis de v_n."
+  },
+  {
+   "nom": "Calcul de la raison",
+   "description": "Calculer la raison d'une suite arithmétique comme différence v_1 − v_0 après avoir établi la récurrence.",
+   "role": "routine",
+   "etape": "Étape 3 : r = v_1 − v_0 = b²/(b²−a²)."
+  },
+  {
+   "nom": "Inversion du changement de variable",
+   "description": "Revenir à la suite initiale en isolant u_n à partir de l'expression de la suite auxiliaire.",
+   "role": "routine",
+   "etape": "Étape 5 : exprimer u_n en fonction de v_n."
+  },
+  {
+   "nom": "Vérification sur les premiers termes",
+   "description": "Contrôler la formule trouvée en vérifiant qu'elle redonne les premiers termes connus de la suite, notamment u_0 et u_1.",
+   "role": "routine",
+   "etape": "Vérification finale pour n=0 et n=1."
+  }
+ ],
+ "prerequis": [
+  "Suites arithmétiques",
+  "Suites récurrentes homographiques",
+  "Points fixes",
+  "Changement de variable dans une suite",
+  "Calcul algébrique sur des fractions rationnelles"
+ ],
+ "piege": "Oublier de vérifier la formule sur u_0 et u_1 : une expression comme B ou D peut sembler plausible mais ne redonne pas les premiers termes, et une erreur de signe sur la raison conduit à C.",
+ "_jetons_sortie": 792
+}

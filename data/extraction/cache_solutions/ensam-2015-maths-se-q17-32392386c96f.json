@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Formule de duplication.** On utilise $\\cos(2x)=2\\cos^2 x-1$. L'équation devient :\n$$2\\cos^2 x-1+\\cos x-2=0 \\iff 2\\cos^2 x+\\cos x-3=0.$$\n\n**Étape 2 — Changement de variable.** On pose $c=\\cos x$, avec $c\\in[-1,1]$. On obtient l'équation du second degré $2c^2+c-3=0$.\n\n**Étape 3 — Résolution.** Le discriminant vaut $\\Delta=1+24=25$. Les racines sont :\n$$c=\\frac{-1\\pm5}{4}, \\quad \\text{soit } c=1 \\text{ ou } c=-\\frac{3}{2}.$$\n\n**Étape 4 — Tri des racines.** On a $-\\frac{3}{2}\\notin[-1,1]$, donc cette racine est rejetée. Il reste $\\cos x=1$.\n\n**Étape 5 — Conclusion.** $\\cos x=1 \\iff x=2k\\pi$, avec $k\\in\\mathbb{Z}$.\n\n**Vérification par majoration.** Puisque $\\cos(2x)\\le1$ et $\\cos x\\le1$, la somme $\\cos(2x)+\\cos x$ ne peut valoir $2$ que si les deux cosinus valent $1$ simultanément. C'est bien le cas pour $x=2k\\pi$.\n\n**Ensemble des solutions :**\n$$S=\\{2k\\pi,\\ k\\in\\mathbb{Z}\\}.$$",
+ "option": null,
+ "reponse": "S=\\{2k\\pi,\\ k\\in\\mathbb{Z}\\}",
+ "valeur_numerique": null,
+ "confiance": 0.98,
+ "_jetons_sortie": 729
+}

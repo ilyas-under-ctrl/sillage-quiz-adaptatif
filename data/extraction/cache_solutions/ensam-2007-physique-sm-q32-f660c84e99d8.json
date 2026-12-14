@@ -1,0 +1,8 @@
+{
+ "solution": "1. Sur l'arc AB, les frottements sont négligeables et la réaction de la piste est normale à la trajectoire : elle ne travaille pas. Seul le poids travaille. On applique le théorème de l'énergie cinétique entre A ($v_A=0$) et M :\n$$\\frac12 m v_M^2 - 0 = W(\\vec P) = m g\\,h,$$\noù $h$ est la dénivellation entre A et M.\n\n2. A est au niveau de O. Le point M est repéré par $\\theta=(\\overrightarrow{OB},\\overrightarrow{OM})$, avec $\\overrightarrow{OB}$ vertical descendant. La projection de $\\overrightarrow{OM}$ sur la verticale donne donc la profondeur de M sous O : $h = r\\cos\\theta$.\n\n3. On en déduit :\n$$v_M^2 = 2gr\\cos\\theta.$$\n\n4. Vérification aux extrémités : en A, $\\theta=90^\\circ$, donc $v=0$ ✓. En B, $\\theta=0$, donc $v_B^2=2gr$ ✓.\n\n5. Option B à écarter : l'expression $2gr(1-\\cos\\theta)$ correspond à un départ depuis B, avec l'angle mesuré à partir du point bas. Ici, elle donnerait $v=0$ en B, ce qui est absurde.\n\nRéponse : D",
+ "option": 3,
+ "reponse": "v_M^2 = 2gr\\cos\\theta",
+ "valeur_numerique": null,
+ "confiance": 0.93,
+ "_jetons_sortie": 620
+}

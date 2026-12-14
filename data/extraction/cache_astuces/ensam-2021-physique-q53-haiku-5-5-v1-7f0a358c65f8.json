@@ -1,0 +1,46 @@
+{
+ "type_exercice": "Oscillateur mécanique à poulie : équation différentielle par RFD et théorème du moment cinétique",
+ "astuces": [
+  {
+   "nom": "Liaisons cinématiques entre fils",
+   "description": "Un fil inextensible qui ne glisse pas sur une gorge impose que le déplacement linéaire d'un point est égal au rayon multiplié par l'angle de rotation.",
+   "role": "routine",
+   "etape": "Exprimer les déplacements de (S), de (S0) et l'allongement du ressort en fonction de θ"
+  },
+  {
+   "nom": "Moment d'inertie d'un système de masses ponctuelles",
+   "description": "Le moment d'inertie d'une masse ponctuelle par rapport à un axe vaut la masse multipliée par le carré de sa distance à l'axe ; les inerties s'additionnent.",
+   "role": "routine",
+   "etape": "Calculer le moment d'inertie de la poulie chargée par les deux masses m"
+  },
+  {
+   "nom": "RFD sur chaque solide",
+   "description": "Appliquer la relation fondamentale de la dynamique en translation à chaque solide, en isolant les tensions de fil comme inconnues intermédiaires.",
+   "role": "routine",
+   "etape": "Écrire les équations pour (S) et (S0) et en déduire les tensions T1 et T2"
+  },
+  {
+   "nom": "Théorème du moment cinétique et élimination de l'équilibre",
+   "description": "Appliquer le théorème du moment cinétique à un solide en rotation, puis utiliser la condition d'équilibre statique pour annuler les termes constants et ne garder que la partie linéaire en θ.",
+   "role": "cle",
+   "etape": "Écrire J·θ'' = T1 r1 − T2 r2 puis éliminer les termes constants grâce à l'équilibre"
+  },
+  {
+   "nom": "Mise sous forme canonique de l'oscillateur",
+   "description": "Diviser l'équation par le coefficient de θ'' pour la ramener à la forme θ'' + ω0² θ = 0 et identifier la pulsation propre.",
+   "role": "routine",
+   "etape": "Diviser par r2² pour obtenir la forme de l'oscillateur harmonique"
+  }
+ ],
+ "prerequis": [
+  "Relation fondamentale de la dynamique",
+  "Théorème du moment cinétique",
+  "Moment d'inertie",
+  "Liaison inextensible sur poulie",
+  "Équilibre statique",
+  "Oscillateur harmonique",
+  "Loi de Hooke"
+ ],
+ "piege": "Oublier que les tensions dépendent de θ via les termes en r·θ'' et kr·θ, ou confondre les masses m du bras avec la masse M du solide suspendu dans le moment d'inertie.",
+ "_jetons_sortie": 915
+}

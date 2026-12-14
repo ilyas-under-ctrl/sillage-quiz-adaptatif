@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Loi de la bobine réelle.** En convention récepteur, la tension aux bornes d'une bobine $(L,R)$ est :\n$$u_B(t)=R\\,i(t)+L\\frac{di}{dt}$$\n\n**Étape 2 – Dérivée du courant.** Avec $i(t)=a-bt$, on obtient $\\dfrac{di}{dt}=-b$, en $\\mathrm{A\\,s^{-1}}$.\n\n**Étape 3 – Expression de la tension.** En remplaçant dans la loi de la bobine :\n$$u_B(t)=R(a-bt)-Lb$$\n\n**Étape 4 – Tension à $t=0$.** On obtient $u_B(0)=Ra-bL$, en volts.\n\n**Étape 5 – Date d'annulation.** La condition $u_B(t_1)=0$ s'écrit $Ra-Rbt_1-bL=0$, d'où :\n$$t_1=\\frac{Ra-bL}{Rb}=\\frac{a}{b}-\\frac{L}{R}$$\nCette date est exprimée en secondes.\n\n**Pourquoi écarter les autres options.** Les options A, B et C oublient le terme $L\\frac{di}{dt}$ ou en prennent le mauvais signe. Par exemple, $t_1=\\frac{a}{b}$ est la date d'annulation du courant, pas celle de la tension.\n\n**Réponse : D**",
+ "option": 3,
+ "reponse": "U_B(0)=Ra-bL,\\quad t_1=\\frac{Ra-bL}{Rb}",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 680
+}

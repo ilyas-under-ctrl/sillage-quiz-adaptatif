@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Signe d'une fonction avec valeur absolue et logarithme sur un intervalle",
+ "astuces": [
+  {
+   "nom": "Suppression de la valeur absolue",
+   "description": "Sur un intervalle où la variable garde un signe constant, remplacer la valeur absolue par l'expression sans barres adaptée au signe.",
+   "role": "routine",
+   "etape": "Étape 1 : remplacer |x| par x car x ≥ 0"
+  },
+  {
+   "nom": "Signe par monotonie du logarithme",
+   "description": "Comparer le logarithme d'une quantité à ln(1) = 0 en utilisant la croissance de la fonction ln pour déterminer son signe.",
+   "role": "cle",
+   "etape": "Étape 2 : x+1 ≥ 1 donc ln(x+1) ≥ 0"
+  },
+  {
+   "nom": "Somme de termes de signe connu",
+   "description": "Conclure sur le signe d'une somme en examinant le signe de chacun de ses termes, sans calcul supplémentaire.",
+   "role": "routine",
+   "etape": "Étape 3 : somme de deux termes positifs"
+  },
+  {
+   "nom": "Étude de variations pour confirmer le signe",
+   "description": "Dériver la fonction, étudier le sens de variation à partir du signe de la dérivée, puis utiliser la valeur en un point de référence pour déduire le signe global.",
+   "role": "routine",
+   "etape": "Vérification par la monotonie : f' > 0 et f(0) = 0"
+  }
+ ],
+ "prerequis": [
+  "Valeur absolue",
+  "Fonction logarithme népérien",
+  "Croissance de ln et ln 1 = 0",
+  "Signe d'une somme",
+  "Dérivée et sens de variation"
+ ],
+ "piege": "Oublier que l'égalité f(x)=0 n'a lieu qu'en x=0 et penser à tort que la fonction s'annule ailleurs, ou croire que la présence de la valeur absolue impose une étude par cas sur un intervalle où elle n'est pas nécessaire.",
+ "_jetons_sortie": 678
+}

@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Orthogonalité droite-plan dans un cube, repérage par coordonnées",
+ "astuces": [
+  {
+   "nom": "Coordonnées dans un repère orthonormé",
+   "description": "Lire les coordonnées des sommets et des points remarquables dans le repère imposé par l'énoncé.",
+   "role": "routine",
+   "etape": "Étape 1 : coordonnées de B, C, D, E, F, H puis de I, J, K"
+  },
+  {
+   "nom": "Milieu par demi-somme",
+   "description": "Les coordonnées du milieu d'un segment sont les demi-sommes des coordonnées de ses extrémités.",
+   "role": "routine",
+   "etape": "Étape 1 : calcul de I, J et K"
+  },
+  {
+   "nom": "Vecteur à partir de deux points",
+   "description": "Un vecteur AB s'obtient en soustrayant les coordonnées de l'origine à celles de l'extrémité.",
+   "role": "routine",
+   "etape": "Étape 2 : vecteur directeur FD ; étape 3 : vecteurs IJ et IK"
+  },
+  {
+   "nom": "Orthogonalité via deux vecteurs du plan",
+   "description": "Une droite est orthogonale à un plan si son vecteur directeur est orthogonal à deux vecteurs non colinéaires de ce plan.",
+   "role": "cle",
+   "etape": "Étape 4 et 5 : produits scalaires nuls et conclusion"
+  },
+  {
+   "nom": "Exclusion des autres positions",
+   "description": "Une droite orthogonale à un plan n'est ni parallèle à ce plan ni contenue dans celui-ci, ce qui élimine les autres propositions.",
+   "role": "routine",
+   "etape": "Conclusion : élimination de B, C et D"
+  }
+ ],
+ "prerequis": [
+  "repère orthonormé de l'espace",
+  "coordonnées d'un point et d'un vecteur",
+  "milieu d'un segment",
+  "produit scalaire",
+  "vecteurs colinéaires",
+  "orthogonalité droite-plan"
+ ],
+ "piege": "Vérifier que les deux vecteurs du plan (IJ et IK) ne sont pas colinéaires avant de conclure, et ne pas confondre orthogonalité à une droite du plan et orthogonalité au plan.",
+ "_jetons_sortie": 753
+}

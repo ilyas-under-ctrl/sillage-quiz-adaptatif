@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nm,X,a,b,c=symbols('m X a b c')\nF=(X+3)/((X+m)*(X+2)**2)\nexpr=together(a/(X+m)+b/(X+2)+c/(X+2)**2-F)\nnum=numer(expr)\neqs=Poly(expand(num),X).all_coeffs()\nsol=solve(eqs,[a,b,c],dict=True)[0]\ns=simplify(sol[a]+sol[b]+sol[c])\nopts=[1/(-m),1/(1-m),1/(2-m),1/(3-m)]\noption=4\nfor i in range(4):\n    if simplify(s-opts[i])==0:\n        option=i\nreponse=s",
+ "remarque": "a+b+c = c = 1/(m-2), ce qui ne correspond à aucune des options 0 à 3 (il y a une différence de signe avec la 3e), donc Autre réponse."
+}

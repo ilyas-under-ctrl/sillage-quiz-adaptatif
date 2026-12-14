@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Probabilité d'un succès sur plusieurs épreuves indépendantes (QCM au hasard)",
+ "astuces": [
+  {
+   "nom": "Probabilité uniforme sur choix indépendants",
+   "description": "Quand chaque choix est équiprobable et que les choix sont indépendants, la probabilité d'un événement se calcule par dénombrement des issues favorables sur le total des issues.",
+   "role": "routine",
+   "etape": "Modélisation : chaque question est un choix équiprobable parmi 5 réponses."
+  },
+  {
+   "nom": "Produit de probabilités indépendantes",
+   "description": "La probabilité que plusieurs événements indépendants se réalisent simultanément est le produit de leurs probabilités respectives.",
+   "role": "cle",
+   "etape": "Indépendance : P = (1/5)^30 pour les 30 questions."
+  },
+  {
+   "nom": "Vérification par dénombrement",
+   "description": "Compter le nombre total de n-uplets de choix possibles et le nombre de n-uplets favorables pour retrouver la même probabilité.",
+   "role": "routine",
+   "etape": "Vérification : 1 issue favorable parmi 5^30 issues."
+  }
+ ],
+ "prerequis": [
+  "Probabilité uniforme",
+  "Événements indépendants",
+  "Produit de probabilités",
+  "Dénombrement des n-uplets"
+ ],
+ "piege": "Confondre la probabilité de réussir une seule question (1/5) avec celle de réussir les 30, et inverser les rôles de 5 et 30 dans la puissance.",
+ "_jetons_sortie": 513
+}

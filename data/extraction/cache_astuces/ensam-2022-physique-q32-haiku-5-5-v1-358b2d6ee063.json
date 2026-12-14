@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Mouvement de projectile après un sommet de trajectoire circulaire, passage par un point imposé",
+ "astuces": [
+  {
+   "nom": "Vitesse tangentielle au sommet",
+   "description": "Au sommet d'une trajectoire circulaire, la vitesse est tangente au cercle, donc orientée selon la direction du mouvement local et perpendiculaire au rayon.",
+   "role": "cle",
+   "etape": "Détermination de la direction de la vitesse en C"
+  },
+  {
+   "nom": "Mouvement de projectile par équations horaires",
+   "description": "Après une sortie tangentielle, le solide n'est soumis qu'à son poids : on écrit x(t) à vitesse constante et y(t) à accélération constante, puis on élimine le temps.",
+   "role": "routine",
+   "etape": "Équations horaires entre C et D"
+  },
+  {
+   "nom": "Équation de la trajectoire parabolique",
+   "description": "Éliminer le temps entre les équations horaires pour obtenir la forme y = k x² de la trajectoire.",
+   "role": "routine",
+   "etape": "Équation de la trajectoire"
+  },
+  {
+   "nom": "Choix d'un repère adapté",
+   "description": "Placer l'origine au point de sortie de la trajectoire et orienter les axes pour simplifier les coordonnées du point d'arrivée.",
+   "role": "routine",
+   "etape": "Choix du repère (C, x', y')"
+  },
+  {
+   "nom": "Traduction d'un passage par un point",
+   "description": "Imposer que les coordonnées d'un point connu vérifient l'équation de la trajectoire pour en déduire une inconnue.",
+   "role": "cle",
+   "etape": "Écriture que la trajectoire passe par D"
+  }
+ ],
+ "prerequis": [
+  "Deuxième loi de Newton",
+  "Mouvement de chute libre",
+  "Cinématique du mouvement circulaire",
+  "Repérage cartésien et changement d'axes",
+  "Équation de trajectoire parabolique"
+ ],
+ "piege": "Oublier que y' est orienté vers le bas (y' = -y), donc que la hauteur de D par rapport à C vaut R et non -R ; ou confondre la hauteur de D (à la hauteur de O') avec celle de C.",
+ "_jetons_sortie": 739
+}

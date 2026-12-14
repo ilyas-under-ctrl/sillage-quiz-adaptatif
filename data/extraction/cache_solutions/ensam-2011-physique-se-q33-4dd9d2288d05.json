@@ -1,0 +1,8 @@
+{
+ "solution": "1. Pour une tension sinusoïdale, la valeur efficace se déduit de la valeur maximale par : $$U_{\\text{eff}} = \\frac{U_{\\max}}{\\sqrt{2}}$$\n2. Application numérique : $$U_{\\text{eff}} = \\frac{5\\ \\mathrm{V}}{\\sqrt{2}} \\approx 5 \\times 0{,}707\\ \\mathrm{V} \\approx 3{,}535\\ \\mathrm{V}$$\n3. Cette valeur correspond à celle de l'énoncé, $3{,}53\\ \\mathrm{V}$, à l'arrondi près. L'arrondi strict à trois chiffres significatifs donnerait $3{,}54\\ \\mathrm{V}$. L'écart ne vient que de la manière d'arrondir (troncature à $3{,}53$), pas de la physique.\n4. La relation $U_{\\max}/\\sqrt{2}$ est donc bien appliquée. Il faut éviter le piège qui consiste à multiplier par $\\sqrt{2}$, ce qui donnerait environ $7{,}07\\ \\mathrm{V}$.\n\nRéponse retenue : A (Vrai), en considérant que l'énoncé tolère l'arrondi.",
+ "option": 0,
+ "reponse": "U_{\\text{eff}}=\\frac{5}{\\sqrt{2}}\\approx 3{,}53\\ \\mathrm{V}\\ \\text{(Vrai)}",
+ "valeur_numerique": 3.535,
+ "confiance": 0.75,
+ "_jetons_sortie": 761
+}

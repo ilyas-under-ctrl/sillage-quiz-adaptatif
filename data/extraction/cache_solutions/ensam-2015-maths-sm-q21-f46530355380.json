@@ -1,0 +1,8 @@
+{
+ "solution": "**Remarque préalable.** L'énoncé reproduit ici ne dit pas que $f$ est continue. Or cette hypothèse est indispensable pour garantir l'existence d'une solution. Sans elle, une fonction croissante qui « saute » par-dessus la valeur cherchée peut rendre l'équation sans solution, et la réponse rigoureuse serait D. On suppose ici $f$ continue : c'est l'hypothèse standard de ce type d'exercice, et je crois qu'elle figure dans l'énoncé original, sans pouvoir le vérifier.\n\n1. **Sens de variation de $f$.** $f$ est strictement monotone et $f(0)=0<1=f(1)$, donc $f$ est strictement croissante sur $[0,1]$.\n\n2. **Fonction auxiliaire.** On pose $g(x)=f(x)-1+x^n$ sur $[0,1]$. L'équation équivaut à $g(x)=0$.\n\n3. **Monotonie de $g$.** Pour $n\\geq1$, $x\\mapsto x^n$ est strictement croissante sur $[0,1]$. La somme de deux fonctions strictement croissantes l'est aussi, donc $g$ est strictement croissante.\n\n4. **Valeurs aux bornes.** $g(0)=0-1+0=-1<0$ et $g(1)=1-1+1=1>0$.\n\n5. **Existence et unicité.** Si $f$ est continue, $g$ est continue et strictement croissante sur $[0,1]$. Le théorème des valeurs intermédiaires (théorème de la bijection) donne un unique $\\alpha\\in\\,]0,1[$ tel que $g(\\alpha)=0$.\n\n6. **Conclusion.** L'équation admet une solution unique : réponse **C**.\n\n**Options écartées.** A est exclue par le TVI. B est exclue car la stricte monotonie de $g$ interdit deux zéros distincts.",
+ "option": 2,
+ "reponse": "\\text{une solution unique}",
+ "valeur_numerique": null,
+ "confiance": 0.75,
+ "_jetons_sortie": 1116
+}

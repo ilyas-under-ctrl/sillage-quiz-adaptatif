@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = Symbol('x', positive=True)\na = Symbol('a', positive=True)\nF = -atan(x)/x + log(x) - log(1+x**2)/2\nI = F.subs(x, 1) - F.subs(x, a)\nreponse = limit(I, a, 0, '+')\n",
+ "remarque": "L'intégrale diverge : arctan(x)/x² ~ 1/x en 0, donc K = +∞."
+}

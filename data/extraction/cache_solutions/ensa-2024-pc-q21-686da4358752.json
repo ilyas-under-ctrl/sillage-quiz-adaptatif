@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Fréquence.** On utilise $\\nu = \\dfrac{c}{\\lambda}$ :\n$$\\nu = \\frac{3\\times10^{8}\\ \\mathrm{m\\cdot s^{-1}}}{648\\times10^{-9}\\ \\mathrm{m}} \\approx 4{,}63\\times10^{14}\\ \\mathrm{Hz}.$$\n\n**Étape 2 – Conversion en GHz.** Comme $1\\ \\mathrm{GHz}=10^{9}\\ \\mathrm{Hz}$, on obtient $\\nu \\approx 4{,}63\\times10^{5}\\ \\mathrm{GHz} = 463\\times10^{3}\\ \\mathrm{GHz}$. Cette valeur est comprise entre $400\\times10^{3}$ et $500\\times10^{3}\\ \\mathrm{GHz}$ : A est vraie.\n\n**Étape 3 – Énergie du photon.** On utilise $E = h\\nu$ :\n$$E = 6\\times10^{-34}\\ \\mathrm{J\\cdot s}\\times 4{,}63\\times10^{14}\\ \\mathrm{Hz} \\approx 2{,}78\\times10^{-19}\\ \\mathrm{J}.$$\nEn électronvolts : $E = \\dfrac{2{,}78\\times10^{-19}}{1{,}6\\times10^{-19}} \\approx 1{,}74\\ \\mathrm{eV}$.\n\n**Étape 4 – Proposition B.** L'énergie vaut environ $1{,}74\\ \\mathrm{eV}$ et non $1{,}74\\ \\mathrm{keV}$. B est fausse : c'est un piège sur le préfixe « kilo » (facteur $10^{3}$).\n\n**Étape 5 – Proposition C.** Le domaine visible s'étend d'environ $400$ à $800\\ \\mathrm{nm}$. La longueur d'onde $648\\ \\mathrm{nm}$ est donc dans le visible (couleur rouge), et non dans l'infrarouge ($\\lambda > 800\\ \\mathrm{nm}$). C est fausse.\n\n**Étape 6 – Proposition D.** On a $1{,}74\\ \\mathrm{eV} < 13{,}6\\ \\mathrm{eV}$ : la radiation n'est pas ionisante pour l'atome d'hydrogène. D est fausse.\n\n**Réponse : A**",
+ "option": 0,
+ "reponse": "\\nu \\approx 4{,}63\\times10^{14}\\ \\mathrm{Hz} = 463\\times10^{3}\\ \\mathrm{GHz}",
+ "valeur_numerique": 463000000000000.0,
+ "confiance": 0.97,
+ "_jetons_sortie": 1130
+}

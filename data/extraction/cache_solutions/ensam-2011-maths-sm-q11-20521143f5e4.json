@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Cas du polynôme nul.** $P=0$ convient évidemment.\n\n**Étape 2 — Degré d'une solution non nulle.** Soit $P\\neq 0$ de degré $n$. Le membre de gauche $P(x^2)$ est de degré $2n$. Le membre de droite $(x^2+1)P(x)$ est de degré $n+2$. L'égalité impose $2n=n+2$, donc $n=2$.\n\n**Étape 3 — Forme générale.** On pose $P(x)=ax^2+bx+c$ avec $a\\neq 0$. Alors :\n$$P(x^2)=ax^4+bx^2+c,$$\n$$(x^2+1)P(x)=ax^4+bx^3+(a+c)x^2+bx+c.$$\n\n**Étape 4 — Identification des coefficients.** Deux polynômes égaux ont les mêmes coefficients :\n- coefficient de $x^3$ : $b=0$ ;\n- coefficient de $x$ : $b=0$ ;\n- coefficient de $x^2$ : $b=a+c$, donc $c=-a$.\n\nOn obtient $P(x)=a(x^2-1)$.\n\n**Étape 5 — Vérification.** $a(x^4-1)=a(x^2+1)(x^2-1)$, ce qui est exact. Le cas $a=0$ redonne le polynôme nul.\n\n**Conclusion.** Les solutions sont les polynômes $P(x)=a(x^2-1)$ avec $a\\in\\mathbb{R}$.",
+ "option": null,
+ "reponse": "\\{\\, a(X^2-1) \\mid a\\in\\mathbb{R} \\,\\}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 819
+}

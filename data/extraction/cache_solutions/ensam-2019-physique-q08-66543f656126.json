@@ -1,0 +1,8 @@
+{
+ "solution": "1) Système : le projectile, dans le référentiel terrestre supposé galiléen. On néglige les frottements de l'air, donc seul le poids agit. La deuxième loi de Newton donne $m\\vec a = m\\vec g$, soit $a_x=0$ et $a_z=-g$.\n\n2) Équations horaires, avec $x(0)=z(0)=0$, $V_{0x}=V_0\\cos\\alpha$ et $V_{0z}=V_0\\sin\\alpha$ :\n$$x(t)=V_0\\cos\\alpha\\,t,\\qquad z(t)=-\\tfrac12 g t^2+V_0\\sin\\alpha\\,t$$\n\n3) Au sommet S, la composante verticale de la vitesse s'annule : $V_z=-g\\,t_S+V_0\\sin\\alpha=0$. On en déduit $t_S=\\dfrac{V_0\\sin\\alpha}{g}=\\dfrac{100\\times 0{,}5}{10}=5\\ \\mathrm{s}$.\n\n4) Abscisse du sommet :\n$$X_S=V_0\\cos\\alpha\\,t_S=\\frac{V_0^2\\sin 2\\alpha}{2g}=100\\times\\frac{\\sqrt3}{2}\\times 5=250\\sqrt3\\approx 433\\ \\mathrm{m}$$\n\n5) Ordonnée du sommet :\n$$Z_S=\\frac{V_0^2\\sin^2\\alpha}{2g}=\\frac{10^4\\times 0{,}25}{20}=125\\ \\mathrm{m}$$\n\n6) Conclusion : $(X_S,Z_S)=(250\\sqrt3\\ \\mathrm{m}\\,;\\,125\\ \\mathrm{m})\\approx(433\\ \\mathrm{m}\\,;\\,125\\ \\mathrm{m})$.",
+ "option": null,
+ "reponse": "(X_S,Z_S)=(250\\sqrt{3}\\ \\mathrm{m}\\,;\\,125\\ \\mathrm{m})\\approx(433\\ \\mathrm{m}\\,;\\,125\\ \\mathrm{m})",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 931
+}

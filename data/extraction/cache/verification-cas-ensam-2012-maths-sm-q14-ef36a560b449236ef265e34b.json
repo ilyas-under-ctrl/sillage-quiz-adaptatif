@@ -1,0 +1,4 @@
+{
+ "programme": "a, b = symbols('a b')\nu = lambda n: 25**n + 2**(3*n+4)\nsol = solve([u(2)-a*u(1)-b*u(0), u(3)-a*u(2)-b*u(1)], [a, b])\nreponse = (sol[a], sol[b])",
+ "remarque": "Racines caractéristiques 25 et 8, donc a=33 et b=-200 ; le programme les retrouve en résolvant le système sur les premiers termes."
+}

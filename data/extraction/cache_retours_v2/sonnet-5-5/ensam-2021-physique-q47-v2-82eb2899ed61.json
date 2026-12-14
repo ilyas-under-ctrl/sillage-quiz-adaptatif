@@ -1,0 +1,14 @@
+{
+ "options": {
+  "B": {
+   "retour": "Ta valeur vient d'un calcul de pont qui ne prend pas en compte le condensateur branché entre $A$ et $B$. Reprends la situation à l'instant $t=0^+$ : quelle propriété de $u_C$ à travers un changement brusque du circuit peux-tu utiliser, et que t'apprend-elle sur $V_{AB}$ ?"
+  },
+  "C": {
+   "retour": "Ton calcul traite $V_{AB}$ comme une tension de pont ordinaire, sans tenir compte du comportement du condensateur à l'instant initial. Repars de la continuité de $u_C$ et demande-toi entre quels points $C$ est branché."
+  },
+  "E": {
+   "retour": "Écarter toutes les propositions montre un doute sur ce qui se passe à $t=0^+$ : ce doute se lève avec une propriété de la tension aux bornes d'un condensateur. Rappelle-toi cette propriété, applique-la avec l'hypothèse d'un condensateur initialement déchargé, puis compare au résultat de chaque proposition."
+  }
+ },
+ "_jetons_sortie": 380
+}

@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Poulie mobile et monte-charge, accélération de la charge à partir d'une loi de vitesse angulaire",
+ "astuces": [
+  {
+   "nom": "Vitesse de déroulement sans glissement",
+   "description": "Lorsqu'un câble s'enroule sans glisser sur une poulie, la vitesse linéaire d'un point du câble est égale au produit du rayon de la poulie par sa vitesse angulaire.",
+   "role": "routine",
+   "etape": "Relier la vitesse du point M du câble à ω via le rayon de la poulie motrice"
+  },
+  {
+   "nom": "Rapport de déplacement poulie mobile",
+   "description": "Une poulie mobile dont le câble passe par elle impose que le déplacement de l'extrémité libre du câble soit le double de celui de la charge ; on utilise la relation géométrique admise entre les deux déplacements.",
+   "role": "cle",
+   "etape": "Passer de x à y grâce à la relation x = 2y, donc ẏ = ẋ/2"
+  },
+  {
+   "nom": "Dérivation successive des grandeurs cinématiques",
+   "description": "L'accélération s'obtient en dérivant la vitesse par rapport au temps, et la vitesse angulaire par rapport au temps donne l'accélération angulaire ; la dérivation d'une relation linéaire entre grandeurs conserve le facteur de proportionnalité.",
+   "role": "routine",
+   "etape": "Dériver ẏ pour obtenir γ = (R_t/2) · ω̇"
+  },
+  {
+   "nom": "Lecture de l'accélération angulaire sur un graphe",
+   "description": "Sur un graphe vitesse angulaire-temps linéaire par morceaux, la pente d'un segment donne l'accélération angulaire constante pendant cette phase.",
+   "role": "routine",
+   "etape": "Calculer ω̇ = ω_t / Δt sur la phase a-b"
+  }
+ ],
+ "prerequis": [
+  "Mouvement de rotation, vitesse angulaire",
+  "Roulement sans glissement d'un câble sur une poulie",
+  "Poulie mobile et relation cinématique",
+  "Dérivation, accélération",
+  "Mouvement uniformément varié"
+ ],
+ "piege": "Oublier le facteur 1/2 dû à la poulie mobile B et écrire γ = R_t·ω̇ au lieu de R_t·ω̇/2, ce qui double le résultat.",
+ "_jetons_sortie": 807
+}

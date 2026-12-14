@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Régime permanent d'un circuit RC (charge d'un condensateur en fin de régime)",
+ "astuces": [
+  {
+   "nom": "Condensateur en régime permanent",
+   "description": "En régime permanent continu, le courant est nul dans la branche contenant le condensateur, qui se comporte alors comme un interrupteur ouvert.",
+   "role": "cle",
+   "etape": "Étape 3 : établir que i = 0 une fois le condensateur complètement chargé"
+  },
+  {
+   "nom": "Isolement d'une branche par la commutation",
+   "description": "Après une commutation d'interrupteur, une branche qui n'est plus reliée au nœud concerné ne est plus parcourue par aucun courant et peut être ignorée.",
+   "role": "routine",
+   "etape": "Étape 1 : repérer que la branche (E, R) est déconnectée lorsque K est en position (2)"
+  },
+  {
+   "nom": "Loi d'additivité des tensions",
+   "description": "Dans une maille, la somme algébrique des tensions est nulle, ce qui permet de déduire une tension inconnue à partir des autres.",
+   "role": "routine",
+   "etape": "Étape 5 : obtenir u_C(∞) = 3E à partir de la maille"
+  },
+  {
+   "nom": "Relation charge-tension du condensateur",
+   "description": "La charge d'un condensateur est le produit de sa capacité par la tension à ses bornes, q = C u.",
+   "role": "routine",
+   "etape": "Étape 6 : calculer q(∞) = C u_C(∞)"
+  }
+ ],
+ "prerequis": [
+  "Circuit RC",
+  "Régime permanent",
+  "Condensateur (q = Cu)",
+  "Loi des mailles",
+  "Générateur réel (force électromotrice, résistance interne)"
+ ],
+ "piege": "Ne pas oublier que la résistance interne r ne joue aucun rôle en régime permanent car le courant y est nul, et ne pas garder la branche (E, R) déconnectée dans le calcul.",
+ "_jetons_sortie": 659
+}

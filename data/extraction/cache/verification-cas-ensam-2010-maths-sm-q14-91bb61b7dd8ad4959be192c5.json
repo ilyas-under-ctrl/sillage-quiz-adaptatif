@@ -1,0 +1,4 @@
+{
+ "programme": "# n=0 est multiple de tout entier m : 0 = m*0\nok = all(0 % m == 0 for m in range(1, 200))\noption = 0 if ok else 1\nreponse = option",
+ "remarque": "0 est multiple de tous les entiers (0 = m·0), donc la proposition (b) est vraie."
+}

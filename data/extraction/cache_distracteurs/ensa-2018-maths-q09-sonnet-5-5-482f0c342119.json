@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Intégrale de x^4/(x^2+1) ramenée à celle de 1/(x^2+1)",
+   "categorie": "raisonnement",
+   "retour": "Tu as gardé seulement le terme en arctan, en oubliant $x^2-1$ dans la division. Effectue la division euclidienne de $x^4$ par $x^2+1$ et intègre chaque terme.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Terme arctan oublié dans la décomposition ; reste 2/3 en valeur absolue",
+   "categorie": "calcul",
+   "retour": "Tu as intégré $x^2-1$ et obtenu $-\\frac23$ en valeur absolue, mais tu as oublié le reste $\\frac{1}{x^2+1}$ de la division. Écris $x^4=(x^2+1)(x^2-1)+1$ et intègre aussi ce reste.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Signe inversé sur l'intégrale de x^2 - 1",
+   "categorie": "signe",
+   "retour": "Tu as additionné $\\frac23$ au lieu de le soustraire : l'intégrale de $x^2-1$ sur $[0,1]$ vaut $\\frac13-1$. Revois le signe du terme $-x$ en évaluant la primitive en $1$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 475
+}

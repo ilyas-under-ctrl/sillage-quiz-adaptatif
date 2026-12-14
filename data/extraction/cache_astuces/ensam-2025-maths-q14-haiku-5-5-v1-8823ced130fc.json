@@ -1,0 +1,43 @@
+{
+ "type_exercice": "Reste d'une puissance modulo un entier, réduction par congruences",
+ "astuces": [
+  {
+   "nom": "Réduction modulo n",
+   "description": "Remplacer la base d'une puissance par son reste modulo n pour simplifier le calcul de la congruence.",
+   "role": "routine",
+   "etape": "Étape 1 : écrire 11 ≡ 2 (mod 9)"
+  },
+  {
+   "nom": "Cycle des puissances modulo n",
+   "description": "Calculer quelques puissances successives d'un entier modulo n jusqu'à retrouver 1 (ou -1) pour identifier la période et réduire l'exposant.",
+   "role": "cle",
+   "etape": "Étape 2 : 2^3 ≡ -1 puis 2^6 ≡ 1 (mod 9)"
+  },
+  {
+   "nom": "Réduction de l'exposant par division euclidienne",
+   "description": "Écrire l'exposant sous la forme q×période + r pour se ramener à une puissance de petit exposant.",
+   "role": "routine",
+   "etape": "Étape 3 : 2025 = 6×337 + 3, donc 2^2025 ≡ 2^3 ≡ 8"
+  },
+  {
+   "nom": "Divisibilité par le modulo",
+   "description": "Si le modulo divise la base, toute puissance positive de cette base est congrue à 0 modulo ce nombre.",
+   "role": "routine",
+   "etape": "Étape 4 : 9 divise 2025, donc 2025^11 ≡ 0 (mod 9)"
+  },
+  {
+   "nom": "Addition des congruences",
+   "description": "Additionner les congruences membre à membre pour obtenir le reste de la somme, puis vérifier qu'il est dans l'intervalle [0, n-1].",
+   "role": "routine",
+   "etape": "Étape 5 : N ≡ 8 + 0 ≡ 8 (mod 9)"
+  }
+ ],
+ "prerequis": [
+  "Congruences",
+  "Division euclidienne",
+  "Puissances modulaires",
+  "Critère de divisibilité par 9"
+ ],
+ "piege": "Mal réduire l'exposant 2025 (par exemple en prenant 2025 mod 6 incorrectement) ou oublier que 9 divise 2025, ce qui fait perdre le terme 2025^11 ≡ 0.",
+ "_jetons_sortie": 764
+}

@@ -1,0 +1,20 @@
+{
+ "options": {
+  "0": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "le ressort est étiré, donc son allongement est positif"
+  },
+  "1": {
+   "fuite": true,
+   "type": "valeur",
+   "extrait": "sa composante est en $\\sin\\alpha$, et l'allongement est $l_e-l_0$."
+  },
+  "3": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "la tension dépend de l'allongement $l_e-l_0$, pas de la longueur totale $l_e$."
+  }
+ },
+ "_jetons_sortie": 178
+}

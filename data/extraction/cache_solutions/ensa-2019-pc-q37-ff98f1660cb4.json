@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Régime permanent en position (1).** Le générateur $E$, $R_1$, $R_2$ et $C$ sont en série. En régime permanent, le condensateur se comporte comme un interrupteur ouvert : le courant est nul. Il n'y a donc aucune chute de tension dans $R_1$ et $R_2$, et $u_C = E$.\n\n**Étape 2 – Circuit en position (2), pour $t \\geq 0$.** Le générateur est déconnecté. Le condensateur se décharge dans la résistance de sa branche ($R_2$) en série avec la seconde résistance $R_2$, soit une résistance totale $2R_2$.\n\n**Étape 3 – Courant initial.** La tension aux bornes d'un condensateur est continue, donc $u_C(0^+) = E$. La loi d'Ohm appliquée à la maille donne :\n$$i(0^+) = \\frac{E}{2R_2}$$\n\n**Étape 4 – Équation différentielle.** La loi des mailles s'écrit $u_C = 2R_2\\, i$. Le condensateur se décharge, donc $i = -C\\,\\dfrac{du_C}{dt}$. On obtient :\n$$2R_2 C\\,\\frac{di}{dt} + i = 0 \\quad\\Rightarrow\\quad i(t) = \\frac{E}{2R_2}\\,e^{-t/(2R_2C)}$$\n\n**Étape 5 – Choix de la courbe.** Le courant est une exponentielle décroissante qui part de $\\dfrac{E}{2R_2}$ : c'est la courbe (d).\n\n**Options écartées.**\n- La courbe (b) part de $\\dfrac{E}{2R_2+R_1}$. Ce serait le courant initial d'une charge depuis un condensateur vide, en position (1). Or $R_1$ ne fait plus partie du circuit en position (2).\n- Les courbes (a) et (c) partent de $0$ et croissent. C'est incompatible avec une décharge.\n\nRéponse : **D**",
+ "option": 3,
+ "reponse": "i(t)=\\frac{E}{2R_2}e^{-t/(2R_2C)}\\ \\text{(évolution (d))}",
+ "valeur_numerique": null,
+ "confiance": 0.93,
+ "_jetons_sortie": 935
+}

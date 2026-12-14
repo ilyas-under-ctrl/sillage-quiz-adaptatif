@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Circuit après basculement.** En position (2), l'interrupteur relie A à P. Le circuit fermé est donc : générateur $(3E, r)$ → N → résistance $R$ (entre N et B) → condensateur (de B vers A) → retour en P.\n\n**Étape 2 – Branche de droite.** Le générateur $E$ et sa résistance $R$ ne sont reliés au reste du circuit que par le point B, puisque la borne (1) est ouverte. Aucun courant n'y circule : cette branche n'intervient pas.\n\n**Étape 3 – Équation différentielle.** On applique la loi d'additivité des tensions dans la maille série, avec $i=\\dfrac{dq}{dt}$ :\n$$3E = (R+r)\\,i + \\frac{q}{C} \\;\\Rightarrow\\; (R+r)\\frac{dq}{dt} + \\frac{q}{C} = 3E.$$\n\n**Étape 4 – Identification.** On reporte $q(t)=A+Be^{-t/\\tau}$ dans l'équation. Le terme en $e^{-t/\\tau}$ s'annule à condition que $-\\dfrac{(R+r)}{\\tau}+\\dfrac{1}{C}=0$, d'où :\n$$\\tau=(R+r)C.$$\nPar ailleurs, le terme constant donne $A=3EC$.\n\n**Étape 5 – Nom et unité.** $\\tau$ est la **constante de temps** du dipôle RC équivalent, formé de la résistance totale $R+r$ et du condensateur $C$. Elle a la dimension d'un temps et s'exprime en secondes : $[RC]=\\Omega\\cdot\\mathrm{F}=\\mathrm{s}$.\n\n**Piège à éviter :** ne pas oublier la résistance interne $r$ du générateur $3E$, et ne pas compter les deux résistances $R$ (on n'écrit pas $2R$), car la branche de droite n'est parcourue par aucun courant.",
+ "option": null,
+ "reponse": "\\tau=(R+r)C \\text{ (constante de temps)}",
+ "valeur_numerique": null,
+ "confiance": 0.85,
+ "_jetons_sortie": 1016
+}

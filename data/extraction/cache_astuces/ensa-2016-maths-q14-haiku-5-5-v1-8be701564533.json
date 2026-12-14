@@ -1,0 +1,41 @@
+{
+ "type_exercice": "Dérivabilité en 0 d'une fonction à oscillations et continuité de la dérivée",
+ "astuces": [
+  {
+   "nom": "Taux d'accroissement et encadrement",
+   "description": "Pour prouver qu'une fonction est dérivable en un point, former le taux d'accroissement et le majorer en valeur absolue par une quantité tendant vers 0.",
+   "role": "cle",
+   "etape": "Étape 1 : dérivabilité de f en 0"
+  },
+  {
+   "nom": "Dérivée d'un produit et d'une composée",
+   "description": "Dériver un produit de fonctions puis appliquer la règle de dérivation d'une composée, en veillant aux signes et aux facteurs.",
+   "role": "routine",
+   "etape": "Étape 2 : calcul de f'(x) pour x non nul"
+  },
+  {
+   "nom": "Limite par suites extraites",
+   "description": "Montrer qu'une fonction n'a pas de limite en un point en exhibant deux suites tendant vers ce point dont les images ont des limites différentes.",
+   "role": "cle",
+   "etape": "Étape 3 : absence de limite de f' en 0"
+  },
+  {
+   "nom": "Continuité et existence de la dérivée",
+   "description": "Une fonction peut être dérivable en un point sans que sa fonction dérivée y soit continue ; la continuité de f' exige l'existence d'une limite de f' en ce point égale à la valeur f'(a).",
+   "role": "routine",
+   "etape": "Étape 4 : conclusion sur la continuité de f'"
+  }
+ ],
+ "prerequis": [
+  "Dérivabilité en un point",
+  "Taux d'accroissement",
+  "Théorème d'encadrement",
+  "Dérivée d'un produit",
+  "Dérivée d'une composée",
+  "Continuité d'une fonction en un point",
+  "Limite d'une fonction et suites",
+  "Fonctions trigonométriques"
+ ],
+ "piege": "Croire que, puisque f'(0) existe, f' est continue en 0 ; alors que f' n'a pas de limite en 0 à cause du terme cos(1/x).",
+ "_jetons_sortie": 689
+}

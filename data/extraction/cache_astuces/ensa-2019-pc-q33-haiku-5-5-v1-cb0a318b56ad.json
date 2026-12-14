@@ -1,0 +1,32 @@
+{
+ "type_exercice": "Régime transitoire d'un circuit RC série, charge du condensateur à un échelon de tension",
+ "astuces": [
+  {
+   "nom": "Loi des mailles",
+   "description": "Écrire que la somme des tensions aux bornes des dipôles en série est égale à la tension du générateur.",
+   "role": "routine",
+   "etape": "Étape 1 : écriture de u_R + u_C = E"
+  },
+  {
+   "nom": "Régime permanent du condensateur",
+   "description": "En régime continu établi, le courant dans un condensateur s'annule, donc la tension en série avec une résistance devient nulle.",
+   "role": "cle",
+   "etape": "Étapes 2 et 3 : passage à t tendant vers l'infini, i tend vers 0 et u_R tend vers 0"
+  },
+  {
+   "nom": "Vérification par la solution exacte",
+   "description": "Résoudre l'équation différentielle du premier ordre pour obtenir l'expression temporelle et contrôler la limite.",
+   "role": "routine",
+   "etape": "Étape 4 : u_R(t) = E exp(-t/RC) tend vers 0"
+  }
+ ],
+ "prerequis": [
+  "Loi des mailles",
+  "Loi d'Ohm",
+  "Condensateur : relation i = C du/dt",
+  "Régime transitoire du circuit RC",
+  "Régime permanent continu"
+ ],
+ "piege": "Confondre la tension aux bornes de la résistance (qui tend vers 0) avec celle du condensateur (qui tend vers E), et choisir la proposition B valable seulement à t = 0+.",
+ "_jetons_sortie": 516
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Forme indéterminée.** Quand $x\\to0^+$, on a $\\frac{\\sin x}{x}\\to1$ et $\\frac1{x^2}\\to+\\infty$. C'est une forme $1^\\infty$. On passe donc à l'exponentielle :\n$$\\left(\\frac{\\sin x}{x}\\right)^{\\frac1{x^2}}=\\exp\\left(\\frac{1}{x^2}\\ln\\frac{\\sin x}{x}\\right).$$\n\n**Étape 2 – Développement limité de $\\frac{\\sin x}{x}$.** On part de $\\sin x = x-\\frac{x^3}{6}+o(x^3)$. En divisant par $x$ :\n$$\\frac{\\sin x}{x}=1-\\frac{x^2}{6}+o(x^2).$$\n\n**Étape 3 – Logarithme.** On utilise $\\ln(1+u)=u+o(u)$ quand $u\\to0$, avec $u=-\\frac{x^2}{6}+o(x^2)$ :\n$$\\ln\\frac{\\sin x}{x}=-\\frac{x^2}{6}+o(x^2).$$\n\n**Étape 4 – Limite de l'exposant.** On divise par $x^2$ :\n$$\\frac{1}{x^2}\\ln\\frac{\\sin x}{x}=-\\frac16+o(1)\\ \\longrightarrow\\ -\\frac16.$$\n\n**Étape 5 – Conclusion.** La fonction exponentielle est continue, donc\n$$\\lim_{x\\to0^+}\\left(\\frac{\\sin x}{x}\\right)^{\\frac1{x^2}}=e^{-\\frac16}.$$\n\n**Piège à éviter :** conclure trop vite que « $1^\\infty=1$ » ; ce raisonnement est faux. Les valeurs $e^{-1/7}$, $e^{-1/5}$ et $e^{-1/4}$ proviennent d'un coefficient erroné dans le développement de $\\sin x$, dont le terme en $x^3$ vaut bien $-\\frac{x^3}{3!}=-\\frac{x^3}{6}$.\n\n**Réponse : B**",
+ "option": 1,
+ "reponse": "e^{-\\frac16}",
+ "valeur_numerique": 0.846481724890614,
+ "confiance": 0.98,
+ "_jetons_sortie": 912
+}

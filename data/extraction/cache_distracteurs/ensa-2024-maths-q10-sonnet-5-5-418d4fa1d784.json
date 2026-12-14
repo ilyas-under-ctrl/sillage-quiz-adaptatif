@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Primitive fausse, probablement $(1+t)\\ln(1+t)+t$, avec bornes mal évaluées",
+   "categorie": "calcul",
+   "retour": "Le résultat est trop grand : l'intégrande reste inférieure à $\\ln 2$ sur $[1,2]$, donc l'intégrale ne peut pas dépasser $\\ln 2$. Vérifie la primitive de $\\ln(1+t)$ en la dérivant, puis refais l'évaluation aux bornes.",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "Signe de $\\ln\\frac32$ mal géré et termes en $-t$ oubliés",
+   "categorie": "signe",
+   "retour": "En développant $\\frac32\\ln\\frac32=\\frac32(\\ln3-\\ln2)$, fais attention au signe devant $\\ln 2$ et n'oublie pas la partie $-t$ de la primitive. Contrôle ensuite l'ordre de grandeur : l'intégrale est inférieure à $\\ln 2$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Primitive prise sans le terme $-t$ ; terme en $\\ln 3$ perdu",
+   "categorie": "formule",
+   "retour": "Tu as oublié la partie $-t$ de la primitive $(1+t)\\ln(1+t)-t$, et le terme en $\\ln 3$ a disparu. Évalue la primitive aux deux bornes $\\frac12$ et $1$ et exprime $\\ln\\frac32$ avec $\\ln 3$ et $\\ln 2$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 576
+}

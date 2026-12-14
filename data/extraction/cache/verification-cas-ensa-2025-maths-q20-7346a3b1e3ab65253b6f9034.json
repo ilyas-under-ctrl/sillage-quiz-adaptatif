@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\n# jets independants : P(X2<=3 | X1=2) = P(X2<=3)\nreponse = Rational(3,6)\noption = 0",
+ "remarque": "Les jets étant indépendants, p_n = 1/2 pour tout n, donc la limite est 1/2."
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Forme exponentielle de $z_1$.**\nOn calcule le module : $|z_1|=\\sqrt{2+6}=2\\sqrt2$.\nOn factorise : $z_1=2\\sqrt2\\left(\\frac12+i\\frac{\\sqrt3}{2}\\right)$.\nComme $\\cos\\frac{\\pi}{3}=\\frac12$ et $\\sin\\frac{\\pi}{3}=\\frac{\\sqrt3}{2}$, on obtient $z_1=2\\sqrt2\\,e^{i\\pi/3}$.\n\n**Étape 2 – Forme exponentielle de $z_2$.**\nOn calcule le module : $|z_2|=\\sqrt{4+4}=2\\sqrt2$.\nOn factorise : $z_2=2\\sqrt2\\left(\\frac{\\sqrt2}{2}+i\\frac{\\sqrt2}{2}\\right)$, donc $z_2=2\\sqrt2\\,e^{i\\pi/4}$.\n\n**Étape 3 – Argument du quotient.**\nOn utilise la propriété $\\arg\\frac{z_1}{z_2}=\\arg z_1-\\arg z_2\\ [2\\pi]$ :\n$$\\arg Z=\\frac{\\pi}{3}-\\frac{\\pi}{4}=\\frac{\\pi}{12}\\ [2\\pi].$$\nLes modules sont égaux, donc $Z=e^{i\\pi/12}$.\n\n**Étape 4 – Conclusion.**\nLa réponse est **A**.\n\nOn écarte les autres options : $\\frac{\\pi}{3}$ (B) est l'argument de $z_1$ seul. Additionner les arguments au lieu de les soustraire donnerait $\\frac{7\\pi}{12}$, qui n'est pas proposé.",
+ "option": 0,
+ "reponse": "\\frac{\\pi}{12}\\ [2\\pi]",
+ "valeur_numerique": 0.2618,
+ "confiance": 0.98,
+ "_jetons_sortie": 836
+}

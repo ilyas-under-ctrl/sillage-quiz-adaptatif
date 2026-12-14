@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Racine n-ième de N_0 : aucune loi de décroissance n'y mène",
+   "categorie": "autre",
+   "retour": "Cette expression ne correspond à aucune loi de décroissance : elle n'est même pas homogène à un nombre de noyaux divisé par un facteur. Reprends $N(t)=N_0e^{-\\lambda t}$ avec $\\lambda=\\frac{\\ln 2}{t_{1/2}}$ et remplace $t$ par $nt_{1/2}$ pas à pas.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Facteur ln 2 oublié dans l'exposant, remplacé par 2",
+   "categorie": "formule",
+   "retour": "Tu as écrit $\\lambda t_{1/2}=1$ ou 2 au lieu de $\\ln 2$ : or $\\lambda=\\frac{\\ln 2}{t_{1/2}}$, car $N(t_{1/2})=\\frac{N_0}{2}$. Refais le calcul de l'exposant $-\\lambda n t_{1/2}$ puis simplifie $e^{-n\\ln 2}$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Divisé n fois par 2 confondu avec divisé par 2n",
+   "categorie": "raisonnement",
+   "retour": "À chaque demi-vie, le nombre de noyaux est multiplié par $\\frac12$ : après $n$ demi-vies, on multiplie $n$ fois par $\\frac12$, ce qui donne une puissance et non un produit $2n$. Vérifie avec $n=2$ : combien de noyaux restent ?",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 589
+}

@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Racine 4 remplacée par -4 (signe de l'exposant).",
+   "categorie": "signe",
+   "retour": "Tu as pris $-4$ comme racine au lieu de $4$ : revois le signe dans $r=\\dfrac{-b\\pm\\sqrt{\\Delta}}{2a}$ avec $b=-7$. Vérifie ensuite que $e^{-4x}$ annule bien l'équation en le remplaçant dans $r^2-7r+12$.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Exposant 5 obtenu comme racine incorrecte (ex. somme 7-2 ou erreur de discriminant).",
+   "categorie": "calcul",
+   "retour": "L'exposant $5$ ne vérifie pas $r^2-7r+12=0$ : $25-35+12\\neq 0$. Recalcule le discriminant $\\Delta$ et les racines, puis teste chaque racine dans l'équation caractéristique.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Exposants 5 et 4 : racine 3 mal calculée, l'autre juste.",
+   "categorie": "calcul",
+   "retour": "Teste $r=5$ dans $r^2-7r+12$ : cela ne s'annule pas. Recalcule les deux racines avec $\\Delta$, puis écris la solution générale $a\\,e^{r_1x}+b\\,e^{r_2x}$ avant d'appliquer $f(0)=0$ et $f'(0)=1$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 541
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Définition.** L'énergie cinétique d'un point matériel de masse $m$ et de vitesse $v$ est :\n$$E_c = \\frac{1}{2} m v^2$$\n\n**Étape 2 — Vitesse de la masse.** Le mouvement est rectiligne et horizontal, repéré par l'abscisse $x(t)$. La vitesse est donc la dérivée de la position par rapport au temps :\n$$v = \\dot x(t) = \\frac{dx}{dt}$$\n\n**Étape 3 — Résultat.** En remplaçant $v$ par $\\dot x$ :\n$$E_c = \\frac{1}{2} m \\dot x^2(t)$$\n\n**Remarque.** Les raideurs $k_1$ et $k_2$ n'interviennent pas dans $E_c$. Elles apparaîtront dans l'énergie potentielle élastique : $E_p = \\frac{1}{2}(k_1 + k_2)x^2$ si les deux ressorts subissent tous deux la déformation $x$.",
+ "option": null,
+ "reponse": "E_c = \\frac{1}{2} m \\dot{x}^2(t)",
+ "valeur_numerique": null,
+ "confiance": 0.98,
+ "_jetons_sortie": 449
+}

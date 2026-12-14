@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Circuit RL/RC, condition initiale à t=0+ (continuité du courant dans la bobine)",
+ "astuces": [
+  {
+   "nom": "Continuité du courant dans une bobine",
+   "description": "L'intensité traversant une bobine ne peut pas varier brutalement, donc sa valeur à t=0+ est égale à celle à t=0-.",
+   "role": "cle",
+   "etape": "Étape 2 : fixer i4(0+)=0, la bobine se comporte comme un interrupteur ouvert"
+  },
+  {
+   "nom": "Circuit équivalent à t=0+",
+   "description": "Remplacer les éléments selon leur comportement à l'instant initial : bobine ouverte si courant nul, condensateur fermé si tension nulle, interrupteur ouvert retiré.",
+   "role": "routine",
+   "etape": "Étape 3 : ne garder que R1 et R2 en série, K2 ouvert"
+  },
+  {
+   "nom": "Loi des mailles",
+   "description": "La somme algébrique des tensions le long d'une maille fermée est nulle, ce qui permet de relier la f.é.m. aux chutes de tension des résistances.",
+   "role": "routine",
+   "etape": "Étape 4 : E = (R1+R2) i1"
+  },
+  {
+   "nom": "Diviseur par série de résistances",
+   "description": "Des résistances en série s'additionnent et sont parcourues par le même courant, donné par la f.é.m. divisée par la résistance totale.",
+   "role": "routine",
+   "etape": "Étape 4 : i1 = E/(R1+R2)"
+  }
+ ],
+ "prerequis": [
+  "Régime transitoire",
+  "Continuité du courant dans une bobine",
+  "Équivalent d'une bobine en t=0+ et en régime permanent",
+  "Loi des mailles",
+  "Association de résistances en série"
+ ],
+ "piege": "Ne pas remplacer la bobine par sa résistance interne r en parallèle avec R2 : cela n'est valable qu'en régime permanent, alors qu'à t=0+ la bobine se comporte comme un interrupteur ouvert.",
+ "_jetons_sortie": 692
+}

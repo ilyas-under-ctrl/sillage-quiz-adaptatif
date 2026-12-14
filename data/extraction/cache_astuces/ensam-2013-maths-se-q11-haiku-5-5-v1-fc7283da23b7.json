@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Produit télescopique avec factorisation de fractions rationnelles",
+ "astuces": [
+  {
+   "nom": "Factorisation du trinôme",
+   "description": "Factoriser un trinôme du second degré en utilisant ses racines pour faire apparaître des facteurs simplifiables.",
+   "role": "cle",
+   "etape": "Étape 1 : factorisation de k^2+k-6 en (k-2)(k+3)"
+  },
+  {
+   "nom": "Factorisation par identité remarquable",
+   "description": "Reconnaître une différence de deux carrés et la écrire comme produit de deux facteurs linéaires.",
+   "role": "routine",
+   "etape": "Étape 1 : écriture de k^2-1 en (k-1)(k+1)"
+  },
+  {
+   "nom": "Produit télescopique",
+   "description": "Dans un produit où chaque facteur de rang k a son numérateur qui annule le dénominateur d'un rang voisin, seuls les premiers et derniers termes subsistent.",
+   "role": "cle",
+   "etape": "Étape 2 : simplification du produit de (k-1)/(k-2) en n-1"
+  },
+  {
+   "nom": "Télescopage à décalage constant",
+   "description": "Lorsque le numérateur et le dénominateur d'un produit sont décalés d'un indice fixe, les facteurs communs se simplifient et il ne reste qu'un nombre fini de termes aux extrémités.",
+   "role": "routine",
+   "etape": "Étape 3 : simplification du produit de (k+1)/(k+3) en 20/((n+2)(n+3))"
+  },
+  {
+   "nom": "Vérification sur un cas particulier",
+   "description": "Contrôler une formule générale obtenue par télescopage en la comparant au calcul direct pour une petite valeur de l'indice.",
+   "role": "routine",
+   "etape": "Vérification pour n=3"
+  }
+ ],
+ "prerequis": [
+  "Factorisation des trinômes du second degré",
+  "Identités remarquables",
+  "Produits finis",
+  "Produits télescopiques",
+  "Fractions rationnelles"
+ ],
+ "piege": "Oublier de factoriser le trinôme k^2+k-6 en (k-2)(k+3) et tenter de simplifier sans voir que les facteurs se répartissent entre les deux produits télescopiques, ou décaler mal les indices lors du télescopage.",
+ "_jetons_sortie": 773
+}

@@ -1,0 +1,29 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Somme 400+578=978 ou autre combinaison sans lien avec la règle",
+   "categorie": "raisonnement",
+   "retour": "Cette valeur ne découle d'aucune relation vérifiée sur les lignes précédentes. Cherche d'abord comment le troisième nombre se déduit des deux premiers, puis teste ta règle sur les trois lignes connues.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Différence 578-400=178 non doublée, puis mauvais ajustement",
+   "categorie": "formule",
+   "retour": "Tu as bien repéré qu'une différence intervient, mais ta règle est incomplète. Vérifie sur la ligne 1 : l'écart 275-218 donne-t-il directement 114 ? Il manque un facteur.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Différence 178 retenue sans le facteur 2 (puis arrondi)",
+   "categorie": "formule",
+   "retour": "Tu as calculé la différence entre les deux premiers nombres, mais ce n'est pas encore le troisième. Compare 275-218 avec 114 : quelle opération manque ?",
+   "plausible": false
+  },
+  "4": {
+   "erreur": "Règle non trouvée ou conclusion hâtive « autre réponse »",
+   "categorie": "raisonnement",
+   "retour": "Une des propositions vérifie bien la règle valable sur les trois premières lignes. Cherche la relation entre $a$, $b$ et $c$ (différence, puis multiplication) et applique-la à la dernière ligne.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 546
+}

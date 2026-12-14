@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Circuit RC série, décharge d'un condensateur et énergie en régime permanent",
+ "astuces": [
+  {
+   "nom": "Identification du circuit équivalent",
+   "description": "Repérer, selon la position des interrupteurs, quels dipôles restent reliés entre eux et former le circuit série équivalent (sans source si le générateur est déconnecté).",
+   "role": "cle",
+   "etape": "Avec k2 en position (2), C2 n'est relié qu'à R2 : circuit RC série sans générateur."
+  },
+  {
+   "nom": "Équation différentielle du premier ordre",
+   "description": "Écrire la loi des mailles et la relation courant-tension du condensateur pour obtenir une équation différentielle linéaire du premier ordre à coefficients constants.",
+   "role": "routine",
+   "etape": "Obtention de du/dt + u/(RC) = 0."
+  },
+  {
+   "nom": "Solution de l'équation homogène et constante de temps",
+   "description": "La réponse libre d'un circuit RC est une exponentielle décroissante de constante de temps tau = RC, à partir de la condition initiale.",
+   "role": "routine",
+   "etape": "Écriture de u(t) = u(t0) exp(-(t-t0)/tau)."
+  },
+  {
+   "nom": "Régime permanent par limite en temps infini",
+   "description": "Déterminer la grandeur en régime permanent en faisant tendre le temps vers l'infini, ou en utilisant qu'au-delà de quelques constantes de temps la réponse est négligeable.",
+   "role": "cle",
+   "etape": "Passage à la limite t tend vers l'infini, u_C2 tend vers 0."
+  },
+  {
+   "nom": "Énergie électrostatique d'un condensateur",
+   "description": "L'énergie stockée dans un condensateur vaut un demi C u^2, elle s'annule dès que la tension s'annule.",
+   "role": "routine",
+   "etape": "Calcul de l'énergie E = 1/2 C2 u_C2^2 = 0 J."
+  }
+ ],
+ "prerequis": [
+  "Loi des mailles",
+  "Relation courant-tension du condensateur",
+  "Circuit RC série, constante de temps",
+  "Équations différentielles linéaires du premier ordre",
+  "Énergie d'un condensateur",
+  "Régime permanent et régime transitoire"
+ ],
+ "piege": "Ne pas confondre la décharge de C2 dans R2 (sans générateur) avec un régime où E alimente C2 : la tension initiale est inconnue mais l'énergie finale ne dépend pas d'elle, elle est nulle.",
+ "_jetons_sortie": 852
+}

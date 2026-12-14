@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Probabilité d'une condition sur un trinôme (discriminant nul) avec tirages de dé",
+ "astuces": [
+  {
+   "nom": "Dénombrement sur univers produit",
+   "description": "Compter les issues favorables d'un tirage répété indépendant en comptant les n-uplets dans un ensemble produit, l'univers ayant cardinal produit des cardinaux.",
+   "role": "routine",
+   "etape": "Étape 1 : univers de cardinal 6^3 et équiprobabilité"
+  },
+  {
+   "nom": "Condition de racine double",
+   "description": "Un trinôme ax²+bx+c (a non nul) admet une racine double si et seulement si son discriminant b²-4ac est nul.",
+   "role": "cle",
+   "etape": "Étape 2 : traduction de la racine double en b²=4ac"
+  },
+  {
+   "nom": "Parité pour restreindre les cas",
+   "description": "Une égalité de la forme carré égal à un produit force la parité d'une variable, ce qui réduit l'ensemble des valeurs à examiner.",
+   "role": "cle",
+   "etape": "Étape 3 : b² pair donc b pair"
+  },
+  {
+   "nom": "Énumération des couples admissibles",
+   "description": "Pour une valeur fixée d'une variable, lister méthodiquement tous les couples d'entiers dans les bornes du dé qui réalisent le produit imposé, en tenant compte de l'ordre.",
+   "role": "routine",
+   "etape": "Étape 4 : dénombrement pour b=2, 4, 6"
+  }
+ ],
+ "prerequis": [
+  "Trinôme du second degré",
+  "Discriminant et racine double",
+  "Probabilité uniforme sur univers fini",
+  "Dénombrement de couples et de n-uplets",
+  "Parité des entiers"
+ ],
+ "piege": "Oublier l'ordre des couples (1,4) et (4,1), ou compter des couples hors des faces du dé comme (9,1).",
+ "_jetons_sortie": 642
+}

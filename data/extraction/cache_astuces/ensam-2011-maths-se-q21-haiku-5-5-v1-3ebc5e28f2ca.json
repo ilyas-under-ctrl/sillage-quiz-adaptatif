@@ -1,0 +1,50 @@
+{
+ "type_exercice": "Équation à paramètre, unicité de racine par monotonie et bijection",
+ "astuces": [
+  {
+   "nom": "Reformulation en fonction auxiliaire",
+   "description": "Transformer une équation dépendant d'un paramètre en l'égalité f(x) = paramètre, pour étudier l'équation comme l'intersection d'une courbe avec une droite horizontale.",
+   "role": "routine",
+   "etape": "Étape 1 : poser f(x) et réécrire l'équation sous la forme f(x) = β."
+  },
+  {
+   "nom": "Stricte monotonie par dérivée",
+   "description": "Démontrer qu'une fonction est strictement monotone sur un intervalle en étudiant le signe de sa dérivée, ou en la décomposant en somme de fonctions de même monotonie.",
+   "role": "cle",
+   "etape": "Étape 2 : justifier que f est strictement croissante sur [0,1]."
+  },
+  {
+   "nom": "Calcul des bornes de l'image",
+   "description": "Évaluer la fonction aux extrémités de l'intervalle pour déterminer l'intervalle image.",
+   "role": "routine",
+   "etape": "Étape 3 : calculer f(0) et f(1) pour obtenir l'intervalle image."
+  },
+  {
+   "nom": "Théorème des valeurs intermédiaires",
+   "description": "Une fonction continue sur un intervalle y prend toutes les valeurs comprises entre ses bornes, ce qui identifie l'image de l'intervalle.",
+   "role": "cle",
+   "etape": "Étape 3 : conclure que l'image de [0,1] est [0,2]."
+  },
+  {
+   "nom": "Bijection par continuité et monotonie",
+   "description": "Une fonction continue et strictement monotone sur un intervalle réalise une bijection sur son image, ce qui garantit l'unicité et l'existence de la solution.",
+   "role": "routine",
+   "etape": "Étape 4 : conclure que f est bijective de [0,1] sur [0,2]."
+  },
+  {
+   "nom": "Discussion selon la valeur du paramètre",
+   "description": "Distinguer les cas où le paramètre appartient ou non à l'image de la fonction pour déterminer le nombre de solutions.",
+   "role": "routine",
+   "etape": "Étape 5 : traiter séparément β dans [0,2] et β hors de [0,2]."
+  }
+ ],
+ "prerequis": [
+  "Continuité d'une fonction",
+  "Théorème des valeurs intermédiaires",
+  "Monotonie stricte et dérivée",
+  "Bijection et image d'un intervalle",
+  "Racine carrée et fonctions puissances"
+ ],
+ "piege": "Oublier de vérifier la stricte monotonie (et pas seulement la croissance) pour conclure à l'unicité, ou oublier que la dérivée n'est pas définie en 0 pour la fonction racine carrée.",
+ "_jetons_sortie": 948
+}

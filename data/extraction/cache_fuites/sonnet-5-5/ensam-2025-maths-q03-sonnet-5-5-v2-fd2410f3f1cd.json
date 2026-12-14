@@ -1,0 +1,28 @@
+{
+ "options": {
+  "0": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "les deux décalages se compensent, il ne reste aucun $+1$ dans l'argument de $h$.",
+   "note": ""
+  },
+  "1": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  },
+  "3": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "ici, remplace simplement $x$ par $2x$.",
+   "note": ""
+  },
+  "4": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "dérive $f'(x)=g(x+1)$, puis utilise $g'(t)=h(t-1)$ en $t=x+1$. Tu obtiens une expression explicite, donc la bonne réponse figure bien parmi les options.",
+   "note": ""
+  }
+ },
+ "_jetons_sortie": 266
+}

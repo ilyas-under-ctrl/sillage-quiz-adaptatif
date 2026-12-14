@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Oscillations libres d'un circuit RLC série, période propre",
+ "astuces": [
+  {
+   "nom": "Association de condensateurs en parallèle",
+   "description": "Des condensateurs montés en parallèle se ramènent à un condensateur équivalent dont la capacité est la somme des capacités.",
+   "role": "cle",
+   "etape": "remplacer les deux condensateurs C en parallèle par une capacité équivalente 2C"
+  },
+  {
+   "nom": "Loi d'additivité des tensions",
+   "description": "Dans une maille série, la somme des tensions aux bornes des dipôles est nulle, ce qui fournit l'équation différentielle du circuit.",
+   "role": "routine",
+   "etape": "écrire la loi des mailles avec la tension aux bornes de la bobine, de la résistance et du condensateur"
+  },
+  {
+   "nom": "Dérivation pour obtenir une équation du second ordre",
+   "description": "En dérivant une équation faisant intervenir la charge, on obtient une équation différentielle du second ordre en intensité ou en tension.",
+   "role": "routine",
+   "etape": "dériver par rapport au temps pour faire apparaître d²i/dt²"
+  },
+  {
+   "nom": "Identification avec la forme canonique",
+   "description": "Comparer l'équation obtenue à la forme canonique d'un oscillateur amorti pour relier les constantes aux paramètres du circuit.",
+   "role": "cle",
+   "etape": "identifier 4π²/T0² au coefficient de U_R et en déduire T0"
+  },
+  {
+   "nom": "Proportionnalité entre tension et intensité",
+   "description": "Aux bornes d'un conducteur ohmique de résistance constante, la tension est proportionnelle à l'intensité, donc elle vérifie la même équation différentielle.",
+   "role": "routine",
+   "etape": "passer de l'équation en i à l'équation en U_R en multipliant par R"
+  }
+ ],
+ "prerequis": [
+  "Association de condensateurs en parallèle",
+  "Bobine réelle (inductance et résistance interne)",
+  "Loi des mailles",
+  "Équation différentielle du second ordre",
+  "Oscillateur harmonique amorti et période propre"
+ ],
+ "piege": "Oublier que la capacité équivalente des deux condensateurs en parallèle vaut 2C et écrire T0 = 2π√(LC).",
+ "_jetons_sortie": 774
+}

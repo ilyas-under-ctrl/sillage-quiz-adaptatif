@@ -1,0 +1,46 @@
+{
+ "type_exercice": "Taux d'avancement final d'un acide faible dissous dans l'eau (à partir du pH)",
+ "astuces": [
+  {
+   "nom": "Quantité de matière à partir de la masse",
+   "description": "Convertir une masse de solide en quantité de matière en divisant par la masse molaire.",
+   "role": "routine",
+   "etape": "Étape 1 : calcul de n à partir de m et M"
+  },
+  {
+   "nom": "Concentration molaire apportée",
+   "description": "Déduire la concentration initiale d'une solution en divisant la quantité de matière dissoute par le volume de solution.",
+   "role": "routine",
+   "etape": "Étape 2 : calcul de C = n/V"
+  },
+  {
+   "nom": "Avancement maximal par réaction totale",
+   "description": "Pour une réaction acide-base avec l'eau, l'avancement maximal est celui de la réaction supposée totale, soit x_max = C·V pour le réactif limitant.",
+   "role": "cle",
+   "etape": "Étape 3 : identification de x_max = C·V"
+  },
+  {
+   "nom": "Concentration en H3O+ via le pH",
+   "description": "Obtenir la concentration en ion oxonium à l'équilibre à partir du pH par la relation [H3O+] = 10^(-pH).",
+   "role": "routine",
+   "etape": "Étape 3 : calcul de [H3O+]_f à partir du pH"
+  },
+  {
+   "nom": "Taux d'avancement final",
+   "description": "Calculer le taux d'avancement final comme le rapport de l'avancement final à l'avancement maximal, ce qui revient à comparer [H3O+]_f à la concentration initiale.",
+   "role": "cle",
+   "etape": "Étape 4 : calcul de τ = x_f / x_max"
+  }
+ ],
+ "prerequis": [
+  "Quantité de matière et masse molaire",
+  "Concentration molaire",
+  "Réaction acide-base avec l'eau",
+  "Couple acide/base conjugué",
+  "pH et concentration en ion oxonium",
+  "Avancement d'une réaction et taux d'avancement final",
+  "Acide faible"
+ ],
+ "piege": "Ne pas confondre le taux d'avancement final avec le rapport des quantités d'acide et de base, ni oublier que le pH ne donne que [H3O+] et non la concentration d'acide restant.",
+ "_jetons_sortie": 760
+}

@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx, y = symbols('x y', positive=True)\nsol = solve([x**2 + y**2 - 5, x*y - 2], [x, y], dict=True)\nres = []\nfor s in sol:\n    a = s[x]\n    b = s[y]\n    if a.is_positive and b.is_positive:\n        res.append((a, b))\nreponse = FiniteSet(*res)\n",
+ "remarque": "Domaine x>0, y>0 ; xy=2 et x²+y²=5 donnent les solutions (1,2) et (2,1)."
+}

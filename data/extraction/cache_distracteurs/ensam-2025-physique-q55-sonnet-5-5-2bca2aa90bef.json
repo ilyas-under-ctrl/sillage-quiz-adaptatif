@@ -1,0 +1,29 @@
+{
+ "options": {
+  "0": {
+   "erreur": "A=4 retenu sans vérifier la conservation de la charge Z",
+   "categorie": "raisonnement",
+   "retour": "Tu as retenu une particule de nucléons plausible, mais tu n'as pas vérifié la conservation du nombre de charge. Écris $92+0=36+56+nZ$ : que vaut $nZ$ ? Cette particule est-elle compatible ?",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Particule A=1 choisie sans tester la conservation de Z",
+   "categorie": "raisonnement",
+   "retour": "Le nombre de nucléons $nA=3$ semble convenir, mais tu as oublié le bilan de charge. Écris $92+0=36+56+nZ$ : tu obtiens $nZ=0$, donc $Z$ doit être nul. Cette particule le permet-elle ?",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Électron choisi, bilan des nucléons A non vérifié",
+   "categorie": "notion",
+   "retour": "L'électron a un nombre de masse $A=0$ : tu ne peux donc pas avoir $nA=3$. Reviens au bilan $235+1=93+140+nA$ et cherche une particule de charge nulle ayant des nucléons.",
+   "plausible": true
+  },
+  "4": {
+   "erreur": "Option « AR » sans fondement : les lois de conservation donnent X",
+   "categorie": "raisonnement",
+   "retour": "Les deux lois de conservation de $A$ et de $Z$ permettent d'identifier $X$ sans ambiguïté. Reprends $nA=3$ et $nZ=0$ pas à pas et compare aux particules proposées.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 587
+}

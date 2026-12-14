@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Régime permanent.** À l'instant $t_1$, la tension $U_1$ ne varie plus. Le courant de charge est donc nul : $i = C_1\\dfrac{dU_1}{dt} = 0$.\n\n**Étape 2 — Valeur de $U_1(t_1)$.** Comme $i = 0$, la tension aux bornes de $R_1$ est nulle : $u_{R_1} = R_1 i = 0$. La loi des mailles $E = R_1 i + U_1$ donne alors $U_1(t_1) = E = 10\\ \\mathrm{V}$.\n\n**Étape 3 — Énergie électrique.** L'énergie emmagasinée dans un condensateur de capacité $C$ soumis à la tension $u$ vaut $\\mathcal{E}_e = \\dfrac{1}{2}Cu^2$. Pour le condensateur $C_1$ à l'instant $t_1$ :\n$$\\mathcal{E}_e(t_1) = \\frac{1}{2}\\,C_1\\,U_1^2(t_1)$$\n\n**Étape 4 — Application numérique.** Avec $U_1(t_1) = E = 10\\ \\mathrm{V}$, on obtient $\\mathcal{E}_e = \\dfrac{1}{2}\\,C_1 \\times (10\\ \\mathrm{V})^2 = 50\\,C_1$. Ce résultat est en joules si $C_1$ est exprimée en farads. La valeur de $C_1$ n'est pas donnée ici, donc on ne peut pas aller plus loin.",
+ "option": null,
+ "reponse": "\\mathcal{E}_e=\\frac{1}{2}C_1U_1^2(t_1)",
+ "valeur_numerique": null,
+ "confiance": 0.93,
+ "_jetons_sortie": 723
+}

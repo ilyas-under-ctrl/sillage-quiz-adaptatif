@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Factorisation.** Pour $n \\geq 2$, on factorise par $n$ au numérateur et au dénominateur :\n$$\\frac{n-(-1)^n}{n+(-1)^n}=\\frac{1-\\frac{(-1)^n}{n}}{1+\\frac{(-1)^n}{n}}.$$\n\n**Étape 2 — Limite du terme oscillant.** On a $\\left|\\frac{(-1)^n}{n}\\right| = \\frac{1}{n}$ et $\\frac{1}{n} \\to 0$. Par encadrement (théorème des gendarmes), $\\frac{(-1)^n}{n} \\to 0$.\n\n**Étape 3 — Opérations sur les limites.** Le numérateur tend vers $1$ et le dénominateur tend vers $1 \\neq 0$. Le quotient tend donc vers $\\frac{1}{1} = 1$.\n\n**Conclusion.** La limite vaut $1$ : réponse **B**.\n\n**Piège classique.** $(-1)^n$ n'a pas de limite, mais il est borné : divisé par $n$, il devient négligeable. Il ne faut donc pas conclure que la suite diverge.",
+ "option": 1,
+ "reponse": "1",
+ "valeur_numerique": 1,
+ "confiance": 0.99,
+ "_jetons_sortie": 486
+}

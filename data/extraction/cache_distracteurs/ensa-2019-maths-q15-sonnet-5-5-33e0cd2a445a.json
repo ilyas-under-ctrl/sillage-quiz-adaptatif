@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Somme des coefficients confondue avec le cas nul : produit scalaire vu comme linéaire",
+   "categorie": "hypothese",
+   "retour": "Une droite n'apparaît que si la somme des coefficients du barycentre est nulle, pour que le terme en $M$ disparaisse. Ici $1-4\\neq 0$ : calcule le barycentre $G$ et réécris la condition avec $\\overrightarrow{MA}\\cdot\\overrightarrow{MG}$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Aucune erreur typique ne mène à une demi-droite",
+   "categorie": "autre",
+   "retour": "Une équation de la forme $\\overrightarrow{MA}\\cdot\\overrightarrow{MG}=0$ ne donne jamais une demi-droite. Refais la factorisation puis la réduction par le barycentre pas à pas.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Égalité confondue avec une inégalité : cercle assimilé à un disque",
+   "categorie": "notion",
+   "retour": "Le disque correspond à $\\overrightarrow{MA}\\cdot\\overrightarrow{MG}\\le 0$, alors que l'énoncé impose l'égalité à $0$. Distingue le cercle (bord) du disque (cercle et intérieur).",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 480
+}

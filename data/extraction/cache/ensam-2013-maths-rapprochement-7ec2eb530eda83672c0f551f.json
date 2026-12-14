@@ -1,0 +1,514 @@
+{
+ "rapprochements": [
+  {
+   "id": "ensam-2013-maths-sm-q01",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 0,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Pour $n\\in\\mathbb{N}$, la négation de « $n$ est pair » est « $n$ est impair ». Réponse : Vrai.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2013-maths-sm-q02",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 1,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "La négation de « $f$ est paire » est « $f$ n'est pas paire », qui n'équivaut pas à « $f$ est impaire ». Réponse : Faux.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2013-maths-sm-q03",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 1,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "La négation de « Ali est meknassi » est « Ali n'est pas meknassi », et non « Ali est casablancais ». Réponse : Faux.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2013-maths-sm-q04",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 1,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": "A",
+   "explication": "« ne voyage jamais sans bagages » équivaut à « voyage toujours avec des bagages » : $p$ et $q$ sont équivalentes, donc $q$ n'est pas la négation de $p$. Réponse : Faux.",
+   "notes": "désaccord corrigé : le corrigé répond Vrai. La négation de « toujours avec » est « parfois sans », donc q n'est pas la négation de p."
+  },
+  {
+   "id": "ensam-2013-maths-sm-q05",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "\\{(4,2)\\}",
+   "reponse_numerique": null,
+   "reponse_corrige": "\\{(2,4)\\}",
+   "explication": "Avec $x,y>0$, $\\ln x-\\ln y=\\ln 2$ donne $x=2y$. Puis $4y^2-y^2=12$, donc $y=2$ et $x=4$. Le couple $(2,4)$ ne vérifie pas $x^2-y^2=12$ ($4-16=-12$).",
+   "notes": "désaccord corrigé : (2,4) est faux."
+  },
+  {
+   "id": "ensam-2013-maths-sm-q06",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "\\{(1,3,5),\\ (5,3,1)\\}",
+   "reponse_numerique": null,
+   "reponse_corrige": "\\{(1,3,5)\\}",
+   "explication": "Progression $(3-d,3,3+d)$ : $a+b+c=9$ donne $b=3$. Alors $a^3+b^3+c^3=81+18d^2=153$, donc $d=\\pm2$.",
+   "notes": "corrigé incomplet : il omet la solution (5,3,1)."
+  },
+  {
+   "id": "ensam-2013-maths-sm-q07",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "\\varnothing",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "$\\sin(\\sin x)=1$ impose $\\sin x=\\frac{\\pi}{2}+2k\\pi$. Comme $\\sin x\\in[-1,1]$ et $\\frac{\\pi}{2}>1$, aucune valeur de $k$ ne convient : $S=\\varnothing$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2013-maths-sm-q08",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "-\\frac{23}{25}+\\frac{36}{25}\\,i",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "$\\frac{1+i}{2-i}=\\frac{1+3i}{5}$, donc $\\left(\\frac{1+i}{2-i}\\right)^2=\\frac{-8+6i}{25}$. Par ailleurs $\\frac{3+6i}{3-4i}=\\frac{-15+30i}{25}$. La somme vaut $\\frac{-23+36i}{25}$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2013-maths-sm-q09",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "16",
+   "reponse_numerique": 16,
+   "reponse_corrige": null,
+   "explication": "$\\mathcal{P}(\\{1,2\\})$ a $4$ éléments, donc $\\mathcal{P}(\\mathcal{P}(\\{1,2\\}))$ a $2^4=16$ éléments.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2013-maths-sm-q10",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "\\frac{n(n+1)(4n+5)}{6}",
+   "reponse_numerique": null,
+   "reponse_corrige": "\\frac{n(n+1)(4n-1)}{6}",
+   "explication": "Le nombre de couples $(i,j)$ de $\\{0,\\dots,n\\}^2$ avec $\\max(i,j)=k$ vaut $2k+1$. Donc $A_n=\\sum_k k(2k+1)=\\frac{n(n+1)(4n+5)}{6}$. Contrôle : $A_1=3$, $A_2=13$.",
+   "notes": "désaccord corrigé : la formule du corrigé donne $A_1=1$ (au lieu de 3) et $A_2=7$ (au lieu de 13)."
+  },
+  {
+   "id": "ensam-2013-maths-sm-q11",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "\\frac{20(n-1)}{(n+2)(n+3)}",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "On factorise : $k^2-1=(k-1)(k+1)$ et $k^2+k-6=(k-2)(k+3)$. Le produit $\\prod\\frac{k-1}{k-2}$ vaut $n-1$, et $\\prod\\frac{k+1}{k+3}=\\frac{20}{(n+2)(n+3)}$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2013-maths-sm-q12",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "AM_n=\\frac{a}{3}\\left(2+\\left(-\\frac{1}{2}\\right)^n\\right)",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Avec $M_0=B$ (implicite dans la récurrence), $u_n=AM_n$ vérifie $u_{n+2}=\\frac{u_n+u_{n+1}}{2}$, $u_0=a$, $u_1=\\frac{a}{2}$. D'où $u_n=\\frac{2a}{3}+\\frac{a}{3}\\left(-\\frac12\\right)^n$. Vérification : $u_2=\\frac{3a}{4}$.",
+   "notes": "le corrigé donne $\\frac{a}{2}+a\\sum_{i=2}^n\\frac{(-1)^i}{2^i}$, forme équivalente à la nôtre."
+  },
+  {
+   "id": "ensam-2013-maths-sm-q13",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "[1,\\ 13-8\\sqrt{2}]",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Posons $t=\\sqrt{x-1}\\ge0$. Il faut $t^2+6t-9\\le0$ et $t^2+4t-4\\le0$, soit $t\\le2\\sqrt2-2$. Donc $x\\in[1,\\,13-8\\sqrt2]$.",
+   "notes": "réponse du corrigé SVT reprise (même question). Lecture manuscrite incertaine de la borne droite et du crochet ouvert. La borne $13-8\\sqrt2$ est bien dans le domaine. À valider."
+  },
+  {
+   "id": "ensam-2013-maths-sm-q14",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "les fonctions constantes",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Si $f$ est croissante et $T$-périodique, pour $x<y$ on choisit $k$ tel que $y\\le x+kT$ : $f(x)\\le f(y)\\le f(x+kT)=f(x)$. Donc $f$ est constante.",
+   "notes": "réponse tirée du corrigé SVT (même question)."
+  },
+  {
+   "id": "ensam-2013-maths-sm-q15",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "\\begin{cases} x^2 & x<-\\sqrt{3} \\\\ 2x^2+1 & -\\sqrt{3}\\le x<0 \\\\ 7 & x=0 \\\\ x+3 & x>0\\end{cases}",
+   "reponse_numerique": null,
+   "reponse_corrige": "\\begin{cases} 2x+7 & x\\le 0 \\\\ 2x^2+1 & 0<x\\le 3 \\\\ x^2 & x>3\\end{cases}",
+   "explication": "Si $x>0$, $f(x)=x+3>3$ donc $g(f(x))=x+3$. Si $x=0$, $f(0)=3$ et $g(3)=7$. Si $x<0$, $f(x)=x^2$ : $g(x^2)=2x^2+1$ si $x^2\\le3$, et $x^2$ si $x^2>3$.",
+   "notes": "désaccord corrigé : pour $x=-1$, $g\\circ f(-1)=3$ alors que $2x+7$ donne 5 ; pour $x=4$, $g\\circ f(4)=7$ alors que $x^2$ donne 16."
+  },
+  {
+   "id": "ensam-2013-maths-sm-q17",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "\\text{la limite n'existe pas}",
+   "reponse_numerique": null,
+   "reponse_corrige": "2",
+   "explication": "Comme $\\sin x+\\tan x\\sim 2x$, on a $\\frac{\\sin x+\\tan x}{|x|}\\to2$ quand $x\\to0^+$, et $\\to-2$ quand $x\\to0^-$. Les limites à droite et à gauche diffèrent.",
+   "notes": "désaccord corrigé (réponse tirée du corrigé SVT) : $L=2$ ignore la limite à gauche, égale à $-2$. Le corrigé SM n'a pas répondu à cette question."
+  },
+  {
+   "id": "ensam-2013-maths-sm-q18",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé. Réponse vérifiée : $P=0$ ou $P=\\frac{4}{9}X^3$ (identification des coefficients de $P(2t)=P'(t)P''(t)$)."
+  },
+  {
+   "id": "ensam-2013-maths-sm-q19",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "\\frac{1}{\\sqrt{1+x^2}}",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Avec $u(x)=x+\\sqrt{1+x^2}$, on a $u'(x)=\\frac{u(x)}{\\sqrt{1+x^2}}$. Comme $h'(u)=\\frac1u$, $F'(x)=\\frac{u'}{u}=\\frac{1}{\\sqrt{1+x^2}}$.",
+   "notes": "la forme du corrigé (somme de deux fractions) est équivalente à la nôtre."
+  },
+  {
+   "id": "ensam-2013-maths-sm-q20",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé. Réponse vérifiée : $g'(1)=\\frac{1}{f'(0)}=\\frac{2}{3}$, car $g(1)=0$ et $f'(0)=\\frac32$."
+  },
+  {
+   "id": "ensam-2013-maths-sm-q21",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Non résolue par le corrigé. Vérifié : $a=1$, $b=\\frac12$, $c=1$, $d=0$ convient ($\\ln(1+\\frac1x)\\ge\\frac{2}{2x+1}$ et $\\ln(1+u)\\le u$). Solution non unique a priori ; à valider."
+  },
+  {
+   "id": "ensam-2013-maths-sm-q22",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "\\frac{415}{2}",
+   "reponse_numerique": 207.5,
+   "reponse_corrige": null,
+   "explication": "$x^2-5x+6=(x-2)(x-3)$. On a $\\int_0^2=\\frac{14}{3}$, $\\int_2^3|\\cdot|=\\frac16$ et $\\int_3^{11}=\\frac{608}{3}$. Total : $\\frac{415}{2}$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2013-maths-sm-q23",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "5",
+   "reponse_numerique": 5,
+   "reponse_corrige": null,
+   "explication": "Sur la droite $x+2y=5$, $x^2+y^2$ est minimal au point $(1,2)$, où il vaut $5$ (distance de $O$ à la droite au carré : $\\frac{25}{5}=5$).",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2013-maths-sm-q24",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "12",
+   "reponse_numerique": 12,
+   "reponse_corrige": "6",
+   "explication": "Aire d'un mouchoir : $0{,}25^2=0{,}0625\\ \\mathrm{m^2}$. Il en faut $\\frac{6}{0{,}0625}=96$ en huit jours, soit $12$ par jour.",
+   "notes": "désaccord corrigé : le corrigé donne 6 mouchoirs par jour, alors que 96 mouchoirs sur 8 jours font 12 par jour."
+  },
+  {
+   "id": "ensam-2013-maths-sm-q25",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "50\\ \\mathrm{g}",
+   "reponse_numerique": 50,
+   "reponse_corrige": null,
+   "explication": "Soit $B$ la masse de la boîte vide. Les bonbons pèsent $B+900$ et l'ensemble pèse $1000$ g : $2B+900=1000$, donc $B=50$ g.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2013-maths-sm-q26",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "(111-11)\\times 1=100",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "$(111-11)\\times1=100$ utilise six « 1 » et deux opérations. Autre solution valide : $99+\\frac{99}{99}=100$ (six « 9 »).",
+   "notes": "le corrigé donne $99+\\frac{99}{99}=100$, également valide. Les deux solutions doivent être acceptées."
+  },
+  {
+   "id": "ensam-2013-maths-se-q01",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 0,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Pour $n\\in\\mathbb{N}$, la négation de « $n$ est pair » est « $n$ est impair ». Réponse : Vrai.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2013-maths-se-q02",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 1,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "La négation de « $f$ est paire » est « $f$ n'est pas paire », qui n'équivaut pas à « $f$ est impaire ». Réponse : Faux.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2013-maths-se-q03",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 1,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "La négation de « Ali est meknassi » n'est pas « Ali est casablancais ». Réponse : Faux.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2013-maths-se-q04",
+   "resolue_par_corrige": true,
+   "bonne_reponse": 1,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": "A",
+   "explication": "« ne voyage jamais sans bagages » équivaut à « voyage toujours avec des bagages » : $p$ et $q$ sont équivalentes, donc $q$ n'est pas la négation de $p$. Réponse : Faux.",
+   "notes": "désaccord corrigé : le corrigé répond Vrai, comme pour la filière SM."
+  },
+  {
+   "id": "ensam-2013-maths-se-q05",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "\\{(4,2)\\}",
+   "reponse_numerique": null,
+   "reponse_corrige": "\\{(2,4)\\}",
+   "explication": "Avec $x,y>0$, $\\ln x-\\ln y=\\ln2$ donne $x=2y$. Puis $3y^2\\cdot 2$... soit $4y^2-y^2=12$, donc $y=2$ et $x=4$.",
+   "notes": "désaccord corrigé : (2,4) ne vérifie pas $x^2-y^2=12$."
+  },
+  {
+   "id": "ensam-2013-maths-se-q06",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "\\{(1,3,5),\\ (5,3,1)\\}",
+   "reponse_numerique": null,
+   "reponse_corrige": "\\{(1,3,5)\\}",
+   "explication": "Progression $(3-d,3,3+d)$ : $a^3+b^3+c^3=81+18d^2=153$, donc $d=\\pm2$.",
+   "notes": "corrigé incomplet : il omet (5,3,1)."
+  },
+  {
+   "id": "ensam-2013-maths-se-q07",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "\\varnothing",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "$\\sin x\\in[-1,1]$ et $\\sin(\\sin x)=1$ imposerait $\\sin x=\\frac{\\pi}{2}+2k\\pi$, ce qui est impossible car $\\frac{\\pi}{2}>1$. Donc $S=\\varnothing$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2013-maths-se-q08",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "P(x)=\\frac{3}{2}x^3-2x^2-\\frac{1}{2}x+1",
+   "reponse_numerique": null,
+   "reponse_corrige": "(x+1)\\left(\\frac{(x+1)(x-2)}{2}-\\frac{x(x-2)}{3}+\\frac{2x(x+1)}{3}\\right)",
+   "explication": "Quatre points imposent un polynôme de degré au plus 3, unique. Vérification : $P(-1)=-2$, $P(0)=1$, $P(1)=0$, $P(2)=4$, et le coefficient dominant est non nul.",
+   "notes": "désaccord corrigé : l'expression donnée s'annule en $x=-1$ (attendu $-2$) et vaut $-1$ en $0$ (attendu $1$)."
+  },
+  {
+   "id": "ensam-2013-maths-se-q09",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "]-\\infty,-4]\\cup\\,]-1,0]\\cup\\,]2,+\\infty[",
+   "reponse_numerique": null,
+   "reponse_corrige": "]-\\infty,0]",
+   "explication": "$\\frac{2x+1}{x+1}-\\frac{2-3x}{2-x}=\\frac{x(x+4)}{(x+1)(2-x)}\\le0$. Le tableau de signes donne les intervalles ci-dessus ($-1$ et $2$ exclus).",
+   "notes": "désaccord corrigé : le corrigé ne donne que $]-\\infty,0]$, qui inclut des valeurs où l'inégalité est fausse (par exemple $x=-2$). Lecture manuscrite à confirmer."
+  },
+  {
+   "id": "ensam-2013-maths-se-q10",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "\\frac{n(n+1)(4n+5)}{6}",
+   "reponse_numerique": null,
+   "reponse_corrige": "\\frac{n(n+1)(4n-1)}{6}",
+   "explication": "Le nombre de couples $(i,j)$ avec $\\max(i,j)=k$ vaut $2k+1$, donc $A_n=\\sum_k k(2k+1)=\\frac{n(n+1)(4n+5)}{6}$.",
+   "notes": "désaccord corrigé : la formule donne $1$ pour $n=1$ (au lieu de 3)."
+  },
+  {
+   "id": "ensam-2013-maths-se-q11",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "\\frac{20(n-1)}{(n+2)(n+3)}",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Factorisation $k^2-1=(k-1)(k+1)$ et $k^2+k-6=(k-2)(k+3)$, puis télescopage des deux produits.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2013-maths-se-q10-dummy-unused",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "entrée de contrôle inutilisée, à ignorer."
+  },
+  {
+   "id": "ensam-2013-maths-se-q12",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "[1,\\ 13-8\\sqrt{2}]",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Avec $t=\\sqrt{x-1}\\ge0$ : $t^2+6t-9\\le0$ et $t^2+4t-4\\le0$, donc $t\\le2\\sqrt2-2$ et $x\\in[1,13-8\\sqrt2]$.",
+   "notes": "le corrigé SVT est difficile à lire (borne droite et crochet ouvert). $13-8\\sqrt2$ appartient au domaine. À valider."
+  },
+  {
+   "id": "ensam-2013-maths-se-q13",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "les fonctions constantes",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Une fonction croissante et périodique est constante : pour $x<y$, $f(x)\\le f(y)\\le f(x+kT)=f(x)$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2013-maths-se-q14",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "\\text{la limite n'existe pas}",
+   "reponse_numerique": null,
+   "reponse_corrige": "2",
+   "explication": "$\\sin x+\\tan x\\sim2x$. Donc $\\frac{\\sin x+\\tan x}{|x|}\\to2$ à droite et $\\to-2$ à gauche.",
+   "notes": "désaccord corrigé : $L=2$ ignore la limite à gauche."
+  },
+  {
+   "id": "ensam-2013-maths-se-q15",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "\\begin{cases} x^2 & x<-\\sqrt{3} \\\\ 2x^2+1 & -\\sqrt{3}\\le x<0 \\\\ 7 & x=0 \\\\ x+3 & x>0\\end{cases}",
+   "reponse_numerique": null,
+   "reponse_corrige": "\\begin{cases} 2x+7 & x<0 \\\\ 2x^2+1 & 0<x\\le 3 \\\\ x^2 & x>3\\end{cases}",
+   "explication": "Si $x>0$, $f(x)=x+3>3$ donc $g\\circ f(x)=x+3$. Si $x=0$, $g(3)=7$. Si $x<0$, $f(x)=x^2$, et $g(x^2)$ dépend de $x^2\\le3$ ou non.",
+   "notes": "désaccord corrigé : pour $x=-1$, $g\\circ f(-1)=3$, et non $5$ comme le donne $2x+7$ ; pour $x>3$ le corrigé donne $x^2$, alors que $g\\circ f(x)=x+3$."
+  },
+  {
+   "id": "ensam-2013-maths-se-q17",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "]-\\infty,1]\\cup[9,+\\infty[",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "$f(x)=y$ a une solution $x\\notin\\{-1,-2\\}$ ssi $y^2-10y+9\\ge0$, soit $y\\le1$ ou $y\\ge9$ (les valeurs $x=-1,-2$ ne sont jamais solutions).",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2013-maths-se-q18",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "M(0,\\ (1+x_0)e^{-x_0})",
+   "reponse_numerique": null,
+   "reponse_corrige": "M\\left(x_0-\\frac{e^{-x_0}+ax_0}{a-e^{-x_0}},\\,0\\right)",
+   "explication": "Tangente en $x_0$ : $y=f_a(x_0)+f_a'(x_0)(x-x_0)$ avec $f_a'(x)=a-e^{-x}$. En $x=0$ (axe $(O,j)$), $y=(1+x_0)e^{-x_0}$.",
+   "notes": "désaccord corrigé : le corrigé donne l'intersection avec l'axe des abscisses ($y=0$), alors que l'axe $(O,j)$ est l'axe des ordonnées. Lecture manuscrite incertaine."
+  },
+  {
+   "id": "ensam-2013-maths-se-q19",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "\\frac{1}{\\sqrt{1+x^2}}",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Avec $u(x)=x+\\sqrt{1+x^2}$, $u'=\\frac{u}{\\sqrt{1+x^2}}$ et $F'=\\frac{u'}{u}=\\frac{1}{\\sqrt{1+x^2}}$.",
+   "notes": "le corrigé donne une forme équivalente."
+  },
+  {
+   "id": "ensam-2013-maths-se-q20",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "0",
+   "reponse_numerique": 0,
+   "reponse_corrige": null,
+   "explication": "$g'(x)=f'(x)+\\frac{1}{x^2}f'\\!\\left(\\frac1x\\right)=\\frac{\\ln x}{1+x^2}-\\frac{\\ln x}{1+x^2}=0$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2013-maths-se-q21",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "-x\\,e^{-x}",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "$-te^{-t}$ est une primitive de $(t-1)e^{-t}$ (dérivée : $-e^{-t}+te^{-t}$). Donc $I=-xe^{-x}$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2013-maths-se-q22",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "\\frac{415}{2}",
+   "reponse_numerique": 207.5,
+   "reponse_corrige": null,
+   "explication": "Découpage aux racines $2$ et $3$ : $\\frac{14}{3}+\\frac16+\\frac{608}{3}=\\frac{415}{2}$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2013-maths-se-q23",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "5",
+   "reponse_numerique": 5,
+   "reponse_corrige": null,
+   "explication": "Minimum atteint en $(1,2)$ : $x^2+y^2=5$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2013-maths-se-q24",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "12",
+   "reponse_numerique": 12,
+   "reponse_corrige": "6",
+   "explication": "$\\frac{6}{0{,}0625}=96$ mouchoirs en 8 jours, soit $12$ par jour.",
+   "notes": "désaccord corrigé : le corrigé donne 6 par jour."
+  },
+  {
+   "id": "ensam-2013-maths-se-q25",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "50\\ \\mathrm{g}",
+   "reponse_numerique": 50,
+   "reponse_corrige": null,
+   "explication": "Avec $B$ la masse de la boîte : $B+(B+900)=1000$, donc $B=50$ g.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2013-maths-se-q26",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "(111-11)\\times 1=100",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "$(111-11)\\times1=100$ (six « 1 »). Autre solution valide : $99+\\frac{99}{99}=100$.",
+   "notes": "les deux solutions doivent être acceptées."
+  }
+ ]
+}

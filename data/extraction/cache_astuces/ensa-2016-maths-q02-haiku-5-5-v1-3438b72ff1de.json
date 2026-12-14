@@ -1,0 +1,32 @@
+{
+ "type_exercice": "Alignement de points via le quotient complexe",
+ "astuces": [
+  {
+   "nom": "Quotient complexe et angle orienté",
+   "description": "Le quotient de deux affixes de vecteurs issus d'un même point a pour argument l'angle orienté formé par ces deux vecteurs.",
+   "role": "cle",
+   "etape": "Interprétation de t comme (AB, AC) via l'argument"
+  },
+  {
+   "nom": "Colinéarité par angle nul ou plat",
+   "description": "Trois points sont alignés si et seulement si l'angle orienté entre les deux vecteurs issus du point commun est nul modulo π, c'est-à-dire si le quotient est réel.",
+   "role": "cle",
+   "etape": "Traduction de l'alignement en arg t ≡ 0 mod π, puis t réel"
+  },
+  {
+   "nom": "Exclusion par cas géométriques",
+   "description": "Pour un QCM d'alignement, vérifier que chaque proposition alternative décrit une situation géométrique distincte (demi-droite, perpendicularité) et ne caractérise donc pas l'alignement.",
+   "role": "routine",
+   "etape": "Élimination des propositions A, B et C"
+  }
+ ],
+ "prerequis": [
+  "Forme trigonométrique d'un nombre complexe",
+  "Argument d'un quotient",
+  "Angles orientés de vecteurs",
+  "Colinéarité de vecteurs",
+  "Nombres complexes réels et imaginaires purs"
+ ],
+ "piege": "Confondre la condition nécessaire et suffisante avec une condition seulement suffisante : t réel positif (B) ne correspond qu'à C sur la demi-droite [AB), alors que l'alignement inclut aussi t négatif.",
+ "_jetons_sortie": 571
+}

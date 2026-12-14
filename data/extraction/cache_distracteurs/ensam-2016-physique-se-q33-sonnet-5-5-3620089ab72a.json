@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "A recopié $\\omega_0$ au lieu de calculer l'impédance",
+   "categorie": "lecture_enonce",
+   "retour": "$\\frac{1}{\\sqrt{LC}}$ est la pulsation $\\omega_0$, en rad/s, et non une impédance en $\\Omega$. Calcule l'admittance $\\underline{Y}$ de l'association parallèle, puis prends son inverse.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "A confondu résonance parallèle et résonance série",
+   "categorie": "notion",
+   "retour": "$Z=0$ est le cas d'un circuit $RLC$ série à la résonance. En parallèle, on additionne les admittances : à $\\omega_0$ les termes en $L$ et $C$ s'annulent, mais $\\frac{1}{R}$ reste.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "A oublié la branche R en parallèle",
+   "categorie": "raisonnement",
+   "retour": "Tu as la bonne idée que $\\frac{1}{jL\\omega}+jC\\omega$ s'annule, mais tu as oublié le terme $\\frac{1}{R}$ de $\\underline{Y}$. Il reste non nul : l'impédance est donc finie.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 457
+}

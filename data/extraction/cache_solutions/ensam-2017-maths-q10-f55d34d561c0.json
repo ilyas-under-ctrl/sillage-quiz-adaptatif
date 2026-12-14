@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Choix des fonctions.** On pose :\n- $u(x)=\\ln x$, donc $u'(x)=\\dfrac{1}{x}$ ;\n- $v'(x)=\\dfrac{1}{\\sqrt{x}}=x^{-1/2}$, donc $v(x)=2\\sqrt{x}$.\n\n$u$ et $v$ sont de classe $C^1$ sur $[1,e^2]$, on peut donc intégrer par parties.\n\n**Étape 2 – Formule d'intégration par parties.**\n$$I=\\big[\\,2\\sqrt{x}\\,\\ln x\\,\\big]_1^{e^2}-\\int_1^{e^2}2\\sqrt{x}\\cdot\\frac{1}{x}\\,dx.$$\n\n**Étape 3 – Terme entre crochets.** On a $\\sqrt{e^2}=e$ et $\\ln(e^2)=2$, donc :\n$$2e\\cdot 2-2\\cdot 1\\cdot\\ln 1=4e.$$\n\n**Étape 4 – Intégrale restante.** Comme $\\dfrac{2\\sqrt{x}}{x}=\\dfrac{2}{\\sqrt{x}}$ :\n$$\\int_1^{e^2}\\frac{2}{\\sqrt{x}}\\,dx=\\big[\\,4\\sqrt{x}\\,\\big]_1^{e^2}=4e-4.$$\n\n**Étape 5 – Conclusion.**\n$$I=4e-(4e-4)=4.$$",
+ "option": null,
+ "reponse": "I = 4",
+ "valeur_numerique": 4,
+ "confiance": 0.99,
+ "_jetons_sortie": 744
+}

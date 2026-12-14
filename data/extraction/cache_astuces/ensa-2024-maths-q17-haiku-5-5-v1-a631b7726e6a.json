@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Distance d'un point à une droite du plan (repère orthonormé)",
+ "astuces": [
+  {
+   "nom": "Vecteur directeur d'une droite",
+   "description": "Obtenir un vecteur directeur d'une droite définie par deux de ses points en soustrayant leurs coordonnées.",
+   "role": "routine",
+   "etape": "Étape 1 : calcul de BC"
+  },
+  {
+   "nom": "Équation cartésienne par déterminant",
+   "description": "Caractériser un point appartenant à une droite par la nullité du déterminant formé avec un vecteur joignant un point connu et le vecteur directeur, puis développer pour obtenir la forme ax+by+c=0.",
+   "role": "cle",
+   "etape": "Étape 2 : équation de (BC)"
+  },
+  {
+   "nom": "Vérification des coordonnées sur la droite",
+   "description": "Contrôler une équation de droite en vérifiant que les points qui la définissent la satisfont.",
+   "role": "routine",
+   "etape": "Étape 3 : vérification avec B et C"
+  },
+  {
+   "nom": "Formule de distance point-droite",
+   "description": "Appliquer la formule |ax_A+by_A+c|/√(a²+b²) pour la distance d'un point à une droite d'équation ax+by+c=0.",
+   "role": "cle",
+   "etape": "Étape 4 : calcul de la distance"
+  },
+  {
+   "nom": "Contrôle par le déterminant et l'aire",
+   "description": "Vérifier la distance comme quotient du déterminant de deux vecteurs issus d'un même point par la norme du vecteur de base, ce qui fournit un recoupement indépendant.",
+   "role": "routine",
+   "etape": "Étape 5 : contrôle par l'aire"
+  }
+ ],
+ "prerequis": [
+  "Coordonnées et vecteurs dans le plan",
+  "Déterminant de deux vecteurs",
+  "Équation cartésienne d'une droite",
+  "Norme d'un vecteur",
+  "Distance d'un point à une droite",
+  "Valeur absolue"
+ ],
+ "piege": "Oublier la valeur absolue ou commettre une erreur de signe sur le terme constant c lors du passage à la forme ax+by+c=0, ce qui conduit aux distracteurs A et D.",
+ "_jetons_sortie": 743
+}

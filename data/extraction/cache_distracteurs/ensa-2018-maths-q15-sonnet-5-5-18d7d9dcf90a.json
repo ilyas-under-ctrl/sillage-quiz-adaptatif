@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Point pris sur le plan (IJK) sans vérifier qu'il est sur (FD)",
+   "categorie": "raisonnement",
+   "retour": "Ce point vérifie peut-être $x-y+z=\\tfrac12$, mais M doit aussi appartenir à $(FD)$. Reporte ses coordonnées dans $(1-t,\\ t,\\ 1-t)$ : le même $t$ doit convenir pour les trois coordonnées.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Point du plan (IJK) pris dans la base, sans tester (FD)",
+   "categorie": "raisonnement",
+   "retour": "Ce point est dans le plan $ABCD$ et vérifie l'équation du plan, mais il n'est pas sur $(FD)$. Une intersection doit vérifier les deux conditions : teste-le dans la représentation paramétrique de $(FD)$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Intersection de (FD) avec le plan z=0, équation du plan non utilisée",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as pris le point $C$ de la base ou l'intersection avec le plan $ABCD$, au lieu de celle avec $(IJK)$. Reporte la droite $(1-t,\\ t,\\ 1-t)$ dans l'équation du plan $(IJK)$ et résous en $t$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 502
+}

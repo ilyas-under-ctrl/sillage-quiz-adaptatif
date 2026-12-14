@@ -1,0 +1,45 @@
+{
+ "type_exercice": "EDL2 à coefficients constants, racine double, solution particulière imposée, condition initiale et tangente horizontale",
+ "astuces": [
+  {
+   "nom": "Vérification d'une solution particulière",
+   "description": "Calculer y', y'' de la fonction proposée et substituer dans l'équation pour contrôler qu'elle la vérifie.",
+   "role": "routine",
+   "etape": "Étape 1 : vérification de y1 = xe^x"
+  },
+  {
+   "nom": "Équation caractéristique et racine double",
+   "description": "Associer à y'' + ay' + by = 0 le polynôme caractéristique r^2 + ar + b, puis en déduire la forme des solutions selon le signe du discriminant (ici racine double r0 : (a+bx)e^{r0 x}).",
+   "role": "cle",
+   "etape": "Étape 2 : résolution de l'homogène, racine double r = 2"
+  },
+  {
+   "nom": "Solution générale par superposition",
+   "description": "La solution générale d'une EDL2 avec second membre est la somme de la solution générale de l'homogène et d'une solution particulière.",
+   "role": "routine",
+   "etape": "Étape 3 : y = (a+bx)e^{2x} + xe^x"
+  },
+  {
+   "nom": "Conditions initiales sur fonction et dérivée",
+   "description": "Traduire le passage par un point par y(x0)=y0 et une tangente horizontale par y'(x0)=0 pour obtenir un système qui fixe les constantes.",
+   "role": "cle",
+   "etape": "Étapes 4 et 5 : a = -2 puis b = 3"
+  },
+  {
+   "nom": "Dérivation d'un produit exponentiel",
+   "description": "Dériver un produit polynôme × exponentielle par la règle du produit, en gardant le facteur exponentiel exact (ici e^{rx} donne r e^{rx}).",
+   "role": "routine",
+   "etape": "Étape 5 : calcul de y'(x)"
+  }
+ ],
+ "prerequis": [
+  "équations différentielles linéaires du second ordre à coefficients constants",
+  "équation caractéristique",
+  "solutions de l'équation homogène selon le discriminant",
+  "principe de superposition des solutions",
+  "dérivation d'un produit",
+  "conditions initiales et tangente horizontale"
+ ],
+ "piege": "Oublier d'ajouter la solution particulière donnée à la solution homogène, ou confondre la racine double r = 2 avec le facteur e^{x} du second membre et écrire e^{x} au lieu de e^{2x} dans la solution homogène.",
+ "_jetons_sortie": 845
+}

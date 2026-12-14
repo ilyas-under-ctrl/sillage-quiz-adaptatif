@@ -1,0 +1,14 @@
+{
+ "options": {
+  "A": {
+   "retour": "Tu as testé une valeur et vu qu'elle convient, mais cela ne prouve pas qu'elle décrive toutes les solutions. Cherche plutôt à simplifier $\\cos^4(3x)+\\sin^4(3x)$ en utilisant $\\cos^2+\\sin^2=1$, puis résous par équivalences."
+  },
+  "B": {
+   "retour": "Une valeur qui vérifie l'équation ne donne pas l'ensemble des solutions, et ta période $2\\pi$ ne le justifie pas. Réécris $a^4+b^4$ avec $(a^2+b^2)^2$, puis résous l'équation obtenue par équivalences sans perdre de cas."
+  },
+  "C": {
+   "retour": "Tu n'as retenu que le cas où $\\cos(3x)=\\pm1$ et oublié l'autre cas possible, où c'est $\\sin(3x)$ qui vaut $\\pm1$. Au lieu de raisonner par cas, transforme le membre de gauche avec l'identité $a^4+b^4=(a^2+b^2)^2-2a^2b^2$ pour tout traiter d'un coup."
+  }
+ },
+ "_jetons_sortie": 413
+}

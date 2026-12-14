@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Confond signe de P' et nombre de racines : suppose un nombre pair",
+   "categorie": "raisonnement",
+   "retour": "Une fonction strictement croissante ne peut prendre la valeur $0$ qu'une seule fois. Étudie le signe de $P'(x)=5x^4+9x^2+4$ pour voir si $P$ peut revenir sur l'axe.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Oublie le théorème des valeurs intermédiaires, conclut sans regarder le signe aux bornes",
+   "categorie": "hypothese",
+   "retour": "Calcule $P(0)$ et $P(1)$ et compare leurs signes : $P$ étant continue, un changement de signe impose qu'elle s'annule. Ne conclus pas sans cette vérification.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Doute de la conclusion faute d'avoir utilisé le théorème de la bijection",
+   "categorie": "raisonnement",
+   "retour": "Une des trois réponses proposées est correcte. Utilise la continuité, la stricte monotonie et le signe de $P$ aux bornes de l'intervalle pour décider.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 422
+}

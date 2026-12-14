@@ -1,0 +1,1084 @@
+{
+ "ensa-2019-pc-q40": {
+  "options": {
+   "1": {
+    "erreur": "coefficients stœchiométriques inversés au numérateur et au dénominateur",
+    "categorie": "formule",
+    "retour": "Tu as inversé les exposants : vérifie quel ion est produit (Cu^{2+}, au numérateur) et quel ion est consommé (Au^{3+}, au dénominateur), avec leurs coefficients de l'équation bilan équilibrée.",
+    "plausible": true
+   },
+   "2": {
+    "erreur": "coefficients stœchiométriques oubliés dans le quotient",
+    "categorie": "formule",
+    "retour": "Tu écris le quotient avec les concentrations sans leurs coefficients : relis l'équation bilan $2Au^{3+}+3Cu \\rightarrow 2Au+3Cu^{2+}$ et reporte chaque coefficient en exposant.",
+    "plausible": true
+   },
+   "3": {
+    "erreur": "quotient de la réaction écrite dans le sens inverse",
+    "categorie": "signe",
+    "retour": "Tu as pris le quotient de la réaction dans le mauvais sens. Repars du sens réel d'évolution déterminé par le courant (pôle + = or, réduction de Au^{3+}) pour placer les ions produits et consommés.",
+    "plausible": true
+   }
+  }
+ },
+ "ensa-2023-pc-q38": {
+  "options": {
+   "0": {
+    "erreur": "Confusion pH et concentration : prise de $[\\mathrm{H_3O^+}]=5$ puis calcul erroné",
+    "categorie": "lecture_enonce",
+    "retour": "Tu as probablement utilisé la valeur du pH $5$ directement comme concentration, ou lu la grandeur demandée à tort. Rappelle-toi que $[\\mathrm{H_3O^+}]=10^{-\\mathrm{pH}}$ et que $K$ dépend des concentrations à l'équilibre, pas du pH lui-même.",
+    "plausible": false
+   },
+   "2": {
+    "erreur": "Facteur $10^{3}$ oublié : mmol non convertis en mol",
+    "categorie": "unite",
+    "retour": "Vérifie tes conversions : $1{,}5\\ \\mathrm{mmol}=1{,}5\\times10^{-3}\\ \\mathrm{mol}$. Si tu gardes $n_0$ en mmol dans le calcul de $C$ ou de $K$, tu obtiens une valeur décalée d'un facteur $10^{3}$. Refais la division $n_0/V$ en unités SI.",
+    "plausible": true
+   },
+   "3": {
+    "erreur": "Concentration $C$ divisée à tort par $V$ en mL, puis $K$ mal ordonné",
+    "categorie": "unite",
+    "retour": "Attention aux unités de volume : $V=500\\ \\mathrm{mL}=0{,}500\\ \\mathrm{L}$. Une erreur sur le volume ou une mauvaise écriture de $K=\\dfrac{[\\mathrm{A^-}][\\mathrm{H_3O^+}]}{[\\mathrm{HA}]}$ conduit à une valeur très éloignée de celle attendue ; refais le calcul pas à pas avec les unités du SI.",
+    "plausible": false
+   }
+  }
+ },
+ "ensa-2025-pc-q38": {
+  "options": {
+   "0": {
+    "erreur": "épaisseur non convertie correctement (µm lues comme cm ou mm)",
+    "categorie": "unite",
+    "retour": "Vérifie la conversion de $20\\ \\mu\\mathrm{m}$ en centimètres : $1\\ \\mu\\mathrm{m}=10^{-4}\\ \\mathrm{cm}$. Refais $V=S\\cdot e$ avec cette valeur ; un facteur 10 d'écart modifie fortement la concentration obtenue.",
+    "plausible": true
+   },
+   "2": {
+    "erreur": "volume de solution pris égal à 190 mL ou masse mal arrondie",
+    "categorie": "approximation",
+    "retour": "Reprends le calcul sans arrondi intermédiaire : $n(\\mathrm{Ag})=\\dfrac{4{,}2}{108}$, puis divise par $0{,}200\\ \\mathrm{L}$ exactement. Un arrondi trop tôt décale le résultat vers $2{,}1\\times10^{-1}$.",
+    "plausible": false
+   },
+   "3": {
+    "erreur": "volume de la solution confondu avec la moitié de la quantité d'argent, ou facteur 2 de l'électrolyse oublié",
+    "categorie": "formule",
+    "retour": "Tu as probablement introduit un facteur 2 ou 1/2 qui n'a pas lieu d'être : la réduction $\\mathrm{Ag^+ + e^- \\rightarrow Ag}$ fait intervenir un seul électron par ion, donc $n(\\mathrm{Ag^+})=n(\\mathrm{Ag})$. Reprends la relation stœchiométrique entre ions consommés et argent déposé.",
+    "plausible": true
+   }
+  }
+ },
+ "ensa-2015-maths-q17": {
+  "options": {
+   "0": {
+    "erreur": "signe de la partie imaginaire inversé",
+    "categorie": "signe",
+    "retour": "Tu as pris $y=-\\sqrt3$ : vérifie le signe quand tu additionnes les deux équations $x+\\sqrt3\\,y=4$ et $-x+\\sqrt3\\,y=2$, puis reporte la valeur de $y$ dans la première. Refais la vérification avec $|w-c|$ : la distance au point $C(0,2\\sqrt3)$ doit être égale aux autres.",
+    "plausible": true
+   },
+   "2": {
+    "erreur": "signe de la partie réelle inversé dans $-x+\\sqrt3 y=2$",
+    "categorie": "signe",
+    "retour": "Une erreur de signe sur $x$ dans l'égalité $\\Omega A=\\Omega C$ donne le mauvais centre. Reprends le développement de $(x-2)^2+y^2=x^2+(y-2\\sqrt3)^2$ et fais attention au signe de $-4x$ et de $+4$.",
+    "plausible": true
+   },
+   "3": {
+    "erreur": "signes opposés sur les deux coordonnées",
+    "categorie": "signe",
+    "retour": "Tu as changé le signe des deux coordonnées à la fois : c'est le symétrique par rapport à O, qui n'est pas le centre ici. Vérifie chaque équation $\\Omega A=\\Omega B$ et $\\Omega A=\\Omega C$ en reportant ton point dans les distances.",
+    "plausible": true
+   }
+  }
+ },
+ "ensa-2022-maths-q09": {
+  "options": {
+   "0": {
+    "erreur": "Mauvais coefficient du terme en x dans le numérateur (développement de la somme de fractions)",
+    "categorie": "calcul",
+    "retour": "Refais le développement du numérateur $3(x+2)(x+3)-4(x-1)(x+3)-9(x-1)(x+2)$ : le terme en $x^2$ est $-10x^2$ et le terme en $x$ est $-2x$, pas $-x$ ni $-12$ comme dans cette option. Vérifie chaque produit terme à terme.",
+    "plausible": true
+   },
+   "1": {
+    "erreur": "Numérateur $3x^2+x-24$ : coefficient de $x^2$ erroné, provenant d'un mauvais développement ou d'un mauvais facteur commun",
+    "categorie": "calcul",
+    "retour": "Le coefficient de $x^2$ ne doit pas être 3 : après réduction, le numérateur donne $-10x^2-2x+48$, soit $-2(5x^2+x-24)$. Reprends la mise au même dénominateur et les coefficients de $x^2$ de chaque terme.",
+    "plausible": true
+   },
+   "2": {
+    "erreur": "Facteur 2 au dénominateur au lieu de 3 (coefficient du dénominateur confondu avec celui du $\\frac{1}{2}$ de l'exposant)",
+    "categorie": "formule",
+    "retour": "Le facteur numérique du dénominateur vient du $6$ du dénominateur commun simplifié par le $-2$ du numérateur : il reste $3$, pas $2$. Reprends la simplification $\\dfrac{-2(5x^2+x-24)}{6(x-1)(x+2)(x+3)}$.",
+    "plausible": true
+   }
+  }
+ },
+ "ensa-2023-maths-q13": {
+  "options": {
+   "0": {
+    "erreur": "Somme des racines confondue avec le produit, ou sommation des parties réelles seules",
+    "categorie": "notion",
+    "retour": "Tu as probablement pris $z_1 z_2$ ou une somme de parties réelles. Rappelle-toi que $z_1+z_2=-\\dfrac{b}{a}$ (somme) et que la partie imaginaire se somme : $\\mathrm{Im}(z_1)+\\mathrm{Im}(z_2)=\\mathrm{Im}(z_1+z_2)$. Recalcule $-\\dfrac{b}{a}$ avec $b=-4i$.",
+    "plausible": true
+   },
+   "2": {
+    "erreur": "Calcul de la somme avec un facteur 1/2 ou une racine mal simplifiée",
+    "categorie": "calcul",
+    "retour": "Si tu obtiens 2, tu as probablement divisé $4i$ par 2 en trop, comme si tu calculais la demi-somme. La formule $z_1+z_2=-\\dfrac{b}{a}$ ne contient pas de facteur $\\tfrac12$ : refais le calcul de $z_{1,2}=\\dfrac{-b\\pm\\sqrt{\\Delta}}{2a}$ en additionnant les deux racines.",
+    "plausible": true
+   },
+   "3": {
+    "erreur": "Valeur sans lien avec le calcul, issue d'une erreur sur le discriminant ou le radical",
+    "categorie": "raisonnement",
+    "retour": "Le résultat 3 ne se retrouve par aucune erreur courante simple sur cet exercice. Refais pas à pas le calcul : discriminant $\\Delta=(-4i)^2+16(1+i)$, puis racines $z_{1,2}$, puis parties imaginaires, et additionne-les.",
+    "plausible": false
+   }
+  }
+ },
+ "ensa-2016-maths-q09": {
+  "options": {
+   "1": {
+    "erreur": "inversion de la base et de l'exposant",
+    "categorie": "calcul",
+    "retour": "Tu as pris $20$ choix par question et $4$ questions : vérifie que l'exposant est le nombre de questions et la base le nombre de réponses par question. Le calcul $20^{4}$ donne $160000$, qui ne correspond pas au nombre de grilles.",
+    "plausible": true
+   },
+   "2": {
+    "erreur": "produit $20\\times 4\\times 10$ au lieu d'une puissance",
+    "categorie": "raisonnement",
+    "retour": "Tu as multiplié quelques nombres sans structure : chaque question apporte un facteur $4$, donc il faut $4$ multiplié $20$ fois. Refais le principe multiplicatif question par question.",
+    "plausible": false
+   },
+   "3": {
+    "erreur": "additionne les choix au lieu de les multiplier",
+    "categorie": "raisonnement",
+    "retour": "Tu as additionné les possibilités : $4\\times 20$ correspond à un simple total, pas à un nombre de grilles. Les choix faits sur les différentes questions sont indépendants et se multiplient.",
+    "plausible": true
+   }
+  }
+ },
+ "ensam-2010-maths-sm-q15": {
+  "options": {
+   "1": {
+    "erreur": "Confusion : croire que $x^2 \\geq x$ pour tout réel, donc aucun réel ne convient",
+    "categorie": "raisonnement",
+    "retour": "Tu as conclu que $x \\leq x^2$ pour tout réel, ce qui est faux : sur $]0;1[$, on a $x^2 < x$. Pour une proposition « il existe », un seul contre-exemple positif suffit à la rendre vraie ; essaie par exemple $x=\\frac{1}{2}$ et compare $x$ et $x^2$.",
+    "plausible": true
+   }
+  }
+ },
+ "ensam-2008-maths-se-q3-07": {
+  "options": {
+   "0": {
+    "erreur": "domaine de $u\\circ v$ confondu avec celui de $v\\circ u$",
+    "categorie": "raisonnement",
+    "retour": "Tu as supposé que les deux fonctions composées ont le même ensemble de définition, sans le vérifier. Commence par écrire $u\\circ v(x)$ et $v\\circ u(x)$ explicitement, puis cherche pour chacune les valeurs de $x$ qui rendent le logarithme défini et le dénominateur non nul.",
+    "plausible": true
+   }
+  }
+ },
+ "ensa-2019-maths-q03": {
+  "options": {
+   "0": {
+    "erreur": "Confusion de la limite avec une racine carrée de 3 (valeur de $\\ln$ mal transcrite)",
+    "categorie": "lecture_enonce",
+    "retour": "Tu as probablement confondu $\\tfrac12\\ln 3$ avec une racine carrée. Reprends la primitive $\\tfrac12\\ln(1+2x)$ et évalue-la aux bornes 0 et 1 sans changer la nature de la quantité obtenue.",
+    "plausible": false
+   },
+   "1": {
+    "erreur": "Oubli du facteur $\\tfrac12$ dans la primitive de $\\frac{1}{1+2x}$",
+    "categorie": "formule",
+    "retour": "Vérifie la dérivée de $\\ln(1+2x)$ : elle vaut $\\frac{2}{1+2x}$, donc la primitive de $\\frac{1}{1+2x}$ doit être multipliée par $\\tfrac12$. Sans ce facteur, tu obtiens $\\ln 3$ au lieu de la bonne valeur.",
+    "plausible": true
+   },
+   "3": {
+    "erreur": "Chaque terme tend vers $0$, donc la somme tend vers $0$",
+    "categorie": "raisonnement",
+    "retour": "Ne conclus pas que la somme tend vers $0$ parce que chaque terme tend vers $0$ : la somme compte $n$ termes. C'est justement le facteur $\\frac1n$ extrait de la somme qui fait apparaître une somme de Riemann de limite non nulle.",
+    "plausible": true
+   }
+  }
+ },
+ "ensa-2017-maths-q06": {
+  "options": {
+   "0": {
+    "erreur": "Simplification faite sur $x^2-1$ oubliée ou facteur $(x+1)$ mal extrait",
+    "categorie": "calcul",
+    "retour": "Tu as probablement obtenu $\\frac{1}{2}$ en gardant un mauvais facteur au numérateur ou au dénominateur. Refais la factorisation $(x+1)^2(x-1)$ et $(x+1)^2(x-2)$ pas à pas, puis évalue $\\frac{x-1}{x-2}$ en $x=-1$.",
+    "plausible": true
+   },
+   "1": {
+    "erreur": "Confusion de degré : mauvaise factorisation du dénominateur, par exemple $(x+1)(x-2)$ au lieu de $(x+1)^2(x-2)$",
+    "categorie": "calcul",
+    "retour": "Vérifie la factorisation du dénominateur en développant : $(x+1)^2(x-2)$ doit redonner $x^3-3x-2$. Un facteur $(x+1)$ en moins conduit à une valeur fausse après simplification.",
+    "plausible": true
+   },
+   "3": {
+    "erreur": "Inversion du rapport : calcul de $\\frac{x-2}{x-1}$ au lieu de $\\frac{x-1}{x-2}$",
+    "categorie": "signe",
+    "retour": "Attention au sens de la fraction : après simplification on a $\\frac{x-1}{x-2}$ (numérateur en haut). Inverser numérateur et dénominateur donne un résultat faux ; reprends la simplification de l'étape 4.",
+    "plausible": true
+   }
+  }
+ },
+ "ensam-2015-maths-se-q25": {
+  "options": {
+   "0": {
+    "erreur": "confusion convexe/concave : signe de $f''$ lu à l'envers",
+    "categorie": "signe",
+    "retour": "Tu affirmes que la courbe est convexe sur $\\mathbb{R}$, mais $f''(x)=(x+1)e^x$ change de signe en $-1$. Vérifie le signe de $f''$ sur $]-\\infty,-1[$ : une courbe est convexe là où $f''\\geq 0$, et tu peux ainsi vérifier si ce résultat tient sur tout l'intervalle.",
+    "plausible": true
+   },
+   "1": {
+    "erreur": "confusion concave/convexe : concavité appliquée à tout $\\mathbb{R}$",
+    "categorie": "signe",
+    "retour": "Une courbe n'est concave que là où $f''\\leq 0$. Ici $f''(x)=(x+1)e^x$ est positive pour $x>-1$, donc la courbe n'est pas concave sur tout $\\mathbb{R}$. Refais l'étude du signe de $x+1$ en tenant compte de $e^x>0$.",
+    "plausible": true
+   },
+   "2": {
+    "erreur": "confusion minimum/maximum : signe de $f'$ inversé en $0$",
+    "categorie": "signe",
+    "retour": "Étudie le signe de $f'(x)=xe^x$ : il est négatif avant $0$ et positif après. Une fonction qui décroît puis croît admet un minimum local, et non un maximum. Vérifie le sens de variation de $f$ autour de $0$.",
+    "plausible": true
+   }
+  }
+ },
+ "ensa-2015-maths-q04": {
+  "options": {
+   "0": {
+    "erreur": "confusion entre $\\sin(n)$ et $n$ : base prise égale à 1",
+    "categorie": "lecture_enonce",
+    "retour": "Tu as remplacé $\\sin(n)$ par $1$ ; or $\\sin(n)$ oscille entre $-1$ et $1$ sans limite, et sa valeur absolue est seulement majorée. Reprends le calcul en gardant $\\left|\\frac{\\sin(n)}{3}\\right|\\le\\frac13$ au lieu d'une valeur fixe.",
+    "plausible": true
+   },
+   "1": {
+    "erreur": "prise de la base $\\frac{1}{3}$ comme limite, sans exposant $n$",
+    "categorie": "raisonnement",
+    "retour": "Tu obtiens $\\frac13$ en ne gardant que la base, mais l'exposant $n$ tend vers l'infini et fait disparaître la valeur de la base. Pense à la suite géométrique $\\left(\\frac13\\right)^n$ qui tend vers $0$.",
+    "plausible": true
+   },
+   "2": {
+    "erreur": "majoration $\\frac{|\\sin(n)|}{3}\\le\\frac{2}{3}$ mal appliquée, en prenant $|\\sin(n)|\\le 2$",
+    "categorie": "formule",
+    "retour": "Tu utilises une majoration erronée de $|\\sin(n)|$ : on a seulement $|\\sin(n)|\\le 1$, donc la base est majorée par $\\frac13$, non par $\\frac23$. Refais l'encadrement avec $|\\sin(n)|\\le 1$.",
+    "plausible": true
+   }
+  }
+ },
+ "ensam-2021-maths-q20": {
+  "options": {
+   "0": {
+    "erreur": "Puissance $1/x^2 \\to 0$ pris pour un facteur neutralisant tout",
+    "categorie": "raisonnement",
+    "retour": "Tu conclus que $F(x)^{1/x^2}\\to 1$ parce que l'exposant tend vers $0$, mais la base $F(x)$ tend vers $+\\infty$ très vite. Il faut comparer $\\ln F(x)$ à $x^2$ : $F(x)\\sim \\dfrac{e^{x^2}}{2x}$ donne $\\ln F(x)\\sim x^2$, ce qui ne se réduit pas à $0$.",
+    "plausible": true
+   },
+   "2": {
+    "erreur": "Exposant $x^2$ oublié dans l'équivalent de $\\ln F(x)$ (écrit $2x^2$)",
+    "categorie": "calcul",
+    "retour": "Refais l'équivalent : si $F(x)\\sim \\dfrac{e^{x^2}}{2x}$, alors $\\ln F(x)=x^2-\\ln(2x)+o(1)$. Divise par $x^2$ et regarde le terme dominant ; un facteur $2$ parasite n'apparaît pas si tu gardes bien le $e^{x^2}$ seul.",
+    "plausible": true
+   },
+   "3": {
+    "erreur": "Majoration $e^{t^2}\\le e^{x^2}$ prise pour une minoration de l'intégrale qui explose",
+    "categorie": "signe",
+    "retour": "La majoration $F(x)\\le x e^{x^2}$ est une borne supérieure : elle ne montre pas que $F(x)^{1/x^2}$ diverge. Compare $\\ln F(x)/x^2$ à $1$ avec l'encadrement complet, les deux bornes ont la même limite finie.",
+    "plausible": true
+   },
+   "4": {
+    "erreur": "Conclusion qu'aucune limite finie n'existe, sans encadrement précis",
+    "categorie": "raisonnement",
+    "retour": "Tu n'as pas encadré $\\dfrac{\\ln F(x)}{x^2}$ entre deux fonctions de même limite. Encadre-le par une majoration et une minoration (restreindre l'intégrale à $[x-\\tfrac1x,x]$ pour la minoration), puis applique le théorème des gendarmes.",
+    "plausible": false
+   }
+  }
+ },
+ "ensa-2023-maths-q06": {
+  "options": {
+   "0": {
+    "erreur": "confondre la forme $\\infty\\times 0$ et conclure que le produit tend vers 0",
+    "categorie": "raisonnement",
+    "retour": "Tu as conclu que le produit tend vers $0$ parce que $\\sin(e^{-x})\\to 0$, en oubliant que $e^{x}\\to+\\infty$ : on a une forme indéterminée $\\infty\\times 0$. Réécris $e^{x}\\sin(e^{-x})$ avec $t=e^{-x}$ pour faire apparaître $\\dfrac{\\sin t}{t}$.",
+    "plausible": true
+   },
+   "2": {
+    "erreur": "signe négatif issu d'une erreur sur $\\sin$ ou $\\cos$",
+    "categorie": "signe",
+    "retour": "Vérifie le signe : pour $t$ proche de $0$ avec $t>0$, $\\sin t$ est positif et du même signe que $t$. Le quotient $\\dfrac{\\sin t}{t}$ garde donc un signe positif, comme le suggère le nombre dérivé de $\\sin$ en $0$.",
+    "plausible": true
+   },
+   "3": {
+    "erreur": "croire qu'une forme indéterminée implique l'absence de limite",
+    "categorie": "hypothese",
+    "retour": "Une forme indéterminée ne signifie pas que la limite n'existe pas : après le changement de variable $t=e^{-x}$, tu reconnais la limite usuelle $\\lim_{t\\to 0}\\dfrac{\\sin t}{t}$, qui existe. Refais l'étape de réécriture pour voir la limite apparaître.",
+    "plausible": true
+   }
+  }
+ },
+ "ensa-2015-maths-q14": {
+  "options": {
+   "0": {
+    "erreur": "Confusion des coefficients : 5 au lieu de 1/5 dans la relation",
+    "categorie": "calcul",
+    "retour": "Refais l'étape de probabilité totale : $P_{n+1}=\\frac35P_n+\\frac25(1-P_n)$ puis divise par 5 pour isoler $P_{n+1}$. Un coefficient de $5$ devant $P_{n+1}$ ou un terme constant de $5$ ne peut pas sortir de cette formule ; vérifie que la probabilité reste entre 0 et 1.",
+    "plausible": false
+   },
+   "1": {
+    "erreur": "Oubli de la division par 5 : multiplication des probabilités au lieu de division",
+    "categorie": "calcul",
+    "retour": "Tu as écrit $P_{n+1}$ comme $2+5P_n$, ce qui revient à multiplier par 5 au lieu de diviser. Reprends $P_{n+1}=\\frac{P_n+2}{5}$ et vérifie que $P_{n+1}$ reste inférieur à 1.",
+    "plausible": true
+   },
+   "2": {
+    "erreur": "Inversion des fractions conditionnelles : 2/5 et 3/5 échangés",
+    "categorie": "lecture_enonce",
+    "retour": "Vérifie quelle boule est ajoutée dans $U_{n+1}$ selon le résultat de $E_n$ : si la boule verte est ajoutée, il y a 3 vertes sur 5, et si la boule jaune est ajoutée, il y a 2 vertes sur 5. Inverser ces deux probabilités donne une relation différente de celle attendue.",
+    "plausible": true
+   }
+  }
+ },
+ "ensa-2017-maths-q02": {
+  "options": {
+   "0": {
+    "erreur": "signe moins oublié sur $3ab(a-b)$ ou erreur de signe dans l'identité",
+    "categorie": "signe",
+    "retour": "Reprends l'identité $(a-b)^3=a^3-b^3-3ab(a-b)$ : le terme $-3ab(a-b)$ doit être compté avec son signe. Si tu obtiens $X^3=-3X$ ou $X^3=4+3X$ au lieu de $X^3+3X-4=0$, refais le développement pas à pas.",
+    "plausible": true
+   },
+   "2": {
+    "erreur": "racine $X=2$ tirée sans vérifier dans $X^3+3X-4=0$",
+    "categorie": "raisonnement",
+    "retour": "Une valeur candidate doit vérifier l'équation obtenue : remplace $X$ par $2$ dans $X^3+3X-4$ et regarde si tu trouves $0$. Ensuite, factorise pour être sûr qu'il n'existe pas d'autre racine réelle.",
+    "plausible": false
+   },
+   "3": {
+    "erreur": "confusion entre $a^3-b^3=4$ et $X$, ou oubli du produit $ab$ dans l'identité",
+    "categorie": "calcul",
+    "retour": "Vérifie d'abord le produit $ab$ : $(\\sqrt5+2)(\\sqrt5-2)=5-4$. Puis, dans $X^3=a^3-b^3-3abX$, il faut remplacer $a^3-b^3$ et $ab$ par leurs valeurs ; $X=3$ ne satisfait pas $X^3+3X-4=0$, refais donc la substitution numérique.",
+    "plausible": false
+   }
+  }
+ },
+ "ensa-2021-maths-q01": {
+  "options": {
+   "0": {
+    "erreur": "Confusion condition nécessaire et suffisante (A est trop forte)",
+    "categorie": "raisonnement",
+    "retour": "Tu confonds condition nécessaire et condition suffisante. Demande-toi si un candidat admis pourrait ne pas avoir répondu correctement à toutes les questions : si oui, cette condition n'est pas nécessaire, puisque l'admission dépend du classement.",
+    "plausible": true
+   },
+   "1": {
+    "erreur": "Seuil de 25 % d'erreurs supposé fixé par le règlement",
+    "categorie": "hypothese",
+    "retour": "Aucun seuil d'erreurs n'est imposé par le règlement : l'admission dépend du rang et du nombre de places. Une condition qui n'est pas imposée ne peut pas être nécessaire ; vérifie ce que l'énoncé impose réellement.",
+    "plausible": true
+   },
+   "2": {
+    "erreur": "Seuil de 50 % de bonnes réponses supposé fixé par le règlement",
+    "categorie": "hypothese",
+    "retour": "Il n'existe pas de seuil de 50 % de bonnes réponses imposé pour réussir. Un candidat classé parmi les admis peut avoir moins de la moitié des réponses correctes si le concours est très sélectif. Une condition nécessaire doit être impliquée par la réussite elle-même.",
+    "plausible": true
+   }
+  }
+ },
+ "ensam-2021-maths-q24": {
+  "options": {
+   "0": {
+    "erreur": "Seuil pris à $X\\ge 20$ au lieu de $X\\ge 15$ (mauvais seuil)",
+    "categorie": "raisonnement",
+    "retour": "Reprends la condition : bonnes réponses au moins égales aux fausses donne $X\\ge 30-X$, soit $X\\ge 15$, et non un seuil plus élevé. Refais la somme à partir de $k=15$.",
+    "plausible": false
+   },
+   "1": {
+    "erreur": "Seul le terme $P(X=18)$ ou un terme isolé est gardé, la somme n'est pas faite",
+    "categorie": "raisonnement",
+    "retour": "L'événement « au moins 15 bonnes » regroupe tous les $k$ de 15 à 30 : il faut additionner $P(X=15)+P(X=16)+\\dots$, pas garder un seul terme. Vérifie que tu ne t'arrêtes pas trop tôt.",
+    "plausible": true
+   },
+   "3": {
+    "erreur": "Nombre de questions 20 au lieu de 30 (lecture de l'énoncé)",
+    "categorie": "lecture_enonce",
+    "retour": "Le nombre de questions n'est pas donné dans l'énoncé : il faut retrouver l'hypothèse $n=30$ de l'épreuve. Avec 20 questions, la loi serait $\\mathcal B(20;0{,}2)$ et la condition $X\\ge 10$ : ce n'est pas le bon modèle.",
+    "plausible": true
+   },
+   "4": {
+    "erreur": "Conclusion « autre réponse » après un calcul approché incorrect ou une hypothèse de $n$ non retenue",
+    "categorie": "approximation",
+    "retour": "Ton calcul est sans doute juste mais tu écartes trop vite une valeur. Recalcule $P(X=15)=\\binom{30}{15}(0{,}2)^{15}(0{,}8)^{15}$ puis additionne les termes suivants avant de conclure.",
+    "plausible": false
+   }
+  }
+ },
+ "ensam-2010-maths-sm-q17": {
+  "options": {
+   "0": {
+    "erreur": "quantificateurs permutés : « pour tous y, z, il existe x » confondu avec l'énoncé",
+    "categorie": "raisonnement",
+    "retour": "Tu as inversé l'ordre des quantificateurs : dans l'énoncé, $x$ est choisi avant $y$ et $z$, donc un seul $x$ doit marcher pour tous les couples. Reprends l'ordre $\\exists x,\\ \\forall y,\\ \\forall z$ et cherche si un $x$ fixe peut convenir pour tout $z$.",
+    "plausible": true
+   }
+  }
+ },
+ "ensam-2007-maths-se-q02": {
+  "options": {
+   "1": {
+    "erreur": "Confusion sur la table de vérité de l'implication, la croyant fausse si p est faux",
+    "categorie": "raisonnement",
+    "retour": "Vérifie la table de vérité de $A\\Rightarrow B$ : elle n'est fausse que si $A$ est vraie et $B$ est fausse. Ici $p$ est faux, donc l'hypothèse de l'implication principale n'est pas réalisée : relis ce que cela implique pour $(*)$.",
+    "plausible": true
+   }
+  }
+ },
+ "ensam-2021-maths-q29": {
+  "options": {
+   "1": {
+    "erreur": "addition au lieu de soustraction : $578+400$ mal utilisé",
+    "categorie": "calcul",
+    "retour": "Tu as probablement additionné $400+578$ au lieu de calculer la différence $578-400$ ; or la règle est $c=2(b-a)$, donc il faut soustraire le premier nombre du deuxième. Refais le calcul avec $b-a$ puis multiplie par 2.",
+    "plausible": true
+   },
+   "2": {
+    "erreur": "oubli de la multiplication par 2 et mauvaise différence",
+    "categorie": "formule",
+    "retour": "Tu as sans doute trouvé la bonne différence mais oublié le facteur 2 de la règle $c=2(b-a)$, ou utilisé une différence erronée. Vérifie la règle sur la ligne 1 : $2(275-218)=114$.",
+    "plausible": true
+   },
+   "3": {
+    "erreur": "différence correcte mais division par 2 au lieu de multiplication",
+    "categorie": "formule",
+    "retour": "Tu as dû diviser par 2 au lieu de multiplier, alors que la colonne $c$ vaut le double de $b-a$. Reprends la règle sur la ligne 2 : $2(160-111)=98$, donc le facteur est bien $2$ en multiplication.",
+    "plausible": true
+   },
+   "4": {
+    "erreur": "réponse non déterminée par une erreur typique identifiée",
+    "categorie": "autre",
+    "retour": "La règle $c=2(b-a)$ est vérifiée sur les trois lignes et donne une valeur unique pour la dernière case. Refais le calcul pas à pas : $b-a$ puis le double, et compare avec les propositions.",
+    "plausible": false
+   }
+  }
+ },
+ "ensa-2016-maths-q19": {
+  "options": {
+   "1": {
+    "erreur": "signe de cos(π) mal pris, +1 au lieu de -1",
+    "categorie": "signe",
+    "retour": "Tu as pris $\\cos\\pi=+1$ au lieu de $\\cos\\pi=-1$ dans le crochet de la première intégration par parties. Refais l'évaluation de $-\\frac{x^2\\cos(\\pi x)}{\\pi}$ en $x=1$ et en $x=0$ en gardant le signe exact.",
+    "plausible": true
+   },
+   "2": {
+    "erreur": "terme 1/π du crochet oublié, seul 2/π·(-2/π²) gardé",
+    "categorie": "formule",
+    "retour": "Le crochet $\\left[-\\frac{x^2\\cos(\\pi x)}{\\pi}\\right]_0^1$ ne vaut pas zéro : il contribue $\\frac{1}{\\pi}$ à l'intégrale. Ne l'oublie pas dans la somme finale.",
+    "plausible": true
+   },
+   "3": {
+    "erreur": "signe global inversé, -(π²-4)/π³ obtenu par confusion de signes",
+    "categorie": "signe",
+    "retour": "Le résultat final doit être positif puisque $x^2\\sin(\\pi x)\\ge 0$ sur $[0,1]$. Vérifie le signe de chaque terme de $\\frac{1}{\\pi}-\\frac{4}{\\pi^3}$ et l'ordre de la soustraction.",
+    "plausible": true
+   }
+  }
+ },
+ "ensa-2015-maths-q13": {
+  "options": {
+   "0": {
+    "erreur": "Oubli du second terme de la formule des probabilités totales",
+    "categorie": "raisonnement",
+    "retour": "Tu as probablement gardé un seul chemin de l'arbre, par exemple $P(E_1)\\,P_{E_1}(E_2)=\\dfrac{2}{5}\\cdot\\dfrac{3}{5}=\\dfrac{6}{25}$, puis tu as complété par un calcul incomplet. Pense à sommer les deux branches qui mènent à $E_2$ : $\\{E_1,\\overline{E_1}\\}$ forme un système complet.",
+    "plausible": true
+   },
+   "1": {
+    "erreur": "Probabilités conditionnelles inversées dans les branches",
+    "categorie": "raisonnement",
+    "retour": "Vérifie quelle urne contient 3 vertes sur 5 : c'est celle où la boule verte a été ajoutée, donc la condition $E_1$. Relis ensuite le produit $P(\\overline{E_1})\\,P_{\\overline{E_1}}(E_2)$ et les valeurs associées à chaque branche.",
+    "plausible": true
+   },
+   "3": {
+    "erreur": "Probabilité obtenue par un calcul non reproductible avec les données de l'énoncé",
+    "categorie": "calcul",
+    "retour": "Refais le calcul pas à pas : $\\dfrac{2}{5}\\cdot\\dfrac{3}{5}+\\dfrac{3}{5}\\cdot\\dfrac{2}{5}$. Les deux produits sont égaux, et leur somme est une fraction de dénominateur 25, donc tu peux vérifier ta valeur décimale.",
+    "plausible": false
+   }
+  }
+ },
+ "ensa-2023-maths-q09": {
+  "options": {
+   "1": {
+    "erreur": "confusion avec une dérivée décalée de 1 sans justification",
+    "categorie": "calcul",
+    "retour": "Tu as ajouté ou retranché $1$ à $f'(0)$ sans raison : en reprenant l'étape où l'on pose $y=0$ dans la relation dérivée, le terme $f'(x)\\cdot 1$ n'apporte aucune constante supplémentaire. Refais la substitution $y=0$ pas à pas et vérifie ce que devient le membre de droite $f'(y)$.",
+    "plausible": false
+   },
+   "2": {
+    "erreur": "ajout de 1/2 issu d'une confusion avec le développement de 2f(0)",
+    "categorie": "formule",
+    "retour": "Un $\\frac{1}{2}$ n'apparaît nulle part dans la démarche : il semble venir d'une mauvaise lecture de $f(0)(1+f(0)^2)=0$ ou d'un facteur 2 mal simplifié. Reprends le calcul de $f'(x)$ à l'étape 3 et vérifie chaque coefficient, sans introduire de facteur parasite.",
+    "plausible": false
+   },
+   "3": {
+    "erreur": "soustraction de 1/2 par erreur de facteur sur le terme f(0)=2f(0)",
+    "categorie": "calcul",
+    "retour": "Le coefficient $\\frac12$ ne provient d'aucune étape valide : il faudrait diviser $2f(0)$ par $4f(0)$, ce qui n'est pas une opération du raisonnement. Reprends la dérivation de la relation par rapport à $y$ puis la substitution $y=0$, et vérifie qu'aucun coefficient fractionnaire n'intervient.",
+    "plausible": false
+   }
+  }
+ },
+ "ensam-2024-maths-q14": {
+  "options": {
+   "1": {
+    "erreur": "signe de la partie imaginaire inversé (conjugué)",
+    "categorie": "signe",
+    "retour": "Tu as remplacé $+i\\sin\\frac\\theta2$ par $-i\\sin\\frac\\theta2$, ce qui donne le conjugué de $z$. Reprends la partie imaginaire $2i\\sin^2\\frac\\theta2$ : son signe est positif et il se factorise en $+i\\sin\\frac\\theta2$.",
+    "plausible": true
+   },
+   "2": {
+    "erreur": "parties réelle et imaginaire échangées, sin et cos permutés",
+    "categorie": "lecture_enonce",
+    "retour": "Dans la factorisation, la partie réelle doit rester en $\\cos\\frac\\theta2$ et la partie imaginaire en $\\sin\\frac\\theta2$. Vérifie que la forme $\\cos+i\\sin$ respecte bien l'ordre des parties réelle et imaginaire de $z$.",
+    "plausible": true
+   },
+   "3": {
+    "erreur": "facteur 2 oublié lors de la factorisation",
+    "categorie": "calcul",
+    "retour": "Pense à la duplication $\\sin\\theta=2\\sin\\frac\\theta2\\cos\\frac\\theta2$ : le facteur $2$ de la partie réelle doit aussi apparaître devant la parenthèse. Refais la mise en facteur de $2\\sin\\frac\\theta2$ en gardant le coefficient 2.",
+    "plausible": true
+   },
+   "4": {
+    "erreur": "$\\sin\\frac\\theta2$ confondu avec $\\sin\\theta$ dans le facteur",
+    "categorie": "formule",
+    "retour": "Le facteur commun est $2\\sin\\frac\\theta2$, pas $2\\sin\\theta$. Relis la formule de duplication : $\\sin\\theta$ se décompose en $2\\sin\\frac\\theta2\\cos\\frac\\theta2$, et c'est l'angle moitié qui apparaît dans la factorisation.",
+    "plausible": true
+   },
+   "5": {
+    "erreur": "« autre réponse » choisie sans vérifier les propositions",
+    "categorie": "autre",
+    "retour": "Ne conclus pas trop vite à « autre réponse ». Développe $2\\sin\\frac\\theta2\\left(\\cos\\frac\\theta2+i\\sin\\frac\\theta2\\right)$ et compare terme à terme avec $z$ : tu retrouveras $z$, ce qui montre que la proposition correcte est bien présente.",
+    "plausible": false
+   }
+  }
+ },
+ "ensa-2024-maths-q05": {
+  "options": {
+   "0": {
+    "erreur": "Confusion entre la borne de l'inégalité et la limite ; prend $\\frac14$ comme limite",
+    "categorie": "raisonnement",
+    "retour": "Tu as confondu la valeur maximale de $x(1-x)$, qui vaut $\\frac14$, avec la limite de la suite. Passe à la limite dans $(1-u_n)u_{n+1}\\ge\\frac14$ et résous $(1-\\ell)\\ell=\\frac14$ pour trouver $\\ell$.",
+    "plausible": true
+   },
+   "1": {
+    "erreur": "Sens de l'inégalité inversé lors de la division par $1-u_n$",
+    "categorie": "signe",
+    "retour": "Vérifie le sens de la monotonie : avec $(1-u_n)u_{n+1}>\\frac14\\ge(1-u_n)u_n$ et $1-u_n>0$, on obtient $u_{n+1}>u_n$. Refais la division par $1-u_n$ en regardant le signe de ce facteur.",
+    "plausible": true
+   },
+   "3": {
+    "erreur": "Oubli du théorème de convergence des suites monotones bornées",
+    "categorie": "hypothese",
+    "retour": "La suite est monotone et bornée (par $1$), donc elle converge. Rappelle-toi le théorème de la limite monotone : une suite croissante majorée converge.",
+    "plausible": true
+   }
+  }
+ },
+ "ensam-2016-maths-se-q25": {
+  "options": {
+   "1": {
+    "erreur": "flèche droite lue « +2 » au lieu de « +3 »",
+    "categorie": "lecture_enonce",
+    "retour": "Reprends la flèche horizontale : de $8$ on arrive à $11$, et de $4$ à $7$, donc l'écart vaut $11-8=3$, pas $2$. Refais la case du haut avec cet écart.",
+    "plausible": true
+   },
+   "2": {
+    "erreur": "case du haut trouvée avec $17+3=20$ mal recalculé",
+    "categorie": "calcul",
+    "retour": "Vérifie l'addition : si la case du haut était $17$, alors $17+3$ vaut $20$, et non $21$. Recalcule $?_{haut}+3=21$ en isolant l'inconnue.",
+    "plausible": true
+   },
+   "3": {
+    "erreur": "affirme qu'aucune valeur ne convient, sans vérifier",
+    "categorie": "raisonnement",
+    "retour": "Tu as conclu trop vite : les valeurs $18$ et $9$ vérifient toutes les flèches (haut : $18+3=21$ ; bas : $11-2=9$ puis $9-2=7$). Vérifie chaque flèche avant de rejeter une proposition.",
+    "plausible": true
+   }
+  }
+ },
+ "ensam-2025-physique-q54": {
+  "options": {
+   "1": {
+    "erreur": "confusion fission et fusion : sens de la réaction inversé",
+    "categorie": "notion",
+    "retour": "Tu confonds une fusion, qui réunit deux noyaux légers en un plus lourd, avec la situation ici où un noyau lourd se scinde en deux noyaux plus légers. Regarde le sens de la transformation : l'uranium 235 se casse-t-il ou se forme-t-il ?",
+    "plausible": true
+   },
+   "2": {
+    "erreur": "confusion avec la radioactivité β⁻ : émission d'électron",
+    "categorie": "notion",
+    "retour": "Une désintégration β⁻ est une émission spontanée d'électron par un noyau isolé. Ici aucun électron n'apparaît dans l'équation, et la réaction est provoquée par l'arrivée d'un neutron. Vérifie quelles particules figurent de part et d'autre de la flèche.",
+    "plausible": true
+   },
+   "3": {
+    "erreur": "confusion avec la capture électronique : absorption d'électron",
+    "categorie": "notion",
+    "retour": "La capture électronique suppose qu'un noyau absorbe un électron de son cortège. Or aucun électron n'intervient dans cette équation, seul un neutron est absorbé. Reprends les particules présentes à gauche et à droite.",
+    "plausible": true
+   },
+   "4": {
+    "erreur": "aucune erreur typique ne mène à cette option",
+    "categorie": "autre",
+    "retour": "Ce n'est pas une option tirée d'une erreur courante : refais le raisonnement pas à pas, en appliquant les lois de conservation pour identifier X, puis en comparant les types de réactions nucléaires proposés.",
+    "plausible": false
+   }
+  }
+ },
+ "ensa-2019-pc-q30": {
+  "options": {
+   "1": {
+    "erreur": "confusion entre vibrations en phase et opposition de phase",
+    "categorie": "raisonnement",
+    "retour": "Tu as pris la distance $d=\\lambda$ pour une opposition de phase, qui correspond à $d=\\lambda/2$. Deux points séparés d'une longueur d'onde entière vibrent en phase : vérifie ce que $\\tau=d/v$ vaut ici.",
+    "plausible": true
+   },
+   "2": {
+    "erreur": "décalage d'un quart de période pris pour $\\lambda/4$",
+    "categorie": "formule",
+    "retour": "Tu obtiens un retard d'un quart de période, ce qui donnerait une position nulle. Or le retard calculé est $\\tau=d/v$ avec $d=\\lambda$ : refais le calcul de $\\tau$ en fonction de $T$.",
+    "plausible": true
+   },
+   "3": {
+    "erreur": "conclusion sans calcul du retard entre A et B",
+    "categorie": "raisonnement",
+    "retour": "Tu ne peux pas conclure sans comparer les phases : calcule le retard $\\tau=d/v$ de $B$ sur $A$, puis exprime $y_B(0)=y_A(-\\tau)$. La situation est déterminée par les données.",
+    "plausible": false
+   }
+  }
+ },
+ "ensam-2011-physique-se-q35": {
+  "options": {
+   "1": {
+    "erreur": "confusion avec l'association en parallèle, où la capacité équivalente est la somme",
+    "categorie": "notion",
+    "retour": "Tu as appliqué la règle du parallèle : ici les condensateurs sont en série, donc $\\frac{1}{C_{eq}} = \\frac{1}{C_1} + \\frac{1}{C_2}$ et non $C_{eq} = C_1 + C_2$. Refais la comparaison de $C_{eq}$ avec $C_1$ à partir de cette relation.",
+    "plausible": true
+   }
+  }
+ },
+ "ensam-2025-physique-q37": {
+  "options": {
+   "1": {
+    "erreur": "Frottements confondus avec une force motrice : signe du travail inversé",
+    "categorie": "signe",
+    "retour": "Tu as supposé que les frottements aident le ballon à avancer. Or $\\vec f$ est opposée à la vitesse, donc $W(\\vec f)<0$ : l'énergie est dissipée, ce qui impose une vitesse initiale plus grande, pas plus petite.",
+    "plausible": true
+   },
+   "2": {
+    "erreur": "Confusion avec le cas sans frottements, où la vitesse initiale est inchangée",
+    "categorie": "raisonnement",
+    "retour": "Le résultat $v_0$ correspond au cas idéal sans frottements. Avec frottements, reprends le théorème de l'énergie cinétique entre $O$ et $B$ : le terme $W(\\vec f)$ n'est pas nul, donc $v_{0r}$ change.",
+    "plausible": true
+   },
+   "3": {
+    "erreur": "Conclusion qu'il manque une donnée alors que le théorème de l'énergie cinétique suffit",
+    "categorie": "hypothese",
+    "retour": "Les données $h_2$, $v_B$ et le travail des frottements suffisent à comparer les vitesses par le théorème de l'énergie cinétique. Vérifie le signe de $W(\\vec f)$ dans $v_{0r}^2=v_B^2+2gh_2+\\frac{2|W(\\vec f)|}{m}$ avant de conclure à une indétermination.",
+    "plausible": false
+   },
+   "4": {
+    "erreur": "Réponse « AR » : option sans contenu mathématique ou physique",
+    "categorie": "autre",
+    "retour": "Cette option ne correspond à aucune relation entre $v_{0r}$ et $v_0$. Compare plutôt les deux vitesses à l'aide du théorème de l'énergie cinétique entre $O$ et la lucarne.",
+    "plausible": false
+   }
+  }
+ },
+ "ensa-2021-pc-q25": {
+  "options": {
+   "0": {
+    "erreur": "terme inductif $L\\frac{di}{dt}$ oublié, tension prise égale à $Ri$",
+    "categorie": "formule",
+    "retour": "Tu as oublié la force électromotrice d'auto-induction : la tension de la bobine est $u_B=Ri+L\\frac{di}{dt}$, et non $Ri$ seul. Avec $\\frac{di}{dt}=-b\\neq 0$, la tension à $t=0$ n'est pas nulle. Refais le calcul en incluant ce terme.",
+    "plausible": true
+   },
+   "1": {
+    "erreur": "terme inductif $L\\frac{di}{dt}$ oublié ; $t_1$ confondu avec l'annulation du courant",
+    "categorie": "formule",
+    "retour": "Tu obtiens $Ra$ en ne gardant que la résistance : il manque $L\\frac{di}{dt}=-bL$ dans $u_B$. De plus, $\\frac{a}{b}$ est la date où le courant s'annule, alors qu'on cherche celle où la tension s'annule. Reprends $u_B(t)=R(a-bt)-bL$ et résous $u_B(t_1)=0$.",
+    "plausible": true
+   },
+   "2": {
+    "erreur": "signe de $L\\frac{di}{dt}$ inversé (terme $+bL$ au lieu de $-bL$)",
+    "categorie": "signe",
+    "retour": "Attention au signe : comme $i(t)=a-bt$ décroît, $\\frac{di}{dt}=-b$ est négatif, donc $L\\frac{di}{dt}=-bL$. Avec $+bL$ tu obtiens $Ra+bL$ au lieu de $Ra-bL$. Vérifie la dérivée de $i$ et reporte-la proprement dans $u_B$.",
+    "plausible": true
+   }
+  }
+ },
+ "ensam-2015-physique-sm-q21": {
+  "options": {
+   "1": {
+    "erreur": "Oubli de la composante négative : arctan(4/9) pris comme angle direct",
+    "categorie": "signe",
+    "retour": "Ton vecteur vitesse $\\vec v=(-4\\,;\\,9)$ a une abscisse négative : il est dans le deuxième quadrant, donc son angle est strictement supérieur à $\\pi/2$. Un angle donné directement par $\\arctan$ ne tient pas compte du signe de $v_x$ ; vérifie le quadrant avant de conclure.",
+    "plausible": true
+   },
+   "2": {
+    "erreur": "Signe de l'arctangente gardé sans tenir compte du quadrant",
+    "categorie": "signe",
+    "retour": "Tu obtiens $\\tan\\theta=-\\dfrac{9}{4}$ mais tu écris un angle négatif, ce qui place le vecteur dans le quatrième quadrant. Or $v_x<0$ et $v_y>0$ : refais le choix du quadrant avant de prendre l'arctangente, et ramène l'angle dans l'intervalle $]\\pi/2\\,;\\,\\pi[$.",
+    "plausible": true
+   },
+   "3": {
+    "erreur": "Oubli du signe de $v_x$ : angle traité comme dans le premier quadrant",
+    "categorie": "signe",
+    "retour": "Attention : $v_x=-4$ est négatif, donc le vecteur n'est pas dans le premier quadrant. Un angle inférieur à $\\pi/2$ suppose $v_x>0$. Reprends le calcul de $\\theta$ en tenant compte du signe des deux composantes de $\\vec v$.",
+    "plausible": true
+   }
+  }
+ },
+ "ensam-2012-physique-se-vf-q04": {
+  "options": {
+   "1": {
+    "erreur": "Confusion entre amortissement et modification de la période : résistance jugée sans effet sur T",
+    "categorie": "raisonnement",
+    "retour": "Tu as raisonné comme si la résistance n'agissait pas du tout, alors qu'elle modifie légèrement la pseudo-période : relis la formule $T=\\frac{2\\pi}{\\sqrt{\\omega_0^2-\\left(\\frac{r}{2L}\\right)^2}}$. L'expression « on peut considérer » signale une approximation valable pour un amortissement faible, et non une absence stricte d'effet.",
+    "plausible": true
+   }
+  }
+ },
+ "ensa-2022-pc-q26": {
+  "options": {
+   "1": {
+    "erreur": "Oubli que la diffraction révèle aussi la nature ondulatoire",
+    "categorie": "raisonnement",
+    "retour": "Tu as retenu l'interférence comme seule preuve du caractère ondulatoire, ce qui est trop restrictif : la diffraction met aussi en évidence ce caractère. Relis le cours sur les phénomènes caractéristiques des ondes (diffraction, interférences) pour bien distinguer ce qui prouve la nature ondulatoire.",
+    "plausible": true
+   },
+   "2": {
+    "erreur": "Confusion entre ondes lumineuses et sonores (propagation dans le vide)",
+    "categorie": "notion",
+    "retour": "Tu attribues au son la propriété de la lumière : le son est une onde mécanique qui a besoin d'un milieu matériel, alors que la lumière se propage aussi dans le vide. Rappelle-toi la différence entre onde mécanique et onde électromagnétique.",
+    "plausible": true
+   },
+   "3": {
+    "erreur": "Croyance que la longueur d'onde laser ne dépend pas du milieu",
+    "categorie": "formule",
+    "retour": "Vérifie la relation $\\lambda = \\dfrac{v}{\\nu}$ : la fréquence reste constante mais la célérité change dans un milieu d'indice $n$, donc la longueur d'onde change aussi. Reprends la relation $v = \\dfrac{c}{n}$ et vois ce qu'elle implique pour $\\lambda$.",
+    "plausible": true
+   }
+  }
+ },
+ "ensam-2008-physique-sm-q03": {
+  "options": {
+   "1": {
+    "erreur": "Frottements soustraits au lieu d'ajoutés, ou conversion ratée",
+    "categorie": "signe",
+    "retour": "Reprends la deuxième loi de Newton : $F - f = m\\,a$, donc $F = m\\,a + f$. Vérifie le signe de la force de frottement dans ton bilan, puis refais le calcul avec $m\\,a = 1250\\ \\mathrm{N}$.",
+    "plausible": false
+   },
+   "2": {
+    "erreur": "Accélération calculée avec une vitesse ou une durée fausse, puis frottements mal intégrés",
+    "categorie": "calcul",
+    "retour": "Vérifie d'abord la conversion $45\\ \\mathrm{km/h} = 12{,}5\\ \\mathrm{m/s}$, puis $a = v/t$ avec $t = 60\\ \\mathrm{s}$. Refais ensuite $F = m\\,a + f$ pas à pas.",
+    "plausible": false
+   },
+   "3": {
+    "erreur": "Vitesse non convertie en m/s (45 utilisé directement) ou facteur multiplicatif erroné",
+    "categorie": "unite",
+    "retour": "Attention aux unités : la vitesse doit être en $\\mathrm{m/s}$ pour que $a$ soit en $\\mathrm{m/s^2}$. Divise $45$ par $3{,}6$, puis recalcule $m\\,a$ avant d'ajouter $f$.",
+    "plausible": true
+   }
+  }
+ },
+ "ensam-2016-physique-se-q16": {
+  "options": {
+   "0": {
+    "erreur": "racine carrée oubliée sur le rapport des champs",
+    "categorie": "formule",
+    "retour": "Le champ varie en $1/(R+z)^2$, donc le rapport $G_1/G_2$ fait intervenir $\\left(\\frac{R+z_2}{R+z_1}\\right)^2$. Il faut prendre la racine carrée avant d'isoler $R$ : sans elle, tu obtiens $\\frac{G_1}{G_2}-1$ au dénominateur au lieu de $\\sqrt{\\frac{G_1}{G_2}}-1$.",
+    "plausible": true
+   },
+   "1": {
+    "erreur": "inversion des rapports et racine carrée oubliée",
+    "categorie": "formule",
+    "retour": "Tu as à la fois inversé le rapport des champs et oublié la racine carrée. Reprends $k=\\sqrt{G_1/G_2}=\\frac{R+z_2}{R+z_1}$ : le rapport doit être $G_1/G_2$ et non $G_2/G_1$, et la racine doit porter sur ce rapport.",
+    "plausible": true
+   },
+   "3": {
+    "erreur": "inversion du rapport sous la racine, sans correction du signe de $z$",
+    "categorie": "signe",
+    "retour": "Le rapport correct sous la racine est $G_1/G_2$ : avec $G_2/G_1$ tu inverses le sens du rapport des distances $(R+z_2)/(R+z_1)$. Vérifie quelle distance est au numérateur après avoir écrit $\\sqrt{G_1/G_2}=\\frac{R+z_2}{R+z_1}$.",
+    "plausible": true
+   }
+  }
+ },
+ "ensa-2018-pc-q29": {
+  "options": {
+   "0": {
+    "erreur": "Mauvaise puissance de dix sur la longueur d'onde ou l'énergie",
+    "categorie": "unite",
+    "retour": "Vérifie la conversion de $630\\ \\mathrm{nm}$ en mètres : $630\\times10^{-9}\\ \\mathrm{m}$. Refais aussi $N=P/E$ avec $P=2\\times10^{-3}\\ \\mathrm{W}$ et $E\\approx3{,}15\\times10^{-19}\\ \\mathrm{J}$ en gardant les exposants, puis compare à un million de milliards ($10^{15}$).",
+    "plausible": true
+   },
+   "2": {
+    "erreur": "Puissance de dix erronée d'un facteur 10 (ex. oubli du milli sur P)",
+    "categorie": "unite",
+    "retour": "Reprends l'exposant de $P=2\\ \\mathrm{mW}$ : $2\\times10^{-3}\\ \\mathrm{W}$. Un facteur 10 près sur l'exposant de $N$ vient souvent d'une erreur de préfixe ; recalcule $N=\\dfrac{2\\times10^{-3}}{3{,}15\\times10^{-19}}$ en séparant mantisses et puissances de dix.",
+    "plausible": true
+   },
+   "3": {
+    "erreur": "Facteur 100 dû à une erreur de puissance de dix sur $E$ ou $P$",
+    "categorie": "unite",
+    "retour": "Un écart d'environ deux ordres de grandeur signale une erreur de puissance de dix. Vérifie que $1\\ \\mathrm{nm}=10^{-9}\\ \\mathrm{m}$ et que $h\\times c/\\lambda$ donne bien l'ordre de $10^{-19}\\ \\mathrm{J}$, puis recalcule $N$.",
+    "plausible": true
+   }
+  }
+ },
+ "ensa-2022-pc-q30": {
+  "options": {
+   "0": {
+    "erreur": "Rendement de 12 % oublié : énergie solaire reçue prise pour énergie électrique",
+    "categorie": "formule",
+    "retour": "Tu as calculé l'énergie solaire totale reçue, $4000\\ \\mathrm{W}\\times 43\\,200\\ \\mathrm{s}=172,8\\ \\mathrm{MJ}$, sans appliquer le taux de conversion. N'oublie pas que seule la fraction $\\eta=0{,}12$ de cette énergie devient électrique : multiplie ton résultat par $\\eta$.",
+    "plausible": true
+   },
+   "1": {
+    "erreur": "Division par 100 au lieu de multiplier par 0,12 (erreur de puissance de dix)",
+    "categorie": "unite",
+    "retour": "Ton résultat semble être l'énergie reçue divisée par 100, ce qui correspond à une erreur sur le pourcentage. Un taux de $12\\ \\%$ se traduit par le facteur $0{,}12$ ; vérifie aussi que tu n'as pas perdu un facteur $10^{6}$ lors de la conversion kJ/MJ.",
+    "plausible": true
+   },
+   "3": {
+    "erreur": "Puissance électrique ou énergie confondue avec une unité kJ, facteur 1000 oublié",
+    "categorie": "unite",
+    "retour": "Ta valeur est de l'ordre de $10^{4}$ fois trop petite. Refais la conversion : $480\\ \\mathrm{W}\\times 43\\,200\\ \\mathrm{s}\\approx 2{,}07\\times 10^{7}\\ \\mathrm{J}$, soit une énergie en mégajoules et non en kilojoules. Vérifie aussi la conversion des heures en secondes.",
+    "plausible": false
+   }
+  }
+ },
+ "ensa-2025-pc-q29": {
+  "options": {
+   "1": {
+    "erreur": "Lecture de $U_{BM}$ confondue avec la valeur $U_{AM}$ ou oubli de $R_0$",
+    "categorie": "lecture_enonce",
+    "retour": "Tu as pris $I = 250\\ \\mathrm{mA}$ : vérifie quelle tension mesure $Y_2$ (aux bornes de $R_0$ seulement) et utilise bien $I = U_{BM}/R_0$ avec $R_0 = 45\\ \\Omega$. Refais la division en lisant l'asymptote de $(C_2)$ sur la grille.",
+    "plausible": true
+   },
+   "2": {
+    "erreur": "Division par $R_0$ corrigée à tort, ou tension asymptotique surestimée à $13{,}5\\ \\mathrm{V}$",
+    "categorie": "calcul",
+    "retour": "Tu obtiens $I = 300\\ \\mathrm{mA}$ : refais le calcul $I = U_{BM}/R_0$ en partant de l'asymptote lue sur $(C_2)$ (environ $9\\ \\mathrm{V}$) et vérifie la division $9/45$ pas à pas.",
+    "plausible": true
+   },
+   "3": {
+    "erreur": "Prise en compte de $r_0$ en série avec $R_0$ dans $U_{BM}$, ou mauvaise lecture d'échelle",
+    "categorie": "formule",
+    "retour": "Tu trouves $I = 350\\ \\mathrm{mA}$ : $U_{BM}$ n'est aux bornes que de $R_0$, donc $I = U_{BM}/R_0$ et non $U_{BM}/(R_0+r_0)$ ; reprends la lecture de l'asymptote sur $(C_2)$.",
+    "plausible": true
+   }
+  }
+ },
+ "ensam-2008-physique-sm-q10": {
+  "options": {
+   "0": {
+    "erreur": "Oubli du facteur 2π dans la vitesse angulaire",
+    "categorie": "formule",
+    "retour": "Tu as probablement calculé $\\theta_m\\cdot\\frac{1}{T_2}$ en oubliant le facteur $2\\pi$ de la pulsation. Reprends $\\dot\\theta_{max}=\\theta_m\\cdot\\frac{2\\pi}{T_2}$ et refais le calcul avec $\\theta_m=\\frac{\\pi}{2}$ rad.",
+    "plausible": true
+   },
+   "1": {
+    "erreur": "Utilisation de l'amplitude en degrés (90) à la place de radians",
+    "categorie": "unite",
+    "retour": "Tu as gardé l'amplitude en degrés dans le calcul. Convertis $90^\\circ$ en radians ($\\frac{\\pi}{2}$) avant d'appliquer $\\dot\\theta_{max}=\\theta_m\\frac{2\\pi}{T_2}$.",
+    "plausible": true
+   },
+   "3": {
+    "erreur": "Oubli du facteur 2 dans la pulsation, ou mauvaise période utilisée",
+    "categorie": "formule",
+    "retour": "Vérifie le produit $\\frac{\\pi}{2}\\cdot\\frac{2\\pi}{T_2}$ : il se simplifie en $\\frac{\\pi^2}{T_2}$. Un facteur 2 ou une période différente de $T_2$ conduit à une valeur trop faible ; recalcule pas à pas.",
+    "plausible": true
+   }
+  }
+ },
+ "ensa-2021-pc-q21": {
+  "options": {
+   "0": {
+    "erreur": "Descente prise égale à 0,5 m, résultat doublé",
+    "categorie": "calcul",
+    "retour": "Refais le calcul de la descente : $H-x=2{,}25-1{,}25=1{,}00\\ \\mathrm{m}$. Avec $v_0^2=\\dfrac{gD^2}{2h'}$ où $h'$ est cette descente, vérifie bien le facteur 2 et la valeur de $h'$ dans la formule.",
+    "plausible": true
+   },
+   "2": {
+    "erreur": "Facteur 2 oublié dans $v_0^2=gD^2/2$, ou $D^2$ mal évalué",
+    "categorie": "formule",
+    "retour": "Vérifie la formule $x=H-\\dfrac{g\\,y^2}{2v_0^2}$ : le $\\tfrac12$ provient de $\\tfrac12 g t^2$. Ne l'oublie pas en isolant $v_0^2$, puis refais la racine carrée.",
+    "plausible": true
+   },
+   "3": {
+    "erreur": "Vitesse calculée au carré en confondant $v_0^2$ et $v_0$ (valeur 900 au lieu de 500)",
+    "categorie": "calcul",
+    "retour": "Attention au calcul de $v_0^2=\\dfrac{gD^2}{2}$ : avec $g=10$ et $D=10$, le numérateur vaut $1000$ et non $1800$. Refais la division puis la racine.",
+    "plausible": false
+   }
+  }
+ },
+ "ensa-2017-pc-q27": {
+  "options": {
+   "0": {
+    "erreur": "Oubli du travail de F ou de la masse ; calcul de vitesse sans énergie",
+    "categorie": "formule",
+    "retour": "Tu obtiens une valeur très faible : vérifie que le théorème de l'énergie cinétique tient compte du travail de $\\vec F$ sur $AB$, soit $F\\cdot AB$, et non seulement de la chute de hauteur. Refais $V_D^2 = \\frac{2F\\cdot AB}{m} - 2g\\,a(1-\\cos\\alpha)$ pas à pas.",
+    "plausible": false
+   },
+   "1": {
+    "erreur": "Oubli du facteur 2 dans $\\frac{1}{2}mV^2$ ou de $2g$ dans la hauteur",
+    "categorie": "formule",
+    "retour": "Si tu écris $V_D^2 = \\frac{F\\cdot AB}{m} - g\\,a(1-\\cos\\alpha)$, tu as perdu un facteur 2 : repars de $\\frac12 mV_D^2 = F\\cdot AB - mg\\,h_D$ et multiplie par $2/m$.",
+    "plausible": true
+   },
+   "2": {
+    "erreur": "Prise de $\\cos\\alpha$ au lieu de $1-\\cos\\alpha$ pour la hauteur, ou arrondi de $V_D^2$",
+    "categorie": "formule",
+    "retour": "Pour la hauteur de $D$ au-dessus de $C$, on a $h_D = a(1-\\cos\\alpha)$ : vérifie que tu n'as pas gardé $a\\cos\\alpha$, ce qui donnerait une hauteur négative à retravailler. Refais l'application numérique avec $\\cos 60^\\circ = 0{,}5$.",
+    "plausible": true
+   }
+  }
+ },
+ "ensam-2015-physique-sm-q34": {
+  "options": {
+   "0": {
+    "erreur": "Croire qu'un oscilloscope ne mesure que des tensions, donc aucun courant",
+    "categorie": "notion",
+    "retour": "Tu oublies que la loi d'Ohm lie tension et courant : aux bornes de $R$, $u_R = R\\,I$, donc une mesure de tension donne directement $I$. Relis le rôle de la voie 1.",
+    "plausible": true
+   },
+   "2": {
+    "erreur": "Confusion entre courant et tension aux bornes du condensateur, $u_C$ proportionnelle à $I$",
+    "categorie": "notion",
+    "retour": "Tu associes le courant à la tension aux bornes de $C$, or $u_C = q/C$ dépend de la charge. Le courant est $I = C\\,du_C/dt$, une dérivée, pas une grandeur proportionnelle. La voie 2 ne donne pas $I$.",
+    "plausible": true
+   },
+   "3": {
+    "erreur": "Supposer que les deux voies sont nécessaires et que $I$ combine $u_1$ et $u_2$",
+    "categorie": "raisonnement",
+    "retour": "Tu cherches à combiner les deux voies, mais la voie 1 seule suffit : $u_1 = u_R = R\\,I$. Ajouter la voie 2 n'apporte rien de proportionnel à $I$ ici.",
+    "plausible": true
+   }
+  }
+ },
+ "ensam-2021-physique-q42": {
+  "options": {
+   "0": {
+    "erreur": "Oubli de la chute de tension dans R5",
+    "categorie": "raisonnement",
+    "retour": "Tu considères que C et D sont directement aux bornes de $E$ : or $R_5$ est en série avec le pont. Relis le circuit et écris la loi des mailles avant de conclure.",
+    "plausible": true
+   },
+   "2": {
+    "erreur": "Mauvaise résistance équivalente du pont (confusion des branches)",
+    "categorie": "formule",
+    "retour": "Vérifie comment $R_1$, $R_2$, $R_3$, $R_4$ sont associées entre C et D : les deux branches $R_2+R_1$ et $R_4+R_3$ sont en parallèle, pas en série. Refais le calcul de $R_{CD}$ puis le diviseur de tension.",
+    "plausible": true
+   },
+   "3": {
+    "erreur": "Mauvaise valeur de $R_{CD}$ ou rapport de diviseur inversé",
+    "categorie": "calcul",
+    "retour": "Refais le diviseur : $V_{CD}=E\\,\\frac{R_{CD}}{R_{CD}+R_5}$ et recalcule $R_{CD}$ à partir de $R_1=200\\ \\Omega$, $R_2=100\\ \\Omega$, $R_3=50\\ \\Omega$, $R_4=100\\ \\Omega$ en vérifiant chaque association.",
+    "plausible": false
+   },
+   "4": {
+    "erreur": "Affirmer qu'aucune réponse ne convient alors qu'une valeur est calculable",
+    "categorie": "raisonnement",
+    "retour": "Ta conclusion ne suit pas : une fois $R_{CD}$ et le diviseur calculés, la tension est déterminée. Reprends les étapes 2 à 4 et compare le résultat aux propositions.",
+    "plausible": true
+   }
+  }
+ },
+ "ensam-2008-physique-se-q15": {
+  "options": {
+   "0": {
+    "erreur": "confusion entre variation de courant et de tension",
+    "categorie": "notion",
+    "retour": "Tu confonds la grandeur que la bobine empêche de varier brusquement : c'est l'intensité $i$, qui vérifie $u_L = L\\dfrac{di}{dt} + r\\,i$, et non la tension. Reprends la relation qui relie la tension aux bornes de la bobine à $\\dfrac{di}{dt}$ pour voir ce qui est réellement continu.",
+    "plausible": true
+   },
+   "2": {
+    "erreur": "lecture de la voie A prise pour la tension aux bornes de la bobine",
+    "categorie": "lecture_enonce",
+    "retour": "Vérifie quels points le circuit relie à la voie A : elle est branchée entre le point commun à la résistance et à la bobine et la masse. La tension qu'elle mesure est donc celle aux bornes de $R$, soit $u_R = R\\,i$, et non celle de la bobine.",
+    "plausible": true
+   },
+   "3": {
+    "erreur": "énergie magnétique prise proportionnelle à $\\sqrt{i}$ au lieu de $i^2$",
+    "categorie": "formule",
+    "retour": "Rappelle l'expression de l'énergie stockée dans une bobine, $\\mathcal{E} = \\dfrac{1}{2} L i^2$. L'intensité intervient au carré, pas sous une racine : refais la comparaison de dépendance en $i$ avec cette formule.",
+    "plausible": true
+   }
+  }
+ },
+ "ensa-2023-pc-q23": {
+  "options": {
+   "1": {
+    "erreur": "Masse placée côté générateur, donc voie 1 mesure correctement; confusion sur la référence de masse",
+    "categorie": "lecture_enonce",
+    "retour": "Vérifie quelle borne du condensateur est reliée à la masse : la voie 1 mesure la tension entre le point commun $R$–$C$ et la masse, ce qui donne bien $u_C$ ici. Refais le repérage des bornes sur la figure avant de conclure.",
+    "plausible": false
+   },
+   "2": {
+    "erreur": "Équation différentielle écrite avec $u_R$ au lieu de $u_C$, mais l'équation pour $u_R$ est en réalité correcte",
+    "categorie": "formule",
+    "retour": "Repars de $u_R + u_C = E$ et de $i = C\\dfrac{du_C}{dt}$ : tu dois obtenir $\\dfrac{du_R}{dt}+\\dfrac{u_R}{RC}=0$. Vérifie le signe de la dérivée de $u_R$ après dérivation de la loi des mailles.",
+    "plausible": false
+   },
+   "3": {
+    "erreur": "Croire qu'un courant persiste ou que le condensateur se décharge instantanément à l'ouverture",
+    "categorie": "raisonnement",
+    "retour": "Quand l'interrupteur est ouvert, le circuit n'est plus fermé : le courant s'annule. Pense à ce qui se passe dans une boucle ouverte, et à l'état du condensateur après $5\\tau$ pour la question du régime permanent.",
+    "plausible": true
+   }
+  }
+ },
+ "ensam-2021-physique-q55": {
+  "options": {
+   "0": {
+    "erreur": "Sens du mouvement inversé : signe de la vitesse à t=0 mal lu",
+    "categorie": "signe",
+    "retour": "Tu as bien trouvé que (S) passe par l'équilibre à $t=0$, mais le sens du mouvement compte : (S) monte à $t=0$, donc $\\dot z(0)<0$. Vérifie le signe de $\\dot z(t)=-z_m\\omega\\sin(\\omega t+\\varphi)$ pour $\\varphi=-\\pi/2$ : que vaut $\\dot z(0)$ ?",
+    "plausible": true
+   },
+   "2": {
+    "erreur": "Phase $\\pi/4$ prise au lieu de $\\pi/2$ (confusion avec un angle de référence)",
+    "categorie": "calcul",
+    "retour": "À $t=0$ le mobile passe par sa position d'équilibre, donc $z(0)=z_m\\cos\\varphi$ doit être nul. Avec $\\varphi=\\pi/4$, on obtient $z(0)=5\\cos(\\pi/4)\\neq0$ : reprends la condition $z(0)=0$ pour trouver $\\varphi$.",
+    "plausible": true
+   },
+   "3": {
+    "erreur": "Phase $3\\pi/2$ retenue : signe de la vitesse initiale inversé",
+    "categorie": "signe",
+    "retour": "$3\\pi/2$ est équivalent à $-\\pi/2$ modulo $2\\pi$ : la position $z(0)=0$ est bien respectée, mais pas le sens du mouvement. Calcule $\\dot z(0)=-z_m\\omega\\sin\\varphi$ et compare avec le sens réel de (S) à $t=0$.",
+    "plausible": true
+   },
+   "4": {
+    "erreur": "Refus de répondre alors que l'amplitude et la phase sont déductibles des conditions initiales",
+    "categorie": "raisonnement",
+    "retour": "Les conditions initiales suffisent : l'amplitude vient du lâcher sans vitesse initiale à $5\\ \\mathrm{cm}$, et la phase de $z(0)=0$ combinée au sens de la vitesse. Reprends ces deux conditions pour conclure.",
+    "plausible": false
+   }
+  }
+ },
+ "ensa-2023-pc-q27": {
+  "options": {
+   "0": {
+    "erreur": "Conversion mA→A erronée : $I_0$ pris pour $5\\times10^{-2}$ A",
+    "categorie": "unite",
+    "retour": "Vérifie la conversion : $5{,}0\\ \\mathrm{mA}=5{,}0\\times10^{-3}\\ \\mathrm{A}$. Refais ensuite $R=\\dfrac{U}{I_0}$ avec cette valeur et exprime le résultat en $\\mathrm{k\\Omega}$ en divisant par $10^{3}$.",
+    "plausible": true
+   },
+   "2": {
+    "erreur": "Oubli du facteur $10^{3}$ : $5/(5\\times10^{-3})$ lu comme $1\\ \\Omega$",
+    "categorie": "unite",
+    "retour": "Ton calcul $\\dfrac{5}{5\\times10^{-3}}$ donne bien un nombre en ohms, mais il vaut $10^{3}\\ \\Omega$, pas $1\\ \\Omega$. Refais la division en gardant les puissances de dix et convertis le résultat en $\\mathrm{k\\Omega}$.",
+    "plausible": true
+   },
+   "3": {
+    "erreur": "Inversion de la puissance de dix : $R=10^{2}\\ \\Omega$",
+    "categorie": "calcul",
+    "retour": "Refais la division $\\dfrac{5}{5{,}0\\times10^{-3}}$ en traitant séparément les puissances de dix : $\\dfrac{1}{10^{-3}}=10^{3}$, et non $10^{2}$. Vérifie ensuite ton ordre de grandeur en kilo-ohms.",
+    "plausible": true
+   }
+  }
+ }
+}

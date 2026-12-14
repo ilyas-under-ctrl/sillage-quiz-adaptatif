@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Lecture de l'asymptote de (C2) fausse (≈11 V au lieu de 9 V)",
+   "categorie": "lecture_enonce",
+   "retour": "Relis l'échelle : $I = U_{BM}/R_0$ avec $U_{BM}$ l'asymptote de (C_2). Une valeur d'environ $11\\ \\mathrm{V}$ n'est pas compatible avec l'échelle de la figure ; relis l'asymptote graduation par graduation.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Lecture de l'asymptote de (C2) fausse (≈13,5 V au lieu de 9 V)",
+   "categorie": "lecture_enonce",
+   "retour": "Vérifie la lecture de l'asymptote de (C_2) sur l'axe $u(V)$ : elle est bien plus basse que cela. Applique ensuite $I = U_{BM}/R_0$ avec la valeur relue.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Lecture de l'asymptote de (C2) fausse (≈15,75 V au lieu de 9 V)",
+   "categorie": "lecture_enonce",
+   "retour": "Cette valeur de tension dépasse largement l'asymptote de (C_2) ; refais la lecture pas à pas avec l'échelle des graduations, puis calcule $I = U_{BM}/R_0$.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 495
+}

@@ -1,0 +1,11 @@
+{
+ "options": {
+  "A": {
+   "retour": "Ton décompte semble passer à côté d'une solution qui ne vient pas des intervalles délimités par les valeurs interdites. Avant de compter, teste les valeurs simples de l'intervalle $\\left[0,\\frac{2\\pi}{3}\\right]$ dans l'équation, en particulier son extrémité gauche."
+  },
+  "C": {
+   "retour": "Tu as compté une racine sur chaque intervalle, y compris le dernier, sans le vérifier. Une fonction strictement croissante qui part de $-\\infty$ ne s'annule que si elle atteint $0$ : évalue $f$ en l'extrémité $\\frac{2\\pi}{3}$ et regarde son signe avant de conclure."
+  }
+ },
+ "_jetons_sortie": 265
+}

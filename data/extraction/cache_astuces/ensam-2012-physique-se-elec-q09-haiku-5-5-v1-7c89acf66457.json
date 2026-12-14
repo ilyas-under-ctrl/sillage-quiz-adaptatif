@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Décharge d'un condensateur dans un circuit RC, détermination de la constante de temps par la tangente à l'origine",
+ "astuces": [
+  {
+   "nom": "Méthode de la tangente à l'origine",
+   "description": "La tangente à l'origine d'une courbe de décharge exponentielle coupe l'axe des temps à l'instant égal à la constante de temps.",
+   "role": "cle",
+   "etape": "Lecture de τ = 5 ms sur la figure 3"
+  },
+  {
+   "nom": "Constante de temps d'un circuit RC",
+   "description": "Pour un condensateur qui se décharge à travers une résistance, τ = R_tot × C.",
+   "role": "cle",
+   "etape": "Calcul de R_tot = τ / C = 100 Ω"
+  },
+  {
+   "nom": "Association de résistances en série",
+   "description": "Des résistances placées en série s'additionnent ; on en déduit l'une à partir de la résistance totale et des autres.",
+   "role": "routine",
+   "etape": "R_3 = R_tot − R_1 = 80 Ω"
+  },
+  {
+   "nom": "Vérification de la cohérence du schéma",
+   "description": "Comparer la résistance totale trouvée à celle des autres branches pour valider le type de montage (série ou dérivation) avant de conclure.",
+   "role": "routine",
+   "etape": "Justification de l'association en série à partir de R_tot = 100 Ω > R_1 = 20 Ω"
+  }
+ ],
+ "prerequis": [
+  "Circuit RC et décharge du condensateur",
+  "Constante de temps",
+  "Méthode de la tangente à l'origine",
+  "Association de résistances en série et en dérivation"
+ ],
+ "piege": "Ne pas confondre la résistance totale du circuit avec R_3 : il faut retrancher R_1 de R_tot, et ne pas lire τ sur la courbe sans vérifier qu'elle suit bien une exponentielle.",
+ "_jetons_sortie": 632
+}

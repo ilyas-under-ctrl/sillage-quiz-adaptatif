@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Arrondi à la baisse de 203 MeV vers la valeur ronde 200",
+   "categorie": "approximation",
+   "retour": "Ton calcul semble juste, mais tu as arrondi trop vite à la valeur ronde. Compare l'écart entre ton résultat exact et chaque option avant de choisir la plus proche.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Arrondi de 203 MeV au-dessus ou écart de 8 MeV mal estimé",
+   "categorie": "approximation",
+   "retour": "Un résultat proche de 203 MeV ne mène pas à cette valeur : vérifie tes produits $A \\times \\frac{E_\\ell}{A}$ sans arrondir prématurément, puis compare les écarts aux options.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Valeur sans erreur typique identifiée, calcul à refaire",
+   "categorie": "calcul",
+   "retour": "Aucune erreur courante ne mène à cette valeur. Refais pas à pas $E_\\ell(\\mathrm{produits}) - E_\\ell(\\mathrm{U})$ avec $234\\times 8{,}5$ et $235\\times 7{,}6$.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 438
+}

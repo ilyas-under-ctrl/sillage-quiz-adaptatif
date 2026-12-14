@@ -1,0 +1,40 @@
+{
+ "type_exercice": "Circuit RLC série en régime libre, constante de temps d'amortissement",
+ "astuces": [
+  {
+   "nom": "Équation différentielle par additivité des tensions",
+   "description": "Écrire la loi des mailles d'un circuit série (somme des tensions nulle) puis la mettre sous forme canonique en divisant par le coefficient de la dérivée seconde.",
+   "role": "routine",
+   "etape": "Étape 1 : passage de l'équation du circuit à la forme ẍ + (R/L)ẋ + ω0² x = 0"
+  },
+  {
+   "nom": "Équation caractéristique et racines complexes",
+   "description": "Chercher les solutions de la forme e^{rt}, résoudre l'équation caractéristique du second degré et identifier la partie réelle des racines pour un régime oscillant amorti.",
+   "role": "cle",
+   "etape": "Étape 2 : racines complexes de r² + (R/L)r + ω0² = 0, de partie réelle −R/(2L)"
+  },
+  {
+   "nom": "Identification de l'enveloppe exponentielle",
+   "description": "Lire la constante de temps d'amortissement comme l'inverse du coefficient de la variable t dans l'exponentielle de l'enveloppe de la solution.",
+   "role": "cle",
+   "etape": "Étape 3 : identification de l'exposant −R t/(2L) à −t/τ, d'où τ = 2L/R"
+  },
+  {
+   "nom": "Analyse dimensionnelle",
+   "description": "Vérifier l'homogénéité d'une expression littérale en contrôlant les unités de chaque grandeur, pour éliminer les propositions incorrectes.",
+   "role": "routine",
+   "etape": "Étape 4 : contrôle que L/R est un temps et que LR n'en est pas un"
+  }
+ ],
+ "prerequis": [
+  "Loi des mailles",
+  "Dipôles R, L, C (tensions et intensité)",
+  "Équation différentielle linéaire du second ordre à coefficients constants",
+  "Équation caractéristique",
+  "Régime pseudo-périodique",
+  "Constante de temps",
+  "Analyse dimensionnelle"
+ ],
+ "piege": "Confondre la constante de temps d'amortissement 2L/R avec le coefficient d'amortissement R/(2L) (homogène à s⁻¹) ou avec la constante de temps L/R du circuit RL.",
+ "_jetons_sortie": 784
+}

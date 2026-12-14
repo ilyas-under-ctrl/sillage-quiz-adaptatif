@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Équation du circuit.** On applique la loi d'additivité des tensions au circuit série (bobine $(L,r)$ et résistance $R$) :\n$$E = L\\frac{di}{dt} + (R+r)\\,i.$$\n\n**Étape 2 – Condition initiale.** La bobine s'oppose aux variations brusques du courant, donc l'intensité est continue. Avant la fermeture de $K$, le courant est nul, d'où $i(0)=0$.\n\n**Étape 3 – Solution.** La solution de l'équation qui vérifie $i(0)=0$ est :\n$$i(t)=\\frac{E}{R+r}\\left(1-e^{-t/\\tau}\\right), \\quad \\tau=\\frac{L}{R+r}.$$\nLe courant part de $0$ et croît vers la valeur limite $I_0=\\dfrac{E}{R+r}$ (régime permanent).\n\n**Étape 4 – Lecture des courbes.**\n- La courbe a) part d'une valeur non nulle : c'est impossible, car $i$ est continu à travers la bobine.\n- Les courbes c) et d) sont décroissantes : elles ne correspondent pas à l'établissement du courant. La courbe c) correspondrait plutôt à une rupture du courant.\n- Seule la courbe b) part de l'origine et tend vers un plateau.\n\nRéponse : **B**.",
+ "option": 1,
+ "reponse": "\\text{Courbe b) : } i(t)=\\frac{E}{R+r}\\left(1-e^{-t/\\tau}\\right)",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 596
+}

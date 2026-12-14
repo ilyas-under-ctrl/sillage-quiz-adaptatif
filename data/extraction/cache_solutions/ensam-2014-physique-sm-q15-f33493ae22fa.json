@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Circuit équivalent.** Avec $K_1$ et $K_2$ fermés, $K_3$ et $K_4$ ouverts, il reste un circuit série : générateur $E$, résistance $R_1$, condensateur $C$. On a alors $i_1=i_2=i$ avec $i=C\\dfrac{du_C}{dt}$.\n\n**Étape 2 – Loi des mailles.**\n$$E=u_{R_1}+u_C=R_1C\\frac{du_C}{dt}+u_C$$\n\n**Étape 3 – Équation différentielle.** En posant $\\tau=R_1C$ :\n$$\\tau\\frac{du_C}{dt}+u_C=E$$\n\n**Étape 4 – Solution générale.** La solution est la somme d'une solution particulière constante et de la solution de l'équation homogène :\n$$u_C(t)=E+A\\,e^{-t/\\tau}$$\n\n**Étape 5 – Condition initiale.** La tension aux bornes d'un condensateur est continue, donc $u_C(0)=U_0$. On obtient $E+A=U_0$, soit $A=U_0-E$.\n\n**Étape 6 – Application numérique.**\n$$\\tau=R_1C=10\\ \\Omega\\times200\\times10^{-9}\\ \\mathrm{F}=2\\times10^{-6}\\ \\mathrm{s}=2\\ \\mu\\mathrm{s}$$\n\n**Résultat.**\n$$u_C(t)=E+(U_0-E)\\,e^{-t/(R_1C)}=10+(U_0-10)\\,e^{-t/(2\\times10^{-6})}\\ \\ (\\mathrm{V})$$\n\n**Remarque.** Le piège classique consiste à prendre une condition initiale nulle et à écrire $u_C=E(1-e^{-t/\\tau})$. Ce résultat n'est valable que pour $U_0=0$.",
+ "option": null,
+ "reponse": "u_C(t)=E+(U_0-E)\\,e^{-t/(R_1C)}=10+(U_0-10)\\,e^{-t/(2\\times10^{-6}\\,\\mathrm{s})}\\ \\mathrm{V}",
+ "valeur_numerique": null,
+ "confiance": 0.92,
+ "_jetons_sortie": 918
+}

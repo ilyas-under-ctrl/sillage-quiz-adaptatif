@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Polynôme à coefficients entiers, divisibilité des différences de valeurs",
+ "astuces": [
+  {
+   "nom": "Factorisation de la différence de puissances",
+   "description": "Factoriser x^n - y^n par le facteur x - y pour faire apparaître un diviseur commun dans une différence de valeurs.",
+   "role": "cle",
+   "etape": "Étape 1 : mise en évidence de 2015 - 1 = 2014 dans P(2015) - P(1)"
+  },
+  {
+   "nom": "Propriété de divisibilité par un entier",
+   "description": "Si une somme ou un produit a tous ses termes à coefficients entiers, le résultat est un entier multiple du facteur commun.",
+   "role": "routine",
+   "etape": "Étape 2 : k est entier donc P(2015) - P(1) est multiple de 2014"
+  },
+  {
+   "nom": "Raisonnement par contradiction arithmétique",
+   "description": "Montrer qu'une égalité est impossible en vérifiant qu'un entier donné ne divise pas un autre entier.",
+   "role": "routine",
+   "etape": "Étape 3 : 2014 ne divise pas 1, donc l'hypothèse est absurde"
+  }
+ ],
+ "prerequis": [
+  "Polynômes à coefficients entiers",
+  "Factorisation x^n - y^n",
+  "Divisibilité dans Z",
+  "Raisonnement par l'absurde"
+ ],
+ "piege": "Oublier que P(2015) - P(1) doit être un multiple de 2014 et conclure à tort qu'on peut obtenir la valeur 1 en ajustant les coefficients.",
+ "_jetons_sortie": 534
+}

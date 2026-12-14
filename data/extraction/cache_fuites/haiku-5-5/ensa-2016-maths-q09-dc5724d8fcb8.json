@@ -1,0 +1,20 @@
+{
+ "options": {
+  "1": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "vérifie que l'exposant est le nombre de questions et la base le nombre de réponses par question"
+  },
+  "2": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "chaque question apporte un facteur $4$, donc il faut $4$ multiplié $20$ fois"
+  },
+  "3": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Les choix faits sur les différentes questions sont indépendants et se multiplient."
+  }
+ },
+ "_jetons_sortie": 180
+}

@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nk = symbols('k')\ns = sum(binomial(12, j) for j in range(0, 13))\nreponse = Rational(1, 2) * s - 34\noptions = [2012, 2013, 2014, 2015]\noption = options.index(reponse)\n",
+ "remarque": "La somme vaut 2^12 = 4096, donc 2048 - 34 = 2014, soit l'option 2."
+}

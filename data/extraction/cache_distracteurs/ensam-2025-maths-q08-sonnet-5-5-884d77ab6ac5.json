@@ -1,0 +1,29 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Solutions perdues : cas oublié ou branche écartée à tort",
+   "categorie": "raisonnement",
+   "retour": "Tu as perdu des solutions en route : à chaque niveau, traite les deux signes $\\pm$ et vérifie la positivité de chaque valeur de $x^2$ avant de rejeter une branche. Refais l'arbre complet des cas pas à pas.",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "Branche $u=1$ ou $u=5$ comptée de façon incomplète",
+   "categorie": "raisonnement",
+   "retour": "Il te manque une solution : revois chaque branche et compte soigneusement les racines de chaque équation $x^2=a$ avec $a>0$. Vérifie aussi que tu n'as pas écarté à tort une valeur de $x^2$ positive.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "$x^2=0$ compté comme deux solutions",
+   "categorie": "hypothese",
+   "retour": "Cas limite : $x^2=0$ n'admet que la solution $x=0$, pas deux. Pour $x^2=a$, le nombre de solutions dépend du signe de $a$ ($a>0$ : deux, $a=0$ : une).",
+   "plausible": true
+  },
+  "4": {
+   "erreur": "Branches impossibles ($x^2<0$) comptées comme solutions",
+   "categorie": "hypothese",
+   "retour": "Tu as gardé des valeurs de $x^2$ négatives, par exemple $1-\\sqrt3$ ou $1-\\sqrt{2+\\sqrt5}$. Un carré réel est positif : vérifie le signe de chaque valeur avant de compter les solutions.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 599
+}

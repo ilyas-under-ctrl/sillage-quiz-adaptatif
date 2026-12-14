@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Système trigonométrique à deux inconnues, substitution et contrainte |cos|≤1",
+ "astuces": [
+  {
+   "nom": "Substitution d'une inconnue",
+   "description": "Exprimer une fonction trigonométrique d'une inconnue à partir d'une équation linéaire, puis la reporter dans l'autre équation pour éliminer une inconnue.",
+   "role": "cle",
+   "etape": "Étape 1 : tirer cos y de la seconde équation et le remplacer dans la première"
+  },
+  {
+   "nom": "Factorisation et formule de duplication",
+   "description": "Regrouper les termes communs pour factoriser, puis utiliser une formule de l'angle double (ici sin 2x = 2 sin x cos x) pour ramener l'équation à une forme simple.",
+   "role": "routine",
+   "etape": "Étape 1 : factoriser cos x puis reconnaître sin 2x"
+  },
+  {
+   "nom": "Résolution d'équation trigonométrique élémentaire",
+   "description": "Résoudre sin(u)=a ou cos(u)=a en donnant la forme générale des solutions, puis en extrayant celles situées dans l'intervalle imposé.",
+   "role": "routine",
+   "etape": "Étape 2 : résoudre sin 2x = 1 dans [0,2π]"
+  },
+  {
+   "nom": "Contrainte de bornes sur le cosinus",
+   "description": "Rejeter une valeur candidate lorsque la quantité trouvée pour un cosinus ou un sinus dépasse 1 en valeur absolue, car aucun réel ne peut la réaliser.",
+   "role": "cle",
+   "etape": "Étape 3 : rejeter x = 5π/4 car cos y = 3√2/2 > 1"
+  },
+  {
+   "nom": "Vérification par substitution",
+   "description": "Reporter les solutions obtenues dans les équations initiales pour confirmer qu'elles les satisfont toutes deux.",
+   "role": "routine",
+   "etape": "Étape 5 : vérifier les deux équations pour (π/4, π/4) et (π/4, 7π/4)"
+  }
+ ],
+ "prerequis": [
+  "Équations trigonométriques élémentaires",
+  "Formules de l'angle double",
+  "Intervalle de définition et périodicité",
+  "Bornes de sin et cos",
+  "Système d'équations à deux inconnues"
+ ],
+ "piege": "Oublier de vérifier que |cos y| ≤ 1 et conserver à tort le cas x = 5π/4, qui donne un cosinus supérieur à 1.",
+ "_jetons_sortie": 843
+}

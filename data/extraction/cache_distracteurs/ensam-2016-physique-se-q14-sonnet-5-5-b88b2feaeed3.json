@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Les trois ressorts additionnés comme tous en parallèle",
+   "categorie": "notion",
+   "retour": "Tu as additionné les trois raideurs sans distinguer les montages. $k_1$ et $k_2$ sont bout à bout : ils transmettent la même tension, donc leurs allongements s'ajoutent. Il faut d'abord les associer en série.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Série appliquée à k2 et k3, qui ne sont pas bout à bout",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as mis en série $k_2$ et $k_3$, alors que $M$ les sépare. Relis la figure : quels ressorts sont réellement bout à bout du même côté de $M$ ?",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Série appliquée à k1 et k3, séparés par k2 et M",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as associé en série $k_1$ et $k_3$, qui sont de part et d'autre de la masse et non consécutifs. Repère sur la figure les deux ressorts qui se touchent du même côté de $M$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 418
+}

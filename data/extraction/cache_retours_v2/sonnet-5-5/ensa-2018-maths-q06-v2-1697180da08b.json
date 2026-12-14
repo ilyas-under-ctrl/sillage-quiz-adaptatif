@@ -1,0 +1,11 @@
+{
+ "options": {
+  "A": {
+   "retour": "Ton expression se comporte mal : elle n'est définie que pour $|x|<1$, alors que $\\operatorname{Arctan}$ l'est sur tout $\\mathbb{R}$. Reviens à l'identité qui relie $\\tan^2\\theta$ et $\\cos^2\\theta$ et revérifie le signe devant $\\tan^2\\theta$."
+  },
+  "C": {
+   "retour": "Ton signe négatif ne tient pas : pour passer de $\\cos^2\\theta$ à $\\cos\\theta$, il faut choisir la racine d'après l'intervalle où se trouve $\\theta=\\operatorname{Arctan}x$. Rappelle-toi dans quel intervalle vit cet angle et ce que cela dit du signe du cosinus."
+  }
+ },
+ "_jetons_sortie": 288
+}

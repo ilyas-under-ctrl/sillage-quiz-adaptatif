@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Ordre de 2 modulo 11.** Comme 11 est premier et ne divise pas 2, le petit théorème de Fermat donne $2^{10}\\equiv 1 \\pmod{11}$.\n\n**Étape 2 — Calcul de $2^{123}$.** On écrit $123 = 10\\times 12 + 3$. Donc :\n$$2^{123} = (2^{10})^{12}\\cdot 2^3 \\equiv 1\\cdot 8 = 8 \\pmod{11}.$$\n\n**Étape 3 — Ordre de 3 modulo 11.** On a $3^5 = 243 = 22\\times 11 + 1$, donc $3^5\\equiv 1 \\pmod{11}$.\n\n**Étape 4 — Calcul de $3^{121}$.** On écrit $121 = 5\\times 24 + 1$. Donc :\n$$3^{121} = (3^5)^{24}\\cdot 3 \\equiv 3 \\pmod{11}.$$\n\n**Étape 5 — Somme.** \n$$2^{123}+3^{121} \\equiv 8+3 = 11 \\equiv 0 \\pmod{11}.$$\nLe nombre est donc divisible par 11 et le reste vaut $0$.\n\n**Réponse : A.**\n\nPiège classique : s'arrêter à $8+3=11$ sans le réduire modulo 11. Le reste doit toujours être compris entre $0$ et $10$.",
+ "option": 0,
+ "reponse": "0",
+ "valeur_numerique": 0,
+ "confiance": 0.99,
+ "_jetons_sortie": 669
+}

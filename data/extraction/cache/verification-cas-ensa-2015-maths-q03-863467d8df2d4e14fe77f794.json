@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\ns = sqrt(9 + Rational(125,27))\nlam = real_root(3 + s, 3) - real_root(-3 + s, 3)\nval = N(lam, 30)\nreponse = nsimplify(round(val, 15))\nvaleurs = [0, 1, 2, 3]\noption = valeurs.index(reponse)\n",
+ "remarque": "λ^3 = 6 - 5λ donne λ = 1 ; vérifié numériquement avec des racines cubiques réelles."
+}

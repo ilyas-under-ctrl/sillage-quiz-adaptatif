@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Écrire $f$ comme un produit.** Pour $x>0$, on a $f(x)=\\ln(x)\\cdot x^{-1}$. On applique la formule de Leibniz :\n$$f^{(n)}(x)=\\sum_{j=0}^{n}\\binom{n}{j}(\\ln x)^{(j)}\\,(x^{-1})^{(n-j)}.$$\n\n**Étape 2 — Dérivées successives des deux facteurs.** On les obtient par récurrence immédiate :\n- $(x^{-1})^{(k)}=\\dfrac{(-1)^k\\,k!}{x^{k+1}}$ ;\n- $(\\ln x)^{(j)}=\\dfrac{(-1)^{j-1}(j-1)!}{x^{j}}$ pour $j\\ge 1$, car $(\\ln x)'=x^{-1}$.\n\n**Étape 3 — Terme $j=0$.** Il vaut $\\ln x\\cdot\\dfrac{(-1)^n n!}{x^{n+1}}$.\n\n**Étape 4 — Termes $j\\ge1$.** Chaque terme s'écrit\n$$\\binom{n}{j}\\frac{(-1)^{j-1}(j-1)!}{x^j}\\cdot\\frac{(-1)^{n-j}(n-j)!}{x^{n-j+1}}.$$\nOr $\\binom{n}{j}(j-1)!(n-j)!=\\dfrac{n!}{j}$. Chaque terme vaut donc $\\dfrac{(-1)^{n-1}\\,n!}{j\\,x^{n+1}}$.\n\n**Étape 5 — Regroupement.** En notant $H_n=\\sum_{k=1}^{n}\\frac1k$ :\n$$f^{(n)}(x)=\\frac{(-1)^n\\,n!}{x^{n+1}}\\left(\\ln x-\\sum_{k=1}^{n}\\frac1k\\right).$$\n\n**Vérification pour $n=1$.** La formule donne $-\\dfrac{1}{x^2}(\\ln x-1)=\\dfrac{1-\\ln x}{x^2}$, ce qui est bien $f'(x)$.",
+ "option": null,
+ "reponse": "f^{(n)}(x)=\\frac{(-1)^n\\,n!}{x^{n+1}}\\left(\\ln x-\\sum_{k=1}^{n}\\frac{1}{k}\\right)",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 1301
+}

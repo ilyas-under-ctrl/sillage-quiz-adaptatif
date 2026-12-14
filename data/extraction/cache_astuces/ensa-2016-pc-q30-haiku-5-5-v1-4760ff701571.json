@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Équivalence masse-énergie, relation d'Einstein E = Δm c²",
+ "astuces": [
+  {
+   "nom": "Conversion d'unités par multiplication",
+   "description": "Ramener une quantité exprimée avec un préfixe de grandeur (méga, giga) ou une unité de masse en unités du système international avant tout calcul.",
+   "role": "routine",
+   "etape": "Conversion de 20 Mt en tonnes puis calcul de l'énergie totale libérée"
+  },
+  {
+   "nom": "Calcul de l'énergie par produit d'une quantité",
+   "description": "Obtenir une énergie totale en multipliant une énergie par unité de masse par la masse concernée.",
+   "role": "routine",
+   "etape": "Produit de 20×10^6 t par 4,18×10^9 J/t"
+  },
+  {
+   "nom": "Relation d'Einstein masse-énergie",
+   "description": "Une énergie E équivaut à une masse Δm donnée par E = Δm c², où c est la vitesse de la lumière dans le vide ; la masse se déduit donc en divisant l'énergie par c².",
+   "role": "cle",
+   "etape": "Passage de l'énergie libérée à la perte de masse Δm = E/c²"
+  },
+  {
+   "nom": "Puissances de 10 et écriture scientifique",
+   "description": "Effectuer les divisions et multiplications de nombres en écriture scientifique en traitant séparément la partie décimale et les puissances de 10.",
+   "role": "routine",
+   "etape": "Simplification de 8,36×10^16 / 9×10^16 ≈ 0,93 kg"
+  }
+ ],
+ "prerequis": [
+  "Écriture scientifique",
+  "Conversion d'unités",
+  "Équivalence masse-énergie d'Einstein",
+  "Énergie cinétique",
+  "Puissances de 10"
+ ],
+ "piege": "Confondre 'Mt' (million de tonnes, soit 10^6 t) avec une simple tonne, ou diviser l'énergie par c au lieu de c².",
+ "_jetons_sortie": 665
+}

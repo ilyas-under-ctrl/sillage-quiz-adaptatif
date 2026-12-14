@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Mouvement sur piste avec arc de cercle, réaction normale (conservation de l'énergie et Newton en projection normale)",
+ "astuces": [
+  {
+   "nom": "Conservation de l'énergie mécanique",
+   "description": "Sans frottement et si la réaction est perpendiculaire au déplacement, l'énergie mécanique se conserve et permet d'exprimer la vitesse en fonction des variations d'altitude.",
+   "role": "cle",
+   "etape": "Calcul de la vitesse v_M au point M à partir de A (vitesse nulle)"
+  },
+  {
+   "nom": "Variation d'altitude sur un arc",
+   "description": "Repérer l'altitude d'un point d'un arc de cercle par rapport au centre à l'aide de l'angle mesuré depuis l'horizontale, puis en déduire la dénivellation entre deux points.",
+   "role": "routine",
+   "etape": "Expression de la descente de B à M : r(sinθ0 − sinθ)"
+  },
+  {
+   "nom": "Projection sur la normale",
+   "description": "Appliquer la deuxième loi de Newton et projeter les forces sur la direction radiale dirigée vers le centre, l'accélération normale valant v²/r pour un mouvement circulaire.",
+   "role": "cle",
+   "etape": "Écriture de mg sinθ − R = m v_M²/r"
+  },
+  {
+   "nom": "Isolement de la réaction",
+   "description": "Remplacer l'expression de la vitesse dans la relation de projection puis isoler la force cherchée en simplifiant les termes en masse.",
+   "role": "routine",
+   "etape": "Passage de l'équation de Newton à l'expression finale de R"
+  }
+ ],
+ "prerequis": [
+  "Énergie mécanique et théorème de conservation",
+  "Travail d'une force (réaction normale nulle)",
+  "Deuxième loi de Newton",
+  "Mouvement circulaire, accélération normale",
+  "Trigonométrie dans le cercle"
+ ],
+ "piege": "Bien repérer l'orientation de la normale : le poids a une composante vers le centre (+mg sinθ) tandis que la réaction est dirigée vers l'extérieur, d'où le signe moins devant R.",
+ "_jetons_sortie": 728
+}

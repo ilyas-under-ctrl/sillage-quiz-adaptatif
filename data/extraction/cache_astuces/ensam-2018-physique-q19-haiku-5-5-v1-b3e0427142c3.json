@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Décharge d'un condensateur dans une résistance (RC) après commutation, régime initial et final",
+ "astuces": [
+  {
+   "nom": "Régime permanent initial",
+   "description": "En régime continu établi, un condensateur se comporte comme un interrupteur ouvert et une bobine comme un fil ; on en déduit les grandeurs juste avant la commutation.",
+   "role": "routine",
+   "etape": "Détermination de i_L(0) et u_R(0) avant t=0"
+  },
+  {
+   "nom": "Continuité de la tension aux bornes du condensateur",
+   "description": "La tension aux bornes d'un condensateur ne peut pas subir de discontinuité ; sa valeur juste après une commutation est égale à celle juste avant.",
+   "role": "cle",
+   "etape": "Passage de u_R(0)=10 V à u_R(0+)=10 V"
+  },
+  {
+   "nom": "Loi d'Ohm aux bornes d'une résistance",
+   "description": "Le courant dans une résistance est égal à la tension à ses bornes divisée par sa résistance.",
+   "role": "routine",
+   "etape": "Calcul de i_R(0)=u_R(0)/R"
+  },
+  {
+   "nom": "Étude en régime final (t tend vers l'infini)",
+   "description": "Après une durée très grande devant la constante de temps, le condensateur est totalement déchargé et les grandeurs tendent vers leur valeur asymptotique nulle.",
+   "role": "routine",
+   "etape": "Calcul de i_R(∞)=0"
+  },
+  {
+   "nom": "Isolement du dipôle après commutation",
+   "description": "Identifier le sous-circuit qui reste relié après ouverture et fermeture des interrupteurs, afin de savoir quels éléments sont parcourus par quel courant.",
+   "role": "cle",
+   "etape": "Constat que C et R forment un circuit isolé du générateur et de la bobine"
+  }
+ ],
+ "prerequis": [
+  "Régime permanent continu",
+  "Condensateur et continuité de la tension",
+  "Bobine et continuité du courant",
+  "Loi d'Ohm",
+  "Décharge d'un condensateur dans une résistance",
+  "Circuit RL et constante de temps"
+ ],
+ "piege": "Confondre le courant i_L de la bobine, qui tend vers E/r, avec le courant i_R traversant la résistance R, qui est nul en régime final.",
+ "_jetons_sortie": 782
+}

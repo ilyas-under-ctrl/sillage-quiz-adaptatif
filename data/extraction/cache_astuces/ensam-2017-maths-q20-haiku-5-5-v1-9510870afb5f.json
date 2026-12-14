@@ -1,0 +1,46 @@
+{
+ "type_exercice": "Équation fonctionnelle à homothétie, continuité en un point",
+ "astuces": [
+  {
+   "nom": "Itération de la relation fonctionnelle",
+   "description": "Réécrire la relation fonctionnelle en remplaçant la variable par son image inverse, puis itérer par récurrence pour obtenir une expression valable pour tout entier n.",
+   "role": "cle",
+   "etape": "Étape 1 : passage de f(3x)=f(x) à f(x)=f(x/3^n)"
+  },
+  {
+   "nom": "Caractérisation séquentielle de la continuité",
+   "description": "Pour une fonction continue en un point, la limite de f(u_n) vaut f du point limite dès que la suite u_n tend vers ce point.",
+   "role": "cle",
+   "etape": "Étape 2 : passage à la limite de f(x/3^n) quand n tend vers l'infini"
+  },
+  {
+   "nom": "Suite géométrique de raison de module inférieur à 1",
+   "description": "Une suite de la forme a/q^n avec |q|>1 tend vers 0.",
+   "role": "routine",
+   "etape": "Étape 2 : justification que x/3^n tend vers 0"
+  },
+  {
+   "nom": "Unicité de la limite",
+   "description": "Une suite constante a pour limite sa valeur constante, et la limite d'une suite est unique, ce qui identifie deux quantités égales.",
+   "role": "routine",
+   "etape": "Étape 3 : conclusion f(x)=f(0) pour tout x"
+  },
+  {
+   "nom": "Vérification par la réciproque",
+   "description": "Vérifier que les candidats obtenus satisfont bien toutes les hypothèses de l'énoncé, notamment la continuité et la relation fonctionnelle.",
+   "role": "routine",
+   "etape": "Étape 4 : vérification que les fonctions constantes conviennent"
+  }
+ ],
+ "prerequis": [
+  "Équations fonctionnelles",
+  "Récurrence",
+  "Suites géométriques",
+  "Limite de suite",
+  "Continuité en un point",
+  "Caractérisation séquentielle de la continuité",
+  "Unicité de la limite"
+ ],
+ "piege": "Oublier que la continuité n'est supposée qu'en 0 : c'est elle qui permet de passer à la limite, et il faut bien conclure à la constance sur tout R, non seulement sur les réels de la forme x/3^n.",
+ "_jetons_sortie": 782
+}

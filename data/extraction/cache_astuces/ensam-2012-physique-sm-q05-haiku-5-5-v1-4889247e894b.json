@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Moment d'inertie d'un solide composé de cylindres pleins coaxiaux",
+ "astuces": [
+  {
+   "nom": "Additivité du moment d'inertie",
+   "description": "Le moment d'inertie d'un solide composé de plusieurs parties par rapport au même axe est la somme des moments d'inertie de ses parties.",
+   "role": "cle",
+   "etape": "Étape 1 : décomposer la roue en deux cylindres et sommer leurs moments d'inertie"
+  },
+  {
+   "nom": "Masse d'un cylindre homogène",
+   "description": "La masse d'un cylindre plein homogène se calcule comme le produit de sa masse volumique par son volume, soit π a² h pour un rayon a et une hauteur h.",
+   "role": "routine",
+   "etape": "Étape 2 : exprimer la masse de chaque cylindre à partir de ρ_a, h et son rayon"
+  },
+  {
+   "nom": "Moment d'inertie d'un cylindre plein",
+   "description": "Le moment d'inertie d'un cylindre plein par rapport à son axe vaut m a²/2, ce qui donne une dépendance en a⁴ une fois la masse remplacée par son expression volumique.",
+   "role": "cle",
+   "etape": "Étape 2 : passer de m a²/2 à l'expression π ρ h a⁴ / 2"
+  },
+  {
+   "nom": "Application numérique avec puissances",
+   "description": "Calculer les puissances quatrièmes des rayons en mètres, puis multiplier par le facteur géométrique et la masse volumique, en veillant aux unités.",
+   "role": "routine",
+   "etape": "Étape 4 : évaluer R⁴ + R₁⁴ puis le produit avec π ρ_a h / 2"
+  }
+ ],
+ "prerequis": [
+  "Moment d'inertie",
+  "Théorème d'additivité des moments d'inertie",
+  "Masse volumique et volume d'un cylindre",
+  "Moment d'inertie d'un cylindre plein",
+  "Conversion d'unités (cm en m)"
+ ],
+ "piege": "Convertir h = 0,2 cm en mètres (0,002 m) et les rayons en mètres ; et ne pas confondre la somme (deux cylindres pleins) avec la différence (anneau).",
+ "_jetons_sortie": 752
+}

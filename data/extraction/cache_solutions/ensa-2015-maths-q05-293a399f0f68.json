@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Nombre de termes.** L'indice $k$ va de $0$ à $2n+1$, donc la somme $S_n$ compte $2n+2$ termes.\n\n**Étape 2 — Encadrement de chaque terme.** Pour $0\\le k\\le 2n+1$, on a $n^2\\le n^2+k\\le n^2+2n+1=(n+1)^2$. La fonction inverse étant décroissante :\n$$\\frac{n}{(n+1)^2}\\le \\frac{n}{n^2+k}\\le \\frac{n}{n^2}=\\frac1n.$$\n\n**Étape 3 — Sommation des $2n+2$ inégalités.**\n$$\\frac{(2n+2)\\,n}{(n+1)^2}\\le S_n\\le \\frac{2n+2}{n},$$\nsoit, en simplifiant le membre de gauche par $n+1$ :\n$$\\frac{2n}{n+1}\\le S_n\\le 2+\\frac{2}{n}.$$\n\n**Étape 4 — Limites des bornes.** On a $\\frac{2n}{n+1}\\to 2$ et $2+\\frac2n\\to 2$. D'après le théorème des gendarmes, $\\lim S_n=2$.\n\n**Pièges à éviter.**\n- Croire que chaque terme tend vers $0$ (proposition A) : c'est vrai, mais le nombre de termes, $2n+2$, tend vers l'infini.\n- Oublier que les termes sont environ $2n$ (et non $n$), ce qui conduit à 1 (proposition B).\n- La proposition D est absurde : $k$ est un indice muet.\n\nRéponse : **C**",
+ "option": 2,
+ "reponse": "2",
+ "valeur_numerique": 2,
+ "confiance": 0.98,
+ "_jetons_sortie": 768
+}

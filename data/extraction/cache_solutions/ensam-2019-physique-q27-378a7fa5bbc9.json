@@ -1,0 +1,8 @@
+{
+ "solution": "Hypothèse : la figure 1 n'est pas fournie ; on suppose qu'avec $K_1$ et $K_3$ fermés, la bobine $(L,r)$ est en série avec les deux dipôles $R$ en parallèle (si elle était en série avec un seul $R$, on trouverait $r=20\\ \\Omega$).\n\n1) Résistance équivalente des deux résistors en parallèle : $R_{eq}=\\frac{R}{2}=10\\ \\Omega$.\n\n2) Loi d'additivité des tensions : $E=(R_{eq}+r)\\,i+L\\frac{di}{dt}$, d'où $$\\frac{di}{dt}=-\\frac{R_{eq}+r}{L}\\,i+\\frac{E}{L}$$ (droite décroissante, conforme à la figure 2).\n\n3) Ordonnée à l'origine : $\\frac{E}{L}=6{,}25\\ \\mathrm{A\\cdot s^{-1}}$, donc $L=\\frac{5}{6{,}25}=0{,}8\\ \\mathrm{H}$.\n\n4) Intersection avec l'axe des abscisses (régime permanent, $\\frac{di}{dt}=0$) : $I_0=\\frac{E}{R_{eq}+r}=0{,}125\\ \\mathrm{A}$, donc $R_{eq}+r=\\frac{5}{0{,}125}=40\\ \\Omega$.\n\n5) $r=40-10=30\\ \\Omega$.\n\nPiège : ne pas oublier que les deux résistances sont en parallèle ($R_{eq}=R/2$ et non $R$).",
+ "option": null,
+ "reponse": "r = 30\\ \\Omega",
+ "valeur_numerique": 30,
+ "confiance": 0.6,
+ "_jetons_sortie": 1717
+}

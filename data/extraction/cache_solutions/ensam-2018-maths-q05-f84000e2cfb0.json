@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — $h$ est une bijection.** Pour tout réel $x$, $\\sqrt{x^2+1}>\\sqrt{x^2}=|x|\\ge -x$. Donc $x+\\sqrt{x^2+1}>0$ et $h$ est définie sur $\\mathbb{R}$. On calcule la dérivée :\n$$h'(x)=\\frac{1+\\frac{x}{\\sqrt{x^2+1}}}{x+\\sqrt{x^2+1}}=\\frac{1}{\\sqrt{x^2+1}}>0.$$\n$h$ est donc continue et strictement croissante sur $\\mathbb{R}$. De plus $\\lim_{x\\to+\\infty}h(x)=+\\infty$ et $\\lim_{x\\to-\\infty}h(x)=-\\infty$. Ainsi $h$ réalise une bijection de $\\mathbb{R}$ sur $\\mathbb{R}$ : c'est la fonction argument sinus hyperbolique.\n\n**Étape 2 — Définition de $h^{-1}(0)$.** $h^{-1}(0)$ est l'unique réel $x$ tel que $h(x)=0$.\n\n**Étape 3 — Résolution de $h(x)=0$.**\n$$\\ln\\left(x+\\sqrt{x^2+1}\\right)=0 \\iff x+\\sqrt{x^2+1}=1 \\iff \\sqrt{x^2+1}=1-x.$$\nCette égalité impose $1-x\\ge 0$. En élevant au carré : $x^2+1=1-2x+x^2$, d'où $2x=0$ et $x=0$.\n\n**Étape 4 — Vérification.** $h(0)=\\ln(0+1)=\\ln 1=0$.\n\n**Conclusion :** $h^{-1}(0)=0$.",
+ "option": null,
+ "reponse": "h^{-1}(0)=0",
+ "valeur_numerique": 0,
+ "confiance": 0.95,
+ "_jetons_sortie": 811
+}

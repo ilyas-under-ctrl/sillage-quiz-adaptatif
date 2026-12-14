@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Dérivée.** $g$ est dérivable sur $[0,+\\infty[$ comme somme de fonctions dérivables, car $1+x>0$. En utilisant $\\left(\\frac{1}{u}\\right)'=-\\frac{u'}{u^2}$ et $(\\ln u)'=\\frac{u'}{u}$ :\n$$g'(x)=-\\frac{1}{(1+x)^2}+\\frac{1}{1+x}=\\frac{-1+(1+x)}{(1+x)^2}=\\frac{x}{(1+x)^2}.$$\n\n**Étape 2 — Signe de la dérivée.** Pour $x\\ge 0$, on a $x\\ge 0$ et $(1+x)^2>0$, donc $g'(x)\\ge 0$. De plus, $g'$ ne s'annule qu'en $x=0$.\n\n**Étape 3 — Variations.** $g$ est donc strictement croissante sur $[0,+\\infty[$.\n\n**Étape 4 — Limite en $+\\infty$.** On a $\\frac{1}{1+x}\\to 0$ et $\\ln(1+x)\\to+\\infty$, donc $g(x)\\to+\\infty$.\n\n**Étape 5 — Minimum.** Comme $g$ est croissante sur $[0,+\\infty[$, son minimum est atteint en $0$ :\n$$g(0)=\\frac{1}{1+0}+\\ln 1=1.$$\n\n**Conclusion.** $g$ est strictement croissante sur $[0,+\\infty[$ et son minimum vaut $1$, atteint en $x=0$. En particulier, $g(x)\\ge 1$ pour tout $x\\ge 0$.",
+ "option": null,
+ "reponse": "\\min_{[0,+\\infty[} g = g(0) = 1",
+ "valeur_numerique": 1,
+ "confiance": 0.97,
+ "_jetons_sortie": 756
+}

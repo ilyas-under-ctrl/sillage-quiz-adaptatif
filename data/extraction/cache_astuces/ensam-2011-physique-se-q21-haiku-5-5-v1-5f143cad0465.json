@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Circuit LC série libre, équation différentielle de la tension aux bornes de la bobine",
+ "astuces": [
+  {
+   "nom": "Loi des mailles",
+   "description": "Dans une maille, la somme algébrique des tensions est nulle ; on en déduit la relation entre les tensions de deux dipôles en série.",
+   "role": "routine",
+   "etape": "Étape 2 : u_L + u_C = 0, donc u_C = -u_L"
+  },
+  {
+   "nom": "Relations courant-tension des dipôles",
+   "description": "Écrire la relation i = C du/dt pour le condensateur et u = L di/dt pour la bobine idéale, avec une convention cohérente.",
+   "role": "routine",
+   "etape": "Étape 2 : relations du condensateur et de la bobine"
+  },
+  {
+   "nom": "Élimination du courant par dérivation",
+   "description": "Exprimer le courant à partir d'une tension, puis le reporter dans l'autre relation pour obtenir une équation ne contenant que la tension recherchée.",
+   "role": "cle",
+   "etape": "Étape 3 : on tire i = -C du_L/dt et on reporte dans u_L = L di/dt"
+  },
+  {
+   "nom": "Oscillateur harmonique et pulsation propre",
+   "description": "Reconnaître la forme d'équation d'un oscillateur harmonique d'ordre 2 et identifier la pulsation propre à partir du coefficient de la grandeur, puis en déduire la période.",
+   "role": "routine",
+   "etape": "Étape 5 : identification de ω0 = 1/sqrt(LC2) et T0"
+  }
+ ],
+ "prerequis": [
+  "Circuit RLC et circuit LC série",
+  "Relation courant-tension du condensateur",
+  "Relation tension-courant de la bobine idéale",
+  "Loi des mailles",
+  "Équation différentielle de l'oscillateur harmonique",
+  "Pulsation propre et période propre"
+ ],
+ "piege": "Ne pas oublier le signe moins dans u_C = -u_L (orientation des tensions) : une erreur de signe change le caractère oscillant de la solution et donc l'équation obtenue.",
+ "_jetons_sortie": 709
+}

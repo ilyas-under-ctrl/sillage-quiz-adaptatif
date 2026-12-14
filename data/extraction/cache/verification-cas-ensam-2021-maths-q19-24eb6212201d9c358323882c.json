@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = Symbol('x')\nI = integrate((cos(x)-sin(x))/(sin(x)+cos(x)), (x, 0, pi/4))\nreponse = simplify(I)\nvaleurs = [-log(2)/2, 0, log(2)/2, log(2)]\noption = 4\nfor i in range(4):\n    if simplify(reponse - valeurs[i]) == 0:\n        option = i\n",
+ "remarque": "L'intégrale vaut ln(√2) = ln2/2, soit l'option 2."
+}

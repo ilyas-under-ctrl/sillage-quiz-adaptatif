@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Système et forces (phase de montée).** On étudie $M$ dans le référentiel terrestre, supposé galiléen, avec l'axe $(Oz)$ orienté vers le haut. Pendant la montée, la vitesse est dirigée vers le haut. Les deux forces sont donc dirigées vers le bas :\n- le poids, d'intensité $mg = 0{,}2\\times 10 = 2\\ \\mathrm{N}$ ;\n- le frottement, d'intensité $f = 0{,}5\\ \\mathrm{N}$.\n\n**Étape 2 – Deuxième loi de Newton projetée sur $(Oz)$.**\n$$m\\,a_z = -mg - f \\quad\\Rightarrow\\quad a_z = -\\left(g + \\frac{f}{m}\\right) = -\\left(10 + \\frac{0{,}5}{0{,}2}\\right) = -12{,}5\\ \\mathrm{m\\cdot s^{-2}}$$\nLe mouvement de montée est donc uniformément décéléré.\n\n**Étape 3 – Loi horaire de la vitesse.**\n$$v_z(t) = V_0 + a_z\\,t = V_0 - \\left(g + \\frac{f}{m}\\right)t$$\n\n**Étape 4 – Condition d'arrivée en A.** Le point $A$ est le point le plus haut, où la vitesse s'annule : $v_z(\\Delta t) = 0$.\n$$\\Delta t = \\frac{V_0}{g + f/m} = \\frac{10\\ \\mathrm{m\\cdot s^{-1}}}{12{,}5\\ \\mathrm{m\\cdot s^{-2}}} = 0{,}8\\ \\mathrm{s}$$\n\n**Étape 5 – Vérification.** Sans frottement, on aurait $\\Delta t = V_0/g = 1\\ \\mathrm{s}$. Le frottement augmente la décélération, donc la montée est plus courte, ce qui est cohérent.",
+ "option": null,
+ "reponse": "\\Delta t = 0{,}8\\ \\mathrm{s}",
+ "valeur_numerique": 0.8,
+ "confiance": 0.97,
+ "_jetons_sortie": 879
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Décomposer les bases en facteurs premiers.**\n$72 = 2^3\\times 3^2$ et $162 = 2\\times 81 = 2\\times 3^4$.\n\n**Étape 2 — Élever aux puissances.** Par la règle $(a^m)^n=a^{mn}$ :\n$$72^{10}=2^{30}\\times 3^{20},\\qquad 162^{50}=2^{50}\\times 3^{200}.$$\n\n**Étape 3 — Multiplier.** On additionne les exposants d'un même nombre premier :\n$$N=2^{30+50}\\times 3^{20+200}=2^{80}\\times 3^{220}.$$\n\n**Étape 4 — Compter les diviseurs.** Si $N=p_1^{a_1}p_2^{a_2}$, alors $N$ a $(a_1+1)(a_2+1)$ diviseurs positifs. En effet, un diviseur s'écrit $2^i3^j$ avec $0\\le i\\le 80$ et $0\\le j\\le 220$. On obtient donc :\n$$(80+1)(220+1)=81\\times 221=17901.$$\n\n**Conclusion :** la bonne réponse est **D**.\n\n**Piège à éviter :** oublier le « $+1$ » (cas de l'exposant $0$) donne $80\\times 220=17600$, c'est-à-dire la réponse A.",
+ "option": 3,
+ "reponse": "17901",
+ "valeur_numerique": 17901,
+ "confiance": 0.99,
+ "_jetons_sortie": 634
+}

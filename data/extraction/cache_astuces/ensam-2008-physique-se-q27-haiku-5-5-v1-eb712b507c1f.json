@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Oscillateur LC non amorti : détermination d'une inductance à partir de la période propre",
+ "astuces": [
+  {
+   "nom": "Période propre d'un circuit LC",
+   "description": "Dans un circuit LC sans résistance, la période des oscillations libres vaut T0 = 2π√(LC), indépendante de l'amplitude initiale.",
+   "role": "cle",
+   "etape": "Étape 1 : écriture de la période propre du circuit LC non amorti"
+  },
+  {
+   "nom": "Isolement d'une grandeur par élévation au carré",
+   "description": "Pour extraire une grandeur d'une racine carrée, on élève au carré les deux membres puis on isole la variable recherchée.",
+   "role": "routine",
+   "etape": "Étape 2 : passage de T0 = 2π√(LC) à L = T0²/(4π²C)"
+  },
+  {
+   "nom": "Conversion des unités SI",
+   "description": "Convertir préfixes et unités (ms en s, µF en F) avant toute application numérique, puis exprimer le résultat en unités SI.",
+   "role": "routine",
+   "etape": "Étape 3 : conversion de 0,8 ms en s et de 0,1 µF en F"
+  },
+  {
+   "nom": "Identification des grandeurs non pertinentes",
+   "description": "Repérer dans l'énoncé les données qui n'influencent pas la grandeur demandée (ici l'amplitude), pour ne pas les utiliser à tort.",
+   "role": "routine",
+   "etape": "Étape 4 : constat que U_max n'intervient pas dans le calcul de L"
+  }
+ ],
+ "prerequis": [
+  "Circuit LC et oscillations libres",
+  "Période propre et formule de Thomson",
+  "Puissances de 10 et notation scientifique",
+  "Conversion d'unités SI"
+ ],
+ "piege": "Utiliser la tension ou son amplitude U_max dans le calcul alors que la période propre ne dépend que de L et C ; penser aussi à convertir les ms et µF en unités SI.",
+ "_jetons_sortie": 666
+}

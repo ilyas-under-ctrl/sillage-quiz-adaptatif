@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Compter les lettres.** Le mot UMI MEKNES contient 9 lettres : U, M, I, M, E, K, N, E, S. Les lettres M et E apparaissent chacune 2 fois. Les lettres U, I, K, N, S apparaissent chacune 1 fois.\n\n**Étape 2 — Modèle.** Un mot de 9 lettres utilisant toutes ces lettres est une permutation de ces 9 lettres, avec répétitions. On applique la formule des anagrammes (coefficient multinomial). On divise $9!$ par le nombre de façons d'échanger les lettres identiques, soit $2!$ pour les M et $2!$ pour les E.\n\n**Étape 3 — Calcul.**\n$$n=\\frac{9!}{2!\\,2!}=\\frac{362880}{4}=90720.$$\n\n**Piège classique :** répondre $9! = 362880$ revient à oublier que permuter les deux M, ou les deux E, donne le même mot.\n\n**Réponse :** $n = 90720$.",
+ "option": null,
+ "reponse": "\\frac{9!}{2!\\,2!}=90720",
+ "valeur_numerique": 90720,
+ "confiance": 0.95,
+ "_jetons_sortie": 499
+}

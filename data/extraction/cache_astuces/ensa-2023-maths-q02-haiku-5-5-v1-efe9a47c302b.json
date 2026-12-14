@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Divisibilité par 9, reste d'un nombre après permutation de chiffres",
+ "astuces": [
+  {
+   "nom": "Critère de divisibilité par 9",
+   "description": "Un entier est congru modulo 9 à la somme de ses chiffres, car 10 est congru à 1 modulo 9.",
+   "role": "cle",
+   "etape": "Étape 1 : passage de l'entier à la somme de ses chiffres modulo 9"
+  },
+  {
+   "nom": "Écriture décimale en chiffres",
+   "description": "Écrire un entier sous la forme de ses chiffres successifs pour exprimer explicitement chaque chiffre et leur position.",
+   "role": "routine",
+   "etape": "Étape 2 : écriture de x comme suite de six chiffres"
+  },
+  {
+   "nom": "Invariance de la somme par permutation",
+   "description": "Une permutation circulaire des chiffres d'un entier conserve leur somme, donc son reste modulo 9.",
+   "role": "cle",
+   "etape": "Étape 3 : y a les mêmes chiffres que x, donc la même somme et le même reste"
+  },
+  {
+   "nom": "Conclusion par congruence",
+   "description": "Si un entier est congru à 0 modulo 9 et qu'un autre lui est congru, alors le second est aussi congru à 0.",
+   "role": "routine",
+   "etape": "Étape 4 : y congru à x, et x congru à 0, donc reste 0"
+  }
+ ],
+ "prerequis": [
+  "Congruences modulo n",
+  "Divisibilité par 9",
+  "Écriture décimale d'un entier",
+  "Propriétés des congruences (additivité)"
+ ],
+ "piege": "Croire que déplacer un chiffre change le reste modulo 9 ; en réalité la somme des chiffres étant invariante, le reste reste identique, et un cas b=0 ne change rien à la somme.",
+ "_jetons_sortie": 612
+}

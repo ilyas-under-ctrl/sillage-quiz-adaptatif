@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Énergie potentielle élastique de ressorts en série/parallèle sur un oscillateur horizontal",
+ "astuces": [
+  {
+   "nom": "Énergie potentielle élastique",
+   "description": "L'énergie potentielle élastique d'un ressort de raideur k et de déformation Δℓ par rapport à sa longueur à vide vaut ½ k (Δℓ)², origine choisie à la longueur à vide.",
+   "role": "cle",
+   "etape": "Écriture de E_p1 et E_p2 à partir de la formule ½ k Δℓ²"
+  },
+  {
+   "nom": "Déformation à partir du déplacement",
+   "description": "Lorsque la masse se déplace d'une abscisse x, chaque ressort attaché à un mur fixe subit une déformation égale en valeur absolue au déplacement, avec un signe qui dépend du côté de fixation.",
+   "role": "routine",
+   "etape": "Détermination de Δℓ1 = x et Δℓ2 = −x selon le côté de fixation"
+  },
+  {
+   "nom": "Élévation au carré et signe",
+   "description": "Le carré de la déformation fait disparaître le signe de l'allongement ou du raccourcissement, ce qui rend l'énergie potentielle élastique identique pour compression et extension.",
+   "role": "routine",
+   "etape": "Passage de (−x)² à x² pour R2"
+  },
+  {
+   "nom": "Énergie potentielle totale additive",
+   "description": "L'énergie potentielle d'un système de ressorts est la somme des énergies potentielles de chaque ressort, ce qui permet de le ramener à un ressort équivalent de raideur somme.",
+   "role": "routine",
+   "etape": "Somme E_p = E_p1 + E_p2 = ½(k1+k2)x²"
+  }
+ ],
+ "prerequis": [
+  "Énergie potentielle élastique",
+  "Loi de Hooke",
+  "Origine de l'énergie potentielle",
+  "Oscillateur harmonique horizontal",
+  "Association de ressorts en parallèle"
+ ],
+ "piege": "Oublier que le ressort R2 se raccourcit (Δℓ2 = −x) et écrire un signe négatif ; ou croire que les ressorts sont en série alors que ce sont deux ressorts en parallèle sur la masse, dont les énergies s'ajoutent.",
+ "_jetons_sortie": 773
+}

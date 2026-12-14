@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Volume molaire pris pour le volume : 0,01 mol × 22,4 L ou n arrondi à 0,01",
+   "categorie": "calcul",
+   "retour": "Ce résultat ne vient pas d'une relation de stœchiométrie correcte. Refais le calcul pas à pas : $n_{Ni}$, puis $n_{e^-}$, puis $n_{O_2}$, et seulement à la fin multiplie par $V_M$.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Aucune erreur typique ne mène à cette valeur",
+   "categorie": "autre",
+   "retour": "Cette valeur ne correspond à aucun rapport simple entre $n_{Ni}$ et $n_{O_2}$. Refais le calcul pas à pas, en comptant les électrons échangés à chaque électrode.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Rapport $n_{O_2}=n_{Ni}$ pris au lieu de $n_{Ni}/2$",
+   "categorie": "raisonnement",
+   "retour": "Tu as égalé les quantités de matière de $O_2$ et de $Ni$ sans compter les électrons. $Ni$ en échange 2 par atome, $O_2$ en libère 4 par molécule : écris $n_{e^-}$ des deux côtés, puis déduis $n_{O_2}$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 488
+}

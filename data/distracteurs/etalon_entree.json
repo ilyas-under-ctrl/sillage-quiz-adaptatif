@@ -1,0 +1,829 @@
+[
+ {
+  "cle": "ensa-2015-maths-q04",
+  "enonce": "$$\\lim_{n\\to+\\infty}\\left(\\frac{\\sin(n)}{3}\\right)^n=$$",
+  "contexte": "",
+  "options": [
+   "$1$",
+   "$\\frac13$",
+   "$\\frac23$",
+   "$0$"
+  ],
+  "bonne_reponse": 3,
+  "retours": {
+   "0": "Tu as ignoré le dénominateur $3$ : la base est $\\frac{\\sin(n)}{3}$, pas $\\sin(n)$. Majore $|\\sin(n)|$ par $1$ et regarde la base obtenue : est-elle de valeur absolue strictement inférieure à $1$ ?",
+   "1": "Tu as confondu la base majorée par $\\frac13$ avec la limite de la suite. La puissance $n$ change tout : que devient $q^n$ quand $|q|<1$ ?",
+   "2": "Cette valeur ne découle d'aucun calcul courant ici. Refais pas à pas : encadre $|\\sin(n)|$, puis étudie la suite géométrique qui majore ta suite."
+  }
+ },
+ {
+  "cle": "ensa-2015-maths-q13",
+  "enonce": "La valeur de $P_2$ est",
+  "contexte": "On considère plusieurs urnes de boules $U_1, U_2,\\dots,U_n,\\dots$ telles que : la première urne, $U_1$, contient trois boules jaunes et deux boules vertes, et chacune des autres urnes contient deux boules jaunes et deux boules vertes.\nOn réalise des tirages successifs de la manière suivante :\n- on tire au hasard une boule de $U_1$ ;\n- on place la boule tirée de $U_1$ dans $U_2$, puis on tire une boule dans $U_2$ ;\n- on place la boule tirée de $U_2$ dans $U_3$, puis on tire une boule dans $U_3$ ;\n- etc.\nPour tout entier $n\\ge1$, on note $E_n$ l'événement « la boule tirée de $U_n$ est verte » et $P_n=P(E_n)$ sa probabilité.",
+  "options": [
+   "$0{,}44$",
+   "$0{,}46$",
+   "$0{,}48$",
+   "$0{,}45$"
+  ],
+  "bonne_reponse": 2,
+  "retours": {
+   "0": "Vérifie quelle boule est ajoutée dans $U_2$ selon le résultat du premier tirage : une verte ajoutée donne plus de vertes dans $U_2$. Associe bien chaque cas à la bonne composition, puis refais la formule des probabilités totales.",
+   "1": "Aucune erreur classique ne mène à cette valeur : refais le calcul pas à pas. Écris les deux termes $P(E_1)P_{E_1}(E_2)$ et $P(\\overline{E_1})P_{\\overline{E_1}}(E_2)$, puis additionne-les.",
+   "3": "Aucune erreur typique ne mène à $0{,}45$ : refais le calcul pas à pas. Calcule chaque produit en fractions sur 25, puis additionne les deux termes."
+  }
+ },
+ {
+  "cle": "ensa-2015-maths-q14",
+  "enonce": "La relation entre $P_n$ et $P_{n+1}$ est",
+  "contexte": "On considère plusieurs urnes de boules $U_1, U_2,\\dots,U_n,\\dots$ telles que : la première urne, $U_1$, contient trois boules jaunes et deux boules vertes, et chacune des autres urnes contient deux boules jaunes et deux boules vertes.\nOn réalise des tirages successifs de la manière suivante :\n- on tire au hasard une boule de $U_1$ ;\n- on place la boule tirée de $U_1$ dans $U_2$, puis on tire une boule dans $U_2$ ;\n- on place la boule tirée de $U_2$ dans $U_3$, puis on tire une boule dans $U_3$ ;\n- etc.\nPour tout entier $n\\ge1$, on note $E_n$ l'événement « la boule tirée de $U_n$ est verte » et $P_n=P(E_n)$ sa probabilité.",
+  "options": [
+   "$P_{n+1}=5+5P_n$",
+   "$P_{n+1}=2+5P_n$",
+   "$P_{n+1}=5+2P_n$",
+   "$5P_{n+1}=2+P_n$"
+  ],
+  "bonne_reponse": 3,
+  "retours": {
+   "0": "Tu as oublié de diviser par 5, le nombre de boules de l'urne $U_{n+1}$. Écris $P_{n+1}=\\frac{3P_n+2(1-P_n)}{5}$ puis ne perds pas le dénominateur ; une probabilité reste toujours $\\le 1$.",
+   "1": "Après la formule des probabilités totales, tu as perdu le facteur $\\frac15$ et mal regroupé les termes en $P_n$. Refais $\\frac35P_n+\\frac25(1-P_n)$ pas à pas en gardant le dénominateur.",
+   "2": "En réduisant $\\frac35P_n+\\frac25(1-P_n)$, tu as laissé tomber le dénominateur 5 et mal regroupé. Réduis au même dénominateur, puis vérifie que $P_{n+1}$ reste entre 0 et 1."
+  }
+ },
+ {
+  "cle": "ensa-2016-maths-q09",
+  "enonce": "Un QCM comporte 20 questions ; pour chacune d'elles 4 réponses sont proposées, une seule est exacte. Le nombre de grilles réponses possibles est :",
+  "contexte": "",
+  "options": [
+   "$4^{20}$",
+   "$20^{4}$",
+   "$800$",
+   "$80$"
+  ],
+  "bonne_reponse": 0,
+  "retours": {
+   "1": "Tu as inversé les rôles : chaque question offre 4 choix, et il y a 20 questions. Demande-toi combien de choix tu as à chaque question, puis combien de fois tu répètes ce choix.",
+   "2": "Cette valeur ne vient d'aucun dénombrement naturel de ce problème. Reprends : pour la question 1 tu as combien de choix, pour la 2 combien, et que fais-tu de ces nombres de choix indépendants ?",
+   "3": "Tu as fait $4\\times 20$, ce qui revient à additionner 4 choix vingt fois. Les choix de questions différentes se combinent : on multiplie les possibilités, ce qui donne une puissance et non un simple produit."
+  }
+ },
+ {
+  "cle": "ensa-2016-maths-q19",
+  "enonce": "$$\\int_0^1 x^2\\sin(\\pi x)\\,dx=$$",
+  "contexte": "",
+  "options": [
+   "$\\frac{\\pi^2-4}{\\pi^3}$",
+   "$\\frac{\\pi^2+4}{\\pi^3}$",
+   "$\\frac{4}{\\pi^3}$",
+   "$\\frac{-4}{\\pi^3}$"
+  ],
+  "bonne_reponse": 0,
+  "retours": {
+   "1": "Tu obtiens $\\frac{1}{\\pi}+\\frac{4}{\\pi^3}$ : le signe de la seconde intégration par parties est inversé. Revérifie $-\\frac{1}{\\pi}\\int_0^1\\sin(\\pi x)\\,dx$ et la valeur de $\\cos\\pi$.",
+   "2": "Tu as gardé seulement le terme en $\\frac{1}{\\pi^3}$ et perdu le crochet $\\left[-\\frac{x^2\\cos(\\pi x)}{\\pi}\\right]_0^1$ ainsi que le signe de $J$. Reprends chaque terme de la première intégration par parties et son signe.",
+   "3": "Tu as omis le terme tout intégré $\\left[-\\frac{x^2\\cos(\\pi x)}{\\pi}\\right]_0^1$. De plus, l'intégrande est positive sur $[0,1]$ : le résultat ne peut pas être négatif."
+  }
+ },
+ {
+  "cle": "ensa-2017-maths-q02",
+  "enonce": "On pose $$X=\\sqrt[3]{\\sqrt5+2}-\\sqrt[3]{\\sqrt5-2}$$ En calculant $X^3$, montrer que $X$ vaut :",
+  "contexte": "",
+  "options": [
+   "$0$",
+   "$1$",
+   "$2$",
+   "$3$"
+  ],
+  "bonne_reponse": 1,
+  "retours": {
+   "0": "Tu as conclu trop vite que les deux racines cubiques se compensent. Comme $\\sqrt5+2>\\sqrt5-2$, on a $a>b$ donc $X>0$ ; calcule $X^3$ avec $(a-b)^3=a^3-b^3-3ab(a-b)$.",
+   "2": "Tu as sans doute confondu $a^3-b^3=4$ avec $X$, ou oublié le terme $-3ab(a-b)$ dans $(a-b)^3$. Écris l'identité complète, utilise $ab=1$ et vérifie ta valeur dans l'équation obtenue.",
+   "3": "Revois le développement de $(a-b)^3=a^3-3a^2b+3ab^2-b^3$ et le coefficient devant $ab(a-b)$. Teste ensuite ta valeur dans l'équation de degré 3 obtenue : elle doit la vérifier."
+  }
+ },
+ {
+  "cle": "ensa-2017-maths-q06",
+  "enonce": "$$\\lim_{x\\to-1}\\frac{x^3+x^2-x-1}{x^3-3x-2}=$$",
+  "contexte": "",
+  "options": [
+   "$\\frac12$",
+   "$\\frac14$",
+   "$\\frac23$",
+   "$\\frac32$"
+  ],
+  "bonne_reponse": 2,
+  "retours": {
+   "0": "Vérifie ce que donne la dérivée du numérateur et du dénominateur en $-1$ : l'un des deux s'annule encore, donc le quotient n'est pas déterminé. Factorise plutôt par $(x+1)^2$ pour lever l'indétermination.",
+   "1": "Après avoir simplifié par $(x+1)$, tu retrouves encore $0$ au numérateur et au dénominateur : il faut factoriser une seconde fois. Refais la factorisation complète, puis évalue le quotient simplifié en $x=-1$.",
+   "3": "Tu as inversé les deux facteurs restants après simplification. Reprends la forme factorisée $\\frac{(x+1)^2(\\ldots)}{(x+1)^2(\\ldots)}$ et vérifie quel facteur est au numérateur et lequel au dénominateur."
+  }
+ },
+ {
+  "cle": "ensa-2017-pc-q27",
+  "enonce": "L'intensité de la force $\\vec F$ est maintenant égale à $150\\ \\mathrm{N}$. La valeur numérique de la vitesse $V_D$ avec laquelle le projectile $M$ quitte la piste en $D$ est plus proche de :",
+  "contexte": "La piste de lancement d'un projectile $M$ comprend une partie rectiligne horizontale $ABC$ et une portion circulaire $CD$ centrée en $O$, de rayon $a = 1\\ \\mathrm{m}$, d'angle au centre $\\alpha = 60^\\circ$, telle que $OC$ soit perpendiculaire à $AC$. On suppose que la piste n'exerce aucune force de frottement sur le mobile tout le long du trajet.\nLe projectile $M$, assimilable à un point matériel de masse $m = 0{,}5\\ \\mathrm{g}$, est lancé à partir du point $A$ sans vitesse initiale suivant $AB$, de longueur $1\\ \\mathrm{m}$, avec une force constante $\\vec F$ horizontale qui ne s'exerce qu'entre $A$ et $B$.\nOn donne $g = 10\\ \\mathrm{m\\cdot s^{-2}}$. On suppose que l'origine de l'énergie potentielle du mobile $M$ est le niveau horizontal de la piste.",
+  "options": [
+   "$10\\ \\mathrm{m\\cdot s^{-1}}$",
+   "$15\\ \\mathrm{m\\cdot s^{-1}}$",
+   "$20\\ \\mathrm{m\\cdot s^{-1}}$",
+   "$25\\ \\mathrm{m\\cdot s^{-1}}$"
+  ],
+  "bonne_reponse": 3,
+  "retours": {
+   "0": "Tu as négligé le travail de $\\vec F$ sur $AB$, alors que c'est lui qui donne l'énergie au projectile. Applique le théorème de l'énergie cinétique entre $A$ et $D$ en comptant tous les travaux.",
+   "1": "Vérifie ton application de $\\tfrac12 mV_D^2$ : en isolant $V_D^2$, il faut multiplier par 2 et non oublier ce facteur. Refais le calcul pas à pas depuis le théorème de l'énergie cinétique.",
+   "2": "En isolant $V_D^2$ dans $\\tfrac12 mV_D^2 = F\\cdot AB - mg\\,h_D$, le facteur 2 s'applique aux deux termes du second membre. Refais ce calcul pas à pas en traitant les deux termes de la même façon."
+  }
+ },
+ {
+  "cle": "ensa-2018-pc-q29",
+  "enonce": "Un laser He-Ne de puissance $P=2\\ \\mathrm{mW}$ émet un faisceau de lumière monochromatique de longueur d'onde $\\lambda_0=630\\ \\mathrm{nm}$. Données : constante de Planck $h=6{,}62\\times10^{-34}\\ \\mathrm{J\\cdot s}$ ; vitesse de la lumière dans le vide $c=3\\times10^{8}\\ \\mathrm{m\\cdot s^{-1}}$. Le nombre de photons transportés par ce faisceau en une seconde est plus proche de :",
+  "contexte": "",
+  "options": [
+   "0,6 million de milliards de photons par seconde",
+   "6 millions de milliards de photons par seconde",
+   "60 millions de milliards de photons par seconde",
+   "600 millions de milliards de photons par seconde"
+  ],
+  "bonne_reponse": 1,
+  "retours": {
+   "0": "Ton résultat est dix fois trop petit : vérifie les puissances de dix, par exemple $P=2\\times10^{-3}$ W et $\\lambda_0=630\\times10^{-9}$ m. Refais $N=P\\lambda_0/(hc)$ en gardant les exposants à part.",
+   "2": "Ton résultat est dix fois trop grand : une conversion est fausse, par exemple 2 mW pris pour $2\\times10^{-2}$ W ou nm mal converti. Recompte les exposants dans $N=P\\lambda_0/(hc)$.",
+   "3": "Ton résultat est cent fois trop grand : tu as sans doute oublié un préfixe, par exemple milli ($10^{-3}$) pour la puissance, ou mal converti les nanomètres. Reprends chaque conversion en mètres et en watts avant de calculer $N=P/E$."
+  }
+ },
+ {
+  "cle": "ensa-2019-maths-q03",
+  "enonce": "On considère toujours la suite de la question 2 ci-dessus. $\\lim_{n\\to+\\infty}u_n$ est égale à :",
+  "contexte": "Pour $n\\in\\mathbb{N}^*$, on considère la suite : $$u_n=\\sum_{k=1}^{n}\\frac{1}{2k+n}$$",
+  "options": [
+   "$\\sqrt3$",
+   "$\\ln(3)$",
+   "$\\ln(\\sqrt3)$",
+   "$0$"
+  ],
+  "bonne_reponse": 2,
+  "retours": {
+   "0": "Tu as probablement oublié que $\\ln$ reste présent : $\\frac12\\ln 3$ s'écrit $\\ln(3^{1/2})$, pas $3^{1/2}$. Ne confonds pas $\\frac12\\ln a$ avec $\\sqrt a$ : il manque le logarithme.",
+   "1": "Tu as intégré $\\frac{1}{1+2x}$ comme $\\ln(1+2x)$. Dérive ton résultat : la dérivée intérieure $2$ apparaît, donc il faut compenser par un coefficient.",
+   "3": "Tu conclus que la somme tend vers $0$ parce que chaque terme tend vers $0$, mais il y a $n$ termes. Écris $u_n$ sous la forme $\\frac1n\\sum f(k/n)$ et reconnais une somme de Riemann."
+  }
+ },
+ {
+  "cle": "ensa-2019-pc-q30",
+  "enonce": "L'objet $B$ à $t=0$ se trouve :",
+  "contexte": "On considère deux objets $A$ et $B$ flottant sur la surface de la mer. Ils sont séparés d'une distance $d=51\\ \\mathrm{m}$. Ils subissent une houle (une série de vagues) d'amplitude $2{,}0\\ \\mathrm{m}$, considérée comme une onde sinusoïdale de période $T=9{,}1\\ \\mathrm{s}$. La distance qui sépare $A$ et $B$ est la distance minimale pour laquelle les deux objets vibrent en phase. À la date $t=0$, l'objet $A$ est au sommet d'une vague.",
+  "options": [
+   "au sommet",
+   "au creux",
+   "en position nulle",
+   "on ne peut rien dire"
+  ],
+  "bonne_reponse": 0,
+  "retours": {
+   "1": "Deux points en phase sont séparés d'un multiple entier de $\\lambda$, pas de $\\lambda/2$ : c'est l'opposition de phase qui donne un décalage de $\\lambda/2$. Ici $d=\\lambda$, donc le retard de $B$ vaut exactement une période.",
+   "2": "Une position nulle correspond à un déphasage de $\\pi/2$, soit une distance $\\lambda/4$. Or la distance minimale pour vibrer en phase est $\\lambda$, soit un retard $\\tau=T$ et $y_B(0)=y_A(0)$.",
+   "3": "L'énoncé suffit : « distance minimale pour vibrer en phase » signifie $d=\\lambda$, donc $B$ a le même mouvement que $A$. Utilise la périodicité : $y_B(t)=y_A(t-T)$."
+  }
+ },
+ {
+  "cle": "ensa-2019-pc-q40",
+  "enonce": "Le quotient de réaction initial $Q_i$ s'exprime par :",
+  "contexte": "On réalise une pile avec les couples $Au^{3+}_{(aq)}/Au_{(s)}$ et $Cu^{2+}_{(aq)}/Cu_{(s)}$. $[Cu^{2+}]_i$ et $[Au^{3+}]_i$ sont respectivement les concentrations initiales des ions du cuivre et de l'or. Un ampèremètre indique que le courant électrique circule de la demi-pile à l'or vers la demi-pile au cuivre.",
+  "options": [
+   "$Q_i=\\dfrac{[Cu^{2+}]_i^3}{[Au^{3+}]_i^2}$",
+   "$Q_i=\\dfrac{[Cu^{2+}]_i^2}{[Au^{3+}]_i^3}$",
+   "$Q_i=\\dfrac{[Cu^{2+}]_i}{[Au^{3+}]_i}$",
+   "$Q_i=\\dfrac{[Au^{3+}]_i^2}{[Cu^{2+}]_i^3}$"
+  ],
+  "bonne_reponse": 0,
+  "retours": {
+   "1": "Tu as pris les exposants dans le mauvais sens : ils viennent des coefficients stœchiométriques de l'équation bilan, pas des électrons échangés par l'autre couple. Écris l'équation équilibrée en électrons et lis les coefficients de $Cu^{2+}$ et $Au^{3+}$.",
+   "2": "Tu as écrit le quotient sans exposants, comme si $Au^{3+}$ et $Cu^{2+}$ étaient échangés mole à mole. Équilibre d'abord les électrons échangés (3 et 2), puis utilise les coefficients comme exposants.",
+   "3": "Tu as mis les produits au dénominateur : tu as raisonné sur la réaction dans le sens inverse. Le courant va de l'or vers le cuivre, ce qui fixe le sens ; $Q_i$ = produits sur réactifs dans ce sens."
+  }
+ },
+ {
+  "cle": "ensa-2021-maths-q01",
+  "enonce": "Une condition nécessaire (pas forcément suffisante) pour réussir le concours de l'ENSA est :",
+  "contexte": "",
+  "options": [
+   "Avoir répondu correctement à tout le QCM",
+   "Avoir au plus 25% de réponses fausses",
+   "Avoir au moins 50% de réponses correctes",
+   "Avoir passé le concours"
+  ],
+  "bonne_reponse": 3,
+  "retours": {
+   "0": "Tu as inversé le sens de l'implication : tout réussir garantirait presque l'admission (suffisant), mais ce n'est pas obligatoire pour être admis. Teste : un candidat admis avec des erreurs est-il possible ? Alors la condition n'est pas nécessaire.",
+   "1": "Tu supposes un seuil officiel de 25 % d'erreurs qui n'est pas fixé : l'admission dépend du classement et du nombre de places. Une condition nécessaire doit être vérifiée par tout candidat admis, sans hypothèse inventée.",
+   "2": "Rien n'impose 50 % de bonnes réponses : on est admis selon son rang, pas selon un pourcentage fixe. Demande-toi si chaque admis doit forcément vérifier cette condition, sans y ajouter de règle imaginée."
+  }
+ },
+ {
+  "cle": "ensa-2021-pc-q21",
+  "enonce": "La valeur de la vitesse vaut :",
+  "contexte": "Un joueur lance une balle de tennis de diamètre $5\\ \\mathrm{cm}$ verticalement et la frappe avec sa raquette quand le centre d'inertie de la balle est situé à une hauteur $H=2{,}25\\ \\mathrm{m}$ du sol. Il lui communique alors une vitesse horizontale de valeur $v_0$. On suppose que les frottements dus à l'air sont négligeables et que la trajectoire de ce mobile dans ce repère est décrite par les positions occupées par le centre d'inertie de la balle quand le temps s'écoule d'une manière continue. On donne aussi la valeur de l'accélération de la pesanteur $g=10\\ \\mathrm{m\\cdot s^{-2}}$. Le filet de hauteur $h=90\\ \\mathrm{cm}$ est situé à la distance $D=10\\ \\mathrm{m}$ du point de lancement (cf. ci-dessus). Déterminer la valeur de la vitesse $v_0$ quand le centre d'inertie de la balle passe à $35\\ \\mathrm{cm}$ au-dessus du filet.",
+  "options": [
+   "$v_0=20\\sqrt5\\ \\mathrm{m/s}$",
+   "$v_0=10\\sqrt5\\ \\mathrm{m/s}$",
+   "$v_0=15\\sqrt5\\ \\mathrm{m/s}$",
+   "$v_0=30\\sqrt5\\ \\mathrm{m/s}$"
+  ],
+  "bonne_reponse": 1,
+  "retours": {
+   "0": "Tu as une vitesse deux fois trop grande : avec $v_0^2=\\frac{gD^2}{2\\,(H-x)}$, cela correspond à une descente de $0{,}25$ m, soit seulement l'écart $H-x$ mal évalué. Recalcule la hauteur du centre de la balle au niveau du filet ($h$ plus $35$ cm) puis la chute $H-x$.",
+   "2": "Ce résultat suppose $v_0^2=1125$, soit une chute d'environ $0{,}44$ m, qu'on n'obtient pas naturellement. Refais le calcul pas à pas : position $x$ du centre de la balle en $y=D$, puis chute $H-x$, puis $v_0^2=\\frac{gD^2}{2(H-x)}$.",
+   "3": "Ce résultat suppose $v_0^2=4500$, soit une chute d'environ $0{,}11$ m, incompatible avec les données. Refais le calcul pas à pas : détermine d'abord la hauteur du centre de la balle au passage du filet, puis la chute depuis $H$, puis $v_0$."
+  }
+ },
+ {
+  "cle": "ensa-2021-pc-q25",
+  "enonce": "Dans une bobine d'inductance $L$ et de résistance $R$, le courant varie selon la loi : $i(t)=a-bt$, où $i$ est exprimé en ampères (A), $t$ est exprimé en secondes (s) et $a$ et $b$ sont des constantes. Calculer la tension aux bornes de la bobine à la date $t=0$ et déterminer la date $t_1$ à laquelle la tension aux bornes de la bobine est nulle.",
+  "contexte": "",
+  "options": [
+   "$U_B(t=0)=0$ et $t_1=\\frac{a}{b}$",
+   "$U_B(t=0)=Ra$ et $t_1=\\frac{a}{b}$",
+   "$U_B(t=0)=Ra$ et $t_1=\\frac{Ra+bL}{Rb}$",
+   "$U_B(t=0)=Ra-bL$ et $t_1=\\frac{Ra-bL}{Rb}$"
+  ],
+  "bonne_reponse": 3,
+  "retours": {
+   "0": "Tu as pris $u_B(0)=0$ et $t_1=\\frac{a}{b}$, ce qui correspond à l'annulation du courant $i$. La tension d'une bobine réelle vaut $u=Ri+L\\frac{di}{dt}$ : le terme $L\\frac{di}{dt}$ ne s'annule pas avec $i$.",
+   "1": "Tu as écrit $u=Ri$, donc $Ra$ à $t=0$ et annulation en même temps que le courant. Une bobine a aussi une inductance : ajoute $L\\frac{di}{dt}$ avec $\\frac{di}{dt}=-b$, puis résous $u(t_1)=0$.",
+   "2": "Ton résultat n'est pas cohérent : la dérivée de $a-bt$ est $-b$, donc le terme inductif vaut $-bL$ aussi bien à $t=0$ que dans l'équation $u(t_1)=0$. Refais le calcul en gardant ce signe partout, et en ne négligeant pas $L\\frac{di}{dt}$ à $t=0$."
+  }
+ },
+ {
+  "cle": "ensa-2022-maths-q09",
+  "enonce": "La dérivée de la fonction $f(x)=\\dfrac{\\sqrt{x-1}}{\\sqrt[3]{(x+2)^2}\\,\\sqrt{(x+3)^3}}$ est :",
+  "contexte": "",
+  "options": [
+   "$\\dfrac{5x^2-x-12}{\\sqrt{x-1}\\,\\sqrt[3]{(x+2)^5}\\,\\sqrt{(x+3)^5}}$",
+   "$\\dfrac{3x^2+x-24}{\\sqrt{x-1}\\,\\sqrt[3]{(x+2)^5}\\,\\sqrt{(x+3)^5}}$",
+   "$\\dfrac{2x^2+x-24}{2\\sqrt{x-1}\\,\\sqrt[3]{(x+2)^5}\\,\\sqrt{(x+3)^5}}$",
+   "$\\dfrac{5x^2+x-24}{3\\sqrt{x-1}\\,\\sqrt[3]{(x+2)^5}\\,\\sqrt{(x+3)^5}}$"
+  ],
+  "bonne_reponse": 3,
+  "retours": {
+   "0": "Ton numérateur ne correspond pas à $3(x+2)(x+3)-4(x-1)(x+3)-9(x-1)(x+2)$ sur le dénominateur $6(x-1)(x+2)(x+3)$. Reprends la réduction au même dénominateur terme par terme et développe soigneusement.",
+   "1": "Vérifie les coefficients $\\frac12,\\ -\\frac23,\\ -\\frac32$ de ta dérivée logarithmique, puis le développement des produits au numérateur. Pense aussi à simplifier la fraction finale par le facteur commun.",
+   "2": "Ton numérateur et ton coefficient au dénominateur sont incohérents avec la mise au même dénominateur $6(x-1)(x+2)(x+3)$. Refais chaque développement et regarde ce qui se factorise."
+  }
+ },
+ {
+  "cle": "ensa-2022-pc-q26",
+  "enonce": "Cocher la bonne réponse :",
+  "contexte": "",
+  "options": [
+   "La fréquence d'une onde lumineuse monochromatique ne dépend pas du milieu de propagation.",
+   "Seules les interférences mettent en évidence la nature ondulatoire de la lumière.",
+   "Les ondes lumineuses et les ondes sonores se propagent dans le vide.",
+   "La longueur d'onde d'un laser est indépendante du milieu de propagation."
+  ],
+  "bonne_reponse": 0,
+  "retours": {
+   "1": "Les interférences ne sont pas le seul phénomène qui prouve le caractère ondulatoire de la lumière. Pense à ce qui se passe quand la lumière traverse une fente fine : quel phénomène observe-t-on ?",
+   "2": "Distingue onde mécanique et onde électromagnétique : le son est une vibration de la matière, la lumière n'en a pas besoin. Demande-toi qui a besoin d'un milieu matériel pour se propager.",
+   "3": "Avec $\\lambda = \\dfrac{v}{\\nu}$ et $v = \\dfrac{c}{n}$, regarde ce qui change quand le milieu change. Le laser ne fait pas exception : exprime $\\lambda$ en fonction de $n$."
+  }
+ },
+ {
+  "cle": "ensa-2022-pc-q30",
+  "enonce": "Un panneau de cellules photovoltaïques a une surface de $4\\ \\mathrm{m^2}$. Son taux de conversion de l'énergie solaire en énergie électrique est de $12\\%$. Il est installé dans une région où le rayonnement solaire apporte, en moyenne, $1\\ \\mathrm{kJ/m^2}$ par seconde.\n\nL'énergie électrique fournie journellement par le panneau, pour une durée moyenne d'éclairement de $12\\ \\mathrm{h}$, est proche de :",
+  "contexte": "",
+  "options": [
+   "$172\\ \\mathrm{MJ}$",
+   "$1{,}72\\ \\mathrm{MJ}$",
+   "$20{,}7\\ \\mathrm{MJ}$",
+   "$45{,}6\\ \\mathrm{kJ}$"
+  ],
+  "bonne_reponse": 2,
+  "retours": {
+   "0": "Tu as calculé l'énergie solaire reçue ($4000\\ \\mathrm{W}\\times 43200\\ \\mathrm{s}$). La question demande l'énergie électrique : il faut appliquer le taux de conversion $\\eta = 0{,}12$.",
+   "1": "Tu sembles avoir confondu le rendement $12\\%$ avec un facteur $1/100$ appliqué à l'énergie reçue. Convertis $12\\%$ en $0{,}12$ et multiplie la puissance reçue par ce facteur.",
+   "3": "Cette valeur est trop petite et ne correspond pas à une erreur courante. Refais le calcul pas à pas : puissance reçue, puissance électrique, durée en secondes, puis $E=P\\,\\Delta t$."
+  }
+ },
+ {
+  "cle": "ensa-2023-maths-q06",
+  "enonce": "$$\\lim_{x\\to+\\infty} e^{x}\\sin(e^{-x})=$$",
+  "contexte": "",
+  "options": [
+   "$0$",
+   "$1$",
+   "$-1$",
+   "n'a pas de limite"
+  ],
+  "bonne_reponse": 1,
+  "retours": {
+   "0": "Tu as traité $\\sin(e^{-x})\\to 0$ comme si ce facteur gagnait, alors que $e^{x}\\to+\\infty$ : c'est une forme indéterminée $\\infty\\times 0$. Pose $t=e^{-x}$ et reconnais une limite usuelle.",
+   "2": "Vérifie le signe : quand $x\\to+\\infty$, $t=e^{-x}$ est strictement positif et proche de $0$, donc $\\sin t$ et $t$ ont le même signe. Refais le changement de variable pas à pas.",
+   "3": "Le sinus oscille quand son argument tend vers l'infini, mais ici l'argument $e^{-x}$ tend vers $0$ : aucune oscillation. Avec $t=e^{-x}$, ramène-toi à une limite usuelle en $0$."
+  }
+ },
+ {
+  "cle": "ensa-2023-maths-q09",
+  "enonce": "Soit $f$ une fonction dérivable sur $\\mathbb{R}$ telle que :\n$$\\forall (x,y)\\in\\mathbb{R}^2,\\ f(x+y)\\big(1-f(x)f(y)\\big)=f(x)+f(y)$$\nAlors : $$\\forall x\\in\\mathbb{R},\\ \\frac{f'(x)}{1+f(x)^2}=$$",
+  "contexte": "",
+  "options": [
+   "$f'(0)$",
+   "$f'(0)-1$",
+   "$f'(0)+\\frac{1}{2}$",
+   "$f'(0)-\\frac{1}{2}$"
+  ],
+  "bonne_reponse": 0,
+  "retours": {
+   "1": "Teste ta réponse en $x=0$ : comme $f(0)=0$, le membre de gauche s'évalue directement et ne laisse aucune constante parasite. Refais la dérivation pas à pas.",
+   "2": "Vérifie ton résultat en $x=0$ avec $f(0)=0$ : une constante ajoutée à $f'(0)$ est incompatible. Reprends la dérivation par rapport à $y$ puis pose $y=0$.",
+   "3": "Évalue l'expression en $x=0$ : le quotient vaut exactement $f'(0)$, aucun décalage n'est possible. Refais le calcul en dérivant la relation fonctionnelle."
+  }
+ },
+ {
+  "cle": "ensa-2023-maths-q13",
+  "enonce": "Soient $z_1$ et $z_2$ les solutions complexes de l'équation :\n$$z^2-4iz-4(1+i)=0$$\nAlors : $\\mathrm{Im}(z_1)+\\mathrm{Im}(z_2)$",
+  "contexte": "",
+  "options": [
+   "$0$",
+   "$4$",
+   "$2$",
+   "$3$"
+  ],
+  "bonne_reponse": 1,
+  "retours": {
+   "0": "Tu as sans doute supposé que les racines sont opposées ou conjuguées, donc de parties imaginaires qui s'annulent. Ce n'est vrai que pour des coefficients réels ; ici $b=-4i$ n'est pas réel. Utilise $z_1+z_2=-\\dfrac{b}{a}$ puis prends la partie imaginaire.",
+   "2": "Tu as probablement pris la demi-somme des racines, $-\\dfrac{b}{2a}$, au lieu de la somme $-\\dfrac{b}{a}$. Reviens aux relations de Viète et recalcule la somme complète avant d'en prendre la partie imaginaire.",
+   "3": "Cette valeur ne découle d'aucune erreur courante. Refais le calcul pas à pas : détermine $z_1+z_2$ avec les relations coefficients-racines, puis prends la partie imaginaire."
+  }
+ },
+ {
+  "cle": "ensa-2023-pc-q23",
+  "enonce": "On considère le circuit RC ci-contre, avec $R=1{,}0\\ \\mathrm{k\\Omega}$, $C=0{,}1\\ \\mathrm{\\mu F}$ et $E$ un générateur de tension constante. Le condensateur est initialement déchargé ; on ferme le circuit en mettant l'interrupteur en position 1.\nUne seule parmi les propositions suivantes est fausse, laquelle ?",
+  "contexte": "",
+  "options": [
+   "On peut considérer que la charge du condensateur est complètement terminée à $t=0{,}2\\ \\mathrm{ms}$.",
+   "On peut visualiser l'allure de la variation temporelle de la tension aux bornes du condensateur en branchant la Voie 1 de l'oscilloscope entre le condensateur et la résistance, et la Masse (la Terre) entre le condensateur et le générateur.",
+   "L'équation qui régit la tension $u_R$ aux bornes de la résistance ohmique pendant la charge est : $\\dfrac{du_R}{dt}+\\dfrac{u_R}{RC}=0$",
+   "Lorsqu'on ouvre l'interrupteur à $t=5\\ \\mathrm{s}$, l'intensité du courant dans le circuit est nulle."
+  ],
+  "bonne_reponse": 0,
+  "retours": {
+   "1": "Repère les deux points reliés à la voie 1 et à la masse sur le schéma : entre quelles bornes mesure-t-on alors la tension ? Cette proposition est en fait correcte, vérifie ton raisonnement sur ce branchement.",
+   "2": "Pars de $u_R+u_C=E$, dérive par rapport au temps (E est constante) et utilise $i=C\\dfrac{du_C}{dt}$ avec $u_R=Ri$. Tu retrouveras l'équation homogène donnée.",
+   "3": "Quand l'interrupteur est ouvert, le circuit est coupé : que vaut le courant dans une branche ouverte ? Cette proposition est correcte, réfléchis à la notion de circuit ouvert."
+  }
+ },
+ {
+  "cle": "ensa-2023-pc-q27",
+  "enonce": "En exploitant cette courbe, on trouve que la valeur de $R$ est très proche de :",
+  "contexte": "On considère un circuit RLC série alimenté par un GBF délivrant une tension alternative sinusoïdale. Les valeurs de $R$, $L$ et $C$ sont inconnues. On maintient constante la tension efficace $U$ aux bornes du GBF : $U=5\\ \\mathrm{V}$. On fait varier la fréquence $f$ du GBF dans la gamme $800$–$1200\\ \\mathrm{Hz}$ et on relève la valeur efficace de l'intensité $I$ du courant circulant dans le circuit (courbe $I(f)$ ci-contre). On donne : $\\sqrt2=1{,}41$.",
+  "options": [
+   "$0{,}01\\ \\mathrm{k\\Omega}$",
+   "$1\\ \\mathrm{k\\Omega}$",
+   "$1\\ \\Omega$",
+   "$100\\ \\Omega$"
+  ],
+  "bonne_reponse": 1,
+  "retours": {
+   "0": "Revois ta conversion : $5\\ \\mathrm{mA}=5\\times10^{-3}\\ \\mathrm{A}$. Refais $R=U/I_0$ en travaillant en ampères et exprime bien le résultat en ohms avant de le passer en $\\mathrm{k\\Omega}$.",
+   "2": "Ton résultat est trop petit d'un facteur $10^3$ : l'intensité lue est en mA, pas en A. Convertis $I_0$ en ampères avant de calculer $R=U/I_0$.",
+   "3": "Ta valeur est dix fois trop faible : vérifie la puissance de dix de $I_0$ en ampères ($5\\ \\mathrm{mA}=5\\times10^{-3}\\ \\mathrm{A}$). Refais $R=U/I_0$ pas à pas avec cette valeur."
+  }
+ },
+ {
+  "cle": "ensa-2023-pc-q38",
+  "enonce": "Une solution aqueuse, de volume $V=500\\ \\mathrm{mL}$, a été préparée en dissolvant une quantité $n_0=1{,}5\\ \\mathrm{mmol}$ d'un monoacide $\\mathrm{HA}$ dans le volume d'eau distillée nécessaire. L'acide $\\mathrm{HA}$ réagit avec l'eau selon la réaction d'équation : $\\mathrm{HA}+\\mathrm{H_2O}\\rightleftharpoons\\mathrm{A^-}+\\mathrm{H_3O^+}$. Lorsque le système n'évolue plus, le pH de la solution vaut 5.\n\nLa valeur de la constante d'équilibre est proche de :",
+  "contexte": "",
+  "options": [
+   "$2{,}3\\times10^{-3}$",
+   "$3{,}33\\times10^{-8}$",
+   "$3{,}33\\times10^{-11}$",
+   "$13{,}2\\times10^{-2}$"
+  ],
+  "bonne_reponse": 1,
+  "retours": {
+   "0": "Ton résultat ne s'obtient pas avec l'expression correcte de la constante d'équilibre. Écris $K=\\dfrac{[\\mathrm{A^-}][\\mathrm{H_3O^+}]}{[\\mathrm{HA}]}$ avec les concentrations à l'équilibre, puis refais le calcul pas à pas.",
+   "2": "Tu as un facteur $10^{3}$ de trop au dénominateur : $C=n_0/V$ doit être calculée en $\\mathrm{mol\\cdot L^{-1}}$, donc convertis les mmol en mol avant de diviser par $V$.",
+   "3": "Cette valeur est bien trop grande pour un acide faible à $\\mathrm{pH}=5$. Vérifie que $[\\mathrm{H_3O^+}]=10^{-\\mathrm{pH}}$ et que tu élèves bien ce terme au carré au numérateur, puis refais le calcul pas à pas."
+  }
+ },
+ {
+  "cle": "ensa-2024-maths-q05",
+  "enonce": "Soit $(u_n)$ une suite de réels éléments de $]0,1[$ telle que $\\forall n\\in\\mathbb{N},\\ (1-u_n)\\,u_{n+1}>\\frac14$.",
+  "contexte": "",
+  "options": [
+   "$u_n$ est croissante et converge vers $\\frac14$",
+   "$u_n$ est décroissante et converge vers $\\frac14$",
+   "$u_n$ est croissante et converge vers $\\frac12$",
+   "$u_n$ est divergente"
+  ],
+  "bonne_reponse": 2,
+  "retours": {
+   "0": "Tu as retenu la valeur $\\frac14$ qui apparaît dans l'énoncé comme si c'était la limite. Passe à la limite dans l'inégalité et utilise $x(1-x)\\le\\frac14$ : cela te dit en quel point le maximum est atteint, et c'est là que se trouve $\\ell$.",
+   "1": "Revois la comparaison de $u_{n+1}$ et $u_n$ : de $(1-u_n)u_{n+1}>\\frac14\\ge(1-u_n)u_n$, divise par $1-u_n>0$ et regarde le sens obtenu. La valeur $\\frac14$ n'est pas la limite : cherche le point où $x(1-x)=\\frac14$.",
+   "3": "Tu n'as pas exploité la monotonie ni le fait que $u_n\\in]0,1[$. Rappelle-toi le théorème de la limite monotone : une suite monotone et bornée converge toujours."
+  }
+ },
+ {
+  "cle": "ensa-2025-pc-q29",
+  "enonce": "Quelle est l'intensité du courant qui traverse le circuit en régime permanent ?",
+  "contexte": "On réalise le montage électrique représenté sur la Figure 3 qui contient : un générateur de tension de force électromotrice $E$ et de résistance interne négligeable ; deux conducteurs ohmiques de résistances $R_0 = 45\\ \\Omega$ et $r$ ; une bobine d'inductance $L_0$ et de résistance $r_0 = 5\\ \\Omega$ ; un interrupteur $K$. On ferme l'interrupteur $K$ à l'instant choisi comme origine des dates ($t = 0$). Un système de saisie informatique approprié permet de tracer la courbe $(C_1)$ représentant la tension $U_{AM}$ et la courbe $(C_2)$ représentant la tension $U_{BM}$ (Figure 4).",
+  "options": [
+   "$I = 200\\ \\mathrm{mA}$",
+   "$I = 250\\ \\mathrm{mA}$",
+   "$I = 300\\ \\mathrm{mA}$",
+   "$I = 350\\ \\mathrm{mA}$"
+  ],
+  "bonne_reponse": 0,
+  "retours": {
+   "1": "Relis l'échelle : $I = U_{BM}/R_0$ avec $U_{BM}$ l'asymptote de (C_2). Une valeur d'environ $11\\ \\mathrm{V}$ n'est pas compatible avec l'échelle de la figure ; relis l'asymptote graduation par graduation.",
+   "2": "Vérifie la lecture de l'asymptote de (C_2) sur l'axe $u(V)$ : elle est bien plus basse que cela. Applique ensuite $I = U_{BM}/R_0$ avec la valeur relue.",
+   "3": "Cette valeur de tension dépasse largement l'asymptote de (C_2) ; refais la lecture pas à pas avec l'échelle des graduations, puis calcule $I = U_{BM}/R_0$."
+  }
+ },
+ {
+  "cle": "ensa-2025-pc-q38",
+  "enonce": "Quelle est la concentration molaire initiale minimale de la solution de nitrate d'argent nécessaire pour réaliser le dépôt sur la surface de l'assiette d'une couche mince de masse d'argent $m$ ? La concentration molaire initiale minimale est plus proche de :",
+  "contexte": "On veut argenter une assiette métallique de surface totale $200\\ \\mathrm{cm^2}$ en couvrant sa surface avec une couche mince d'argent de masse $m$ et d'épaisseur $20\\ \\mu\\mathrm{m}$. Pour atteindre cet objectif, on réalise une électrolyse dont l'assiette constitue l'une des 2 électrodes. La deuxième électrode est une tige en platine inattaquable dans les conditions de l'expérience (Figure 8). Les deux électrodes sont reliées par un générateur. L'électrolyte utilisé est une solution aqueuse de nitrate d'argent $(\\mathrm{Ag^+_{(aq)}} + \\mathrm{NO^-_{3(aq)}})$ de volume $200\\ \\mathrm{mL}$. Seuls les couples $\\mathrm{Ag^+_{(aq)}/Ag_{(s)}}$ et $\\mathrm{O_{2(g)}/H_2O_{(l)}}$ interviennent dans cette électrolyse. Données : la masse volumique de l'argent est $\\rho_{Ag} = 10{,}5\\ \\mathrm{g\\cdot cm^{-3}}$, la masse molaire de l'argent $M_{Ag} = 108\\ \\mathrm{g\\cdot mol^{-1}}$, le volume molaire dans les conditions de l'expérience est $V_M = 25\\ \\mathrm{L\\cdot mol^{-1}}$ et $1\\ \\mathrm{F} = 96500\\ \\mathrm{C\\cdot mol^{-1}}$ (un Faraday équivaut à $96500$ coulombs par mole d'électrons).",
+  "options": [
+   "$1{,}7\\times10^{-1}\\ \\mathrm{mol\\cdot L^{-1}}$",
+   "$1{,}9\\times10^{-1}\\ \\mathrm{mol\\cdot L^{-1}}$",
+   "$2{,}1\\times10^{-1}\\ \\mathrm{mol\\cdot L^{-1}}$",
+   "$2{,}5\\times10^{-1}\\ \\mathrm{mol\\cdot L^{-1}}$"
+  ],
+  "bonne_reponse": 1,
+  "retours": {
+   "0": "Refais le calcul pas à pas : volume de la couche $S\\times e$, masse avec $\\rho$, puis $n=m/M$ et enfin $C=n/V_{sol}$, en vérifiant chaque conversion.",
+   "2": "Refais le calcul pas à pas : volume de la couche $S\\times e$, masse avec $\\rho$, puis $n=m/M$ et enfin $C=n/V_{sol}$, en vérifiant chaque conversion.",
+   "3": "Refais le calcul pas à pas : volume de la couche $S\\times e$, masse avec $\\rho$, puis $n=m/M$ et enfin $C=n/V_{sol}$, en vérifiant chaque conversion."
+  }
+ },
+ {
+  "cle": "ensam-2007-maths-se-q02",
+  "enonce": "Soit l'expression logique\n$$(*)\\qquad p\\Rightarrow\\big(q\\Rightarrow(\\mathrm{non}(r))\\big).$$\nL'expression $(*)$ est vraie dans le cas où l'on a l'expression : $(p\\ \\text{ou}\\ r)$ est fausse.",
+  "contexte": "Pour chacune des questions qui suivent, dire, sans justification, si elle est vraie ou fausse.",
+  "options": [
+   "Vrai",
+   "Faux"
+  ],
+  "bonne_reponse": 0,
+  "retours": {
+   "1": "Tu as confondu la table de vérité de l'implication : $A\\Rightarrow B$ n'est fausse que si $A$ est vraie et $B$ fausse. Ici $p$ est faux, donc l'implication est vraie quelle que soit la valeur de $q$."
+  }
+ },
+ {
+  "cle": "ensam-2008-maths-se-q3-07",
+  "enonce": "Vrai ou faux : Soient les fonctions $u(x)=\\ln x$ et $v(x)=\\dfrac{x+1}{x-1}$, on note par $\\mathcal{D}_{u\\circ v}$ et $\\mathcal{D}_{v\\circ u}$ les ensembles de définition respectifs de $u\\circ v$ et $v\\circ u$. On a $\\mathcal{D}_{u\\circ v}=\\mathcal{D}_{v\\circ u}$.",
+  "contexte": "",
+  "options": [
+   "Vrai",
+   "Faux"
+  ],
+  "bonne_reponse": 1,
+  "retours": {
+   "0": "Tu as conclu sans déterminer chaque domaine. Écris $\\mathcal{D}_{u\\circ v}$ (condition $\\frac{x+1}{x-1}>0$) et $\\mathcal{D}_{v\\circ u}$ (conditions $x>0$ et $\\ln x\\neq 1$), puis compare-les, par exemple avec $x=-2$."
+  }
+ },
+ {
+  "cle": "ensam-2008-physique-se-q15",
+  "enonce": "Parmi les phrases suivantes, choisir celle qui est correcte :",
+  "contexte": "On branche en série, aux bornes d'un générateur idéal de tension continue $E=10\\ \\mathrm{V}$, une bobine d'inductance $L$ et de résistance $r$ et un conducteur ohmique $R=270\\ \\Omega$. Un oscilloscope à mémoire permet d'enregistrer les tensions des voies A et B : la voie B donne la tension du générateur ($10\\ \\mathrm{V}$), la voie A celle aux bornes de $R$, qui tend vers $9\\ \\mathrm{V}$ en régime permanent. La constante de temps $\\tau$ du circuit a pour valeur $1{,}15\\ \\mathrm{ms}$ (voir figures).",
+  "options": [
+   "Une bobine s'oppose aux variations d'une tension dans un circuit.",
+   "L'amplitude de la tension imposée aux bornes du dipôle $(R, L)$ n'a aucune influence sur la constante de temps du circuit.",
+   "La tension visualisée voie A sur l'oscilloscope est la tension aux bornes de la bobine.",
+   "L'énergie emmagasinée dans une bobine est proportionnelle à la racine carrée de la valeur du courant $i$ qui la traverse."
+  ],
+  "bonne_reponse": 1,
+  "retours": {
+   "0": "Regarde la relation $u_L = L\\frac{di}{dt} + r\\,i$ : la grandeur qui ne peut pas varier brusquement est l'intensité $i$, pas la tension. Reformule la propriété de la bobine avec la bonne grandeur.",
+   "2": "Relis le schéma : la voie A est reliée entre un point du circuit et la masse, de part et d'autre du conducteur ohmique. Quel dipôle cette voie mesure-t-elle, et que vaut alors la tension visualisée ?",
+   "3": "Rappelle-toi la formule de l'énergie magnétique d'une bobine, $\\mathcal{E}=\\frac{1}{2}Li^2$ : quel est l'exposant de $i$ ? Compare avec l'énergie d'un condensateur $\\frac{1}{2}Cu^2$."
+  }
+ },
+ {
+  "cle": "ensam-2008-physique-sm-q03",
+  "enonce": "Quelle est la valeur de la force motrice ?",
+  "contexte": "On donne $g=10\\ \\mathrm{m/s^2}$. Sur une route horizontale, on communique une force motrice **constante** à un véhicule de masse $6000\\ \\mathrm{kg}$ partant sans vitesse initiale. Dans tout l'exercice, les frottements sont équivalents à une force **constante** de $250\\ \\mathrm{N}$ qui s'oppose au mouvement. Au bout d'une minute, le véhicule atteint la vitesse de $45\\ \\mathrm{km/h}$.",
+  "options": [
+   "$1500\\ \\mathrm{N}$",
+   "$2500\\ \\mathrm{N}$",
+   "$3500\\ \\mathrm{N}$",
+   "$4500\\ \\mathrm{N}$"
+  ],
+  "bonne_reponse": 0,
+  "retours": {
+   "1": "Refais le calcul pas à pas : convertis $45\\ \\mathrm{km/h}$ en m/s, calcule $a=v/t$, puis applique $F-f=ma$ en n'oubliant pas les frottements.",
+   "2": "Refais le calcul pas à pas : convertis la vitesse en m/s, calcule l'accélération $a=v/t$, puis applique la deuxième loi de Newton avec la force de frottement.",
+   "3": "Refais le calcul pas à pas : $v$ en m/s, $a=v/t$ avec $t=60\\ \\mathrm{s}$, puis $F=ma+f$. Vérifie chaque conversion et chaque produit."
+  }
+ },
+ {
+  "cle": "ensam-2008-physique-sm-q10",
+  "enonce": "Quelle est la vitesse angulaire de la barre munie de ses deux surcharges au moment de son passage par sa position d'équilibre, au cours d'oscillations d'amplitude $90^\\circ$ ?",
+  "contexte": "Une barre rectiligne homogène $MN$ de longueur $1\\ \\mathrm{m}$ est fixée par son milieu à un fil de torsion $AO$. Le fil $AO$ est vertical et $MN$ peut se déplacer dans un plan horizontal. L'ensemble constitue un pendule de torsion dont les oscillations ont une période $T_1=1{,}64\\ \\mathrm{s}$. On ajoute à chaque extrémité une surcharge ponctuelle $m=50\\ \\mathrm{g}$ : la période devient $T_2=2{,}42\\ \\mathrm{s}$.",
+  "options": [
+   "$1{,}03\\ \\mathrm{rad/s}$",
+   "$5{,}55\\ \\mathrm{rad/s}$",
+   "$4{,}07\\ \\mathrm{rad/s}$",
+   "$3{,}03\\ \\mathrm{rad/s}$"
+  ],
+  "bonne_reponse": 2,
+  "retours": {
+   "0": "Tu as pris une amplitude de $0{,}5$ rad au lieu de $\\pi/2$ rad pour $90^\\circ$. Convertis correctement l'angle en radians avant de calculer $\\theta_m\\frac{2\\pi}{T_2}$.",
+   "1": "Tu as pris $\\theta_m=\\pi$ rad, soit le double de la bonne valeur : $90^\\circ$ correspond à un quart de tour, pas à un demi-tour. Reconvertis l'amplitude puis refais $\\theta_m\\frac{2\\pi}{T_2}$.",
+   "3": "Tu as pris $\\theta_m=1$ rad, donc $\\dot\\theta_{max}=2\\pi/T_2$ sans l'amplitude. La vitesse maximale vaut $\\theta_m\\omega$, où $\\theta_m$ est l'amplitude convertie en radians ($90^\\circ$ pour cet énoncé)."
+  }
+ },
+ {
+  "cle": "ensam-2010-maths-sm-q15",
+  "enonce": "(c) « Certains réels sont supérieurs à leurs carrés. » Cette proposition est-elle vraie ou fausse ?",
+  "contexte": "À l'aide des quantificateurs, écrire les propositions suivantes et préciser celles qui sont vraies :\n(a) Aucun entier n'est supérieur à tous les autres.\n(b) Il existe un entier multiple de tous les autres.\n(c) Certains réels sont supérieurs à leurs carrés.",
+  "options": [
+   "Vraie",
+   "Fausse"
+  ],
+  "bonne_reponse": 0,
+  "retours": {
+   "1": "Tu généralises à partir d'entiers : pour prouver « il existe », un seul exemple suffit, donc cherche-le aussi parmi les nombres entre $0$ et $1$. Étudie le signe de $x(1-x)$ pour voir où $x>x^2$."
+  }
+ },
+ {
+  "cle": "ensam-2010-maths-sm-q17",
+  "enonce": "(b) $\\exists x\\in\\mathbb{R}^*,\\ \\forall y\\in\\mathbb{R}^*,\\ \\forall z\\in\\mathbb{R}^*\\ z=xy$.",
+  "contexte": "Les propositions suivantes sont-elles vraies ou fausses ?\n(a) $(\\forall x\\in\\mathbb{R},\\ x<0)\\Longrightarrow(\\sqrt{x^2}=-x)$.\n(b) $\\exists x\\in\\mathbb{R}^*,\\ \\forall y\\in\\mathbb{R}^*,\\ \\forall z\\in\\mathbb{R}^*\\ z=xy$.\n(c) $\\forall x>0,\\ \\forall n\\in\\mathbb{N}^*$ on a $\\dfrac{1+nx}{\\ln(nx)}\\in\\mathbb{R}$.",
+  "options": [
+   "Vraie",
+   "Fausse"
+  ],
+  "bonne_reponse": 1,
+  "retours": {
+   "0": "Tu as probablement pris $x=z/y$, qui dépend de $y$ et $z$. Or ici $x$ est choisi avant $y$ et $z$ et doit convenir pour tous : essaie de le tester avec deux valeurs de $z$ différentes."
+  }
+ },
+ {
+  "cle": "ensam-2011-physique-se-q35",
+  "enonce": "La capacité équivalente de deux condensateurs en série est toujours de valeur plus faible que la plus faible des deux capacités.",
+  "contexte": "Répondre par vrai ou faux.",
+  "options": [
+   "Vrai",
+   "Faux"
+  ],
+  "bonne_reponse": 0,
+  "retours": {
+   "1": "Tu as sans doute appliqué la loi du parallèle, $C_{eq}=C_1+C_2$, à l'association en série. En série, ce sont les inverses qui s'additionnent : $\\frac{1}{C_{eq}}=\\frac{1}{C_1}+\\frac{1}{C_2}$. Compare ensuite $\\frac{1}{C_{eq}}$ à $\\frac{1}{C_1}$ puis à $\\frac{1}{C_2}$."
+  }
+ },
+ {
+  "cle": "ensam-2012-physique-se-vf-q04",
+  "enonce": "Répondre par Vrai ou Faux : on peut considérer que la résistance interne d'une bobine $L$ n'a aucun effet sur la période d'oscillation d'un circuit LC.",
+  "contexte": "",
+  "options": [
+   "Vrai",
+   "Faux"
+  ],
+  "bonne_reponse": 0,
+  "retours": {
+   "1": "Tu as raison que la pseudo-période dépend formellement de $r$, mais l'énoncé dit « on peut considérer ». Compare le terme correctif $\\left(\\frac{r}{2L}\\right)^2$ à $\\omega_0^2$ : que devient $T$ quand l'amortissement est faible ?"
+  }
+ },
+ {
+  "cle": "ensam-2015-maths-se-q25",
+  "enonce": "Soit $f$ la fonction définie sur $\\mathbb{R}$ par $f(x)=(x-1)e^x$. Sa courbe représentative $\\mathcal{C}_f$ :",
+  "contexte": "",
+  "options": [
+   "est convexe",
+   "est concave",
+   "admet un maximum local en 0",
+   "admet un point d'inflexion en $A\\left(-1,-\\frac{2}{e}\\right)$"
+  ],
+  "bonne_reponse": 3,
+  "retours": {
+   "0": "Tu conclus sur tout $\\mathbb{R}$ alors que la convexité dépend du signe de $f''$. Calcule $f''(x)$, étudie son signe et regarde si $f''$ garde le même signe partout.",
+   "1": "Tu généralises une concavité observée sur un intervalle à tout $\\mathbb{R}$. Étudie le signe de $f''(x)=(x+1)e^x$ : change-t-il ?",
+   "2": "$f'(0)=0$ indique seulement un extremum, pas sa nature. Étudie le signe de $f'(x)=xe^x$ autour de $0$ pour savoir si $f$ décroît puis croît, ou l'inverse."
+  }
+ },
+ {
+  "cle": "ensam-2015-physique-sm-q21",
+  "enonce": "Une particule se déplace dans le plan $(Oxy)$ selon ses coordonnées $x(t)=2-4t$ et $y(t)=-3t+t^3$ ; le temps $t$ est en s et la position en cm. À l'instant $t=2\\ \\mathrm{s}$, l'orientation de sa vitesse par rapport à l'axe $(Ox)$ est (en radian) :",
+  "contexte": "",
+  "options": [
+   "$\\pi/2+\\arctan(4/9)$",
+   "$\\arctan(4/9)$",
+   "$-\\arctan(4/9)$",
+   "$\\pi/2-\\arctan(4/9)$"
+  ],
+  "bonne_reponse": 0,
+  "retours": {
+   "1": "Tu as calculé $\\arctan(4/9)$, soit $\\arctan(|v_x|/|v_y|)$ : cet angle est celui avec l'axe $(Oy)$, pas avec $(Ox)$. Rappelle-toi que $\\tan\\theta=v_y/v_x$, puis place le vecteur dans le bon quadrant.",
+   "2": "Tu as obtenu $-\\arctan(4/9)$ en prenant $v_x/v_y$ avec son signe, ce qui donne un angle négatif (vecteur vers le bas). Or $v_y>0$ ici : relis le signe de chaque composante et ne confonds pas $(Ox)$ et $(Oy)$.",
+   "3": "Tu as calculé $\\arctan(9/4)=\\pi/2-\\arctan(4/9)$ avec des valeurs absolues, donc un vecteur du premier quadrant. Mais $v_x=-4<0$ : l'arctangente seule ne suffit pas, il faut corriger selon le quadrant du vecteur."
+  }
+ },
+ {
+  "cle": "ensam-2015-physique-sm-q34",
+  "enonce": "On essaie de déduire la valeur du courant $I$ à l'aide d'un oscilloscope à deux voies (montage : $R$ et $C$ en série, masse au point commun ; voie 1 à l'autre borne de $R$, voie 2 à l'autre borne de $C$). Cette valeur :",
+  "contexte": "",
+  "options": [
+   "Ne peut jamais être déduite à l'aide d'un oscilloscope.",
+   "Est proportionnelle à la mesure sur la voie 1.",
+   "Est proportionnelle à la mesure sur la voie 2.",
+   "Est proportionnelle à la mesure sur la voie 1 et la voie 2."
+  ],
+  "bonne_reponse": 1,
+  "retours": {
+   "0": "Un oscilloscope mesure bien une tension, mais celle-ci peut donner accès au courant. Quelle loi relie la tension aux bornes d'un résistor au courant qui le traverse ?",
+   "2": "La voie 2 donne la tension du condensateur, proportionnelle à la charge $q$ et non à $I$. Rappelle-toi que $I = \\dfrac{dq}{dt} = C\\dfrac{du_C}{dt}$ : le courant correspond à la dérivée de cette tension.",
+   "3": "Une seule des deux voies suffit pour obtenir $I$ : repère laquelle donne directement la tension aux bornes du résistor. Utiliser la voie 2 n'apporte pas de grandeur proportionnelle à $I$, donc ne l'ajoute pas par réflexe."
+  }
+ },
+ {
+  "cle": "ensam-2016-maths-se-q25",
+  "enonce": "Trouver la fonction de chaque flèche pour compléter les derniers cercles (ligne du haut : $6,\\ 8,\\ 11,\\ ?,\\ 21$ ; ligne du bas : $2,\\ 4,\\ 7,\\ ?,\\ 11$ ; voir la figure). Les deux valeurs manquantes (haut et bas) sont :",
+  "contexte": "",
+  "options": [
+   "18 et 9",
+   "8 et 12",
+   "17 et 9",
+   "Aucunes des trois réponses"
+  ],
+  "bonne_reponse": 0,
+  "retours": {
+   "1": "Ces valeurs ne découlent d'aucune règle cohérente. Commence par trouver la fonction de chaque type de flèche avec des couples connus (ex. $6 \\to 2$ et $11 \\to 7$), puis refais les calculs pas à pas.",
+   "2": "Pour 17, tu as probablement utilisé « $+4$ » (comme la flèche du bas) au lieu de « $+3$ ». Vérifie avec $8 \\to 11$ et $4 \\to 7$ : la flèche vers la droite ajoute $3$, et $17+3 \\neq 21$.",
+   "3": "Avant de conclure qu'aucune proposition ne convient, détermine chaque fonction avec des exemples de l'énoncé, puis calcule les deux valeurs manquantes et compare-les aux propositions."
+  }
+ },
+ {
+  "cle": "ensam-2016-physique-se-q16",
+  "enonce": "En mars 1979, la sonde Voyager 1, en s'approchant de Jupiter, mesure à une altitude $z$ le champ gravitationnel $G$ créé par cette planète ($G_1=G(z_1)$ et $G_2=G(z_2)$). Le rayon de Jupiter est :",
+  "contexte": "",
+  "options": [
+   "$\\frac{z_2-z_1}{\\frac{G_1}{G_2}-1}-z_1$",
+   "$\\frac{z_1-z_2}{\\frac{G_2}{G_1}-1}-z_2$",
+   "$\\frac{z_2-z_1}{\\sqrt{\\frac{G_1}{G_2}}-1}-z_1$",
+   "$\\frac{z_1-z_2}{\\sqrt{\\frac{G_2}{G_1}}-1}-z_2$"
+  ],
+  "bonne_reponse": 2,
+  "retours": {
+   "0": "Tu as traité le champ comme proportionnel à $1/(R+z)$. La loi de Newton donne une dépendance en $1/(R+z)^2$ : le rapport $G_1/G_2$ est donc un carré, il faut prendre sa racine.",
+   "1": "Tu as oublié que $G$ varie en $1/(R+z)^2$ : le rapport des champs est un carré et la racine carrée disparaît à tort. Reprends aussi l'ordre des indices en isolant $R$.",
+   "3": "Cette écriture est obtenue en échangeant les rôles des points 1 et 2 dans le même calcul. Revérifie en isolant $R$ à partir de $\\sqrt{G_2/G_1}=\\frac{R+z_1}{R+z_2}$ et compare avec les autres propositions."
+  }
+ },
+ {
+  "cle": "ensam-2021-maths-q20",
+  "enonce": "Calculer $$\\lim_{x\\to+\\infty}\\left(\\int_0^x e^{t^2}dt\\right)^{\\frac{1}{x^2}}$$",
+  "contexte": "",
+  "options": [
+   "$1$",
+   "$e$",
+   "$e^2$",
+   "$+\\infty$",
+   "Autre réponse"
+  ],
+  "bonne_reponse": 1,
+  "retours": {
+   "0": "Tu as conclu que $a^0=1$ alors que la base tend vers $+\\infty$ : c'est une forme indéterminée $\\infty^0$. Passe au logarithme et étudie $\\frac{\\ln F(x)}{x^2}$ avec un équivalent ou un encadrement de l'intégrale.",
+   "2": "Vérifie l'ordre de grandeur de l'intégrale : elle croît comme $e^{x^2}$ (à un facteur polynomial près), pas comme $e^{2x^2}$. Un facteur $2$ ne vient que d'une dérivée de $x^2$ mal placée.",
+   "3": "Que la base tende vers $+\\infty$ ne suffit pas : l'exposant $\\frac1{x^2}$ tend vers $0$ et les deux effets se compensent. Étudie $\\frac{\\ln F(x)}{x^2}$ au lieu de raisonner séparément sur la base.",
+   "4": "Refais le calcul pas à pas : passe au logarithme, encadre $F(x)$ entre deux quantités de type $e^{x^2}$ multipliées par un facteur polynomial, puis fais tendre $x$ vers $+\\infty$."
+  }
+ },
+ {
+  "cle": "ensam-2021-maths-q24",
+  "enonce": "Un candidat se présentant au concours des ENSAM 2021 décide de se baser uniquement sur le hasard. Il choisit, alors, les réponses au hasard et d'une manière indépendante l'une à autre. La probabilité de donner un nombre de réponses correctes au moins égale au nombre de réponses fausses vaut :",
+  "contexte": "",
+  "options": [
+   "$2{,}05\\times10^{-8}$",
+   "$5{,}88\\times10^{-6}$",
+   "$2{,}3\\times10^{-4}$",
+   "$2{,}7\\times10^{-3}$",
+   "Autre réponse"
+  ],
+  "bonne_reponse": 2,
+  "retours": {
+   "0": "Ta valeur est bien trop petite : tu as dû ne garder qu'un ou deux termes extrêmes de la somme. « Au moins égal » demande $X\\ge 15$, donc commence la somme à $k=15$ et n'oublie pas les termes $k=15$ et $16$ qui dominent.",
+   "1": "Tu as sommé trop peu de termes, ou commencé la somme trop haut. La condition est $X\\ge 15$ : le terme $P(X=15)$ est le plus grand et doit être inclus, puis $P(X=16)$, etc.",
+   "3": "Ta valeur correspond à un autre nombre de questions. Vérifie le nombre $n$ de questions de l'épreuve et le seuil associé : « bonnes $\\ge$ fausses » donne $X\\ge n/2$ avec $X\\sim\\mathcal B(n;0{,}2)$.",
+   "4": "Refais le calcul pas à pas : loi binomiale de paramètre $p=\\frac15$, condition $X\\ge 15$, puis somme des termes $P(X=k)$ pour $k\\ge 15$. Compare ensuite ton résultat aux valeurs proposées."
+  }
+ },
+ {
+  "cle": "ensam-2021-maths-q29",
+  "enonce": "Trouver le nombre qui remplace le point d'interrogation. $$\\begin{array}{|c|c|c|}\\hline 218 & 275 & 114\\\\ \\hline 111 & 160 & 98\\\\ \\hline 220 & 372 & 304\\\\ \\hline 400 & 578 & ?\\\\ \\hline\\end{array}$$",
+  "contexte": "",
+  "options": [
+   "$356$",
+   "$524$",
+   "$248$",
+   "$180$",
+   "Autre réponse"
+  ],
+  "bonne_reponse": 0,
+  "retours": {
+   "1": "Cette valeur ne découle d'aucune relation vérifiée sur les lignes précédentes. Cherche d'abord comment le troisième nombre se déduit des deux premiers, puis teste ta règle sur les trois lignes connues.",
+   "2": "Tu as bien repéré qu'une différence intervient, mais ta règle est incomplète. Vérifie sur la ligne 1 : l'écart 275-218 donne-t-il directement 114 ? Il manque un facteur.",
+   "3": "Tu as calculé la différence entre les deux premiers nombres, mais ce n'est pas encore le troisième. Compare 275-218 avec 114 : quelle opération manque ?",
+   "4": "Une des propositions vérifie bien la règle valable sur les trois premières lignes. Cherche la relation entre $a$, $b$ et $c$ (différence, puis multiplication) et applique-la à la dernière ligne."
+  }
+ },
+ {
+  "cle": "ensam-2021-physique-q42",
+  "enonce": "$K_2$ et $K_3$ sont ouverts et $K_1$ est fermé. Calculer la tension $V_{CD}$ entre C et D.",
+  "contexte": "Partie D. On considère le circuit représenté sur la figure 4. Lorsque $K_1$ et $K_3$ sont fermés et $K_2$ est ouvert, ce circuit sera équivalent aussi à celui de la figure 2. On donne $R_5=25\\ \\Omega$, $R_6=25\\ \\Omega$, $C=10\\ \\mu\\mathrm{F}$, $R_c=25\\ \\Omega$ ($R_1$ à $R_4$ et $E=15\\ \\mathrm{V}$ comme dans la partie B : $R_1=2R_2=4R_3=2R_4=200\\ \\Omega$).",
+  "options": [
+   "$V_{CD}=15\\ \\mathrm{V}$",
+   "$V_{CD}=12\\ \\mathrm{V}$",
+   "$V_{CD}=8\\ \\mathrm{V}$",
+   "$V_{CD}=4\\ \\mathrm{V}$",
+   "Aucune"
+  ],
+  "bonne_reponse": 1,
+  "retours": {
+   "0": "Tu as pris $V_{CD}=E$ comme si le pont était branché directement sur le générateur. Or $R_5$ est en série avec $E$ : fais un diviseur de tension avec $R_5$ et la résistance du pont.",
+   "2": "Revois ta résistance équivalente entre C et D : les branches $R_2+R_1$ et $R_4+R_3$ sont en parallèle, et $R_6$ n'est parcourue par aucun courant. Reprends le diviseur avec $R_5$ en série.",
+   "3": "Tu sembles avoir calculé la tension aux bornes de $R_5$ (la part restante de $E$) et non celle entre C et D. Identifie bien la grandeur demandée : c'est la tension aux bornes du pont.",
+   "4": "Une des propositions convient. Refais le calcul pas à pas : résistance du pont, puis diviseur de tension avec $R_5$."
+  }
+ },
+ {
+  "cle": "ensam-2021-physique-q55",
+  "enonce": "L'équation horaire du mouvement de (S) s'écrit $z(t)=z_m\\cos(\\omega t+\\varphi)$. Trouver l'amplitude $z_m$ et la phase $\\varphi$.",
+  "contexte": "Une poulie (P) de masse négligeable, formée de deux anneaux de rayons $r_1<r_2$, tourne autour d'un axe fixe horizontal $(\\Delta)$. Une tige porte deux masses $m$ à la distance $l$ de $(\\Delta)$.\n\nUn solide (S) de masse $M$ est suspendu au fil (1) enroulé sur l'anneau de rayon $r_1$. L'axe $z$ de (S) est orienté vers le bas (figure 1). Un corps $(S_0)$ de masse $m$ est relié par le fil (2) à l'anneau de rayon $r_2$ et au ressort vertical de raideur $k$. Les frottements sont négligés.\n\nOn écarte (S) de sa position d'équilibre de $5\\ \\mathrm{cm}$ vers le bas et on le lâche sans vitesse initiale. L'instant $t=0$ est celui du premier passage de (S) par sa position d'équilibre vers le haut.",
+  "options": [
+   "$z_m=5\\ \\mathrm{cm}$, $\\varphi=-\\pi/2$",
+   "$z_m=5\\ \\mathrm{cm}$, $\\varphi=\\pi/2$",
+   "$z_m=5\\ \\mathrm{cm}$, $\\varphi=\\pi/4$",
+   "$z_m=5\\ \\mathrm{cm}$, $\\varphi=3\\pi/2$",
+   "Aucune réponse"
+  ],
+  "bonne_reponse": 1,
+  "retours": {
+   "0": "Avec $\\varphi=-\\pi/2$ tu obtiens $\\dot z(0)>0$, donc un passage vers le bas. L'axe $z$ étant orienté vers le bas et (S) montant à $t=0$, il faut $\\dot z(0)<0$ : revois le signe de $\\sin\\varphi$.",
+   "2": "Avec $\\varphi=\\pi/4$ on a $z(0)=z_m\\cos(\\pi/4)\\neq 0$. Or à $t=0$, (S) passe par la position d'équilibre : écris d'abord $z(0)=0$.",
+   "3": "$3\\pi/2$ équivaut à $-\\pi/2$ à $2\\pi$ près et donne $\\dot z(0)>0$ (descente). Reprends le sens du mouvement à $t=0$ par rapport à l'axe $z$ orienté vers le bas.",
+   "4": "Une des propositions respecte à la fois $z(0)=0$ et $\\dot z(0)<0$ ; vérifie ces deux conditions pour chaque phase avant de conclure qu'aucune ne convient."
+  }
+ },
+ {
+  "cle": "ensam-2024-maths-q14",
+  "enonce": "Donner la forme trigonométrique du nombre complexe $z=\\sin\\theta+2i\\sin^2\\frac\\theta2$. Cocher la bonne réponse :",
+  "contexte": "",
+  "options": [
+   "$2\\sin\\frac\\theta2\\left(\\cos\\frac\\theta2+i\\sin\\frac\\theta2\\right)$",
+   "$2\\sin\\frac\\theta2\\left(\\cos\\frac\\theta2-i\\sin\\frac\\theta2\\right)$",
+   "$2\\sin\\frac\\theta2\\left(\\sin\\frac\\theta2+i\\cos\\frac\\theta2\\right)$",
+   "$\\sin\\frac\\theta2\\left(\\cos\\frac\\theta2+i\\sin\\frac\\theta2\\right)$",
+   "$2\\sin\\theta\\left(\\cos\\frac\\theta2+i\\sin\\frac\\theta2\\right)$",
+   "autre réponse"
+  ],
+  "bonne_reponse": 0,
+  "retours": {
+   "1": "Tu as écrit le conjugué de $z$ : la partie imaginaire $2\\sin^2\\frac\\theta2$ garde son signe + après mise en facteur. Vérifie le signe en redéveloppant ton résultat.",
+   "2": "En redéveloppant ta proposition, la partie réelle serait $2\\sin^2\\frac\\theta2$ au lieu de $\\sin\\theta$. Après duplication, $\\sin\\theta=2\\sin\\frac\\theta2\\cos\\frac\\theta2$ est la partie réelle : le cosinus va avec le réel.",
+   "3": "Redéveloppe ton résultat : tu ne retrouves pas $\\sin\\theta$. Dans $2\\sin\\frac\\theta2\\cos\\frac\\theta2$, le facteur $2$ fait partie du module qu'on factorise.",
+   "4": "Tu as confondu $\\sin\\theta$ et $\\sin\\frac\\theta2$ dans le facteur commun. Après $\\sin\\theta=2\\sin\\frac\\theta2\\cos\\frac\\theta2$, le facteur commun aux deux termes est $2\\sin\\frac\\theta2$.",
+   "5": "Refais le calcul pas à pas : duplication de $\\sin\\theta$, puis factorisation du terme commun aux deux parties. Une des propositions proposées s'obtient ainsi."
+  }
+ },
+ {
+  "cle": "ensam-2025-physique-q37",
+  "enonce": "En présence de frottements, la vitesse initiale réelle $v_{0r}$ du ballon est :",
+  "contexte": "Le 19 juin 2025, lors de la Coupe du Monde des Clubs, Lionel Messi tire un coup franc à une distance $d_2=20\\ \\mathrm{m}$ du but. Le ballon, lancé depuis l'origine $O$, passe juste au-dessus du mur, à la hauteur $h_1=2\\ \\mathrm{m}$ et à une distance $d_1=8\\ \\mathrm{m}$ de l'origine $O$. Il atteint ensuite la lucarne juste en dessous de la barre transversale du but, à la hauteur $h_2=2{,}44\\ \\mathrm{m}$ (voir Fig. 1). La vitesse initiale est $\\vec{V_0}=v_{0x}\\vec{e_x}+v_{0z}\\vec{e_z}$. On adopte un référentiel terrestre galiléen $R(O,\\vec{e_x},\\vec{e_z})$, où $OX$ est horizontal (direction du tir) et $OZ$ vertical vers le haut. On néglige les frottements de l'air et on modélise le ballon par un point matériel de masse $m$ et de coordonnées $(x,z)$. On prend $g=10\\ \\mathrm{m/s^2}$.",
+  "options": [
+   "$v_{0r}>v_0$",
+   "$v_{0r}<v_0$",
+   "$v_{0r}=v_0$",
+   "Indéterminable",
+   "AR"
+  ],
+  "bonne_reponse": 0,
+  "retours": {
+   "1": "Le travail des frottements est négatif : l'énergie dissipée doit être fournie au départ. Relis le théorème de l'énergie cinétique entre $O$ et la lucarne et regarde le signe de $W(\\vec f)$.",
+   "2": "Ici les frottements sont présents, donc l'énergie mécanique n'est plus conservée. Reprends le bilan énergétique avec $W(\\vec f)\\neq 0$ pour comparer $v_{0r}$ à $v_0$.",
+   "3": "Pas besoin de la valeur de la force : seul le signe de son travail compte. Le théorème de l'énergie cinétique entre deux points fixés permet de comparer les vitesses initiales.",
+   "4": "Une des propositions précédentes est vraie. Compare $v_{0r}$ et $v_0$ avec le théorème de l'énergie cinétique, sachant que $W(\\vec f)<0$, avant de conclure."
+  }
+ },
+ {
+  "cle": "ensam-2025-physique-q54",
+  "enonce": "Cette transformation nucléaire est une :",
+  "contexte": "Une des réactions de fonctionnement d'un cœur de réacteur est : $${}^{235}_{92}\\mathrm{U}+{}^{1}_{0}\\mathrm{n}\\rightarrow{}^{93}_{36}\\mathrm{Kr}+{}^{140}_{56}\\mathrm{Ba}+n\\,{}^{A}_{Z}\\mathrm{X}$$ Données — masses des noyaux : ${}^{235}_{92}\\mathrm{U}$ : $235{,}0440\\ \\mathrm{u}$ ; ${}^{93}_{36}\\mathrm{Kr}$ : $92{,}9312\\ \\mathrm{u}$ ; ${}^{140}_{56}\\mathrm{Ba}$ : $139{,}9106\\ \\mathrm{u}$ ; ${}^{1}_{0}\\mathrm{n}$ : $1{,}0087\\ \\mathrm{u}$. Constantes : $1\\ \\mathrm{u}=1{,}6605\\times10^{-27}\\ \\mathrm{kg}$ ; $1\\ \\mathrm{MeV}=1{,}6022\\times10^{-13}\\ \\mathrm{J}$ ; $1\\ \\mathrm{u}=931{,}5\\ \\mathrm{MeV\\cdot c^{-2}}$.",
+  "options": [
+   "Fission nucléaire",
+   "Fusion nucléaire",
+   "Désintégration $\\beta^-$",
+   "Capture électronique",
+   "AR"
+  ],
+  "bonne_reponse": 0,
+  "retours": {
+   "1": "Tu confonds les deux réactions nucléaires productrices d'énergie. Regarde le sens : ici un noyau lourd est frappé par un neutron et donne deux noyaux plus légers, alors que dans une fusion deux noyaux légers s'unissent.",
+   "2": "Une désintégration $\\beta^-$ est spontanée et émet un électron ${}^{0}_{-1}\\mathrm{e}$ ; ici il n'y en a pas. Observe plutôt le noyau lourd frappé par un neutron et les produits obtenus.",
+   "3": "Une capture électronique absorbe un électron du cortège et transforme un proton en neutron. Ici le projectile est un neutron et aucun électron n'intervient dans l'équation.",
+   "4": "Avant d'écarter les propositions, identifie la particule X avec les lois de Soddy, puis compare la réaction aux définitions. Une des propositions correspond exactement."
+  }
+ }
+]

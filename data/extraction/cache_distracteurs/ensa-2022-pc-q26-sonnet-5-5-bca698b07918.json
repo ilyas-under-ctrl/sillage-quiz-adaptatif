@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Oublie la diffraction, autre preuve de la nature ondulatoire",
+   "categorie": "notion",
+   "retour": "Les interférences ne sont pas le seul phénomène qui prouve le caractère ondulatoire de la lumière. Pense à ce qui se passe quand la lumière traverse une fente fine : quel phénomène observe-t-on ?",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Croit que les ondes sonores se propagent aussi dans le vide",
+   "categorie": "notion",
+   "retour": "Distingue onde mécanique et onde électromagnétique : le son est une vibration de la matière, la lumière n'en a pas besoin. Demande-toi qui a besoin d'un milieu matériel pour se propager.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Confond longueur d'onde (varie avec n) et fréquence (invariante)",
+   "categorie": "notion",
+   "retour": "Avec $\\lambda = \\dfrac{v}{\\nu}$ et $v = \\dfrac{c}{n}$, regarde ce qui change quand le milieu change. Le laser ne fait pas exception : exprime $\\lambda$ en fonction de $n$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 431
+}

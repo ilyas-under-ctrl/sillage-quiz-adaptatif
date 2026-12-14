@@ -1,0 +1,51 @@
+{
+ "type_exercice": "Circuit RLC série libre, équation différentielle de la tension aux bornes du condensateur",
+ "astuces": [
+  {
+   "nom": "Association de condensateurs en parallèle",
+   "description": "Des condensateurs branchés en parallèle se ramènent à un condensateur de capacité égale à la somme des capacités.",
+   "role": "routine",
+   "etape": "Identifier C1 et C2 en parallèle, donc C = C1 + C2"
+  },
+  {
+   "nom": "Identification du circuit libre",
+   "description": "Repérer, selon la position des interrupteurs, la maille isolée du générateur et en déduire le type de circuit (RLC série libre).",
+   "role": "cle",
+   "etape": "Repérer que la maille ne contient ni le générateur ni les autres branches, avec k4 en position 2"
+  },
+  {
+   "nom": "Loi des mailles en régime libre",
+   "description": "La somme des tensions aux bornes des dipôles d'une maille fermée est nulle ; on écrit la tension de chaque élément en convention récepteur.",
+   "role": "cle",
+   "etape": "Écrire uL3 + uR3 − uC1 = 0"
+  },
+  {
+   "nom": "Relation courant-tension d'un condensateur",
+   "description": "Le courant traversant un condensateur est proportionnel à la dérivée de sa tension, avec un signe lié à l'orientation choisie.",
+   "role": "routine",
+   "etape": "Exprimer i3 = −C du/dt pour la décharge"
+  },
+  {
+   "nom": "Mise sous forme canonique d'une équation différentielle",
+   "description": "Substituer les expressions des courants et tensions dans la loi des mailles puis diviser par le coefficient de la dérivée seconde pour obtenir la forme normalisée.",
+   "role": "routine",
+   "etape": "Substitution puis division par L3(C1+C2)"
+  },
+  {
+   "nom": "Application numérique des coefficients",
+   "description": "Calculer les coefficients de l'équation à partir des valeurs des composants, en respectant les unités SI.",
+   "role": "routine",
+   "etape": "Calcul de R3/L3 et de 1/(L3(C1+C2))"
+  }
+ ],
+ "prerequis": [
+  "Association de condensateurs en parallèle",
+  "Loi d'Ohm",
+  "Tension aux bornes d'une bobine (uL = L di/dt)",
+  "Relation courant-tension d'un condensateur",
+  "Loi des mailles",
+  "Équation différentielle du second ordre à coefficients constants"
+ ],
+ "piege": "Oublier que C1 et C2 sont en parallèle (avec k2 en position 1) et utiliser C1 seul au lieu de C1 + C2 = 20 µF ; ou se tromper de signe sur le courant de décharge.",
+ "_jetons_sortie": 908
+}

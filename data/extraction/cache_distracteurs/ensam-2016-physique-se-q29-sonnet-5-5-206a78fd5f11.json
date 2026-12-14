@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Confusion entre impédance et pulsation propre $\\omega_0$",
+   "categorie": "notion",
+   "retour": "Tu as donné l'expression de $\\omega_0$, qui est une pulsation en $\\mathrm{rad\\cdot s^{-1}}$, pas une impédance en ohms. Écris l'admittance $\\underline{Y}$ du dipôle puis inverse-la pour obtenir $\\underline{Z}$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Résonance série appliquée au montage parallèle",
+   "categorie": "notion",
+   "retour": "Une impédance nulle correspond à la résonance du circuit RLC série. Ici les dipôles sont en parallèle : ce sont les admittances qui s'additionnent, pas les impédances.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Seul le bloc $L\\parallel C$ pris en compte, $R$ oubliée",
+   "categorie": "raisonnement",
+   "retour": "À $\\omega_0$, la branche $L\\parallel C$ est bien d'impédance infinie, mais $R$ est aussi en parallèle avec elle. Additionne les admittances : $\\frac{1}{R}+0$ donne l'impédance totale.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 450
+}

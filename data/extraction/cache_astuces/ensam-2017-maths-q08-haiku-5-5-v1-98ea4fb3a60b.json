@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Tangente à une courbe en un point (fonction logarithme composée)",
+ "astuces": [
+  {
+   "nom": "Dérivée d'un logarithme",
+   "description": "La dérivée de ln(u) est u'/u, avec u strictement positive sur le domaine considéré.",
+   "role": "cle",
+   "etape": "Étape 2 : écriture de f' = u'/u"
+  },
+  {
+   "nom": "Dérivée d'un produit",
+   "description": "La dérivée de (u·v) s'écrit u'v + uv', à utiliser pour dériver un produit de fonctions.",
+   "role": "routine",
+   "etape": "Étape 2 : dérivée de x·e^x"
+  },
+  {
+   "nom": "Dérivée d'une composée",
+   "description": "La dérivée de e^{g(x)} est g'(x)·e^{g(x)}, appliquée ici à g(x)=1/x.",
+   "role": "routine",
+   "etape": "Étape 2 : dérivée de e^{1/x}"
+  },
+  {
+   "nom": "Équation de la tangente",
+   "description": "La tangente au point d'abscisse a a pour équation y = f'(a)(x - a) + f(a).",
+   "role": "cle",
+   "etape": "Étape 4 : écriture de la droite (Δ)"
+  },
+  {
+   "nom": "Évaluation en un point",
+   "description": "Calculer f(a) et f'(a) en substituant la valeur de l'abscisse dans l'expression, puis simplifier.",
+   "role": "routine",
+   "etape": "Étapes 1 et 3 : calcul de f(1) et f'(1)"
+  }
+ ],
+ "prerequis": [
+  "Dérivation (produit, composée, quotient)",
+  "Fonction logarithme népérien et ses propriétés",
+  "Fonction exponentielle",
+  "Équation de la tangente à une courbe",
+  "Propriétés de ln(ab)"
+ ],
+ "piege": "Oublier que la dérivée de e^{1/x} vaut -1/x²·e^{1/x} (signe moins et facteur 1/x²) et que ln(2e)=1+ln 2 doit être simplifié correctement.",
+ "_jetons_sortie": 692
+}

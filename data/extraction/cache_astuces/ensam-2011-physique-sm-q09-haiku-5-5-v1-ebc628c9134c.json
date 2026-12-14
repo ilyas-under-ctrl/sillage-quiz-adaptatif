@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Énergie potentielle de pesanteur d'un pendule pesant (solide en rotation)",
+ "astuces": [
+  {
+   "nom": "Centre de gravité et distance à l'axe",
+   "description": "Repérer la position du centre de gravité d'un solide homogène (centre géométrique) et en déduire sa distance à l'axe de rotation à partir de la géométrie de la figure.",
+   "role": "routine",
+   "etape": "Calcul de OG à partir du carré de côté 2b et de O au milieu d'un côté"
+  },
+  {
+   "nom": "Projection sur l'axe vertical",
+   "description": "Exprimer l'altitude du centre de gravité en projetant la distance à l'axe de rotation sur la verticale, en tenant compte de l'angle d'écart avec la position d'équilibre.",
+   "role": "cle",
+   "etape": "Écriture de x_G = b cos θ"
+  },
+  {
+   "nom": "Énergie potentielle à une constante près",
+   "description": "Écrire l'énergie potentielle de pesanteur sous la forme -mg·(altitude) + C, puis fixer la constante avec la condition de référence imposée par l'énoncé.",
+   "role": "routine",
+   "etape": "Détermination de C = mgb grâce à E_p(0)=0"
+  },
+  {
+   "nom": "Vérification de la position d'équilibre",
+   "description": "Contrôler que l'expression obtenue est minimale à la position d'équilibre stable, ce qui valide le signe et la référence choisis.",
+   "role": "routine",
+   "etape": "Vérification que E_p est minimale en θ=0"
+  }
+ ],
+ "prerequis": [
+  "Énergie potentielle de pesanteur",
+  "Référentiel galiléen et repère",
+  "Trigonométrie dans un triangle rectangle",
+  "Centre de gravité d'un solide homogène",
+  "Équilibre stable et minimum d'énergie potentielle"
+ ],
+ "piege": "Avec l'axe Ox dirigé vers le bas, l'altitude est -x et non +x : écrire E_p = +mg x_G donne un signe faux.",
+ "_jetons_sortie": 687
+}

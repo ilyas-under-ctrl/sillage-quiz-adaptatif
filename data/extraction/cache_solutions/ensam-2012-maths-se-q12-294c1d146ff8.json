@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Paramétrage.** Notons $b$ la base et $x$ les deux côtés égaux. La contrainte de périmètre s'écrit $2x+b=1$, donc $x=\\dfrac{1-b}{2}$. Pour que le triangle existe (inégalité triangulaire $b<2x$), il faut $b\\in\\left]0,\\tfrac12\\right[$.\n\n**Étape 2 – Hauteur.** La hauteur issue du sommet principal coupe la base en son milieu. Par Pythagore :\n$$h^2=x^2-\\frac{b^2}{4}=\\frac{(1-b)^2-b^2}{4}=\\frac{1-2b}{4}.$$\n\n**Étape 3 – Aire.**\n$$A(b)=\\frac{b\\,h}{2}=\\frac{b}{4}\\sqrt{1-2b}.$$\nComme $A>0$, maximiser $A$ revient à maximiser $f(b)=b^2(1-2b)=b^2-2b^3$.\n\n**Étape 4 – Étude de $f$.** On a $f'(b)=2b-6b^2=2b(1-3b)$. Sur $\\left]0,\\tfrac12\\right[$, $f'$ s'annule seulement en $b=\\tfrac13$. Elle est positive avant et négative après. Le maximum est donc atteint en $b=\\dfrac13$.\n\n**Étape 5 – Dimensions.** Pour $b=\\tfrac13$, on obtient $x=\\dfrac{1-\\frac13}{2}=\\dfrac13$. Le triangle est donc équilatéral, de côtés $\\dfrac13$, $\\dfrac13$, $\\dfrac13$.\n\n**Étape 6 – Aire maximale.**\n$$A_{\\max}=\\frac{1}{12}\\sqrt{\\frac13}=\\frac{\\sqrt3}{36}.$$",
+ "option": null,
+ "reponse": "\\text{triangle équilatéral de côtés } \\frac{1}{3},\\ \\frac13,\\ \\frac13 \\quad (A_{\\max}=\\frac{\\sqrt3}{36})",
+ "valeur_numerique": 0.3333333333,
+ "confiance": 0.95,
+ "_jetons_sortie": 1058
+}

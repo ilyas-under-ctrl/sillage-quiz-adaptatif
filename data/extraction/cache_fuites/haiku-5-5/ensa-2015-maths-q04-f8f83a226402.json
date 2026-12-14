@@ -1,0 +1,20 @@
+{
+ "options": {
+  "0": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Reprends le calcul en gardant $\\left|\\frac{\\sin(n)}{3}\\right|\\le\\frac13$ au lieu d'une valeur fixe."
+  },
+  "1": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Pense à la suite géométrique $\\left(\\frac13\\right)^n$ qui tend vers $0$."
+  },
+  "2": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  }
+ },
+ "_jetons_sortie": 188
+}

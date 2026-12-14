@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Décharge d'un condensateur dans une résistance, conditions initiales",
+ "astuces": [
+  {
+   "nom": "Continuité de la tension aux bornes d'un condensateur",
+   "description": "La tension aux bornes d'un condensateur ne peut pas varier brusquement, car la charge q = C·u_C est continue ; sa valeur juste après une commutation est celle de l'instant précédent.",
+   "role": "cle",
+   "etape": "Étape 1 : détermination de U_0 = u_C(0+) = U"
+  },
+  {
+   "nom": "Loi des mailles avec loi d'Ohm",
+   "description": "Écrire la loi des mailles sur un circuit série en tenant compte de l'orientation des tensions et du courant, puis exprimer la tension aux bornes d'un résistor par la loi d'Ohm.",
+   "role": "routine",
+   "etape": "Étape 2 : relation u_C = R·i"
+  },
+  {
+   "nom": "Calcul du courant initial par loi d'Ohm",
+   "description": "Le courant initial dans un circuit résistif se calcule en divisant la tension initiale aux bornes du résistor par sa résistance, en veillant aux unités (V, Ω, A).",
+   "role": "routine",
+   "etape": "Étape 3 : i_0 = U_0/R, conversion en mA"
+  },
+  {
+   "nom": "Lecture du sens du courant sur la figure",
+   "description": "Déduire le signe du courant obtenu par le calcul et le comparer au sens positif choisi sur le schéma pour identifier le sens réel de circulation.",
+   "role": "routine",
+   "etape": "Étape 4 : interprétation du signe de i_0"
+  }
+ ],
+ "prerequis": [
+  "Condensateur et charge q = C·u",
+  "Continuité de la tension aux bornes d'un condensateur",
+  "Loi d'Ohm",
+  "Loi des mailles",
+  "Conventions d'orientation récepteur/générateur",
+  "Conversions d'unités (µF, kΩ, mA)"
+ ],
+ "piege": "Croire que le courant reste continu comme la tension ou oublier que la tension aux bornes du condensateur est continue, et donc prendre u_C(0+) = 0 ou une valeur différente de U.",
+ "_jetons_sortie": 735
+}

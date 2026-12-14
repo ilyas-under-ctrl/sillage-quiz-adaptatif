@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Continuité de la tension et de l'intensité aux bornes des dipôles RLC",
+ "astuces": [
+  {
+   "nom": "Relation charge-tension du condensateur",
+   "description": "Utiliser q = C·u et i = dq/dt pour relier la variation de tension aux courants.",
+   "role": "cle",
+   "etape": "Étape 1 : écrire q = C u_C puis i = C du_C/dt"
+  },
+  {
+   "nom": "Continuité de l'énergie stockée",
+   "description": "Une grandeur énergétique (½Cu² pour le condensateur, ½Li² pour la bobine) ne peut pas varier instantanément, car cela exigerait une puissance infinie ; on en déduit quelle grandeur est continue.",
+   "role": "cle",
+   "etape": "Étape 2 : argument physique sur l'énergie et la puissance infinie"
+  },
+  {
+   "nom": "Relation tension-intensité de la bobine",
+   "description": "Utiliser u_L = L di/dt + r i pour identifier que c'est l'intensité qui est continue dans une bobine, et non la tension.",
+   "role": "routine",
+   "etape": "Étape 3 : cas de la bobine"
+  },
+  {
+   "nom": "Comportement du conducteur ohmique et de l'interrupteur",
+   "description": "Appliquer la loi d'Ohm u = R i pour un conducteur ohmique, et constater qu'un interrupteur peut imposer une tension discontinue à sa fermeture.",
+   "role": "routine",
+   "etape": "Étape 4 : examen de B, C et D"
+  }
+ ],
+ "prerequis": [
+  "Condensateur (q = Cu)",
+  "Bobine (u_L = L di/dt)",
+  "Loi d'Ohm",
+  "Continuité de u_C et i_L",
+  "Énergie stockée dans un condensateur et une bobine",
+  "Régime transitoire d'un circuit RC et RL"
+ ],
+ "piege": "Confondre avec la bobine (B) : pour une bobine c'est l'intensité qui est continue, et non la tension.",
+ "_jetons_sortie": 674
+}

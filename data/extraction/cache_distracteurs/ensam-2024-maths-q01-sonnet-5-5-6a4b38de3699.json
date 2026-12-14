@@ -1,0 +1,35 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Inversion des rôles : 30^5 au lieu de 5^30",
+   "categorie": "formule",
+   "retour": "Tu as permuté la base et l'exposant. Chaque question offre 5 choix et il y a 30 questions : le nombre d'issues est une puissance de 5, pas de 30.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Arrangements utilisés au lieu des 30-uplets avec répétition",
+   "categorie": "formule",
+   "retour": "Les réponses aux différentes questions sont indépendantes et peuvent se répéter : ce n'est pas un arrangement. Compte les 30-uplets de réponses possibles, puis les cas favorables.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Inverse d'un arrangement, factorielles hors sujet",
+   "categorie": "formule",
+   "retour": "Les factorielles n'ont pas lieu d'être ici : rien n'est tiré sans remise. Utilise l'indépendance des 30 réponses et multiplie les probabilités.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Probabilité d'une seule question prise pour les 30",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as donné la probabilité de réussir une seule question. L'énoncé demande que les 30 réponses soient justes : combine ces événements indépendants.",
+   "plausible": true
+  },
+  "5": {
+   "erreur": "Choix de « autre réponse » sans calcul abouti",
+   "categorie": "raisonnement",
+   "retour": "Reprends le calcul : modélise une question (1 chance sur 5), puis traduis « les 30 réponses justes » par un produit de probabilités indépendantes.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 591
+}

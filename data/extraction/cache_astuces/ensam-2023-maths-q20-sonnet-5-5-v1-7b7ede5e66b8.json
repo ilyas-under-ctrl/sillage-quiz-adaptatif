@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Limite en un point, forme indéterminée 0/0 avec exponentielle et logarithme",
+ "astuces": [
+  {
+   "nom": "Changement de variable",
+   "description": "Remplacer l'expression en x par une variable t liée (ici t = ln x) pour ramener la limite en un point à une limite usuelle en 0.",
+   "role": "routine",
+   "etape": "Poser t = ln x, x = e^t, t → 0⁻"
+  },
+  {
+   "nom": "Limite usuelle de l'exponentielle",
+   "description": "Utiliser (e^u − 1)/u → 1 quand u → 0 pour remplacer un dénominateur de la forme e^u − 1 par son équivalent u.",
+   "role": "routine",
+   "etape": "Équivalent du dénominateur e^{t/2} − 1 ~ t/2"
+  },
+  {
+   "nom": "Factorisation en produit de facteurs",
+   "description": "Réécrire le quotient comme un produit d'un facteur dont la limite est usuelle (égale à 1) et d'un facteur à étudier séparément.",
+   "role": "routine",
+   "etape": "Écriture f = (2/t)e^{2/t} · (t/2)/(e^{t/2} − 1)"
+  },
+  {
+   "nom": "Croissances comparées",
+   "description": "Pour u → −∞, le produit u·e^{au} (a > 0) tend vers 0 car l'exponentielle l'emporte sur la puissance.",
+   "role": "cle",
+   "etape": "Étude de 2u e^{2u} avec u = 1/t → −∞"
+  },
+  {
+   "nom": "Inversion de variable",
+   "description": "Poser u = 1/t pour transformer une limite en 0 avec exponentielle de 1/t en une limite à l'infini de type croissances comparées.",
+   "role": "cle",
+   "etape": "Passage de t → 0⁻ à u → −∞"
+  }
+ ],
+ "prerequis": [
+  "Limites usuelles de l'exponentielle",
+  "Croissances comparées",
+  "Limites de ln en 1",
+  "Formes indéterminées",
+  "Composition de limites"
+ ],
+ "piege": "Conclure trop vite à une forme 0/0 sans issue, ou oublier que e^{2/ln x} tend vers 0 car 2/ln x → −∞ (et non +∞) quand x → 1⁻.",
+ "_jetons_sortie": 766
+}

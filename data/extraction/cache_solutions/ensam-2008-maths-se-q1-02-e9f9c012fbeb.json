@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : domaine.** $D_f=\\mathbb{R}\\setminus\\{-1,1\\}$ est symétrique par rapport à $0$ : si $x\\in D_f$, alors $-x\\in D_f$.\n\n**Étape 2 : calcul de $f(-x)$.** Pour $x\\in D_f$, comme $(-x)^2-1=x^2-1$ :\n$$f(-x)=(x^2-1)\\ln\\left(\\left|\\frac{1-x}{1+x}\\right|\\right).$$\n\n**Étape 3 : propriété du logarithme.** Pour $a>0$, $\\ln\\left(\\frac{1}{a}\\right)=-\\ln a$. On l'applique avec $a=\\left|\\frac{1+x}{1-x}\\right|$, qui est strictement positif sur $D_f$ :\n$$\\ln\\left|\\frac{1-x}{1+x}\\right|=-\\ln\\left|\\frac{1+x}{1-x}\\right|.$$\n\n**Étape 4 : conclusion.** On obtient $f(-x)=-(x^2-1)\\ln\\left|\\frac{1+x}{1-x}\\right|=-f(x)$ pour tout $x\\in D_f$.\n\nLa fonction $f$ est donc **impaire**. Sa courbe est symétrique par rapport à l'origine du repère.",
+ "option": null,
+ "reponse": "f \\text{ est impaire : } f(-x)=-f(x)",
+ "valeur_numerique": null,
+ "confiance": 0.98,
+ "_jetons_sortie": 638
+}

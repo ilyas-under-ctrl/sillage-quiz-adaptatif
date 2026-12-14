@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Chute libre verticale, hauteur maximale par conservation de l'énergie",
+ "astuces": [
+  {
+   "nom": "Conservation de l'énergie mécanique",
+   "description": "Lorsque seul le poids travaille, l'énergie mécanique (cinétique plus potentielle) se conserve entre deux points et permet d'écrire une égalité directe entre ces deux points.",
+   "role": "cle",
+   "etape": "Écriture de l'égalité entre l'énergie cinétique initiale et l'énergie potentielle au sommet"
+  },
+  {
+   "nom": "Vitesse nulle au sommet",
+   "description": "Lors d'un lancer vertical, la vitesse s'annule au point le plus haut de la trajectoire, ce qui fixe la condition aux limites du calcul.",
+   "role": "routine",
+   "etape": "Annulation de l'énergie cinétique au sommet"
+  },
+  {
+   "nom": "Simplification par la masse",
+   "description": "Dans une égalité d'énergies où la masse apparaît dans tous les termes, elle se simplifie, ce qui rend le résultat indépendant de la masse.",
+   "role": "routine",
+   "etape": "Obtention de l'expression littérale de la hauteur"
+  },
+  {
+   "nom": "Vérification par la cinématique",
+   "description": "Recalculer le résultat avec les équations du mouvement uniformément accéléré (durée de montée puis hauteur) pour contrôler une formule obtenue par énergie.",
+   "role": "routine",
+   "etape": "Contrôle du résultat par la durée de montée"
+  }
+ ],
+ "prerequis": [
+  "Énergie cinétique",
+  "Énergie potentielle de pesanteur",
+  "Conservation de l'énergie mécanique",
+  "Chute libre",
+  "Mouvement rectiligne uniformément varié"
+ ],
+ "piege": "Oublier le facteur 1/2 de l'énergie cinétique, ce qui donne 250 m, valeur absente des propositions.",
+ "_jetons_sortie": 647
+}

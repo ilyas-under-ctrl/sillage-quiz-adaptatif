@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Vérification d'une solution d'équation différentielle linéaire du premier ordre",
+ "astuces": [
+  {
+   "nom": "Dérivation d'un produit",
+   "description": "Dériver un produit de deux fonctions en appliquant la règle (uv)' = u'v + uv'.",
+   "role": "routine",
+   "etape": "Calcul de f'(x) à l'étape 1"
+  },
+  {
+   "nom": "Substitution dans l'équation",
+   "description": "Remplacer y et y' par les expressions obtenues dans le membre de gauche de l'équation différentielle, puis simplifier.",
+   "role": "cle",
+   "etape": "Calcul de f'(x) - f(x) à l'étape 2"
+  },
+  {
+   "nom": "Comparaison au second membre",
+   "description": "Comparer le résultat simplifié au second membre de l'équation pour conclure à l'égalité ou non, en testant éventuellement une valeur numérique.",
+   "role": "routine",
+   "etape": "Vérification en x = 0 à l'étape 3"
+  }
+ ],
+ "prerequis": [
+  "Dérivation d'un produit",
+  "Dérivée de la fonction exponentielle",
+  "Équations différentielles linéaires du premier ordre",
+  "Vérification d'une solution"
+ ],
+ "piege": "Ne vérifier que la forme du second membre sans contrôler le signe, ce qui fait répondre Vrai à tort.",
+ "_jetons_sortie": 458
+}

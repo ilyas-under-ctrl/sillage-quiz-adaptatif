@@ -1,0 +1,29 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Ordre de h' et h'' inversé : f'(6) pris négatif ou nul",
+   "categorie": "signe",
+   "retour": "Tu as placé $h''(6)$ avant $h'(6)=0$, donc tu as pris $f'(6)$ négatif. Regarde le sens de variation de $f$ autour de $x=6$ : la courbe monte, donc la pente est positive.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "h(6) pris entre h'(6) et h''(6), aire signée prise positive",
+   "categorie": "signe",
+   "retour": "Tu as placé $h(6)$ au-dessus de $h'(6)=0$, comme si l'aire était positive. Sur $[0,6]$, $f$ est négative : l'intégrale est donc une aire signée négative.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Pente de f en 6 jugée négative et h(6) jugée positive",
+   "categorie": "signe",
+   "retour": "Cet ordre suppose $h''(6)<0$ et $h(6)>0$, deux signes inversés. Revois le signe de $f$ sur $[0,6]$ pour l'intégrale, et la monotonie de $f$ près de $6$ pour $f'(6)$.",
+   "plausible": false
+  },
+  "4": {
+   "erreur": "Tous les signes inversés : h(6) maximal, h'' minimal",
+   "categorie": "raisonnement",
+   "retour": "Ici $h(6)$ est le plus grand et $h''(6)$ le plus petit, ce qui inverse tout. Rappelle-toi que $h'=f$ et $h''=f'$, puis étudie séparément le signe de chacune des trois quantités.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 595
+}

@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Aucune erreur typique identifiée ; valeur de remplissage",
+   "categorie": "autre",
+   "retour": "Cette valeur ne correspond à aucune erreur courante. Refais le calcul pas à pas : $Q=I\\Delta t$, puis $n(e^-)=Q/F$, puis $n(Ag)$ et enfin $m=n\\,M$.",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "Division par 2 comme pour Ni2+ (2 électrons)",
+   "categorie": "formule",
+   "retour": "Tu as divisé $n(e^-)$ par 2, comme pour le nickel qui échange 2 électrons. Regarde la demi-équation de l'argent : $Ag^+ + e^- \\rightarrow Ag$, un seul électron par atome déposé.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Aucune erreur typique identifiée ; valeur de remplissage",
+   "categorie": "autre",
+   "retour": "Cette valeur ne correspond à aucune erreur courante. Refais le calcul pas à pas : $Q=I\\Delta t$ avec $\\Delta t$ en secondes, puis $n(e^-)=Q/F$, puis $m=n\\,M_{Ag}$.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 454
+}

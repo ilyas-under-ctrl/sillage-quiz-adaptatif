@@ -1,0 +1,11 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Rejette 3,53 V car l'arrondi strict donnerait 3,54 V",
+   "categorie": "approximation",
+   "retour": "Tu as probablement trouvé $5/\\sqrt{2}\\approx 3{,}535$ et jugé l'énoncé faux à cause de la dernière décimale. Un écart d'arrondi (troncature) ne change pas la physique : la relation $U_{\\text{eff}}=U_{\\max}/\\sqrt{2}$ est bien vérifiée à l'arrondi près.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 207
+}

@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Traduction d'une proposition avec quantificateurs (même signe parmi trois réels)",
+ "astuces": [
+  {
+   "nom": "Traduction d'un signe par un produit",
+   "description": "Deux réels ont le même signe au sens large si et seulement si leur produit est positif ou nul.",
+   "role": "cle",
+   "etape": "Étape 1 : traduire « même signe » par ab ≥ 0"
+  },
+  {
+   "nom": "Quantificateur universel sur un n-uplet",
+   "description": "Une propriété énoncée pour des éléments donnés quelconques se traduit par un quantificateur universel sur le n-uplet concerné.",
+   "role": "routine",
+   "etape": "Étape 2 : introduire ∀ (x,y,z) ∈ ℝ³"
+  },
+  {
+   "nom": "Énumération des paires et disjonction",
+   "description": "« Au moins k éléments vérifiant une propriété » se traduit par la disjonction des conditions portant sur toutes les sous-familles possibles.",
+   "role": "cle",
+   "etape": "Étape 3 : relier les trois paires par des « ou »"
+  },
+  {
+   "nom": "Principe des tiroirs",
+   "description": "Lorsque le nombre d'objets dépasse le nombre de catégories possibles, deux objets au moins partagent une même catégorie ; sert à justifier la validité de la proposition.",
+   "role": "routine",
+   "etape": "Remarque : justification de la vérité de l'énoncé"
+  }
+ ],
+ "prerequis": [
+  "quantificateurs universel et existentiel",
+  "connecteurs logiques (ou, et)",
+  "signe d'un produit",
+  "dénombrement des paires",
+  "principe des tiroirs"
+ ],
+ "piege": "Confondre « au moins deux » avec « exactement deux » ou oublier que le produit nul (un réel nul) doit être accepté via l'inégalité au sens large ≥ 0.",
+ "_jetons_sortie": 627
+}

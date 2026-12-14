@@ -1,0 +1,38 @@
+{
+ "type_exercice": "PGCD d'une expression entière avec puissance de nombre premier, par arithmétique modulaire",
+ "astuces": [
+  {
+   "nom": "Décomposition en facteurs premiers",
+   "description": "Écrire le nombre étudié comme produit de puissances de nombres premiers pour connaître la liste complète de ses diviseurs.",
+   "role": "routine",
+   "etape": "Étape 1 : 125 = 5^3, donc ses diviseurs sont 1, 5, 25, 125."
+  },
+  {
+   "nom": "Réduction modulo un entier",
+   "description": "Remplacer un terme par son reste modulo n pour simplifier une expression et tester la divisibilité.",
+   "role": "routine",
+   "etape": "Étape 2 : 5 ≡ 0 mod 5, donc 3^123 − 5 ≡ 3^123 mod 5."
+  },
+  {
+   "nom": "Puissances modulaires et périodicité",
+   "description": "Exploiter la périodicité des puissances modulo n (par exemple a^4 ≡ 1 mod 5) en écrivant l'exposant sous la forme multiple de la période plus reste.",
+   "role": "cle",
+   "etape": "Étape 3 : 3^4 ≡ 1 mod 5, puis 123 = 4×30 + 3 donne 3^123 ≡ 27 ≡ 2 mod 5."
+  },
+  {
+   "nom": "Critère de primalité entre nombres",
+   "description": "Deux entiers sont premiers entre eux si le seul facteur premier commun possible n'en divise pas l'un des deux.",
+   "role": "routine",
+   "etape": "Étape 4 : 5 ne divise pas 3^123 − 5, donc PGCD = 1."
+  }
+ ],
+ "prerequis": [
+  "Arithmétique dans Z",
+  "Diviseurs et PGCD",
+  "Décomposition en facteurs premiers",
+  "Congruences modulo n",
+  "Petit théorème de Fermat"
+ ],
+ "piege": "Le terme « −5 » fait croire à un facteur 5 commun alors que 3^123 n'est pas multiple de 5, donc le PGCD vaut 1.",
+ "_jetons_sortie": 709
+}

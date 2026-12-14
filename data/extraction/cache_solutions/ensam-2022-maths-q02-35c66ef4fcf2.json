@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Point et vecteur directeur de $(D)$.**\nOn pose $\\dfrac{x-1}{2}=y+1=z=t$. On obtient $x=1+2t$, $y=-1+t$, $z=t$.\nDonc $(D)$ passe par $B(1,-1,0)$ et a pour vecteur directeur $\\vec u(2,1,1)$.\n\n**Étape 2 — Formule de la distance.**\nLa distance d'un point $A$ à une droite $(B,\\vec u)$ est\n$$d=\\frac{\\|\\overrightarrow{BA}\\wedge\\vec u\\|}{\\|\\vec u\\|}.$$\nLe produit vectoriel ne dépend pas de l'orientation de $\\overrightarrow{AB}$ en norme. On peut donc utiliser $\\overrightarrow{AB}=(0,1,1)$.\n\n**Étape 3 — Produit vectoriel.**\n$$\\overrightarrow{AB}\\wedge\\vec u=\\begin{pmatrix}1\\cdot1-1\\cdot1\\\\ 1\\cdot2-0\\cdot1\\\\ 0\\cdot1-1\\cdot2\\end{pmatrix}=\\begin{pmatrix}0\\\\2\\\\-2\\end{pmatrix}$$\nSa norme vaut $\\sqrt{0+4+4}=2\\sqrt2$.\n\n**Étape 4 — Norme de $\\vec u$.**\n$$\\|\\vec u\\|=\\sqrt{4+1+1}=\\sqrt6$$\n\n**Étape 5 — Résultat.**\n$$d=\\frac{2\\sqrt2}{\\sqrt6}=\\frac{2}{\\sqrt3}=\\frac{2\\sqrt3}{3}\\ \\text{cm}\\approx1{,}15\\ \\text{cm}$$\n\n**Vérification par le projeté orthogonal.**\nSoit $H(1+2t,-1+t,t)$ un point de $(D)$. On a $\\overrightarrow{AH}=(2t,1+t,1+t)$.\nLa condition $\\overrightarrow{AH}\\cdot\\vec u=0$ donne $4t+2+2t=0$, soit $6t+2=0$, donc $t=-\\tfrac13$.\nAlors $\\overrightarrow{AH}=(-\\tfrac23,\\tfrac23,\\tfrac23)$, de norme $\\tfrac{2\\sqrt3}{3}$. Le résultat est confirmé.",
+ "option": null,
+ "reponse": "\\dfrac{2\\sqrt{3}}{3}\\ \\text{cm}",
+ "valeur_numerique": 1.1547,
+ "confiance": 0.97,
+ "_jetons_sortie": 1143
+}

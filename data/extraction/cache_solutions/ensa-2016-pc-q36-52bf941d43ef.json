@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Quantité initiale d'acide.**\n$$n_0 = C\\,V = 10^{-2}\\ \\mathrm{mol\\cdot L^{-1}} \\times 0{,}100\\ \\mathrm{L} = 1{,}0\\times10^{-3}\\ \\mathrm{mol}$$\n\n**Étape 2 — Équation de la réaction.**\n$$\\mathrm{CH_3COOH + H_2O \\rightleftharpoons CH_3COO^- + H_3O^+}$$\nOn néglige les ions $\\mathrm{H_3O^+}$ apportés par l'autoprotolyse de l'eau. D'après le tableau d'avancement, $n(\\mathrm{H_3O^+})_f = x_f$.\n\n**Étape 3 — Avancement final à partir du pH.**\nOn a $[\\mathrm{H_3O^+}] = 10^{-\\mathrm{pH}} = 10^{-3{,}4} = 4\\times10^{-4}\\ \\mathrm{mol\\cdot L^{-1}}$. Donc :\n$$x_f = [\\mathrm{H_3O^+}]\\,V = 4\\times10^{-4} \\times 0{,}100 = 4\\times10^{-5}\\ \\mathrm{mol}$$\n\n**Étape 4 — Quantité d'acide restant.**\n$$n(\\mathrm{CH_3COOH})_f = n_0 - x_f = 1{,}0\\times10^{-3} - 0{,}4\\times10^{-4} = 9{,}6\\times10^{-4}\\ \\mathrm{mol}$$\n\n**Vérification.** Le taux d'avancement vaut $\\tau = x_f/n_0 = 0{,}04 < 1$ : la réaction est bien non totale, comme l'indique l'énoncé.\n\n**Options écartées.** C correspond à une erreur d'un facteur 10 sur le volume. B et D doublent le résultat à tort.\n\n**Réponse : A**",
+ "option": 0,
+ "reponse": "9{,}6\\times10^{-4}\\ \\mathrm{mol}",
+ "valeur_numerique": 0.00096,
+ "confiance": 0.97,
+ "_jetons_sortie": 894
+}

@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Dénombrement d'applications entre ensembles finis",
+ "astuces": [
+  {
+   "nom": "Principe multiplicatif",
+   "description": "Lorsqu'un choix se répète indépendamment pour chacun des éléments d'un ensemble, le nombre total de configurations est le produit du nombre de choix à chaque étape.",
+   "role": "cle",
+   "etape": "Étape 2-3 : chaque élément de E a 4 images possibles, d'où 4 multiplié par lui-même 7 fois"
+  },
+  {
+   "nom": "Cardinal de l'ensemble d'arrivée puissance cardinal de départ",
+   "description": "Le nombre d'applications d'un ensemble fini X vers un ensemble fini Y vaut card(Y) à la puissance card(X), et non l'inverse.",
+   "role": "cle",
+   "etape": "Étape 3 : écrire card(A) à la puissance card(E) = 4^7"
+  },
+  {
+   "nom": "Calcul de puissance par décomposition",
+   "description": "Simplifier une puissance en la réécrivant sous forme de puissance d'un nombre premier pour faciliter le calcul.",
+   "role": "routine",
+   "etape": "Étape 4 : 4^7 = 2^14 = 16384"
+  }
+ ],
+ "prerequis": [
+  "Cardinal d'un ensemble fini",
+  "Applications entre ensembles",
+  "Principe multiplicatif",
+  "Puissances"
+ ],
+ "piege": "Inverser les rôles de l'ensemble de départ et d'arrivée, et calculer 7^4 au lieu de 4^7.",
+ "_jetons_sortie": 525
+}

@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = Symbol('x', positive=True)\nf = (exp(x) - cos(sqrt(x)))/x\nreponse = limit(f, x, 0, '+')",
+ "remarque": "Développement limité : e^x - cos(sqrt(x)) ~ x + x/2 = 3x/2, donc la limite vaut 3/2."
+}

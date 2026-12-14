@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Somme d'irrationnels, contre-exemple",
+ "astuces": [
+  {
+   "nom": "Contre-exemple pour réfuter",
+   "description": "Pour réfuter une affirmation universelle, exhiber un cas particulier qui la contredit.",
+   "role": "cle",
+   "etape": "Étape 1 et 2 : choisir a = √2 et b = -√2 comme contre-exemple"
+  },
+  {
+   "nom": "Irrationalité de la racine de 2",
+   "description": "Démontrer qu'un nombre de type racine carrée d'un entier non carré est irrationnel, par l'absurde.",
+   "role": "routine",
+   "etape": "Étape 2 : justifier que √2 et -√2 sont irrationnels"
+  },
+  {
+   "nom": "Stabilité de Q par opposé",
+   "description": "Si un nombre est rationnel, son opposé l'est aussi, ce qui permet de transférer l'irrationalité au signe près.",
+   "role": "routine",
+   "etape": "Étape 2 : passer de -√2 = p/q à √2 = -p/q"
+  },
+  {
+   "nom": "Calcul de la somme",
+   "description": "Effectuer la somme des deux nombres choisis et vérifier son appartenance à Q.",
+   "role": "routine",
+   "etape": "Étape 3 : calcul de a + b = 0"
+  },
+  {
+   "nom": "Second contre-exemple",
+   "description": "Chercher une autre paire d'irrationnels dont la somme est rationnelle pour confirmer la réfutation.",
+   "role": "routine",
+   "etape": "Étape 4 : a = 1+√2 et b = 1-√2 donnent 2"
+  }
+ ],
+ "prerequis": [
+  "Ensembles de nombres (Q, R)",
+  "Irrationalité de √2",
+  "Raisonnement par l'absurde",
+  "Contre-exemple",
+  "Négation d'une proposition universelle"
+ ],
+ "piege": "Confondre « somme d'un rationnel et d'un irrationnel est irrationnelle » (vrai) avec « somme de deux irrationnels est irrationnelle » (faux).",
+ "_jetons_sortie": 687
+}

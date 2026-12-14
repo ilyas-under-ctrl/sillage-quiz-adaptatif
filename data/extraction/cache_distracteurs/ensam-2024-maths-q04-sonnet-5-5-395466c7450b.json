@@ -1,0 +1,35 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Signe du terme en $x^2$ du développement de $\\cos x$ inversé",
+   "categorie": "signe",
+   "retour": "Tu as écrit $\\cos x\\approx 1+\\frac{x^2}{2}$ au lieu de $1-\\frac{x^2}{2}$, donc ton exposant tend vers $+\\frac12$. Revois le signe du développement limité du cosinus en $0$ : $\\cos x$ est inférieur à $1$ près de $0$.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Signe faux puis facteur $\\frac12$ sorti de l'exponentielle",
+   "categorie": "calcul",
+   "retour": "Le facteur $\\frac12$ est dans l'exposant : $e^{c/2}$ n'est pas égal à $\\frac12 e^{c}$. Contrôle aussi le signe du développement de $\\cos x$ près de $0$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Mauvais coefficient du terme en $x^2$ du développement du cosinus",
+   "categorie": "formule",
+   "retour": "Ton exposant limite vaut $\\frac32$, ce qui ne correspond pas à $\\cos x = 1-\\frac{x^2}{2}+o(x^2)$ : revois le coefficient et le signe du terme en $x^2$. Écris ensuite proprement $\\ln(1+h)\\sim h$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Forme $1^{\\infty}$ prise pour $+\\infty$",
+   "categorie": "raisonnement",
+   "retour": "« Base qui tend vers $1$ et exposant qui tend vers $+\\infty$ » est une forme indéterminée, pas $+\\infty$. Passe par $e^{n^2\\ln(\\cos\\frac1n)}$ et étudie la limite de l'exposant.",
+   "plausible": true
+  },
+  "5": {
+   "erreur": "Réponse « autre » : aucune erreur typique n'y conduit",
+   "categorie": "autre",
+   "retour": "Refais le calcul pas à pas : écris $u_n=e^{n^2\\ln(\\cos\\frac1n)}$, puis utilise les développements limités de $\\cos$ et de $\\ln(1+h)$ pour trouver la limite de l'exposant.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 818
+}

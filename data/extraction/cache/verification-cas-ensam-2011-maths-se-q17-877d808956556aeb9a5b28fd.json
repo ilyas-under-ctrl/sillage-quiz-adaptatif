@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nB = ((1 + I*sqrt(3))/(1 - I))**20\nreponse = simplify(expand(B))\n",
+ "remarque": "Calcul direct avec SymPy de B ; le résultat attendu est 2^10 * e^{i*20*(π/3+π/4)} simplifié en forme algébrique exacte."
+}

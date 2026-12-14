@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : proposition A.** Une bobine s'oppose aux variations de l'intensité du courant, pas de la tension. En effet $u_L = L\\dfrac{di}{dt} + r\\,i$ : c'est $i$ qui ne peut pas varier brusquement. A est fausse.\n\n**Étape 2 : proposition B.** La constante de temps du circuit vaut $$\\tau = \\frac{L}{R+r}.$$ Elle ne dépend que des caractéristiques des dipôles, pas de la tension $E$ appliquée. B est correcte.\n\n**Étape 3 : proposition C.** La voie A mesure la tension entre le point A et la masse, c'est-à-dire la tension aux bornes du conducteur ohmique : $u_R = R\\,i$. Ce n'est pas la tension aux bornes de la bobine. C est fausse.\n\n**Étape 4 : proposition D.** L'énergie emmagasinée dans une bobine vaut $$\\mathcal{E} = \\frac{1}{2} L i^2.$$ Elle est proportionnelle au carré de $i$, et non à sa racine carrée. D est fausse.\n\n**Remarque.** Avec les données, $I = \\dfrac{9}{270} \\approx 33\\ \\mathrm{mA}$ et $R + r = \\dfrac{E}{I} = 300\\ \\Omega$. Si $E$ changeait, $I$ changerait aussi, mais $\\tau$ resterait $1{,}15\\ \\mathrm{ms}$.\n\n**Réponse : B.**",
+ "option": 1,
+ "reponse": "\\text{B : } \\tau=\\dfrac{L}{R+r} \\text{ ne dépend pas de } E",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 643
+}

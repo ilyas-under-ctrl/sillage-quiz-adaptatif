@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 (formule du volume de révolution).** On utilise $V=\\pi\\int_0^1 f(x)^2\\,dx$ en unités de volume, avec $1\\ \\text{u.v.}=1\\ \\text{cm}^3$. Ici\n$$f(x)^2=\\frac{x\\,e^{x}}{(e^x+1)^2}.$$\nDonc $V=\\pi\\int_0^1 \\dfrac{x e^x}{(e^x+1)^2}\\,dx$.\n\n**Étape 2 (intégration par parties).** On pose $u=x$, d'où $u'=1$, et $v'=\\dfrac{e^x}{(e^x+1)^2}$, d'où $v=-\\dfrac{1}{e^x+1}$. Alors\n$$I=\\left[-\\frac{x}{e^x+1}\\right]_0^1+\\int_0^1\\frac{dx}{e^x+1}=-\\frac{1}{e+1}+\\int_0^1\\frac{dx}{e^x+1}.$$\n\n**Étape 3 (calcul de l'intégrale restante).** On écrit $\\dfrac{1}{e^x+1}=\\dfrac{e^{-x}}{1+e^{-x}}$, dont une primitive est $-\\ln(1+e^{-x})$. Donc\n$$\\int_0^1\\frac{dx}{e^x+1}=\\ln 2-\\ln\\left(1+e^{-1}\\right)=\\ln 2-\\ln(e+1)+1.$$\n\n**Étape 4 (regroupement).** On a $1-\\dfrac{1}{e+1}=\\dfrac{e}{e+1}$, donc\n$$I=\\frac{e}{e+1}+\\ln\\left(\\frac{2}{e+1}\\right).$$\n\n**Étape 5 (résultat).**\n$$V=\\pi\\left(\\frac{e}{e+1}+\\ln\\frac{2}{e+1}\\right)\\ \\text{cm}^3\\approx\\pi\\times 0{,}1109\\approx 0{,}349\\ \\text{cm}^3.$$",
+ "option": null,
+ "reponse": "V=\\pi\\left(\\frac{e}{e+1}+\\ln\\frac{2}{e+1}\\right)\\ \\text{cm}^3",
+ "valeur_numerique": 0.3485,
+ "confiance": 0.95,
+ "_jetons_sortie": 1222
+}

@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Confond vitesse constante et vitesse modifiée : croit que la force nulle laisse la norme varier",
+   "categorie": "notion",
+   "retour": "Revois la 2e loi de Newton : $\\sum \\vec F = m\\vec a$, donc $\\vec a=\\vec 0$. Une accélération nulle interdit tout changement de la norme de la vitesse, même sans changer de direction.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Croit que le mouvement circulaire uniforme se fait sans force, puisque la norme de $v$ est constante",
+   "categorie": "notion",
+   "retour": "Dans un mouvement circulaire uniforme, la norme de $v$ est constante mais la direction change : $\\vec a$ est centripète, de norme $v^2/R\\neq 0$. Il faut donc une force résultante non nulle.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Pense qu'une force nulle laisse la direction varier tant que la norme reste constante",
+   "categorie": "notion",
+   "retour": "Le vecteur vitesse a une norme, une direction et un sens. Si $\\vec a=\\vec 0$, aucune de ces trois caractéristiques ne change : un changement de direction demande une force non nulle.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 451
+}

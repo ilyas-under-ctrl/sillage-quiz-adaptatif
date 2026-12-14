@@ -1,0 +1,14 @@
+{
+ "options": {
+  "A": {
+   "retour": "Ton exponentielle a le mauvais signe : relis la partie réelle $\\alpha$ des racines de l'équation caractéristique (calcule $-\\frac{b}{2a}$ avec les bons coefficients). Refais ensuite la condition $y'(0)=6$ avec ce $\\alpha$ corrigé."
+  },
+  "B": {
+   "retour": "Ton exponentielle a le mauvais signe : la partie réelle $\\alpha$ des racines de $r^2+r+\\frac52=0$ n'est pas celle que tu as utilisée. Reprends-la, puis recalcule $b$ à partir de $y'(0)=\\alpha a+\\beta b$ avec le bon $\\alpha$."
+  },
+  "C": {
+   "retour": "Vérifie ton $y'(0)$ : en dérivant $e^{\\alpha x}(a\\cos\\beta x+b\\sin\\beta x)$, tu obtiens $\\alpha a+\\beta b$ en $x=0$. Ton $y$ ne vérifie pas $y'(0)=6$ ; reprends le signe du produit $\\alpha a$ et celui de $b$."
+  }
+ },
+ "_jetons_sortie": 413
+}

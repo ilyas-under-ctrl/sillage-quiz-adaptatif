@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Équation fonctionnelle, dérivabilité et translations",
+ "astuces": [
+  {
+   "nom": "Valeur particulière en un point",
+   "description": "Substituer des valeurs particulières simples (souvent 0 ou 1) dans l'équation fonctionnelle pour obtenir une valeur de la fonction en un point.",
+   "role": "routine",
+   "etape": "Étape 1 : x=1, y=0 donne f(0)=0"
+  },
+  {
+   "nom": "Dérivation par rapport à une variable",
+   "description": "Lorsque la fonction est dérivable, dériver les deux membres d'une égalité fonctionnelle par rapport à une variable pour transformer l'équation en une relation sur la dérivée.",
+   "role": "cle",
+   "etape": "Étape 2 : dérivation en y, obtention de f'(x^4+y)=f'(y)"
+  },
+  {
+   "nom": "Décalage invariant et constance de la dérivée",
+   "description": "Si une fonction vérifie f'(y+T)=f'(y) pour tout T dans un ensemble de décalages couvrant une demi-droite, la faire varier sur tout l'ensemble des réels en utilisant des décalages de signes opposés pour conclure qu'elle est constante.",
+   "role": "cle",
+   "etape": "Étape 3 : f' est constante égale à f'(0)"
+  },
+  {
+   "nom": "Primitive d'une dérivée constante",
+   "description": "Une fonction dont la dérivée est constante est une fonction affine ; la constante d'intégration se détermine par une valeur connue.",
+   "role": "routine",
+   "etape": "Étape 4 : f(x)=ax+b puis b=0"
+  },
+  {
+   "nom": "Vérification réciproque",
+   "description": "Injecter la forme trouvée dans l'équation initiale pour s'assurer qu'elle est bien solution.",
+   "role": "routine",
+   "etape": "Étape 5 : vérification de f(x)=ax"
+  }
+ ],
+ "prerequis": [
+  "Dérivabilité",
+  "Dérivée d'une fonction composée",
+  "Fonctions à dérivée constante",
+  "Fonctions affines",
+  "Équations fonctionnelles"
+ ],
+ "piege": "Oublier de vérifier la réciproque, ou de traiter séparément les réels négatifs, car x^4 ne décrit que les réels positifs.",
+ "_jetons_sortie": 773
+}

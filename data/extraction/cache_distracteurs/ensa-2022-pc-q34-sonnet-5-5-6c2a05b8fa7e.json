@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "A/A0 = 1/16 lu comme 2^(-8) : 16 = 2^8 pris au lieu de 2^4",
+   "categorie": "calcul",
+   "retour": "Tu as dû confondre le nombre de périodes avec le facteur de division : ici l'activité est divisée par $16=2^{n}$, et $n$ n'est pas $8$. Calcule d'abord $n$, puis divise la durée de $8$ jours par $n$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Durée d'observation prise pour la période",
+   "categorie": "notion",
+   "retour": "Tu as pris la durée écoulée entre les deux mesures pour la période. La période est la durée qui divise l'activité par $2$ : cherche combien de périodes tiennent dans ces $8$ jours, sachant que l'activité est divisée par $16$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Durées additionnées : 8 jours + 2 jours d'expédition, puis arrondi",
+   "categorie": "lecture_enonce",
+   "retour": "Cette valeur ne correspond à aucune erreur de calcul courante ; vérifie que tu n'as pas mélangé les deux dates de l'énoncé. Reprends l'origine des temps à la réception et refais le calcul pas à pas avec $\\dfrac{a_0}{a}=2^{t/t_{1/2}}$.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 497
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "1) D'après la relation $\\ln(E-u_C)=\\ln E-\\dfrac{t}{\\tau}$, le graphe est une droite d'ordonnée à l'origine $\\ln E$ et de pente $-\\dfrac{1}{\\tau}$.\n\n2) Ordonnée à l'origine : à $t=0$, on lit $\\ln E = 1{,}5$, donc $E = e^{1{,}5}\\ \\mathrm{V}\\approx 4{,}5\\ \\mathrm{V}$.\n\n3) Pente : $$a=\\frac{0{,}5-1{,}5}{1\\times10^{-3}\\ \\mathrm{s}}=-1000\\ \\mathrm{s^{-1}}=-\\frac{1}{\\tau}$$ d'où $\\tau = 1\\ \\mathrm{ms}$.\n\n4) Capacité : $\\tau=RC$, donc $$C=\\frac{\\tau}{R}=\\frac{10^{-3}\\ \\mathrm{s}}{100\\ \\Omega}=10^{-5}\\ \\mathrm{F}=10\\ \\mu\\mathrm{F}.$$\n\n5) Les options B et D supposent $\\ln E = 0{,}15$, ce qui est une erreur de lecture de l'ordonnée à l'origine. L'option C donne $1\\ \\mu\\mathrm{F}$, ce qui correspond à une erreur d'un facteur 10 sur le calcul de $\\tau/R$.\n\nRéponse : **A**",
+ "option": 0,
+ "reponse": "E=e^{1{,}5}\\ \\mathrm{V},\\ C=10\\ \\mu\\mathrm{F}",
+ "valeur_numerique": null,
+ "confiance": 0.96,
+ "_jetons_sortie": 748
+}

@@ -1,0 +1,20 @@
+{
+ "options": {
+  "1": {
+   "fuite": true,
+   "type": "valeur",
+   "extrait": "le nombre de places à choisir se fait parmi $p+q$ pas au total, pas parmi $p+p$, et aucun facteur $q$ ne s'ajoute. Pense à choisir directement les positions des pas vers le haut dans le mot de longueur $p+q$."
+  },
+  "2": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  },
+  "3": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  }
+ },
+ "_jetons_sortie": 184
+}

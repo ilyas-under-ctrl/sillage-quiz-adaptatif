@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Intégrales liées par symétrie x ↦ π/2 − x",
+ "astuces": [
+  {
+   "nom": "Somme des intégrales conjuguées",
+   "description": "Additionner deux intégrales de même domaine dont les intégrandes ont le même dénominateur, pour que le numérateur se simplifie en une fonction constante ou simple.",
+   "role": "cle",
+   "etape": "Étape 1 : calcul de I+J"
+  },
+  {
+   "nom": "Changement de variable par complémentaire",
+   "description": "Poser x = a − t pour échanger sinus et cosinus via une identité de complémentarité, ce qui transforme une intégrale en une autre de même forme et échange les bornes.",
+   "role": "cle",
+   "etape": "Étape 2 : passage de I à J"
+  },
+  {
+   "nom": "Identités de complémentarité trigonométrique",
+   "description": "Utiliser sin(π/2 − t) = cos t et cos(π/2 − t) = sin t pour réécrire les fonctions trigonométriques après un changement de variable.",
+   "role": "routine",
+   "etape": "Étape 2 : réécriture des intégrandes"
+  },
+  {
+   "nom": "Résolution d'un système linéaire symétrique",
+   "description": "Combiner une relation d'égalité entre deux inconnues et leur somme connue pour en déduire chacune d'elles.",
+   "role": "routine",
+   "etape": "Étape 3 : conclusion I = J = π/4"
+  }
+ ],
+ "prerequis": [
+  "Linéarité de l'intégrale",
+  "Changement de variable en intégrale définie",
+  "Formules de complémentarité trigonométrique",
+  "Intégrale d'une constante"
+ ],
+ "piege": "Oublier le signe − de dx = −dt lors du changement de variable, ou le compenser à tort, ce qui fausse le lien entre I et J.",
+ "_jetons_sortie": 607
+}

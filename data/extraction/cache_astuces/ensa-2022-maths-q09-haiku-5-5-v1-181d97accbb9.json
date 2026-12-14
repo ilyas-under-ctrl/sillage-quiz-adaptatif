@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Dérivée d'un quotient de radicaux par dérivée logarithmique",
+ "astuces": [
+  {
+   "nom": "Dérivée logarithmique",
+   "description": "Pour un produit et quotient de puissances ou de racines d'une fonction positive, prendre le logarithme népérien, dériver, puis retrouver f' en multipliant par f.",
+   "role": "cle",
+   "etape": "Étape 1 : calcul de f'/f à partir de ln f"
+  },
+  {
+   "nom": "Réduction au même dénominateur",
+   "description": "Mettre une somme de fractions rationnelles sur un dénominateur commun et développer le numérateur.",
+   "role": "routine",
+   "etape": "Étape 2 : regroupement des trois fractions sur 6(x-1)(x+2)(x+3)"
+  },
+  {
+   "nom": "Factorisation d'un trinôme",
+   "description": "Factoriser le facteur commun du numérateur pour faire apparaître la forme attendue par les propositions.",
+   "role": "routine",
+   "etape": "Étape 2 : écriture de -10x^2-2x+48 sous forme -2(5x^2+x-24)"
+  },
+  {
+   "nom": "Simplification des radicaux",
+   "description": "Regrouper les puissances fractionnaires des facteurs en écrivant chaque racine sous forme de racine d'une puissance entière (par exemple x·x^(2/3) = x^(5/3)).",
+   "role": "routine",
+   "etape": "Étape 3 : passage de f à l'expression avec racines"
+  },
+  {
+   "nom": "Contrôle du signe par équivalent",
+   "description": "Estimer le comportement de f à l'infini par un équivalent de puissance pour vérifier le signe de la dérivée.",
+   "role": "routine",
+   "etape": "Étape 4 : vérification du signe moins"
+  }
+ ],
+ "prerequis": [
+  "Dérivée d'une fonction composée",
+  "Logarithme népérien et ses propriétés",
+  "Puissances et racines (exposants fractionnaires)",
+  "Réduction au même dénominateur",
+  "Factorisation de polynômes",
+  "Équivalents en l'infini"
+ ],
+ "piege": "Oublier le signe moins issu de la dérivée logarithmique ou se tromper dans le développement du numérateur ; l'option D porte ici un signe d'énoncé probablement erroné.",
+ "_jetons_sortie": 772
+}

@@ -1,0 +1,34 @@
+{
+ "type_exercice": "Oscillations libres d'un circuit LC idéal, période propre",
+ "astuces": [
+  {
+   "nom": "Loi des mailles en régime libre",
+   "description": "Écrire que la somme des tensions aux bornes des dipôles d'une maille fermée est nulle, puis exprimer chaque tension en fonction de la charge ou de l'intensité.",
+   "role": "routine",
+   "etape": "Étape 2 : u_L + u_C = 0 dans la maille"
+  },
+  {
+   "nom": "Équation différentielle de l'oscillateur LC",
+   "description": "Traduire la loi des mailles en une équation différentielle du second ordre en la charge, de la forme q'' + q/(LC) = 0, et la reconnaître comme oscillateur harmonique.",
+   "role": "cle",
+   "etape": "Étape 2 : passage à L q'' + q/C = 0"
+  },
+  {
+   "nom": "Pulsation propre et période propre",
+   "description": "Identifier la pulsation propre à partir du coefficient de la solution harmonique, puis en déduire la période par T = 2π/ω.",
+   "role": "routine",
+   "etape": "Étapes 3 et 4 : ω0 = 1/√(LC) puis T0 = 2π/ω0"
+  }
+ ],
+ "prerequis": [
+  "Circuit LC idéal",
+  "Loi d'additivité des tensions",
+  "Relation intensité-charge",
+  "Tension aux bornes d'une bobine",
+  "Tension aux bornes d'un condensateur",
+  "Oscillateur harmonique",
+  "Pulsation et période propres"
+ ],
+ "piege": "Ne pas confondre la période propre T0 avec la pulsation ω0 : T0 = 2π/ω0 = 2π√(LC2), et l'inductance L se déduit de T0 par L = T0²/(4π²C2).",
+ "_jetons_sortie": 603
+}

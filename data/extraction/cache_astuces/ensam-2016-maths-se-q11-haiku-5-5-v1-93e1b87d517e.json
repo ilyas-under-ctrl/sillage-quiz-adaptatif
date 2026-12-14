@@ -1,0 +1,51 @@
+{
+ "type_exercice": "Limite à l'infini d'une puissance dépendant de x (forme exponentielle, trigonométrie)",
+ "astuces": [
+  {
+   "nom": "Complémentaire de l'angle",
+   "description": "Réécrire un angle proche de π/2 comme π/2 moins un petit angle, pour transformer la tangente en inverse de tangente.",
+   "role": "cle",
+   "etape": "Étape 1 : réécriture de πx/(2x+1) en π/2 − π/(2(2x+1))"
+  },
+  {
+   "nom": "Tangente du complémentaire",
+   "description": "Utiliser tan(π/2 − u) = 1/tan(u) pour exprimer la tangente d'un angle voisin de π/2 à l'aide d'une tangente d'un angle voisin de 0.",
+   "role": "routine",
+   "etape": "Étape 1 : passage à 1/tan(π/(2(2x+1)))"
+  },
+  {
+   "nom": "Équivalent de la tangente en zéro",
+   "description": "Remplacer tan(u) par u au voisinage de 0 pour obtenir un équivalent simple d'une fonction trigonométrique.",
+   "role": "cle",
+   "etape": "Étape 2 : tan(u) ~ u donnant un équivalent en 4x/π"
+  },
+  {
+   "nom": "Passage par l'exponentielle du logarithme",
+   "description": "Écrire une puissance f(x)^g(x) comme exp(g(x) ln f(x)) pour étudier la limite de l'exposant.",
+   "role": "routine",
+   "etape": "Étape 3 : écriture exp((1/x) ln tan(...))"
+  },
+  {
+   "nom": "Croissances comparées",
+   "description": "Utiliser que ln(x)/x tend vers 0 quand x tend vers l'infini pour conclure sur un produit ou un quotient de fonctions de croissances différentes.",
+   "role": "routine",
+   "etape": "Étape 3 : ln(x)/x → 0 pour annuler l'exposant"
+  },
+  {
+   "nom": "Continuité de l'exponentielle",
+   "description": "Passer à la limite dans l'exponentielle grâce à sa continuité, en remplaçant la limite de l'exposant.",
+   "role": "routine",
+   "etape": "Étape 4 : exp(0) = 1"
+  }
+ ],
+ "prerequis": [
+  "Fonctions trigonométriques (tangente, angles complémentaires)",
+  "Équivalents en 0",
+  "Croissances comparées",
+  "Logarithme et exponentielle",
+  "Forme exponentielle d'une puissance",
+  "Limites usuelles"
+ ],
+ "piege": "Ne pas confondre la limite de la base (qui tend vers +∞) avec la limite de la puissance : la puissance 1/x annule l'effet, et le résultat dépend de la présence ou non du facteur x devant la différence (sans lui, la limite vaut 0).",
+ "_jetons_sortie": 950
+}

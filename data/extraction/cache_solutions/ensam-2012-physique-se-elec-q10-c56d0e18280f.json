@@ -1,0 +1,8 @@
+{
+ "solution": "**1. Lecture de la pseudo-période.** Sur la Fig.4, les maxima successifs de $u_C$ se situent en $t \\approx 2$, $3$, $4$, $5$, $6$ et $7\\ \\mathrm{ms}$. Deux maxima consécutifs sont séparés d'une division, donc $T \\approx 1\\ \\mathrm{div} = 1\\ \\mathrm{ms}$.\n\n**2. Hypothèse de l'énoncé.** On assimile la pseudo-période à la période propre du circuit LC : $$T \\approx T_0 = 2\\pi\\sqrt{L'C}.$$\n\n**3. Expression de l'inductance.** En élevant au carré : $$L' = \\frac{T^2}{4\\pi^2 C}.$$\n\n**4. Application numérique.** Avec $T = 10^{-3}\\ \\mathrm{s}$ et $C = 50\\times10^{-6}\\ \\mathrm{F}$ : $$L' = \\frac{(10^{-3})^2}{4\\pi^2 \\times 50\\times 10^{-6}} = \\frac{10^{-6}}{1{,}97\\times10^{-3}} \\approx 5{,}1\\times10^{-4}\\ \\mathrm{H}.$$\n\n**5. Résultat.** $L' \\approx 0{,}5\\ \\mathrm{mH}$.\n\n**Remarque :** il ne faut pas confondre $T$ avec la durée qui sépare un maximum du minimum suivant. Cette durée vaut $T/2 = 0{,}5\\ \\mathrm{ms}$ ; la prendre pour $T$ donnerait une inductance 4 fois trop petite.",
+ "option": null,
+ "reponse": "L' = \\frac{T^2}{4\\pi^2 C} \\approx 5{,}1\\times10^{-4}\\ \\mathrm{H}",
+ "valeur_numerique": 0.000507,
+ "confiance": 0.8,
+ "_jetons_sortie": 1023
+}

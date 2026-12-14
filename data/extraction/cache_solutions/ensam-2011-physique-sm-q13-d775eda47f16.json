@@ -1,0 +1,8 @@
+{
+ "solution": "**1. Position de $G$.** Le centre $G$ du carré est à la distance $OG = b$ de $O$, milieu d'un côté de longueur $2b$.\n\n**2. Théorème du moment cinétique par rapport à l'axe fixe $(Oz)$.** La réaction de l'axe passe par $O$, donc son moment est nul (pas de frottement). Seul le poids a un moment, $-mgb\\sin\\theta$. On obtient :\n$$J\\ddot\\theta = -mgb\\sin\\theta \\;\\Rightarrow\\; \\ddot\\theta + \\frac{3g}{5b}\\sin\\theta = 0 \\quad \\text{car } J=\\frac{5mb^2}{3}.$$\n\n**3. Petites oscillations.** Avec $\\sin\\theta\\approx\\theta$, l'équation devient celle d'un oscillateur harmonique :\n$$\\ddot\\theta + \\omega_0^2\\theta = 0, \\qquad \\omega_0=\\sqrt{\\frac{3g}{5b}}.$$\nApplication numérique : $\\omega_0=\\sqrt{\\dfrac{3\\times 10}{5\\times 0{,}1}}=\\sqrt{60}\\approx 7{,}75\\ \\mathrm{rad/s}$.\n\n**4. Période propre.**\n$$T=\\frac{2\\pi}{\\omega_0}=2\\pi\\sqrt{\\frac{5b}{3g}}=2\\pi\\sqrt{\\frac{0{,}5}{30}}\\approx 0{,}81\\ \\mathrm{s}.$$\n\n**5. Équation horaire.** La solution générale s'écrit $\\theta(t)=\\theta_m\\cos(\\omega_0 t+\\varphi)$. Les conditions initiales $\\theta(0)=\\theta_m$ et $\\dot\\theta(0)=0$ imposent $\\varphi=0$. D'où :\n$$\\theta(t)=\\frac{\\pi}{20}\\cos(7{,}75\\,t) \\quad (\\theta \\text{ en rad}, \\ t \\text{ en s}).$$",
+ "option": null,
+ "reponse": "T=2\\pi\\sqrt{\\frac{5b}{3g}}\\approx 0{,}81\\ \\mathrm{s},\\quad \\theta(t)=\\frac{\\pi}{20}\\cos(7{,}75\\,t)",
+ "valeur_numerique": 0.811,
+ "confiance": 0.92,
+ "_jetons_sortie": 1089
+}

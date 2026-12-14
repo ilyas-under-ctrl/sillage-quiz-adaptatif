@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = Symbol('x', positive=True)\nreponse = limit((x*exp(-x) + x**2)/(x - log(x)), x, oo)\noption = 2 if reponse == oo else (0 if reponse == 0 else (1 if reponse == 1 else 3))",
+ "remarque": "Le numérateur est équivalent à x^2 et le dénominateur à x, donc le quotient est équivalent à x et tend vers +∞ (option 2)."
+}

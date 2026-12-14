@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Rayon pris en $l\\cos\\varphi$, $\\omega$ non élevé au carré, $l$ au carré",
+   "categorie": "formule",
+   "retour": "L'accélération centripète vaut $\\omega^2 r$, avec $\\omega$ au carré. De plus, la distance à l'axe est le côté opposé à l'angle $\\varphi$ : trace le triangle rectangle pour trouver $r$ en fonction de $l$.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Vitesse $v=\\omega r$ donnée à la place de l'accélération",
+   "categorie": "notion",
+   "retour": "Tu as calculé la vitesse $v=\\omega r$ des boules, pas leur accélération. Pour un mouvement circulaire uniforme, l'accélération centripète s'écrit $v^2/r$, soit $\\omega^2 r$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Formule inventée, aucune erreur typique n'y mène",
+   "categorie": "autre",
+   "retour": "Cette expression ne correspond à aucune formule du mouvement circulaire. Refais le calcul pas à pas : accélération centripète $\\omega^2 r$, puis exprime $r$ avec $l$ et $\\varphi$, et vérifie l'unité obtenue.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 474
+}

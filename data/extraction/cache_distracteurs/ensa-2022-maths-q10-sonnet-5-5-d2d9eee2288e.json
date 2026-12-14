@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Dérivée de f faussée : f'(1)=e au lieu de 2e",
+   "categorie": "formule",
+   "retour": "Tu as calculé $f'(x)=e^x$ en oubliant le terme $xe^x$ de la dérivée du produit. Dérive $xe^x$ avec la formule $(uv)'=u'v+uv'$ avant d'inverser.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Constante finale mal calculée : -e/(2e) oublié",
+   "categorie": "calcul",
+   "retour": "La pente est correcte, mais en développant $\\frac{1}{2e}(x-e)+1$ tu as gardé $1$ comme ordonnée à l'origine. N'oublie pas le terme $-\\frac{e}{2e}$ issu du développement.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Pente $f'(1)$ faussée puis ordonnée $-1$ obtenue sans calcul",
+   "categorie": "formule",
+   "retour": "Ta pente est $\\frac1e$, ce qui signale une dérivée de $f$ incomplète ; la constante $-1$ ne vient pas non plus du développement de $y=a(x-e)+1$. Reprends la formule de la tangente pas à pas.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 454
+}

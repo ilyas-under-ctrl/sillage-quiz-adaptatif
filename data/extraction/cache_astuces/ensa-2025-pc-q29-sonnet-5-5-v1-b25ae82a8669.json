@@ -1,0 +1,43 @@
+{
+ "type_exercice": "Circuit RL : intensité en régime permanent par lecture graphique",
+ "astuces": [
+  {
+   "nom": "Identifier la tension mesurée",
+   "description": "Repérer, à partir du schéma et des voies de l'oscilloscope, quel dipôle correspond à chaque courbe pour savoir quelle tension on lit.",
+   "role": "cle",
+   "etape": "Associer la courbe (C2) à la tension aux bornes de R0"
+  },
+  {
+   "nom": "Loi d'Ohm",
+   "description": "Relier la tension aux bornes d'un conducteur ohmique à l'intensité du courant qui le traverse par u = R i.",
+   "role": "routine",
+   "etape": "Calcul de I = U_BM / R0"
+  },
+  {
+   "nom": "Lecture de l'asymptote",
+   "description": "En régime permanent, la courbe de réponse atteint une valeur constante, que l'on lit graphiquement en tenant compte de l'échelle.",
+   "role": "cle",
+   "etape": "Lire U_BM ≈ 9 V sur l'asymptote de (C2)"
+  },
+  {
+   "nom": "Bobine en régime permanent",
+   "description": "En régime permanent, di/dt = 0 : la bobine se comporte comme sa seule résistance interne.",
+   "role": "routine",
+   "etape": "Vérification de l'asymptote de (C1) avec (R0 + r0) I"
+  },
+  {
+   "nom": "Élimination par vérification",
+   "description": "Tester les propositions en calculant la valeur de tension qu'elles impliqueraient et en les comparant au graphe.",
+   "role": "routine",
+   "etape": "Rejet des options B, C et D"
+  }
+ ],
+ "prerequis": [
+  "Loi d'Ohm",
+  "Réponse d'un dipôle RL à un échelon de tension",
+  "Comportement d'une bobine en régime permanent",
+  "Lecture de courbes à l'oscilloscope"
+ ],
+ "piege": "Confondre les voies : prendre U_AM (qui inclut r0) au lieu de U_BM pour calculer I avec R0, ou lire l'asymptote avec une mauvaise échelle.",
+ "_jetons_sortie": 679
+}

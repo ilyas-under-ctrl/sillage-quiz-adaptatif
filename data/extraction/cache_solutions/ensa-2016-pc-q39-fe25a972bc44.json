@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Volume de zinc à déposer.** Le dépôt est une couche mince d'aire $S$ et d'épaisseur $e$, donc $V = S\\cdot e$.\n\n**Étape 2 – Conversion de l'épaisseur.** On l'exprime en cm pour être cohérent avec $S$ en $\\mathrm{cm^2}$ :\n$$e = 50\\ \\mu\\mathrm{m} = 50\\times10^{-4}\\ \\mathrm{cm} = 5{,}0\\times10^{-3}\\ \\mathrm{cm}$$\n\n**Étape 3 – Application numérique du volume.**\n$$V = 36{,}4\\ \\mathrm{cm^2}\\times 5{,}0\\times10^{-3}\\ \\mathrm{cm} = 0{,}182\\ \\mathrm{cm^3}$$\n\n**Étape 4 – Masse de zinc.** Par définition de la masse volumique, $m = \\mu_{Zn}\\cdot V$ :\n$$m = 7{,}14\\ \\mathrm{g\\cdot cm^{-3}}\\times 0{,}182\\ \\mathrm{cm^3} \\approx 1{,}30\\ \\mathrm{g}$$\n\n**Étape 5 – Choix de l'option.** La valeur la plus proche est $1{,}3\\ \\mathrm{g}$.\n\n**Pourquoi pas les autres options ?** Les options C ($13\\ \\mathrm{g}$) et D ($130\\ \\mathrm{g}$) correspondent à une erreur de conversion des $\\mu\\mathrm{m}$ en cm, d'un facteur 10 ou 100. Rappel : $1\\ \\mu\\mathrm{m} = 10^{-4}\\ \\mathrm{cm}$.\n\nRéponse : **B**",
+ "option": 1,
+ "reponse": "m \\approx 1{,}3\\ \\mathrm{g}",
+ "valeur_numerique": 1.3,
+ "confiance": 0.97,
+ "_jetons_sortie": 812
+}

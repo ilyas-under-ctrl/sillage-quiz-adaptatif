@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Croissance géométrique, résolution d'une équation exponentielle par logarithme",
+ "astuces": [
+  {
+   "nom": "Modèle de suite géométrique",
+   "description": "Une quantité multipliée par un facteur constant à chaque période suit une suite géométrique de raison ce facteur, dont le terme général est un premier terme multiplié par la raison à la puissance du nombre de périodes.",
+   "role": "routine",
+   "etape": "Étape 1 : écrire P_n = P_0 (1,025)^n à partir du taux annuel"
+  },
+  {
+   "nom": "Passage au logarithme népérien",
+   "description": "Pour résoudre une équation de la forme a^x = b, on applique le logarithme népérien, fonction strictement croissante, afin de ramener l'exposant en facteur multiplicatif.",
+   "role": "cle",
+   "etape": "Étape 3 : passer au logarithme pour isoler N"
+  },
+  {
+   "nom": "Approximation de ln(1+x)",
+   "description": "Pour x petit, ln(1+x) peut être approché par son développement limité x - x²/2 + x³/3 afin d'obtenir une valeur numérique sans calculatrice.",
+   "role": "routine",
+   "etape": "Étape 4 : estimer ln(1,025)"
+  },
+  {
+   "nom": "Distinction taux composé discret et continu",
+   "description": "Un taux annuel composé à chaque période se modélise par une puissance de (1+t), alors qu'une croissance continue se modélise par une exponentielle de base e ; ces deux modèles ne donnent pas le même temps de doublement.",
+   "role": "cle",
+   "etape": "Remarque : vérifier que le modèle discret est bien le bon"
+  }
+ ],
+ "prerequis": [
+  "Suites géométriques",
+  "Fonction logarithme népérien",
+  "Fonction exponentielle",
+  "Résolution d'équations exponentielles",
+  "Développement limité de ln(1+x)"
+ ],
+ "piege": "Confondre le modèle discret (1,025)^N = 2 avec le modèle continu e^{0,025N} = 2, qui donne un résultat différent (27,7 ans au lieu de 28,07 ans).",
+ "_jetons_sortie": 719
+}

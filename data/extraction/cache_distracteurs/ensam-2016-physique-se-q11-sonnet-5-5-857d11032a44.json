@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "R = v·(quelque chose) : v pris pour R, exposant 1/2 au lieu de 3/2",
+   "categorie": "formule",
+   "retour": "Tu as probablement confondu le rayon de courbure avec la norme de la vitesse $v=2\\sqrt{1+t^2}$. Utilise $R_c=v^2/a_n$ avec $a_n=\\dfrac{2}{\\sqrt{1+t^2}}$ et regarde l'exposant final.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Confusion entre rayon de courbure et accélération normale a_n",
+   "categorie": "notion",
+   "retour": "Cette expression est celle de l'accélération normale $a_n$, pas celle du rayon de courbure. Le rayon s'obtient par $R_c=v^2/a_n$ : n'oublie pas la division par $a_n$ et le facteur $v^2$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Relation inversée : R = a_n/v² au lieu de v²/a_n",
+   "categorie": "formule",
+   "retour": "Tu as inversé la relation : avec $R_c=a_n/v^2$ on trouve $\\dfrac{2}{\\sqrt{1+t^2}}\\cdot\\dfrac{1}{4(1+t^2)}$, qui est de l'ordre de $(1+t^2)^{-3/2}$. Revois $a_n=v^2/R_c$, d'où $R_c=v^2/a_n$ : une courbure plus faible donne un rayon plus grand.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 555
+}

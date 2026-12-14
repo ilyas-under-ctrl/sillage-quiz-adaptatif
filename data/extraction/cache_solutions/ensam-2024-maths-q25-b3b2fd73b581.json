@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Équivalent usuel.** Au voisinage de $0$, on a $1-\\cos x \\sim \\dfrac{x^2}{2}$. Cela vient de $1-\\cos x = 2\\sin^2\\dfrac{x}{2}$ et de $\\sin u \\sim u$ quand $u\\to0$.\n\n**Étape 2 — Limite du quotient.** On en déduit :\n$$\\frac{2x^2}{1-\\cos x}=\\frac{2x^2}{2\\sin^2(x/2)}=4\\left(\\frac{x/2}{\\sin(x/2)}\\right)^2 \\xrightarrow[x\\to0]{} 4.$$\nOn a utilisé la limite usuelle $\\lim_{u\\to0}\\dfrac{\\sin u}{u}=1$.\n\n**Étape 3 — Racine carrée.** La fonction racine carrée est continue en $4$. Donc $\\sqrt{\\dfrac{2x^2}{1-\\cos x}}\\to\\sqrt4=2$.\n\n**Étape 4 — Sinus.** La fonction $\\sin$ est continue en $2$. Par composition des limites :\n$$I=\\sin 2\\approx 0{,}909.$$\n\n**Piège à éviter :** ne pas confondre $\\sin 2$ avec $\\sin\\sqrt2$, qu'on obtient si l'on prend à tort $1-\\cos x\\sim x^2$ au lieu de $\\dfrac{x^2}{2}$.",
+ "option": null,
+ "reponse": "\\sin 2",
+ "valeur_numerique": 0.9093,
+ "confiance": 0.97,
+ "_jetons_sortie": 671
+}

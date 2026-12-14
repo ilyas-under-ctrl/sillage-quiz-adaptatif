@@ -1,0 +1,29 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Deux angles de tir (tendu et cloche) comptés malgré deux points imposés",
+   "categorie": "raisonnement",
+   "retour": "Tu as raisonné comme si un seul point de passage était imposé, ce qui donne deux angles. Ici la trajectoire doit passer par deux points : écris le système en $(a,b)$ et regarde combien de solutions il admet.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Condition $h_1<h_2$ jugée pertinente avec deux solutions",
+   "categorie": "hypothese",
+   "retour": "Comparer directement les hauteurs $h_1$ et $h_2$ n'a pas de sens ici, car elles correspondent à des distances différentes. Compare plutôt les pentes $h_1/d_1$ et $h_2/d_2$, et reviens au système linéaire en $(a,b)$ pour compter les solutions.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Unicité conditionnée à $h_1<h_2$, condition mal choisie",
+   "categorie": "hypothese",
+   "retour": "L'unicité vient du système linéaire dont le déterminant est non nul, pas d'une comparaison de hauteurs. La vraie condition d'existence porte sur le signe de $a$, donc sur $h_1/d_1$ et $h_2/d_2$.",
+   "plausible": true
+  },
+  "4": {
+   "erreur": "Réponse « aucune » choisie par défaut sans calculer",
+   "categorie": "raisonnement",
+   "retour": "Refais le calcul pas à pas : résous le système des deux conditions de passage et vérifie le signe de $a$ avant de conclure. Tu verras si une des propositions convient.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 596
+}

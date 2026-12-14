@@ -1,0 +1,20 @@
+{
+ "options": {
+  "1": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "utilise bien $I = U_{BM}/R_0$ avec $R_0 = 45\\ \\Omega$. Refais la division en lisant l'asymptote de $(C_2)$ sur la grille."
+  },
+  "2": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "refais le calcul $I = U_{BM}/R_0$ en partant de l'asymptote lue sur $(C_2)$ (environ $9\\ \\mathrm{V}$) et vérifie la division $9/45$ pas à pas."
+  },
+  "3": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "donc $I = U_{BM}/R_0$ et non $U_{BM}/(R_0+r_0)$ ; reprends la lecture de l'asymptote sur $(C_2)$."
+  }
+ },
+ "_jetons_sortie": 301
+}

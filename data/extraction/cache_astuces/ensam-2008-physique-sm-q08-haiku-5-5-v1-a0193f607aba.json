@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Pendule de torsion : moment d'inertie déduit de la variation de période après ajout de masses",
+ "astuces": [
+  {
+   "nom": "Théorème de Huygens-Steiner",
+   "description": "Le moment d'inertie d'une masse ponctuelle par rapport à un axe vaut m·d², où d est la distance de la masse à l'axe de rotation.",
+   "role": "cle",
+   "etape": "calcul du moment d'inertie ajouté J' des deux surcharges placées à L/2 de l'axe"
+  },
+  {
+   "nom": "Période d'un pendule de torsion",
+   "description": "Pour un pendule de torsion de moment d'inertie J et de constante de torsion C, la période vaut T = 2π√(J/C).",
+   "role": "routine",
+   "etape": "écriture de T1 et T2 en fonction de J, J' et C"
+  },
+  {
+   "nom": "Élimination de la constante de torsion par rapport",
+   "description": "Le rapport des carrés de deux périodes mesurées sur le même fil élimine la constante de torsion C, ce qui permet de n'utiliser que des grandeurs inertielles.",
+   "role": "cle",
+   "etape": "passage de T2²/T1² = (J+J')/J à l'expression de J en fonction de J', T1 et T2"
+  },
+  {
+   "nom": "Application numérique et vérification d'ordre de grandeur",
+   "description": "Calculer les carrés des périodes puis substituer dans la formule littérale, en contrôlant que le résultat est cohérent avec les propositions.",
+   "role": "routine",
+   "etape": "calcul de T1², T2² puis de J ≈ 2,12×10⁻² kg·m²"
+  }
+ ],
+ "prerequis": [
+  "Moment d'inertie",
+  "Théorème de Huygens-Steiner",
+  "Pendule de torsion",
+  "Équation différentielle des oscillations harmoniques",
+  "Période propre",
+  "Constante de torsion"
+ ],
+ "piege": "Oublier le facteur 2 (deux masses ajoutées) ou prendre la distance d = L au lieu de L/2 fausse le moment d'inertie ajouté J'.",
+ "_jetons_sortie": 704
+}

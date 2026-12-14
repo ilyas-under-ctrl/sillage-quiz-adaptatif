@@ -1,0 +1,8 @@
+{
+ "solution": "**1. Système et forces.** On étudie la bille $M$ (masse $m$) dans le référentiel terrestre, supposé galiléen. Elle est soumise à son poids $\\vec P = m\\vec g$ et à la tension $\\vec T$ du fil, dirigée de $M$ vers $O$.\n\n**2. Mouvement.** La bille décrit un cercle horizontal de centre $O'$ et de rayon $r = L\\sin\\alpha$, à vitesse angulaire $\\omega$ constante. Le mouvement est donc circulaire uniforme. L'accélération est centripète, dirigée vers $O'$ :\n$$a = \\omega^2 r = \\omega^2 L\\sin\\alpha$$\n\n**3. Deuxième loi de Newton :** $\\vec P + \\vec T = m\\vec a$.\n- Projection sur l'axe horizontal orienté de $M$ vers $O'$ : $T\\sin\\alpha = m\\omega^2 L\\sin\\alpha$. Comme $\\alpha \\neq 0$, on obtient $T = m\\omega^2 L$.\n- Projection sur l'axe vertical, où l'accélération est nulle : $T\\cos\\alpha - mg = 0$, donc $\\cos\\alpha = \\dfrac{mg}{T} = \\dfrac{g}{\\omega^2 L}$.\n\n**4. Application numérique pour $T$.** Avec $m = 10\\ \\mathrm{g} = 0{,}010\\ \\mathrm{kg}$ et $L = 50\\ \\mathrm{cm} = 0{,}50\\ \\mathrm{m}$ :\n$$T = 0{,}010 \\times 10^2 \\times 0{,}50 = 0{,}5\\ \\mathrm{N}$$\n\n**5. Application numérique pour $\\alpha$ :**\n$$\\cos\\alpha = \\frac{10}{10^2 \\times 0{,}50} = 0{,}2$$\nCela correspond à $\\alpha \\approx 78^\\circ$.\n\n**6. Conclusion.** On retient l'option 3 : $\\cos\\alpha = 0{,}2$ et $T = 0{,}5\\ \\mathrm{N}$.\n\nLes options 0 et 1 ont le bon angle mais une mauvaise tension. L'option 2 donne la bonne tension mais un mauvais angle. On peut vérifier la cohérence : $T\\cos\\alpha = 0{,}5 \\times 0{,}2 = 0{,}1\\ \\mathrm{N} = mg$.",
+ "option": 3,
+ "reponse": "\\cos\\alpha = 0{,}2 \\ ;\\ T = 0{,}5\\ \\mathrm{N}",
+ "valeur_numerique": 0.5,
+ "confiance": 0.97,
+ "_jetons_sortie": 1106
+}

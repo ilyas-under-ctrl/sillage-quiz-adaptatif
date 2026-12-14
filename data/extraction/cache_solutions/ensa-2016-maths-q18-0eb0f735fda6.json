@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : décomposer l'intégrande.** On sépare la fraction en deux termes :\n$$\\frac{1+\\ln x}{x\\ln x}=\\frac{1}{x\\ln x}+\\frac{1}{x}.$$\n\n**Étape 2 : primitive du premier terme.** Sur $[e,e^2]$, on a $\\ln x\\ge 1>0$. Le terme $\\frac{1}{x\\ln x}=\\frac{(\\ln x)'}{\\ln x}$ est de la forme $\\frac{u'}{u}$ avec $u>0$. Une primitive est donc $\\ln(\\ln x)$. On obtient :\n$$\\int_e^{e^2}\\frac{dx}{x\\ln x}=\\ln(\\ln e^2)-\\ln(\\ln e)=\\ln 2-\\ln 1=\\ln 2.$$\n\n**Étape 3 : primitive du second terme.**\n$$\\int_e^{e^2}\\frac{dx}{x}=\\ln e^2-\\ln e=2-1=1.$$\n\n**Étape 4 : conclusion.** Par linéarité de l'intégrale :\n$$\\int_e^{e^2}\\frac{1+\\ln x}{x\\ln x}\\,dx=1+\\ln 2.$$\n\n**Options écartées.** La proposition C oublie le terme $\\frac1x$, la proposition D oublie le terme $\\frac{1}{x\\ln x}$, et la proposition A contient une erreur de signe.\n\nRéponse : **B**",
+ "option": 1,
+ "reponse": "1+\\ln 2",
+ "valeur_numerique": 1.6931,
+ "confiance": 0.99,
+ "_jetons_sortie": 708
+}

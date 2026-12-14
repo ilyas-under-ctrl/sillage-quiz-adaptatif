@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Décomposition de 125.** On a $125 = 5^3$. Ses seuls diviseurs sont $1, 5, 25, 125$. Le PGCD vaut donc $1$ si et seulement si $5$ ne divise pas $3^{123}-5$.\n\n**Étape 2 — Simplification.** Comme $5 \\equiv 0 \\pmod 5$, on a $3^{123}-5 \\equiv 3^{123} \\pmod 5$.\n\n**Étape 3 — Calcul de $3^{123}$ modulo 5.** On a $3^4 = 81 \\equiv 1 \\pmod 5$ (c'est aussi le petit théorème de Fermat, car $5$ est premier et ne divise pas $3$). Or $123 = 4\\times 30 + 3$, donc :\n$$3^{123} = (3^4)^{30}\\cdot 3^3 \\equiv 27 \\equiv 2 \\pmod 5.$$\n\n**Étape 4 — Conclusion.** Ainsi $3^{123}-5 \\equiv 2 \\pmod 5$. Ce nombre n'est donc pas divisible par $5$. Comme $5$ est le seul facteur premier de $125$, les deux nombres sont premiers entre eux, et leur PGCD vaut $1$.\n\n**Piège à éviter :** le « $-5$ » peut faire croire à un facteur $5$ commun (options B, C, D). C'est faux, car $3^{123}$ n'est pas multiple de $5$.\n\n**Réponse : A**",
+ "option": 0,
+ "reponse": "1",
+ "valeur_numerique": 1,
+ "confiance": 0.98,
+ "_jetons_sortie": 707
+}

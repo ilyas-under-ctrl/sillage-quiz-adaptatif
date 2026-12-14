@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Probabilité d'au moins un succès, passage au complémentaire (épreuves indépendantes)",
+ "astuces": [
+  {
+   "nom": "Passage au complémentaire",
+   "description": "Pour calculer la probabilité d'un événement « au moins un succès », calculer d'abord la probabilité de l'événement contraire « aucun succès », puis retrancher de 1.",
+   "role": "cle",
+   "etape": "Étape 4 : p_n = 1 − P(ballon intact après n tirs)"
+  },
+  {
+   "nom": "Produit de probabilités indépendantes",
+   "description": "Pour des épreuves indépendantes, la probabilité que toutes réussissent (ou toutes échouent) est le produit des probabilités individuelles.",
+   "role": "routine",
+   "etape": "Étape 3 : probabilité que les n tirs soient tous ratés, égale à 0,8^n"
+  },
+  {
+   "nom": "Probabilité de l'événement contraire",
+   "description": "Déterminer la probabilité d'échec d'une épreuve à partir de la probabilité de succès, via P(contraire) = 1 − P(succès).",
+   "role": "routine",
+   "etape": "Étape 2 : probabilité de rater un tir, 1 − 0,2 = 0,8"
+  },
+  {
+   "nom": "Traduction d'une expression « au plus n »",
+   "description": "Interpréter correctement la formulation « au plus n épreuves » comme une réunion d'événements, et non comme la réalisation à une épreuve précise.",
+   "role": "routine",
+   "etape": "Étape 1 : interprétation de « n tirs suffisent »"
+  }
+ ],
+ "prerequis": [
+  "Probabilités conditionnelles et indépendance",
+  "Événement contraire",
+  "Loi géométrique",
+  "Suites géométriques"
+ ],
+ "piege": "Confondre « crevé en au plus n tirs » avec « crevé exactement au n-ième tir » et répondre 0,8^(n−1)×0,2.",
+ "_jetons_sortie": 650
+}

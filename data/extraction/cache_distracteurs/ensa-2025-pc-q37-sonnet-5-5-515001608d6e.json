@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "ln(15) approximé à 2 au lieu de 2,7 (ln 5 → ln 3 ou ln 7)",
+   "categorie": "approximation",
+   "retour": "Ton $t = \\dfrac{\\ln(\\lambda_2/\\lambda_1)}{\\lambda_2-\\lambda_1}$ est bon, mais le logarithme est sous-estimé : décompose $\\ln 15 = \\ln 3 + \\ln 5$ avec les données de l'énoncé. Reprends aussi la conversion jours/heures.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Rapport λ2/λ1 pris à 3 fois trop grand, logarithme surévalué",
+   "categorie": "calcul",
+   "retour": "Un logarithme trop grand te donne un temps trop long : vérifie $\\lambda_2/\\lambda_1 = t_{1/2}(131)/t_{1/2}(123)$ en convertissant $8{,}1$ jours en heures, puis calcule $\\ln$ avec les données.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Rapport des λ mal calculé (ou unités mélangées), ln trop grand",
+   "categorie": "unite",
+   "retour": "Vérifie que les deux demi-vies sont dans la même unité avant de former $\\lambda_2/\\lambda_1$ et de calculer le logarithme. Refais le calcul pas à pas jusqu'à $t$ en heures puis en jours.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 531
+}

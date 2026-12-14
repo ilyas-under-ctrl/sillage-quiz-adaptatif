@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Système linéaire 3×3 à solution unique",
+ "astuces": [
+  {
+   "nom": "Addition de toutes les équations",
+   "description": "Sommer toutes les équations d'un système dont les coefficients ont une structure symétrique pour obtenir une relation simple sur la somme des inconnues.",
+   "role": "cle",
+   "etape": "Étape 1 : somme des trois équations donnant x+y+z=1/2"
+  },
+  {
+   "nom": "Soustraction de la somme",
+   "description": "Soustraire la relation sur la somme des inconnues à chaque équation pour obtenir des équations plus simples à deux inconnues ou à coefficients réduits.",
+   "role": "routine",
+   "etape": "Étape 2 : chaque équation réduite après soustraction de x+y+z"
+  },
+  {
+   "nom": "Substitution successive",
+   "description": "Exprimer certaines inconnues en fonction d'une autre, puis reporter dans une équation restante pour obtenir une équation à une seule inconnue.",
+   "role": "routine",
+   "etape": "Étape 3 : remplacement de x et y en fonction de z dans x+2y=3/2"
+  },
+  {
+   "nom": "Vérification par substitution",
+   "description": "Reporter la solution trouvée dans toutes les équations initiales pour contrôler le résultat.",
+   "role": "routine",
+   "etape": "Étape 5 : vérification des trois équations"
+  }
+ ],
+ "prerequis": [
+  "Systèmes linéaires",
+  "Substitution",
+  "Combinaisons linéaires",
+  "Déterminant d'une matrice 3×3"
+ ],
+ "piege": "Oublier de reporter la solution dans les trois équations initiales ou se tromper de signe lors de la soustraction de x+y+z à chaque équation.",
+ "_jetons_sortie": 576
+}

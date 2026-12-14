@@ -1,0 +1,14 @@
+{
+ "options": {
+  "C": {
+   "retour": "Tu as inversé le sens de variation : $t$ apparaît au dénominateur de l'intégrande. Prends $0<t_1<t_2$, compare les deux intégrandes en tenant compte de ce dénominateur, puis passe aux intégrales."
+  },
+  "D": {
+   "retour": "Tu as supposé que $f$ croît et tend vers l'infini, alors que $t$ figure au dénominateur. Regarde comment l'intégrande évolue quand $t$ augmente, puis majore-le sur $[0,1]$ pour étudier la limite."
+  },
+  "E": {
+   "retour": "« Autre réponse » n'est pas justifié ici : étudie séparément le sens de variation de $f$ puis sa limite en $+\\infty$, et confronte ce que tu trouves aux propositions A à D."
+  }
+ },
+ "_jetons_sortie": 290
+}

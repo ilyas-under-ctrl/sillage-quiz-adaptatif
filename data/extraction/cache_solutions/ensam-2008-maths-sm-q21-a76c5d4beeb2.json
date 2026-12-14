@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Découpage.** Sur chaque intervalle $[k, k+1[$ (avec $k$ entier de $0$ à $99$), la partie entière est constante : $E(x)=k$. Par la relation de Chasles :\n$$\\int_0^{100}E(x)\\,dx=\\sum_{k=0}^{99}\\int_k^{k+1}E(x)\\,dx.$$\n\n**Étape 2 — Intégrale sur un intervalle.** La valeur de $E$ au point isolé $x=k+1$ ne modifie pas l'intégrale. On a donc :\n$$\\int_k^{k+1}E(x)\\,dx=\\int_k^{k+1}k\\,dx=k\\,(k+1-k)=k.$$\n\n**Étape 3 — Somme arithmétique.** On utilise $\\sum_{k=0}^{n}k=\\dfrac{n(n+1)}{2}$ avec $n=99$ :\n$$\\sum_{k=0}^{99}k=\\frac{99\\times 100}{2}=4950.$$\n\n**Résultat :** $\\displaystyle\\int_0^{100}E(x)\\,dx=4950$.\n\n**Piège à éviter :** sommer $k$ jusqu'à $100$, ce qui donne $5050$. Sur $[99,100[$, la valeur de $E$ est $99$ et non $100$.",
+ "option": null,
+ "reponse": "4950",
+ "valeur_numerique": 4950,
+ "confiance": 0.99,
+ "_jetons_sortie": 562
+}

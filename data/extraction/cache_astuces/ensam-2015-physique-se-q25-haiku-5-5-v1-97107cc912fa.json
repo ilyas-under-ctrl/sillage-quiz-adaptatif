@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Charge d'un condensateur à travers une résistance, régime permanent et énergie électrique",
+ "astuces": [
+  {
+   "nom": "Régime permanent du dipôle RC",
+   "description": "En régime permanent continu, le courant dans le circuit de charge s'annule, donc la chute de tension aux bornes de la résistance est nulle et la tension du condensateur égale celle du générateur.",
+   "role": "cle",
+   "etape": "Étape 1-2 : identifier i = 0 à t1 puis U1(t1) = E"
+  },
+  {
+   "nom": "Loi des mailles",
+   "description": "La somme des tensions le long d'une maille fermée est nulle ; elle relie la force électromotrice, la chute ohmique et la tension aux bornes du condensateur.",
+   "role": "routine",
+   "etape": "Étape 2 : écriture E = R1 i + U1"
+  },
+  {
+   "nom": "Énergie d'un condensateur",
+   "description": "L'énergie emmagasinée dans un condensateur de capacité C sous la tension u vaut (1/2) C u².",
+   "role": "routine",
+   "etape": "Étape 3 : expression de l'énergie à t1"
+  }
+ ],
+ "prerequis": [
+  "Charge d'un condensateur",
+  "Loi des mailles",
+  "Régime permanent continu",
+  "Énergie électrique d'un condensateur"
+ ],
+ "piege": "Ne pas confondre la tension aux bornes du condensateur avec celle de la résistance : à t1 le courant est nul, donc U1 = E et la résistance n'a aucune chute de tension.",
+ "_jetons_sortie": 518
+}

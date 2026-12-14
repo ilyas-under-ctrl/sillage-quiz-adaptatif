@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Écrire $S_{2p+1}$.** D'après la formule donnée :\n$$S_{2p+1}=\\left(\\frac{(2p+1)(2p+2)}{2}\\right)^2=\\big((2p+1)(p+1)\\big)^2.$$\n\n**Étape 2 — Écrire $S_{2p+2}$.** De même :\n$$S_{2p+2}=\\left(\\frac{(2p+2)(2p+3)}{2}\\right)^2=\\big((p+1)(2p+3)\\big)^2.$$\n\n**Étape 3 — Passer au pgcd des racines.** On utilise la propriété $a^2\\wedge b^2=(a\\wedge b)^2$, puis $(ka)\\wedge(kb)=k\\,(a\\wedge b)$. Cela donne :\n$$S_{2p+1}\\wedge S_{2p+2}=\\big((p+1)(2p+1)\\wedge(p+1)(2p+3)\\big)^2=(p+1)^2\\,\\big((2p+1)\\wedge(2p+3)\\big)^2.$$\n\n**Étape 4 — Calculer $(2p+1)\\wedge(2p+3)$.** Soit $d$ un diviseur commun de $2p+1$ et $2p+3$. Alors $d$ divise leur différence, égale à $2$. Comme $2p+1$ est impair, $d\\neq 2$, donc $d=1$. Ainsi $(2p+1)\\wedge(2p+3)=1$.\n\n**Étape 5 — Conclusion.**\n$$S_{2p+1}\\wedge S_{2p+2}=(p+1)^2.$$\n\n**Vérification pour $p=1$ :** $S_3=36$ et $S_4=100$, et on a bien $36\\wedge 100=4=(1+1)^2$.",
+ "option": null,
+ "reponse": "(p+1)^2",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 900
+}

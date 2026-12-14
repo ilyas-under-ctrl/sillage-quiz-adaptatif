@@ -1,0 +1,14 @@
+{
+ "options": {
+  "B": {
+   "retour": "Ta valeur est décalée d'une puissance de dix : relis la conversion de la puissance du laser en watts, car $1\\ \\mathrm{mW}=10^{-3}\\ \\mathrm{W}$. Reprends ensuite $N=P/E$ avec cette puissance."
+  },
+  "C": {
+   "retour": "Il y a un décalage d'une puissance de dix dans ton calcul : revérifie la conversion de $\\lambda_0$ en mètres (le préfixe nano) et celle de $P$ en watts. Refais l'énergie $E=hc/\\lambda_0$ puis $N=P/E$ en écrivant chaque puissance de dix."
+  },
+  "D": {
+   "retour": "Ta valeur vient d'une conversion avec une mauvaise puissance de dix, probablement sur $\\lambda_0$. Écris $630\\ \\mathrm{nm}$ en notation scientifique avec $1\\ \\mathrm{nm}=10^{-9}\\ \\mathrm{m}$, puis recalcule $E=hc/\\lambda_0$ et $N=P/E$."
+  }
+ },
+ "_jetons_sortie": 396
+}

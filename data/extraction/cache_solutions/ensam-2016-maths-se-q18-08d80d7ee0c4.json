@@ -1,0 +1,8 @@
+{
+ "solution": "**Simplification.** Pour $x\\neq 0$, on a $e^{\\ln|x|}=|x|$, donc $f(x)=|x|\\,e^{x^2-x}$. De plus $f(0)=0$.\n\n**A.** On étudie le taux d'accroissement en $0$ :\n$$\\frac{f(x)-f(0)}{x}=\\frac{|x|}{x}\\,e^{x^2-x}.$$\nQuand $x\\to 0^+$, il tend vers $1$ ; quand $x\\to 0^-$, il tend vers $-1$. Les dérivées à droite et à gauche diffèrent : $(0,0)$ est un point anguleux, avec deux demi-tangentes mais pas de tangente. A est fausse.\n\n**B.** Sur $[0,1]$, $f(x)=x\\,e^{x^2-x}$. Or $x^2-x=x(x-1)\\le 0$ sur cet intervalle, donc $e^{x^2-x}\\le 1$. Comme $x\\ge 0$, on obtient $f(x)\\le x$ : la courbe est en dessous de la droite $y=x$. B est fausse.\n\n**C.** Pour $x>0$, on dérive le produit $x\\,e^{x^2-x}$ :\n$$f'(x)=e^{x^2-x}\\big(1+x(2x-1)\\big).$$\nOn a bien $f(1)=1$, et $f'(1)=e^0(1+1)=2$. La pente de la tangente en $(1,1)$ vaut $2$, et non $3$. C est fausse.\n\n**Conclusion.** Aucune des propositions A, B, C n'est vraie. Réponse : **D**.",
+ "option": 3,
+ "reponse": "\\text{D : aucune des trois réponses}",
+ "valeur_numerique": null,
+ "confiance": 0.93,
+ "_jetons_sortie": 883
+}

@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Confusion de $1+\\tan^2$ avec $1-\\tan^2$ (signe mal retenu)",
+   "categorie": "formule",
+   "retour": "Tu as écrit $1-x^2$ au lieu de $1+x^2$ : retiens que $1+\\tan^2\\theta=\\frac{1}{\\cos^2\\theta}$. Vérifie aussi que ton résultat est défini pour tout réel $x$, comme $\\operatorname{Arctan}$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Mauvais signe de la racine : cosinus pris négatif",
+   "categorie": "signe",
+   "retour": "De $\\cos^2\\theta=\\frac{1}{1+x^2}$ on ne peut pas choisir n'importe quelle racine. Utilise l'intervalle de $\\operatorname{Arctan}x$ pour déterminer le signe de $\\cos\\theta$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Double erreur : $1-x^2$ au lieu de $1+x^2$ et signe négatif",
+   "categorie": "formule",
+   "retour": "Ici deux erreurs se cumulent : la formule $1+\\tan^2\\theta=\\frac{1}{\\cos^2\\theta}$ est mal appliquée, et le signe de $\\cos\\theta$ n'est pas justifié. Reprends l'identité, puis regarde dans quel intervalle se trouve $\\operatorname{Arctan}x$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 539
+}

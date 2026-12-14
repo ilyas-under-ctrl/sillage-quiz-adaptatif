@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Travail d'une force constante, signe selon l'angle force-déplacement",
+ "astuces": [
+  {
+   "nom": "Travail par le produit scalaire",
+   "description": "Le travail d'une force constante vaut le produit scalaire de la force par le vecteur déplacement, soit F·AB·cos α, ce qui permet de déterminer son signe à partir de l'angle entre les deux vecteurs.",
+   "role": "cle",
+   "etape": "Définition du travail en 1) et calcul de W_P et W_T en 3) et 4)"
+  },
+  {
+   "nom": "Signe du travail selon l'angle",
+   "description": "Un travail est moteur si l'angle force-déplacement est aigu (cos > 0), résistant s'il est obtus (cos < 0), et nul si la force est perpendiculaire au déplacement.",
+   "role": "routine",
+   "etape": "Conclusion sur les signes de W_P (angle 180°) et W_T (angle 0°) en 3) et 4)"
+  },
+  {
+   "nom": "Orientation des forces dans un bilan",
+   "description": "Repérer le sens de chaque force par rapport au sens du mouvement (poids vers le bas, tension le long du câble vers le haut) afin de déterminer l'angle entre force et déplacement.",
+   "role": "routine",
+   "etape": "Identification des directions de P et T en 3) et 4)"
+  }
+ ],
+ "prerequis": [
+  "Travail d'une force",
+  "Produit scalaire",
+  "Forces: poids et tension",
+  "Signe du travail moteur et résistant"
+ ],
+ "piege": "Confondre le signe du travail avec le sens de la force ou du mouvement, par exemple en croyant que la tension, parce qu'elle « soulève », fournit forcément un travail négatif, ou en oubliant que le poids s'oppose toujours à une montée.",
+ "_jetons_sortie": 604
+}

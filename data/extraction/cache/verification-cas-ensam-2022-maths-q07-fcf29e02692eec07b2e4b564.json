@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nl = Symbol('l')\nsols = solve(Eq(l, l**2 + Rational(3,16)), l)\nu0 = Rational(1,2)\n# suite décroissante, bornée par un point fixe <= u0\ncand = [s for s in sols if s <= u0]\nreponse = max(cand)",
+ "remarque": "Les points fixes sont 1/4 et 3/4 ; la suite décroît depuis 1/2 et converge vers 1/4."
+}

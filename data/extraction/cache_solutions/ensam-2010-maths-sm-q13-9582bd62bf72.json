@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Traduction avec les quantificateurs.** « Aucun entier n'est supérieur à tous les autres » est la négation de « il existe un entier supérieur à tous les autres » :\n$$\\neg\\big(\\exists n\\in\\mathbb{Z},\\ \\forall m\\in\\mathbb{Z},\\ m\\le n\\big)\\iff \\forall n\\in\\mathbb{Z},\\ \\exists m\\in\\mathbb{Z},\\ m>n.$$\nOn obtient la seconde forme en échangeant les quantificateurs ($\\exists \\leftrightarrow \\forall$) et en niant la relation ($m\\le n$ devient $m>n$).\n\n**Étape 2 — Preuve.** Soit $n$ un entier quelconque. On choisit $m=n+1$. C'est bien un entier, et $m>n$. La proposition est donc vérifiée pour tout $n$.\n\n**Étape 3 — Conclusion.** $\\mathbb{Z}$ (comme $\\mathbb{N}$) n'admet pas de plus grand élément : la proposition est **vraie**.\n\n**Piège à éviter :** on ne nie pas « aucun » en gardant le même quantificateur. Inverser l'ordre des quantificateurs change aussi le sens : $\\exists m,\\ \\forall n,\\ m>n$ est une proposition fausse.\n\nRéponse : **A**.",
+ "option": 0,
+ "reponse": "\\forall n\\in\\mathbb{Z},\\ \\exists m\\in\\mathbb{Z},\\ m>n \\text{ : vraie}",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 656
+}

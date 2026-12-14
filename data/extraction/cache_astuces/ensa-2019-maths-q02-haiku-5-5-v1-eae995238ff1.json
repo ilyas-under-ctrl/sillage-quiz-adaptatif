@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Suite définie par une somme, encadrement par monotonie de la fonction inverse",
+ "astuces": [
+  {
+   "nom": "Encadrement par monotonie",
+   "description": "Pour majorer et minorer un terme d'une somme, encadrer chaque terme en utilisant la monotonie de la fonction qui le définit, puis sommer les inégalités.",
+   "role": "cle",
+   "etape": "Étape 1 : encadrer 1/(2k+n) pour 1 ≤ k ≤ n"
+  },
+  {
+   "nom": "Sommation d'inégalités",
+   "description": "Additionner membre à membre des inégalités valables pour un même indice variable, en comptant le nombre de termes de la somme.",
+   "role": "routine",
+   "etape": "Étape 2 : sommer les n inégalités pour obtenir un encadrement de u_n"
+  },
+  {
+   "nom": "Étude de la borne atteinte",
+   "description": "Vérifier si une borne de l'encadrement est atteinte pour une valeur particulière de n, afin de trancher entre intervalle ouvert et fermé.",
+   "role": "cle",
+   "etape": "Étape 3 : constater que u_1 = 1/3, donc la borne inférieure est atteinte"
+  },
+  {
+   "nom": "Passage à la limite par somme de Riemann",
+   "description": "Réécrire une somme de n termes comme une somme de Riemann (1/n)·Σ f(k/n) et identifier sa limite comme une intégrale, pour vérifier la cohérence d'un encadrement.",
+   "role": "routine",
+   "etape": "Étape 4 : vérification de la limite par intégrale de Riemann"
+  }
+ ],
+ "prerequis": [
+  "Monotonie de la fonction inverse",
+  "Inégalités et sommes",
+  "Suites numériques bornées",
+  "Sommes de Riemann et intégrale",
+  "Logarithme népérien (calcul d'intégrale)"
+ ],
+ "piege": "Ne pas conclure à un intervalle ouvert à gauche : la borne 1/3 est atteinte pour n = 1, donc elle appartient à I.",
+ "_jetons_sortie": 691
+}

@@ -1,0 +1,11 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Confusion avec l'association en série ou avec les résistances en parallèle",
+   "categorie": "notion",
+   "retour": "Tu as sans doute appliqué à l'association en parallèle la règle des condensateurs en série (ou celle des résistances en parallèle). Pour des condensateurs en parallèle, la tension est commune et les charges s'ajoutent : écris $Q=Q_1+Q_2$ puis compare $C_{eq}$ à chaque capacité.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 184
+}

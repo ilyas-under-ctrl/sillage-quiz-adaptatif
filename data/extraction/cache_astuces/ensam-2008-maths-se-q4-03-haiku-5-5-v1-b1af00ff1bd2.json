@@ -1,0 +1,32 @@
+{
+ "type_exercice": "Limite à l'infini, forme indéterminée ∞−∞ avec racine carrée",
+ "astuces": [
+  {
+   "nom": "Expression conjuguée",
+   "description": "Pour lever une forme ∞−∞ impliquant une racine, multiplier et diviser par l'expression conjuguée (a−b)(a+b)=a²−b².",
+   "role": "cle",
+   "etape": "Étape 2 : multiplication par √(x²+x+1)+x pour faire disparaître la racine au numérateur"
+  },
+  {
+   "nom": "Factorisation par le terme dominant",
+   "description": "Mettre en facteur la plus haute puissance de x au numérateur et au dénominateur pour faire apparaître des termes tendant vers 0.",
+   "role": "routine",
+   "etape": "Étape 3 : factorisation par x et simplification sous la racine avec √(x²)=x pour x>0"
+  },
+  {
+   "nom": "Passage à la limite par termes tendant vers 0",
+   "description": "Remplacer 1/x et 1/x² par 0 lorsque x tend vers l'infini, puis calculer la limite de la fraction résultante.",
+   "role": "routine",
+   "etape": "Étape 4 : calcul de la limite du quotient (1+1/x)/(√(1+1/x+1/x²)+1)"
+  }
+ ],
+ "prerequis": [
+  "Limites à l'infini",
+  "Formes indéterminées",
+  "Racine carrée",
+  "Identité remarquable a²−b²",
+  "Factorisation par le terme dominant"
+ ],
+ "piege": "Croire que √(x²+x+1) ≈ x donne une limite nulle, alors que le terme en x sous la racine contribue 1/2 à la limite.",
+ "_jetons_sortie": 563
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Lecture du schéma.** L'énoncé ne précise pas explicitement le rôle des interrupteurs. Sur la figure, $K_2$ et $K_3$ semblent montés en dérivation : $K_2$ aux bornes de $R_r$, $K_3$ aux bornes de $G$. Toute la suite repose sur cette lecture.\n\n1) **Circuit retenu.**\n- $K_4$ ouvert : la branche des deux condensateurs en série ($u_1$, $u_2$) ne conduit pas, donc $i_2=0$ et $i=i_1$.\n- $K_2$ fermé court-circuite $R_r$ ; $K_3$ fermé court-circuite $G$.\n- Avec $K_1$ en position (2), il reste un circuit série formé du condensateur $C$ (tension $u$) et de la bobine $(L,r)$.\n\n2) **Relation courant–tension du condensateur.** Le condensateur se décharge dans la bobine. Avec l'orientation de $i$ de la figure : $i=-C\\dfrac{du}{dt}$.\n\n3) **Loi d'additivité des tensions** dans la maille : $u=u_L=ri+L\\dfrac{di}{dt}$.\n\n4) **Substitution.** On remplace $i$ et $\\dfrac{di}{dt}=-C\\dfrac{d^2u}{dt^2}$ :\n$$u=-rC\\frac{du}{dt}-LC\\frac{d^2u}{dt^2}$$\n$$\\Rightarrow\\ \\frac{d^2u}{dt^2}+\\frac{r}{L}\\frac{du}{dt}+\\frac{1}{LC}u=0$$\n\n5) **Identification** avec la forme demandée :\n$$A=\\frac{r}{L},\\qquad B=\\frac{1}{LC}$$\nLe terme d'amortissement $A$ ne contient que $r$, puisque $R_r$ et $G$ sont court-circuités.\n\n**Réserve.** Si au contraire $K_2$ et $K_3$ étaient en série avec $R_r$ et $G$, leur fermeture les inclurait dans la maille. On aurait alors $A=\\dfrac{r+R_r-k_0}{L}$, avec $B$ inchangé.",
+ "option": null,
+ "reponse": "A=\\frac{r}{L},\\quad B=\\frac{1}{LC}",
+ "valeur_numerique": null,
+ "confiance": 0.6,
+ "_jetons_sortie": 1869
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Expressions de $S_{2p}$ et $S_{2p+1}$.**\nAvec la formule $S_n=\\left(\\frac{n(n+1)}{2}\\right)^2$ :\n$$S_{2p}=\\left(\\frac{2p(2p+1)}{2}\\right)^2=p^2(2p+1)^2,$$\n$$S_{2p+1}=\\left(\\frac{(2p+1)(2p+2)}{2}\\right)^2=(2p+1)^2(p+1)^2.$$\n\n**Étape 2 — Mise en facteur du terme commun.**\nOn utilise la propriété $(ca)\\wedge(cb)=c\\,(a\\wedge b)$ pour $c\\in\\mathbb{N}^*$, avec $c=(2p+1)^2$ :\n$$S_{2p}\\wedge S_{2p+1}=(2p+1)^2\\,\\big(p^2\\wedge (p+1)^2\\big).$$\n\n**Étape 3 — Les entiers $p$ et $p+1$ sont premiers entre eux.**\nTout diviseur commun de $p$ et $p+1$ divise leur différence $(p+1)-p=1$. Donc $p\\wedge(p+1)=1$.\n\n**Étape 4 — Passage aux carrés.**\nSi $a\\wedge b=1$, alors $a^2\\wedge b^2=1$. En effet, un nombre premier qui diviserait $a^2$ et $b^2$ diviserait $a$ et $b$ (lemme d'Euclide), ce qui est impossible. Ainsi $p^2\\wedge(p+1)^2=1$.\n\n**Conclusion :**\n$$S_{2p}\\wedge S_{2p+1}=(2p+1)^2.$$\n\n**Vérification pour $p=1$ :** $S_2=9$ et $S_3=36$, donc $9\\wedge 36=9=3^2$. C'est bien $(2\\times1+1)^2$.",
+ "option": null,
+ "reponse": "(2p+1)^2",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 848
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Traduction en congruence.** Il existe un entier $y$ tel que $43x+77y=27$ si et seulement si $77$ divise $27-43x$, c'est-à-dire $43x\\equiv 27 \\pmod{77}$. Comme $\\gcd(43,77)=1$, il y a des solutions.\n\n**Étape 2 – Inverse de $43$ modulo $77$ (algorithme d'Euclide).** On effectue les divisions :\n$$77=43+34,\\quad 43=34+9,\\quad 34=3\\cdot 9+7,\\quad 9=7+2,\\quad 7=3\\cdot 2+1.$$\nEn remontant les calculs, on obtient $1=19\\cdot 77-34\\cdot 43$. Donc $43^{-1}\\equiv -34\\equiv 43 \\pmod{77}$.\n\nVérification : $43^2=1849=24\\cdot 77+1$.\n\n**Étape 3 – Résolution de la congruence.** On multiplie les deux membres par l'inverse :\n$$x\\equiv 27\\cdot 43=1161 \\pmod{77}.$$\nOr $1161=15\\cdot 77+6$, donc $x\\equiv 6\\pmod{77}$.\n\n**Étape 4 – Plus petit $x$ à trois chiffres.** Les solutions s'écrivent $x=6+77k$, avec $k$ entier. On obtient successivement $6$, puis $83$, puis $160$. Le plus petit entier $\\ge 100$ est donc $x=160$.\n\n**Étape 5 – Vérification.** $43\\cdot 160=6880$ et $27-6880=-6853=77\\cdot(-89)$. Donc $y=-89$ convient.\n\n**Étape 6 – Somme des chiffres.** $1+6+0=7$.",
+ "option": null,
+ "reponse": "7",
+ "valeur_numerique": 7,
+ "confiance": 0.97,
+ "_jetons_sortie": 1052
+}

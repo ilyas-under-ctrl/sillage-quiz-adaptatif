@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Intégration par parties.** On pose $u(t)=t-1$ et $v'(t)=e^{-t}$, donc $u'(t)=1$ et $v(t)=-e^{-t}$. Ces fonctions sont de classe $C^1$ sur $\\mathbb{R}$, donc :\n$$I=\\Big[-(t-1)e^{-t}\\Big]_0^x+\\int_0^x e^{-t}\\,dt.$$\n\n**Étape 2 – Crochet.** En $t=x$ : $-(x-1)e^{-x}$. En $t=0$ : $-(0-1)e^{0}=1$. Donc le crochet vaut $-(x-1)e^{-x}-1$.\n\n**Étape 3 – Intégrale restante.**\n$$\\int_0^x e^{-t}\\,dt=\\Big[-e^{-t}\\Big]_0^x=1-e^{-x}.$$\n\n**Étape 4 – Somme.**\n$$I=-(x-1)e^{-x}-1+1-e^{-x}=-x\\,e^{-x}.$$\n\n**Vérification.** La dérivée de $-xe^{-x}$ est $-e^{-x}+xe^{-x}=(x-1)e^{-x}$, ce qui est bien l'intégrande. De plus, l'expression s'annule en $x=0$.\n\n**Conclusion :** $I=-x\\,e^{-x}$ pour tout $x\\in\\mathbb{R}$.",
+ "option": null,
+ "reponse": "I=-x\\,e^{-x}",
+ "valeur_numerique": null,
+ "confiance": 0.98,
+ "_jetons_sortie": 850
+}

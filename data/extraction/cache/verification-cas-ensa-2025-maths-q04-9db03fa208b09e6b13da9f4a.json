@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx,y=symbols('x y', real=True)\neq=expand(2*((x-3)**2+y**2)-((x-5)**2+y**2))\n# eq = x^2+y^2-2x-7\na=eq.coeff(x,1)/2*(-1)\nb=eq.coeff(y,1)/2*(-1)\nc=eq.subs({x:0,y:0})\nr2=a**2+b**2-c\nreponse=(a,b,sqrt(r2))\noption=2 if (a==1 and b==0 and sqrt(r2)==2*sqrt(2)) else None",
+ "remarque": "On obtient (x-1)^2+y^2=8 : cercle de centre (1,0) et de rayon 2√2, option 2."
+}

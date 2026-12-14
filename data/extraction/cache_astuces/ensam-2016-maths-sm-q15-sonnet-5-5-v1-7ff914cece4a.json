@@ -1,0 +1,43 @@
+{
+ "type_exercice": "Divisibilité d'une expression polynomiale par k+3 dans Z (valeurs entières d'une fraction)",
+ "astuces": [
+  {
+   "nom": "Réduction modulo le diviseur",
+   "description": "Pour tester si un entier d = k+a divise un polynôme P(k), on remplace k par -a (congruence k ≡ -a mod d) afin d'obtenir le reste constant de P modulo d.",
+   "role": "cle",
+   "etape": "Remplacer k par -3 dans chaque facteur du produit"
+  },
+  {
+   "nom": "Compatibilité des congruences avec le produit",
+   "description": "Les congruences se multiplient : le reste d'un produit est le produit des restes modulo le même entier.",
+   "role": "routine",
+   "etape": "Obtenir P(k) ≡ 1×7 = 7 mod (k+3)"
+  },
+  {
+   "nom": "Ramener à un diviseur d'une constante",
+   "description": "La divisibilité de P(k) par k+3 équivaut à la divisibilité de la constante restante par k+3, ce qui limite k à un ensemble fini.",
+   "role": "cle",
+   "etape": "Conclure que k+3 divise 7"
+  },
+  {
+   "nom": "Liste des diviseurs relatifs",
+   "description": "On énumère tous les diviseurs d'un entier, positifs et négatifs, puis on résout l'équation linéaire correspondante pour chacun.",
+   "role": "routine",
+   "etape": "Résoudre k+3 ∈ {±1, ±7}"
+  },
+  {
+   "nom": "Vérification des valeurs exclues",
+   "description": "On contrôle que les solutions trouvées respectent la condition d'existence du dénominateur et on teste une valeur.",
+   "role": "routine",
+   "etape": "Vérifier k ≠ -3 et tester k=4"
+  }
+ ],
+ "prerequis": [
+  "Divisibilité dans Z",
+  "Congruences",
+  "Diviseurs d'un entier",
+  "Fractions et valeurs entières"
+ ],
+ "piege": "Oublier les diviseurs négatifs de 7 (donc les solutions -4 et -10) ou développer le produit au lieu de réduire modulo k+3.",
+ "_jetons_sortie": 719
+}

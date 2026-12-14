@@ -1,0 +1,20 @@
+{
+ "options": {
+  "0": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  },
+  "1": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Teste avec $u_n=2n$ : ici $u_{n+1}-u_n=2$, donc calcule $\\frac{u_n}{n}$ et vois ce que devient la limite."
+  },
+  "2": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "$u_n$ se comporte comme $n$ fois une constante, donc le quotient reste fini."
+  }
+ },
+ "_jetons_sortie": 186
+}

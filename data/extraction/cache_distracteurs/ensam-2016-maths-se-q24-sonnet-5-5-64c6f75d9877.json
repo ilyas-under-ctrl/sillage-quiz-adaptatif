@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Ne garde qu'une seule racine, ou une seule solution par racine",
+   "categorie": "raisonnement",
+   "retour": "Tu t'arrêtes trop tôt : après avoir résolu $2s^2+s-1=0$, il faut exploiter chacune des deux valeurs de $s=\\sin x$. Dans $[0,2\\pi]$, une valeur de sinus peut aussi avoir plusieurs antécédents ; repasse sur le cercle trigonométrique.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Oublie une solution : une seule pour $\\sin x=\\frac12$ ou $-1$ omis",
+   "categorie": "raisonnement",
+   "retour": "Il te manque un cas : soit tu n'as pris qu'un seul angle pour $\\sin x=\\frac12$, soit tu as écarté la racine $s=-1$ alors qu'elle est dans $[-1,1]$. Vérifie chaque racine puis liste tous les angles de $[0,2\\pi]$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Compte deux solutions pour $\\sin x=-1$ au lieu d'une",
+   "categorie": "notion",
+   "retour": "Avec $\\sin x=-1$, tu comptes trop d'angles : sur le cercle trigonométrique, un seul point sur $[0,2\\pi]$ a pour ordonnée $-1$. Recompte aussi les solutions de $\\sin x=\\frac12$, sans en inventer.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 540
+}

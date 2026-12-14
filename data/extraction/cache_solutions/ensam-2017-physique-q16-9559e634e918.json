@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Système et référentiel.** On étudie la bille (S) dans le référentiel terrestre, supposé galiléen. Le repère est $(O,\\vec i,\\vec k)$, avec $Ox$ horizontal vers la droite et $Oz$ vertical vers le haut. Après O, en l'absence de frottements, la seule force est le poids $\\vec P = m\\vec g = -mg\\,\\vec k$.\n\n**Étape 2 – Deuxième loi de Newton.** $m\\vec a = m\\vec g$, donc $\\vec a = \\vec g$. Les composantes sont $a_x = 0$ et $a_z = -g$.\n\n**Étape 3 – Conditions initiales.** À $t=0$, la bille est en O : $x_0 = 0$ et $z_0 = 0$. La vitesse $\\vec V_0$ est dirigée vers le bas, sous l'horizontale, avec l'angle $\\alpha$. On a donc $V_{0x} = V_0\\cos\\alpha$ et $V_{0z} = -V_0\\sin\\alpha$.\n\n**Étape 4 – Intégration des vitesses.** On intègre l'accélération :\n$$v_x(t) = V_0\\cos\\alpha, \\qquad v_z(t) = -g\\,t - V_0\\sin\\alpha$$\n\n**Étape 5 – Intégration des positions.** On intègre à nouveau, avec $x_0 = z_0 = 0$ :\n$$x(t) = (V_0\\cos\\alpha)\\,t, \\qquad z(t) = -\\frac{1}{2}g\\,t^2 - (V_0\\sin\\alpha)\\,t$$\n\n**Piège classique :** le signe de $V_{0z}$. La vitesse initiale pointe vers le bas alors que l'axe $Oz$ est orienté vers le haut, d'où le signe moins devant $V_0\\sin\\alpha$.",
+ "option": null,
+ "reponse": "x(t)=V_0\\cos\\alpha\\, t,\\quad z(t)=-\\frac{1}{2}g t^2 - V_0\\sin\\alpha\\, t",
+ "valeur_numerique": null,
+ "confiance": 0.93,
+ "_jetons_sortie": 870
+}

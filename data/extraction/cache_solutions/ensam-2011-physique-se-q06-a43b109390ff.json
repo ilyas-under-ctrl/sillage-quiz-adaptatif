@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Bilan des forces sur $m_1$.** On prend un axe horizontal orienté dans le sens du mouvement (vers le moteur) et un axe vertical orienté vers le haut. Les forces sont :\n- le poids $m_1\\vec g$ ;\n- la réaction normale $\\vec N$ ;\n- le frottement $\\vec T$, opposé au mouvement, de norme $\\mu N$ ;\n- la force du moteur $\\vec F$, inclinée de $\\alpha$ au-dessus de l'horizontale ;\n- la tension $\\vec T_1$ du câble, dirigée vers la poulie, donc opposée au mouvement.\n\n**Étape 2 – RFD sur l'axe vertical.** Il n'y a pas de mouvement vertical, donc :\n$$N + F\\sin\\alpha - m_1 g = 0 \\;\\Rightarrow\\; N = m_1 g - F\\sin\\alpha$$\n\n**Étape 3 – RFD sur l'axe horizontal.** On a $\\sum F_x = m_1\\gamma$ :\n$$F\\cos\\alpha - T_1 - \\mu N = m_1\\gamma$$\n\n**Étape 4 – Expression de $T_1$.** On remplace $N$ par son expression :\n$$F\\cos\\alpha - T_1 - \\mu(m_1 g - F\\sin\\alpha) = m_1\\gamma$$\n$$T_1 = F(\\cos\\alpha + \\mu\\sin\\alpha) - m_1(\\mu g + \\gamma)$$\n\n**Remarque.** La composante verticale de $F$ diminue la réaction normale, donc le frottement. C'est pour cela que le terme $+\\mu F\\sin\\alpha$ apparaît.",
+ "option": null,
+ "reponse": "T_1 = F(\\cos\\alpha + \\mu\\sin\\alpha) - m_1(\\mu g + \\gamma)",
+ "valeur_numerique": null,
+ "confiance": 0.88,
+ "_jetons_sortie": 898
+}

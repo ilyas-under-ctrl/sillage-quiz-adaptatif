@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Somme des puissances des racines d'un polynôme (relations de Viète)",
+ "astuces": [
+  {
+   "nom": "Relations de Viète",
+   "description": "Exprimer la somme et les produits des racines d'un polynôme à partir de ses coefficients, sans calculer les racines.",
+   "role": "cle",
+   "etape": "Étape 1 : calcul de la somme des racines à partir du coefficient de x^2"
+  },
+  {
+   "nom": "Réduction par l'équation",
+   "description": "Remplacer une puissance d'une racine par une expression de degré inférieur en utilisant le fait que la racine annule le polynôme.",
+   "role": "cle",
+   "etape": "Étape 2 : écriture de x_i^3 = 1 - 2x_i"
+  },
+  {
+   "nom": "Sommation et linéarité",
+   "description": "Additionner termes à termes une égalité valable pour chaque racine, puis factoriser les sommes de racines par les relations de Viète.",
+   "role": "routine",
+   "etape": "Étape 3 : somme des trois égalités"
+  },
+  {
+   "nom": "Identité des sommes de Newton",
+   "description": "Utiliser l'identité reliant la somme des cubes des racines à s1, s2 et p (somme, somme des produits deux à deux, produit) pour vérifier un résultat.",
+   "role": "routine",
+   "etape": "Vérification par une autre méthode"
+  }
+ ],
+ "prerequis": [
+  "Relations coefficients-racines (Viète)",
+  "Polynômes du troisième degré",
+  "Racine d'un polynôme",
+  "Sommes et identités remarquables"
+ ],
+ "piege": "Oublier que la somme des racines vaut -b/a (ici 0 car il n'y a pas de terme en x^2) et tenter de calculer les racines explicitement, ce qui est inutilement lourd.",
+ "_jetons_sortie": 599
+}

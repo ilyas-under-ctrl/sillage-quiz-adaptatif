@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Forme réduite de la sphère.** On complète les carrés :\n$$x^2-2x+y^2+4y+z^2+2z+1=0 \\iff (x-1)^2+(y+2)^2+(z+1)^2=1+4+1-1=5.$$\n$\\mathcal{S}$ a donc pour centre $\\Omega(1,-2,-1)$ et pour rayon $R=\\sqrt5$.\n\n**Étape 2 – Remarque clé.** Le centre $\\Omega(1,-2,-1)$ a les mêmes coordonnées que $C$. Donc $\\Omega=C$.\n\n**Étape 3 – Le plan $(ABC)$ est bien défini.** On calcule $\\vec{CA}=(\\sqrt2-1,\\,1,\\,3)$ et $\\vec{CB}=(2,\\,2-\\sqrt3,\\,2)$. Leur produit vectoriel vaut\n$$\\vec{CA}\\wedge\\vec{CB}=\\big(3\\sqrt3-4,\\;8-2\\sqrt2,\\;2\\sqrt2-\\sqrt6+\\sqrt3-4\\big).$$\nCe vecteur n'est pas nul, car sa deuxième composante $8-2\\sqrt2$ est non nulle. Les points $A$, $B$, $C$ ne sont donc pas alignés : le plan $(ABC)$ existe et ce vecteur en est un vecteur normal.\n\n**Étape 4 – Distance du centre au plan.** Le centre $C$ appartient au plan $(ABC)$, donc $d(\\Omega,(ABC))=0<R=\\sqrt5$. Le plan coupe la sphère selon un cercle de rayon\n$$r=\\sqrt{R^2-d^2}=\\sqrt{5-0}=\\sqrt5.$$\nC'est un grand cercle de la sphère.\n\n**Conclusion :** $\\mathcal{S}\\cap(ABC)$ est le cercle de centre $C(1,-2,-1)$ et de rayon $\\sqrt5$, contenu dans le plan $(ABC)$.",
+ "option": null,
+ "reponse": "\\mathcal{S}\\cap(ABC)\\text{ est le cercle de centre }C(1,-2,-1)\\text{ et de rayon }\\sqrt5",
+ "valeur_numerique": 2.2360679775,
+ "confiance": 0.9,
+ "_jetons_sortie": 1285
+}

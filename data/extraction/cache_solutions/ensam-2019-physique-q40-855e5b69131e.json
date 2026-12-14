@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Nombre de noyaux.** Le nombre de noyaux dans une masse $m$ vaut $N=\\dfrac{m}{M}N_A$. Avec $m=1{,}0\\ \\mathrm{g}$ :\n$$N=\\frac{1{,}0}{131}\\times6{,}02\\times10^{23}\\approx4{,}60\\times10^{21}\\ \\text{noyaux}$$\n\n**Étape 2 – Constante radioactive.** On utilise $\\lambda=\\dfrac{\\ln 2}{t_{1/2}}$, avec la demi-vie convertie en secondes : $t_{1/2}=8{,}1\\times86400=6{,}998\\times10^{5}\\ \\mathrm{s}$. On obtient :\n$$\\lambda=\\frac{0{,}693}{6{,}998\\times10^{5}}\\approx9{,}90\\times10^{-7}\\ \\mathrm{s^{-1}}$$\n\n**Étape 3 – Activité.** L'activité est donnée par $A=\\lambda N$ :\n$$A=9{,}90\\times10^{-7}\\times4{,}60\\times10^{21}\\approx4{,}6\\times10^{15}\\ \\mathrm{Bq}$$\n\n**Remarque.** Il faut exprimer $t_{1/2}$ en secondes pour obtenir des becquerels ($1\\ \\mathrm{Bq}=1$ désintégration par seconde). En gardant $t_{1/2}$ en jours, on trouverait un résultat 86400 fois trop grand.",
+ "option": null,
+ "reponse": "A\\approx4{,}6\\times10^{15}\\ \\mathrm{Bq}",
+ "valeur_numerique": 4550000000000000.0,
+ "confiance": 0.88,
+ "_jetons_sortie": 834
+}

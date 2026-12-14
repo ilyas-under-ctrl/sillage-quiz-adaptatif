@@ -1,0 +1,8 @@
+{
+ "solution": "1. En régime permanent, toutes les grandeurs sont constantes. La charge $q$ du condensateur, et donc sa tension $u_C = q/C$, ne varient plus.\n2. L'intensité du courant dans la branche du condensateur s'écrit $i = \\dfrac{dq}{dt} = C\\,\\dfrac{du_C}{dt}$.\n3. Comme $u_C$ est constante, $\\dfrac{du_C}{dt} = 0$, d'où $i(\\infty) = 0\\ \\text{A}$.\n4. Le condensateur se comporte alors comme un interrupteur ouvert : aucun courant ne traverse sa branche. Ce résultat vaut quelle que soit la position de $K$. Avec $K$ en (1), le condensateur est chargé sous la tension $E$. Avec $K$ en (2), $q(t)$ tend vers la constante $A$ : la forme $q(t) = A + Be^{-t/\\tau}$ donne $\\dfrac{dq}{dt} \\to 0$ quand $t \\to \\infty$.\n\nRéponse : $i(\\infty) = 0\\ \\text{A}$.",
+ "option": null,
+ "reponse": "i(\\infty)=0\\ \\text{A}",
+ "valeur_numerique": 0,
+ "confiance": 0.95,
+ "_jetons_sortie": 540
+}

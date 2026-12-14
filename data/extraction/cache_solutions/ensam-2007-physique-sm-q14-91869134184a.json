@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Expression de $V$.** On applique le théorème de l'énergie cinétique entre la cathode (vitesse initiale négligeable) et la sortie de la zone d'accélération. C'est la relation (1) :\n$$\\tfrac12 mV^2=eU \\;\\Rightarrow\\; V=\\sqrt{\\frac{2eU}{m}}=\\sqrt{\\frac{2e}{m}}\\,\\sqrt{U}$$\n\n**Étape 2 – Conclusion.** Le facteur $\\sqrt{2e/m}$ est une constante. Donc $V$ est proportionnelle à $\\sqrt{U}$ : la proposition D est correcte.\n\n**Étape 3 – Élimination des autres options.**\n- A est fausse : $V$ dépend de $U$.\n- B est fausse : $V$ n'est pas proportionnelle à $U$, mais à $\\sqrt{U}$.\n- C est fausse : si $U$ est multipliée par 2, $V$ est multipliée par $\\sqrt{2}\\approx1{,}41$ et non par 2. C'est le piège classique qui confond proportionnalité à $U$ et à $\\sqrt{U}$.\n\n**Réponse : D**",
+ "option": 3,
+ "reponse": "V=\\sqrt{\\frac{2e}{m}}\\sqrt{U}",
+ "valeur_numerique": null,
+ "confiance": 0.98,
+ "_jetons_sortie": 518
+}

@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Taux d'avancement final d'un acide faible en solution aqueuse",
+ "astuces": [
+  {
+   "nom": "Concentration molaire depuis une masse",
+   "description": "Convertir une masse de solide en quantité de matière par n = m/M, puis en concentration par C = n/V après dissolution.",
+   "role": "routine",
+   "etape": "Calcul de la concentration apportée en acide ascorbique (étape 1)"
+  },
+  {
+   "nom": "Avancement maximal par tableau d'avancement",
+   "description": "Pour une réaction limitée, l'avancement maximal est celui qui consomme totalement le réactif limitant, soit x_max = C·V pour un acide consommé en totalité.",
+   "role": "routine",
+   "etape": "Identification de x_max dans la stœchiométrie de la réaction avec l'eau (étape 2)"
+  },
+  {
+   "nom": "Avancement final par le pH",
+   "description": "La concentration en ion oxonium à l'équilibre se déduit du pH par [H3O+] = 10^(-pH), et le lien à l'avancement final passe par la stœchiométrie 1:1 du produit.",
+   "role": "cle",
+   "etape": "Calcul de x_f à partir de [H3O+]_f = 10^(-3) mol/L (étape 3)"
+  },
+  {
+   "nom": "Taux d'avancement et simplification par le volume",
+   "description": "Le taux d'avancement final est le rapport τ = x_f / x_max ; lorsque les grandeurs sont proportionnelles au même volume, ce rapport se réduit à un rapport de concentrations, ce qui évite de manipuler le volume.",
+   "role": "cle",
+   "etape": "Calcul de τ = [H3O+]_f / C (étape 4)"
+  }
+ ],
+ "prerequis": [
+  "Quantité de matière et masse molaire",
+  "Concentration molaire",
+  "Tableau d'avancement",
+  "Réaction limitée et taux d'avancement final",
+  "Définition du pH",
+  "Couple acide/base et acide faible"
+ ],
+ "piege": "Ne pas confondre le taux d'avancement final avec le taux de dissociation puisque ici les deux coïncident, et oublier que le pH donne [H3O+] et non la concentration de l'acide restant ; ne pas confondre x_max (acide totalement consommé) avec x_f.",
+ "_jetons_sortie": 771
+}

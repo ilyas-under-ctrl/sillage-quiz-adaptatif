@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Lire la proposition.** Elle affirme qu'il existe un réel $x \\neq 0$ tel que, pour tous $y \\neq 0$ et $z \\neq 0$, on ait $z = xy$. Autrement dit, un même $x$ devrait vérifier l'égalité pour tous les couples $(y,z)$ possibles.\n\n**Étape 2 — Écrire la négation.** On échange les quantificateurs et on nie la relation :\n$$\\forall x\\in\\mathbb{R}^*,\\ \\exists y\\in\\mathbb{R}^*,\\ \\exists z\\in\\mathbb{R}^*,\\ z\\neq xy.$$\nPour montrer que la proposition est fausse, il suffit de prouver cette négation.\n\n**Étape 3 — Construire un contre-exemple.** Soit $x\\in\\mathbb{R}^*$ quelconque. On choisit $y = 1$ et $z = 2x$ :\n- $y = 1$ est bien non nul ;\n- $z = 2x$ est non nul, car $x \\neq 0$.\n\nOn a alors $xy = x$. Or $x \\neq 2x$, puisque $x \\neq 0$. Donc $z \\neq xy$.\n\n**Étape 4 — Conclure.** La négation est vraie pour tout $x\\in\\mathbb{R}^*$, donc la proposition (b) est **fausse**. Intuitivement, une fois $x$ et $y$ fixés, $z$ est imposé (égal à $xy$) : il ne peut donc pas prendre toutes les valeurs de $\\mathbb{R}^*$.\n\nRéponse : **B**.\n\n**Piège à éviter :** on pourrait être tenté de répondre A en pensant à « pour tous $y, z$, il existe $x = z/y$ ». C'est une autre proposition : l'ordre des quantificateurs change le sens.",
+ "option": 1,
+ "reponse": "\\text{Fausse}",
+ "valeur_numerique": null,
+ "confiance": 0.98,
+ "_jetons_sortie": 852
+}

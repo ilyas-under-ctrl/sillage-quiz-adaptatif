@@ -1,0 +1,14 @@
+{
+ "options": {
+  "A": {
+   "retour": "Un seul cas particulier où le minimum s'annule ne dit rien sur tous les $(x,y,z)\\in[0,1]^3$ : ce n'est pas une règle générale. Cherche plutôt une relation valable pour tout le cube entre $\\alpha$ et les trois quantités dont il est le minimum."
+  },
+  "B": {
+   "retour": "Tu as pris un minorant pour un majorant. Le minimum est inférieur ou égal à chacune des trois quantités, donc à leur produit en cube : écris cette relation proprement avant de majorer chaque facteur."
+  },
+  "C": {
+   "retour": "Tu as supposé que l'inégalité était forcément stricte, sans vérifier le cas d'égalité d'une majoration. Examine si les bornes que tu utilises sont atteintes pour une valeur de la variable, puis calcule $\\alpha$ avec cette valeur pour trancher entre inégalité large et stricte."
+  }
+ },
+ "_jetons_sortie": 336
+}

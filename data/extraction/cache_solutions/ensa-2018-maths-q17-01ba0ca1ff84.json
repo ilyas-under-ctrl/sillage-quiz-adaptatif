@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Modélisation.** Une grille-réponses est la donnée, pour chacune des 20 questions, d'une réponse cochée parmi 4. C'est donc une liste ordonnée $(r_1, r_2, \\dots, r_{20})$ avec $r_i \\in \\{1,2,3,4\\}$ pour tout $i$.\n\n**Étape 2 — Dénombrement.** On applique le principe multiplicatif : 4 choix pour la question 1, 4 pour la question 2, …, 4 pour la question 20. D'où\n$$N = \\underbrace{4\\times 4\\times\\cdots\\times 4}_{20\\ \\text{facteurs}} = 4^{20}.$$\nC'est le nombre d'applications d'un ensemble à 20 éléments (les questions) dans un ensemble à 4 éléments (les réponses).\n\n**Étape 3 — Ordre de grandeur.** $4^{20} = 2^{40} \\approx 1{,}1\\times 10^{12}$.\n\n**Pièges à écarter.**\n- A ($24$) et C ($80 = 20\\times 4$) : on a additionné ou multiplié les nombres au lieu d'appliquer le principe multiplicatif.\n- B ($20^4$) : la base et l'exposant sont inversés. La base est le nombre de choix par question (4), l'exposant le nombre de questions (20).\n\n**Réponse : D**",
+ "option": 3,
+ "reponse": "4^{20}",
+ "valeur_numerique": 1099511627776,
+ "confiance": 0.99,
+ "_jetons_sortie": 558
+}

@@ -1,0 +1,11 @@
+{
+ "options": {
+  "1": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "les charges s'additionnent : $Q=Q_1+Q_2$, donc les capacités s'additionnent aussi.",
+   "explication": "Le retour indique que C_eq = C1 + C2, d'où C_eq > max(C1,C2) en un seul pas immédiat, ce qui révèle que « Vrai » est correct."
+  }
+ },
+ "_jetons_sortie": 145
+}

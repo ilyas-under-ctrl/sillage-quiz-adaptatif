@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Croit que la vitesse ne dépend pas de la tension",
+   "categorie": "notion",
+   "retour": "Dans la relation $\\tfrac12 mV^2=eU$, $U$ figure bien dans l'expression de $V$. Isole $V$ et regarde comment elle dépend de $U$ : une tension plus grande donne plus d'énergie aux électrons.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Confond la proportionnalité à $U$ avec celle à $\\sqrt{U}$ (oubli de la racine)",
+   "categorie": "formule",
+   "retour": "Tu as oublié que $V$ est au carré dans $\\tfrac12 mV^2=eU$ : c'est $V^2$, et non $V$, qui est proportionnelle à $U$. Isole $V$ et regarde quelle fonction de $U$ apparaît.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Suppose $V$ proportionnelle à $U$ : $U\\times2$ donne $V\\times2$",
+   "categorie": "raisonnement",
+   "retour": "Si $U$ devient $2U$, alors $V^2$ double, donc $V$ est multipliée par $\\sqrt{2}$ et non par $2$. Refais le calcul à partir de $V=\\sqrt{2eU/m}$ en remplaçant $U$ par $2U$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 492
+}

@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx=symbols('x', positive=True)\nval=integrate((log(1+x)-log(x))/x**2,(x,1,2))\nreponse=simplify(val)\nopts=[Rational(5,2)*log(2)+Rational(1,2)*log(3),Rational(7,2)*log(2)+Rational(3,2)*log(3),Rational(7,2)*log(2)-Rational(3,2)*log(3)-Rational(1,2),Rational(7,2)*log(2)]\noption=0\nfor i in range(4):\n    if abs(N(opts[i]-val))<1e-9:\n        option=i\n",
+ "remarque": "Résultat (7/2)ln2 - (3/2)ln3 - 1/2, option 2."
+}

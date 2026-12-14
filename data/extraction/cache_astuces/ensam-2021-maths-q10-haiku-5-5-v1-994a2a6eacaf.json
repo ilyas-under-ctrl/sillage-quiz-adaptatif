@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Décomposition en éléments simples avec pôle double",
+ "astuces": [
+  {
+   "nom": "Décomposition en éléments simples",
+   "description": "Écrire une fraction rationnelle comme somme de fractions simples dont les dénominateurs sont les facteurs du dénominateur initial, avec des puissances adaptées aux multiplicités.",
+   "role": "routine",
+   "etape": "Écriture de la forme a/(X+m) + b/(X+2) + c/(X+2)^2"
+  },
+  {
+   "nom": "Méthode des pôles simples",
+   "description": "Multiplier par le facteur linéaire associé à un pôle simple puis substituer la valeur annulant ce facteur pour obtenir le coefficient correspondant.",
+   "role": "cle",
+   "etape": "Calcul de a en posant X = -m"
+  },
+  {
+   "nom": "Méthode du pôle multiple",
+   "description": "Multiplier par le facteur à la puissance maximale du pôle multiple puis substituer la valeur annulant ce facteur pour obtenir le coefficient de plus haut degré.",
+   "role": "cle",
+   "etape": "Calcul de c en posant X = -2 après multiplication par (X+2)^2"
+  },
+  {
+   "nom": "Comparaison au comportement à l'infini",
+   "description": "Multiplier la décomposition par X puis faire tendre X vers l'infini pour relier les coefficients entre eux, en utilisant le degré du numérateur par rapport à celui du dénominateur.",
+   "role": "routine",
+   "etape": "Obtention de a + b = 0 en faisant tendre X vers +infini"
+  },
+  {
+   "nom": "Vérification numérique",
+   "description": "Choisir une valeur particulière du paramètre et de la variable pour contrôler la décomposition obtenue en comparant les deux membres.",
+   "role": "routine",
+   "etape": "Contrôle pour m = 0 et X = -1"
+  }
+ ],
+ "prerequis": [
+  "Décomposition en éléments simples",
+  "Fractions rationnelles",
+  "Pôles simples et multiples",
+  "Limite à l'infini d'une fraction rationnelle",
+  "Identification de coefficients"
+ ],
+ "piege": "Erreur de signe sur c : 1/(m-2) est l'opposé de 1/(2-m), ce qui rend la proposition C fausse et conduit à choisir E.",
+ "_jetons_sortie": 773
+}

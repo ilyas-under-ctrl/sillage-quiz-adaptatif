@@ -1,0 +1,8 @@
+{
+ "solution": "1) Pour que la vitesse reste constante, le mouvement doit être rectiligne uniforme. D'après le principe d'inertie (première loi de Newton), la somme des forces appliquées au véhicule est alors nulle : $\\vec{P}+\\vec{R}_N+\\vec{F}+\\vec{f}=\\vec{0}$.\n\n2) Sur la route horizontale, le poids $\\vec{P}$ et la réaction normale $\\vec{R}_N$ se compensent. Il reste, en projection sur l'axe du mouvement : $F-f=0$.\n\n3) On en déduit $F=f=250\\ \\mathrm{N}$.\n\n4) Remarque : pendant la phase d'accélération, $a=\\dfrac{12{,}5\\ \\mathrm{m/s}}{60\\ \\mathrm{s}}\\approx 0{,}208\\ \\mathrm{m/s^2}$ et $F=ma+f=1250+250=1500\\ \\mathrm{N}$. Il faut donc réduire la force motrice à $250\\ \\mathrm{N}$.\n\nPiège classique : croire qu'il faut une force « supplémentaire » pour avancer. À vitesse constante, la force motrice compense seulement les frottements. Les valeurs A, B et C ne vérifient pas $F=f$.\n\nRéponse : D",
+ "option": 3,
+ "reponse": "F = 250\\ \\mathrm{N}",
+ "valeur_numerique": 250,
+ "confiance": 0.97,
+ "_jetons_sortie": 541
+}

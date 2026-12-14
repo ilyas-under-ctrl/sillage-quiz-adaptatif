@@ -1,0 +1,8 @@
+{
+ "solution": "1) Lecture du schéma (interprétation de la figure 4) : avec $K_1$ et $K_3$ fermés et $K_2$ ouvert, la branche de $R_6$ est coupée. Le générateur $E$, en série avec $R_5$, alimente le pont $R_1,R_2,R_3,R_4$. Entre $A$ et $B$ (via $K_3$) se trouve le dipôle formé de $R_c$ en parallèle avec $C$.\n\n2) Hypothèse : le condensateur est déchargé avant la fermeture de $K_3$. L'énoncé ne le dit pas explicitement ; c'est la lecture standard.\n\n3) La tension aux bornes d'un condensateur est continue : $u_C(0^+)=u_C(0^-)=0$. À $t=0^+$, le condensateur se comporte donc comme un court-circuit.\n\n4) Le condensateur est branché directement entre $A$ et $B$. On en déduit $V_{AB}(0^+)=u_C(0^+)=0\\ \\mathrm{V}$.\n\n5) Comparaison avec la valeur à vide : pont seul, avec $R_1=200\\ \\Omega$, $R_2=100\\ \\Omega$, $R_3=50\\ \\Omega$, $R_4=100\\ \\Omega$.\n- La résistance du pont vaut $(300\\parallel150)=100\\ \\Omega$.\n- Le courant débité est $I=\\dfrac{15}{100+25}=0{,}12\\ \\mathrm{A}$, d'où $V_{CD}=12\\ \\mathrm{V}$.\n- Par diviseurs de tension, $V_A=8\\ \\mathrm{V}$ et $V_B=4\\ \\mathrm{V}$, donc $V_{AB}=4\\ \\mathrm{V}$.\n\nCette valeur n'est atteinte qu'en régime transitoire puis permanent, pas à $t=0^+$.\n\n6) Options écartées : 15 V (A) est la f.é.m. et non une tension du pont. Les valeurs 6,976 V (B) et 0,697 V (C) ignorent la continuité de la tension du condensateur.\n\nRéponse : D.",
+ "option": 3,
+ "reponse": "V_{AB}(0^+)=0\\ \\mathrm{V}",
+ "valeur_numerique": 0,
+ "confiance": 0.75,
+ "_jetons_sortie": 1568
+}

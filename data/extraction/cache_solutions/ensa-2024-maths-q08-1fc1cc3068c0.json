@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Fonction auxiliaire.** On pose $g(x)=e^{-ax}f(x)$ sur $[0,+\\infty[$. Elle est dérivable comme produit de fonctions dérivables, et\n$$g'(x)=e^{-ax}\\big(f'(x)-a\\,f(x)\\big).$$\n\n**Étape 2 — Signe de $g'$.** Par hypothèse, $f'(x)-a\\,f(x)\\le 0$. Comme $e^{-ax}>0$, on a $g'(x)\\le 0$. Donc $g$ est décroissante sur $[0,+\\infty[$.\n\n**Étape 3 — Encadrement de $g$.** D'une part, $g(0)=f(0)=0$ et $g$ est décroissante, donc $g(x)\\le 0$ pour tout $x\\ge 0$. D'autre part, $f$ est à valeurs dans $[0,+\\infty[$, donc $g(x)=e^{-ax}f(x)\\ge 0$.\n\n**Étape 4 — Conclusion.** On obtient $g(x)=0$ pour tout $x\\ge 0$. Puisque $e^{-ax}\\neq 0$, il vient $f(x)=0$ pour tout $x\\ge 0$ : $f$ est la fonction constante nulle.\n\n**Options écartées.**\n- A et B sont fausses : la fonction nulle n'est pas strictement monotone.\n- D est fausse, car $f(0)=0$ interdit une constante non nulle.\n\n**Réponse : C**",
+ "option": 2,
+ "reponse": "f\\equiv 0",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 697
+}

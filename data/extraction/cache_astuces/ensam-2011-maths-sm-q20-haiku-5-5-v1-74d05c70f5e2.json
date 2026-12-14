@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Suite définie par récurrence, limite via forme exponentielle et suite géométrique",
+ "astuces": [
+  {
+   "nom": "Passage à la forme exponentielle",
+   "description": "Écrire les termes d'une suite positive sous la forme d'une puissance d'une base fixe afin de transformer une relation de récurrence multiplicative ou radicale en une relation affine.",
+   "role": "cle",
+   "etape": "Étape 2 : poser u_n = 2^{a_n} pour transformer la récurrence en a_{n+1} = (1+a_n)/2"
+  },
+  {
+   "nom": "Suite géométrique par translation",
+   "description": "Lorsqu'une suite vérifie une relation affine a_{n+1} = q a_n + b, on pose c_n = a_n - L où L est le point fixe ; la suite (c_n) est géométrique de raison q et on en déduit le terme général.",
+   "role": "cle",
+   "etape": "Étape 3 : introduire a_n - 1 pour obtenir une suite géométrique de raison 1/2 et en déduire a_n"
+  },
+  {
+   "nom": "Passage à la limite par continuité",
+   "description": "Si une suite converge vers L et que f est continue en L, alors f(suite) converge vers f(L).",
+   "role": "routine",
+   "etape": "Étape 4 : passer à la limite dans 2^{a_n} grâce à la continuité de x ↦ 2^x"
+  },
+  {
+   "nom": "Calcul du point fixe",
+   "description": "La limite d'une suite définie par récurrence, si elle existe, est solution de l'équation obtenue en passant la relation de récurrence à la limite ; vérifier le signe pour écarter les solutions parasites.",
+   "role": "routine",
+   "etape": "Vérification : résoudre ℓ = sqrt(2ℓ) avec ℓ > 0"
+  }
+ ],
+ "prerequis": [
+  "suites récurrentes",
+  "suites géométriques",
+  "fonctions exponentielles et puissances",
+  "continuité et passage à la limite",
+  "racines carrées et équations irrationnelles"
+ ],
+ "piege": "Oublier de vérifier que la suite converge (monotonie et majoration) avant d'identifier la limite au point fixe, ou se tromper en écrivant la récurrence sous forme exponentielle (a_{n+1} = (1+a_n)/2 et non a_n/2).",
+ "_jetons_sortie": 786
+}

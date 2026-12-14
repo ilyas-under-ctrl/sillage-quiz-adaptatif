@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Reste d'une somme de puissances modulo un nombre premier",
+ "astuces": [
+  {
+   "nom": "Réduction des bases modulo n",
+   "description": "Remplacer chaque base par son reste dans la division par le modulo avant de calculer les puissances.",
+   "role": "routine",
+   "etape": "Étape 1 : réduction de 2222 et 3333 modulo 5"
+  },
+  {
+   "nom": "Petit théorème de Fermat",
+   "description": "Pour un premier p ne divisant pas a, a^(p-1) est congru à 1 modulo p, ce qui ramène les exposants modulo p-1.",
+   "role": "cle",
+   "etape": "Étape 2 : 2^4 et 3^4 congrus à 1 modulo 5"
+  },
+  {
+   "nom": "Réduction des exposants modulo la période",
+   "description": "Remplacer l'exposant par son reste modulo la période de la puissance (ici p-1) pour simplifier le calcul.",
+   "role": "cle",
+   "etape": "Étape 3 : exposants 3333 et 2222 réduits modulo 4"
+  },
+  {
+   "nom": "Décomposition en puissance de la période",
+   "description": "Écrire la puissance sous la forme (a^période)^quotient multiplié par le reste, puis utiliser la congruence de la période.",
+   "role": "routine",
+   "etape": "Étape 4 : écriture de 2^3333 et 3^2222 sous forme (a^4)^k·a^r"
+  },
+  {
+   "nom": "Addition des restes modulo n",
+   "description": "Additionner les restes obtenus pour chaque terme puis réduire le résultat modulo n pour obtenir le reste final.",
+   "role": "routine",
+   "etape": "Étape 5 : 2 + 4 = 6 ≡ 1 modulo 5"
+  }
+ ],
+ "prerequis": [
+  "Division euclidienne",
+  "Congruences modulo n",
+  "Petit théorème de Fermat",
+  "Propriétés des congruences (somme et produit)",
+  "Puissances modulo n"
+ ],
+ "piege": "Oublier de réduire l'exposant modulo 4 (ou confondre 2222 et 3333 dans les exposants) conduit à des calculs inutilement lourds ou à des erreurs de cycle.",
+ "_jetons_sortie": 740
+}

@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Distance d'un point à un plan dans l'espace",
+ "astuces": [
+  {
+   "nom": "Formule de la distance point-plan",
+   "description": "La distance d'un point à un plan se calcule en remplaçant les coordonnées du point dans l'équation du plan mise sous forme ax+by+cz+d=0, puis en divisant la valeur absolue obtenue par la norme du vecteur normal.",
+   "role": "cle",
+   "etape": "Calcul de d_A et de d_B à partir des formules de distance"
+  },
+  {
+   "nom": "Mise sous forme normalisée du plan",
+   "description": "Avant d'appliquer la formule de distance, ramener l'équation du plan au membre de droite nul, c'est-à-dire écrire ax+by+cz+d=0 en faisant passer tous les termes d'un même côté.",
+   "role": "routine",
+   "etape": "Réécriture de (Q) sous la forme -x+5y-4z-5=0"
+  },
+  {
+   "nom": "Simplification de racine carrée",
+   "description": "Simplifier une racine carrée en extrayant les facteurs carrés parfaits du radicande pour obtenir une écriture sous forme simplifiée.",
+   "role": "routine",
+   "etape": "Passage de sqrt(252) à 6 sqrt(7)"
+  },
+  {
+   "nom": "Produit de distances sous une même racine",
+   "description": "Regrouper le produit de deux quotients de racines carrées en un seul quotient dont le dénominateur est la racine du produit des radicandes.",
+   "role": "routine",
+   "etape": "Calcul de d_A d_B = 16/sqrt(6·42)"
+  }
+ ],
+ "prerequis": [
+  "Distance point-plan dans l'espace",
+  "Vecteur normal à un plan",
+  "Norme d'un vecteur",
+  "Valeur absolue",
+  "Racine carrée et simplification de radicaux"
+ ],
+ "piege": "Oublier de faire passer le 5 à gauche dans l'équation de (Q) : on calcule alors |-4+5| = 1 au lieu de |-2| = 2, ce qui fausse le résultat.",
+ "_jetons_sortie": 696
+}

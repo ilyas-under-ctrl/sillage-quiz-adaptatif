@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Croit que le satellite le plus proche met plus de temps",
+   "categorie": "notion",
+   "retour": "Pense à la 3e loi de Kepler : $T^2 \\propto R^3$, donc $T$ augmente avec $R$. Le satellite le plus proche va plus vite et boucle son orbite plus rapidement, compare $T_1$ et $T_2$ avec cette relation.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Oublie que $v=\\sqrt{GM_T/R}$ contient la masse de la Terre",
+   "categorie": "formule",
+   "retour": "Revois l'expression de la vitesse obtenue en écrivant $a=v^2/R$ avec $a=GM_T/R^2$. La masse $M_T$ y apparaît : seule la masse $m$ du satellite disparaît.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Inverse le sens de variation de $\\omega$ avec le rayon",
+   "categorie": "signe",
+   "retour": "Calcule $\\omega=v/R=\\sqrt{GM_T/R^3}$ et regarde comment elle varie quand $R$ augmente. Un satellite plus proche tourne plus vite : compare $\\omega_1$ et $\\omega_2$ avec $R_1<R_2$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 466
+}

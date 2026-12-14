@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Système poulie-masses : plan incliné et masse suspendue, sans frottement",
+ "astuces": [
+  {
+   "nom": "Application du PFD à chaque solide",
+   "description": "Écrire le principe fondamental de la dynamique pour chaque solide séparément, en choisissant un axe orienté dans le sens du mouvement, et en faisant apparaître les tensions de corde.",
+   "role": "routine",
+   "etape": "Équations de M2 et de M1 (étapes 1 et 2)"
+  },
+  {
+   "nom": "Théorème du moment cinétique pour une poulie",
+   "description": "Appliquer le théorème du moment cinétique à une poulie en rotation autour de son axe fixe, en reliant accélération linéaire et accélération angulaire par la condition de non-glissement de la corde.",
+   "role": "cle",
+   "etape": "Équation de la poulie (étape 3)"
+  },
+  {
+   "nom": "Élimination des tensions par sommation",
+   "description": "Additionner les équations obtenues pour faire disparaître les tensions inconnues et isoler l'accélération.",
+   "role": "routine",
+   "etape": "Combinaison des équations et résultat (étapes 4 et 5)"
+  },
+  {
+   "nom": "Inertie ramenée à une masse équivalente",
+   "description": "Interpréter le terme J/R² comme une masse équivalente ajoutée au système, ce qui permet de vérifier le résultat par un bilan énergétique.",
+   "role": "routine",
+   "etape": "Vérification par l'énergie (étape 6)"
+  },
+  {
+   "nom": "Vérification de la tension positive",
+   "description": "Contrôler que les tensions restent positives, condition nécessaire pour que la corde reste tendue et que le modèle soit valable.",
+   "role": "routine",
+   "etape": "Remarque de validité (étape 7)"
+  }
+ ],
+ "prerequis": [
+  "Principe fondamental de la dynamique",
+  "Composante du poids sur un plan incliné",
+  "Moment d'inertie d'une poulie",
+  "Théorème du moment cinétique",
+  "Condition de non-glissement (γ = Rθ̈)",
+  "Tension d'une corde"
+ ],
+ "piege": "Oublier le signe de la tension dans le moment de la poulie (T2 - T1 et non T1 - T2) ou omettre le terme J/R² dans le dénominateur, ce qui revient à traiter la poulie comme sans inertie.",
+ "_jetons_sortie": 794
+}

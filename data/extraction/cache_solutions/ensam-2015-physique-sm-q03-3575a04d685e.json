@@ -1,0 +1,8 @@
+{
+ "solution": "**1. Bloc $M_2$** (axe vers le bas). D'après le principe fondamental de la dynamique :\n$$M_2 g - T_2 = M_2\\gamma$$\n\n**2. Bloc $M_1$** (axe le long du plan, orienté vers la poulie, sens du mouvement). La réaction normale est perpendiculaire au plan, sans frottement. La corde tire $M_1$ vers la poulie, et la composante utile du poids vaut $M_1 g\\sin\\alpha$ :\n$$M_1 g\\sin\\alpha + T_1 = M_1\\gamma$$\n\n**3. Poulie.** On applique le théorème du moment cinétique par rapport à l'axe. La corde ne glisse pas, donc $\\dot\\omega = \\gamma/R$ :\n$$(T_2 - T_1)R = J\\dfrac{\\gamma}{R}$$\nd'où\n$$T_2 - T_1 = \\dfrac{J}{R^2}\\gamma$$\n\n**4. Élimination des tensions.** On additionne les trois équations ; $T_1$ et $T_2$ s'éliminent :\n$$M_2 g + M_1 g\\sin\\alpha = \\left(M_1 + M_2 + \\dfrac{J}{R^2}\\right)\\gamma$$\n\n**5. Résultat :**\n$$\\gamma = \\dfrac{(M_2 + M_1\\sin\\alpha)\\,g}{M_1 + M_2 + \\dfrac{J}{R^2}}$$\n\n**6. Vérification.** Ce résultat est cohérent avec le théorème de l'énergie cinétique : l'inertie de la poulie équivaut à une masse supplémentaire $J/R^2$. Les deux poids sont moteurs, car $M_1$ descend le plan et $M_2$ descend verticalement.\n\n**7. Remarque.** L'énoncé suppose la corde tendue, c'est-à-dire $T_1 \\geq 0$. On a $T_1 = M_1(\\gamma - g\\sin\\alpha)$, ce qui exige $\\gamma \\geq g\\sin\\alpha$, soit $M_2(1-\\sin\\alpha) \\geq \\dfrac{J}{R^2}\\sin\\alpha$. Si cette condition n'est pas remplie, la corde se détend et le résultat ne s'applique plus.",
+ "option": null,
+ "reponse": "\\gamma=\\dfrac{(M_2+M_1\\sin\\alpha)\\,g}{M_1+M_2+\\dfrac{J}{R^2}}",
+ "valeur_numerique": null,
+ "confiance": 0.85,
+ "_jetons_sortie": 1408
+}

@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx=Symbol('x')\na,b,c=symbols('a b c')\nexpr=together(a*x+b+c/(x+1)-x**2/(x+1))\nnum=numer(expr)\nsol=solve(Poly(expand(num),x).all_coeffs(),[a,b,c],dict=True)[0]\nreponse=(sol[a],sol[b],sol[c])",
+ "remarque": "Identification des coefficients du numérateur après réduction au même dénominateur ; on obtient (1, -1, 1)."
+}

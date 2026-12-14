@@ -1,0 +1,424 @@
+{
+ "rapprochements": [
+  {
+   "id": "ensam-2012-maths-sm-q01",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$T=4\\pi$",
+   "reponse_numerique": 12.566,
+   "reponse_corrige": null,
+   "explication": "$f(x+4\\pi)=\\sin\\left(2\\pi+\\frac{x}{2}\\right)+\\cos(x+4\\pi)=f(x)$. $\\sin(x/2)$ est de période $4\\pi$ et $\\cos x$ de période $2\\pi$. La plus petite période commune est donc $T=4\\pi$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2012-maths-sm-q02",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$S=\\left\\{\\frac{k\\pi}{4},\\ k\\in\\mathbb{Z}\\right\\}$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "$\\cos^4(4x)-\\sin^4(4x)=(\\cos^2 4x-\\sin^2 4x)(\\cos^2 4x+\\sin^2 4x)=\\cos(8x)$. On résout $\\cos 8x=1$, soit $8x=2k\\pi$, d'où $x=\\frac{k\\pi}{4}$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2012-maths-sm-q03",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$a=16,\\ b=16$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "$1+i=\\sqrt2\\,e^{i\\pi/4}$, donc $(1+i)^9=16\\sqrt2\\,e^{i9\\pi/4}=16\\sqrt2\\,e^{i\\pi/4}=16+16i$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2012-maths-sm-q04",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$C=1$",
+   "reponse_numerique": 1,
+   "reponse_corrige": "$C=+\\infty$",
+   "explication": "$n\\ln\\sqrt{\\frac{n+1}{n-1}}=\\frac{n}{2}\\ln\\left(1+\\frac{2}{n-1}\\right)\\sim\\frac{n}{2}\\cdot\\frac{2}{n-1}\\to1$.",
+   "notes": "désaccord corrigé : le corrigé donne $+\\infty$. Or $\\ln\\frac{n+1}{n-1}\\sim\\frac{2}{n}$, donc la limite vaut 1."
+  },
+  {
+   "id": "ensam-2012-maths-sm-q05",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$g'(x)=4x\\,f'(x^2)\\,f(x^2)\\,\\exp\\left(\\left(f(x^2)\\right)^2\\right)$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "$g=e^{u}$ avec $u(x)=(f(x^2))^2$. On a $u'(x)=2f(x^2)\\cdot f'(x^2)\\cdot2x$, d'où $g'(x)=4x f(x^2)f'(x^2)g(x)$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2012-maths-sm-q06",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$f(E)=\\mathbb{R}\\setminus\\{1\\}$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "$f(x)=1-\\frac{1}{x+2}$. Le terme $\\frac{1}{x+2}$ prend toutes les valeurs réelles non nulles, donc $f(E)=\\mathbb{R}\\setminus\\{1\\}$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2012-maths-sm-q07",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "Maximum $3$ atteint en $x=-1$ ; minimum $0$ atteint en $x=0$ (maximum local $1$ en $x=1$)",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Sur $[-1,0]$ : $f(x)=x^2-2x$, décroissante de $3$ à $0$. Sur $[0,1]$ : $f(x)=x-x^2+x=2x-x^2$, croissante de $0$ à $1$. Le maximum vaut donc $3$ (en $x=-1$) et le minimum $0$ (en $x=0$).",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2012-maths-sm-q08",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$\\widehat{BAC}=\\arctan 7=\\arccos\\frac{\\sqrt2}{10}\\approx1{,}429\\ \\mathrm{rad}$",
+   "reponse_numerique": 1.429,
+   "reponse_corrige": "$\\cos\\widehat{BAC}=0{,}02$, $\\widehat{BAC}=1{,}55$ rad",
+   "explication": "$\\overrightarrow{AB}=(-3,-1)$ et $\\overrightarrow{AC}=(-1,2)$, d'où $\\overrightarrow{AB}\\cdot\\overrightarrow{AC}=1$. Avec $AB=\\sqrt{10}$ et $AC=\\sqrt5$ : $\\cos\\widehat{BAC}=\\frac{1}{\\sqrt{50}}\\approx0{,}1414$, soit $\\widehat{BAC}\\approx1{,}429$ rad.",
+   "notes": "désaccord corrigé : le corrigé trouve $\\cos=0{,}02$ et $1{,}55$ rad. Le calcul donne $\\cos=\\frac{1}{5\\sqrt2}\\approx0{,}141$."
+  },
+  {
+   "id": "ensam-2012-maths-sm-q09",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$E\\left(\\frac{x}{3}\\right)+1$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Les multiples de 3 compris entre 0 et $x$ sont $3k$ avec $0\\le k\\le\\frac{x}{3}$, soit $k=0,\\dots,E(x/3)$. Il y en a $E(x/3)+1$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2012-maths-sm-q10",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "Quotient $X^3-2X^2-14X-63$, reste $-268X+261$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "La division posée donne successivement les termes $X^3$, $-2X^2$, $-14X$ et $-63$, avec un reste final $-268X+261$. On vérifie que $(X^2-5X+4)(X^3-2X^2-14X-63)-268X+261=X^5-7X^4-X^2-9X+9$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2012-maths-sm-q11",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$J=\\frac{a+b}{2}\\,I$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "On pose $x=a+b-t$ : $J=\\int_a^b(a+b-t)f(a+b-t)\\,dt=\\int_a^b(a+b-t)f(t)\\,dt=(a+b)I-J$. On en déduit $J=\\frac{a+b}{2}I$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2012-maths-sm-q12",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$A\\Delta E=C_E^A$ (complémentaire de $A$ dans $E$) et $A\\Delta C_E^A=E$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "$A\\Delta E=(A\\cup E)\\setminus(A\\cap E)=E\\setminus A=\\bar A$. $A\\Delta\\bar A=(A\\cup\\bar A)\\setminus(A\\cap\\bar A)=E\\setminus\\emptyset=E$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2012-maths-sm-q13",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "Triangle équilatéral de côtés $\\frac13$ (aire maximale $\\frac{\\sqrt3}{36}$)",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Côtés égaux $x$ et base $1-2x$, avec $x\\in]\\frac14,\\frac12[$. L'aire vaut $S(x)=\\left(\\frac12-x\\right)\\sqrt{x-\\frac14}$ et $S'(x)=\\frac{1-3x}{\\sqrt{4x-1}}$, qui s'annule en $x=\\frac13$. Le triangle optimal est équilatéral de côté $\\frac13$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2012-maths-sm-q14",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$a=33,\\ b=-200$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "$u_n=25^n+16\\cdot8^n$. Une suite combinaison de $25^n$ et $8^n$ vérifie la récurrence de polynôme caractéristique $(r-25)(r-8)=r^2-33r+200$. D'où $u_{n+2}=33u_{n+1}-200u_n$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2012-maths-sm-q15",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$D=\\sqrt2\\ln(\\sqrt2-1)$",
+   "reponse_numerique": -1.2465,
+   "reponse_corrige": null,
+   "explication": "$\\frac{1}{x^2-2}=\\frac{1}{2\\sqrt2}\\left(\\frac{1}{x-\\sqrt2}-\\frac{1}{x+\\sqrt2}\\right)$. Donc $D=\\frac{1}{2\\sqrt2}\\left[\\ln\\left|\\frac{x-\\sqrt2}{x+\\sqrt2}\\right|\\right]_{-1}^{1}=\\frac{1}{\\sqrt2}\\ln\\frac{\\sqrt2-1}{\\sqrt2+1}=\\sqrt2\\ln(\\sqrt2-1)$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2012-maths-sm-q16",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$S_n=\\frac{n(n+1)(2n+1)}{6}$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "On somme l'égalité pour $k=1,\\dots,n$ (somme télescopique) : $(n+1)^3-1=3S_n+\\frac{3n(n+1)}{2}+n$. On en déduit $S_n=\\frac{n(n+1)(2n+1)}{6}$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2012-maths-sm-q17",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$F=\\frac{x}{2}$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "On a $kx-1<E(kx)\\le kx$. En sommant pour $k=1,\\dots,n$ : $\\frac{n(n+1)}{2}x-n<\\sum E(kx)\\le\\frac{n(n+1)}{2}x$. On divise par $n^2$ et on applique le théorème des gendarmes : $F=\\frac{x}{2}$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2012-maths-sm-q18",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$51$",
+   "reponse_numerique": 51,
+   "reponse_corrige": null,
+   "explication": "On cherche $a,b\\in\\mathbb{N}$ avec $10a+20b=1000$, soit $a+2b=100$. On peut choisir $b=0,\\dots,50$, ce qui donne 51 façons.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2012-maths-sm-q19",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$X=3$",
+   "reponse_numerique": 3,
+   "reponse_corrige": null,
+   "explication": "Chaque racine vérifie $x_i^3=1-2x_i$. Donc $X=3-2(x_1+x_2+x_3)$. La somme des racines est nulle (pas de terme en $x^2$), d'où $X=3$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2012-maths-sm-q20",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "Le 3 septembre 2013 (459 jours après le 1er juin 2012)",
+   "reponse_numerique": null,
+   "reponse_corrige": "31 octobre 2012",
+   "explication": "On compte les jours depuis le 1er juin. $\\mathcal{A}$ apparaît aux jours $51k$ et $\\mathcal{B}$ aux jours $27+72m$. Il faut $51k\\equiv27\\pmod{72}$, soit $17k\\equiv9\\pmod{24}$, d'où $k\\equiv9\\pmod{24}$. On obtient $459$ jours, ce qui tombe le 3 septembre 2013.",
+   "notes": "désaccord corrigé : le 31 octobre 2012 tombe 152 jours après le 1er juin, et 152 n'est pas un multiple de 51."
+  },
+  {
+   "id": "ensam-2012-maths-sm-q21",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$R=\\frac{3\\sqrt5}{5}$ et $\\Omega(-1,2)$ ou $\\Omega\\left(-\\frac{11}{5},-\\frac25\\right)$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Les deux droites parallèles sont distantes de $\\frac{6}{\\sqrt5}$, donc $R=\\frac{3}{\\sqrt5}$ et $\\Omega$ est sur la droite médiane $y=2x+4$. La distance de $\\Omega$ à $x+2y=0$ vaut $\\frac{|5x+8|}{\\sqrt5}=\\frac{3}{\\sqrt5}$, d'où $x=-1$ ou $x=-\\frac{11}{5}$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2012-maths-se-q01",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$T=4\\pi$",
+   "reponse_numerique": 12.566,
+   "reponse_corrige": null,
+   "explication": "$f(x+4\\pi)=f(x)$ : $\\sin(x/2)$ est de période $4\\pi$ et $\\cos x$ de période $2\\pi$, donc $T=4\\pi$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2012-maths-se-q02",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$S=\\{k\\pi,\\ k\\in\\mathbb{Z}\\}$",
+   "reponse_numerique": null,
+   "reponse_corrige": "$S=\\left\\{\\frac{k\\pi}{4}/k\\in\\mathbb{Z}\\right\\}$",
+   "explication": "$\\cos^4x-\\sin^4x=\\cos^2x-\\sin^2x=\\cos2x$. On résout $\\cos 2x=1$, soit $x=k\\pi$.",
+   "notes": "désaccord corrigé : le corrigé recopie la réponse de la filière SM, dont l'équation porte sur $4x$. Ici l'équation porte sur $x$ et la solution est $k\\pi$."
+  },
+  {
+   "id": "ensam-2012-maths-se-q03",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$a=16,\\ b=16$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "$(1+i)^9=(\\sqrt2)^9e^{i9\\pi/4}=16\\sqrt2\\,e^{i\\pi/4}=16+16i$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2012-maths-se-q04",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Case vide dans le corrigé."
+  },
+  {
+   "id": "ensam-2012-maths-se-q06",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$g'(x)=4x\\,f'(x^2)\\,f(x^2)\\,\\exp\\left(\\left(f(x^2)\\right)^2\\right)$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "On dérive en chaîne : $g'(x)=2f(x^2)\\cdot f'(x^2)\\cdot2x\\cdot g(x)$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2012-maths-se-q07",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$f(E)=\\mathbb{R}\\setminus\\{1\\}$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "$f(x)=1-\\frac{1}{x+2}$ prend toutes les valeurs réelles sauf $1$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2012-maths-se-q08",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "Maximum $3$ atteint en $x=-1$ ; minimum $0$ atteint en $x=0$ (maximum local $1$ en $x=1$)",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Sur $[-1,0]$, $f(x)=x^2-2x$ décroît de $3$ à $0$. Sur $[0,1]$, $f(x)=2x-x^2$ croît de $0$ à $1$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2012-maths-se-q09",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$\\widehat{BAC}=\\arctan 7=\\arccos\\frac{\\sqrt2}{10}\\approx1{,}429\\ \\mathrm{rad}$",
+   "reponse_numerique": 1.429,
+   "reponse_corrige": "$\\cos\\widehat{BAC}=0{,}02$, $\\widehat{BAC}=1{,}55$ rad",
+   "explication": "$\\overrightarrow{AB}=(-3,-1)$ et $\\overrightarrow{AC}=(-1,2)$, de produit scalaire $1$. Donc $\\cos\\widehat{BAC}=\\frac{1}{\\sqrt{10}\\sqrt5}\\approx0{,}141$ et $\\widehat{BAC}\\approx1{,}429$ rad.",
+   "notes": "désaccord corrigé : le cosinus vaut $\\frac{1}{5\\sqrt2}\\approx0{,}141$, et non $0{,}02$."
+  },
+  {
+   "id": "ensam-2012-maths-se-q10",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Case vide dans le corrigé."
+  },
+  {
+   "id": "ensam-2012-maths-se-q11",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$A\\Delta E=C_E^A$ et $A\\Delta C_E^A=E$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "$A\\Delta E=(A\\cup E)\\setminus(A\\cap E)=E\\setminus A=\\bar A$. $A\\Delta\\bar A=(A\\cup\\bar A)\\setminus(A\\cap\\bar A)=E\\setminus\\emptyset=E$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2012-maths-se-q12",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "Triangle équilatéral de côtés $\\frac13$ (aire maximale $\\frac{\\sqrt3}{36}$)",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Avec des côtés égaux $x$ et une base $1-2x$ : $S(x)=\\left(\\frac12-x\\right)\\sqrt{x-\\frac14}$. Cette aire est maximale pour $x=\\frac13$, ce qui donne un triangle équilatéral.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2012-maths-se-q13",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$I=\\sqrt2\\ln(\\sqrt2-1)$",
+   "reponse_numerique": -1.2465,
+   "reponse_corrige": null,
+   "explication": "Par décomposition en éléments simples : $I=\\frac{1}{2\\sqrt2}\\left[\\ln\\left|\\frac{x-\\sqrt2}{x+\\sqrt2}\\right|\\right]_{-1}^{1}=\\frac{1}{\\sqrt2}\\ln\\frac{\\sqrt2-1}{\\sqrt2+1}=\\sqrt2\\ln(\\sqrt2-1)$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2012-maths-se-q14",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$J=\\frac{(-1)^n e^{-n\\pi}\\left(1+e^{-\\pi}\\right)}{2}$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "Une primitive de $e^{-x}\\sin x$ est $-\\frac{e^{-x}(\\sin x+\\cos x)}{2}$. Avec $\\cos(k\\pi)=(-1)^k$, on obtient $J=\\frac{(-1)^n\\left(e^{-(n+1)\\pi}+e^{-n\\pi}\\right)}{2}$.",
+   "notes": ""
+  },
+  {
+   "id": "ensam-2012-maths-se-q15",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$g\\circ f(x)=\\begin{cases}2x+7 & \\text{si } x\\ge0\\\\ x^2 & \\text{si } -\\sqrt3<x<0\\\\ 2x^2+1 & \\text{si } x\\le-\\sqrt3\\end{cases}$",
+   "reponse_numerique": null,
+   "reponse_corrige": "$g\\circ f(x)=2x+7$ si $x\\in[0,+\\infty[$ ; $x^2$ si $x\\in[-\\sqrt3,0[$ ; $2x^2+3$ si $x\\in]-\\infty,-\\sqrt3[$",
+   "explication": "Si $x\\ge0$ : $f(x)=x+3\\ge3$, donc $g(f(x))=2x+7$. Si $x<0$ : $f(x)=x^2$. Lorsque $x^2\\ge3$ (c'est-à-dire $x\\le-\\sqrt3$), $g(f(x))=2x^2+1$ ; sinon $g(f(x))=x^2$.",
+   "notes": "désaccord corrigé : le corrigé écrit $2x^2+3$ au lieu de $2x^2+1$. Il place aussi $x=-\\sqrt3$ dans le mauvais intervalle, alors qu'en ce point $x^2=3\\ge3$."
+  },
+  {
+   "id": "ensam-2012-maths-se-q16",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Case vide dans le corrigé."
+  },
+  {
+   "id": "ensam-2012-maths-se-q17",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Case vide dans le corrigé."
+  },
+  {
+   "id": "ensam-2012-maths-se-q18",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$A=1$",
+   "reponse_numerique": 1,
+   "reponse_corrige": "$+\\infty$",
+   "explication": "$n\\ln\\sqrt{\\frac{n+1}{n-1}}=\\frac n2\\ln\\left(1+\\frac{2}{n-1}\\right)\\sim\\frac n2\\cdot\\frac{2}{n-1}\\to1$.",
+   "notes": "désaccord corrigé : la case est vide dans le corrigé SE. Le corrigé SM, pour la question identique, donne $+\\infty$, ce qui est faux : la limite vaut 1."
+  },
+  {
+   "id": "ensam-2012-maths-se-q19",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$51$",
+   "reponse_numerique": 51,
+   "reponse_corrige": null,
+   "explication": "On cherche $a+2b=100$ avec $a,b\\in\\mathbb{N}$. On peut choisir $b=0,\\dots,50$, ce qui donne 51 façons.",
+   "notes": "Réponse issue du corrigé SM (question identique) ; la case est vide dans le corrigé SE."
+  },
+  {
+   "id": "ensam-2012-maths-se-q20",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "$X=3$",
+   "reponse_numerique": 3,
+   "reponse_corrige": null,
+   "explication": "Chaque racine vérifie $x_i^3=1-2x_i$. Donc $X=3-2\\sum x_i=3$, car la somme des racines est nulle.",
+   "notes": "Réponse issue du corrigé SM (question identique)."
+  },
+  {
+   "id": "ensam-2012-maths-se-q22",
+   "resolue_par_corrige": false,
+   "bonne_reponse": null,
+   "reponse": null,
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": null,
+   "notes": "Case vide dans le corrigé."
+  },
+  {
+   "id": "ensam-2012-maths-se-q23",
+   "resolue_par_corrige": true,
+   "bonne_reponse": null,
+   "reponse": "Quotient $X^3-2X^2-14X-63$, reste $-268X+261$",
+   "reponse_numerique": null,
+   "reponse_corrige": null,
+   "explication": "La division posée donne le quotient $X^3-2X^2-14X-63$ et le reste $-268X+261$. On vérifie que $(X^2-5X+4)(X^3-2X^2-14X-63)-268X+261=X^5-7X^4-X^2-9X+9$.",
+   "notes": "Réponse issue du corrigé SM (question identique)."
+  }
+ ]
+}

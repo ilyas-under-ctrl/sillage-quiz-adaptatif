@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Charge négative de l'électron oubliée : F = qE pris dans le sens de E",
+   "categorie": "signe",
+   "retour": "Tu as raisonné comme pour une charge positive. L'électron a une charge $q=-e<0$, donc $\\vec F=-e\\vec E$ est de sens opposé à $\\vec E$ : repars de la force nécessaire pour accélérer.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Champ horizontal choisi : direction du champ non reliée à la vitesse",
+   "categorie": "raisonnement",
+   "retour": "Pour accélérer un électron dans le sens de sortie du faisceau, la force doit être colinéaire à sa vitesse. Un champ horizontal donne une force horizontale qui dévierait le faisceau au lieu de l'accélérer.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Champ horizontal choisi : direction du champ non reliée à la vitesse",
+   "categorie": "raisonnement",
+   "retour": "Pour accélérer un électron dans le sens de sortie du faisceau, la force doit être colinéaire à sa vitesse. Un champ horizontal donne une force horizontale qui dévierait le faisceau au lieu de l'accélérer.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 447
+}

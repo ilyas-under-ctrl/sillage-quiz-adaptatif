@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Probabilité d'un score impossible dans un QCM à notation linéaire",
+ "astuces": [
+  {
+   "nom": "Modélisation par nombre de bonnes réponses",
+   "description": "Exprimer la note totale en fonction du nombre k de bonnes réponses, en utilisant que les mauvaises réponses valent 30 moins k lorsque toutes les questions sont traitées.",
+   "role": "cle",
+   "etape": "écriture de la note N = 2k − (30 − k) = 3k − 30"
+  },
+  {
+   "nom": "Divisibilité pour détecter l'impossibilité",
+   "description": "Vérifier si la valeur visée est compatible avec l'ensemble des valeurs atteignables, par exemple en regardant si la note est toujours multiple d'un entier fixé.",
+   "role": "cle",
+   "etape": "constat que 3k − 30 est multiple de 3 alors que 25 ne l'est pas"
+  },
+  {
+   "nom": "Résolution d'équation dans les entiers",
+   "description": "Résoudre l'équation liant la note et le nombre de succès, puis vérifier que la solution est un entier admissible dans l'intervalle des valeurs possibles.",
+   "role": "routine",
+   "etape": "résolution de 3k = 55 et constat que k n'est pas entier"
+  },
+  {
+   "nom": "Reconnaissance d'un événement impossible",
+   "description": "Conclure qu'un événement sans issue réalisable a une probabilité nulle, indépendamment du modèle probabiliste utilisé.",
+   "role": "routine",
+   "etape": "conclusion P = 0"
+  }
+ ],
+ "prerequis": [
+  "Probabilités élémentaires",
+  "Loi binomiale",
+  "Résolution d'équations du premier degré",
+  "Divisibilité dans Z"
+ ],
+ "piege": "Appliquer directement une loi binomiale (choix A ou B) sans vérifier que le score 25 est atteignable ; la note est toujours multiple de 3, donc 25 est impossible.",
+ "_jetons_sortie": 658
+}

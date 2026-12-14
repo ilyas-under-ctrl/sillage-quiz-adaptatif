@@ -1,0 +1,20 @@
+{
+ "options": {
+  "1": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "il faut aussi que $5$ divise $3^{123}$, ce qui est faux"
+  },
+  "2": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "si ce n'est pas le cas, aucune puissance de $5$ ne convient"
+  },
+  "3": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  }
+ },
+ "_jetons_sortie": 145
+}

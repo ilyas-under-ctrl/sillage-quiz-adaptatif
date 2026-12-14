@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Décharge d'un condensateur dans une résistance (circuit RC série, détermination de la constante de temps et des conditions initiales)",
+ "astuces": [
+  {
+   "nom": "Loi des mailles et relation courant-tension",
+   "description": "Écrire la loi d'additivité des tensions dans le circuit puis exprimer le courant en fonction de la tension aux bornes du condensateur (i = C du/dt).",
+   "role": "routine",
+   "etape": "Étape 1 : mise en équation de u_R + u_C = 0 et obtention de RC du_C/dt' + u_C = 0"
+  },
+  {
+   "nom": "Solution exponentielle d'équation différentielle du premier ordre",
+   "description": "Injecter une solution de forme exponentielle dans l'équation différentielle homogène pour identifier le coefficient de l'exponentielle, qui doit annuler le facteur indépendant du temps.",
+   "role": "cle",
+   "etape": "Étape 2 : substitution de u_C = B e^{-βt'} pour obtenir β = 1/(RC)"
+  },
+  {
+   "nom": "Continuité de la tension aux bornes d'un condensateur",
+   "description": "La tension aux bornes d'un condensateur ne peut pas varier brusquement ; sa valeur à l'instant de commutation est donc celle de l'instant précédent, ce qui fournit la condition initiale.",
+   "role": "cle",
+   "etape": "Étape 4 : détermination de u_C(0) = U_0 à partir de la charge complète avant commutation"
+  },
+  {
+   "nom": "Changement de origine des temps",
+   "description": "Recentrer la variable temporelle sur l'instant d'une commutation pour simplifier l'écriture de la solution et des conditions initiales.",
+   "role": "routine",
+   "etape": "Introduction de t' avec t'=0 à t=T/2"
+  },
+  {
+   "nom": "Application numérique de la constante de temps",
+   "description": "Calculer le produit RC avec les unités SI (ohms et farads) puis en déduire la constante de temps et son inverse.",
+   "role": "routine",
+   "etape": "Étape 3 : RC = 0,1 s donc β = 10 s^-1"
+  }
+ ],
+ "prerequis": [
+  "Loi des mailles",
+  "Relation i = C du/dt",
+  "Équation différentielle du premier ordre homogène",
+  "Constante de temps RC",
+  "Continuité de la tension aux bornes d'un condensateur",
+  "Changement de variable temporelle"
+ ],
+ "piege": "Oublier que u_C ne peut pas être discontinue à la commutation : il faut prendre comme condition initiale la tension de charge U_0 et non la tension imposée par le GBF (0 V) après t = T/2.",
+ "_jetons_sortie": 897
+}

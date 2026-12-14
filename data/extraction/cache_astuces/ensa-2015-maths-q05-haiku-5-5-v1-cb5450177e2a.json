@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Limite d'une somme de n termes, encadrement (théorème des gendarmes)",
+ "astuces": [
+  {
+   "nom": "Compter le nombre de termes",
+   "description": "Déterminer précisément le nombre de termes d'une somme indexée par un entier dépendant de n, car ce nombre peut tendre vers l'infini.",
+   "role": "routine",
+   "etape": "Étape 1 : nombre de termes égal à 2n+2"
+  },
+  {
+   "nom": "Encadrement monotone du terme général",
+   "description": "Majorer et minorer chaque terme d'une somme en utilisant la monotonie de la fonction intervenant (ici la décroissance de l'inverse) et les bornes de l'indice.",
+   "role": "cle",
+   "etape": "Étape 2 : encadrement de n/(n^2+k) entre n/(n+1)^2 et 1/n"
+  },
+  {
+   "nom": "Sommation des inégalités",
+   "description": "Additionner les encadrements termes à termes, en multipliant les bornes par le nombre de termes, puis simplifier les expressions obtenues.",
+   "role": "routine",
+   "etape": "Étape 3 : multiplication par 2n+2 et simplification"
+  },
+  {
+   "nom": "Théorème des gendarmes",
+   "description": "Si une suite est encadrée par deux suites de même limite, elle admet cette limite commune ; on calcule les limites des bornes pour conclure.",
+   "role": "cle",
+   "etape": "Étape 4 : les deux bornes tendent vers 2"
+  }
+ ],
+ "prerequis": [
+  "Suites numériques",
+  "Limites de suites",
+  "Théorème des gendarmes",
+  "Sommes finies",
+  "Monotonie de la fonction inverse",
+  "Calcul de limites de fractions rationnelles"
+ ],
+ "piege": "Croire que chaque terme tendant vers 0 implique une limite nulle, en oubliant que le nombre de termes (environ 2n) tend vers l'infini.",
+ "_jetons_sortie": 646
+}

@@ -1,0 +1,11 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Signe moins de la primitive de tan oublié, ou I_2 calculée avec ln(cos x)",
+   "categorie": "signe",
+   "retour": "Vérifie la primitive de $\\dfrac{\\sin x}{\\cos x}$ : en posant $u=\\cos x$, on a $u'=-\\sin x$, donc il apparaît un signe moins. Avec la bonne primitive, calcule $I_2$ en soignant l'ordre des bornes : le signe moins et l'inversion des bornes se compensent.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 205
+}

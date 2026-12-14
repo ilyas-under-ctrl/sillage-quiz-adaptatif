@@ -1,0 +1,25 @@
+{
+ "options": {
+  "0": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "le numérateur est $m-(k-m)$, pas $k-2m$ (sauf signe)"
+  },
+  "1": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "tu as obtenu $k-2m$ au lieu de $2m-k$"
+  },
+  "2": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Reprends le calcul de $a_{98}=\\frac{1}{\\frac{m-(k-m)}{k-m}}$ avec soin."
+  },
+  "3": {
+   "fuite": true,
+   "type": "option",
+   "extrait": "Une des propositions est correcte"
+  }
+ },
+ "_jetons_sortie": 231
+}

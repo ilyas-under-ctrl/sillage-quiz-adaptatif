@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Circuit RL en régime permanent, intensité maximale par loi d'Ohm",
+ "astuces": [
+  {
+   "nom": "Lecture de la tension aux bornes d'un conducteur ohmique",
+   "description": "Identifier sur un oscillogramme quelle courbe correspond à la tension aux bornes d'une résistance, cette tension étant proportionnelle à l'intensité du courant.",
+   "role": "routine",
+   "etape": "Identification de la courbe 2 comme u_R = Ri"
+  },
+  {
+   "nom": "Régime permanent d'un circuit RL",
+   "description": "En régime permanent continu, la dérivée du courant est nulle dans la bobine, donc le courant atteint sa valeur maximale constante et la tension aux bornes de la bobine est nulle en idéal.",
+   "role": "cle",
+   "etape": "Passage à la limite t tendant vers l'infini pour lire U_R,max"
+  },
+  {
+   "nom": "Loi d'Ohm pour un conducteur ohmique",
+   "description": "Calculer l'intensité d'un courant traversant une résistance à partir de la tension mesurée à ses bornes et de sa valeur.",
+   "role": "routine",
+   "etape": "Calcul I_max = U_R,max / R"
+  },
+  {
+   "nom": "Vérification des ordres de grandeur et unités",
+   "description": "Contrôler que le résultat numérique est cohérent avec les unités et les préfixes (A, mA) avant de choisir la réponse.",
+   "role": "routine",
+   "etape": "Élimination des propositions A, B et C"
+  }
+ ],
+ "prerequis": [
+  "circuit RL",
+  "régime permanent",
+  "loi d'Ohm",
+  "tension aux bornes d'une bobine",
+  "résistance interne d'une bobine",
+  "lecture d'oscillogramme"
+ ],
+ "piege": "Prendre E = 12 V au lieu de la tension aux bornes de R (10 V) : la différence correspond à la chute de tension rI_max dans la résistance interne de la bobine.",
+ "_jetons_sortie": 664
+}

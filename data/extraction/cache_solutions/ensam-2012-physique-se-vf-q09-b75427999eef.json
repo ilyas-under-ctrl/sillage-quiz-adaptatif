@@ -1,0 +1,8 @@
+{
+ "solution": "1) Un oscilloscope ne mesure directement que des tensions. Il ne mesure pas une intensité de façon directe.\n2) Dans un circuit RC, le conducteur ohmique obéit à la loi d'Ohm : $$u_R(t) = R\\,i(t)$$\n3) En branchant une voie de l'oscilloscope aux bornes du résistor, on visualise $u_R(t)$. On en déduit l'intensité par $i(t) = \\dfrac{u_R(t)}{R}$ : l'oscillogramme de $u_R$ a la même allure que $i(t)$, au facteur $R$ près.\n4) On peut donc mesurer l'intensité du courant à l'oscilloscope, de façon indirecte. L'affirmation « on ne peut pas » est fausse.\n\nPiège : retenir seulement que l'oscilloscope « mesure des tensions » pousse à répondre Vrai (A), en oubliant la mesure indirecte via $u_R = Ri$.\n\nRéponse : B.",
+ "option": 1,
+ "reponse": "\\text{Faux}",
+ "valeur_numerique": null,
+ "confiance": 0.8,
+ "_jetons_sortie": 570
+}

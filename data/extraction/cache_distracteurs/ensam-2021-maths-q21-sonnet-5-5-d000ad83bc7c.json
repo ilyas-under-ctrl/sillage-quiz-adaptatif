@@ -1,0 +1,29 @@
+{
+ "options": {
+  "0": {
+   "erreur": "A cru la suite croissante en négligeant l'effet de la puissance de sin",
+   "categorie": "raisonnement",
+   "retour": "Sur $[0,\\frac{\\pi}{4}]$, $\\sin x\\in[0,1[$ : que devient $\\sin^n x$ quand $n$ augmente ? Compare $u_0$ et $u_1$ pour vérifier ton affirmation.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "A confondu suite positive non nulle avec suite divergente",
+   "categorie": "raisonnement",
+   "retour": "Une suite positive, décroissante et minorée converge. Encadre $\\frac{\\sin^n x}{\\cos^2 x}$ par $\\left(\\frac{\\sqrt2}{2}\\right)^n\\frac{1}{\\cos^2 x}$ et examine la limite du majorant.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "A supposé une suite géométrique car la puissance n apparaît",
+   "categorie": "raisonnement",
+   "retour": "La présence de $\\sin^n x$ dans l'intégrale ne rend pas $u_n$ géométrique. Calcule $u_0$, $u_1$, $u_2$ et compare les quotients $\\frac{u_1}{u_0}$ et $\\frac{u_2}{u_1}$.",
+   "plausible": true
+  },
+  "4": {
+   "erreur": "Aucune erreur typique ; option de remplissage",
+   "categorie": "autre",
+   "retour": "Reprends l'analyse de chaque proposition : monotonie, convergence, nature géométrique. Refais le raisonnement pas à pas avant de conclure à « autre réponse ».",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 600
+}

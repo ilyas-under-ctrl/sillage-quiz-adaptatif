@@ -1,0 +1,20 @@
+{
+ "options": {
+  "0": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  },
+  "1": {
+   "fuite": true,
+   "type": "option",
+   "extrait": "Tu as la bonne structure mais tu as inversé le signe de $\\frac5e$."
+  },
+  "2": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Il te manque le terme constant issu de $\\int_1^e\\frac1{x^2}dx=1-\\frac1e$, et les contributions en $\\frac1e$ sont négatives."
+  }
+ },
+ "_jetons_sortie": 183
+}

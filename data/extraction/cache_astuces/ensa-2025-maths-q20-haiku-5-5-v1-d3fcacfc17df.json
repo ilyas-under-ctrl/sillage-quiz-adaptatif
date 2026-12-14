@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Probabilité conditionnelle avec épreuves indépendantes et limite de suite",
+ "astuces": [
+  {
+   "nom": "Indépendance des épreuves",
+   "description": "Si deux événements concernent des épreuves indépendantes, la probabilité conditionnelle de l'un sachant l'autre égale la probabilité de l'un seul.",
+   "role": "cle",
+   "etape": "Étape 2 : passage de p_n à P(B)"
+  },
+  {
+   "nom": "Probabilité conditionnelle par quotient",
+   "description": "Calculer P_A(B) comme le quotient P(A et B) divisé par P(A), puis simplifier grâce aux propriétés de l'événement.",
+   "role": "routine",
+   "etape": "Étape 2 : écriture de p_n comme quotient"
+  },
+  {
+   "nom": "Probabilité uniforme sur un dé",
+   "description": "Compter les issues favorables parmi les issues équiprobables et diviser par le nombre total d'issues.",
+   "role": "routine",
+   "etape": "Étape 3 : calcul de P(B) = 3/6"
+  },
+  {
+   "nom": "Limite d'une suite constante",
+   "description": "Une suite dont tous les termes sont égaux à une même valeur a pour limite cette valeur.",
+   "role": "routine",
+   "etape": "Étape 4 : passage à la limite"
+  }
+ ],
+ "prerequis": [
+  "Probabilité conditionnelle",
+  "Événements indépendants",
+  "Probabilité uniforme",
+  "Limite de suite"
+ ],
+ "piege": "Croire que p_n dépend de n et chercher une limite compliquée alors que la suite est constante ; confondre la probabilité d'une seule face (1/6) avec celle de trois faces (1/2).",
+ "_jetons_sortie": 571
+}

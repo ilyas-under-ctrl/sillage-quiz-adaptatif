@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Branches infinies et position d'une courbe, étude de f(x) = (e^x-1)/x + ln x",
+ "astuces": [
+  {
+   "nom": "Domaine de définition",
+   "description": "Repérer les contraintes imposées par les fonctions usuelles (ln, racine, quotient) pour déterminer l'ensemble de définition avant toute étude.",
+   "role": "routine",
+   "etape": "Détermination de D_f = ]0,+∞[ à partir de la condition x>0 imposée par ln."
+  },
+  {
+   "nom": "Croissances comparées",
+   "description": "Utiliser les limites de référence exp(x)/x^n → +∞ et ln(x)/x → 0 en +∞ pour lever les formes indéterminées de type quotient ou produit.",
+   "role": "cle",
+   "etape": "Calcul de f(x)/x en +∞ : e^x/x^2 → +∞ et ln x/x → 0, donc f(x)/x → +∞."
+  },
+  {
+   "nom": "Branche parabolique selon f(x)/x",
+   "description": "Étudier la limite de f(x)/x en l'infini : si elle vaut ±∞, la courbe admet une branche parabolique de direction (Oy) ; si elle vaut 0, de direction (Ox) ; si elle est finie non nulle, on cherche une asymptote oblique.",
+   "role": "cle",
+   "etape": "Conclusion sur la nature de la branche infinie en +∞ : direction (Oy), donc A fausse."
+  },
+  {
+   "nom": "Limite de référence du taux d'accroissement",
+   "description": "Reconnaître une limite de la forme (g(x)-g(0))/x comme le nombre dérivé de g en 0, par exemple (e^x-1)/x → 1.",
+   "role": "routine",
+   "etape": "Calcul de (e^x-1)/x → 1 en 0+ pour déterminer le comportement de f en 0+."
+  },
+  {
+   "nom": "Étude de la position par rapport à une droite",
+   "description": "Pour situer la courbe par rapport à une droite, déterminer le signe de f(x) sur le domaine, en particulier aux bornes de l'intervalle de définition.",
+   "role": "routine",
+   "etape": "Étude du signe de f en 0+ : f(x) → -∞, donc la courbe passe sous y=0, C fausse."
+  }
+ ],
+ "prerequis": [
+  "Limites en +∞ et croissances comparées",
+  "Nombre dérivé et limite de référence (e^x-1)/x",
+  "Branches infinies : branche parabolique, asymptote oblique",
+  "Limite de la fonction logarithme népérien",
+  "Position d'une courbe par rapport à une droite"
+ ],
+ "piege": "Confondre la limite de f(x)/x égale à +∞ (branche parabolique de direction (Oy)) avec une limite nulle (direction (Ox)).",
+ "_jetons_sortie": 949
+}

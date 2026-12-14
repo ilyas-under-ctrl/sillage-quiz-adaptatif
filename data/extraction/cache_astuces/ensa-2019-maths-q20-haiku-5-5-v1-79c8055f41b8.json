@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Suite définie implicitement par une équation, limite par encadrement",
+ "astuces": [
+  {
+   "nom": "Monotonie pour unicité",
+   "description": "Démontrer qu'une fonction est strictement monotone (via sa dérivée de signe constant) pour assurer l'existence et l'unicité d'une racine grâce au théorème des valeurs intermédiaires.",
+   "role": "routine",
+   "etape": "Étape 1 : étude de f_n' et application du TVI"
+  },
+  {
+   "nom": "Encadrement par l'équation",
+   "description": "Réinjecter la relation vérifiée par le terme de la suite dans l'équation pour en déduire une majoration simple, en utilisant un minorant de l'exponentielle.",
+   "role": "cle",
+   "etape": "Étape 2 : de f_n(u_n)=0, obtenir n u_n^2 = 3 - e^{u_n} puis n u_n^2 ≤ 2"
+  },
+  {
+   "nom": "Théorème des gendarmes",
+   "description": "Encadrer une suite positive par une suite de limite connue nulle pour conclure à sa limite par le théorème d'encadrement.",
+   "role": "routine",
+   "etape": "Étape 3 : 0 < u_n ≤ sqrt(2/n) donc limite nulle"
+  },
+  {
+   "nom": "Élimination par majoration",
+   "description": "Écarter les propositions incompatibles avec une majoration asymptotique établie, en testant leur comportement pour n grand.",
+   "role": "routine",
+   "etape": "Options écartées : A, C, D incompatibles avec u_n ≤ sqrt(2/n)"
+  }
+ ],
+ "prerequis": [
+  "Dérivée et monotonie d'une fonction",
+  "Théorème des valeurs intermédiaires",
+  "Fonction exponentielle (minoration e^x ≥ 1 pour x ≥ 0)",
+  "Suites et limites",
+  "Théorème des gendarmes"
+ ],
+ "piege": "Chercher à résoudre f_n(x)=0 explicitement, alors qu'il faut seulement raisonner sur la relation vérifiée par u_n et encadrer.",
+ "_jetons_sortie": 708
+}

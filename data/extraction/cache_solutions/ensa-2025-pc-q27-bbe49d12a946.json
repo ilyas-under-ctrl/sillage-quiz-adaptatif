@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Bilan des forces.** On étudie la bille dans un référentiel terrestre supposé galiléen. Elle est soumise à son poids $\\vec P = m\\vec g$ et à la tension $\\vec T$ dirigée de $M$ vers $O$. Elle décrit un cercle de centre $O'$ et de rayon $r = L\\sin\\alpha$ à vitesse angulaire constante. Son accélération est donc centripète, dirigée de $M$ vers $O'$, de valeur $a_n = \\omega^2 r = \\omega^2 L\\sin\\alpha$.\n\n**Étape 2 – Deuxième loi de Newton**, $\\vec P + \\vec T = m\\vec a$, projetée sur deux axes :\n- sur l'axe radial (vers $O'$) : $T\\sin\\alpha = m\\,\\omega^2 L\\sin\\alpha$ ;\n- sur l'axe vertical : $T\\cos\\alpha - mg = 0$.\n\n**Étape 3 – Tension du fil.** Comme $\\sin\\alpha \\neq 0$, l'équation radiale donne :\n$$T = m\\,\\omega^2 L = 0{,}010\\ \\mathrm{kg}\\times(10\\ \\mathrm{rad\\cdot s^{-1}})^2\\times 0{,}50\\ \\mathrm{m} = 0{,}5\\ \\mathrm{N}$$\n\n**Étape 4 – Angle.** L'équation verticale donne :\n$$\\cos\\alpha = \\frac{mg}{T} = \\frac{g}{\\omega^2 L} = \\frac{10\\ \\mathrm{m\\cdot s^{-2}}}{100\\ \\mathrm{s^{-2}}\\times 0{,}50\\ \\mathrm{m}} = 0{,}2$$\n\n**Étape 5 – Choix de l'option.** Les propositions A et B ont le bon angle mais une tension fausse. La proposition C se trompe sur $\\cos\\alpha$. Seule D donne à la fois $\\cos\\alpha = 0{,}2$ et $T = 0{,}5\\ \\mathrm{N}$.\n\n**Réponse : D**",
+ "option": 3,
+ "reponse": "\\cos\\alpha = 0{,}2\\ ;\\ T = 0{,}5\\ \\mathrm{N}",
+ "valeur_numerique": 0.5,
+ "confiance": 0.97,
+ "_jetons_sortie": 963
+}

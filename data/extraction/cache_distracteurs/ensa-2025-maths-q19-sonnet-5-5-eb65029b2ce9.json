@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Somme 0,9 % + 0,141 % : fausses alertes mal calculées (0,141 %)",
+   "categorie": "calcul",
+   "retour": "Ta valeur ne correspond à aucune combinaison simple des données ; recompose $P(D)\\times P_D(T)$ puis $P(\\overline{D})\\times P_{\\overline{D}}(T)$ et additionne en vérifiant chaque produit.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Produit 0,999×0,01 mal calculé, ou terme 0,001×0,9 mal placé",
+   "categorie": "calcul",
+   "retour": "Ce résultat ne vient pas d'une erreur courante : refais pas à pas chaque produit de la formule des probabilités totales, en soignant les puissances de dix.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Ne garde que les fausses alertes et arrondit 0,999×0,01 à 1 %",
+   "categorie": "approximation",
+   "retour": "Tu as oublié les vrais défectueux détectés, et arrondi trop tôt. La machine déclare défectueux aussi bien les composants défectueux que les bons : additionne les deux branches de l'arbre sans arrondir.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 441
+}

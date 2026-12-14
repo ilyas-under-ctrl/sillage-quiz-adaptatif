@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Produit trigonométrique télescopique (formule de duplication)",
+ "astuces": [
+  {
+   "nom": "Formule de duplication du sinus",
+   "description": "Exprimer un cosinus comme quotient de deux sinus grâce à la relation sin(2x) = 2 sin x cos x, pour faire apparaître un télescopage.",
+   "role": "cle",
+   "etape": "Étape 1 et 2 : écrire cos(a/2^k) = sin(a/2^(k-1)) / (2 sin(a/2^k))"
+  },
+  {
+   "nom": "Vérification de non-nullité du diviseur",
+   "description": "Avant de diviser par un sinus, montrer qu'il est strictement positif en localisant son argument dans un intervalle où il ne s'annule pas.",
+   "role": "routine",
+   "etape": "Étape 2 : montrer que a/2^k appartient à ]0, π/2[ donc sin(a/2^k) > 0"
+  },
+  {
+   "nom": "Télescopage de produit",
+   "description": "Dans un produit dont chaque facteur a un numérateur identique au dénominateur du facteur suivant, seuls le premier numérateur et le dernier dénominateur subsistent.",
+   "role": "cle",
+   "etape": "Étape 3 et 4 : simplifier le produit des quotients de sinus"
+  },
+  {
+   "nom": "Vérification sur un cas simple",
+   "description": "Contrôler la formule finale en l'appliquant au premier cas n = 1 où le produit se réduit à un seul terme connu.",
+   "role": "routine",
+   "etape": "Vérification pour n = 1"
+  }
+ ],
+ "prerequis": [
+  "Formules de duplication trigonométriques",
+  "Produit télescopique",
+  "Fonction sinus sur ]0, π/2[ et positivité",
+  "Puissances de 2"
+ ],
+ "piege": "Oublier de vérifier que sin(a/2^k) est non nul avant de diviser, ou compter incorrectement le facteur 2^n au dénominateur.",
+ "_jetons_sortie": 661
+}

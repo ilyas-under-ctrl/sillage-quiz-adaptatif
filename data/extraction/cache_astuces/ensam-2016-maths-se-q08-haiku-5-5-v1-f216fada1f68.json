@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Équation fonctionnelle exponentielle, dérivation et équation différentielle",
+ "astuces": [
+  {
+   "nom": "Dérivation par rapport à une variable",
+   "description": "Dériver une relation fonctionnelle par rapport à l'une de ses variables, l'autre étant fixée, pour faire apparaître une équation sur la dérivée.",
+   "role": "cle",
+   "etape": "Étape 1 : dériver f(x+y)=f(x)f(y) par rapport à y"
+  },
+  {
+   "nom": "Évaluation en un point particulier",
+   "description": "Substituer une valeur particulière (souvent 0) à une variable pour simplifier la relation et identifier une constante.",
+   "role": "routine",
+   "etape": "Étape 2 : poser y=0 pour obtenir f'(x)=f'(0)f(x)"
+  },
+  {
+   "nom": "Cas selon la valeur en zéro",
+   "description": "Exploiter la relation avec x=y=0 pour discuter les valeurs possibles de f(0) et traiter séparément les cas dégénérés.",
+   "role": "cle",
+   "etape": "Étape 3 : f(0)=f(0)^2, donc f(0) vaut 0 ou 1"
+  },
+  {
+   "nom": "Résolution d'une équation différentielle linéaire d'ordre 1",
+   "description": "Résoudre y'=ay avec une condition initiale pour obtenir une expression explicite de la fonction, de type exponentielle.",
+   "role": "routine",
+   "etape": "Étape 3 (cas f(0)=1) : f(x)=e^{ax}"
+  }
+ ],
+ "prerequis": [
+  "Dérivation des fonctions composées",
+  "Dérivée partielle et dérivation par rapport à une variable",
+  "Équations différentielles linéaires du premier ordre",
+  "Fonction exponentielle",
+  "Raisonnement par cas"
+ ],
+ "piege": "Oublier le cas f(0)=0 (qui donne f identiquement nulle) en ne retenant que la solution exponentielle.",
+ "_jetons_sortie": 668
+}

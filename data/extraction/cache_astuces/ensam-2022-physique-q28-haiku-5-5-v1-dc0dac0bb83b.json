@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Écho sonore, distance de l'obstacle par aller-retour",
+ "astuces": [
+  {
+   "nom": "Aller-retour de l'onde",
+   "description": "Lorsqu'une onde revient vers son point d'émission après réflexion, la distance parcourue est le double de la distance à l'obstacle.",
+   "role": "cle",
+   "etape": "Étape 1 : écrire le trajet total 2d"
+  },
+  {
+   "nom": "Relation distance-vitesse-durée",
+   "description": "Dans un mouvement à vitesse constante, la distance parcourue est le produit de la vitesse par la durée, d = v·Δt.",
+   "role": "routine",
+   "etape": "Étape 2 : écrire 2d = v·Δt puis isoler d"
+  },
+  {
+   "nom": "Application numérique avec unités",
+   "description": "Remplacer les grandeurs par leurs valeurs numériques en vérifiant la cohérence des unités du résultat.",
+   "role": "routine",
+   "etape": "Étape 3 : calcul de d = 340 × 0,3 / 2"
+  }
+ ],
+ "prerequis": [
+  "Ondes sonores et vitesse de propagation",
+  "Réflexion d'une onde (écho)",
+  "Mouvement uniforme",
+  "Relation distance-vitesse-temps"
+ ],
+ "piege": "Oublier le facteur 2 de l'aller-retour et prendre d = v·Δt, ce qui donne 102 m au lieu de 51 m.",
+ "_jetons_sortie": 482
+}

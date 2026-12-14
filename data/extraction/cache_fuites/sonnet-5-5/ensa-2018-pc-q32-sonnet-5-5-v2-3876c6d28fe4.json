@@ -1,0 +1,25 @@
+{
+ "options": {
+  "0": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "l'écart de fréquence entre deux maxima s'écrit $\\Delta f=\\frac{v}{2d}$ ; isole $d$ puis applique les valeurs."
+  },
+  "1": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  },
+  "2": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "la condition $d=n\\frac{\\lambda}{2}$ donne $f_n=n\\frac{v}{2d}$"
+  },
+  "3": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Entre deux ventres consécutifs la distance est $\\frac{\\lambda}{2}$, ce qui introduit un facteur 2 au dénominateur."
+  }
+ },
+ "_jetons_sortie": 341
+}

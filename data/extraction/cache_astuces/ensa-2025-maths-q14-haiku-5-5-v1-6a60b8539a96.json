@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Limite d'une suite d'intégrales, convergence par encadrement",
+ "astuces": [
+  {
+   "nom": "Passage à la limite sous l'intégrale",
+   "description": "Repérer le comportement ponctuel de l'intégrande quand le paramètre n tend vers l'infini, puis conjecturer la limite de l'intégrale par l'intégrale de la limite ponctuelle.",
+   "role": "routine",
+   "etape": "Étape 1 : intégrande qui tend vers x, donc conjecture L = 1/2"
+  },
+  {
+   "nom": "Écriture par différence avec une intégrale connue",
+   "description": "Soustraire à l'intégrale étudiée une intégrale de référence dont la valeur est connue, afin de ramener le problème à l'étude d'un reste.",
+   "role": "cle",
+   "etape": "Étape 2 : I_n - 1/2 = -∫ x^{2n+1}/(1+x^{2n}) dx"
+  },
+  {
+   "nom": "Majoration par minoration du dénominateur",
+   "description": "Minorer le dénominateur par une constante positive pour majorer l'intégrande par une fonction plus simple, puis appliquer la positivité de l'intégrale.",
+   "role": "cle",
+   "etape": "Étape 3 : 1+x^{2n} ≥ 1 donne 0 ≤ 1/2 - I_n ≤ 1/(2n+2)"
+  },
+  {
+   "nom": "Théorème des gendarmes",
+   "description": "Encadrer la suite étudiée entre deux suites de même limite pour conclure à sa convergence.",
+   "role": "routine",
+   "etape": "Étape 4 : 1/(2n+2) → 0 donc I_n → 1/2"
+  },
+  {
+   "nom": "Élimination par encadrement de la suite",
+   "description": "Utiliser des bornes de la suite (positivité, croissance de l'intégrale) pour écarter les propositions incompatibles avec la limite.",
+   "role": "routine",
+   "etape": "Options écartées : B exclu car I_n ≤ 1/2, C exclu car I_n ≥ 1/2 - 1/(2n+2)"
+  }
+ ],
+ "prerequis": [
+  "Intégrale de Riemann",
+  "Positivité et croissance de l'intégrale",
+  "Primitives des fonctions puissances",
+  "Limite de suite",
+  "Théorème des gendarmes",
+  "Limite d'une suite de puissances x^n sur [0,1["
+ ],
+ "piege": "Croire que la limite s'obtient en passant à la limite dans l'intégrale sans justification, ou confondre avec une intégrale de fonction qui ne tend pas vers x sur tout l'intervalle ; il faut bien majorer le reste pour conclure.",
+ "_jetons_sortie": 903
+}

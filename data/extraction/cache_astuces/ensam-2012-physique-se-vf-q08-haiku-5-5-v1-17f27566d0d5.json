@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Résistance équivalente en série, comparaison de valeurs",
+ "astuces": [
+  {
+   "nom": "Loi des tensions en série",
+   "description": "Des dipôles placés en série sont traversés par le même courant, et la tension totale est la somme des tensions de chaque dipôle.",
+   "role": "cle",
+   "etape": "Étape 1 : écrire U = U1 + U2 puis en déduire Req = R1 + R2"
+  },
+  {
+   "nom": "Positivité d'une résistance",
+   "description": "Une résistance ohmique étant strictement positive, ajouter une résistance à une autre augmente strictement la valeur totale par rapport à chacune prise seule.",
+   "role": "cle",
+   "etape": "Étape 2 : justifier R2 > 0 pour obtenir Req > R1"
+  },
+  {
+   "nom": "Comparaison au maximum",
+   "description": "Pour montrer qu'une grandeur dépasse le maximum de deux termes, on suppose un ordre entre eux puis on compare la somme au plus grand terme.",
+   "role": "routine",
+   "etape": "Étape 2 : supposer R1 ≥ R2 et comparer Req à max(R1, R2)"
+  },
+  {
+   "nom": "Distinction série et dérivation",
+   "description": "Vérifier quel mode d'association est en jeu, car la résistance équivalente se comporte différemment en série (somme) et en dérivation (inverse de la somme des inverses).",
+   "role": "routine",
+   "etape": "Conclusion : confirmer que le résultat concerne bien le montage en série"
+  }
+ ],
+ "prerequis": [
+  "Loi d'Ohm",
+  "Association de résistances en série",
+  "Association de résistances en dérivation",
+  "Positivité d'une résistance",
+  "Comparaison de grandeurs"
+ ],
+ "piege": "Confondre avec l'association en dérivation, où la résistance équivalente est inférieure à la plus petite des résistances.",
+ "_jetons_sortie": 632
+}

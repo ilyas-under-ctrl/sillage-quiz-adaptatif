@@ -1,0 +1,29 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Confond la base 5 avec le critère sur n : multiple de 5",
+   "categorie": "lecture_enonce",
+   "retour": "Le fait que la base soit 5 n'implique pas que $n$ doive être multiple de 5. Cherche plutôt l'ordre de $5$ modulo $13$ : c'est lui qui fixe le critère sur $n$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Inverse la condition : prend le seul cas où A_n n'est pas divisible",
+   "categorie": "raisonnement",
+   "retour": "Pour $n$ multiple de 4, on a $5^n\\equiv 1 \\pmod{13}$, donc $A_n\\equiv 4$ : ce n'est pas $0$. Recalcule $A_n$ modulo 13 pour chaque reste de $n$ modulo 4 et conclus sur la bonne condition.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Même confusion avec 5, puis négation : non multiple de 5",
+   "categorie": "lecture_enonce",
+   "retour": "Ici aussi tu relies le critère au nombre 5 de la base, ce qui n'a pas de raison d'être. Calcule les puissances de $5$ modulo $13$ : elles se répètent avec une période qui donne le bon critère sur $n$.",
+   "plausible": true
+  },
+  "4": {
+   "erreur": "Aucune erreur typique : la bonne condition figure parmi les propositions",
+   "categorie": "autre",
+   "retour": "Une des propositions donne bien la condition exacte. Refais le calcul pas à pas : $5^2\\equiv -1$, puis $A_n=(1+x)(1+x^2)$ avec $x=5^n$, en distinguant les 4 cas de $n$ modulo 4.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 627
+}

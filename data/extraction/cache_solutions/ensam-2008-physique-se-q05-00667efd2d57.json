@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Phase 1 (accélération constante, départ arrêté).** Le mouvement est rectiligne uniformément accéléré à partir du repos. La vitesse moyenne vaut donc $\\dfrac{0+v}{2}=\\dfrac{v}{2}$, où $v$ est la vitesse atteinte au bout des $50\\ \\mathrm{m}$. La durée de cette phase est :\n$$t_1=\\frac{d_1}{v/2}=\\frac{2\\times 50}{v}=\\frac{100}{v}$$\n\n**Étape 2 – Phase 2 (mouvement uniforme).** Le coureur parcourt les $50\\ \\mathrm{m}$ restants à la vitesse constante $v$ :\n$$t_2=\\frac{50}{v}$$\n\n**Étape 3 – Durée totale.** La course dure $10\\ \\mathrm{s}$ :\n$$t_1+t_2=\\frac{100}{v}+\\frac{50}{v}=\\frac{150}{v}=10\\ \\mathrm{s}$$\n$$\\Rightarrow\\ v=\\frac{150\\ \\mathrm{m}}{10\\ \\mathrm{s}}=15\\ \\mathrm{m/s}$$\n\n**Vérification.** On obtient $t_1=\\frac{100}{15}\\approx 6{,}67\\ \\mathrm{s}$ et $t_2=\\frac{50}{15}\\approx 3{,}33\\ \\mathrm{s}$, soit bien $10\\ \\mathrm{s}$ au total.\n\n**Pièges à écarter.**\n- Prendre la vitesse moyenne de la course, $100/10=10\\ \\mathrm{m/s}$, ne donne aucune option : c'est la vitesse moyenne, pas la vitesse de la phase uniforme.\n- Supposer que chaque phase dure $5\\ \\mathrm{s}$ et calculer $50/5=10\\ \\mathrm{m/s}$ est faux également, car les deux phases n'ont pas la même durée.\n- Les valeurs $20$, $25$ et $5\\ \\mathrm{m/s}$ ne permettent pas de retrouver une durée totale de $10\\ \\mathrm{s}$.\n\n**Réponse : D**",
+ "option": 3,
+ "reponse": "v = 15\\ \\mathrm{m/s}",
+ "valeur_numerique": 15,
+ "confiance": 0.97,
+ "_jetons_sortie": 982
+}

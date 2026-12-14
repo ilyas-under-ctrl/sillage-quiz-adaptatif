@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Circuit étudié.** Avec $K_0$ et $K_2$ fermés et les autres interrupteurs ouverts, le circuit se réduit à une seule maille : le générateur $E$, la résistance $R_1$ et le condensateur $C_1$ en série. C'est un dipôle $RC$ soumis à un échelon de tension.\n\n**Étape 2 – Loi d'additivité des tensions.** Le courant vaut $i = C_1\\dfrac{dU_1}{dt}$ (relation du condensateur). La loi des mailles donne $E = R_1 i + U_1$, d'où :\n$$R_1C_1\\frac{dU_1}{dt} + U_1 = E$$\n\n**Étape 3 – Identification.** On écrit l'équation sous la forme canonique $\\tau\\dfrac{dU_1}{dt} + U_1 = E$. Par identification, $\\tau = R_1C_1$.\n\n**Étape 4 – Solution et analyse dimensionnelle.** La solution est $U_1(t) = E\\left(1-e^{-t/\\tau}\\right)$. On vérifie que $R_1C_1$ est bien un temps : $[R][C] = \\dfrac{V}{A}\\cdot\\dfrac{A\\cdot s}{V} = s$.\n\n**Résultat :** $\\tau = R_1C_1$. Les valeurs de $R_1$ et $C_1$ ne sont pas fournies dans l'énoncé, donc on ne peut pas faire d'application numérique.",
+ "option": null,
+ "reponse": "\\tau = R_1 C_1",
+ "valeur_numerique": null,
+ "confiance": 0.85,
+ "_jetons_sortie": 655
+}

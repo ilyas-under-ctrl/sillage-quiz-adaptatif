@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 (valeur en 0).** On prend $x=y=0$ : $f(0)=f(0)^2$. Donc $f(0)\\in\\{0,1\\}$.\n\n**Étape 2 (cas $f(0)=0$).** On prend $y=0$ : $f(x)=f(x)f(0)=0$ pour tout $x$. On obtient la fonction nulle, qui convient bien.\n\n**Étape 3 (cas $f(0)=1$, équation différentielle).** On fixe $x$ et on dérive par rapport à $y$, puisque $f$ est dérivable : $f'(x+y)=f(x)f'(y)$. En $y=0$, on pose $a=f'(0)$ et on obtient $f'(x)=a\\,f(x)$ pour tout $x\\in\\mathbb{R}$.\n\n**Étape 4 (résolution).** Les solutions de $y'=ay$ sont $f(x)=C\\,e^{ax}$. La condition $f(0)=1$ donne $C=1$, donc $f(x)=e^{ax}$.\n\n**Étape 5 (réciproque).** Pour tous $x,y$ : $e^{a(x+y)}=e^{ax}e^{ay}$. Ces fonctions sont dérivables, et la fonction nulle convient aussi.\n\n**Conclusion :**\n$$Q8=\\{x\\mapsto 0\\}\\cup\\{x\\mapsto e^{ax}\\ ;\\ a\\in\\mathbb{R}\\}$$\n\n**Piège :** il ne faut pas oublier la fonction nulle.",
+ "option": null,
+ "reponse": "Q8=\\{x\\mapsto 0\\}\\cup\\{x\\mapsto e^{ax},\\ a\\in\\mathbb{R}\\}",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 855
+}

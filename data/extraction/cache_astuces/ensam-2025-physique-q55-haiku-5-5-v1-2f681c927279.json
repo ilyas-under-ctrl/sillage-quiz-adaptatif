@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Équation de réaction nucléaire, lois de Soddy (identification d'une particule)",
+ "astuces": [
+  {
+   "nom": "Conservation du nombre de nucléons",
+   "description": "Dans une réaction nucléaire, la somme des nombres de masse A est la même avant et après la réaction, ce qui permet de trouver le nombre de nucléons de la particule inconnue.",
+   "role": "routine",
+   "etape": "Bilan de A : 235+1 = 93+140+n·A, d'où n·A = 3"
+  },
+  {
+   "nom": "Conservation du nombre de charge",
+   "description": "Dans une réaction nucléaire, la somme des nombres de charge Z est conservée, ce qui permet de déterminer la charge de la particule inconnue.",
+   "role": "cle",
+   "etape": "Bilan de Z : 92 = 36+56+n·Z, d'où n·Z = 0 donc Z = 0"
+  },
+  {
+   "nom": "Identification par élimination",
+   "description": "Confronter les valeurs de A et Z trouvées aux propositions et écarter celles qui violent une loi de conservation.",
+   "role": "cle",
+   "etape": "Choix du neutron (Z=0, A=1) et élimination de He, H et électron"
+  }
+ ],
+ "prerequis": [
+  "Lois de Soddy",
+  "Conservation du nombre de nucléons et de la charge",
+  "Notation symbolique des noyaux et particules (Z, A)",
+  "Fission nucléaire"
+ ],
+ "piege": "Confondre le proton (¹₁H) ou l'hélium avec le neutron, ou oublier de vérifier que la particule trouvée a bien le coefficient n=3 cohérent avec la conservation de A.",
+ "_jetons_sortie": 569
+}

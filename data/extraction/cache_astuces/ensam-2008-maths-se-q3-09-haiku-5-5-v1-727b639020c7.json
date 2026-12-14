@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Étude de tangente en un point de raccordement d'une fonction définie par morceaux (valeur absolue)",
+ "astuces": [
+  {
+   "nom": "Simplification par valeur absolue",
+   "description": "Remplacer la racine carrée d'un carré par la valeur absolue, puis écrire la fonction par morceaux selon le signe de l'expression à l'intérieur de la valeur absolue.",
+   "role": "routine",
+   "etape": "Étape 1 : simplifier √((x-1)²) en |x-1| et réécrire f(x) par morceaux."
+  },
+  {
+   "nom": "Continuité par limites latérales",
+   "description": "Comparer les limites à gauche et à droite d'un point de raccordement avec la valeur de la fonction en ce point pour établir la continuité.",
+   "role": "cle",
+   "etape": "Étape 3 : calcul des limites à droite et à gauche en 1 et comparaison à f(1)."
+  },
+  {
+   "nom": "Dérivabilité implique continuité",
+   "description": "Une fonction non continue en un point n'y est pas dérivable, ce qui écarte l'existence d'une tangente en ce point.",
+   "role": "cle",
+   "etape": "Étape 4 : conclusion que f non continue en 1 n'est pas dérivable en 1, donc pas de tangente."
+  },
+  {
+   "nom": "Taux d'accroissement latéral",
+   "description": "Étudier la limite du taux d'accroissement à gauche et à droite en un point pour déterminer l'existence et la nature d'une demi-tangente.",
+   "role": "routine",
+   "etape": "Étape 4 : examen du taux d'accroissement à gauche de 1 qui tend vers +∞."
+  }
+ ],
+ "prerequis": [
+  "Valeur absolue",
+  "Continuité en un point",
+  "Limites latérales",
+  "Dérivabilité en un point",
+  "Taux d'accroissement",
+  "Interprétation géométrique de la dérivée (tangente)"
+ ],
+ "piege": "Croire que la fonction est affine sur tout ℝ ou que la présence d'une expression simplifiable garantit la dérivabilité ; il faut vérifier la continuité au point de raccordement avant toute conclusion sur la tangente.",
+ "_jetons_sortie": 730
+}

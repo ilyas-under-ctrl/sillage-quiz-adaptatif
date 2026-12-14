@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Accélération.** On applique la 2e loi de Newton au satellite, dans le référentiel géocentrique supposé galiléen. Seule la force de gravitation agit :\n$$m\\,a = \\frac{G M_T m}{R^2} \\quad\\Rightarrow\\quad a = \\frac{G M_T}{R^2}.$$\nL'accélération ne dépend pas de la masse $m$ du satellite.\n\n**Étape 2 — Rapport des accélérations.**\n$$\\frac{a_1}{a_2} = \\frac{G M_T/R_1^2}{G M_T/R_2^2} = \\left(\\frac{R_2}{R_1}\\right)^2.$$\nLa proposition B est donc vraie.\n\n**Étape 3 — Vitesse.** Le mouvement circulaire est uniforme, donc l'accélération est centripète : $a = \\dfrac{v^2}{R}$. On obtient\n$$v = \\sqrt{\\frac{G M_T}{R}}.$$\nLa vitesse dépend de $M_T$, donc C est fausse.\n\n**Étape 4 — Vitesse angulaire.**\n$$\\omega = \\frac{v}{R} = \\sqrt{\\frac{G M_T}{R^3}}.$$\n$\\omega$ décroît quand $R$ augmente. Comme $R_1 < R_2$, on a $\\omega_1 > \\omega_2$, donc D est fausse.\n\n**Étape 5 — Période.** D'après la 3e loi de Kepler,\n$$T = 2\\pi\\sqrt{\\frac{R^3}{G M_T}}.$$\n$T$ croît avec $R$, donc $T_1 < T_2$ et A est fausse.\n\n**Pièges à éviter :**\n- On ne doit pas inverser le rapport des rayons dans B : l'accélération est en $1/R^2$, donc le rapport fait apparaître $R_2/R_1$ et non $R_1/R_2$.\n- Le satellite le plus proche de la Terre est le plus rapide, avec une période plus courte et une vitesse angulaire plus grande.\n\n**Réponse : B**",
+ "option": 1,
+ "reponse": "\\dfrac{a_1}{a_2}=\\left(\\dfrac{R_2}{R_1}\\right)^2",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 869
+}

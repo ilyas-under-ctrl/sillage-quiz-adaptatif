@@ -1,0 +1,8 @@
+{
+ "solution": "1. Avec K en position (1), $C_1$ et $C_2$ sont en série aux bornes du générateur. Ils sont supposés initialement déchargés, donc ils portent à chaque instant la même charge $q$ (même courant de charge). En régime final, aucun courant ne circule.\n\n2. La loi d'additivité des tensions donne :\n$$E = u_1 + u_2 = \\frac{q}{C_1} + \\frac{q}{C_2} = q\\,\\frac{C_1 + C_2}{C_1 C_2}$$\n\n3. On en déduit la charge commune :\n$$q = \\frac{C_1 C_2}{C_1 + C_2}\\,E$$\n\n4. La tension aux bornes de $C_2$ est donc :\n$$u_2 = \\frac{q}{C_2} = \\frac{C_1}{C_1 + C_2}\\,E$$\nC'est un diviseur capacitif : la plus petite capacité ($C_1$) supporte la plus grande tension.\n\n5. Application numérique :\n$$u_2 = \\frac{10\\ \\mu\\mathrm{F}}{10\\ \\mu\\mathrm{F} + 150\\ \\mu\\mathrm{F}} \\times 24\\ \\mathrm{V} = 1{,}5\\ \\mathrm{V}$$\n\nPiège classique : écrire $u_2 = \\frac{C_2}{C_1 + C_2}E$, comme pour un diviseur de tension résistif. Cela donnerait $22{,}5\\ \\mathrm{V}$, ce qui est faux.",
+ "option": null,
+ "reponse": "u_{C_2}=\\frac{C_1}{C_1+C_2}E = 1{,}5\\ \\mathrm{V}",
+ "valeur_numerique": 1.5,
+ "confiance": 0.9,
+ "_jetons_sortie": 729
+}

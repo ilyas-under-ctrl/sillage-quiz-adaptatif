@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "ms converties en 10^-6 s au lieu de 10^-3 s",
+   "categorie": "unite",
+   "retour": "Tu as converti la milliseconde en $10^{-6}$ s alors que $1\\ \\mathrm{ms}=10^{-3}\\ \\mathrm{s}$. Reprends $T$ en secondes avant de calculer $\\lambda=vT$.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Période prise égale à 5 s : ms non convertie",
+   "categorie": "unite",
+   "retour": "Tu as utilisé $T=5$ (nombre de ms) comme si c'était des secondes. Convertis le balayage en secondes avant d'appliquer $\\lambda=vT$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Facteur 10 sur T ou sur le résultat",
+   "categorie": "calcul",
+   "retour": "Ton résultat est dix fois trop grand : revois ta lecture du nombre de divisions ou ta puissance de dix. Refais $\\lambda=vT$ pas à pas avec $T$ en secondes.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 398
+}

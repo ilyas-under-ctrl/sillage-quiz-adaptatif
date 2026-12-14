@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nval = cos(5*pi/8)\nopts = [sqrt((2-sqrt(2))/2), -sqrt(2-sqrt(2))/2, sqrt(2-sqrt(2))/2, -sqrt((2-sqrt(2))/2)]\noption = None\nfor i in range(4):\n    if abs(N(val - opts[i], 30)) < 1e-20:\n        option = i\nreponse = -sqrt(2-sqrt(2))/2\n",
+ "remarque": "cos(5π/8) = -sin(π/8) = -√(2-√2)/2, soit l'option 1."
+}

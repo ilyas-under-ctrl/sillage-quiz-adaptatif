@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = Symbol('x', positive=True)\n# tan(pi x/(2x+1)) = cot(pi/(2(2x+1)))\nL = limit(log(cot(pi/(2*(2*x+1))))/x, x, oo)\nreponse = 1 - exp(L)",
+ "remarque": "tan tend vers l'infini comme 4x/pi, donc (tan)^(1/x) tend vers 1 et la limite vaut 0."
+}

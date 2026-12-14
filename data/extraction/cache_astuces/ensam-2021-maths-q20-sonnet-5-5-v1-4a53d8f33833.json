@@ -1,0 +1,50 @@
+{
+ "type_exercice": "Limite d'une puissance variable contenant une intégrale à borne variable (forme 1^∞ ou ∞^0)",
+ "astuces": [
+  {
+   "nom": "Passage au logarithme",
+   "description": "Pour une expression de la forme u(x)^{v(x)}, on l'écrit exp(v(x) ln u(x)) et on étudie la limite de l'exposant ln u(x)/x^2 pour lever l'indétermination.",
+   "role": "cle",
+   "etape": "Écriture de F(x)^{1/x^2} sous forme exponentielle"
+  },
+  {
+   "nom": "Majoration d'une intégrale",
+   "description": "On majore la fonction intégrée par son maximum sur l'intervalle (fonction croissante), puis on utilise l'inégalité ∫ f ≤ longueur × maximum.",
+   "role": "routine",
+   "etape": "Majoration F(x) ≤ x e^{x^2}"
+  },
+  {
+   "nom": "Minoration par restriction d'intervalle",
+   "description": "Pour une fonction positive, on restreint l'intégrale à un petit intervalle proche de la borne où la fonction est minorée par une valeur explicite, ce qui donne une minoration exploitable.",
+   "role": "cle",
+   "etape": "Minoration sur [x-1/x, x]"
+  },
+  {
+   "nom": "Théorème des gendarmes",
+   "description": "On encadre la quantité étudiée par deux expressions de même limite pour conclure sans calcul direct.",
+   "role": "routine",
+   "etape": "Encadrement de ln F(x)/x^2 entre deux bornes tendant vers 1"
+  },
+  {
+   "nom": "Croissances comparées",
+   "description": "On utilise que ln x est négligeable devant toute puissance de x en +∞ pour annuler les termes résiduels.",
+   "role": "routine",
+   "etape": "Limite de (ln x)/x^2 égale à 0"
+  },
+  {
+   "nom": "Continuité de l'exponentielle",
+   "description": "On repasse à l'expression initiale en composant la limite de l'exposant par la fonction exponentielle continue.",
+   "role": "routine",
+   "etape": "Conclusion : limite égale à e"
+  }
+ ],
+ "prerequis": [
+  "Propriétés du logarithme et de l'exponentielle",
+  "Intégrale d'une fonction positive et croissance de l'intégrale",
+  "Théorème des gendarmes",
+  "Croissances comparées",
+  "Limite d'une composée"
+ ],
+ "piege": "Croire que l'exposant 1/x^2 tendant vers 0 impose une limite égale à 1, alors que l'intégrale croît comme e^{x^2}/(2x) et compense exactement l'exposant.",
+ "_jetons_sortie": 888
+}

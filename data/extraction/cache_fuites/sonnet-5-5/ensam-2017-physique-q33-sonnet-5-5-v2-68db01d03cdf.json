@@ -1,0 +1,20 @@
+{
+ "options": {
+  "0": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "sans générateur, la somme des tensions dans la maille est nulle. Ce signe donnerait une exponentielle croissante, absurde pour une décharge."
+  },
+  "1": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "$RC_1$ est un temps et doit multiplier $\\dfrac{dU_{AB}}{dt}$ pour obtenir une tension."
+  },
+  "3": {
+   "fuite": true,
+   "type": "valeur",
+   "extrait": "$u_R=Ri=RC_1\\dfrac{dU_{AB}}{dt}$ puis $u_R+U_{AB}=0$ : le facteur est $RC_1$, un temps."
+  }
+ },
+ "_jetons_sortie": 257
+}

@@ -1,0 +1,32 @@
+{
+ "type_exercice": "Quantificateur universel, contre-exemple sur domaine de définition",
+ "astuces": [
+  {
+   "nom": "Recherche de contre-exemple",
+   "description": "Pour réfuter une assertion « pour tout x », chercher une valeur de x qui rend l'assertion fausse, en particulier une valeur qui annule un dénominateur ou sort du domaine.",
+   "role": "cle",
+   "etape": "Étape 3 : prendre x=2 pour lequel le dénominateur ln(x-1) s'annule"
+  },
+  {
+   "nom": "Domaine de définition d'une fonction",
+   "description": "Un quotient n'est défini que si son dénominateur est non nul, et un logarithme n'est défini que sur ]0, +∞[.",
+   "role": "routine",
+   "etape": "Étape 1 et étape 2 : conditions x-1>0 puis ln(x-1)≠0"
+  },
+  {
+   "nom": "Résolution de ln(u)=0",
+   "description": "Le logarithme népérien s'annule exactement en 1, donc ln(u)=0 équivaut à u=1.",
+   "role": "routine",
+   "etape": "Étape 2 : ln(x-1)=0 équivaut à x-1=1, soit x=2"
+  }
+ ],
+ "prerequis": [
+  "Logarithme népérien",
+  "Domaine de définition",
+  "Quantificateurs",
+  "Contre-exemple",
+  "Quotient et division par zéro"
+ ],
+ "piege": "Vérifier que ln(x-1) est défini ne suffit pas : il faut aussi que le dénominateur ln(x-1) soit non nul, ce qui échoue pour x=2.",
+ "_jetons_sortie": 539
+}

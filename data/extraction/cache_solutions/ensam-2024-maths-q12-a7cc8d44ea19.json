@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 (théorème de Rolle).** $f$ est un polynôme de degré 4, donc dérivable sur $\\mathbb{R}$. Elle s'annule en quatre points distincts : $-3,\\ -2,\\ -1,\\ 0$. Sur chacun des intervalles $]-3,-2[$, $]-2,-1[$ et $]-1,0[$, le théorème de Rolle donne au moins un zéro de $f'$. On obtient ainsi au moins 3 solutions distinctes.\n\n**Étape 2 (majoration).** $f'$ est un polynôme de degré 3, donc il a au plus 3 racines. L'équation $f'(x)=0$ a donc exactement 3 solutions.\n\n**Étape 3 (vérification explicite).** On regroupe les facteurs : $f(x)=(x^2+3x)(x^2+3x+2)$. On pose $u=x^2+3x$, d'où $f=u(u+2)$.\n\nPar dérivation d'une composée :\n$$f'(x)=(2u+2)\\,u'=2(x^2+3x+1)(2x+3).$$\n\nOn cherche les zéros de chaque facteur :\n- $2x+3=0$ donne $x=-\\dfrac32$ ;\n- $x^2+3x+1=0$ a pour discriminant $\\Delta=9-4=5>0$, d'où $x=\\dfrac{-3\\pm\\sqrt5}{2}$.\n\nOn retrouve bien trois solutions réelles distinctes.\n\n**Conclusion.** La bonne réponse est **A**.\n\n**Piège à éviter :** l'option E (deux solutions) ne compte pas la racine $-\\dfrac32$, ou bien oublie qu'un trinôme de discriminant positif a deux racines.",
+ "option": 0,
+ "reponse": "\\text{trois solutions : } x=-\\tfrac32,\\ x=\\tfrac{-3\\pm\\sqrt5}{2}",
+ "valeur_numerique": 3,
+ "confiance": 0.98,
+ "_jetons_sortie": 879
+}

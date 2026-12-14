@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Limite de la forme puissance (1^∞) via passage au logarithme et taux d'accroissement",
+ "astuces": [
+  {
+   "nom": "Passage au logarithme",
+   "description": "Pour calculer la limite d'une expression de la forme u(x)^v(x), on calcule d'abord la limite de son logarithme v(x)·ln u(x), puis on applique l'exponentielle par continuité.",
+   "role": "cle",
+   "etape": "Étape 2 : écrire le logarithme de l'expression comme un quotient de différences."
+  },
+  {
+   "nom": "Reconnaître un taux d'accroissement",
+   "description": "Une différence g(x)-g(a) divisée par x-a tend vers g'(a) lorsque g est dérivable en a ; on transforme ainsi une limite en dérivée.",
+   "role": "cle",
+   "etape": "Étapes 3 et 4 : identifier les limites du numérateur et du dénominateur comme des dérivées de ln∘f et de ln."
+  },
+  {
+   "nom": "Dérivée d'une composée avec le logarithme",
+   "description": "La dérivée de ln∘f en un point est f'/f, obtenue par la règle de dérivation d'une composée.",
+   "role": "routine",
+   "etape": "Étape 3 : calcul de la dérivée de ln(f) en a."
+  },
+  {
+   "nom": "Continuité de l'exponentielle",
+   "description": "Le passage à la limite sous l'exponentielle est licite car l'exponentielle est continue, ce qui permet de transférer la limite du logarithme à l'expression initiale.",
+   "role": "routine",
+   "etape": "Étape 6 : revenir à l'expression de départ par exp."
+  }
+ ],
+ "prerequis": [
+  "Limites et formes indéterminées",
+  "Dérivabilité et nombre dérivé",
+  "Taux d'accroissement",
+  "Logarithme népérien et sa dérivée",
+  "Exponentielle et continuité",
+  "Dérivée d'une fonction composée"
+ ],
+ "piege": "Oublier de vérifier que f(a) > 0 (donc que le logarithme de f est défini) avant de prendre le logarithme, ou tenter de développer directement la puissance sans passer par le logarithme.",
+ "_jetons_sortie": 731
+}

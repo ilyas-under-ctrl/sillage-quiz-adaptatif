@@ -1,0 +1,11 @@
+{
+ "options": {
+  "A": {
+   "retour": "Ton angle nul revient à dire que $\\arg(t)=0$, ce qui n'est vrai que dans le cas particulier où $\\theta=0$. Reprends l'écriture $t=re^{i\\theta}$ et demande-toi ce que représente $\\theta$ pour $t$, puis relie $\\arg(t)$ à l'angle $(\\overrightarrow{AB},\\overrightarrow{AC})$."
+  },
+  "D": {
+   "retour": "Tu as pris le carré du module : $r^2$ serait la valeur de $|t|^2$, pas de $|t|$. Calcule le module de $t=\\frac{c-a}{b-a}$ comme quotient de modules, puis compare-le au module de $re^{i\\theta}$ avec $r>0$."
+  }
+ },
+ "_jetons_sortie": 284
+}

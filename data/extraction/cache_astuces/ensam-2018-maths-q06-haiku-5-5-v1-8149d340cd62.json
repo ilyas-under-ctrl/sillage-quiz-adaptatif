@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Limite en un point via nombre dérivé (taux d'accroissement), racine cubique",
+ "astuces": [
+  {
+   "nom": "Reconnaissance du taux d'accroissement",
+   "description": "Repérer dans une limite de la forme (f(x)-f(a))/(x-a) que la limite est le nombre dérivé f'(a), et que f doit être dérivable en a.",
+   "role": "cle",
+   "etape": "Étape 1 : identifier f(x)=(x+8)^(1/3) et a=0 pour écrire le quotient comme un taux d'accroissement."
+  },
+  {
+   "nom": "Dérivée d'une puissance composée",
+   "description": "Dériver u^r avec u affine en appliquant r·u'·u^(r-1), puis évaluer en un point.",
+   "role": "routine",
+   "etape": "Étape 3 : calcul de f'(x)=(1/3)(x+8)^(-2/3) puis évaluation en 0."
+  },
+  {
+   "nom": "Évaluation de puissances fractionnaires",
+   "description": "Calculer une puissance à exposant rationnel en passant par la racine puis la puissance entière, par exemple 8^(-2/3) = 1/(8^(1/3))^2.",
+   "role": "routine",
+   "etape": "Étape 3 : simplification de 8^(-2/3) en 1/4."
+  },
+  {
+   "nom": "Expression conjuguée par identité remarquable",
+   "description": "Multiplier le numérateur par le quotient de Hadamard-type a²+ab+b² grâce à a³-b³=(a-b)(a²+ab+b²) pour faire disparaître la racine cubique au numérateur.",
+   "role": "cle",
+   "etape": "Vérification : réécriture (a-2)/x = 1/(a²+2a+4) puis passage à la limite."
+  }
+ ],
+ "prerequis": [
+  "Nombre dérivé et taux d'accroissement",
+  "Dérivabilité et calcul de dérivées",
+  "Puissances rationnelles et racines n-ièmes",
+  "Identités remarquables a³-b³",
+  "Limites et continuité"
+ ],
+ "piege": "Oublier que la racine cubique se dérive avec l'exposant 1/3 - 1 = -2/3 (et non -1/2 comme pour une racine carrée), ou confondre la quantité conjuguée utile (a²+ab+b²) avec celle de la racine carrée (a+b).",
+ "_jetons_sortie": 798
+}

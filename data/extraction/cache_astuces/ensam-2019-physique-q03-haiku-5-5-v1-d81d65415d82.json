@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Travail d'une force motrice constante, théorème de l'énergie cinétique",
+ "astuces": [
+  {
+   "nom": "Conversion d'unités de vitesse",
+   "description": "Convertir une vitesse exprimée en km/h en m/s en divisant par 3,6 avant tout calcul énergétique.",
+   "role": "routine",
+   "etape": "Conversion de 72 km/h en 20 m/s"
+  },
+  {
+   "nom": "Bilan des forces et travaux nuls",
+   "description": "Identifier les forces dont le travail est nul car perpendiculaires au déplacement (poids et réaction sur une route horizontale).",
+   "role": "cle",
+   "etape": "Élimination de P et R dans le théorème de l'énergie cinétique"
+  },
+  {
+   "nom": "Théorème de l'énergie cinétique",
+   "description": "La variation d'énergie cinétique entre deux instants égale la somme des travaux des forces appliquées.",
+   "role": "cle",
+   "etape": "Égalité ΔEc = W(F) et calcul de W à partir de ½mv²"
+  },
+  {
+   "nom": "Vérification par la dynamique",
+   "description": "Retrouver le travail en calculant l'accélération, la force par la deuxième loi de Newton, puis le produit force par distance.",
+   "role": "routine",
+   "etape": "Vérification : a = 0,5 m/s², F = 7500 N, d = 400 m, W = Fd"
+  }
+ ],
+ "prerequis": [
+  "Travail d'une force constante",
+  "Théorème de l'énergie cinétique",
+  "Énergie cinétique",
+  "Deuxième loi de Newton",
+  "Mouvement rectiligne uniformément accéléré",
+  "Conversion d'unités"
+ ],
+ "piege": "Garder la vitesse en km/h dans la formule de l'énergie cinétique donne un résultat faux ; il faut la convertir en m/s.",
+ "_jetons_sortie": 618
+}

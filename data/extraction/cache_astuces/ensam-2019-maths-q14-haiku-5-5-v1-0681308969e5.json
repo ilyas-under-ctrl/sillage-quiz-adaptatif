@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Existence et unicité de solution d'une équation par théorème de la bijection",
+ "astuces": [
+  {
+   "nom": "Fonction auxiliaire",
+   "description": "Ramener une équation g(x)=h(x) à la recherche des zéros d'une fonction f(x)=g(x)-h(x) pour pouvoir étudier ses variations.",
+   "role": "routine",
+   "etape": "Étape 1 : poser f(x)=sin x + x - 1"
+  },
+  {
+   "nom": "Étude de monotonie par la dérivée",
+   "description": "Calculer la dérivée d'une fonction et déterminer son signe sur l'intervalle pour en déduire le sens de variation (stricte) de la fonction.",
+   "role": "cle",
+   "etape": "Étape 2 : f'(x)=cos x + 1 > 0 sur l'intervalle, donc f strictement croissante"
+  },
+  {
+   "nom": "Calcul des valeurs aux bornes",
+   "description": "Évaluer la fonction aux extrémités de l'intervalle d'étude et déterminer le signe de chaque valeur, en utilisant des encadrements des constantes si nécessaire.",
+   "role": "routine",
+   "etape": "Étape 3 : f(0)=-1<0 et f(π/6)=π/6-1/2>0 car π>3"
+  },
+  {
+   "nom": "Théorème de la bijection",
+   "description": "Une fonction continue et strictement monotone sur un intervalle, dont les valeurs aux bornes sont de signes opposés, s'annule exactement une fois sur cet intervalle ; vérifier que le zéro n'est pas atteint aux bornes ouvertes.",
+   "role": "cle",
+   "etape": "Étape 4 : existence et unicité de α dans ]0, π/6["
+  }
+ ],
+ "prerequis": [
+  "Continuité",
+  "Dérivabilité et dérivée des fonctions trigonométriques",
+  "Sens de variation via la dérivée",
+  "Théorème des valeurs intermédiaires",
+  "Théorème de la bijection (version strictement monotone)",
+  "Valeurs remarquables de sin et encadrement de π"
+ ],
+ "piege": "Oublier la stricte monotonie : une simple inversion de signe aux bornes donne l'existence, mais seule la stricte croissance (dérivée strictement positive) garantit l'unicité.",
+ "_jetons_sortie": 775
+}

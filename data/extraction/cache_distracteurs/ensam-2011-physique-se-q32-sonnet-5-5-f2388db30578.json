@@ -1,0 +1,11 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Confusion avec le condensateur, dont l'impédance diminue avec la fréquence",
+   "categorie": "notion",
+   "retour": "Tu as sans doute appliqué le comportement du condensateur ($Z=\\frac{1}{C\\omega}$) à la bobine. Pour une bobine, $Z=\\sqrt{r^2+(L\\omega)^2}$ : regarde comment ce terme varie quand $\\omega=2\\pi N$ augmente.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 186
+}

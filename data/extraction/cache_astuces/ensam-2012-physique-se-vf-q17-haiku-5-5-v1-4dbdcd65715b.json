@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Régime continu : comportement d'un condensateur en vrai/faux",
+ "astuces": [
+  {
+   "nom": "Relation courant-tension du condensateur",
+   "description": "Exprimer l'intensité traversant un condensateur comme la capacité multipliée par la dérivée de la tension à ses bornes.",
+   "role": "cle",
+   "etape": "Étape 1 : écrire i = C du_C/dt"
+  },
+  {
+   "nom": "Annulation de la dérivée en régime permanent",
+   "description": "En régime permanent, toute grandeur étant constante, sa dérivée temporelle s'annule et les termes qui en dépendent deviennent nuls.",
+   "role": "cle",
+   "etape": "Étape 2 : en régime continu, du_C/dt = 0 donc i = 0"
+  },
+  {
+   "nom": "Identification de l'équivalent électrique",
+   "description": "Associer le comportement mesuré (courant nul ou tension nulle) au dipôle équivalent, circuit ouvert ou court-circuit.",
+   "role": "routine",
+   "etape": "Étape 3 : courant nul, donc interrupteur ouvert et non court-circuit"
+  },
+  {
+   "nom": "Comparaison avec la bobine",
+   "description": "Rappeler le comportement dual d'un dipôle réactif en régime continu pour éviter la confusion entre condensateur et bobine.",
+   "role": "routine",
+   "etape": "Étape 4 : la bobine, et non le condensateur, se comporte en court-circuit"
+  }
+ ],
+ "prerequis": [
+  "Condensateur",
+  "Relation i = C du/dt",
+  "Régime continu permanent",
+  "Circuit ouvert et court-circuit",
+  "Bobine idéale"
+ ],
+ "piege": "Confondre le condensateur avec la bobine : c'est la bobine qui se comporte en court-circuit en régime continu, le condensateur en circuit ouvert.",
+ "_jetons_sortie": 624
+}

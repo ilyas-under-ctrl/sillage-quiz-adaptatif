@@ -1,0 +1,14 @@
+{
+ "options": {
+  "A": {
+   "retour": "Tu as confondu la direction $(Ox)$ avec la direction $(Oy)$ : une branche parabolique de direction $y=0$ demande que $\\frac{f(x)}{x}$ tende vers $0$. Étudie soigneusement cette limite en $+\\infty$ avant de conclure."
+  },
+  "B": {
+   "retour": "Tu as conclu à une asymptote oblique sans vérifier la condition préalable : il faut que $\\frac{f(x)}{x}$ ait une limite finie en $+\\infty$. Calcule cette limite avec les croissances comparées avant de chercher une asymptote."
+  },
+  "C": {
+   "retour": "Tu as sans doute regardé seulement le terme $\\frac{e^x-1}{x}$, positif, en oubliant $\\ln x$ dont le signe change sur $]0,+\\infty[$. Examine le comportement de $f$ au bord de son domaine, en $0^+$, en étudiant chaque terme."
+  }
+ },
+ "_jetons_sortie": 348
+}

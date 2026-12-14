@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Degré à chercher.** On impose 4 conditions. Il existe donc un unique polynôme de degré $\\le 3$ qui les vérifie (interpolation de Lagrange). On pose $P(x)=ax^3+bx^2+cx+d$.\n\n**Étape 2 – Condition en 0.** $P(0)=d=1$.\n\n**Étape 3 – Conditions en $1$ et $-1$.**\n- $P(1)=a+b+c+1=0$, donc $a+b+c=-1$.\n- $P(-1)=-a+b-c+1=-2$, donc $-a+b-c=-3$.\n\nEn additionnant : $2b=-4$, donc $b=-2$. Il reste alors $a+c=1$.\n\n**Étape 4 – Condition en 2.** $P(2)=8a+4b+2c+1=4$. Avec $b=-2$, cela donne $8a+2c=11$.\nOn remplace $c=1-a$ : $6a+2=11$, d'où $a=\\dfrac{3}{2}$ et $c=-\\dfrac{1}{2}$.\n\n**Étape 5 – Vérification.**\n- $P(2)=12-8-1+1=4$ ✓\n- $P(-1)=-\\tfrac32-2+\\tfrac12+1=-2$ ✓\n\n**Étape 6 – Minimalité du degré.** Le coefficient de $x^3$ vaut $\\tfrac32\\neq 0$. L'interpolant de degré $\\le 3$ étant unique, aucun polynôme de degré $\\le 2$ ne convient. Le degré minimum est donc $3$.\n\n$$P(x)=\\frac{3}{2}x^3-2x^2-\\frac{1}{2}x+1$$",
+ "option": null,
+ "reponse": "P(x)=\\frac{3}{2}x^3-2x^2-\\frac{1}{2}x+1",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 1001
+}

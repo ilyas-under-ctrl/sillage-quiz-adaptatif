@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Intégration par parties.** On pose $u(t)=t-1$, donc $u'(t)=1$, et $v'(t)=e^{-t}$, donc $v(t)=-e^{-t}$. Les fonctions $u$ et $v$ sont de classe $C^1$ sur $\\mathbb{R}$, donc :\n$$I=\\Big[-(t-1)e^{-t}\\Big]_0^x+\\int_0^x e^{-t}\\,dt.$$\n\n**Étape 2 — Calcul des deux termes.**\n- Crochet : $-(x-1)e^{-x}-\\big(-(0-1)e^{0}\\big)=-(x-1)e^{-x}-1$.\n- Intégrale : $\\int_0^x e^{-t}\\,dt=\\Big[-e^{-t}\\Big]_0^x=1-e^{-x}$.\n\n**Étape 3 — Somme.**\n$$I=-(x-1)e^{-x}-1+1-e^{-x}=-xe^{-x}+e^{-x}-e^{-x}=-xe^{-x}.$$\n\n**Vérification.** Posons $F(t)=-te^{-t}$. On a $F'(t)=-e^{-t}+te^{-t}=(t-1)e^{-t}$, et $F(0)=0$. Donc $I=F(x)-F(0)=-xe^{-x}$.\n\n**Résultat :** $I=-x\\,e^{-x}$.",
+ "option": null,
+ "reponse": "-x e^{-x}",
+ "valeur_numerique": null,
+ "confiance": 0.98,
+ "_jetons_sortie": 724
+}

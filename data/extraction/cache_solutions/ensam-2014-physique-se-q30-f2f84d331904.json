@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Régime permanent avant $t=0$.** $K_1$, $K_2$ et $K_3$ sont fermés depuis longtemps, donc le courant est constant. La tension aux bornes de la bobine vaut alors $u_2 = L\\frac{di_2}{dt} = 0$, car sa résistance est négligeable. La branche $(K_3, R_2)$ est donc soumise à une tension nulle : $i_3 = 0$. Tout le courant passe dans la bobine :\n$$i_2(0^-) = i_1 = \\frac{E}{R_1}$$\n\n**Étape 2 – Continuité du courant.** Le courant dans une bobine ne subit pas de discontinuité, donc :\n$$i_2(0^+) = \\frac{E}{R_1}$$\n\n**Étape 3 – Circuit après ouverture de $K_1$.** Le générateur et $R_1$ sont déconnectés. La bobine et $R_2$ forment une seule maille. Le courant $i_2$ descend dans la bobine puis remonte dans $R_2$, d'où $i_3 = -i_2$.\n\n**Étape 4 – Équation différentielle.** On applique la loi des mailles : $u_2 = u_{R_2}$, avec $u_2 = L\\frac{di_2}{dt}$ et $u_{R_2} = R_2 i_3 = -R_2 i_2$. On obtient :\n$$\\frac{di_2}{dt} + \\frac{R_2}{L} i_2 = 0$$\n\n**Étape 5 – Solution.** La solution de cette équation du premier ordre est :\n$$i_2(t) = \\frac{E}{R_1} e^{-t/\\tau}, \\qquad \\tau = \\frac{L}{R_2}$$\n\n**Étape 6 – Application numérique.**\n$$\\tau = \\frac{10\\times10^{-3}\\ \\mathrm{H}}{10\\ \\Omega} = 1\\ \\mathrm{ms}$$\nd'où, avec $i_2$ en ampères et $t$ en secondes :\n$$i_2(t) = \\frac{E}{10}\\, e^{-1000\\,t}$$\n\nRemarque : la valeur de $E$ n'est pas donnée dans l'énoncé, l'expression reste donc littérale en $E$.",
+ "option": null,
+ "reponse": "i_2(t)=\\frac{E}{R_1}e^{-\\frac{R_2}{L}t}=\\frac{E}{10}e^{-1000\\,t}\\ (\\tau=1\\ \\mathrm{ms})",
+ "valeur_numerique": null,
+ "confiance": 0.8,
+ "_jetons_sortie": 1180
+}

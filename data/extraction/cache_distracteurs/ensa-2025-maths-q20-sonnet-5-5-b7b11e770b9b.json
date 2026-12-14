@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Faces 1 et 3 seulement comptées, face 2 exclue",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as compté 2 faces favorables au lieu de 3 : relis « inférieur ou égal à 3 », la face 2 est incluse. Le second jet est indépendant du premier, donc dénombre les cas favorables sur 6.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Probabilité d'une seule face prise pour celle de l'événement",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as retenu la probabilité d'une seule face, alors que l'événement « $\\le 3$ » regroupe plusieurs faces. Compte combien de faces conviennent et divise par $6$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Limite confondue avec une probabilité tendant vers 0",
+   "categorie": "raisonnement",
+   "retour": "Tu as sans doute pensé que la probabilité s'annule quand $n$ grandit. Or les jets sont indépendants : $p_n$ ne dépend pas de $n$, la suite est constante, donc sa limite est cette constante.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 417
+}

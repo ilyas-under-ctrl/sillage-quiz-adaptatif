@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Suite définie par récurrence non linéaire, transformée par logarithme en suite géométrique",
+ "astuces": [
+  {
+   "nom": "Condition de définition du logarithme",
+   "description": "Vérifier que l'argument du logarithme est strictement positif pour que la suite transformée soit bien définie, et en déduire la positivité des termes de la suite initiale.",
+   "role": "routine",
+   "etape": "Étape 1 : justification de u_n > 0"
+  },
+  {
+   "nom": "Résolution de la relation de récurrence",
+   "description": "Isoler le terme u_{n+1} en prenant la racine carrée positive lorsque la relation est donnée au carré et que les termes sont positifs.",
+   "role": "routine",
+   "etape": "Étape 1 : passage de (u_{n+1})^2 = 4u_n à u_{n+1} = 2√(u_n)"
+  },
+  {
+   "nom": "Changement de suite par logarithme",
+   "description": "Poser une suite auxiliaire en prenant le logarithme d'un quotient du terme général par une constante, pour transformer une récurrence multiplicative en relation linéaire.",
+   "role": "cle",
+   "etape": "Étape 2 : introduction et expression de v_{n+1} en fonction de u_n"
+  },
+  {
+   "nom": "Propriété du logarithme d'une racine",
+   "description": "Utiliser la relation ln(√x) = (1/2) ln(x) pour x > 0 afin de faire apparaître la suite auxiliaire et sa raison.",
+   "role": "cle",
+   "etape": "Étape 3 : v_{n+1} = (1/2) v_n"
+  },
+  {
+   "nom": "Test de nature d'une suite",
+   "description": "Pour exclure les propositions arithmétique ou constante, calculer quelques premiers termes et comparer les différences successives ou les rapports successifs.",
+   "role": "routine",
+   "etape": "Élimination des options A et C"
+  }
+ ],
+ "prerequis": [
+  "Logarithme népérien",
+  "Propriétés du logarithme",
+  "Suites géométriques",
+  "Suites arithmétiques",
+  "Racine carrée"
+ ],
+ "piege": "Oublier de justifier que u_n > 0 (condition de définition du logarithme) et prendre la racine carrée sans retenir le signe positif.",
+ "_jetons_sortie": 750
+}

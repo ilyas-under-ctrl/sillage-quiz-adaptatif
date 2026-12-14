@@ -1,0 +1,8 @@
+{
+ "solution": "1. **Lire la figure 6 :** la tension $U_{AB}$ oscille autour de $0$ et change de signe périodiquement. On observe environ une oscillation toutes les $5\\ \\mathrm{ms}$.\n\n2. **Analyser l'amplitude :** les maxima diminuent au cours du temps. On passe d'environ $20\\ \\mathrm{V}$ au départ à environ $10\\ \\mathrm{V}$ vers $t = 25\\ \\mathrm{ms}$. Les oscillations sont donc amorties.\n\n3. **Interpréter physiquement :** la résistance interne $r$ de la bobine dissipe de l'énergie par effet Joule. L'énergie totale $\\mathcal{E} = \\frac{1}{2}C_2U_{AB}^2 + \\frac{1}{2}Li^2$ diminue donc au cours du temps. Comme $r$ est faible, il y a quand même des oscillations, avec une pseudo-période $T \\approx T_0 = 2\\pi\\sqrt{LC_2}$.\n\n4. **Conclure :** des oscillations dont l'amplitude décroît correspondent au régime pseudo-périodique.\n\n**Écarter les autres options :**\n- B (périodique) : ce régime exigerait une amplitude constante, donc $r = 0$. Ce n'est pas le cas sur la courbe.\n- C (apériodique) : dans ce régime, la tension tend vers $0$ sans osciller. Or ici elle oscille.\n- D (permanent) : ce terme ne désigne pas un régime d'oscillations libres.\n\nRéponse : A",
+ "option": 0,
+ "reponse": "\\text{pseudo-périodique}",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 1353
+}

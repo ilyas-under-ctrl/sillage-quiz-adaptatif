@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Projectile horizontal, chute libre et passage par une hauteur donnée",
+ "astuces": [
+  {
+   "nom": "Équations horaires par Newton",
+   "description": "Appliquer la deuxième loi de Newton à un mobile soumis à son seul poids pour en déduire l'accélération, puis intégrer deux fois avec les conditions initiales pour obtenir x(t) et y(t).",
+   "role": "routine",
+   "etape": "Étape 1 : établissement de y(t) et x(t)"
+  },
+  {
+   "nom": "Traduction géométrique de la condition",
+   "description": "Traduire une condition de position (passer au-dessus d'un obstacle d'une marge donnée) en une coordonnée à un instant inconnu, en ajoutant la hauteur de l'obstacle et la marge.",
+   "role": "cle",
+   "etape": "Étape 2 : x(t1) = h + 0,35 m"
+  },
+  {
+   "nom": "Résolution de la chute verticale",
+   "description": "Isoler le temps dans une équation de chute libre x(t) = x0 - g t²/2 en exprimant la hauteur de chute et en extrayant la racine carrée positive.",
+   "role": "routine",
+   "etape": "Étape 3 : calcul de t1"
+  },
+  {
+   "nom": "Vitesse par mouvement uniforme horizontal",
+   "description": "Dans la direction non accélérée, la distance parcourue vaut vitesse fois temps, ce qui permet de remonter à la vitesse initiale à partir de la distance et de la durée.",
+   "role": "routine",
+   "etape": "Étape 4 : v0 = D / t1"
+  }
+ ],
+ "prerequis": [
+  "Deuxième loi de Newton",
+  "Chute libre",
+  "Mouvement uniforme",
+  "Équations horaires du mouvement parabolique",
+  "Repérage dans un repère cartésien"
+ ],
+ "piege": "Oublier la marge de 35 cm au-dessus du filet et prendre x(t1) = h, ce qui donne une durée absente des propositions.",
+ "_jetons_sortie": 668
+}

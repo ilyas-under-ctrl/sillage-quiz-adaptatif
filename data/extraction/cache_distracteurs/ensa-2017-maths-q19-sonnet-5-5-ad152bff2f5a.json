@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "A donné l'argument de z_1 seul, sans soustraire celui de z_2",
+   "categorie": "lecture_enonce",
+   "retour": "$\\frac{\\pi}{3}$ est l'argument de $z_1$ seulement, tu as oublié le dénominateur. Pour un quotient, utilise $\\arg\\frac{z_1}{z_2}=\\arg z_1-\\arg z_2$ et calcule aussi $\\arg z_2$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "A confondu argument de z_1 et argument de z_2 en les mélangeant",
+   "categorie": "calcul",
+   "retour": "Vérifie chaque argument séparément : $\\arg z_1=\\frac{\\pi}{3}$ et $\\arg z_2=\\frac{\\pi}{4}$. Refais la soustraction des deux fractions avec un dénominateur commun, sans te tromper dans la réduction.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "A pris la différence des tangentes ou une mauvaise valeur pour z_2",
+   "categorie": "calcul",
+   "retour": "Ce résultat ne vient pas d'un calcul d'argument cohérent. Refais pas à pas : module, forme trigonométrique de $z_1$ et de $z_2$, puis différence des arguments.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 478
+}

@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = Symbol('x')\n# avec y=1, z=1 et z=2 : x=1 et x=2 simultanément\nsol = solve([Eq(1, x*1), Eq(2, x*1)], x, dict=True)\noption = 1 if len(sol) == 0 else 0\nreponse = option\n",
+ "remarque": "(b) est fausse : avec y=1, z=x pour tout z non nul, impossible."
+}

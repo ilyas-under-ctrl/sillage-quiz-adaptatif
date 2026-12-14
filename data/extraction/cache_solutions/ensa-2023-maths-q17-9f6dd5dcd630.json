@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Équation caractéristique.** L'équation $y''-7y'+12y=0$ est linéaire, d'ordre 2, à coefficients constants. Son équation caractéristique est $r^2-7r+12=0$.\n\n**Étape 2 – Racines.** Le discriminant vaut $\\Delta=49-48=1$. Les racines sont donc $r_1=\\dfrac{7-1}{2}=3$ et $r_2=\\dfrac{7+1}{2}=4$.\n\n**Étape 3 – Solution générale.** Les deux racines sont réelles et distinctes, donc :\n$$y(x)=a\\,e^{3x}+b\\,e^{4x},\\quad a,b\\in\\mathbb{R}.$$\n\n**Étape 4 – Conditions initiales.**\n- $f(0)=a+b=0$ ;\n- $f'(x)=3a\\,e^{3x}+4b\\,e^{4x}$, donc $f'(0)=3a+4b=1$.\n\nComme $a=-b$, on obtient $-3b+4b=1$, d'où $b=1$ et $a=-1$.\n\n**Étape 5 – Conclusion.** La solution cherchée est $f(x)=e^{4x}-e^{3x}$. Vérification : $f(0)=0$ et $f'(0)=4-3=1$.\n\n**Options écartées.** Les exposants doivent être les racines $3$ et $4$ de l'équation caractéristique. Les options B et D contiennent $e^{5x}$, qui n'est pas solution. L'option A contient $e^{-4x}$ : c'est une erreur de signe sur la racine $4$.\n\n**Réponse : C**",
+ "option": 2,
+ "reponse": "f(x)=e^{4x}-e^{3x}",
+ "valeur_numerique": null,
+ "confiance": 0.99,
+ "_jetons_sortie": 754
+}

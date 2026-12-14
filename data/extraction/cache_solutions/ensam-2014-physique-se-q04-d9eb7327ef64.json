@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Position.** Dans la base polaire, le vecteur position de M s'écrit $\\vec{OM} = r\\,\\vec e_r$.\n\n**Étape 2 — Dérivées des vecteurs de base.** Les vecteurs $\\vec e_r$ et $\\vec e_\\theta$ tournent avec l'angle $\\theta(t)$. Dans $\\mathcal{R}$, on a donc :\n$$\\left(\\frac{d\\vec e_r}{dt}\\right)_{\\mathcal{R}} = \\dot\\theta\\,\\vec e_\\theta, \\qquad \\left(\\frac{d\\vec e_\\theta}{dt}\\right)_{\\mathcal{R}} = -\\dot\\theta\\,\\vec e_r.$$\n\n**Étape 3 — Dérivation dans le référentiel galiléen $\\mathcal{R}$.** On dérive le produit $r\\,\\vec e_r$ :\n$$\\vec v(M/\\mathcal{R}) = \\left(\\frac{d\\vec{OM}}{dt}\\right)_{\\mathcal{R}} = \\dot r\\,\\vec e_r + r\\left(\\frac{d\\vec e_r}{dt}\\right)_{\\mathcal{R}}.$$\n\n**Étape 4 — Résultat.** En remplaçant la dérivée de $\\vec e_r$ :\n$$\\vec v(M/\\mathcal{R}) = \\dot r\\,\\vec e_r + r\\dot\\theta\\,\\vec e_\\theta.$$\nLe terme $\\dot r\\,\\vec e_r$ est la composante radiale (allongement ou raccourcissement du ressort). Le terme $r\\dot\\theta\\,\\vec e_\\theta$ est la composante orthoradiale (rotation autour de O).\n\n**Remarque.** Ne pas confondre avec la vitesse dans le référentiel tournant $\\mathcal{R}_s$, qui vaut seulement $\\dot r\\,\\vec e_r$.",
+ "option": null,
+ "reponse": "\\vec v(M/\\mathcal{R}) = \\dot r\\,\\vec e_r + r\\dot\\theta\\,\\vec e_\\theta",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 879
+}

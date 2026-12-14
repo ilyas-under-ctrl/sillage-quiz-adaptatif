@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Modélisation.** Le diamètre vaut $2\\ \\mathrm{cm}$, donc le rayon vaut $R = 1\\ \\mathrm{cm}$. On place le centre du demi-cercle à l'origine, le diamètre sur l'axe des abscisses. Le demi-cercle a pour équation $y=\\sqrt{1-x^2}$, avec $y\\ge 0$.\n\n**Étape 2 – Paramétrage du rectangle.** Un rectangle inscrit a un côté sur le diamètre et il est symétrique par rapport à l'axe $(Oy)$. Ses deux sommets supérieurs sont $(\\pm x,\\sqrt{1-x^2})$ avec $0<x<1$. Sa largeur vaut $2x$ et sa hauteur $\\sqrt{1-x^2}$. Son aire est donc :\n$$S(x)=2x\\sqrt{1-x^2}.$$\n\n**Étape 3 – Étude de la fonction.** On dérive avec la formule $(uv)' = u'v + uv'$ :\n$$S'(x)=2\\sqrt{1-x^2}-\\frac{2x^2}{\\sqrt{1-x^2}}=\\frac{2(1-2x^2)}{\\sqrt{1-x^2}}.$$\nLe signe de $S'(x)$ est celui de $1-2x^2$. Donc $S'$ s'annule en $x=\\frac{1}{\\sqrt2}$, est positive avant et négative après. $S$ atteint donc son maximum en $x=\\frac{1}{\\sqrt2}$.\n\n**Étape 4 – Valeur du maximum.**\n$$S_m=S\\left(\\tfrac{1}{\\sqrt2}\\right)=2\\cdot\\frac{1}{\\sqrt2}\\cdot\\frac{1}{\\sqrt2}=1\\ \\mathrm{cm^2}.$$\nLe rectangle optimal mesure $\\sqrt2\\ \\mathrm{cm}$ sur $\\frac{\\sqrt2}{2}\\ \\mathrm{cm}$.\n\n**Vérification rapide.** On peut aussi utiliser $S=\\sin(2\\theta)$, avec $x=\\cos\\theta$ et $y=\\sin\\theta$. Ce maximum vaut $1$, atteint pour $\\theta=\\frac{\\pi}{4}$.\n\n**Piège à éviter :** prendre $R=2$ (c'est le diamètre qui vaut $2\\ \\mathrm{cm}$, pas le rayon). On obtiendrait alors $R^2=4\\ \\mathrm{cm^2}$, ce qui est faux.",
+ "option": null,
+ "reponse": "S_m = 1\\ \\mathrm{cm^2}",
+ "valeur_numerique": 1,
+ "confiance": 0.93,
+ "_jetons_sortie": 1133
+}

@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\n\ndef rec(l):\n    if len(l) == 1:\n        return set([l[0]])\n    res = set()\n    n = len(l)\n    for i in range(n):\n        for j in range(n):\n            if i != j:\n                a = l[i]\n                b = l[j]\n                rest = [l[k] for k in range(n) if k != i and k != j]\n                cands = [a + b, a - b, a * b]\n                if b != 0:\n                    cands.append(a / b)\n                for c in cands:\n                    res |= rec(rest + [c])\n    return res\n\nvals = rec([Integer(1), Integer(5), Integer(6), Integer(7)])\nif Integer(21) in vals:\n    reponse = Integer(21)\nelse:\n    reponse = None\n",
+ "remarque": "Recherche exhaustive confirmant que 21 est atteignable, par exemple 6/(1-5/7)=21."
+}

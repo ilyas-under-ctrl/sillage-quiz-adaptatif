@@ -1,0 +1,8 @@
+{
+ "solution": "**1. Énergie potentielle.** La force gravitationnelle est conservative : $\\vec F = -\\vec{\\nabla} E_p$. On choisit $E_p(\\infty)=0$, ce qui donne :\n$$E_p = -\\frac{GMm}{r}$$\n\n**2. Énergie cinétique en polaires.** La vitesse s'écrit $\\vec v = \\dot r\\,\\vec e_r + r\\dot\\theta\\,\\vec e_\\theta$. On a donc $E_c = \\frac12 m(\\dot r^2 + r^2\\dot\\theta^2)$.\n\n**3. Énergie mécanique dans le cas général.**\n$$E_m = \\frac12 m(\\dot r^2 + r^2\\dot\\theta^2) - \\frac{GMm}{r}$$\n\n**4. Orbite circulaire.** Ici $r$ est constant, donc $\\dot r = 0$ et $v = r\\dot\\theta$. On applique le principe fondamental de la dynamique selon $\\vec e_r$, avec l'accélération normale $\\frac{v^2}{r}$ :\n$$m\\frac{v^2}{r} = \\frac{GMm}{r^2} \\;\\Rightarrow\\; v^2 = \\frac{GM}{r}$$\nOn en déduit $E_c = \\frac12 mv^2 = \\frac{GMm}{2r}$.\n\n**5. Résultat.**\n$$E_m = E_c + E_p = \\frac{GMm}{2r} - \\frac{GMm}{r} = -\\frac{GMm}{2r}$$\n\n**Remarque :** $E_m < 0$, ce qui traduit un état lié. On retrouve aussi la relation $E_m = -E_c = \\frac{E_p}{2}$.",
+ "option": null,
+ "reponse": "E_m = -\\dfrac{GMm}{2r}",
+ "valeur_numerique": null,
+ "confiance": 0.85,
+ "_jetons_sortie": 793
+}

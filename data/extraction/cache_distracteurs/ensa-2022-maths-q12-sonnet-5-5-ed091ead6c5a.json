@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Aucune erreur typique : valeur de remplissage proche de la bonne",
+   "categorie": "autre",
+   "retour": "Cette valeur ne découle d'aucune erreur courante. Refais le calcul pas à pas avec la récurrence $I_n=-\\frac{2n}{2n+1}I_{n-1}$, en calculant $I_0$, $I_1$, $I_2$, $I_3$ puis $I_4$.",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "Aucune erreur typique : valeur de remplissage proche de la bonne",
+   "categorie": "autre",
+   "retour": "Cette valeur n'est atteinte par aucune erreur courante. Reprends la récurrence obtenue par intégration par parties et simplifie chaque produit de fractions soigneusement.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Aucune erreur typique : valeur de remplissage proche de la bonne",
+   "categorie": "autre",
+   "retour": "Cette valeur ne correspond à aucune erreur classique. Refais les produits $\\frac{8}{9}\\cdot\\frac{32}{35}$ et vérifie que le numérateur est une puissance de 2.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 428
+}

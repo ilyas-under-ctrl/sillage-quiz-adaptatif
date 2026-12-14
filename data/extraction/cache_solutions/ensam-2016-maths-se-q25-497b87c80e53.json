@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Flèches vers le bas.** On a $6 \\to 2$ et $11 \\to 7$. La flèche vers le bas correspond donc à « $-4$ ».\n\n**Étape 2 – Flèches vers la droite.** On a $8 \\to 11$ et $4 \\to 7$. La flèche vers la droite correspond donc à « $+3$ ».\n\n**Étape 3 – Flèches vers la gauche.** On a $4 \\to 2$, ce qui peut se lire « $-2$ » ou « $\\div 2$ ». Sur la ligne du bas, la chaîne est $11 \\to\\ ?_{bas} \\to 7$.\n- Avec « $\\div 2$ » : $11 \\div 2 = 5{,}5$, puis $5{,}5 \\div 2 = 2{,}75 \\neq 7$. Cette lecture est impossible.\n- Avec « $-2$ » : $11-2=9$, puis $9-2=7$. Cette lecture est cohérente.\n\nDonc $?_{bas}=9$.\n\n**Étape 4 – Case du haut.** La flèche vers la droite donne $?_{haut}+3=21$, donc $?_{haut}=18$.\n\n**Étape 5 – Vérification avec les flèches vers le haut.** On a $4 \\to 8$ et $9 \\to 18$. Les deux cas se lisent « $\\times 2$ », ce qui confirme le résultat.\n\nLes valeurs manquantes sont $18$ (en haut) et $9$ (en bas) : **réponse A**.\n\nL'option C ($17$ et $9$) est un piège : avec $17$, on aurait $17+3=20 \\neq 21$.",
+ "option": 0,
+ "reponse": "18 \\text{ et } 9",
+ "valeur_numerique": null,
+ "confiance": 0.9,
+ "_jetons_sortie": 1027
+}

@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Aucune erreur typique : valeur de remplissage, hors de portée de l'intégrande",
+   "categorie": "autre",
+   "retour": "Vérifie l'ordre de grandeur : sur $[0,1]$, $\\frac{x}{(x+1)^2}\\le\\frac14$ et $e^x\\le e$, donc l'intégrale est inférieure à $1$. Refais le calcul pas à pas avec une primitive de la forme $\\frac{e^x}{x+1}$.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Aucune erreur typique ne mène à cette valeur ; exponentielle négative sans lien",
+   "categorie": "autre",
+   "retour": "Ce résultat ne découle d'aucun calcul naturel ici : l'intégrande est positive et fait intervenir $e^x$, pas $e^{-2}$. Dérive $\\frac{e^x}{x+1}$ pour trouver la primitive, puis refais le calcul pas à pas.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Aucune erreur typique ne mène à $e^2$ ; valeur de remplissage",
+   "categorie": "autre",
+   "retour": "Une intégrale d'une fonction majorée par $0{,}7$ sur un intervalle de longueur $1$ ne peut pas dépasser $0{,}7$. Vérifie l'ordre de grandeur, puis refais le calcul avec la primitive $\\frac{e^x}{x+1}$.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 530
+}

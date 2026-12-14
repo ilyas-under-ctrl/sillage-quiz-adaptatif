@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Supprimer la valeur absolue.** Sur $[0,+\\infty[$, on a $x \\ge 0$, donc $|x| = x$. Ainsi :\n$$f(x) = x + \\ln(x+1).$$\n\n**Étape 2 — Signe de chaque terme.** Pour $x \\ge 0$, on a $x+1 \\ge 1$. Comme $\\ln$ est croissante et $\\ln 1 = 0$, on obtient $\\ln(x+1) \\ge 0$. De plus $x \\ge 0$.\n\n**Étape 3 — Conclusion.** Somme de deux termes positifs : $f(x) \\ge 0$ sur $[0,+\\infty[$. L'égalité n'a lieu qu'en $x=0$, où $f(0) = 0 + \\ln 1 = 0$.\n\n**Vérification par la monotonie.** On a $f'(x) = 1 + \\dfrac{1}{x+1} > 0$, donc $f$ est strictement croissante. Partant de $f(0)=0$, elle reste positive.\n\n**Options écartées.** $f$ ne change jamais de signe, ce qui exclut B, C et D.\n\nRéponse : **A**",
+ "option": 0,
+ "reponse": "f(x)\\ge 0 \\text{ sur } [0,+\\infty[",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 561
+}

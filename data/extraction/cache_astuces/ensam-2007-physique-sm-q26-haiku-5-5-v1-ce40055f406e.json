@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Accélération en mouvement rectiligne uniformément accéléré, départ sans vitesse initiale",
+ "astuces": [
+  {
+   "nom": "Conversion d'unités en SI",
+   "description": "Ramener toutes les grandeurs (vitesse, durée, distance, masse, force) dans le Système International avant tout calcul, en particulier km/h vers m/s (division par 3,6) et minutes vers secondes (multiplication par 60).",
+   "role": "routine",
+   "etape": "Étape 1 : conversion de 36 km/h en 10 m/s et de 10 min en 600 s"
+  },
+  {
+   "nom": "Loi horaire de la vitesse",
+   "description": "Pour un mouvement rectiligne uniformément accéléré, la vitesse varie linéairement avec le temps : v = a·t + v0, ce qui permet d'exprimer l'accélération comme a = (v − v0)/t.",
+   "role": "cle",
+   "etape": "Étape 2 : isoler a dans la relation v = a·t + v0"
+  },
+  {
+   "nom": "Lecture des données utiles",
+   "description": "Identifier parmi les données de l'énoncé celles qui sont nécessaires à la question posée et écarter celles qui servent à des questions ultérieures (masse, forces, principe fondamental de la dynamique).",
+   "role": "routine",
+   "etape": "Étape 4 : constater que la masse et la résistance ne servent pas ici"
+  }
+ ],
+ "prerequis": [
+  "Mouvement rectiligne uniformément accéléré",
+  "Vitesse initiale et vitesse finale",
+  "Accélération moyenne",
+  "Conversion d'unités (km/h, min, SI)"
+ ],
+ "piege": "Oublier de convertir les minutes en secondes (ou les km/h en m/s) et confondre la relation de vitesse v = a·t avec la loi horaire de position x = ½·a·t², ce qui fausse le facteur numérique.",
+ "_jetons_sortie": 641
+}

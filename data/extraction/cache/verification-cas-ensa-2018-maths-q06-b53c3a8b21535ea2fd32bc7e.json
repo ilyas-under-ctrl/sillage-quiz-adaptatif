@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = Symbol('x', real=True)\ne = simplify(cos(atan(x)))\nreponse = 1/sqrt(1+x**2)\n# verification numerique de l'identite\nok = simplify(e - reponse) == 0\nopts = [1/sqrt(1-x**2), 1/sqrt(1+x**2), -1/sqrt(1+x**2), -1/sqrt(1-x**2)]\noption = 1\nfor i in range(4):\n    if simplify(e - opts[i]) == 0:\n        option = i\n",
+ "remarque": "cos(arctan x) = 1/sqrt(1+x^2) car cos > 0 sur ]-pi/2, pi/2[ ; option 1."
+}

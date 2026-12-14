@@ -1,0 +1,11 @@
+{
+ "options": {
+  "B": {
+   "retour": "Ton résultat contient un facteur $\\pi$ en trop : $\\mu_0=4\\pi\\times10^{-7}$ contient déjà le $\\pi$. Reprends ton calcul de $B=\\mu_0\\,nI$ en ne le comptant qu'une seule fois."
+  },
+  "C": {
+   "retour": "Ton ordre de grandeur, de l'ordre du $\\mu\\mathrm{T}$, trahit une erreur de puissance de dix sur $n$ ou sur $\\mu_0$. Vérifie que $l$ est bien en mètres, donc $n$ en spires par mètre, avant de refaire l'application numérique."
+  }
+ },
+ "_jetons_sortie": 245
+}

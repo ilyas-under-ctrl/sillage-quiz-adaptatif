@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Domaine.** Pour tout réel $x$, on a $\\sqrt{1+x^2}>\\sqrt{x^2}=|x|\\ge -x$. Donc $x+\\sqrt{1+x^2}>0$ et $D_f=\\mathbb{R}$. La proposition A est fausse.\n\n**Étape 2 – Parité.** On multiplie par la quantité conjuguée :\n$$(-x+\\sqrt{1+x^2})(x+\\sqrt{1+x^2})=(1+x^2)-x^2=1.$$\nOn en déduit :\n$$f(-x)=\\ln\\left(\\sqrt{1+x^2}-x\\right)=\\ln\\frac{1}{x+\\sqrt{1+x^2}}=-f(x).$$\nComme $D_f=\\mathbb{R}$ est symétrique par rapport à $0$, $f$ est impaire. Elle n'est pas paire, car par exemple $f(1)=\\ln(1+\\sqrt2)\\neq 0$. La proposition D est vraie, la C est fausse.\n\n**Étape 3 – Dérivées.** On dérive la fonction composée :\n$$f'(x)=\\frac{1+\\frac{x}{\\sqrt{1+x^2}}}{x+\\sqrt{1+x^2}}=\\frac{1}{\\sqrt{1+x^2}}.$$\nEn dérivant $(1+x^2)^{-1/2}$ :\n$$f''(x)=-\\frac{x}{(1+x^2)^{3/2}}.$$\n$f''$ ne s'annule et ne change de signe qu'en $x=0$. Le seul point d'inflexion est donc $O(0,0)$, et non le point d'abscisse $\\frac12$. La proposition B est fausse.\n\n**Conclusion :** la bonne réponse est **D**.",
+ "option": 3,
+ "reponse": "f \\text{ est impaire}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 773
+}

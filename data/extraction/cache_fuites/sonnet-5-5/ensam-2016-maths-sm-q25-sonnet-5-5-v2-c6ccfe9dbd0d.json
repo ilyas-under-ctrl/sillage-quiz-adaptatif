@@ -1,0 +1,20 @@
+{
+ "options": {
+  "0": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Une équation indépendante retire une dimension à $\\mathbb{R}^4$ : applique le théorème du rang à la forme linéaire $x+y+z+t$."
+  },
+  "1": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Une seule équation linéaire non triviale ne retire qu'une dimension."
+  },
+  "3": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Utilise $\\dim F=\\dim\\mathbb{R}^4-\\operatorname{rg} f$ avec $f$ la forme linéaire associée."
+  }
+ },
+ "_jetons_sortie": 225
+}

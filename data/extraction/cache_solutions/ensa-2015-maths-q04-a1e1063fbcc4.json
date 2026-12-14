@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Encadrement du terme.** Pour tout entier $n$, on a $|\\sin(n)|\\le 1$. Donc\n$$\\left|\\left(\\frac{\\sin(n)}{3}\\right)^n\\right| = \\left(\\frac{|\\sin(n)|}{3}\\right)^n \\le \\left(\\frac13\\right)^n.$$\n\n**Étape 2 — Limite du majorant.** La suite géométrique $\\left(\\frac13\\right)^n$ a pour raison $q=\\frac13$, avec $|q|<1$. Elle tend donc vers $0$ quand $n\\to+\\infty$.\n\n**Étape 3 — Conclusion par le théorème des gendarmes.** On a\n$$0\\le \\left|\\left(\\frac{\\sin(n)}{3}\\right)^n\\right| \\le \\left(\\frac13\\right)^n \\xrightarrow[n\\to+\\infty]{} 0.$$\nOn en déduit que $\\left(\\frac{\\sin(n)}{3}\\right)^n \\to 0$.\n\n**Réponse : D.**\n\n**Pourquoi écarter les autres options.** La suite $\\sin(n)$ n'a pas de limite, mais cela n'empêche pas la convergence vers $0$, car la base reste majorée en valeur absolue par $\\frac13<1$. Les valeurs $1$, $\\frac13$ et $\\frac23$ (options A, B et C) sont donc des pièges.",
+ "option": 3,
+ "reponse": "0",
+ "valeur_numerique": 0,
+ "confiance": 0.99,
+ "_jetons_sortie": 589
+}

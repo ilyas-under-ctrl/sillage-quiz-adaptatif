@@ -1,0 +1,8 @@
+{
+ "solution": "1. Pour que $\\dfrac{1+nx}{\\ln(nx)}$ soit un réel, il faut $nx>0$ (ce qui est vrai) et $\\ln(nx)\\neq 0$, c'est-à-dire $nx\\neq 1$.\n2. Pour nier un « pour tout », il suffit d'un contre-exemple. Prenons $n=1$ et $x=1$. On a bien $x>0$ et $n\\in\\mathbb{N}^*$.\n3. Alors $\\ln(nx)=\\ln 1=0$ : le quotient $\\dfrac{1+1}{0}$ n'est pas défini, donc ce n'est pas un réel.\n4. Plus généralement, pour tout $n\\in\\mathbb{N}^*$, le choix $x=\\dfrac{1}{n}>0$ donne $\\ln(nx)=0$.\n5. La proposition (c) est donc fausse.\n\nPiège : on vérifie bien que $\\ln(nx)$ existe ($nx>0$), mais on oublie que le dénominateur peut s'annuler. La réponse A est donc à écarter.\n\nRéponse : B",
+ "option": 1,
+ "reponse": "\\text{Fausse}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 491
+}

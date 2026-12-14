@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Écriture complexe.** On a $\\sin x = \\operatorname{Im}(e^{ix})$, donc\n$$f(x)=e^x\\sin x=\\operatorname{Im}\\big(e^{(1+i)x}\\big).$$\n\n**Étape 2 — Dérivation.** La dérivation est linéaire à coefficients réels, donc elle commute avec la partie imaginaire. De plus, la dérivée $n$-ième de $e^{ax}$ est $a^n e^{ax}$, valable pour $a$ complexe. Ainsi\n$$f^{(n)}(x)=\\operatorname{Im}\\big((1+i)^n e^{(1+i)x}\\big).$$\n\n**Étape 3 — Forme exponentielle.** On a $1+i=\\sqrt2\\,e^{i\\pi/4}$, d'où $(1+i)^n=2^{n/2}e^{in\\pi/4}$. Par conséquent\n$$(1+i)^n e^{(1+i)x}=2^{n/2}e^x\\,e^{i(x+n\\pi/4)}.$$\n\n**Étape 4 — Partie imaginaire.** On obtient\n$$f^{(n)}(x)=2^{n/2}e^x\\sin\\!\\left(x+\\frac{n\\pi}{4}\\right).$$\n\n**Vérification pour $n=1$.** La formule donne $\\sqrt2\\,e^x\\sin(x+\\pi/4)=e^x(\\sin x+\\cos x)$. C'est bien $f'(x)$ calculée directement.\n\nOn pourrait aussi établir ce résultat par récurrence sur $n$.",
+ "option": null,
+ "reponse": "f^{(n)}(x)=2^{n/2}e^{x}\\sin\\left(x+\\frac{n\\pi}{4}\\right)",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 821
+}

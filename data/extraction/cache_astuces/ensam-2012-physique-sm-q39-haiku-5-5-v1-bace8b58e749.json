@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Déphasage tension–courant d'un condensateur en régime sinusoïdal",
+ "astuces": [
+  {
+   "nom": "Relation courant–tension du condensateur",
+   "description": "Le courant traversant un condensateur est proportionnel à la dérivée de la tension à ses bornes, i = C du/dt, en convention récepteur.",
+   "role": "cle",
+   "etape": "Étape 1 : écrire la relation i = C du_C/dt"
+  },
+  {
+   "nom": "Dérivation d'un signal sinusoïdal",
+   "description": "La dérivée d'une fonction cosinus donne une sinusoïde déphasée de π/2 ; on exprime le résultat sous forme cos(ωt + φ) pour lire le déphasage.",
+   "role": "routine",
+   "etape": "Étape 2 : dériver u_C = U_m cos(ωt) et réécrire i avec cos(ωt + π/2)"
+  },
+  {
+   "nom": "Impédance complexe d'un condensateur",
+   "description": "En notation complexe, l'impédance d'un condensateur vaut 1/(jCω) ; son argument donne directement le déphasage tension–courant.",
+   "role": "routine",
+   "etape": "Étape 4 : calculer Z_C et son argument, égal à -π/2"
+  },
+  {
+   "nom": "Lecture du sens de la phase",
+   "description": "Savoir distinguer « en avance » et « en retard » : si i = cos(ωt + φ_i) et u = cos(ωt), alors u est en retard sur i lorsque φ_i > 0.",
+   "role": "cle",
+   "etape": "Étape 3 : identifier que u_C est en retard de π/2 sur i"
+  }
+ ],
+ "prerequis": [
+  "Condensateur idéal",
+  "Régime sinusoïdal forcé",
+  "Déphasage",
+  "Dérivation des fonctions trigonométriques",
+  "Impédance complexe",
+  "Convention récepteur"
+ ],
+ "piege": "Confondre avec la bobine idéale : pour un condensateur, c'est le courant qui est en avance de π/2 sur la tension, donc la tension est en retard.",
+ "_jetons_sortie": 697
+}

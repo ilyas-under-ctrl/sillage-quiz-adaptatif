@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Bilan des forces.** L'anneau M est soumis à son poids $\\vec P=-mg\\,\\vec k$ et à la réaction de la tige $\\vec F=F_1\\vec n+F_2\\vec k$. Comme il n'y a pas de frottement, $\\vec F$ n'a aucune composante selon $\\vec u$, direction de la tige.\n\n**Étape 2 — Principe fondamental de la dynamique.** Dans le référentiel fixe, supposé galiléen, on écrit $m\\vec a=\\vec P+\\vec F$ avec $\\vec a=(\\ddot r-r\\omega_0^2)\\vec u+2\\dot r\\omega_0\\vec n$.\n\n**Étape 3 — Projection sur $\\vec u$.** Ni $\\vec P$ ni $\\vec F$ n'ont de composante selon $\\vec u$, donc $$m(\\ddot r-r\\omega_0^2)=0\\quad\\Longrightarrow\\quad \\ddot r-\\omega_0^2\\,r=0.$$\n\n**Étape 4 — Identification.** On reconnaît la forme du type 1, $\\ddot f-c^2f=0$, avec $c^2=\\omega_0^2$. On prend $c=\\omega_0$ (en $\\mathrm{rad\\,s^{-1}}$). Les solutions sont donc $r(t)=Ae^{\\omega_0t}+Be^{-\\omega_0t}$.\n\n**Remarque.** Les deux autres projections donnent les composantes de la réaction de la tige :\n- selon $\\vec n$ : $F_1=2m\\dot r\\omega_0$ ;\n- selon $\\vec k$ : $F_2=mg$.\n\nElles ne modifient pas l'équation en $r$.",
+ "option": null,
+ "reponse": "c=\\omega_0",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 702
+}

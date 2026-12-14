@@ -1,0 +1,8 @@
+{
+ "solution": "Remarque : les courbes semblent inversées par rapport à leurs étiquettes. La tension de $R_1$ ($R_1 i$) part de $0$ car $i(0)=0$, tandis que celle de la bobine vaut $E$ à $t=0$. La courbe décroissante (10 V → 2 V) correspond donc à la bobine et la courbe croissante (0 → 8 V) à $R_1$.\n\n1) À $t=0$, $i=0$ : toute la tension est aux bornes de la bobine, donc $E=10\\ \\mathrm{V}$.\n\n2) En régime permanent, $u_{R_1}=8\\ \\mathrm{V}$. Par la loi d'Ohm : $I_0=\\dfrac{8}{10}=0{,}8\\ \\mathrm{A}$.\n\n3) En régime permanent, $L\\dfrac{di}{dt}=0$, donc $u_{bob}=rI_0=2\\ \\mathrm{V}$.\n\n4) $$r=\\frac{2\\ \\mathrm{V}}{0{,}8\\ \\mathrm{A}}=2{,}5\\ \\Omega$$\n\nVérification par la loi des mailles : $(R_1+r)I_0=12{,}5\\times0{,}8=10\\ \\mathrm{V}=E$.",
+ "option": null,
+ "reponse": "r=2{,}5\\ \\Omega",
+ "valeur_numerique": 2.5,
+ "confiance": 0.85,
+ "_jetons_sortie": 1460
+}

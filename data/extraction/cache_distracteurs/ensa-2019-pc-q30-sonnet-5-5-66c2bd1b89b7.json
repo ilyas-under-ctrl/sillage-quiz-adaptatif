@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Confond « en phase » avec « en opposition de phase » (λ/2)",
+   "categorie": "notion",
+   "retour": "Deux points en phase sont séparés d'un multiple entier de $\\lambda$, pas de $\\lambda/2$ : c'est l'opposition de phase qui donne un décalage de $\\lambda/2$. Ici $d=\\lambda$, donc le retard de $B$ vaut exactement une période.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Prend un décalage de λ/4 (quadrature) au lieu de λ",
+   "categorie": "notion",
+   "retour": "Une position nulle correspond à un déphasage de $\\pi/2$, soit une distance $\\lambda/4$. Or la distance minimale pour vibrer en phase est $\\lambda$, soit un retard $\\tau=T$ et $y_B(0)=y_A(0)$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Pense que les données ne suffisent pas pour conclure",
+   "categorie": "raisonnement",
+   "retour": "L'énoncé suffit : « distance minimale pour vibrer en phase » signifie $d=\\lambda$, donc $B$ a le même mouvement que $A$. Utilise la périodicité : $y_B(t)=y_A(t-T)$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 470
+}

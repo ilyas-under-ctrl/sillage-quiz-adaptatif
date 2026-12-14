@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Parité de $h$.** Pour tout $x$, $h(-x)=f(-x)g(-x)=-f(x)g(x)=-h(x)$. Donc $h$ est impaire. En particulier $h(-3)=-h(3)$, et $\\int_{-3}^{3}h(x)\\,dx=0$ (intégrale d'une fonction impaire sur un intervalle symétrique).\n\n**Étape 2 – Intégration par parties.** On pose $u(x)=x+5$, donc $u'(x)=1$, et $v'(x)=h'(x)$, donc $v(x)=h(x)$ :\n$$\\int_{-3}^{3}(x+5)h'(x)\\,dx=\\Big[(x+5)h(x)\\Big]_{-3}^{3}-\\int_{-3}^{3}h(x)\\,dx.$$\n\n**Étape 3 – Calcul du crochet.** $\\Big[(x+5)h(x)\\Big]_{-3}^{3}=8h(3)-2h(-3)=8h(3)+2h(3)=10\\,h(3)$, en utilisant $h(-3)=-h(3)$.\n\n**Étape 4 – Conclusion.** Avec $\\int_{-3}^{3}h(x)\\,dx=0$, on obtient $10\\,h(3)=10$, donc $h(3)=1$.\n\n**Piège à éviter :** oublier que $h(-3)=-h(3)$ donne $8h(3)-2h(-3)$ sans simplification, ou $6h(3)$ par erreur de signe. Aucune autre option ne vérifie l'égalité.\n\nRéponse : **A**",
+ "option": 0,
+ "reponse": "h(3)=1",
+ "valeur_numerique": 1,
+ "confiance": 0.97,
+ "_jetons_sortie": 737
+}

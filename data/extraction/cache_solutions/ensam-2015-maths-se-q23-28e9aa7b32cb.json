@@ -1,0 +1,8 @@
+{
+ "solution": "**1. Domaine de définition.** $f(x)$ existe si et seulement si $e^x-1\\ge 0$, c'est-à-dire $x\\ge 0$. Donc $D_f=[0,+\\infty[$ et $f(0)=1-0=1$. Le point $A(0,1)$ appartient bien à $\\mathcal{C}$.\n\n**2. Taux d'accroissement à droite de 0.** Pour $x>0$ :\n$$\\frac{f(x)-f(0)}{x-0}=\\frac{e^x-1}{x}-\\frac{2\\sqrt{e^x-1}}{x}.$$\nLe premier terme vérifie $\\dfrac{e^x-1}{x}\\to 1$ (limite usuelle). Pour le second, on écrit :\n$$\\frac{\\sqrt{e^x-1}}{x}=\\sqrt{\\frac{e^x-1}{x}}\\cdot\\frac{1}{\\sqrt{x}}\\xrightarrow[x\\to0^+]{}1\\cdot(+\\infty)=+\\infty.$$\n\n**3. Conclusion sur la dérivabilité.** On obtient\n$$\\lim_{x\\to0^+}\\frac{f(x)-f(0)}{x}=1-\\infty=-\\infty.$$\n$f$ n'est donc pas dérivable à droite de 0, et la courbe admet en $A(0,1)$ une demi-tangente verticale.\n\n**4. Sens de la demi-tangente.** Le taux d'accroissement tend vers $-\\infty$ quand $x\\to0^+$ : pour $x>0$ proche de 0, on a $f(x)<f(0)$. En effet, $f(x)-1\\approx -2\\sqrt{x}<0$. La courbe part donc de $A$ vers le bas, et la demi-tangente verticale est dirigée vers le bas.\n\n**5. Élimination des autres options.**\n- A est fausse : $f$ n'est pas définie à gauche de 0.\n- B est fausse : la limite du taux d'accroissement est infinie.\n- C est fausse : c'est une erreur de sens, car la limite vaut $-\\infty$ et non $+\\infty$.\n\n**Réponse : D**",
+ "option": 3,
+ "reponse": "\\lim_{x\\to0^+}\\frac{f(x)-f(0)}{x}=-\\infty \\text{ : demi-tangente verticale dirigée vers le bas en } A(0,1)",
+ "valeur_numerique": null,
+ "confiance": 0.88,
+ "_jetons_sortie": 1194
+}

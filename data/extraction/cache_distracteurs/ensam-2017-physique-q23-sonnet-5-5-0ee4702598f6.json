@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Signe de la dérivée inversé dans l'équation différentielle",
+   "categorie": "signe",
+   "retour": "Dans $L\\frac{di}{dt}$, la tension aux bornes de la bobine s'additionne aux autres tensions : le terme en dérivée a le même signe que $u_{R'}$. Reprends la loi d'additivité $E=(R'+r)i+L\\frac{di}{dt}$ sans changer de signe en divisant.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Résistance $r$ de la bobine oubliée dans la loi des mailles",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as ignoré que la bobine a une résistance interne $r$ : sa tension est $ri+L\\frac{di}{dt}$. Reprends la loi des mailles avec la résistance totale $R'+r$ avant d'exprimer $i$ avec $u_{R'}$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Signe moins parasite sur le second membre (E)",
+   "categorie": "signe",
+   "retour": "Le générateur impose une tension $E$ positive dans la loi des mailles ; le second membre ne peut pas être négatif. Vérifie le signe en régime permanent : $u_{R'}$ doit être positive, comme sur la courbe.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 474
+}

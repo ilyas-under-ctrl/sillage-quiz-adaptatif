@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Moment d'inertie d'un assemblage de cylindres coaxiaux pleins",
+ "astuces": [
+  {
+   "nom": "Additivité du moment d'inertie",
+   "description": "Le moment d'inertie d'un solide composé de parties coaxiales est la somme des moments d'inertie de chaque partie par rapport au même axe.",
+   "role": "cle",
+   "etape": "Décomposer la roue en deux cylindres et écrire I_r = I_R + I_R1"
+  },
+  {
+   "nom": "Masse via masse volumique et volume",
+   "description": "La masse d'un cylindre plein s'obtient en multipliant la masse volumique par le volume πr²h.",
+   "role": "routine",
+   "etape": "Calculer m = ρ_a π R² h et m_1 = ρ_a π R_1² h"
+  },
+  {
+   "nom": "Moment d'inertie d'un cylindre plein",
+   "description": "Appliquer la formule I = mR²/2 au cylindre plein par rapport à son axe de symétrie.",
+   "role": "routine",
+   "etape": "Remplacer m et R dans I = mR²/2 pour chaque cylindre"
+  },
+  {
+   "nom": "Factorisation et conversion d'unités",
+   "description": "Mettre en facteur les grandeurs communes puis convertir toutes les longueurs en mètres avant l'application numérique.",
+   "role": "routine",
+   "etape": "Factoriser πρ_a h/2 et convertir h = 0,2 cm en 2×10⁻³ m"
+  }
+ ],
+ "prerequis": [
+  "Moment d'inertie d'un solide",
+  "Théorème d'additivité des moments d'inertie",
+  "Masse volumique et volume d'un cylindre",
+  "Conversion d'unités"
+ ],
+ "piege": "Les deux cylindres sont superposés (empilés selon l'axe) et non un disque troué : on additionne leurs moments d'inertie au lieu de les soustraire, et il faut convertir h = 0,2 cm en 2×10⁻³ m.",
+ "_jetons_sortie": 665
+}

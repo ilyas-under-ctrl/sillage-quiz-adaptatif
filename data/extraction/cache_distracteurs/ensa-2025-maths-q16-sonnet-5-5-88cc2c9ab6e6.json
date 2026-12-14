@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "A pris le numérateur u' comme primitive, en oubliant le dénominateur",
+   "categorie": "formule",
+   "retour": "Tu as dérivé $(\\ln x)^2$ et obtenu seulement le numérateur de $f$, en oubliant que $f$ a aussi $1+(\\ln x)^2$ au dénominateur. Reconnais la forme $\\dfrac{u'}{u}$ avec $u=1+(\\ln x)^2$ et rappelle-toi la primitive de ce type de quotient.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "A gardé le facteur 2 du numérateur devant le logarithme",
+   "categorie": "formule",
+   "retour": "Le 2 fait déjà partie de $u'=\\dfrac{2\\ln x}{x}$ : il ne ressort pas en facteur devant $\\ln(u)$. Dérive ta réponse : tu obtiens $2f$ et non $f$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Aucune erreur typique n'y mène ; expression fabriquée sans lien avec le calcul",
+   "categorie": "autre",
+   "retour": "Cette expression ne vient d'aucune méthode de primitive. Refais le calcul pas à pas : pose $u=1+(\\ln x)^2$, calcule $u'$ puis reconnais $\\dfrac{u'}{u}$. Tu peux aussi vérifier en dérivant ta proposition.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 523
+}

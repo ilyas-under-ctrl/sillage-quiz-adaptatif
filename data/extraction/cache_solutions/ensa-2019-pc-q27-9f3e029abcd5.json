@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Définition du retard.** Une perturbation émise par $S$ arrive en $M_1$ après le temps nécessaire pour parcourir la distance $SM_1$ à la célérité $v$ :\n$$\\tau=\\frac{SM_1}{v}$$\n\n**Étape 2 — Lecture de la figure.** $S$ est en $x=0$ et $M_1$ en $x=30\\ \\mathrm{cm}$, donc :\n$$SM_1=30\\ \\mathrm{cm}=0{,}30\\ \\mathrm{m}$$\n\n**Étape 3 — Application numérique.**\n$$\\tau=\\frac{0{,}30\\ \\mathrm{m}}{5\\ \\mathrm{m\\cdot s^{-1}}}=0{,}06\\ \\mathrm{s}=60\\ \\mathrm{ms}$$\n\n**Remarque sur la figure.** L'énoncé appelle $M_1$ le « front avant ». Or, pour une propagation de gauche à droite, le front qui avance est plutôt $M_3$. Cela ne change pas le résultat : le retard de $M_1$ ne dépend que de la distance $SM_1$.\n\n**Pièges à éviter.**\n- A ($6{,}0\\ \\mathrm{ms}$) et B ($0{,}60\\ \\mathrm{ms}$) viennent d'une mauvaise conversion des cm en m.\n- D ($12\\ \\mathrm{ms}$) ne correspond à aucune distance cohérente avec la figure.\n\n**Réponse : C**",
+ "option": 2,
+ "reponse": "\\tau = 60\\ \\mathrm{ms}",
+ "valeur_numerique": 0.06,
+ "confiance": 0.95,
+ "_jetons_sortie": 819
+}

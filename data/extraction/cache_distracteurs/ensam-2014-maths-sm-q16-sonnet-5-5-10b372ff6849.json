@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Erreur de signe sur la seconde racine de $3m-1=0$",
+   "categorie": "signe",
+   "retour": "Revois la factorisation de $3m^2+2m-1$ : résous $3m-1=0$ avec soin, sans changer le signe de la solution. Vérifie ensuite en remplaçant dans le déterminant.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Seule la racine évidente $m=-1$ est retenue",
+   "categorie": "raisonnement",
+   "retour": "Le déterminant est un trinôme du second degré : il possède en général deux racines. Factorise-le complètement au lieu de t'arrêter à $m=-1$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Racine du trinôme mal calculée : $\\frac12$ au lieu de la bonne valeur",
+   "categorie": "calcul",
+   "retour": "Vérifie ta factorisation de $-3m^2-2m+1$ : remplace $m=\\frac12$ dans le déterminant, tu constateras qu'il ne s'annule pas. Résous soigneusement $3m-1=0$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 402
+}

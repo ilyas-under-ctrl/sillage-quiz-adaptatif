@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : interpréter l'énoncé.** On cherche l'aire entre la courbe, l'axe des abscisses et les droites $x=e^{\\pi/2}$ et $x=e^{\\pi}$. L'énoncé ne cite pas l'axe des abscisses, mais c'est la lecture habituelle.\n\n**Étape 2 : signe de la fonction.** Pour $x\\in[e^{\\pi/2},e^{\\pi}]$, on a $\\ln x\\in[\\frac{\\pi}{2},\\pi]$. Donc $\\cos(\\ln x)\\le 0$, et l'aire vaut\n$$\\mathcal{A}=-\\int_{e^{\\pi/2}}^{e^{\\pi}}\\cos(\\ln x)\\,dx.$$\n\n**Étape 3 : recherche d'une primitive.** Posons $F(x)=\\frac{x}{2}\\big(\\cos(\\ln x)+\\sin(\\ln x)\\big)$. Par la règle du produit :\n$$F'(x)=\\frac12\\big(\\cos(\\ln x)+\\sin(\\ln x)\\big)+\\frac{x}{2}\\cdot\\frac{1}{x}\\big(-\\sin(\\ln x)+\\cos(\\ln x)\\big)=\\cos(\\ln x).$$\nOn peut aussi l'obtenir par deux intégrations par parties.\n\n**Étape 4 : calcul de l'intégrale.**\n- $F(e^{\\pi})=\\frac{e^{\\pi}}{2}(-1+0)=-\\frac{e^{\\pi}}{2}$\n- $F(e^{\\pi/2})=\\frac{e^{\\pi/2}}{2}(0+1)=\\frac{e^{\\pi/2}}{2}$\n\nDonc $\\int_{e^{\\pi/2}}^{e^{\\pi}}\\cos(\\ln x)\\,dx=-\\frac12\\left(e^{\\pi}+e^{\\pi/2}\\right)$.\n\n**Étape 5 : conclusion.**\n$$\\mathcal{A}=\\frac12\\left(e^{\\pi}+e^{\\pi/2}\\right)\\approx 15{,}97 \\text{ u.a.}$$\n\n**Pièges à éviter.** B et C correspondent à des oublis du facteur $\\frac12$ ou à des erreurs de signe dans la primitive. Oublier que la fonction est négative donnerait une « aire » négative.\n\nRéponse : **A**",
+ "option": 0,
+ "reponse": "\\frac12\\left(e^{\\pi}+e^{\\frac{\\pi}{2}}\\right)",
+ "valeur_numerique": 15.97,
+ "confiance": 0.95,
+ "_jetons_sortie": 1205
+}

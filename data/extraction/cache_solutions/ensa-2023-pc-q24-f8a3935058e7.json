@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Formule.** Pour un solénoïde long (longueur grande devant le rayon), le champ magnétique au centre est uniforme et vaut :\n$$B=\\mu_0\\,\\frac{N}{l}\\,I$$\noù $N$ est le nombre de spires, $l$ la longueur de la bobine et $I$ l'intensité du courant.\n\n**Étape 2 – Nombre de spires par mètre.**\n$$n=\\frac{N}{l}=\\frac{200}{0{,}40\\ \\mathrm{m}}=500\\ \\mathrm{spires\\cdot m^{-1}}$$\n\n**Étape 3 – Application numérique.**\n$$B=4\\pi\\times10^{-7}\\times500\\times2{,}0=4\\pi\\times10^{-4}\\ \\mathrm{T}$$\n$$B\\approx1{,}26\\times10^{-3}\\ \\mathrm{T}\\approx1{,}3\\ \\mathrm{mT}$$\n\n**Étape 4 – Élimination des autres options.**\n- A (5 mT) et B (3,9 mT) sont trop grandes : elles ne correspondent pas au calcul.\n- C (0,87 µT) est trop petite d'un facteur d'environ 1000, ce qui suggère une erreur de puissance de dix.\n\n**Réponse : D.**",
+ "option": 3,
+ "reponse": "B=\\mu_0\\frac{N}{l}I\\approx1{,}3\\ \\mathrm{mT}",
+ "valeur_numerique": 0.00126,
+ "confiance": 0.97,
+ "_jetons_sortie": 647
+}

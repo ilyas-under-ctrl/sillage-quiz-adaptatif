@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Expression de $f$.** On compare $x^2$ et $3$ :\n- si $|x|\\le\\sqrt3$, alors $x^2\\le 3$ et $f(x)=x^2$ ;\n- si $|x|>\\sqrt3$, alors $x^2>3$ et $f(x)=3$.\n\n**Étape 2 — Calcul de $f(\\mathbb{R})$.**\n- Sur $[-\\sqrt3,\\sqrt3]$, la fonction $x\\mapsto x^2$ est continue. Elle atteint son minimum $0$ en $x=0$ et son maximum $3$ en $x=\\pm\\sqrt3$. Par le théorème des valeurs intermédiaires, elle prend toutes les valeurs de $[0,3]$.\n- Ailleurs, $f$ vaut $3$.\n\nDonc $f(\\mathbb{R})=[0,3]$.\n\n**Étape 3 — Calcul de $f([-1,1])$.** Sur $[-1,1]$, on a $x^2\\le 1<3$, donc $f(x)=x^2$. Quand $x$ parcourt $[-1,1]$, $x^2$ parcourt $[0,1]$ (minimum en $0$, maximum en $\\pm1$). Donc $f([-1,1])=[0,1]$.\n\n**Étape 4 — Calcul de $f^{-1}([-1,4])$.** Par définition, $f^{-1}([-1,4])=\\{x\\in\\mathbb{R} \\mid f(x)\\in[-1,4]\\}$. Or, pour tout réel $x$, $f(x)\\in[0,3]$, et $[0,3]\\subset[-1,4]$. Tout réel convient, donc $f^{-1}([-1,4])=\\mathbb{R}$.\n\n**Piège classique :** croire que $f^{-1}([-1,4])=[-2,2]$ en résolvant $x^2\\le 4$. C'est oublier que $f$ est plafonnée à $3$ : pour $|x|>2$, on a $f(x)=3\\in[-1,4]$.",
+ "option": null,
+ "reponse": "f(\\mathbb{R})=[0,3],\\quad f([-1,1])=[0,1],\\quad f^{-1}([-1,4])=\\mathbb{R}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 932
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "1) Repérons les branchements : la masse de l'oscilloscope est reliée au point commun entre $R$ et $C$. La voie 1 est reliée à la borne libre de la résistance, et la voie 2 à la borne libre du condensateur.\n\n2) La voie 1 mesure donc la tension aux bornes de la résistance : $u_1 = U_R$.\n\n3) La loi d'Ohm donne $U_R = R\\,I$, donc $$I = \\frac{u_1}{R}.$$ Le courant est proportionnel à la tension lue sur la voie 1, avec le coefficient $1/R$.\n\n4) La voie 2 mesure la tension du condensateur au signe près : $u_2 = -V_C$. Or $I = C\\,\\dfrac{dV_C}{dt}$ : le courant est lié à la dérivée de $V_C$, pas à $V_C$ elle-même. Il n'est donc pas proportionnel à $u_2$.\n\nA est faux : la résistance joue le rôle de « shunt » et permet bien de visualiser le courant. C et D sont faux, car la voie 2 ne donne accès au courant que par dérivation.\n\nRéponse : B",
+ "option": 1,
+ "reponse": "I=\\frac{U_R}{R}\\text{ (proportionnelle à la voie 1)}",
+ "valeur_numerique": null,
+ "confiance": 0.88,
+ "_jetons_sortie": 613
+}

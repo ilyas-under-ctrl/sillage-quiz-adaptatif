@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Suite récurrente homographique, remontée par inversion de la relation",
+ "astuces": [
+  {
+   "nom": "Inversion de la relation de récurrence",
+   "description": "Pour une suite définie par a_{n+1} = f(a_n), isoler a_n en fonction de a_{n+1} pour remonter les termes vers les indices plus petits.",
+   "role": "cle",
+   "etape": "Étape 1 : écriture de a_n = 1/(a_{n+1}-1)"
+  },
+  {
+   "nom": "Application itérée d'une relation",
+   "description": "Appliquer de façon répétée une même relation inversée pour passer d'un terme connu à un terme d'indice plus petit.",
+   "role": "routine",
+   "etape": "Étapes 2 et 3 : calcul de a_99 puis de a_98"
+  },
+  {
+   "nom": "Simplification de fractions imbriquées",
+   "description": "Réduire au même dénominateur une fraction dont le numérateur et le dénominateur sont eux-mêmes des fractions, puis simplifier.",
+   "role": "routine",
+   "etape": "Étape 3 : simplification de 1/((m-(k-m))/(k-m))"
+  },
+  {
+   "nom": "Vérification sur petits termes",
+   "description": "Tester la formule obtenue sur les premiers termes de la suite calculés à la main pour valider le résultat général.",
+   "role": "routine",
+   "etape": "Étape 4 : contrôle avec a_4 = 5/3 et a_2 = 2"
+  }
+ ],
+ "prerequis": [
+  "Suites récurrentes",
+  "Fractions rationnelles",
+  "Calcul algébrique sur les fractions",
+  "Suite de Fibonacci (quotients de termes consécutifs)"
+ ],
+ "piege": "Confondre l'inverse de la récurrence (remonter d'un indice) avec la récurrence directe, et commettre des erreurs de signe lors de la soustraction de 1 dans les fractions imbriquées.",
+ "_jetons_sortie": 644
+}

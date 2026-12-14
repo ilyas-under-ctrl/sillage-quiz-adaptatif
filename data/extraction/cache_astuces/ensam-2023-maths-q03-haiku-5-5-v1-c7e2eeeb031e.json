@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Suite récurrente définie par une fonction, limite par point fixe",
+ "astuces": [
+  {
+   "nom": "Récurrence de majoration",
+   "description": "Prouver par récurrence qu'une suite reste dans un intervalle donné en exploitant la monotonie de la fonction de récurrence.",
+   "role": "routine",
+   "etape": "Étape 1 : montrer 0 < u_n < 2 par récurrence"
+  },
+  {
+   "nom": "Théorème de la limite monotone",
+   "description": "Une suite monotone et bornée converge ; sa limite est alors bornée par ses premiers termes et ses majorants.",
+   "role": "cle",
+   "etape": "Étape 2 : justifier l'existence de la limite ℓ et l'encadrement 1/2 ≤ ℓ ≤ 2"
+  },
+  {
+   "nom": "Passage à la limite dans une récurrence",
+   "description": "Si u_{n+1} = f(u_n) avec f continue et u_n convergente, la limite ℓ vérifie ℓ = f(ℓ).",
+   "role": "cle",
+   "etape": "Étape 3 : écrire l'équation ℓ = f(ℓ) puis ℓ^3 = ℓ^2 + 2ℓ"
+  },
+  {
+   "nom": "Factorisation d'un polynôme",
+   "description": "Factoriser une équation polynomiale en extrayant un facteur commun puis en recherchant les racines du trinôme.",
+   "role": "routine",
+   "etape": "Étape 4 : factoriser ℓ(ℓ-2)(ℓ+1) = 0"
+  },
+  {
+   "nom": "Élimination par encadrement",
+   "description": "Utiliser les bornes établies pour écarter les racines de l'équation qui sont hors de l'intervalle de convergence.",
+   "role": "routine",
+   "etape": "Étape 5 : retenir ℓ = 2 car ℓ ≥ 1/2"
+  }
+ ],
+ "prerequis": [
+  "suites récurrentes",
+  "raisonnement par récurrence",
+  "théorème de la limite monotone",
+  "continuité et passage à la limite",
+  "factorisation de polynômes",
+  "racine cubique"
+ ],
+ "piege": "Ne pas oublier que 0 est aussi point fixe de f ; l'exclure grâce à la minoration ℓ ≥ 1/2 issue de la croissance de la suite.",
+ "_jetons_sortie": 779
+}

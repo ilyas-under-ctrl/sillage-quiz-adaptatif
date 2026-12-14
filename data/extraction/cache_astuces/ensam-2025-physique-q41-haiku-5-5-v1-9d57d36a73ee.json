@@ -1,0 +1,46 @@
+{
+ "type_exercice": "Mouvement dans le champ de pesanteur uniforme, trajectoire parabolique d'un projectile lancé avec un angle donné",
+ "astuces": [
+  {
+   "nom": "Accélération du champ de pesanteur",
+   "description": "Dans un référentiel galiléen, un système soumis uniquement à son poids a une accélération constante égale au champ de pesanteur, avec des composantes nulles sur l'axe horizontal et égale à -g sur l'axe vertical orienté vers le haut.",
+   "role": "routine",
+   "etape": "détermination des composantes de l'accélération à partir de la deuxième loi de Newton"
+  },
+  {
+   "nom": "Décomposition de la vitesse initiale selon l'angle",
+   "description": "Projeter un vecteur vitesse initiale sur deux axes orthogonaux en repérant soigneusement l'angle par rapport à la verticale ou à l'horizontale, afin d'utiliser sin ou cos au bon endroit.",
+   "role": "cle",
+   "etape": "écriture des composantes v0x et v0y à partir de l'angle alpha mesuré par rapport à la verticale"
+  },
+  {
+   "nom": "Intégration des équations horaires",
+   "description": "Intégrer successivement une accélération constante pour obtenir la vitesse puis la position, en tenant compte des conditions initiales de position et de vitesse.",
+   "role": "routine",
+   "etape": "obtention de x'(t) et y'(t)"
+  },
+  {
+   "nom": "Élimination du temps entre équations horaires",
+   "description": "Exprimer le temps à partir de l'équation horaire la plus simple, puis le reporter dans l'autre équation pour obtenir la trajectoire y = f(x).",
+   "role": "routine",
+   "etape": "passage à l'équation de la trajectoire y' en fonction de x'"
+  },
+  {
+   "nom": "Identification des coefficients et contrôle du signe",
+   "description": "Identifier les coefficients d'un polynôme de degré deux à la forme attendue, puis vérifier le signe du terme quadratique : il doit être négatif lorsque la seule force est le poids dirigé vers le bas.",
+   "role": "cle",
+   "etape": "identification de a' et b' et élimination des propositions de signe incohérent"
+  }
+ ],
+ "prerequis": [
+  "Deuxième loi de Newton",
+  "Référentiel galiléen",
+  "Chute libre",
+  "Projection d'un vecteur sur des axes",
+  "Équations horaires du mouvement",
+  "Équation de la trajectoire",
+  "Trigonométrie (sin, cos, tan)"
+ ],
+ "piege": "Confondre l'angle alpha mesuré par rapport à la verticale avec un angle mesuré par rapport à l'horizontale, ce qui inverse sin et cos dans les composantes de la vitesse initiale.",
+ "_jetons_sortie": 931
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Factoriser le numérateur.** Pour $x>0$ :\n$$x e^{-x}+x^2 = x^2\\left(\\frac{e^{-x}}{x}+1\\right).$$\nOr $\\frac{e^{-x}}{x}\\to 0$ quand $x\\to+\\infty$, donc le facteur entre parenthèses tend vers $1$.\n\n**Étape 2 – Factoriser le dénominateur.**\n$$x-\\ln x = x\\left(1-\\frac{\\ln x}{x}\\right).$$\nPar croissance comparée, $\\frac{\\ln x}{x}\\to 0$, donc le facteur entre parenthèses tend vers $1$.\n\n**Étape 3 – Simplifier le quotient.**\n$$\\frac{x e^{-x}+x^2}{x-\\ln x} = x\\cdot\\frac{1+\\frac{e^{-x}}{x}}{1-\\frac{\\ln x}{x}}.$$\nLe quotient tend vers $\\frac{1}{1}=1$ et $x\\to+\\infty$. La limite vaut donc $+\\infty$.\n\n**Pourquoi écarter les autres options.** La réponse B ($1$) correspond à l'erreur classique qui consiste à croire que le numérateur et le dénominateur sont « du même ordre ». En réalité, le numérateur se comporte comme $x^2$ et le dénominateur comme $x$. Les réponses A et D sont incompatibles avec ce rapport, qui est positif et tend vers l'infini.\n\nRéponse : **C**",
+ "option": 2,
+ "reponse": "+\\infty",
+ "valeur_numerique": null,
+ "confiance": 0.99,
+ "_jetons_sortie": 649
+}

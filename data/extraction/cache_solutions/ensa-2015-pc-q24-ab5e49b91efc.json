@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Période.** La période est l'inverse de la fréquence :\n$$T=\\frac{1}{f}=\\frac{1}{20\\times10^{3}\\ \\mathrm{Hz}}=5{,}0\\times10^{-5}\\ \\mathrm{s}=50\\ \\mu\\mathrm{s}.$$\nCette valeur n'est pas comprise entre $20\\ \\mu s$ et $40\\ \\mu s$, donc A est fausse.\n\n**Étape 2 – Longueur d'onde.** On utilise $\\lambda=v\\,T=\\dfrac{v}{f}$ :\n$$\\lambda=\\frac{1500\\ \\mathrm{m\\cdot s^{-1}}}{20\\times10^{3}\\ \\mathrm{Hz}}=0{,}075\\ \\mathrm{m}.$$\nCette valeur est bien comprise entre $0{,}074\\ \\mathrm{m}$ et $0{,}076\\ \\mathrm{m}$ : C est vraie.\n\n**Étape 3 – Écarter B.** B donne une valeur dix fois trop grande ($0{,}75\\ \\mathrm{m}$). C'est le piège classique d'une erreur de puissance de dix sur les kHz.\n\n**Étape 4 – Écarter D.** Le sonar produit une onde mécanique (ultrasonore, car $f\\geq 20\\ \\mathrm{kHz}$). L'infrarouge est une onde électromagnétique, donc D est fausse.\n\nRéponse : **C**",
+ "option": 2,
+ "reponse": "\\lambda = \\frac{v}{f} = 0{,}075\\ \\mathrm{m}",
+ "valeur_numerique": 0.075,
+ "confiance": 0.97,
+ "_jetons_sortie": 707
+}

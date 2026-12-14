@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx=symbols('x')\nu0=integrate(1/cos(x)**2,(x,0,pi/4))\nu1=integrate(sin(x)/cos(x)**2,(x,0,pi/4))\nu2=integrate(sin(x)**2/cos(x)**2,(x,0,pi/4))\n# u1<u0 donc non croissante; rapports differents donc non geometrique\n# 0<=sin<=sqrt2/2 sur l'intervalle, donc u_n <= (sqrt2/2)**(n-2)*u2 -> 0\nn=symbols('n')\nmajorant=limit((sqrt(2)/2)**(n-2)*u2,n,oo)\nreponse=majorant\noption=3\n",
+ "remarque": "u_n est décroissante, non géométrique, et majorée par (√2/2)^(n-2)·u_2 qui tend vers 0, donc la limite est 0 (option 3)."
+}

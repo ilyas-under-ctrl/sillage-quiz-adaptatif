@@ -1,0 +1,29 @@
+{
+ "options": {
+  "0": {
+   "erreur": "R1 et R2 mises en série au lieu de parallèle",
+   "categorie": "formule",
+   "retour": "Tu as additionné $R_1+R_2$ : c'est la formule de la série. Comme $K_2$ fermé relie le haut et le bas du circuit, regarde si $R_1$ et $R_2$ ont bien leurs deux bornes communes.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Seule R1 retenue, R2 court-circuitée oubliée",
+   "categorie": "raisonnement",
+   "retour": "Tu as pris $R_1$ seule, comme si $R_2$ n'était pas dans le circuit. Avec $K_2$ fermé, la branche $R_2$ + $K_2$ relie aussi A à D : tiens-en compte.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Moyenne arithmétique de R1 et R2 calculée",
+   "categorie": "formule",
+   "retour": "$\\frac{R_1+R_2}{2}=150\\ \\Omega$ n'est pas la résistance équivalente de deux résistances. Utilise $\\frac{1}{R_{th}}=\\frac{1}{R_1}+\\frac{1}{R_2}$ pour le montage en parallèle.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Seule R2 retenue, R1 oubliée",
+   "categorie": "raisonnement",
+   "retour": "Tu n'as gardé que $R_2$ en oubliant que $R_1$ relie directement A à D. Les deux résistances sont en parallèle : combine-les avec la bonne formule.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 570
+}

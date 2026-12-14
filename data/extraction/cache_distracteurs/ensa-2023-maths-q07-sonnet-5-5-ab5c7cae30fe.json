@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Prend cos(x²+x−1) égal à 1 puis écrit 1/x → 1",
+   "categorie": "raisonnement",
+   "retour": "Tu as remplacé le cosinus par sa valeur maximale, puis tu as oublié que $\\frac{1}{x}$ ne tend pas vers $1$. Encadre $\\cos(\\cdot)$ entre $-1$ et $1$, divise par $x>0$ et regarde la limite des deux bornes.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Prend cos = −1 comme valeur limite et oublie de diviser par x",
+   "categorie": "raisonnement",
+   "retour": "Le cosinus est borné entre $-1$ et $1$, mais cela ne donne pas la limite du quotient : il faut tenir compte du dénominateur $x$ qui tend vers l'infini. Utilise un encadrement et le théorème des gendarmes.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Conclut que le quotient diverge car le cosinus n'a pas de limite",
+   "categorie": "raisonnement",
+   "retour": "Il est vrai que $\\cos(x^2+x-1)$ n'a pas de limite, mais il reste borné. Une fonction bornée divisée par une quantité tendant vers $+\\infty$ a une limite : encadre le quotient pour la trouver.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 489
+}

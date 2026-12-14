@@ -1,0 +1,25 @@
+{
+ "options": {
+  "0": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  },
+  "1": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "elle croît comme $e^{x^2}$ (à un facteur polynomial près), pas comme $e^{2x^2}$"
+  },
+  "2": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  },
+  "3": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "encadre $F(x)$ entre deux quantités de type $e^{x^2}$ multipliées par un facteur polynomial"
+  }
+ },
+ "_jetons_sortie": 193
+}

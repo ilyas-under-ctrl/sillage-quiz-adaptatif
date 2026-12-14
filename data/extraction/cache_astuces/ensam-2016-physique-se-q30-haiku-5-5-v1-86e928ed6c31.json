@@ -1,0 +1,46 @@
+{
+ "type_exercice": "Régime critique d'un circuit RLC parallèle",
+ "astuces": [
+  {
+   "nom": "Loi des nœuds et tension commune",
+   "description": "Dans un montage en parallèle, les branches ont la même tension ; on écrit la loi des nœuds en fonction de cette tension, puis on exprime la tension à partir du courant dans la bobine.",
+   "role": "routine",
+   "etape": "Établissement de l'équation différentielle en i"
+  },
+  {
+   "nom": "Identification de la pulsation et du facteur d'amortissement",
+   "description": "On identifie la pulsation propre et le facteur d'amortissement en comparant l'équation obtenue à la forme canonique d'un oscillateur amorti.",
+   "role": "routine",
+   "etape": "Identification de ω0 et de λ"
+  },
+  {
+   "nom": "Discriminant de l'équation caractéristique",
+   "description": "Le signe du discriminant réduit de l'équation caractéristique détermine le régime (pseudo-périodique, critique, apériodique) ; le régime critique correspond à un discriminant nul.",
+   "role": "cle",
+   "etape": "Condition Δ' = 0, soit λ = 1"
+  },
+  {
+   "nom": "Inversion de la condition de régime",
+   "description": "On traduit la condition sur le facteur d'amortissement en une valeur de la grandeur recherchée en résolvant l'égalité pour cette variable.",
+   "role": "routine",
+   "etape": "Résolution de λ = 1 pour R"
+  },
+  {
+   "nom": "Analyse dimensionnelle",
+   "description": "On vérifie qu'une expression trouvée a la dimension attendue de la grandeur demandée afin d'éliminer les propositions incohérentes.",
+   "role": "cle",
+   "etape": "Élimination des options en √(C/L)"
+  }
+ ],
+ "prerequis": [
+  "Loi des nœuds",
+  "Tension aux bornes d'une bobine",
+  "Condensateur (i = C du/dt)",
+  "Équation différentielle du second ordre",
+  "Équation caractéristique et discriminant",
+  "Régimes d'un circuit RLC (pseudo-périodique, critique, apériodique)",
+  "Analyse dimensionnelle"
+ ],
+ "piege": "Confondre le circuit RLC parallèle avec le circuit série : la condition de régime critique en série est R = 2√(L/C), alors qu'en parallèle R = (1/2)√(L/C).",
+ "_jetons_sortie": 798
+}

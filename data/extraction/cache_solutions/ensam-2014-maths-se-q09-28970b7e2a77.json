@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 (substitution).** L'application $x\\mapsto \\frac1x$ est une bijection de $\\mathbb{R}^*$ sur lui-même. On peut donc remplacer $x$ par $\\frac1x$ dans la relation. Pour tout $x\\in\\mathbb{R}^*$ :\n$$(1)\\quad f(x)+3f\\left(\\tfrac1x\\right)=x^2,\\qquad (2)\\quad f\\left(\\tfrac1x\\right)+3f(x)=\\frac{1}{x^2}.$$\n\n**Étape 2 (élimination).** On calcule $3\\times(2)-(1)$ pour faire disparaître $f\\left(\\frac1x\\right)$ :\n$$9f(x)-f(x)=\\frac{3}{x^2}-x^2 \\iff 8f(x)=\\frac{3}{x^2}-x^2.$$\nOn obtient la seule fonction possible :\n$$f(x)=\\frac{3-x^4}{8x^2}.$$\n\n**Étape 3 (réciproque).** On vérifie que cette fonction convient. On a $f\\left(\\frac1x\\right)=\\frac18\\left(3x^2-\\frac{1}{x^2}\\right)$. Donc :\n$$f(x)+3f\\left(\\tfrac1x\\right)=\\frac18\\left(\\frac{3}{x^2}-x^2+9x^2-\\frac{3}{x^2}\\right)=\\frac{8x^2}{8}=x^2.$$\n\n**Conclusion.** Il existe une unique solution : $f(x)=\\dfrac{3-x^4}{8x^2}$ pour tout $x\\in\\mathbb{R}^*$.",
+ "option": null,
+ "reponse": "f(x)=\\dfrac{3-x^4}{8x^2}=\\dfrac{3}{8x^2}-\\dfrac{x^2}{8}",
+ "valeur_numerique": null,
+ "confiance": 0.98,
+ "_jetons_sortie": 976
+}

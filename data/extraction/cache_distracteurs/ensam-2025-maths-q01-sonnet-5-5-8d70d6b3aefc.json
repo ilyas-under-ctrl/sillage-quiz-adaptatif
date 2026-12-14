@@ -1,0 +1,29 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Binomiale à 60 essais, confondant 30 questions et total de points",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as pris 60 essais alors qu'il n'y a que 30 questions, et tu as appliqué une loi binomiale sans écrire la note. Pose $k$ bonnes réponses, exprime la note $3k-30$ et vérifie si $k$ peut être entier.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Même binomiale à 60 essais, probabilités 1/5 et 4/5 permutées",
+   "categorie": "lecture_enonce",
+   "retour": "Tu raisonnes sur 60 essais au lieu de 30 questions, et en plus tu inverses succès et échec. Commence par relier la note au nombre $k$ de bonnes réponses : $N=3k-30$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Confond événement impossible et événement certain",
+   "categorie": "notion",
+   "retour": "Une probabilité égale à 1 signifierait que 25 points sont obtenus à coup sûr, ce qui n'a pas de sens. Cherche si l'équation $3k-30=25$ admet une solution entière.",
+   "plausible": false
+  },
+  "4": {
+   "erreur": "Option « autre réponse » : aucune erreur typique n'y mène",
+   "categorie": "autre",
+   "retour": "Cette option ne correspond à aucun calcul fautif courant. Refais le calcul pas à pas : note $=2k-(30-k)$, puis résous l'équation en $k$ et regarde si la solution est un entier.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 561
+}

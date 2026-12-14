@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = Symbol('x', positive=True)\ng = (x+1)*log(x+1) - (x-1)*log(x-1)\nreponse = simplify(diff(g, x))\n",
+ "remarque": "La dérivée vaut ln(x+1) - ln(x-1) = ln((x+1)/(x-1)), calculée directement par SymPy."
+}

@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Suite périodique et congruences : comptage cyclique modulo",
+ "astuces": [
+  {
+   "nom": "Identification de la période",
+   "description": "Repérer le motif qui se répète à partir de l'énoncé et en déduire la période du cycle.",
+   "role": "cle",
+   "etape": "Étape 1 : repérer le cycle de 8 doigts et conclure à une période de 8."
+  },
+  {
+   "nom": "Réduction modulo la période",
+   "description": "Remplacer un grand entier par son reste modulo la période pour se ramener à un petit cas équivalent.",
+   "role": "cle",
+   "etape": "Étape 2 et 3 : calculer 9999 modulo 8 à partir de la division euclidienne."
+  },
+  {
+   "nom": "Division euclidienne",
+   "description": "Écrire un entier sous la forme quotient × diviseur + reste pour déterminer ce reste.",
+   "role": "routine",
+   "etape": "Étape 3 : 9999 = 8 × 1249 + 7."
+  },
+  {
+   "nom": "Lecture de la correspondance reste-position",
+   "description": "Associer chaque reste possible à la position correspondante dans le motif périodique.",
+   "role": "routine",
+   "etape": "Étape 4 : le reste 7 correspond au majeur."
+  }
+ ],
+ "prerequis": [
+  "Division euclidienne",
+  "Congruences modulo n",
+  "Suites périodiques",
+  "Arithmétique des restes"
+ ],
+ "piege": "Prendre une période de 5 ou de 10 au lieu de 8, car le pouce et l'auriculaire ne sont comptés qu'une fois par aller-retour.",
+ "_jetons_sortie": 532
+}

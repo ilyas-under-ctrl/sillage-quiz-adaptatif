@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Intégrale d'une fraction rationnelle, décomposition en éléments simples",
+ "astuces": [
+  {
+   "nom": "Factorisation du trinôme",
+   "description": "Factoriser un trinôme du second degré à partir de ses racines pour le décomposer en produit de facteurs linéaires.",
+   "role": "routine",
+   "etape": "Étape 1 : factorisation de x^2+3x+2 en (x+1)(x+2)"
+  },
+  {
+   "nom": "Décomposition en éléments simples",
+   "description": "Écrire une fraction rationnelle dont le dénominateur a des racines simples comme somme de fractions à dénominateurs linéaires, dont les coefficients se obtiennent en multipliant par un facteur puis en évaluant aux racines.",
+   "role": "cle",
+   "etape": "Étape 2 : écriture 1/((x+1)(x+2)) = 1/(x+1) - 1/(x+2)"
+  },
+  {
+   "nom": "Primitive par logarithme",
+   "description": "Reconnaître que les fractions de la forme 1/(x+a) admettent comme primitive ln|x+a| sur un intervalle où le facteur ne s'annule pas.",
+   "role": "routine",
+   "etape": "Étape 3 : primitive F(x) = ln((x+1)/(x+2))"
+  },
+  {
+   "nom": "Calcul d'intégrale par différence de primitive",
+   "description": "Calculer une intégrale définie comme F(b)-F(a) à partir d'une primitive, puis simplifier l'expression logarithmique à l'aide des propriétés du logarithme.",
+   "role": "routine",
+   "etape": "Étape 4 : évaluation F(1)-F(0) = ln(4/3)"
+  },
+  {
+   "nom": "Contrôle par encadrement de l'intégrale",
+   "description": "Vérifier qu'une valeur d'intégrale est plausible en l'encadrant par les valeurs extrêmes de la fonction intégrée sur l'intervalle d'intégration.",
+   "role": "routine",
+   "etape": "Étape 5 : vérification que l'intégrale est comprise entre 1/6 et 1/2"
+  }
+ ],
+ "prerequis": [
+  "Factorisation d'un trinôme du second degré",
+  "Décomposition en éléments simples",
+  "Primitives usuelles (1/x et logarithme)",
+  "Propriétés du logarithme népérien",
+  "Calcul intégral (intégrale définie)",
+  "Encadrement d'une intégrale"
+ ],
+ "piege": "Oublier de vérifier que le dénominateur ne s'annule pas sur l'intervalle, ou se tromper de signe dans la décomposition (b = -1), ce qui conduit à une mauvaise valeur comme ln(5/3).",
+ "_jetons_sortie": 909
+}

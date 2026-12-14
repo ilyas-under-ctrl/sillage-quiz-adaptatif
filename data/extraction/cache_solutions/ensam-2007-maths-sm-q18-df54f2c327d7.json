@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Déterminant.** On a $P=\\begin{pmatrix}1&2\\\\1&-1\\end{pmatrix}$, donc $\\det P = 1\\times(-1)-2\\times 1=-3\\neq 0$. La matrice $P$ est donc inversible.\n\n**Étape 2 — Formule de l'inverse d'une matrice $2\\times 2$.** Pour $M=\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix}$ inversible :\n$$M^{-1}=\\frac{1}{ad-bc}\\begin{pmatrix}d&-b\\\\-c&a\\end{pmatrix}.$$\nOn l'applique avec $a=1$, $b=2$, $c=1$, $d=-1$ :\n$$P^{-1}=\\frac{1}{-3}\\begin{pmatrix}-1&-2\\\\-1&1\\end{pmatrix}=\\frac13\\begin{pmatrix}1&2\\\\1&-1\\end{pmatrix}.$$\n\n**Étape 3 — Vérification.** $P^2=\\begin{pmatrix}1+2&2-2\\\\1-1&2+1\\end{pmatrix}=3I_2$. On en déduit $P\\cdot\\frac13P=I_2$, donc $P^{-1}=\\frac13 P$.",
+ "option": null,
+ "reponse": "P^{-1}=\\frac{1}{3}\\begin{pmatrix}1&2\\\\1&-1\\end{pmatrix}",
+ "valeur_numerique": null,
+ "confiance": 0.99,
+ "_jetons_sortie": 704
+}

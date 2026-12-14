@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Constante -1 ajoutée sans justification, pas de calcul menant là",
+   "categorie": "autre",
+   "retour": "Teste ta réponse en $x=0$ : comme $f(0)=0$, le membre de gauche s'évalue directement et ne laisse aucune constante parasite. Refais la dérivation pas à pas.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Constante +1/2 ajoutée sans justification, option de remplissage",
+   "categorie": "autre",
+   "retour": "Vérifie ton résultat en $x=0$ avec $f(0)=0$ : une constante ajoutée à $f'(0)$ est incompatible. Reprends la dérivation par rapport à $y$ puis pose $y=0$.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Constante -1/2 ajoutée sans justification, option de remplissage",
+   "categorie": "autre",
+   "retour": "Évalue l'expression en $x=0$ : le quotient vaut exactement $f'(0)$, aucun décalage n'est possible. Refais le calcul en dérivant la relation fonctionnelle.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 402
+}

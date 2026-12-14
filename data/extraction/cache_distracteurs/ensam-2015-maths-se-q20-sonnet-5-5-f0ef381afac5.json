@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Limite en -∞ mal étudiée : a cru que e^x→0 donne ln|−1|=0, f bornée",
+   "categorie": "raisonnement",
+   "retour": "Quand $x\\to-\\infty$, $e^x\\to 0$ donc le logarithme tend vers $\\ln 1=0$ : il ne compense plus le terme $x$. Regarde ce que devient $f(x)$ avec $x$ seul.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "A conclu que x domine le logarithme en +∞, sans compensation",
+   "categorie": "raisonnement",
+   "retour": "Tu as vu le terme $x$ tendre vers $+\\infty$ sans regarder le logarithme, qui tend aussi vers $+\\infty$ : c'est une forme indéterminée. Factorise $e^x$ dans la valeur absolue pour lever l'indétermination.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "A rejeté les trois propositions à tort, par doute ou limite mal calculée",
+   "categorie": "raisonnement",
+   "retour": "Une des trois propositions est exacte. Réécris $f(x)=-\\ln|2-e^{-x}|$ et étudie la limite en $+\\infty$ puis en $-\\infty$ pour trancher chaque proposition.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 473
+}

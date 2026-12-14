@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Intégrale d'une valeur absolue de polynôme (découpage selon le signe)",
+ "astuces": [
+  {
+   "nom": "Factorisation pour étudier le signe",
+   "description": "Factoriser un trinôme pour repérer ses racines et en déduire son signe sur chaque intervalle.",
+   "role": "cle",
+   "etape": "Étape 1 : factorisation de x^2-5x+6 et détermination du signe"
+  },
+  {
+   "nom": "Découpage selon le signe",
+   "description": "Scinder l'intégrale d'une valeur absolue aux racines de l'expression, en changeant de signe là où elle est négative.",
+   "role": "cle",
+   "etape": "Étape 4 : écriture de I comme somme d'intégrales avec signes alternés"
+  },
+  {
+   "nom": "Relation de Chasles",
+   "description": "Découper une intégrale sur un intervalle en une somme d'intégrales sur des sous-intervalles adjacents.",
+   "role": "routine",
+   "etape": "Étape 4 : découpage de [0,11] en [0,2], [2,3], [3,11]"
+  },
+  {
+   "nom": "Calcul par primitive",
+   "description": "Trouver une primitive d'un polynôme terme à terme puis appliquer la formule de Newton-Leibniz.",
+   "role": "routine",
+   "etape": "Étapes 2 et 3 : primitive F et évaluation aux bornes"
+  },
+  {
+   "nom": "Vérification par intégrale signée",
+   "description": "Contrôler le résultat en comparant l'intégrale sans valeur absolue à la somme corrigée des parties négatives.",
+   "role": "routine",
+   "etape": "Vérification finale"
+  }
+ ],
+ "prerequis": [
+  "Intégrale définie",
+  "Primitive d'une fonction polynomiale",
+  "Relation de Chasles",
+  "Valeur absolue",
+  "Signe d'un trinôme",
+  "Formule de Newton-Leibniz"
+ ],
+ "piege": "Oublier de changer le signe de l'intégrale sur l'intervalle où le trinôme est négatif, c'est-à-dire d'intégrer sans valeur absolue sur tout [0,11].",
+ "_jetons_sortie": 709
+}

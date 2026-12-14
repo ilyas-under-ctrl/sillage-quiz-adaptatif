@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Énergie mécanique.** On prend l'origine de $x$ à la position d'équilibre (ressort au repos). Le roulement sans glissement impose $v_I = 0$, d'où $\\dot x = R\\dot\\theta$. La réaction en $I$ ne travaille pas, car son point d'application a une vitesse nulle : l'énergie mécanique se conserve.\n$$E = \\tfrac{1}{2}m\\dot x^2 + \\tfrac{1}{2}J\\dot\\theta^2 + \\tfrac{1}{2}kx^2$$\n\n**Étape 2 — Énergie cinétique totale.** Avec $J = \\tfrac{1}{2}mR^2$ et $\\dot\\theta = \\dot x / R$ :\n$$E_c = \\tfrac{1}{2}m\\dot x^2 + \\tfrac{1}{4}m\\dot x^2 = \\tfrac{3}{4}m\\dot x^2$$\n\n**Étape 3 — Dérivation.** L'énergie est constante, donc $\\dfrac{dE}{dt} = 0$ :\n$$\\tfrac{3}{2}m\\dot x\\ddot x + kx\\dot x = 0$$\nEn simplifiant par $\\dot x$ (non nul au cours du mouvement) :\n$$\\ddot x + \\frac{2k}{3m}x = 0$$\n\n**Étape 4 — Vérification par le PFD.** On utilise les théorèmes généraux sur le disque :\n- translation : $m\\ddot x = -kx + T$, où $T$ est le frottement en $I$ ;\n- rotation : $J\\ddot\\theta = -TR$, soit $T = -\\tfrac{1}{2}m\\ddot x$.\n\nEn reportant, on retrouve $\\tfrac{3}{2}m\\ddot x = -kx$, ce qui confirme le résultat.\n\n**Pièges à écarter.**\n- A oublie l'énergie cinétique de rotation du disque.\n- C et D proviennent d'une erreur de signe ou d'un coefficient inversé.\n\n**Réponse : B**",
+ "option": 1,
+ "reponse": "\\ddot x+\\frac{2k}{3m}x=0",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 836
+}

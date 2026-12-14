@@ -1,0 +1,14 @@
+{
+ "options": {
+  "A": {
+   "retour": "Ton résultat ne contient que le terme en $\\arctan$ : il manque une partie du quotient quand tu transformes $\\frac{x^4}{x^2+1}$. Reprends cette transformation pour que la fraction se retrouve entièrement décomposée, puis intègre chaque morceau."
+  },
+  "B": {
+   "retour": "Ton $\\frac23$ vient de la partie polynomiale, mais la décomposition de $\\frac{x^4}{x^2+1}$ laisse aussi une fraction restante que tu n'as pas intégrée. Retrouve-la en réécrivant $x^4$ en fonction de $x^2+1$, puis intègre-la à son tour."
+  },
+  "D": {
+   "retour": "Ton signe est faux sur la partie polynomiale : tu as additionné $\\frac23$ là où l'évaluation de la primitive en $1$ le fait intervenir avec l'autre signe. Reprends le calcul de la primitive en $1$ terme par terme, en soignant le signe de $-x$."
+  }
+ },
+ "_jetons_sortie": 366
+}

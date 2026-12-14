@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Réaction acide faible–eau, avancement final déduit du pH et quantité de matière restante",
+ "astuces": [
+  {
+   "nom": "Quantité de matière par concentration et volume",
+   "description": "Calculer le nombre de moles d'un soluté à partir de sa concentration molaire et du volume de solution, en convertissant le volume en litres.",
+   "role": "routine",
+   "etape": "Étape 1 : calcul de n0 = C·V"
+  },
+  {
+   "nom": "Concentration en ions H3O+ à partir du pH",
+   "description": "Retrouver [H3O+] en calculant 10 puissance moins le pH, ce qui permet de passer d'une mesure de pH à une concentration.",
+   "role": "routine",
+   "etape": "Étape 3 : [H3O+] = 10^(-pH)"
+  },
+  {
+   "nom": "Avancement final égal à la quantité d'ions formés",
+   "description": "Dans un tableau d'avancement, la quantité d'ions H3O+ à l'équilibre est égale à l'avancement final, puisque la réaction produit un ion H3O+ par mole d'avancement.",
+   "role": "cle",
+   "etape": "Étape 2-3 : x_f = n(H3O+)_f = [H3O+]·V"
+  },
+  {
+   "nom": "Bilan de matière par soustraction de l'avancement",
+   "description": "La quantité de réactif restant à l'équilibre est la quantité initiale diminuée de l'avancement final.",
+   "role": "routine",
+   "etape": "Étape 4 : n_restant = n0 − x_f"
+  },
+  {
+   "nom": "Vérification par taux d'avancement",
+   "description": "Le taux d'avancement final, rapport de l'avancement final à la quantité initiale, doit être inférieur à 1 pour une transformation non totale ; c'est un contrôle de cohérence.",
+   "role": "routine",
+   "etape": "Vérification : τ = x_f/n0 = 0,04"
+  }
+ ],
+ "prerequis": [
+  "Concentration molaire et volume",
+  "Tableau d'avancement",
+  "pH et concentration en ions H3O+",
+  "Transformation non totale, taux d'avancement",
+  "Couples acide/base et équation acido-basique"
+ ],
+ "piege": "Confondre la quantité d'acide restant avec la quantité d'ions formés, ou oublier de convertir le volume de mL en L.",
+ "_jetons_sortie": 778
+}

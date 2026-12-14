@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Équation irrationnelle avec radicaux imbriqués, changement de variable et valeur absolue",
+ "astuces": [
+  {
+   "nom": "Ensemble de définition des radicaux",
+   "description": "Imposer que chaque expression sous une racine carrée soit positive ou nulle, puis vérifier les conditions sur les racines imbriquées.",
+   "role": "routine",
+   "etape": "Détermination du domaine : x-1 ≥ 0 puis x-2√(x-1) ≥ 0"
+  },
+  {
+   "nom": "Changement de variable par racine",
+   "description": "Poser t égal à la racine carrée d'une expression pour ramener une expression imbriquée à une forme polynomiale en t.",
+   "role": "cle",
+   "etape": "Posons t = √(x-1), donc x = t²+1"
+  },
+  {
+   "nom": "Identités remarquables sous radical",
+   "description": "Reconnaître un carré parfait (a±b)² sous une racine pour pouvoir la simplifier.",
+   "role": "cle",
+   "etape": "Écrire x±2√(x-1) comme (t±1)²"
+  },
+  {
+   "nom": "Racine d'un carré et valeur absolue",
+   "description": "Utiliser √(a²) = |a| et non a, puis étudier le signe de l'expression à l'intérieur de la valeur absolue.",
+   "role": "cle",
+   "etape": "Passage de √((t±1)²) à |t±1| puis suppression de la valeur absolue sur t+1>0"
+  },
+  {
+   "nom": "Minoration par inégalité triangulaire",
+   "description": "Minorer une somme de valeurs absolues par l'inégalité triangulaire pour montrer qu'une équation n'a pas de solution.",
+   "role": "routine",
+   "etape": "Montrer que |t+1|+|t-1| ≥ 2 > 1, donc aucune solution"
+  }
+ ],
+ "prerequis": [
+  "Racine carrée et domaine de définition",
+  "Identités remarquables",
+  "Valeur absolue",
+  "Inégalité triangulaire",
+  "Changement de variable"
+ ],
+ "piege": "Écrire √((t-1)²) = t-1 sans valeur absolue, ce qui donne une fausse solution et fait choisir à tort la proposition A.",
+ "_jetons_sortie": 739
+}

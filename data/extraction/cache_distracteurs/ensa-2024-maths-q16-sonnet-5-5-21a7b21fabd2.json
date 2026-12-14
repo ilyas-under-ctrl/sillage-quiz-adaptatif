@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Signe perdu : $(1+i)^4$ pris égal à $4$ au lieu de $-4$",
+   "categorie": "signe",
+   "retour": "Tu as perdu le signe en calculant $(2i)^2$ : rappelle-toi que $i^2=-1$, donc $(2i)^2=-4$ et non $4$. Refais le calcul de $(1+i)^4$ et de $(i-1)^4$ pas à pas avant de conclure sur le signe de $Z$.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Argument de $1+i$ retenu sans élever à la puissance 4",
+   "categorie": "raisonnement",
+   "retour": "$\\frac{\\pi}{4}$ est l'argument de $1+i$, mais $Z$ contient des puissances 4 : l'argument se multiplie par 4 pour $(1+i)^4$. Calcule d'abord $Z$ complètement, puis cherche son argument.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Réel pris pour imaginaire pur, $i^2$ mal traité",
+   "categorie": "calcul",
+   "retour": "Tu as sans doute gardé un facteur $i$ après avoir développé : or $(1+i)^2=2i$ et $(2i)^2=-4$ est bien réel. Vérifie la partie imaginaire de $Z$ : si elle est nulle, l'argument ne peut pas valoir $\\frac{\\pi}{2}$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 523
+}

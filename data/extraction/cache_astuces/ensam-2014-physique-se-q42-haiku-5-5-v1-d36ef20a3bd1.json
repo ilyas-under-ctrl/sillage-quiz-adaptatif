@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Régime apériodique d'un circuit RLC, allure du courant",
+ "astuces": [
+  {
+   "nom": "Critère de régime apériodique",
+   "description": "Comparer la résistance à la valeur critique 2√(L/C) pour identifier le régime (apériodique, critique ou pseudo-périodique) d'un circuit RLC série.",
+   "role": "routine",
+   "etape": "Étape 1 : identification du régime à partir de l'équation différentielle"
+  },
+  {
+   "nom": "Continuité du courant dans une bobine",
+   "description": "Le courant traversant une bobine ne peut pas subir de discontinuité ; sa valeur juste après une commutation égale celle juste avant.",
+   "role": "cle",
+   "etape": "Étape 3 : fixation de la condition initiale i(0+) = 0"
+  },
+  {
+   "nom": "Régime permanent en courant continu",
+   "description": "En régime permanent continu, un condensateur se comporte comme un interrupteur ouvert et une bobine comme un fil ; on en déduit les valeurs finales des grandeurs.",
+   "role": "routine",
+   "etape": "Étape 4 : valeur finale i(∞) = 0"
+  },
+  {
+   "nom": "Lien entre allure de la charge et du courant",
+   "description": "Le courant est la dérivée de la charge ; si la charge est monotone et bornée, le courant ne change pas de signe et présente un extremum pour tendre vers sa limite.",
+   "role": "cle",
+   "etape": "Étape 5 : déduction de l'allure du courant à partir de la monotonie de q"
+  },
+  {
+   "nom": "Distinction grandeur mesurée et grandeur demandée",
+   "description": "Vérifier que la proposition porte bien sur la grandeur demandée (courant, charge ou tension) et non sur une grandeur voisine.",
+   "role": "routine",
+   "etape": "Écarter B, qui décrit la charge ou la tension au lieu du courant"
+  }
+ ],
+ "prerequis": [
+  "Circuit RLC série",
+  "Équation différentielle du second ordre",
+  "Régimes transitoires (apériodique, pseudo-périodique, critique)",
+  "Continuité du courant dans une bobine",
+  "Régime permanent en courant continu",
+  "Dérivée et variations d'une fonction"
+ ],
+ "piege": "Confondre l'allure du courant avec celle de la charge ou de la tension du condensateur, qui converge de façon monotone alors que le courant passe par un maximum.",
+ "_jetons_sortie": 810
+}

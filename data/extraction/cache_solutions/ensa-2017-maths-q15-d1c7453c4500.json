@@ -1,0 +1,8 @@
+{
+ "solution": "L'énoncé de l'exercice 2 (la règle du jeu qui décide qui paie le repas) n'est pas fourni, seulement le fait qu'il y a 32 issues équiprobables. La question ne peut donc pas être résolue rigoureusement : la réponse indiquée est une hypothèse.\n\n1. Les 32 issues équiprobables font penser à 5 lancers d'une pièce, car $2^5=32$. On aurait alors $P=\\dfrac{N}{32}$, où $N$ est le nombre d'issues pour lesquelles les deux amis paient équitablement.\n\n2. Une règle naturelle a été testée : un ami paie si l'on obtient au moins 3 « pile » consécutifs, l'autre si l'on obtient au moins 3 « face » consécutifs. On compte 8 suites de chaque type, et les deux sont incompatibles. Cela donne $N=32-16=16$, qui ne figure dans aucune proposition. Cette règle n'est donc probablement pas celle de l'énoncé.\n\n3. Le nombre de suites à exactement $k$ « pile » parmi 5 lancers vaut $\\binom{5}{k}$ : 1, 5, 10, 10, 5, 1. Seule la proposition C se lit comme une somme naturelle de ces coefficients : $\\binom{5}{1}+\\binom{5}{2}=5+10=15$. Les valeurs 6, 9 et 11 ne s'interprètent pas aussi simplement.\n\n4. Le choix de C repose uniquement sur cette correspondance numérique, sans justification par la règle du jeu. Il faut vérifier avec l'énoncé complet de l'exercice.\n\nRéponse proposée : C, sous réserve.",
+ "option": 2,
+ "reponse": "\\dfrac{15}{32}",
+ "valeur_numerique": 0.46875,
+ "confiance": 0.25,
+ "_jetons_sortie": 1860
+}

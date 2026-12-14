@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Réflexe « mouvement sinusoïdal donc circulaire » sans éliminer le temps",
+   "categorie": "notion",
+   "retour": "Un cercle demande $\\sin$ pour une coordonnée et $\\cos$ pour l'autre, avec des amplitudes égales. Ici les deux coordonnées contiennent $\\sin(4t)$ : élimine $t$ et regarde la relation entre $x$ et $y$.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Confond sinus dans les deux équations avec sinus et cosinus déphasés",
+   "categorie": "raisonnement",
+   "retour": "Une ellipse apparaît quand les deux coordonnées sont déphasées (par exemple $\\sin$ et $\\cos$). Ici elles varient en phase : isole $\\sin(4t)$ dans $x$ et remplace-le dans $y$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Cherche une relation quadratique sans éliminer le paramètre",
+   "categorie": "notion",
+   "retour": "Une parabole suppose un terme en $t^2$ (ou $x^2$ dans la relation entre $x$ et $y$). Ici la substitution de $\\sin(4t)$ donne une relation de degré 1 entre $x$ et $y$ : écris-la.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 473
+}

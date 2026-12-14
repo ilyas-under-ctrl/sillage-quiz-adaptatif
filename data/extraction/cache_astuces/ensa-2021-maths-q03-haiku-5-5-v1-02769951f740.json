@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Nombre de diviseurs d'un entier à partir de sa décomposition en facteurs premiers",
+ "astuces": [
+  {
+   "nom": "Décomposition en facteurs premiers",
+   "description": "Écrire chaque base comme produit de puissances de nombres premiers, en la divisant successivement par les premiers candidats.",
+   "role": "routine",
+   "etape": "Étape 1 : écrire 72 et 162 en facteurs premiers"
+  },
+  {
+   "nom": "Puissance d'une puissance",
+   "description": "Simplifier (a^m)^n en a^(mn) pour réduire chaque terme à une puissance de premiers.",
+   "role": "routine",
+   "etape": "Étape 2 : calculer 72^10 et 162^50"
+  },
+  {
+   "nom": "Addition des exposants d'un même premier",
+   "description": "Lors d'un produit de puissances de même base, additionner les exposants ; la base est un nombre premier commun.",
+   "role": "cle",
+   "etape": "Étape 3 : regrouper les puissances de 2 et de 3 dans N"
+  },
+  {
+   "nom": "Formule du nombre de diviseurs",
+   "description": "Si N = p1^a1 × p2^a2 × ..., le nombre de diviseurs positifs de N est le produit des (ai + 1).",
+   "role": "cle",
+   "etape": "Étape 4 : calculer (80+1)(220+1)"
+  }
+ ],
+ "prerequis": [
+  "Décomposition en facteurs premiers",
+  "Puissances et règles de calcul sur les exposants",
+  "Diviseurs d'un entier",
+  "Dénombrement des diviseurs"
+ ],
+ "piege": "Oublier le +1 dans chaque facteur (cas de l'exposant 0) conduit à 80×220 = 17600, la réponse A.",
+ "_jetons_sortie": 588
+}

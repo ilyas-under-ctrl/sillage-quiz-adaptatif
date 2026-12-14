@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : écrire le terme comme une suite géométrique.**\nPar les propriétés des puissances :\n$$3^n e^{-3n} = \\left(\\frac{3}{e^3}\\right)^n = q^n \\quad \\text{avec } q = 3e^{-3}.$$\n\n**Étape 2 : situer la raison.**\nOn a $e^3 \\approx 20{,}09$, donc $q = \\dfrac{3}{e^3} \\approx 0{,}15$. Ainsi $0 < q < 1$.\n\n**Étape 3 : conclure.**\nPour une suite géométrique de raison $q$ avec $-1 < q < 1$, on a $\\lim_{n\\to+\\infty} q^n = 0$. Donc :\n$$\\lim_{n\\to+\\infty} 3^n e^{-3n} = 0.$$\n\n**Vérification par le logarithme.**\n$$\\ln\\left(3^n e^{-3n}\\right) = n(\\ln 3 - 3).$$\nComme $\\ln 3 \\approx 1{,}10 < 3$, cette quantité tend vers $-\\infty$, et donc l'exponentielle tend vers $0$.\n\n**Pièges à éviter.**\n- Croire que $3^n$ « l'emporte » (option C) : c'est faux, car $e^3 > 3$.\n- L'option D, $e$, n'a aucun lien avec ce calcul.\n\n**Réponse : B**",
+ "option": 1,
+ "reponse": "0",
+ "valeur_numerique": 0,
+ "confiance": 0.99,
+ "_jetons_sortie": 576
+}

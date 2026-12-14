@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Longueur d'onde et période d'une onde mécanique (sonar, ultrasons)",
+ "astuces": [
+  {
+   "nom": "Période à partir de la fréquence",
+   "description": "La période est l'inverse de la fréquence : T = 1/f, à convertir en unités SI (kHz vers Hz, s vers µs).",
+   "role": "routine",
+   "etape": "calcul de la période T = 1/f = 50 µs"
+  },
+  {
+   "nom": "Relation longueur d'onde, célérité et fréquence",
+   "description": "La longueur d'onde d'une onde progressive périodique vaut λ = v/f, où v est la célérité dans le milieu de propagation et f la fréquence.",
+   "role": "cle",
+   "etape": "calcul de λ = v/f = 0,075 m"
+  },
+  {
+   "nom": "Vérification des ordres de grandeur",
+   "description": "Contrôler qu'un résultat numérique est cohérent en ordre de grandeur, notamment en vérifiant qu'une erreur de préfixe (facteur 10 ou 1000) n'a pas été commise lors des conversions d'unités.",
+   "role": "routine",
+   "etape": "comparaison de λ = 0,075 m avec les propositions B et C"
+  },
+  {
+   "nom": "Nature d'une onde selon son support",
+   "description": "Distinguer les ondes mécaniques (qui nécessitent un milieu matériel, comme le son ou les ultrasons) des ondes électromagnétiques (lumière, infrarouge, ondes radio), et situer une fréquence dans le spectre correspondant.",
+   "role": "routine",
+   "etape": "rejet de la proposition D (infrarouge)"
+  }
+ ],
+ "prerequis": [
+  "Période et fréquence d'un signal périodique",
+  "Célérité et longueur d'onde",
+  "Ondes mécaniques et ondes électromagnétiques",
+  "Ultrasons et spectre sonore",
+  "Conversion d'unités (préfixes SI)"
+ ],
+ "piege": "Oublier de convertir 20 kHz en 20 000 Hz, ce qui conduit à une longueur d'onde ou une période fausse d'un facteur 10 ou 1000 (cas de la proposition B).",
+ "_jetons_sortie": 732
+}

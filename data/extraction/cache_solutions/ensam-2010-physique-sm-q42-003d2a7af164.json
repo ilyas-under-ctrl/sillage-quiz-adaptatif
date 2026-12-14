@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Écrire la forme générale.** On note $x$ le nombre de neutrons libérés :\n$$^{1}_{0}n + {}^{235}_{92}U \\rightarrow {}^{94}_{38}Sr + {}^{140}_{54}Xe + x\\,{}^{1}_{0}n$$\n\n**Étape 2 – Appliquer la conservation du nombre de charge $Z$ (lois de Soddy).**\n$0 + 92 = 38 + 54 + 0$, soit $92 = 92$ : la charge est bien conservée. Aucune autre particule chargée n'est émise.\n\n**Étape 3 – Appliquer la conservation du nombre de masse $A$.**\n$1 + 235 = 94 + 140 + x$, soit $236 = 234 + x$, donc $x = 2$.\n\n**Étape 4 – Équation finale.**\n$$^{1}_{0}n + {}^{235}_{92}U \\rightarrow {}^{94}_{38}Sr + {}^{140}_{54}Xe + 2\\,{}^{1}_{0}n$$\n\nLes 2 neutrons émis peuvent provoquer d'autres fissions : c'est le principe de la réaction en chaîne.",
+ "option": null,
+ "reponse": "^{1}_{0}n + {}^{235}_{92}U \\rightarrow {}^{94}_{38}Sr + {}^{140}_{54}Xe + 2\\,{}^{1}_{0}n",
+ "valeur_numerique": 2,
+ "confiance": 0.97,
+ "_jetons_sortie": 613
+}

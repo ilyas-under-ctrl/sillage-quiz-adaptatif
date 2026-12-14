@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Limite à l'infini d'un quotient à numérateur borné (cosinus)",
+ "astuces": [
+  {
+   "nom": "Encadrement de la fonction trigonométrique",
+   "description": "Utiliser la double inégalité -1 ≤ cos t ≤ 1 valable pour tout réel t, quel que soit l'argument.",
+   "role": "routine",
+   "etape": "Étape 1 : encadrement du numérateur par -1 et 1"
+  },
+  {
+   "nom": "Majoration par division par le dénominateur",
+   "description": "Diviser une inégalité par une quantité strictement positive qui tend vers l'infini, en conservant le sens des inégalités, pour obtenir un encadrement du quotient.",
+   "role": "cle",
+   "etape": "Étape 2 : division de l'encadrement par x > 0"
+  },
+  {
+   "nom": "Théorème des gendarmes",
+   "description": "Si une fonction est encadrée par deux fonctions de même limite L en un point ou à l'infini, alors elle admet la limite L.",
+   "role": "cle",
+   "etape": "Étape 4 : conclusion par encadrement vers 0"
+  },
+  {
+   "nom": "Limite de l'inverse d'une fonction tendant vers l'infini",
+   "description": "Le quotient 1/x tend vers 0 lorsque x tend vers plus l'infini.",
+   "role": "routine",
+   "etape": "Étape 3 : calcul des limites des bornes"
+  }
+ ],
+ "prerequis": [
+  "Fonction cosinus et son encadrement",
+  "Limites à l'infini",
+  "Théorème des gendarmes",
+  "Inégalités et division par un nombre positif",
+  "Limite de 1/x en l'infini"
+ ],
+ "piege": "Croire que, puisque cos(x²+x−1) n'a pas de limite, le quotient n'en a pas non plus : une fonction bornée divisée par une quantité qui tend vers l'infini tend vers 0.",
+ "_jetons_sortie": 636
+}

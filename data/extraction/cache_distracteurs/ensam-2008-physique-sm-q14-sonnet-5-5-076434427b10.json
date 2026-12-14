@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "A pris la valeur finale de la courbe 2 pour E",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as lu la valeur asymptotique de la courbe 2, qui est la tension $u_R=RI_0$ aux bornes du conducteur ohmique. $E$ est la tension entre $A$ et la masse : demande-toi quelle courbe est constante dès $t=0$.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "A pris la tension de la bobine en régime permanent",
+   "categorie": "notion",
+   "retour": "Tu as confondu $E$ avec la tension $r\\,I_0$ aux bornes de la bobine en régime permanent, qui vaut $E-u_R$. $E$ est la tension totale du dipôle $AC$, lue sur la courbe constante.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "A pensé que la tension au générateur est nulle à t=0",
+   "categorie": "raisonnement",
+   "retour": "Tu as sans doute assimilé $E$ à la tension initiale de la courbe 2, nulle car $i(0)=0$. Mais le générateur impose $E$ entre $A$ et la masse dès la fermeture de $K$ ; seule $u_R$ part de zéro.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 453
+}

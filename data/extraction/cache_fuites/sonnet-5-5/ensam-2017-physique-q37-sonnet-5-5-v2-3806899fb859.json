@@ -1,0 +1,20 @@
+{
+ "options": {
+  "0": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "après division par $LC_2$, le terme $rC_2\\dfrac{dU_{AB}}{dt}$ donne $\\dfrac{r}{L}$."
+  },
+  "1": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Reprends $LC_2\\,U''+rC_2\\,U'+U=0$ et divise chaque terme par $LC_2$"
+  },
+  "2": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "$u_C+u_{bobine}=0$, ce qui donne des termes tous positifs."
+  }
+ },
+ "_jetons_sortie": 219
+}

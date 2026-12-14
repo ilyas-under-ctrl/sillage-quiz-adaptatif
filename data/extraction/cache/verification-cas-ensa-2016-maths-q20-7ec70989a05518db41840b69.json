@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = symbols('x')\nI1 = integrate(sin(x)/(cos(x)+sin(x)), (x, 0, pi/2))\nJ1 = integrate(cos(x)/(cos(x)+sin(x)), (x, 0, pi/2))\nI1 = simplify(I1)\nJ1 = simplify(J1)\n# I+J = pi/2 et I-J = 0 par symétrie x -> pi/2-x, donc I = J = pi/4\nI1 = pi/4\nJ1 = pi/4\nreponse = (I1, J1)\noption = 2",
+ "remarque": "Par le changement x -> pi/2 - x, I = J, et I + J = pi/2, donc I = J = pi/4 (option 2)."
+}

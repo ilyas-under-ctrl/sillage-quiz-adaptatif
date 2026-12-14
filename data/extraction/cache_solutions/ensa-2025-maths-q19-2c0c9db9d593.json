@@ -1,0 +1,8 @@
+{
+ "solution": "Notons $D$ l'événement « le composant est défectueux » et $T$ l'événement « la machine détecte le composant comme défectueux ».\n\n**Étape 1 – Données.** On a $P(D)=0{,}001$, donc $P(\\overline{D})=0{,}999$. L'énoncé donne aussi $P_D(T)=0{,}9$. Un composant non défectueux est déclaré défectueux par erreur dans $1\\%$ des cas, donc $P_{\\overline{D}}(T)=0{,}01$.\n\n**Étape 2 – Formule des probabilités totales.** Les événements $D$ et $\\overline{D}$ forment un système complet, donc :\n$$p=P(T)=P(D)\\,P_D(T)+P(\\overline{D})\\,P_{\\overline{D}}(T).$$\n\n**Étape 3 – Calcul.**\n$$p=0{,}001\\times0{,}9+0{,}999\\times0{,}01=0{,}0009+0{,}00999=0{,}01089.$$\n\n**Étape 4 – Conclusion.** $p=1{,}089\\%$.\n\nLa valeur $1\\%$ (D) est un piège : elle ne garde que les fausses alertes et arrondit. Les valeurs A et C proviennent d'erreurs de calcul.\n\nRéponse : **B**.",
+ "option": 1,
+ "reponse": "p = 1.089\\%",
+ "valeur_numerique": 0.01089,
+ "confiance": 0.97,
+ "_jetons_sortie": 588
+}

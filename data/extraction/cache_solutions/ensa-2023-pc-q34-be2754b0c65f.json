@@ -1,0 +1,8 @@
+{
+ "solution": "1. **Durée minimale mesurable.** L'émission dure $\\tau = 1\\ \\mathrm{ms}$. L'écho doit arriver au plus tôt $0{,}5\\ \\mathrm{ms}$ après la fin de l'émission. Comptée depuis le début de l'émission, la durée minimale est donc :\n$$\\Delta t_{\\min} = 1 + 0{,}5 = 1{,}5\\ \\mathrm{ms} = 1{,}5\\times10^{-3}\\ \\mathrm{s}$$\n\n2. **Aller-retour.** Pendant $\\Delta t$, l'onde descend jusqu'au fond puis remonte. Elle parcourt donc $2h$ à la vitesse $v$ :\n$$2h = v\\,\\Delta t \\quad\\Rightarrow\\quad h = \\frac{v\\,\\Delta t}{2}$$\n\n3. **Application numérique.**\n$$h_{\\min} = \\frac{1500 \\times 1{,}5\\times10^{-3}}{2} = 1{,}125\\ \\mathrm{m} \\approx 1{,}13\\ \\mathrm{m}$$\n\n4. **Pièges écartés.**\n- A ($2{,}26\\ \\mathrm{m}$) oublie la division par 2 de l'aller-retour.\n- C ($0{,}375\\ \\mathrm{m}$) ne prend que $0{,}5\\ \\mathrm{ms}$ en oubliant la durée de l'impulsion.\n- D ($113\\ \\mathrm{m}$) résulte d'une erreur de conversion des ms.\n\n**Réponse : B**",
+ "option": 1,
+ "reponse": "h_{\\min} = 1{,}13\\ \\mathrm{m}",
+ "valeur_numerique": 1.125,
+ "confiance": 0.95,
+ "_jetons_sortie": 796
+}

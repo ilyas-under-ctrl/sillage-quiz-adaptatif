@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Partage de charge entre condensateurs en parallèle après connexion, conservation de la charge et énergie électrostatique",
+ "astuces": [
+  {
+   "nom": "Charge d'un condensateur par un générateur",
+   "description": "Un condensateur relié à un générateur de tension E acquiert la charge Q = CE, et son énergie vaut ½CE².",
+   "role": "routine",
+   "etape": "Calcul de la charge Q0 et de l'énergie initiale de C1 en position 1"
+  },
+  {
+   "nom": "Conservation de la charge",
+   "description": "Lorsqu'un condensateur isolé est connecté à d'autres, la charge totale se conserve, et les condensateurs en parallèle se partagent cette charge.",
+   "role": "cle",
+   "etape": "Écriture de Q0 = (C1+C2)U en position 2"
+  },
+  {
+   "nom": "Association de condensateurs en parallèle",
+   "description": "Des condensateurs en parallèle ont la même tension et la capacité équivalente est la somme de leurs capacités.",
+   "role": "routine",
+   "etape": "Calcul de la capacité équivalente C1+C2 = 3,5 µF"
+  },
+  {
+   "nom": "Énergie électrostatique finale",
+   "description": "L'énergie d'un condensateur chargé s'exprime par Q²/(2C) ; pour un ensemble en parallèle, on utilise la charge totale et la capacité équivalente.",
+   "role": "routine",
+   "etape": "Calcul de l'énergie finale W = Q0²/(2(C1+C2))"
+  },
+  {
+   "nom": "Dissipation d'énergie lors du partage",
+   "description": "Lors de la connexion de condensateurs à tensions différentes, l'énergie n'est pas conservée : une partie est dissipée (effet Joule, rayonnement) lors du transfert de charge.",
+   "role": "cle",
+   "etape": "Constat que l'énergie finale est inférieure à l'énergie initiale de 50 µJ"
+  }
+ ],
+ "prerequis": [
+  "Condensateur et capacité",
+  "Énergie électrostatique d'un condensateur",
+  "Association de condensateurs en parallèle",
+  "Conservation de la charge électrique",
+  "Circuit RC et transfert de charge"
+ ],
+ "piege": "Croire que l'énergie se conserve lors de la connexion et prendre l'énergie initiale de C1 (50 µJ) comme réponse, ou additionner énergie initiale et finale.",
+ "_jetons_sortie": 811
+}

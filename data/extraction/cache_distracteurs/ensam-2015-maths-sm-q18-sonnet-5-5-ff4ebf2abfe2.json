@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "A³ mal calculé, ou affirmation prise pour A³ = I",
+   "categorie": "calcul",
+   "retour": "Refais le produit en suivant l'image de la base : $Ae_1=e_2$, $Ae_2=e_3$, $Ae_3=2e_1$. Applique $A$ trois fois à chaque $e_i$ et compare avec $2I$.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Confond zéros dans la matrice avec non inversibilité",
+   "categorie": "notion",
+   "retour": "Des coefficients nuls n'empêchent pas l'inversibilité. Calcule $\\det A$ en développant selon la première ligne : si $\\det A\\neq0$, $A$ est inversible.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Ne voit pas que $A^3$ est proportionnelle à $I$",
+   "categorie": "raisonnement",
+   "retour": "Une famille est libre seulement si aucun de ses éléments n'est combinaison linéaire des autres. Calcule $A^3$ puis compare-la à $I$ : sont-elles colinéaires ?",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 406
+}

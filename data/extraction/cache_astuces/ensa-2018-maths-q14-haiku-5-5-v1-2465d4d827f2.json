@@ -1,0 +1,51 @@
+{
+ "type_exercice": "Équation cartésienne d'un plan défini par trois points (cube, repère orthonormé)",
+ "astuces": [
+  {
+   "nom": "Coordonnées dans un repère orthonormé",
+   "description": "Lire les coordonnées de chaque point dans le repère donné en utilisant les longueurs des arêtes et la position relative des points.",
+   "role": "routine",
+   "etape": "Étape 1 : coordonnées de A, B, C, E, H puis de I, J, K"
+  },
+  {
+   "nom": "Coordonnées du milieu",
+   "description": "Les coordonnées du milieu d'un segment sont la demi-somme des coordonnées des extrémités.",
+   "role": "routine",
+   "etape": "Étape 1 : calcul de I, J et K"
+  },
+  {
+   "nom": "Vecteurs directeurs d'un plan",
+   "description": "Deux vecteurs non colinéaires issus de trois points non alignés engendrent la direction du plan qu'ils définissent.",
+   "role": "routine",
+   "etape": "Étape 2 : calcul de IJ et IK"
+  },
+  {
+   "nom": "Vecteur normal par produit vectoriel",
+   "description": "Un vecteur normal à un plan s'obtient en calculant le produit vectoriel de deux vecteurs directeurs non colinéaires du plan.",
+   "role": "cle",
+   "etape": "Étape 3 : calcul de IJ ∧ IK donnant la normale (1,-1,1)"
+  },
+  {
+   "nom": "Équation cartésienne à partir d'un point et d'une normale",
+   "description": "Un plan de normale (a,b,c) a une équation ax+by+cz+d=0, et d se détermine en imposant qu'un point du plan la vérifie.",
+   "role": "cle",
+   "etape": "Étape 4 : détermination de d à partir de I"
+  },
+  {
+   "nom": "Vérification de l'équation sur les points",
+   "description": "Contrôler qu'une équation de plan est satisfaite par les trois points définissant le plan, ou que la normale est orthogonale aux vecteurs directeurs.",
+   "role": "routine",
+   "etape": "Étape 5 : vérification avec J et K, et élimination des options"
+  }
+ ],
+ "prerequis": [
+  "Repérage dans l'espace",
+  "Coordonnées du milieu",
+  "Vecteurs colinéaires",
+  "Produit vectoriel",
+  "Équation cartésienne d'un plan",
+  "Produit scalaire et orthogonalité"
+ ],
+ "piege": "Une erreur de signe sur une composante du vecteur normal (par exemple écrire (1,1,-1) au lieu de (1,-1,1)) fait échouer la vérification par produit scalaire avec IK ; il faut toujours vérifier l'équation sur les points du plan.",
+ "_jetons_sortie": 907
+}

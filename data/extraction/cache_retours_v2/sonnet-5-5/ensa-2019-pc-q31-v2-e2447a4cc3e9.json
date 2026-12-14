@@ -1,0 +1,14 @@
+{
+ "options": {
+  "A": {
+   "retour": "Les dates $t=nT$ correspondent à chaque retour de $A$ à sa position de départ, donc au sommet : tu as retenu les sommets au lieu des creux. Écris $y_A(t)=Y_m\\cos(2\\pi t/T)$ et cherche quand $y_A$ vaut $-Y_m$."
+  },
+  "B": {
+   "retour": "Ta famille de dates regroupe à la fois des sommets et des creux, alors que la question ne demande que les creux. Écris la condition sur $\\cos(2\\pi t/T)$ pour un creux et regarde quelles valeurs de la phase elle autorise."
+  },
+  "C": {
+   "retour": "Remplacer $n$ par $n+1$ ne fait que décaler d'une période entière, ce qui ramène toujours $A$ au sommet. Demande-toi de quelle fraction de période il faut se décaler par rapport au sommet pour atteindre le creux."
+  }
+ },
+ "_jetons_sortie": 334
+}

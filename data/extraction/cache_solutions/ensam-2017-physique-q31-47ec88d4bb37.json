@@ -1,0 +1,8 @@
+{
+ "solution": "1) Le circuit est un dipôle RL série de résistance totale $R_T=R'+r$ et d'inductance $L$. Sa constante de temps est $$\\tau=\\frac{L}{R'+r}.$$\n\n2) Le régime permanent est pratiquement atteint au bout d'environ $5\\tau$. La durée du régime transitoire est donc proportionnelle à $\\tau$.\n\n3) Pour que le régime permanent soit atteint plus tard, il faut une constante de temps plus grande : $$\\tau''=\\frac{L}{R''+r}>\\tau=\\frac{L}{R'+r}.$$\n\n4) Comme $L$ et $r$ sont fixés, cela équivaut à $R''+r<R'+r$, c'est-à-dire $R''<R'$.\n\n5) On élimine les autres propositions :\n- $R''>R'$ et $R''=2R'$ diminuent $\\tau$, donc le régime permanent est atteint plus vite.\n- $R''=R'$ ne change rien.\n\nRéponse : option 0, $R''<R'$.",
+ "option": 0,
+ "reponse": "R''<R'",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 497
+}

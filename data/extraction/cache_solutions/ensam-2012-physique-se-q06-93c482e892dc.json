@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Système et forces.** On étudie la motocyclette avec le motocycliste, de masse $m$, dans un référentiel terrestre supposé galiléen. Elle est soumise à :\n- son poids $m\\vec g$ et la réaction normale du sol, qui se compensent sur le plan horizontal ;\n- la force de traction $F$, dans le sens du mouvement ;\n- la résistance au roulement $F_r=f_r\\,m\\,g$, opposée au mouvement ;\n- la résistance de l'air $F_a=\\tfrac12\\rho A C_d v^2$, opposée au mouvement.\n\n**Étape 2 — Deuxième loi de Newton.** On projette sur l'axe du mouvement :\n$$m\\gamma = F - f_r\\,m\\,g - \\tfrac12\\rho A C_d v^2$$\n\n**Étape 3 — Expression littérale de la traction.**\n$$F = m\\gamma + f_r\\,m\\,g + \\tfrac12\\rho A C_d\\,v^2$$\n\n**Étape 4 — Applications numériques.**\n- $m\\gamma = 200\\,\\gamma$ (en N, avec $\\gamma$ en m/s²).\n- $f_r m g = 0{,}007\\times 200\\times 10 = 14\\ \\mathrm{N}$.\n- $\\tfrac12\\rho A C_d = \\tfrac12\\times 1{,}25\\times 0{,}6\\times 0{,}75 = 0{,}28125\\ \\mathrm{kg/m}$.\n\n**Résultat.**\n$$F = 200\\,\\gamma + 14 + 0{,}281\\,v^2\\quad(\\text{en N, avec } v \\text{ en m/s et } \\gamma \\text{ en m/s}^2)$$",
+ "option": null,
+ "reponse": "F = 200\\gamma + 14 + 0{,}281\\,v^2",
+ "valeur_numerique": null,
+ "confiance": 0.93,
+ "_jetons_sortie": 842
+}

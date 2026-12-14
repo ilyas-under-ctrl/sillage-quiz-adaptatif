@@ -1,0 +1,14 @@
+{
+ "options": {
+  "A": {
+   "retour": "Ton ordre de grandeur $6\\times10^{14}$ photons par seconde vient d'une puissance de dix égarée dans le calcul. Reprends $N=\\frac{P\\lambda_0}{hc}$ en convertissant d'abord $P$ en watts et $\\lambda_0$ en mètres, puis additionne les exposants à part des mantisses."
+  },
+  "C": {
+   "retour": "Ton ordre de grandeur $6\\times10^{16}$ photons par seconde vient d'une puissance de dix en trop. Revérifie chaque conversion (mW en W, nm en m) dans $N=\\frac{P\\lambda_0}{hc}$, puis recompte les exposants séparément des mantisses."
+  },
+  "D": {
+   "retour": "Ton ordre de grandeur $6\\times10^{17}$ photons par seconde traduit une erreur de conversion plus importante, sans doute un préfixe oublié ou mal appliqué. Reprends la conversion de $P$ (milli) et de $\\lambda_0$ (nano) en unités SI avant de calculer $E=\\frac{hc}{\\lambda_0}$ puis $N=\\frac{P}{E}$."
+  }
+ },
+ "_jetons_sortie": 425
+}

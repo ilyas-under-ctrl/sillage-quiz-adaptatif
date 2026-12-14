@@ -1,0 +1,50 @@
+{
+ "type_exercice": "Image d'une fonction rationnelle par résolution d'une équation du second degré en paramètre",
+ "astuces": [
+  {
+   "nom": "Domaine par factorisation du dénominateur",
+   "description": "Factoriser le dénominateur pour identifier les valeurs interdites et en déduire le domaine de définition.",
+   "role": "routine",
+   "etape": "Étape 1 : factorisation de x^2+3x+2 et détermination de D_f"
+  },
+  {
+   "nom": "Équation f(x)=y pour caractériser l'image",
+   "description": "Un réel y appartient à l'image d'une fonction si et seulement si l'équation f(x)=y admet une solution dans le domaine de définition.",
+   "role": "cle",
+   "etape": "Étape 2 : mise en équation y(x^2+3x+2)=3x+2"
+  },
+  {
+   "nom": "Discriminant d'une équation paramétrée",
+   "description": "Pour une équation du second degré dont les coefficients dépendent d'un paramètre, l'existence de racines réelles se lit sur le signe du discriminant, qui se factorise en général.",
+   "role": "cle",
+   "etape": "Étape 4 : calcul de Δ=(y-1)(y-9) et étude de son signe"
+  },
+  {
+   "nom": "Traitement séparé du cas dégénéré",
+   "description": "Lorsque le coefficient du terme de plus haut degré dépend du paramètre, examiner à part la valeur qui l'annule, car l'équation n'est alors plus du second degré.",
+   "role": "routine",
+   "etape": "Étape 3 : cas y=0 où l'équation devient du premier degré"
+  },
+  {
+   "nom": "Vérification des racines hors domaine",
+   "description": "Vérifier que les solutions obtenues n'annulent pas le dénominateur, en les substituant dans l'équation initiale multipliée par le dénominateur.",
+   "role": "routine",
+   "etape": "Étape 5 : test des valeurs -1 et -2"
+  },
+  {
+   "nom": "Vérification des bornes atteintes",
+   "description": "Calculer l'image de l'abscisse associée à chaque borne trouvée pour confirmer qu'elle est effectivement atteinte.",
+   "role": "routine",
+   "etape": "Étape 6 : calcul de f(0)=1 et f(-4/3)=9"
+  }
+ ],
+ "prerequis": [
+  "Domaine de définition d'une fonction rationnelle",
+  "Factorisation d'un trinôme",
+  "Équation du second degré et discriminant",
+  "Signe d'un trinôme",
+  "Image d'une fonction, ensemble image"
+ ],
+ "piege": "Oublier le cas y=0 (où l'équation n'est plus du second degré) ou ne pas vérifier que les racines ne sont pas des valeurs interdites -1 et -2.",
+ "_jetons_sortie": 922
+}

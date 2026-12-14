@@ -1,0 +1,40 @@
+{
+ "type_exercice": "Charge d'un condensateur dans un circuit RC série alimenté par un échelon de tension, énergie stockée",
+ "astuces": [
+  {
+   "nom": "Loi des mailles avec relation i-uC",
+   "description": "Écrire la loi des mailles dans un circuit RC série et exprimer l'intensité par i = C du_C/dt pour obtenir une équation différentielle du premier ordre.",
+   "role": "routine",
+   "etape": "Mise en équation : U0 = Ri + uC, avec i = C duC/dt"
+  },
+  {
+   "nom": "Résolution de l'équation différentielle du premier ordre",
+   "description": "Résoudre une équation différentielle linéaire du premier ordre à coefficients constants avec sa condition initiale, en identifiant la constante de temps τ.",
+   "role": "cle",
+   "etape": "Solution uC(t) = U0(1 - e^{-t/τ}) avec τ = RC"
+  },
+  {
+   "nom": "Expression de l'énergie électrostatique",
+   "description": "Utiliser la formule de l'énergie stockée dans un condensateur en fonction de sa tension, puis la substituer par l'expression temporelle de cette tension.",
+   "role": "routine",
+   "etape": "Calcul de E(t) = (1/2) C uC²(t)"
+  },
+  {
+   "nom": "Passage à la limite en régime établi",
+   "description": "Lorsque la durée d'observation est très grande devant la constante de temps, l'exponentielle décroissante tend vers zéro et la grandeur atteint sa valeur finale.",
+   "role": "routine",
+   "etape": "Passage à la limite e^{-t/τ} → 0 pour T/2 ≫ RC"
+  }
+ ],
+ "prerequis": [
+  "Circuit RC série",
+  "Loi des mailles",
+  "Intensité et charge d'un condensateur",
+  "Équation différentielle du premier ordre",
+  "Constante de temps",
+  "Énergie d'un condensateur",
+  "Régime transitoire et régime permanent"
+ ],
+ "piege": "Confondre l'énergie stockée avec la tension : l'énergie dépend du carré de uC, donc l'expression temporelle est (1 - e^{-t/RC})² et non (1 - e^{-t/RC}).",
+ "_jetons_sortie": 739
+}

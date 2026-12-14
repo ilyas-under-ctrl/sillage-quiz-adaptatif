@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Limite d'une suite exponentielle de la forme a^n b^{-n} (suite géométrique)",
+ "astuces": [
+  {
+   "nom": "Regroupement des puissances de même exposant",
+   "description": "Regrouper un produit de puissances de même exposant n en une seule puissance d'une base composée, pour faire apparaître une suite géométrique q^n.",
+   "role": "cle",
+   "etape": "Écrire 3^n e^{-3n} sous la forme (3/e^3)^n"
+  },
+  {
+   "nom": "Comparaison de la raison à 1",
+   "description": "Pour une suite géométrique q^n, identifier la limite selon que |q| < 1, q = 1, q > 1 ou q ≤ -1.",
+   "role": "cle",
+   "etape": "Estimer e^3 ≈ 20 pour voir que q ≈ 0,15 et donc 0 < q < 1"
+  },
+  {
+   "nom": "Limite d'une suite géométrique",
+   "description": "Utiliser le résultat : si -1 < q < 1, alors q^n tend vers 0 quand n tend vers +∞.",
+   "role": "routine",
+   "etape": "Conclure que la limite vaut 0"
+  },
+  {
+   "nom": "Vérification par passage au logarithme",
+   "description": "Calculer le logarithme de la suite, en étudier la limite, puis revenir à la suite par l'exponentielle.",
+   "role": "routine",
+   "etape": "Vérifier que n(ln 3 - 3) tend vers -∞ donc la suite tend vers 0"
+  }
+ ],
+ "prerequis": [
+  "propriétés des puissances",
+  "exponentielle et logarithme népérien",
+  "suites géométriques",
+  "limite d'une suite géométrique",
+  "limites de suites"
+ ],
+ "piege": "Comparer 3^n et e^{3n} en pensant que 3^n l'emporte ; or e^3 > 3, donc e^{-3n} domine et la suite tend vers 0.",
+ "_jetons_sortie": 642
+}

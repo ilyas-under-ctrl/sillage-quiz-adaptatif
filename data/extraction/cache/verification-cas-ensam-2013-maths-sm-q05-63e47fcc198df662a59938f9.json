@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx, y = symbols('x y', positive=True)\nsol = solve([x**2 - y**2 - 12, x - 2*y], [x, y], dict=True)\nreponse = (sol[0][x], sol[0][y])\n",
+ "remarque": "Avec x,y>0, ln x - ln y = ln 2 équivaut à x=2y, d'où (x,y)=(4,2)."
+}

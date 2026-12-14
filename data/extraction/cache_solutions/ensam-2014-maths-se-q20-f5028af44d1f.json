@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Univers.** $a\\in\\{1,3\\}$, $b=2$ (les deux jetons de $B_2$ portent 2) et $c\\in\\{1,0\\}$. Les tirages sont indépendants et équiprobables. Il y a donc $2\\times 2 = 4$ couples $(a,c)$, chacun de probabilité $\\frac14$.\n\n**Étape 2 – Condition.** Comme $a\\neq 0$, l'équation est bien du second degré. Elle admet des racines réelles si et seulement si $\\Delta = b^2-4ac \\geq 0$. Avec $b=2$ : $\\Delta = 4-4ac \\geq 0 \\iff ac\\leq 1$.\n\n**Étape 3 – Examen des cas.**\n- $(1,1)$ : $ac=1$, donc $\\Delta=0$. Il y a une racine double réelle : favorable.\n- $(1,0)$ : $ac=0$, donc $\\Delta=4>0$ : favorable.\n- $(3,1)$ : $ac=3$, donc $\\Delta=-8<0$ : défavorable.\n- $(3,0)$ : $ac=0$, donc $\\Delta=4>0$ : favorable.\n\n**Étape 4 – Probabilité.** Il y a 3 cas favorables sur 4 : $$P=\\frac34=0{,}75.$$\n\n**Piège.** Oublier que $\\Delta=0$ donne une racine (double) réelle conduirait à $0{,}5$ (option A).\n\nRéponse : **C**",
+ "option": 2,
+ "reponse": "\\frac{3}{4}",
+ "valeur_numerique": 0.75,
+ "confiance": 0.95,
+ "_jetons_sortie": 753
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Centre et rayon de $S$.** On complète les carrés :\n$$x^2+(y-1)^2+(z-1)^2=2.$$\n$S$ est donc la sphère de centre $\\Omega(0,1,1)$ et de rayon $R=\\sqrt2$.\n\n**Étape 2 – $O$ appartient à $S$.** En remplaçant $x=y=z=0$ dans l'équation, on obtient $0=0$. Donc $O\\in S$.\n\n**Étape 3 – Vecteur normal au plan tangent.** Le plan tangent en $O$ est orthogonal au rayon $[\\Omega O]$. Un vecteur normal est donc $\\overrightarrow{\\Omega O}=(0,-1,-1)$, ou plus simplement $\\vec n=(0,1,1)$.\n\n**Étape 4 – Équation du plan.** Un point $M(x,y,z)$ appartient à $(P)$ si et seulement si $\\overrightarrow{OM}\\cdot\\vec n=0$, c'est-à-dire :\n$$y+z=0.$$\n\n**Vérification.** La distance de $\\Omega$ à $(P)$ vaut $\\dfrac{|1+1|}{\\sqrt{2}}=\\sqrt2=R$ : le plan est bien tangent à $S$.",
+ "option": null,
+ "reponse": "(P):\\ y+z=0",
+ "valeur_numerique": null,
+ "confiance": 0.98,
+ "_jetons_sortie": 612
+}

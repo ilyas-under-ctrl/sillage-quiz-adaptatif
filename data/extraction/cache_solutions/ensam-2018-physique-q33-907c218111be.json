@@ -1,0 +1,8 @@
+{
+ "solution": "1. Le circuit ne contient que des condensateurs et une bobine $L_1$. L'énoncé ne mentionne aucune résistance, donc le circuit est supposé idéal. Les fréquences données sont celles d'un oscillateur LC non amorti, $f=\\frac{1}{2\\pi\\sqrt{LC}}$.\n2. K fermé, $C_1$ et $C_2$ sont en parallèle : $C_{eq}=C_1+C_2$. La fréquence diminue (de 356 Hz à 290,7 Hz), mais le circuit reste un oscillateur LC idéal.\n3. Dans un circuit LC idéal, aucun élément ne dissipe d'énergie (pas d'effet Joule). L'énergie totale se conserve : $$\\mathcal E=\\frac{q^2}{2C_{eq}}+\\frac{1}{2}Li^2=\\text{constante}=\\varepsilon_0.$$\n4. L'énergie s'échange en permanence entre les condensateurs et la bobine, mais sa valeur totale reste égale à $\\varepsilon_0$, quelle que soit la durée de fermeture de K.\n5. Les options B et D supposent des pertes (résistance, amortissement) que l'énoncé ne prévoit pas. L'option C est impossible : aucune source ne fournit d'énergie.\n\nRéserve : l'énoncé ne définit pas $\\varepsilon_0$. On suppose qu'il désigne l'énergie totale du circuit après la fermeture de K. Par ailleurs, l'interprétation « énergie électrique totale = énergie totale du circuit » n'est pas certaine. Si l'on prenait en compte la résistance réelle des fils, l'énergie diminuerait.\n\nRéponse : A",
+ "option": 0,
+ "reponse": "\\varepsilon_0",
+ "valeur_numerique": null,
+ "confiance": 0.55,
+ "_jetons_sortie": 1265
+}

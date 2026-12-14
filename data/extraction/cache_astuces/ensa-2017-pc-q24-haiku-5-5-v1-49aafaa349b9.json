@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Énergie libérée par une réaction de fission nucléaire à partir des énergies de liaison",
+ "astuces": [
+  {
+   "nom": "Énergie de liaison totale",
+   "description": "L'énergie de liaison totale d'un noyau est le produit de son nombre de nucléons par son énergie de liaison par nucléon.",
+   "role": "routine",
+   "etape": "Étapes 3 et 4 : calcul de E_l(Xe)+E_l(Sr) et de E_l(U)"
+  },
+  {
+   "nom": "Bilan énergétique par différence",
+   "description": "L'énergie libérée par une réaction nucléaire est la différence entre la somme des énergies de liaison des produits et celle des réactifs.",
+   "role": "cle",
+   "etape": "Étape 2 : écriture de E_D = E_l(produits) - E_l(réactifs)"
+  },
+  {
+   "nom": "Vérification de conservation nucléaire",
+   "description": "Vérifier que les nombres de masse et de charge se conservent dans une équation de réaction nucléaire avant tout calcul.",
+   "role": "routine",
+   "etape": "Étape 1 : conservation de A et de Z"
+  },
+  {
+   "nom": "Énergie de liaison du neutron libre",
+   "description": "Un nucléon libre (neutron ou proton isolé) a une énergie de liaison nulle, il ne contribue donc pas au bilan énergétique.",
+   "role": "cle",
+   "etape": "Étape 2 : justification de l'exclusion des neutrons émis du bilan"
+  }
+ ],
+ "prerequis": [
+  "Équation de réaction nucléaire",
+  "Conservation du nombre de masse et de charge",
+  "Énergie de liaison et énergie de liaison par nucléon",
+  "Bilan énergétique d'une réaction nucléaire",
+  "Unité MeV"
+ ],
+ "piege": "Compter les 2 neutrons émis dans les produits comme s'ils possédaient une énergie de liaison, ce qui fausse le résultat (on obtient 220 MeV).",
+ "_jetons_sortie": 667
+}

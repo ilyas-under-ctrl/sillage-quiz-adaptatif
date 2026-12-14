@@ -1,0 +1,50 @@
+{
+ "type_exercice": "Longueur d'arc d'une courbe paramétrée (cycloïde), abscisse curviligne",
+ "astuces": [
+  {
+   "nom": "Dérivation des équations paramétriques",
+   "description": "On dérive x(θ) et y(θ) par rapport au paramètre pour obtenir dx et dy.",
+   "role": "routine",
+   "etape": "Calcul de dx et dy"
+  },
+  {
+   "nom": "Élément d'arc ds²=dx²+dy²",
+   "description": "L'élément de longueur d'une courbe plane se calcule par le théorème de Pythagore sur les accroissements dx et dy.",
+   "role": "routine",
+   "etape": "Calcul de ds² en fonction de dθ"
+  },
+  {
+   "nom": "Formule de l'angle moitié",
+   "description": "On transforme 1+cosθ en 2cos²(θ/2) pour faire apparaître un carré parfait et simplifier la racine.",
+   "role": "cle",
+   "etape": "Simplification de ds² en 4b²cos²(θ/2)dθ²"
+  },
+  {
+   "nom": "Racine carrée avec choix du signe",
+   "description": "Pour passer de ds² à ds, on choisit le signe de la racine en fonction de l'intervalle du paramètre et du sens d'orientation.",
+   "role": "cle",
+   "etape": "Obtention de ds = 2b cos(θ/2) dθ"
+  },
+  {
+   "nom": "Intégration depuis l'origine",
+   "description": "On intègre ds entre le point de départ (S=0) et le point courant pour obtenir l'abscisse curviligne.",
+   "role": "routine",
+   "etape": "Intégration de 2b cos(θ'/2) de 0 à θ"
+  },
+  {
+   "nom": "Vérification par cas particulier",
+   "description": "On contrôle le résultat sur une valeur remarquable du paramètre dont la longueur est connue.",
+   "role": "routine",
+   "etape": "Test à θ=π, S=4b"
+  }
+ ],
+ "prerequis": [
+  "Dérivation de fonctions trigonométriques",
+  "Longueur d'un arc de courbe paramétrée",
+  "Formules de trigonométrie (angle moitié)",
+  "Primitive de cos(ax)",
+  "Cycloïde"
+ ],
+ "piege": "Écrire √(cos²(θ/2)) = cos(θ/2) sans vérifier le signe : l'intervalle [0,2π] de l'énoncé donnerait un signe négatif pour θ>π, il faut raisonner sur θ∈[-π,π].",
+ "_jetons_sortie": 804
+}

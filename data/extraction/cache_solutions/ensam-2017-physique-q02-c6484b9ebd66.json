@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Équations du mouvement.** On étudie la bille dans un référentiel terrestre supposé galiléen. Elle n'est soumise qu'à son poids, car les frottements sont négligés. La deuxième loi de Newton donne $\\vec a = \\vec g$, d'où $a_x = 0$ et $a_z = -g$ (axe $Oz$ vertical vers le haut).\n\n**Étape 2 – Vitesse.** En intégrant avec les conditions initiales $v_x(0) = v_0\\cos\\alpha$ et $v_z(0) = v_0\\sin\\alpha$ :\n$$v_x = v_0\\cos\\alpha, \\qquad v_z = -g\\,t + v_0\\sin\\alpha$$\n\n**Étape 3 – Position.** En intégrant à nouveau, avec le départ en O :\n$$z(t) = -\\frac{1}{2}g\\,t^2 + v_0\\sin\\alpha\\; t$$\n\n**Étape 4 – Instant du sommet.** Au sommet de la trajectoire, la composante verticale de la vitesse s'annule : $v_z = 0$. On obtient\n$$t_S = \\frac{v_0\\sin\\alpha}{g}$$\n\n**Étape 5 – Hauteur maximale.** On reporte $t_S$ dans $z(t)$ :\n$$h_m = z(t_S) = -\\frac{1}{2}g\\,\\frac{v_0^2\\sin^2\\alpha}{g^2} + \\frac{v_0^2\\sin^2\\alpha}{g} = \\frac{v_0^2\\sin^2\\alpha}{2g}$$\n\n**Étape 6 – Vérification énergétique.** L'énergie mécanique se conserve. Au sommet, il ne reste que la composante horizontale de la vitesse, qui est constante. Donc\n$$\\frac{1}{2}m v_0^2 = \\frac{1}{2}m v_0^2\\cos^2\\alpha + m g h_m$$\nce qui redonne le même résultat.\n\n**Piège classique :** écrire $\\sin(2\\alpha)$ au lieu de $\\sin^2\\alpha$. L'expression en $\\sin(2\\alpha)$ correspond à la portée $OP = \\dfrac{v_0^2\\sin(2\\alpha)}{g}$, pas à la hauteur maximale.",
+ "option": null,
+ "reponse": "h_m=\\dfrac{v_0^2\\sin^2\\alpha}{2g}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 938
+}

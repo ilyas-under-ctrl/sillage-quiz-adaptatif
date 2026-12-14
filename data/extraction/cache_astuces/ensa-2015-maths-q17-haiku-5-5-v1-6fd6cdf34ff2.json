@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Centre du cercle circonscrit à un triangle (affixes complexes)",
+ "astuces": [
+  {
+   "nom": "Équidistance des sommets",
+   "description": "Le centre du cercle circonscrit est équidistant de tous les sommets, ce qui se traduit par l'égalité des modules |w-z_k| pour chaque couple de sommets.",
+   "role": "cle",
+   "etape": "Étape 1 : caractériser Ω par |w-a|=|w-b|=|w-c|"
+  },
+  {
+   "nom": "Passage en coordonnées cartésiennes",
+   "description": "Écrire l'affixe inconnue sous forme x+iy et lire les coordonnées des points pour transformer une condition sur des modules en équations réelles.",
+   "role": "routine",
+   "etape": "Étape 2 : poser w=x+iy et lire A, B, C dans le plan"
+  },
+  {
+   "nom": "Élimination des termes quadratiques",
+   "description": "En égalant deux distances au carré, les termes en x² et y² se simplifient, ce qui fournit des équations linéaires en x et y.",
+   "role": "cle",
+   "etape": "Étapes 3 et 4 : développer les égalités ΩA=ΩB et ΩA=ΩC"
+  },
+  {
+   "nom": "Résolution d'un système linéaire 2x2",
+   "description": "Résoudre un système de deux équations linéaires par addition ou substitution pour déterminer les coordonnées du point inconnu.",
+   "role": "routine",
+   "etape": "Étape 5 : additionner puis substituer pour obtenir x et y"
+  },
+  {
+   "nom": "Vérification par calcul des distances",
+   "description": "Recalculer les modules |w-z_k| pour confirmer l'équidistance et obtenir le rayon du cercle.",
+   "role": "routine",
+   "etape": "Étape 6 : contrôler que les trois distances sont égales"
+  }
+ ],
+ "prerequis": [
+  "Nombres complexes : affixe et module",
+  "Distance dans le plan complexe",
+  "Cercle circonscrit et médiatrices",
+  "Résolution de systèmes linéaires",
+  "Développement d'identités remarquables"
+ ],
+ "piege": "Confondre le centre du cercle circonscrit avec l'orthocentre ou le centre de gravité, et oublier que seule l'équidistance des trois sommets caractérise Ω.",
+ "_jetons_sortie": 776
+}

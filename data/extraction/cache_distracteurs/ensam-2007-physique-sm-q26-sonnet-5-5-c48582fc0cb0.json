@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Durée ou vitesse mal convertie : division par 10 au lieu de 600",
+   "categorie": "unite",
+   "retour": "Tu as divisé $10\\ \\mathrm{m/s}$ par la durée sans la convertir en secondes (en gardant $10$ au lieu de $600$). Convertis $10\\ \\mathrm{mn}$ en secondes avant d'appliquer $a=\\dfrac{v-v_0}{t}$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Facteur 2 en trop : confusion avec une formule de cinématique",
+   "categorie": "formule",
+   "retour": "Ton résultat vaut le double de $\\dfrac{v}{t}$ : tu as mélangé avec $x=\\tfrac12 at^2$ ou $v^2=2ax$. Ici la vitesse est donnée, utilise directement $v=at+v_0$ avec $v_0=0$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Division par 20 s : minutes mal converties ou 36 km/h pris tel quel",
+   "categorie": "unite",
+   "retour": "Ce résultat ne s'obtient qu'avec un temps et une vitesse mal convertis (par exemple $10\\ \\mathrm{m/s}$ divisés par $20\\ \\mathrm{s}$). Reconvertis proprement $10\\ \\mathrm{mn}$ en secondes puis refais $a=\\dfrac{v}{t}$.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 530
+}

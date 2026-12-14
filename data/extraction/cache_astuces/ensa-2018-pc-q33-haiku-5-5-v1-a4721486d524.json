@@ -1,0 +1,32 @@
+{
+ "type_exercice": "Oscillations libres amorties d'un circuit RLC : lecture de la pseudo-période sur oscillogramme",
+ "astuces": [
+  {
+   "nom": "Lecture de la pseudo-période",
+   "description": "Mesurer l'intervalle entre deux maxima (ou deux passages par zéro de même sens) consécutifs sur un oscillogramme, puis convertir en secondes avec la sensibilité horizontale.",
+   "role": "cle",
+   "etape": "Étape 1 : repérage des maxima successifs et lecture de la largeur en divisions"
+  },
+  {
+   "nom": "Conversion par la sensibilité horizontale",
+   "description": "Multiplier le nombre de divisions mesuré par la sensibilité horizontale (temps par division) pour obtenir une durée, en veillant aux préfixes (ms, µs).",
+   "role": "routine",
+   "etape": "Étape 2 : passage de 2 divisions à 0,2 ms"
+  },
+  {
+   "nom": "Relation fréquence-période",
+   "description": "La fréquence d'un phénomène périodique est l'inverse de sa période.",
+   "role": "routine",
+   "etape": "Étape 3 : calcul de f = 1/T"
+  }
+ ],
+ "prerequis": [
+  "Circuit RLC série",
+  "Oscillations libres amorties",
+  "Pseudo-période",
+  "Lecture d'oscillogramme",
+  "Conversion d'unités (préfixes)"
+ ],
+ "piege": "Confondre deux maxima non consécutifs (4 divisions, soit 2500 Hz) avec la pseudo-période, ou mal convertir les millisecondes.",
+ "_jetons_sortie": 534
+}

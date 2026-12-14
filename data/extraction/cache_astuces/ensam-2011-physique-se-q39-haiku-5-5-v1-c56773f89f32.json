@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Période propre d'un circuit LC, dépendance vis-à-vis de C",
+ "astuces": [
+  {
+   "nom": "Équation différentielle par additivité des tensions",
+   "description": "Écrire la loi des mailles (additivité des tensions) aux bornes du circuit, puis exprimer les tensions en fonction de la charge pour obtenir une équation différentielle du second ordre.",
+   "role": "routine",
+   "etape": "Étape 1 : établir l'équation différentielle en q"
+  },
+  {
+   "nom": "Identification de la pulsation propre",
+   "description": "Identifier dans une équation différentielle d'oscillateur harmonique la pulsation propre à partir du coefficient de la grandeur non dérivée, puis en déduire la période par T = 2π/ω.",
+   "role": "cle",
+   "etape": "Étape 2 : en déduire la pulsation et la période propres"
+  },
+  {
+   "nom": "Analyse de la dépendance d'une grandeur par loi de puissance",
+   "description": "Déterminer comment une grandeur varie avec un paramètre en repérant la puissance sous racine ou au dénominateur, puis comparer à la proportionnalité annoncée.",
+   "role": "cle",
+   "etape": "Étape 3 : analyser la dépendance en C"
+  },
+  {
+   "nom": "Vérification de la proportionnalité par variation de facteur",
+   "description": "Tester une proportionnalité en multipliant le paramètre par un facteur donné et en observant le facteur de variation de la grandeur.",
+   "role": "routine",
+   "etape": "Étape 3 : exemple avec C multiplié par 4"
+  }
+ ],
+ "prerequis": [
+  "Circuit LC idéal",
+  "Loi d'additivité des tensions",
+  "Équation différentielle de l'oscillateur harmonique",
+  "Pulsation propre et période propre",
+  "Relation fréquence-pulsation",
+  "Proportionnalité et racine carrée"
+ ],
+ "piege": "Confondre la période T0 (proportionnelle à √C) ou la pulsation ω0 (en 1/√C) avec une grandeur inversement proportionnelle à C.",
+ "_jetons_sortie": 699
+}

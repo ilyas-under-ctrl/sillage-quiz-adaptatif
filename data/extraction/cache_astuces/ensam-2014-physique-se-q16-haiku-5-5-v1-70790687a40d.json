@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Circuit RL en régime transitoire, établissement du courant et tension aux bornes d'une résistance",
+ "astuces": [
+  {
+   "nom": "Loi des mailles en régime transitoire",
+   "description": "Écrire la loi des mailles dans le circuit après commutation en exprimant chaque tension par la loi d'Ohm ou la loi de la bobine.",
+   "role": "cle",
+   "etape": "Écriture de E = R1 i + r i + L di/dt"
+  },
+  {
+   "nom": "Équation différentielle du premier ordre",
+   "description": "Mettre l'équation sous la forme τ di/dt + i = valeur finale, en identifiant la constante de temps τ = L/R_total.",
+   "role": "cle",
+   "etape": "Division par R1 + r pour faire apparaître τ"
+  },
+  {
+   "nom": "Continuité du courant dans une bobine",
+   "description": "Le courant traversant une bobine ne peut pas subir de discontinuité ; sa valeur initiale est nulle si elle était au repos.",
+   "role": "cle",
+   "etape": "Détermination de la condition initiale i(0) = 0"
+  },
+  {
+   "nom": "Résolution de l'équation et loi d'Ohm",
+   "description": "Résoudre l'équation du premier ordre puis en déduire la tension aux bornes d'un conducteur ohmique par u = R i.",
+   "role": "routine",
+   "etape": "Expression de i(t) puis de u1(t)"
+  },
+  {
+   "nom": "Lecture graphique des asymptotes",
+   "description": "Relier le sens de variation et les valeurs limites d'une courbe aux expressions théoriques pour identifier chaque courbe.",
+   "role": "routine",
+   "etape": "Association des courbes et vérification numérique de r"
+  }
+ ],
+ "prerequis": [
+  "Loi des mailles",
+  "Loi d'Ohm",
+  "Tension aux bornes d'une bobine",
+  "Équation différentielle du premier ordre",
+  "Constante de temps",
+  "Régime transitoire et régime permanent"
+ ],
+ "piege": "Vérifier quelle courbe correspond à u1 : u1 part de 0 et croît, alors que l'énoncé semble attribuer la courbe décroissante à y1, d'où une étiquette à contrôler.",
+ "_jetons_sortie": 742
+}

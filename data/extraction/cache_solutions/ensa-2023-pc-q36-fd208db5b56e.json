@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Loi de décroissance radioactive.** L'activité décroît selon $A(t)=A_0\\,e^{-\\lambda t}$, avec la constante radioactive $\\lambda=\\dfrac{\\ln 2}{T}$.\n\n**Étape 2 – Condition limite.** Les images restent exploitables tant que $A(t)>3\\ \\mathrm{MBq}$. On cherche donc l'instant $t$ tel que $A(t)=3\\ \\mathrm{MBq}$ :\n$$e^{-\\lambda t}=\\frac{3}{78}=\\frac{1}{26}\\quad\\Rightarrow\\quad \\lambda t=\\ln 26.$$\n\n**Étape 3 – Expression de $t$.** En remplaçant $\\lambda$ par son expression :\n$$t=\\frac{\\ln 26}{\\lambda}=\\frac{T\\,\\ln 26}{\\ln 2}.$$\n\n**Étape 4 – Application numérique.**\n$$t\\approx\\frac{3\\ \\text{jours}\\times 3{,}3}{0{,}7}\\approx 14{,}1\\ \\text{jours}\\approx 14\\ \\text{jours}.$$\n\n**Étape 5 – Élimination des autres options.**\n- A (10 jours) et C (6 jours) sont trop courts : l'activité serait encore supérieure à $3\\ \\mathrm{MBq}$.\n- D (30 jours) correspond à 10 demi-vies : l'activité serait alors d'environ $78/1024\\approx 0{,}08\\ \\mathrm{MBq}$, bien en dessous du seuil.\n\n**Réponse : B**",
+ "option": 1,
+ "reponse": "t=\\frac{T\\ln 26}{\\ln 2}\\approx 14\\ \\text{jours}",
+ "valeur_numerique": 14,
+ "confiance": 0.97,
+ "_jetons_sortie": 755
+}

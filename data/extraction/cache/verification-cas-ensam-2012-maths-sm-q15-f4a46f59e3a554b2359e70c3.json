@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = Symbol('x')\nreponse = -sqrt(2)*log(1+sqrt(2))\n# verification numerique\nF = lambda t: log(abs((t - sqrt(2)) / (t + sqrt(2)))) / (2 * sqrt(2))\nv = F(1) - F(-1)\n",
+ "remarque": "D = -sqrt(2)·ln(1+sqrt(2)) via la décomposition en éléments simples."
+}

@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Intégrande au carré mal évaluée : 1+1 au lieu de 1/(1+0)², ou 2·1",
+   "categorie": "calcul",
+   "retour": "Vérifie un encadrement simple : pour $t\\in[0,1]$, on a $(1+t^n)^2\\ge 1$, donc l'intégrande est majorée par $1$. Une intégrale sur un intervalle de longueur $1$ ne peut alors pas dépasser $1$.",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "Confond limite et croissance : pense que l'intégrale diverge avec n",
+   "categorie": "raisonnement",
+   "retour": "Ici l'intégrande est bornée par $1$ sur $[0,1]$ : l'intégrale est donc bornée par $1$ pour tout $n$. Une limite infinie est impossible, étudie plutôt le comportement de $t^n$ sur $[0,1[$.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Prend la valeur de l'intégrande en $t=1$ comme limite de l'intégrale",
+   "categorie": "raisonnement",
+   "retour": "Tu as évalué l'intégrande en $t=1$, soit $\\frac{1}{(1+1)^2}$, mais un point isolé ne pèse rien dans une intégrale. Regarde la limite de $t^n$ pour $t\\in[0,1[$ : quelle est alors la limite de l'intégrande sur presque tout l'intervalle ?",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 531
+}

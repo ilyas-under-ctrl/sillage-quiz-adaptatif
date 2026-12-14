@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx, a = symbols('x a')\nf = exp(x) + x**3 + sin(2*x)\nL = limit((x*f.subs(x, a) - a*f)/(x - a), x, a)\nfa = f.subs(x, a)\ndfa = diff(f, x).subs(x, a)\nopts = [dfa, fa + a*dfa, fa - dfa, fa - a*dfa]\noption = 0\nfor i in range(4):\n    if simplify(L - opts[i]) == 0:\n        option = i\nreponse = fa - a*dfa\n",
+ "remarque": "La limite vaut f(a) - a f'(a), soit l'option 3, vérifiée sur une fonction test."
+}

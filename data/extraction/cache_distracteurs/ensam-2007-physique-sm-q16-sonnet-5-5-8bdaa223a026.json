@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Confond R infini (B nul, trajectoire rectiligne) avec la variation de U",
+   "categorie": "raisonnement",
+   "retour": "Le rayon n'est infini que si la force magnétique disparaît, c'est-à-dire si $B=0$ ; or ici $I$ est fixé donc $B$ ne change pas. Exprime $R$ en fonction de $U$ et de $B$ et regarde ce qui se passe quand $U$ baisse.",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "Croit que R ne dépend que de B, fixé par I",
+   "categorie": "raisonnement",
+   "retour": "Tu as vu que $B$ est constant, mais $R=\\frac{mV}{eB}$ dépend aussi de la vitesse $V$. Or $V$ est liée à $U$ par $\\frac12 mV^2=eU$ : que devient $V$ quand $U$ diminue ?",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Sens de variation inversé : suppose R inversement lié à U",
+   "categorie": "signe",
+   "retour": "Tu as inversé le sens de variation. Combine (1) et (2) pour obtenir $R$ en fonction de $U$ : $R$ varie comme $\\sqrt{U}$, et non comme $1/U$ ; une vitesse plus faible donne-t-elle une trajectoire plus ou moins courbée ?",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 501
+}

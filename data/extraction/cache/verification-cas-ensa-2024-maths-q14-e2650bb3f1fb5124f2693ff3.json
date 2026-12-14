@@ -1,0 +1,4 @@
+{
+ "programme": "reponse = (Integer(2)**123 + Integer(3)**121) % 11\noptions = [0, 1, 2, 3]\noption = options.index(reponse)\n",
+ "remarque": "2^123 ≡ 8 et 3^121 ≡ 3 mod 11, la somme vaut 11 ≡ 0, donc le reste est 0 (option 0)."
+}

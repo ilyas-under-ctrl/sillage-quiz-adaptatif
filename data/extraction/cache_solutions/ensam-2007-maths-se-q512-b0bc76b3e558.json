@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Traduire l'événement.** « Deux tirs suffisent » signifie que le ballon est crevé au plus tard au 2e tir. C'est-à-dire crevé au 1er tir, ou raté au 1er tir puis crevé au 2e.\n\n**Étape 2 — Passer à l'événement contraire.** Le contraire est « les deux premiers tirs échouent ». Chaque tir échoue avec la probabilité $1-0{,}2=0{,}8$. Les tirs sont indépendants, donc :\n$$P(\\text{deux échecs})=0{,}8\\times0{,}8=0{,}64.$$\n\n**Étape 3 — Conclure.**\n$$P(\\text{deux tirs suffisent})=1-0{,}8^2=1-0{,}64=0{,}36.$$\n\n**Vérification directe.** On additionne les deux cas incompatibles :\n$$0{,}2+0{,}8\\times0{,}2=0{,}2+0{,}16=0{,}36.$$\n\n**Piège à éviter.** Ne pas répondre $0{,}16$, qui est la probabilité de crever le ballon **exactement** au 2e tir.",
+ "option": null,
+ "reponse": "0{,}36",
+ "valeur_numerique": 0.36,
+ "confiance": 0.9,
+ "_jetons_sortie": 541
+}

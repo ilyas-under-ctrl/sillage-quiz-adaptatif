@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Grandeur mesurée par un voltmètre en régime alternatif",
+ "astuces": [
+  {
+   "nom": "Valeur efficace d'une grandeur sinusoïdale",
+   "description": "Pour une grandeur sinusoïdale, la valeur efficace est la racine de la moyenne du carré, soit la valeur maximale divisée par racine de deux.",
+   "role": "cle",
+   "etape": "Étape 2 : relation entre la valeur efficace affichée et la valeur maximale Um"
+  },
+  {
+   "nom": "Lecture d'un appareil de mesure",
+   "description": "Un voltmètre en mode alternatif affiche la valeur efficace, tandis que les valeurs maximale et instantanée se visualisent à l'oscilloscope.",
+   "role": "routine",
+   "etape": "Étape 2 : identification de la grandeur affichée en mode AC"
+  },
+  {
+   "nom": "Moyenne nulle d'un signal sinusoïdal",
+   "description": "La valeur moyenne d'un signal sinusoïdal sur une période est nulle, ce qui exclut toute lecture directe de cette moyenne par un voltmètre alternatif.",
+   "role": "routine",
+   "etape": "Étape 1 : élimination de la valeur minimale et de la valeur moyenne"
+  },
+  {
+   "nom": "Exemple numérique du secteur",
+   "description": "Application numérique de la relation entre valeur efficace et valeur maximale pour vérifier la cohérence du résultat.",
+   "role": "routine",
+   "etape": "Étape 3 : calcul de Um à partir de U = 220 V"
+  }
+ ],
+ "prerequis": [
+  "Régime sinusoïdal",
+  "Valeur efficace",
+  "Valeur maximale",
+  "Valeur moyenne",
+  "Voltmètre en régime alternatif",
+  "Oscilloscope"
+ ],
+ "piege": "Confondre la valeur affichée par le voltmètre en AC (valeur efficace) avec la valeur maximale Um, qui est plus grande d'un facteur racine de deux.",
+ "_jetons_sortie": 673
+}

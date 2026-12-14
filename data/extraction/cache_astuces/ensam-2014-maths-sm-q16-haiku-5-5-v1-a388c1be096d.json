@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Inversibilité d'une matrice 3×3 par le déterminant, paramètre réel",
+ "astuces": [
+  {
+   "nom": "Développement selon une ligne",
+   "description": "Calculer le déterminant d'une matrice 3×3 en développant selon une ligne, chaque terme étant le coefficient multiplié par le mineur d'ordre 2 affecté de son signe (-1)^(i+j).",
+   "role": "routine",
+   "etape": "Étape 1, développement du déterminant selon la première ligne"
+  },
+  {
+   "nom": "Simplification polynomiale du déterminant",
+   "description": "Développer et réduire les termes pour obtenir le déterminant sous forme d'un polynôme du second degré en le paramètre.",
+   "role": "routine",
+   "etape": "Étape 2, simplification de chaque terme puis addition"
+  },
+  {
+   "nom": "Factorisation du trinôme",
+   "description": "Factoriser un trinôme du second degré en produit de facteurs du premier degré à partir de ses racines, pour lire directement les valeurs annulant le déterminant.",
+   "role": "cle",
+   "etape": "Étape 2, factorisation en -(3m-1)(m+1)"
+  },
+  {
+   "nom": "Critère d'inversibilité par le déterminant",
+   "description": "Une matrice carrée est inversible si et seulement si son déterminant est non nul ; les valeurs du paramètre annulant le déterminant sont donc les valeurs où elle n'est pas inversible.",
+   "role": "cle",
+   "etape": "Étape 3 et 4, identification des valeurs exclues"
+  },
+  {
+   "nom": "Lecture critique de l'énoncé",
+   "description": "Vérifier la cohérence entre la question posée et les propositions de réponse, notamment lorsque l'énoncé demande une propriété que les choix ne décrivent pas exactement.",
+   "role": "routine",
+   "etape": "Remarque sur l'énoncé, conclusion"
+  }
+ ],
+ "prerequis": [
+  "déterminant d'une matrice 3×3",
+  "mineurs et cofacteurs",
+  "matrice inversible et déterminant non nul",
+  "trinôme du second degré et factorisation",
+  "racines d'un polynôme du second degré"
+ ],
+ "piege": "L'énoncé demande pour quelles valeurs la matrice est inversible, mais les propositions donnent les valeurs où elle ne l'est pas ; il faut reconnaître cette inversion et ne pas choisir la proposition qui semble correspondre à l'inversibilité.",
+ "_jetons_sortie": 831
+}

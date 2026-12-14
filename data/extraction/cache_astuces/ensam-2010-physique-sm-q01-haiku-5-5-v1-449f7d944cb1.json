@@ -1,0 +1,31 @@
+{
+ "type_exercice": "Pesanteur à la surface d'un astre, champ de gravitation au sol",
+ "astuces": [
+  {
+   "nom": "Assimilation du centre de masse",
+   "description": "Traiter un corps à symétrie sphérique comme une masse ponctuelle placée en son centre pour appliquer la loi d'attraction universelle.",
+   "role": "routine",
+   "etape": "Étape 1 : distance d = R entre le corps et le centre de la Terre"
+  },
+  {
+   "nom": "Égalité poids et gravitation",
+   "description": "Négliger la rotation de l'astre pour identifier le poids à la seule force de gravitation exercée par l'astre.",
+   "role": "cle",
+   "etape": "Étape 2 : écriture P = mg0 = G Mm / R²"
+  },
+  {
+   "nom": "Simplification par la masse",
+   "description": "Diviser l'égalité par la masse du corps pour obtenir une grandeur indépendante de cette masse, qui caractérise l'astre seul.",
+   "role": "routine",
+   "etape": "Étape 3 : simplification par m pour obtenir g0 = GM/R²"
+  }
+ ],
+ "prerequis": [
+  "Loi d'attraction universelle",
+  "Poids et pesanteur",
+  "Deuxième loi de Newton",
+  "Analyse dimensionnelle"
+ ],
+ "piege": "Oublier que g0 ne dépend que de l'astre (M, R) et non de la masse du corps, et confondre d avec l'altitude au lieu de la distance au centre de la Terre.",
+ "_jetons_sortie": 500
+}

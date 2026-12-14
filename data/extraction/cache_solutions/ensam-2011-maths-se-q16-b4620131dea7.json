@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Pourquoi les combinaisons entières ne suffisent pas.** Les essais simples avec des résultats intermédiaires entiers, comme $7\\times(6-1)-5=30$ ou $(7-1)\\times 5-6=24$, ne donnent pas $21$. On cherche donc une construction qui passe par une fraction.\n\n**Étape 2 — Idée directrice.** On a $21 = 6\\times\\dfrac{7}{2} = \\dfrac{6}{2/7}$. Il suffit donc de fabriquer $\\dfrac{2}{7}$ avec les chiffres restants $1$, $5$ et $7$.\n\n**Étape 3 — Construction de $\\dfrac{2}{7}$.** Par mise au même dénominateur :\n$$1-\\frac{5}{7}=\\frac{7-5}{7}=\\frac{2}{7}.$$\n\n**Étape 4 — Division de $6$ par ce résultat.** Diviser par une fraction revient à multiplier par son inverse :\n$$\\frac{6}{1-\\frac{5}{7}}=\\frac{6}{\\frac{2}{7}}=6\\times\\frac{7}{2}=21.$$\n\n**Étape 5 — Vérification des contraintes.** Les chiffres $1$, $5$, $6$ et $7$ sont chacun utilisés exactement une fois. Seules les opérations $-$ et $/$ interviennent.\n\n**Conclusion :** $\\dfrac{6}{1-\\frac{5}{7}}=21$.",
+ "option": null,
+ "reponse": "\\dfrac{6}{1-\\dfrac{5}{7}}=21",
+ "valeur_numerique": 21,
+ "confiance": 0.97,
+ "_jetons_sortie": 684
+}

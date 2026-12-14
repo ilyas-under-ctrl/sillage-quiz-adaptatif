@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Système poulie-tambour en chute libre avec frottement et inertie du tambour",
+ "astuces": [
+  {
+   "nom": "Principe fondamental de la dynamique en translation",
+   "description": "Appliquer la deuxième loi de Newton à un solide en translation, en projetant les forces sur un axe orienté dans le sens du mouvement.",
+   "role": "routine",
+   "etape": "Étape 1, équation du système {ascenseur + charge}"
+  },
+  {
+   "nom": "Théorème du moment cinétique en rotation",
+   "description": "Pour un solide en rotation autour d'un axe fixe, le produit de l'inertie par l'accélération angulaire égale la somme des moments des forces par rapport à cet axe.",
+   "role": "routine",
+   "etape": "Étape 2, équation du tambour"
+  },
+  {
+   "nom": "Condition de roulement sans glissement",
+   "description": "Lorsqu'un câble inextensible s'enroule sans glisser sur un cylindre, l'accélération linéaire du câble vaut le rayon fois l'accélération angulaire du cylindre.",
+   "role": "cle",
+   "etape": "Étape 3, lien entre accélération du système et rotation du tambour"
+  },
+  {
+   "nom": "Élimination de la tension de liaison",
+   "description": "Exprimer la tension inconnue à partir d'une équation, puis la reporter dans l'autre équation pour obtenir l'accélération en fonction des seules grandeurs données.",
+   "role": "cle",
+   "etape": "Étape 4, substitution de T dans l'équation de translation"
+  },
+  {
+   "nom": "Sens des forces de frottement",
+   "description": "Une force de frottement s'oppose toujours au mouvement : son sens s'inverse si le sens du mouvement change.",
+   "role": "routine",
+   "etape": "Étape 1, orientation de f vers le haut"
+  }
+ ],
+ "prerequis": [
+  "Deuxième loi de Newton",
+  "Dynamique de rotation d'un solide",
+  "Moment d'inertie",
+  "Roulement sans glissement",
+  "Forces de frottement"
+ ],
+ "piege": "Oublier que la force de frottement change de sens lorsque le mouvement s'inverse, ou croire que le système tombe avec l'accélération g alors que frottement et inertie du tambour la réduisent.",
+ "_jetons_sortie": 756
+}

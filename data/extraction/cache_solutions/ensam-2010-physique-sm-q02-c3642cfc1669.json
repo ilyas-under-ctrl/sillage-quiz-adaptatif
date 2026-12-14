@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Poids et attraction gravitationnelle.** Au niveau du sol, à la distance $R$ du centre de la Terre, le poids d'un corps de masse $m$ est égal à la force d'attraction universelle exercée par la Terre :\n$$mg_0=G\\dfrac{mM}{R^2}.$$\n\n**Étape 2 – Expression de $M$.** La masse $m$ se simplifie :\n$$g_0=\\dfrac{GM}{R^2}\\quad\\Longrightarrow\\quad M=\\dfrac{g_0R^2}{G}.$$\n\n**Étape 3 – Conversion du rayon.** On convertit en unités SI : $R=6400\\ \\mathrm{km}=6{,}4\\times10^{6}\\ \\mathrm{m}$, d'où\n$$R^2=4{,}096\\times10^{13}\\ \\mathrm{m^2}.$$\n\n**Étape 4 – Application numérique.**\n$$M=\\dfrac{9{,}8\\times4{,}096\\times10^{13}}{6{,}67\\times10^{-11}}=\\dfrac{4{,}014\\times10^{14}}{6{,}67\\times10^{-11}}\\approx6{,}0\\times10^{24}\\ \\mathrm{kg}.$$\n\n**Piège classique :** oublier de convertir $R$ en mètres conduit à une valeur fausse d'un facteur $10^{6}$.",
+ "option": null,
+ "reponse": "M=\\dfrac{g_0R^2}{G}\\approx 6{,}0\\times10^{24}\\ \\mathrm{kg}",
+ "valeur_numerique": 6.02e+24,
+ "confiance": 0.95,
+ "_jetons_sortie": 740
+}

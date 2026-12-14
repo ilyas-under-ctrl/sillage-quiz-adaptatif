@@ -1,0 +1,29 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Vitesse initiale oubliée : $v=\\sqrt{2gh}$",
+   "categorie": "formule",
+   "retour": "Tu as ignoré l'énergie cinétique initiale : en $G_0$ le plongeur a déjà la vitesse $v_0$. Écris la conservation $\\frac12 mv_0^2+mgh=\\frac12 mv_H^2$ et garde bien les deux termes.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "",
+   "categorie": "autre",
+   "retour": "",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Aucune erreur typique ne mène à 12 (v0 ajoutée à 2gh ? non)",
+   "categorie": "autre",
+   "retour": "Cette valeur ne correspond à aucune erreur courante. Refais le calcul pas à pas : $v_H^2=v_0^2+2gh$, puis prends la racine carrée.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Vitesses ajoutées : $v_0+\\sqrt{2gh}$ ou $v_0^2$ oublié du carré",
+   "categorie": "raisonnement",
+   "retour": "Les vitesses ne s'additionnent pas : c'est l'énergie qui se conserve. Calcule $v_0^2+2gh$ sous la racine, sans ajouter $v_0$ à $\\sqrt{2gh}$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 497
+}

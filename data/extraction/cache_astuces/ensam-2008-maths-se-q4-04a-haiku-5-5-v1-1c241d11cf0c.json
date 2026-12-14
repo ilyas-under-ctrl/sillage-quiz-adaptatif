@@ -1,0 +1,32 @@
+{
+ "type_exercice": "Cardinal de l'ensemble des parties d'un ensemble fini",
+ "astuces": [
+  {
+   "nom": "Cardinal de l'ensemble des parties",
+   "description": "Un ensemble à n éléments possède 2^n parties, car chaque élément est soit présent soit absent.",
+   "role": "cle",
+   "etape": "Étape 2 : application directe de la formule 2^n"
+  },
+  {
+   "nom": "Comptage binaire par principe multiplicatif",
+   "description": "Associer à chaque partie un choix binaire (appartenance ou non) pour chaque élément, puis multiplier le nombre de choix possibles.",
+   "role": "routine",
+   "etape": "Étape 2 : justification du produit 2×2×…×2"
+  },
+  {
+   "nom": "Vérification par la formule du binôme",
+   "description": "Compter les parties selon leur cardinal k avec les coefficients binomiaux et sommer, la somme valant (1+1)^n.",
+   "role": "routine",
+   "etape": "Étape 3 : contrôle du résultat par la somme des combinaisons"
+  }
+ ],
+ "prerequis": [
+  "Cardinal d'un ensemble fini",
+  "Ensemble des parties",
+  "Principe multiplicatif",
+  "Coefficients binomiaux",
+  "Formule du binôme de Newton"
+ ],
+ "piege": "Oublier la partie vide ou l'ensemble E lui-même lors du comptage des parties.",
+ "_jetons_sortie": 467
+}

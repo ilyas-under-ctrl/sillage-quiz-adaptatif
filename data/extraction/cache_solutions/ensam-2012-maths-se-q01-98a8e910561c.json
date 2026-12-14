@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Période de chaque terme.** $x\\mapsto\\sin(ax)$ et $x\\mapsto\\cos(ax)$ ont pour période $\\frac{2\\pi}{|a|}$. Donc $\\sin\\left(\\frac{x}{2}\\right)$ a pour période $\\frac{2\\pi}{1/2}=4\\pi$, et $\\cos(x)$ a pour période $2\\pi$.\n\n**Étape 2 – $4\\pi$ est une période de $f$.** $4\\pi$ est le plus petit multiple commun de $4\\pi$ et $2\\pi$ (car $4\\pi=2\\times 2\\pi$). Ainsi :\n$$f(x+4\\pi)=\\sin\\left(\\tfrac{x}{2}+2\\pi\\right)+\\cos(x+4\\pi)=f(x).$$\n\n**Étape 3 – Aucune période plus petite.** Soit $T>0$ une période de $f$. Pour $x=0$ : $f(T)=f(0)=1$. Pour $x=-T$ : $f(0)=f(-T)$, donc $f(-T)=1$. Comme $\\sin$ est impaire et $\\cos$ est paire :\n$$f(T)=\\sin\\left(\\tfrac{T}{2}\\right)+\\cos T,\\qquad f(-T)=-\\sin\\left(\\tfrac{T}{2}\\right)+\\cos T.$$\nEn soustrayant, $2\\sin\\left(\\frac{T}{2}\\right)=0$, donc $\\sin\\left(\\frac{T}{2}\\right)=0$. En additionnant, $2\\cos T=2$, donc $\\cos T=1$. La première condition donne $T=2k\\pi$ avec $k\\in\\mathbb{N}^*$.\n\n**Étape 4 – Écarter $T=2\\pi$.** On a $f(x+2\\pi)=\\sin\\left(\\frac{x}{2}+\\pi\\right)+\\cos x=-\\sin\\left(\\frac{x}{2}\\right)+\\cos x$. Ce n'est pas $f(x)$ en général : pour $x=\\pi$, $f(\\pi)=1-1=0$ alors que $f(3\\pi)=-1-1=-2$. Donc $2\\pi$ n'est pas une période, et la plus petite valeur possible est $T=4\\pi$.\n\n**Conclusion :** la période (plus petite période strictement positive) de $f$ est $T=4\\pi$.",
+ "option": null,
+ "reponse": "T=4\\pi",
+ "valeur_numerique": 12.566370614359172,
+ "confiance": 0.97,
+ "_jetons_sortie": 1075
+}

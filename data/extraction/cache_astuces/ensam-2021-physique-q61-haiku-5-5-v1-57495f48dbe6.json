@@ -1,0 +1,30 @@
+{
+ "type_exercice": "Pulsation propre à partir de la période propre (lecture de tableau de mesures)",
+ "astuces": [
+  {
+   "nom": "Lecture de données dans un tableau",
+   "description": "Repérer, dans un tableau de mesures, la ligne ou la colonne correspondant à la valeur imposée par l'énoncé, en veillant à la grandeur réellement tabulée (ici le carré de la grandeur).",
+   "role": "routine",
+   "etape": "Lire T² pour l² = 400 cm²"
+  },
+  {
+   "nom": "Relation pulsation-période",
+   "description": "Utiliser la relation liant la pulsation propre à la période propre d'un oscillateur, ω = 2π/T, puis l'élever au carré pour exploiter une grandeur tabulée en T².",
+   "role": "cle",
+   "etape": "Passer de T² à ω² via ω² = 4π²/T²"
+  },
+  {
+   "nom": "Application numérique avec approximation de π²",
+   "description": "Remplacer les constantes par la valeur numérique fournie par l'énoncé (par exemple π² = 10) puis extraire la racine carrée pour obtenir la grandeur demandée.",
+   "role": "routine",
+   "etape": "Calcul de ω² ≈ 7,14 puis ω ≈ 2,67 rad/s"
+  }
+ ],
+ "prerequis": [
+  "Oscillateur harmonique",
+  "Pulsation propre et période propre",
+  "Calcul numérique et racine carrée"
+ ],
+ "piege": "Confondre la valeur lue dans le tableau (T² en s², ou ω² avant extraction de la racine) avec la pulsation demandée, et oublier d'extraire la racine carrée finale.",
+ "_jetons_sortie": 560
+}

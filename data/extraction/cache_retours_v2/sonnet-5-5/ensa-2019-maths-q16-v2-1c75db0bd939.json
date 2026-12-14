@@ -1,0 +1,14 @@
+{
+ "options": {
+  "A": {
+   "retour": "Ton dénominateur $n+4$ est cohérent, mais le numérateur $6n+3$ vient d'un développement incomplet de $3(n+2)$ : relis ce que la distributivité demande sur chaque terme de la parenthèse. Teste ensuite ta formule en $n=0$ en la comparant à $u_0$ calculé directement."
+  },
+  "B": {
+   "retour": "Ta fraction est à l'envers par rapport à $u_n$ : reprends la factorisation et vérifie quel polynôme se place au numérateur de chaque facteur. Calcule $u_0$ directement et compare-le à la valeur que donne ta formule en $n=0$."
+  },
+  "C": {
+   "retour": "Ton résultat cumule deux soucis : un développement incomplet du numérateur après le télescopage, et une fraction placée à l'envers. Reprends la factorisation, calcule chaque produit télescopique séparément, puis contrôle avec $u_0$."
+  }
+ },
+ "_jetons_sortie": 341
+}

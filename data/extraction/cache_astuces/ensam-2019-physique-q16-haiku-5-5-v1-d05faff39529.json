@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Équilibre d'un solide en rotation autour d'un axe fixe (poulies solidaires)",
+ "astuces": [
+  {
+   "nom": "Théorème des moments à l'équilibre",
+   "description": "Un solide en rotation autour d'un axe fixe est en équilibre lorsque la somme algébrique des moments des forces extérieures par rapport à cet axe est nulle, car l'accélération angulaire est nulle.",
+   "role": "cle",
+   "etape": "Étape 1 : écriture de la condition d'équilibre du système des poulies solidaires"
+  },
+  {
+   "nom": "Bras de levier d'une force",
+   "description": "Le moment d'une force tangente au rayon d'une poulie vaut son intensité multipliée par le rayon, avec un signe dépendant du sens de rotation qu'elle tend à produire.",
+   "role": "routine",
+   "etape": "Étape 2 : calcul des moments de T1 (bras R1) et de T2 (bras R2) avec leurs signes"
+  },
+  {
+   "nom": "Forces passant par l'axe",
+   "description": "Les forces dont la ligne d'action coupe l'axe de rotation (poids des pièces tournantes, réaction de l'axe) ont un moment nul et peuvent être ignorées.",
+   "role": "routine",
+   "etape": "Étape 2 : élimination du poids des poulies et de la réaction de l'axe"
+  },
+  {
+   "nom": "Équilibre d'un corps suspendu",
+   "description": "Un corps suspendu à un fil en équilibre vérifie que la tension du fil équilibre exactement son poids, ce qui permet de relier la tension à la masse.",
+   "role": "routine",
+   "etape": "Vérification : T1 = m1 g, déduction de T2"
+  }
+ ],
+ "prerequis": [
+  "Théorème du moment cinétique / accélération angulaire",
+  "Moment d'une force par rapport à un axe",
+  "Équilibre d'un solide en rotation",
+  "Équilibre d'un point matériel",
+  "Tension d'un fil inextensible"
+ ],
+ "piege": "Confondre le rayon R1 et R2 dans les bras de levier, ou oublier le signe opposé des moments de T1 et T2 (ils s'opposent), ce qui conduit à T1 = T2/2 au lieu de T1 = 2T2.",
+ "_jetons_sortie": 766
+}

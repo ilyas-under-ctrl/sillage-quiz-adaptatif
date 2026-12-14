@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Circuit RL en parallèle sur générateur, régime initial",
+ "astuces": [
+  {
+   "nom": "Continuité du courant dans une bobine",
+   "description": "Le courant traversant une bobine idéale ne peut pas subir de discontinuité ; à l'instant de fermeture, elle se comporte comme un interrupteur ouvert.",
+   "role": "cle",
+   "etape": "Déterminer i_L(0+) = 0 juste après la fermeture de K"
+  },
+  {
+   "nom": "Loi d'Ohm sur une branche résistive",
+   "description": "Une résistance alimentée par une tension imposée est parcourue par un courant égal au rapport tension sur résistance, établi instantanément.",
+   "role": "routine",
+   "etape": "Calculer i_R = E/R"
+  },
+  {
+   "nom": "Loi des nœuds en dérivation",
+   "description": "Dans un montage en parallèle, le courant débité par le générateur est la somme des courants de chaque branche.",
+   "role": "routine",
+   "etape": "Écrire i = i_R + i_L"
+  },
+  {
+   "nom": "Équation différentielle d'une bobine",
+   "description": "La tension aux bornes d'une bobine idéale vaut L fois la dérivée de son courant, ce qui permet d'obtenir l'évolution temporelle du courant.",
+   "role": "routine",
+   "etape": "Intégrer L di_L/dt = E pour obtenir i_L(t)"
+  }
+ ],
+ "prerequis": [
+  "Loi d'Ohm",
+  "Loi des nœuds",
+  "Continuité du courant dans une bobine",
+  "Dipôle RL",
+  "Régime transitoire",
+  "Association de dipôles en parallèle"
+ ],
+ "piege": "Oublier que la branche résistive impose déjà un courant E/R dès la fermeture, et croire à tort que la bobine bloque tout le courant initial ou qu'il s'agit d'une décroissance exponentielle comme dans un circuit RL série.",
+ "_jetons_sortie": 646
+}

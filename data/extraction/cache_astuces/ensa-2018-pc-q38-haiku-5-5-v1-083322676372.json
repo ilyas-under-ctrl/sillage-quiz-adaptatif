@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Électrolyse : quantité de matière et volume de gaz produit (stœchiométrie massique)",
+ "astuces": [
+  {
+   "nom": "Calcul de quantité de matière",
+   "description": "Convertir une masse en quantité de matière à partir de la masse molaire du composé, par la relation n = m / M.",
+   "role": "routine",
+   "etape": "Calcul de n(MgCl2) à partir de la masse de 20 kg et de M(MgCl2)"
+  },
+  {
+   "nom": "Rapport stœchiométrique",
+   "description": "Lire dans l'équation bilan le rapport entre les quantités de matière du réactif et du produit gazeux, avant tout calcul numérique.",
+   "role": "cle",
+   "etape": "Établir n(Cl2) = n(MgCl2) d'après l'équation bilan"
+  },
+  {
+   "nom": "Volume molaire des gaz",
+   "description": "Convertir une quantité de matière de gaz en volume, dans les conditions données, par la relation V = n × Vm.",
+   "role": "routine",
+   "etape": "Calcul de V(Cl2) = n × 24 L/mol puis conversion en m3"
+  },
+  {
+   "nom": "Conversion d'unités de volume",
+   "description": "Convertir des litres en mètres cubes en divisant par 1000, pour comparer le résultat aux propositions.",
+   "role": "routine",
+   "etape": "Passage de 5,04×10^3 L à environ 5,0 m3"
+  }
+ ],
+ "prerequis": [
+  "Quantité de matière et masse molaire",
+  "Équation bilan et proportions stœchiométriques",
+  "Volume molaire des gaz",
+  "Conversion d'unités",
+  "Électrolyse (aspect qualitatif)"
+ ],
+ "piege": "Ne pas diviser la masse de MgCl2 par 2M(Cl) : seule une partie de la masse du composé est du chlore, et le rapport stœchiométrique est 1 pour 1 entre MgCl2 et Cl2.",
+ "_jetons_sortie": 654
+}

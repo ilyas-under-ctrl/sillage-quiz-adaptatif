@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nk = Symbol('k', positive=True, integer=True)\nj = Symbol('j', integer=True)\nreponse = simplify(summation(j, (j, 1, k)))\n",
+ "remarque": "Chaque terme (a^j-1)/(a-1) tend vers j, donc la limite vaut 1+2+...+k = k(k+1)/2."
+}

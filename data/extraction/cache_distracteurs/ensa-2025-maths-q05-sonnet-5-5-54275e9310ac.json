@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Valeur en un point particulier prise pour le maximum",
+   "categorie": "raisonnement",
+   "retour": "Tu as sans doute testé quelques points comme $z=1$ et conclu trop vite. Un sup demande un majorant valable pour tout $z$ du cercle ; cherche si la valeur est atteinte et si elle peut être dépassée.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Borne triangulaire mal appliquée ou produit des distances maximales",
+   "categorie": "calcul",
+   "retour": "Revois ton majorant de $|z^4-1|$ : tu additionnes trop de termes. Avec $|z^4|=1$, l'inégalité triangulaire donne une borne plus petite que ta valeur.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Confond ensemble borné et absence de maximum",
+   "categorie": "hypothese",
+   "retour": "Le cercle $\\mathbb{U}$ est borné et la fonction $p$ est continue : elle reste donc bornée. Simplifie d'abord $p(M)$ en un seul module pour voir qu'elle est majorée.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 406
+}

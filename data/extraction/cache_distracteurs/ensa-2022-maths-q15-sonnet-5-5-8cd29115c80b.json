@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Module oublié : 2^5 non calculé, argument 5π/6 confondu avec −π/6",
+   "categorie": "formule",
+   "retour": "Avec Moivre, le module est élevé à la puissance 5 : $|z^5|=|z|^5$, et il ne vaut pas 2. Vérifie aussi l'argument obtenu : $5\\times\\frac{\\pi}{6}$ ne donne pas celui de $\\bar z$.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Module mal calculé : 2^3=8 ou 16/2, au lieu de 2^5",
+   "categorie": "calcul",
+   "retour": "Le module de $z^5$ est $|z|^5=2^5$, pas $8$ ni $16$. Recalcule la puissance et compare avec le coefficient devant $\\bar z$ : $|\\bar z|=2$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Signe oublié : argument 5π/6 remplacé par −π/6 (même module 32)",
+   "categorie": "signe",
+   "retour": "Ton module est correct, mais le signe ne l'est pas. Calcule $\\cos\\frac{5\\pi}{6}$ : il est négatif, donc la partie réelle de $z^5$ est négative alors que celle de $\\bar z$ est positive.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 475
+}

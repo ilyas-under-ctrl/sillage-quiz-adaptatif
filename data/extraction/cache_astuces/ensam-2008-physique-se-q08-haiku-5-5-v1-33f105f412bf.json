@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Conservation de l'énergie mécanique, chute sur plan incliné sans frottements",
+ "astuces": [
+  {
+   "nom": "Théorème de l'énergie mécanique",
+   "description": "Sans frottements et si seul le poids travaille (la réaction du support ne travaille pas), l'énergie mécanique se conserve entre deux positions.",
+   "role": "cle",
+   "etape": "Égalité de l'énergie mécanique entre le départ et le point O"
+  },
+  {
+   "nom": "Réaction normale sans travail",
+   "description": "Une force de réaction perpendiculaire à la trajectoire ne fournit aucun travail, elle peut donc être ignorée dans le bilan énergétique.",
+   "role": "routine",
+   "etape": "Justification que seul le poids travaille"
+  },
+  {
+   "nom": "Origine de l'énergie potentielle",
+   "description": "Choisir le niveau de référence de l'énergie potentielle de pesanteur au point le plus bas pour simplifier le bilan.",
+   "role": "routine",
+   "etape": "Choix de l'origine de l'énergie potentielle au niveau de O"
+  },
+  {
+   "nom": "Substitution de la hauteur",
+   "description": "Remplacer la hauteur de lâcher par son expression en fonction du paramètre géométrique donné, puis simplifier le radical.",
+   "role": "routine",
+   "etape": "Remplacement de h par 2D puis simplification de la racine"
+  }
+ ],
+ "prerequis": [
+  "Énergie potentielle de pesanteur",
+  "Énergie cinétique",
+  "Conservation de l'énergie mécanique",
+  "Travail d'une force",
+  "Réaction normale d'un support"
+ ],
+ "piege": "Confondre la hauteur de lâcher h = 2D avec D, ce qui donne la mauvaise vitesse √(2gD), ou prendre la vitesse minimale au sommet √(gD) pour la vitesse en O.",
+ "_jetons_sortie": 630
+}

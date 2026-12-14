@@ -1,0 +1,11 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Confond tension nulle et courant nul : croit que le courant circule encore.",
+   "categorie": "notion",
+   "retour": "Tu confonds sans doute la tension $u_C$ (qui vaut alors $E$) avec le courant. Reviens à $i = C\\,\\frac{du_C}{dt}$ : une fois la charge terminée, $u_C$ est constante, donc que vaut $i$ ?",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 164
+}

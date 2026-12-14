@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Dynamique d'un véhicule sur route horizontale avec force motrice et frottements constants (RFD)",
+ "astuces": [
+  {
+   "nom": "Conversion km/h en m/s",
+   "description": "Diviser une vitesse exprimée en km/h par 3,6 pour obtenir des m/s avant tout calcul dans le système international.",
+   "role": "routine",
+   "etape": "Conversion de 45 km/h en 12,5 m/s"
+  },
+  {
+   "nom": "Mouvement rectiligne uniformément accéléré",
+   "description": "Quand la somme des forces est constante, l'accélération est constante ; avec une vitesse initiale nulle, on a v = a t, d'où a = v/t.",
+   "role": "cle",
+   "etape": "Calcul de l'accélération à partir de v et de la durée"
+  },
+  {
+   "nom": "Deuxième loi de Newton projetée",
+   "description": "Appliquer la relation fondamentale de la dynamique en projection sur l'axe du mouvement, en comptant positivement les forces dans le sens du mouvement et négativement celles qui s'y opposent.",
+   "role": "cle",
+   "etape": "Écriture de F - f = m a"
+  },
+  {
+   "nom": "Compensation poids et réaction normale",
+   "description": "Sur un plan horizontal, le poids et la réaction normale s'annulent et n'interviennent pas dans l'équation du mouvement.",
+   "role": "routine",
+   "etape": "Simplification du bilan des forces"
+  }
+ ],
+ "prerequis": [
+  "Deuxième loi de Newton",
+  "Mouvement rectiligne uniformément accéléré",
+  "Bilan des forces",
+  "Conversion d'unités"
+ ],
+ "piege": "Oublier de convertir les km/h en m/s ou soustraire les frottements au lieu de les ajouter à m a.",
+ "_jetons_sortie": 600
+}

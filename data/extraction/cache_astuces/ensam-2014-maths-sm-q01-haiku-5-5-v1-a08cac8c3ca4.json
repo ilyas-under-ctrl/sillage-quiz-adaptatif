@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Limite de suite somme de n termes, encadrement (gendarmes)",
+ "astuces": [
+  {
+   "nom": "Encadrement par termes extrêmes",
+   "description": "Encadrer chaque terme d'une somme par le plus petit et le plus grand terme, par croissance de la fonction intervenant.",
+   "role": "cle",
+   "etape": "Étape 1 : encadrement de chaque terme par les valeurs extrêmes de k"
+  },
+  {
+   "nom": "Sommation d'un encadrement",
+   "description": "Sommer les inégalités termes à termes en comptant soigneusement le nombre de termes de la somme.",
+   "role": "routine",
+   "etape": "Étape 2 : sommation des n inégalités"
+  },
+  {
+   "nom": "Factorisation par le terme dominant",
+   "description": "Factoriser le terme de plus haut degré sous une racine pour faire apparaître une limite connue.",
+   "role": "routine",
+   "etape": "Étape 3 : calcul des limites des bornes"
+  },
+  {
+   "nom": "Théorème des gendarmes",
+   "description": "Si une suite est encadrée par deux suites de même limite, elle admet cette même limite.",
+   "role": "cle",
+   "etape": "Étape 4 : conclusion par encadrement"
+  }
+ ],
+ "prerequis": [
+  "Suites numériques",
+  "Limites de suites",
+  "Fonction racine carrée et sa monotonie",
+  "Théorème des gendarmes",
+  "Sommes finies"
+ ],
+ "piege": "Chaque terme tend vers 0 mais le nombre de termes n tend vers l'infini : la limite de la somme n'est pas nécessairement nulle.",
+ "_jetons_sortie": 539
+}

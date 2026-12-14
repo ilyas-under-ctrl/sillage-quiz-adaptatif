@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Regrouper les termes.** Comme il y a $k$ puissances de $a_n$, on écrit $-k = -\\underbrace{(1+1+\\cdots+1)}_{k}$ :\n$$a_n+a_n^2+\\cdots+a_n^k-k=\\sum_{j=1}^{k}\\left(a_n^j-1\\right).$$\n\n**Étape 2 — Factoriser chaque terme.** L'identité $x^j-1=(x-1)(1+x+\\cdots+x^{j-1})$ s'applique. Puisque $a_n\\neq 1$, on peut diviser par $a_n-1$ :\n$$\\frac{a_n^j-1}{a_n-1}=1+a_n+a_n^2+\\cdots+a_n^{j-1}.$$\n\n**Étape 3 — Passer à la limite terme à terme.** On a $a_n\\to 1$, donc $a_n^i\\to 1$ pour tout $i$. Chaque somme de l'étape 2 contient $j$ termes, d'où :\n$$\\lim_{n\\to+\\infty}\\frac{a_n^j-1}{a_n-1}=j.$$\n\n**Étape 4 — Sommer.** La somme de l'étape 1 est finie ($k$ termes), donc la limite de la somme est la somme des limites :\n$$Q1=\\sum_{j=1}^{k} j=\\frac{k(k+1)}{2}.$$\n\n**Vérification par la dérivée.** Le quotient est un taux d'accroissement en $1$ de $f(x)=x+x^2+\\cdots+x^k$, puisque $f(1)=k$. La limite vaut donc $f'(1)=1+2+\\cdots+k$, ce qui confirme le résultat.",
+ "option": null,
+ "reponse": "\\frac{k(k+1)}{2}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 756
+}

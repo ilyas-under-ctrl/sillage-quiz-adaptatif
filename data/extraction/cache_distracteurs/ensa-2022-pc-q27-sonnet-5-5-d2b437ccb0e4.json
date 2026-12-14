@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Largeur centrale confondue avec celle des taches secondaires ; direction juste",
+   "categorie": "notion",
+   "retour": "Compare les minima $\\theta_k = k\\lambda/a$ : la tache centrale est limitée par $k=\\pm1$ et s'étend sur $2\\lambda/a$, alors qu'une tache secondaire n'occupe que $\\lambda/a$. Les largeurs ne sont donc pas égales.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Direction d'étalement faussement parallèle à la fente",
+   "categorie": "notion",
+   "retour": "La diffraction étale la lumière dans la direction où l'ouverture est limitée, donc perpendiculairement à la fente. Pense à la largeur $a$ de la fente et à sa direction par rapport à la fente horizontale.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Deux erreurs cumulées : largeurs égales et étalement parallèle à la fente",
+   "categorie": "notion",
+   "retour": "Revois deux points : la tache centrale est limitée par $k=\\pm1$, donc elle vaut $2\\lambda D/a$ contre $\\lambda D/a$ pour les autres, et l'étalement se fait perpendiculairement à la fente.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 459
+}

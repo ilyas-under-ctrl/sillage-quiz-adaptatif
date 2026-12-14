@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Linéariser $\\cos(2x)$.** On utilise $\\cos(2x)=2\\cos^2 x-1$ :\n$$1+\\cos x+\\cos(2x)=2\\cos^2 x+\\cos x=\\cos x\\,(2\\cos x+1).$$\n\n**Étape 2 — Produit nul.** L'équation équivaut à $\\cos x=0$ ou $\\cos x=-\\dfrac12$.\n\n**Étape 3 — Résoudre $\\cos x=0$ dans $]-\\pi,\\pi]$.** On obtient $x=-\\dfrac{\\pi}{2}$ ou $x=\\dfrac{\\pi}{2}$.\n\n**Étape 4 — Résoudre $\\cos x=-\\dfrac12$ dans $]-\\pi,\\pi]$.** On obtient $x=-\\dfrac{2\\pi}{3}$ ou $x=\\dfrac{2\\pi}{3}$.\n\n**Étape 5 — Conclusion.** L'équation admet exactement 4 solutions dans $]-\\pi,\\pi]$ :\n$$S=\\left\\{-\\dfrac{2\\pi}{3},\\,-\\dfrac{\\pi}{2},\\,\\dfrac{\\pi}{2},\\,\\dfrac{2\\pi}{3}\\right\\}.$$",
+ "option": null,
+ "reponse": "4 \\text{ solutions : } -\\frac{2\\pi}{3},\\ -\\frac{\\pi}{2},\\ \\frac{\\pi}{2},\\ \\frac{2\\pi}{3}",
+ "valeur_numerique": 4,
+ "confiance": 0.9,
+ "_jetons_sortie": 734
+}

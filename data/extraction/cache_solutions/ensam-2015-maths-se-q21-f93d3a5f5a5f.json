@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Développer le logarithme.** Pour $x>0$, on a $\\ln\\left(\\frac{x}{x+1}\\right)=\\ln x-\\ln(x+1)$. Donc :\n$$f(x)=\\ln x-\\frac{\\ln x}{x+1}-\\ln(x+1)+1.$$\n\n**Étape 2 – Lever la forme indéterminée.** Pris séparément, $\\ln x$ et $\\frac{\\ln x}{x+1}$ tendent vers $-\\infty$ en $0^+$. On factorise donc par $\\ln x$ :\n$$\\ln x\\left(1-\\frac{1}{x+1}\\right)=\\frac{x\\ln x}{x+1}.$$\nOn obtient :\n$$f(x)=\\frac{x\\ln x}{x+1}-\\ln(x+1)+1.$$\n\n**Étape 3 – Calculer la limite en $0^+$.**\n- Par croissance comparée, $\\lim_{x\\to0^+}x\\ln x=0$. Comme $x+1\\to1$, on a $\\frac{x\\ln x}{x+1}\\to0$.\n- Par continuité de $\\ln$ en $1$, $\\ln(x+1)\\to\\ln 1=0$.\n\nDonc $\\lim_{x\\to0^+}f(x)=0-0+1=1$.\n\n**Étape 4 – Condition de continuité.** $f$ est continue en $0$ si et seulement si $f(0)=\\lim_{x\\to0^+}f(x)$, c'est-à-dire $a=1$.\n\n**Pourquoi écarter les autres options.** Le piège est de conclure à une limite infinie, ou de faire une erreur de signe, en traitant séparément les deux termes en $\\ln x$. Les valeurs $-1$, $\\ln 2$ et $0$ ne correspondent pas à la limite trouvée, d'où le rejet de A, B et D.\n\nRéponse : **C**",
+ "option": 2,
+ "reponse": "a=1",
+ "valeur_numerique": 1,
+ "confiance": 0.98,
+ "_jetons_sortie": 875
+}

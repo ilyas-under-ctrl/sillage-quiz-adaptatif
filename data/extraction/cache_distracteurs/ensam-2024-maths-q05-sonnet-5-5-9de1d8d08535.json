@@ -1,0 +1,35 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Signe moins oublié en passant de la somme nulle à -u^4",
+   "categorie": "signe",
+   "retour": "Tu as bien trouvé $u^4=\\frac1u$, mais en isolant $1+u+u^2+u^3$ dans $1+u+u^2+u^3+u^4=0$ il faut déplacer $u^4$ de l'autre côté : pense au signe.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Confusion avec la formule de la somme géométrique (1-u^n)/(1-u)",
+   "categorie": "formule",
+   "retour": "Tu mélanges la somme géométrique avec un quotient en $u-1$. Ici, $1+u+\\dots+u^4=0$ ; il suffit d'en retirer $u^4$ et d'exprimer $u^4$ avec $u^5=1$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Somme géométrique appliquée avec une mauvaise raison (1+u)",
+   "categorie": "formule",
+   "retour": "Le dénominateur $u+1$ ne vient d'aucune factorisation utile ici. Repars de $1+u+u^2+u^3+u^4=0$ et isole la somme demandée.",
+   "plausible": false
+  },
+  "4": {
+   "erreur": "Signe moins ajouté à un dénominateur u+1 non justifié",
+   "categorie": "formule",
+   "retour": "Cette forme avec $u+1$ ne découle d'aucun calcul direct. Refais pas à pas : somme géométrique nulle, puis $u^4$ en fonction de $u$ grâce à $u^5=1$.",
+   "plausible": false
+  },
+  "5": {
+   "erreur": "Réponse « autre » choisie faute d'avoir exprimé u^4 par 1/u",
+   "categorie": "raisonnement",
+   "retour": "Tu as sans doute obtenu $-u^4$ sans reconnaître que cela s'écrit avec $u$ : utilise $u\\cdot u^4=u^5=1$ pour comparer avec les propositions.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 711
+}

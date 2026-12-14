@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Notations.** On pose $a=\\sqrt[3]{\\sqrt5+2}$ et $b=\\sqrt[3]{\\sqrt5-2}$, de sorte que $X=a-b$.\n\n**Étape 2 — Produit $ab$.** On a $(\\sqrt5+2)(\\sqrt5-2)=5-4=1$. Donc $ab=\\sqrt[3]{1}=1$.\n\n**Étape 3 — Différence des cubes.** $a^3-b^3=(\\sqrt5+2)-(\\sqrt5-2)=4$.\n\n**Étape 4 — Calcul de $X^3$.** On utilise l'identité $(a-b)^3=a^3-b^3-3ab(a-b)$ :\n$$X^3=4-3\\cdot 1\\cdot X \\quad\\Longrightarrow\\quad X^3+3X-4=0.$$\n\n**Étape 5 — Résolution.** $X=1$ est racine évidente, car $1+3-4=0$. On factorise :\n$$X^3+3X-4=(X-1)(X^2+X+4).$$\nLe discriminant de $X^2+X+4$ vaut $\\Delta=1-16=-15<0$. Ce trinôme n'a donc pas de racine réelle. Comme $X$ est réel, la seule possibilité est $X=1$.\n\n**Conclusion.** $X=1$ : réponse **B**.\n\nRemarque : on a bien $a>b$, donc $X>0$, ce qui écarte A. Les valeurs $2$ (C) et $3$ (D) ne vérifient pas l'équation $X^3+3X-4=0$.",
+ "option": 1,
+ "reponse": "1",
+ "valeur_numerique": 1,
+ "confiance": 0.99,
+ "_jetons_sortie": 753
+}

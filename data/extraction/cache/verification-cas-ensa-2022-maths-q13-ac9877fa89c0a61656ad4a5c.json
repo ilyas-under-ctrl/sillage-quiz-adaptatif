@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nv = cos(pi/16)\nopts = [Rational(1,2)*sqrt(2+sqrt(2-sqrt(2))), Rational(1,2)*sqrt(2-sqrt(2+sqrt(2))), Rational(1,16)*sqrt(2+sqrt(2+sqrt(2))), Rational(1,2)*sqrt(2+sqrt(2+sqrt(2)))]\noption = 0\nfor i in range(4):\n    if abs(N(v - opts[i], 30)) < 10**(-20):\n        option = i\nreponse = opts[option]",
+ "remarque": "On compare numériquement cos(pi/16) à chaque option ; la formule du demi-angle donne l'option 3."
+}

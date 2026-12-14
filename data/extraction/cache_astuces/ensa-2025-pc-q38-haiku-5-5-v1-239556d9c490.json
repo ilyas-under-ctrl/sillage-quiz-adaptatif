@@ -1,0 +1,46 @@
+{
+ "type_exercice": "Électrolyse : dépôt métallique et concentration initiale minimale",
+ "astuces": [
+  {
+   "nom": "Conversion d'unités d'épaisseur",
+   "description": "Convertir une épaisseur exprimée en micromètres vers les centimètres avant de calculer un volume de couche.",
+   "role": "routine",
+   "etape": "Passage de 20 µm à 2,0×10⁻³ cm"
+  },
+  {
+   "nom": "Volume de couche mince",
+   "description": "Le volume d'un dépôt de faible épaisseur sur une surface est le produit de l'aire par l'épaisseur.",
+   "role": "routine",
+   "etape": "Calcul du volume V = S·e"
+  },
+  {
+   "nom": "Masse à partir de la masse volumique",
+   "description": "Déduire une masse à partir d'un volume et de la masse volumique du matériau.",
+   "role": "routine",
+   "etape": "Calcul de m = ρ·V"
+  },
+  {
+   "nom": "Quantité de matière par masse molaire",
+   "description": "Convertir une masse en quantité de matière en la divisant par la masse molaire.",
+   "role": "routine",
+   "etape": "Calcul de n(Ag) = m/M"
+  },
+  {
+   "nom": "Bilan matière de l'électrolyse",
+   "description": "Dans une électrolyse à électrode inattaquable, le métal déposé à la cathode provient uniquement des ions présents initialement en solution ; la concentration minimale découle donc de l'égalité entre quantité d'ions consommés et quantité de métal déposé.",
+   "role": "cle",
+   "etape": "Égalité n₀(Ag⁺) = n(Ag) puis division par le volume de solution"
+  }
+ ],
+ "prerequis": [
+  "Électrolyse",
+  "Réduction à la cathode",
+  "Masse volumique",
+  "Quantité de matière",
+  "Concentration molaire",
+  "Conversion d'unités",
+  "Électrode inattaquable"
+ ],
+ "piege": "Oublier de convertir l'épaisseur de µm en cm, ou supposer que l'anode en platine régénère les ions Ag⁺ alors qu'elle ne fait qu'oxyder l'eau.",
+ "_jetons_sortie": 710
+}

@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nA=Matrix([2,4])\nB=Matrix([-2,1])\nC=Matrix([4,3])\nu=C-B\nv=A-B\ncross=abs(u[0]*v[1]-u[1]*v[0])\nreponse=simplify(cross/sqrt(u[0]**2+u[1]**2))",
+ "remarque": "Distance = |produit vectoriel|/|BC| = 5/sqrt(10) = sqrt(10)/2."
+}

@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Équation diophantienne linéaire ax+by=c, recherche d'une solution bornée",
+ "astuces": [
+  {
+   "nom": "Traduction en congruence",
+   "description": "Une équation linéaire à coefficients entiers ax+by=c admet une solution entière en y si et seulement si a·x ≡ c (mod b), condition possible lorsque pgcd(a,b) divise c.",
+   "role": "cle",
+   "etape": "Étape 1 : passer de 43x+77y=27 à 43x ≡ 27 (mod 77) et vérifier l'existence de solutions via pgcd(43,77)=1."
+  },
+  {
+   "nom": "Inverse modulaire par Euclide",
+   "description": "Calculer l'inverse d'un entier modulo n en appliquant l'algorithme d'Euclide puis en remontant les divisions (identité de Bézout) pour exprimer 1 comme combinaison de a et n.",
+   "role": "cle",
+   "etape": "Étape 2 : déterminer 43^{-1} mod 77 par les divisions successives et la remontée."
+  },
+  {
+   "nom": "Multiplication par l'inverse",
+   "description": "Pour résoudre a·x ≡ c (mod n), multiplier les deux membres par l'inverse de a modulo n, puis réduire modulo n.",
+   "role": "routine",
+   "etape": "Étape 3 : x ≡ 27·43 ≡ 6 (mod 77)."
+  },
+  {
+   "nom": "Paramétrage des solutions",
+   "description": "Les solutions d'une congruence modulo n forment une classe x0 + kn ; on énumère les valeurs pour trouver la plus petite satisfaisant une contrainte de taille (ici trois chiffres).",
+   "role": "routine",
+   "etape": "Étape 4 : x = 6 + 77k, premier terme ≥ 100 obtenu pour x = 160."
+  },
+  {
+   "nom": "Vérification directe de la solution",
+   "description": "Substituer la valeur trouvée dans l'équation d'origine pour calculer le second inconnu et contrôler l'égalité.",
+   "role": "routine",
+   "etape": "Étape 5 : 43·160 = 6880 et y = -89 convient."
+  }
+ ],
+ "prerequis": [
+  "Divisibilité et pgcd",
+  "Congruences modulo n",
+  "Algorithme d'Euclide",
+  "Identité de Bézout",
+  "Inverse modulaire",
+  "Systèmes entiers et équations diophantiennes"
+ ],
+ "piege": "Oublier de vérifier que le plus petit représentant de la classe n'est pas inférieur à 100 : il faut prendre le premier terme de la suite 6+77k qui atteint trois chiffres, soit 160, et non 6 ou 83.",
+ "_jetons_sortie": 908
+}

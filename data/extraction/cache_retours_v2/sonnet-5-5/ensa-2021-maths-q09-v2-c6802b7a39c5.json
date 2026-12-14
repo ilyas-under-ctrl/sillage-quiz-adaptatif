@@ -1,0 +1,11 @@
+{
+ "options": {
+  "C": {
+   "retour": "Tu as repris le $\\ln 3$ qui apparaît dans $\\ln(3x)=\\ln 3+\\ln x$, mais ce n'est pas la limite de l'expression : c'est l'exposant qu'il faut étudier. Écris $x^{u}=e^{u\\ln x}$ avec $u=\\frac{1}{\\ln 3x}$, puis cherche la limite de ce qui est dans l'exponentielle."
+  },
+  "D": {
+   "retour": "Ton résultat additionne $1$ et $e$, alors que l'exposant de l'exponentielle ne s'ajoute pas à $e$ : il se place en puissance. Rappelle-toi que $x^{u}=e^{u\\ln x}$, calcule la limite de l'exposant, puis applique l'exponentielle à cette limite."
+  }
+ },
+ "_jetons_sortie": 299
+}

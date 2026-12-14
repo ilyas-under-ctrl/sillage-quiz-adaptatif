@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Résistance équivalente avec fils de court-circuit (nœuds équipotentiels)",
+ "astuces": [
+  {
+   "nom": "Nœuds équipotentiels par fil",
+   "description": "Un fil de résistance nulle impose le même potentiel à ses deux extrémités, ce qui permet de fusionner les nœuds reliés.",
+   "role": "cle",
+   "etape": "Étape 2 : identification des nœuds X (fil du haut) et Y (fil du bas)"
+  },
+  {
+   "nom": "Repérage des bornes communes",
+   "description": "Identifier, après fusion des nœuds, les deux nœuds auxquels chaque dipôle est connecté pour détecter les dipôles branchés entre les mêmes bornes.",
+   "role": "cle",
+   "etape": "Étape 3 : les trois résistances 3R sont toutes entre X et Y"
+  },
+  {
+   "nom": "Association de résistances en parallèle",
+   "description": "n résistances identiques R0 branchées entre les mêmes deux nœuds s'associent en R0/n.",
+   "role": "routine",
+   "etape": "Étape 4 : calcul de R_XY = 3R/3 = R"
+  },
+  {
+   "nom": "Association de résistances en série",
+   "description": "Des résistances placées bout à bout parcourues par le même courant s'additionnent.",
+   "role": "routine",
+   "etape": "Étape 5 : R + R + R = 3R"
+  }
+ ],
+ "prerequis": [
+  "Loi d'Ohm",
+  "Association de résistances en série",
+  "Association de résistances en parallèle",
+  "Fil de résistance nulle et potentiel",
+  "Simplification de circuits électriques"
+ ],
+ "piege": "Oublier les fils de court-circuit et sommer toutes les résistances en série donne 11R (option D).",
+ "_jetons_sortie": 586
+}

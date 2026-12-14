@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Tension de la bobine prise égale à 12 V : 12/0,25 = 48 Ω, puis 80 Ω",
+   "categorie": "calcul",
+   "retour": "Tu n'obtiens pas $80\\ \\Omega$ avec la bonne démarche. Écris $E=(r+R)I_0$, calcule $I_0=\\frac{u_R}{R}$, puis isole $r$ pas à pas ; vérifie la soustraction finale.",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "Valeur de r : 8 Ω exprimée en milliohms par confusion d'unité",
+   "categorie": "unite",
+   "retour": "Ton ordre de grandeur est faux : $80\\ \\mathrm{m\\Omega}$ vaut $0{,}08\\ \\Omega$. Avec $R=40\\ \\Omega$ en ohms, $r=\\frac{E}{I_0}-R$ s'obtient directement en ohms, sans conversion en milliohms.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Valeur de r : 8 Ω exprimée en milliohms par confusion d'unité",
+   "categorie": "unite",
+   "retour": "Ton ordre de grandeur est faux : $8\\ \\mathrm{m\\Omega}$ vaut $0{,}008\\ \\Omega$. Tout est en volts et en ohms ici : le résultat de $r=\\frac{E}{I_0}-R$ est directement en ohms, sans conversion.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 537
+}

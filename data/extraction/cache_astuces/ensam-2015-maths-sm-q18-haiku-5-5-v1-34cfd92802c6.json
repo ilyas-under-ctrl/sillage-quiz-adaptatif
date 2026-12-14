@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Matrice annulée par un polynôme, inversibilité et inverse",
+ "astuces": [
+  {
+   "nom": "Action sur la base canonique",
+   "description": "Lire les colonnes d'une matrice comme les images des vecteurs de base pour calculer les puissances de la matrice par composition des applications linéaires.",
+   "role": "routine",
+   "etape": "Étape 1 : lecture de Ae1, Ae2, Ae3 dans les colonnes de A"
+  },
+  {
+   "nom": "Polynôme annulateur inversible",
+   "description": "Si une puissance de la matrice est un multiple scalaire non nul de l'identité, on en déduit l'inversibilité et l'inverse en factorisant par la matrice.",
+   "role": "cle",
+   "etape": "Étape 4 : de A^3 = 2I on tire A·(1/2)A^2 = I"
+  },
+  {
+   "nom": "Déterminant par développement",
+   "description": "Calculer le déterminant d'une matrice en développant selon une ligne contenant peu de coefficients non nuls, puis conclure à l'inversibilité si le déterminant est non nul.",
+   "role": "routine",
+   "etape": "Étape 4 : vérification par det A = 2"
+  },
+  {
+   "nom": "Liberté d'une famille de matrices",
+   "description": "Une famille est liée dès qu'une combinaison linéaire non triviale de ses éléments est nulle, par exemple une relation de type a·M + b·N = 0.",
+   "role": "routine",
+   "etape": "Étape 5 : élimination de C via A^3 - 2I = 0"
+  }
+ ],
+ "prerequis": [
+  "Matrices carrées et produit matriciel",
+  "Matrice inverse",
+  "Déterminant d'une matrice d'ordre 3",
+  "Applications linéaires et matrice associée",
+  "Familles libres et liées"
+ ],
+ "piege": "Confondre la relation A^3 = 2I avec A^3 = I ou oublier le facteur 1/2 lors de l'inversion, ce qui conduit à un inverse faux.",
+ "_jetons_sortie": 671
+}

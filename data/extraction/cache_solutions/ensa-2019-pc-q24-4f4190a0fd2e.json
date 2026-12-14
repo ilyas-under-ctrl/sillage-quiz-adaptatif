@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Système et repère.** On étudie le mobile de masse $m$ dans un référentiel terrestre supposé galiléen. On repère sa position par l'abscisse $x$ mesurée à partir de la position d'équilibre $O$, l'axe étant orienté vers $R_2$.\n\n**Étape 2 – Forces horizontales.** Lorsque le mobile se déplace de $x$, le ressort $R_1$ s'allonge de $x$ et le ressort $R_2$ se raccourcit de $x$, par rapport à leurs longueurs à l'équilibre. Chaque ressort exerce donc une force de rappel supplémentaire dirigée vers $O$ :\n$$F_x = -k_1 x - k_2 x = -(k_1+k_2)\\,x$$\nLes tensions qui existent éventuellement à l'équilibre se compensent. Le poids et la réaction du plan sont verticaux et se compensent aussi, car il n'y a pas de frottement.\n\n**Étape 3 – Deuxième loi de Newton.** On projette sur l'axe horizontal :\n$$m\\ddot{x} = -(k_1+k_2)\\,x \\quad\\Longrightarrow\\quad \\ddot{x} + \\frac{k_1+k_2}{m}\\,x = 0$$\nLes deux ressorts sont en **parallèle** (ils agissent sur le même point) : la raideur équivalente est $k_{eq}=k_1+k_2$.\n\n**Étape 4 – Pulsation et fréquence.** C'est l'équation d'un oscillateur harmonique de pulsation propre $\\omega_0=\\sqrt{\\dfrac{k_1+k_2}{m}}$. La fréquence vaut donc :\n$$f=\\frac{\\omega_0}{2\\pi}=\\frac{1}{2\\pi}\\sqrt{\\frac{k_1+k_2}{m}}$$\n\n**Étape 5 – Les autres options.**\n- B donne la raideur de ressorts en **série** (bout à bout), ce qui n'est pas le cas ici. C'est le piège classique.\n- C et D font intervenir une différence $|k_1-k_2|$, ce qui est une erreur de signe : les deux forces de rappel s'ajoutent.\n\nRéponse : **A**",
+ "option": 0,
+ "reponse": "f=\\dfrac{1}{2\\pi}\\sqrt{\\dfrac{k_1+k_2}{m}}",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 907
+}

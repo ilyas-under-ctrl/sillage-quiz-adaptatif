@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nt = symbols('t', positive=True)\n# substitution t = tan x : integrande 1/(2*sqrt(t)) sur [0,1]\nreponse = integrate(1/(2*sqrt(t)), (t, 0, 1))",
+ "remarque": "Avec t = tan x, l'intégrale devient ∫_0^1 dt/(2√t) = 1."
+}

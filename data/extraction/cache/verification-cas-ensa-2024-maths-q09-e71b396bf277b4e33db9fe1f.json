@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = Symbol('x', positive=True)\nf = exp(-1/x**2)\nfp = diff(f, x)\nreponse = limit(fp, x, 0, '+')\n# pour x<0, f'(x)=0, donc la limite à gauche vaut 0\noption = 0 if reponse == 0 else None",
+ "remarque": "Pour x>0, f'(x)=2/x^3·e^{-1/x^2} tend vers 0 en 0+, et f'=0 pour x<0, donc la limite vaut 0."
+}

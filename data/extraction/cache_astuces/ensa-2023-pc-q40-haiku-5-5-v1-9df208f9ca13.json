@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Électrolyse : volume de gaz dégagé par électrolyse à intensité constante",
+ "astuces": [
+  {
+   "nom": "Quantité d'électricité à intensité constante",
+   "description": "Lorsque l'intensité est constante, la charge échangée est le produit de l'intensité par la durée, avec conversion préalable des unités.",
+   "role": "routine",
+   "etape": "Calcul de Q = I × Δt"
+  },
+  {
+   "nom": "Loi de Faraday",
+   "description": "La quantité d'électrons échangés est le quotient de la charge par la constante de Faraday.",
+   "role": "routine",
+   "etape": "Calcul de n(e⁻) = Q / F"
+  },
+  {
+   "nom": "Vérification du réactif limitant",
+   "description": "Comparer la quantité d'électrons échangés à la quantité initiale de l'espèce réduite ou oxydée pour s'assurer qu'elle ne s'épuise pas avant la fin de l'électrolyse.",
+   "role": "cle",
+   "etape": "Comparaison de n(Fe³⁺) consommé à n(Fe³⁺) initial"
+  },
+  {
+   "nom": "Rapport stœchiométrique des électrons",
+   "description": "Relier la quantité de gaz formé à la quantité d'électrons en tenant compte du nombre d'électrons mis en jeu dans la demi-équation de l'électrode concernée.",
+   "role": "cle",
+   "etape": "Passage de n(e⁻) à n(Cl₂) par la demi-équation 2Cl⁻ → Cl₂ + 2e⁻"
+  },
+  {
+   "nom": "Loi des gaz parfaits",
+   "description": "Calculer le volume d'un gaz à partir de sa quantité de matière, de la température absolue et de la pression, en convertissant la température en kelvin.",
+   "role": "routine",
+   "etape": "Calcul de V = nRT / P avec T en kelvin"
+  }
+ ],
+ "prerequis": [
+  "Électrolyse et électrodes",
+  "Loi de Faraday",
+  "Demi-équations redox",
+  "Stœchiométrie et réactif limitant",
+  "Loi des gaz parfaits",
+  "Conversion de températures"
+ ],
+ "piege": "Oublier le facteur 2 entre la quantité d'électrons et la quantité de dichlore, ce qui double le volume obtenu.",
+ "_jetons_sortie": 771
+}

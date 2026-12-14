@@ -1,0 +1,8 @@
+{
+ "solution": "1) Avec la résistance interne $r$, l'équation du circuit RLC série libre est :\n$$\\frac{d^2q}{dt^2}+\\frac{r}{L}\\frac{dq}{dt}+\\frac{1}{LC}q=0$$\nLa résistance $r$ provoque un amortissement : l'amplitude des oscillations diminue au cours du temps.\n\n2) En régime pseudo-périodique, la pseudo-période vaut :\n$$T=\\frac{2\\pi}{\\sqrt{\\omega_0^2-\\left(\\frac{r}{2L}\\right)^2}}\\quad\\text{avec}\\quad \\omega_0=\\frac{1}{\\sqrt{LC}}$$\nStrictement, on a donc $T>T_0$.\n\n3) Pour un amortissement faible, c'est-à-dire $\\frac{r}{2L}\\ll\\omega_0$, le terme correctif est négligeable. On obtient alors :\n$$T\\approx T_0=2\\pi\\sqrt{LC}$$\n\n4) La résistance agit donc essentiellement sur l'amplitude et presque pas sur la période. L'expression « on peut considérer » renvoie à cette approximation, classique au programme du baccalauréat.\n\nRemarque : la réponse B (Faux) correspondrait à une lecture stricte, puisque $T$ dépend légèrement de $r$. L'énoncé est donc un peu ambigu, mais la formulation oriente vers l'approximation.\n\nRéponse : A",
+ "option": 0,
+ "reponse": "\\text{Vrai}",
+ "valeur_numerique": null,
+ "confiance": 0.6,
+ "_jetons_sortie": 865
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : f est bien définie et positive.** Pour $x\\in[0,1]$, on a $\\sin x\\ge 0$. Comme $t>0$, on obtient $t+\\sin x\\ge t>0$. L'intégrande $x\\mapsto \\frac{1}{t+\\sin x}$ est donc continue et strictement positive sur $[0,1]$.\n\n**Étape 2 : sens de variation.** Soient $0<t_1<t_2$. Pour tout $x\\in[0,1]$, on a $t_1+\\sin x<t_2+\\sin x$, donc\n$$\\frac{1}{t_2+\\sin x}<\\frac{1}{t_1+\\sin x}.$$\nPar croissance de l'intégrale (bornes $0<1$), on en déduit $f(t_2)<f(t_1)$. Donc $f$ est strictement décroissante sur $\\mathbb{R}_+^*$.\n\n**Étape 3 : encadrement.** Puisque $0<\\frac{1}{t+\\sin x}\\le\\frac{1}{t}$ sur $[0,1]$, on intègre sur un intervalle de longueur $1$ :\n$$0< f(t)\\le \\int_0^1\\frac{dx}{t}=\\frac{1}{t}.$$\n\n**Étape 4 : limite.** On a $\\frac1t\\to 0$ quand $t\\to+\\infty$. Par le théorème des gendarmes, $\\lim_{t\\to+\\infty}f(t)=0$.\n\n**Pourquoi écarter les autres options.** B est impossible car $f>0$, donc $f$ ne peut pas tendre vers $-\\infty$. C et D sont fausses car $f$ est décroissante, pas croissante.\n\n**Réponse : A**",
+ "option": 0,
+ "reponse": "f \\text{ est décroissante et } \\lim_{t\\to+\\infty} f(t)=0",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 802
+}

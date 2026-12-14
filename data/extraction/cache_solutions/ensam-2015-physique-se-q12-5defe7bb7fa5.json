@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Repérage de la particule.** Sur le cercle de rayon $R$, la position est repérée par l'angle $\\theta$ compté depuis la verticale descendante. La vitesse est tangente au cercle, de norme $v = R\\,|\\dot\\theta|$.\n\n**Étape 2 – Énergie cinétique.**\n$$E_c = \\frac{1}{2} m v^2 = \\frac{1}{2} m R^2 \\dot\\theta^2$$\n\n**Étape 3 – Énergie potentielle de pesanteur.** L'origine est prise au point le plus bas du cercle. Le centre du cercle est à la hauteur $R$, et la particule est à la hauteur $z = R - R\\cos\\theta$ au-dessus du point bas. Donc :\n$$E_p = m g R\\,(1-\\cos\\theta)$$\n\n**Étape 4 – Énergie mécanique.** On fait la somme $E_m = E_c + E_p$ :\n$$E_m = \\frac{1}{2} m R^2 \\dot\\theta^2 + m g R\\,(1-\\cos\\theta)$$\n\n**Remarques.**\n- L'expression contient nécessairement $\\dot\\theta$ en plus de $m$, $g$, $R$ et $\\theta$, car l'énergie mécanique inclut l'énergie cinétique. L'énoncé omet $\\dot\\theta$ dans sa liste, mais il est indispensable.\n- Les frottements étant négligés et la réaction du rail ne travaillant pas (elle est perpendiculaire au déplacement), $E_m$ se conserve.\n- On vérifie la cohérence : en $\\theta = 0$, on retrouve $E_p = 0$ ; en $\\theta = \\pi$, on retrouve $E_p = 2mgR$.",
+ "option": null,
+ "reponse": "E_m = \\frac{1}{2} m R^2 \\dot{\\theta}^2 + m g R\\,(1-\\cos\\theta)",
+ "valeur_numerique": null,
+ "confiance": 0.88,
+ "_jetons_sortie": 837
+}

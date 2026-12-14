@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nz = exp(2*pi*I/7)\na = z + z**2 + z**4\nb = z**3 + z**5 + z**6\n# S = Re(a) = (a+b)/2 puisque conj(a) = b\nS = Rational(1,2)*(-1)\nv = N(cos(2*pi/7)+cos(4*pi/7)+cos(8*pi/7), 30)\nreponse = S if abs(v - N(S, 30)) < 1e-20 else None",
+ "remarque": "S = Re(a) = (a+b)/2 = -1/2, vérifié numériquement."
+}

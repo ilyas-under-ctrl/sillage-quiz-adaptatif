@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Circuit RC en régime transitoire : équation différentielle de la tension aux bornes du condensateur",
+ "astuces": [
+  {
+   "nom": "Association de résistances en parallèle",
+   "description": "Remplacer plusieurs résistances montées en parallèle par une résistance équivalente, de valeur inverse de la somme des inverses.",
+   "role": "routine",
+   "etape": "Réduction des deux résistances R2 en une résistance équivalente R2/2"
+  },
+  {
+   "nom": "Loi des nœuds avec condensateur",
+   "description": "Écrire le courant total issu d'une branche comme la somme du courant dans la résistance et du courant de charge C dU/dt du condensateur.",
+   "role": "cle",
+   "etape": "Relation i = U_C/R1 + C dU_C/dt au nœud"
+  },
+  {
+   "nom": "Loi des mailles en régime transitoire",
+   "description": "Écrire la loi des mailles en exprimant chaque tension aux bornes des dipôles en fonction de la tension du condensateur et du courant.",
+   "role": "cle",
+   "etape": "Écriture de E = U_C + (R2/2) i dans la maille du générateur"
+  },
+  {
+   "nom": "Mise sous forme canonique d'une équation différentielle du premier ordre",
+   "description": "Diviser ou multiplier l'équation pour faire apparaître le coefficient de la dérivée égal à 1, puis identifier les coefficients e et f.",
+   "role": "routine",
+   "etape": "Multiplication par 2/(R2 C) puis identification de e et f"
+  }
+ ],
+ "prerequis": [
+  "Régime transitoire d'un circuit RC",
+  "Association de résistances en parallèle",
+  "Lois de Kirchhoff (nœuds et mailles)",
+  "Relation courant-tension d'un condensateur",
+  "Forme canonique d'une équation différentielle du premier ordre"
+ ],
+ "piege": "Oublier que les deux résistances R2 en parallèle ne valent que R2/2, ou inverser les rôles de R1 et R2 dans le coefficient e.",
+ "_jetons_sortie": 683
+}

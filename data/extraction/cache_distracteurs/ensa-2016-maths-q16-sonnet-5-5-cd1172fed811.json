@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Dénominateur pris pour 0 et numérateur borné traité comme négligeable",
+   "categorie": "raisonnement",
+   "retour": "Le dénominateur tend vers $0^+$ : tu divises donc par un nombre très petit, ce qui agrandit le quotient. Minore le numérateur par une constante strictement positive avant de conclure.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Confusion avec la limite usuelle de type sin(x)/x ou valeur arbitraire",
+   "categorie": "raisonnement",
+   "retour": "Aucun calcul sérieux ne mène à cette valeur : ici le numérateur ne tend pas vers un nombre qui compenserait le dénominateur. Refais l'étude pas à pas : encadre le numérateur puis regarde le comportement de $x+\\sqrt{x}$.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Numérateur remplacé par une constante et dénominateur ignoré",
+   "categorie": "raisonnement",
+   "retour": "Tu as sans doute gardé la constante $3$ en supposant que $2\\cos^2(1/x)-\\sin(1/x)$ s'annule, ce qui est faux : ces termes oscillent. Et le dénominateur tendant vers $0^+$ ne peut pas être ignoré : minore le numérateur par une constante $>0$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 488
+}

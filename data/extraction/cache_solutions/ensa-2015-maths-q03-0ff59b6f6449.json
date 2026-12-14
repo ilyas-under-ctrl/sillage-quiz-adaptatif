@@ -1,0 +1,8 @@
+{
+ "solution": "Posons $s=\\sqrt{9+\\frac{125}{27}}$, puis $a=\\sqrt[3]{3+s}$ et $b=\\sqrt[3]{-3+s}$, de sorte que $\\lambda=a-b$.\n\n**Étape 1 : calcul de $a^3-b^3$.**\n$$a^3-b^3=(3+s)-(-3+s)=6.$$\n\n**Étape 2 : calcul de $ab$.** La racine cubique est multiplicative, donc\n$$ab=\\sqrt[3]{(s+3)(s-3)}=\\sqrt[3]{s^2-9}=\\sqrt[3]{\\tfrac{125}{27}}=\\tfrac{5}{3}.$$\n\n**Étape 3 : calcul de $\\lambda^3$.** D'après l'identité $(a-b)^3=a^3-b^3-3ab(a-b)$ :\n$$\\lambda^3=6-3\\cdot\\tfrac{5}{3}\\,\\lambda=6-5\\lambda.$$\n\n**Étape 4 : résolution.** On obtient $\\lambda^3+5\\lambda-6=0$. Comme $1$ est racine évidente, on factorise :\n$$(\\lambda-1)(\\lambda^2+\\lambda+6)=0.$$\nLe trinôme $\\lambda^2+\\lambda+6$ a pour discriminant $\\Delta=1-24=-23<0$. Il n'a donc aucune racine réelle.\n\n**Conclusion.** $\\lambda$ étant réel, $\\lambda=1$.\n\n**Options écartées.**\n- A : $\\lambda\\neq 0$, car $3+s>-3+s$ entraîne $a>b$.\n- C : $2^3+5\\cdot 2-6=12\\neq 0$.\n- D : $3^3+5\\cdot 3-6=36\\neq 0$.\n\nRéponse : **B**.",
+ "option": 1,
+ "reponse": "\\lambda=1",
+ "valeur_numerique": 1,
+ "confiance": 0.98,
+ "_jetons_sortie": 909
+}

@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "R pris comme 1 MΩ ou facteur 10^3 mal placé",
+   "categorie": "unite",
+   "retour": "Ton ordre de grandeur est faux de trois puissances de dix : revois la conversion de $R=1\\ \\mathrm{k\\Omega}$ en ohms, puis recalcule $C_1=\\tau/R$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Pente inversée ou τ mal lu, plus erreur de puissance",
+   "categorie": "unite",
+   "retour": "Vérifie d'abord la valeur de $\\tau=1/k$ lue sur la droite, puis la conversion de $R$ en ohms avant de calculer $C_1=\\tau/R$.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Facteur 10 en trop en confondant τ et pente ou en convertissant",
+   "categorie": "unite",
+   "retour": "Ta valeur est dix fois trop petite : refais le calcul de la pente à partir de deux points, puis celui de $\\tau$, en gardant les unités SI.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 387
+}

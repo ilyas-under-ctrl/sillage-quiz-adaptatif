@@ -1,0 +1,57 @@
+{
+ "type_exercice": "Intersection d'une droite et d'un plan dans un repère orthonormé de l'espace",
+ "astuces": [
+  {
+   "nom": "Coordonnées des points dans un repère",
+   "description": "Lire les coordonnées de chaque sommet ou point remarquable dans le repère orthonormé donné, en exploitant la structure du solide (cube, pavé).",
+   "role": "routine",
+   "etape": "Étape 1 : détermination des coordonnées de B, C, D, E, F, H puis des milieux I, J, K"
+  },
+  {
+   "nom": "Coordonnées du milieu",
+   "description": "Le milieu d'un segment a pour coordonnées la demi-somme des coordonnées des extrémités.",
+   "role": "routine",
+   "etape": "Étape 1 : calcul de I, J et K"
+  },
+  {
+   "nom": "Vecteur normal par produit vectoriel",
+   "description": "Un vecteur normal à un plan défini par deux vecteurs directeurs non colinéaires s'obtient par leur produit vectoriel, qu'on peut simplifier par une colinéarité.",
+   "role": "cle",
+   "etape": "Étape 2 : recherche d'un vecteur normal au plan (IJK)"
+  },
+  {
+   "nom": "Équation cartésienne d'un plan",
+   "description": "Un plan de vecteur normal (a,b,c) a une équation ax+by+cz=d, et d se détermine en écrivant qu'un point connu du plan vérifie l'équation.",
+   "role": "routine",
+   "etape": "Étape 3 : équation x-y+z=1/2 du plan (IJK) à partir du point I"
+  },
+  {
+   "nom": "Représentation paramétrique d'une droite",
+   "description": "Une droite passant par un point donné et de vecteur directeur connu s'écrit comme ensemble de points dépendant d'un paramètre réel.",
+   "role": "routine",
+   "etape": "Étape 4 : paramétrage de la droite (FD)"
+  },
+  {
+   "nom": "Intersection droite-plan par substitution",
+   "description": "Reporter les coordonnées paramétrées de la droite dans l'équation du plan et résoudre l'équation en le paramètre pour trouver le point d'intersection.",
+   "role": "cle",
+   "etape": "Étape 5 : résolution de 2-3t=1/2 et obtention de M"
+  },
+  {
+   "nom": "Élimination des propositions par vérification",
+   "description": "Tester chaque proposition en vérifiant qu'elle appartient à la droite puis au plan, ce qui évite de recalculer l'intersection pour chaque choix.",
+   "role": "routine",
+   "etape": "Vérification finale des options B, C et D"
+  }
+ ],
+ "prerequis": [
+  "Repérage dans l'espace",
+  "Coordonnées du milieu",
+  "Produit vectoriel",
+  "Équation cartésienne d'un plan",
+  "Représentation paramétrique d'une droite",
+  "Intersection droite-plan"
+ ],
+ "piege": "Confondre le point d'intersection avec un point simplement visible sur la figure, ou oublier que la droite (FD) n'est pas une arête du cube et qu'il faut la paramétrer.",
+ "_jetons_sortie": 1037
+}

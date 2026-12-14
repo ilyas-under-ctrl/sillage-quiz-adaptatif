@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Équilibre d'une poulie à deux rayons (théorème des moments) couplée à un ressort",
+ "astuces": [
+  {
+   "nom": "Première loi de Newton",
+   "description": "Un corps en équilibre suspendu à un fil a une tension égale à son poids, la somme des forces étant nulle.",
+   "role": "routine",
+   "etape": "Équilibre de (S) : T1 = Mg"
+  },
+  {
+   "nom": "Théorème des moments",
+   "description": "Pour un solide en rotation autour d'un axe fixe, à l'équilibre la somme algébrique des moments des forces par rapport à l'axe est nulle ; les forces passant par l'axe ont un moment nul.",
+   "role": "cle",
+   "etape": "Équilibre de la poulie : T1 r1 - T2 r2 = 0"
+  },
+  {
+   "nom": "Symétrie des masses sur la tige",
+   "description": "Deux masses identiques placées symétriquement par rapport à l'axe ont des moments de poids opposés qui se compensent.",
+   "role": "routine",
+   "etape": "Moments des poids des masses m nuls sur la poulie"
+  },
+  {
+   "nom": "Équilibre d'un corps soumis à un ressort",
+   "description": "Pour un corps relié à un ressort tendu, la somme des forces verticales (tension, poids, force de rappel élastique k·Δl) est nulle à l'équilibre.",
+   "role": "cle",
+   "etape": "Équilibre de (S0) : T2 - mg - kΔl_e = 0"
+  },
+  {
+   "nom": "Analyse dimensionnelle",
+   "description": "Vérifier qu'une expression littérale a la dimension attendue (ici une longueur) pour éliminer les propositions incorrectes.",
+   "role": "routine",
+   "etape": "Contrôle de la forme g/k × masse, qui donne une longueur"
+  }
+ ],
+ "prerequis": [
+  "Première loi de Newton",
+  "Théorème des moments d'un solide en rotation",
+  "Loi de Hooke",
+  "Équilibre d'un solide",
+  "Analyse dimensionnelle"
+ ],
+ "piege": "Confondre le rapport des rayons (r1/r2 et non r2/r1) ou oublier que la tension du fil (2) n'est pas égale au poids de (S) : c'est le moment qui impose T2 = Mg r1/r2.",
+ "_jetons_sortie": 775
+}

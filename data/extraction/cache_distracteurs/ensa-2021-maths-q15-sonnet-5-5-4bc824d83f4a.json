@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Confond avec $\\sin$ : croit que quatre dérivées ramènent à $-f$",
+   "categorie": "notion",
+   "retour": "Tu appliques la périodicité de $\\sin$ (dérivée 4e = fonction elle-même) sans tenir compte du facteur $e^{-x}$ qui apporte un coefficient à chaque dérivation. Calcule $(-1+i)^4$ ou dérive pas à pas avec la formule du produit.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "$i^2=-1$ oublié dans $(-2i)^2$",
+   "categorie": "signe",
+   "retour": "En calculant $(-1+i)^4=(-2i)^2$, tu as pris $i^2=+1$. Rappelle-toi que $i^2=-1$, ce qui change le signe du résultat.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Coefficient $-3$ : confusion avec ordre de dérivation ou facteur",
+   "categorie": "calcul",
+   "retour": "Le coefficient $-3$ n'apparaît pas naturellement ici ; tu as sans doute mélangé le nombre de dérivations avec le facteur multiplicatif. Calcule $(-1+i)^2$ puis élève-le au carré.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 457
+}

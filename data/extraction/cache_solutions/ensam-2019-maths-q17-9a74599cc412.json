@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 (convergence).** La suite $(a_n)$ est croissante et majorée. D'après le théorème de la limite monotone, elle converge vers une limite finie $\\ell$.\n\n**Étape 2 (signe et minoration).** Comme $(a_n)$ est croissante, $a_n \\ge a_0 = 1$ pour tout $n$. En passant à la limite, $\\ell \\ge 1 > 0$. En particulier $\\ell + 2 \\neq 0$.\n\n**Étape 3 (équation de point fixe).** La fonction $f(x)=\\dfrac{2x+3}{x+2}$ est continue sur $[1,+\\infty[$. En passant à la limite dans $a_{n+1}=f(a_n)$, on obtient $\\ell = f(\\ell)$, soit :\n$$\\ell=\\frac{2\\ell+3}{\\ell+2}.$$\n\n**Étape 4 (résolution).** On multiplie par $\\ell+2$ :\n$$\\ell(\\ell+2)=2\\ell+3 \\iff \\ell^2+2\\ell=2\\ell+3 \\iff \\ell^2=3.$$\nLes solutions sont $\\ell=\\sqrt3$ ou $\\ell=-\\sqrt3$.\n\n**Étape 5 (conclusion).** Comme $\\ell \\ge 1$, on écarte $-\\sqrt3$. Donc $\\ell=\\sqrt3\\approx 1{,}732$.\n\n**Vérification.** $a_1 = \\dfrac{5}{3} \\approx 1{,}667$ et $a_2 = \\dfrac{19}{11} \\approx 1{,}727$ : les termes croissent bien vers $\\sqrt3$.",
+ "option": null,
+ "reponse": "\\sqrt{3}",
+ "valeur_numerique": 1.7320508,
+ "confiance": 0.98,
+ "_jetons_sortie": 748
+}

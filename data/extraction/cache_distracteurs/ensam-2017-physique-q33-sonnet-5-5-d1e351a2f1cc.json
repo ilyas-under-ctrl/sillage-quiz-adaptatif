@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Signe de la loi des mailles mal appliqué",
+   "categorie": "signe",
+   "retour": "Tu as écrit $u_R - U_{AB}=0$ au lieu de $u_R + U_{AB}=0$ : sans générateur, la somme des tensions dans la maille est nulle. Ce signe donnerait une exponentielle croissante, absurde pour une décharge.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Produit $RC_1$ placé du mauvais côté",
+   "categorie": "formule",
+   "retour": "Tu as mis $RC_1$ en facteur de $U_{AB}$ au lieu de la dérivée. Vérifie l'homogénéité : $RC_1$ est un temps et doit multiplier $\\dfrac{dU_{AB}}{dt}$ pour obtenir une tension.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Constante de temps inversée : $1/(RC_1)$ sur la dérivée",
+   "categorie": "formule",
+   "retour": "Tu as placé $\\dfrac{1}{RC_1}$ devant la dérivée, ce qui revient à inverser $\\tau$. Reprends $u_R=Ri=RC_1\\dfrac{dU_{AB}}{dt}$ puis $u_R+U_{AB}=0$ : le facteur est $RC_1$, un temps.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 491
+}

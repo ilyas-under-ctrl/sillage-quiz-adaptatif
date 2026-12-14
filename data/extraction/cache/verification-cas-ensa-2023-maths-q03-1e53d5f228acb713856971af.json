@@ -1,0 +1,4 @@
+{
+ "programme": "n = 150\nc = 0\nfor a in divisors(n):\n    if gcd(a, n // a) == 1:\n        c += 1\nreponse = c\noption = [4, 6, 8, 10].index(c)\n",
+ "remarque": "Couples ordonnés d'entiers positifs (a,b) avec ab=150 et pgcd 1 : 2^3 = 8, soit l'option 2."
+}

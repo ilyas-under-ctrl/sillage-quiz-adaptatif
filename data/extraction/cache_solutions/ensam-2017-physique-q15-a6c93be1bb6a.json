@@ -1,0 +1,8 @@
+{
+ "solution": "**1. Système et référentiel.** On étudie la bille (S), assimilée à un point matériel de masse $m$, dans le référentiel terrestre supposé galiléen. On note $\\vec{i'}$ le vecteur unitaire de l'axe $(Ox')$, orienté de O vers A, donc vers le haut de la pente.\n\n**2. Forces.** Les frottements sont négligés et le fil est coupé. La bille n'est donc soumise qu'à :\n- son poids $\\vec P = m\\vec g$ ;\n- la réaction $\\vec N$ de la piste, perpendiculaire à (AO) puisqu'il n'y a pas de frottement.\n\n**3. Deuxième loi de Newton.** On a $m\\vec a = \\vec P + \\vec N$.\n\n**4. Projection sur $(Ox')$.**\n- $\\vec N$ est perpendiculaire à l'axe : sa projection est nulle.\n- La composante du poids selon la pente vaut $mg\\sin\\alpha$. Elle est dirigée vers le bas de la pente, donc vers O, c'est-à-dire dans le sens contraire de $\\vec{i'}$. Sa projection vaut donc $-mg\\sin\\alpha$.\n\nOn obtient $m\\,a_{x'} = -mg\\sin\\alpha$, soit $a_{x'} = -g\\sin\\alpha$.\n\n**5. Résultat.**\n$$\\vec a = -g\\sin\\alpha\\;\\vec{i'}$$\nL'accélération est constante : le mouvement est rectiligne uniformément varié. Il est accéléré pendant la descente, car la vitesse et l'accélération sont toutes deux orientées vers O.\n\n**Piège classique.** L'accélération a la même expression pendant la montée et pendant la descente. Seul le sens de la vitesse change.",
+ "option": null,
+ "reponse": "\\vec a = -g\\sin\\alpha\\,\\vec{i'}",
+ "valeur_numerique": null,
+ "confiance": 0.85,
+ "_jetons_sortie": 850
+}

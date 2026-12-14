@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Facteur 1/n oublié et signe ignoré dans le calcul de l'intégrale",
+   "categorie": "formule",
+   "retour": "Dérive $e^{-nx^2}$ : tu obtiens $-2nx\\,e^{-nx^2}$, donc la primitive de $xe^{-nx^2}$ contient le facteur $-\\frac{1}{2n}$, pas $\\frac12$. Pense aussi à l'ordre des bornes ($\\int_1^0$).",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Minoration vraie mais jugée sans exploiter l'énoncé (deux réponses exactes)",
+   "categorie": "raisonnement",
+   "retour": "Calcule $I_n=-\\frac{1}{2n}\\left(1-e^{-n}\\right)$ et compare à $-\\frac12$ : cette minoration est vraie, mais elle est moins précise que la propriété sur la limite. Cherche la propriété la plus forte que donne le comportement de $I_n$ quand $n\\to+\\infty$.",
+   "plausible": false
+  },
+  "3": {
+   "erreur": "Conclut qu'aucune proposition n'est vraie, faute d'avoir calculé la limite",
+   "categorie": "raisonnement",
+   "retour": "Calcule d'abord $I_n$ avec la bonne primitive $-\\frac{1}{2n}e^{-nx^2}$ en respectant les bornes $1$ puis $0$, puis étudie sa limite par encadrement. Revérifie chaque proposition avant de conclure qu'aucune ne convient.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 566
+}

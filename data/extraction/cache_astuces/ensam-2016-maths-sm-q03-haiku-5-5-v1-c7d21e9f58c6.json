@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Condition de réalité d'une fraction complexe (lieu géométrique)",
+ "astuces": [
+  {
+   "nom": "Division euclidienne de polynômes",
+   "description": "Effectuer la division euclidienne du numérateur par le dénominateur pour séparer une partie polynomiale et un terme de la forme constante sur (z − a).",
+   "role": "cle",
+   "etape": "Étape 1 : écrire z²+z+1 = (z−1)(z+2)+3 pour isoler 3/(z−1)."
+  },
+  {
+   "nom": "Multiplication par le conjugué",
+   "description": "Pour mettre un quotient de complexes sous forme algébrique, multiplier numérateur et dénominateur par le conjugué du dénominateur.",
+   "role": "routine",
+   "etape": "Étape 2 : calcul de la partie imaginaire de 3/(z−1)."
+  },
+  {
+   "nom": "Réalité par la partie imaginaire nulle",
+   "description": "Un complexe est réel si et seulement si sa partie imaginaire est nulle ; on traduit ainsi la condition de réalité en équation sur x et y.",
+   "role": "routine",
+   "etape": "Étape 3 : écriture de la condition Im(...) = 0."
+  },
+  {
+   "nom": "Division par un facteur non nul",
+   "description": "Utiliser l'hypothèse de non-réalité (partie imaginaire non nulle) pour simplifier une équation produit en annulant le facteur qui ne peut pas être nul.",
+   "role": "cle",
+   "etape": "Étape 4 : division par y ≠ 0 pour obtenir le cercle."
+  },
+  {
+   "nom": "Interprétation géométrique d'une équation complexe",
+   "description": "Reconnaître dans une équation en x et y l'équation d'un cercle (centre et rayon) et exclure les points non admissibles.",
+   "role": "routine",
+   "etape": "Conclusion : identification du cercle de centre Ω(1;0) et de rayon √3, privé de ses points réels."
+  }
+ ],
+ "prerequis": [
+  "Forme algébrique d'un complexe",
+  "Conjugué d'un complexe",
+  "Partie réelle et partie imaginaire",
+  "Caractérisation des complexes réels",
+  "Équation cartésienne d'un cercle",
+  "Division euclidienne de polynômes"
+ ],
+ "piege": "Oublier d'exclure les deux points de l'axe réel situés sur le cercle (affixes 1±√3), alors que l'hypothèse z∉ℝ impose y≠0.",
+ "_jetons_sortie": 832
+}

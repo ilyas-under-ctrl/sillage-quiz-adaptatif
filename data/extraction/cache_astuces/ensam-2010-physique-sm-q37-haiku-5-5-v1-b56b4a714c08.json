@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Loi de décroissance radioactive, linéarisation par logarithme et lecture de pente",
+ "astuces": [
+  {
+   "nom": "Loi de décroissance exponentielle",
+   "description": "Un nombre de noyaux radioactifs décroît exponentiellement selon N(t)=N0 e^(-λt), λ étant la constante radioactive.",
+   "role": "routine",
+   "etape": "Écrire la loi N(t) de décroissance"
+  },
+  {
+   "nom": "Activité et dérivée du nombre de noyaux",
+   "description": "L'activité est l'opposé de la dérivée du nombre de noyaux, et elle est proportionnelle à ce nombre (A=λN).",
+   "role": "cle",
+   "etape": "Passer de N(t) à A(t)=A0 e^(-λt)"
+  },
+  {
+   "nom": "Linéarisation par logarithme népérien",
+   "description": "Prendre le logarithme népérien d'une loi exponentielle transforme celle-ci en fonction affine, dont la pente et l'ordonnée à l'origine donnent les paramètres physiques.",
+   "role": "cle",
+   "etape": "Appliquer ln aux deux membres pour obtenir ln(A)=ln(A0)-λt"
+  },
+  {
+   "nom": "Lecture de pente sur un graphe",
+   "description": "Identifier la pente d'une droite à partir de deux points lus sur le graphe, en appliquant le rapport de variations.",
+   "role": "routine",
+   "etape": "Calculer la pente à partir des points (3 ; 17,1) et (7 ; 16,6) pour vérifier"
+  },
+  {
+   "nom": "Conversion d'unités temporelles",
+   "description": "Convertir une pente exprimée par année en s^-1 pour comparer avec une constante donnée en unités SI.",
+   "role": "routine",
+   "etape": "Convertir 1 an en secondes pour retrouver λ"
+  }
+ ],
+ "prerequis": [
+  "Loi de décroissance radioactive",
+  "Activité radioactive",
+  "Fonction exponentielle et logarithme népérien",
+  "Fonction affine et pente",
+  "Conversion d'unités"
+ ],
+ "piege": "Confondre l'ordonnée à l'origine ln(A0) avec la pente, ou oublier de convertir la pente en années vers s^-1 avant comparaison avec λ.",
+ "_jetons_sortie": 769
+}

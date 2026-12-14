@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Association de condensateurs en parallèle et en série, loi des nœuds",
+ "astuces": [
+  {
+   "nom": "Loi des nœuds",
+   "description": "Au nœud d'un circuit, la somme des courants entrants est égale à la somme des courants sortants, ce qui relie les intensités des branches en dérivation au courant total.",
+   "role": "routine",
+   "etape": "Écriture de i = i1 + i2 au nœud"
+  },
+  {
+   "nom": "Branches en parallèle, même tension",
+   "description": "Des dipôles branchés en dérivation entre les mêmes deux nœuds sont soumis à une même tension, ce qui permet d'égaliser les tensions de branches.",
+   "role": "routine",
+   "etape": "Égalité u = u1 + u2 de la tension de la branche 2 avec celle de la branche 1"
+  },
+  {
+   "nom": "Capacité équivalente en série",
+   "description": "Des condensateurs en série se combinent selon l'inverse de la somme des inverses de leurs capacités ; n condensateurs identiques de capacité C donnent C/n.",
+   "role": "cle",
+   "etape": "Remplacement des deux condensateurs en série par Ceq = C/2 dans la branche 2"
+  },
+  {
+   "nom": "Relation courant-tension d'un condensateur",
+   "description": "L'intensité traversant un condensateur de capacité constante est proportionnelle à la dérivée de sa tension, i = C du/dt.",
+   "role": "routine",
+   "etape": "Expression de i1 = C du/dt et de i2 = (C/2) du/dt"
+  }
+ ],
+ "prerequis": [
+  "loi des nœuds",
+  "condensateur idéal",
+  "association de condensateurs en série",
+  "association de condensateurs en parallèle",
+  "dérivée d'une tension et intensité"
+ ],
+ "piege": "Oublier que les deux condensateurs en série de la branche 2 se combinent en C/2 et non en C, ce qui fausse le rapport i1/i2 qui vaut 2.",
+ "_jetons_sortie": 660
+}

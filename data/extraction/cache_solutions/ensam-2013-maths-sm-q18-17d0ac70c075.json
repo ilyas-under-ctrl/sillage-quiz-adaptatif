@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Le polynôme nul.** $P=0$ vérifie trivialement l'égalité. On suppose désormais $P\\neq 0$, de degré $n$.\n\n**Étape 2 – Petits degrés.**\n- Si $n\\le 1$, alors $P''=0$. L'égalité donne $P(2t)=0$ pour tout $t$, donc $P=0$ : contradiction.\n- Si $n=2$, $P''$ est une constante non nulle et $P'$ est de degré 1. Le membre de droite est alors de degré 1, alors que $P(2t)$ est de degré 2 : impossible.\n\n**Étape 3 – Comparaison des degrés pour $n\\ge 3$.** Le membre de gauche $P(2t)$ est de degré $n$. Le membre de droite $P'P''$ est de degré $(n-1)+(n-2)=2n-3$. L'égalité impose $n=2n-3$, donc $n=3$.\n\n**Étape 4 – Identification des coefficients.** On pose $P=at^3+bt^2+ct+d$ avec $a\\neq0$. On a :\n$$P(2t)=8at^3+4bt^2+2ct+d$$\n$$P'(t)P''(t)=(3at^2+2bt+c)(6at+2b)=18a^2t^3+18ab\\,t^2+(4b^2+6ac)t+2bc$$\n\n**Étape 5 – Résolution du système.** On identifie les coefficients terme à terme :\n- en $t^3$ : $8a=18a^2$, donc $a=\\frac49$ (car $a\\neq0$) ;\n- en $t^2$ : $4b=18ab=8b$, donc $b=0$ ;\n- en $t$ : $2c=4b^2+6ac=\\frac83c$, donc $c=0$ ;\n- constante : $d=2bc=0$.\n\n**Étape 6 – Vérification.** Pour $P=\\frac49t^3$ : $P'=\\frac43t^2$ et $P''=\\frac83t$, donc $P'P''=\\frac{32}{9}t^3$. Par ailleurs $P(2t)=\\frac49\\cdot 8t^3=\\frac{32}{9}t^3$. L'égalité est bien vérifiée.\n\n**Conclusion.** Les solutions sont $P=0$ et $P=\\frac49 t^3$.",
+ "option": null,
+ "reponse": "P=0 \\text{ ou } P(t)=\\frac{4}{9}t^3",
+ "valeur_numerique": null,
+ "confiance": 0.93,
+ "_jetons_sortie": 1364
+}

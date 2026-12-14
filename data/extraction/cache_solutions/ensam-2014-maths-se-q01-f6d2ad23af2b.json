@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Encadrer l'exponentielle.** Pour $1\\le k\\le n$, on a $0<\\frac{k}{n^2}\\le\\frac{1}{n}$. Comme $\\exp$ est croissante :\n$$1\\le e^{k/n^2}\\le e^{1/n}.$$\n\n**Étape 2 — Encadrer la suite.** Chaque terme $\\ln\\left(1+\\frac1k\\right)$ est strictement positif. On peut donc multiplier l'encadrement par ce terme, puis sommer :\n$$\\sum_{k=1}^{n}\\ln\\left(1+\\frac1k\\right)\\le u_n\\le e^{1/n}\\sum_{k=1}^{n}\\ln\\left(1+\\frac1k\\right).$$\n\n**Étape 3 — Somme télescopique.** On a $\\ln\\left(1+\\frac1k\\right)=\\ln(k+1)-\\ln k$. Les termes intermédiaires s'éliminent :\n$$\\sum_{k=1}^{n}\\ln\\left(1+\\frac1k\\right)=\\ln(n+1)-\\ln 1=\\ln(n+1).$$\n\n**Étape 4 — Conclusion.** On obtient $u_n\\ge\\ln(n+1)$. Or $\\ln(n+1)\\to+\\infty$. Par le théorème de minoration (comparaison) :\n$$\\lim_{n\\to+\\infty}u_n=+\\infty.$$\n\n**Remarque.** L'encadrement donne même $u_n\\sim\\ln(n+1)$, puisque $e^{1/n}\\to1$.\n\n**Piège classique.** Il ne s'agit pas d'une somme de Riemann. Le facteur $\\ln\\left(1+\\frac1k\\right)$ n'est pas de la forme $\\frac1n f\\left(\\frac kn\\right)$, donc la suite ne converge pas vers une intégrale.",
+ "option": null,
+ "reponse": "+\\infty",
+ "valeur_numerique": null,
+ "confiance": 0.85,
+ "_jetons_sortie": 882
+}

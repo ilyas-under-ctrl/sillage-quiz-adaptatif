@@ -1,0 +1,20 @@
+{
+ "options": {
+  "1": {
+   "fuite": true,
+   "type": "option",
+   "extrait": "Ton calcul semble juste, mais l'unité est fausse : $M = 56\\ \\mathrm{g\\cdot mol^{-1}}$ donne une masse en grammes, pas en milligrammes."
+  },
+  "2": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Ta masse est dix fois trop grande"
+  },
+  "3": {
+   "fuite": true,
+   "type": "option",
+   "extrait": "Tu cumules deux erreurs d'unités : la conversion de $250\\ \\mathrm{mL}$ en litres et l'unité de la masse finale."
+  }
+ },
+ "_jetons_sortie": 225
+}

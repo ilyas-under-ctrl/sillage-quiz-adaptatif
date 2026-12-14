@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : rapport de deux termes consécutifs.** Comme $C_{22}^{k+1}=C_{22}^k\\,\\dfrac{22-k}{k+1}$, on a pour $0\\le k\\le 21$ :\n$$\\frac{u_{k+1}}{u_k}=\\frac{22-k}{k+1}\\cdot\\frac{21}{20}.$$\n\n**Étape 2 : sens de variation.** Les termes sont strictement positifs, donc :\n$$u_{k+1}>u_k \\iff 21(22-k)>20(k+1) \\iff 462-21k>20k+20 \\iff 41k<442 \\iff k<\\frac{442}{41}\\approx 10{,}78.$$\nL'égalité $u_{k+1}=u_k$ est impossible, car $442/41$ n'est pas entier.\n\n**Étape 3 : conclusion.** La suite $(u_k)$ est donc strictement croissante pour $k\\le 10$, ce qui donne $u_{11}>u_{10}$. Elle est strictement décroissante à partir de $k=11$. Vérification : pour $k=11$, $\\dfrac{u_{12}}{u_{11}}=\\dfrac{11\\times 21}{12\\times 20}=\\dfrac{231}{240}<1$.\n\nLe terme maximal est donc $u_{11}$.\n\n**Piège à éviter :** répondre C ($k=10$). C'est la dernière valeur pour laquelle la suite croît, mais c'est $u_{11}$ qui est le plus grand terme.\n\nRéponse : **D**",
+ "option": 3,
+ "reponse": "k=11",
+ "valeur_numerique": 11,
+ "confiance": 0.97,
+ "_jetons_sortie": 799
+}

@@ -1,0 +1,40 @@
+{
+ "type_exercice": "Décharge d'un condensateur dans une résistance (circuit RC)",
+ "astuces": [
+  {
+   "nom": "Constante de temps RC",
+   "description": "Pour un circuit RC série, la constante de temps est le produit de la résistance par la capacité, et elle fixe l'échelle de temps de la charge ou de la décharge.",
+   "role": "cle",
+   "etape": "Calcul de τ = RC = 10 s"
+  },
+  {
+   "nom": "Loi de décharge exponentielle",
+   "description": "La tension aux bornes d'un condensateur qui se décharge dans une résistance décroît exponentiellement avec la constante de temps τ, à partir de sa valeur initiale.",
+   "role": "cle",
+   "etape": "Écriture de u_C(t) = U e^{-t/τ}"
+  },
+  {
+   "nom": "Loi d'Ohm avec tension aux bornes de R",
+   "description": "Lorsque le condensateur se décharge directement dans une résistance, la tension aux bornes de la résistance est égale à celle du condensateur, et l'intensité s'obtient par la loi d'Ohm.",
+   "role": "routine",
+   "etape": "Passage de u_C à i(t) = (U/R) e^{-t/τ}"
+  },
+  {
+   "nom": "Évaluation d'une exponentielle",
+   "description": "On calcule une exponentielle en exprimant l'argument comme un nombre entier de constantes de temps, puis on évalue la valeur numérique.",
+   "role": "routine",
+   "etape": "t/τ = 5 donc e^{-5} ≈ 6,74×10⁻³"
+  }
+ ],
+ "prerequis": [
+  "Condensateur et charge électrique",
+  "Circuit RC",
+  "Constante de temps",
+  "Loi d'Ohm",
+  "Équation différentielle du premier ordre",
+  "Fonction exponentielle",
+  "Conversion d'unités (µA, kΩ, µF)"
+ ],
+ "piege": "Oublier de convertir les unités (100 kΩ et 100 µF donnent τ = 10 s) ou confondre la tension initiale U avec le courant initial U/R, qui vaut ici 10 mA et non 1000 V.",
+ "_jetons_sortie": 714
+}

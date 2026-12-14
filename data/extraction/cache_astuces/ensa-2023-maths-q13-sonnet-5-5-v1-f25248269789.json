@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Équation du second degré complexe, somme des racines et partie imaginaire",
+ "astuces": [
+  {
+   "nom": "Relations coefficients-racines",
+   "description": "Pour une équation az²+bz+c=0, la somme des racines vaut -b/a, sans avoir à calculer les racines elles-mêmes.",
+   "role": "cle",
+   "etape": "Étape 1 : z1+z2 = 4i"
+  },
+  {
+   "nom": "Linéarité de la partie imaginaire",
+   "description": "La partie imaginaire est additive : la somme des parties imaginaires est la partie imaginaire de la somme.",
+   "role": "cle",
+   "etape": "Étape 2 : Im(z1)+Im(z2)=Im(4i)=4"
+  },
+  {
+   "nom": "Racine carrée d'un complexe",
+   "description": "Pour trouver δ tel que δ²=Δ, on cherche δ sous forme algébrique (ou trigonométrique) et on identifie, ou on devine une forme proportionnelle à (1+i).",
+   "role": "routine",
+   "etape": "Étape 3 : δ = 2√2(1+i) pour Δ = 16i"
+  },
+  {
+   "nom": "Calcul du discriminant complexe",
+   "description": "On calcule Δ=b²-4ac en développant soigneusement les puissances de i (i²=-1).",
+   "role": "routine",
+   "etape": "Étape 3 : Δ = 16i"
+  }
+ ],
+ "prerequis": [
+  "Relations coefficients-racines (Viète)",
+  "Équation du second degré dans C",
+  "Partie réelle et partie imaginaire",
+  "Racines carrées d'un nombre complexe"
+ ],
+ "piege": "Se tromper de signe dans -b/a (en obtenant -4i, soit -4) ou confondre somme et produit des racines.",
+ "_jetons_sortie": 596
+}

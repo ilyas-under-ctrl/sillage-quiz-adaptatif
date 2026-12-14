@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Intégrale de fonction trigonométrique de forme u'/u (logarithme), comparaison de deux intégrales par changement de variable",
+ "astuces": [
+  {
+   "nom": "Primitive de la forme u'/u",
+   "description": "Reconnaître une fraction dont le numérateur est la dérivée du dénominateur (ou son opposé) et en déduire une primitive en logarithme du dénominateur, en valeur absolue si nécessaire.",
+   "role": "cle",
+   "etape": "Étapes 1 et 2 : primitives de cos x / sin x et de sin x / cos x"
+  },
+  {
+   "nom": "Signe de la fonction sur l'intervalle",
+   "description": "Vérifier que la fonction à l'intérieur du logarithme ne s'annule pas et garde un signe constant sur l'intervalle d'intégration, pour pouvoir supprimer la valeur absolue.",
+   "role": "routine",
+   "etape": "Étapes 1 et 2 : sin x > 0 et cos x > 0 sur [π/6, π/3]"
+  },
+  {
+   "nom": "Évaluation de valeurs trigonométriques remarquables",
+   "description": "Utiliser les valeurs usuelles des sinus et cosinus des angles remarquables pour simplifier les bornes d'une primitive.",
+   "role": "routine",
+   "etape": "Étapes 1 et 2 : calcul de sin(π/3), sin(π/6), cos(π/3), cos(π/6)"
+  },
+  {
+   "nom": "Changement de variable par complémentaire",
+   "description": "Substituer x par π/2 moins x pour échanger sin et cos, en tenant compte du signe de dx et de l'inversion des bornes.",
+   "role": "cle",
+   "etape": "Étape 3 : vérification par t = π/2 − x"
+  },
+  {
+   "nom": "Propriétés des logarithmes",
+   "description": "Transformer une différence de logarithmes en logarithme d'un quotient, puis simplifier le quotient obtenu.",
+   "role": "routine",
+   "etape": "Étapes 1 et 2 : passage de la différence de logarithmes à ln√3"
+  }
+ ],
+ "prerequis": [
+  "Primitives usuelles",
+  "Intégrale définie et formule de Newton-Leibniz",
+  "Dérivée de la fonction logarithme et de la composée",
+  "Changement de variable dans une intégrale",
+  "Valeurs remarquables de sin et cos",
+  "Propriétés du logarithme népérien"
+ ],
+ "piege": "Oublier le signe moins dans la primitive de sin x / cos x (qui vaut −ln(cos x)) ou ne pas voir que le changement de variable t = π/2 − x inverse les bornes et compense le signe de dx.",
+ "_jetons_sortie": 901
+}

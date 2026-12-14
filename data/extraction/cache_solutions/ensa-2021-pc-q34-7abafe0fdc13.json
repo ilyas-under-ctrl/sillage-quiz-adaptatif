@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Écart angulaire.** Pour une fente de largeur $a$, l'écart angulaire entre le milieu de la tache centrale et la première extinction vaut :\n$$\\theta = \\frac{\\lambda}{a}$$\n\n**Étape 2 — Lien avec la largeur $L$ de la tache.** La tache centrale s'étend de part et d'autre du centre, sur une demi-largeur $L/2$. Comme $\\theta$ est petit, $\\tan\\theta \\approx \\theta$, d'où :\n$$\\tan\\theta \\approx \\theta = \\frac{L/2}{D}$$\n\n**Étape 3 — Expression de $L$.** En égalant les deux expressions de $\\theta$ :\n$$L = \\frac{2\\lambda D}{a}$$\n\n**Étape 4 — Application numérique.** Avec $\\lambda = 620\\times10^{-9}\\ \\mathrm{m}$, $D = 2{,}50\\ \\mathrm{m}$ et $a = 0{,}20\\times10^{-3}\\ \\mathrm{m}$ :\n$$L = \\frac{2\\times 620\\times10^{-9}\\times 2{,}50}{0{,}20\\times10^{-3}} = \\frac{3{,}1\\times10^{-6}}{2{,}0\\times10^{-4}} = 1{,}55\\times10^{-2}\\ \\mathrm{m}$$\nsoit $L = 15{,}5\\ \\mathrm{mm}$.\n\n**Pour écarter les autres options.** Le piège classique consiste à oublier le facteur 2 : on obtiendrait alors la demi-largeur, $7{,}75\\ \\mathrm{mm}$, qui ne figure pas parmi les propositions. Les valeurs A, C et D ne correspondent à aucun calcul correct.\n\n**Réponse : B**",
+ "option": 1,
+ "reponse": "L=\\frac{2\\lambda D}{a}=15{,}5\\ \\mathrm{mm}",
+ "valeur_numerique": 15.5,
+ "confiance": 0.97,
+ "_jetons_sortie": 826
+}

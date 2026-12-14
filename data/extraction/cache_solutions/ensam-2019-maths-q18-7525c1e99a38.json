@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Développement de $f$.** D'après la formule du binôme de Newton :\n$$f(x)=(x+1)^n=\\sum_{k=0}^{n} C_n^k x^k.$$\n\n**Étape 2 – Première dérivée, à partir du développement.** La dérivée d'une somme est la somme des dérivées, et le terme constant $C_n^0$ a une dérivée nulle :\n$$f'(x)=\\sum_{k=1}^{n} k\\,C_n^k x^{k-1}.$$\n\n**Étape 3 – Seconde dérivée, directement.** Avec $(u^n)'=n\\,u'\\,u^{n-1}$ et $u(x)=x+1$ :\n$$f'(x)=n(x+1)^{n-1}.$$\n\n**Étape 4 – Identification.** Les deux expressions représentent la même fonction. On les égale pour $x=1$ :\n$$\\sum_{k=1}^{n} k\\,C_n^k = n\\cdot 2^{n-1}.$$\n\n**Étape 5 – Conclusion.** La somme du membre de gauche est exactement $S_n$. Donc :\n$$S_n=n\\,2^{n-1}.$$\n\n**Vérification pour $n=2$ :** $C_2^1+2C_2^2=2+2=4$ et $2\\cdot2^{1}=4$. Le résultat est cohérent.",
+ "option": null,
+ "reponse": "S_n=n\\,2^{n-1}",
+ "valeur_numerique": null,
+ "confiance": 0.99,
+ "_jetons_sortie": 577
+}

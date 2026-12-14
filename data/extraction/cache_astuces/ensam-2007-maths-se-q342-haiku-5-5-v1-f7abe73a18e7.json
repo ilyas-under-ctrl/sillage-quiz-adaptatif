@@ -1,0 +1,38 @@
+{
+ "type_exercice": "PGCD d'expressions polynomiales en entier (sommes de cubes, identité de Nicomaque)",
+ "astuces": [
+  {
+   "nom": "Identité de Nicomaque",
+   "description": "La somme des cubes des n premiers entiers est égale au carré de la somme de ces entiers, soit le carré de n(n+1)/2.",
+   "role": "cle",
+   "etape": "Écrire S_{2p+1} et S_{2p+2} comme des carrés d'entiers factorisés"
+  },
+  {
+   "nom": "Factorisation par facteur commun",
+   "description": "Mettre en évidence un facteur commun aux deux nombres pour le sortir du pgcd.",
+   "role": "routine",
+   "etape": "Extraire (p+1) hors du pgcd des racines"
+  },
+  {
+   "nom": "PGCD et carré",
+   "description": "Le pgcd des carrés est le carré du pgcd, et le pgcd est compatible avec la multiplication par un entier commun.",
+   "role": "routine",
+   "etape": "Passer du pgcd des carrés au carré du pgcd des racines"
+  },
+  {
+   "nom": "Diviseur commun via différence",
+   "description": "Un diviseur commun de deux entiers divise leur différence ; on en déduit le pgcd en examinant la parité.",
+   "role": "cle",
+   "etape": "Montrer que (2p+1) et (2p+3) sont premiers entre eux"
+  }
+ ],
+ "prerequis": [
+  "Somme des cubes",
+  "Pgcd",
+  "Divisibilité",
+  "Propriétés du pgcd (multiplication par un entier, carré)",
+  "Parité"
+ ],
+ "piege": "Oublier que le facteur commun (p+1) sort du pgcd et conclure à 1 au lieu de (p+1)^2, ou croire à tort que 2p+1 et 2p+3 ont un pgcd égal à 2 à cause de leur écart.",
+ "_jetons_sortie": 624
+}

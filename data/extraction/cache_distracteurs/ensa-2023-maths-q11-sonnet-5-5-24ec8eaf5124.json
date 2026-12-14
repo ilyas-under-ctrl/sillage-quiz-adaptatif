@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Terme en cos 2x oublié : I pris égal à (I+J)/2",
+   "categorie": "raisonnement",
+   "retour": "Tu as supposé $I=J$, donc $I=\\frac{I+J}{2}$, mais $\\sin^2 x$ et $\\cos^2 x$ ne sont pas symétriques ici à cause du facteur $x^2$. Calcule aussi $J-I=\\int_0^{\\pi/2}x^2\\cos 2x\\,dx$ par parties.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Division par 2 oubliée : on obtient I+J-(J-I)=2I",
+   "categorie": "calcul",
+   "retour": "En combinant $I+J$ et $J-I$, tu obtiens $2I$, pas $I$. Pense à diviser par 2 à la fin de la dernière étape.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Valeur négative issue d'une erreur de signe, impossible pour un intégrande positif",
+   "categorie": "signe",
+   "retour": "Ton résultat est négatif alors que $x^2\\sin^2 x\\ge 0$ sur l'intervalle : $I$ est forcément positive. Vérifie les signes dans les intégrations par parties et le calcul de $I+J$.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 466
+}

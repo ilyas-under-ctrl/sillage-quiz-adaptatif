@@ -1,0 +1,8 @@
+{
+ "solution": "On utilise l'identité classique (avec $j^3=1$, $1+j+j^2=0$) :\n$$x^3+y^3+w^3-3xyw=(x+y+w)(x+jy+j^2w)(x+j^2y+jw).$$\nVérification : $(x+jy+j^2w)(x+j^2y+jw)=x^2+y^2+w^2+(j+j^2)(xy+xw+yw)=x^2+y^2+w^2-xy-xw-yw$, puis multiplication par $(x+y+w)$.\n\nAvec $x=z$, $y=a$, $w=b$ :\n$$z^3-3abz+a^3+b^3=(z+a+b)(z+ja+j^2b)(z+j^2a+jb).$$\n\nUn produit est nul si et seulement si l'un des facteurs est nul, d'où les solutions :\n$$z_1=-a-b,\\quad z_2=-aj-bj^2,\\quad z_3=-aj^2-bj.$$\n\nContrôle : la somme des racines vaut $-(a+b)(1+j+j^2)=0$, cohérent avec l'absence de terme en $z^2$.\n\nLes options A, C, D comportent des erreurs de signe sur $a$ ou $b$.\n\nRéponse : B",
+ "option": 1,
+ "reponse": "-a-b,\\ -aj-bj^2,\\ -aj^2-bj",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 1357
+}

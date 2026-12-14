@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Négation d'une implication (logique)",
+ "astuces": [
+  {
+   "nom": "Réécriture de l'implication",
+   "description": "Remplacer une implication « A ⇒ B » par son équivalence « non A ou B » pour pouvoir appliquer les règles de négation.",
+   "role": "cle",
+   "etape": "Étape 2 : passage de V ⇒ M à ¬V ∨ M"
+  },
+  {
+   "nom": "Lois de De Morgan",
+   "description": "La négation d'une disjonction est la conjonction des négations, ce qui transforme « non A ou B » en « A et non B ».",
+   "role": "cle",
+   "etape": "Étape 3 : calcul de ¬(¬V ∨ M) pour obtenir V ∧ ¬M"
+  },
+  {
+   "nom": "Formalisation des propositions",
+   "description": "Associer une lettre à chaque proposition atomique de l'énoncé pour écrire la structure logique avant de la manipuler.",
+   "role": "routine",
+   "etape": "Étape 1 : poser V et M"
+  },
+  {
+   "nom": "Traduction du langage formel",
+   "description": "Reformuler la proposition logique obtenue en phrase française correcte en conservant les connecteurs.",
+   "role": "routine",
+   "etape": "Étape 4 : rédaction de la négation en français"
+  }
+ ],
+ "prerequis": [
+  "Logique propositionnelle",
+  "Implication et équivalence logique",
+  "Négation",
+  "Lois de De Morgan",
+  "Contraposée"
+ ],
+ "piege": "Nier « si A alors B » en écrivant « si A alors non B », ou confondre la négation avec la contraposée ou la réciproque.",
+ "_jetons_sortie": 543
+}

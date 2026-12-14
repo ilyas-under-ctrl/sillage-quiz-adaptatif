@@ -1,0 +1,20 @@
+{
+ "options": {
+  "0": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Si cette limite est infinie, la direction est celle de l'axe $(Oy)$, pas celle de $y=0$."
+  },
+  "1": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Si elle est infinie, il n'y a pas d'asymptote oblique."
+  },
+  "2": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Étudie la limite de $f$ en $0^+$ : $\\frac{e^x-1}{x}\\to 1$ et $\\ln x\\to-\\infty$."
+  }
+ },
+ "_jetons_sortie": 212
+}

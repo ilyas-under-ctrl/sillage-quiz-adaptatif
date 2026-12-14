@@ -1,0 +1,24 @@
+{
+ "type_exercice": "Probabilité conditionnelle dans une urne après ajout d'une boule",
+ "astuces": [
+  {
+   "nom": "Recomposition de l'urne",
+   "description": "Après l'ajout ou le retrait d'une boule dans une urne, recalculer la composition exacte de l'urne avant de calculer une probabilité.",
+   "role": "cle",
+   "etape": "Étape 1 : ajouter la boule verte à la composition initiale de U2 (2 jaunes, 2 vertes) pour obtenir 2 jaunes et 3 vertes"
+  },
+  {
+   "nom": "Probabilité d'équiprobabilité",
+   "description": "Lors d'un tirage au hasard dans une urne, la probabilité d'un événement est le nombre de boules favorables divisé par le nombre total de boules.",
+   "role": "routine",
+   "etape": "Étape 2 : calculer 3/5 = 0,60 comme rapport des boules vertes sur le total"
+  }
+ ],
+ "prerequis": [
+  "Probabilité conditionnelle",
+  "Équiprobabilité",
+  "Dénombrement dans une urne"
+ ],
+ "piege": "Oublier la boule ajoutée dans U2 et garder le total de 4 boules, ce qui conduit à un résultat faux.",
+ "_jetons_sortie": 417
+}

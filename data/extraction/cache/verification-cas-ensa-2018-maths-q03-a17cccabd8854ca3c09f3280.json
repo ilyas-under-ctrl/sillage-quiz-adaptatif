@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = Symbol('x')\nreponse = limit(log(x)*log(log(x)), x, 1, '+')\noption = 1 if reponse == 0 else None",
+ "remarque": "En posant t = ln x tendant vers 0+, t ln t tend vers 0, donc la limite vaut 0 (option 1)."
+}

@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nA=Matrix([0,0,0]);B=Matrix([1,0,0]);D=Matrix([0,1,0]);E=Matrix([0,0,1])\nF=B+E;H=D+E;C=B+D\nI=(A+B)/2;J=(E+H)/2;K=(B+C)/2\nd=D-F\nn=(J-I).cross(K-I)\northo=(d.cross(n)==Matrix([0,0,0]))\nreponse=ortho\noption=0 if ortho else 1\n",
+ "remarque": "FD est colinéaire à la normale du plan (IJK), donc orthogonale au plan : option 0."
+}

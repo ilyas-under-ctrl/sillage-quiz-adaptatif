@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : cardinal de $E$.** Les éléments $a,b,c,d,e,f,g$ sont distincts, donc $\\mathrm{card}(E)=7$.\n\n**Étape 2 : principe de comptage.** Une partie $A$ de $E$ est déterminée par un choix binaire pour chacun des 7 éléments : il appartient à $A$ ou non. Le principe multiplicatif donne $2\\times2\\times\\cdots\\times2=2^7$ parties.\n\n**Étape 3 : vérification par les combinaisons.** On peut aussi compter les parties selon leur cardinal $k$. Par la formule du binôme :\n$$\\sum_{k=0}^{7}\\binom{7}{k}=(1+1)^7=2^7.$$\n\n**Étape 4 : résultat.**\n$$\\mathrm{card}\\,\\mathcal{P}(E)=2^7=128.$$\n\n**Piège à éviter :** ne pas oublier la partie vide $\\emptyset$ ni $E$ lui-même. Les compter tous les deux fait partie du résultat.",
+ "option": null,
+ "reponse": "2^7=128",
+ "valeur_numerique": 128,
+ "confiance": 0.99,
+ "_jetons_sortie": 445
+}

@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Chaque terme tend vers 0, donc la somme tend vers 0",
+   "categorie": "raisonnement",
+   "retour": "Tu as conclu que la somme tend vers $0$ parce que chaque terme tend vers $0$. Mais le nombre de termes, $2n+1$, grandit aussi : compare-le à la taille de chaque terme, environ $\\frac{1}{n}$.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Nombre de termes pris égal à n au lieu de 2n+1",
+   "categorie": "lecture_enonce",
+   "retour": "Tu sembles avoir compté $n$ termes (ou oublié le facteur $2$) en encadrant la somme. Relis la borne supérieure : la somme va de $k=1$ à $2n+1$, donc elle contient $2n+1$ termes, chacun voisin de $\\frac{1}{n}$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Nombre de termes 2n+1 pris pour n, soit n termes",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as probablement compté $n$ termes de taille voisine de $\\frac{1}{n}$, d'où une limite égale à $1$. Recompte les indices : $k$ varie de $1$ à $2n+1$, et ce nombre de termes change la limite de l'encadrement.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 486
+}

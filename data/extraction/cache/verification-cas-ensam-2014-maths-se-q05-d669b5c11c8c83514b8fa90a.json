@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\na = Symbol('a')\nn = Symbol('n')\nreponse = sin(a)/(2**n*sin(a/2**n))\n# vérification numérique pour n=3\nv = 1\nfor k in range(1, 4):\n    v = v*cos(Rational(1,1)/2**k)\nw = sin(1)/(8*sin(Rational(1,8)))\n",
+ "remarque": "Produit télescopique via sin(2x)=2 sin x cos x : D = sin(a)/(2^n sin(a/2^n))."
+}

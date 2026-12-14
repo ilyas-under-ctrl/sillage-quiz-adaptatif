@@ -1,0 +1,8 @@
+{
+ "solution": "1) Système : le point $M$ de masse $m$. Il subit son poids $m\\vec g$ et la réaction $\\vec R$ de la gouttière. Sans frottements, $\\vec R$ est normale à la trajectoire et ne travaille pas. Seul le poids travaille, donc l'énergie mécanique se conserve.\n\n2) Origine de l'énergie potentielle de pesanteur : le niveau de $O$ et $I$ ($z=0$). En $A$ : $z_A=h$ et $v_A=0$, donc $E_m(A)=mgh$.\n\n3) Altitude de $M$ dans le cercle : le centre $C$ est à l'altitude $a$ et $\\theta$ est mesuré depuis la verticale descendante. On a donc $z_M = a - a\\cos\\theta = a(1-\\cos\\theta)$. Vérifications : $z=0$ en $I$ ($\\theta=0$) et $z=2a$ en $B$ ($\\theta=\\pi$).\n\n4) Conservation de l'énergie mécanique entre $A$ et $M$ :\n$$mgh = \\frac12 m V_M^2 + mga(1-\\cos\\theta)$$\n\n5) On isole la vitesse :\n$$V_M=\\sqrt{2g\\left[h-a(1-\\cos\\theta)\\right]}$$\n\nCette expression n'a de sens que tant que $M$ reste en contact avec la gouttière, c'est-à-dire tant que la réaction normale reste positive ou nulle.",
+ "option": null,
+ "reponse": "V_M=\\sqrt{2g\\left[h-a(1-\\cos\\theta)\\right]}",
+ "valeur_numerique": null,
+ "confiance": 0.93,
+ "_jetons_sortie": 723
+}

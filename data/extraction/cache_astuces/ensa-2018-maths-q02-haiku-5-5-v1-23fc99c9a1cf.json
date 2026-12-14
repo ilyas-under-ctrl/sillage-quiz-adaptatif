@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Limite d'une suite bornée divisée par n (théorème des gendarmes)",
+ "astuces": [
+  {
+   "nom": "Majoration d'une suite bornée",
+   "description": "Encadrer une expression contenant sin et cos par des constantes grâce à leurs bornes -1 et 1 (et leurs puissances positives).",
+   "role": "cle",
+   "etape": "Étape 1 : encadrer le numérateur entre deux constantes"
+  },
+  {
+   "nom": "Division par une suite positive",
+   "description": "Diviser un encadrement par une quantité strictement positive en conservant le sens des inégalités.",
+   "role": "routine",
+   "etape": "Étape 2 : diviser l'encadrement par n pour n ≥ 1"
+  },
+  {
+   "nom": "Théorème des gendarmes",
+   "description": "Si une suite est encadrée par deux suites de même limite, elle admet cette limite commune.",
+   "role": "cle",
+   "etape": "Étape 3 : passer à la limite dans l'encadrement"
+  },
+  {
+   "nom": "Élimination des options par ordre de grandeur",
+   "description": "Vérifier qu'une quantité bornée divisée par une suite tendant vers l'infini ne peut pas tendre vers une limite non nulle ni vers l'infini.",
+   "role": "routine",
+   "etape": "Étape 4 : écarter B, C et D"
+  }
+ ],
+ "prerequis": [
+  "Suites numériques",
+  "Limites de suites",
+  "Théorème des gendarmes",
+  "Fonctions sinus et cosinus bornées",
+  "Inégalités et encadrements"
+ ],
+ "piege": "Croire que le numérateur tend vers une limite parce qu'il est borné : sin²n et cos³n n'ont pas de limite, mais la division par n suffit à faire tendre l'ensemble vers 0.",
+ "_jetons_sortie": 597
+}

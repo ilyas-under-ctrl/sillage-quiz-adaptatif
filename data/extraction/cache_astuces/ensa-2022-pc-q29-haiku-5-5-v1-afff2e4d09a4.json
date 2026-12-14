@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Nombre de photons émis par seconde à partir de la puissance d'une source monochromatique",
+ "astuces": [
+  {
+   "nom": "Énergie d'un photon",
+   "description": "Calculer l'énergie d'un photon à partir de la constante de Planck, de la célérité de la lumière et de la longueur d'onde, via E = hc/λ.",
+   "role": "cle",
+   "etape": "Calcul de l'énergie E d'un photon de longueur d'onde 630 nm"
+  },
+  {
+   "nom": "Puissance comme débit d'énergie",
+   "description": "Interpréter la puissance comme énergie transportée par unité de temps, de sorte que le nombre de particules émises par seconde vaut P divisé par l'énergie d'une particule.",
+   "role": "cle",
+   "etape": "Passage de la puissance P au nombre N = P/E de photons par seconde"
+  },
+  {
+   "nom": "Conversion d'unités SI",
+   "description": "Convertir les préfixes (nanomètre, milliwatt) en puissances de 10 avant le calcul numérique, puis exprimer le résultat en notation scientifique.",
+   "role": "routine",
+   "etape": "Passage de 630 nm et 2 mW aux unités SI et calcul numérique"
+  },
+  {
+   "nom": "Vérification d'ordre de grandeur",
+   "description": "Traduire un résultat en notation scientifique vers un nombre en langage courant (millions, milliards) et comparer les propositions à un facteur 10 près.",
+   "role": "routine",
+   "etape": "Conversion de 6,3×10^15 en « 6 millions de milliards » et élimination des options"
+  }
+ ],
+ "prerequis": [
+  "Énergie d'un photon E = hν",
+  "Relation célérité, fréquence et longueur d'onde",
+  "Puissance et énergie",
+  "Notation scientifique et conversion d'unités"
+ ],
+ "piege": "Oublier de convertir les nanomètres en mètres (10^-9) ou les milliwatts en watts (10^-3), ce qui décale le résultat d'un facteur 10^6 ou 10^3 et conduit à une mauvaise option.",
+ "_jetons_sortie": 702
+}

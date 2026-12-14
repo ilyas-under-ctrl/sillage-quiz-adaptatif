@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Système et forces.** On étudie le projectile dans le référentiel terrestre, supposé galiléen. Les frottements de l'air sont négligés, donc le projectile n'est soumis qu'à son poids : c'est une chute libre verticale.\n\n**Étape 2 — Conservation de l'énergie mécanique.** Seul le poids (force conservative) travaille, donc l'énergie mécanique se conserve. On prend l'origine des altitudes au sol.\n\nAu point le plus haut, la vitesse s'annule :\n$$\\frac{1}{2}mv_0^2 = mgh_{max}$$\n\n**Étape 3 — Expression littérale.** On simplifie par $m$ :\n$$h_{max} = \\frac{v_0^2}{2g}$$\n\n**Étape 4 — Application numérique.**\n$$h_{max} = \\frac{(50\\ \\mathrm{m/s})^2}{2\\times 10\\ \\mathrm{m/s^2}} = \\frac{2500}{20} = 125\\ \\mathrm{m}$$\n\n**Vérification par la cinématique.** La durée de montée est $t = v_0/g = 5\\ \\mathrm{s}$. La hauteur atteinte est alors $h = v_0 t - \\frac{1}{2}gt^2 = 250 - 125 = 125\\ \\mathrm{m}$, ce qui confirme le résultat.\n\n**Piège à éviter.** Oublier le facteur 2 au dénominateur donne $250\\ \\mathrm{m}$, valeur absente des propositions. Les autres options ne correspondent à aucun calcul correct.\n\n**Réponse : D**",
+ "option": 3,
+ "reponse": "h_{max}=125\\ \\mathrm{m}",
+ "valeur_numerique": 125,
+ "confiance": 0.99,
+ "_jetons_sortie": 661
+}

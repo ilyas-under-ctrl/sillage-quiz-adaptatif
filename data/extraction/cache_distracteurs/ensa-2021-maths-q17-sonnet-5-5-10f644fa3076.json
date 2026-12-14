@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "A pris x au lieu du produit xy, ou oublié y = 2",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as probablement donné la valeur de la partie réelle $x=1$ au lieu du produit demandé. Termine la résolution avec la partie imaginaire $y$, puis calcule $\\mathrm{Re}(u)\\times \\mathrm{Im}(u)$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Confusion entre produit et somme, ou valeur de y prise",
+   "categorie": "lecture_enonce",
+   "retour": "Tu retrouves la valeur de la partie imaginaire, ou tu as mal lu l'opération demandée : on veut une somme ici, pas un produit. Calcule $x+y$ avec $x=1$ et la valeur exacte de $y$ trouvée en résolvant $(y-?)^2=0$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Partie réelle supposée nulle, ou 4x=4 mal exploitée",
+   "categorie": "raisonnement",
+   "retour": "Une solution imaginaire pur exigerait $x=0$, or l'identification des parties imaginaires $4x=4$ donne une autre valeur de $x$. Revois cette équation avant de conclure sur la nature de $u$.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 471
+}

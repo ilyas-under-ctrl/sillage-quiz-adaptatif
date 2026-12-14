@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Point de passage et vecteur directeur tous deux faux, sans lien avec le plan",
+   "categorie": "plausible_placeholder",
+   "retour": "Vérifie deux choses : pour $t=0$, la droite doit passer par $A(-1,2,-3)$, et son vecteur directeur doit être normal au plan, donc lu dans les coefficients $(2,-3,4)$. Refais le calcul pas à pas en commençant par ces deux contrôles.",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "Point de passage faux et vecteur directeur non colinéaire à la normale",
+   "categorie": "plausible_placeholder",
+   "retour": "Pour $t=0$, cette droite ne passe pas par $A$, et son vecteur directeur $(2,-2,-4)$ n'est pas celui du plan. Lis la normale dans les coefficients de $x$, $y$, $z$, puis écris $A+t\\vec n$ pas à pas.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "Abscisse de A mal recopiée et vecteur directeur mal lu (coefficients 2, -1, 1)",
+   "categorie": "lecture_enonce",
+   "retour": "Pour $t=0$ tu obtiens $x=-3$ au lieu de l'abscisse de $A$, et le vecteur $(2,-1,1)$ n'est pas la normale du plan. Relis les coefficients de $x$, $y$, $z$ dans l'équation du plan et recopie soigneusement les coordonnées de $A$.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 545
+}

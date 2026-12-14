@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : la partie entière de $x^2$.** Pour $x\\in\\,]-1,1[$, on a $0\\le x^2<1$. Donc $[x^2]=0$ au voisinage de $0$.\n\n**Étape 2 : à droite de $0$.** Pour $x\\in[0,1[$, on a $[x]=0$, donc $[x]^2=0$. Ainsi $[x^2]-[x]^2=0$, et\n$$\\lim_{x\\to0^+}\\left([x^2]-[x]^2\\right)=0.$$\n\n**Étape 3 : à gauche de $0$.** Pour $x\\in\\,]-1,0[$, on a $[x]=-1$, donc $[x]^2=1$. Ainsi $[x^2]-[x]^2=0-1=-1$, et\n$$\\lim_{x\\to0^-}\\left([x^2]-[x]^2\\right)=-1.$$\n\n**Étape 4 : conclusion.** Les limites à droite ($0$) et à gauche ($-1$) sont différentes. La limite en $0$ n'existe donc pas, et il n'y a pas de valeur $\\ell$.\n\nL'énoncé suppose l'existence de $\\ell$, ce qui est faux. Si l'on ne retient que la limite à droite (ou la valeur en $0$), on trouve $0$.\n\n**Piège classique :** oublier que $[x]=-1$ pour $x$ légèrement négatif, et conclure trop vite que $\\ell=0$.",
+ "option": null,
+ "reponse": "\\text{La limite n'existe pas : } \\lim_{0^+}=0,\\ \\lim_{0^-}=-1",
+ "valeur_numerique": null,
+ "confiance": 0.6,
+ "_jetons_sortie": 823
+}

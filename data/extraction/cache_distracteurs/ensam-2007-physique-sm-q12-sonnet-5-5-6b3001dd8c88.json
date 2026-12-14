@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "B dans le plan du cercle : B non perpendiculaire à la vitesse",
+   "categorie": "raisonnement",
+   "retour": "Pour une trajectoire circulaire dans le plan, la force $-e\\vec V\\wedge\\vec B$ doit rester dans ce plan. Avec $\\vec B$ dans le plan, elle en sortirait : revois quelle direction de $\\vec B$ est nécessaire.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "B dans le plan du cercle : B non perpendiculaire à la vitesse",
+   "categorie": "raisonnement",
+   "retour": "Si $\\vec B$ est dans le plan, la force de Lorentz $\\vec F=-e\\vec V\\wedge\\vec B$ est perpendiculaire à ce plan et ne peut pas courber la trajectoire dans le plan. Demande-toi d'abord quelle direction de $\\vec B$ est compatible avec un cercle.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Règle de la main droite appliquée sans tenir compte de la charge négative",
+   "categorie": "signe",
+   "retour": "Tu as oublié que l'électron a une charge $q=-e$ : la force $-e\\vec V\\wedge\\vec B$ est opposée à celle d'une charge positive. Reprends le produit vectoriel au point le plus bas du cercle avec le bon signe.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 505
+}

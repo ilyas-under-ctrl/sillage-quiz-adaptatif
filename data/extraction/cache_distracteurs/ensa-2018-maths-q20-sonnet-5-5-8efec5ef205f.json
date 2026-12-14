@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Bornes de la somme inversées : « au plus 6 » au lieu de « au moins 6 »",
+   "categorie": "lecture_enonce",
+   "retour": "Tu as sommé de $n=0$ à $n=6$, ce qui décrit « au plus 6 bonnes réponses ». « Au moins 6 » signifie $n\\ge 6$ : relis la borne et le sens de l'inégalité.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Dénominateur $4^{20}$ confondu avec $20^4$ (base et exposant échangés)",
+   "categorie": "calcul",
+   "retour": "Le nombre total de grilles est $4^{20}$ (4 choix pour chacune des 20 questions), pas $20^4$. Vérifie quelle valeur est la base et quelle valeur est l'exposant.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Double erreur : somme de 0 à 6 et dénominateur $20^4$",
+   "categorie": "lecture_enonce",
+   "retour": "Deux erreurs se cumulent : « au moins 6 » donne $n\\ge 6$ et non $n\\le 6$, et le nombre de grilles possibles est $4^{20}$ et non $20^4$. Reprends chacun de ces points séparément.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 460
+}

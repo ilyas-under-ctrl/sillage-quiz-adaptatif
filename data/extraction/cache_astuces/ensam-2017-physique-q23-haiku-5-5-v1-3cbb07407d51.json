@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Équation différentielle d'un circuit RL série, tension aux bornes du conducteur ohmique",
+ "astuces": [
+  {
+   "nom": "Loi d'additivité des tensions",
+   "description": "Dans un circuit série, la somme des tensions aux bornes des dipôles est égale à la tension délivrée par le générateur.",
+   "role": "cle",
+   "etape": "Écriture de E = u_bobine + u_R' au départ"
+  },
+  {
+   "nom": "Loi d'Ohm pour exprimer le courant",
+   "description": "Exprimer l'intensité du courant à partir de la tension aux bornes d'un conducteur ohmique, puis dériver pour faire apparaître la dérivée de cette tension.",
+   "role": "routine",
+   "etape": "Remplacement de i par u_R'/R' et de di/dt par (1/R') du_R'/dt"
+  },
+  {
+   "nom": "Mise sous forme canonique",
+   "description": "Multiplier l'équation par un facteur approprié pour que le coefficient de la grandeur recherchée soit égal à 1 et identifier la constante de temps.",
+   "role": "routine",
+   "etape": "Multiplication par R'/(R'+r) pour obtenir la forme finale"
+  },
+  {
+   "nom": "Vérification par le régime permanent",
+   "description": "Annuler la dérivée dans l'équation obtenue pour retrouver la valeur asymptotique de la tension et la comparer à la figure.",
+   "role": "routine",
+   "etape": "Contrôle de cohérence avec la courbe u_BM(t) de la figure 2"
+  }
+ ],
+ "prerequis": [
+  "Circuit RL série",
+  "Loi d'Ohm",
+  "Tension aux bornes d'une bobine",
+  "Équation différentielle du premier ordre",
+  "Régime permanent",
+  "Loi d'additivité des tensions"
+ ],
+ "piege": "Oublier la résistance interne r de la bobine dans la loi des mailles, ce qui conduit à remplacer R'+r par R' (proposition B).",
+ "_jetons_sortie": 664
+}

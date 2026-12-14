@@ -1,0 +1,11 @@
+{
+ "options": {
+  "0": {
+   "erreur": "domaine de $u\\circ v$ confondu avec celui de $v\\circ u$",
+   "categorie": "raisonnement",
+   "retour": "Tu as supposé que les deux fonctions composées ont le même ensemble de définition, sans le vérifier. Commence par écrire $u\\circ v(x)$ et $v\\circ u(x)$ explicitement, puis cherche pour chacune les valeurs de $x$ qui rendent le logarithme défini et le dénominateur non nul.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 191
+}

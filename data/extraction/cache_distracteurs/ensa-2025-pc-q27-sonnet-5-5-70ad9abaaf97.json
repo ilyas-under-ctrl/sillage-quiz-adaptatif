@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Valeur de T non obtenue par T = mω²L ; aucune erreur typique",
+   "categorie": "autre",
+   "retour": "Ta valeur de $T$ ne correspond à aucun calcul courant. Projette la 2e loi de Newton sur l'axe radial : $T\\sin\\alpha = m\\omega^2 L\\sin\\alpha$, puis simplifie par $\\sin\\alpha$ et refais l'application numérique pas à pas.",
+   "plausible": false
+  },
+  "1": {
+   "erreur": "Valeur de T non obtenue par T = mω²L ; aucune erreur typique",
+   "categorie": "autre",
+   "retour": "Ton angle est bon, mais $T$ n'est pas correct. Projette sur l'axe radial : $T\\sin\\alpha = m\\omega^2 L\\sin\\alpha$, simplifie par $\\sin\\alpha$, puis recalcule avec $m$ en kg et $L$ en m.",
+   "plausible": false
+  },
+  "2": {
+   "erreur": "cos α = 0,1 : L ou ω mal utilisé dans g/(ω²L), T juste",
+   "categorie": "calcul",
+   "retour": "Tu as bien trouvé $T$, mais ton $\\cos\\alpha$ est faux. Revois $\\cos\\alpha = mg/T = g/(\\omega^2 L)$ : vérifie que tu utilises $L=0{,}50$ m et $\\omega^2=100$, et refais la division.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 529
+}

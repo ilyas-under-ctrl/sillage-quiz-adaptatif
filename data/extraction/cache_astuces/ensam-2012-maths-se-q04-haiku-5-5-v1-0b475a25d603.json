@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Nombre complexe : condition d'imaginaire pur sur un quotient",
+ "astuces": [
+  {
+   "nom": "Factorisation par le dénominateur",
+   "description": "Reconnaître dans le numérateur et le dénominateur un même facteur (ou une puissance de celui-ci) pour simplifier une fraction complexe avant tout calcul.",
+   "role": "cle",
+   "etape": "Étape 2 : écrire 1+ai = i(a-i) et (a²-1)i+2a = i(a-i)², puis simplifier par i(a-i)."
+  },
+  {
+   "nom": "Multiplication par le conjugué",
+   "description": "Pour mettre un quotient complexe sous forme algébrique, multiplier numérateur et dénominateur par le conjugué du dénominateur.",
+   "role": "routine",
+   "etape": "Étape 3 : multiplier 1/(a-i) par (a+i) pour obtenir (a+i)/(a²+1)."
+  },
+  {
+   "nom": "Partie réelle nulle",
+   "description": "Un complexe est imaginaire pur si et seulement si sa partie réelle est nulle et sa partie imaginaire non nulle ; on résout la condition sur la partie réelle puis on vérifie la partie imaginaire.",
+   "role": "cle",
+   "etape": "Étape 4 : annuler Re(z) = a/(a²+1) puis vérifier Im(z) ≠ 0."
+  },
+  {
+   "nom": "Vérification de la condition sur le dénominateur",
+   "description": "Avant de simplifier, s'assurer que le dénominateur ne s'annule pas pour les valeurs du paramètre considérées.",
+   "role": "routine",
+   "etape": "Étape 1 : montrer que 2a et a²-1 ne sont pas simultanément nuls."
+  },
+  {
+   "nom": "Vérification par substitution",
+   "description": "Remplacer la valeur trouvée du paramètre dans l'expression initiale pour contrôler que le nombre obtenu est bien imaginaire pur.",
+   "role": "routine",
+   "etape": "Étape 5 : pour a=0, calculer z=i directement."
+  }
+ ],
+ "prerequis": [
+  "Nombres complexes : forme algébrique",
+  "Conjugué et module",
+  "Partie réelle et partie imaginaire",
+  "Imaginaire pur",
+  "Factorisation d'expressions complexes"
+ ],
+ "piege": "Ne pas oublier de vérifier que le dénominateur ne s'annule pas, et de contrôler que la partie imaginaire est non nulle en plus de la partie réelle nulle.",
+ "_jetons_sortie": 852
+}

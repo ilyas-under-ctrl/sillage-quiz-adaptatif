@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx = symbols('x')\nreponse = integrate(x**4/(x**2+1), (x, 0, 1))\nreponse = simplify(reponse)\nopts = [pi/4, Rational(2,3), pi/4 - Rational(2,3), pi/4 + Rational(2,3)]\noption = 0\nfor i in range(4):\n    if simplify(opts[i] - reponse) == 0:\n        option = i\n",
+ "remarque": "L'intégrale vaut π/4 - 2/3, soit l'option d'indice 2."
+}

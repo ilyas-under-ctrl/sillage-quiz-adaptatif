@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Pendule pesant plan, énergie cinétique et énergie mécanique",
+ "astuces": [
+  {
+   "nom": "Théorème de Huygens",
+   "description": "Le moment d'inertie par rapport à un axe parallèle à un axe passant par le centre de gravité vaut le moment d'inertie au centre plus m fois le carré de la distance entre les deux axes.",
+   "role": "cle",
+   "etape": "Vérification de J = 5mb²/3 avec OG = b"
+  },
+  {
+   "nom": "Moment d'inertie d'une plaque carrée",
+   "description": "Le moment d'inertie d'une plaque homogène de forme rectangulaire par rapport à un axe perpendiculaire à son plan et passant par son centre vaut m(a²+c²)/12, où a et c sont les côtés.",
+   "role": "routine",
+   "etape": "Calcul de J_G pour le carré de côté 2b"
+  },
+  {
+   "nom": "Énergie cinétique de rotation",
+   "description": "Pour un solide en rotation autour d'un axe fixe, l'énergie cinétique vaut un demi-moment d'inertie fois le carré de la vitesse angulaire.",
+   "role": "routine",
+   "etape": "Calcul de E_c = (1/2) J θ̇²"
+  },
+  {
+   "nom": "Énergie potentielle de pesanteur avec référence",
+   "description": "Avec un axe vertical descendant, l'énergie potentielle de pesanteur vaut moins mg fois l'altitude du centre de gravité, à une constante près fixée par la condition de référence.",
+   "role": "routine",
+   "etape": "Calcul de E_p = mgb(1−cos θ)"
+  },
+  {
+   "nom": "Conservation de l'énergie mécanique",
+   "description": "En l'absence de frottement et de travail des forces non conservatives, l'énergie mécanique reste constante au cours du mouvement.",
+   "role": "routine",
+   "etape": "Affirmation finale que E_m se conserve"
+  }
+ ],
+ "prerequis": [
+  "Moment d'inertie",
+  "Théorème de Huygens",
+  "Énergie cinétique de rotation",
+  "Énergie potentielle de pesanteur",
+  "Conservation de l'énergie mécanique"
+ ],
+ "piege": "Utiliser le moment d'inertie du carré par rapport à son centre au lieu de celui par rapport à O (ou oublier le terme m·OG² de Huygens), et confondre la distance OG avec la demi-diagonale.",
+ "_jetons_sortie": 818
+}

@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Diffraction par un fil fin, largeur de la tache centrale et influence de la longueur d'onde",
+ "astuces": [
+  {
+   "nom": "Formule de diffraction du fil",
+   "description": "Pour un obstacle filiforme de diamètre donné, l'écart angulaire de la tache centrale vaut la longueur d'onde divisée par le diamètre, ce qui donne la largeur de la tache sur un écran à distance connue.",
+   "role": "cle",
+   "etape": "Étape 1 : établir L = 2λD/a à partir de l'écart angulaire"
+  },
+  {
+   "nom": "Approximation des petits angles",
+   "description": "Pour un angle faible, la tangente est assimilée à l'angle en radians, ce qui permet de relier directement la demi-largeur de la tache à la distance d'observation.",
+   "role": "routine",
+   "etape": "Étape 1 : écrire tan θ ≈ θ = (L/2)/D"
+  },
+  {
+   "nom": "Proportionnalité à la longueur d'onde",
+   "description": "Lorsque seule la longueur d'onde change (fil et écran fixes), la largeur de la tache varie comme le rapport des longueurs d'onde, sans recalcul complet.",
+   "role": "cle",
+   "etape": "Étape 2 : écrire L2/L1 = λbleu/λrouge"
+  },
+  {
+   "nom": "Calcul de rapport numérique",
+   "description": "Multiplier la grandeur initiale par le rapport de deux grandeurs de même unité, puis comparer le résultat aux propositions pour choisir la plus proche.",
+   "role": "routine",
+   "etape": "Étape 3 : calculer L2 ≈ 2,10 cm"
+  },
+  {
+   "nom": "Vérification de cohérence du sens de variation",
+   "description": "Contrôler que le résultat évolue dans le sens attendu physiquement (une longueur d'onde plus courte donne une tache plus étroite) pour éliminer les propositions incohérentes.",
+   "role": "routine",
+   "etape": "Remarque finale : éliminer les options D et, par éloignement, A et C"
+  }
+ ],
+ "prerequis": [
+  "Diffraction de la lumière",
+  "Longueur d'onde et couleur",
+  "Écart angulaire de diffraction",
+  "Approximation des petits angles",
+  "Proportionnalité"
+ ],
+ "piege": "Croire que la largeur de la tache dépend du diamètre du fil seul et oublier que L varie proportionnellement à la longueur d'onde, ou conclure à une augmentation alors que le bleu est plus court que le rouge.",
+ "_jetons_sortie": 853
+}

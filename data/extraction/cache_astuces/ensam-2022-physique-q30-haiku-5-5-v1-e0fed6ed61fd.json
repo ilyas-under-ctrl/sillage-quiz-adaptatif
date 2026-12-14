@@ -1,0 +1,45 @@
+{
+ "type_exercice": "Datation par carbone 14, décroissance radioactive exponentielle",
+ "astuces": [
+  {
+   "nom": "Loi de décroissance radioactive",
+   "description": "Une quantité radioactive décroît exponentiellement selon N(t)=N0 e^(-λt), avec λ = ln2 / t_1/2 lié à la demi-vie.",
+   "role": "cle",
+   "etape": "Étape 1 : écrire la loi de décroissance du carbone 14 et la transposer au rapport r"
+  },
+  {
+   "nom": "Stabilité d'un isotope de référence",
+   "description": "Un isotope stable ne se désintègre pas, donc son nombre d'atomes reste constant et peut servir de référence dans un rapport.",
+   "role": "routine",
+   "etape": "Étape 1 : justifier que N_C12 reste constant après la mort"
+  },
+  {
+   "nom": "Comptage du nombre de demi-vies",
+   "description": "Exprimer un rapport de quantités restantes sous forme d'une puissance de 1/2 pour lire directement le nombre de demi-vies écoulées.",
+   "role": "cle",
+   "etape": "Étape 2 à 3 : reconnaître 0,125 = (1/2)^3 et en déduire t = 3 t_1/2"
+  },
+  {
+   "nom": "Passage par le logarithme",
+   "description": "Résoudre une équation exponentielle en prenant le logarithme néperien des deux membres pour isoler le temps.",
+   "role": "routine",
+   "etape": "Étape 3 : vérification par le calcul t = (t_1/2 / ln2) ln(r0/r)"
+  },
+  {
+   "nom": "Application numérique de la demi-vie",
+   "description": "Multiplier le nombre de demi-vies écoulées par la durée d'une demi-vie pour obtenir la durée totale.",
+   "role": "routine",
+   "etape": "Étape 4 : calcul de 3 × 5600 ans"
+  }
+ ],
+ "prerequis": [
+  "Décroissance radioactive",
+  "Demi-vie",
+  "Loi exponentielle",
+  "Fonction logarithme népérien",
+  "Puissances",
+  "Rapport de quantités"
+ ],
+ "piege": "Confondre le rapport r avec la quantité de carbone 14 seule : seul N_C14 décroît, il faut vérifier que N_C12 est constant avant d'appliquer la loi au rapport.",
+ "_jetons_sortie": 782
+}

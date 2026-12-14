@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Décomposer le terme général.** On écrit $k=(k+1)-1$ :\n$$\\frac{k}{(k+1)!}=\\frac{(k+1)-1}{(k+1)!}=\\frac{k+1}{(k+1)!}-\\frac{1}{(k+1)!}.$$\nComme $(k+1)! = (k+1)\\,k!$, on a $\\dfrac{k+1}{(k+1)!}=\\dfrac{1}{k!}$. Donc\n$$\\frac{k}{(k+1)!}=\\frac{1}{k!}-\\frac{1}{(k+1)!}.$$\n\n**Étape 2 – Somme télescopique.** On pose $u_k=\\dfrac{1}{k!}$. Le terme général s'écrit $u_k-u_{k+1}$, donc\n$$A_n=\\sum_{k=1}^{n}\\left(u_k-u_{k+1}\\right)=u_1-u_{n+1}.$$\n\n**Étape 3 – Conclusion.** Avec $u_1=\\dfrac{1}{1!}=1$ :\n$$A_n=1-\\frac{1}{(n+1)!}.$$\n\n**Vérification pour $n=1$.** Directement, $A_1=\\dfrac{1}{2!}=\\dfrac12$. Avec la formule, $1-\\dfrac{1}{2!}=\\dfrac12$. Les deux valeurs coïncident.",
+ "option": null,
+ "reponse": "A_n=1-\\frac{1}{(n+1)!}",
+ "valeur_numerique": null,
+ "confiance": 0.99,
+ "_jetons_sortie": 636
+}

@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nA=[1,2,4]\nB=[0,3,3,5,5,5]\ncount=0\nfor a in A:\n    for b in B:\n        if Rational(a**2,16)+Rational(b**2,12)==1:\n            count+=1\nreponse=Rational(count,len(A)*len(B))\nif reponse==Rational(1,6):\n    option=0\nelif reponse==Rational(2,6):\n    option=1\nelif reponse==Rational(3,6):\n    option=2\nelse:\n    option=3",
+ "remarque": "Les couples (2,3) deux fois et (4,0) donnent 3 cas sur 18, soit 1/6 (option 0)."
+}

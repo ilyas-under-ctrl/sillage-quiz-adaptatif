@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Racines d'un polynôme de degré 3 à coefficients réels, racine complexe",
+ "astuces": [
+  {
+   "nom": "Racine évidente par évaluation",
+   "description": "Tester des petites valeurs entières dans le polynôme pour trouver une racine réelle simple.",
+   "role": "routine",
+   "etape": "Étape 1 : calcul de P(2) = 0"
+  },
+  {
+   "nom": "Factorisation par division polynomiale",
+   "description": "Diviser le polynôme par le facteur linéaire associé à une racine connue pour obtenir un polynôme de degré inférieur.",
+   "role": "routine",
+   "etape": "Étape 2 : factorisation par (x-2)"
+  },
+  {
+   "nom": "Racines complexes conjuguées",
+   "description": "Un trinôme à coefficients réels de discriminant négatif admet deux racines complexes conjuguées, obtenues par mise sous forme canonique.",
+   "role": "cle",
+   "etape": "Étape 3 : racines 2 ± i du facteur du second degré"
+  },
+  {
+   "nom": "Vérification par nombre de racines",
+   "description": "Un polynôme de degré n admet au plus n racines ; une fois les n racines connues, toute autre valeur n'est pas racine.",
+   "role": "cle",
+   "etape": "Étape 4 : 2013 - i n'est pas racine car le degré est 3"
+  }
+ ],
+ "prerequis": [
+  "Division euclidienne des polynômes",
+  "Racines d'un polynôme et factorisation",
+  "Nombres complexes : racines carrées de réels négatifs",
+  "Trinôme du second degré et forme canonique",
+  "Conjugaison des racines à coefficients réels"
+ ],
+ "piege": "Vérifier uniquement que la première racine convient et conclure, alors que la seconde affirmation (2013 - i) est fausse car un polynôme de degré 3 n'a que trois racines.",
+ "_jetons_sortie": 625
+}

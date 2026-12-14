@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — intégrabilité.** $f$ est bornée sur $[0,3]$. Elle n'a qu'un nombre fini de points de discontinuité ($x=0$ et $x=2$). Elle est donc intégrable. Modifier la valeur de $f$ en un nombre fini de points ne change pas l'intégrale : on peut ignorer $f(0)=-1$ et $f(2)=1$.\n\n**Étape 2 — cas $x\\in[0,2]$.** Une primitive de $t\\,e^{t^2}$ est $\\frac{1}{2}e^{t^2}$, car $(e^{t^2})'=2t\\,e^{t^2}$. Donc :\n$$F(x)=\\int_0^x t\\,e^{t^2}\\,dt=\\left[\\tfrac12 e^{t^2}\\right]_0^x=\\frac{e^{x^2}-1}{2}.$$\nEn particulier, $F(2)=\\dfrac{e^4-1}{2}$.\n\n**Étape 3 — cas $x\\in]2,3]$.** On utilise la relation de Chasles, puis la primitive $\\ln(1+t^2)$ de $\\dfrac{2t}{1+t^2}$ (forme $\\frac{u'}{u}$ avec $u>0$) :\n$$F(x)=F(2)+\\int_2^x\\frac{2t}{1+t^2}\\,dt=\\frac{e^4-1}{2}+\\ln(1+x^2)-\\ln 5.$$\n\n**Étape 4 — conclusion.**\n$$F(x)=\\begin{cases}\\dfrac{e^{x^2}-1}{2} & \\text{si } x\\in[0,2]\\\\[2mm] \\dfrac{e^4-1}{2}+\\ln\\left(\\dfrac{1+x^2}{5}\\right) & \\text{si } x\\in[2,3]\\end{cases}$$\nLes deux expressions coïncident en $x=2$ : $F$ est continue, comme toute intégrale fonction de sa borne supérieure.",
+ "option": null,
+ "reponse": "F(x)=\\begin{cases}\\dfrac{e^{x^2}-1}{2} & x\\in[0,2]\\\\ \\dfrac{e^4-1}{2}+\\ln\\left(\\dfrac{1+x^2}{5}\\right) & x\\in[2,3]\\end{cases}",
+ "valeur_numerique": null,
+ "confiance": 0.92,
+ "_jetons_sortie": 1028
+}

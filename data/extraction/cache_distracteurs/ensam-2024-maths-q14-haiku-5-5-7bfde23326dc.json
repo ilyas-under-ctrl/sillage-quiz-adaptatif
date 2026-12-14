@@ -1,0 +1,35 @@
+{
+ "options": {
+  "1": {
+   "erreur": "signe de la partie imaginaire inversé (conjugué)",
+   "categorie": "signe",
+   "retour": "Tu as remplacé $+i\\sin\\frac\\theta2$ par $-i\\sin\\frac\\theta2$, ce qui donne le conjugué de $z$. Reprends la partie imaginaire $2i\\sin^2\\frac\\theta2$ : son signe est positif et il se factorise en $+i\\sin\\frac\\theta2$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "parties réelle et imaginaire échangées, sin et cos permutés",
+   "categorie": "lecture_enonce",
+   "retour": "Dans la factorisation, la partie réelle doit rester en $\\cos\\frac\\theta2$ et la partie imaginaire en $\\sin\\frac\\theta2$. Vérifie que la forme $\\cos+i\\sin$ respecte bien l'ordre des parties réelle et imaginaire de $z$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "facteur 2 oublié lors de la factorisation",
+   "categorie": "calcul",
+   "retour": "Pense à la duplication $\\sin\\theta=2\\sin\\frac\\theta2\\cos\\frac\\theta2$ : le facteur $2$ de la partie réelle doit aussi apparaître devant la parenthèse. Refais la mise en facteur de $2\\sin\\frac\\theta2$ en gardant le coefficient 2.",
+   "plausible": true
+  },
+  "4": {
+   "erreur": "$\\sin\\frac\\theta2$ confondu avec $\\sin\\theta$ dans le facteur",
+   "categorie": "formule",
+   "retour": "Le facteur commun est $2\\sin\\frac\\theta2$, pas $2\\sin\\theta$. Relis la formule de duplication : $\\sin\\theta$ se décompose en $2\\sin\\frac\\theta2\\cos\\frac\\theta2$, et c'est l'angle moitié qui apparaît dans la factorisation.",
+   "plausible": true
+  },
+  "5": {
+   "erreur": "« autre réponse » choisie sans vérifier les propositions",
+   "categorie": "autre",
+   "retour": "Ne conclus pas trop vite à « autre réponse ». Développe $2\\sin\\frac\\theta2\\left(\\cos\\frac\\theta2+i\\sin\\frac\\theta2\\right)$ et compare terme à terme avec $z$ : tu retrouveras $z$, ce qui montre que la proposition correcte est bien présente.",
+   "plausible": false
+  }
+ },
+ "_jetons_sortie": 903
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Écriture de $N$.** Notons $a$ le chiffre des milliers (égal à celui des centaines) et $b$ le chiffre des dizaines (égal à celui des unités). On a $a\\in\\{1,\\dots,9\\}$ et $b\\in\\{0,\\dots,9\\}$. Alors\n$$N=\\overline{aabb}=1000a+100a+10b+b=1100a+11b=11(100a+b).$$\n\n**Étape 2 — Divisibilité par 11.** $11$ est premier et divise le carré parfait $N$. Il divise donc la racine de $N$, et $11^2=121$ divise $N$. Par conséquent $11\\mid 100a+b$.\n\n**Étape 3 — Condition sur $a+b$.** Comme $100=99+1$ et $11\\mid 99$, on a $100\\equiv 1\\pmod{11}$. Donc $100a+b\\equiv a+b\\pmod{11}$, et la condition devient $11\\mid a+b$. Or $1\\le a+b\\le 18$, d'où $a+b=11$. Cela impose $b=11-a$, donc $a\\ge 2$.\n\n**Étape 4 — Simplification.** On remplace $b$ :\n$$100a+b=100a+11-a=99a+11=11(9a+1),$$\nd'où\n$$N=121\\,(9a+1).$$\nComme $121=11^2$, $N$ est un carré si et seulement si $9a+1$ est un carré parfait.\n\n**Étape 5 — Test des valeurs.** Pour $a=2,\\dots,9$, $9a+1$ vaut $19,\\ 28,\\ 37,\\ 46,\\ 55,\\ 64,\\ 73,\\ 82$. Seul $64=8^2$ est un carré, obtenu pour $a=7$. On en déduit $b=4$.\n\n**Étape 6 — Conclusion.** $N=121\\times 64=7744=88^2$. On vérifie que les deux premiers chiffres sont égaux ($7,7$) ainsi que les deux derniers ($4,4$).",
+ "option": null,
+ "reponse": "7744",
+ "valeur_numerique": 7744,
+ "confiance": 0.99,
+ "_jetons_sortie": 976
+}

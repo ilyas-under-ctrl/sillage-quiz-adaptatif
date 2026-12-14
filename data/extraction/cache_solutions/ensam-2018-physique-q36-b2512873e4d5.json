@@ -1,0 +1,8 @@
+{
+ "solution": "1. Pour un signal modulé en amplitude $u(t)=A\\,[1+m\\cos(2\\pi f_m t)]\\cos(2\\pi F_p t)$, l'enveloppe oscille entre $U_{max}=A(1+m)$ et $U_{min}=A(1-m)$.\n\n2. On en déduit l'indice de modulation :\n$$m=\\frac{U_{max}-U_{min}}{U_{max}+U_{min}}$$\n\n3. Lecture du chronogramme :\n- l'amplitude maximale de l'enveloppe est atteinte vers $25\\ \\mu s$ et $125\\ \\mu s$ : $U_{max}\\approx 1{,}5\\ \\text{V}$ ;\n- l'amplitude minimale est atteinte vers $75\\ \\mu s$ et $175\\ \\mu s$ : $U_{min}\\approx 0{,}5\\ \\text{V}$.\n\n4. Application numérique :\n$$m=\\frac{1{,}5-0{,}5}{1{,}5+0{,}5}=\\frac{1{,}0\\ \\text{V}}{2{,}0\\ \\text{V}}=0{,}5=50\\,\\%$$\n\n5. L'enveloppe ne s'annule jamais, ce qui confirme $m<1$. On écarte donc A ($100\\,\\%$, qui donnerait une enveloppe s'annulant) et B ($200\\,\\%$, surmodulation). C ($25\\,\\%$) correspondrait à $U_{max}/U_{min}=5/3$, ce qui est incompatible avec la lecture.\n\nRéponse : D",
+ "option": 3,
+ "reponse": "m = 50\\,\\%",
+ "valeur_numerique": 0.5,
+ "confiance": 0.88,
+ "_jetons_sortie": 776
+}

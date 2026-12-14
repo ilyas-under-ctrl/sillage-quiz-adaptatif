@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Vecteurs issus de B.** L'angle $\\widehat{ABC}$ est l'angle entre $\\vec{BA}$ et $\\vec{BC}$. On calcule leurs affixes :\n$$z_{\\vec{BA}} = a-b = 2-(3+i\\sqrt3) = -1-i\\sqrt3,$$\n$$z_{\\vec{BC}} = c-b = 2i\\sqrt3-(3+i\\sqrt3) = -3+i\\sqrt3.$$\n\n**Étape 2 — Quotient des affixes.** On multiplie numérateur et dénominateur par le conjugué $-3-i\\sqrt3$ :\n$$\\frac{c-b}{a-b} = \\frac{-3+i\\sqrt3}{-1-i\\sqrt3} = \\frac{(-3+i\\sqrt3)(-1+i\\sqrt3)}{(-1)^2+(\\sqrt3)^2}.$$\nLe numérateur vaut $3-3i\\sqrt3-i\\sqrt3+i^2\\cdot 3 = 3-4i\\sqrt3-3 = -4i\\sqrt3$. Le dénominateur vaut $1+3 = 4$. Donc\n$$\\frac{c-b}{a-b} = -i\\sqrt3.$$\n\n**Étape 3 — Interprétation.** Ce quotient est imaginaire pur non nul, donc $\\vec{BA}\\perp\\vec{BC}$. Plus précisément, $\\arg(-i\\sqrt3) = -\\frac{\\pi}{2}$, d'où la mesure géométrique $\\widehat{ABC} = 90^\\circ$.\n\n**Vérification par le produit scalaire.** $\\vec{BA}\\cdot\\vec{BC} = (-1)(-3)+(-\\sqrt3)(\\sqrt3) = 3-3 = 0$, ce qui confirme l'angle droit.\n\n**Options écartées.** $95^\\circ$ et $85^\\circ$ ne correspondent à aucun calcul exact. $180^\\circ$ supposerait A, B, C alignés, ce qui exigerait un quotient réel.\n\nRéponse : **A**",
+ "option": 0,
+ "reponse": "90^\\circ",
+ "valeur_numerique": 90,
+ "confiance": 0.98,
+ "_jetons_sortie": 925
+}

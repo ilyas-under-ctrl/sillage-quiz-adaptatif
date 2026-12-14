@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Circuit RC à échelon de tension, charge du condensateur avec générateur de f.é.m. différente",
+ "astuces": [
+  {
+   "nom": "Condition initiale de continuité de la charge",
+   "description": "La charge d'un condensateur ne peut pas varier brusquement : on la déduit de la tension aux bornes du condensateur à l'instant qui précède le basculement.",
+   "role": "routine",
+   "etape": "Condition initiale q(0)=CE, lue en position (1)"
+  },
+  {
+   "nom": "Loi des mailles et équation différentielle du premier ordre",
+   "description": "Écrire la loi d'additivité des tensions dans la maille après commutation, en exprimant l'intensité comme dérivée de la charge, pour obtenir une équation différentielle linéaire du premier ordre.",
+   "role": "routine",
+   "etape": "Mise en équation de la maille (3E, r, R, C) menant à (R+r)C dq/dt + q = 3CE"
+  },
+  {
+   "nom": "Identification de la solution par substitution",
+   "description": "Reporter la forme générale de la solution dans l'équation différentielle et identifier les coefficients pour obtenir la constante de temps et la valeur asymptotique.",
+   "role": "cle",
+   "etape": "Identification de A=3CE et de tau=(R+r)C"
+  },
+  {
+   "nom": "Détermination de la constante par condition initiale",
+   "description": "Imposer la valeur initiale de la solution pour déterminer la constante d'intégration restante.",
+   "role": "routine",
+   "etape": "Calcul de B=CE-3CE=-2CE à partir de q(0)=A+B"
+  }
+ ],
+ "prerequis": [
+  "Condensateur et charge q=Cu",
+  "Loi d'additivité des tensions",
+  "Équation différentielle linéaire du premier ordre",
+  "Constante de temps d'un circuit RC",
+  "Continuité de la charge du condensateur",
+  "Régime permanent d'un condensateur"
+ ],
+ "piege": "Oublier la résistance interne r du générateur 3E dans la résistance totale de la maille, ce qui fausse la constante de temps tau, ou se tromper de signe sur B en négligeant l'orientation de la tension initiale.",
+ "_jetons_sortie": 731
+}

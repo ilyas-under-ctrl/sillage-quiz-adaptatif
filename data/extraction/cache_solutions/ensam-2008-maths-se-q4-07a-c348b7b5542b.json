@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Variations.** $f$ est dérivable sur $]0,1[$ car $x^2-1\\neq 0$ sur cet intervalle :\n$$f'(x)=\\frac{-2x}{(x^2-1)^2}<0 \\quad \\text{pour } x\\in\\,]0,1[.$$\nDonc $f$ est continue et strictement décroissante sur $I$.\n\n**Étape 2 — Limites aux bornes.**\n- $\\lim_{x\\to 0^+} f(x)=\\dfrac{1}{0-1}=-1$.\n- Quand $x\\to 1^-$, on a $x^2-1\\to 0^-$, donc $\\lim_{x\\to 1^-} f(x)=-\\infty$.\n\n**Étape 3 — Conclusion.** Une fonction continue et strictement décroissante envoie l'intervalle ouvert $]0,1[$ sur l'intervalle ouvert délimité par ses limites aux bornes, ici $]\\lim_{1^-} f,\\ \\lim_{0^+} f[$. On obtient :\n$$f(I)=\\,]-\\infty,-1[.$$\n\n**Vérification par encadrement.** Pour $x\\in\\,]0,1[$, on a $x^2\\in\\,]0,1[$, donc $x^2-1\\in\\,]-1,0[$. En passant à l'inverse, $\\dfrac{1}{x^2-1}\\in\\,]-\\infty,-1[$.",
+ "option": null,
+ "reponse": "f(I)=\\left]-\\infty,-1\\right[",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 725
+}

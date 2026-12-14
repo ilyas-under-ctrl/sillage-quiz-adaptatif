@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Bobines de Helmholtz, condition de champ uniforme",
+ "astuces": [
+  {
+   "nom": "Champ d'une spire sur l'axe",
+   "description": "Le champ magnétique créé sur l'axe d'une spire circulaire de rayon donné, à une distance axiale donnée, s'obtient par la formule B(z) = μ0 I R² / (2 (R² + z²)^(3/2)).",
+   "role": "routine",
+   "etape": "Étape 2 : expression du champ d'une spire sur l'axe"
+  },
+  {
+   "nom": "Annulation de la dérivée seconde",
+   "description": "Pour obtenir un champ uniforme au centre d'un système symétrique, on impose que la dérivée première et la dérivée seconde du champ s'annulent au point milieu, ce qui fixe la géométrie du dispositif.",
+   "role": "cle",
+   "etape": "Étape 3 : détermination de la distance d pour l'uniformité"
+  },
+  {
+   "nom": "Symétrie et condition de champ uniforme",
+   "description": "Dans un montage symétrique de deux bobines identiques, la nullité de la dérivée première au centre est automatique ; la condition réellement discriminante porte sur la dérivée seconde.",
+   "role": "routine",
+   "etape": "Étape 3 : remarque sur la symétrie du champ total"
+  },
+  {
+   "nom": "Sens du courant et champ résultant",
+   "description": "Des bobines parcourues par des courants de sens opposés produisent des champs qui se retranchent au centre, conduisant à un gradient et non à un champ uniforme.",
+   "role": "routine",
+   "etape": "Étape 4 : élimination de la proposition C"
+  },
+  {
+   "nom": "Distinction rayon et diamètre",
+   "description": "Dans les configurations de bobines, il faut vérifier si une grandeur géométrique est un rayon ou un diamètre avant de comparer avec la distance entre bobines.",
+   "role": "routine",
+   "etape": "Étape 4 : élimination de la proposition B"
+  }
+ ],
+ "prerequis": [
+  "Champ magnétique d'une spire circulaire",
+  "Champ magnétique sur l'axe d'une bobine",
+  "Bobines de Helmholtz",
+  "Dérivées successives d'une fonction",
+  "Symétrie et superposition des champs"
+ ],
+ "piege": "Confondre rayon et diamètre : la distance entre les bobines de Helmholtz est égale au rayon, non au diamètre.",
+ "_jetons_sortie": 814
+}

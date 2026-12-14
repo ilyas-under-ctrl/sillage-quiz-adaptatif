@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Somme partielle.** On pose $S_n=\\sum_{k=1}^{n}\\frac{k}{5^k}$. On calcule $S_n-\\frac{1}{5}S_n$ en décalant l'indice dans la seconde somme :\n$$\\frac15 S_n=\\sum_{k=1}^{n}\\frac{k}{5^{k+1}}=\\sum_{k=2}^{n+1}\\frac{k-1}{5^{k}}.$$\n\n**Étape 2 — Différence télescopique.** On soustrait terme à terme :\n$$\\frac45 S_n=\\frac15+\\sum_{k=2}^{n}\\frac{k-(k-1)}{5^k}-\\frac{n}{5^{n+1}}=\\sum_{k=1}^{n}\\frac{1}{5^k}-\\frac{n}{5^{n+1}}.$$\n\n**Étape 3 — Somme géométrique.** La somme d'une suite géométrique de raison $\\frac15$ donne :\n$$\\sum_{k=1}^{n}\\frac{1}{5^k}=\\frac15\\cdot\\frac{1-(1/5)^n}{1-1/5}=\\frac14\\left(1-\\frac{1}{5^n}\\right).$$\n\n**Étape 4 — Passage à la limite.** On a $\\frac{1}{5^n}\\to0$. Par croissances comparées, $\\frac{n}{5^{n+1}}\\to0$. Donc :\n$$\\frac45 S=\\frac14 \\quad\\Longrightarrow\\quad S=\\frac{5}{16}.$$\n\n**Vérification.** La formule $\\sum_{n\\ge1} n x^n=\\frac{x}{(1-x)^2}$, valable pour $|x|<1$, donne avec $x=\\frac15$ :\n$$S=\\frac{1/5}{16/25}=\\frac{5}{16}.$$",
+ "option": null,
+ "reponse": "\\frac{5}{16}",
+ "valeur_numerique": 0.3125,
+ "confiance": 0.98,
+ "_jetons_sortie": 918
+}

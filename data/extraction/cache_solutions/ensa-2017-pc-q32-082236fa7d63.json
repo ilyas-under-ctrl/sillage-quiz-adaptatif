@@ -1,0 +1,8 @@
+{
+ "solution": "**1. Période propre.** Le circuit LC est idéal (résistance négligeable). Sa période propre est donnée par la relation de Thomson :\n$$T_0 = 2\\pi\\sqrt{LC}$$\n\n**2. Calcul de $T_0$.** On élève au carré pour utiliser $\\pi^2 \\approx 10$, avec $L = 1\\ \\mathrm{H}$ et $C = 0{,}1\\ \\mu\\mathrm{F} = 10^{-7}\\ \\mathrm{F}$ :\n$$T_0^2 = 4\\pi^2 LC \\approx 4\\times 10\\times 1\\times 10^{-7} = 4\\times10^{-6}\\ \\mathrm{s^2}$$\nOn en déduit :\n$$T_0 = 2\\times10^{-3}\\ \\mathrm{s} = 2{,}00\\ \\mathrm{ms}$$\n\n**3. Fréquence propre.** La fréquence est l'inverse de la période :\n$$f_0 = \\frac{1}{T_0} = \\frac{1}{2\\times10^{-3}} = 500\\ \\mathrm{Hz}$$\n\n**4. Choix de l'option.** Ces deux valeurs correspondent à l'option B.\n\n**Options écartées.** En D, $T_0 \\times f_0 = 2{,}25\\times10^{-3}\\times 400 = 0{,}9 \\neq 1$ : le couple est incohérent. Les options A et C ne respectent pas l'approximation $\\pi^2 \\approx 10$ imposée par l'énoncé.\n\n**Réponse : B**",
+ "option": 1,
+ "reponse": "T_0 = 2{,}00\\ \\mathrm{ms},\\ f_0 = 500\\ \\mathrm{Hz}",
+ "valeur_numerique": 500,
+ "confiance": 0.97,
+ "_jetons_sortie": 828
+}

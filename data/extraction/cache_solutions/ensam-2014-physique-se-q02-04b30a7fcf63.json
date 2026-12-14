@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Système et forces.** On étudie le point M de masse $m$ dans le référentiel galiléen $\\mathcal{R}$. À l'équilibre, le ressort est vertical, M est sous O et $\\vec e_r=-\\vec j$ (soit $\\theta=-\\pi/2$). M est soumis à :\n- son poids $\\vec P=m\\vec g=mg\\,\\vec e_r$ ;\n- la tension du ressort, dirigée vers O lorsque le ressort est allongé : $\\vec T=-k(r-l_0)\\,\\vec e_r$.\n\n**Étape 2 – Condition d'équilibre.** Au repos, la somme des forces est nulle : $\\vec P+\\vec T=\\vec 0$. En projection sur $\\vec e_r$ :\n$$mg-k(r_e-l_0)=0$$\n\n**Étape 3 – Résultat.** On en déduit :\n$$r_e=l_0+\\frac{mg}{k}$$\nL'allongement à l'équilibre vaut $\\Delta l=\\frac{mg}{k}$, soit $\\Delta l=\\frac{49{,}05\\ \\mathrm{N}}{k}$ avec $m=5\\ \\mathrm{kg}$ et $g=9{,}81\\ \\mathrm{m/s^2}$.",
+ "option": null,
+ "reponse": "r_e=l_0+\\frac{mg}{k}",
+ "valeur_numerique": null,
+ "confiance": 0.93,
+ "_jetons_sortie": 581
+}

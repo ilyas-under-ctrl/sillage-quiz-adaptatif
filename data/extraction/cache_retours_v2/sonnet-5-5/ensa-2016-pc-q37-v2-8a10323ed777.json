@@ -1,0 +1,17 @@
+{
+ "options": {
+  "A": {
+   "retour": "Ton ordre de grandeur est trop petit d'un facteur 10 : le problème vient de la conversion des litres en m³. Reprends la relation entre le litre et le dm³, puis entre le dm³ et le m³, et refais ta conversion pas à pas.",
+   "retour_note": ""
+  },
+  "C": {
+   "retour": "Ton volume en litres est cohérent, mais ton résultat en m³ est trop grand d'un facteur 10 : tu n'as pas divisé par le bon facteur. Reprends la relation entre le litre, le dm³ et le m³ avant de convertir.",
+   "retour_note": ""
+  },
+  "D": {
+   "retour": "Ton calcul en litres est cohérent, mais la conversion en m³ est fausse : ton résultat est beaucoup trop grand. Rappelle-toi que $1\\ \\mathrm{L} = 1\\ \\mathrm{dm^3}$, puis écris soigneusement combien de dm³ contient un m³ avant de convertir.",
+   "retour_note": ""
+  }
+ },
+ "_jetons_sortie": 363
+}

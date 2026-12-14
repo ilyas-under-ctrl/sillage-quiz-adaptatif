@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Nature de la limite.** On note $t$ la variable d'intégration. En $t=\\pi$, on a $1+\\sin\\pi-\\cos\\pi=1+0+1=2\\neq0$. L'intégrande est donc continue sur $[\\frac{\\pi}{2},\\pi]$. Par continuité de l'intégrale par rapport à sa borne, $Q_{14}=\\int_{\\pi/2}^{\\pi}\\frac{dt}{1+\\sin t-\\cos t}$.\n\n**Étape 2 — Changement de variable.** On pose $u=\\tan\\frac{t}{2}$. On a alors $\\sin t=\\frac{2u}{1+u^2}$, $\\cos t=\\frac{1-u^2}{1+u^2}$ et $dt=\\frac{2\\,du}{1+u^2}$.\nBornes : $t=\\frac{\\pi}{2}$ donne $u=1$, et $t\\to\\pi^-$ donne $u\\to+\\infty$.\n\n**Étape 3 — Simplification.** On calcule le dénominateur :\n$$1+\\sin t-\\cos t=\\frac{1+u^2+2u-1+u^2}{1+u^2}=\\frac{2u(u+1)}{1+u^2}.$$\nL'intégrande devient donc :\n$$\\frac{1+u^2}{2u(u+1)}\\cdot\\frac{2}{1+u^2}=\\frac{1}{u(u+1)}=\\frac1u-\\frac1{u+1}.$$\n\n**Étape 4 — Calcul.** On obtient :\n$$Q_{14}=\\lim_{A\\to+\\infty}\\Big[\\ln\\frac{u}{u+1}\\Big]_1^{A}.$$\nComme $\\ln\\frac{A}{A+1}\\to\\ln 1=0$ quand $A\\to+\\infty$, il vient :\n$$Q_{14}=0-\\ln\\frac12=\\ln 2.$$\n\n**Résultat :** $Q_{14}=\\ln 2\\approx 0{,}693$.",
+ "option": null,
+ "reponse": "\\ln 2",
+ "valeur_numerique": 0.6931,
+ "confiance": 0.95,
+ "_jetons_sortie": 1084
+}

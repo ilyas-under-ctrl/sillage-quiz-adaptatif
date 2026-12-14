@@ -1,0 +1,14 @@
+{
+ "options": {
+  "A": {
+   "retour": "Tu as exprimé $u_R$ à partir de la dérivée de $u_b$, ce qui inverse les rôles : c'est la bobine qui impose la loi $u_b = L\\frac{di}{dt}$. Reprends d'abord le lien entre $i$ et $u_R$ à l'oscilloscope (attention au sens du courant et à la masse), puis exprime $u_b$."
+  },
+  "B": {
+   "retour": "Tu as bien exprimé $u_b$ avec une dérivée de $u_R$, mais le facteur devant la dérivée est inversé. Vérifie sa dimension : il doit être homogène à un temps pour multiplier une dérivée temporelle, et reprends le calcul à partir de la loi de la bobine."
+  },
+  "D": {
+   "retour": "Deux points sont à revoir : la bobine donne $u_b$ en fonction de la dérivée du courant, pas l'inverse, et le facteur devant la dérivée doit avoir la dimension d'un temps. Reprends la loi de la bobine et la loi d'Ohm en précisant le signe de $u_R$ vu par l'oscilloscope."
+  }
+ },
+ "_jetons_sortie": 402
+}

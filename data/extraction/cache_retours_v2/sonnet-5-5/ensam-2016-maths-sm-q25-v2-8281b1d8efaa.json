@@ -1,0 +1,17 @@
+{
+ "options": {
+  "A": {
+   "retour": "Tu as pris le nombre d'équations pour la dimension de $F$, alors que ce sont deux notions distinctes. Interprète $F$ comme le noyau d'une application linéaire et reviens au théorème du rang pour relier $\\dim F$ à la dimension de l'espace de départ.",
+   "_note": ""
+  },
+  "B": {
+   "retour": "Ton résultat laisse penser que la contrainte « coupe $\\mathbb{R}^4$ en deux », ce qui n'a pas de raison d'être. Écris $x$ en fonction des autres coordonnées et compte combien de paramètres restent réellement libres.",
+   "_note": ""
+  },
+  "D": {
+   "retour": "Tu as traité $F$ comme s'il était égal à $\\mathbb{R}^4$ en oubliant la condition $x+y+z+t=0$, qui est une vraie contrainte. Exprime $F$ comme le noyau de la forme linéaire associée et utilise le théorème du rang.",
+   "_note": ""
+  }
+ },
+ "_jetons_sortie": 355
+}

@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nz = exp(2*pi*I/5)\ns = sum([z**k for k in range(5)])\ns = simplify(expand_complex(s))\nreponse = simplify(s**1000)\noption = 0 if reponse == 0 else None",
+ "remarque": "La somme des racines cinquièmes de l'unité est nulle, donc la puissance 1000 vaut 0 (option 0)."
+}

@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Calcul de 5/6 : total de boules mal compté",
+   "categorie": "lecture_enonce",
+   "retour": "Tu obtiens $\\frac{5}{6}$, comme si $U_2$ contenait 6 boules. Recompte soigneusement : $U_2$ avait 4 boules, on en ajoute une seule, quel est le nouveau total et le nombre de vertes ?",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Dénominateur 5 gardé, numérateur 4 : une verte ajoutée en trop",
+   "categorie": "calcul",
+   "retour": "Tu écris $\\frac{4}{5}$ : le total de 5 boules est bon, mais le nombre de vertes est faux. $U_2$ avait 2 vertes au départ, on n'ajoute qu'une boule : combien y en a-t-il ?",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Boule verte ajoutée oubliée, ou jaunes prises pour des vertes",
+   "categorie": "lecture_enonce",
+   "retour": "Tu trouves $\\frac{1}{3}$ ou $\\frac{2}{6}$, ce qui ne correspond pas à l'urne obtenue. Écris la composition de $U_2$ après l'ajout de la boule verte, puis refais le rapport vertes sur total.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 477
+}

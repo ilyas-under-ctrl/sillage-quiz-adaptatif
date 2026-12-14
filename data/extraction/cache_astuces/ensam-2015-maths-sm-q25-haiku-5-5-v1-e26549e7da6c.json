@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Factorisation par identité de Sophie Germain et étude de primalité",
+ "astuces": [
+  {
+   "nom": "Identité de Sophie Germain",
+   "description": "Écrire une somme x^4 + 4y^4 comme différence de deux carrés en ajoutant et retranchant le terme 4x^2y^2 afin de compléter un carré.",
+   "role": "cle",
+   "etape": "Réécriture de N sous la forme (a^2+2b^2)^2 - (2ab)^2"
+  },
+  {
+   "nom": "Différence de deux carrés",
+   "description": "Factoriser une différence de deux carrés X^2 - Y^2 en (X-Y)(X+Y).",
+   "role": "cle",
+   "etape": "Passage au produit de deux facteurs quadratiques"
+  },
+  {
+   "nom": "Minoration par valeurs entières",
+   "description": "Pour un entier naturel non nul, chaque facteur d'un produit d'entiers est au moins égal à 1, ce qui donne une comparaison avec le produit.",
+   "role": "routine",
+   "etape": "Comparaison de N avec chacun des deux facteurs pour éliminer A et B"
+  },
+  {
+   "nom": "Étude des cas particuliers",
+   "description": "Tester les petites valeurs entières pour déterminer quand un facteur vaut 1 et vérifier la primalité sur un contre-exemple.",
+   "role": "routine",
+   "etape": "Cas a=b=1 puis exemple a=2, b=1"
+  }
+ ],
+ "prerequis": [
+  "Identités remarquables",
+  "Factorisation",
+  "Différence de deux carrés",
+  "Nombres premiers",
+  "Inégalités sur les entiers"
+ ],
+ "piege": "Oublier le cas particulier a=b=1 où N=5 est premier : la proposition D n'est vraie que si (a,b) ≠ (1,1).",
+ "_jetons_sortie": 609
+}

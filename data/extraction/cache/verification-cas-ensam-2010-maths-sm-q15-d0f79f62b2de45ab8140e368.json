@@ -1,0 +1,4 @@
+{
+ "programme": "x = Symbol('x', real=True)\n# Cherche x tel que x > x**2 (x - x^2 > 0)\nsol = solve_univariate_inequality(x - x**2 > 0, x, relational=False)\n# La proposition est vraie si l'ensemble des solutions n'est pas vide\nif sol.is_empty:\n    option = 1\nelse:\n    option = 0\nreponse = option",
+ "remarque": "x > x² équivaut à 0 < x < 1 (ex. x = 1/2), donc la proposition est vraie (option 0)."
+}

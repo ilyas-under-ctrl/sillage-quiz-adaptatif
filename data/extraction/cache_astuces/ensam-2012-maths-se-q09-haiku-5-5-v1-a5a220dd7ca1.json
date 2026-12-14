@@ -1,0 +1,51 @@
+{
+ "type_exercice": "Angle entre deux vecteurs dans le plan (produit scalaire)",
+ "astuces": [
+  {
+   "nom": "Coordonnées d'un vecteur",
+   "description": "Obtenir les coordonnées d'un vecteur défini par deux points en soustrayant les coordonnées de l'origine à celles de l'extrémité.",
+   "role": "routine",
+   "etape": "Calcul de AB et AC"
+  },
+  {
+   "nom": "Produit scalaire en coordonnées",
+   "description": "Calculer le produit scalaire de deux vecteurs en sommant les produits des coordonnées correspondantes.",
+   "role": "routine",
+   "etape": "Calcul de AB·AC"
+  },
+  {
+   "nom": "Norme d'un vecteur",
+   "description": "Calculer la norme d'un vecteur du plan par la racine carrée de la somme des carrés de ses coordonnées.",
+   "role": "routine",
+   "etape": "Calcul de AB et AC"
+  },
+  {
+   "nom": "Cosinus via produit scalaire",
+   "description": "Exprimer le cosinus d'un angle comme le quotient du produit scalaire par le produit des normes.",
+   "role": "cle",
+   "etape": "Calcul de cos(BAC)"
+  },
+  {
+   "nom": "Déterminant pour le sinus",
+   "description": "Utiliser le déterminant de deux vecteurs du plan pour obtenir le sinus orienté de l'angle qu'ils forment et ainsi lever l'ambiguïté sur le quadrant.",
+   "role": "routine",
+   "etape": "Vérification par le déterminant"
+  },
+  {
+   "nom": "Expression par arccos ou arctan",
+   "description": "Exprimer un angle non remarquable en radians à l'aide de la fonction réciproque adaptée (arccos ou arctan) selon les données disponibles.",
+   "role": "routine",
+   "etape": "Conclusion de l'angle"
+  }
+ ],
+ "prerequis": [
+  "Vecteurs du plan et coordonnées",
+  "Produit scalaire",
+  "Norme d'un vecteur",
+  "Cosinus d'un angle",
+  "Déterminant de deux vecteurs",
+  "Fonctions réciproques arccos et arctan"
+ ],
+ "piege": "Donner la valeur du cosinus sans préciser le quadrant ou oublier que l'angle n'est pas remarquable, alors qu'il faut l'exprimer par arccos ou arctan.",
+ "_jetons_sortie": 790
+}

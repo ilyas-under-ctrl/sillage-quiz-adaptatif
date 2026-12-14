@@ -1,0 +1,8 @@
+{
+ "solution": "1. Relation courant–tension pour un condensateur (convention récepteur) : $i = C\\dfrac{du_C}{dt}$.\n\n2. En régime sinusoïdal, on pose $u_C = U_m\\cos(\\omega t)$. On en déduit :\n$$i = -C\\omega U_m\\sin(\\omega t) = C\\omega U_m\\cos\\left(\\omega t + \\frac{\\pi}{2}\\right)$$\n\n3. Le courant est donc en avance de phase de $\\dfrac{\\pi}{2}$ sur la tension. Autrement dit, la tension $u_C$ est en retard de $\\dfrac{\\pi}{2}$ sur $i$.\n\n4. En notation complexe, on retrouve le même résultat : $\\underline{Z}_C = \\dfrac{1}{jC\\omega}$, donc $\\arg \\underline{Z}_C = -\\dfrac{\\pi}{2}$. Le déphasage de la tension par rapport au courant vaut $\\varphi = -\\dfrac{\\pi}{2} < 0$.\n\n5. L'affirmation est donc fausse. Piège classique : c'est pour une bobine idéale que la tension est en avance de $\\dfrac{\\pi}{2}$ sur le courant.\n\nRéponse : B.",
+ "option": 1,
+ "reponse": "\\text{Faux : } u_C \\text{ est en retard de } \\frac{\\pi}{2} \\text{ sur } i",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 606
+}

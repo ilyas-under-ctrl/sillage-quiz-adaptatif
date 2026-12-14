@@ -1,0 +1,23 @@
+{
+ "options": {
+  "1": {
+   "erreur": "Oublie la pente négative : tension jamais négative",
+   "categorie": "signe",
+   "retour": "Pense au signe de $\\dfrac{di}{dt}$ : quand le courant décroît de $I_0$ à $-I_0$, la pente est négative, donc $u_{AB}=L\\dfrac{di}{dt}$ l'est aussi. Un créneau qui ne passe jamais en dessous de zéro ne peut pas convenir.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Confond $u_{AB}=L\\,di/dt$ avec $u_{BC}=Ri$ (allure de i)",
+   "categorie": "formule",
+   "retour": "Tu as tracé une tension proportionnelle à $i(t)$, ce qui est la loi d'Ohm d'un conducteur ohmique. Aux bornes d'une bobine, la tension est proportionnelle à la dérivée de $i$ : dérive chaque morceau affine.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "Confond $u_{AB}=L\\,di/dt$ avec $u_{BC}=Ri$ (allure de i)",
+   "categorie": "formule",
+   "retour": "Cette courbe a la même forme que $i(t)$ : tu as appliqué $u=Ri$ à la bobine. Pour une bobine idéale, $u=L\\dfrac{di}{dt}$ ; la dérivée d'une fonction affine par morceaux est constante par morceaux.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 527
+}

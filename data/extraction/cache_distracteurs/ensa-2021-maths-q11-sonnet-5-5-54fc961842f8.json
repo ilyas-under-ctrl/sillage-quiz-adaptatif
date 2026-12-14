@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "A traité x² comme x : taux x + x²cos(1/x) mal simplifié",
+   "categorie": "calcul",
+   "retour": "Vérifie ta simplification du taux d'accroissement : après division par $x$, le terme $x^2$ devient $x$, qui tend vers $0$ et non vers $1$. Le facteur restant doit aussi être borné puis écrasé par $x^2$.",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "A dérivé x² en 2x puis évalué avec une valeur non nulle",
+   "categorie": "formule",
+   "retour": "Tu as sans doute appliqué la règle de dérivation $2x$ sans évaluer en $x=0$, et oublié que $f(0)$ est défini à part. Reviens à la définition : limite de $\\frac{f(x)-f(0)}{x}$ quand $x\\to0$.",
+   "plausible": true
+  },
+  "3": {
+   "erreur": "A cru que cos(1/x) sans limite empêche la dérivabilité",
+   "categorie": "raisonnement",
+   "retour": "Que $\\cos(1/x)$ n'ait pas de limite en $0$ ne suffit pas à conclure : il est borné entre $-1$ et $1$ et multiplié par $x^2$. Utilise le théorème des gendarmes sur le taux d'accroissement.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 474
+}

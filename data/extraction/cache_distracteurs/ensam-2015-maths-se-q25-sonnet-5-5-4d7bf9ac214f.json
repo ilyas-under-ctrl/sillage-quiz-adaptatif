@@ -1,0 +1,23 @@
+{
+ "options": {
+  "0": {
+   "erreur": "Convexité jugée globale sans étudier le signe de f''",
+   "categorie": "raisonnement",
+   "retour": "Tu conclus sur tout $\\mathbb{R}$ alors que la convexité dépend du signe de $f''$. Calcule $f''(x)$, étudie son signe et regarde si $f''$ garde le même signe partout.",
+   "plausible": true
+  },
+  "1": {
+   "erreur": "Concavité jugée globale sans étudier le signe de f''",
+   "categorie": "raisonnement",
+   "retour": "Tu généralises une concavité observée sur un intervalle à tout $\\mathbb{R}$. Étudie le signe de $f''(x)=(x+1)e^x$ : change-t-il ?",
+   "plausible": true
+  },
+  "2": {
+   "erreur": "Extremum en 0 pris pour un maximum sans étudier le signe de f'",
+   "categorie": "raisonnement",
+   "retour": "$f'(0)=0$ indique seulement un extremum, pas sa nature. Étudie le signe de $f'(x)=xe^x$ autour de $0$ pour savoir si $f$ décroît puis croît, ou l'inverse.",
+   "plausible": true
+  }
+ },
+ "_jetons_sortie": 412
+}

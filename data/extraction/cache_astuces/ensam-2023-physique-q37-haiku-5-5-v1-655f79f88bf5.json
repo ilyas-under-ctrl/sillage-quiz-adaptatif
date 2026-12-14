@@ -1,0 +1,44 @@
+{
+ "type_exercice": "Mouvement sur plan incliné avec frottement solide",
+ "astuces": [
+  {
+   "nom": "Projection du poids sur le plan",
+   "description": "Décomposer le poids en une composante parallèle à la pente (mg sin α) et une composante normale au plan (mg cos α) à l'aide d'un repère lié au plan incliné.",
+   "role": "routine",
+   "etape": "Étape 2, expression de P dans la base (i, j)"
+  },
+  {
+   "nom": "Équilibre selon la normale",
+   "description": "Le mouvement étant parallèle au plan, la projection de la deuxième loi de Newton sur la normale donne une accélération nulle, ce qui fournit la réaction normale.",
+   "role": "cle",
+   "etape": "Étape 3, projection selon j donnant N = mg cos α"
+  },
+  {
+   "nom": "Loi de Coulomb du frottement",
+   "description": "Le frottement solide de glissement est proportionnel à la réaction normale : T = f N, cette relation reliant les deux composantes de la réaction du plan.",
+   "role": "cle",
+   "etape": "Étape 4, remplacement de T par f·mg cos α"
+  },
+  {
+   "nom": "Deuxième loi de Newton projetée",
+   "description": "Appliquer la deuxième loi de Newton à un solide dans un référentiel galiléen en la projetant sur les axes du repère, puis isoler l'accélération.",
+   "role": "routine",
+   "etape": "Étape 3, projection selon i : mg sin α − T = mγ"
+  },
+  {
+   "nom": "Simplification par la masse",
+   "description": "Dans une équation où toutes les forces sont proportionnelles à la masse, la masse se simplifie et l'accélération devient indépendante de celle-ci.",
+   "role": "routine",
+   "etape": "Étape 5, division par m"
+  }
+ ],
+ "prerequis": [
+  "Deuxième loi de Newton",
+  "Poids et projection de forces",
+  "Réaction d'un support, composantes normale et tangentielle",
+  "Frottement de glissement (loi de Coulomb)",
+  "Mouvement rectiligne uniformément varié"
+ ],
+ "piege": "Oublier que la réaction normale N vaut mg cos α (et non mg) et confondre le signe de la force de frottement, qui s'oppose au mouvement vers le bas de la pente.",
+ "_jetons_sortie": 764
+}

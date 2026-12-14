@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 : $I_n$ est nul à partir d'un certain rang.** D'après l'énoncé, $I_n\\in\\mathbb{Z}$ et $I_n\\to 0$. Une suite d'entiers qui tend vers $0$ est nulle à partir d'un certain rang. Il existe donc $N$ tel que $I_{2n}=0$ pour tout $n\\ge N$.\n\n**Étape 2 : $P_{2n}(\\pi/2)=0$.** On écrit $P_{2n}(x)=\\frac{1}{(2n)!}\\big((qx-p)x\\big)^{2n}\\ge 0$. Comme $\\sin x\\ge 0$ sur $[0,\\pi]$, la fonction $x\\mapsto P_{2n}(x)\\sin x$ est continue et positive sur $[0,\\pi]$. Son intégrale est nulle, donc elle est identiquement nulle sur $[0,\\pi]$. En $x=\\pi/2$, on a $\\sin(\\pi/2)=1$, d'où $P_{2n}(\\pi/2)=0$.\n\n**Étape 3 : calcul direct de $P_{2n}(\\pi/2)$.** Avec $\\pi=\\frac{p}{q}$, on a $q\\frac{\\pi}{2}-p=\\frac{p}{2}-p=-\\frac{p}{2}$. Donc\n$$P_{2n}\\left(\\frac{\\pi}{2}\\right)=\\frac{1}{(2n)!}\\left(-\\frac{p}{2}\\right)^{2n}\\left(\\frac{\\pi}{2}\\right)^{2n}>0,$$\npuisque $p\\ge 1$.\n\n**Étape 4 : conclusion.** Les étapes 2 et 3 se contredisent. L'hypothèse « $\\pi=\\frac{p}{q}$ avec $p,q\\in\\mathbb{N}^*$ » est donc fausse. On a démontré par l'absurde que $\\pi$ est irrationnel.",
+ "option": null,
+ "reponse": "\\pi \\notin \\mathbb{Q} \\text{ : } \\pi \\text{ est irrationnel}",
+ "valeur_numerique": null,
+ "confiance": 0.97,
+ "_jetons_sortie": 1125
+}

@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Probabilités totales avec événement complémentaire",
+ "astuces": [
+  {
+   "nom": "Événement complémentaire",
+   "description": "Pour obtenir une probabilité conditionnelle à partir d'un pourcentage relatif à l'événement contraire, on prend 1 moins ce pourcentage.",
+   "role": "cle",
+   "etape": "Passer de 60% de filles avec compétences à 40% de filles sans compétences"
+  },
+  {
+   "nom": "Formule des probabilités totales",
+   "description": "Si une partition de l'univers est donnée, la probabilité d'un événement est la somme des produits de la probabilité de chaque élément de la partition par la probabilité conditionnelle de l'événement sachant cet élément.",
+   "role": "cle",
+   "etape": "Calcul de P(S) = P(F)P_F(S) + P(G)P_G(S)"
+  },
+  {
+   "nom": "Lecture des données en probabilités",
+   "description": "Traduire les pourcentages de l'énoncé en probabilités simples, conditionnelles ou d'intersection selon ce qu'ils désignent précisément.",
+   "role": "routine",
+   "etape": "Identifier P(F)=0,48, P(G)=0,52, P_G(S)=0,2"
+  },
+  {
+   "nom": "Calcul avec les nombres décimaux",
+   "description": "Effectuer les multiplications et l'addition des probabilités décimales en vérifiant la cohérence du résultat.",
+   "role": "routine",
+   "etape": "0,48×0,4 + 0,52×0,2 = 0,296"
+  }
+ ],
+ "prerequis": [
+  "Probabilités conditionnelles",
+  "Système complet d'événements",
+  "Formule des probabilités totales",
+  "Événement contraire"
+ ],
+ "piege": "Les 60% concernent les filles avec compétences : il faut utiliser le complémentaire 0,4 pour les filles sans compétences.",
+ "_jetons_sortie": 624
+}

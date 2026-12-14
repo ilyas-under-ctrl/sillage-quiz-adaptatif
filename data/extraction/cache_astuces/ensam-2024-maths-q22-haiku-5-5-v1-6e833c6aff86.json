@@ -1,0 +1,39 @@
+{
+ "type_exercice": "Lieu géométrique par partie réelle nulle d'un quotient complexe",
+ "astuces": [
+  {
+   "nom": "Multiplication par le conjugué du dénominateur",
+   "description": "Pour étudier la partie réelle ou imaginaire d'un quotient de complexes, multiplier le numérateur et le dénominateur par le conjugué du dénominateur afin d'obtenir un dénominateur réel strictement positif.",
+   "role": "cle",
+   "etape": "Écriture de Z sous la forme (z+2i) conjugué(z-1) divisé par |z-1|^2"
+  },
+  {
+   "nom": "Partie réelle d'un produit de complexes",
+   "description": "Développer le produit de deux nombres complexes écrits sous forme algébrique x+iy et en extraire la partie réelle en regroupant les termes réels.",
+   "role": "routine",
+   "etape": "Calcul de la partie réelle du numérateur"
+  },
+  {
+   "nom": "Équation cartésienne d'un cercle par mise sous forme canonique",
+   "description": "Transformer une équation du second degré en x et y en complétant les carrés pour identifier le centre et le rayon d'un cercle.",
+   "role": "cle",
+   "etape": "Passage de x^2-x+y^2+2y=0 à la forme (x-1/2)^2+(y+1)^2=5/4"
+  },
+  {
+   "nom": "Exclusion des points annulant le dénominateur",
+   "description": "Vérifier quels points de la courbe obtenue correspondent à une valeur annulant le dénominateur de l'expression initiale, et les retirer de l'ensemble.",
+   "role": "routine",
+   "etape": "Retrait du point d'affixe 1, qui appartient au cercle mais annule z-1"
+  }
+ ],
+ "prerequis": [
+  "Forme algébrique d'un nombre complexe",
+  "Conjugué d'un complexe",
+  "Module d'un complexe",
+  "Partie réelle et imaginaire pur",
+  "Équation cartésienne du cercle",
+  "Mise sous forme canonique"
+ ],
+ "piege": "Oublier d'exclure le point d'affixe 1, qui satisfait pourtant l'équation du cercle mais annule le dénominateur.",
+ "_jetons_sortie": 729
+}

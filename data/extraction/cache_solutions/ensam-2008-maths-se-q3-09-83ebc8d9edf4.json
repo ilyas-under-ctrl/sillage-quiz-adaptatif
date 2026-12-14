@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 — Simplifier $f$.** Pour $x\\neq1$, on a $\\sqrt{(x-1)^2}=|x-1|$. Donc\n$$f(x)=x-1+\\frac{|x-1|}{x-1}.$$\n\n**Étape 2 — Expression par morceaux.**\n- Si $x>1$ : $\\frac{|x-1|}{x-1}=1$, donc $f(x)=x$.\n- Si $x<1$ : $\\frac{|x-1|}{x-1}=-1$, donc $f(x)=x-2$.\n- En $x=1$ : $f(1)=1$.\n\n**Étape 3 — Continuité en $1$.**\n- À droite : $\\lim_{x\\to1^+}f(x)=1=f(1)$.\n- À gauche : $\\lim_{x\\to1^-}f(x)=-1\\neq f(1)$.\n\nDonc $f$ n'est pas continue en $1$.\n\n**Étape 4 — Conséquence.** Une fonction dérivable en un point y est continue. Comme $f$ n'est pas continue en $1$, elle n'y est pas dérivable. Le taux d'accroissement à gauche $\\frac{f(x)-f(1)}{x-1}=\\frac{x-3}{x-1}$ tend vers $+\\infty$ quand $x\\to1^-$. Il ne se raccorde pas à la demi-tangente de pente $1$ obtenue à droite. La courbe présente un saut en $1$ et n'admet pas de tangente en ce point.\n\n**Étape 5 — Conclusion.** L'affirmation est fausse. Sur $]-\\infty,1[$ et sur $]1,+\\infty[$, $f$ est affine, donc admet une tangente partout sauf en $1$.\n\nRéponse : **B**.",
+ "option": 1,
+ "reponse": "\\text{Faux}",
+ "valeur_numerique": null,
+ "confiance": 0.93,
+ "_jetons_sortie": 849
+}

@@ -1,0 +1,8 @@
+{
+ "solution": "Réponse : A (Vrai). Cette réponse suppose que l'énoncé vise le régime libre ou la réponse à un échelon de tension, comme dans le programme.\n\n1. Équation du circuit. La loi d'additivité des tensions donne $u_R + u_C = E$, avec $i = C\\\\,\\\\dfrac{du_C}{dt}$. On obtient :\n$$RC\\\\,\\\\frac{du_C}{dt} + u_C = E$$\nC'est une équation différentielle du premier ordre.\n\n2. Forme de la solution. Avec $\\\\tau = RC$, on a $u_C(t) = E\\\\left(1 - e^{-t/\\\\tau}\\\\right)$ pour la charge et $u_C(t) = E\\\\,e^{-t/\\\\tau}$ pour la décharge. Ce sont des fonctions exponentielles monotones.\n\n3. Conséquence. Une solution du premier ordre ne peut pas osciller. Il n'existe ni pseudo-période ni régime pseudo-périodique : la tension tend vers sa valeur finale sans la dépasser. Le régime est donc toujours apériodique.\n\n4. Comparaison avec le circuit RLC. Le circuit RLC obéit à une équation du second ordre. Il peut être pseudo-périodique, critique ou apériodique selon la valeur de $R$. Le circuit RC n'a pas cette possibilité.\n\nLimite de l'énoncé. Le mot « toujours » est ambigu. Si le circuit RC est alimenté par un générateur périodique (GBF sinusoïdal ou créneaux), $u_C$ devient périodique en régime forcé. Dans ce cas, B serait défendable. Au sens du programme, la réponse attendue est A.",
+ "option": 0,
+ "reponse": "\\\\text{Vrai}",
+ "valeur_numerique": null,
+ "confiance": 0.72,
+ "_jetons_sortie": 1566
+}

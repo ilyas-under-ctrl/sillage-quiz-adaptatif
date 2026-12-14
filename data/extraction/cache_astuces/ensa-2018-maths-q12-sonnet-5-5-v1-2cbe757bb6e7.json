@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Représentation paramétrique d'une droite dans l'espace (cube, repère orthonormé)",
+ "astuces": [
+  {
+   "nom": "Lecture des coordonnées dans le repère",
+   "description": "Exprimer chaque sommet par une combinaison des vecteurs de base du repère, puis en déduire ses coordonnées.",
+   "role": "cle",
+   "etape": "Déterminer D(0,1,0) et F(1,0,1) à partir de la figure"
+  },
+  {
+   "nom": "Vecteur directeur par différence de points",
+   "description": "Le vecteur directeur d'une droite passant par deux points s'obtient en soustrayant leurs coordonnées.",
+   "role": "routine",
+   "etape": "Calcul de FD = (-1,1,-1)"
+  },
+  {
+   "nom": "Écriture paramétrique de la droite",
+   "description": "Une droite passant par un point M0 et de vecteur directeur u s'écrit M0 + t·u, composante par composante.",
+   "role": "routine",
+   "etape": "Écrire x=-t, y=t+1, z=-t"
+  },
+  {
+   "nom": "Vérification par substitution de points",
+   "description": "Tester des valeurs du paramètre pour retrouver les points connus, ou comparer la colinéarité des vecteurs directeurs pour éliminer les propositions.",
+   "role": "routine",
+   "etape": "Contrôle avec t=0 et t=-1, élimination de A, B, D"
+  }
+ ],
+ "prerequis": [
+  "Repère orthonormé de l'espace",
+  "Coordonnées d'un vecteur",
+  "Équations paramétriques d'une droite",
+  "Colinéarité de vecteurs"
+ ],
+ "piege": "Se tromper de signe dans le vecteur directeur (par exemple sur y) ou mal situer F dans le repère.",
+ "_jetons_sortie": 573
+}

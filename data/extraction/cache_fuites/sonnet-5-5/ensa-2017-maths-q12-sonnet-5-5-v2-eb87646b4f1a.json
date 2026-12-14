@@ -1,0 +1,20 @@
+{
+ "options": {
+  "1": {
+   "fuite": false,
+   "type": "aucune",
+   "extrait": ""
+  },
+  "2": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "Après avoir trouvé $17t+8=0$, tu as perdu le signe en isolant $t$. Vérifie que $t$ est négatif"
+  },
+  "3": {
+   "fuite": true,
+   "type": "etape",
+   "extrait": "le signe de $t$ dans $17t+8=0$ est à revoir ; remplace $t$ dans les trois équations avec le même signe"
+  }
+ },
+ "_jetons_sortie": 620
+}

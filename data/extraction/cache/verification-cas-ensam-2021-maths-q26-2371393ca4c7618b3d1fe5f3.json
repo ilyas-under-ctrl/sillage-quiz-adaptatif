@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nx,a,b,m=symbols('x a b m')\ncorde=m*a**2+(m*b**2-m*a**2)/(b-a)*(x-a)\nA=integrate(corde-m*x**2,(x,a,b))\nA=simplify(A)\nreponse=factor(A)\ncands=[m*(b-a)*(a**2+b**2)/2, m*(b-a)*(a**2+a*b+b**2)/3, m*(b-a)**3/6, m*(b-a)**3/4]\noption=4\nfor i in range(4):\n    if simplify(A-cands[i])==0:\n        option=i",
+ "remarque": "Aire entre la corde et la parabole = m(b-a)^3/6, option 2."
+}

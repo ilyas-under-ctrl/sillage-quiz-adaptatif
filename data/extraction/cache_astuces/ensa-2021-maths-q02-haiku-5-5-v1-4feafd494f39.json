@@ -1,0 +1,37 @@
+{
+ "type_exercice": "Calcul de jour de la semaine par décompte modulo 7",
+ "astuces": [
+  {
+   "nom": "Périodicité modulo 7",
+   "description": "Les jours de la semaine se répètent tous les 7 jours, donc le décalage entre deux dates se obtient en calculant le reste du nombre de jours écoulés modulo 7.",
+   "role": "cle",
+   "etape": "Réduction de N = 957 modulo 7 (étape 5)"
+  },
+  {
+   "nom": "Décompte des jours entre deux dates",
+   "description": "Compter le nombre total de jours entre deux dates en sommant les années pleines puis les jours restants mois par mois.",
+   "role": "routine",
+   "etape": "Sommation de 730 jours puis de 227 jours (étapes 2 à 4)"
+  },
+  {
+   "nom": "Règle des années bissextiles",
+   "description": "Une année est bissextile si elle est divisible par 4 (et non par 100 sauf si divisible par 400), ce qui fixe la longueur de février.",
+   "role": "cle",
+   "etape": "Choix de 29 jours pour février 2024 et de 28 jours pour les années 2022 et 2023 (étapes 2 et 3)"
+  },
+  {
+   "nom": "Avancement cyclique dans la semaine",
+   "description": "Partir d'un jour connu et avancer du nombre de jours obtenu modulo 7 pour identifier le jour cible.",
+   "role": "routine",
+   "etape": "Avancement de 5 jours à partir du samedi (étape 6)"
+  }
+ ],
+ "prerequis": [
+  "Arithmétique modulaire",
+  "Divisibilité et division euclidienne",
+  "Années bissextiles",
+  "Calendrier grégorien"
+ ],
+ "piege": "Oublier de compter le 29 février 2024 dans le décompte, ce qui donne un reste de 4 et conduit à mercredi, absent des propositions.",
+ "_jetons_sortie": 623
+}

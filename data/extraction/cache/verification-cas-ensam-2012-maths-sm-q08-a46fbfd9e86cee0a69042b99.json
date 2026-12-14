@@ -1,0 +1,4 @@
+{
+ "programme": "from sympy import *\nA = Matrix([1, 2])\nB = Matrix([-2, 1])\nC = Matrix([0, 4])\nu = B - A\nv = C - A\nreponse = simplify(acos(u.dot(v) / (sqrt(u.dot(u)) * sqrt(v.dot(v)))))\n",
+ "remarque": "Angle BAC = arccos(√2/10) = arctan(7) ≈ 1,429 rad."
+}

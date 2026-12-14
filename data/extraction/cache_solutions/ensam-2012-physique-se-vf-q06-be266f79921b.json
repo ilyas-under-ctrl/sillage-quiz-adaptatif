@@ -1,0 +1,8 @@
+{
+ "solution": "1. Dans un circuit $LC$ parfait (sans résistance), la loi d'additivité des tensions donne $u_C + L\\dfrac{di}{dt} = 0$. Avec $i = C\\dfrac{du_C}{dt}$, on obtient l'équation différentielle :\n$$\\frac{d^2u_C}{dt^2} + \\frac{1}{LC}\\,u_C = 0$$\n\n2. La solution générale est sinusoïdale :\n$$u_C(t) = U_m\\cos\\left(\\frac{2\\pi}{T_0}t + \\varphi\\right), \\quad T_0 = 2\\pi\\sqrt{LC}$$\nL'amplitude $U_m$ est constante.\n\n3. Point de vue énergétique : sans résistance, il n'y a pas d'effet Joule. L'énergie totale est donc conservée :\n$$E = \\frac{1}{2}Cu_C^2 + \\frac{1}{2}Li^2 = \\text{cte}$$\nL'énergie s'échange simplement entre le condensateur et la bobine.\n\n4. Les oscillations sont donc libres et non amorties : $u_C$ oscille indéfiniment et ne tend pas vers zéro. Il n'existe pas de « régime permanent nul ». C'est dans un circuit $RLC$ (avec $R \\neq 0$) que $u_C \\to 0$, par dissipation d'énergie.\n\n5. L'affirmation est fausse. Le piège est de confondre le circuit $LC$ parfait avec le circuit $RLC$ amorti.\n\nRéponse : B",
+ "option": 1,
+ "reponse": "\\text{Faux}",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 674
+}

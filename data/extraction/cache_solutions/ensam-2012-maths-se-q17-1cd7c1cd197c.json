@@ -1,0 +1,8 @@
+{
+ "solution": "**Étape 1 – Domaine.** Il faut $x-1\\ge 0$, donc $x\\ge 1$. On pose $t=\\sqrt{x-1}\\ge 0$, d'où $x=t^2+1$.\n\n**Étape 2 – Carrés parfaits.** On a $x+2\\sqrt{x-1}=t^2+2t+1=(t+1)^2$ et $x-2\\sqrt{x-1}=t^2-2t+1=(t-1)^2$. Les deux radicandes sont donc positifs pour tout $x\\ge 1$.\n\n**Étape 3 – Simplification.** Comme $\\sqrt{a^2}=|a|$, l'équation devient $|t+1|+|t-1|=1$. Puisque $t\\ge 0$, $|t+1|=t+1$, et l'équation s'écrit $t+1+|t-1|=1$.\n\n**Étape 4 – Discussion selon le signe de $t-1$.**\n- Si $0\\le t<1$ : $|t-1|=1-t$, donc le membre de gauche vaut $t+1+1-t=2$. L'équation $2=1$ est impossible.\n- Si $t\\ge 1$ : $|t-1|=t-1$, donc le membre de gauche vaut $2t$. On obtient $2t=1$, soit $t=\\tfrac12$, ce qui contredit $t\\ge 1$.\n\n**Étape 5 – Remarque.** Pour tout $t\\ge 0$, on a $t+1+|t-1|\\ge 2>1$ : le membre de gauche ne descend jamais sous $2$, donc l'équation n'a aucune solution.\n\n**Conclusion :** $S=\\emptyset$.",
+ "option": null,
+ "reponse": "S=\\emptyset",
+ "valeur_numerique": null,
+ "confiance": 0.95,
+ "_jetons_sortie": 780
+}

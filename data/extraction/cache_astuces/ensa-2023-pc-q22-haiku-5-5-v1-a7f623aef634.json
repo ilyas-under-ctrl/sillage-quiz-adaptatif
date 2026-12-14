@@ -1,0 +1,38 @@
+{
+ "type_exercice": "Diffraction par un obstacle filiforme (cheveu), détermination de la largeur par la pente de X_n en fonction de n",
+ "astuces": [
+  {
+   "nom": "Position des minima de diffraction",
+   "description": "Le n-ième zéro d'intensité d'une diffraction par une fente ou un fil de largeur a vérifie sin θ_n = nλ/a.",
+   "role": "routine",
+   "etape": "Étape 1 : écriture de la condition des zéros d'intensité"
+  },
+  {
+   "nom": "Approximation des petits angles",
+   "description": "Pour de petits angles, sin θ ≈ tan θ, ce qui permet de relier l'angle à une distance mesurée sur l'écran.",
+   "role": "cle",
+   "etape": "Étape 2 : passage à X_n = λDn/a, droite passant par l'origine"
+  },
+  {
+   "nom": "Lecture de la pente d'une droite",
+   "description": "La pente d'une droite passant par l'origine se détermine avec deux points éloignés, en prenant la différence des ordonnées sur la différence des abscisses.",
+   "role": "routine",
+   "etape": "Étape 3 : calcul de k à partir de X_1 et X_6"
+  },
+  {
+   "nom": "Isolement d'une grandeur et conversion d'unités",
+   "description": "Isoler la grandeur cherchée dans la relation linéaire puis convertir les unités (cm, nm) en SI avant l'application numérique.",
+   "role": "routine",
+   "etape": "Étape 4 : calcul de a = λD/k et conversion en µm"
+  }
+ ],
+ "prerequis": [
+  "diffraction de la lumière",
+  "zéros d'intensité d'une diffraction",
+  "petits angles",
+  "fonction affine et pente",
+  "conversion d'unités"
+ ],
+ "piege": "Confondre la pente k (en cm) avec le diamètre a, ou oublier de convertir les unités avant de comparer aux propositions.",
+ "_jetons_sortie": 637
+}
