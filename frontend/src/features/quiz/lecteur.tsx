@@ -597,16 +597,18 @@ function EtapeQuestion({
           className='relative space-y-5'
           aria-label={`Question ${numero} sur ${total}`}
         >
-          <div className='flex items-center justify-between gap-3'>
-            <QuestionMeta question={question} />
-            <span className='shrink-0 text-xs font-medium text-muted-foreground tabular-nums'>
-              {examen
-                ? `${Math.min(numero, total)} / ${total}`
-                : `Question ${numero}`}
-            </span>
-          </div>
+          <div className='space-y-4 rounded-2xl border bg-card p-4 shadow-xs sm:p-6'>
+            <div className='flex items-center justify-between gap-3'>
+              <QuestionMeta question={question} />
+              <span className='shrink-0 text-xs font-medium text-muted-foreground tabular-nums'>
+                {examen
+                  ? `${Math.min(numero, total)} / ${total}`
+                  : `Question ${numero}`}
+              </span>
+            </div>
 
-          <QuestionView question={question} />
+            <QuestionView question={question} soigne />
+          </div>
 
           <TransitionPhase
             phase={phase.etape}

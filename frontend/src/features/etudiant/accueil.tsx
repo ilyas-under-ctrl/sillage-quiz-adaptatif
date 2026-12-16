@@ -110,10 +110,15 @@ function CarteContinuer({ apprenant }: { apprenant: Apprenant }) {
       aria-labelledby='continuer-titre'
       className='overflow-hidden rounded-2xl border bg-card shadow-xs'
     >
-      <div className='p-5 sm:p-6'>
+      <div
+        className={cn(
+          'p-5 sm:p-6',
+          reco && 'bg-primary text-primary-foreground'
+        )}
+      >
         {reco ? (
           <>
-            <p className='text-sm font-medium text-primary'>
+            <p className='text-xs font-semibold tracking-wider uppercase opacity-90'>
               {premiere ? 'Chapitre conseillé' : 'Reprendre'}
             </p>
             <h2
@@ -123,7 +128,7 @@ function CarteContinuer({ apprenant }: { apprenant: Apprenant }) {
               {reco.nom}
             </h2>
             <div className='mt-2 flex flex-wrap items-center gap-x-3 gap-y-2'>
-              <p className='text-sm text-muted-foreground tabular-nums'>
+              <p className='text-sm tabular-nums opacity-90'>
                 {LIBELLE_MATIERE[reco.matiere] ?? reco.matiere} · séance{' '}
                 {reco.lecon} sur 5
               </p>
@@ -131,7 +136,7 @@ function CarteContinuer({ apprenant }: { apprenant: Apprenant }) {
             </div>
             <div className='mt-5 flex flex-col gap-2 sm:flex-row'>
               <Button
-                className='h-12 text-base sm:px-7'
+                className='h-12 bg-primary-foreground text-base text-primary hover:bg-primary-foreground/90 sm:px-7'
                 disabled={demarrer.isPending}
                 onClick={() =>
                   demarrer.mutate({
@@ -148,7 +153,11 @@ function CarteContinuer({ apprenant }: { apprenant: Apprenant }) {
                 )}
                 {premiere ? 'Commencer' : 'Continuer'}
               </Button>
-              <Button asChild variant='ghost' className='h-12'>
+              <Button
+                asChild
+                variant='ghost'
+                className='h-12 hover:bg-primary-foreground/10 hover:text-primary-foreground'
+              >
                 <Link
                   to='/parcours/$matiere/$chapitre'
                   params={{ matiere: reco.matiere, chapitre: reco.chapitre }}
@@ -194,10 +203,10 @@ function Seances({ faites }: { faites: number }) {
           className={cn(
             'h-1.5 w-4 rounded-full',
             i < faites
-              ? 'bg-primary'
+              ? 'bg-primary-foreground'
               : i === faites
-                ? 'bg-primary/35'
-                : 'bg-muted-foreground/20'
+                ? 'bg-primary-foreground/45'
+                : 'bg-primary-foreground/20'
           )}
         />
       ))}

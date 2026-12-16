@@ -69,8 +69,17 @@ export function QuestionMeta({
   )
 }
 
-/** Context, statement and figure of a question (no answer). */
-export function QuestionView({ question }: { question: QuestionPublique }) {
+/**
+ * Context, statement and figure of a question (no answer). `soigne`: the
+ * student player's reading style, the statement set in the serif (Fraunces).
+ */
+export function QuestionView({
+  question,
+  soigne = false,
+}: {
+  question: QuestionPublique
+  soigne?: boolean
+}) {
   return (
     <div className='min-w-0 space-y-4 overflow-x-auto'>
       {question.contexte && (
@@ -78,7 +87,14 @@ export function QuestionView({ question }: { question: QuestionPublique }) {
           <MathText texte={question.contexte} />
         </div>
       )}
-      <MathText texte={question.enonce} className='text-base' />
+      <MathText
+        texte={question.enonce}
+        className={
+          soigne
+            ? 'font-enonce text-lg leading-relaxed text-pretty sm:text-xl'
+            : 'text-base'
+        }
+      />
       <Figure
         key={question.figure_url ?? ''}
         url={question.figure_url}

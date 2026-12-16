@@ -84,6 +84,7 @@
 @theme inline {
   --font-inter: 'Inter', 'sans-serif';
   --font-manrope: 'Manrope', 'sans-serif';
+  --font-enonce: 'Fraunces', Georgia, serif;
 
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: calc(var(--radius) - 2px);
@@ -138,8 +139,8 @@
  * the validator workspace keeps its neutral look and portals still pick it up.
  * Every key set here is set again in the dark block below, otherwise the light
  * value would outrank `.dark`. Text pairs checked at >= 4.5:1 (light / dark):
- * ink 16.6 / 16.3, secondary ink 5.8 / 7.6, accent on paper 6.8 / 8.4,
- * white on accent 6.8 / 8.0, juste 7.8 / 10.4, faux 6.7 / 9.5, indice 6.7 / 11.8.
+ * ink 16.6 / 17.0, secondary ink 5.8 / 8.3 (7.7 on cards), accent on paper
+ * 6.8 / 10.5, text on accent 6.8 / 10.0, juste 7.8 / 10.4, faux 6.7 / 9.5, indice 6.7 / 11.8.
  */
 :root[data-espace='etudiant'] {
   --background: oklch(0.985 0.006 80);
@@ -168,27 +169,28 @@
 }
 
 :root.dark[data-espace='etudiant'] {
-  --background: oklch(0.18 0.012 60);
-  --foreground: oklch(0.95 0.008 80);
-  --card: oklch(0.215 0.012 60);
-  --card-foreground: oklch(0.95 0.008 80);
-  --popover: oklch(0.235 0.012 60);
-  --popover-foreground: oklch(0.95 0.008 80);
-  --primary: oklch(0.74 0.1 230);
-  --primary-foreground: oklch(0.2 0.03 235);
-  --secondary: oklch(0.26 0.012 60);
-  --secondary-foreground: oklch(0.95 0.008 80);
-  --muted: oklch(0.26 0.012 60);
-  --muted-foreground: oklch(0.72 0.012 70);
-  --accent: oklch(0.27 0.014 60);
-  --accent-foreground: oklch(0.95 0.008 80);
+  /* « Nuit d'étude » : bleu nuit profond, accent pétrole lumineux. */
+  --background: oklch(0.17 0.03 260);
+  --foreground: oklch(0.96 0.01 250);
+  --card: oklch(0.21 0.035 260);
+  --card-foreground: oklch(0.96 0.01 250);
+  --popover: oklch(0.23 0.035 260);
+  --popover-foreground: oklch(0.96 0.01 250);
+  --primary: oklch(0.8 0.1 220);
+  --primary-foreground: oklch(0.2 0.04 250);
+  --secondary: oklch(0.25 0.03 260);
+  --secondary-foreground: oklch(0.96 0.01 250);
+  --muted: oklch(0.25 0.03 260);
+  --muted-foreground: oklch(0.74 0.03 255);
+  --accent: oklch(0.27 0.035 260);
+  --accent-foreground: oklch(0.96 0.01 250);
   --destructive: oklch(0.7 0.12 38);
-  --border: oklch(0.32 0.012 60);
-  --input: oklch(0.36 0.012 60);
-  --ring: oklch(0.62 0.09 230);
+  --border: oklch(0.31 0.03 260);
+  --input: oklch(0.36 0.03 260);
+  --ring: oklch(0.68 0.09 225);
   --chart-1: oklch(0.7 0.12 38);
-  --chart-2: oklch(0.74 0.1 230);
+  --chart-2: oklch(0.8 0.1 220);
   --chart-3: oklch(0.72 0.09 150);
   --chart-4: oklch(0.8 0.11 80);
-  --chart-5: oklch(0.6 0.05 230);
+  --chart-5: oklch(0.6 0.05 240);
 }
