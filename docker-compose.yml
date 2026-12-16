@@ -64,6 +64,7 @@ services:
       IA_URL: http://ia:8000
       DATA_DIR: /data
       QUIZ_QUESTIONS_A_VALIDER: ${QUIZ_QUESTIONS_A_VALIDER:-1}
+      QUIZ_FIGURES_ABSENTES: ${QUIZ_FIGURES_ABSENTES:-exclure}
       # Apprentissage en ligne des difficultés : non, en_ligne ou melange (docs/demarrage_froid.md).
       QUIZ_DIFFICULTE_EN_LIGNE: ${QUIZ_DIFFICULTE_EN_LIGNE:-melange}
       DEMO_MOT_DE_PASSE: ${DEMO_MOT_DE_PASSE:-}

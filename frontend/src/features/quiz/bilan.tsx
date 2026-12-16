@@ -302,7 +302,13 @@ export function LigneReponse({
           />
           <MathText
             texte={reponse.question.enonce}
-            className={cn('min-w-0 flex-1 text-sm', !ouvert && 'line-clamp-2')}
+            className={cn(
+              'min-w-0 flex-1 text-sm',
+              // Compact row: a statement that opens on a display formula stays
+              // aligned with the others instead of floating centred.
+              '[&_.katex-display>.katex]:text-start',
+              !ouvert && 'line-clamp-2'
+            )}
           />
           <span className='shrink-0 text-xs text-muted-foreground tabular-nums'>
             {signe(points)} · {duree(reponse.temps_ms)}

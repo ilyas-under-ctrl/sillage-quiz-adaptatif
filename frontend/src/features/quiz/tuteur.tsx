@@ -44,6 +44,19 @@ type EtatTuteur = {
 }
 type ReponseTuteur = { aide: AideTuteur; quota: Quota }
 
+/**
+ * No API key on this server: the tutor is switched off, so it is hidden rather
+ * than announced as unavailable under every question. Help already given stays
+ * visible; temporary refusals (daily cap, quota) keep their message.
+ */
+function nonConfigure(e: EtatTuteur): boolean {
+  return (
+    e.raison === 'tuteur_indisponible' &&
+    e.aide.indices.length === 0 &&
+    e.aide.echanges.length === 0
+  )
+}
+
 const NIVEAUX: Record<number, string> = {
   1: 'Coup de pouce',
   2: 'Méthode',
@@ -204,7 +217,7 @@ export function IndicesTuteur({
   })
 
   // Tutor state unavailable (not migrated, network…): the question works without it.
-  if (!etat.data) return null
+  if (!etat.data || nonConfigure(etat.data)) return null
   const { aide, quota, disponible, detail } = etat.data
   const suivant = aide.niveau_max + 1
 
@@ -291,7 +304,7 @@ export function PourquoiTuteur({
     },
   })
 
-  if (!etat.data) return null
+  if (!etat.data || nonConfigure(etat.data)) return null
   const { aide, quota, disponible, detail } = etat.data
   const premiere =
     correcte === true

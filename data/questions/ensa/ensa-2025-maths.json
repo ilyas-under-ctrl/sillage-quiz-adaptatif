@@ -669,7 +669,7 @@
       "groupe": null,
       "contexte": null,
       "depend_de": null,
-      "enonce": "Une usine fabrique des composants électroniques et dispose d'une machine pour tester s'ils sont défectueux ou non. Les résultats sont comme suit :<br>- Si le composant est défectueux : la machine le détecte dans $90\\%$ des cas et dans $10\\%$ des cas elle échoue.<br>- Si le composant n'est pas défectueux : la machine l'indique correctement dans $99\\%$ des cas et elle échoue dans $1\\%$ des cas.<br>On tire au hasard un composant dans une large population où l'on sait que $0.1\\%$ des composants sont défectueux, et on note $p$ la probabilité qu'un composant tiré au hasard soit détecté défectueux par la machine. Alors $p =$",
+      "enonce": "Une usine fabrique des composants électroniques et dispose d'une machine pour tester s'ils sont défectueux ou non. Les résultats sont comme suit :\n- Si le composant est défectueux : la machine le détecte dans $90\\%$ des cas et dans $10\\%$ des cas elle échoue.\n- Si le composant n'est pas défectueux : la machine l'indique correctement dans $99\\%$ des cas et elle échoue dans $1\\%$ des cas.\nOn tire au hasard un composant dans une large population où l'on sait que $0.1\\%$ des composants sont défectueux, et on note $p$ la probabilité qu'un composant tiré au hasard soit détecté défectueux par la machine. Alors $p =$",
       "type": "qcm",
       "options": [
         "$p = 1.041\\%$",
@@ -687,7 +687,7 @@
       "forme": null,
       "statut": "a_valider",
       "annotateur": "agent-claude",
-      "notes": "Les deux cas sont des puces dans le sujet ; rendus ici par des sauts de ligne <br> (à adapter si le rendu ne gère pas le HTML)."
+      "notes": "Les deux cas sont des puces dans le sujet ; rendus ici par des retours à la ligne."
     },
     {
       "id": "ensa-2025-maths-q20",

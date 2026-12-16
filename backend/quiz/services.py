@@ -9,15 +9,19 @@ Les règles qui dépendent du métier restent ici (et non dans le microservice I
 - une question rejetée, dépendante d'une autre ou marquée doublon n'est jamais
   proposée ;
 - les questions « à valider » sont proposées tant que QUIZ_QUESTIONS_A_VALIDER
-  est vrai (démonstration) ; en production, seules les questions validées le sont.
+  est vrai (démonstration) ; en production, seules les questions validées le sont ;
+- une question dont la figure recadrée est absente du disque (images des annales
+  hors dépôt, pas encore régénérées) n'est pas proposée : sans le schéma, elle
+  est insoluble. QUIZ_FIGURES_ABSENTES=garder désactive ce filtre.
 """
 
 from __future__ import annotations
 
 import os
 
+from django.conf import settings
 from django.db import transaction
-from django.db.models import QuerySet
+from django.db.models import Q, QuerySet
 from django.utils import timezone
 
 from banque.models import Question
@@ -34,6 +38,19 @@ NB_MAX_REVISION = 10
 POLITIQUES = {Session.Mode.LECON: "entrainement", Session.Mode.REVISION: "aleatoire",
               Session.Mode.CONCOURS_BLANC: "diagnostic"}
 INCLURE_A_VALIDER = os.environ.get("QUIZ_QUESTIONS_A_VALIDER", "1") == "1"
+EXCLURE_FIGURES_ABSENTES = os.environ.get("QUIZ_FIGURES_ABSENTES", "exclure") != "garder"
+
+
+def figures_disponibles() -> set[str]:
+    """Chemins (relatifs à FIGURES_DIR) des figures recadrées présentes sur le disque.
+
+    Relu à chaque appel (quelques centaines de fichiers au plus) : des figures
+    régénérées sont prises en compte sans redémarrer l'API.
+    """
+    base = settings.FIGURES_DIR
+    if not base.is_dir():
+        return set()
+    return {f.relative_to(base).as_posix() for f in base.rglob("*.png")}
 
 
 def matieres_de(portee: str) -> list[str]:
@@ -43,6 +60,8 @@ def matieres_de(portee: str) -> list[str]:
 def questions_utilisables(portee: str, concours: str = "") -> QuerySet[Question]:
     statuts = [Question.Statut.VALIDE] + ([Question.Statut.A_VALIDER] if INCLURE_A_VALIDER else [])
     qs = Question.objects.filter(matiere_id__in=matieres_de(portee), statut__in=statuts, depend_de="", doublon_de="")
+    if EXCLURE_FIGURES_ABSENTES:
+        qs = qs.filter(Q(figure="") | Q(figure__in=figures_disponibles()))
     if concours:
         qs = qs.filter(concours=concours)
     return qs

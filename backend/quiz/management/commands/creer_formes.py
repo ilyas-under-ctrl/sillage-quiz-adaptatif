@@ -13,7 +13,7 @@ from django.core.management.base import BaseCommand
 from django.db import transaction
 
 from banque.models import Question
-from quiz.services import matieres_de
+from quiz.services import EXCLURE_FIGURES_ABSENTES, figures_disponibles, matieres_de
 
 
 class Command(BaseCommand):
@@ -34,6 +34,10 @@ class Command(BaseCommand):
             pool = list(Question.objects.filter(
                 matiere_id__in=matieres_de(portee), origine="annale", type="qcm", depend_de="", doublon_de="",
             ).exclude(statut="rejete").order_by("chapitre_id", "difficulte_estimee", "cle"))
+            if EXCLURE_FIGURES_ABSENTES:
+                # Une figure absente rendrait la question insoluble et déséquilibrerait A et B.
+                dispo = figures_disponibles()
+                pool = [q for q in pool if not q.figure or q.figure in dispo]
             # Les formes ne doivent pas vider la banque d'entraînement : 40 % au plus.
             n = min(taille, int(len(pool) * 0.2))
             if n < 3:

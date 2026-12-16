@@ -466,7 +466,9 @@ function BlocRegularite({ apprenant: a }: { apprenant: Apprenant }) {
           Régularité
         </h2>
         <dl className='text-end'>
-          <dt className='text-xs text-muted-foreground'>Concours</dt>
+          <dt className='text-xs text-muted-foreground'>
+            {a.date_concours ? 'Concours' : 'Date du concours'}
+          </dt>
           <dd className='font-manrope text-sm font-bold tabular-nums'>
             {a.date_concours && jours != null ? (
               jours > 0 ? (
@@ -477,6 +479,7 @@ function BlocRegularite({ apprenant: a }: { apprenant: Apprenant }) {
             ) : (
               <Link
                 to='/profil'
+                hash='date-concours'
                 className='-me-2 inline-flex min-h-10 items-center rounded-md px-2 font-sans font-medium text-primary underline-offset-4 hover:underline focus-visible:ring-[3px] focus-visible:ring-ring focus-visible:outline-none'
               >
                 Ajouter
