@@ -25,7 +25,8 @@ jobs:
           cache: pip
           cache-dependency-path: services/ia/requirements.txt
       - name: Dépendances
-        run: pip install -r requirements.txt pytest==9.2.0
+        # httpx2 : requis par fastapi.testclient (starlette 1.x), pour les tests seulement.
+        run: pip install -r requirements.txt pytest==9.2.0 httpx2==2.18.1
       - name: Tests
         # python -m ajoute le dossier courant au chemin d'import (irt_engine, app).
         run: python -m pytest -q
