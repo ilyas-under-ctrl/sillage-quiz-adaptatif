@@ -194,6 +194,17 @@ def test_sans_cle_mode_degrade(api_candidat, session_id):
     assert etat["disponible"] is False and etat["raison"] == "tuteur_indisponible"
 
 
+def test_tuteur_coupe_avec_une_cle(api_candidat, session_id, faux_client, monkeypatch):
+    """TUTEUR_ACTIF=0 : même avec une clé (sans crédit, par exemple), aucun appel, même raison que
+    sans clé, donc l'interface masque le tuteur au lieu d'afficher « ne répond pas »."""
+    monkeypatch.setenv("TUTEUR_ACTIF", "0")
+    r = indice(api_candidat, session_id, "m1", 1)
+    assert r.status_code == 503 and r.json()["code"] == "tuteur_indisponible"
+    assert not AppelTuteur.objects.exists()
+    etat = api_candidat.get(f"/api/tuteur/etat/?session={session_id}&cle=m1").json()
+    assert etat["disponible"] is False and etat["raison"] == "tuteur_indisponible"
+
+
 def test_erreur_api_mode_degrade_sans_consommer_le_quota(api_candidat, session_id, faux_client):
     faux_client.erreur = anthropic.APIConnectionError(request=httpx.Request("POST", "https://api.invalid"))
     r = indice(api_candidat, session_id, "m1", 1)

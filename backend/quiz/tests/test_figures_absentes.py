@@ -42,3 +42,10 @@ def test_formes_diagnostiques_sans_figure_absente(creer_question):
     dans_formes = Question.objects.exclude(forme="")
     assert dans_formes.exists()
     assert not dans_formes.exclude(figure="").exists()
+
+
+def test_banque_sans_filtre_de_matiere_exclut_aussi(api_candidat, creer_question):
+    creer_question("SANS-FIGURE")
+    creer_question("FIGURE-ABSENTE", figure="ensa-2024/q02.png")
+    cles = {q["cle"] for q in api_candidat.get("/api/questions/").json()["results"]}
+    assert cles == {"SANS-FIGURE"}

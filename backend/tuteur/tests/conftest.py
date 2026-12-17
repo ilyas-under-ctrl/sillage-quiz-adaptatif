@@ -27,7 +27,7 @@ def _anthropic_coupe(request, monkeypatch):
     if request.node.get_closest_marker("reel"):
         return
     monkeypatch.delenv("ANTHROPIC_API_KEY", raising=False)
-    for nom in ("TUTEUR_QUOTA_JOUR", "TUTEUR_PLAFOND_JOUR_USD", "TUTEUR_MODELE"):
+    for nom in ("TUTEUR_QUOTA_JOUR", "TUTEUR_PLAFOND_JOUR_USD", "TUTEUR_MODELE", "TUTEUR_ACTIF"):
         monkeypatch.delenv(nom, raising=False)
 
     def interdit(cle):

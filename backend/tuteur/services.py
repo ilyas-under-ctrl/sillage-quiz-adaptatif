@@ -116,6 +116,12 @@ def cle_api() -> str:
     return os.environ.get("ANTHROPIC_API_KEY", "").strip()
 
 
+def tuteur_actif() -> bool:
+    """TUTEUR_ACTIF=0 coupe le tuteur sans retirer la clé (partagée avec le pipeline), par
+    exemple quand elle n'a plus de crédit : l'interface le masque au lieu d'échouer à chaque appel."""
+    return os.environ.get("TUTEUR_ACTIF", "1").strip() != "0"
+
+
 def creer_client(cle: str):
     """Client officiel ; remplacé par un faux dans les tests (aucun réseau)."""
     import anthropic
@@ -156,7 +162,7 @@ def cout_usage(usage) -> tuple[dict, Decimal]:
 
 
 def raison_indisponible(utilisateur) -> TuteurIndisponible | None:
-    if not cle_api():
+    if not tuteur_actif() or not cle_api():
         return TuteurIndisponible("tuteur_indisponible", "Le tuteur n'est pas disponible pour le moment.", 503)
     if depense_du_jour() >= plafond_jour_usd():
         return TuteurIndisponible("plafond_atteint",

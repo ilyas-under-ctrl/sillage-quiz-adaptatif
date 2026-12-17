@@ -57,11 +57,17 @@ def matieres_de(portee: str) -> list[str]:
     return PORTEES.get(portee, [portee])
 
 
+def avec_figure_disponible(qs: QuerySet[Question]) -> QuerySet[Question]:
+    """Retire les questions dont la figure recadrée manque sur le disque (sauf QUIZ_FIGURES_ABSENTES=garder)."""
+    if not EXCLURE_FIGURES_ABSENTES:
+        return qs
+    return qs.filter(Q(figure="") | Q(figure__in=figures_disponibles()))
+
+
 def questions_utilisables(portee: str, concours: str = "") -> QuerySet[Question]:
     statuts = [Question.Statut.VALIDE] + ([Question.Statut.A_VALIDER] if INCLURE_A_VALIDER else [])
     qs = Question.objects.filter(matiere_id__in=matieres_de(portee), statut__in=statuts, depend_de="", doublon_de="")
-    if EXCLURE_FIGURES_ABSENTES:
-        qs = qs.filter(Q(figure="") | Q(figure__in=figures_disponibles()))
+    qs = avec_figure_disponible(qs)
     if concours:
         qs = qs.filter(concours=concours)
     return qs

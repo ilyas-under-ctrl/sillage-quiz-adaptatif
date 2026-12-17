@@ -19,7 +19,7 @@ from django.db.models import Count, F, Q
 from django.utils import timezone
 
 from banque.models import Chapitre, Question
-from quiz.models import Reponse, Session
+from quiz.models import MODES_EXAMEN, Reponse, Session
 
 from . import regles
 from .models import ActiviteJour, CarteRevision, ObtentionBadge, ProfilApprenant
@@ -232,9 +232,21 @@ def _ajouter_xp(profil: ProfilApprenant, session: Session, activite: ActiviteJou
 
 
 def apres_reponse(session: Session, reponse: Reponse) -> Gain | None:
-    """Compte une réponse corrigée (à appeler dans la transaction de la réponse)."""
+    """Compte une réponse corrigée (à appeler dans la transaction de la réponse).
+
+    Pendant une épreuve (concours blanc, diagnostic en cours), rien n'est compté : les XP
+    dépendent de la justesse et l'en-tête les affiche, la carte de révision aussi. Les
+    réponses sont comptées d'un coup au rendu de la copie (apres_fin).
+    """
     if session.termine or reponse.xp is not None or (reponse.correcte is None and reponse.auto_evaluee):
         return None
+    if session.correction_masquee:
+        return None
+    return _compter_reponse(session, reponse)
+
+
+def _compter_reponse(session: Session, reponse: Reponse) -> Gain:
+    """XP, activité du jour, série, carte de révision et badges d'une réponse."""
     utilisateur = session.utilisateur
     profil = profil_de(utilisateur, verrou=True)
     jour = aujourdhui()
@@ -268,14 +280,38 @@ def apres_reponse(session: Session, reponse: Reponse) -> Gain | None:
     return gain
 
 
+def _compter_epreuve(session: Session) -> Gain | None:
+    """Épreuve rendue : compte maintenant les réponses tenues secrètes pendant l'épreuve.
+
+    Un diagnostic abandonné reste secret (il ne compte pas) : rien n'est compté.
+    """
+    if session.mode not in MODES_EXAMEN or session.correction_masquee:
+        return None
+    en_attente = list(session.reponses.filter(REPONSE_COMPTEE, xp__isnull=True)
+                      .select_related("question").order_by("ordre"))
+    if not en_attente:
+        return None
+    total = Gain(xp_avant=profil_de(session.utilisateur).xp_total)
+    for reponse in en_attente:
+        g = _compter_reponse(session, reponse)
+        total.xp += g.xp
+        total.badges += g.badges
+        total.objectif_vient_d_etre_atteint |= g.objectif_vient_d_etre_atteint
+    return total
+
+
 def apres_fin(session: Session, abandon: bool) -> Gain | None:
-    """Bonus de fin : session menée à son terme, ou concours blanc rendu ; jamais sans réponse."""
+    """Bonus de fin : session menée à son terme, ou concours blanc rendu ; jamais sans réponse.
+
+    Pour une épreuve, les réponses (XP, cartes, badges) sont aussi comptées ici, au rendu.
+    """
     reponses = list(session.reponses.filter(REPONSE_COMPTEE).values_list("correcte", flat=True))
     if not reponses:
         return None
+    epreuve = _compter_epreuve(session)
     utilisateur = session.utilisateur
     profil = profil_de(utilisateur, verrou=True)
-    gain = Gain(xp_avant=profil.xp_total)
+    gain = epreuve or Gain(xp_avant=profil.xp_total)
     eligible = session.mode == Session.Mode.CONCOURS_BLANC or not abandon
     bonus = regles.bonus_fin(session.mode, len(reponses), sum(r is True for r in reponses)) if eligible else 0
     if bonus:
@@ -285,8 +321,9 @@ def apres_fin(session: Session, abandon: bool) -> Gain | None:
         activite.save()
         session.save(update_fields=["xp"])
         profil.save(update_fields=["xp_total"])
-        gain.xp = gain.bonus_fin = bonus
-    gain.badges = attribuer_badges(utilisateur, profil, [])
+        gain.xp += bonus
+        gain.bonus_fin = bonus
+    gain.badges += attribuer_badges(utilisateur, profil, [])
     return gain
 
 

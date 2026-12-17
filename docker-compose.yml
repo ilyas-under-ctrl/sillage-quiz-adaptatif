@@ -73,6 +73,7 @@ services:
       ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
       TUTEUR_QUOTA_JOUR: ${TUTEUR_QUOTA_JOUR:-15}
       TUTEUR_PLAFOND_JOUR_USD: ${TUTEUR_PLAFOND_JOUR_USD:-1.00}
+      TUTEUR_ACTIF: ${TUTEUR_ACTIF:-1}
     volumes:
       - ./data:/data:ro
       - static:/app/staticfiles

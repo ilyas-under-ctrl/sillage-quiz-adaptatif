@@ -35,7 +35,7 @@ def questions(request):
     """Parcours de la banque, filtrable par concours, matière, chapitre, année et difficulté."""
     p = request.query_params
     qs = services.questions_utilisables(p.get("matiere", "mathematiques"), p.get("concours", "")) \
-        if p.get("matiere") else Question.objects.exclude(statut="rejete")
+        if p.get("matiere") else services.avec_figure_disponible(Question.objects.exclude(statut="rejete"))
     if p.get("concours") and not p.get("matiere"):
         qs = qs.filter(concours=p["concours"])
     if p.get("chapitre"):

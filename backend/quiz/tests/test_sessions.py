@@ -318,3 +318,40 @@ def test_diagnostic_contrebalance_entre_candidats(client_de, creer_utilisateur, 
 def test_diagnostic_inacheve_ne_compte_pas(api_candidat, quiz_maths, fake_ia):
     premiere = demarrer(api_candidat, mode="diagnostic").json()["forme"]
     assert demarrer(api_candidat, mode="diagnostic").json()["forme"] == premiere
+
+
+# ------------------------------------------------------------------ épreuve sans canal caché
+def _xp_et_cartes(client, candidat):
+    from progression.models import CarteRevision
+
+    return client.get("/api/apprenant/").json()["xp_total"], CarteRevision.objects.filter(utilisateur=candidat).count()
+
+
+def test_diagnostic_ni_xp_ni_carte_avant_la_fin(api_candidat, candidat, quiz_maths, fake_ia):
+    """Pendant un diagnostic, les XP du profil (affichés dans l'en-tête) et les cartes de révision
+    ne bougent pas : ils trahiraient la justesse de chaque réponse. Tout est compté au bilan."""
+    r = demarrer(api_candidat, mode="diagnostic")
+    sid, courante = r.json()["id"], r.json()["question_courante"]["cle"]
+    saisies, i = [], 0
+    while courante:
+        juste = i % 2 == 0
+        saisies.append(juste)
+        corps = repondre(api_candidat, sid, courante, bonne(courante) if juste else "0").json()
+        courante = (corps["session"]["question_courante"] or {}).get("cle")
+        if courante:  # épreuve encore en cours
+            assert _xp_et_cartes(api_candidat, candidat) == (0, 0)
+            assert corps["gamification"] is None and corps["correcte"] is None
+        i += 1
+    # Copie rendue : les réponses justes rapportent leurs XP, dans la réponse finale et le profil.
+    xp, _ = _xp_et_cartes(api_candidat, candidat)
+    assert xp > 0 and corps["gamification"]["xp_total"] == xp
+    assert Reponse.objects.filter(session_id=sid, xp__isnull=True).count() == 0
+
+
+def test_diagnostic_abandonne_ne_rapporte_rien(api_candidat, candidat, quiz_maths, fake_ia):
+    """Un diagnostic interrompu ne compte pas et sa correction reste cachée : aucun XP ne la trahit."""
+    r = demarrer(api_candidat, mode="diagnostic")
+    sid, cle = r.json()["id"], r.json()["question_courante"]["cle"]
+    assert repondre(api_candidat, sid, cle, bonne(cle)).status_code == 200
+    assert api_candidat.post(f"/api/sessions/{sid}/abandonner/").status_code == 200
+    assert _xp_et_cartes(api_candidat, candidat) == (0, 0)

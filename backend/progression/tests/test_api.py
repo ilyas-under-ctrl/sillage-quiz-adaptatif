@@ -279,7 +279,8 @@ def test_concours_blanc_bonus_badge_et_classement(api_candidat, candidat, creer_
     corps, fin = jouer(api_candidat, sid, ORDRE[0], ["juste"] * 5 + ["faux"] * 3 + [None] * 3)
     assert fin is None
     g = corps["gamification"]
-    assert g["bonus_fin"] == 50 and g["xp_gagne"] == 0 + 50
+    # Les XP des réponses sont comptés au rendu de la copie, avec le bonus (rien pendant l'épreuve).
+    assert g["bonus_fin"] == 50 and g["xp_gagne"] == 5 * 10 + 50
     assert "concours_blanc" in {b["code"] for b in g["nouveaux_badges"]}
     detail = api_candidat.get(f"/api/sessions/{sid}/").json()
     assert detail["score_bareme"] == 5 * 2 - 3
@@ -311,6 +312,20 @@ def test_concours_blanc_rendu_avant_la_fin_garde_le_bonus(api_candidat, candidat
     assert r.json()["gamification"]["bonus_fin"] == 50 and r.json()["xp"] == 60
     assert ObtentionBadge.objects.filter(utilisateur=candidat, code="concours_blanc").exists()
     assert api_candidat.get(f"/api/sessions/{sid}/").json()["classement"] == {"rang": 1, "sur": 1, "percentile": 100}
+
+
+def test_concours_blanc_rien_ne_bouge_avant_le_rendu(api_candidat, candidat, annale, fake_ia):
+    """Ni XP ni carte de révision pendant l'épreuve (l'en-tête les affiche) ; tout est compté au rendu."""
+    sid = demarrer(api_candidat, mode="concours_blanc", sujet="ensa-2025-maths").json()["id"]
+    corps, courante = jouer(api_candidat, sid, ORDRE[0], ["faux", "juste"])
+    assert courante is not None and corps["gamification"] is None
+    assert ProfilApprenant.objects.get(utilisateur=candidat).xp_total == 0
+    assert not CarteRevision.objects.filter(utilisateur=candidat).exists()
+    assert not ActiviteJour.objects.filter(utilisateur=candidat).exists()
+    g = api_candidat.post(f"/api/sessions/{sid}/abandonner/").json()["gamification"]
+    assert g["xp_gagne"] == 10 + 50 and g["xp_total"] == 60
+    assert CarteRevision.objects.filter(utilisateur=candidat, question__cle=ORDRE[0], boite=1).exists()
+    assert ActiviteJour.objects.get(utilisateur=candidat).questions == 2
 
 
 def test_concours_blanc_rendu_sans_reponse_rien(api_candidat, candidat, annale, fake_ia):
