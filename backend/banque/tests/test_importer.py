@@ -175,3 +175,40 @@ def test_suggestions_du_classifieur_entraine_remplacent_le_vote_des_voisins(doss
     q2 = Question.objects.get(cle="ensa-2024-maths-q02")
     assert q2.doublon_de == "ensa-2024-maths-q01"                                  # toujours analyse.json
     assert (q2.chapitre_suggere_id, q2.confiance_classement) == ("M01", 0.4)       # absente de l'export : kNN
+
+
+# ------------------------------------------------------------------ difficultés de départ (IRT_DIFFICULTES)
+def test_difficultes_corrigees_recentrees_resserrees_par_matiere(dossier, monkeypatch):
+    """corrigee : dans chaque matière, b de moyenne nulle et d'écart-type 0,5, ordre des notes gardé,
+    a ≈ 0,88 ; une question calibrée garde sa b mesurée."""
+    import math
+
+    from banque.difficultes_depart import A_INCERTAIN, R
+
+    importer(dossier)
+    Question.objects.filter(cle="ensa-2024-maths-q03").update(b=1.37, nb_reponses=12, nb_reponses_calibrees=12)
+    monkeypatch.setenv("IRT_DIFFICULTES", "corrigee")
+    assert "difficultés de départ (corrigee) : 3 question(s)" in importer(dossier)
+    maths = {q.cle: q for q in Question.objects.filter(matiere_id="mathematiques")}
+    q1, q2, q3 = (maths[f"ensa-2024-maths-q0{i}"] for i in (1, 2, 3))
+    assert q3.b == 1.37 and q3.a == 1.0                         # mesurée : intacte
+    # notes 3, 5, 3 -> b 0, 2, 0 ; moyenne 2/3, écart-type sqrt(8/9)
+    assert q1.b == pytest.approx(R * (0 - 2 / 3) / math.sqrt(8 / 9), abs=1e-6)
+    assert q2.b == pytest.approx(R * (2 - 2 / 3) / math.sqrt(8 / 9), abs=1e-6)
+    assert q2.b > q1.b and q1.a == q2.a == pytest.approx(A_INCERTAIN) == pytest.approx(0.879, abs=1e-3)
+    physique = Question.objects.get(cle="ensam-2023-physique-q01")
+    assert physique.b == 0.0                                    # seule de sa matière : la moyenne
+    # Retour à la note d'origine : la table et a = 1 reviennent au prochain import.
+    monkeypatch.setenv("IRT_DIFFICULTES", "note")
+    importer(dossier)
+    q1, q2 = (Question.objects.get(cle=f"ensa-2024-maths-q0{i}") for i in (1, 2))
+    assert (q1.a, q1.b, q2.a, q2.b) == (1.0, 0.0, 1.0, 2.0)
+
+
+def test_interrupteur_inconnu_garde_la_note(monkeypatch):
+    from banque import difficultes_depart
+
+    monkeypatch.setenv("IRT_DIFFICULTES", "nimporte")
+    assert difficultes_depart.mode() == "note"
+    monkeypatch.delenv("IRT_DIFFICULTES")
+    assert difficultes_depart.mode() == "note"

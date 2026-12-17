@@ -118,6 +118,7 @@ La clé d'API (`GEMINI_API_KEY`, `ANTHROPIC_API_KEY` ou `OPENAI_API_KEY`) se pla
 - [Pipeline de la banque](docs/pipeline.md)
 - [Simulation de l'apprentissage](docs/simulation_apprentissage.md)
 - [Démarrage à froid et difficultés apprises en ligne](docs/demarrage_froid.md)
+- [Précision du niveau et difficultés de départ corrigées](docs/precision_niveau.md) (interrupteur `IRT_DIFFICULTES`)
 - [Modèle de l'apprenant](docs/modele_apprenant.md)
 - [Classifieur de chapitres](docs/classifieur_chapitres.md) (servi par le microservice IA, boucle de réentraînement)
 - [Détecteur de fuites entraîné](docs/detecteur_fuites.md) (résultat négatif)

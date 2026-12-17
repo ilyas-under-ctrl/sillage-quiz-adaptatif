@@ -16,11 +16,12 @@ from django.conf import settings
 from django.core.management.base import BaseCommand
 from django.db import transaction
 
+from banque import difficultes_depart
 from banque.models import Chapitre, Matiere, Question
 
 MATIERES = {"mathematiques": "Mathématiques", "physique": "Physique", "chimie": "Chimie",
             "physique-chimie": "Physique-chimie"}
-DIFFICULTE_VERS_B = {1: -2.0, 2: -1.0, 3: 0.0, 4: 1.0, 5: 2.0}
+DIFFICULTE_VERS_B = difficultes_depart.NOTE_VERS_B
 
 
 class Command(BaseCommand):
@@ -83,8 +84,6 @@ class Command(BaseCommand):
                     "forme": q.get("forme") or "", "statut": q.get("statut", "a_valider"),
                     "annotateur": q.get("annotateur", ""), "notes": q.get("notes") or "",
                 }
-                if not existante or existante.nb_reponses == 0:
-                    valeurs["b"] = DIFFICULTE_VERS_B.get(valeurs["difficulte_estimee"], 0.0)
                 if existante and existante.forme:
                     valeurs.pop("forme")  # les formes sont décidées dans la base (creer_formes)
                 _, cree = Question.objects.update_or_create(cle=q["id"], defaults=valeurs)
@@ -92,6 +91,9 @@ class Command(BaseCommand):
                 maj += not cree
         self.stdout.write(self.style.SUCCESS(
             f"{crees} question(s) créée(s), {maj} mise(s) à jour, {proteges} déjà validée(s) laissée(s) telles quelles"))
+        # Difficultés de départ (a, b) des questions jamais mesurées, selon IRT_DIFFICULTES.
+        n = difficultes_depart.appliquer()
+        self.stdout.write(f"difficultés de départ ({difficultes_depart.mode()}) : {n} question(s) mise(s) à jour")
 
         # Corrections détaillées (pipeline/rediger_solutions.py) : signal machine, appliqué
         # aussi aux questions déjà validées, car il ne remplace aucun champ relu par un humain.

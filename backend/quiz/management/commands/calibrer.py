@@ -24,13 +24,14 @@ from django.core.management.base import BaseCommand
 from django.db import transaction
 from django.utils import timezone
 
+from banque import difficultes_depart
 from banque.models import Question
 from progression.regles import COMPTE_DEMO
 from quiz import ia
 from quiz.models import REPONSE_MASQUEE, Reponse
 from quiz.services import items_pour_ia, matieres_de
 
-DIFFICULTE_VERS_B = {1: -2.0, 2: -1.0, 3: 0.0, 4: 1.0, 5: 2.0}
+DIFFICULTE_VERS_B = difficultes_depart.NOTE_VERS_B
 
 
 class Command(BaseCommand):
@@ -59,21 +60,26 @@ class Command(BaseCommand):
                 self.stdout.write(f"{portee} : aucune réponse")
                 continue
             questions = {q.cle: q for q in Question.objects.filter(cle__in=cles)}
+            # A priori centré sur la difficulté de départ, selon IRT_DIFFICULTES.
+            conv = difficultes_depart.conversions()
+            depart = {c: (conv.get(q.matiere_id) or difficultes_depart.Conversion([q.difficulte_estimee]))
+                      .b(q.difficulte_estimee) for c, q in questions.items()}
             matrice = [[grille[u].get(c) for c in cles] for u in grille]
-            res = ia.calibration(cles, matrice, [DIFFICULTE_VERS_B[questions[c].difficulte_estimee] for c in cles],
+            res = ia.calibration(cles, matrice, [depart[c] for c in cles],
                                  [questions[c].c for c in cles])
             ecarts = 0
             with transaction.atomic():
                 for cle, b, conf in zip(res["cles"], res["b"], res["confiance"]):
                     q = questions[cle]
-                    q.b, q.confiance_calibration, q.nb_reponses = b, conf, compte[cle]
+                    # b mesurée (EM du service, a = 1) : l'incertitude de départ est levée.
+                    q.a, q.b, q.confiance_calibration, q.nb_reponses = 1.0, b, conf, compte[cle]
                     q.b_en_ligne, q.b_a_priori_en_ligne, q.nb_maj_en_ligne, q.en_ligne_depuis = None, None, 0, maintenant
                     q.nb_reponses_calibrees = compte[cle]
-                    if abs(b - DIFFICULTE_VERS_B[q.difficulte_estimee]) > 1.0 and q.statut == "valide":
+                    if abs(b - depart[cle]) > 1.0 and q.statut == "valide":
                         q.statut = "a_valider"
                         q.notes = (q.notes + f" Calibration : b = {b:.2f} s'écarte de l'annotation.").strip()
                         ecarts += 1
-                    q.save(update_fields=["b", "confiance_calibration", "nb_reponses", "statut", "notes",
+                    q.save(update_fields=["a", "b", "confiance_calibration", "nb_reponses", "statut", "notes",
                                           "b_en_ligne", "b_a_priori_en_ligne", "nb_maj_en_ligne", "en_ligne_depuis",
                                           "nb_reponses_calibrees"])
             self.stdout.write(self.style.SUCCESS(f"{portee} : {len(cles)} question(s) calibrée(s), {ecarts} renvoyée(s) en validation"))

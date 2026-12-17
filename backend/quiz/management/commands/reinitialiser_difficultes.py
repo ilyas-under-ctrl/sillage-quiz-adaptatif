@@ -14,7 +14,7 @@ from django.utils import timezone
 
 from banque.models import Question
 from quiz import difficultes, ia
-from quiz.management.commands.calibrer import DIFFICULTE_VERS_B
+from banque import difficultes_depart
 from quiz.services import items_pour_ia
 
 
@@ -30,10 +30,12 @@ class Command(BaseCommand):
         with transaction.atomic():
             n = difficultes.reinitialiser(questions, timezone.now())
             if annotation:
-                for q in questions.only("pk", "difficulte_estimee"):
-                    q.b, q.confiance_calibration, q.nb_reponses_calibrees = (
-                        DIFFICULTE_VERS_B.get(q.difficulte_estimee, 0.0), 0.0, 0)
-                    q.save(update_fields=["b", "confiance_calibration", "nb_reponses_calibrees"])
+                conv = difficultes_depart.conversions()
+                for q in questions.only("pk", "matiere_id", "difficulte_estimee"):
+                    c = conv.get(q.matiere_id) or difficultes_depart.Conversion([q.difficulte_estimee])
+                    q.a, q.b, q.confiance_calibration, q.nb_reponses_calibrees = (
+                        c.a(), c.b(q.difficulte_estimee), 0.0, 0)
+                    q.save(update_fields=["a", "b", "confiance_calibration", "nb_reponses_calibrees"])
         self.stdout.write(self.style.SUCCESS(f"{n} question(s) remise(s) à zéro"))
         if annotation:
             try:
